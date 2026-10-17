@@ -337,8 +337,8 @@ MD-0335,PT517,"lower arm inner pivot, across",330.0,guess,,,params chassis/arm_p
 MD-0336,PT514-L,lower arm inner pivot height,185.0,guess,,,params chassis/arm_pivot_z. 
 MD-0337,PT514-R,lower arm inner pivot height,185.0,guess,,,params chassis/arm_pivot_z. 
 MD-0338,PT517,lower arm inner pivot height,185.0,guess,,,params chassis/arm_pivot_z. 
-MD-0339,PT518-L,"tension rod front end, lengthwise",380.0,guess,SP-1506 (the rod's front nut A at its bracket),,params chassis/tr_front_y. the tension rod runs forward from the lower arm to its bracket (PT520) on the rail
-MD-0340,PT518-R,"tension rod front end, lengthwise",380.0,guess,SP-1506 (the rod's front nut A at its bracket),,params chassis/tr_front_y. the tension rod runs forward from the lower arm to its bracket (PT520) on the rail
+MD-0339,PT518-L,"tension rod front end, lengthwise",520.0,guess,SP-1506 (the rod's front nut A at its bracket); S-632 (an SA bay photo),,params chassis/tr_front_y. the tension rod runs forward from the lower arm to its bracket (PT520); the photo shows it reaching almost to the core support's floor
+MD-0340,PT518-R,"tension rod front end, lengthwise",520.0,guess,SP-1506 (the rod's front nut A at its bracket); S-632 (an SA bay photo),,params chassis/tr_front_y. the tension rod runs forward from the lower arm to its bracket (PT520); the photo shows it reaching almost to the core support's floor
 MD-0341,PT518-L,"tension rod front end, across",420.0,guess,,,params chassis/tr_front_x. 
 MD-0342,PT518-R,"tension rod front end, across",420.0,guess,,,params chassis/tr_front_x. 
 MD-0343,PT056-L,strut tube diameter,52.0,guess,,,params chassis/strut_d. the strut housing tube

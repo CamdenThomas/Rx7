@@ -52,7 +52,8 @@ def params(dt):
     d("bj_z", 150.0, "guess", "", "the lower ball joint's centre", ["PT514"], "lower ball joint height")
     d("arm_pivot_x", 330.0, "guess", "", "the lower arm's inner pivot on the crossmember", ["PT514", "PT517"], "lower arm inner pivot, across")
     d("arm_pivot_z", 185.0, "guess", "", "", ["PT514", "PT517"], "lower arm inner pivot height")
-    d("tr_front_y", 380.0, "guess", "SP-1506 (the rod's front nut A at its bracket)", "the tension rod runs forward from the lower arm to its bracket (PT520) on the rail",
+    d("tr_front_y", 520.0, "guess", "SP-1506 (the rod's front nut A at its bracket); S-632 (an SA bay photo)",
+      "the tension rod runs forward from the lower arm to its bracket (PT520); the photo shows it reaching almost to the core support's floor",
       ["PT518"], "tension rod front end, lengthwise")
     d("tr_front_x", 420.0, "guess", "", "", ["PT518"], "tension rod front end, across")
     d("strut_d", 52.0, "guess", "", "the strut housing tube", ["PT056"], "strut tube diameter")

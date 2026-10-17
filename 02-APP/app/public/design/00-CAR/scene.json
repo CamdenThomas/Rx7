@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T17:19:08",
+ "built": "2026-10-17T17:26:48",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -2866,7 +2866,7 @@
    "parent": null,
    "place": {
     "x": -420.0,
-    "y": 380.0,
+    "y": 520.0,
     "z": 200.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -2874,7 +2874,7 @@
    },
    "world": {
     "x": -420.0,
-    "y": 380.0,
+    "y": 520.0,
     "z": 200.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -2883,9 +2883,9 @@
    "place_from": "the car's frame (chassis/params.py hard points)",
    "confirm": true,
    "size_mm": {
-    "x": 171.5,
-    "y": 402.4,
-    "z": 81.3
+    "x": 171.7,
+    "y": 539.2,
+    "z": 81.1
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "guess",
@@ -2918,9 +2918,9 @@
     },
     {
      "dim": "tension rod front end, lengthwise",
-     "value_mm": 380.0,
+     "value_mm": 520.0,
      "how": "guess",
-     "source": "SP-1506 (the rod's front nut A at its bracket)"
+     "source": "SP-1506 (the rod's front nut A at its bracket); S-632 (an SA bay photo)"
     }
    ],
    "note": ""
@@ -3440,7 +3440,7 @@
    "parent": null,
    "place": {
     "x": 420.0,
-    "y": 380.0,
+    "y": 520.0,
     "z": 200.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -3448,7 +3448,7 @@
    },
    "world": {
     "x": 420.0,
-    "y": 380.0,
+    "y": 520.0,
     "z": 200.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -3457,9 +3457,9 @@
    "place_from": "the car's frame (chassis/params.py hard points)",
    "confirm": true,
    "size_mm": {
-    "x": 171.5,
-    "y": 402.4,
-    "z": 81.3
+    "x": 171.7,
+    "y": 539.2,
+    "z": 81.1
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "guess",
@@ -3492,9 +3492,9 @@
     },
     {
      "dim": "tension rod front end, lengthwise",
-     "value_mm": 380.0,
+     "value_mm": 520.0,
      "how": "guess",
-     "source": "SP-1506 (the rod's front nut A at its bracket)"
+     "source": "SP-1506 (the rod's front nut A at its bracket); S-632 (an SA bay photo)"
     }
    ],
    "note": ""
