@@ -33,7 +33,7 @@ import frame  # noqa: E402
 import placing  # noqa: E402
 
 ROOT = frame.ROOT
-ASSEMBLIES = ["corner", "unibody", "skin"]     # skin: built by skin/build.py from the found model, not FreeCAD
+ASSEMBLIES = ["corner", "chassis", "unibody", "skin"]     # skin: built by skin/build.py from the found model, not FreeCAD
 KINDS = ("body", "part", "node")
 MATE_KINDS = ("welded", "bolted", "clipped", "pressed", "pivot", "sits-on", "fits-in", "slides")
 TODAY = "2026-10-13"
@@ -41,7 +41,7 @@ TODAY = "2026-10-13"
 MISSING = [
     {"what": "the closures as parts of their own: hood, front fenders, doors, the hatch panel, bumpers",
      "why": "the found model's skin stands in as one piece (PT704-skin, skin assembly); cutting it per panel is B01's next pass; the hatch panel and glass have no 00-CAR row yet"},
-    {"what": "the knuckle, strut and suspension the hub turns on", "why": "not modelled yet: the hub is placed on DT02 directly"},
+    {"what": "the suspension's bushes, the stabilizer links, the steering column and the brake lines", "why": "the chassis assembly's next pass; its hard points are guesses until M03's photos and the strip"},
     {"what": "the hatch aperture as one ring", "why": "drawn as its pieces: PT773-rear (header), PT772-L/-R (gutters), PT775 (the rear end panel's top)"},
     {"what": "the rear upper link brackets as their own part", "why": "no 00-CAR row: drawn with PT780-L/-R, the rear side frames"},
 ]

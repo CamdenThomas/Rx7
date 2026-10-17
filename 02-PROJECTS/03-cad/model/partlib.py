@@ -236,6 +236,59 @@ def cylinder_x(r, x0, x1, at=(0, 0, 0)):
     return Part.makeCylinder(r, x1 - x0, V(x0 + at[0], at[1], at[2]), V(1, 0, 0))
 
 
+def rod(p0, p1, r):
+    """A round bar from p0 to p1, radius r."""
+    _, Part = _fc()
+    a, b = V(*p0), V(*p1)
+    d = b - a
+    return Part.makeCylinder(r, d.Length, a, d)
+
+
+def rods(path, r, joints=True):
+    """Round bars along a polyline, fused, a ball at each inner joint so the bends close."""
+    _, Part = _fc()
+    sh = None
+    for p0, p1 in zip(path[:-1], path[1:]):
+        b = rod(p0, p1, r)
+        sh = b if sh is None else sh.fuse(b)
+    if joints:
+        for p in path[1:-1]:
+            sh = sh.fuse(Part.makeSphere(r, V(*p)))
+    return sh
+
+
+def ball(c, r):
+    _, Part = _fc()
+    return Part.makeSphere(r, V(*c))
+
+
+def coil(p0, p1, mean_d, wire_d, turns, seg=12):
+    """A coil spring from p0 to p1 (its seats' centres), mean coil diameter mean_d: the helix as
+    straight wire segments (seg per turn) with a ball at each bend, one compound - light to mesh."""
+    FreeCAD, Part = _fc()
+    a, b = V(*p0), V(*p1)
+    d = b - a
+    h = d.Length
+    r = mean_d / 2
+    n = int(round(turns * seg))
+    pts = [V(r * math.cos(2 * math.pi * k / seg), r * math.sin(2 * math.pi * k / seg), h * k / n) for k in range(n + 1)]
+    solids = []
+    for q0, q1 in zip(pts[:-1], pts[1:]):
+        e = q1 - q0
+        solids.append(Part.makeCylinder(wire_d / 2, e.Length, q0, e))
+        solids.append(Part.makeSphere(wire_d / 2, q1))
+    sh = Part.makeCompound(solids)
+    z = V(0, 0, 1)
+    dn = V(d.x, d.y, d.z)
+    dn.normalize()
+    ax = z.cross(dn)
+    if ax.Length > 1e-9:
+        ang = math.degrees(math.acos(max(-1.0, min(1.0, z.dot(dn)))))
+        sh.rotate(V(0, 0, 0), ax, ang)
+    sh.translate(a)
+    return sh
+
+
 def mirror_x(shape):
     """The same shape on the other side of the centreline (x -> -x)."""
     return shape.mirror(V(0, 0, 0), V(1, 0, 0))
@@ -252,8 +305,16 @@ def mesh(shape, mat, linear):
     """[(material, positions, normals, indices)] one patch per face: smooth inside a face, sharp
     across faces, in the shape's own coordinates."""
     out = []
+    try:
+        import MeshPart                       # deflection-driven: Face.tessellate ignores its tolerance
+    except ImportError:                       # (8000 triangles for any sphere, 2026-10-17)
+        MeshPart = None
     for f in shape.Faces:
-        pts, tris = f.tessellate(linear)
+        if MeshPart is not None:
+            m = MeshPart.meshFromShape(Shape=f, LinearDeflection=linear, AngularDeflection=0.35, Relative=False)
+            pts, tris = m.Topology
+        else:
+            pts, tris = f.tessellate(linear)
         if not tris:
             continue
         pos = G.array.array("f", [c for p in pts for c in (p.x, p.y, p.z)])

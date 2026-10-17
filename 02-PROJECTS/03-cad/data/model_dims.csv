@@ -269,35 +269,35 @@ MD-0267,PT525-RR,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params skin/whee
 MD-0268,PT525-FR,wheel centre height,294.5,derived,03-cad DT02,,params skin/wheel_z. unloaded
 MD-0269,PT525-RL,wheel centre height,294.5,derived,03-cad DT02,,params skin/wheel_z. unloaded
 MD-0270,PT525-RR,wheel centre height,294.5,derived,03-cad DT02,,params skin/wheel_z. unloaded
-MD-0271,PT047-RL,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params corner/wheelbase.
-MD-0272,PT047-RR,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params corner/wheelbase.
+MD-0271,PT047-RL,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params corner/wheelbase. 
+MD-0272,PT047-RR,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params corner/wheelbase. 
 MD-0273,PT042-FR,wheel offset ET,20.0,catalogue,"SP-1520 (S-020, secondary)",,params corner/offset. mounting face outboard of the rim centre line
 MD-0274,PT526-FR,bolt circle (PCD),110.0,catalogue,"SP-1519 (S-021, secondary)",,params corner/pcd. 4 studs
 MD-0275,PT526-RL,bolt circle (PCD),110.0,catalogue,"SP-1519 (S-021, secondary)",,params corner/pcd. 4 studs
 MD-0276,PT526-RR,bolt circle (PCD),110.0,catalogue,"SP-1519 (S-021, secondary)",,params corner/pcd. 4 studs
 MD-0277,PT042-FR,bolt circle (PCD),110.0,catalogue,"SP-1519 (S-021, secondary)",,params corner/pcd. 4 studs
-MD-0278,PT526-FR,stud count,4,catalogue,SP-1519 (4 x 110),,params corner/studs.
-MD-0279,PT526-RL,stud count,4,catalogue,SP-1519 (4 x 110),,params corner/studs.
-MD-0280,PT526-RR,stud count,4,catalogue,SP-1519 (4 x 110),,params corner/studs.
-MD-0281,PT526-FR,nut across flats,19.0,catalogue,00-CAR PT526 note (Mazdatrix M12x1.5 19 mm),,params corner/nut_af.
-MD-0282,PT526-RL,nut across flats,19.0,catalogue,00-CAR PT526 note (Mazdatrix M12x1.5 19 mm),,params corner/nut_af.
-MD-0283,PT526-RR,nut across flats,19.0,catalogue,00-CAR PT526 note (Mazdatrix M12x1.5 19 mm),,params corner/nut_af.
+MD-0278,PT526-FR,stud count,4,catalogue,SP-1519 (4 x 110),,params corner/studs. 
+MD-0279,PT526-RL,stud count,4,catalogue,SP-1519 (4 x 110),,params corner/studs. 
+MD-0280,PT526-RR,stud count,4,catalogue,SP-1519 (4 x 110),,params corner/studs. 
+MD-0281,PT526-FR,nut across flats,19.0,catalogue,00-CAR PT526 note (Mazdatrix M12x1.5 19 mm),,params corner/nut_af. 
+MD-0282,PT526-RL,nut across flats,19.0,catalogue,00-CAR PT526 note (Mazdatrix M12x1.5 19 mm),,params corner/nut_af. 
+MD-0283,PT526-RR,nut across flats,19.0,catalogue,00-CAR PT526 note (Mazdatrix M12x1.5 19 mm),,params corner/nut_af. 
 MD-0284,PT526-FR,nut height,22.0,guess,,,params corner/nut_h. open-top nut height
 MD-0285,PT526-RL,nut height,22.0,guess,,,params corner/nut_h. open-top nut height
 MD-0286,PT526-RR,nut height,22.0,guess,,,params corner/nut_h. open-top nut height
-MD-0287,PT526-FR,stud thread,12.0,factory,SP-124 (M12 x 1.5),,params corner/nut_thread.
-MD-0288,PT526-RL,stud thread,12.0,factory,SP-124 (M12 x 1.5),,params corner/nut_thread.
-MD-0289,PT526-RR,stud thread,12.0,factory,SP-124 (M12 x 1.5),,params corner/nut_thread.
+MD-0287,PT526-FR,stud thread,12.0,factory,SP-124 (M12 x 1.5),,params corner/nut_thread. 
+MD-0288,PT526-RL,stud thread,12.0,factory,SP-124 (M12 x 1.5),,params corner/nut_thread. 
+MD-0289,PT526-RR,stud thread,12.0,factory,SP-124 (M12 x 1.5),,params corner/nut_thread. 
 MD-0290,PT042-FR,brake disc effective diameter,202.0,factory,SP-113 (S-002 p.11-2),,params corner/disc_eff. effective diameter
 MD-0291,PT042-FR,brake disc outside diameter,228.0,guess,,,"params corner/disc_od. outside diameter, from the effective 202 + pad height"
 MD-0292,PT042-FR,brake disc thickness,18.0,factory,SP-113,,params corner/disc_th. new; limit 17
-MD-0293,PT042-FR,hub flange diameter,140.0,guess,,,params corner/hub_flange.
+MD-0293,PT042-FR,hub flange diameter,140.0,guess,,,params corner/hub_flange. 
 MD-0294,PT042-FR,hub barrel diameter,76.0,guess,,,params corner/hub_barrel. bearing barrel
 MD-0295,PT042-FR,hub length,95.0,guess,,,params corner/hub_len. flange face to the inner bearing end
 MD-0296,PT050-FL,caliper piston bore,50.8,factory,SP-114 (S-002 p.11-2),,params corner/cal_bore. single-piston floating caliper
 MD-0297,PT050-FR,caliper piston bore,50.8,factory,SP-114 (S-002 p.11-2),,params corner/cal_bore. single-piston floating caliper
-MD-0298,PT050-FL,caliper position round the disc,180.0,guess,,,"params corner/cal_angle. where round the disc the caliper sits, degrees from the top towards the rear (180 = behind the axle, level); a look at the car settles it"
-MD-0299,PT050-FR,caliper position round the disc,180.0,guess,,,"params corner/cal_angle. where round the disc the caliper sits, degrees from the top towards the rear (180 = behind the axle, level); a look at the car settles it"
+MD-0298,PT050-FL,caliper position round the disc,90.0,guess,,,"params corner/cal_angle. where round the disc the caliper sits, degrees from the top towards the rear (90 = behind the axle, level); a look at the car settles it"
+MD-0299,PT050-FR,caliper position round the disc,90.0,guess,,,"params corner/cal_angle. where round the disc the caliper sits, degrees from the top towards the rear (90 = behind the axle, level); a look at the car settles it"
 MD-0300,PT050-FL,caliper length,110.0,guess,,,params corner/cal_w. the caliper body along the disc's rim
 MD-0301,PT050-FR,caliper length,110.0,guess,,,params corner/cal_w. the caliper body along the disc's rim
 MD-0302,PT050-FL,caliper height,62.0,guess,,,"params corner/cal_h. radially, from the disc's edge inward and out"
@@ -310,3 +310,132 @@ MD-0308,PT047-RL,rear drum depth,48.0,guess,,,params corner/drum_depth. the shoe
 MD-0309,PT047-RR,rear drum depth,48.0,guess,,,params corner/drum_depth. the shoe width 35-40 plus the hat
 MD-0310,PT445-RL,rear backing plate diameter,250.0,guess,,,params corner/bp_dia. the backing plate's outside
 MD-0311,PT445-RR,rear backing plate diameter,250.0,guess,,,params corner/bp_dia. the backing plate's outside
+MD-0312,PT056-L,"front wheel centre, across",710.0,factory,DT02 (SP-132),,params chassis/track_f_half.
+MD-0313,PT056-R,"front wheel centre, across",710.0,factory,DT02 (SP-132),,params chassis/track_f_half.
+MD-0314,PT056-L,wheel centre height,294.5,derived,"DT02 (tyre size, unloaded)",,params chassis/wheel_z. confirm at the ride height
+MD-0315,PT056-R,wheel centre height,294.5,derived,"DT02 (tyre size, unloaded)",,params chassis/wheel_z. confirm at the ride height
+MD-0316,PT426,wheel centre height,294.5,derived,"DT02 (tyre size, unloaded)",,params chassis/wheel_z. confirm at the ride height
+MD-0317,PT056-L,king-pin inclination (deg),10.73,factory,SP-1757 (S-038 T:6),,params chassis/kpi. king-pin inclination 10 deg 44'
+MD-0318,PT056-R,king-pin inclination (deg),10.73,factory,SP-1757 (S-038 T:6),,params chassis/kpi. king-pin inclination 10 deg 44'
+MD-0319,PT056-L,camber offset (scrub) at the ground,38.0,factory,SP-1757 (camber offset),,params chassis/scrub. the steering axis meets the ground 38 inboard of the tyre's centre
+MD-0320,PT056-R,camber offset (scrub) at the ground,38.0,factory,SP-1757 (camber offset),,params chassis/scrub. the steering axis meets the ground 38 inboard of the tyre's centre
+MD-0321,PT514-L,camber offset (scrub) at the ground,38.0,factory,SP-1757 (camber offset),,params chassis/scrub. the steering axis meets the ground 38 inboard of the tyre's centre
+MD-0322,PT514-R,camber offset (scrub) at the ground,38.0,factory,SP-1757 (camber offset),,params chassis/scrub. the steering axis meets the ground 38 inboard of the tyre's centre
+MD-0323,PT056-L,caster (deg),3.92,factory,"SP-1757 (RH 4 deg 10', LH 3 deg 40')",,params chassis/caster. the mean of the two sides
+MD-0324,PT056-R,caster (deg),3.92,factory,"SP-1757 (RH 4 deg 10', LH 3 deg 40')",,params chassis/caster. the mean of the two sides
+MD-0325,PT056-L,caster trail,20.0,factory,SP-1757 (caster trail),,params chassis/trail. the axis meets the ground 20 ahead of the contact patch
+MD-0326,PT056-R,caster trail,20.0,factory,SP-1757 (caster trail),,params chassis/trail. the axis meets the ground 20 ahead of the contact patch
+MD-0327,PT056-L,strut top mount height,785.0,guess,unibody strut_top,,params chassis/strut_top_z. the top mount's centre; the FSM plan view's tower at 510 across agrees with the factory axis within 13 mm
+MD-0328,PT056-R,strut top mount height,785.0,guess,unibody strut_top,,params chassis/strut_top_z. the top mount's centre; the FSM plan view's tower at 510 across agrees with the factory axis within 13 mm
+MD-0329,PT508-L,strut top mount height,785.0,guess,unibody strut_top,,params chassis/strut_top_z. the top mount's centre; the FSM plan view's tower at 510 across agrees with the factory axis within 13 mm
+MD-0330,PT508-R,strut top mount height,785.0,guess,unibody strut_top,,params chassis/strut_top_z. the top mount's centre; the FSM plan view's tower at 510 across agrees with the factory axis within 13 mm
+MD-0331,PT514-L,lower ball joint height,150.0,guess,,,params chassis/bj_z. the lower ball joint's centre
+MD-0332,PT514-R,lower ball joint height,150.0,guess,,,params chassis/bj_z. the lower ball joint's centre
+MD-0333,PT514-L,"lower arm inner pivot, across",330.0,guess,,,params chassis/arm_pivot_x. the lower arm's inner pivot on the crossmember
+MD-0334,PT514-R,"lower arm inner pivot, across",330.0,guess,,,params chassis/arm_pivot_x. the lower arm's inner pivot on the crossmember
+MD-0335,PT517,"lower arm inner pivot, across",330.0,guess,,,params chassis/arm_pivot_x. the lower arm's inner pivot on the crossmember
+MD-0336,PT514-L,lower arm inner pivot height,185.0,guess,,,params chassis/arm_pivot_z.
+MD-0337,PT514-R,lower arm inner pivot height,185.0,guess,,,params chassis/arm_pivot_z.
+MD-0338,PT517,lower arm inner pivot height,185.0,guess,,,params chassis/arm_pivot_z.
+MD-0339,PT518-L,"tension rod front end, lengthwise",380.0,guess,SP-1506 (the rod's front nut A at its bracket),,params chassis/tr_front_y. the tension rod runs forward from the lower arm to its bracket (PT520) on the rail
+MD-0340,PT518-R,"tension rod front end, lengthwise",380.0,guess,SP-1506 (the rod's front nut A at its bracket),,params chassis/tr_front_y. the tension rod runs forward from the lower arm to its bracket (PT520) on the rail
+MD-0341,PT518-L,"tension rod front end, across",420.0,guess,,,params chassis/tr_front_x.
+MD-0342,PT518-R,"tension rod front end, across",420.0,guess,,,params chassis/tr_front_x.
+MD-0343,PT056-L,strut tube diameter,52.0,guess,,,params chassis/strut_d. the strut housing tube
+MD-0344,PT056-R,strut tube diameter,52.0,guess,,,params chassis/strut_d. the strut housing tube
+MD-0345,PT505-L,front lower spring seat height,520.0,guess,,,params chassis/seat_z. the lower spring seat on the strut
+MD-0346,PT505-R,front lower spring seat height,520.0,guess,,,params chassis/seat_z. the lower spring seat on the strut
+MD-0347,PT505-L,front spring seat diameter,150.0,guess,,,params chassis/seat_d.
+MD-0348,PT505-R,front spring seat diameter,150.0,guess,,,params chassis/seat_d.
+MD-0349,PT505-L,front coil diameter,123.0,factory,SP-1460 (coil diameters 123 and 65),,params chassis/fspring_d. taken as the mean coil diameter
+MD-0350,PT505-R,front coil diameter,123.0,factory,SP-1460 (coil diameters 123 and 65),,params chassis/fspring_d. taken as the mean coil diameter
+MD-0351,PT505-L,front spring wire diameter,12.0,factory,SP-1704 (1985),,params chassis/fspring_wire.
+MD-0352,PT505-R,front spring wire diameter,12.0,factory,SP-1704 (1985),,params chassis/fspring_wire.
+MD-0353,PT505-L,front spring free length,326.0,factory,SP-1704 / SP-1457 / SP-1458 (325-334.5),,params chassis/fspring_free. free; installed it is shorter
+MD-0354,PT505-R,front spring free length,326.0,factory,SP-1704 / SP-1457 / SP-1458 (325-334.5),,params chassis/fspring_free. free; installed it is shorter
+MD-0355,PT512-L,knuckle arm length,140.0,guess,,,"params chassis/karm_len. the knuckle arm, rearward from the strut's foot to the tie-rod end"
+MD-0356,PT512-R,knuckle arm length,140.0,guess,,,"params chassis/karm_len. the knuckle arm, rearward from the strut's foot to the tie-rod end"
+MD-0357,PT521,front stabilizer bar diameter,23.0,factory,SP-1511,,params chassis/fbar_d.
+MD-0358,PT521,"front bar cross run, lengthwise",230.0,guess,,,params chassis/fbar_y. the bar's cross run ahead of the crossmember
+MD-0359,PT517,crossmember half-length,440.0,derived,DT10 (holes A 800 apart) + half a rail,,params chassis/xm_half. bolted under the front rails
+MD-0360,PT517,"crossmember centre, lengthwise",-20.0,guess,,,"params chassis/xm_y. the crossmember's centre, just behind the axle line"
+MD-0361,PT517,crossmember top at the rails,250.0,guess,,,params chassis/xm_top_z. where it meets the rails' bottom
+MD-0362,PT517,crossmember bottom in the middle,150.0,guess,,,"params chassis/xm_low_z. its middle, dropped under the engine"
+MD-0363,PT488,"centre link, lengthwise",-170.0,guess,,,params chassis/link_y. the centre link behind the crossmember (rear steer: the knuckle arms point back)
+MD-0364,PT491-L,"centre link, lengthwise",-170.0,guess,,,params chassis/link_y. the centre link behind the crossmember (rear steer: the knuckle arms point back)
+MD-0365,PT491-R,"centre link, lengthwise",-170.0,guess,,,params chassis/link_y. the centre link behind the crossmember (rear steer: the knuckle arms point back)
+MD-0366,PT488,centre link height,200.0,guess,,,params chassis/link_z.
+MD-0367,PT491-L,centre link height,200.0,guess,,,params chassis/link_z.
+MD-0368,PT491-R,centre link height,200.0,guess,,,params chassis/link_z.
+MD-0369,PT488,centre link half-length,300.0,guess,,,params chassis/link_half. the pitman and idler arms' ball joints
+MD-0370,PT053,"steering box, across",-370.0,guess,,,params chassis/box_x. on the left rail's inner face (left-hand drive)
+MD-0371,PT053,"steering box, lengthwise",-150.0,guess,,,params chassis/box_y.
+MD-0372,PT053,steering box height,330.0,guess,,,params chassis/box_z.
+MD-0373,PT426,"rear wheel centre, across",699.8,factory,DT03 (SP-132),,params chassis/track_r_half.
+MD-0374,PT430-L,"rear wheel centre, across",699.8,factory,DT03 (SP-132),,params chassis/track_r_half.
+MD-0375,PT430-R,"rear wheel centre, across",699.8,factory,DT03 (SP-132),,params chassis/track_r_half.
+MD-0376,PT426,"rear axle, lengthwise",-2420.0,factory,DT03 (SP-131),,params chassis/axle_y.
+MD-0377,PT430-L,wheel offset,20.0,catalogue,SP-1520 (ET 20),,params chassis/et. the drum's mounting face is ET outboard of the wheel's centre plane
+MD-0378,PT430-R,wheel offset,20.0,catalogue,SP-1520 (ET 20),,params chassis/et. the drum's mounting face is ET outboard of the wheel's centre plane
+MD-0379,PT426,axle tube diameter,70.0,guess,,,params chassis/tube_d. the casing's axle tubes
+MD-0380,PT426,axle casing centre diameter,270.0,guess,,,params chassis/banjo_d. the casing's centre ring round the crown wheel
+MD-0381,PT434,carrier case spread,185.45,factory,SP-1423 (185.428-185.500),,params chassis/case_spread. between the side-bearing cap pilots; sizes the carrier's body
+MD-0382,PT434,pinion offset below the axle,30.0,guess,,,params chassis/pinion_drop. the hypoid pinion's axis below the axle's
+MD-0383,PT435,pinion offset below the axle,30.0,guess,,,params chassis/pinion_drop. the hypoid pinion's axis below the axle's
+MD-0384,PT422,pinion offset below the axle,30.0,guess,,,params chassis/pinion_drop. the hypoid pinion's axis below the axle's
+MD-0385,PT434,carrier nose length,290.0,guess,,,params chassis/nose_len. the axle centre to the companion flange's face
+MD-0386,PT435,carrier nose length,290.0,guess,,,params chassis/nose_len. the axle centre to the companion flange's face
+MD-0387,PT460-L,hole A forward of the front axle,580.0,guess,unibody y_a,,params chassis/y_a. hole A forward of the front axle (unibody's reading)
+MD-0388,PT460-R,hole A forward of the front axle,580.0,guess,unibody y_a,,params chassis/y_a. hole A forward of the front axle (unibody's reading)
+MD-0389,PT461-L,hole A forward of the front axle,580.0,guess,unibody y_a,,params chassis/y_a. hole A forward of the front axle (unibody's reading)
+MD-0390,PT461-R,hole A forward of the front axle,580.0,guess,unibody y_a,,params chassis/y_a. hole A forward of the front axle (unibody's reading)
+MD-0391,PT462-L,hole A forward of the front axle,580.0,guess,unibody y_a,,params chassis/y_a. hole A forward of the front axle (unibody's reading)
+MD-0392,PT462-R,hole A forward of the front axle,580.0,guess,unibody y_a,,params chassis/y_a. hole A forward of the front axle (unibody's reading)
+MD-0393,PT460-L,underbody datum above the ground,60.0,guess,unibody z_datum,,params chassis/z_datum.
+MD-0394,PT460-R,underbody datum above the ground,60.0,guess,unibody z_datum,,params chassis/z_datum.
+MD-0395,PT461-L,underbody datum above the ground,60.0,guess,unibody z_datum,,params chassis/z_datum.
+MD-0396,PT461-R,underbody datum above the ground,60.0,guess,unibody z_datum,,params chassis/z_datum.
+MD-0397,PT462-L,underbody datum above the ground,60.0,guess,unibody z_datum,,params chassis/z_datum.
+MD-0398,PT462-R,underbody datum above the ground,60.0,guess,unibody z_datum,,params chassis/z_datum.
+MD-0399,PT461-L,"hole A to hole E, lengthwise",2519.0,derived,S-002 p.14-24 (FSM body checking dimensions) (unibody a_to_e),,params chassis/a_to_e. hole E: read as the lower link's front pivot
+MD-0400,PT461-R,"hole A to hole E, lengthwise",2519.0,derived,S-002 p.14-24 (FSM body checking dimensions) (unibody a_to_e),,params chassis/a_to_e. hole E: read as the lower link's front pivot
+MD-0401,PT461-L,"hole E, across",530.0,guess,S-002 p.14-24 (FSM body checking dimensions) (unibody e_half),,params chassis/e_half.
+MD-0402,PT461-R,"hole E, across",530.0,guess,S-002 p.14-24 (FSM body checking dimensions) (unibody e_half),,params chassis/e_half.
+MD-0403,PT461-L,hole E above the datum,110.0,factory,S-002 p.14-24 (FSM body checking dimensions) side view (unibody e_z_rel),,params chassis/e_z_rel.
+MD-0404,PT461-R,hole E above the datum,110.0,factory,S-002 p.14-24 (FSM body checking dimensions) side view (unibody e_z_rel),,params chassis/e_z_rel.
+MD-0405,PT460-L,"hole A to hole F, lengthwise",2784.0,derived,S-002 p.14-24 (FSM body checking dimensions) (unibody a_to_f),,params chassis/a_to_f. hole F: the upper arm's fixing (DT13)
+MD-0406,PT460-R,"hole A to hole F, lengthwise",2784.0,derived,S-002 p.14-24 (FSM body checking dimensions) (unibody a_to_f),,params chassis/a_to_f. hole F: the upper arm's fixing (DT13)
+MD-0407,PT460-L,"hole F, across",524.0,factory,DT13 (SP-238),,params chassis/f_half.
+MD-0408,PT460-R,"hole F, across",524.0,factory,DT13 (SP-238),,params chassis/f_half.
+MD-0409,PT460-L,hole F above the datum,339.4,factory,S-002 p.14-24 (FSM body checking dimensions) side view (unibody f_z_rel),,params chassis/f_z_rel. reading - it may be E to F
+MD-0410,PT460-R,hole F above the datum,339.4,factory,S-002 p.14-24 (FSM body checking dimensions) side view (unibody f_z_rel),,params chassis/f_z_rel. reading - it may be E to F
+MD-0411,PT461-L,lower link axle end height,210.0,guess,,,params chassis/ll_axle_z. the lower link's bracket under the casing
+MD-0412,PT461-R,lower link axle end height,210.0,guess,,,params chassis/ll_axle_z. the lower link's bracket under the casing
+MD-0413,PT460-L,upper link axle end height,395.0,guess,,,"params chassis/ul_axle_z. the upper link's bracket above the casing. With the holes as read, the links' side-view lines do not meet 28 in ahead of the axle as S-053 (SP-1798) says: one of the readings is wrong - the holes under the car settle it"
+MD-0414,PT460-R,upper link axle end height,395.0,guess,,,"params chassis/ul_axle_z. the upper link's bracket above the casing. With the holes as read, the links' side-view lines do not meet 28 in ahead of the axle as S-053 (SP-1798) says: one of the readings is wrong - the holes under the car settle it"
+MD-0415,PT460-L,"upper link axle end, across",440.0,guess,,,params chassis/ul_axle_x.
+MD-0416,PT460-R,"upper link axle end, across",440.0,guess,,,params chassis/ul_axle_x.
+MD-0417,PT463,Watt pivot behind the axle,-150.0,guess,,,"params chassis/watt_y. the Watt link's centre pivot behind the axle, on the casing's cover"
+MD-0418,PT463,Watt centre bracket radius,70.0,guess,,,"params chassis/watt_r. the centre bracket's arms, pivot to each arm's eye"
+MD-0419,PT462-L,"Watt arm body pivot, across",445.0,factory,DT12 (holes C 890 apart),,"params chassis/watt_body_x. read as the Watt arms' body pivots, across"
+MD-0420,PT462-R,"Watt arm body pivot, across",445.0,factory,DT12 (holes C 890 apart),,"params chassis/watt_body_x. read as the Watt arms' body pivots, across"
+MD-0421,PT057-L,"rear spring, across",480.0,guess,,,params chassis/rspring_x. the spring perch on the casing
+MD-0422,PT057-R,"rear spring, across",480.0,guess,,,params chassis/rspring_x. the spring perch on the casing
+MD-0423,PT057-L,rear coil diameter,105.0,factory,SP-1479,,params chassis/rspring_d.
+MD-0424,PT057-R,rear coil diameter,105.0,factory,SP-1479,,params chassis/rspring_d.
+MD-0425,PT057-L,rear spring wire diameter,10.0,factory,SP-1478,,params chassis/rspring_wire.
+MD-0426,PT057-R,rear spring wire diameter,10.0,factory,SP-1478,,params chassis/rspring_wire.
+MD-0427,PT057-L,rear spring free length,323.5,factory,SP-1477 (1982),,params chassis/rspring_free.
+MD-0428,PT057-R,rear spring free length,323.5,factory,SP-1477 (1982),,params chassis/rspring_free.
+MD-0429,PT057-L,rear spring upper seat height,560.0,guess,unibody rear_floor_z + 40,,params chassis/rspring_top_z. the upper seat under the rear floor
+MD-0430,PT057-R,rear spring upper seat height,560.0,guess,unibody rear_floor_z + 40,,params chassis/rspring_top_z. the upper seat under the rear floor
+MD-0431,PT457-L,rear shock extended length,527.0,catalogue,SP-1485 (KYB 343140),,params chassis/shock_ext.
+MD-0432,PT457-R,rear shock extended length,527.0,catalogue,SP-1485 (KYB 343140),,params chassis/shock_ext.
+MD-0433,PT457-L,rear shock compressed length,340.0,catalogue,SP-1486,,params chassis/shock_comp.
+MD-0434,PT457-R,rear shock compressed length,340.0,catalogue,SP-1486,,params chassis/shock_comp.
+MD-0435,PT457-L,"rear shock, across",560.0,guess,,,params chassis/shock_x.
+MD-0436,PT457-R,"rear shock, across",560.0,guess,,,params chassis/shock_x.
+MD-0437,PT464,rear stabilizer bar diameter,18.0,factory,SP-1495,,params chassis/rbar_d.
+MD-0438,PT422,propeller shaft length,968.0,factory,SP-1396 (12A vehicle),,params chassis/prop_len. the 12A car's shaft; the BP swap's is 01-engine's
+MD-0439,PT422,propeller shaft tube diameter,65.0,factory,SP-1396,,params chassis/prop_d.
+MD-0440,PT422,"propeller shaft rise, rear to front",60.0,guess,,,params chassis/prop_rise. the gearbox output above the pinion flange

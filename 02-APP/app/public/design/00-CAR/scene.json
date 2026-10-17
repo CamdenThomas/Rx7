@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T17:10:10",
+ "built": "2026-10-17T17:17:52",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -78,7 +78,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "corner/PT042-FL.glb",
-   "bytes": 137748,
+   "bytes": 41360,
    "parent": null,
    "place": {
     "x": -730.0,
@@ -100,7 +100,7 @@
    "confirm": true,
    "size_mm": {
     "x": 137.0,
-    "y": 227.9,
+    "y": 228.0,
     "z": 228.0
    },
    "origin": "the hub's wheel-mounting face on the axis; +x outboard",
@@ -177,7 +177,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "corner/PT050-FL.glb",
-   "bytes": 16228,
+   "bytes": 6412,
    "parent": "PT042-FL",
    "place": {
     "x": -21.0,
@@ -199,8 +199,8 @@
    "confirm": true,
    "size_mm": {
     "x": 74.0,
-    "y": 110.0,
-    "z": 86.0
+    "y": 85.9,
+    "z": 109.9
    },
    "origin": "the disc's mid-plane on the axis; the body at cal_angle round it",
    "made_from": "factory",
@@ -235,7 +235,7 @@
     },
     {
      "dim": "caliper position round the disc",
-     "value_mm": 180.0,
+     "value_mm": 90.0,
      "how": "guess",
      "source": ""
     },
@@ -273,7 +273,7 @@
    "system": "wheels",
    "zone": "corners",
    "glb": "corner/PT525-FL.glb",
-   "bytes": 215092,
+   "bytes": 80400,
    "parent": null,
    "place": {
     "x": -710.0,
@@ -296,7 +296,7 @@
    "size_mm": {
     "x": 146.2,
     "y": 365.1,
-    "z": 365.2
+    "z": 364.9
    },
    "origin": "the rim's centre plane on the axis (DT02); +x outboard",
    "made_from": "factory",
@@ -402,7 +402,7 @@
    "system": "wheels",
    "zone": "corners",
    "glb": "corner/PT530-FL.glb",
-   "bytes": 67288,
+   "bytes": 31424,
    "parent": "PT525-FL",
    "place": {
     "x": 0.0,
@@ -424,7 +424,7 @@
    "confirm": true,
    "size_mm": {
     "x": 185.0,
-    "y": 589.0,
+    "y": 588.6,
     "z": 589.2
    },
    "origin": "the tyre's centre plane on the axis",
@@ -478,7 +478,7 @@
    "system": "wheels",
    "zone": "corners",
    "glb": "corner/PT526-FL.glb",
-   "bytes": 50532,
+   "bytes": 18840,
    "parent": "PT525-FL",
    "place": {
     "x": 24.0,
@@ -569,7 +569,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "corner/PT042-FR.glb",
-   "bytes": 137748,
+   "bytes": 41360,
    "parent": null,
    "place": {
     "x": 730.0,
@@ -591,7 +591,7 @@
    "confirm": true,
    "size_mm": {
     "x": 137.0,
-    "y": 227.9,
+    "y": 228.0,
     "z": 228.0
    },
    "origin": "the hub's wheel-mounting face on the axis; +x outboard",
@@ -668,7 +668,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "corner/PT050-FR.glb",
-   "bytes": 16228,
+   "bytes": 6416,
    "parent": "PT042-FR",
    "place": {
     "x": -21.0,
@@ -690,8 +690,8 @@
    "confirm": true,
    "size_mm": {
     "x": 74.0,
-    "y": 110.0,
-    "z": 86.0
+    "y": 85.9,
+    "z": 109.9
    },
    "origin": "the disc's mid-plane on the axis; the body at cal_angle round it",
    "made_from": "factory",
@@ -726,7 +726,7 @@
     },
     {
      "dim": "caliper position round the disc",
-     "value_mm": 180.0,
+     "value_mm": 90.0,
      "how": "guess",
      "source": ""
     },
@@ -764,7 +764,7 @@
    "system": "wheels",
    "zone": "corners",
    "glb": "corner/PT525-FR.glb",
-   "bytes": 215092,
+   "bytes": 80400,
    "parent": null,
    "place": {
     "x": 710.0,
@@ -787,7 +787,7 @@
    "size_mm": {
     "x": 146.2,
     "y": 365.1,
-    "z": 365.2
+    "z": 364.9
    },
    "origin": "the rim's centre plane on the axis (DT02); +x outboard",
    "made_from": "factory",
@@ -893,7 +893,7 @@
    "system": "wheels",
    "zone": "corners",
    "glb": "corner/PT530-FR.glb",
-   "bytes": 67288,
+   "bytes": 31424,
    "parent": "PT525-FR",
    "place": {
     "x": 0.0,
@@ -915,7 +915,7 @@
    "confirm": true,
    "size_mm": {
     "x": 185.0,
-    "y": 589.0,
+    "y": 588.6,
     "z": 589.2
    },
    "origin": "the tyre's centre plane on the axis",
@@ -969,7 +969,7 @@
    "system": "wheels",
    "zone": "corners",
    "glb": "corner/PT526-FR.glb",
-   "bytes": 50532,
+   "bytes": 18840,
    "parent": "PT525-FR",
    "place": {
     "x": 24.0,
@@ -1060,7 +1060,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "corner/PT047-RL.glb",
-   "bytes": 108344,
+   "bytes": 32632,
    "parent": null,
    "place": {
     "x": -719.8,
@@ -1082,7 +1082,7 @@
    "confirm": true,
    "size_mm": {
     "x": 90.0,
-    "y": 227.9,
+    "y": 228.0,
     "z": 228.0
    },
    "origin": "the drum's wheel-mounting face on the axis; +x outboard",
@@ -1147,7 +1147,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "corner/PT445-RL.glb",
-   "bytes": 41564,
+   "bytes": 13820,
    "parent": "PT047-RL",
    "place": {
     "x": -52.0,
@@ -1169,7 +1169,7 @@
    "confirm": true,
    "size_mm": {
     "x": 16.0,
-    "y": 249.9,
+    "y": 249.4,
     "z": 250.0
    },
    "origin": "the plate's outer face on the axis",
@@ -1217,7 +1217,7 @@
    "system": "wheels",
    "zone": "corners",
    "glb": "corner/PT525-RL.glb",
-   "bytes": 215092,
+   "bytes": 80400,
    "parent": null,
    "place": {
     "x": -699.8,
@@ -1240,7 +1240,7 @@
    "size_mm": {
     "x": 146.2,
     "y": 365.1,
-    "z": 365.2
+    "z": 364.9
    },
    "origin": "the rim's centre plane on the axis (DT03); +x outboard",
    "made_from": "factory",
@@ -1346,7 +1346,7 @@
    "system": "wheels",
    "zone": "corners",
    "glb": "corner/PT530-RL.glb",
-   "bytes": 67288,
+   "bytes": 31424,
    "parent": "PT525-RL",
    "place": {
     "x": 0.0,
@@ -1368,7 +1368,7 @@
    "confirm": true,
    "size_mm": {
     "x": 185.0,
-    "y": 589.0,
+    "y": 588.6,
     "z": 589.2
    },
    "origin": "the tyre's centre plane on the axis",
@@ -1422,7 +1422,7 @@
    "system": "wheels",
    "zone": "corners",
    "glb": "corner/PT526-RL.glb",
-   "bytes": 50532,
+   "bytes": 18840,
    "parent": "PT525-RL",
    "place": {
     "x": 24.0,
@@ -1513,7 +1513,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "corner/PT047-RR.glb",
-   "bytes": 108344,
+   "bytes": 32632,
    "parent": null,
    "place": {
     "x": 719.8,
@@ -1535,7 +1535,7 @@
    "confirm": true,
    "size_mm": {
     "x": 90.0,
-    "y": 227.9,
+    "y": 228.0,
     "z": 228.0
    },
    "origin": "the drum's wheel-mounting face on the axis; +x outboard",
@@ -1600,7 +1600,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "corner/PT445-RR.glb",
-   "bytes": 41564,
+   "bytes": 13820,
    "parent": "PT047-RR",
    "place": {
     "x": -52.0,
@@ -1622,7 +1622,7 @@
    "confirm": true,
    "size_mm": {
     "x": 16.0,
-    "y": 249.9,
+    "y": 249.4,
     "z": 250.0
    },
    "origin": "the plate's outer face on the axis",
@@ -1670,7 +1670,7 @@
    "system": "wheels",
    "zone": "corners",
    "glb": "corner/PT525-RR.glb",
-   "bytes": 215092,
+   "bytes": 80400,
    "parent": null,
    "place": {
     "x": 699.8,
@@ -1693,7 +1693,7 @@
    "size_mm": {
     "x": 146.2,
     "y": 365.1,
-    "z": 365.2
+    "z": 364.9
    },
    "origin": "the rim's centre plane on the axis (DT03); +x outboard",
    "made_from": "factory",
@@ -1799,7 +1799,7 @@
    "system": "wheels",
    "zone": "corners",
    "glb": "corner/PT530-RR.glb",
-   "bytes": 67288,
+   "bytes": 31424,
    "parent": "PT525-RR",
    "place": {
     "x": 0.0,
@@ -1821,7 +1821,7 @@
    "confirm": true,
    "size_mm": {
     "x": 185.0,
-    "y": 589.0,
+    "y": 588.6,
     "z": 589.2
    },
    "origin": "the tyre's centre plane on the axis",
@@ -1875,7 +1875,7 @@
    "system": "wheels",
    "zone": "corners",
    "glb": "corner/PT526-RR.glb",
-   "bytes": 50532,
+   "bytes": 18840,
    "parent": "PT525-RR",
    "place": {
     "x": 24.0,
@@ -1955,6 +1955,3098 @@
      "value_mm": 4,
      "how": "catalogue",
      "source": "SP-1519 (4 x 110)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT517",
+   "name": "Front crossmember",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "engine_bay",
+   "glb": "chassis/PT517.glb",
+   "bytes": 9448,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -20.0,
+    "z": 250.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -20.0,
+    "z": 250.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 970.0,
+    "y": 110.0,
+    "z": 108.8
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -300
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT517",
+   "record_name": "Front crossmember",
+   "side": null,
+   "nodes": [
+    "part:PT517"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "crossmember half-length",
+     "value_mm": 440.0,
+     "how": "derived",
+     "source": "DT10 (holes A 800 apart) + half a rail"
+    },
+    {
+     "dim": "crossmember centre, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "crossmember top at the rails",
+     "value_mm": 250.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "crossmember bottom in the middle",
+     "value_mm": 150.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "lower arm inner pivot, across",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "lower arm inner pivot height",
+     "value_mm": 185.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the engine mounts' and the lower arms' carrier"
+  },
+  {
+   "id": "PT521",
+   "name": "Front stabilizer bar",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "engine_bay",
+   "glb": "chassis/PT521.glb",
+   "bytes": 12412,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 230.0,
+    "z": 230.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 230.0,
+    "z": 230.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1148.9,
+    "y": 216.0,
+    "z": 44.2
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 150,
+     "z": -250
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1511; chassis/params.py)",
+   "record": "PT521",
+   "record_name": "Front stabilizer bar",
+   "side": null,
+   "nodes": [
+    "part:PT521"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "front stabilizer bar diameter",
+     "value_mm": 23.0,
+     "how": "factory",
+     "source": "SP-1511"
+    },
+    {
+     "dim": "front bar cross run, lengthwise",
+     "value_mm": 230.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT488",
+   "name": "Steering centre link",
+   "kind": "part",
+   "system": "steering",
+   "zone": "engine_bay",
+   "glb": "chassis/PT488.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -170.0,
+    "z": 200.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -170.0,
+    "z": 200.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 640.0,
+    "y": 30.0,
+    "z": 30.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT484",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": -150
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT488",
+   "record_name": "Steering center link",
+   "side": null,
+   "nodes": [
+    "part:PT488"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "centre link, lengthwise",
+     "value_mm": -170.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "centre link height",
+     "value_mm": 200.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "centre link half-length",
+     "value_mm": 300.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT053",
+   "name": "Steering gear box",
+   "kind": "part",
+   "system": "steering",
+   "zone": "engine_bay",
+   "glb": "chassis/PT053.glb",
+   "bytes": 5092,
+   "parent": null,
+   "place": {
+    "x": -370.0,
+    "y": -150.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -370.0,
+    "y": -150.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 95.0,
+    "y": 246.4,
+    "z": 189.7
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -150,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT053",
+   "record_name": "Steering gear box",
+   "side": null,
+   "nodes": [
+    "part:PT053"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "steering box, across",
+     "value_mm": -370.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "steering box, lengthwise",
+     "value_mm": -150.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "steering box height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "recirculating ball, on the left rail; its place is M03 item 7's to measure"
+  },
+  {
+   "id": "PT484",
+   "name": "Pitman arm",
+   "kind": "part",
+   "system": "steering",
+   "zone": "engine_bay",
+   "glb": "chassis/PT484.glb",
+   "bytes": 1720,
+   "parent": null,
+   "place": {
+    "x": -370.0,
+    "y": -150.0,
+    "z": 270.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -370.0,
+    "y": -150.0,
+    "z": 270.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 95.7,
+    "y": 62.7,
+    "z": 85.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT053",
+    "kind": "pressed",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -120
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT484",
+   "record_name": "Pitman arm",
+   "side": null,
+   "nodes": [
+    "part:PT484"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "steering box, across",
+     "value_mm": -370.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "steering box, lengthwise",
+     "value_mm": -150.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "steering box height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "centre link half-length",
+     "value_mm": 300.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT489",
+   "name": "Steering idler arm",
+   "kind": "part",
+   "system": "steering",
+   "zone": "engine_bay",
+   "glb": "chassis/PT489.glb",
+   "bytes": 4976,
+   "parent": null,
+   "place": {
+    "x": 370.0,
+    "y": -150.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 370.0,
+    "y": -150.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 107.1,
+    "y": 64.3,
+    "z": 166.7
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 150,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT489",
+   "record_name": "Steering idler arm",
+   "side": null,
+   "nodes": [
+    "part:PT489"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "steering box, across",
+     "value_mm": -370.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "steering box, lengthwise",
+     "value_mm": -150.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "centre link half-length",
+     "value_mm": 300.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT056-L",
+   "name": "Front strut and knuckle, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT056-L.glb",
+   "bytes": 17272,
+   "parent": null,
+   "place": {
+    "x": -523.25,
+    "y": -33.79,
+    "z": 785.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -523.25,
+    "y": -33.79,
+    "z": 785.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 176.0,
+    "y": 149.9,
+    "z": 604.8
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 250
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1757, SP-1467; chassis/params.py)",
+   "record": "PT056",
+   "record_name": "Front struts and coil springs",
+   "side": "L",
+   "nodes": [
+    "part:PT056-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "king-pin inclination (deg)",
+     "value_mm": 10.73,
+     "how": "factory",
+     "source": "SP-1757 (S-038 T:6)"
+    },
+    {
+     "dim": "camber offset (scrub) at the ground",
+     "value_mm": 38.0,
+     "how": "factory",
+     "source": "SP-1757 (camber offset)"
+    },
+    {
+     "dim": "caster (deg)",
+     "value_mm": 3.92,
+     "how": "factory",
+     "source": "SP-1757 (RH 4 deg 10', LH 3 deg 40')"
+    },
+    {
+     "dim": "caster trail",
+     "value_mm": 20.0,
+     "how": "factory",
+     "source": "SP-1757 (caster trail)"
+    },
+    {
+     "dim": "strut top mount height",
+     "value_mm": 785.0,
+     "how": "guess",
+     "source": "unibody strut_top"
+    },
+    {
+     "dim": "strut tube diameter",
+     "value_mm": 52.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front insert extended length",
+     "value_mm": 559.0,
+     "how": "catalogue",
+     "source": "SP-1467 (KYB 363010)"
+    },
+    {
+     "dim": "front insert compressed length",
+     "value_mm": 381.0,
+     "how": "catalogue",
+     "source": "SP-1468"
+    },
+    {
+     "dim": "wheel centre height",
+     "value_mm": 294.5,
+     "how": "derived",
+     "source": "DT02 (tyre size, unloaded)"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "DT02 (SP-132)"
+    }
+   ],
+   "note": "the strut housing, its spindle and the insert's rod; the hub (PT042) turns on the spindle"
+  },
+  {
+   "id": "PT508-L",
+   "name": "Front strut mounting block, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT508-L.glb",
+   "bytes": 4420,
+   "parent": null,
+   "place": {
+    "x": -523.25,
+    "y": -33.79,
+    "z": 785.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -523.25,
+    "y": -33.79,
+    "z": 785.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 135.2,
+    "y": 132.4,
+    "z": 64.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT056-L",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 120
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT508",
+   "record_name": "Front strut mounting blocks",
+   "side": "L",
+   "nodes": [
+    "part:PT508-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "strut top mount height",
+     "value_mm": 785.0,
+     "how": "guess",
+     "source": "unibody strut_top"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT505-L",
+   "name": "Front coil spring, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT505-L.glb",
+   "bytes": 954460,
+   "parent": null,
+   "place": {
+    "x": -523.25,
+    "y": -33.79,
+    "z": 785.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -523.25,
+    "y": -33.79,
+    "z": 785.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 169.7,
+    "y": 148.0,
+    "z": 264.4
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT056-L",
+    "kind": "sits-on",
+    "fasteners": [],
+    "apart": {
+     "x": -120,
+     "y": 0,
+     "z": 60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1460, SP-1704; chassis/params.py)",
+   "record": "PT505",
+   "record_name": "Front coil springs",
+   "side": "L",
+   "nodes": [
+    "part:PT505-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "front coil diameter",
+     "value_mm": 123.0,
+     "how": "factory",
+     "source": "SP-1460 (coil diameters 123 and 65)"
+    },
+    {
+     "dim": "front spring wire diameter",
+     "value_mm": 12.0,
+     "how": "factory",
+     "source": "SP-1704 (1985)"
+    },
+    {
+     "dim": "front spring free length",
+     "value_mm": 326.0,
+     "how": "factory",
+     "source": "SP-1704 / SP-1457 / SP-1458 (325-334.5)"
+    },
+    {
+     "dim": "front lower spring seat height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front spring seat diameter",
+     "value_mm": 150.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT512-L",
+   "name": "Steering knuckle arm, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT512-L.glb",
+   "bytes": 1728,
+   "parent": null,
+   "place": {
+    "x": -643.58,
+    "y": 9.72,
+    "z": 150.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -643.58,
+    "y": 9.72,
+    "z": 150.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 69.0,
+    "y": 131.1,
+    "z": 31.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT056-L",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT512",
+   "record_name": "Steering knuckle arms",
+   "side": "L",
+   "nodes": [
+    "part:PT512-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "knuckle arm length",
+     "value_mm": 140.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "lower ball joint height",
+     "value_mm": 150.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT514-L",
+   "name": "Front lower arm and ball joint, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT514-L.glb",
+   "bytes": 10856,
+   "parent": null,
+   "place": {
+    "x": -330.0,
+    "y": -20.0,
+    "z": 185.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -330.0,
+    "y": -20.0,
+    "z": 185.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 341.5,
+    "y": 79.8,
+    "z": 74.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT517",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": -80,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT514",
+   "record_name": "Front lower arms and ball joints",
+   "side": "L",
+   "nodes": [
+    "part:PT514-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "lower arm inner pivot, across",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "lower arm inner pivot height",
+     "value_mm": 185.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "lower ball joint height",
+     "value_mm": 150.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "camber offset (scrub) at the ground",
+     "value_mm": 38.0,
+     "how": "factory",
+     "source": "SP-1757 (camber offset)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT518-L",
+   "name": "Tension rod, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT518-L.glb",
+   "bytes": 7592,
+   "parent": null,
+   "place": {
+    "x": -420.0,
+    "y": 380.0,
+    "z": 200.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -420.0,
+    "y": 380.0,
+    "z": 200.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 171.5,
+    "y": 402.4,
+    "z": 81.3
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT514-L",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 120,
+     "z": -40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1506; chassis/params.py)",
+   "record": "PT518",
+   "record_name": "Tension rods",
+   "side": "L",
+   "nodes": [
+    "part:PT518-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "tension rod front end, across",
+     "value_mm": 420.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tension rod front end, lengthwise",
+     "value_mm": 380.0,
+     "how": "guess",
+     "source": "SP-1506 (the rod's front nut A at its bracket)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT491-L",
+   "name": "Tie rod, left",
+   "kind": "part",
+   "system": "steering",
+   "zone": "engine_bay",
+   "glb": "chassis/PT491-L.glb",
+   "bytes": 21692,
+   "parent": null,
+   "place": {
+    "x": -290.0,
+    "y": -170.0,
+    "z": 200.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -290.0,
+    "y": -170.0,
+    "z": 200.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 345.5,
+    "y": 71.5,
+    "z": 32.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT488",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": -60,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT491",
+   "record_name": "Tie rods",
+   "side": "L",
+   "nodes": [
+    "part:PT491-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "centre link half-length",
+     "value_mm": 300.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "centre link, lengthwise",
+     "value_mm": -170.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "centre link height",
+     "value_mm": 200.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "knuckle arm length",
+     "value_mm": 140.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT056-R",
+   "name": "Front strut and knuckle, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT056-R.glb",
+   "bytes": 17404,
+   "parent": null,
+   "place": {
+    "x": 523.25,
+    "y": -33.79,
+    "z": 785.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 523.25,
+    "y": -33.79,
+    "z": 785.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 176.0,
+    "y": 149.9,
+    "z": 604.8
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 250
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1757, SP-1467; chassis/params.py)",
+   "record": "PT056",
+   "record_name": "Front struts and coil springs",
+   "side": "R",
+   "nodes": [
+    "part:PT056-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "king-pin inclination (deg)",
+     "value_mm": 10.73,
+     "how": "factory",
+     "source": "SP-1757 (S-038 T:6)"
+    },
+    {
+     "dim": "camber offset (scrub) at the ground",
+     "value_mm": 38.0,
+     "how": "factory",
+     "source": "SP-1757 (camber offset)"
+    },
+    {
+     "dim": "caster (deg)",
+     "value_mm": 3.92,
+     "how": "factory",
+     "source": "SP-1757 (RH 4 deg 10', LH 3 deg 40')"
+    },
+    {
+     "dim": "caster trail",
+     "value_mm": 20.0,
+     "how": "factory",
+     "source": "SP-1757 (caster trail)"
+    },
+    {
+     "dim": "strut top mount height",
+     "value_mm": 785.0,
+     "how": "guess",
+     "source": "unibody strut_top"
+    },
+    {
+     "dim": "strut tube diameter",
+     "value_mm": 52.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front insert extended length",
+     "value_mm": 559.0,
+     "how": "catalogue",
+     "source": "SP-1467 (KYB 363010)"
+    },
+    {
+     "dim": "front insert compressed length",
+     "value_mm": 381.0,
+     "how": "catalogue",
+     "source": "SP-1468"
+    },
+    {
+     "dim": "wheel centre height",
+     "value_mm": 294.5,
+     "how": "derived",
+     "source": "DT02 (tyre size, unloaded)"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "DT02 (SP-132)"
+    }
+   ],
+   "note": "the strut housing, its spindle and the insert's rod; the hub (PT042) turns on the spindle"
+  },
+  {
+   "id": "PT508-R",
+   "name": "Front strut mounting block, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT508-R.glb",
+   "bytes": 4420,
+   "parent": null,
+   "place": {
+    "x": 523.25,
+    "y": -33.79,
+    "z": 785.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 523.25,
+    "y": -33.79,
+    "z": 785.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 135.2,
+    "y": 132.4,
+    "z": 64.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT056-R",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 120
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT508",
+   "record_name": "Front strut mounting blocks",
+   "side": "R",
+   "nodes": [
+    "part:PT508-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "strut top mount height",
+     "value_mm": 785.0,
+     "how": "guess",
+     "source": "unibody strut_top"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT505-R",
+   "name": "Front coil spring, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT505-R.glb",
+   "bytes": 954460,
+   "parent": null,
+   "place": {
+    "x": 523.25,
+    "y": -33.79,
+    "z": 785.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 523.25,
+    "y": -33.79,
+    "z": 785.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 176.1,
+    "y": 148.0,
+    "z": 233.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT056-R",
+    "kind": "sits-on",
+    "fasteners": [],
+    "apart": {
+     "x": 120,
+     "y": 0,
+     "z": 60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1460, SP-1704; chassis/params.py)",
+   "record": "PT505",
+   "record_name": "Front coil springs",
+   "side": "R",
+   "nodes": [
+    "part:PT505-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "front coil diameter",
+     "value_mm": 123.0,
+     "how": "factory",
+     "source": "SP-1460 (coil diameters 123 and 65)"
+    },
+    {
+     "dim": "front spring wire diameter",
+     "value_mm": 12.0,
+     "how": "factory",
+     "source": "SP-1704 (1985)"
+    },
+    {
+     "dim": "front spring free length",
+     "value_mm": 326.0,
+     "how": "factory",
+     "source": "SP-1704 / SP-1457 / SP-1458 (325-334.5)"
+    },
+    {
+     "dim": "front lower spring seat height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front spring seat diameter",
+     "value_mm": 150.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT512-R",
+   "name": "Steering knuckle arm, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT512-R.glb",
+   "bytes": 1728,
+   "parent": null,
+   "place": {
+    "x": 643.58,
+    "y": 9.72,
+    "z": 150.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 643.58,
+    "y": 9.72,
+    "z": 150.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 69.0,
+    "y": 131.1,
+    "z": 31.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT056-R",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT512",
+   "record_name": "Steering knuckle arms",
+   "side": "R",
+   "nodes": [
+    "part:PT512-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "knuckle arm length",
+     "value_mm": 140.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "lower ball joint height",
+     "value_mm": 150.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT514-R",
+   "name": "Front lower arm and ball joint, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT514-R.glb",
+   "bytes": 10912,
+   "parent": null,
+   "place": {
+    "x": 330.0,
+    "y": -20.0,
+    "z": 185.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 330.0,
+    "y": -20.0,
+    "z": 185.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 341.7,
+    "y": 79.8,
+    "z": 74.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT517",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": 80,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT514",
+   "record_name": "Front lower arms and ball joints",
+   "side": "R",
+   "nodes": [
+    "part:PT514-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "lower arm inner pivot, across",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "lower arm inner pivot height",
+     "value_mm": 185.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "lower ball joint height",
+     "value_mm": 150.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "camber offset (scrub) at the ground",
+     "value_mm": 38.0,
+     "how": "factory",
+     "source": "SP-1757 (camber offset)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT518-R",
+   "name": "Tension rod, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT518-R.glb",
+   "bytes": 7592,
+   "parent": null,
+   "place": {
+    "x": 420.0,
+    "y": 380.0,
+    "z": 200.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 420.0,
+    "y": 380.0,
+    "z": 200.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 171.5,
+    "y": 402.4,
+    "z": 81.3
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT514-R",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 120,
+     "z": -40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1506; chassis/params.py)",
+   "record": "PT518",
+   "record_name": "Tension rods",
+   "side": "R",
+   "nodes": [
+    "part:PT518-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "tension rod front end, across",
+     "value_mm": 420.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tension rod front end, lengthwise",
+     "value_mm": 380.0,
+     "how": "guess",
+     "source": "SP-1506 (the rod's front nut A at its bracket)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT491-R",
+   "name": "Tie rod, right",
+   "kind": "part",
+   "system": "steering",
+   "zone": "engine_bay",
+   "glb": "chassis/PT491-R.glb",
+   "bytes": 21708,
+   "parent": null,
+   "place": {
+    "x": 290.0,
+    "y": -170.0,
+    "z": 200.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 290.0,
+    "y": -170.0,
+    "z": 200.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 345.5,
+    "y": 71.5,
+    "z": 32.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT488",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": 60,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT491",
+   "record_name": "Tie rods",
+   "side": "R",
+   "nodes": [
+    "part:PT491-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "centre link half-length",
+     "value_mm": 300.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "centre link, lengthwise",
+     "value_mm": -170.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "centre link height",
+     "value_mm": 200.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "knuckle arm length",
+     "value_mm": 140.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT426",
+   "name": "Rear axle casing",
+   "kind": "part",
+   "system": "driveline",
+   "zone": "underbody",
+   "glb": "chassis/PT426.glb",
+   "bytes": 28160,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1549.6,
+    "y": 125.0,
+    "z": 269.5
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -350
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT426",
+   "record_name": "Rear axle casing",
+   "side": null,
+   "nodes": [
+    "part:PT426"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "DT03 (SP-132)"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "DT03 (SP-131)"
+    },
+    {
+     "dim": "axle tube diameter",
+     "value_mm": 70.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "axle casing centre diameter",
+     "value_mm": 270.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "banjo casing with its tubes, spring perches and link brackets"
+  },
+  {
+   "id": "PT434",
+   "name": "Differential carrier",
+   "kind": "part",
+   "system": "driveline",
+   "zone": "underbody",
+   "glb": "chassis/PT434.glb",
+   "bytes": 7556,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2305.0,
+    "z": 264.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -2305.0,
+    "z": 264.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 235.4,
+    "y": 195.0,
+    "z": 235.4
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT426",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 250,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1423; chassis/params.py)",
+   "record": "PT434",
+   "record_name": "Differential carrier",
+   "side": null,
+   "nodes": [
+    "part:PT434"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "carrier case spread",
+     "value_mm": 185.45,
+     "how": "factory",
+     "source": "SP-1423 (185.428-185.500)"
+    },
+    {
+     "dim": "pinion offset below the axle",
+     "value_mm": 30.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "carrier nose length",
+     "value_mm": 290.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "axle casing centre diameter",
+     "value_mm": 270.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT435",
+   "name": "Differential companion flange",
+   "kind": "part",
+   "system": "driveline",
+   "zone": "underbody",
+   "glb": "chassis/PT435.glb",
+   "bytes": 4332,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2130.0,
+    "z": 264.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -2130.0,
+    "z": 264.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 96.0,
+    "y": 30.0,
+    "z": 96.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT434",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 60,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT435",
+   "record_name": "Differential companion flange",
+   "side": null,
+   "nodes": [
+    "part:PT435"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "carrier nose length",
+     "value_mm": 290.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "pinion offset below the axle",
+     "value_mm": 30.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT422",
+   "name": "Propeller shaft (12A)",
+   "kind": "part",
+   "system": "driveline",
+   "zone": "underbody",
+   "glb": "chassis/PT422.glb",
+   "bytes": 10728,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2130.0,
+    "z": 264.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -2130.0,
+    "z": 264.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 76.0,
+    "y": 972.7,
+    "z": 135.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT435",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -200
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1396; chassis/params.py)",
+   "record": "PT422",
+   "record_name": "Propeller shaft",
+   "side": null,
+   "nodes": [
+    "part:PT422"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "propeller shaft length",
+     "value_mm": 968.0,
+     "how": "factory",
+     "source": "SP-1396 (12A vehicle)"
+    },
+    {
+     "dim": "propeller shaft tube diameter",
+     "value_mm": 65.0,
+     "how": "factory",
+     "source": "SP-1396"
+    },
+    {
+     "dim": "propeller shaft rise, rear to front",
+     "value_mm": 60.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "carrier nose length",
+     "value_mm": 290.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the 12A car's; the BP swap's shaft is 01-engine BP09"
+  },
+  {
+   "id": "PT463",
+   "name": "Watt link centre bracket",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "underbody",
+   "glb": "chassis/PT463.glb",
+   "bytes": 5208,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2570.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -2570.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 36.0,
+    "y": 140.0,
+    "z": 170.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT426",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -120,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT463",
+   "record_name": "Watt link centre bracket",
+   "side": null,
+   "nodes": [
+    "part:PT463"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "Watt pivot behind the axle",
+     "value_mm": -150.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "Watt centre bracket radius",
+     "value_mm": 70.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT464",
+   "name": "Rear stabilizer bar",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "underbody",
+   "glb": "chassis/PT464.glb",
+   "bytes": 14064,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2310.0,
+    "z": 254.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -2310.0,
+    "z": 254.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1057.9,
+    "y": 183.6,
+    "z": 116.8
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT426",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 150,
+     "z": -100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1495; chassis/params.py)",
+   "record": "PT464",
+   "record_name": "Rear stabilizer bar, 18 mm",
+   "side": null,
+   "nodes": [
+    "part:PT464"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "rear stabilizer bar diameter",
+     "value_mm": 18.0,
+     "how": "factory",
+     "source": "SP-1495"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT430-L",
+   "name": "Rear axle shaft, left",
+   "kind": "part",
+   "system": "driveline",
+   "zone": "underbody",
+   "glb": "chassis/PT430-L.glb",
+   "bytes": 9104,
+   "parent": null,
+   "place": {
+    "x": -711.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -711.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 651.8,
+    "y": 124.0,
+    "z": 124.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT426",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": -500,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT430",
+   "record_name": "Rear axle shafts",
+   "side": "L",
+   "nodes": [
+    "part:PT430-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "DT03 (SP-132)"
+    },
+    {
+     "dim": "wheel offset",
+     "value_mm": 20.0,
+     "how": "catalogue",
+     "source": "SP-1520 (ET 20)"
+    },
+    {
+     "dim": "axle tube diameter",
+     "value_mm": 70.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT461-L",
+   "name": "Rear lower link, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "underbody",
+   "glb": "chassis/PT461-L.glb",
+   "bytes": 5464,
+   "parent": null,
+   "place": {
+    "x": -530.0,
+    "y": -1939.0,
+    "z": 170.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -530.0,
+    "y": -1939.0,
+    "z": 170.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 50.0,
+    "y": 527.2,
+    "z": 80.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT426",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 150,
+     "z": -120
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (S-002 p.14-24 (FSM body checking dimensions); chassis/params.py)",
+   "record": "PT461",
+   "record_name": "Rear lower links",
+   "side": "L",
+   "nodes": [
+    "part:PT461-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "hole A to hole E, lengthwise",
+     "value_mm": 2519.0,
+     "how": "derived",
+     "source": "S-002 p.14-24 (FSM body checking dimensions) (unibody a_to_e)"
+    },
+    {
+     "dim": "hole E, across",
+     "value_mm": 530.0,
+     "how": "guess",
+     "source": "S-002 p.14-24 (FSM body checking dimensions) (unibody e_half)"
+    },
+    {
+     "dim": "hole E above the datum",
+     "value_mm": 110.0,
+     "how": "factory",
+     "source": "S-002 p.14-24 (FSM body checking dimensions) side view (unibody e_z_rel)"
+    },
+    {
+     "dim": "lower link axle end height",
+     "value_mm": 210.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "hole A forward of the front axle",
+     "value_mm": 580.0,
+     "how": "guess",
+     "source": "unibody y_a"
+    },
+    {
+     "dim": "underbody datum above the ground",
+     "value_mm": 60.0,
+     "how": "guess",
+     "source": "unibody z_datum"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT460-L",
+   "name": "Rear upper link, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "underbody",
+   "glb": "chassis/PT460-L.glb",
+   "bytes": 5192,
+   "parent": null,
+   "place": {
+    "x": -524.0,
+    "y": -2204.0,
+    "z": 399.4,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -524.0,
+    "y": -2204.0,
+    "z": 399.4,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 123.0,
+    "y": 254.5,
+    "z": 44.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT426",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 150,
+     "z": 120
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (DT13, S-002 p.14-24 (FSM body checking dimensions); chassis/params.py)",
+   "record": "PT460",
+   "record_name": "Rear upper links",
+   "side": "L",
+   "nodes": [
+    "part:PT460-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "hole A to hole F, lengthwise",
+     "value_mm": 2784.0,
+     "how": "derived",
+     "source": "S-002 p.14-24 (FSM body checking dimensions) (unibody a_to_f)"
+    },
+    {
+     "dim": "hole F, across",
+     "value_mm": 524.0,
+     "how": "factory",
+     "source": "DT13 (SP-238)"
+    },
+    {
+     "dim": "hole F above the datum",
+     "value_mm": 339.4,
+     "how": "factory",
+     "source": "S-002 p.14-24 (FSM body checking dimensions) side view (unibody f_z_rel)"
+    },
+    {
+     "dim": "upper link axle end height",
+     "value_mm": 395.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "upper link axle end, across",
+     "value_mm": 440.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "hole A forward of the front axle",
+     "value_mm": 580.0,
+     "how": "guess",
+     "source": "unibody y_a"
+    },
+    {
+     "dim": "underbody datum above the ground",
+     "value_mm": 60.0,
+     "how": "guess",
+     "source": "unibody z_datum"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT462-L",
+   "name": "Watt link arm, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "underbody",
+   "glb": "chassis/PT462-L.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": -445.0,
+    "y": -2570.0,
+    "z": 224.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -445.0,
+    "y": -2570.0,
+    "z": 224.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 445.0,
+    "y": 34.0,
+    "z": 26.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT463",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": -120,
+     "y": -60,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (DT12; chassis/params.py)",
+   "record": "PT462",
+   "record_name": "Watt link arms",
+   "side": "L",
+   "nodes": [
+    "part:PT462-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "Watt arm body pivot, across",
+     "value_mm": 445.0,
+     "how": "factory",
+     "source": "DT12 (holes C 890 apart)"
+    },
+    {
+     "dim": "Watt pivot behind the axle",
+     "value_mm": -150.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "Watt centre bracket radius",
+     "value_mm": 70.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT057-L",
+   "name": "Rear coil spring, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "underbody",
+   "glb": "chassis/PT057-L.glb",
+   "bytes": 881108,
+   "parent": null,
+   "place": {
+    "x": -480.0,
+    "y": -2420.0,
+    "z": 560.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -480.0,
+    "y": -2420.0,
+    "z": 560.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 115.0,
+    "y": 114.9,
+    "z": 232.5
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT426",
+    "kind": "sits-on",
+    "fasteners": [],
+    "apart": {
+     "x": -60,
+     "y": 0,
+     "z": 150
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1477, SP-1478, SP-1479; chassis/params.py)",
+   "record": "PT057",
+   "record_name": "Rear coil springs and shock absorbers",
+   "side": "L",
+   "nodes": [
+    "part:PT057-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "rear spring, across",
+     "value_mm": 480.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear coil diameter",
+     "value_mm": 105.0,
+     "how": "factory",
+     "source": "SP-1479"
+    },
+    {
+     "dim": "rear spring wire diameter",
+     "value_mm": 10.0,
+     "how": "factory",
+     "source": "SP-1478"
+    },
+    {
+     "dim": "rear spring free length",
+     "value_mm": 323.5,
+     "how": "factory",
+     "source": "SP-1477 (1982)"
+    },
+    {
+     "dim": "rear spring upper seat height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z + 40"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT457-L",
+   "name": "Rear shock absorber, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "underbody",
+   "glb": "chassis/PT457-L.glb",
+   "bytes": 7596,
+   "parent": null,
+   "place": {
+    "x": -560.0,
+    "y": -2510.0,
+    "z": 600.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -560.0,
+    "y": -2510.0,
+    "z": 600.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 68.5,
+    "y": 68.5,
+    "z": 436.7
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "catalogue",
+   "state": "rough",
+   "mate": {
+    "to": "PT426",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -80,
+     "y": -80,
+     "z": 120
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1485, SP-1486; chassis/params.py)",
+   "record": "PT457",
+   "record_name": "Rear shock absorbers (damper set)",
+   "side": "L",
+   "nodes": [
+    "part:PT457-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "rear shock, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear shock extended length",
+     "value_mm": 527.0,
+     "how": "catalogue",
+     "source": "SP-1485 (KYB 343140)"
+    },
+    {
+     "dim": "rear shock compressed length",
+     "value_mm": 340.0,
+     "how": "catalogue",
+     "source": "SP-1486"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT430-R",
+   "name": "Rear axle shaft, right",
+   "kind": "part",
+   "system": "driveline",
+   "zone": "underbody",
+   "glb": "chassis/PT430-R.glb",
+   "bytes": 9108,
+   "parent": null,
+   "place": {
+    "x": 711.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 711.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 651.8,
+    "y": 124.0,
+    "z": 124.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT426",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 500,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (chassis/params.py)",
+   "record": "PT430",
+   "record_name": "Rear axle shafts",
+   "side": "R",
+   "nodes": [
+    "part:PT430-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "DT03 (SP-132)"
+    },
+    {
+     "dim": "wheel offset",
+     "value_mm": 20.0,
+     "how": "catalogue",
+     "source": "SP-1520 (ET 20)"
+    },
+    {
+     "dim": "axle tube diameter",
+     "value_mm": 70.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT461-R",
+   "name": "Rear lower link, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "underbody",
+   "glb": "chassis/PT461-R.glb",
+   "bytes": 5464,
+   "parent": null,
+   "place": {
+    "x": 530.0,
+    "y": -1939.0,
+    "z": 170.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 530.0,
+    "y": -1939.0,
+    "z": 170.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 50.0,
+    "y": 527.2,
+    "z": 80.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT426",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 150,
+     "z": -120
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (S-002 p.14-24 (FSM body checking dimensions); chassis/params.py)",
+   "record": "PT461",
+   "record_name": "Rear lower links",
+   "side": "R",
+   "nodes": [
+    "part:PT461-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "hole A to hole E, lengthwise",
+     "value_mm": 2519.0,
+     "how": "derived",
+     "source": "S-002 p.14-24 (FSM body checking dimensions) (unibody a_to_e)"
+    },
+    {
+     "dim": "hole E, across",
+     "value_mm": 530.0,
+     "how": "guess",
+     "source": "S-002 p.14-24 (FSM body checking dimensions) (unibody e_half)"
+    },
+    {
+     "dim": "hole E above the datum",
+     "value_mm": 110.0,
+     "how": "factory",
+     "source": "S-002 p.14-24 (FSM body checking dimensions) side view (unibody e_z_rel)"
+    },
+    {
+     "dim": "lower link axle end height",
+     "value_mm": 210.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "hole A forward of the front axle",
+     "value_mm": 580.0,
+     "how": "guess",
+     "source": "unibody y_a"
+    },
+    {
+     "dim": "underbody datum above the ground",
+     "value_mm": 60.0,
+     "how": "guess",
+     "source": "unibody z_datum"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT460-R",
+   "name": "Rear upper link, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "underbody",
+   "glb": "chassis/PT460-R.glb",
+   "bytes": 5192,
+   "parent": null,
+   "place": {
+    "x": 524.0,
+    "y": -2204.0,
+    "z": 399.4,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 524.0,
+    "y": -2204.0,
+    "z": 399.4,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 123.0,
+    "y": 254.5,
+    "z": 44.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT426",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 150,
+     "z": 120
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (DT13, S-002 p.14-24 (FSM body checking dimensions); chassis/params.py)",
+   "record": "PT460",
+   "record_name": "Rear upper links",
+   "side": "R",
+   "nodes": [
+    "part:PT460-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "hole A to hole F, lengthwise",
+     "value_mm": 2784.0,
+     "how": "derived",
+     "source": "S-002 p.14-24 (FSM body checking dimensions) (unibody a_to_f)"
+    },
+    {
+     "dim": "hole F, across",
+     "value_mm": 524.0,
+     "how": "factory",
+     "source": "DT13 (SP-238)"
+    },
+    {
+     "dim": "hole F above the datum",
+     "value_mm": 339.4,
+     "how": "factory",
+     "source": "S-002 p.14-24 (FSM body checking dimensions) side view (unibody f_z_rel)"
+    },
+    {
+     "dim": "upper link axle end height",
+     "value_mm": 395.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "upper link axle end, across",
+     "value_mm": 440.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "hole A forward of the front axle",
+     "value_mm": 580.0,
+     "how": "guess",
+     "source": "unibody y_a"
+    },
+    {
+     "dim": "underbody datum above the ground",
+     "value_mm": 60.0,
+     "how": "guess",
+     "source": "unibody z_datum"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT462-R",
+   "name": "Watt link arm, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "underbody",
+   "glb": "chassis/PT462-R.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 445.0,
+    "y": -2570.0,
+    "z": 364.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 445.0,
+    "y": -2570.0,
+    "z": 364.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 445.0,
+    "y": 34.0,
+    "z": 26.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT463",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": 120,
+     "y": -60,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (DT12; chassis/params.py)",
+   "record": "PT462",
+   "record_name": "Watt link arms",
+   "side": "R",
+   "nodes": [
+    "part:PT462-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "Watt arm body pivot, across",
+     "value_mm": 445.0,
+     "how": "factory",
+     "source": "DT12 (holes C 890 apart)"
+    },
+    {
+     "dim": "Watt pivot behind the axle",
+     "value_mm": -150.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "Watt centre bracket radius",
+     "value_mm": 70.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT057-R",
+   "name": "Rear coil spring, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "underbody",
+   "glb": "chassis/PT057-R.glb",
+   "bytes": 881108,
+   "parent": null,
+   "place": {
+    "x": 480.0,
+    "y": -2420.0,
+    "z": 560.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 480.0,
+    "y": -2420.0,
+    "z": 560.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 115.0,
+    "y": 114.9,
+    "z": 232.5
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT426",
+    "kind": "sits-on",
+    "fasteners": [],
+    "apart": {
+     "x": 60,
+     "y": 0,
+     "z": 150
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1477, SP-1478, SP-1479; chassis/params.py)",
+   "record": "PT057",
+   "record_name": "Rear coil springs and shock absorbers",
+   "side": "R",
+   "nodes": [
+    "part:PT057-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "rear spring, across",
+     "value_mm": 480.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear coil diameter",
+     "value_mm": 105.0,
+     "how": "factory",
+     "source": "SP-1479"
+    },
+    {
+     "dim": "rear spring wire diameter",
+     "value_mm": 10.0,
+     "how": "factory",
+     "source": "SP-1478"
+    },
+    {
+     "dim": "rear spring free length",
+     "value_mm": 323.5,
+     "how": "factory",
+     "source": "SP-1477 (1982)"
+    },
+    {
+     "dim": "rear spring upper seat height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z + 40"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT457-R",
+   "name": "Rear shock absorber, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "underbody",
+   "glb": "chassis/PT457-R.glb",
+   "bytes": 7596,
+   "parent": null,
+   "place": {
+    "x": 560.0,
+    "y": -2510.0,
+    "z": 600.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 560.0,
+    "y": -2510.0,
+    "z": 600.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 68.5,
+    "y": 68.5,
+    "z": 436.7
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "catalogue",
+   "state": "rough",
+   "mate": {
+    "to": "PT426",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 80,
+     "y": -80,
+     "z": 120
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1485, SP-1486; chassis/params.py)",
+   "record": "PT457",
+   "record_name": "Rear shock absorbers (damper set)",
+   "side": "R",
+   "nodes": [
+    "part:PT457-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "rear shock, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear shock extended length",
+     "value_mm": 527.0,
+     "how": "catalogue",
+     "source": "SP-1485 (KYB 343140)"
+    },
+    {
+     "dim": "rear shock compressed length",
+     "value_mm": 340.0,
+     "how": "catalogue",
+     "source": "SP-1486"
     }
    ],
    "note": ""
@@ -2452,7 +5544,7 @@
    "system": "body",
    "zone": "underbody",
    "glb": "unibody/PT780-R.glb",
-   "bytes": 32220,
+   "bytes": 16376,
    "parent": "PT704",
    "place": {
     "x": 397.5,
@@ -3274,7 +6366,7 @@
    "system": "body",
    "zone": "rear",
    "glb": "unibody/PT777-R.glb",
-   "bytes": 13916,
+   "bytes": 5992,
    "parent": "PT704",
    "place": {
     "x": 560.0,
@@ -3432,7 +6524,7 @@
    "system": "body",
    "zone": "engine_bay",
    "glb": "unibody/PT754-R.glb",
-   "bytes": 53048,
+   "bytes": 18328,
    "parent": "PT704",
    "place": {
     "x": 510.0,
@@ -3896,7 +6988,7 @@
    "system": "body",
    "zone": "underbody",
    "glb": "unibody/PT780-L.glb",
-   "bytes": 32220,
+   "bytes": 16376,
    "parent": "PT704",
    "place": {
     "x": -397.5,
@@ -4718,7 +7810,7 @@
    "system": "body",
    "zone": "rear",
    "glb": "unibody/PT777-L.glb",
-   "bytes": 13916,
+   "bytes": 5992,
    "parent": "PT704",
    "place": {
     "x": -560.0,
@@ -4876,7 +7968,7 @@
    "system": "body",
    "zone": "engine_bay",
    "glb": "unibody/PT754-L.glb",
-   "bytes": 53048,
+   "bytes": 18328,
    "parent": "PT704",
    "place": {
     "x": -510.0,
@@ -5672,7 +8764,7 @@
    "system": "body",
    "zone": "cabin",
    "glb": "unibody/PT774.glb",
-   "bytes": 32140,
+   "bytes": 21048,
    "parent": "PT704",
    "place": {
     "x": 0,
@@ -5695,7 +8787,7 @@
    "size_mm": {
     "x": 1120.6,
     "y": 1030.0,
-    "z": 171.2
+    "z": 171.3
    },
    "origin": "a point on the panel; the glb is drawn about it",
    "made_from": "found",
@@ -7315,8 +10407,8 @@
    "why": "the found model's skin stands in as one piece (PT704-skin, skin assembly); cutting it per panel is B01's next pass; the hatch panel and glass have no 00-CAR row yet"
   },
   {
-   "what": "the knuckle, strut and suspension the hub turns on",
-   "why": "not modelled yet: the hub is placed on DT02 directly"
+   "what": "the suspension's bushes, the stabilizer links, the steering column and the brake lines",
+   "why": "the chassis assembly's next pass; its hard points are guesses until M03's photos and the strip"
   },
   {
    "what": "the hatch aperture as one ring",

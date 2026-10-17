@@ -66,8 +66,8 @@ def params(dt):
     P["hub_len"] = Dim(95.0, "guess", "", "flange face to the inner bearing end", ["PT042"], "hub length")
     P["cal_bore"] = Dim(50.8, "factory", "SP-114 (S-002 p.11-2)", "single-piston floating caliper",
                         ["PT050"], "caliper piston bore")
-    P["cal_angle"] = Dim(180.0, "guess", "", "where round the disc the caliper sits, degrees from the "
-                         "top towards the rear (180 = behind the axle, level); a look at the car settles it",
+    P["cal_angle"] = Dim(90.0, "guess", "", "where round the disc the caliper sits, degrees from the "
+                         "top towards the rear (90 = behind the axle, level); a look at the car settles it",
                          ["PT050"], "caliper position round the disc")
     P["cal_w"] = Dim(110.0, "guess", "", "the caliper body along the disc's rim", ["PT050"], "caliper length")
     P["cal_h"] = Dim(62.0, "guess", "", "radially, from the disc's edge inward and out", ["PT050"], "caliper height")
