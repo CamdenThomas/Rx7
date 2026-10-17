@@ -10,3 +10,4 @@ model_parts,"one row per modelled part, keyed by its 00-CAR parts id (A03): its 
 model_dims,"every governing dimension of a modelled part and how it is known - measured on this car, a factory figure, a found model, a catalogue figure, derived, or a guess (A03); a measured value beats every other and the date says when"
 model_mates,"how each modelled part is located on another: the mate, its kind, its fasteners by 00-CAR parts id, and the offset in the mated part's frame (A03) - what the assembly is built from"
 blend,"each piece of the one combined model (02-PROJECTS/03-cad/model/found/blend.py): which cad row it comes from, how it was scaled and placed, and what factory figure checks it (D-418)"
+cad_plan,"every CAD job the swap and the electrical boxes need, in the order a CAD session takes them: what it builds, the rows that own it, what it needs, what is in hand, what is missing and how it is accepted - the CAD session's plan (playbook cad, D-657)"

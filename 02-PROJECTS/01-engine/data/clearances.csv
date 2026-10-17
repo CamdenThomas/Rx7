@@ -1,0 +1,18 @@
+id,interface,zone,value_mm,uncertainty_mm,margin_mm,verdict,settles,source,note
+CI01,BP sump against the FB front crossmember,bp/oil,,,15,open,RK07,,
+CI02,BP pan against the steering linkage (centre link),bp/oil,,,15,open,RK07,,
+CI03,BP exhaust manifold against the FB steering box and its shaft,exhaust,,,15,open,RK08,,
+CI04,Cam cover's highest point against the hood's underside,bp,,,15,open,RK09,,
+CI05,Crank pulley and front drive against the fan and radiator,radiator,,,15,open,RK16,,The radiator may move forward (D-654)
+CI06,"Front drive (alternator, PS pump, A/C) against the sway bar and frame rails",bp,,,15,open,,,
+CI07,5-speed case against the tunnel,trans,,,15,open,RK06,,The tunnel from the factory body until J4
+CI08,Gear lever against the floor opening,trans,,,15,open,RK06,,
+CI09,"Driveshaft joint angles (degrees, not mm) and the shaft against the tunnel",trans,,,15,open,RK05,,
+CI10,Oil filter's removal path past the frame rail,bp/oil,,,15,open,RK14,,
+CI11,"Throttle body, intake manifold and filter against the strut tower, fender and brake booster",intake,,,15,open,,,
+CI12,Alternator against the frame rail and the steering shaft,bp,,,15,open,,,
+CI13,"Exhaust stub against the floor, the fuel lines and the steering shaft",exhaust,,,15,open,,,
+CI14,Engine width at the manifolds against the wheel wells,bp,,,15,watch,,,813 mm between the wheel wells (SP-1913) against about 584 mm: about 115 mm a side on forum figures
+CI15,Starter against the steering box and frame rail,bp,,,15,open,,,
+CI16,Cam angle sensor and coil pack at the head's rear against the firewall when the engine is set back,bp,,,15,open,,,The set-back for balance is limited here
+CI17,Clutch slave cylinder and its line against the tunnel and exhaust,trans,,,15,open,,,

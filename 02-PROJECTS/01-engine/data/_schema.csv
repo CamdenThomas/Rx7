@@ -206,3 +206,13 @@ ecu_pins,use,text,no,,what the BP connects to it; blank when spare
 ecu_pins,device,str,no,,01-engine bp_devices id
 ecu_pins,wave,str,no,waves,when it is first connected
 ecu_pins,note,text,no
+clearances,id,key,yes,,CI + number
+clearances,interface,text,yes,,what against what
+clearances,zone,str,no,zones,
+clearances,value_mm,num,no,,the gap the model shows (negative is a clash)
+clearances,uncertainty_mm,num,no,,how far off the inputs could be
+clearances,margin_mm,num,no,,"what the gap must exceed: 15 on forum or scan figures, 5 on measured or Mazda's (D-651)"
+clearances,verdict,enum(open|pass|fail|watch),yes,,"open until the model gives a number; watch = passes now, re-checked on the parts in hand (CD08) or with the 12A out (CD09)"
+clearances,settles,str,no,,the risks row it settles
+clearances,source,text,no,,the model file and the inputs it used
+clearances,note,text,no,,

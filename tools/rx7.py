@@ -4122,7 +4122,7 @@ def main(argv=None):
     p.add_argument("-p", "--area")
     p.set_defaults(fn=cmd_apply)
 
-    for name, hlp in (("playbook", "print one playbook (plan, apply, source, build, review, complete, service, new, parts, session, parse, merge)"),
+    for name, hlp in (("playbook", "print one playbook (plan, apply, source, build, review, complete, service, new, parts, session, parse, merge, cad)"),
                       ("doc", "print one description (record, work, blocks, ids, machine, library)")):
         p = sub.add_parser(name, help=hlp)
         p.add_argument("name", nargs="?")

@@ -65,3 +65,23 @@ What changed:
 - **The record follows the model**: model_parts gains the ten skin parts and PT729 goes planned -> rough; model_dims and model_mates are re-synced from the export (57 dims and 11 mates added, the moved figures set). Everything stays confirm (R11): two models agreeing is not a measurement.
 
 Small (§3): it moves no money, no cut and no wire, and undoing it is editing rows and deleting a folder. B01 stays open: the closures (hood, doors, hatch, fenders) as parts of their own, and the powertrain, are next."
+D-657,cad,"The swap's CAD planned job by job (cad_plan CX01-CX23), its proof's interfaces (01-engine clearances CI01-CI17), and the cad playbook for a fresh session",2026-10-17,standing,,,,01-engine:D-651 01-engine:D-654,"**The swap's and the electrical boxes' CAD is planned job by job in 03-cad's new cad_plan table (CX01-CX23, in order, each with its owning row, its inputs, what is in hand, what is missing, its method, output and acceptance). The proof's interfaces are 01-engine's new clearances table (CI01-CI17, each with the 15 / 5 mm margin of D-651). A fresh session runs it with the new playbook cad (rx7.py playbook cad).**
+
+His words, 2026-10-17, in chat: ""please do a strong push outlining the cad clearly make a plan for every possible detail that needs cad work done and what it needs and do reaserch where numbers or more photos or other things are needed. dont run cad but set a new agen up with a fesh cache with everthing it could possibly need to knock out as much cad work as possible ... make me a super cler list of what you need that i can get to without crawling under ther car of the engine bay""
+
+**What the research found:**
+- No published dimensions exist for the BP engine or the NA 5-speed.
+- The FB radiator's 1979-82 core is about 21 x 10.75 x 2.25 in (SP-1918).
+- The FB bay's swap dimensions are not published either.
+- TE's site refuses a script, so the HDP20 drawings are his browser download.
+- The listing's photos stand on EPAL pallets (1,200 x 800 mm), a known scale for the engine's and the gearbox's lengths before the parts are in hand.
+- His 660 mm firewall-to-radiator conflicts with 03-cad's firewall and radiator placement; M03's first two readings settle it.
+
+**Ready to start:** CX01 (the BP from the NB2 scan) is ready, and CX02-CX04 and CX10-CX19 can start on estimates. The rest wait on M03 or on the parts in hand.
+
+**His easy measurements** (beside the car, inside it, in the cargo area, at the bench, in a browser) are 01-engine M03.
+
+**Also in this pass:**
+- The EMU Black's manuals are queued in the library.
+- Electrical V-002 is dropped (the 12A's alternator leaves with it).
+- CLAUDE.md section 6 and rx7.py's help name the cad playbook."

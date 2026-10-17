@@ -89,3 +89,15 @@ blend,shown,bool,yes,,yes: visible in the combined model; no: kept as a hidden o
 blend,fit,text,yes,,"how it is scaled and placed, from which figures"
 blend,check,text,no,,the figure it is checked against and the error found
 blend,note,text,no,,
+cad_plan,id,key,yes,,CX + number
+cad_plan,seq,int,yes,,the order a CAD session takes them
+cad_plan,owner_row,str,yes,,"the work row it delivers, as area:id"
+cad_plan,job,text,yes,,what is built
+cad_plan,needs,text,no,,"every input, by record row or file"
+cad_plan,have,text,no,,what of that is in hand today
+cad_plan,missing,text,no,,"what is not: a measurement (his), a download (his), research, or a part in hand"
+cad_plan,state,enum(ready|partial|blocked|done),yes,,ready = every input in hand; partial = it can start on estimates with a margin; blocked = it cannot start
+cad_plan,method,text,no,,"how: the tool, the source geometry, the frame (03-cad DT01: mm, x right, y forward, z up, ground z 0, front axle y 0)"
+cad_plan,output,text,no,,the files and rows it writes
+cad_plan,accept,text,no,,when it is done
+cad_plan,wave,str,no,,"W1, W2 or later"
