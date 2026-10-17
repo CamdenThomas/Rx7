@@ -17,6 +17,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
 from partlib import Dim, Params, part  # noqa: E402
+from unibody.params import params as body_params  # noqa: E402
 
 FOUND = "found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py)"
 FIT = "found model on DT02 / DT03 (wheel centres within 1 mm), DT04, DT06"
@@ -36,7 +37,53 @@ def params(dt):
                          "rear wheel centre, across")
     P["wheelbase"] = Dim(-dt["DT03"].num("y_mm"), "factory", "03-cad DT03 (SP-131)", "", ["PT525"], "wheelbase")
     P["wheel_z"] = Dim(dt["DT02"].num("z_mm"), "derived", "03-cad DT02", "unloaded", ["PT525"], "wheel centre height")
+    # the panel cuts (2026-10-17): the paint is split along the body's own lines, read from unibody (one home)
+    B = body_params(dt)
+    for key, parts_, label in (("ws_base_y", ["PT744", "PT751"], "windshield base (the hood's rear cut)"),
+                               ("door_front_y", ["PT794", "PT751"], "door opening front (the door's front cut)"),
+                               ("door_rear_y", ["PT794", "PT768"], "door opening rear (the door's rear cut)"),
+                               ("belt_z", ["PT794"], "belt line (the door's top cut)"),
+                               ("roof_front_y", ["PT774"], "roof front edge"),
+                               ("roof_rear_y", ["PT774"], "roof rear edge"),
+                               ("rear_panel_y", ["PT768"], "rear end panel (the quarters' rear cut)")):
+        b = B[key]
+        P[key] = Dim(b.value, b.how, "unibody %s (%s)" % (key, b.source), b.note, parts_, label)
+    P["fender_x"] = Dim(590.0, "guess", "", "the hood's side seam with the fenders, across", ["PT744", "PT751"], "hood to fender seam, across")
+    P["nose_y"] = Dim(820.0, "guess", "", "the hood's front edge against the nose panel", ["PT744", "PT752"], "hood front edge, lengthwise")
+    P["roof_z"] = Dim(1100.0, "guess", "", "the roof panel's lower edge at the drip rails", ["PT774"], "roof panel lower edge")
     return P
+
+
+PANELS = (("PT744", "Hood"), ("PT752", "Nose panel (with the front bumper cover as the model has it)"), ("PT774", "Roof panel"))
+SIDED = (("PT751", "Front fender"), ("PT794", "Front door (outer skin)"), ("PT768", "Quarter panel"))
+
+
+def panel_of(P, x, y, z):
+    """Which part a piece of the paint at (x, y, z) belongs to: a part id, or PT704-skin for the rest."""
+    ax, sd = abs(x), ("L" if x < 0 else "R")
+    if y > P.v("nose_y") and z > 300:
+        return "PT752-skin"
+    if y >= P.v("ws_base_y"):
+        if ax < P.v("fender_x") and z > 600:
+            return "PT744-skin"
+        if ax >= P.v("fender_x") and z > 200:
+            return "PT751-skin-" + sd
+        return "PT704-skin"
+    if P.v("door_rear_y") < y < P.v("door_front_y") and ax > 600 and z < P.v("belt_z"):
+        return "PT794-skin-" + sd
+    if P.v("roof_rear_y") < y < P.v("roof_front_y") and z > P.v("roof_z") and ax < 600:
+        return "PT774-skin"
+    if P.v("rear_panel_y") < y < P.v("door_rear_y") and ax > 550 and z < 1050:
+        return "PT768-skin-" + sd
+    return "PT704-skin"
+
+
+def cut_planes(P):
+    """The planes the paint is split along before each piece is sorted: (axis, value)."""
+    f = P.v("fender_x")
+    return ([(0, v) for v in (-f, f, -600.0, 600.0, -550.0, 550.0)] +
+            [(1, P.v(k)) for k in ("nose_y", "ws_base_y", "door_front_y", "door_rear_y", "roof_front_y", "roof_rear_y", "rear_panel_y")] +
+            [(2, v) for v in (200.0, 300.0, 600.0, P.v("belt_z"), 1050.0, P.v("roof_z"))])
 
 
 def _mate(to, apart, kind="welded", fasteners=()):
@@ -52,11 +99,11 @@ def wheel_centre(P, corner):
 def parts(P):
     conf = "the found model's shape, scaled to the factory figures: nothing measured (R11)"
     out = [
-        part("PT704-skin", "PT704", name="Body skin - fenders, doors, hood, roof, quarters, bumpers (found FB model, one piece)",
+        part("PT704-skin", "PT704", name="Body skin - the rest: cowl, pillars, sills, rear end, bumpers (found FB model)",
              kind="part", origin=(0.0, 0.0, 0.0), made_from="found", source=FOUND, place_from=FIT,
              dims=["scale", "y_shift"], mate=_mate("PT704", (0.0, 0.0, 420.0)), colour="skin", zone="doors", system="body",
              origin_note="the car's origin (D-418); the glb is in the car's frame",
-             confirm_text=conf, note="one piece as the found model has it: the hood, fenders, doors and hatch are not yet parts of their own (PT744 and the rest)"),
+             confirm_text=conf, note="what is left once the hood, fenders, nose, doors, roof and quarters are cut out along the body's lines (2026-10-17); the bumpers and the hatch are still in it"),
         part("PT729", "PT729", name="Glass - windshield, doors, quarters and hatch (found FB model, one piece)",
              kind="part", origin=(0.0, 0.0, 0.0), made_from="found", source=FOUND, place_from=FIT,
              dims=["scale", "y_shift"], mate=_mate("PT704-skin", (0.0, 0.0, 300.0), kind="clipped"),
@@ -68,6 +115,22 @@ def parts(P):
              colour="skin", zone="cabin", system="body", origin_note="the car's origin; the glb is in the car's frame",
              confirm_text=conf, note="the model's other surfaces: bumper rubbers, garnishes, mirrors, seals and a rough cabin"),
     ]
+    for pid, nm in PANELS:
+        out.append(part(pid + "-skin", pid, name=nm + " (found FB model, cut along the body's lines)", kind="part", origin=(0.0, 0.0, 0.0),
+                        made_from="found", source=FOUND, place_from=FIT, dims=["scale", "y_shift", "nose_y", "fender_x", "ws_base_y",
+                        "roof_front_y", "roof_rear_y", "roof_z"], mate=_mate("PT704-skin", (0.0, 0.0, 400.0), kind="bolted"),
+                        colour="skin", zone={"PT744": "engine_bay", "PT752": "front", "PT774": "cabin"}[pid], system="body",
+                        origin_note="the car's origin; the glb is in the car's frame", confirm_text=conf,
+                        note="cut from the one-piece skin at the planes panel_of() names; its edges are the cuts, not the real seams"))
+    for pid, nm in SIDED:
+        for side, k in (("L", -1), ("R", 1)):
+            out.append(part(pid + "-skin-" + side, pid, name="%s, %s (found FB model, cut along the body's lines)" % (nm, "left" if k < 0 else "right"),
+                            kind="part", origin=(0.0, 0.0, 0.0), made_from="found", source=FOUND, place_from=FIT,
+                            dims=["scale", "y_shift", "fender_x", "ws_base_y", "door_front_y", "door_rear_y", "belt_z", "rear_panel_y"],
+                            mate=_mate("PT704-skin", (k * 350.0, 0.0, 0.0), kind="bolted"), colour="skin",
+                            zone={"PT751": "front", "PT794": "doors", "PT768": "rear"}[pid], side=side, system="body",
+                            origin_note="the car's origin; the glb is in the car's frame", confirm_text=conf,
+                            note="cut from the one-piece skin at the planes panel_of() names; its edges are the cuts, not the real seams"))
     for side, k in (("L", -1), ("R", 1)):
         out.append(part("PT601-" + side, "PT601", name="Rear combination lamp, %s (scan in the found model)" % ("left" if k < 0 else "right"),
                         kind="part", origin=(0.0, 0.0, 0.0), made_from="found", source=FOUND, place_from=FIT,

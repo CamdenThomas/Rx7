@@ -589,3 +589,52 @@ MD-0587,PT595-R,"front combination lamp, across",560.0,guess,,,params lighting/c
 MD-0588,PT595-L,front combination lamp height,380.0,guess,,,params lighting/comb_z.
 MD-0589,PT595-R,front combination lamp height,380.0,guess,,,params lighting/comb_z.
 MD-0590,PT605,licence lamp height,520.0,guess,,,params lighting/lic_z. over the rear plate
+MD-0591,PT768-skin-L,wheelbase,2420.0,factory,"DT03 (SP-131, S-004 p.14)",,params unibody/wheelbase.
+MD-0592,PT768-skin-R,wheelbase,2420.0,factory,"DT03 (SP-131, S-004 p.14)",,params unibody/wheelbase.
+MD-0593,PT768-skin-L,overall half-width,834.4,factory,"DT05 (SP-134, S-004 p.15)",,params unibody/half_w. reading: the widest point is the rear-arch lip of the quarter panel; with side protector mouldings - confirm where
+MD-0594,PT768-skin-R,overall half-width,834.4,factory,"DT05 (SP-134, S-004 p.15)",,params unibody/half_w. reading: the widest point is the rear-arch lip of the quarter panel; with side protector mouldings - confirm where
+MD-0595,PT774-skin,overall height,1259.8,factory,"DT06 (SP-135, S-004 p.15)",,params unibody/height. unladen; the roof's top
+MD-0596,PT768-skin-L,rear wheel centre to fender line,358.0,factory,"DT08 (SP-106, S-003 T:7)",,params unibody/fender_line_r. read as SP-1280 reads the front figure: wheel centre to the rear fender line (the 1980 spec)
+MD-0597,PT768-skin-R,rear wheel centre to fender line,358.0,factory,"DT08 (SP-106, S-003 T:7)",,params unibody/fender_line_r. read as SP-1280 reads the front figure: wheel centre to the rear fender line (the 1980 spec)
+MD-0598,PT774-skin,"roof front edge, lengthwise",-1200.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/roof_front_y. the windshield top, 1196 at -1200 (was -1150.0, found)"
+MD-0599,PT774-skin,"roof's highest point, lengthwise",-1600.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/roof_peak_y. 1260 at -1600 (DT06) (was -1540.0, found)"
+MD-0600,PT774-skin,"roof rear edge (hatch hinge line), lengthwise",-2230.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/roof_rear_y. the roof ends between -2200 (1199 high) and the hatch glass at -2300 (was -2220.0, found)"
+MD-0601,PT774-skin,roof rear edge height,1190.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/roof_rear_z. the roof's rear edge height (was 1200.0, found)"
+MD-0602,PT774-skin,roof half-width,560.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/roof_half. above 1150 the body is 520-540 each side, 610-630 at 1000-1100: the roof tumbles in; 690 was the side glass lower down (was 690.0, found)"
+MD-0603,PT774-skin,roof camber,100.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/roof_camber. 1260 at the centre, about 1160 at the edge (was 45.0, guess)"
+MD-0604,PT768-skin-L,"hatch aperture bottom, lengthwise",-3020.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/tail_y. the hatch glass ends near -3020 (was -2990.0, found)"
+MD-0605,PT768-skin-R,"hatch aperture bottom, lengthwise",-3020.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/tail_y. the hatch glass ends near -3020 (was -2990.0, found)"
+MD-0606,PT768-skin-L,hatch aperture bottom height,860.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/tail_z. the glass is 845-868 high at -3000 (was 850.0, found)"
+MD-0607,PT768-skin-R,hatch aperture bottom height,860.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/tail_z. the glass is 845-868 high at -3000 (was 850.0, found)"
+MD-0608,PT768-skin-L,belt line height,855.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/belt_z. the side glass's lowest point, 853-855 (was 870.0, found)"
+MD-0609,PT768-skin-R,belt line height,855.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/belt_z. the side glass's lowest point, 853-855 (was 870.0, found)"
+MD-0610,PT768-skin-L,sill bottom height,205.0,found,blueprint the-blueprints 83684 row 617 -> 210; found model fb-rx7-gsl-se-85-3dwarehouse-blastronaut -> 205,,params unibody/sill_bottom. won: the found shell (205; the blueprint's 210 is the rocker moulding).
+MD-0611,PT768-skin-R,sill bottom height,205.0,found,blueprint the-blueprints 83684 row 617 -> 210; found model fb-rx7-gsl-se-85-3dwarehouse-blastronaut -> 205,,params unibody/sill_bottom. won: the found shell (205; the blueprint's 210 is the rocker moulding).
+MD-0612,PT768-skin-L,"door opening rear, lengthwise",-1927.0,found,blueprint the-blueprints 83684 px 1653,,params unibody/door_rear_y. won: the blueprint alone.
+MD-0613,PT768-skin-R,"door opening rear, lengthwise",-1927.0,found,blueprint the-blueprints 83684 px 1653,,params unibody/door_rear_y. won: the blueprint alone.
+MD-0614,PT768-skin-L,wheel arch radius,351.0,found,blueprint the-blueprints 83684 front arch 193 px,,params unibody/arch_r. won: the blueprint alone (the found shell carries flares). the arch opening's radius; the rear taken the same
+MD-0615,PT768-skin-R,wheel arch radius,351.0,found,blueprint the-blueprints 83684 front arch 193 px,,params unibody/arch_r. won: the blueprint alone (the found shell carries flares). the arch opening's radius; the rear taken the same
+MD-0616,PT752-skin,"radiator support, lengthwise",600.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/rad_y. the nose is 677 high at 600; at 720 it is only 620 (was 720.0, guess)"
+MD-0617,PT744-skin,windshield base (the hood's rear cut),-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params skin/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
+MD-0618,PT751-skin-L,windshield base (the hood's rear cut),-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params skin/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
+MD-0619,PT751-skin-R,windshield base (the hood's rear cut),-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params skin/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
+MD-0620,PT794-skin-L,door opening front (the door's front cut),-728.0,found,unibody door_front_y (blueprint the-blueprints 83684 px 993),,params skin/door_front_y. won: the blueprint alone (the found shell's door cut is not modelled).
+MD-0621,PT794-skin-R,door opening front (the door's front cut),-728.0,found,unibody door_front_y (blueprint the-blueprints 83684 px 993),,params skin/door_front_y. won: the blueprint alone (the found shell's door cut is not modelled).
+MD-0622,PT751-skin-L,door opening front (the door's front cut),-728.0,found,unibody door_front_y (blueprint the-blueprints 83684 px 993),,params skin/door_front_y. won: the blueprint alone (the found shell's door cut is not modelled).
+MD-0623,PT751-skin-R,door opening front (the door's front cut),-728.0,found,unibody door_front_y (blueprint the-blueprints 83684 px 993),,params skin/door_front_y. won: the blueprint alone (the found shell's door cut is not modelled).
+MD-0624,PT794-skin-L,door opening rear (the door's rear cut),-1927.0,found,unibody door_rear_y (blueprint the-blueprints 83684 px 1653),,params skin/door_rear_y. won: the blueprint alone.
+MD-0625,PT794-skin-R,door opening rear (the door's rear cut),-1927.0,found,unibody door_rear_y (blueprint the-blueprints 83684 px 1653),,params skin/door_rear_y. won: the blueprint alone.
+MD-0626,PT768-skin-L,door opening rear (the door's rear cut),-1927.0,found,unibody door_rear_y (blueprint the-blueprints 83684 px 1653),,params skin/door_rear_y. won: the blueprint alone.
+MD-0627,PT768-skin-R,door opening rear (the door's rear cut),-1927.0,found,unibody door_rear_y (blueprint the-blueprints 83684 px 1653),,params skin/door_rear_y. won: the blueprint alone.
+MD-0628,PT794-skin-L,belt line (the door's top cut),855.0,found,"unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params skin/belt_z. the side glass's lowest point, 853-855 (was 870.0, found)"
+MD-0629,PT794-skin-R,belt line (the door's top cut),855.0,found,"unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params skin/belt_z. the side glass's lowest point, 853-855 (was 870.0, found)"
+MD-0630,PT774-skin,roof front edge,-1200.0,found,"unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params skin/roof_front_y. the windshield top, 1196 at -1200 (was -1150.0, found)"
+MD-0631,PT774-skin,roof rear edge,-2230.0,found,"unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params skin/roof_rear_y. the roof ends between -2200 (1199 high) and the hatch glass at -2300 (was -2220.0, found)"
+MD-0632,PT768-skin-L,rear end panel (the quarters' rear cut),-3150.0,found,"unibody rear_panel_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params skin/rear_panel_y. the tail is 800 high at -3150 and falls to 550 by -3300 (was -3260.0, guess)"
+MD-0633,PT768-skin-R,rear end panel (the quarters' rear cut),-3150.0,found,"unibody rear_panel_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params skin/rear_panel_y. the tail is 800 high at -3150 and falls to 550 by -3300 (was -3260.0, guess)"
+MD-0634,PT744-skin,"hood to fender seam, across",590.0,guess,,,"params skin/fender_x. the hood's side seam with the fenders, across"
+MD-0635,PT751-skin-L,"hood to fender seam, across",590.0,guess,,,"params skin/fender_x. the hood's side seam with the fenders, across"
+MD-0636,PT751-skin-R,"hood to fender seam, across",590.0,guess,,,"params skin/fender_x. the hood's side seam with the fenders, across"
+MD-0637,PT744-skin,"hood front edge, lengthwise",820.0,guess,,,params skin/nose_y. the hood's front edge against the nose panel
+MD-0638,PT752-skin,"hood front edge, lengthwise",820.0,guess,,,params skin/nose_y. the hood's front edge against the nose panel
+MD-0639,PT774-skin,roof panel lower edge,1100.0,guess,,,params skin/roof_z. the roof panel's lower edge at the drip rails

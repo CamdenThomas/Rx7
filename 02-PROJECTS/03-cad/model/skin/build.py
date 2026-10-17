@@ -52,6 +52,34 @@ def corner_of(lo, hi):
     return ("F" if cy > -1210 else "R") + ("L" if cx < 0 else "R")
 
 
+def split(pts, tris, planes):
+    """The triangles cut along every plane (axis, value): [(points, triangles)] pieces, each lying on one side of
+    every plane - a polygon clip per plane, fanned back into triangles."""
+    polys = [[pts[i] for i in t] for t in tris]
+    for ax, v in planes:
+        nxt = []
+        for poly in polys:
+            d = [p[ax] - v for p in poly]
+            if all(x >= -1e-9 for x in d) or all(x <= 1e-9 for x in d):
+                nxt.append(poly)
+                continue
+            a, b = [], []
+            n = len(poly)
+            for i in range(n):
+                p, q, dp, dq = poly[i], poly[(i + 1) % n], d[i], d[(i + 1) % n]
+                (a if dp >= 0 else b).append(p)
+                if (dp > 0 > dq) or (dp < 0 < dq):
+                    t = dp / (dp - dq)
+                    c = tuple(p[k] + (q[k] - p[k]) * t for k in range(3))
+                    a.append(c)
+                    b.append(c)
+            for side in (a, b):
+                if len(side) >= 3:
+                    nxt.append(side)
+        polys = nxt
+    return polys
+
+
 def main():
     if not os.path.exists(SRC):
         print("no found model at %s (it stays on the machines, out of git)" % SRC)
@@ -68,8 +96,14 @@ def main():
             pid = "PT601-" + ("L" if "left" in node else "R")
         elif mat == "glass":
             pid = "PT729"
-        elif mat == "carpaint":
-            pid = "PT704-skin"
+        elif mat == "carpaint":                    # cut into the panels skin/params.py names
+            for poly in split(pts, m["triangles"], SP.cut_planes(P)):
+                c = [sum(p[k] for p in poly) / len(poly) for k in range(3)]
+                cpid = SP.panel_of(P, *c)
+                base = [poly[0]]
+                ptsp, tr = list(poly), [(0, i, i + 1) for i in range(1, len(poly) - 1)]
+                groups.setdefault(cpid, []).append((mat, ptsp, tr))
+            continue
         elif mat == "tire" or mat in WHEEL_MATS:
             c = corner_of(lo, hi)
             if c not in {k for k, _s, _r in SP.CORNERS}:
