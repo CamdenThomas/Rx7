@@ -21,6 +21,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from partlib import Dim, Params, part  # noqa: E402
+from unibody.params import params as body_params  # noqa: E402
 
 FSM = "S-002 p.14-24 (FSM body checking dimensions)"
 SIDES = (("L", -1), ("R", 1))
@@ -28,9 +29,15 @@ SIDES = (("L", -1), ("R", 1))
 
 def params(dt):
     P = Params()
+    B = body_params(dt)                     # the body's hard points have one home: unibody/params.py
 
     def d(key, value, how, source, note, parts, label):
         P[key] = Dim(round(value, 2), how, source, note, parts, label)
+
+    def body(key, bkey, parts, label, delta=0.0, note=""):
+        b = B[bkey]
+        P[key] = Dim(round(b.value + delta, 2), b.how if not delta else "derived", "unibody %s (%s)" % (bkey, b.source),
+                     note or b.note, parts, label)
 
     # ---- the front axle: wheel centre and the steering axis (factory geometry)
     d("track_f_half", dt["DT02"].num("x_mm"), "factory", "DT02 (SP-132)", "", ["PT056"], "front wheel centre, across")
@@ -40,8 +47,8 @@ def params(dt):
       ["PT056", "PT514"], "camber offset (scrub) at the ground")
     d("caster", 3.92, "factory", "SP-1757 (RH 4 deg 10', LH 3 deg 40')", "the mean of the two sides", ["PT056"], "caster (deg)")
     d("trail", 20.0, "factory", "SP-1757 (caster trail)", "the axis meets the ground 20 ahead of the contact patch", ["PT056"], "caster trail")
-    d("strut_top_z", 785.0, "guess", "unibody strut_top", "the top mount's centre; the FSM plan view's tower at 510 across agrees with the factory axis within 13 mm",
-      ["PT056", "PT508"], "strut top mount height")
+    body("strut_top_z", "strut_top", ["PT056", "PT508"], "strut top mount height", -14.0,
+         "the tower's top less half the mount; with the factory axis it puts the mount 532 across, the FSM plan's tower 510")
     d("bj_z", 150.0, "guess", "", "the lower ball joint's centre", ["PT514"], "lower ball joint height")
     d("arm_pivot_x", 330.0, "guess", "", "the lower arm's inner pivot on the crossmember", ["PT514", "PT517"], "lower arm inner pivot, across")
     d("arm_pivot_z", 185.0, "guess", "", "", ["PT514", "PT517"], "lower arm inner pivot height")
@@ -80,14 +87,14 @@ def params(dt):
     d("case_spread", 185.45, "factory", "SP-1423 (185.428-185.500)", "between the side-bearing cap pilots; sizes the carrier's body", ["PT434"], "carrier case spread")
     d("pinion_drop", 30.0, "guess", "", "the hypoid pinion's axis below the axle's", ["PT434", "PT435", "PT422"], "pinion offset below the axle")
     d("nose_len", 290.0, "guess", "", "the axle centre to the companion flange's face", ["PT434", "PT435"], "carrier nose length")
-    d("y_a", 580.0, "guess", "unibody y_a", "hole A forward of the front axle (unibody's reading)", ["PT460", "PT461", "PT462"], "hole A forward of the front axle")
-    d("z_datum", 60.0, "guess", "unibody z_datum", "", ["PT460", "PT461", "PT462"], "underbody datum above the ground")
-    d("a_to_e", 2519.0, "derived", FSM + " (unibody a_to_e)", "hole E: read as the lower link's front pivot", ["PT461"], "hole A to hole E, lengthwise")
-    d("e_half", 530.0, "guess", FSM + " (unibody e_half)", "", ["PT461"], "hole E, across")
-    d("e_z_rel", 110.0, "factory", FSM + " side view (unibody e_z_rel)", "", ["PT461"], "hole E above the datum")
-    d("a_to_f", 2784.0, "derived", FSM + " (unibody a_to_f)", "hole F: the upper arm's fixing (DT13)", ["PT460"], "hole A to hole F, lengthwise")
+    body("y_a", "y_a", ["PT460", "PT461", "PT462"], "hole A forward of the front axle")
+    body("z_datum", "z_datum", ["PT460", "PT461", "PT462"], "underbody datum above the ground")
+    body("a_to_e", "a_to_e", ["PT461"], "hole A to hole E, lengthwise")
+    body("e_half", "e_half", ["PT461"], "hole E, across")
+    body("e_z_rel", "e_z_rel", ["PT461"], "hole E above the datum")
+    body("a_to_f", "a_to_f", ["PT460"], "hole A to hole F, lengthwise")
     d("f_half", dt["DT13"].num("x_mm"), "factory", "DT13 (SP-238)", "", ["PT460"], "hole F, across")
-    d("f_z_rel", 339.4, "factory", FSM + " side view (unibody f_z_rel)", "reading - it may be E to F", ["PT460"], "hole F above the datum")
+    body("f_z_rel", "f_z_rel", ["PT460"], "hole F above the datum")
     d("ll_axle_z", 210.0, "guess", "", "the lower link's bracket under the casing", ["PT461"], "lower link axle end height")
     d("ul_axle_z", 395.0, "guess", "", "the upper link's bracket above the casing. With the holes as read, the links' side-view lines "
       "do not meet 28 in ahead of the axle as S-053 (SP-1798) says: one of the readings is wrong - the holes under the car settle it",
@@ -100,7 +107,7 @@ def params(dt):
     d("rspring_d", 105.0, "factory", "SP-1479", "", ["PT057"], "rear coil diameter")
     d("rspring_wire", 10.0, "factory", "SP-1478", "", ["PT057"], "rear spring wire diameter")
     d("rspring_free", 323.5, "factory", "SP-1477 (1982)", "", ["PT057"], "rear spring free length")
-    d("rspring_top_z", 560.0, "guess", "unibody rear_floor_z + 40", "the upper seat under the rear floor", ["PT057"], "rear spring upper seat height")
+    body("rspring_top_z", "rear_floor_z", ["PT057"], "rear spring upper seat height", 0.0, "the upper seat under the cargo floor")
     d("shock_ext", 527.0, "catalogue", "SP-1485 (KYB 343140)", "", ["PT457"], "rear shock extended length")
     d("shock_comp", 340.0, "catalogue", "SP-1486", "", ["PT457"], "rear shock compressed length")
     d("shock_x", 560.0, "guess", "", "", ["PT457"], "rear shock, across")

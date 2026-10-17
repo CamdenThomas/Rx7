@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T17:17:52",
+ "built": "2026-10-17T17:19:08",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -2443,17 +2443,17 @@
    "bytes": 17272,
    "parent": null,
    "place": {
-    "x": -523.25,
-    "y": -33.79,
-    "z": 785.0,
+    "x": -531.77,
+    "y": -30.71,
+    "z": 740.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
    },
    "world": {
-    "x": -523.25,
-    "y": -33.79,
-    "z": 785.0,
+    "x": -531.77,
+    "y": -30.71,
+    "z": 740.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -2463,7 +2463,7 @@
    "size_mm": {
     "x": 176.0,
     "y": 149.9,
-    "z": 604.8
+    "z": 559.8
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "factory",
@@ -2514,9 +2514,9 @@
     },
     {
      "dim": "strut top mount height",
-     "value_mm": 785.0,
-     "how": "guess",
-     "source": "unibody strut_top"
+     "value_mm": 740.0,
+     "how": "derived",
+     "source": "unibody strut_top (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
     },
     {
      "dim": "strut tube diameter",
@@ -2558,20 +2558,20 @@
    "system": "suspension",
    "zone": "corners",
    "glb": "chassis/PT508-L.glb",
-   "bytes": 4420,
+   "bytes": 4416,
    "parent": null,
    "place": {
-    "x": -523.25,
-    "y": -33.79,
-    "z": 785.0,
+    "x": -531.77,
+    "y": -30.71,
+    "z": 740.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
    },
    "world": {
-    "x": -523.25,
-    "y": -33.79,
-    "z": 785.0,
+    "x": -531.77,
+    "y": -30.71,
+    "z": 740.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -2608,9 +2608,9 @@
    "dims": [
     {
      "dim": "strut top mount height",
-     "value_mm": 785.0,
-     "how": "guess",
-     "source": "unibody strut_top"
+     "value_mm": 740.0,
+     "how": "derived",
+     "source": "unibody strut_top (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
     }
    ],
    "note": ""
@@ -2622,20 +2622,20 @@
    "system": "suspension",
    "zone": "corners",
    "glb": "chassis/PT505-L.glb",
-   "bytes": 954460,
+   "bytes": 954452,
    "parent": null,
    "place": {
-    "x": -523.25,
-    "y": -33.79,
-    "z": 785.0,
+    "x": -531.77,
+    "y": -30.71,
+    "z": 740.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
    },
    "world": {
-    "x": -523.25,
-    "y": -33.79,
-    "z": 785.0,
+    "x": -531.77,
+    "y": -30.71,
+    "z": 740.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -2643,9 +2643,9 @@
    "place_from": "the car's frame (chassis/params.py hard points)",
    "confirm": true,
    "size_mm": {
-    "x": 169.7,
-    "y": 148.0,
-    "z": 264.4
+    "x": 162.5,
+    "y": 145.4,
+    "z": 219.4
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "factory",
@@ -3017,17 +3017,17 @@
    "bytes": 17404,
    "parent": null,
    "place": {
-    "x": 523.25,
-    "y": -33.79,
-    "z": 785.0,
+    "x": 531.77,
+    "y": -30.71,
+    "z": 740.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
    },
    "world": {
-    "x": 523.25,
-    "y": -33.79,
-    "z": 785.0,
+    "x": 531.77,
+    "y": -30.71,
+    "z": 740.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -3037,7 +3037,7 @@
    "size_mm": {
     "x": 176.0,
     "y": 149.9,
-    "z": 604.8
+    "z": 559.8
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "factory",
@@ -3088,9 +3088,9 @@
     },
     {
      "dim": "strut top mount height",
-     "value_mm": 785.0,
-     "how": "guess",
-     "source": "unibody strut_top"
+     "value_mm": 740.0,
+     "how": "derived",
+     "source": "unibody strut_top (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
     },
     {
      "dim": "strut tube diameter",
@@ -3132,20 +3132,20 @@
    "system": "suspension",
    "zone": "corners",
    "glb": "chassis/PT508-R.glb",
-   "bytes": 4420,
+   "bytes": 4416,
    "parent": null,
    "place": {
-    "x": 523.25,
-    "y": -33.79,
-    "z": 785.0,
+    "x": 531.77,
+    "y": -30.71,
+    "z": 740.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
    },
    "world": {
-    "x": 523.25,
-    "y": -33.79,
-    "z": 785.0,
+    "x": 531.77,
+    "y": -30.71,
+    "z": 740.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -3182,9 +3182,9 @@
    "dims": [
     {
      "dim": "strut top mount height",
-     "value_mm": 785.0,
-     "how": "guess",
-     "source": "unibody strut_top"
+     "value_mm": 740.0,
+     "how": "derived",
+     "source": "unibody strut_top (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
     }
    ],
    "note": ""
@@ -3199,17 +3199,17 @@
    "bytes": 954460,
    "parent": null,
    "place": {
-    "x": 523.25,
-    "y": -33.79,
-    "z": 785.0,
+    "x": 531.77,
+    "y": -30.71,
+    "z": 740.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
    },
    "world": {
-    "x": 523.25,
-    "y": -33.79,
-    "z": 785.0,
+    "x": 531.77,
+    "y": -30.71,
+    "z": 740.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -3217,9 +3217,9 @@
    "place_from": "the car's frame (chassis/params.py hard points)",
    "confirm": true,
    "size_mm": {
-    "x": 176.1,
-    "y": 148.0,
-    "z": 233.0
+    "x": 167.6,
+    "y": 145.4,
+    "z": 194.0
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "factory",
@@ -4166,19 +4166,19 @@
      "dim": "hole A to hole E, lengthwise",
      "value_mm": 2519.0,
      "how": "derived",
-     "source": "S-002 p.14-24 (FSM body checking dimensions) (unibody a_to_e)"
+     "source": "unibody a_to_e (S-002 p.14-24 (FSM body checking dimensions) diagonal E to the opposite C 1343.6, with e_half and a_to_c)"
     },
     {
      "dim": "hole E, across",
      "value_mm": 530.0,
      "how": "guess",
-     "source": "S-002 p.14-24 (FSM body checking dimensions) (unibody e_half)"
+     "source": "unibody e_half (S-002 p.14-24 (FSM body checking dimensions) plan view)"
     },
     {
      "dim": "hole E above the datum",
      "value_mm": 110.0,
      "how": "factory",
-     "source": "S-002 p.14-24 (FSM body checking dimensions) side view (unibody e_z_rel)"
+     "source": "unibody e_z_rel (S-002 p.14-24 (FSM body checking dimensions) side view)"
     },
     {
      "dim": "lower link axle end height",
@@ -4190,13 +4190,13 @@
      "dim": "hole A forward of the front axle",
      "value_mm": 580.0,
      "how": "guess",
-     "source": "unibody y_a"
+     "source": "unibody y_a (S-002 p.14-24 (FSM body checking dimensions) plan view)"
     },
     {
      "dim": "underbody datum above the ground",
      "value_mm": 60.0,
      "how": "guess",
-     "source": "unibody z_datum"
+     "source": "unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09)"
     }
    ],
    "note": ""
@@ -4260,7 +4260,7 @@
      "dim": "hole A to hole F, lengthwise",
      "value_mm": 2784.0,
      "how": "derived",
-     "source": "S-002 p.14-24 (FSM body checking dimensions) (unibody a_to_f)"
+     "source": "unibody a_to_f (S-002 p.14-24 (FSM body checking dimensions) plan view, F's line interpolated between B (2250) and C (3445) at 2.543 mm/px)"
     },
     {
      "dim": "hole F, across",
@@ -4272,7 +4272,7 @@
      "dim": "hole F above the datum",
      "value_mm": 339.4,
      "how": "factory",
-     "source": "S-002 p.14-24 (FSM body checking dimensions) side view (unibody f_z_rel)"
+     "source": "unibody f_z_rel (S-002 p.14-24 (FSM body checking dimensions) side view)"
     },
     {
      "dim": "upper link axle end height",
@@ -4290,13 +4290,13 @@
      "dim": "hole A forward of the front axle",
      "value_mm": 580.0,
      "how": "guess",
-     "source": "unibody y_a"
+     "source": "unibody y_a (S-002 p.14-24 (FSM body checking dimensions) plan view)"
     },
     {
      "dim": "underbody datum above the ground",
      "value_mm": 60.0,
      "how": "guess",
-     "source": "unibody z_datum"
+     "source": "unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09)"
     }
    ],
    "note": ""
@@ -4389,7 +4389,7 @@
    "place": {
     "x": -480.0,
     "y": -2420.0,
-    "z": 560.0,
+    "z": 520.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -4397,7 +4397,7 @@
    "world": {
     "x": -480.0,
     "y": -2420.0,
-    "z": 560.0,
+    "z": 520.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -4407,7 +4407,7 @@
    "size_mm": {
     "x": 115.0,
     "y": 114.9,
-    "z": 232.5
+    "z": 192.5
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "factory",
@@ -4458,9 +4458,9 @@
     },
     {
      "dim": "rear spring upper seat height",
-     "value_mm": 560.0,
+     "value_mm": 520.0,
      "how": "guess",
-     "source": "unibody rear_floor_z + 40"
+     "source": "unibody rear_floor_z ()"
     }
    ],
    "note": ""
@@ -4676,19 +4676,19 @@
      "dim": "hole A to hole E, lengthwise",
      "value_mm": 2519.0,
      "how": "derived",
-     "source": "S-002 p.14-24 (FSM body checking dimensions) (unibody a_to_e)"
+     "source": "unibody a_to_e (S-002 p.14-24 (FSM body checking dimensions) diagonal E to the opposite C 1343.6, with e_half and a_to_c)"
     },
     {
      "dim": "hole E, across",
      "value_mm": 530.0,
      "how": "guess",
-     "source": "S-002 p.14-24 (FSM body checking dimensions) (unibody e_half)"
+     "source": "unibody e_half (S-002 p.14-24 (FSM body checking dimensions) plan view)"
     },
     {
      "dim": "hole E above the datum",
      "value_mm": 110.0,
      "how": "factory",
-     "source": "S-002 p.14-24 (FSM body checking dimensions) side view (unibody e_z_rel)"
+     "source": "unibody e_z_rel (S-002 p.14-24 (FSM body checking dimensions) side view)"
     },
     {
      "dim": "lower link axle end height",
@@ -4700,13 +4700,13 @@
      "dim": "hole A forward of the front axle",
      "value_mm": 580.0,
      "how": "guess",
-     "source": "unibody y_a"
+     "source": "unibody y_a (S-002 p.14-24 (FSM body checking dimensions) plan view)"
     },
     {
      "dim": "underbody datum above the ground",
      "value_mm": 60.0,
      "how": "guess",
-     "source": "unibody z_datum"
+     "source": "unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09)"
     }
    ],
    "note": ""
@@ -4770,7 +4770,7 @@
      "dim": "hole A to hole F, lengthwise",
      "value_mm": 2784.0,
      "how": "derived",
-     "source": "S-002 p.14-24 (FSM body checking dimensions) (unibody a_to_f)"
+     "source": "unibody a_to_f (S-002 p.14-24 (FSM body checking dimensions) plan view, F's line interpolated between B (2250) and C (3445) at 2.543 mm/px)"
     },
     {
      "dim": "hole F, across",
@@ -4782,7 +4782,7 @@
      "dim": "hole F above the datum",
      "value_mm": 339.4,
      "how": "factory",
-     "source": "S-002 p.14-24 (FSM body checking dimensions) side view (unibody f_z_rel)"
+     "source": "unibody f_z_rel (S-002 p.14-24 (FSM body checking dimensions) side view)"
     },
     {
      "dim": "upper link axle end height",
@@ -4800,13 +4800,13 @@
      "dim": "hole A forward of the front axle",
      "value_mm": 580.0,
      "how": "guess",
-     "source": "unibody y_a"
+     "source": "unibody y_a (S-002 p.14-24 (FSM body checking dimensions) plan view)"
     },
     {
      "dim": "underbody datum above the ground",
      "value_mm": 60.0,
      "how": "guess",
-     "source": "unibody z_datum"
+     "source": "unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09)"
     }
    ],
    "note": ""
@@ -4899,7 +4899,7 @@
    "place": {
     "x": 480.0,
     "y": -2420.0,
-    "z": 560.0,
+    "z": 520.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -4907,7 +4907,7 @@
    "world": {
     "x": 480.0,
     "y": -2420.0,
-    "z": 560.0,
+    "z": 520.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -4917,7 +4917,7 @@
    "size_mm": {
     "x": 115.0,
     "y": 114.9,
-    "z": 232.5
+    "z": 192.5
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "factory",
@@ -4968,9 +4968,9 @@
     },
     {
      "dim": "rear spring upper seat height",
-     "value_mm": 560.0,
+     "value_mm": 520.0,
      "how": "guess",
-     "source": "unibody rear_floor_z + 40"
+     "source": "unibody rear_floor_z ()"
     }
    ],
    "note": ""
