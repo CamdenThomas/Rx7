@@ -895,3 +895,17 @@ His words, 2026-10-17, in chat: ""the radiator can defenetly be moved forwards f
 - RK16's fallback and odds are changed.
 - BP07's note carries the radiator's freedom.
 - 04-luxury C09 is linked."
+D-655,,"W1 on the BP's 65 A alternator with the PMU voltage guard; the final 160 A unit at W2, once",2026-10-17,standing,,,01.74,,"**Block 01.74 is answered (a): W1 runs on the BP's own 65 A alternator with the PMU's over-voltage guard on its excitation; at W2 the final alternator goes on once - the 160 A class unit with its set-point on the ECU (D-457) on a fabricated bracket. The FD 100 A (D-633) is not bought at all.**
+
+His answer, 2026-10-17, in the app: ""a"" (no words).
+
+The option in full: ""(a) W1 on the BP's own alternator with the PMU's over-voltage guard on its excitation; at W2 the final alternator goes on once - the 160 A class unit with its set-point on the ECU (D-457) on a fabricated bracket, about $300-600 plus the bracket. One alternator bought, the final one; W1 costs nothing more.""
+
+Reasoning: BP15's sum is W1 about 40 A (fits 65 A), W2 about 75-82 A (does not), luxury over 100 A. The BP's regulator holds 14.3-14.9 V against the Ionic's 14.6 V ceiling (SP-231), so the PMU drops the excitation above 14.5 V and restores it below 14.2 V (HO11, F15) until the ECU-set-point unit arrives. Recommendation's flip condition (the 160 A bracket proving hard before W2) is kept as a watch on BP04, not a block.
+
+Supersedes nothing outright: it corrects D-641's ""BP's own alternator until luxury"" to ""until W2"", and drops the FD 100 A of D-633 (already superseded for W1 by D-641) from W2 as well; D-457's 160 A now comes at W2, not luxury.
+
+**In the data:**
+- AC02: the 65 A alternator, W1 only, PMU-guarded.
+- AC03 added: the final 160 A unit, W2, $300-600.
+- BP04's item and note state the 160 A on a fabricated bracket."
