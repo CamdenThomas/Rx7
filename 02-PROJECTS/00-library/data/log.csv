@@ -5,3 +5,4 @@ L-0003,2026-10-17,plan,D-634,"The BP's manuals in: the 1994 workshop manual (his
 L-0004,2026-10-17,session,Q-01867,"run_session s10171148: 316 items done, 2 failed, 15483 facts, $9.69"
 L-0005,2026-10-17,session,D-574,"s10171148: 316 items done, 2 failed (belt-routing figures with no image - review items queued), 15,483 facts, $9.69 against $10.72 predicted; Haiku ran 1.97x its estimate, so FACT_TOKENS 76->110 and THINK 1.45->2.0, queue repriced; spot-check DOC-197.122 faithful"
 L-0006,2026-10-17,answers,L7,rx7.py apply: 1 answer(s) of his set by rule - L7=done
+L-0007,2026-10-17,session,Q-00001,"run_session s10171700: 151 items done, 3 failed, 13357 facts, $13.94"

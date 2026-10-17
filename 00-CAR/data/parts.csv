@@ -986,3 +986,4 @@ PT984,Weber 45 DCOE float with fulcrum pin,fuel,engine_bay,,Weber,41030.004; pin
 PT985,Weber 45 DCOE chokes (main venturis) and auxiliary venturis,fuel,engine_bay,,Weber,72116 series; auxiliary 69602 series,,,,,,,choke sizes available for the 45: SP-1049; items 14-15 (S-214),,,,,,PT006,,2,
 PT986,Weber 45 DCOE starter jets and starter valves,fuel,engine_bay,,Weber,75606 series; valve 64330.003,,,,,,,"items 59, 76 (S-214)",,,,,,PT006,,2,
 PT987,Weber 45 DCOE cover gasket and jets inspection cover gasket,fuel,engine_bay,,Weber,41715.001; 41550.002,,,,,,,"items 3, 6 (S-214); in any service gasket kit",,,,,,PT006,,1,
+PT988,"Steering column and shaft (column tube, upper and intermediate shafts, joints)",steering,dash,,,,,,,,,,"No catalogue row of its own was in the record; the column's covers (PT850, PT851), dust cover (PT486), bushing (PT487) and switch (PT638) hang on it. Added 2026-10-17 for the CAD - confirm the catalogue number",,,,,,,,1,
