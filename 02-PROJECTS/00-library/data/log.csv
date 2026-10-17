@@ -4,3 +4,4 @@ L-0002,2026-10-17,plan,D-632,"Miata manuals read first, LS documents skipped; cl
 L-0003,2026-10-17,plan,D-634,"The BP's manuals in: the 1994 workshop manual (his download), 16 1994 and 11 1997 mellens.net sections, 5 extras; scoped to the swap's pages (D-634); 318 engine items open"
 L-0004,2026-10-17,session,Q-01867,"run_session s10171148: 316 items done, 2 failed, 15483 facts, $9.69"
 L-0005,2026-10-17,session,D-574,"s10171148: 316 items done, 2 failed (belt-routing figures with no image - review items queued), 15,483 facts, $9.69 against $10.72 predicted; Haiku ran 1.97x its estimate, so FACT_TOKENS 76->110 and THINK 1.45->2.0, queue repriced; spot-check DOC-197.122 faithful"
+L-0006,2026-10-17,answers,L7,rx7.py apply: 1 answer(s) of his set by rule - L7=done
