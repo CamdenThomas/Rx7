@@ -444,29 +444,29 @@ MD-0442,PT878,front floor top,211.0,derived,unibody z_datum (S-002 p.14-24 (FSM 
 MD-0443,PT553,front floor top,211.0,derived,unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09),,params cabin/floor_z. the datum line plus the floor's height above it and the sheet
 MD-0444,PT823,"windshield base, lengthwise",-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params cabin/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
 MD-0445,PT823,windshield base height,900.0,found,"unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params cabin/ws_base_z. the glass is 902 high at -700 (was 880.0, found)"
-MD-0446,PT823,"firewall, lengthwise",-640.0,found,"unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))",,params cabin/firewall_y.
-MD-0447,PT202,"firewall, lengthwise",-640.0,found,"unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))",,params cabin/firewall_y.
-MD-0448,PT553,"firewall, lengthwise",-640.0,found,"unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))",,params cabin/firewall_y.
+MD-0446,PT823,"firewall, lengthwise",-640.0,found,"unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))",,params cabin/firewall_y. 
+MD-0447,PT202,"firewall, lengthwise",-640.0,found,"unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))",,params cabin/firewall_y. 
+MD-0448,PT553,"firewall, lengthwise",-640.0,found,"unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))",,params cabin/firewall_y. 
 MD-0449,PT949,"floor kick-up, lengthwise",-1950.0,guess,unibody kick_y (),,"params cabin/kick_y. where the front floor steps up to the rear floor, behind the seats"
 MD-0450,PT861,"floor kick-up, lengthwise",-1950.0,guess,unibody kick_y (),,"params cabin/kick_y. where the front floor steps up to the rear floor, behind the seats"
 MD-0451,PT949,rear (cargo) floor height,520.0,guess,unibody rear_floor_z (),,"params cabin/rear_floor_z. the cargo floor, clear of the axle (DT03) and the tank"
 MD-0452,PT823,"sill inner face, across",690.0,guess,unibody sill_in (),,params cabin/sill_in. the inner sill's face
 MD-0453,PT891,"sill inner face, across",690.0,guess,unibody sill_in (),,params cabin/sill_in. the inner sill's face
-MD-0454,PT853,tunnel width at the top,240.0,guess,unibody tunnel_top (),,params cabin/tunnel_top.
-MD-0455,PT861,tunnel width at the top,240.0,guess,unibody tunnel_top (),,params cabin/tunnel_top.
-MD-0456,PT853,tunnel height,250.0,guess,unibody tunnel_h (),,params cabin/tunnel_h.
-MD-0457,PT861,tunnel height,250.0,guess,unibody tunnel_h (),,params cabin/tunnel_h.
-MD-0458,PT891,"seat centreline, across",345.0,derived,"SP-1920 (hip room 1245, shoulder room 1295)",,params cabin/seat_x. each seat's centreline; the console between
-MD-0459,PT878,"seat centreline, across",345.0,derived,"SP-1920 (hip room 1245, shoulder room 1295)",,params cabin/seat_x. each seat's centreline; the console between
-MD-0460,PT469,"seat centreline, across",345.0,derived,"SP-1920 (hip room 1245, shoulder room 1295)",,params cabin/seat_x. each seat's centreline; the console between
-MD-0461,PT988,"seat centreline, across",345.0,derived,"SP-1920 (hip room 1245, shoulder room 1295)",,params cabin/seat_x. each seat's centreline; the console between
-MD-0462,PT553,"seat centreline, across",345.0,derived,"SP-1920 (hip room 1245, shoulder room 1295)",,params cabin/seat_x. each seat's centreline; the console between
+MD-0454,PT853,tunnel width at the top,240.0,guess,unibody tunnel_top (),,params cabin/tunnel_top. 
+MD-0455,PT861,tunnel width at the top,240.0,guess,unibody tunnel_top (),,params cabin/tunnel_top. 
+MD-0456,PT853,tunnel height,250.0,guess,unibody tunnel_h (),,params cabin/tunnel_h. 
+MD-0457,PT861,tunnel height,250.0,guess,unibody tunnel_h (),,params cabin/tunnel_h. 
+MD-0458,PT891,"seat centreline, across",351.0,found,found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920,,"params cabin/seat_x. each seat's centreline, on the steering wheel's; the console between"
+MD-0459,PT878,"seat centreline, across",351.0,found,found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920,,"params cabin/seat_x. each seat's centreline, on the steering wheel's; the console between"
+MD-0460,PT469,"seat centreline, across",351.0,found,found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920,,"params cabin/seat_x. each seat's centreline, on the steering wheel's; the console between"
+MD-0461,PT988,"seat centreline, across",351.0,found,found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920,,"params cabin/seat_x. each seat's centreline, on the steering wheel's; the console between"
+MD-0462,PT553,"seat centreline, across",351.0,found,found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920,,"params cabin/seat_x. each seat's centreline, on the steering wheel's; the console between"
 MD-0463,PT891,hip point height,390.0,derived,SP-1920 (headroom 940) against the roof liner (DT06 less 30),,params cabin/h_point_z. the hip point: the liner at about 1230 less 940 plus SAE's 102
 MD-0464,PT878,hip point height,390.0,derived,SP-1920 (headroom 940) against the roof liner (DT06 less 30),,params cabin/h_point_z. the hip point: the liner at about 1230 less 940 plus SAE's 102
 MD-0465,PT891,"hip point, lengthwise",-1640.0,guess,unibody door opening (-728 to -1927),,params cabin/h_point_y. two thirds back in the door opening
 MD-0466,PT878,"hip point, lengthwise",-1640.0,guess,unibody door opening (-728 to -1927),,params cabin/h_point_y. two thirds back in the door opening
-MD-0467,PT891,seat cushion width,500.0,guess,SP-1920 (hip room 1245 for two),,params cabin/cushion_w.
-MD-0468,PT878,seat cushion width,500.0,guess,SP-1920 (hip room 1245 for two),,params cabin/cushion_w.
+MD-0467,PT891,seat cushion width,500.0,guess,SP-1920 (hip room 1245 for two),,params cabin/cushion_w. 
+MD-0468,PT878,seat cushion width,500.0,guess,SP-1920 (hip room 1245 for two),,params cabin/cushion_w. 
 MD-0469,PT891,seat cushion length,500.0,guess,,,params cabin/cushion_l. front edge to the backrest
 MD-0470,PT878,seat cushion length,500.0,guess,,,params cabin/cushion_l. front edge to the backrest
 MD-0471,PT891,seat back height,640.0,guess,,,params cabin/back_h. the backrest with its head restraint
@@ -475,14 +475,14 @@ MD-0473,PT891,seat back rake (deg),22.0,guess,,,params cabin/back_rake. degrees 
 MD-0474,PT878,seat back rake (deg),22.0,guess,,,params cabin/back_rake. degrees back from vertical
 MD-0475,PT164,legroom,1041.0,catalogue,SP-1920 (S-630),,"params cabin/legroom. hip point to the accelerator heel point, plus 254 (SAE L34)"
 MD-0476,PT553,legroom,1041.0,catalogue,SP-1920 (S-630),,"params cabin/legroom. hip point to the accelerator heel point, plus 254 (SAE L34)"
-MD-0477,PT469,steering wheel diameter,381.0,catalogue,SP-1919 (S-629),,params cabin/wheel_d.
-MD-0478,PT469,steering wheel grip diameter,28.0,derived,SP-1919 (89 round = 28 across),,params cabin/wheel_grip.
-MD-0479,PT469,"steering wheel centre, lengthwise",-1150.0,guess,,,params cabin/wheel_y. the wheel's centre
-MD-0480,PT988,"steering wheel centre, lengthwise",-1150.0,guess,,,params cabin/wheel_y. the wheel's centre
-MD-0481,PT469,steering wheel centre height,770.0,guess,,,params cabin/wheel_z.
-MD-0482,PT988,steering wheel centre height,770.0,guess,,,params cabin/wheel_z.
-MD-0483,PT469,steering column angle (deg),23.0,guess,,,params cabin/column_angle. the column above horizontal
-MD-0484,PT988,steering column angle (deg),23.0,guess,,,params cabin/column_angle. the column above horizontal
+MD-0477,PT469,steering wheel diameter,381.0,catalogue,SP-1919 (S-629),,params cabin/wheel_d. 
+MD-0478,PT469,steering wheel grip diameter,28.0,derived,SP-1919 (89 round = 28 across),,params cabin/wheel_grip. 
+MD-0479,PT469,"steering wheel centre, lengthwise",-1112.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,params cabin/wheel_y. the wheel's centre (the cabin's guess was -1150); the SA and the FB share the cabin
+MD-0480,PT988,"steering wheel centre, lengthwise",-1112.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,params cabin/wheel_y. the wheel's centre (the cabin's guess was -1150); the SA and the FB share the cabin
+MD-0481,PT469,steering wheel centre height,803.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,params cabin/wheel_z. the guess was 770
+MD-0482,PT988,steering wheel centre height,803.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,params cabin/wheel_z. the guess was 770
+MD-0483,PT469,steering column angle (deg),24.3,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,params cabin/column_angle. the wheel's plane fitted; the guess was 23
+MD-0484,PT988,steering column angle (deg),24.3,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,params cabin/column_angle. the wheel's plane fitted; the guess was 23
 MD-0485,PT553,brake pedal height,190.0,factory,SP-1361 (190 +5/-0),,params cabin/pedal_h. the brake pad above the floor
 MD-0486,PT164,accelerator below the brake pedal,42.0,factory,SP-1074 (42 +/-5),,params cabin/accel_drop. the accelerator pad below the brake pad
 MD-0487,PT553,"pedal pads, lengthwise",-900.0,guess,,,"params cabin/pedal_y. the pads, lengthwise"

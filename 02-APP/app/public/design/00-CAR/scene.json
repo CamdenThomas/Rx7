@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T17:36:12",
+ "built": "2026-10-17T17:40:24",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -5061,7 +5061,7 @@
    "bytes": 2608,
    "parent": null,
    "place": {
-    "x": -345.0,
+    "x": -351.0,
     "y": -1640.0,
     "z": 390.0,
     "rx": 0.0,
@@ -5069,7 +5069,7 @@
     "rz": 0.0
    },
    "world": {
-    "x": -345.0,
+    "x": -351.0,
     "y": -1640.0,
     "z": 390.0,
     "rx": 0.0,
@@ -5108,9 +5108,9 @@
    "dims": [
     {
      "dim": "seat centreline, across",
-     "value_mm": 345.0,
-     "how": "derived",
-     "source": "SP-1920 (hip room 1245, shoulder room 1295)"
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920"
     },
     {
      "dim": "hip point height",
@@ -5167,7 +5167,7 @@
    "bytes": 2608,
    "parent": null,
    "place": {
-    "x": 345.0,
+    "x": 351.0,
     "y": -1640.0,
     "z": 390.0,
     "rx": 0.0,
@@ -5175,7 +5175,7 @@
     "rz": 0.0
    },
    "world": {
-    "x": 345.0,
+    "x": 351.0,
     "y": -1640.0,
     "z": 390.0,
     "rx": 0.0,
@@ -5214,9 +5214,9 @@
    "dims": [
     {
      "dim": "seat centreline, across",
-     "value_mm": 345.0,
-     "how": "derived",
-     "source": "SP-1920 (hip room 1245, shoulder room 1295)"
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920"
     },
     {
      "dim": "hip point height",
@@ -5270,20 +5270,20 @@
    "system": "steering",
    "zone": "cabin",
    "glb": "cabin/PT469.glb",
-   "bytes": 68984,
+   "bytes": 68988,
    "parent": null,
    "place": {
-    "x": -345.0,
-    "y": -1150.0,
-    "z": 770.0,
+    "x": -351.0,
+    "y": -1112.0,
+    "z": 803.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
    },
    "world": {
-    "x": -345.0,
-    "y": -1150.0,
-    "z": 770.0,
+    "x": -351.0,
+    "y": -1112.0,
+    "z": 803.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -5292,8 +5292,8 @@
    "confirm": true,
    "size_mm": {
     "x": 381.0,
-    "y": 165.9,
-    "z": 352.9
+    "y": 173.2,
+    "z": 349.6
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "catalogue",
@@ -5332,27 +5332,27 @@
     },
     {
      "dim": "steering wheel centre, lengthwise",
-     "value_mm": -1150.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": -1112.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
     },
     {
      "dim": "steering wheel centre height",
-     "value_mm": 770.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 803.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
     },
     {
      "dim": "steering column angle (deg)",
-     "value_mm": 23.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 24.3,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
     },
     {
      "dim": "seat centreline, across",
-     "value_mm": 345.0,
-     "how": "derived",
-     "source": "SP-1920 (hip room 1245, shoulder room 1295)"
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920"
     }
    ],
    "note": ""
@@ -5364,20 +5364,20 @@
    "system": "steering",
    "zone": "dash",
    "glb": "cabin/PT988.glb",
-   "bytes": 15324,
+   "bytes": 15264,
    "parent": null,
    "place": {
-    "x": -345.0,
-    "y": -1150.0,
-    "z": 770.0,
+    "x": -351.0,
+    "y": -1112.0,
+    "z": 803.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
    },
    "world": {
-    "x": -345.0,
-    "y": -1150.0,
-    "z": 770.0,
+    "x": -351.0,
+    "y": -1112.0,
+    "z": 803.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -5386,8 +5386,8 @@
    "confirm": true,
    "size_mm": {
     "x": 120.0,
-    "y": 1049.6,
-    "z": 402.9
+    "y": 1014.0,
+    "z": 433.8
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "guess",
@@ -5414,27 +5414,27 @@
    "dims": [
     {
      "dim": "steering wheel centre, lengthwise",
-     "value_mm": -1150.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": -1112.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
     },
     {
      "dim": "steering wheel centre height",
-     "value_mm": 770.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 803.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
     },
     {
      "dim": "steering column angle (deg)",
-     "value_mm": 23.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 24.3,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
     },
     {
      "dim": "seat centreline, across",
-     "value_mm": 345.0,
-     "how": "derived",
-     "source": "SP-1920 (hip room 1245, shoulder room 1295)"
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920"
     }
    ],
    "note": "the column tube to the firewall, the shaft on to the gear box (PT053, chassis) through its joint"
@@ -5449,7 +5449,7 @@
    "bytes": 2296,
    "parent": null,
    "place": {
-    "x": -285.0,
+    "x": -291.0,
     "y": -900.0,
     "z": 401.0,
     "rx": 0.0,
@@ -5457,7 +5457,7 @@
     "rz": 0.0
    },
    "world": {
-    "x": -285.0,
+    "x": -291.0,
     "y": -900.0,
     "z": 401.0,
     "rx": 0.0,
@@ -5525,7 +5525,7 @@
    "bytes": 2652,
    "parent": null,
    "place": {
-    "x": -185.0,
+    "x": -191.0,
     "y": -920.0,
     "z": 359.0,
     "rx": 0.0,
@@ -5533,7 +5533,7 @@
     "rz": 0.0
    },
    "world": {
-    "x": -185.0,
+    "x": -191.0,
     "y": -920.0,
     "z": 359.0,
     "rx": 0.0,
@@ -5701,7 +5701,7 @@
    "bytes": 1688,
    "parent": null,
    "place": {
-    "x": -345.0,
+    "x": -351.0,
     "y": -970.0,
     "z": 840.0,
     "rx": 0.0,
@@ -5709,7 +5709,7 @@
     "rz": 0.0
    },
    "world": {
-    "x": -345.0,
+    "x": -351.0,
     "y": -970.0,
     "z": 840.0,
     "rx": 0.0,
@@ -5754,9 +5754,9 @@
     },
     {
      "dim": "seat centreline, across",
-     "value_mm": 345.0,
-     "how": "derived",
-     "source": "SP-1920 (hip room 1245, shoulder room 1295)"
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920"
     }
    ],
    "note": ""

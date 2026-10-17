@@ -42,7 +42,7 @@ def params(dt):
     body("sill_in", "sill_in", ["PT823", "PT891"], "sill inner face, across")
     body("tunnel_top", "tunnel_top", ["PT853", "PT861"], "tunnel width at the top")
     body("tunnel_h", "tunnel_h", ["PT853", "PT861"], "tunnel height")
-    d("seat_x", 345.0, "derived", "SP-1920 (hip room 1245, shoulder room 1295)", "each seat's centreline; the console between",
+    d("seat_x", 351.0, "found", "found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920", "each seat's centreline, on the steering wheel's; the console between",
       ["PT891", "PT878", "PT469", "PT988", "PT553"], "seat centreline, across")
     d("h_point_z", 390.0, "derived", "SP-1920 (headroom 940) against the roof liner (DT06 less 30)",
       "the hip point: the liner at about 1230 less 940 plus SAE's 102", ["PT891", "PT878"], "hip point height")
@@ -55,9 +55,9 @@ def params(dt):
     d("legroom", 1041.0, "catalogue", "SP-1920 (S-630)", "hip point to the accelerator heel point, plus 254 (SAE L34)", ["PT164", "PT553"], "legroom")
     d("wheel_d", 381.0, "catalogue", "SP-1919 (S-629)", "", ["PT469"], "steering wheel diameter")
     d("wheel_grip", 28.0, "derived", "SP-1919 (89 round = 28 across)", "", ["PT469"], "steering wheel grip diameter")
-    d("wheel_y", -1150.0, "guess", "", "the wheel's centre", ["PT469", "PT988"], "steering wheel centre, lengthwise")
-    d("wheel_z", 770.0, "guess", "", "", ["PT469", "PT988"], "steering wheel centre height")
-    d("column_angle", 23.0, "guess", "", "the column above horizontal", ["PT469", "PT988"], "steering column angle (deg)")
+    d("wheel_y", -1112.0, "found", "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)", "the wheel's centre (the cabin's guess was -1150); the SA and the FB share the cabin", ["PT469", "PT988"], "steering wheel centre, lengthwise")
+    d("wheel_z", 803.0, "found", "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)", "the guess was 770", ["PT469", "PT988"], "steering wheel centre height")
+    d("column_angle", 24.3, "found", "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)", "the wheel's plane fitted; the guess was 23", ["PT469", "PT988"], "steering column angle (deg)")
     d("pedal_h", 190.0, "factory", "SP-1361 (190 +5/-0)", "the brake pad above the floor", ["PT553"], "brake pedal height")
     d("accel_drop", 42.0, "factory", "SP-1074 (42 +/-5)", "the accelerator pad below the brake pad", ["PT164"], "accelerator below the brake pedal")
     d("pedal_y", -900.0, "guess", "", "the pads, lengthwise", ["PT553", "PT164"], "pedal pads, lengthwise")
