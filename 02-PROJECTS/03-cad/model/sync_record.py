@@ -13,7 +13,9 @@ it brings three 03-cad tables into line with the build:
   model_mates   a row per mated solid, matched on part
 The rows come from export_scene.write_drafts, the same drafts `build.py --drafts` writes. Run the
 build first (build.py --only ASSEMBLY). Nothing outside these tables, and nothing for a part
-another assembly declares, is touched. Exit 0 in line (or written); 1 rx7.py refused a row; 3 a
+another assembly declares, is touched. A solid the assembly built before but no longer declares
+(its model_parts source names "<assembly>/params.py") is retired: its dims and mates deleted, its
+row set back to planned if it is the bare 00-CAR id, deleted if it is a variant (-L, -skin ...). Exit 0 in line (or written); 1 rx7.py refused a row; 3 a
 usage error.
 """
 import argparse
@@ -81,6 +83,23 @@ def main():
         drafts = {n: list(csv.DictReader(open(os.path.join(tmp, n + ".csv"), encoding="utf-8")))
                   for n in FIELDS}
     bad = 0
+    # ---- retire solids this assembly built before and no longer declares
+    gone = [r for r in table("model_parts") if r["id"] not in mine
+            and any("%s/params.py" % asm in (r.get("source") or "") for asm in a.assemblies)]
+    gone_ids = {r["id"] for r in gone}
+    for r in table("model_mates"):
+        if r["part"] in gone_ids or r["to"] in gone_ids:
+            bad |= rx7("del", AREA, "model_mates", r["id"], dry=a.dry) == 1
+    for r in table("model_dims"):
+        if r["part"] in gone_ids:
+            bad |= rx7("del", AREA, "model_dims", r["id"], dry=a.dry) == 1
+    for r in gone:
+        if r["id"] == r["part"]:
+            bad |= rx7("set", AREA, "model_parts", r["id"], "file=", "source=", "state=planned", "confirm=all", dry=a.dry) == 1
+        else:
+            bad |= rx7("del", AREA, "model_parts", r["id"], dry=a.dry) == 1
+    if gone:
+        print("retired: %s" % ", ".join(sorted(gone_ids)))
     # ---- model_parts: new solids first, in rounds (rx7.py checks a parent against the rows already
     # written, so a solid goes in only after its parent), then the changed ones
     have = {r["id"]: r for r in table("model_parts")}
@@ -90,7 +109,7 @@ def main():
         if pid not in mine:
             continue
         if pid in have:
-            ch = [f"{c}={r[c]}" for c in FIELDS["model_parts"] if (have[pid].get(c) or "") != (r[c] or "")]
+            ch = [f"{c}={r[c]}" for c in FIELDS["model_parts"] if (have[pid].get(c) or "").strip() != (r[c] or "").strip()]
             if ch:
                 sets.append((pid, ch))
         else:
@@ -115,7 +134,7 @@ def main():
     new = []
     for k, r in want.items():
         if k in have:
-            ch = [f"{c}={r[c]}" for c in FIELDS["model_dims"] if (have[k].get(c) or "") != (r[c] or "")]
+            ch = [f"{c}={r[c]}" for c in FIELDS["model_dims"] if (have[k].get(c) or "").strip() != (r[c] or "").strip()]
             if ch:
                 bad |= rx7("set", AREA, "model_dims", have[k]["id"], *ch, dry=a.dry) == 1
         else:
@@ -130,7 +149,7 @@ def main():
     new = []
     for k, r in want.items():
         if k in have:
-            ch = [f"{c}={r[c]}" for c in FIELDS["model_mates"] if (have[k].get(c) or "") != (r[c] or "")]
+            ch = [f"{c}={r[c]}" for c in FIELDS["model_mates"] if (have[k].get(c) or "").strip() != (r[c] or "").strip()]
             if ch:
                 bad |= rx7("set", AREA, "model_mates", have[k]["id"], *ch, dry=a.dry) == 1
         else:

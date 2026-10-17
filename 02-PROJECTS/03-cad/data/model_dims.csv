@@ -1,6 +1,6 @@
 id,part,dim,value_mm,how,source,date,note
 MD-0001,PT525-FL,"wheel centre, across",710.0,factory,"03-cad DT02 (SP-132, S-004 p.14)",,params corner/wheel_x. front track 1419.9 / 2; the tyre's centre plane
-MD-0002,PT525-FL,wheel centre height,294.5,derived,03-cad DT02,,params skin/wheel_z. unloaded
+MD-0002,PT525-FL,wheel centre height,294.5,derived,"03-cad DT02 (tyre size, unloaded)",,params corner/wheel_z. the unloaded tyre radius; loaded it is less - confirm at the ride height
 MD-0003,PT525-FL,rim bead seat diameter,330.2,factory,"SP-1513 (S-038 T:6), SP-126",,params corner/rim_dia. 13 in bead seat
 MD-0004,PT525-FL,rim width between flanges,127.0,factory,SP-1513 (5-J x 13),,params corner/rim_width. 5 in between the flanges
 MD-0005,PT525-FL,rim flange height,17.5,catalogue,ETRTO J flange (catalogue figure),,params corner/flange_h. the J contour's flange height; not measured
@@ -254,21 +254,17 @@ MD-0252,PT530-RR,tyre aspect ratio,70.0,factory,SP-128,,params corner/tyre_aspec
 MD-0253,PT530-FR,tyre outside diameter,589.2,derived,"SP-128, SP-1513",,params corner/tyre_od. 13 in + 2 x 70 % of 185; DT02's 589
 MD-0254,PT530-RL,tyre outside diameter,589.2,derived,"SP-128, SP-1513",,params corner/tyre_od. 13 in + 2 x 70 % of 185; DT02's 589
 MD-0255,PT530-RR,tyre outside diameter,589.2,derived,"SP-128, SP-1513",,params corner/tyre_od. 13 in + 2 x 70 % of 185; DT02's 589
-MD-0256,PT525-FL,"front wheel centre, across",710.0,factory,03-cad DT02 (SP-132),,params skin/wheel_x_f. 
-MD-0257,PT525-FR,"front wheel centre, across",710.0,factory,03-cad DT02 (SP-132),,params skin/wheel_x_f. 
-MD-0258,PT525-RL,"front wheel centre, across",710.0,factory,03-cad DT02 (SP-132),,params skin/wheel_x_f. 
-MD-0259,PT525-RR,"front wheel centre, across",710.0,factory,03-cad DT02 (SP-132),,params skin/wheel_x_f. 
-MD-0260,PT525-FL,"rear wheel centre, across",699.8,factory,03-cad DT03 (SP-132),,params skin/wheel_x_r. 
-MD-0261,PT525-FR,"rear wheel centre, across",699.8,factory,03-cad DT03 (SP-132),,params skin/wheel_x_r. 
-MD-0262,PT525-RL,"rear wheel centre, across",699.8,factory,03-cad DT03 (SP-132),,params skin/wheel_x_r. 
-MD-0263,PT525-RR,"rear wheel centre, across",699.8,factory,03-cad DT03 (SP-132),,params skin/wheel_x_r. 
-MD-0264,PT525-FL,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params skin/wheelbase. 
-MD-0265,PT525-FR,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params skin/wheelbase. 
-MD-0266,PT525-RL,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params skin/wheelbase. 
-MD-0267,PT525-RR,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params skin/wheelbase. 
-MD-0268,PT525-FR,wheel centre height,294.5,derived,03-cad DT02,,params skin/wheel_z. unloaded
-MD-0269,PT525-RL,wheel centre height,294.5,derived,03-cad DT02,,params skin/wheel_z. unloaded
-MD-0270,PT525-RR,wheel centre height,294.5,derived,03-cad DT02,,params skin/wheel_z. unloaded
+MD-0260,PT525-FL,"rear wheel centre, across",699.8,factory,"03-cad DT03 (SP-132, S-004 p.14)",,params corner/wheel_x_r. rear track 1399.5 / 2
+MD-0261,PT525-FR,"rear wheel centre, across",699.8,factory,"03-cad DT03 (SP-132, S-004 p.14)",,params corner/wheel_x_r. rear track 1399.5 / 2
+MD-0262,PT525-RL,"rear wheel centre, across",699.8,factory,"03-cad DT03 (SP-132, S-004 p.14)",,params corner/wheel_x_r. rear track 1399.5 / 2
+MD-0263,PT525-RR,"rear wheel centre, across",699.8,factory,"03-cad DT03 (SP-132, S-004 p.14)",,params corner/wheel_x_r. rear track 1399.5 / 2
+MD-0264,PT525-FL,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params corner/wheelbase. 
+MD-0265,PT525-FR,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params corner/wheelbase. 
+MD-0266,PT525-RL,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params corner/wheelbase. 
+MD-0267,PT525-RR,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params corner/wheelbase. 
+MD-0268,PT525-FR,wheel centre height,294.5,derived,"03-cad DT02 (tyre size, unloaded)",,params corner/wheel_z. the unloaded tyre radius; loaded it is less - confirm at the ride height
+MD-0269,PT525-RL,wheel centre height,294.5,derived,"03-cad DT02 (tyre size, unloaded)",,params corner/wheel_z. the unloaded tyre radius; loaded it is less - confirm at the ride height
+MD-0270,PT525-RR,wheel centre height,294.5,derived,"03-cad DT02 (tyre size, unloaded)",,params corner/wheel_z. the unloaded tyre radius; loaded it is less - confirm at the ride height
 MD-0271,PT047-RL,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params corner/wheelbase. 
 MD-0272,PT047-RR,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params corner/wheelbase. 
 MD-0273,PT042-FR,wheel offset ET,20.0,catalogue,"SP-1520 (S-020, secondary)",,params corner/offset. mounting face outboard of the rim centre line
@@ -589,32 +585,6 @@ MD-0587,PT595-R,"front combination lamp, across",560.0,guess,,,params lighting/c
 MD-0588,PT595-L,front combination lamp height,380.0,guess,,,params lighting/comb_z.
 MD-0589,PT595-R,front combination lamp height,380.0,guess,,,params lighting/comb_z.
 MD-0590,PT605,licence lamp height,520.0,guess,,,params lighting/lic_z. over the rear plate
-MD-0591,PT768-skin-L,wheelbase,2420.0,factory,"DT03 (SP-131, S-004 p.14)",,params unibody/wheelbase. 
-MD-0592,PT768-skin-R,wheelbase,2420.0,factory,"DT03 (SP-131, S-004 p.14)",,params unibody/wheelbase. 
-MD-0593,PT768-skin-L,overall half-width,834.4,factory,"DT05 (SP-134, S-004 p.15)",,params unibody/half_w. reading: the widest point is the rear-arch lip of the quarter panel; with side protector mouldings - confirm where
-MD-0594,PT768-skin-R,overall half-width,834.4,factory,"DT05 (SP-134, S-004 p.15)",,params unibody/half_w. reading: the widest point is the rear-arch lip of the quarter panel; with side protector mouldings - confirm where
-MD-0595,PT774-skin,overall height,1259.8,factory,"DT06 (SP-135, S-004 p.15)",,params unibody/height. unladen; the roof's top
-MD-0596,PT768-skin-L,rear wheel centre to fender line,358.0,factory,"DT08 (SP-106, S-003 T:7)",,params unibody/fender_line_r. read as SP-1280 reads the front figure: wheel centre to the rear fender line (the 1980 spec)
-MD-0597,PT768-skin-R,rear wheel centre to fender line,358.0,factory,"DT08 (SP-106, S-003 T:7)",,params unibody/fender_line_r. read as SP-1280 reads the front figure: wheel centre to the rear fender line (the 1980 spec)
-MD-0598,PT774-skin,"roof front edge, lengthwise",-1200.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/roof_front_y. the windshield top, 1196 at -1200 (was -1150.0, found)"
-MD-0599,PT774-skin,"roof's highest point, lengthwise",-1600.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/roof_peak_y. 1260 at -1600 (DT06) (was -1540.0, found)"
-MD-0600,PT774-skin,"roof rear edge (hatch hinge line), lengthwise",-2230.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/roof_rear_y. the roof ends between -2200 (1199 high) and the hatch glass at -2300 (was -2220.0, found)"
-MD-0601,PT774-skin,roof rear edge height,1190.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/roof_rear_z. the roof's rear edge height (was 1200.0, found)"
-MD-0602,PT774-skin,roof half-width,560.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/roof_half. above 1150 the body is 520-540 each side, 610-630 at 1000-1100: the roof tumbles in; 690 was the side glass lower down (was 690.0, found)"
-MD-0603,PT774-skin,roof camber,100.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/roof_camber. 1260 at the centre, about 1160 at the edge (was 45.0, guess)"
-MD-0604,PT768-skin-L,"hatch aperture bottom, lengthwise",-3020.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/tail_y. the hatch glass ends near -3020 (was -2990.0, found)"
-MD-0605,PT768-skin-R,"hatch aperture bottom, lengthwise",-3020.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/tail_y. the hatch glass ends near -3020 (was -2990.0, found)"
-MD-0606,PT768-skin-L,hatch aperture bottom height,860.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/tail_z. the glass is 845-868 high at -3000 (was 850.0, found)"
-MD-0607,PT768-skin-R,hatch aperture bottom height,860.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/tail_z. the glass is 845-868 high at -3000 (was 850.0, found)"
-MD-0608,PT768-skin-L,belt line height,855.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/belt_z. the side glass's lowest point, 853-855 (was 870.0, found)"
-MD-0609,PT768-skin-R,belt line height,855.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/belt_z. the side glass's lowest point, 853-855 (was 870.0, found)"
-MD-0610,PT768-skin-L,sill bottom height,205.0,found,blueprint the-blueprints 83684 row 617 -> 210; found model fb-rx7-gsl-se-85-3dwarehouse-blastronaut -> 205,,params unibody/sill_bottom. won: the found shell (205; the blueprint's 210 is the rocker moulding). 
-MD-0611,PT768-skin-R,sill bottom height,205.0,found,blueprint the-blueprints 83684 row 617 -> 210; found model fb-rx7-gsl-se-85-3dwarehouse-blastronaut -> 205,,params unibody/sill_bottom. won: the found shell (205; the blueprint's 210 is the rocker moulding). 
-MD-0612,PT768-skin-L,"door opening rear, lengthwise",-1927.0,found,blueprint the-blueprints 83684 px 1653,,params unibody/door_rear_y. won: the blueprint alone. 
-MD-0613,PT768-skin-R,"door opening rear, lengthwise",-1927.0,found,blueprint the-blueprints 83684 px 1653,,params unibody/door_rear_y. won: the blueprint alone. 
-MD-0614,PT768-skin-L,wheel arch radius,351.0,found,blueprint the-blueprints 83684 front arch 193 px,,params unibody/arch_r. won: the blueprint alone (the found shell carries flares). the arch opening's radius; the rear taken the same
-MD-0615,PT768-skin-R,wheel arch radius,351.0,found,blueprint the-blueprints 83684 front arch 193 px,,params unibody/arch_r. won: the blueprint alone (the found shell carries flares). the arch opening's radius; the rear taken the same
-MD-0616,PT752-skin,"radiator support, lengthwise",600.0,found,"the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)",,"params unibody/rad_y. the nose is 677 high at 600; at 720 it is only 620 (was 720.0, guess)"
 MD-0617,PT744-skin,windshield base (the hood's rear cut),-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params skin/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
 MD-0618,PT751-skin-L,windshield base (the hood's rear cut),-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params skin/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
 MD-0619,PT751-skin-R,windshield base (the hood's rear cut),-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params skin/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
@@ -638,50 +608,45 @@ MD-0636,PT751-skin-R,"hood to fender seam, across",590.0,guess,,,"params skin/fe
 MD-0637,PT744-skin,"hood front edge, lengthwise",820.0,guess,,,params skin/nose_y. the hood's front edge against the nose panel
 MD-0638,PT752-skin,"hood front edge, lengthwise",820.0,guess,,,params skin/nose_y. the hood's front edge against the nose panel
 MD-0639,PT774-skin,roof panel lower edge,1100.0,guess,,,params skin/roof_z. the roof panel's lower edge at the drip rails
-MD-0640,PT571,"firewall, lengthwise",-640.0,found,"bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))",,params lines/firewall_y.
-MD-0641,PT572,"firewall, lengthwise",-640.0,found,"bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))",,params lines/firewall_y.
-MD-0642,PT573,"firewall, lengthwise",-640.0,found,"bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))",,params lines/firewall_y.
-MD-0643,PT571,brake booster length,150.0,guess,bay booster_l (),,params lines/booster_l.
+MD-0640,PT571,"firewall, lengthwise",-640.0,found,"bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))",,params lines/firewall_y. 
+MD-0641,PT572,"firewall, lengthwise",-640.0,found,"bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))",,params lines/firewall_y. 
+MD-0642,PT573,"firewall, lengthwise",-640.0,found,"bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))",,params lines/firewall_y. 
+MD-0643,PT571,brake booster length,150.0,guess,bay booster_l (),,params lines/booster_l. 
 MD-0644,PT571,brake booster axis height,620.0,guess,bay booster_z (S-632 (the photo: level with the top of the strut tower's base)),,params lines/booster_z. its axis
-MD-0645,PT571,"strut tower centre, across",510.0,derived,"bay strut_half (unibody strut_half (S-002 p.14-24 (FSM body checking dimensions) plan view (the tower circle, 40 px outboard of the rail at 2.7 mm/px)))",,params lines/strut_half.
-MD-0646,PT569-L,"front wheel centre, across",710.0,factory,chassis track_f_half (DT02 (SP-132)),,params lines/track_f_half.
-MD-0647,PT569-R,"front wheel centre, across",710.0,factory,chassis track_f_half (DT02 (SP-132)),,params lines/track_f_half.
-MD-0648,PT572,"front wheel centre, across",710.0,factory,chassis track_f_half (DT02 (SP-132)),,params lines/track_f_half.
-MD-0649,PT573,"front wheel centre, across",710.0,factory,chassis track_f_half (DT02 (SP-132)),,params lines/track_f_half.
-MD-0650,PT576,"rear wheel centre, across",699.8,factory,chassis track_r_half (DT03 (SP-132)),,params lines/track_r_half.
-MD-0651,PT577,"rear wheel centre, across",699.8,factory,chassis track_r_half (DT03 (SP-132)),,params lines/track_r_half.
-MD-0652,PT570,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params lines/axle_y.
-MD-0653,PT576,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params lines/axle_y.
-MD-0654,PT577,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params lines/axle_y.
-MD-0655,PT585,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params lines/axle_y.
-MD-0656,PT586,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params lines/axle_y.
+MD-0645,PT571,"strut tower centre, across",510.0,derived,"bay strut_half (unibody strut_half (S-002 p.14-24 (FSM body checking dimensions) plan view (the tower circle, 40 px outboard of the rail at 2.7 mm/px)))",,params lines/strut_half. 
+MD-0646,PT569-L,"front wheel centre, across",710.0,factory,chassis track_f_half (DT02 (SP-132)),,params lines/track_f_half. 
+MD-0647,PT569-R,"front wheel centre, across",710.0,factory,chassis track_f_half (DT02 (SP-132)),,params lines/track_f_half. 
+MD-0648,PT572,"front wheel centre, across",710.0,factory,chassis track_f_half (DT02 (SP-132)),,params lines/track_f_half. 
+MD-0649,PT573,"front wheel centre, across",710.0,factory,chassis track_f_half (DT02 (SP-132)),,params lines/track_f_half. 
+MD-0650,PT576,"rear wheel centre, across",699.8,factory,chassis track_r_half (DT03 (SP-132)),,params lines/track_r_half. 
+MD-0651,PT577,"rear wheel centre, across",699.8,factory,chassis track_r_half (DT03 (SP-132)),,params lines/track_r_half. 
+MD-0652,PT570,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params lines/axle_y. 
+MD-0653,PT576,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params lines/axle_y. 
+MD-0654,PT577,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params lines/axle_y. 
+MD-0655,PT585,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params lines/axle_y. 
+MD-0656,PT586,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params lines/axle_y. 
 MD-0657,PT569-L,wheel centre height,294.5,derived,"chassis wheel_z (DT02 (tyre size, unloaded))",,params lines/wheel_z. confirm at the ride height
 MD-0658,PT569-R,wheel centre height,294.5,derived,"chassis wheel_z (DT02 (tyre size, unloaded))",,params lines/wheel_z. confirm at the ride height
 MD-0659,PT576,wheel centre height,294.5,derived,"chassis wheel_z (DT02 (tyre size, unloaded))",,params lines/wheel_z. confirm at the ride height
 MD-0660,PT578,"hip point, lengthwise",-1640.0,guess,cabin h_point_y (unibody door opening (-728 to -1927)),,params lines/h_point_y. two thirds back in the door opening
 MD-0661,PT578,front floor top,211.0,derived,cabin floor_z (unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09)),,params lines/floor_z. the datum line plus the floor's height above it and the sheet
 MD-0662,PT584,front floor top,211.0,derived,cabin floor_z (unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09)),,params lines/floor_z. the datum line plus the floor's height above it and the sheet
-MD-0663,PT578,tunnel height,250.0,guess,cabin tunnel_h (unibody tunnel_h ()),,params lines/tunnel_h.
-MD-0664,PT011,fuel tank capacity (L),63.0,factory,"fuel capacity (SP-027 / SP-1077 (S-004, S-002))",,params lines/capacity. litres
-MD-0665,PT011,eccentric shaft height,330.0,guess,powertrain shaft_z (),,"params lines/shaft_z. the eccentric shaft's height: the pan above the ground clearance, the air cleaner under the hood"
-MD-0666,PT571,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d.
-MD-0667,PT572,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d.
-MD-0668,PT573,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d.
-MD-0669,PT574,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d.
-MD-0670,PT576,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d.
-MD-0671,PT577,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d.
-MD-0672,PT569-L,brake hose diameter,10.0,guess,,,params lines/hose_d.
-MD-0673,PT569-R,brake hose diameter,10.0,guess,,,params lines/hose_d.
-MD-0674,PT570,brake hose diameter,10.0,guess,,,params lines/hose_d.
+MD-0663,PT578,tunnel height,250.0,guess,cabin tunnel_h (unibody tunnel_h ()),,params lines/tunnel_h. 
+MD-0666,PT571,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d. 
+MD-0667,PT572,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d. 
+MD-0668,PT573,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d. 
+MD-0669,PT574,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d. 
+MD-0670,PT576,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d. 
+MD-0671,PT577,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d. 
+MD-0672,PT569-L,brake hose diameter,10.0,guess,,,params lines/hose_d. 
+MD-0673,PT569-R,brake hose diameter,10.0,guess,,,params lines/hose_d. 
+MD-0674,PT570,brake hose diameter,10.0,guess,,,params lines/hose_d. 
 MD-0675,PT584,parking brake cable diameter,6.0,guess,,,params lines/cable_d. the parking brake cables' outer
 MD-0676,PT585,parking brake cable diameter,6.0,guess,,,params lines/cable_d. the parking brake cables' outer
 MD-0677,PT586,parking brake cable diameter,6.0,guess,,,params lines/cable_d. the parking brake cables' outer
-MD-0678,PT011,fuel feed line diameter,8.0,factory,"SP-954 (feed line 8 mm, the 12A car)",,params lines/fuel_d.
 MD-0679,PT574,underbody line height,175.0,guess,,,"params lines/under_z. the underbody runs' height (under the floor, in its channels)"
 MD-0680,PT584,underbody line height,175.0,guess,,,"params lines/under_z. the underbody runs' height (under the floor, in its channels)"
-MD-0681,PT011,underbody line height,175.0,guess,,,"params lines/under_z. the underbody runs' height (under the floor, in its channels)"
 MD-0682,PT574,"underbody run, across",560.0,guess,,,params lines/sill_run_x. the rear brake pipe and the fuel line along the inner sills
-MD-0683,PT011,"underbody run, across",560.0,guess,,,params lines/sill_run_x. the rear brake pipe and the fuel line along the inner sills
 MD-0684,PT796-L,door opening front,-728.0,found,unibody door_front_y (blueprint the-blueprints 83684 px 993),,params trim/door_front_y. won: the blueprint alone (the found shell's door cut is not modelled).
 MD-0685,PT796-R,door opening front,-728.0,found,unibody door_front_y (blueprint the-blueprints 83684 px 993),,params trim/door_front_y. won: the blueprint alone (the found shell's door cut is not modelled).
 MD-0686,PT910,door opening front,-728.0,found,unibody door_front_y (blueprint the-blueprints 83684 px 993),,params trim/door_front_y. won: the blueprint alone (the found shell's door cut is not modelled).
@@ -803,3 +768,12 @@ MD-0801,PT532,spare tyre outside diameter,570.0,derived,"SP-1533 (T135/70 D 15),
 MD-0802,PT533,spare tyre outside diameter,570.0,derived,"SP-1533 (T135/70 D 15), SP-1532 (4-T x 15)",,params hardware/spare_od. 15 in + 2 x 70 % of 135
 MD-0803,PT533,spare tyre width,135.0,factory,SP-1533,,params hardware/spare_w.
 MD-0804,PT532,spare rim diameter,381.0,factory,SP-1532 (4-T x 15),,params hardware/rim15.
+MD-0805,PT176,fuel tank capacity (L),63.0,factory,"fuel capacity (SP-027 / SP-1077 (S-004, S-002))",,params lines/capacity. litres
+MD-0806,PT176,eccentric shaft height,330.0,guess,powertrain shaft_z (),,"params lines/shaft_z. the eccentric shaft's height: the pan above the ground clearance, the air cleaner under the hood"
+MD-0807,PT177,eccentric shaft height,330.0,guess,powertrain shaft_z (),,"params lines/shaft_z. the eccentric shaft's height: the pan above the ground clearance, the air cleaner under the hood"
+MD-0808,PT176,fuel feed line diameter,8.0,factory,"SP-954 (feed line 8 mm, the 12A car)",,params lines/fuel_d.
+MD-0809,PT177,fuel return line diameter,6.0,factory,"SP-955 (return line 6 mm, the 12A car)",,params lines/return_d.
+MD-0810,PT176,underbody line height,175.0,guess,,,"params lines/under_z. the underbody runs' height (under the floor, in its channels)"
+MD-0811,PT177,underbody line height,175.0,guess,,,"params lines/under_z. the underbody runs' height (under the floor, in its channels)"
+MD-0812,PT176,"underbody run, across",560.0,guess,,,params lines/sill_run_x. the rear brake pipe and the fuel line along the inner sills
+MD-0813,PT177,"underbody run, across",560.0,guess,,,params lines/sill_run_x. the rear brake pipe and the fuel line along the inner sills

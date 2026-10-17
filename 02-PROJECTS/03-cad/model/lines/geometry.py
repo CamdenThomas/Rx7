@@ -11,9 +11,9 @@ from lines.params import routes  # noqa: E402
 
 CAR_FRAME = True
 SIZE = {"PT569-L": "hose_d", "PT569-R": "hose_d", "PT570": "hose_d", "PT584": "cable_d", "PT585": "cable_d",
-        "PT586": "cable_d", "PT011": "fuel_d"}
+        "PT586": "cable_d", "PT176": "fuel_d", "PT177": "return_d"}
 COL = {"PT569-L": "tyre", "PT569-R": "tyre", "PT570": "tyre", "PT584": "rail", "PT585": "rail", "PT586": "rail",
-       "PT011": "nut", "PT568": "hub", "PT578": "tyre"}
+       "PT176": "nut", "PT177": "nut", "PT568": "hub", "PT578": "tyre"}
 
 
 def build(P):

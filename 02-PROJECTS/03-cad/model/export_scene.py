@@ -149,10 +149,11 @@ def write_drafts(d, got, world):
     os.makedirs(d, exist_ok=True)
     counts = {}
     allparts = {p["id"]: p for _, _, ps, _ in got for p in ps}
-    by_record = {}
-    for p in allparts.values():
-        if p["kind"] != "node" and p["record"]:
-            by_record.setdefault(p["record"], []).append(p["id"])
+    by_record = {}                                # (assembly, 00-CAR id) -> its solids: a Dim governs its own assembly's
+    for asm, _, ps, _ in got:
+        for p in ps:
+            if p["kind"] != "node" and p["record"]:
+                by_record.setdefault((asm, p["record"]), []).append(p["id"])
 
     def w(name, cols, rows):
         with open(os.path.join(d, name), "w", newline="", encoding="utf-8") as fh:
@@ -195,7 +196,7 @@ def write_drafts(d, got, world):
                 if rid == "PT704":
                     targets.append("PT778" if asm == "unibody" else None)
                 else:
-                    targets += by_record.get(rid, [])
+                    targets += by_record.get((asm, rid), [])
             seen = set()
             for t in targets:
                 if not t or t in seen:

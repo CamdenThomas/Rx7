@@ -7,8 +7,8 @@ hard points), the axle (chassis), the seats (cabin), the tank and pump (fuel), t
 tube - until the strip shows them. NOTHING is measured on the car (R11). CAR_FRAME.
 
 Record: 00-CAR parts PT568 (proportioning valve), PT569 (front hoses), PT570 (rear hose), PT571-PT577
-(pipes), PT578 (parking brake lever), PT584-PT586 (cables), PT011 (the fuel line); specs SP-954 (the 12A
-car's feed line 8 mm).
+(pipes), PT578 (parking brake lever), PT584-PT586 (cables), PT176 / PT177 (the 12A's steel fuel main and
+return pipes); specs SP-954 / SP-955 (the 12A car's feed 8 mm, return 6 mm).
 """
 import os
 import sys
@@ -44,14 +44,15 @@ def params(dt):
     take("h_point_y", Cab, "cabin", "h_point_y", ["PT578"], "hip point, lengthwise")
     take("floor_z", Cab, "cabin", "floor_z", ["PT578", "PT584"], "front floor top")
     take("tunnel_h", Cab, "cabin", "tunnel_h", ["PT578"], "tunnel height")
-    take("capacity", F, "fuel", "capacity", ["PT011"], "fuel tank capacity (L)")
-    take("shaft_z", PT, "powertrain", "shaft_z", ["PT011"], "eccentric shaft height")
+    take("capacity", F, "fuel", "capacity", ["PT176"], "fuel tank capacity (L)")
+    take("shaft_z", PT, "powertrain", "shaft_z", ["PT176", "PT177"], "eccentric shaft height")
     d("pipe_d", 4.76, "catalogue", "3/16 in brake pipe (the trade size for this era; confirm on the car)", "", ["PT571", "PT572", "PT573", "PT574", "PT575", "PT576", "PT577"], "brake pipe diameter")
     d("hose_d", 10.0, "guess", "", "", ["PT569", "PT570"], "brake hose diameter")
     d("cable_d", 6.0, "guess", "", "the parking brake cables' outer", ["PT584", "PT585", "PT586"], "parking brake cable diameter")
-    d("fuel_d", 8.0, "factory", "SP-954 (feed line 8 mm, the 12A car)", "", ["PT011"], "fuel feed line diameter")
-    d("under_z", 175.0, "guess", "", "the underbody runs' height (under the floor, in its channels)", ["PT574", "PT575", "PT584", "PT011"], "underbody line height")
-    d("sill_run_x", 560.0, "guess", "", "the rear brake pipe and the fuel line along the inner sills", ["PT574", "PT011"], "underbody run, across")
+    d("fuel_d", 8.0, "factory", "SP-954 (feed line 8 mm, the 12A car)", "", ["PT176"], "fuel feed line diameter")
+    d("return_d", 6.0, "factory", "SP-955 (return line 6 mm, the 12A car)", "", ["PT177"], "fuel return line diameter")
+    d("under_z", 175.0, "guess", "", "the underbody runs' height (under the floor, in its channels)", ["PT574", "PT575", "PT584", "PT176", "PT177"], "underbody line height")
+    d("sill_run_x", 560.0, "guess", "", "the rear brake pipe and the fuel line along the inner sills", ["PT574", "PT176", "PT177"], "underbody run, across")
     P._F, P._PT = F, PT
     return P
 
@@ -85,8 +86,9 @@ def parts(P):
             ("PT584", "PT584", "Parking brake front cable", "brakes", "underbody", None, "rail"),
             ("PT585", "PT585", "Parking brake rear cable, right", "brakes", "underbody", "R", "rail"),
             ("PT586", "PT586", "Parking brake rear cable, left", "brakes", "underbody", "L", "rail"),
-            ("PT011", "PT011", "Fuel line (the 12A's feed, pump to carburettor)", "fuel", "underbody", None, "nut")):
-        add(pid, rec, nm, pts[pid][0], [k for k in P if k in ("pipe_d", "hose_d", "cable_d", "fuel_d", "under_z", "sill_run_x", "firewall_y",
+            ("PT176", "PT176", "Fuel main pipe (steel, tank to engine)", "fuel", "underbody", None, "nut"),
+            ("PT177", "PT177", "Fuel return pipe (steel)", "fuel", "underbody", None, "nut")):
+        add(pid, rec, nm, pts[pid][0], [k for k in P if k in ("pipe_d", "hose_d", "cable_d", "fuel_d", "return_d", "under_z", "sill_run_x", "firewall_y",
                                                               "axle_y", "track_f_half", "track_r_half", "h_point_y")],
             system=sys_, mate=m("PT704", (0, 0, -60)), colour=col, zone=zone, side=side)
     return out
@@ -129,5 +131,7 @@ def routes(P):
         "PT584": [lever, (0.0, lever[1] - 60, uz + 20), equal],
         "PT585": [equal, (300.0, ay + 300, uz + 30), (tr - 100, ay - 40, P.v("wheel_z") - 60)],
         "PT586": [equal, (-300.0, ay + 300, uz + 30), (-tr + 100, ay - 40, P.v("wheel_z") - 60)],
-        "PT011": [pump, (sx, yf + 400, uz), (sx, fw - 200, uz), (sx - 60, fw + 100, uz + 150), (200.0, carb[1], carb[2] - 40), carb],
+        "PT176": [pump, (sx, yf + 400, uz), (sx, fw - 200, uz), (sx - 60, fw + 100, uz + 150), (200.0, carb[1], carb[2] - 40), carb],
+        "PT177": [(carb[0] + 30, carb[1] - 40, carb[2]), (230.0, carb[1] - 40, carb[2] - 40), (sx - 80, fw + 100, uz + 150),
+                  (sx - 20, fw - 200, uz), (sx - 20, yf + 400, uz), (pump[0] - 40, yf + 60, zt - 20)],
     }
