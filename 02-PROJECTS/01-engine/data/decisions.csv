@@ -909,3 +909,14 @@ Supersedes nothing outright: it corrects D-641's ""BP's own alternator until lux
 - AC02: the 65 A alternator, W1 only, PMU-guarded.
 - AC03 added: the final 160 A unit, W2, $300-600.
 - BP04's item and note state the 160 A on a fabricated bracket."
+D-656,engine,"The verification limit is criteria 1-5 and 8: the contingency is held, emissions moves to the road-legal wave, the seller's answers gate the purchase itself",2026-10-17,standing,,,,D-651 D-635,"**The verification limit (VL1) is narrowed to criteria 1-5 and 8:**
+- **Criterion 6 is met:** he holds the contingency.
+- **Criterion 7 is dropped from it:** the emissions test belongs to the road-legal wave (W2: TU06, the converter and EVAP), not to the engine's purchase, and the seller's answers (BP01) become a condition of the purchase itself - BR09 waits on VL1 and BP01.
+
+His words, 2026-10-17, in chat: ""emmisions is not tested for the engine and we will have to test at the end add it to the make it legal wave not the first wave block. block 6 is done i hond the money am just not redy to sppend it without a firm plan. with 6-7 off the list please help by telling my my next chenk to complete 1-5 and 8""
+
+**Reading taken.** ""Not tested for the engine"" is read as: no emissions question gates buying the engine; the car is tested once, at the end of W2, as D-635 already rules for the engine's year. The seller's answers are kept before the purchase because they cost nothing and RK11 rests on them.
+
+**Changes D-651:**
+- VL1's gate loses BP01 and BP02.
+- BR09's gate gains BP01."
