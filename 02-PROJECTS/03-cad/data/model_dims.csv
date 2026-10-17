@@ -492,3 +492,48 @@ MD-0490,PT614,"dash face, lengthwise",-1010.0,guess,,,params cabin/dash_face_y. 
 MD-0491,PT823,dash lower edge height,560.0,guess,,,params cabin/dash_bottom_z. the dash's lower edge
 MD-0492,PT853,front console length,260.0,guess,,,params cabin/console_len. the front console down the tunnel from the dash
 MD-0493,PT861,rear console length,480.0,guess,,,params cabin/rconsole_len. between the seats
+MD-0494,PT020,"radiator support, lengthwise",600.0,found,"unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params bay/rad_y. the nose is 677 high at 600; at 720 it is only 620 (was 720.0, guess)"
+MD-0495,PT184,"radiator support, lengthwise",600.0,found,"unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params bay/rad_y. the nose is 677 high at 600; at 720 it is only 620 (was 720.0, guess)"
+MD-0496,PT052,"firewall, lengthwise",-640.0,found,"unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))",,params bay/firewall_y.
+MD-0497,PT051,"firewall, lengthwise",-640.0,found,"unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))",,params bay/firewall_y.
+MD-0498,PT052,"strut tower centre, across",510.0,derived,"unibody strut_half (S-002 p.14-24 (FSM body checking dimensions) plan view (the tower circle, 40 px outboard of the rail at 2.7 mm/px))",,params bay/strut_half.
+MD-0499,PT020,radiator core width,533.0,catalogue,"SP-1918 (S-627, CC701)",,params bay/core_w. an aftermarket replacement's core for 1979-82
+MD-0500,PT020,radiator core height,273.0,catalogue,SP-1918,,params bay/core_h.
+MD-0501,PT020,radiator core thickness,57.0,catalogue,SP-1918,,params bay/core_t.
+MD-0502,PT020,radiator tank height,55.0,guess,,,params bay/tank_h. the down-flow radiator's top and bottom tanks
+MD-0503,PT020,radiator core centre height,430.0,guess,,,params bay/rad_z. the core's centre
+MD-0504,PT184,radiator core centre height,430.0,guess,,,params bay/rad_z. the core's centre
+MD-0505,PT192,radiator core centre height,430.0,guess,,,params bay/rad_z. the core's centre
+MD-0506,PT192,cooling fan diameter,410.0,factory,SP-054 / SP-250 (S-004),,params bay/fan_d. 7 blades; the 1985 manual's is 390 x 8
+MD-0507,PT192,radiator to fan,90.0,guess,,,params bay/fan_gap. the core's back face to the fan's plane
+MD-0508,PT184,radiator to fan,90.0,guess,,,params bay/fan_gap. the core's back face to the fan's plane
+MD-0509,PT052,brake booster diameter,203.2,factory,SP-118 (8 in),,params bay/booster_d.
+MD-0510,PT052,brake booster length,150.0,guess,,,params bay/booster_l.
+MD-0511,PT052,brake booster axis height,620.0,guess,S-632 (the photo: level with the top of the strut tower's base),,params bay/booster_z. its axis
+MD-0512,PT051,brake booster axis height,620.0,guess,S-632 (the photo: level with the top of the strut tower's base),,params bay/booster_z. its axis
+MD-0513,PT051,master cylinder bore,20.64,factory,SP-117,,params bay/mc_bore.
+MD-0514,PT051,master cylinder length,190.0,guess,,,params bay/mc_l.
+MD-0515,PT024,battery length,260.0,catalogue,SP-061 (NS70S: JIS 260 x 173 x 225),,params bay/bat_l. the JIS size's case
+MD-0516,PT288,battery length,260.0,catalogue,SP-061 (NS70S: JIS 260 x 173 x 225),,params bay/bat_l. the JIS size's case
+MD-0517,PT024,battery width,173.0,catalogue,SP-061 (JIS NS70),,params bay/bat_w.
+MD-0518,PT288,battery width,173.0,catalogue,SP-061 (JIS NS70),,params bay/bat_w.
+MD-0519,PT024,battery height,225.0,catalogue,SP-061 (JIS NS70),,params bay/bat_h. to the terminals' tops
+MD-0520,PT288,battery height,225.0,catalogue,SP-061 (JIS NS70),,params bay/bat_h. to the terminals' tops
+MD-0521,PT024,"battery, across",470.0,guess,,,params bay/bat_x. the front right corner of the bay; the Ionic in the cargo bin replaces it (02-electrical)
+MD-0522,PT024,"battery, lengthwise",380.0,guess,,,params bay/bat_y.
+MD-0523,PT024,battery tray height,330.0,guess,,,params bay/bat_z. the tray's top
+MD-0524,PT288,battery tray height,330.0,guess,,,params bay/bat_z. the tray's top
+MD-0525,PT167,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params fuel/axle_y.
+MD-0526,PT167,Watt pivot behind the axle,-150.0,guess,chassis watt_y (),,"params fuel/watt_y. the Watt link's centre pivot behind the axle, on the casing's cover"
+MD-0527,PT167,rear (cargo) floor height,520.0,guess,unibody rear_floor_z (),,"params fuel/rear_floor_z. the cargo floor, clear of the axle (DT03) and the tank"
+MD-0528,PT167,"rear end panel, lengthwise",-3150.0,found,"unibody rear_panel_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params fuel/rear_panel_y. the tail is 800 high at -3150 and falls to 550 by -3300 (was -3260.0, guess)"
+MD-0529,PT792,"rear end panel, lengthwise",-3150.0,found,"unibody rear_panel_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params fuel/rear_panel_y. the tail is 800 high at -3150 and falls to 550 by -3300 (was -3260.0, guess)"
+MD-0530,PT167,fuel tank capacity (L),63.0,factory,"SP-027 / SP-1077 (S-004, S-002)",,params fuel/capacity. litres
+MD-0531,PT167,fuel tank width,880.0,guess,,,"params fuel/tank_w. across, between the rear rails"
+MD-0532,PT168,fuel tank width,880.0,guess,,,"params fuel/tank_w. across, between the rear rails"
+MD-0533,PT167,fuel tank height,200.0,guess,,,params fuel/tank_h. under the cargo floor; at 185 a 63 L box runs past the rear panel (the check)
+MD-0534,PT167,fuel tank box fill (ratio),0.85,guess,,,"params fuel/fill. the share of the tank's box that holds fuel (rounded corners, the sender's well)"
+MD-0535,PT167,Watt bracket to the tank,90.0,guess,,,params fuel/watt_clear. the Watt link's centre bracket to the tank's front face
+MD-0536,PT170,"filler neck, across",700.0,guess,,,params fuel/filler_x. the filler lid on the right rear quarter
+MD-0537,PT170,"filler neck, lengthwise",-2650.0,guess,,,params fuel/filler_y.
+MD-0538,PT170,filler neck height,760.0,guess,,,params fuel/filler_z.

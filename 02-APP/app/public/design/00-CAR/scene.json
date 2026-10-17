@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T17:30:52",
+ "built": "2026-10-17T17:33:16",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -6133,6 +6133,1296 @@
      "source": "unibody rear_floor_z ()"
     }
    ],
+   "note": ""
+  },
+  {
+   "id": "PT020",
+   "name": "Radiator",
+   "kind": "part",
+   "system": "cooling",
+   "zone": "engine_bay",
+   "glb": "bay/PT020.glb",
+   "bytes": 5780,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 560.0,
+    "z": 430.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 560.0,
+    "z": 430.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (bay/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 553.0,
+    "y": 67.0,
+    "z": 408.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "catalogue",
+   "state": "rough",
+   "mate": {
+    "to": "PT753",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 250,
+     "z": 200
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/bay (SP-1918; bay/params.py)",
+   "record": "PT020",
+   "record_name": "Radiator",
+   "side": null,
+   "nodes": [
+    "part:PT020"
+   ],
+   "assembly": "bay",
+   "dims": [
+    {
+     "dim": "radiator core width",
+     "value_mm": 533.0,
+     "how": "catalogue",
+     "source": "SP-1918 (S-627, CC701)"
+    },
+    {
+     "dim": "radiator core height",
+     "value_mm": 273.0,
+     "how": "catalogue",
+     "source": "SP-1918"
+    },
+    {
+     "dim": "radiator core thickness",
+     "value_mm": 57.0,
+     "how": "catalogue",
+     "source": "SP-1918"
+    },
+    {
+     "dim": "radiator tank height",
+     "value_mm": 55.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "radiator core centre height",
+     "value_mm": 430.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "radiator support, lengthwise",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": "a replacement's core size; the car's own radiator is measured at 01-engine M03 item 3"
+  },
+  {
+   "id": "PT184",
+   "name": "Radiator fan shroud",
+   "kind": "part",
+   "system": "cooling",
+   "zone": "engine_bay",
+   "glb": "bay/PT184.glb",
+   "bytes": 11852,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 521.5,
+    "z": 430.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 521.5,
+    "z": 430.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (bay/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 533.0,
+    "y": 60.0,
+    "z": 442.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT020",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -150,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/bay (bay/params.py)",
+   "record": "PT184",
+   "record_name": "Radiator fan shroud (cowling)",
+   "side": null,
+   "nodes": [
+    "part:PT184"
+   ],
+   "assembly": "bay",
+   "dims": [
+    {
+     "dim": "cooling fan diameter",
+     "value_mm": 410.0,
+     "how": "factory",
+     "source": "SP-054 / SP-250 (S-004)"
+    },
+    {
+     "dim": "radiator to fan",
+     "value_mm": 90.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "radiator core width",
+     "value_mm": 533.0,
+     "how": "catalogue",
+     "source": "SP-1918 (S-627, CC701)"
+    },
+    {
+     "dim": "radiator core height",
+     "value_mm": 273.0,
+     "how": "catalogue",
+     "source": "SP-1918"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT192",
+   "name": "Cooling fan",
+   "kind": "part",
+   "system": "cooling",
+   "zone": "engine_bay",
+   "glb": "bay/PT192.glb",
+   "bytes": 10832,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 441.5,
+    "z": 430.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 441.5,
+    "z": 430.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (bay/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 371.1,
+    "y": 95.0,
+    "z": 380.6
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT184",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -150,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/bay (SP-054; bay/params.py)",
+   "record": "PT192",
+   "record_name": "Cooling fan",
+   "side": null,
+   "nodes": [
+    "part:PT192"
+   ],
+   "assembly": "bay",
+   "dims": [
+    {
+     "dim": "cooling fan diameter",
+     "value_mm": 410.0,
+     "how": "factory",
+     "source": "SP-054 / SP-250 (S-004)"
+    },
+    {
+     "dim": "radiator to fan",
+     "value_mm": 90.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the 12A's engine-driven fan on its viscous drive (PT193); the BP swap uses electric fans (01-engine)"
+  },
+  {
+   "id": "PT052",
+   "name": "Brake booster",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "engine_bay",
+   "glb": "bay/PT052.glb",
+   "bytes": 4384,
+   "parent": null,
+   "place": {
+    "x": -450.0,
+    "y": -640.0,
+    "z": 620.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -450.0,
+    "y": -640.0,
+    "z": 620.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (bay/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 203.2,
+    "y": 150.0,
+    "z": 203.2
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 200,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/bay (SP-118; S-632; bay/params.py)",
+   "record": "PT052",
+   "record_name": "Brake booster",
+   "side": null,
+   "nodes": [
+    "part:PT052"
+   ],
+   "assembly": "bay",
+   "dims": [
+    {
+     "dim": "brake booster diameter",
+     "value_mm": 203.2,
+     "how": "factory",
+     "source": "SP-118 (8 in)"
+    },
+    {
+     "dim": "brake booster length",
+     "value_mm": 150.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "brake booster axis height",
+     "value_mm": 620.0,
+     "how": "guess",
+     "source": "S-632 (the photo: level with the top of the strut tower's base)"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    },
+    {
+     "dim": "strut tower centre, across",
+     "value_mm": 510.0,
+     "how": "derived",
+     "source": "unibody strut_half (S-002 p.14-24 (FSM body checking dimensions) plan view (the tower circle, 40 px outboard of the rail at 2.7 mm/px))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT051",
+   "name": "Brake master cylinder",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "engine_bay",
+   "glb": "bay/PT051.glb",
+   "bytes": 6396,
+   "parent": null,
+   "place": {
+    "x": -450.0,
+    "y": -490.0,
+    "z": 620.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -450.0,
+    "y": -490.0,
+    "z": 620.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (bay/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 110.0,
+    "y": 190.0,
+    "z": 80.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT052",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 150,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/bay (SP-117; bay/params.py)",
+   "record": "PT051",
+   "record_name": "Brake master cylinder",
+   "side": null,
+   "nodes": [
+    "part:PT051"
+   ],
+   "assembly": "bay",
+   "dims": [
+    {
+     "dim": "master cylinder bore",
+     "value_mm": 20.64,
+     "how": "factory",
+     "source": "SP-117"
+    },
+    {
+     "dim": "master cylinder length",
+     "value_mm": 190.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "brake booster length",
+     "value_mm": 150.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT560",
+   "name": "Brake fluid reservoir",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "engine_bay",
+   "glb": "bay/PT560.glb",
+   "bytes": 1636,
+   "parent": null,
+   "place": {
+    "x": -450.0,
+    "y": -410.0,
+    "z": 660.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -450.0,
+    "y": -410.0,
+    "z": 660.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (bay/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 70.0,
+    "y": 120.0,
+    "z": 75.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT051",
+    "kind": "pressed",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/bay (bay/params.py)",
+   "record": "PT560",
+   "record_name": "Brake fluid reservoir",
+   "side": null,
+   "nodes": [
+    "part:PT560"
+   ],
+   "assembly": "bay",
+   "dims": [
+    {
+     "dim": "master cylinder length",
+     "value_mm": 190.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT288",
+   "name": "Battery carrier, tray and clamp",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "bay/PT288.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 470.0,
+    "y": 380.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 470.0,
+    "y": 380.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (bay/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 280.0,
+    "y": 193.0,
+    "z": 12.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 100,
+     "y": 0,
+     "z": -100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/bay (bay/params.py)",
+   "record": "PT288",
+   "record_name": "Battery carrier, tray and clamp",
+   "side": null,
+   "nodes": [
+    "part:PT288"
+   ],
+   "assembly": "bay",
+   "dims": [
+    {
+     "dim": "battery length",
+     "value_mm": 260.0,
+     "how": "catalogue",
+     "source": "SP-061 (NS70S: JIS 260 x 173 x 225)"
+    },
+    {
+     "dim": "battery width",
+     "value_mm": 173.0,
+     "how": "catalogue",
+     "source": "SP-061 (JIS NS70)"
+    },
+    {
+     "dim": "battery, across",
+     "value_mm": 470.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "battery, lengthwise",
+     "value_mm": 380.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "battery tray height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT024",
+   "name": "Battery (NS70S)",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "bay/PT024.glb",
+   "bytes": 7984,
+   "parent": null,
+   "place": {
+    "x": 470.0,
+    "y": 380.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 470.0,
+    "y": 380.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (bay/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 260.0,
+    "y": 173.0,
+    "z": 225.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "catalogue",
+   "state": "rough",
+   "mate": {
+    "to": "PT288",
+    "kind": "sits-on",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 250
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/bay (SP-061; bay/params.py)",
+   "record": "PT024",
+   "record_name": "Battery",
+   "side": null,
+   "nodes": [
+    "part:PT024"
+   ],
+   "assembly": "bay",
+   "dims": [
+    {
+     "dim": "battery length",
+     "value_mm": 260.0,
+     "how": "catalogue",
+     "source": "SP-061 (NS70S: JIS 260 x 173 x 225)"
+    },
+    {
+     "dim": "battery width",
+     "value_mm": 173.0,
+     "how": "catalogue",
+     "source": "SP-061 (JIS NS70)"
+    },
+    {
+     "dim": "battery height",
+     "value_mm": 225.0,
+     "how": "catalogue",
+     "source": "SP-061 (JIS NS70)"
+    },
+    {
+     "dim": "battery, across",
+     "value_mm": 470.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "battery, lengthwise",
+     "value_mm": 380.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "battery tray height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory battery's place; the build moves the battery to the cargo bin (02-electrical Y73)"
+  },
+  {
+   "id": "PT674",
+   "name": "Washer tank",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "bay/PT674.glb",
+   "bytes": 1636,
+   "parent": null,
+   "place": {
+    "x": -520.0,
+    "y": 380.0,
+    "z": 360.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -520.0,
+    "y": 380.0,
+    "z": 360.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (bay/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 150.0,
+    "y": 120.0,
+    "z": 200.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -120,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/bay (bay/params.py)",
+   "record": "PT674",
+   "record_name": "Washer tank",
+   "side": null,
+   "nodes": [
+    "part:PT674"
+   ],
+   "assembly": "bay",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT647",
+   "name": "Horn, high tone",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "front",
+   "glb": "bay/PT647.glb",
+   "bytes": 4332,
+   "parent": null,
+   "place": {
+    "x": -250.0,
+    "y": 660.0,
+    "z": 380.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -250.0,
+    "y": 660.0,
+    "z": 380.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (bay/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 50.0,
+    "z": 90.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 100,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/bay (bay/params.py)",
+   "record": "PT647",
+   "record_name": "Horn, high tone",
+   "side": null,
+   "nodes": [
+    "part:PT647"
+   ],
+   "assembly": "bay",
+   "dims": [
+    {
+     "dim": "radiator support, lengthwise",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT648",
+   "name": "Horn, low tone",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "front",
+   "glb": "bay/PT648.glb",
+   "bytes": 4332,
+   "parent": null,
+   "place": {
+    "x": 250.0,
+    "y": 660.0,
+    "z": 380.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 250.0,
+    "y": 660.0,
+    "z": 380.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (bay/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 50.0,
+    "z": 90.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 100,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/bay (bay/params.py)",
+   "record": "PT648",
+   "record_name": "Horn, low tone",
+   "side": null,
+   "nodes": [
+    "part:PT648"
+   ],
+   "assembly": "bay",
+   "dims": [
+    {
+     "dim": "radiator support, lengthwise",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT167",
+   "name": "Fuel tank",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "underbody",
+   "glb": "fuel/PT167.glb",
+   "bytes": 4844,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2870.56,
+    "z": 505.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -2870.56,
+    "z": 505.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fuel/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 880.0,
+    "y": 421.1,
+    "z": 212.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -300
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fuel (fuel/params.py)",
+   "record": "PT167",
+   "record_name": "Fuel tank",
+   "side": null,
+   "nodes": [
+    "part:PT167"
+   ],
+   "assembly": "fuel",
+   "dims": [
+    {
+     "dim": "fuel tank capacity (L)",
+     "value_mm": 63.0,
+     "how": "factory",
+     "source": "SP-027 / SP-1077 (S-004, S-002)"
+    },
+    {
+     "dim": "fuel tank width",
+     "value_mm": 880.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel tank height",
+     "value_mm": 200.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel tank box fill (ratio)",
+     "value_mm": 0.85,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "Watt bracket to the tank",
+     "value_mm": 90.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "Watt pivot behind the axle",
+     "value_mm": -150.0,
+     "how": "guess",
+     "source": "chassis watt_y ()"
+    },
+    {
+     "dim": "rear (cargo) floor height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    },
+    {
+     "dim": "rear end panel, lengthwise",
+     "value_mm": -3150.0,
+     "how": "found",
+     "source": "unibody rear_panel_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": "421 long as a box; its sender opening is DS12"
+  },
+  {
+   "id": "PT168",
+   "name": "Fuel tank bands, left and right",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "underbody",
+   "glb": "fuel/PT168.glb",
+   "bytes": 2124,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2870.56,
+    "z": 305.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -2870.56,
+    "z": 305.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fuel/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 900.0,
+    "y": 208.4,
+    "z": 4.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT167",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -120
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fuel (fuel/params.py)",
+   "record": "PT168",
+   "record_name": "Fuel tank bands, left and right",
+   "side": null,
+   "nodes": [
+    "part:PT168"
+   ],
+   "assembly": "fuel",
+   "dims": [
+    {
+     "dim": "fuel tank width",
+     "value_mm": 880.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel tank height",
+     "value_mm": 200.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT792",
+   "name": "Fuel tank protector",
+   "kind": "part",
+   "system": "body",
+   "zone": "underbody",
+   "glb": "fuel/PT792.glb",
+   "bytes": 1668,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -3081.12,
+    "z": 305.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -3081.12,
+    "z": 305.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fuel/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 880.0,
+    "y": 4.0,
+    "z": 280.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT167",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -150,
+     "z": -100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fuel (fuel/params.py)",
+   "record": "PT792",
+   "record_name": "Fuel tank protector",
+   "side": null,
+   "nodes": [
+    "part:PT792"
+   ],
+   "assembly": "fuel",
+   "dims": [
+    {
+     "dim": "fuel tank width",
+     "value_mm": 880.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear end panel, lengthwise",
+     "value_mm": -3150.0,
+     "how": "found",
+     "source": "unibody rear_panel_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT170",
+   "name": "Fuel filler pipe",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "rear",
+   "glb": "fuel/PT170.glb",
+   "bytes": 8164,
+   "parent": null,
+   "place": {
+    "x": 700.0,
+    "y": -2650.0,
+    "z": 760.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 700.0,
+    "y": -2650.0,
+    "z": 760.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fuel/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 368.3,
+    "y": 119.4,
+    "z": 292.6
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT167",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 150,
+     "y": 0,
+     "z": 150
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fuel (fuel/params.py)",
+   "record": "PT170",
+   "record_name": "Fuel filler pipe",
+   "side": null,
+   "nodes": [
+    "part:PT170"
+   ],
+   "assembly": "fuel",
+   "dims": [
+    {
+     "dim": "filler neck, across",
+     "value_mm": 700.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "filler neck, lengthwise",
+     "value_mm": -2650.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "filler neck height",
+     "value_mm": 760.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT007",
+   "name": "Fuel pump",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "underbody",
+   "glb": "fuel/PT007.glb",
+   "bytes": 4332,
+   "parent": null,
+   "place": {
+    "x": 520.0,
+    "y": -2540.0,
+    "z": 335.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 520.0,
+    "y": -2540.0,
+    "z": 335.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fuel/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 60.0,
+    "y": 120.0,
+    "z": 60.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fuel (fuel/params.py)",
+   "record": "PT007",
+   "record_name": "Fuel pump",
+   "side": null,
+   "nodes": [
+    "part:PT007"
+   ],
+   "assembly": "fuel",
+   "dims": [
+    {
+     "dim": "fuel tank capacity (L)",
+     "value_mm": 63.0,
+     "how": "factory",
+     "source": "SP-027 / SP-1077 (S-004, S-002)"
+    }
+   ],
+   "note": "the 12A's electric pump near the tank (SP-1059: within 24 in of the tank's top); the BP's is in the tank (01-engine)"
+  },
+  {
+   "id": "PT009",
+   "name": "Fuel filter",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "underbody",
+   "glb": "fuel/PT009.glb",
+   "bytes": 4336,
+   "parent": null,
+   "place": {
+    "x": 440.0,
+    "y": -2500.0,
+    "z": 335.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 440.0,
+    "y": -2500.0,
+    "z": 335.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fuel/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 56.0,
+    "y": 100.0,
+    "z": 56.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fuel (fuel/params.py)",
+   "record": "PT009",
+   "record_name": "Fuel filter",
+   "side": null,
+   "nodes": [
+    "part:PT009"
+   ],
+   "assembly": "fuel",
+   "dims": [],
    "note": ""
   },
   {

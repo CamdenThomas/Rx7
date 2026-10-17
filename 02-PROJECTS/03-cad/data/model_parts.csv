@@ -124,8 +124,8 @@ PT942,PT942,,,catalogue,6860A-1 BI-125-03,planned,PT704,all,body · cabin · 02-
 PT943,PT943,,,factory,SP-1325,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip - carpet and pads last,139,nothing - factory dimension page; check when off
 PT944,PT944,,,catalogue,6860A-1 BI-125-08 BI-125-09,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip - carpet and pads last,140,measure when off
 PT945,PT945,,,catalogue,6860A-1 BI-125-16 BI-125-17,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip - carpet and pads last,141,measure when off
-PT024,PT024,,,factory,SP-328 SP-329 SP-330 SP-333,planned,PT704,all,electrical · engine_bay · 02-electrical E8 backbone weekend,145,nothing - factory dimension page; check when off
-PT288,PT288,,,catalogue,1850A-1 EC-061-03 EC-061-05,planned,PT024,all,electrical · engine_bay · 02-electrical E8 backbone weekend,142,measure when off
+PT024,PT024,,02-APP/app/public/design/00-CAR/bay/PT024.glb,catalogue,SP-061; bay/params.py,rough,PT288,every dimension and place (R11),Battery (NS70S); STEP in model/out/bay.step. the factory battery's place; the build moves the battery to the cargo bin (02-electrical Y73),145,nothing - factory dimension page; check when off
+PT288,PT288,,02-APP/app/public/design/00-CAR/bay/PT288.glb,guess,bay/params.py,rough,PT704,every dimension and place (R11),"Battery carrier, tray and clamp; STEP in model/out/bay.step. ",142,measure when off
 PT289,PT289,,,catalogue,1850A-1 EC-061-07 EC-061-09,planned,PT024,all,electrical · engine_bay · 02-electrical E8 backbone weekend,143,measure when off
 PT290,PT290,,,catalogue,1850A-1 EC-061-08,planned,PT024,all,electrical · engine_bay · 02-electrical E8 backbone weekend,144,measure when off
 PT027,PT027,,,catalogue,6704A-1 BI-112-04 1800A-1,planned,PT704,all,electrical · no zone · 02-electrical E30 factory harness out,163,measure when off
@@ -238,11 +238,11 @@ PT164,PT164,,02-APP/app/public/design/00-CAR/cabin/PT164.glb,factory,SP-1074; ca
 PT166,PT166,,,factory,SP-1076,planned,PT164,all,fuel · engine_bay · 01-engine CP09 pedal at the dash,246,nothing - factory dimension page; check when off
 PT643,PT643,,,factory,SP-1221,planned,PT704,all,transmission · cabin · 01-engine CP09 pedal at the dash,247,nothing - factory dimension page; check when off
 PT165,PT165,,,catalogue,4160A-1 EC-106-09,planned,PT164,all,fuel · cabin · 01-engine CP09 pedal at the dash,248,measure when off
-PT167,PT167,,,factory,SP-1078,planned,PT704,all,fuel · underbody · 01-engine CP06 fuel system (the tank if it comes down - DS12),257,nothing - factory dimension page; check when off
-PT170,PT170,,,catalogue,4200A-1 EC-107-06 EC-107-08,planned,PT167,all,fuel · rear · 01-engine CP06 fuel system (the tank if it comes down - DS12),252,measure when off
+PT167,PT167,,02-APP/app/public/design/00-CAR/fuel/PT167.glb,factory,fuel/params.py,rough,PT704,every dimension and place: the tank is a box of its factory capacity (R11),Fuel tank; STEP in model/out/fuel.step. 421 long as a box; its sender opening is DS12,257,nothing - factory dimension page; check when off
+PT170,PT170,,02-APP/app/public/design/00-CAR/fuel/PT170.glb,guess,fuel/params.py,rough,PT167,every dimension and place: the tank is a box of its factory capacity (R11),Fuel filler pipe; STEP in model/out/fuel.step. ,252,measure when off
 PT171,PT171,,,factory,SP-1084,planned,PT170,all,fuel · rear · 01-engine CP06 fuel system (the tank if it comes down - DS12),250,nothing - factory dimension page; check when off
 PT172,PT172,,,catalogue,4200A-1 EC-107-10 EC-107-27,planned,PT170,all,fuel · rear · 01-engine CP06 fuel system (the tank if it comes down - DS12),251,measure when off
-PT168,PT168,,,catalogue,4200A-1 EC-107-22 EC-107-24,planned,PT167,all,fuel · underbody · 01-engine CP06 fuel system (the tank if it comes down - DS12),253,measure when off
+PT168,PT168,,02-APP/app/public/design/00-CAR/fuel/PT168.glb,guess,fuel/params.py,rough,PT167,every dimension and place: the tank is a box of its factory capacity (R11),"Fuel tank bands, left and right; STEP in model/out/fuel.step. ",253,measure when off
 PT169,PT169,,,catalogue,4200A-1 EC-107-39 EC-107-40,planned,PT167,all,fuel · underbody · 01-engine CP06 fuel system (the tank if it comes down - DS12),254,measure when off
 PT174,PT174,,,catalogue,4200A-1 EC-107-36 EC-107-38,planned,PT167,all,fuel · underbody · 01-engine CP06 fuel system (the tank if it comes down - DS12),255,measure when off
 PT175,PT175,,,catalogue,4200A-1 EC-107-32 EC-107-34,planned,PT167,all,fuel · underbody · 01-engine CP06 fuel system (the tank if it comes down - DS12),256,measure when off
@@ -251,15 +251,15 @@ PT177,PT177,,,factory,SP-953 SP-955,planned,PT704,all,fuel · underbody · 01-en
 PT178,PT178,,,catalogue,4500A-1 EC-114-22 EC-114-25,planned,PT704,all,fuel · underbody · 01-engine CP06 fuel system (the tank if it comes down - DS12),260,measure when off
 PT179,PT179,,,factory,SP-956,planned,PT704,all,fuel · underbody · 01-engine CP06 fuel system (the tank if it comes down - DS12),261,nothing - factory dimension page; check when off
 PT180,PT180,,,catalogue,4500A-1 EC-114-15 EC-114-12,planned,PT704,all,fuel · underbody · 01-engine CP06 fuel system (the tank if it comes down - DS12),262,measure when off
-PT007,PT007,,,factory,SP-1056 SP-1059,planned,PT704,all,fuel · no zone · 01-engine CP06 fuel system (the tank if it comes down - DS12),263,nothing - factory dimension page; check when off
+PT007,PT007,,02-APP/app/public/design/00-CAR/fuel/PT007.glb,guess,fuel/params.py,rough,PT704,every dimension and place: the tank is a box of its factory capacity (R11),Fuel pump; STEP in model/out/fuel.step. the 12A's electric pump near the tank (SP-1059: within 24 in of the tank's top); the BP's is in the tank (01-engine),263,nothing - factory dimension page; check when off
 PT008,PT008,,,guess,,planned,PT704,all,fuel · no zone · 01-engine CP06 fuel system (the tank if it comes down - DS12),264,measure when off
-PT009,PT009,,,catalogue,1320A-1 EC-033-14,planned,PT704,all,fuel · no zone · 01-engine CP06 fuel system (the tank if it comes down - DS12),265,measure when off
+PT009,PT009,,02-APP/app/public/design/00-CAR/fuel/PT009.glb,guess,fuel/params.py,rough,PT704,every dimension and place: the tank is a box of its factory capacity (R11),Fuel filter; STEP in model/out/fuel.step. ,265,measure when off
 PT010,PT010,,,guess,,planned,PT704,all,fuel · no zone · 01-engine CP06 fuel system (the tank if it comes down - DS12),266,measure when off
 PT011,PT011,,,guess,,planned,PT704,all,fuel · no zone · 01-engine CP06 fuel system (the tank if it comes down - DS12),267,measure when off
-PT020,PT020,,,found,fb-rx7-1983-modified-3dwarehouse-zxt,planned,PT704,all,cooling · front · 01-engine CP07 cooling,277,found model fits - check 3 sizes when off
+PT020,PT020,,02-APP/app/public/design/00-CAR/bay/PT020.glb,catalogue,SP-1918; bay/params.py,rough,PT753,every dimension and place (R11),Radiator; STEP in model/out/bay.step. a replacement's core size; the car's own radiator is measured at 01-engine M03 item 3,277,found model fits - check 3 sizes when off
 PT182,PT182,,,catalogue,1500A-1 EC-046-32,planned,PT020,all,cooling · engine_bay · 01-engine CP07 cooling,268,measure when off
 PT183,PT183,,,catalogue,1500A-1 EC-046-33,planned,PT020,all,cooling · engine_bay · 01-engine CP07 cooling,269,measure when off
-PT184,PT184,,,catalogue,1500A-1 EC-046-38,planned,PT020,all,cooling · engine_bay · 01-engine CP07 cooling,270,measure when off
+PT184,PT184,,02-APP/app/public/design/00-CAR/bay/PT184.glb,guess,bay/params.py,rough,PT020,every dimension and place (R11),Radiator fan shroud; STEP in model/out/bay.step. ,270,measure when off
 PT292,PT292,,,catalogue,6600A-1 BI-095-03 BI-095-04,planned,PT020,all,cooling · engine_bay · 01-engine CP07 cooling,271,measure when off
 PT195,PT195,,,catalogue,1500A-2 EC-047-06 EC-047-01,planned,PT704,all,cooling · engine_bay · 01-engine CP07 cooling,274,measure when off
 PT196,PT196,,,catalogue,1500A-2 EC-047-08,planned,PT195,all,cooling · engine_bay · 01-engine CP07 cooling,272,measure when off
@@ -341,12 +341,12 @@ PT053,PT053,,02-APP/app/public/design/00-CAR/chassis/PT053.glb,guess,chassis/par
 PT483,PT483,,,catalogue,3210A-1 EC-094-27,planned,PT053,all,steering · engine_bay · stays on - measured in place,346,measure in place
 PT484,PT484,,02-APP/app/public/design/00-CAR/chassis/PT484.glb,guess,chassis/params.py,rough,PT053,"every dimension: the hard points are factory or FSM readings, the shapes guesses (R11)",Pitman arm; STEP in model/out/chassis.step. ,347,measure in place
 PT486,PT486,,,catalogue,3210A-1 EC-094-24,planned,PT053,all,steering · engine_bay · stays on - measured in place,348,measure in place
-PT052,PT052,,,factory,SP-1345,planned,PT704,all,brakes · engine_bay · stays on - measured in place,363,nothing - factory dimension page; check in place
-PT051,PT051,,,factory,SP-1339 SP-1340,planned,PT052,all,brakes · engine_bay · stays on - measured in place,364,nothing - factory dimension page; check in place
-PT560,PT560,,,catalogue,4340A-1 EC-110-04 EC-110-19,planned,PT051,all,brakes · engine_bay · stays on - measured in place,365,measure in place
+PT052,PT052,,02-APP/app/public/design/00-CAR/bay/PT052.glb,factory,SP-118; S-632; bay/params.py,rough,PT704,every dimension and place (R11),Brake booster; STEP in model/out/bay.step. ,363,nothing - factory dimension page; check in place
+PT051,PT051,,02-APP/app/public/design/00-CAR/bay/PT051.glb,factory,SP-117; bay/params.py,rough,PT052,every dimension and place (R11),Brake master cylinder; STEP in model/out/bay.step. ,364,nothing - factory dimension page; check in place
+PT560,PT560,,02-APP/app/public/design/00-CAR/bay/PT560.glb,guess,bay/params.py,rough,PT051,every dimension and place (R11),Brake fluid reservoir; STEP in model/out/bay.step. ,365,measure in place
 PT562,PT562,,,catalogue,4340A-1 EC-110-02,planned,PT560,all,electrical · engine_bay · stays on - measured in place,349,measure in place
 PT673,PT673,,,catalogue,6720A-1 BI-113-02 BI-113-07,planned,PT704,all,electrical · engine_bay · stays on - measured in place,350,measure in place
-PT674,PT674,,,catalogue,6720A-1 BI-113-08,planned,PT673,all,electrical · engine_bay · stays on - measured in place,351,measure in place
+PT674,PT674,,02-APP/app/public/design/00-CAR/bay/PT674.glb,guess,bay/params.py,rough,PT704,every dimension and place (R11),Washer tank; STEP in model/out/bay.step. ,351,measure in place
 PT675,PT675,,,catalogue,6720A-1 BI-113-10,planned,PT673,all,electrical · engine_bay · stays on - measured in place,352,measure in place
 PT676,PT676,,,catalogue,6720A-1 BI-113-03,planned,PT673,all,electrical · engine_bay · stays on - measured in place,353,measure in place
 PT677,PT677,,,catalogue,6720A-1 BI-113-04 BI-113-05,planned,PT676,all,electrical · engine_bay · stays on - measured in place,354,measure in place
@@ -375,8 +375,8 @@ PT721,PT721,,,catalogue,5005A-1 BI-027-03 BI-027-04,planned,PT714,all,body · fr
 PT750,PT750,,,found,fb-rx7-1983-modified-3dwarehouse-zxt,planned,PT714,all,body · front · stays on - measured in place,380,found model fits - check 3 sizes in place
 PT737,PT737,,,found,rx7-emblem-printables-lovc,planned,PT704,all,body · front · stays on - measured in place,381,found model fits - check 3 sizes in place
 PT305,PT305,,,catalogue,6630A-1 BI-101-14 BI-101-15,planned,PT704,all,electrical · front · stays on - measured in place,383,measure in place
-PT647,PT647,,,catalogue,6635A-1 BI-102-02,planned,PT704,all,electrical · front · stays on - measured in place,384,measure in place
-PT648,PT648,,,catalogue,6635A-1 BI-102-03,planned,PT704,all,electrical · front · stays on - measured in place,385,measure in place
+PT647,PT647,,02-APP/app/public/design/00-CAR/bay/PT647.glb,guess,bay/params.py,rough,PT704,every dimension and place (R11),"Horn, high tone; STEP in model/out/bay.step. ",384,measure in place
+PT648,PT648,,02-APP/app/public/design/00-CAR/bay/PT648.glb,guess,bay/params.py,rough,PT704,every dimension and place (R11),"Horn, low tone; STEP in model/out/bay.step. ",385,measure in place
 PT038,PT038,,,catalogue,6720A-1 BI-113-11,planned,PT673,all,electrical · front · stays on - measured in place,386,measure in place
 PT685,PT685,,,catalogue,6730A-1 BI-114-04 BI-114-20,planned,PT684,all,electrical · front · stays on - measured in place,387,measure in place
 PT686,PT686,,,factory,SP-522,planned,PT685,all,electrical · front · stays on - measured in place,388,nothing - factory dimension page; check in place
@@ -512,7 +512,7 @@ PT788,PT788,,,catalogue,5370A-1 BI-046-10 BI-046-11,planned,PT704,all,body · un
 PT789,PT789,,,catalogue,5370A-1 BI-046-12,planned,PT704,all,body · underbody · stays on - measured in place,523,measure in place
 PT790,PT790,,,catalogue,5370A-1 BI-046-13 BI-046-14,planned,PT704,all,body · underbody · stays on - measured in place,524,measure in place
 PT791,PT791,,,catalogue,5370A-1 BI-046-15 BI-046-16,planned,PT704,all,body · underbody · stays on - measured in place,525,measure in place
-PT792,PT792,,,catalogue,5370A-1 BI-046-22,planned,PT704,all,body · underbody · stays on - measured in place,526,measure in place
+PT792,PT792,,02-APP/app/public/design/00-CAR/fuel/PT792.glb,guess,fuel/params.py,rough,PT167,every dimension and place: the tank is a box of its factory capacity (R11),Fuel tank protector; STEP in model/out/fuel.step. ,526,measure in place
 PT793,PT793,,,catalogue,5370A-1 BI-046-23 BI-046-24,planned,PT704,all,body · underbody · stays on - measured in place,527,measure in place
 PT488,PT488,,02-APP/app/public/design/00-CAR/chassis/PT488.glb,guess,chassis/params.py,rough,PT484,"every dimension: the hard points are factory or FSM readings, the shapes guesses (R11)",Steering centre link; STEP in model/out/chassis.step. ,528,measure in place
 PT489,PT489,,02-APP/app/public/design/00-CAR/chassis/PT489.glb,guess,chassis/params.py,rough,PT704,"every dimension: the hard points are factory or FSM readings, the shapes guesses (R11)",Steering idler arm; STEP in model/out/chassis.step. ,529,measure in place
@@ -753,7 +753,7 @@ PT394,PT394,,,catalogue,1940A-1 EC-068-19,planned,PT390,all,transmission · unde
 PT395,PT395,,,catalogue,1940A-1 EC-068-20,planned,PT390,all,transmission · underbody · inside PT054 - when it is opened (D-517),769,bench: open the unit
 PT396,PT396,,,factory,SP-969,planned,PT390,all,transmission · underbody · inside PT054 - when it is opened (D-517),770,factory dimension page - check it when the unit is open
 PT397,PT397,,,factory,SP-972 SP-973,planned,PT390,all,transmission · underbody · inside PT054 - when it is opened (D-517),771,factory dimension page - check it when the unit is open
-PT192,PT192,,,catalogue,1500A-1 EC-046-28,planned,PT191,all,cooling · engine_bay · inside PT191 - when it is opened (D-517),772,bench: open the unit
+PT192,PT192,,02-APP/app/public/design/00-CAR/bay/PT192.glb,factory,SP-054; bay/params.py,rough,PT184,every dimension and place (R11),Cooling fan; STEP in model/out/bay.step. the 12A's engine-driven fan on its viscous drive (PT193); the BP swap uses electric fans (01-engine),772,bench: open the unit
 PT193,PT193,,,catalogue,1500A-1 EC-046-37,planned,PT191,all,cooling · engine_bay · inside PT191 - when it is opened (D-517),773,bench: open the unit
 PT199,PT199,,,catalogue,1500A-1 EC-046-10 EC-046-11,planned,PT198,all,engine · front · inside PT198 - when it is opened (D-517),774,bench: open the unit
 PT232,PT232,,,catalogue,6142AB-1 BI-087-25,planned,PT230,all,climate · engine_bay · inside PT230 - when it is opened (D-517),775,bench: open the unit
