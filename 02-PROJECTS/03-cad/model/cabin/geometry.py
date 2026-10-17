@@ -1,0 +1,105 @@
+"""cabin/geometry.py - the cabin fittings' solids, built in the car's frame (FreeCAD only).
+
+build(P) -> {part id: [(node name, shape, colour)]}; P is cabin/params.py's. CAR_FRAME: every solid is
+drawn where it sits and fc_run moves it to its part's own frame. Rough shapes: boxes, profiles
+extruded across the car, a torus for the wheel's rim.
+"""
+import math
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import partlib as L  # noqa: E402
+
+CAR_FRAME = True
+
+
+def _seat(P, x):
+    hz, hy = P.v("h_point_z"), P.v("h_point_y")
+    w, cl, bh = P.v("cushion_w"), P.v("cushion_l"), P.v("back_h")
+    rake = math.radians(P.v("back_rake"))
+    back_y = hy - 110                                   # the backrest's front face behind the hip point
+    cushion = L.plate([(x - w / 2, back_y, hz - 40), (x - w / 2, back_y + cl, hz - 10), (x - w / 2, back_y + cl, hz - 130),
+                       (x - w / 2, back_y, hz - 150)], w, (1, 0, 0))
+    b0, b1 = (x, back_y - 60, hz - 60), (x, back_y - 60 - bh * math.sin(rake), hz - 60 + bh * math.cos(rake))
+    back = L.beam(b0, b1, w - 20, 110, up=(0, 1, 0), w1=w - 120, h1=90)
+    base = L.beam((x, back_y + 40, P.v("floor_z") + 40), (x, back_y + cl - 40, P.v("floor_z") + 40), w - 120, 80)
+    return cushion.fuse(back).fuse(base)
+
+
+def build(P):
+    out = {}
+    sx = P.v("seat_x")
+    out["PT891"] = [("part:PT891", _seat(P, -sx), "tyre")]
+    out["PT878"] = [("part:PT878", _seat(P, sx), "tyre")]
+
+    # the steering wheel: a torus rim tilted to the column, a hub, four spokes
+    ang = math.radians(P.v("column_angle"))
+    c = (-sx, P.v("wheel_y"), P.v("wheel_z"))
+    axis = (0.0, math.cos(ang), -math.sin(ang))          # the column's direction from the wheel: forward and down
+    import Part                                          # FreeCAD, inside the build only
+    rr, gr = P.v("wheel_d") / 2 - P.v("wheel_grip") / 2, P.v("wheel_grip") / 2
+    rim = Part.makeTorus(rr, gr, L.V(*c), L.V(*axis))
+    hub = L.rod(c, tuple(c[i] + axis[i] * 70 for i in range(3)), 45)
+    # spokes in the wheel's plane: two unit vectors square to the axis
+    u = (1.0, 0.0, 0.0)
+    v = (0.0, math.sin(ang), math.cos(ang))
+    wheel = rim.fuse(hub)
+    for k in range(4):
+        a = math.radians(45 + 90 * k)
+        e = tuple(c[i] + (u[i] * math.cos(a) + v[i] * math.sin(a)) * rr for i in range(3))
+        wheel = wheel.fuse(L.rod(c, e, 9))
+    out["PT469"] = [("part:PT469", wheel, "tyre")]
+
+    # the column: tube from behind the wheel's hub to the firewall, the shaft on to the gear box's input
+    col0 = tuple(c[i] + axis[i] * 70 for i in range(3))
+    fw = P.v("firewall_y")
+    t = (fw - col0[1]) / axis[1]
+    col1 = tuple(col0[i] + axis[i] * t for i in range(3))
+    column = L.rod(col0, col1, 32).fuse(L.beam(col0, tuple(col0[i] + axis[i] * 260 for i in range(3)), 120, 110))
+    box_in = (-370.0, -60.0, 400.0)                      # chassis params box_x, box_y + 90, box_z + 70: its input
+    column = column.fuse(L.rod(col1, box_in, 10)).fuse(L.ball(col1, 18))
+    out["PT988"] = [("part:PT988", column, "rail")]
+
+    # the pedals: hanging arms from a pivot under the dash
+    fz, py = P.v("floor_z"), P.v("pedal_y")
+    bp = (-sx + 60, py, fz + P.v("pedal_h"))
+    piv = (bp[0], fw - 140, P.v("dash_bottom_z") + 120)
+    brake = L.beam(piv, bp, 18, 12).fuse(L.beam((bp[0], bp[1] - 15, bp[2] + 30), (bp[0], bp[1] + 15, bp[2] - 40), 75, 12))
+    out["PT553"] = [("part:PT553", brake, "rail")]
+    ap = (-sx + 160, py - 20, fz + P.v("pedal_h") - P.v("accel_drop"))
+    apiv = (ap[0], fw - 120, P.v("dash_bottom_z") + 80)
+    accel = L.beam(apiv, ap, 12, 10).fuse(L.beam((ap[0], ap[1] - 10, ap[2] + 50), (ap[0], ap[1] + 10, ap[2] - 60), 50, 10))
+    out["PT164"] = [("part:PT164", accel, "rail")]
+
+    # the dash: its side profile (y, z) extruded across between the sills
+    wy, wz = P.v("ws_base_y"), P.v("ws_base_z")
+    fy, bz = P.v("dash_face_y"), P.v("dash_bottom_z")
+    prof = [(wy, wz - 20), (fy + 60, wz - 30), (fy, wz - 90), (fy - 20, bz + 120), (fy + 40, bz), (fw - 60, bz - 40), (fw - 60, wz - 120)]
+    half = P.v("sill_in") - 20
+    dash = L.plate([(-half, y, z) for y, z in prof], 2 * half, (1, 0, 0))
+    out["PT823"] = [("part:PT823", dash, "tyre")]
+    out["PT614"] = [("part:PT614", L.beam((-sx, fy + 70, wz - 70), (-sx, fy + 5, wz - 75), 300, 95), "nut")]
+
+    # the consoles and the selector
+    tz = fz + P.v("tunnel_h")
+    tw = P.v("tunnel_top") + 40
+    cl = P.v("console_len")
+    fcon = L.plate([(-tw / 2, fy + 30, bz + 40), (-tw / 2, fy + 30, tz), (-tw / 2, fy - cl, tz), (-tw / 2, fy - cl, tz + 40),
+                    (-tw / 2, fy - 20, bz + 120)], tw, (1, 0, 0))
+    out["PT853"] = [("part:PT853", fcon, "tyre")]
+    hy = P.v("h_point_y")
+    rl = P.v("rconsole_len")
+    out["PT861"] = [("part:PT861", L.beam((0, hy + 220, tz + 60), (0, hy + 220 - rl, tz + 60), tw, 140), "tyre")]
+    sel_y = fy - cl - 60
+    out["PT410"] = [("part:PT410", L.rod((0, sel_y, tz + 20), (0, sel_y - 20, tz + 200), 7).fuse(L.ball((0, sel_y - 20, tz + 200), 18)), "nut")]
+
+    # the heater unit behind the dash, and the boxes behind the seats
+    out["PT202"] = [("part:PT202", L.beam((0, fw - 40, bz + 90), (0, fw - 260, bz + 90), 360, 200), "rail")]
+    ky, rz = P.v("kick_y"), P.v("rear_floor_z")
+    boxes = None
+    for s in (-1, 1):
+        b = L.beam((s * 380, ky - 40, rz + 110), (s * 380, ky - 260, rz + 110), 300, 220)
+        boxes = b if boxes is None else boxes.fuse(b)
+    out["PT949"] = [("part:PT949", boxes, "tyre")]
+    return out

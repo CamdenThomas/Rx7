@@ -25,11 +25,11 @@ PT640,PT640,,,catalogue,6611A-1 BI-098-07,planned,PT638,all,"electrical · dash 
 PT641,PT641,,,found,fb-turn-signal-canceler-bridge-printables-themagicd,planned,PT638,all,"electrical · dash · 02-electrical S1 (2) measured in place, shrouds off - CK17/CK18",39,found model fits - check 3 sizes in place
 PT642,PT642,,,catalogue,6611A-1 BI-098-03,planned,PT638,all,"electrical · dash · 02-electrical S1 (2) measured in place, shrouds off - CK17/CK18",40,measure in place
 PT639,PT639,,,catalogue,6611A-1 BI-098-06,planned,PT638,all,"lighting · dash · 02-electrical S1 (2) measured in place, shrouds off - CK17/CK18",42,measure in place
-PT861,PT861,,,catalogue,5570A-2 BI-054-01 BI-054-02,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip,45,measure when off
+PT861,PT861,,02-APP/app/public/design/00-CAR/cabin/PT861.glb,guess,cabin/params.py,rough,PT704,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Rear console; STEP in model/out/cabin.step. ,45,measure when off
 PT862,PT862,,,catalogue,5570A-2 BI-054-15 BI-054-16,planned,PT861,all,body · cabin · 02-electrical S1 (3) strip,43,measure when off
 PT863,PT863,,,catalogue,5570A-2 BI-054-07 BI-054-08,planned,PT861,all,body · cabin · 02-electrical S1 (3) strip,44,measure when off
-PT878,PT878,,,guess,,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip,46,measure when off
-PT891,PT891,,,factory,SP-1311 SP-1312 SP-1313,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip,47,nothing - factory dimension page; check when off
+PT878,PT878,,02-APP/app/public/design/00-CAR/cabin/PT878.glb,guess,SP-1920; cabin/params.py,rough,PT704,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),"Front seat, right (passenger); STEP in model/out/cabin.step. ",46,measure when off
+PT891,PT891,,02-APP/app/public/design/00-CAR/cabin/PT891.glb,guess,SP-1920; cabin/params.py,rough,PT704,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),"Front seat, left (driver); STEP in model/out/cabin.step. cushion, back and slides as one",47,nothing - factory dimension page; check when off
 PT930,PT930,,,catalogue,6840A-1 BI-122-01 BI-122-03,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip,48,measure when off
 PT931,PT931,,,catalogue,6840A-1 BI-122-13 BI-122-14,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip,49,measure when off
 PT934,PT934,,,catalogue,6840A-2 BI-123-03 BI-123-04,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip,50,measure when off
@@ -42,10 +42,10 @@ PT830,PT830,,,catalogue,5560A-2 BI-052-09 BI-052-10,planned,PT822,all,body · da
 PT831,PT831,,,catalogue,5560A-2 BI-052-11 BI-052-12,planned,PT830,all,body · dash · 02-electrical S1 (3) strip,53,measure when off
 PT838,PT838,,,catalogue,5500A-1 BI-047-04,planned,PT837,all,body · dash · 02-electrical S1 (3) strip,54,measure when off
 PT839,PT839,,,catalogue,5500A-1 BI-047-19,planned,PT837,all,body · dash · 02-electrical S1 (3) strip,55,measure when off
-PT853,PT853,,,catalogue,5570A-1 BI-053-19 BI-053-20,planned,PT704,all,body · dash · 02-electrical S1 (3) strip,74,measure when off
+PT853,PT853,,02-APP/app/public/design/00-CAR/cabin/PT853.glb,guess,cabin/params.py,rough,PT704,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Front console; STEP in model/out/cabin.step. ,74,measure when off
 PT859,PT859,,,catalogue,5570A-1 BI-053-32 BI-053-33,planned,PT853,all,body · dash · 02-electrical S1 (3) strip,70,measure when off
 PT864,PT864,,,catalogue,6900A-2 BI-129-03,planned,PT859,all,body · dash · 02-electrical S1 (3) strip,57,measure when off
-PT823,PT823,,,catalogue,5560A-1 BI-051-08 BI-051-09,planned,PT822,all,body · dash · 02-electrical S1 (3) strip,58,measure when off
+PT823,PT823,,02-APP/app/public/design/00-CAR/cabin/PT823.glb,guess,cabin/params.py,rough,PT704,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),"Dashboard crash pad (the dash); STEP in model/out/cabin.step. the pad over its frame (PT822), one rough solid",58,measure when off
 PT824,PT824,,,catalogue,5560A-1 BI-051-22 BI-051-23,planned,PT822,all,body · dash · 02-electrical S1 (3) strip,59,measure when off
 PT826,PT826,,,catalogue,5560A-1 BI-051-37 BI-051-38,planned,PT822,all,body · dash · 02-electrical S1 (3) strip,60,measure when off
 PT827,PT827,,,catalogue,5560A-2 BI-052-03 BI-052-04,planned,PT822,all,body · dash · 02-electrical S1 (3) strip,61,measure when off
@@ -57,14 +57,14 @@ PT857,PT857,,,catalogue,5570A-1 BI-053-06 BI-053-07,planned,PT853,all,body · da
 PT858,PT858,,,catalogue,5570A-1 BI-053-12 BI-053-13,planned,PT853,all,body · dash · 02-electrical S1 (3) strip,69,measure when off
 PT860,PT860,,,catalogue,5570A-1 BI-053-34 BI-053-35,planned,PT853,all,body · dash · 02-electrical S1 (3) strip,71,measure when off
 PT711,PT711,,,catalogue,0900A-1 BI-025-20,planned,PT704,all,body · dash · 02-electrical S1 (3) strip,72,measure when off
-PT469,PT469,,,catalogue,3200A-1 EC-093-16 EC-093-17,planned,PT704,all,steering · dash · 02-electrical S1 (3) strip,78,measure when off
+PT469,PT469,,02-APP/app/public/design/00-CAR/cabin/PT469.glb,catalogue,SP-1919; cabin/params.py,rough,PT988,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),"Steering wheel, 4-spoke; STEP in model/out/cabin.step. ",78,measure when off
 PT471,PT471,,,catalogue,3200A-1 EC-093-13 EC-093-14,planned,PT469,all,steering · dash · 02-electrical S1 (3) strip,77,measure when off
 PT472,PT472,,,catalogue,3200A-1 EC-093-15,planned,PT471,all,steering · dash · 02-electrical S1 (3) strip,75,measure when off
 PT470,PT470,,,catalogue,3200A-1 EC-093-05 EC-093-06,planned,PT469,all,steering · dash · 02-electrical S1 (3) strip,76,measure when off
 PT832,PT832,,,catalogue,5560A-1 BI-051-21,planned,PT830,all,electrical · dash · 02-electrical S1 (3) strip,79,measure when off
 PT473,PT473,,,catalogue,3200A-1 EC-093-10,planned,PT469,all,electrical · dash · 02-electrical S1 (3) strip,80,measure when off
 PT474,PT474,,,catalogue,3200A-1 EC-093-02,planned,PT469,all,electrical · dash · 02-electrical S1 (3) strip,81,measure when off
-PT614,PT614,,,catalogue,5540A-1 BI-049-23 BI-049-24,planned,PT704,all,electrical · dash · 02-electrical S1 (3) strip,91,measure when off
+PT614,PT614,,02-APP/app/public/design/00-CAR/cabin/PT614.glb,guess,cabin/params.py,rough,PT823,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Instrument cluster; STEP in model/out/cabin.step. ,91,measure when off
 PT619,PT619,,,catalogue,5540A-1 BI-049-04 BI-049-05,planned,PT614,all,electrical · dash · 02-electrical S1 (3) strip,82,measure when off
 PT631,PT631,,,catalogue,6610A-1 BI-097-03 BI-097-05,planned,PT704,all,electrical · dash · 02-electrical S1 (3) strip,92,measure when off
 PT632,PT632,,,catalogue,6610A-1 BI-097-04,planned,PT631,all,electrical · dash · 02-electrical S1 (3) strip,83,measure when off
@@ -104,7 +104,7 @@ PT877,PT877,,,catalogue,5580A-1 BI-055-16 BI-055-17,planned,PT822,all,climate ·
 PT867,PT867,,,catalogue,5580A-1 BI-055-07,planned,PT704,all,climate · dash · 02-electrical S1 (3) strip,118,measure when off
 PT662,PT662,,,factory,SP-498,planned,PT704,all,electrical · no zone · 02-electrical S1 (3) strip,121,nothing - factory dimension page; check when off
 PT663,PT663,,,catalogue,6680A-2 BI-105-29,planned,PT662,all,electrical · no zone · 02-electrical S1 (3) strip,120,measure when off
-PT949,PT949,,,found,sa-fb-storage-bins-printables-grantd,planned,PT704,all,body · cargo · 02-electrical S1 (3) strip,132,found model fits - check 3 sizes when off
+PT949,PT949,,02-APP/app/public/design/00-CAR/cabin/PT949.glb,guess,cabin/params.py,rough,PT704,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Storage boxes (behind the seats); STEP in model/out/cabin.step. ,132,found model fits - check 3 sizes when off
 PT950,PT950,,,catalogue,6860A-1 BI-125-04,planned,PT949,all,body · cargo · 02-electrical S1 (3) strip,122,measure when off
 PT951,PT951,,,catalogue,6900A-1 BI-128-06 BI-128-07,planned,PT949,all,body · cargo · 02-electrical S1 (3) strip,123,measure when off
 PT936,PT936,,,catalogue,6840A-2 BI-123-13 BI-123-14,planned,PT704,all,body · cargo · 02-electrical S1 (3) strip,124,measure when off
@@ -155,7 +155,7 @@ PT229,PT229,,,factory,SP-730,planned,PT001,all,"climate · engine_bay · 01-engi
 PT041,PT041,,,factory,SP-999 SP-1000 SP-1001,planned,PT704,all,"climate · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",169,nothing - factory dimension page; check when off
 PT230,PT230,,,found,grabcad-sanden-refrigerant-compressor; SP-1002 SP-1010 SP-1011,planned,PT704,all,"climate · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",170,found model fits - check 3 sizes when off
 PT244,PT244,,,factory,SP-1037,planned,PT704,all,"climate · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",171,nothing - factory dimension page; check when off
-PT202,PT202,,,catalogue,6100A-1 BI-075-07 BI-075-05,planned,PT704,all,climate · dash · stays on - measured in place,414,measure in place
+PT202,PT202,,02-APP/app/public/design/00-CAR/cabin/PT202.glb,guess,cabin/params.py,rough,PT823,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Heater unit; STEP in model/out/cabin.step. ,414,measure in place
 PT210,PT210,,,catalogue,6100A-1 BI-075-15,planned,PT202,all,"climate · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",172,measure when off
 PT211,PT211,,,catalogue,6100A-1 BI-075-17,planned,PT202,all,"climate · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",173,measure when off
 PT212,PT212,,,catalogue,6100A-1 BI-075-18,planned,PT202,all,"climate · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",174,measure when off
@@ -221,7 +221,7 @@ PT537,PT537,,,catalogue,4000A-1 EC-103-06 EC-103-26,planned,PT704,all,"engine ·
 PT539,PT539,,,catalogue,4000A-1 EC-103-01 EC-103-03,planned,PT704,all,"engine · underbody · 01-engine CP01 the 12A, automatic, Weber, exhaust out",230,measure when off
 PT540,PT540,,,factory,SP-946,planned,PT704,all,"engine · underbody · 01-engine CP01 the 12A, automatic, Weber, exhaust out",231,nothing - factory dimension page; check when off
 PT543,PT543,,,catalogue,4000A-1 EC-103-07 EC-103-21,planned,PT704,all,"engine · underbody · 01-engine CP01 the 12A, automatic, Weber, exhaust out",232,measure when off
-PT410,PT410,,,catalogue,4600A-1 EC-115-01 EC-115-02,planned,PT704,all,transmission · dash · 01-engine CP03 shifter opening,237,measure when off
+PT410,PT410,,02-APP/app/public/design/00-CAR/cabin/PT410.glb,guess,cabin/params.py,rough,PT861,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Shift lever (automatic selector); STEP in model/out/cabin.step. the 3N71B's selector; the BP swap's gear lever is 01-engine J4,237,measure when off
 PT417,PT417,,,catalogue,4600A-1 EC-115-20 EC-115-18,planned,PT410,all,transmission · dash · 01-engine CP03 shifter opening,236,measure when off
 PT416,PT416,,,catalogue,4600A-1 EC-115-17,planned,PT417,all,transmission · dash · 01-engine CP03 shifter opening,233,measure when off
 PT412,PT412,,,catalogue,4600A-1 EC-115-06 EC-115-07,planned,PT410,all,transmission · dash · 01-engine CP03 shifter opening,234,measure when off
@@ -229,12 +229,12 @@ PT415,PT415,,,catalogue,4600A-1 EC-115-16,planned,PT410,all,transmission · dash
 PT418,PT418,,,catalogue,4600A-1 EC-115-21,planned,PT417,all,transmission · underbody · 01-engine CP03 shifter opening,240,measure when off
 PT419,PT419,,,catalogue,4600A-1 EC-115-22,planned,PT418,all,transmission · underbody · 01-engine CP03 shifter opening,238,measure when off
 PT421,PT421,,,catalogue,4600A-1 EC-115-24 EC-115-25,planned,PT418,all,transmission · underbody · 01-engine CP03 shifter opening,239,measure when off
-PT553,PT553,,,factory,SP-1361 SP-1362 SP-1364,planned,PT704,all,brakes · cabin · 01-engine CP05 manual pedal box,245,nothing - factory dimension page; check when off
+PT553,PT553,,02-APP/app/public/design/00-CAR/cabin/PT553.glb,factory,SP-1361; cabin/params.py,rough,PT704,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Brake pedal; STEP in model/out/cabin.step. ,245,nothing - factory dimension page; check when off
 PT557,PT557,,,factory,SP-596,planned,PT553,all,lighting · cabin · 01-engine CP05 manual pedal box,241,nothing - factory dimension page; check when off
 PT554,PT554,,,catalogue,4300A-1 EC-108-09,planned,PT553,all,brakes · cabin · 01-engine CP05 manual pedal box,242,measure when off
 PT555,PT555,,,catalogue,4300A-1 EC-108-11,planned,PT553,all,brakes · cabin · 01-engine CP05 manual pedal box,243,measure when off
 PT556,PT556,,,catalogue,4300A-1 EC-108-13,planned,PT553,all,brakes · cabin · 01-engine CP05 manual pedal box,244,measure when off
-PT164,PT164,,,factory,SP-1074,planned,PT704,all,fuel · cabin · 01-engine CP09 pedal at the dash,249,nothing - factory dimension page; check when off
+PT164,PT164,,02-APP/app/public/design/00-CAR/cabin/PT164.glb,factory,SP-1074; cabin/params.py,rough,PT704,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Accelerator pedal and arm; STEP in model/out/cabin.step. ,249,nothing - factory dimension page; check when off
 PT166,PT166,,,factory,SP-1076,planned,PT164,all,fuel · engine_bay · 01-engine CP09 pedal at the dash,246,nothing - factory dimension page; check when off
 PT643,PT643,,,factory,SP-1221,planned,PT704,all,transmission · cabin · 01-engine CP09 pedal at the dash,247,nothing - factory dimension page; check when off
 PT165,PT165,,,catalogue,4160A-1 EC-106-09,planned,PT164,all,fuel · cabin · 01-engine CP09 pedal at the dash,248,measure when off
@@ -901,3 +901,4 @@ PT508-R,PT508,R,02-APP/app/public/design/00-CAR/chassis/PT508-R.glb,guess,chassi
 PT505-R,PT505,R,02-APP/app/public/design/00-CAR/chassis/PT505-R.glb,factory,"SP-1460, SP-1704; chassis/params.py",rough,PT056-R,"every dimension: the hard points are factory or FSM readings, the shapes guesses (R11)","Front coil spring, right; STEP in model/out/chassis.step. ",312,nothing - factory dimension page; check when off
 PT512-R,PT512,R,02-APP/app/public/design/00-CAR/chassis/PT512-R.glb,guess,chassis/params.py,rough,PT056-R,"every dimension: the hard points are factory or FSM readings, the shapes guesses (R11)","Steering knuckle arm, right; STEP in model/out/chassis.step. ",561,measure in place
 PT518-R,PT518,R,02-APP/app/public/design/00-CAR/chassis/PT518-R.glb,guess,SP-1506; chassis/params.py,rough,PT514-R,"every dimension: the hard points are factory or FSM readings, the shapes guesses (R11)","Tension rod, right; STEP in model/out/chassis.step. ",552,nothing - factory dimension page; check in place
+PT988,PT988,,02-APP/app/public/design/00-CAR/cabin/PT988.glb,guess,cabin/params.py,rough,PT704,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),"Steering column and shaft; STEP in model/out/cabin.step. the column tube to the firewall, the shaft on to the gear box (PT053, chassis) through its joint",,

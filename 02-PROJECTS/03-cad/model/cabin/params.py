@@ -1,0 +1,120 @@
+"""cabin/params.py - the FB's cabin fittings: seats, steering wheel and column, pedals, dash, consoles (03-cad B01).
+
+Pure python: read by the build (FreeCAD) and by export_scene. The body's figures come from
+unibody/params.py (one home); the cabin's own are guesses fitted between them and the few published
+ones, and say so. NOTHING here is measured on the car (R11): every part is confirm. geometry.py builds
+every solid in the car's frame (CAR_FRAME).
+
+Record: 00-CAR specs SP-1919 (steering wheel 381 x 89 grip, S-629), SP-1920 (front interior: head-
+room 940, hip room 1245, shoulder room 1295, legroom 1041, S-630), SP-1361 (brake pedal 190 above the
+floor), SP-1074 (the accelerator 42 below the brake pedal); parts PT891 / PT878 (front seats),
+PT469 (steering wheel), PT988 (steering column), PT553 (brake pedal), PT164 (accelerator pedal),
+PT823 (dash crash pad), PT614 (instrument cluster), PT853 (front console), PT861 (rear console),
+PT410 (selector lever), PT202 (heater unit), PT949 (storage boxes).
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from partlib import Dim, Params, part  # noqa: E402
+from unibody.params import params as body_params  # noqa: E402
+
+
+def params(dt):
+    P = Params()
+    B = body_params(dt)
+
+    def d(key, value, how, source, note, parts, label):
+        P[key] = Dim(round(value, 2), how, source, note, parts, label)
+
+    def body(key, bkey, parts, label, delta=0.0, note=""):
+        b = B[bkey]
+        P[key] = Dim(round(b.value + delta, 2), b.how if not delta else "derived", "unibody %s (%s)" % (bkey, b.source),
+                     note or b.note, parts, label)
+
+    body("floor_z", "z_datum", ["PT891", "PT878", "PT553"], "front floor top", B.v("floor_rel") + 1.0,
+         "the datum line plus the floor's height above it and the sheet")
+    body("ws_base_y", "ws_base_y", ["PT823"], "windshield base, lengthwise")
+    body("ws_base_z", "ws_base_z", ["PT823"], "windshield base height")
+    body("firewall_y", "firewall_y", ["PT823", "PT202", "PT553"], "firewall, lengthwise")
+    body("kick_y", "kick_y", ["PT949", "PT861"], "floor kick-up, lengthwise")
+    body("rear_floor_z", "rear_floor_z", ["PT949"], "rear (cargo) floor height")
+    body("sill_in", "sill_in", ["PT823", "PT891"], "sill inner face, across")
+    body("tunnel_top", "tunnel_top", ["PT853", "PT861"], "tunnel width at the top")
+    body("tunnel_h", "tunnel_h", ["PT853", "PT861"], "tunnel height")
+    d("seat_x", 345.0, "derived", "SP-1920 (hip room 1245, shoulder room 1295)", "each seat's centreline; the console between",
+      ["PT891", "PT878", "PT469", "PT988", "PT553"], "seat centreline, across")
+    d("h_point_z", 390.0, "derived", "SP-1920 (headroom 940) against the roof liner (DT06 less 30)",
+      "the hip point: the liner at about 1230 less 940 plus SAE's 102", ["PT891", "PT878"], "hip point height")
+    d("h_point_y", -1640.0, "guess", "unibody door opening (-728 to -1927)", "two thirds back in the door opening",
+      ["PT891", "PT878"], "hip point, lengthwise")
+    d("cushion_w", 500.0, "guess", "SP-1920 (hip room 1245 for two)", "", ["PT891", "PT878"], "seat cushion width")
+    d("cushion_l", 500.0, "guess", "", "front edge to the backrest", ["PT891", "PT878"], "seat cushion length")
+    d("back_h", 640.0, "guess", "", "the backrest with its head restraint", ["PT891", "PT878"], "seat back height")
+    d("back_rake", 22.0, "guess", "", "degrees back from vertical", ["PT891", "PT878"], "seat back rake (deg)")
+    d("legroom", 1041.0, "catalogue", "SP-1920 (S-630)", "hip point to the accelerator heel point, plus 254 (SAE L34)", ["PT164", "PT553"], "legroom")
+    d("wheel_d", 381.0, "catalogue", "SP-1919 (S-629)", "", ["PT469"], "steering wheel diameter")
+    d("wheel_grip", 28.0, "derived", "SP-1919 (89 round = 28 across)", "", ["PT469"], "steering wheel grip diameter")
+    d("wheel_y", -1150.0, "guess", "", "the wheel's centre", ["PT469", "PT988"], "steering wheel centre, lengthwise")
+    d("wheel_z", 770.0, "guess", "", "", ["PT469", "PT988"], "steering wheel centre height")
+    d("column_angle", 23.0, "guess", "", "the column above horizontal", ["PT469", "PT988"], "steering column angle (deg)")
+    d("pedal_h", 190.0, "factory", "SP-1361 (190 +5/-0)", "the brake pad above the floor", ["PT553"], "brake pedal height")
+    d("accel_drop", 42.0, "factory", "SP-1074 (42 +/-5)", "the accelerator pad below the brake pad", ["PT164"], "accelerator below the brake pedal")
+    d("pedal_y", -900.0, "guess", "", "the pads, lengthwise", ["PT553", "PT164"], "pedal pads, lengthwise")
+    d("dash_face_y", -1010.0, "guess", "", "the dash's face towards the seats", ["PT823", "PT614"], "dash face, lengthwise")
+    d("dash_bottom_z", 560.0, "guess", "", "the dash's lower edge", ["PT823"], "dash lower edge height")
+    d("console_len", 260.0, "guess", "", "the front console down the tunnel from the dash", ["PT853"], "front console length")
+    d("rconsole_len", 480.0, "guess", "", "between the seats", ["PT861"], "rear console length")
+    return P
+
+
+def parts(P):
+    conf = "every dimension: the cabin is guessed between the body's figures and a few published ones (R11)"
+    out = []
+
+    def add(pid, record, name, origin, dims, system, made="guess", src="cabin/params.py", mate=None,
+            colour="tyre", zone="cabin", side=None, note=""):
+        out.append(part(pid, record, name=name, kind="part", origin=origin, made_from=made, source=src,
+                        place_from="the car's frame (cabin/params.py)", dims=dims, mate=mate, colour=colour,
+                        zone=zone, side=side, system=system,
+                        origin_note="the part's reference point in the car's frame; its glb is built there",
+                        confirm_text=conf, note=note))
+
+    def m(to, apart, kind="bolted", fasteners=()):
+        return {"to": to, "kind": kind, "fasteners": list(fasteners), "apart": tuple(apart), "offset": ""}
+
+    hz, hy, sx = P.v("h_point_z"), P.v("h_point_y"), P.v("seat_x")
+    seat_dims = ["seat_x", "h_point_z", "h_point_y", "cushion_w", "cushion_l", "back_h", "back_rake", "floor_z"]
+    add("PT891", "PT891", "Front seat, left (driver)", (-sx, hy, hz), seat_dims, "body", src="SP-1920; cabin/params.py",
+        mate=m("PT704", (-150, 0, 450)), note="cushion, back and slides as one")
+    add("PT878", "PT878", "Front seat, right (passenger)", (sx, hy, hz), seat_dims, "body", src="SP-1920; cabin/params.py",
+        mate=m("PT704", (150, 0, 450)))
+    add("PT469", "PT469", "Steering wheel, 4-spoke", (-sx, P.v("wheel_y"), P.v("wheel_z")),
+        ["wheel_d", "wheel_grip", "wheel_y", "wheel_z", "column_angle", "seat_x"], "steering", made="catalogue",
+        src="SP-1919; cabin/params.py", mate=m("PT988", (0, -120, 40), kind="pressed"))
+    add("PT988", "PT988", "Steering column and shaft", (-sx, P.v("wheel_y"), P.v("wheel_z")),
+        ["wheel_y", "wheel_z", "column_angle", "seat_x"], "steering", mate=m("PT704", (0, -200, 150)), colour="rail",
+        zone="dash", note="the column tube to the firewall, the shaft on to the gear box (PT053, chassis) through its joint")
+    add("PT553", "PT553", "Brake pedal", (-sx + 60, P.v("pedal_y"), P.v("floor_z") + P.v("pedal_h")),
+        ["pedal_h", "pedal_y", "floor_z"], "brakes", made="factory", src="SP-1361; cabin/params.py",
+        mate=m("PT704", (0, -100, 100), kind="pivot"), colour="rail", zone="dash")
+    add("PT164", "PT164", "Accelerator pedal and arm", (-sx + 160, P.v("pedal_y") - 20, P.v("floor_z") + P.v("pedal_h") - P.v("accel_drop")),
+        ["accel_drop", "pedal_h", "pedal_y", "legroom"], "fuel", made="factory", src="SP-1074; cabin/params.py",
+        mate=m("PT704", (0, -100, 100), kind="pivot"), colour="rail", zone="dash")
+    add("PT823", "PT823", "Dashboard crash pad (the dash)", (0.0, P.v("dash_face_y"), P.v("ws_base_z") - 30),
+        ["ws_base_y", "ws_base_z", "dash_face_y", "dash_bottom_z", "sill_in", "firewall_y"], "body",
+        mate=m("PT704", (0, -300, 100)), zone="dash", note="the pad over its frame (PT822), one rough solid")
+    add("PT614", "PT614", "Instrument cluster", (-sx, P.v("dash_face_y") + 40, P.v("ws_base_z") - 60),
+        ["dash_face_y", "seat_x"], "electrical", mate=m("PT823", (0, -120, 0)), colour="nut", zone="dash")
+    add("PT853", "PT853", "Front console", (0.0, P.v("dash_face_y"), P.v("dash_bottom_z")),
+        ["console_len", "tunnel_top", "tunnel_h", "dash_face_y"], "body", mate=m("PT704", (0, -200, 200)), zone="dash")
+    add("PT861", "PT861", "Rear console", (0.0, hy + 100, P.v("floor_z") + P.v("tunnel_h")),
+        ["rconsole_len", "tunnel_top", "tunnel_h", "h_point_y"], "body", mate=m("PT704", (0, 0, 300)))
+    add("PT410", "PT410", "Shift lever (automatic selector)", (0.0, P.v("dash_face_y") - P.v("console_len") - 60, P.v("floor_z") + P.v("tunnel_h")),
+        ["console_len", "tunnel_h"], "transmission", mate=m("PT861", (0, 0, 200), kind="bolted"), colour="nut",
+        note="the 3N71B's selector; the BP swap's gear lever is 01-engine J4")
+    add("PT202", "PT202", "Heater unit", (0.0, P.v("firewall_y") - 150, P.v("dash_bottom_z") + 90),
+        ["firewall_y", "dash_bottom_z"], "climate", mate=m("PT823", (0, -100, -150)), colour="rail", zone="dash")
+    add("PT949", "PT949", "Storage boxes (behind the seats)", (0.0, P.v("kick_y") - 150, P.v("rear_floor_z")),
+        ["kick_y", "rear_floor_z"], "body", mate=m("PT704", (0, 0, 300)), zone="cargo")
+    return out

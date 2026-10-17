@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T17:26:48",
+ "built": "2026-10-17T17:30:52",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -5047,6 +5047,1090 @@
      "value_mm": 340.0,
      "how": "catalogue",
      "source": "SP-1486"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT891",
+   "name": "Front seat, left (driver)",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "cabin/PT891.glb",
+   "bytes": 2608,
+   "parent": null,
+   "place": {
+    "x": -345.0,
+    "y": -1640.0,
+    "z": 390.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -345.0,
+    "y": -1640.0,
+    "z": 390.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 500.0,
+    "y": 841.5,
+    "z": 729.3
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -150,
+     "y": 0,
+     "z": 450
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (SP-1920; cabin/params.py)",
+   "record": "PT891",
+   "record_name": "Front seat, left (driver)",
+   "side": null,
+   "nodes": [
+    "part:PT891"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "seat centreline, across",
+     "value_mm": 345.0,
+     "how": "derived",
+     "source": "SP-1920 (hip room 1245, shoulder room 1295)"
+    },
+    {
+     "dim": "hip point height",
+     "value_mm": 390.0,
+     "how": "derived",
+     "source": "SP-1920 (headroom 940) against the roof liner (DT06 less 30)"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "unibody door opening (-728 to -1927)"
+    },
+    {
+     "dim": "seat cushion width",
+     "value_mm": 500.0,
+     "how": "guess",
+     "source": "SP-1920 (hip room 1245 for two)"
+    },
+    {
+     "dim": "seat cushion length",
+     "value_mm": 500.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "seat back height",
+     "value_mm": 640.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "seat back rake (deg)",
+     "value_mm": 22.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front floor top",
+     "value_mm": 211.0,
+     "how": "derived",
+     "source": "unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09)"
+    }
+   ],
+   "note": "cushion, back and slides as one"
+  },
+  {
+   "id": "PT878",
+   "name": "Front seat, right (passenger)",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "cabin/PT878.glb",
+   "bytes": 2608,
+   "parent": null,
+   "place": {
+    "x": 345.0,
+    "y": -1640.0,
+    "z": 390.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 345.0,
+    "y": -1640.0,
+    "z": 390.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 500.0,
+    "y": 841.5,
+    "z": 729.3
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 150,
+     "y": 0,
+     "z": 450
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (SP-1920; cabin/params.py)",
+   "record": "PT878",
+   "record_name": "Front seat, right (passenger)",
+   "side": null,
+   "nodes": [
+    "part:PT878"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "seat centreline, across",
+     "value_mm": 345.0,
+     "how": "derived",
+     "source": "SP-1920 (hip room 1245, shoulder room 1295)"
+    },
+    {
+     "dim": "hip point height",
+     "value_mm": 390.0,
+     "how": "derived",
+     "source": "SP-1920 (headroom 940) against the roof liner (DT06 less 30)"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "unibody door opening (-728 to -1927)"
+    },
+    {
+     "dim": "seat cushion width",
+     "value_mm": 500.0,
+     "how": "guess",
+     "source": "SP-1920 (hip room 1245 for two)"
+    },
+    {
+     "dim": "seat cushion length",
+     "value_mm": 500.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "seat back height",
+     "value_mm": 640.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "seat back rake (deg)",
+     "value_mm": 22.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front floor top",
+     "value_mm": 211.0,
+     "how": "derived",
+     "source": "unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT469",
+   "name": "Steering wheel, 4-spoke",
+   "kind": "part",
+   "system": "steering",
+   "zone": "cabin",
+   "glb": "cabin/PT469.glb",
+   "bytes": 68984,
+   "parent": null,
+   "place": {
+    "x": -345.0,
+    "y": -1150.0,
+    "z": 770.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -345.0,
+    "y": -1150.0,
+    "z": 770.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 381.0,
+    "y": 165.9,
+    "z": 352.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "catalogue",
+   "state": "rough",
+   "mate": {
+    "to": "PT988",
+    "kind": "pressed",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -120,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (SP-1919; cabin/params.py)",
+   "record": "PT469",
+   "record_name": "Steering wheel, 4-spoke",
+   "side": null,
+   "nodes": [
+    "part:PT469"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "steering wheel diameter",
+     "value_mm": 381.0,
+     "how": "catalogue",
+     "source": "SP-1919 (S-629)"
+    },
+    {
+     "dim": "steering wheel grip diameter",
+     "value_mm": 28.0,
+     "how": "derived",
+     "source": "SP-1919 (89 round = 28 across)"
+    },
+    {
+     "dim": "steering wheel centre, lengthwise",
+     "value_mm": -1150.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "steering wheel centre height",
+     "value_mm": 770.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "steering column angle (deg)",
+     "value_mm": 23.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "seat centreline, across",
+     "value_mm": 345.0,
+     "how": "derived",
+     "source": "SP-1920 (hip room 1245, shoulder room 1295)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT988",
+   "name": "Steering column and shaft",
+   "kind": "part",
+   "system": "steering",
+   "zone": "dash",
+   "glb": "cabin/PT988.glb",
+   "bytes": 15324,
+   "parent": null,
+   "place": {
+    "x": -345.0,
+    "y": -1150.0,
+    "z": 770.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -345.0,
+    "y": -1150.0,
+    "z": 770.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 120.0,
+    "y": 1049.6,
+    "z": 402.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -200,
+     "z": 150
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT988",
+   "record_name": "Steering column and shaft (column tube, upper and intermediate shafts, joints)",
+   "side": null,
+   "nodes": [
+    "part:PT988"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "steering wheel centre, lengthwise",
+     "value_mm": -1150.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "steering wheel centre height",
+     "value_mm": 770.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "steering column angle (deg)",
+     "value_mm": 23.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "seat centreline, across",
+     "value_mm": 345.0,
+     "how": "derived",
+     "source": "SP-1920 (hip room 1245, shoulder room 1295)"
+    }
+   ],
+   "note": "the column tube to the firewall, the shaft on to the gear box (PT053, chassis) through its joint"
+  },
+  {
+   "id": "PT553",
+   "name": "Brake pedal",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "dash",
+   "glb": "cabin/PT553.glb",
+   "bytes": 2296,
+   "parent": null,
+   "place": {
+    "x": -285.0,
+    "y": -900.0,
+    "z": 401.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -285.0,
+    "y": -900.0,
+    "z": 401.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 75.0,
+    "y": 146.0,
+    "z": 323.7
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": 100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (SP-1361; cabin/params.py)",
+   "record": "PT553",
+   "record_name": "Brake pedal",
+   "side": null,
+   "nodes": [
+    "part:PT553"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "brake pedal height",
+     "value_mm": 190.0,
+     "how": "factory",
+     "source": "SP-1361 (190 +5/-0)"
+    },
+    {
+     "dim": "pedal pads, lengthwise",
+     "value_mm": -900.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front floor top",
+     "value_mm": 211.0,
+     "how": "derived",
+     "source": "unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT164",
+   "name": "Accelerator pedal and arm",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "dash",
+   "glb": "cabin/PT164.glb",
+   "bytes": 2652,
+   "parent": null,
+   "place": {
+    "x": -185.0,
+    "y": -920.0,
+    "z": 359.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -185.0,
+    "y": -920.0,
+    "z": 359.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 12.0,
+    "y": 198.9,
+    "z": 347.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": 100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (SP-1074; cabin/params.py)",
+   "record": "PT164",
+   "record_name": "Accelerator pedal and arm",
+   "side": null,
+   "nodes": [
+    "part:PT164"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "accelerator below the brake pedal",
+     "value_mm": 42.0,
+     "how": "factory",
+     "source": "SP-1074 (42 +/-5)"
+    },
+    {
+     "dim": "brake pedal height",
+     "value_mm": 190.0,
+     "how": "factory",
+     "source": "SP-1361 (190 +5/-0)"
+    },
+    {
+     "dim": "pedal pads, lengthwise",
+     "value_mm": -900.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "legroom",
+     "value_mm": 1041.0,
+     "how": "catalogue",
+     "source": "SP-1920 (S-630)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT823",
+   "name": "Dashboard crash pad (the dash)",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "cabin/PT823.glb",
+   "bytes": 2004,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -1010.0,
+    "z": 870.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -1010.0,
+    "z": 870.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1340.0,
+    "y": 330.0,
+    "z": 360.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -300,
+     "z": 100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT823",
+   "record_name": "Dashboard crash pad (padded dash top)",
+   "side": null,
+   "nodes": [
+    "part:PT823"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "the pad over its frame (PT822), one rough solid"
+  },
+  {
+   "id": "PT614",
+   "name": "Instrument cluster",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "cabin/PT614.glb",
+   "bytes": 1688,
+   "parent": null,
+   "place": {
+    "x": -345.0,
+    "y": -970.0,
+    "z": 840.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -345.0,
+    "y": -970.0,
+    "z": 840.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 300.0,
+    "y": 72.3,
+    "z": 99.7
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -120,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT614",
+   "record_name": "Instrument cluster",
+   "side": null,
+   "nodes": [
+    "part:PT614"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "seat centreline, across",
+     "value_mm": 345.0,
+     "how": "derived",
+     "source": "SP-1920 (hip room 1245, shoulder room 1295)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT853",
+   "name": "Front console",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "cabin/PT853.glb",
+   "bytes": 1764,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -1010.0,
+    "z": 560.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -1010.0,
+    "z": 560.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 280.0,
+    "y": 290.0,
+    "z": 219.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -200,
+     "z": 200
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT853",
+   "record_name": "Front console",
+   "side": null,
+   "nodes": [
+    "part:PT853"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "front console length",
+     "value_mm": 260.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel width at the top",
+     "value_mm": 240.0,
+     "how": "guess",
+     "source": "unibody tunnel_top ()"
+    },
+    {
+     "dim": "tunnel height",
+     "value_mm": 250.0,
+     "how": "guess",
+     "source": "unibody tunnel_h ()"
+    },
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT861",
+   "name": "Rear console",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "cabin/PT861.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -1540.0,
+    "z": 461.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -1540.0,
+    "z": 461.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 280.0,
+    "y": 480.0,
+    "z": 140.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 300
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT861",
+   "record_name": "Rear console (large type)",
+   "side": null,
+   "nodes": [
+    "part:PT861"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "rear console length",
+     "value_mm": 480.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel width at the top",
+     "value_mm": 240.0,
+     "how": "guess",
+     "source": "unibody tunnel_top ()"
+    },
+    {
+     "dim": "tunnel height",
+     "value_mm": 250.0,
+     "how": "guess",
+     "source": "unibody tunnel_h ()"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "unibody door opening (-728 to -1927)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT410",
+   "name": "Shift lever (automatic selector)",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "cabin",
+   "glb": "cabin/PT410.glb",
+   "bytes": 12760,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -1330.0,
+    "z": 461.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -1330.0,
+    "z": 461.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.8,
+    "y": 44.9,
+    "z": 198.8
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT861",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 200
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT410",
+   "record_name": "Shift lever (automatic selector)",
+   "side": null,
+   "nodes": [
+    "part:PT410"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "front console length",
+     "value_mm": 260.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel height",
+     "value_mm": 250.0,
+     "how": "guess",
+     "source": "unibody tunnel_h ()"
+    }
+   ],
+   "note": "the 3N71B's selector; the BP swap's gear lever is 01-engine J4"
+  },
+  {
+   "id": "PT202",
+   "name": "Heater unit",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT202.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -790.0,
+    "z": 650.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -790.0,
+    "z": 650.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 360.0,
+    "y": 220.0,
+    "z": 200.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": -150
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT202",
+   "record_name": "Heater unit",
+   "side": null,
+   "nodes": [
+    "part:PT202"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT949",
+   "name": "Storage boxes (behind the seats)",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "cabin/PT949.glb",
+   "bytes": 2100,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2100.0,
+    "z": 520.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -2100.0,
+    "z": 520.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1060.0,
+    "y": 220.0,
+    "z": 220.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 300
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT949",
+   "record_name": "Storage boxes (behind the seats)",
+   "side": null,
+   "nodes": [
+    "part:PT949"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "floor kick-up, lengthwise",
+     "value_mm": -1950.0,
+     "how": "guess",
+     "source": "unibody kick_y ()"
+    },
+    {
+     "dim": "rear (cargo) floor height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
     }
    ],
    "note": ""
