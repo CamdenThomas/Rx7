@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T17:53:36",
+ "built": "2026-10-17T17:55:21",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -13362,6 +13362,2752 @@
      "value_mm": 600.0,
      "how": "found",
      "source": "unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT745-L",
+   "name": "Hood hinge, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "engine_bay",
+   "glb": "hardware/PT745-L.glb",
+   "bytes": 1700,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 111.5,
+    "z": 68.3
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 120
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT745",
+   "record_name": "Hood hinges",
+   "side": "L",
+   "nodes": [
+    "part:PT745-L"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "hood line at the front axle",
+     "value_mm": 816.0,
+     "how": "found",
+     "source": "unibody hood_z0 (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT758-L",
+   "name": "Front splash shield, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "engine_bay",
+   "glb": "hardware/PT758-L.glb",
+   "bytes": 1652,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 3.0,
+    "y": 840.0,
+    "z": 260.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -150,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT758",
+   "record_name": "Front splash shields, R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT758-L"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "front overhang",
+     "value_mm": 928.4,
+     "how": "found",
+     "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT788-L",
+   "name": "Front towing hook, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "front",
+   "glb": "hardware/PT788-L.glb",
+   "bytes": 9696,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 16.0,
+    "y": 110.1,
+    "z": 54.7
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 100,
+     "z": -50
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT788",
+   "record_name": "Front towing hooks, R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT788-L"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "front overhang",
+     "value_mm": 928.4,
+     "how": "found",
+     "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT734-L",
+   "name": "Side protector mouldings, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "hardware/PT734-L.glb",
+   "bytes": 1700,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 12.0,
+    "y": 4000.5,
+    "z": 28.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -80,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT734",
+   "record_name": "Side protector mouldings, A to E, R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT734-L"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "overall half-width",
+     "value_mm": 834.4,
+     "how": "factory",
+     "source": "unibody half_w (DT05 (SP-134, S-004 p.15))"
+    },
+    {
+     "dim": "front overhang",
+     "value_mm": 928.4,
+     "how": "found",
+     "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "rear overhang",
+     "value_mm": 972.1,
+     "how": "found",
+     "source": "unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT733-L",
+   "name": "Drip moulding, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "hardware/PT733-L.glb",
+   "bytes": 1652,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 12.0,
+    "y": 1030.0,
+    "z": 10.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -60,
+     "y": 0,
+     "z": 60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT733",
+   "record_name": "Drip mouldings, R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT733-L"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "roof front edge",
+     "value_mm": -1200.0,
+     "how": "found",
+     "source": "unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "roof rear edge",
+     "value_mm": -2230.0,
+     "how": "found",
+     "source": "unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "roof half-width",
+     "value_mm": 560.0,
+     "how": "found",
+     "source": "unibody roof_half (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT731-L",
+   "name": "Windshield moulding, side, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "hardware/PT731-L.glb",
+   "bytes": 1720,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 104.6,
+    "y": 486.9,
+    "z": 249.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -60,
+     "y": 0,
+     "z": 60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT731",
+   "record_name": "Windshield moulding, side, R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT731-L"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "A-pillar top, lengthwise",
+     "value_mm": -1180.0,
+     "how": "found",
+     "source": "unibody ws_corner_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "A-pillar top height",
+     "value_mm": 1130.0,
+     "how": "found",
+     "source": "unibody ws_corner_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT459-L",
+   "name": "Rear bump stopper, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "underbody",
+   "glb": "hardware/PT459-L.glb",
+   "bytes": 4352,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 56.0,
+    "y": 56.0,
+    "z": 70.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT459",
+   "record_name": "Rear bump stoppers",
+   "side": "L",
+   "nodes": [
+    "part:PT459-L"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "rear spring, across",
+     "value_mm": 480.0,
+     "how": "guess",
+     "source": "chassis rspring_x ()"
+    },
+    {
+     "dim": "rear spring upper seat height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "chassis rspring_top_z (unibody rear_floor_z ())"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT510-L",
+   "name": "Front strut dust cover, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "hardware/PT510-L.glb",
+   "bytes": 4420,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 98.1,
+    "y": 79.2,
+    "z": 178.4
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 150
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT510",
+   "record_name": "Front strut dust covers",
+   "side": "L",
+   "nodes": [
+    "part:PT510-L"
+   ],
+   "assembly": "hardware",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT520-L",
+   "name": "Tension rod bracket, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "engine_bay",
+   "glb": "hardware/PT520-L.glb",
+   "bytes": 2496,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 92.5,
+    "y": 60.0,
+    "z": 161.6
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT520",
+   "record_name": "Tension rod brackets",
+   "side": "L",
+   "nodes": [
+    "part:PT520-L"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "tension rod front end, across",
+     "value_mm": 420.0,
+     "how": "guess",
+     "source": "chassis tr_front_x ()"
+    },
+    {
+     "dim": "tension rod front end, lengthwise",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "chassis tr_front_y (SP-1506 (the rod's front nut A at its bracket); S-632 (an SA bay photo))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT745-R",
+   "name": "Hood hinge, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "engine_bay",
+   "glb": "hardware/PT745-R.glb",
+   "bytes": 1700,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 111.5,
+    "z": 68.3
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 120
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT745",
+   "record_name": "Hood hinges",
+   "side": "R",
+   "nodes": [
+    "part:PT745-R"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "hood line at the front axle",
+     "value_mm": 816.0,
+     "how": "found",
+     "source": "unibody hood_z0 (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT758-R",
+   "name": "Front splash shield, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "engine_bay",
+   "glb": "hardware/PT758-R.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 3.0,
+    "y": 840.0,
+    "z": 260.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 150,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT758",
+   "record_name": "Front splash shields, R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT758-R"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "front overhang",
+     "value_mm": 928.4,
+     "how": "found",
+     "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT788-R",
+   "name": "Front towing hook, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "front",
+   "glb": "hardware/PT788-R.glb",
+   "bytes": 9696,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 16.0,
+    "y": 110.1,
+    "z": 54.7
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 100,
+     "z": -50
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT788",
+   "record_name": "Front towing hooks, R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT788-R"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "front overhang",
+     "value_mm": 928.4,
+     "how": "found",
+     "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT734-R",
+   "name": "Side protector mouldings, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "hardware/PT734-R.glb",
+   "bytes": 1696,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 12.0,
+    "y": 4000.5,
+    "z": 28.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 80,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT734",
+   "record_name": "Side protector mouldings, A to E, R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT734-R"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "overall half-width",
+     "value_mm": 834.4,
+     "how": "factory",
+     "source": "unibody half_w (DT05 (SP-134, S-004 p.15))"
+    },
+    {
+     "dim": "front overhang",
+     "value_mm": 928.4,
+     "how": "found",
+     "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "rear overhang",
+     "value_mm": 972.1,
+     "how": "found",
+     "source": "unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT733-R",
+   "name": "Drip moulding, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "hardware/PT733-R.glb",
+   "bytes": 1652,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 12.0,
+    "y": 1030.0,
+    "z": 10.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 60,
+     "y": 0,
+     "z": 60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT733",
+   "record_name": "Drip mouldings, R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT733-R"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "roof front edge",
+     "value_mm": -1200.0,
+     "how": "found",
+     "source": "unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "roof rear edge",
+     "value_mm": -2230.0,
+     "how": "found",
+     "source": "unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "roof half-width",
+     "value_mm": 560.0,
+     "how": "found",
+     "source": "unibody roof_half (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT731-R",
+   "name": "Windshield moulding, side, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "hardware/PT731-R.glb",
+   "bytes": 1716,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 104.6,
+    "y": 486.9,
+    "z": 249.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 60,
+     "y": 0,
+     "z": 60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT731",
+   "record_name": "Windshield moulding, side, R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT731-R"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "A-pillar top, lengthwise",
+     "value_mm": -1180.0,
+     "how": "found",
+     "source": "unibody ws_corner_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "A-pillar top height",
+     "value_mm": 1130.0,
+     "how": "found",
+     "source": "unibody ws_corner_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT459-R",
+   "name": "Rear bump stopper, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "underbody",
+   "glb": "hardware/PT459-R.glb",
+   "bytes": 4348,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 56.0,
+    "y": 56.0,
+    "z": 70.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT459",
+   "record_name": "Rear bump stoppers",
+   "side": "R",
+   "nodes": [
+    "part:PT459-R"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "rear spring, across",
+     "value_mm": 480.0,
+     "how": "guess",
+     "source": "chassis rspring_x ()"
+    },
+    {
+     "dim": "rear spring upper seat height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "chassis rspring_top_z (unibody rear_floor_z ())"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT510-R",
+   "name": "Front strut dust cover, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "hardware/PT510-R.glb",
+   "bytes": 4420,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 98.1,
+    "y": 79.2,
+    "z": 178.4
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 150
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT510",
+   "record_name": "Front strut dust covers",
+   "side": "R",
+   "nodes": [
+    "part:PT510-R"
+   ],
+   "assembly": "hardware",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT520-R",
+   "name": "Tension rod bracket, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "engine_bay",
+   "glb": "hardware/PT520-R.glb",
+   "bytes": 2492,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 92.5,
+    "y": 60.0,
+    "z": 161.6
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT520",
+   "record_name": "Tension rod brackets",
+   "side": "R",
+   "nodes": [
+    "part:PT520-R"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "tension rod front end, across",
+     "value_mm": 420.0,
+     "how": "guess",
+     "source": "chassis tr_front_x ()"
+    },
+    {
+     "dim": "tension rod front end, lengthwise",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "chassis tr_front_y (SP-1506 (the rod's front nut A at its bracket); S-632 (an SA bay photo))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT746",
+   "name": "Hood stay (prop rod)",
+   "kind": "part",
+   "system": "body",
+   "zone": "engine_bay",
+   "glb": "hardware/PT746.glb",
+   "bytes": 4336,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 750.0,
+    "y": 10.0,
+    "z": 10.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT746",
+   "record_name": "Hood stay (prop rod) and holder",
+   "side": null,
+   "nodes": [
+    "part:PT746"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "radiator support, lengthwise",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT747",
+   "name": "Hood lock (latch)",
+   "kind": "part",
+   "system": "body",
+   "zone": "engine_bay",
+   "glb": "hardware/PT747.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 40.0,
+    "z": 60.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT747",
+   "record_name": "Hood lock (latch)",
+   "side": null,
+   "nodes": [
+    "part:PT747"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "radiator support, lengthwise",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))"
+    },
+    {
+     "dim": "hood line at the front axle",
+     "value_mm": 816.0,
+     "how": "found",
+     "source": "unibody hood_z0 (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT739",
+   "name": "Cowl grille",
+   "kind": "part",
+   "system": "body",
+   "zone": "engine_bay",
+   "glb": "hardware/PT739.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1280.0,
+    "y": 120.0,
+    "z": 34.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT739",
+   "record_name": "Cowl grille",
+   "side": null,
+   "nodes": [
+    "part:PT739"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT732",
+   "name": "Windshield moulding, lower",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "hardware/PT732.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1300.0,
+    "y": 14.0,
+    "z": 10.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT732",
+   "record_name": "Windshield moulding, lower",
+   "side": null,
+   "nodes": [
+    "part:PT732"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT730",
+   "name": "Windshield moulding, upper",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "hardware/PT730.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1120.0,
+    "y": 14.0,
+    "z": 10.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT730",
+   "record_name": "Windshield moulding, upper, R and L",
+   "side": null,
+   "nodes": [
+    "part:PT730"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "roof front edge",
+     "value_mm": -1200.0,
+     "how": "found",
+     "source": "unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "A-pillar top height",
+     "value_mm": 1130.0,
+     "how": "found",
+     "source": "unibody ws_corner_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT787",
+   "name": "Engine under cover",
+   "kind": "part",
+   "system": "body",
+   "zone": "underbody",
+   "glb": "hardware/PT787.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 700.0,
+    "y": 840.0,
+    "z": 2.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT787",
+   "record_name": "Engine under cover",
+   "side": null,
+   "nodes": [
+    "part:PT787"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "front overhang",
+     "value_mm": 928.4,
+     "how": "found",
+     "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT789",
+   "name": "Rear towing hook",
+   "kind": "part",
+   "system": "body",
+   "zone": "rear",
+   "glb": "hardware/PT789.glb",
+   "bytes": 9692,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 16.0,
+    "y": 110.1,
+    "z": 54.7
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT789",
+   "record_name": "Rear towing hook",
+   "side": null,
+   "nodes": [
+    "part:PT789"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "rear overhang",
+     "value_mm": 972.1,
+     "how": "found",
+     "source": "unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT173",
+   "name": "Fuel filler lid",
+   "kind": "part",
+   "system": "body",
+   "zone": "rear",
+   "glb": "hardware/PT173.glb",
+   "bytes": 4344,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 5.0,
+    "y": 120.0,
+    "z": 120.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT173",
+   "record_name": "Fuel filler lid",
+   "side": null,
+   "nodes": [
+    "part:PT173"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "filler neck, across",
+     "value_mm": 700.0,
+     "how": "guess",
+     "source": "fuel filler_x ()"
+    },
+    {
+     "dim": "filler neck, lengthwise",
+     "value_mm": -2650.0,
+     "how": "guess",
+     "source": "fuel filler_y ()"
+    },
+    {
+     "dim": "filler neck height",
+     "value_mm": 760.0,
+     "how": "guess",
+     "source": "fuel filler_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT740",
+   "name": "Rear finisher panel",
+   "kind": "part",
+   "system": "body",
+   "zone": "rear",
+   "glb": "hardware/PT740.glb",
+   "bytes": 1664,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 800.0,
+    "y": 4.0,
+    "z": 130.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT740",
+   "record_name": "Rear finisher panel",
+   "side": null,
+   "nodes": [
+    "part:PT740"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "rear overhang",
+     "value_mm": 972.1,
+     "how": "found",
+     "source": "unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT532",
+   "name": "Spare wheel (mini, 4-T x 15)",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "cargo",
+   "glb": "hardware/PT532.glb",
+   "bytes": 8836,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 381.0,
+    "y": 381.0,
+    "z": 105.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT532",
+   "record_name": "Spare wheel (mini)",
+   "side": null,
+   "nodes": [
+    "part:PT532"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "spare rim diameter",
+     "value_mm": 381.0,
+     "how": "factory",
+     "source": "SP-1532 (4-T x 15)"
+    },
+    {
+     "dim": "rear (cargo) floor height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT533",
+   "name": "Spare tyre (T135/70 D 15)",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "cargo",
+   "glb": "hardware/PT533.glb",
+   "bytes": 9848,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 570.0,
+    "y": 569.0,
+    "z": 135.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT533",
+   "record_name": "Spare tyre (mini)",
+   "side": null,
+   "nodes": [
+    "part:PT533"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "spare tyre outside diameter",
+     "value_mm": 570.0,
+     "how": "derived",
+     "source": "SP-1533 (T135/70 D 15), SP-1532 (4-T x 15)"
+    },
+    {
+     "dim": "spare tyre width",
+     "value_mm": 135.0,
+     "how": "factory",
+     "source": "SP-1533"
+    },
+    {
+     "dim": "rear (cargo) floor height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT535",
+   "name": "Jack",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "cargo",
+   "glb": "hardware/PT535.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 300.0,
+    "z": 70.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT535",
+   "record_name": "Jack",
+   "side": null,
+   "nodes": [
+    "part:PT535"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "rear (cargo) floor height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT195",
+   "name": "Coolant sub tank",
+   "kind": "part",
+   "system": "cooling",
+   "zone": "engine_bay",
+   "glb": "hardware/PT195.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 110.0,
+    "y": 110.0,
+    "z": 180.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT195",
+   "record_name": "Coolant sub tank",
+   "side": null,
+   "nodes": [
+    "part:PT195"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "radiator support, lengthwise",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT182",
+   "name": "Radiator hose, upper",
+   "kind": "part",
+   "system": "cooling",
+   "zone": "engine_bay",
+   "glb": "hardware/PT182.glb",
+   "bytes": 11120,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 177.4,
+    "y": 516.8,
+    "z": 144.4
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT182",
+   "record_name": "Radiator hose, upper",
+   "side": null,
+   "nodes": [
+    "part:PT182"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "radiator support, lengthwise",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))"
+    },
+    {
+     "dim": "radiator core centre height",
+     "value_mm": 430.0,
+     "how": "guess",
+     "source": "bay rad_z ()"
+    },
+    {
+     "dim": "radiator core height",
+     "value_mm": 273.0,
+     "how": "catalogue",
+     "source": "bay core_h (SP-1918)"
+    },
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT183",
+   "name": "Radiator hose, lower",
+   "kind": "part",
+   "system": "cooling",
+   "zone": "engine_bay",
+   "glb": "hardware/PT183.glb",
+   "bytes": 10544,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 177.7,
+    "y": 516.4,
+    "z": 74.3
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT183",
+   "record_name": "Radiator hose, lower",
+   "side": null,
+   "nodes": [
+    "part:PT183"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "radiator support, lengthwise",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))"
+    },
+    {
+     "dim": "radiator core centre height",
+     "value_mm": 430.0,
+     "how": "guess",
+     "source": "bay rad_z ()"
+    },
+    {
+     "dim": "radiator core height",
+     "value_mm": 273.0,
+     "how": "catalogue",
+     "source": "bay core_h (SP-1918)"
+    },
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT289",
+   "name": "Battery positive cable",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "hardware/PT289.glb",
+   "bytes": 10824,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 215.7,
+    "y": 810.7,
+    "z": 331.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT289",
+   "record_name": "Battery positive cable",
+   "side": null,
+   "nodes": [
+    "part:PT289"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "battery, across",
+     "value_mm": 470.0,
+     "how": "guess",
+     "source": "bay bat_x ()"
+    },
+    {
+     "dim": "battery, lengthwise",
+     "value_mm": 380.0,
+     "how": "guess",
+     "source": "bay bat_y ()"
+    },
+    {
+     "dim": "battery tray height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "bay bat_z ()"
+    },
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT290",
+   "name": "Battery ground cable",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "hardware/PT290.glb",
+   "bytes": 7736,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 115.5,
+    "y": 77.2,
+    "z": 174.9
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT290",
+   "record_name": "Battery ground cable",
+   "side": null,
+   "nodes": [
+    "part:PT290"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "battery, across",
+     "value_mm": 470.0,
+     "how": "guess",
+     "source": "bay bat_x ()"
+    },
+    {
+     "dim": "battery, lengthwise",
+     "value_mm": 380.0,
+     "how": "guess",
+     "source": "bay bat_y ()"
+    },
+    {
+     "dim": "battery tray height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "bay bat_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT548",
+   "name": "Exhaust heat protector No. 1",
+   "kind": "part",
+   "system": "engine",
+   "zone": "underbody",
+   "glb": "hardware/PT548.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 240.0,
+    "y": 380.0,
+    "z": 1.5
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT548",
+   "record_name": "Exhaust heat protector No. 1",
+   "side": null,
+   "nodes": [
+    "part:PT548"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "exhaust pipe height",
+     "value_mm": 190.0,
+     "how": "guess",
+     "source": "powertrain exh_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT549",
+   "name": "Exhaust heat protector No. 2",
+   "kind": "part",
+   "system": "engine",
+   "zone": "underbody",
+   "glb": "hardware/PT549.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 300.0,
+    "y": 390.0,
+    "z": 1.5
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT549",
+   "record_name": "Exhaust heat protector No. 2",
+   "side": null,
+   "nodes": [
+    "part:PT549"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "exhaust pipe height",
+     "value_mm": 190.0,
+     "how": "guess",
+     "source": "powertrain exh_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT551",
+   "name": "Exhaust heat protector No. 4",
+   "kind": "part",
+   "system": "engine",
+   "zone": "underbody",
+   "glb": "hardware/PT551.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 220.0,
+    "y": 520.0,
+    "z": 1.5
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT551",
+   "record_name": "Exhaust heat protector No. 4",
+   "side": null,
+   "nodes": [
+    "part:PT551"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "exhaust pipe height",
+     "value_mm": 190.0,
+     "how": "guess",
+     "source": "powertrain exh_z ()"
+    },
+    {
+     "dim": "muffler, across",
+     "value_mm": 300.0,
+     "how": "guess",
+     "source": "powertrain muff_x ()"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT543",
+   "name": "Exhaust hangers",
+   "kind": "part",
+   "system": "engine",
+   "zone": "underbody",
+   "glb": "hardware/PT543.glb",
+   "bytes": 10632,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 228.0,
+    "y": 1258.0,
+    "z": 90.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT543",
+   "record_name": "Exhaust hangers",
+   "side": null,
+   "nodes": [
+    "part:PT543"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "exhaust pipe height",
+     "value_mm": 190.0,
+     "how": "guess",
+     "source": "powertrain exh_z ()"
+    },
+    {
+     "dim": "muffler, across",
+     "value_mm": 300.0,
+     "how": "guess",
+     "source": "powertrain muff_x ()"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
     }
    ],
    "note": ""

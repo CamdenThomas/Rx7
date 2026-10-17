@@ -730,3 +730,76 @@ MD-0728,PT685-R,wiper arm length,420.0,guess,,,params trim/wiper_l. each wiper a
 MD-0729,PT714-skin,bumper cover top line,520.0,found,found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py),,params skin/bumper_top. the bumper covers' top line at both ends (the paint below the nose and the tail lamps)
 MD-0730,PT722-skin,bumper cover top line,520.0,found,found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py),,params skin/bumper_top. the bumper covers' top line at both ends (the paint below the nose and the tail lamps)
 MD-0731,PT714-skin,front bumper cover rear edge,760.0,guess,,,"params skin/bumper_y. where the front bumper cover begins, lengthwise"
+MD-0732,PT173,"filler neck, across",700.0,guess,fuel filler_x (),,params hardware/filler_x. the filler lid on the right rear quarter
+MD-0733,PT173,"filler neck, lengthwise",-2650.0,guess,fuel filler_y (),,params hardware/filler_y.
+MD-0734,PT173,filler neck height,760.0,guess,fuel filler_z (),,params hardware/filler_z.
+MD-0735,PT739,"windshield base, lengthwise",-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
+MD-0736,PT732,"windshield base, lengthwise",-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
+MD-0737,PT745-L,"windshield base, lengthwise",-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
+MD-0738,PT745-R,"windshield base, lengthwise",-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
+MD-0739,PT739,windshield base height,900.0,found,"unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/ws_base_z. the glass is 902 high at -700 (was 880.0, found)"
+MD-0740,PT732,windshield base height,900.0,found,"unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/ws_base_z. the glass is 902 high at -700 (was 880.0, found)"
+MD-0741,PT731-L,"A-pillar top, lengthwise",-1180.0,found,"unibody ws_corner_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/ws_corner_y. the side glass is full width (696) and the roof begins near -1200; at -980 the body edge is only 963 high (was -980.0, guess)"
+MD-0742,PT731-R,"A-pillar top, lengthwise",-1180.0,found,"unibody ws_corner_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/ws_corner_y. the side glass is full width (696) and the roof begins near -1200; at -980 the body edge is only 963 high (was -980.0, guess)"
+MD-0743,PT731-L,A-pillar top height,1130.0,found,"unibody ws_corner_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/ws_corner_z. the body edge at |x| 600-700 reaches about 1140 by -1150 (was 1150.0, guess)"
+MD-0744,PT731-R,A-pillar top height,1130.0,found,"unibody ws_corner_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/ws_corner_z. the body edge at |x| 600-700 reaches about 1140 by -1150 (was 1150.0, guess)"
+MD-0745,PT730,roof front edge,-1200.0,found,"unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/roof_front_y. the windshield top, 1196 at -1200 (was -1150.0, found)"
+MD-0746,PT733-L,roof front edge,-1200.0,found,"unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/roof_front_y. the windshield top, 1196 at -1200 (was -1150.0, found)"
+MD-0747,PT733-R,roof front edge,-1200.0,found,"unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/roof_front_y. the windshield top, 1196 at -1200 (was -1150.0, found)"
+MD-0748,PT733-L,roof rear edge,-2230.0,found,"unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/roof_rear_y. the roof ends between -2200 (1199 high) and the hatch glass at -2300 (was -2220.0, found)"
+MD-0749,PT733-R,roof rear edge,-2230.0,found,"unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/roof_rear_y. the roof ends between -2200 (1199 high) and the hatch glass at -2300 (was -2220.0, found)"
+MD-0750,PT733-L,roof half-width,560.0,found,"unibody roof_half (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/roof_half. above 1150 the body is 520-540 each side, 610-630 at 1000-1100: the roof tumbles in; 690 was the side glass lower down (was 690.0, found)"
+MD-0751,PT733-R,roof half-width,560.0,found,"unibody roof_half (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/roof_half. above 1150 the body is 520-540 each side, 610-630 at 1000-1100: the roof tumbles in; 690 was the side glass lower down (was 690.0, found)"
+MD-0752,PT734-L,overall half-width,834.4,factory,"unibody half_w (DT05 (SP-134, S-004 p.15))",,params hardware/half_w. reading: the widest point is the rear-arch lip of the quarter panel; with side protector mouldings - confirm where
+MD-0753,PT734-R,overall half-width,834.4,factory,"unibody half_w (DT05 (SP-134, S-004 p.15))",,params hardware/half_w. reading: the widest point is the rear-arch lip of the quarter panel; with side protector mouldings - confirm where
+MD-0754,PT734-L,front overhang,928.4,found,"unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/front_oh. its front end with its trim; with rear_oh the overhangs still sum to DT04 less DT03 (was 981.5, derived)"
+MD-0755,PT734-R,front overhang,928.4,found,"unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/front_oh. its front end with its trim; with rear_oh the overhangs still sum to DT04 less DT03 (was 981.5, derived)"
+MD-0756,PT788-L,front overhang,928.4,found,"unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/front_oh. its front end with its trim; with rear_oh the overhangs still sum to DT04 less DT03 (was 981.5, derived)"
+MD-0757,PT788-R,front overhang,928.4,found,"unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/front_oh. its front end with its trim; with rear_oh the overhangs still sum to DT04 less DT03 (was 981.5, derived)"
+MD-0758,PT734-L,rear overhang,972.1,found,"unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/rear_oh. its rear end with its trim (was 919.0, derived)"
+MD-0759,PT734-R,rear overhang,972.1,found,"unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/rear_oh. its rear end with its trim (was 919.0, derived)"
+MD-0760,PT789,rear overhang,972.1,found,"unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/rear_oh. its rear end with its trim (was 919.0, derived)"
+MD-0761,PT740,rear overhang,972.1,found,"unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/rear_oh. its rear end with its trim (was 919.0, derived)"
+MD-0762,PT532,rear (cargo) floor height,520.0,guess,unibody rear_floor_z (),,"params hardware/rear_floor_z. the cargo floor, clear of the axle (DT03) and the tank"
+MD-0763,PT535,rear (cargo) floor height,520.0,guess,unibody rear_floor_z (),,"params hardware/rear_floor_z. the cargo floor, clear of the axle (DT03) and the tank"
+MD-0764,PT745-L,hood line at the front axle,816.0,found,"unibody hood_z0 (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/hood_z0. the centreline top at the front axle (was 847.0, found)"
+MD-0765,PT745-R,hood line at the front axle,816.0,found,"unibody hood_z0 (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/hood_z0. the centreline top at the front axle (was 847.0, found)"
+MD-0766,PT747,hood line at the front axle,816.0,found,"unibody hood_z0 (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params hardware/hood_z0. the centreline top at the front axle (was 847.0, found)"
+MD-0767,PT182,"radiator support, lengthwise",600.0,found,"bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))",,"params hardware/rad_y. the nose is 677 high at 600; at 720 it is only 620 (was 720.0, guess)"
+MD-0768,PT183,"radiator support, lengthwise",600.0,found,"bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))",,"params hardware/rad_y. the nose is 677 high at 600; at 720 it is only 620 (was 720.0, guess)"
+MD-0769,PT195,"radiator support, lengthwise",600.0,found,"bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))",,"params hardware/rad_y. the nose is 677 high at 600; at 720 it is only 620 (was 720.0, guess)"
+MD-0770,PT747,"radiator support, lengthwise",600.0,found,"bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))",,"params hardware/rad_y. the nose is 677 high at 600; at 720 it is only 620 (was 720.0, guess)"
+MD-0771,PT746,"radiator support, lengthwise",600.0,found,"bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))",,"params hardware/rad_y. the nose is 677 high at 600; at 720 it is only 620 (was 720.0, guess)"
+MD-0772,PT182,radiator core centre height,430.0,guess,bay rad_z (),,params hardware/rad_z. the core's centre
+MD-0773,PT183,radiator core centre height,430.0,guess,bay rad_z (),,params hardware/rad_z. the core's centre
+MD-0774,PT182,radiator core height,273.0,catalogue,bay core_h (SP-1918),,params hardware/core_h.
+MD-0775,PT183,radiator core height,273.0,catalogue,bay core_h (SP-1918),,params hardware/core_h.
+MD-0776,PT289,"battery, across",470.0,guess,bay bat_x (),,params hardware/bat_x. the front right corner of the bay; the Ionic in the cargo bin replaces it (02-electrical)
+MD-0777,PT290,"battery, across",470.0,guess,bay bat_x (),,params hardware/bat_x. the front right corner of the bay; the Ionic in the cargo bin replaces it (02-electrical)
+MD-0778,PT289,"battery, lengthwise",380.0,guess,bay bat_y (),,params hardware/bat_y.
+MD-0779,PT290,"battery, lengthwise",380.0,guess,bay bat_y (),,params hardware/bat_y.
+MD-0780,PT289,battery tray height,330.0,guess,bay bat_z (),,params hardware/bat_z. the tray's top
+MD-0781,PT290,battery tray height,330.0,guess,bay bat_z (),,params hardware/bat_z. the tray's top
+MD-0782,PT459-L,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params hardware/axle_y.
+MD-0783,PT459-R,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params hardware/axle_y.
+MD-0784,PT459-L,"rear spring, across",480.0,guess,chassis rspring_x (),,params hardware/rspring_x. the spring perch on the casing
+MD-0785,PT459-R,"rear spring, across",480.0,guess,chassis rspring_x (),,params hardware/rspring_x. the spring perch on the casing
+MD-0786,PT459-L,rear spring upper seat height,520.0,guess,chassis rspring_top_z (unibody rear_floor_z ()),,params hardware/rspring_top_z. the upper seat under the cargo floor
+MD-0787,PT459-R,rear spring upper seat height,520.0,guess,chassis rspring_top_z (unibody rear_floor_z ()),,params hardware/rspring_top_z. the upper seat under the cargo floor
+MD-0788,PT520-L,"tension rod front end, across",420.0,guess,chassis tr_front_x (),,params hardware/tr_front_x.
+MD-0789,PT520-R,"tension rod front end, across",420.0,guess,chassis tr_front_x (),,params hardware/tr_front_x.
+MD-0790,PT520-L,"tension rod front end, lengthwise",520.0,guess,chassis tr_front_y (SP-1506 (the rod's front nut A at its bracket); S-632 (an SA bay photo)),,params hardware/tr_front_y. the tension rod runs forward from the lower arm to its bracket (PT520); the photo shows it reaching almost to the core support's floor
+MD-0791,PT520-R,"tension rod front end, lengthwise",520.0,guess,chassis tr_front_y (SP-1506 (the rod's front nut A at its bracket); S-632 (an SA bay photo)),,params hardware/tr_front_y. the tension rod runs forward from the lower arm to its bracket (PT520); the photo shows it reaching almost to the core support's floor
+MD-0792,PT182,eccentric shaft height,330.0,guess,powertrain shaft_z (),,"params hardware/shaft_z. the eccentric shaft's height: the pan above the ground clearance, the air cleaner under the hood"
+MD-0793,PT183,eccentric shaft height,330.0,guess,powertrain shaft_z (),,"params hardware/shaft_z. the eccentric shaft's height: the pan above the ground clearance, the air cleaner under the hood"
+MD-0794,PT289,eccentric shaft height,330.0,guess,powertrain shaft_z (),,"params hardware/shaft_z. the eccentric shaft's height: the pan above the ground clearance, the air cleaner under the hood"
+MD-0795,PT548,exhaust pipe height,190.0,guess,powertrain exh_z (),,params hardware/exh_z. the pipe's centre under the floor; under the axle (its tube bottom about 259)
+MD-0796,PT549,exhaust pipe height,190.0,guess,powertrain exh_z (),,params hardware/exh_z. the pipe's centre under the floor; under the axle (its tube bottom about 259)
+MD-0797,PT551,exhaust pipe height,190.0,guess,powertrain exh_z (),,params hardware/exh_z. the pipe's centre under the floor; under the axle (its tube bottom about 259)
+MD-0798,PT543,exhaust pipe height,190.0,guess,powertrain exh_z (),,params hardware/exh_z. the pipe's centre under the floor; under the axle (its tube bottom about 259)
+MD-0799,PT551,"muffler, across",300.0,guess,powertrain muff_x (),,"params hardware/muff_x. beside the tank's centre, under it"
+MD-0800,PT543,"muffler, across",300.0,guess,powertrain muff_x (),,"params hardware/muff_x. beside the tank's centre, under it"
+MD-0801,PT532,spare tyre outside diameter,570.0,derived,"SP-1533 (T135/70 D 15), SP-1532 (4-T x 15)",,params hardware/spare_od. 15 in + 2 x 70 % of 135
+MD-0802,PT533,spare tyre outside diameter,570.0,derived,"SP-1533 (T135/70 D 15), SP-1532 (4-T x 15)",,params hardware/spare_od. 15 in + 2 x 70 % of 135
+MD-0803,PT533,spare tyre width,135.0,factory,SP-1533,,params hardware/spare_w.
+MD-0804,PT532,spare rim diameter,381.0,factory,SP-1532 (4-T x 15),,params hardware/rim15.

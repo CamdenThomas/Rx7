@@ -126,8 +126,8 @@ PT944,PT944,,02-APP/app/public/design/00-CAR/trim/PT944.glb,guess,trim/params.py
 PT945,PT945,,02-APP/app/public/design/00-CAR/trim/PT945.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),Rear floor carpet; STEP in model/out/trim.step. ,141,measure when off
 PT024,PT024,,02-APP/app/public/design/00-CAR/bay/PT024.glb,catalogue,SP-061; bay/params.py,rough,PT288,every dimension and place (R11),Battery (NS70S); STEP in model/out/bay.step. the factory battery's place; the build moves the battery to the cargo bin (02-electrical Y73),145,nothing - factory dimension page; check when off
 PT288,PT288,,02-APP/app/public/design/00-CAR/bay/PT288.glb,guess,bay/params.py,rough,PT704,every dimension and place (R11),"Battery carrier, tray and clamp; STEP in model/out/bay.step. ",142,measure when off
-PT289,PT289,,,catalogue,1850A-1 EC-061-07 EC-061-09,planned,PT024,all,electrical · engine_bay · 02-electrical E8 backbone weekend,143,measure when off
-PT290,PT290,,,catalogue,1850A-1 EC-061-08,planned,PT024,all,electrical · engine_bay · 02-electrical E8 backbone weekend,144,measure when off
+PT289,PT289,,02-APP/app/public/design/00-CAR/hardware/PT289.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Battery positive cable; STEP in model/out/hardware.step. ,143,measure when off
+PT290,PT290,,02-APP/app/public/design/00-CAR/hardware/PT290.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Battery ground cable; STEP in model/out/hardware.step. ,144,measure when off
 PT027,PT027,,,catalogue,6704A-1 BI-112-04 1800A-1,planned,PT704,all,electrical · no zone · 02-electrical E30 factory harness out,163,measure when off
 PT321,PT321,,,catalogue,6701A-1 BI-108-01 BI-108-04,planned,PT027,all,electrical · engine_bay · 02-electrical E30 factory harness out,151,measure when off
 PT322,PT322,,,catalogue,6701A-1 BI-108-03,planned,PT321,all,electrical · engine_bay · 02-electrical E30 factory harness out,146,measure when off
@@ -220,7 +220,7 @@ PT299,PT299,,,catalogue,6600A-1 BI-095-21,planned,PT054,all,"transmission · und
 PT537,PT537,,02-APP/app/public/design/00-CAR/powertrain/PT537.glb,guess,powertrain/params.py,rough,PT101,every dimension but the trochoid; the places are guesses (R11),Exhaust front pipe; STEP in model/out/powertrain.step. ,229,measure when off
 PT539,PT539,,02-APP/app/public/design/00-CAR/powertrain/PT539.glb,guess,powertrain/params.py,rough,PT537,every dimension but the trochoid; the places are guesses (R11),Catalytic converter; STEP in model/out/powertrain.step. ,230,measure when off
 PT540,PT540,,02-APP/app/public/design/00-CAR/powertrain/PT540.glb,guess,powertrain/params.py,rough,PT539,every dimension but the trochoid; the places are guesses (R11),Exhaust intermediate pipe; STEP in model/out/powertrain.step. ,231,nothing - factory dimension page; check when off
-PT543,PT543,,,catalogue,4000A-1 EC-103-07 EC-103-21,planned,PT704,all,"engine · underbody · 01-engine CP01 the 12A, automatic, Weber, exhaust out",232,measure when off
+PT543,PT543,,02-APP/app/public/design/00-CAR/hardware/PT543.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Exhaust hangers; STEP in model/out/hardware.step. ,232,measure when off
 PT410,PT410,,02-APP/app/public/design/00-CAR/cabin/PT410.glb,guess,cabin/params.py,rough,PT861,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Shift lever (automatic selector); STEP in model/out/cabin.step. the 3N71B's selector; the BP swap's gear lever is 01-engine J4,237,measure when off
 PT417,PT417,,,catalogue,4600A-1 EC-115-20 EC-115-18,planned,PT410,all,transmission · dash · 01-engine CP03 shifter opening,236,measure when off
 PT416,PT416,,,catalogue,4600A-1 EC-115-17,planned,PT417,all,transmission · dash · 01-engine CP03 shifter opening,233,measure when off
@@ -257,11 +257,11 @@ PT009,PT009,,02-APP/app/public/design/00-CAR/fuel/PT009.glb,guess,fuel/params.py
 PT010,PT010,,,guess,,planned,PT704,all,fuel · no zone · 01-engine CP06 fuel system (the tank if it comes down - DS12),266,measure when off
 PT011,PT011,,02-APP/app/public/design/00-CAR/lines/PT011.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)","Fuel line (the 12A's feed, pump to carburettor); STEP in model/out/lines.step. ",267,measure when off
 PT020,PT020,,02-APP/app/public/design/00-CAR/bay/PT020.glb,catalogue,SP-1918; bay/params.py,rough,PT753,every dimension and place (R11),Radiator; STEP in model/out/bay.step. a replacement's core size; the car's own radiator is measured at 01-engine M03 item 3,277,found model fits - check 3 sizes when off
-PT182,PT182,,,catalogue,1500A-1 EC-046-32,planned,PT020,all,cooling · engine_bay · 01-engine CP07 cooling,268,measure when off
-PT183,PT183,,,catalogue,1500A-1 EC-046-33,planned,PT020,all,cooling · engine_bay · 01-engine CP07 cooling,269,measure when off
+PT182,PT182,,02-APP/app/public/design/00-CAR/hardware/PT182.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Radiator hose, upper; STEP in model/out/hardware.step. ",268,measure when off
+PT183,PT183,,02-APP/app/public/design/00-CAR/hardware/PT183.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Radiator hose, lower; STEP in model/out/hardware.step. ",269,measure when off
 PT184,PT184,,02-APP/app/public/design/00-CAR/bay/PT184.glb,guess,bay/params.py,rough,PT020,every dimension and place (R11),Radiator fan shroud; STEP in model/out/bay.step. ,270,measure when off
 PT292,PT292,,,catalogue,6600A-1 BI-095-03 BI-095-04,planned,PT020,all,cooling · engine_bay · 01-engine CP07 cooling,271,measure when off
-PT195,PT195,,,catalogue,1500A-2 EC-047-06 EC-047-01,planned,PT704,all,cooling · engine_bay · 01-engine CP07 cooling,274,measure when off
+PT195,PT195,,02-APP/app/public/design/00-CAR/hardware/PT195.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Coolant sub tank; STEP in model/out/hardware.step. ,274,measure when off
 PT196,PT196,,,catalogue,1500A-2 EC-047-08,planned,PT195,all,cooling · engine_bay · 01-engine CP07 cooling,272,measure when off
 PT197,PT197,,,catalogue,1500A-2 EC-047-07,planned,PT195,all,cooling · engine_bay · 01-engine CP07 cooling,273,measure when off
 PT293,PT293,,,catalogue,6600A-1 BI-095-05,planned,PT704,all,cooling · engine_bay · 01-engine CP07 cooling,275,measure when off
@@ -326,12 +326,12 @@ PT589,PT589,,,catalogue,5100A-1 BI-032-03 BI-032-04,planned,PT587,all,lighting �
 PT035,PT035,,,found,sealed-beam-par46-par56-grabcad-nicholas; SP-595,planned,PT589,all,lighting · front · 04-luxury I15 lighting second pass,331,found model fits - check 3 sizes when off
 PT604,PT604,,,catalogue,5110A-1 BI-035-06 BI-035-07,planned,PT601-R,all,lighting · rear · 04-luxury I15 lighting second pass,332,measure when off
 PT664,PT664,,,factory,SP-500 SP-501,planned,PT704,all,electrical · no zone · 02-electrical E41 audio (rear trim off),334,nothing - factory dimension page; check when off
-PT739,PT739,,,catalogue,5180A-1 BI-040-04,planned,PT704,all,body · engine_bay · stays on - measured in place,335,measure in place
+PT739,PT739,,02-APP/app/public/design/00-CAR/hardware/PT739.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Cowl grille; STEP in model/out/hardware.step. ,335,measure in place
 PT744,PT744,,,found,fb-rx7-1983-modified-3dwarehouse-zxt,planned,PT704,all,body · engine_bay · stays on - measured in place,336,found model fits - check 3 sizes in place
 PT745,PT745,,,catalogue,5230A-1 BI-041-04,planned,PT744,all,body · engine_bay · stays on - measured in place,337,measure in place
-PT746,PT746,,,catalogue,5230A-1 BI-041-05 BI-041-06,planned,PT744,all,body · engine_bay · stays on - measured in place,338,measure in place
+PT746,PT746,,02-APP/app/public/design/00-CAR/hardware/PT746.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Hood stay (prop rod); STEP in model/out/hardware.step. ,338,measure in place
 PT749,PT749,,,catalogue,5230A-1 BI-041-14,planned,PT744,all,body · engine_bay · stays on - measured in place,339,measure in place
-PT747,PT747,,,catalogue,5230A-1 BI-041-11,planned,PT704,all,body · engine_bay · stays on - measured in place,340,measure in place
+PT747,PT747,,02-APP/app/public/design/00-CAR/hardware/PT747.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Hood lock (latch); STEP in model/out/hardware.step. ,340,measure in place
 PT748,PT748,,,catalogue,5230A-1 BI-041-12,planned,PT747,all,body · engine_bay · stays on - measured in place,341,measure in place
 PT751,PT751,,,found,fb-rx7-1983-modified-3dwarehouse-zxt; SP-1280 SP-1281,planned,PT704,all,body · front · stays on - measured in place,382,found model fits - check 3 sizes in place
 PT758,PT758,,,catalogue,5310A-1 BI-042-25 BI-042-26,planned,PT751,all,body · engine_bay · stays on - measured in place,342,measure in place
@@ -479,12 +479,12 @@ PT929,PT929,,,catalogue,6800A-2 BI-119-37 BI-119-38,planned,PT704,all,body · ca
 PT816,PT816,,,catalogue,6230A-1 BI-092-02,planned,PT704,all,electrical · cargo · stays on - measured in place,490,measure in place
 PT611,PT611,,,catalogue,5125A-1 BI-038-01,planned,PT704,all,lighting · cargo · stays on - measured in place,491,measure in place
 PT613,PT613,,,catalogue,5125A-1 BI-038-03,planned,PT611,all,lighting · cargo · stays on - measured in place,492,measure in place
-PT532,PT532,,,catalogue,3700A-1 EC-100-11 EC-100-12,planned,PT704,all,wheels · cargo · stays on - measured in place,493,measure in place
-PT533,PT533,,,catalogue,3700A-1 EC-100-17,planned,PT532,all,wheels · cargo · stays on - measured in place,494,measure in place
+PT532,PT532,,02-APP/app/public/design/00-CAR/hardware/PT532.glb,factory,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Spare wheel (mini, 4-T x 15); STEP in model/out/hardware.step. ",493,measure in place
+PT533,PT533,,02-APP/app/public/design/00-CAR/hardware/PT533.glb,factory,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Spare tyre (T135/70 D 15); STEP in model/out/hardware.step. ,494,measure in place
 PT534,PT534,,,catalogue,3700A-2 EC-101-14,planned,PT532,all,wheels · cargo · stays on - measured in place,495,measure in place
-PT535,PT535,,,catalogue,3700A-2 EC-101-15,planned,PT704,all,wheels · cargo · stays on - measured in place,496,measure in place
+PT535,PT535,,02-APP/app/public/design/00-CAR/hardware/PT535.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Jack; STEP in model/out/hardware.step. ,496,measure in place
 PT536,PT536,,,catalogue,3700A-2 EC-101-16,planned,PT535,all,wheels · cargo · stays on - measured in place,497,measure in place
-PT173,PT173,,,catalogue,4200A-1 EC-107-20 EC-107-25,planned,PT704,all,body · rear · stays on - measured in place,498,measure in place
+PT173,PT173,,02-APP/app/public/design/00-CAR/hardware/PT173.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Fuel filler lid; STEP in model/out/hardware.step. ,498,measure in place
 PT031,PT031,,,catalogue,4200A-1 EC-107-28,planned,PT173,all,body · rear · stays on - measured in place,499,measure in place
 PT713,PT713,,,catalogue,0900A-1 BI-025-02,planned,PT704,all,body · rear · stays on - measured in place,500,measure in place
 PT722,PT722,,,found,fb-rx7-1983-modified-3dwarehouse-zxt; SP-1263,planned,PT704,all,body · rear · stays on - measured in place,501,found model fits - check 3 sizes in place
@@ -495,7 +495,7 @@ PT726,PT726,,,catalogue,5010A-1 BI-028-06 BI-028-07,planned,PT722,all,body · re
 PT727,PT727,,,catalogue,5010A-1 BI-028-16,planned,PT722,all,body · rear · stays on - measured in place,506,measure in place
 PT728,PT728,,,catalogue,5010A-1 BI-028-17,planned,PT722,all,body · rear · stays on - measured in place,507,measure in place
 PT738,PT738,,,found,rx7-emblem-printables-lovc,planned,PT704,all,body · rear · stays on - measured in place,508,found model fits - check 3 sizes in place
-PT740,PT740,,,catalogue,5180A-1 BI-040-05,planned,PT704,all,body · rear · stays on - measured in place,509,measure in place
+PT740,PT740,,02-APP/app/public/design/00-CAR/hardware/PT740.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Rear finisher panel; STEP in model/out/hardware.step. ,509,measure in place
 PT741,PT741,,,catalogue,5180A-1 BI-040-10 BI-040-11,planned,PT704,all,body · rear · stays on - measured in place,510,measure in place
 PT742,PT742,,,catalogue,5180A-1 BI-040-08 BI-040-09,planned,PT741,all,body · rear · stays on - measured in place,511,measure in place
 PT819,PT819,,,found,fb-rx7-1983-modified-3dwarehouse-zxt,planned,PT704,all,body · rear · stays on - measured in place,512,found model fits - check 3 sizes in place
@@ -507,9 +507,9 @@ PT607,PT607,,,catalogue,5120A-1 BI-036-03 BI-036-04,planned,PT605,all,lighting �
 PT608,PT608,,,found,fb-rx7-1983-modified-3dwarehouse-zxt,planned,PT704,all,lighting · rear · stays on - measured in place,518,found model fits - check 3 sizes in place
 PT610,PT610,,,catalogue,5120A-1 BI-036-08 BI-036-09,planned,PT608,all,lighting · rear · stays on - measured in place,519,measure in place
 PT786,PT786,,,catalogue,5370A-1 BI-046-07 BI-046-09,planned,PT704,all,body · underbody · stays on - measured in place,520,measure in place
-PT787,PT787,,,catalogue,5370A-1 BI-046-05,planned,PT704,all,body · underbody · stays on - measured in place,521,measure in place
+PT787,PT787,,02-APP/app/public/design/00-CAR/hardware/PT787.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Engine under cover; STEP in model/out/hardware.step. ,521,measure in place
 PT788,PT788,,,catalogue,5370A-1 BI-046-10 BI-046-11,planned,PT704,all,body · underbody · stays on - measured in place,522,measure in place
-PT789,PT789,,,catalogue,5370A-1 BI-046-12,planned,PT704,all,body · underbody · stays on - measured in place,523,measure in place
+PT789,PT789,,02-APP/app/public/design/00-CAR/hardware/PT789.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Rear towing hook; STEP in model/out/hardware.step. ,523,measure in place
 PT790,PT790,,,catalogue,5370A-1 BI-046-13 BI-046-14,planned,PT704,all,body · underbody · stays on - measured in place,524,measure in place
 PT791,PT791,,,catalogue,5370A-1 BI-046-15 BI-046-16,planned,PT704,all,body · underbody · stays on - measured in place,525,measure in place
 PT792,PT792,,02-APP/app/public/design/00-CAR/fuel/PT792.glb,guess,fuel/params.py,rough,PT167,every dimension and place: the tank is a box of its factory capacity (R11),Fuel tank protector; STEP in model/out/fuel.step. ,526,measure in place
@@ -518,10 +518,10 @@ PT488,PT488,,02-APP/app/public/design/00-CAR/chassis/PT488.glb,guess,chassis/par
 PT489,PT489,,02-APP/app/public/design/00-CAR/chassis/PT489.glb,guess,chassis/params.py,rough,PT704,"every dimension: the hard points are factory or FSM readings, the shapes guesses (R11)",Steering idler arm; STEP in model/out/chassis.step. ,529,measure in place
 PT493,PT493,,,catalogue,3230A-1 EC-095-05,planned,PT488,all,steering · underbody · stays on - measured in place,530,measure in place
 PT494,PT494,,,catalogue,3230A-1 EC-095-03 EC-095-04,planned,PT488,all,steering · underbody · stays on - measured in place,531,measure in place
-PT548,PT548,,,catalogue,4000A-2 EC-104-07 EC-104-09,planned,PT704,all,engine · underbody · stays on - measured in place,532,measure in place
-PT549,PT549,,,catalogue,4000A-2 EC-104-11,planned,PT704,all,engine · underbody · stays on - measured in place,533,measure in place
+PT548,PT548,,02-APP/app/public/design/00-CAR/hardware/PT548.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Exhaust heat protector No. 1; STEP in model/out/hardware.step. ,532,measure in place
+PT549,PT549,,02-APP/app/public/design/00-CAR/hardware/PT549.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Exhaust heat protector No. 2; STEP in model/out/hardware.step. ,533,measure in place
 PT550,PT550,,,catalogue,4000A-2 EC-104-12,planned,PT704,all,engine · underbody · stays on - measured in place,534,measure in place
-PT551,PT551,,,catalogue,4000A-2 EC-104-13,planned,PT704,all,engine · underbody · stays on - measured in place,535,measure in place
+PT551,PT551,,02-APP/app/public/design/00-CAR/hardware/PT551.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Exhaust heat protector No. 4; STEP in model/out/hardware.step. ,535,measure in place
 PT574,PT574,,02-APP/app/public/design/00-CAR/lines/PT574.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)","Brake pipe, rear (along the floor); STEP in model/out/lines.step. ",536,measure in place
 PT575,PT575,,,catalogue,4360A-1 EC-111-18,planned,PT568,all,brakes · underbody · stays on - measured in place,537,measure in place
 PT570,PT570,,02-APP/app/public/design/00-CAR/lines/PT570.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)",Rear flexible brake hose; STEP in model/out/lines.step. ,538,measure in place
@@ -563,9 +563,9 @@ PT529,PT529,,,catalogue,3700A-1 EC-100-06 EC-100-08,planned,PT525,all,wheels · 
 PT530,PT530,,,factory,SP-1528 SP-1529,planned,PT525,all,wheels · corners · stays on - measured in place,574,nothing - factory dimension page; check in place
 PT531,PT531,,,factory,SP-1530 SP-1531,planned,PT525,all,wheels · corners · stays on - measured in place,575,nothing - factory dimension page; check in place
 PT729,PT729,,02-APP/app/public/design/00-CAR/skin/PT729.glb,found,found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py),rough,PT704-skin,"the found model's shape, scaled to the factory figures: nothing measured (R11)","Glass - windshield, doors, quarters and hatch (found FB model, one piece); mesh only, no STEP. all the glass in one piece under the windshield's row; the hatch glass has no 00-CAR row yet",576,found model fits - check 3 sizes in place
-PT730,PT730,,,catalogue,5030A-1 BI-029-01 BI-029-02,planned,PT729,all,body · no zone · stays on - measured in place,577,measure in place
+PT730,PT730,,02-APP/app/public/design/00-CAR/hardware/PT730.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Windshield moulding, upper; STEP in model/out/hardware.step. ",577,measure in place
 PT731,PT731,,,catalogue,5030A-1 BI-029-03 BI-029-04,planned,PT729,all,body · no zone · stays on - measured in place,578,measure in place
-PT732,PT732,,,catalogue,5030A-1 BI-029-05,planned,PT729,all,body · no zone · stays on - measured in place,579,measure in place
+PT732,PT732,,02-APP/app/public/design/00-CAR/hardware/PT732.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Windshield moulding, lower; STEP in model/out/hardware.step. ",579,measure in place
 PT733,PT733,,,found,fb-rx7-1983-modified-3dwarehouse-zxt,planned,PT704,all,body · no zone · stays on - measured in place,580,found model fits - check 3 sizes in place
 PT734,PT734,,,found,fb-rx7-1983-modified-3dwarehouse-zxt,planned,PT704,all,body · no zone · stays on - measured in place,581,found model fits - check 3 sizes in place
 PT736,PT736,,,catalogue,5170A-1 BI-039-02,planned,PT704,all,body · no zone · stays on - measured in place,582,measure in place
@@ -935,3 +935,21 @@ PT685-L,PT685,L,02-APP/app/public/design/00-CAR/trim/PT685-L.glb,guess,trim/para
 PT685-R,PT685,R,02-APP/app/public/design/00-CAR/trim/PT685-R.glb,guess,trim/params.py,rough,PT684,every size and place inside the body's figures (R11),"Wiper arm and blade, passenger; STEP in model/out/trim.step.",387,measure in place
 PT714-skin,PT714,,02-APP/app/public/design/00-CAR/skin/PT714-skin.glb,found,found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py),rough,PT704-skin,"the found model's shape, scaled to the factory figures: nothing measured (R11)","Front bumper (cover) (found FB model, cut along the body's lines); mesh only, no STEP. cut from the one-piece skin at the planes panel_of() names; its edges are the cuts, not the real seams",372,found model fits - check 3 sizes in place
 PT722-skin,PT722,,02-APP/app/public/design/00-CAR/skin/PT722-skin.glb,found,found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py),rough,PT704-skin,"the found model's shape, scaled to the factory figures: nothing measured (R11)","Rear bumper (cover) (found FB model, cut along the body's lines); mesh only, no STEP. cut from the one-piece skin at the planes panel_of() names; its edges are the cuts, not the real seams",501,found model fits - check 3 sizes in place
+PT745-L,PT745,L,02-APP/app/public/design/00-CAR/hardware/PT745-L.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Hood hinge, left; STEP in model/out/hardware.step.",337,measure in place
+PT758-L,PT758,L,02-APP/app/public/design/00-CAR/hardware/PT758-L.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Front splash shield, left; STEP in model/out/hardware.step.",342,measure in place
+PT788-L,PT788,L,02-APP/app/public/design/00-CAR/hardware/PT788-L.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Front towing hook, left; STEP in model/out/hardware.step.",522,measure in place
+PT734-L,PT734,L,02-APP/app/public/design/00-CAR/hardware/PT734-L.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Side protector mouldings, left; STEP in model/out/hardware.step.",581,found model fits - check 3 sizes in place
+PT733-L,PT733,L,02-APP/app/public/design/00-CAR/hardware/PT733-L.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Drip moulding, left; STEP in model/out/hardware.step.",580,found model fits - check 3 sizes in place
+PT731-L,PT731,L,02-APP/app/public/design/00-CAR/hardware/PT731-L.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Windshield moulding, side, left; STEP in model/out/hardware.step.",578,measure in place
+PT459-L,PT459,L,02-APP/app/public/design/00-CAR/hardware/PT459-L.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Rear bump stopper, left; STEP in model/out/hardware.step.",567,measure in place
+PT510-L,PT510,L,02-APP/app/public/design/00-CAR/hardware/PT510-L.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Front strut dust cover, left; STEP in model/out/hardware.step.",316,measure when off
+PT520-L,PT520,L,02-APP/app/public/design/00-CAR/hardware/PT520-L.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Tension rod bracket, left; STEP in model/out/hardware.step.",554,measure in place
+PT745-R,PT745,R,02-APP/app/public/design/00-CAR/hardware/PT745-R.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Hood hinge, right; STEP in model/out/hardware.step.",337,measure in place
+PT758-R,PT758,R,02-APP/app/public/design/00-CAR/hardware/PT758-R.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Front splash shield, right; STEP in model/out/hardware.step.",342,measure in place
+PT788-R,PT788,R,02-APP/app/public/design/00-CAR/hardware/PT788-R.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Front towing hook, right; STEP in model/out/hardware.step.",522,measure in place
+PT734-R,PT734,R,02-APP/app/public/design/00-CAR/hardware/PT734-R.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Side protector mouldings, right; STEP in model/out/hardware.step.",581,found model fits - check 3 sizes in place
+PT733-R,PT733,R,02-APP/app/public/design/00-CAR/hardware/PT733-R.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Drip moulding, right; STEP in model/out/hardware.step.",580,found model fits - check 3 sizes in place
+PT731-R,PT731,R,02-APP/app/public/design/00-CAR/hardware/PT731-R.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Windshield moulding, side, right; STEP in model/out/hardware.step.",578,measure in place
+PT459-R,PT459,R,02-APP/app/public/design/00-CAR/hardware/PT459-R.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Rear bump stopper, right; STEP in model/out/hardware.step.",567,measure in place
+PT510-R,PT510,R,02-APP/app/public/design/00-CAR/hardware/PT510-R.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Front strut dust cover, right; STEP in model/out/hardware.step.",316,measure when off
+PT520-R,PT520,R,02-APP/app/public/design/00-CAR/hardware/PT520-R.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Tension rod bracket, right; STEP in model/out/hardware.step.",554,measure in place
