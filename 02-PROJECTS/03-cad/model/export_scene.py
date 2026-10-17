@@ -39,7 +39,6 @@ MATE_KINDS = ("welded", "bolted", "clipped", "pressed", "pivot", "sits-on", "fit
 TODAY = "2026-10-13"
 
 MISSING = [
-    {"what": "the FR, RL and RR corners from factory figures", "why": "the found model's wheels and tyres stand in (skin assembly); A04's FL corner is the factory-figure one"},
     {"what": "the closures as parts of their own: hood, front fenders, doors, the hatch panel, bumpers",
      "why": "the found model's skin stands in as one piece (PT704-skin, skin assembly); cutting it per panel is B01's next pass; the hatch panel and glass have no 00-CAR row yet"},
     {"what": "the knuckle, strut and suspension the hub turns on", "why": "not modelled yet: the hub is placed on DT02 directly"},

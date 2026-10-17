@@ -8,9 +8,9 @@ the files export_scene.py reads. Pure python (no FreeCAD, no Blender): the found
 Which mesh is which part, by the found model's own names and materials:
   carpaint                     -> PT704-skin          glass         -> PT729
   tail_lamp_left / _right      -> PT601-L / PT601-R
-  tire, rim, chrome, black, brakedisk at a corner  -> PT530-<corner> (tyre) / PT525-<corner> (the rest)
+  tire, rim, chrome, black, brakedisk at a corner  -> left out (the corner assembly builds all four)
   every other surface          -> PT704-trim
-The FL corner's meshes are left out: that corner is the corner assembly's, from factory figures.
+The wheels' meshes are left out: the corners are the corner assembly's, from factory figures.
 """
 import json
 import os
@@ -72,7 +72,7 @@ def main():
             pid = "PT704-skin"
         elif mat == "tire" or mat in WHEEL_MATS:
             c = corner_of(lo, hi)
-            if c == "FL":
+            if c not in {k for k, _s, _r in SP.CORNERS}:
                 continue
             pid = ("PT530-" if mat == "tire" else "PT525-") + c
         else:

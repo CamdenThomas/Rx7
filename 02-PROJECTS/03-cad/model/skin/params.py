@@ -20,8 +20,8 @@ from partlib import Dim, Params, part  # noqa: E402
 
 FOUND = "found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py)"
 FIT = "found model on DT02 / DT03 (wheel centres within 1 mm), DT04, DT06"
-# the found wheels: FL is the corner assembly's (factory figures); these are the other three
-CORNERS = [("FR", 1, 0), ("RL", -1, 1), ("RR", 1, 1)]
+# the found wheels: none since 2026-10-17 - all four corners are the corner assembly's, from factory figures
+CORNERS = []
 
 
 def params(dt):

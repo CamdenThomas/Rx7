@@ -1,7 +1,9 @@
 // render_check.mjs - does the car's scene load in three.js, and what does it look like? (03-cad A04)
 //
-//   node 02-PROJECTS/03-cad/model/render_check.mjs [OUT_DIR]
+//   node 02-PROJECTS/03-cad/model/render_check.mjs [OUT_DIR] [ASSEMBLY,ASSEMBLY...]
 //
+// The second argument, if given, draws only those assemblies' parts (e.g. corner,chassis) - to see
+// what the skin hides.
 // Loads 02-APP/app/public/design/00-CAR/scene.json and every glb it names with the app's own
 // three.js (02-APP/app/node_modules/three, GLTFLoader), hangs each under its parent at its place
 // (mm, three.js Euler XYZ in degrees), prints the assembled box, and rasterises four orthographic
@@ -22,6 +24,12 @@ const { GLTFLoader } = await import(pathToFileURL(path.join(APP, "node_modules",
 const DIR = path.join(APP, "public", "design", "00-CAR");
 const OUT = process.argv[2] || os.tmpdir();
 const scene = JSON.parse(fs.readFileSync(path.join(DIR, "scene.json"), "utf8"));
+if (process.argv[3]) {
+  const only = new Set(process.argv[3].split(","));
+  scene.parts = scene.parts.filter((p) => only.has(p.assembly));
+  const ids = new Set(scene.parts.map((p) => p.id));
+  for (const p of scene.parts) if (p.parent && !ids.has(p.parent)) p.parent = null;
+}
 
 const loader = new GLTFLoader();
 const parse = (buf) => new Promise((res, rej) =>

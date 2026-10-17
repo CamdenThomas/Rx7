@@ -1,4 +1,4 @@
-"""corner/geometry.py - the front-left wheel assembly's solids, each in its own frame (FreeCAD only).
+"""corner/geometry.py - the four corners' solids, each in its own frame (FreeCAD only).
 
 build(P) -> {part id: [(node name, shape, colour)]}; P is corner/params.py's. Frame: the axis is x,
 +x outboard; the wheel's origin is the rim's centre plane, the hub's its mounting face, the nuts'
@@ -10,7 +10,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import partlib as L  # noqa: E402
-from corner.params import CORNER  # noqa: E402
+from corner.params import CORNERS  # noqa: E402
 
 
 def _hex_x(af, x0, x1, cy, cz):
@@ -21,7 +21,13 @@ def _hex_x(af, x0, x1, cy, cz):
 
 
 def build(P):
-    c = CORNER
+    out = {}
+    for c, side, rear in CORNERS:
+        out.update(_corner(P, c, side, rear))
+    return out
+
+
+def _corner(P, c, side, rear):
     rb = P.v("rim_dia") / 2
     half = P.v("rim_width") / 2
     fl = rb + P.v("flange_h")
@@ -68,8 +74,36 @@ def build(P):
         nut = nut.cut(L.cylinder_x(P.v("nut_thread") / 2, -1, P.v("nut_h") + 1, (0, cy, cz)))
         nuts.append(("part:PT526-%s#%d" % (c, k + 1), nut, "nut"))
 
+    if rear:
+        # the drum: open inboard; its face on the wheel side carries the studs
+        ri, ro_d, dd = P.v("drum_id") / 2, P.v("drum_od") / 2, P.v("drum_depth")
+        drum = L.revolve_xr([(-dd, ri), (-8, ri), (-8, 38), (0, 38), (0, ro_d - 20), (-6, ro_d),
+                             (-dd, ro_d)])
+        for a in angles:
+            drum = drum.fuse(L.cylinder_x(P.v("nut_thread") / 2, -8, et + dt + 18,
+                                          (0, pcr * math.cos(a), pcr * math.sin(a))))
+        r_bp = P.v("bp_dia") / 2
+        plate_ = L.revolve_xr([(-2, 40), (0, 40), (0, ri - 6), (-14, r_bp), (-16, r_bp), (-2, ri - 4)])
+        return {
+            "PT047-" + c: [("part:PT047-" + c, drum, "hub")],
+            "PT445-" + c: [("part:PT445-" + c, plate_, "steel")],
+            "PT525-" + c: [("part:PT525-" + c, wheel, "wheel")],
+            "PT530-" + c: [("part:PT530-" + c, tyre, "tyre")],
+            "PT526-" + c: nuts,
+        }
+    # the caliper: a block astride the disc's edge, at cal_angle from the top towards the car's rear;
+    # its frame is the disc's mid-plane, so the block straddles x 0
+    th = math.radians(P.v("cal_angle"))
+    rc = dod - P.v("cal_h") / 2 + 14
+    cy, cz = -side * rc * math.sin(th), rc * math.cos(th)   # a left hub is turned rz 180: its -y is forward
+    span = P.v("disc_th") + 2 * 28
+    body = L.cylinder_x(P.v("cal_w") / 2, -span / 2, span / 2, (0, cy, cz))
+    slot = L.cylinder_x(dod + 2, -P.v("disc_th") / 2 - 2, P.v("disc_th") / 2 + 2)
+    keep = L.cylinder_x(rc + P.v("cal_h") / 2, -span, span)
+    body = body.common(keep).cut(slot.cut(L.cylinder_x(dod - 30, -span, span)))
     return {
         "PT042-" + c: [("part:PT042-" + c, hub, "hub")],
+        "PT050-" + c: [("part:PT050-" + c, body, "nut")],
         "PT525-" + c: [("part:PT525-" + c, wheel, "wheel")],
         "PT530-" + c: [("part:PT530-" + c, tyre, "tyre")],
         "PT526-" + c: nuts,

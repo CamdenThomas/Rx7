@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-13T23:33:12",
+ "built": "2026-10-17T17:10:10",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -107,7 +107,9 @@
    "made_from": "factory",
    "state": "rough",
    "mate": null,
-   "children": [],
+   "children": [
+    "PT050-FL"
+   ],
    "source": "02-PROJECTS/03-cad/model/corner (SP-113, SP-1519; corner/params.py)",
    "record": "PT042",
    "record_name": "Front rotor hubs",
@@ -166,7 +168,103 @@
      "source": "SP-1520 (S-020, secondary)"
     }
    ],
-   "note": "hub and disc as one unit (S-002 p.9-5); the knuckle it turns on is not modelled yet"
+   "note": "hub and disc as one unit (S-002 p.9-5); it turns on the knuckle's spindle (PT056, chassis assembly)"
+  },
+  {
+   "id": "PT050-FL",
+   "name": "Front caliper, front left",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "corner/PT050-FL.glb",
+   "bytes": 16228,
+   "parent": "PT042-FL",
+   "place": {
+    "x": -21.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -709.0,
+    "y": -0.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 180
+   },
+   "place_from": "datum DT02",
+   "confirm": true,
+   "size_mm": {
+    "x": 74.0,
+    "y": 110.0,
+    "z": 86.0
+   },
+   "origin": "the disc's mid-plane on the axis; the body at cal_angle round it",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT042-FL",
+    "kind": "slides",
+    "fasteners": [
+     "PT499"
+    ],
+    "apart": {
+     "x": 0.0,
+     "y": -120.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-114; corner/params.py)",
+   "record": "PT050",
+   "record_name": "Front calipers",
+   "side": "FL",
+   "nodes": [
+    "part:PT050-FL"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "caliper piston bore",
+     "value_mm": 50.8,
+     "how": "factory",
+     "source": "SP-114 (S-002 p.11-2)"
+    },
+    {
+     "dim": "caliper position round the disc",
+     "value_mm": 180.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "caliper length",
+     "value_mm": 110.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "caliper height",
+     "value_mm": 62.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "brake disc outside diameter",
+     "value_mm": 228.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "brake disc thickness",
+     "value_mm": 18.0,
+     "how": "factory",
+     "source": "SP-113"
+    }
+   ],
+   "note": "on its mounting adapter (PT496), on the knuckle"
   },
   {
    "id": "PT525-FL",
@@ -428,6 +526,1403 @@
     "part:PT526-FL#2",
     "part:PT526-FL#3",
     "part:PT526-FL#4"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "nut across flats",
+     "value_mm": 19.0,
+     "how": "catalogue",
+     "source": "00-CAR PT526 note (Mazdatrix M12x1.5 19 mm)"
+    },
+    {
+     "dim": "nut height",
+     "value_mm": 22.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "stud thread",
+     "value_mm": 12.0,
+     "how": "factory",
+     "source": "SP-124 (M12 x 1.5)"
+    },
+    {
+     "dim": "bolt circle (PCD)",
+     "value_mm": 110.0,
+     "how": "catalogue",
+     "source": "SP-1519 (S-021, secondary)"
+    },
+    {
+     "dim": "stud count",
+     "value_mm": 4,
+     "how": "catalogue",
+     "source": "SP-1519 (4 x 110)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT042-FR",
+   "name": "Front rotor hub, front right",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "corner/PT042-FR.glb",
+   "bytes": 137748,
+   "parent": null,
+   "place": {
+    "x": 730.0,
+    "y": 0.0,
+    "z": 294.5,
+    "rx": 0,
+    "ry": 0,
+    "rz": 0
+   },
+   "world": {
+    "x": 730.0,
+    "y": 0.0,
+    "z": 294.5,
+    "rx": 0,
+    "ry": 0,
+    "rz": 0
+   },
+   "place_from": "datum DT02",
+   "confirm": true,
+   "size_mm": {
+    "x": 137.0,
+    "y": 227.9,
+    "z": 228.0
+   },
+   "origin": "the hub's wheel-mounting face on the axis; +x outboard",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": null,
+   "children": [
+    "PT050-FR"
+   ],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-113, SP-1519; corner/params.py)",
+   "record": "PT042",
+   "record_name": "Front rotor hubs",
+   "side": "FR",
+   "nodes": [
+    "part:PT042-FR"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "brake disc effective diameter",
+     "value_mm": 202.0,
+     "how": "factory",
+     "source": "SP-113 (S-002 p.11-2)"
+    },
+    {
+     "dim": "brake disc outside diameter",
+     "value_mm": 228.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "brake disc thickness",
+     "value_mm": 18.0,
+     "how": "factory",
+     "source": "SP-113"
+    },
+    {
+     "dim": "hub flange diameter",
+     "value_mm": 140.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "hub barrel diameter",
+     "value_mm": 76.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "hub length",
+     "value_mm": 95.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "bolt circle (PCD)",
+     "value_mm": 110.0,
+     "how": "catalogue",
+     "source": "SP-1519 (S-021, secondary)"
+    },
+    {
+     "dim": "wheel offset ET",
+     "value_mm": 20.0,
+     "how": "catalogue",
+     "source": "SP-1520 (S-020, secondary)"
+    }
+   ],
+   "note": "hub and disc as one unit (S-002 p.9-5); it turns on the knuckle's spindle (PT056, chassis assembly)"
+  },
+  {
+   "id": "PT050-FR",
+   "name": "Front caliper, front right",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "corner/PT050-FR.glb",
+   "bytes": 16228,
+   "parent": "PT042-FR",
+   "place": {
+    "x": -21.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 709.0,
+    "y": 0.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "datum DT02",
+   "confirm": true,
+   "size_mm": {
+    "x": 74.0,
+    "y": 110.0,
+    "z": 86.0
+   },
+   "origin": "the disc's mid-plane on the axis; the body at cal_angle round it",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT042-FR",
+    "kind": "slides",
+    "fasteners": [
+     "PT499"
+    ],
+    "apart": {
+     "x": 0.0,
+     "y": -120.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-114; corner/params.py)",
+   "record": "PT050",
+   "record_name": "Front calipers",
+   "side": "FR",
+   "nodes": [
+    "part:PT050-FR"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "caliper piston bore",
+     "value_mm": 50.8,
+     "how": "factory",
+     "source": "SP-114 (S-002 p.11-2)"
+    },
+    {
+     "dim": "caliper position round the disc",
+     "value_mm": 180.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "caliper length",
+     "value_mm": 110.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "caliper height",
+     "value_mm": 62.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "brake disc outside diameter",
+     "value_mm": 228.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "brake disc thickness",
+     "value_mm": 18.0,
+     "how": "factory",
+     "source": "SP-113"
+    }
+   ],
+   "note": "on its mounting adapter (PT496), on the knuckle"
+  },
+  {
+   "id": "PT525-FR",
+   "name": "Road wheel, front right",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "corner/PT525-FR.glb",
+   "bytes": 215092,
+   "parent": null,
+   "place": {
+    "x": 710.0,
+    "y": 0.0,
+    "z": 294.5,
+    "rx": 0,
+    "ry": 0,
+    "rz": 0
+   },
+   "world": {
+    "x": 710.0,
+    "y": 0.0,
+    "z": 294.5,
+    "rx": 0,
+    "ry": 0,
+    "rz": 0
+   },
+   "place_from": "datum DT02",
+   "confirm": true,
+   "size_mm": {
+    "x": 146.2,
+    "y": 365.1,
+    "z": 365.2
+   },
+   "origin": "the rim's centre plane on the axis (DT02); +x outboard",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT042-FR",
+    "kind": "bolted",
+    "fasteners": [
+     "PT526"
+    ],
+    "apart": {
+     "x": 160.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [
+    "PT530-FR",
+    "PT526-FR"
+   ],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-1513, SP-1520, SP-1519; corner/params.py)",
+   "record": "PT525",
+   "record_name": "Road wheels",
+   "side": "FR",
+   "nodes": [
+    "part:PT525-FR"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "03-cad DT02 (SP-132, S-004 p.14)"
+    },
+    {
+     "dim": "wheel centre height",
+     "value_mm": 294.5,
+     "how": "derived",
+     "source": "03-cad DT02 (tyre size, unloaded)"
+    },
+    {
+     "dim": "rim bead seat diameter",
+     "value_mm": 330.2,
+     "how": "factory",
+     "source": "SP-1513 (S-038 T:6), SP-126"
+    },
+    {
+     "dim": "rim width between flanges",
+     "value_mm": 127.0,
+     "how": "factory",
+     "source": "SP-1513 (5-J x 13)"
+    },
+    {
+     "dim": "rim flange height",
+     "value_mm": 17.5,
+     "how": "catalogue",
+     "source": "ETRTO J flange (catalogue figure)"
+    },
+    {
+     "dim": "wheel offset ET",
+     "value_mm": 20.0,
+     "how": "catalogue",
+     "source": "SP-1520 (S-020, secondary)"
+    },
+    {
+     "dim": "bolt circle (PCD)",
+     "value_mm": 110.0,
+     "how": "catalogue",
+     "source": "SP-1519 (S-021, secondary)"
+    },
+    {
+     "dim": "centre bore",
+     "value_mm": 60.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "disc thickness",
+     "value_mm": 4.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rim thickness",
+     "value_mm": 3.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "drop centre depth",
+     "value_mm": 24.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "5-J x 13 steel (GS) assumed; the GSL alloy is 5.5-JJ - which is on the car is a check (PT525 note)"
+  },
+  {
+   "id": "PT530-FR",
+   "name": "Tyre, front right",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "corner/PT530-FR.glb",
+   "bytes": 67288,
+   "parent": "PT525-FR",
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 710.0,
+    "y": 0.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "datum DT02",
+   "confirm": true,
+   "size_mm": {
+    "x": 185.0,
+    "y": 589.0,
+    "z": 589.2
+   },
+   "origin": "the tyre's centre plane on the axis",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT525-FR",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 140.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-128; corner/params.py)",
+   "record": "PT530",
+   "record_name": "Tyres",
+   "side": "FR",
+   "nodes": [
+    "part:PT530-FR"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "tyre section width",
+     "value_mm": 185.0,
+     "how": "factory",
+     "source": "SP-128 (S-004 p.14-15)"
+    },
+    {
+     "dim": "tyre aspect ratio",
+     "value_mm": 70.0,
+     "how": "factory",
+     "source": "SP-128"
+    },
+    {
+     "dim": "tyre outside diameter",
+     "value_mm": 589.2,
+     "how": "derived",
+     "source": "SP-128, SP-1513"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT526-FR",
+   "name": "Wheel nuts, front right (4)",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "corner/PT526-FR.glb",
+   "bytes": 50532,
+   "parent": "PT525-FR",
+   "place": {
+    "x": 24.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 734.0,
+    "y": 0.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "datum DT02",
+   "confirm": true,
+   "size_mm": {
+    "x": 22.0,
+    "y": 96.8,
+    "z": 99.7
+   },
+   "origin": "the nuts' seat plane on the axis; the four on the bolt circle",
+   "made_from": "catalogue",
+   "state": "rough",
+   "mate": {
+    "to": "PT525-FR",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 70.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-124, SP-1519, PT526 note; corner/params.py)",
+   "record": "PT526",
+   "record_name": "Wheel nuts",
+   "side": "FR",
+   "nodes": [
+    "part:PT526-FR#1",
+    "part:PT526-FR#2",
+    "part:PT526-FR#3",
+    "part:PT526-FR#4"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "nut across flats",
+     "value_mm": 19.0,
+     "how": "catalogue",
+     "source": "00-CAR PT526 note (Mazdatrix M12x1.5 19 mm)"
+    },
+    {
+     "dim": "nut height",
+     "value_mm": 22.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "stud thread",
+     "value_mm": 12.0,
+     "how": "factory",
+     "source": "SP-124 (M12 x 1.5)"
+    },
+    {
+     "dim": "bolt circle (PCD)",
+     "value_mm": 110.0,
+     "how": "catalogue",
+     "source": "SP-1519 (S-021, secondary)"
+    },
+    {
+     "dim": "stud count",
+     "value_mm": 4,
+     "how": "catalogue",
+     "source": "SP-1519 (4 x 110)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT047-RL",
+   "name": "Rear brake drum, rear left",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "corner/PT047-RL.glb",
+   "bytes": 108344,
+   "parent": null,
+   "place": {
+    "x": -719.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0,
+    "ry": 0,
+    "rz": 180
+   },
+   "world": {
+    "x": -719.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0,
+    "ry": 0,
+    "rz": 180
+   },
+   "place_from": "datum DT03",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 227.9,
+    "z": 228.0
+   },
+   "origin": "the drum's wheel-mounting face on the axis; +x outboard",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": null,
+   "children": [
+    "PT445-RL"
+   ],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-115, SP-1519; corner/params.py)",
+   "record": "PT047",
+   "record_name": "Rear brake drums",
+   "side": "RL",
+   "nodes": [
+    "part:PT047-RL"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "rear drum inside diameter",
+     "value_mm": 200.0,
+     "how": "factory",
+     "source": "SP-115 (S-002 p.11-2)"
+    },
+    {
+     "dim": "rear drum outside diameter",
+     "value_mm": 228.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear drum depth",
+     "value_mm": 48.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "bolt circle (PCD)",
+     "value_mm": 110.0,
+     "how": "catalogue",
+     "source": "SP-1519 (S-021, secondary)"
+    },
+    {
+     "dim": "wheel offset ET",
+     "value_mm": 20.0,
+     "how": "catalogue",
+     "source": "SP-1520 (S-020, secondary)"
+    },
+    {
+     "dim": "wheelbase",
+     "value_mm": 2420.0,
+     "how": "factory",
+     "source": "03-cad DT03 (SP-131)"
+    }
+   ],
+   "note": "on the axle shaft's flange (PT430, chassis assembly)"
+  },
+  {
+   "id": "PT445-RL",
+   "name": "Rear brake backing plate, rear left",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "corner/PT445-RL.glb",
+   "bytes": 41564,
+   "parent": "PT047-RL",
+   "place": {
+    "x": -52.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -667.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 180
+   },
+   "place_from": "datum DT03",
+   "confirm": true,
+   "size_mm": {
+    "x": 16.0,
+    "y": 249.9,
+    "z": 250.0
+   },
+   "origin": "the plate's outer face on the axis",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT047-RL",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 60.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (corner/params.py)",
+   "record": "PT445",
+   "record_name": "Rear brake backing plates",
+   "side": "RL",
+   "nodes": [
+    "part:PT445-RL"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "rear backing plate diameter",
+     "value_mm": 250.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear drum depth",
+     "value_mm": 48.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "bolted to the axle casing's flange (PT426)"
+  },
+  {
+   "id": "PT525-RL",
+   "name": "Road wheel, rear left",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "corner/PT525-RL.glb",
+   "bytes": 215092,
+   "parent": null,
+   "place": {
+    "x": -699.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0,
+    "ry": 0,
+    "rz": 180
+   },
+   "world": {
+    "x": -699.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0,
+    "ry": 0,
+    "rz": 180
+   },
+   "place_from": "datum DT03",
+   "confirm": true,
+   "size_mm": {
+    "x": 146.2,
+    "y": 365.1,
+    "z": 365.2
+   },
+   "origin": "the rim's centre plane on the axis (DT03); +x outboard",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT047-RL",
+    "kind": "bolted",
+    "fasteners": [
+     "PT526"
+    ],
+    "apart": {
+     "x": -160.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [
+    "PT530-RL",
+    "PT526-RL"
+   ],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-1513, SP-1520, SP-1519; corner/params.py)",
+   "record": "PT525",
+   "record_name": "Road wheels",
+   "side": "RL",
+   "nodes": [
+    "part:PT525-RL"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "03-cad DT03 (SP-132, S-004 p.14)"
+    },
+    {
+     "dim": "wheel centre height",
+     "value_mm": 294.5,
+     "how": "derived",
+     "source": "03-cad DT02 (tyre size, unloaded)"
+    },
+    {
+     "dim": "rim bead seat diameter",
+     "value_mm": 330.2,
+     "how": "factory",
+     "source": "SP-1513 (S-038 T:6), SP-126"
+    },
+    {
+     "dim": "rim width between flanges",
+     "value_mm": 127.0,
+     "how": "factory",
+     "source": "SP-1513 (5-J x 13)"
+    },
+    {
+     "dim": "rim flange height",
+     "value_mm": 17.5,
+     "how": "catalogue",
+     "source": "ETRTO J flange (catalogue figure)"
+    },
+    {
+     "dim": "wheel offset ET",
+     "value_mm": 20.0,
+     "how": "catalogue",
+     "source": "SP-1520 (S-020, secondary)"
+    },
+    {
+     "dim": "bolt circle (PCD)",
+     "value_mm": 110.0,
+     "how": "catalogue",
+     "source": "SP-1519 (S-021, secondary)"
+    },
+    {
+     "dim": "centre bore",
+     "value_mm": 60.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "disc thickness",
+     "value_mm": 4.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rim thickness",
+     "value_mm": 3.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "drop centre depth",
+     "value_mm": 24.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "5-J x 13 steel (GS) assumed; the GSL alloy is 5.5-JJ - which is on the car is a check (PT525 note)"
+  },
+  {
+   "id": "PT530-RL",
+   "name": "Tyre, rear left",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "corner/PT530-RL.glb",
+   "bytes": 67288,
+   "parent": "PT525-RL",
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -699.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 180
+   },
+   "place_from": "datum DT03",
+   "confirm": true,
+   "size_mm": {
+    "x": 185.0,
+    "y": 589.0,
+    "z": 589.2
+   },
+   "origin": "the tyre's centre plane on the axis",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT525-RL",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": -140.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-128; corner/params.py)",
+   "record": "PT530",
+   "record_name": "Tyres",
+   "side": "RL",
+   "nodes": [
+    "part:PT530-RL"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "tyre section width",
+     "value_mm": 185.0,
+     "how": "factory",
+     "source": "SP-128 (S-004 p.14-15)"
+    },
+    {
+     "dim": "tyre aspect ratio",
+     "value_mm": 70.0,
+     "how": "factory",
+     "source": "SP-128"
+    },
+    {
+     "dim": "tyre outside diameter",
+     "value_mm": 589.2,
+     "how": "derived",
+     "source": "SP-128, SP-1513"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT526-RL",
+   "name": "Wheel nuts, rear left (4)",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "corner/PT526-RL.glb",
+   "bytes": 50532,
+   "parent": "PT525-RL",
+   "place": {
+    "x": 24.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -723.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 180
+   },
+   "place_from": "datum DT03",
+   "confirm": true,
+   "size_mm": {
+    "x": 22.0,
+    "y": 96.8,
+    "z": 99.7
+   },
+   "origin": "the nuts' seat plane on the axis; the four on the bolt circle",
+   "made_from": "catalogue",
+   "state": "rough",
+   "mate": {
+    "to": "PT525-RL",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -70.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-124, SP-1519, PT526 note; corner/params.py)",
+   "record": "PT526",
+   "record_name": "Wheel nuts",
+   "side": "RL",
+   "nodes": [
+    "part:PT526-RL#1",
+    "part:PT526-RL#2",
+    "part:PT526-RL#3",
+    "part:PT526-RL#4"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "nut across flats",
+     "value_mm": 19.0,
+     "how": "catalogue",
+     "source": "00-CAR PT526 note (Mazdatrix M12x1.5 19 mm)"
+    },
+    {
+     "dim": "nut height",
+     "value_mm": 22.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "stud thread",
+     "value_mm": 12.0,
+     "how": "factory",
+     "source": "SP-124 (M12 x 1.5)"
+    },
+    {
+     "dim": "bolt circle (PCD)",
+     "value_mm": 110.0,
+     "how": "catalogue",
+     "source": "SP-1519 (S-021, secondary)"
+    },
+    {
+     "dim": "stud count",
+     "value_mm": 4,
+     "how": "catalogue",
+     "source": "SP-1519 (4 x 110)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT047-RR",
+   "name": "Rear brake drum, rear right",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "corner/PT047-RR.glb",
+   "bytes": 108344,
+   "parent": null,
+   "place": {
+    "x": 719.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0,
+    "ry": 0,
+    "rz": 0
+   },
+   "world": {
+    "x": 719.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0,
+    "ry": 0,
+    "rz": 0
+   },
+   "place_from": "datum DT03",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 227.9,
+    "z": 228.0
+   },
+   "origin": "the drum's wheel-mounting face on the axis; +x outboard",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": null,
+   "children": [
+    "PT445-RR"
+   ],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-115, SP-1519; corner/params.py)",
+   "record": "PT047",
+   "record_name": "Rear brake drums",
+   "side": "RR",
+   "nodes": [
+    "part:PT047-RR"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "rear drum inside diameter",
+     "value_mm": 200.0,
+     "how": "factory",
+     "source": "SP-115 (S-002 p.11-2)"
+    },
+    {
+     "dim": "rear drum outside diameter",
+     "value_mm": 228.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear drum depth",
+     "value_mm": 48.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "bolt circle (PCD)",
+     "value_mm": 110.0,
+     "how": "catalogue",
+     "source": "SP-1519 (S-021, secondary)"
+    },
+    {
+     "dim": "wheel offset ET",
+     "value_mm": 20.0,
+     "how": "catalogue",
+     "source": "SP-1520 (S-020, secondary)"
+    },
+    {
+     "dim": "wheelbase",
+     "value_mm": 2420.0,
+     "how": "factory",
+     "source": "03-cad DT03 (SP-131)"
+    }
+   ],
+   "note": "on the axle shaft's flange (PT430, chassis assembly)"
+  },
+  {
+   "id": "PT445-RR",
+   "name": "Rear brake backing plate, rear right",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "corner/PT445-RR.glb",
+   "bytes": 41564,
+   "parent": "PT047-RR",
+   "place": {
+    "x": -52.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 667.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "datum DT03",
+   "confirm": true,
+   "size_mm": {
+    "x": 16.0,
+    "y": 249.9,
+    "z": 250.0
+   },
+   "origin": "the plate's outer face on the axis",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT047-RR",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -60.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (corner/params.py)",
+   "record": "PT445",
+   "record_name": "Rear brake backing plates",
+   "side": "RR",
+   "nodes": [
+    "part:PT445-RR"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "rear backing plate diameter",
+     "value_mm": 250.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear drum depth",
+     "value_mm": 48.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "bolted to the axle casing's flange (PT426)"
+  },
+  {
+   "id": "PT525-RR",
+   "name": "Road wheel, rear right",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "corner/PT525-RR.glb",
+   "bytes": 215092,
+   "parent": null,
+   "place": {
+    "x": 699.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0,
+    "ry": 0,
+    "rz": 0
+   },
+   "world": {
+    "x": 699.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0,
+    "ry": 0,
+    "rz": 0
+   },
+   "place_from": "datum DT03",
+   "confirm": true,
+   "size_mm": {
+    "x": 146.2,
+    "y": 365.1,
+    "z": 365.2
+   },
+   "origin": "the rim's centre plane on the axis (DT03); +x outboard",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT047-RR",
+    "kind": "bolted",
+    "fasteners": [
+     "PT526"
+    ],
+    "apart": {
+     "x": 160.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [
+    "PT530-RR",
+    "PT526-RR"
+   ],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-1513, SP-1520, SP-1519; corner/params.py)",
+   "record": "PT525",
+   "record_name": "Road wheels",
+   "side": "RR",
+   "nodes": [
+    "part:PT525-RR"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "03-cad DT03 (SP-132, S-004 p.14)"
+    },
+    {
+     "dim": "wheel centre height",
+     "value_mm": 294.5,
+     "how": "derived",
+     "source": "03-cad DT02 (tyre size, unloaded)"
+    },
+    {
+     "dim": "rim bead seat diameter",
+     "value_mm": 330.2,
+     "how": "factory",
+     "source": "SP-1513 (S-038 T:6), SP-126"
+    },
+    {
+     "dim": "rim width between flanges",
+     "value_mm": 127.0,
+     "how": "factory",
+     "source": "SP-1513 (5-J x 13)"
+    },
+    {
+     "dim": "rim flange height",
+     "value_mm": 17.5,
+     "how": "catalogue",
+     "source": "ETRTO J flange (catalogue figure)"
+    },
+    {
+     "dim": "wheel offset ET",
+     "value_mm": 20.0,
+     "how": "catalogue",
+     "source": "SP-1520 (S-020, secondary)"
+    },
+    {
+     "dim": "bolt circle (PCD)",
+     "value_mm": 110.0,
+     "how": "catalogue",
+     "source": "SP-1519 (S-021, secondary)"
+    },
+    {
+     "dim": "centre bore",
+     "value_mm": 60.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "disc thickness",
+     "value_mm": 4.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rim thickness",
+     "value_mm": 3.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "drop centre depth",
+     "value_mm": 24.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "5-J x 13 steel (GS) assumed; the GSL alloy is 5.5-JJ - which is on the car is a check (PT525 note)"
+  },
+  {
+   "id": "PT530-RR",
+   "name": "Tyre, rear right",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "corner/PT530-RR.glb",
+   "bytes": 67288,
+   "parent": "PT525-RR",
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 699.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "datum DT03",
+   "confirm": true,
+   "size_mm": {
+    "x": 185.0,
+    "y": 589.0,
+    "z": 589.2
+   },
+   "origin": "the tyre's centre plane on the axis",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT525-RR",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 140.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-128; corner/params.py)",
+   "record": "PT530",
+   "record_name": "Tyres",
+   "side": "RR",
+   "nodes": [
+    "part:PT530-RR"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "tyre section width",
+     "value_mm": 185.0,
+     "how": "factory",
+     "source": "SP-128 (S-004 p.14-15)"
+    },
+    {
+     "dim": "tyre aspect ratio",
+     "value_mm": 70.0,
+     "how": "factory",
+     "source": "SP-128"
+    },
+    {
+     "dim": "tyre outside diameter",
+     "value_mm": 589.2,
+     "how": "derived",
+     "source": "SP-128, SP-1513"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT526-RR",
+   "name": "Wheel nuts, rear right (4)",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "corner/PT526-RR.glb",
+   "bytes": 50532,
+   "parent": "PT525-RR",
+   "place": {
+    "x": 24.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 723.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "datum DT03",
+   "confirm": true,
+   "size_mm": {
+    "x": 22.0,
+    "y": 96.8,
+    "z": 99.7
+   },
+   "origin": "the nuts' seat plane on the axis; the four on the bolt circle",
+   "made_from": "catalogue",
+   "state": "rough",
+   "mate": {
+    "to": "PT525-RR",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 70.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-124, SP-1519, PT526 note; corner/params.py)",
+   "record": "PT526",
+   "record_name": "Wheel nuts",
+   "side": "RR",
+   "nodes": [
+    "part:PT526-RR#1",
+    "part:PT526-RR#2",
+    "part:PT526-RR#3",
+    "part:PT526-RR#4"
    ],
    "assembly": "corner",
    "dims": [
@@ -5810,447 +7305,11 @@
     }
    ],
    "note": ""
-  },
-  {
-   "id": "PT525-FR",
-   "name": "Road wheel, FR (found model's, with its brake and nuts)",
-   "kind": "part",
-   "system": "wheels",
-   "zone": "corners",
-   "glb": "skin/PT525-FR.glb",
-   "bytes": 397388,
-   "parent": null,
-   "place": {
-    "x": 710.0,
-    "y": 0.0,
-    "z": 294.5,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 710.0,
-    "y": 0.0,
-    "z": 294.5,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "datum DT02",
-   "confirm": true,
-   "size_mm": {
-    "x": 206.7,
-    "y": 368.9,
-    "z": 369.0
-   },
-   "origin": "the wheel centre on DT02 / DT03",
-   "made_from": "found",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "bolted",
-    "fasteners": [
-     "PT526"
-    ],
-    "apart": {
-     "x": 260.0,
-     "y": 0.0,
-     "z": 0.0
-    }
-   },
-   "children": [
-    "PT530-FR"
-   ],
-   "source": "02-PROJECTS/03-cad/model/skin (found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py))",
-   "record": "PT525",
-   "record_name": "Road wheels",
-   "side": "FR",
-   "nodes": [
-    "part:PT525-FR"
-   ],
-   "assembly": "skin",
-   "dims": [
-    {
-     "dim": "front wheel centre, across",
-     "value_mm": 710.0,
-     "how": "factory",
-     "source": "03-cad DT02 (SP-132)"
-    },
-    {
-     "dim": "wheel centre height",
-     "value_mm": 294.5,
-     "how": "derived",
-     "source": "03-cad DT02"
-    },
-    {
-     "dim": "wheelbase",
-     "value_mm": 2420.0,
-     "how": "factory",
-     "source": "03-cad DT03 (SP-131)"
-    }
-   ],
-   "note": "the SA model's wheel; the FL corner is built from factory figures. The found brakes are discs all round; the car's rears are drums (PT047)"
-  },
-  {
-   "id": "PT530-FR",
-   "name": "Tyre, FR (found model's)",
-   "kind": "part",
-   "system": "wheels",
-   "zone": "corners",
-   "glb": "skin/PT530-FR.glb",
-   "bytes": 74136,
-   "parent": "PT525-FR",
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 710.0,
-    "y": 0.0,
-    "z": 294.5,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "datum DT02",
-   "confirm": true,
-   "size_mm": {
-    "x": 227.3,
-    "y": 594.4,
-    "z": 594.2
-   },
-   "origin": "the wheel centre",
-   "made_from": "found",
-   "state": "rough",
-   "mate": {
-    "to": "PT525-FR",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 140.0,
-     "y": 0.0,
-     "z": 0.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/skin (found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py))",
-   "record": "PT530",
-   "record_name": "Tyres",
-   "side": "FR",
-   "nodes": [
-    "part:PT530-FR"
-   ],
-   "assembly": "skin",
-   "dims": [
-    {
-     "dim": "wheel centre height",
-     "value_mm": 294.5,
-     "how": "derived",
-     "source": "03-cad DT02"
-    }
-   ],
-   "note": ""
-  },
-  {
-   "id": "PT525-RL",
-   "name": "Road wheel, RL (found model's, with its brake and nuts)",
-   "kind": "part",
-   "system": "wheels",
-   "zone": "corners",
-   "glb": "skin/PT525-RL.glb",
-   "bytes": 397560,
-   "parent": null,
-   "place": {
-    "x": -699.8,
-    "y": -2420.0,
-    "z": 294.5,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": -699.8,
-    "y": -2420.0,
-    "z": 294.5,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "datum DT03",
-   "confirm": true,
-   "size_mm": {
-    "x": 206.7,
-    "y": 368.9,
-    "z": 368.9
-   },
-   "origin": "the wheel centre on DT02 / DT03",
-   "made_from": "found",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "bolted",
-    "fasteners": [
-     "PT526"
-    ],
-    "apart": {
-     "x": -260.0,
-     "y": 0.0,
-     "z": 0.0
-    }
-   },
-   "children": [
-    "PT530-RL"
-   ],
-   "source": "02-PROJECTS/03-cad/model/skin (found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py))",
-   "record": "PT525",
-   "record_name": "Road wheels",
-   "side": "RL",
-   "nodes": [
-    "part:PT525-RL"
-   ],
-   "assembly": "skin",
-   "dims": [
-    {
-     "dim": "rear wheel centre, across",
-     "value_mm": 699.8,
-     "how": "factory",
-     "source": "03-cad DT03 (SP-132)"
-    },
-    {
-     "dim": "wheel centre height",
-     "value_mm": 294.5,
-     "how": "derived",
-     "source": "03-cad DT02"
-    },
-    {
-     "dim": "wheelbase",
-     "value_mm": 2420.0,
-     "how": "factory",
-     "source": "03-cad DT03 (SP-131)"
-    }
-   ],
-   "note": "the SA model's wheel; the FL corner is built from factory figures. The found brakes are discs all round; the car's rears are drums (PT047)"
-  },
-  {
-   "id": "PT530-RL",
-   "name": "Tyre, RL (found model's)",
-   "kind": "part",
-   "system": "wheels",
-   "zone": "corners",
-   "glb": "skin/PT530-RL.glb",
-   "bytes": 74100,
-   "parent": "PT525-RL",
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": -699.8,
-    "y": -2420.0,
-    "z": 294.5,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "datum DT03",
-   "confirm": true,
-   "size_mm": {
-    "x": 227.4,
-    "y": 594.4,
-    "z": 594.2
-   },
-   "origin": "the wheel centre",
-   "made_from": "found",
-   "state": "rough",
-   "mate": {
-    "to": "PT525-RL",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": -140.0,
-     "y": 0.0,
-     "z": 0.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/skin (found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py))",
-   "record": "PT530",
-   "record_name": "Tyres",
-   "side": "RL",
-   "nodes": [
-    "part:PT530-RL"
-   ],
-   "assembly": "skin",
-   "dims": [
-    {
-     "dim": "wheel centre height",
-     "value_mm": 294.5,
-     "how": "derived",
-     "source": "03-cad DT02"
-    }
-   ],
-   "note": ""
-  },
-  {
-   "id": "PT525-RR",
-   "name": "Road wheel, RR (found model's, with its brake and nuts)",
-   "kind": "part",
-   "system": "wheels",
-   "zone": "corners",
-   "glb": "skin/PT525-RR.glb",
-   "bytes": 397612,
-   "parent": null,
-   "place": {
-    "x": 699.8,
-    "y": -2420.0,
-    "z": 294.5,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 699.8,
-    "y": -2420.0,
-    "z": 294.5,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "datum DT03",
-   "confirm": true,
-   "size_mm": {
-    "x": 206.7,
-    "y": 368.9,
-    "z": 369.0
-   },
-   "origin": "the wheel centre on DT02 / DT03",
-   "made_from": "found",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "bolted",
-    "fasteners": [
-     "PT526"
-    ],
-    "apart": {
-     "x": 260.0,
-     "y": 0.0,
-     "z": 0.0
-    }
-   },
-   "children": [
-    "PT530-RR"
-   ],
-   "source": "02-PROJECTS/03-cad/model/skin (found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py))",
-   "record": "PT525",
-   "record_name": "Road wheels",
-   "side": "RR",
-   "nodes": [
-    "part:PT525-RR"
-   ],
-   "assembly": "skin",
-   "dims": [
-    {
-     "dim": "rear wheel centre, across",
-     "value_mm": 699.8,
-     "how": "factory",
-     "source": "03-cad DT03 (SP-132)"
-    },
-    {
-     "dim": "wheel centre height",
-     "value_mm": 294.5,
-     "how": "derived",
-     "source": "03-cad DT02"
-    },
-    {
-     "dim": "wheelbase",
-     "value_mm": 2420.0,
-     "how": "factory",
-     "source": "03-cad DT03 (SP-131)"
-    }
-   ],
-   "note": "the SA model's wheel; the FL corner is built from factory figures. The found brakes are discs all round; the car's rears are drums (PT047)"
-  },
-  {
-   "id": "PT530-RR",
-   "name": "Tyre, RR (found model's)",
-   "kind": "part",
-   "system": "wheels",
-   "zone": "corners",
-   "glb": "skin/PT530-RR.glb",
-   "bytes": 74096,
-   "parent": "PT525-RR",
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 699.8,
-    "y": -2420.0,
-    "z": 294.5,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "datum DT03",
-   "confirm": true,
-   "size_mm": {
-    "x": 227.3,
-    "y": 594.4,
-    "z": 594.2
-   },
-   "origin": "the wheel centre",
-   "made_from": "found",
-   "state": "rough",
-   "mate": {
-    "to": "PT525-RR",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 140.0,
-     "y": 0.0,
-     "z": 0.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/skin (found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py))",
-   "record": "PT530",
-   "record_name": "Tyres",
-   "side": "RR",
-   "nodes": [
-    "part:PT530-RR"
-   ],
-   "assembly": "skin",
-   "dims": [
-    {
-     "dim": "wheel centre height",
-     "value_mm": 294.5,
-     "how": "derived",
-     "source": "03-cad DT02"
-    }
-   ],
-   "note": ""
   }
  ],
  "links": [],
  "legs": [],
  "missing": [
-  {
-   "what": "the FR, RL and RR corners from factory figures",
-   "why": "the found model's wheels and tyres stand in (skin assembly); A04's FL corner is the factory-figure one"
-  },
   {
    "what": "the closures as parts of their own: hood, front fenders, doors, the hatch panel, bumpers",
    "why": "the found model's skin stands in as one piece (PT704-skin, skin assembly); cutting it per panel is B01's next pass; the hatch panel and glass have no 00-CAR row yet"

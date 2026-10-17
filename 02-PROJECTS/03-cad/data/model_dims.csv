@@ -254,18 +254,59 @@ MD-0252,PT530-RR,tyre aspect ratio,70.0,factory,SP-128,,params corner/tyre_aspec
 MD-0253,PT530-FR,tyre outside diameter,589.2,derived,"SP-128, SP-1513",,params corner/tyre_od. 13 in + 2 x 70 % of 185; DT02's 589
 MD-0254,PT530-RL,tyre outside diameter,589.2,derived,"SP-128, SP-1513",,params corner/tyre_od. 13 in + 2 x 70 % of 185; DT02's 589
 MD-0255,PT530-RR,tyre outside diameter,589.2,derived,"SP-128, SP-1513",,params corner/tyre_od. 13 in + 2 x 70 % of 185; DT02's 589
-MD-0256,PT525-FL,"front wheel centre, across",710.0,factory,03-cad DT02 (SP-132),,params skin/wheel_x_f.
-MD-0257,PT525-FR,"front wheel centre, across",710.0,factory,03-cad DT02 (SP-132),,params skin/wheel_x_f.
-MD-0258,PT525-RL,"front wheel centre, across",710.0,factory,03-cad DT02 (SP-132),,params skin/wheel_x_f.
-MD-0259,PT525-RR,"front wheel centre, across",710.0,factory,03-cad DT02 (SP-132),,params skin/wheel_x_f.
-MD-0260,PT525-FL,"rear wheel centre, across",699.8,factory,03-cad DT03 (SP-132),,params skin/wheel_x_r.
-MD-0261,PT525-FR,"rear wheel centre, across",699.8,factory,03-cad DT03 (SP-132),,params skin/wheel_x_r.
-MD-0262,PT525-RL,"rear wheel centre, across",699.8,factory,03-cad DT03 (SP-132),,params skin/wheel_x_r.
-MD-0263,PT525-RR,"rear wheel centre, across",699.8,factory,03-cad DT03 (SP-132),,params skin/wheel_x_r.
-MD-0264,PT525-FL,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params skin/wheelbase.
-MD-0265,PT525-FR,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params skin/wheelbase.
-MD-0266,PT525-RL,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params skin/wheelbase.
-MD-0267,PT525-RR,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params skin/wheelbase.
+MD-0256,PT525-FL,"front wheel centre, across",710.0,factory,03-cad DT02 (SP-132),,params skin/wheel_x_f. 
+MD-0257,PT525-FR,"front wheel centre, across",710.0,factory,03-cad DT02 (SP-132),,params skin/wheel_x_f. 
+MD-0258,PT525-RL,"front wheel centre, across",710.0,factory,03-cad DT02 (SP-132),,params skin/wheel_x_f. 
+MD-0259,PT525-RR,"front wheel centre, across",710.0,factory,03-cad DT02 (SP-132),,params skin/wheel_x_f. 
+MD-0260,PT525-FL,"rear wheel centre, across",699.8,factory,03-cad DT03 (SP-132),,params skin/wheel_x_r. 
+MD-0261,PT525-FR,"rear wheel centre, across",699.8,factory,03-cad DT03 (SP-132),,params skin/wheel_x_r. 
+MD-0262,PT525-RL,"rear wheel centre, across",699.8,factory,03-cad DT03 (SP-132),,params skin/wheel_x_r. 
+MD-0263,PT525-RR,"rear wheel centre, across",699.8,factory,03-cad DT03 (SP-132),,params skin/wheel_x_r. 
+MD-0264,PT525-FL,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params skin/wheelbase. 
+MD-0265,PT525-FR,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params skin/wheelbase. 
+MD-0266,PT525-RL,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params skin/wheelbase. 
+MD-0267,PT525-RR,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params skin/wheelbase. 
 MD-0268,PT525-FR,wheel centre height,294.5,derived,03-cad DT02,,params skin/wheel_z. unloaded
 MD-0269,PT525-RL,wheel centre height,294.5,derived,03-cad DT02,,params skin/wheel_z. unloaded
 MD-0270,PT525-RR,wheel centre height,294.5,derived,03-cad DT02,,params skin/wheel_z. unloaded
+MD-0271,PT047-RL,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params corner/wheelbase.
+MD-0272,PT047-RR,wheelbase,2420.0,factory,03-cad DT03 (SP-131),,params corner/wheelbase.
+MD-0273,PT042-FR,wheel offset ET,20.0,catalogue,"SP-1520 (S-020, secondary)",,params corner/offset. mounting face outboard of the rim centre line
+MD-0274,PT526-FR,bolt circle (PCD),110.0,catalogue,"SP-1519 (S-021, secondary)",,params corner/pcd. 4 studs
+MD-0275,PT526-RL,bolt circle (PCD),110.0,catalogue,"SP-1519 (S-021, secondary)",,params corner/pcd. 4 studs
+MD-0276,PT526-RR,bolt circle (PCD),110.0,catalogue,"SP-1519 (S-021, secondary)",,params corner/pcd. 4 studs
+MD-0277,PT042-FR,bolt circle (PCD),110.0,catalogue,"SP-1519 (S-021, secondary)",,params corner/pcd. 4 studs
+MD-0278,PT526-FR,stud count,4,catalogue,SP-1519 (4 x 110),,params corner/studs.
+MD-0279,PT526-RL,stud count,4,catalogue,SP-1519 (4 x 110),,params corner/studs.
+MD-0280,PT526-RR,stud count,4,catalogue,SP-1519 (4 x 110),,params corner/studs.
+MD-0281,PT526-FR,nut across flats,19.0,catalogue,00-CAR PT526 note (Mazdatrix M12x1.5 19 mm),,params corner/nut_af.
+MD-0282,PT526-RL,nut across flats,19.0,catalogue,00-CAR PT526 note (Mazdatrix M12x1.5 19 mm),,params corner/nut_af.
+MD-0283,PT526-RR,nut across flats,19.0,catalogue,00-CAR PT526 note (Mazdatrix M12x1.5 19 mm),,params corner/nut_af.
+MD-0284,PT526-FR,nut height,22.0,guess,,,params corner/nut_h. open-top nut height
+MD-0285,PT526-RL,nut height,22.0,guess,,,params corner/nut_h. open-top nut height
+MD-0286,PT526-RR,nut height,22.0,guess,,,params corner/nut_h. open-top nut height
+MD-0287,PT526-FR,stud thread,12.0,factory,SP-124 (M12 x 1.5),,params corner/nut_thread.
+MD-0288,PT526-RL,stud thread,12.0,factory,SP-124 (M12 x 1.5),,params corner/nut_thread.
+MD-0289,PT526-RR,stud thread,12.0,factory,SP-124 (M12 x 1.5),,params corner/nut_thread.
+MD-0290,PT042-FR,brake disc effective diameter,202.0,factory,SP-113 (S-002 p.11-2),,params corner/disc_eff. effective diameter
+MD-0291,PT042-FR,brake disc outside diameter,228.0,guess,,,"params corner/disc_od. outside diameter, from the effective 202 + pad height"
+MD-0292,PT042-FR,brake disc thickness,18.0,factory,SP-113,,params corner/disc_th. new; limit 17
+MD-0293,PT042-FR,hub flange diameter,140.0,guess,,,params corner/hub_flange.
+MD-0294,PT042-FR,hub barrel diameter,76.0,guess,,,params corner/hub_barrel. bearing barrel
+MD-0295,PT042-FR,hub length,95.0,guess,,,params corner/hub_len. flange face to the inner bearing end
+MD-0296,PT050-FL,caliper piston bore,50.8,factory,SP-114 (S-002 p.11-2),,params corner/cal_bore. single-piston floating caliper
+MD-0297,PT050-FR,caliper piston bore,50.8,factory,SP-114 (S-002 p.11-2),,params corner/cal_bore. single-piston floating caliper
+MD-0298,PT050-FL,caliper position round the disc,180.0,guess,,,"params corner/cal_angle. where round the disc the caliper sits, degrees from the top towards the rear (180 = behind the axle, level); a look at the car settles it"
+MD-0299,PT050-FR,caliper position round the disc,180.0,guess,,,"params corner/cal_angle. where round the disc the caliper sits, degrees from the top towards the rear (180 = behind the axle, level); a look at the car settles it"
+MD-0300,PT050-FL,caliper length,110.0,guess,,,params corner/cal_w. the caliper body along the disc's rim
+MD-0301,PT050-FR,caliper length,110.0,guess,,,params corner/cal_w. the caliper body along the disc's rim
+MD-0302,PT050-FL,caliper height,62.0,guess,,,"params corner/cal_h. radially, from the disc's edge inward and out"
+MD-0303,PT050-FR,caliper height,62.0,guess,,,"params corner/cal_h. radially, from the disc's edge inward and out"
+MD-0304,PT047-RL,rear drum inside diameter,200.0,factory,SP-115 (S-002 p.11-2),,params corner/drum_id. limit 201
+MD-0305,PT047-RR,rear drum inside diameter,200.0,factory,SP-115 (S-002 p.11-2),,params corner/drum_id. limit 201
+MD-0306,PT047-RL,rear drum outside diameter,228.0,guess,,,params corner/drum_od. the drum's outside with its fins
+MD-0307,PT047-RR,rear drum outside diameter,228.0,guess,,,params corner/drum_od. the drum's outside with its fins
+MD-0308,PT047-RL,rear drum depth,48.0,guess,,,params corner/drum_depth. the shoe width 35-40 plus the hat
+MD-0309,PT047-RR,rear drum depth,48.0,guess,,,params corner/drum_depth. the shoe width 35-40 plus the hat
+MD-0310,PT445-RL,rear backing plate diameter,250.0,guess,,,params corner/bp_dia. the backing plate's outside
+MD-0311,PT445-RR,rear backing plate diameter,250.0,guess,,,params corner/bp_dia. the backing plate's outside
