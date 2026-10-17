@@ -16,10 +16,6 @@ def build(P):
     yf, yr = P.v("door_front_y"), P.v("door_rear_y")
     bz = P.v("belt_z")
     for sd, s, trim_id in (("L", -1, "PT911"), ("R", 1, "PT910")):
-        gx = s * (P.v("sill_out") - 40)
-        top = bz + P.v("glass_up")
-        glass = L.plate([(gx, yf - 40, bz), (gx, yr + 60, bz), (gx - s * 30, yr + 120, top), (gx - s * 30, yf - 180, top)], 5, (s, 0, 0))
-        out["PT796-" + sd] = [("part:PT796-" + sd, glass, "skin")]
         out["PT807-" + sd] = [("part:PT807-" + sd, L.beam((s * (P.v("sill_out") - 70), (yf + yr) / 2 + 150, bz - 260),
                                                            (s * (P.v("sill_out") - 70), (yf + yr) / 2 - 150, bz - 260), 30, 260), "rail")]
         tx = s * (P.v("sill_in") - 20)

@@ -94,8 +94,11 @@ def main():
         mat, node = m["material"], m["node"]
         if node.startswith("tail_lamp_"):
             pid = "PT601-" + ("L" if "left" in node else "R")
-        elif mat == "glass":
-            pid = "PT729"
+        elif mat == "glass":                       # cut like the paint, sorted by glass_of
+            for poly in split(pts, m["triangles"], SP.cut_planes(P)):
+                c = [sum(p[k] for p in poly) / len(poly) for k in range(3)]
+                groups.setdefault(SP.glass_of(P, *c), []).append((mat, list(poly), [(0, i, i + 1) for i in range(1, len(poly) - 1)]))
+            continue
         elif mat == "carpaint":                    # cut into the panels skin/params.py names
             for poly in split(pts, m["triangles"], SP.cut_planes(P)):
                 c = [sum(p[k] for p in poly) / len(poly) for k in range(3)]

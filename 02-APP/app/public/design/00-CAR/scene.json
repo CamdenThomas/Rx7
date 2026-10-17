@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T17:56:10",
+ "built": "2026-10-17T17:59:04",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -11723,94 +11723,6 @@
    "note": ""
   },
   {
-   "id": "PT796-L",
-   "name": "Door glass, left",
-   "kind": "part",
-   "system": "body",
-   "zone": "doors",
-   "glb": "trim/PT796-L.glb",
-   "bytes": 1648,
-   "parent": null,
-   "place": {
-    "x": -760.0,
-    "y": -1327.5,
-    "z": 855.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": -760.0,
-    "y": -1327.5,
-    "z": 855.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "the car's frame (trim/params.py)",
-   "confirm": true,
-   "size_mm": {
-    "x": 35.0,
-    "y": 1099.0,
-    "z": 270.0
-   },
-   "origin": "the part's reference point in the car's frame; its glb is built there",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT794-skin-L",
-    "kind": "clipped",
-    "fasteners": [],
-    "apart": {
-     "x": -60,
-     "y": 0,
-     "z": 200
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
-   "record": "PT796",
-   "record_name": "Door glass, R and L",
-   "side": "L",
-   "nodes": [
-    "part:PT796-L"
-   ],
-   "assembly": "trim",
-   "dims": [
-    {
-     "dim": "door opening front",
-     "value_mm": -728.0,
-     "how": "found",
-     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
-    },
-    {
-     "dim": "door opening rear",
-     "value_mm": -1927.0,
-     "how": "found",
-     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
-    },
-    {
-     "dim": "belt line height",
-     "value_mm": 855.0,
-     "how": "found",
-     "source": "unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
-    },
-    {
-     "dim": "door glass height above the belt",
-     "value_mm": 270.0,
-     "how": "guess",
-     "source": ""
-    },
-    {
-     "dim": "sill outer face, across",
-     "value_mm": 800.0,
-     "how": "guess",
-     "source": "unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin))"
-    }
-   ],
-   "note": ""
-  },
-  {
    "id": "PT807-L",
    "name": "Window regulator, left",
    "kind": "part",
@@ -12192,94 +12104,6 @@
      "value_mm": 351.0,
      "how": "found",
      "source": "cabin seat_x (found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920)"
-    }
-   ],
-   "note": ""
-  },
-  {
-   "id": "PT796-R",
-   "name": "Door glass, right",
-   "kind": "part",
-   "system": "body",
-   "zone": "doors",
-   "glb": "trim/PT796-R.glb",
-   "bytes": 1648,
-   "parent": null,
-   "place": {
-    "x": 760.0,
-    "y": -1327.5,
-    "z": 855.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 760.0,
-    "y": -1327.5,
-    "z": 855.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "the car's frame (trim/params.py)",
-   "confirm": true,
-   "size_mm": {
-    "x": 35.0,
-    "y": 1099.0,
-    "z": 270.0
-   },
-   "origin": "the part's reference point in the car's frame; its glb is built there",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT794-skin-R",
-    "kind": "clipped",
-    "fasteners": [],
-    "apart": {
-     "x": 60,
-     "y": 0,
-     "z": 200
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
-   "record": "PT796",
-   "record_name": "Door glass, R and L",
-   "side": "R",
-   "nodes": [
-    "part:PT796-R"
-   ],
-   "assembly": "trim",
-   "dims": [
-    {
-     "dim": "door opening front",
-     "value_mm": -728.0,
-     "how": "found",
-     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
-    },
-    {
-     "dim": "door opening rear",
-     "value_mm": -1927.0,
-     "how": "found",
-     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
-    },
-    {
-     "dim": "belt line height",
-     "value_mm": 855.0,
-     "how": "found",
-     "source": "unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
-    },
-    {
-     "dim": "door glass height above the belt",
-     "value_mm": 270.0,
-     "how": "guess",
-     "source": ""
-    },
-    {
-     "dim": "sill outer face, across",
-     "value_mm": 800.0,
-     "how": "guess",
-     "source": "unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin))"
     }
    ],
    "note": ""
@@ -21401,12 +21225,12 @@
   },
   {
    "id": "PT729",
-   "name": "Glass - windshield, doors, quarters and hatch (found FB model, one piece)",
+   "name": "Windshield glass (found FB model, cut from its glass)",
    "kind": "part",
    "system": "body",
    "zone": "cabin",
    "glb": "skin/PT729.glb",
-   "bytes": 13468,
+   "bytes": 16712,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -21427,9 +21251,9 @@
    "place_from": "found model on DT02 / DT03 (wheel centres within 1 mm), DT04, DT06",
    "confirm": true,
    "size_mm": {
-    "x": 1394.9,
-    "y": 2420.6,
-    "z": 352.9
+    "x": 1200.0,
+    "y": 1588.1,
+    "z": 330.2
    },
    "origin": "the car's origin; the glb is in the car's frame",
    "made_from": "found",
@@ -21440,7 +21264,7 @@
     "fasteners": [],
     "apart": {
      "x": 0.0,
-     "y": 0.0,
+     "y": 100.0,
      "z": 300.0
     }
    },
@@ -21465,9 +21289,97 @@
      "value_mm": -1210.0,
      "how": "derived",
      "source": "03-cad DT02 (front axle y = 0)"
+    },
+    {
+     "dim": "roof front edge",
+     "value_mm": -1200.0,
+     "how": "found",
+     "source": "unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "door opening front (the door's front cut)",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
     }
    ],
-   "note": "all the glass in one piece under the windshield's row; the hatch glass has no 00-CAR row yet"
+   "note": "the found model's glass is cut like its paint (glass_of): this is what lies ahead of the roof and inside the pillars"
+  },
+  {
+   "id": "PT989-skin",
+   "name": "Back door (hatch) glass (found FB model, cut from its glass)",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "skin/PT989-skin.glb",
+   "bytes": 14416,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "found model on DT02 / DT03 (wheel centres within 1 mm), DT04, DT06",
+   "confirm": true,
+   "size_mm": {
+    "x": 1200.0,
+    "y": 832.6,
+    "z": 337.0
+   },
+   "origin": "the car's origin; the glb is in the car's frame",
+   "made_from": "found",
+   "state": "rough",
+   "mate": {
+    "to": "PT704-skin",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -150.0,
+     "z": 300.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/skin (found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py))",
+   "record": "PT989",
+   "record_name": "Back door (hatch) glass, with the rear defrost grid",
+   "side": null,
+   "nodes": [
+    "part:PT989-skin"
+   ],
+   "assembly": "skin",
+   "dims": [
+    {
+     "dim": "found model, cm to mm",
+     "value_mm": 10.0,
+     "how": "found",
+     "source": "found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py)"
+    },
+    {
+     "dim": "found model, front axle to y 0",
+     "value_mm": -1210.0,
+     "how": "derived",
+     "source": "03-cad DT02 (front axle y = 0)"
+    },
+    {
+     "dim": "roof rear edge",
+     "value_mm": -2230.0,
+     "how": "found",
+     "source": "unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": "what lies behind the roof's rear edge"
   },
   {
    "id": "PT704-trim",
@@ -22794,6 +22706,358 @@
     }
    ],
    "note": "cut from the one-piece skin at the planes panel_of() names; its edges are the cuts, not the real seams"
+  },
+  {
+   "id": "PT796-skin-L",
+   "name": "Door glass, left (found FB model, cut from its glass)",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "skin/PT796-skin-L.glb",
+   "bytes": 4524,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "found model on DT02 / DT03 (wheel centres within 1 mm), DT04, DT06",
+   "confirm": true,
+   "size_mm": {
+    "x": 97.4,
+    "y": 1120.6,
+    "z": 207.9
+   },
+   "origin": "the car's origin; the glb is in the car's frame",
+   "made_from": "found",
+   "state": "rough",
+   "mate": {
+    "to": "PT794-skin-L",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": -200.0,
+     "y": 0.0,
+     "z": 100.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/skin (found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py))",
+   "record": "PT796",
+   "record_name": "Door glass, R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT796-skin-L"
+   ],
+   "assembly": "skin",
+   "dims": [
+    {
+     "dim": "found model, cm to mm",
+     "value_mm": 10.0,
+     "how": "found",
+     "source": "found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py)"
+    },
+    {
+     "dim": "found model, front axle to y 0",
+     "value_mm": -1210.0,
+     "how": "derived",
+     "source": "03-cad DT02 (front axle y = 0)"
+    },
+    {
+     "dim": "door opening front (the door's front cut)",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "door opening rear (the door's rear cut)",
+     "value_mm": -1927.0,
+     "how": "found",
+     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
+    },
+    {
+     "dim": "roof rear edge",
+     "value_mm": -2230.0,
+     "how": "found",
+     "source": "unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT796-skin-R",
+   "name": "Door glass, right (found FB model, cut from its glass)",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "skin/PT796-skin-R.glb",
+   "bytes": 4352,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "found model on DT02 / DT03 (wheel centres within 1 mm), DT04, DT06",
+   "confirm": true,
+   "size_mm": {
+    "x": 97.4,
+    "y": 1120.6,
+    "z": 207.9
+   },
+   "origin": "the car's origin; the glb is in the car's frame",
+   "made_from": "found",
+   "state": "rough",
+   "mate": {
+    "to": "PT794-skin-R",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 200.0,
+     "y": 0.0,
+     "z": 100.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/skin (found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py))",
+   "record": "PT796",
+   "record_name": "Door glass, R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT796-skin-R"
+   ],
+   "assembly": "skin",
+   "dims": [
+    {
+     "dim": "found model, cm to mm",
+     "value_mm": 10.0,
+     "how": "found",
+     "source": "found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py)"
+    },
+    {
+     "dim": "found model, front axle to y 0",
+     "value_mm": -1210.0,
+     "how": "derived",
+     "source": "03-cad DT02 (front axle y = 0)"
+    },
+    {
+     "dim": "door opening front (the door's front cut)",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "door opening rear (the door's rear cut)",
+     "value_mm": -1927.0,
+     "how": "found",
+     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
+    },
+    {
+     "dim": "roof rear edge",
+     "value_mm": -2230.0,
+     "how": "found",
+     "source": "unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT819-skin-L",
+   "name": "Side (quarter) window glass, left (found FB model, cut from its glass)",
+   "kind": "part",
+   "system": "body",
+   "zone": "rear",
+   "glb": "skin/PT819-skin-L.glb",
+   "bytes": 2396,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "found model on DT02 / DT03 (wheel centres within 1 mm), DT04, DT06",
+   "confirm": true,
+   "size_mm": {
+    "x": 51.8,
+    "y": 696.0,
+    "z": 172.6
+   },
+   "origin": "the car's origin; the glb is in the car's frame",
+   "made_from": "found",
+   "state": "rough",
+   "mate": {
+    "to": "PT704-skin",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": -200.0,
+     "y": 0.0,
+     "z": 100.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/skin (found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py))",
+   "record": "PT819",
+   "record_name": "Side (quarter) window glass, R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT819-skin-L"
+   ],
+   "assembly": "skin",
+   "dims": [
+    {
+     "dim": "found model, cm to mm",
+     "value_mm": 10.0,
+     "how": "found",
+     "source": "found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py)"
+    },
+    {
+     "dim": "found model, front axle to y 0",
+     "value_mm": -1210.0,
+     "how": "derived",
+     "source": "03-cad DT02 (front axle y = 0)"
+    },
+    {
+     "dim": "door opening front (the door's front cut)",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "door opening rear (the door's rear cut)",
+     "value_mm": -1927.0,
+     "how": "found",
+     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
+    },
+    {
+     "dim": "roof rear edge",
+     "value_mm": -2230.0,
+     "how": "found",
+     "source": "unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT819-skin-R",
+   "name": "Side (quarter) window glass, right (found FB model, cut from its glass)",
+   "kind": "part",
+   "system": "body",
+   "zone": "rear",
+   "glb": "skin/PT819-skin-R.glb",
+   "bytes": 2368,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "found model on DT02 / DT03 (wheel centres within 1 mm), DT04, DT06",
+   "confirm": true,
+   "size_mm": {
+    "x": 51.9,
+    "y": 696.3,
+    "z": 172.8
+   },
+   "origin": "the car's origin; the glb is in the car's frame",
+   "made_from": "found",
+   "state": "rough",
+   "mate": {
+    "to": "PT704-skin",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 200.0,
+     "y": 0.0,
+     "z": 100.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/skin (found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py))",
+   "record": "PT819",
+   "record_name": "Side (quarter) window glass, R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT819-skin-R"
+   ],
+   "assembly": "skin",
+   "dims": [
+    {
+     "dim": "found model, cm to mm",
+     "value_mm": 10.0,
+     "how": "found",
+     "source": "found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py)"
+    },
+    {
+     "dim": "found model, front axle to y 0",
+     "value_mm": -1210.0,
+     "how": "derived",
+     "source": "03-cad DT02 (front axle y = 0)"
+    },
+    {
+     "dim": "door opening front (the door's front cut)",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "door opening rear (the door's rear cut)",
+     "value_mm": -1927.0,
+     "how": "found",
+     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
+    },
+    {
+     "dim": "roof rear edge",
+     "value_mm": -2230.0,
+     "how": "found",
+     "source": "unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
   },
   {
    "id": "PT601-L",

@@ -647,20 +647,12 @@ MD-0677,PT586,parking brake cable diameter,6.0,guess,,,params lines/cable_d. the
 MD-0679,PT574,underbody line height,175.0,guess,,,"params lines/under_z. the underbody runs' height (under the floor, in its channels)"
 MD-0680,PT584,underbody line height,175.0,guess,,,"params lines/under_z. the underbody runs' height (under the floor, in its channels)"
 MD-0682,PT574,"underbody run, across",560.0,guess,,,params lines/sill_run_x. the rear brake pipe and the fuel line along the inner sills
-MD-0684,PT796-L,door opening front,-728.0,found,unibody door_front_y (blueprint the-blueprints 83684 px 993),,params trim/door_front_y. won: the blueprint alone (the found shell's door cut is not modelled).
-MD-0685,PT796-R,door opening front,-728.0,found,unibody door_front_y (blueprint the-blueprints 83684 px 993),,params trim/door_front_y. won: the blueprint alone (the found shell's door cut is not modelled).
 MD-0686,PT910,door opening front,-728.0,found,unibody door_front_y (blueprint the-blueprints 83684 px 993),,params trim/door_front_y. won: the blueprint alone (the found shell's door cut is not modelled).
-MD-0687,PT796-L,door opening rear,-1927.0,found,unibody door_rear_y (blueprint the-blueprints 83684 px 1653),,params trim/door_rear_y. won: the blueprint alone.
-MD-0688,PT796-R,door opening rear,-1927.0,found,unibody door_rear_y (blueprint the-blueprints 83684 px 1653),,params trim/door_rear_y. won: the blueprint alone.
 MD-0689,PT910,door opening rear,-1927.0,found,unibody door_rear_y (blueprint the-blueprints 83684 px 1653),,params trim/door_rear_y. won: the blueprint alone.
-MD-0690,PT796-L,belt line height,855.0,found,"unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/belt_z. the side glass's lowest point, 853-855 (was 870.0, found)"
-MD-0691,PT796-R,belt line height,855.0,found,"unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/belt_z. the side glass's lowest point, 853-855 (was 870.0, found)"
 MD-0692,PT910,belt line height,855.0,found,"unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/belt_z. the side glass's lowest point, 853-855 (was 870.0, found)"
 MD-0693,PT910,sill top height,330.0,guess,unibody sill_top (),,params trim/sill_top.
 MD-0694,PT910,"sill inner face, across",690.0,guess,unibody sill_in (),,params trim/sill_in. the inner sill's face
 MD-0695,PT944,"sill inner face, across",690.0,guess,unibody sill_in (),,params trim/sill_in. the inner sill's face
-MD-0696,PT796-L,"sill outer face, across",800.0,guess,unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin)),,params trim/sill_out.
-MD-0697,PT796-R,"sill outer face, across",800.0,guess,unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin)),,params trim/sill_out.
 MD-0698,PT032-L,"sill outer face, across",800.0,guess,unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin)),,params trim/sill_out.
 MD-0699,PT032-R,"sill outer face, across",800.0,guess,unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin)),,params trim/sill_out.
 MD-0700,PT685-L,"windshield base, lengthwise",-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
@@ -687,8 +679,6 @@ MD-0720,PT246,"dash face, lengthwise",-1010.0,guess,cabin dash_face_y (),,params
 MD-0721,PT904,"seat centreline, across",351.0,found,cabin seat_x (found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920),,"params trim/seat_x. each seat's centreline, on the steering wheel's; the console between"
 MD-0722,PT907,"seat centreline, across",351.0,found,cabin seat_x (found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920),,"params trim/seat_x. each seat's centreline, on the steering wheel's; the console between"
 MD-0723,PT955,"seat centreline, across",351.0,found,cabin seat_x (found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920),,"params trim/seat_x. each seat's centreline, on the steering wheel's; the console between"
-MD-0724,PT796-L,door glass height above the belt,270.0,guess,,,"params trim/glass_up. the door glass above the belt, closed"
-MD-0725,PT796-R,door glass height above the belt,270.0,guess,,,"params trim/glass_up. the door glass above the belt, closed"
 MD-0726,PT916,headliner below the roof,40.0,guess,,,params trim/liner_drop. the headliner under the roof's skin
 MD-0727,PT685-L,wiper arm length,420.0,guess,,,params trim/wiper_l. each wiper arm and blade
 MD-0728,PT685-R,wiper arm length,420.0,guess,,,params trim/wiper_l. each wiper arm and blade

@@ -85,6 +85,18 @@ def panel_of(P, x, y, z):
     return "PT704-skin"
 
 
+def glass_of(P, x, y, z):
+    """Which glass part a piece of the found model's glass at (x, y, z) belongs to."""
+    ax, sd = abs(x), ("L" if x < 0 else "R")
+    if ax > 600 and P.v("door_rear_y") < y < P.v("door_front_y"):
+        return "PT796-skin-" + sd
+    if ax > 600 and y <= P.v("door_rear_y") and y > P.v("roof_rear_y") - 400:
+        return "PT819-skin-" + sd
+    if y <= P.v("roof_rear_y"):
+        return "PT989-skin"
+    return "PT729"
+
+
 def cut_planes(P):
     """The planes the paint is split along before each piece is sorted: (axis, value)."""
     f = P.v("fender_x")
@@ -111,11 +123,16 @@ def parts(P):
              dims=["scale", "y_shift"], mate=_mate("PT704", (0.0, 0.0, 420.0)), colour="skin", zone="doors", system="body",
              origin_note="the car's origin (D-418); the glb is in the car's frame",
              confirm_text=conf, note="what is left once the hood, fenders, nose, doors, roof and quarters are cut out along the body's lines (2026-10-17); the bumpers and the hatch are still in it"),
-        part("PT729", "PT729", name="Glass - windshield, doors, quarters and hatch (found FB model, one piece)",
+        part("PT729", "PT729", name="Windshield glass (found FB model, cut from its glass)",
              kind="part", origin=(0.0, 0.0, 0.0), made_from="found", source=FOUND, place_from=FIT,
-             dims=["scale", "y_shift"], mate=_mate("PT704-skin", (0.0, 0.0, 300.0), kind="clipped"),
+             dims=["scale", "y_shift", "roof_front_y", "door_front_y"], mate=_mate("PT704-skin", (0.0, 100.0, 300.0), kind="clipped"),
              colour="skin", zone="cabin", system="body", origin_note="the car's origin; the glb is in the car's frame",
-             confirm_text=conf, note="all the glass in one piece under the windshield's row; the hatch glass has no 00-CAR row yet"),
+             confirm_text=conf, note="the found model's glass is cut like its paint (glass_of): this is what lies ahead of the roof and inside the pillars"),
+        part("PT989-skin", "PT989", name="Back door (hatch) glass (found FB model, cut from its glass)",
+             kind="part", origin=(0.0, 0.0, 0.0), made_from="found", source=FOUND, place_from=FIT,
+             dims=["scale", "y_shift", "roof_rear_y"], mate=_mate("PT704-skin", (0.0, -150.0, 300.0), kind="pivot"),
+             colour="skin", zone="cargo", system="body", origin_note="the car's origin; the glb is in the car's frame",
+             confirm_text=conf, note="what lies behind the roof's rear edge"),
         part("PT704-trim", "PT704", name="Trim, seals, mirrors and the cabin shell (found FB model)",
              kind="part", origin=(0.0, 0.0, 0.0), made_from="found", source=FOUND, place_from=FIT,
              dims=["scale", "y_shift"], mate=_mate("PT704-skin", (0.0, 0.0, 180.0), kind="clipped"),
@@ -138,6 +155,14 @@ def parts(P):
                             zone={"PT751": "front", "PT794": "doors", "PT768": "rear"}[pid], side=side, system="body",
                             origin_note="the car's origin; the glb is in the car's frame", confirm_text=conf,
                             note="cut from the one-piece skin at the planes panel_of() names; its edges are the cuts, not the real seams"))
+    for pid, nm, zone in (("PT796", "Door glass", "doors"), ("PT819", "Side (quarter) window glass", "rear")):
+        for side, k in (("L", -1), ("R", 1)):
+            out.append(part(pid + "-skin-" + side, pid, name="%s, %s (found FB model, cut from its glass)" % (nm, "left" if k < 0 else "right"),
+                            kind="part", origin=(0.0, 0.0, 0.0), made_from="found", source=FOUND, place_from=FIT,
+                            dims=["scale", "y_shift", "door_front_y", "door_rear_y", "roof_rear_y"],
+                            mate=_mate("PT794-skin-" + side if pid == "PT796" else "PT704-skin", (k * 200.0, 0.0, 100.0), kind="clipped"),
+                            colour="skin", zone=zone, side=side, system="body", origin_note="the car's origin; the glb is in the car's frame",
+                            confirm_text=conf))
     for side, k in (("L", -1), ("R", 1)):
         out.append(part("PT601-" + side, "PT601", name="Rear combination lamp, %s (scan in the found model)" % ("left" if k < 0 else "right"),
                         kind="part", origin=(0.0, 0.0, 0.0), made_from="found", source=FOUND, place_from=FIT,

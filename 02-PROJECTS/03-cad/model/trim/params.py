@@ -5,7 +5,7 @@ from unibody/params.py and cabin/params.py (one home); the trim's own sizes are 
 them. The A/C parts are drawn where the factory puts them on a car that has A/C - whether this car has
 it is the parts rows' business. NOTHING is measured on the car (R11). CAR_FRAME.
 
-Record: 00-CAR parts PT796 (door glass), PT807 (regulators), PT910 / PT911 (door trim panels), PT032
+Record: 00-CAR parts PT807 (regulators; the door glass is the skin's, cut from the found model), PT910 / PT911 (door trim panels), PT032
 (mirror heads), PT957 (interior mirror), PT955 / PT956 (sun visors), PT944 / PT945 (carpets), PT916
 (headliner), PT904 / PT907 (seat belts), PT678 (wiper motor), PT684 (linkage), PT685 (arms), PT655
 (radio), PT221 (heater blower unit), PT246 (A/C evaporator unit), PT239 (condenser), PT240
@@ -43,7 +43,6 @@ def params(dt):
     take("floor_z", C, "cabin", "floor_z", ["PT944"], "front floor top")
     take("dash_face_y", C, "cabin", "dash_face_y", ["PT655", "PT221", "PT246"], "dash face, lengthwise")
     take("seat_x", C, "cabin", "seat_x", ["PT904", "PT907", "PT955"], "seat centreline, across")
-    d("glass_up", 270.0, "guess", "", "the door glass above the belt, closed", ["PT796"], "door glass height above the belt")
     d("liner_drop", 40.0, "guess", "", "the headliner under the roof's skin", ["PT916"], "headliner below the roof")
     d("wiper_l", 420.0, "guess", "", "each wiper arm and blade", ["PT685"], "wiper arm length")
     return P
@@ -62,9 +61,6 @@ def parts(P):
     dy = (P.v("door_front_y") + P.v("door_rear_y")) / 2
     for sd, s, trim_id in (("L", -1, "PT911"), ("R", 1, "PT910")):
         nm = "left" if s < 0 else "right"
-        add("PT796-" + sd, "PT796", "Door glass, %s" % nm, (s * (P.v("sill_out") - 40), dy, P.v("belt_z")),
-            ["door_front_y", "door_rear_y", "belt_z", "glass_up", "sill_out"], colour="skin", zone="doors", side=sd,
-            mate_to="PT794-skin-" + sd, apart=(s * 60, 0, 200))
         add("PT807-" + sd, "PT807", "Window regulator, %s" % nm, (s * (P.v("sill_out") - 70), dy, P.v("belt_z") - 260),
             ["door_front_y", "door_rear_y", "belt_z"], colour="rail", zone="doors", side=sd, mate_to="PT794-skin-" + sd, apart=(s * 100, 0, 0))
         add(trim_id, trim_id, "Door trim panel, %s" % nm, (s * (P.v("sill_in") - 20), dy, P.v("sill_top")),
