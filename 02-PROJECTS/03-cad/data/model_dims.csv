@@ -537,3 +537,29 @@ MD-0535,PT167,Watt bracket to the tank,90.0,guess,,,params fuel/watt_clear. the 
 MD-0536,PT170,"filler neck, across",700.0,guess,,,params fuel/filler_x. the filler lid on the right rear quarter
 MD-0537,PT170,"filler neck, lengthwise",-2650.0,guess,,,params fuel/filler_y.
 MD-0538,PT170,filler neck height,760.0,guess,,,params fuel/filler_z.
+MD-0539,PT061-front,eccentricity,15.0,factory,SP-821,,params powertrain/e. the rotor journal's eccentricity
+MD-0540,PT061-rear,eccentricity,15.0,factory,SP-821,,params powertrain/e. the rotor journal's eccentricity
+MD-0541,PT061-front,rotor housing width,69.8,factory,SP-838 (rotor width 69.8),,params powertrain/b. the rotor housing's width taken as the rotor's
+MD-0542,PT061-rear,rotor housing width,69.8,factory,SP-838 (rotor width 69.8),,params powertrain/b. the rotor housing's width taken as the rotor's
+MD-0543,PT061-front,generating radius,105.32,derived,"SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b)",,params powertrain/R. the trochoid's generating radius from the chamber displacement
+MD-0544,PT061-rear,generating radius,105.32,derived,"SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b)",,params powertrain/R. the trochoid's generating radius from the chamber displacement
+MD-0545,PT063,generating radius,105.32,derived,"SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b)",,params powertrain/R. the trochoid's generating radius from the chamber displacement
+MD-0546,PT064,generating radius,105.32,derived,"SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b)",,params powertrain/R. the trochoid's generating radius from the chamber displacement
+MD-0547,PT062,generating radius,105.32,derived,"SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b)",,params powertrain/R. the trochoid's generating radius from the chamber displacement
+MD-0548,PT061-front,housing wall round the trochoid,48.0,guess,,,params powertrain/wall. the housing round the trochoid: its wall and water jacket
+MD-0549,PT061-rear,housing wall round the trochoid,48.0,guess,,,params powertrain/wall. the housing round the trochoid: its wall and water jacket
+MD-0550,PT063,housing wall round the trochoid,48.0,guess,,,params powertrain/wall. the housing round the trochoid: its wall and water jacket
+MD-0551,PT064,housing wall round the trochoid,48.0,guess,,,params powertrain/wall. the housing round the trochoid: its wall and water jacket
+MD-0552,PT062,housing wall round the trochoid,48.0,guess,,,params powertrain/wall. the housing round the trochoid: its wall and water jacket
+MD-0553,PT063,side housing thickness,75.0,guess,,,params powertrain/side_t. the front and rear housings' thickness
+MD-0554,PT064,side housing thickness,75.0,guess,,,params powertrain/side_t. the front and rear housings' thickness
+MD-0555,PT062,intermediate housing thickness,60.0,guess,,,params powertrain/mid_t.
+MD-0556,PT086,"engine front face, lengthwise",-20.0,guess,S-632 (the front pulley on the line between the strut towers),,params powertrain/front_y. the pulley's front face
+MD-0557,PT077,oil pan depth,95.0,guess,,,params powertrain/pan_depth. below the housings
+MD-0558,PT540,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params powertrain/axle_y.
+MD-0559,PT541,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params powertrain/axle_y.
+MD-0560,PT537,exhaust pipe height,190.0,guess,,,params powertrain/exh_z. the pipe's centre under the floor; under the axle (its tube bottom about 259)
+MD-0561,PT540,exhaust pipe height,190.0,guess,,,params powertrain/exh_z. the pipe's centre under the floor; under the axle (its tube bottom about 259)
+MD-0562,PT537,exhaust pipe diameter,55.0,guess,,,params powertrain/pipe_d.
+MD-0563,PT540,exhaust pipe diameter,55.0,guess,,,params powertrain/pipe_d.
+MD-0564,PT541,"muffler, across",300.0,guess,,,"params powertrain/muff_x. beside the tank's centre, under it"

@@ -1,0 +1,128 @@
+"""powertrain/params.py - the car's powertrain as it stands: the 12A, the 3N71B automatic and the exhaust (03-cad B01).
+
+Pure python: read by the build (FreeCAD) and by export_scene. This is the car before the swap (00-CAR
+is the car as it is): the dead 12A, its automatic and its exhaust, all of which the swap removes
+(01-engine). The rotor housing's trochoid is derived from the record - a rotary's chamber displacement
+is 3 sqrt(3) R e b, so SP-010's 573 cc with SP-821's e = 15 and SP-838's b = 69.8 gives R = 105.4 -
+and the rest are guesses fitted to the bay (the SA bay photo S-632 puts the front pulley on the line
+between the strut towers) and to the 12A propeller shaft (SP-1396), and say so. NOTHING here is
+measured on the car (R11). geometry.py builds every solid in the car's frame (CAR_FRAME).
+
+Record: 00-CAR specs SP-010, SP-821, SP-838, SP-1396; datums DT15 (the automatic's engine side
+reference, from hole A); parts PT001, PT061-PT064, PT077, PT086, PT101, PT136, PT126, PT054,
+PT331, PT340, PT349, PT357, PT537-PT542.
+"""
+import math
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from partlib import Dim, Params, part  # noqa: E402
+from chassis.params import params as chassis_params  # noqa: E402
+
+
+def params(dt):
+    P = Params()
+    C = chassis_params(dt)
+
+    def d(key, value, how, source, note, parts, label):
+        P[key] = Dim(round(value, 2), how, source, note, parts, label)
+
+    def take(key, skey, parts, label):
+        b = C[skey]
+        P[key] = Dim(b.value, b.how, "chassis %s (%s)" % (skey, b.source), b.note, parts, label)
+
+    disp, e, b = 573.0, 15.0, 69.8
+    d("e", e, "factory", "SP-821", "the rotor journal's eccentricity", ["PT061"], "eccentricity")
+    d("b", b, "factory", "SP-838 (rotor width 69.8)", "the rotor housing's width taken as the rotor's", ["PT061"], "rotor housing width")
+    d("R", disp * 1000.0 / (3 * math.sqrt(3) * e * b), "derived", "SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b)",
+      "the trochoid's generating radius from the chamber displacement", ["PT061", "PT063", "PT064", "PT062"], "generating radius")
+    d("wall", 48.0, "guess", "", "the housing round the trochoid: its wall and water jacket", ["PT061", "PT063", "PT064", "PT062"], "housing wall round the trochoid")
+    d("side_t", 75.0, "guess", "", "the front and rear housings' thickness", ["PT063", "PT064"], "side housing thickness")
+    d("mid_t", 60.0, "guess", "", "", ["PT062"], "intermediate housing thickness")
+    d("shaft_z", 330.0, "guess", "", "the eccentric shaft's height: the pan above the ground clearance, the air cleaner under the hood",
+      ["PT001", "PT054"], "eccentric shaft height")
+    d("front_y", -20.0, "guess", "S-632 (the front pulley on the line between the strut towers)", "the pulley's front face",
+      ["PT001", "PT086"], "engine front face, lengthwise")
+    d("pan_depth", 95.0, "guess", "", "below the housings", ["PT077"], "oil pan depth")
+    take("axle_y", "axle_y", ["PT054", "PT540", "PT541"], "rear axle, lengthwise")
+    take("nose_len", "nose_len", ["PT054"], "carrier nose length")
+    take("prop_len", "prop_len", ["PT054"], "propeller shaft length")
+    d("exh_z", 190.0, "guess", "", "the pipe's centre under the floor; under the axle (its tube bottom about 259)", ["PT537", "PT540"], "exhaust pipe height")
+    d("pipe_d", 55.0, "guess", "", "", ["PT537", "PT540"], "exhaust pipe diameter")
+    d("muff_x", 300.0, "guess", "", "beside the tank's centre, under it", ["PT541"], "muffler, across")
+    return P
+
+
+def stack(P):
+    """[(name, y front, y rear)] along the shaft, front to back, and the transmission's sections."""
+    y = P.v("front_y")
+    out = []
+    for nm, t in (("pulley", 40.0), ("front cover", 50.0), ("front housing", P.v("side_t")), ("front rotor housing", P.v("b")),
+                  ("intermediate housing", P.v("mid_t")), ("rear rotor housing", P.v("b")), ("rear housing", P.v("side_t")),
+                  ("drive plate", 25.0)):
+        out.append((nm, y, y - t))
+        y -= t
+    out_y = P.v("axle_y") + P.v("nose_len") + P.v("prop_len")      # the transmission's output, where the shaft starts
+    return out, out_y
+
+
+def parts(P):
+    conf = "every dimension but the trochoid; the places are guesses (R11)"
+    st, out_y = stack(P)
+    yb = {nm: (a, b) for nm, a, b in st}
+    out = []
+
+    def add(pid, record, name, origin, dims, system, made="guess", mate=None, colour="hub", zone="engine_bay", side=None, note=""):
+        out.append(part(pid, record, name=name, kind="part", origin=origin, made_from=made, source="powertrain/params.py",
+                        place_from="the car's frame (powertrain/params.py)", dims=dims, mate=mate, colour=colour, zone=zone,
+                        side=side, system=system, origin_note="the part's reference point in the car's frame; its glb is built there",
+                        confirm_text=conf, note=note))
+
+    def m(to, apart, kind="bolted", fasteners=()):
+        return {"to": to, "kind": kind, "fasteners": list(fasteners), "apart": tuple(apart), "offset": ""}
+
+    z = P.v("shaft_z")
+    trochoid = ["R", "e", "b", "wall", "shaft_z", "front_y"]
+    add("PT086", "PT086", "Eccentric shaft pulley", (0.0, yb["pulley"][0], z), ["front_y", "shaft_z"], "engine",
+        mate=m("PT063", (0, 150, 0)), colour="nut")
+    add("PT063", "PT063", "Front housing (with the front cover)", (0.0, yb["front cover"][0], z), trochoid + ["side_t"], "engine",
+        mate=m("PT704", (0, 0, 500)), note="the front cover drawn with it")
+    add("PT061-front", "PT061", "Rotor housing, front", (0.0, yb["front rotor housing"][0], z), trochoid, "engine",
+        made="factory", mate=m("PT063", (0, -100, 0)), side="front")
+    add("PT062", "PT062", "Intermediate housing", (0.0, yb["intermediate housing"][0], z), trochoid + ["mid_t"], "engine",
+        mate=m("PT061-front", (0, -100, 0)))
+    add("PT061-rear", "PT061", "Rotor housing, rear", (0.0, yb["rear rotor housing"][0], z), trochoid, "engine",
+        made="factory", mate=m("PT062", (0, -100, 0)), side="rear")
+    add("PT064", "PT064", "Rear housing", (0.0, yb["rear housing"][0], z), trochoid + ["side_t"], "engine",
+        mate=m("PT061-rear", (0, -100, 0)))
+    add("PT077", "PT077", "Oil pan", (0.0, yb["front housing"][0], z), ["pan_depth", "R", "e", "wall"], "engine",
+        mate=m("PT063", (0, 0, -150)), colour="rail")
+    add("PT136", "PT136", "Carburettor and intake manifold", (-40.0, yb["intermediate housing"][0], z + 210), ["shaft_z"], "fuel",
+        mate=m("PT062", (0, 0, 200)), colour="nut", note="which carburettor is on the car (the factory Nikki or the Weber, PT006) is the parts rows' business")
+    add("PT126", "PT126", "Air cleaner assembly", (-40.0, yb["intermediate housing"][0], z + 330), ["shaft_z"], "fuel",
+        mate=m("PT136", (0, 0, 150)), colour="tyre")
+    add("PT101", "PT101", "Exhaust manifold (with its heat insulator)", (175.0, yb["intermediate housing"][0], z - 40), ["shaft_z"], "engine",
+        mate=m("PT062", (150, 0, 0)), colour="steel", note="on the right, low - a guess")
+    add("PT331", "PT331", "Converter housing", (0.0, yb["drive plate"][1], z), ["prop_len", "nose_len", "axle_y"], "transmission",
+        mate=m("PT064", (0, -150, 0)), zone="underbody")
+    add("PT340", "PT340", "Transmission case", (0.0, yb["drive plate"][1] - 215, z), ["prop_len"], "transmission",
+        mate=m("PT331", (0, -100, 0)), zone="underbody")
+    add("PT349", "PT349", "Extension housing", (0.0, out_y + 210, z), ["prop_len", "nose_len", "axle_y"], "transmission",
+        mate=m("PT340", (0, -150, 0)), zone="underbody", note="its output meets the 12A propeller shaft's front (chassis PT422)")
+    add("PT357", "PT357", "Transmission oil pan", (0.0, yb["drive plate"][1] - 215, z - 115), [], "transmission",
+        mate=m("PT340", (0, 0, -100)), zone="underbody", colour="rail")
+    ez = P.v("exh_z")
+    add("PT537", "PT537", "Exhaust front pipe", (175.0, yb["intermediate housing"][0], z - 90), ["exh_z", "pipe_d"], "engine",
+        mate=m("PT101", (0, -100, -100)), colour="steel", zone="underbody")
+    add("PT538", "PT538", "Monolith catalytic converter", (150.0, -560.0, ez + 20), ["exh_z"], "engine", mate=m("PT537", (0, 0, -80)),
+        colour="steel", zone="underbody")
+    add("PT539", "PT539", "Catalytic converter", (90.0, -1150.0, ez), ["exh_z"], "engine", mate=m("PT537", (0, -100, -80)),
+        colour="steel", zone="underbody")
+    add("PT540", "PT540", "Exhaust intermediate pipe", (90.0, -1350.0, ez), ["exh_z", "pipe_d", "axle_y"], "engine",
+        mate=m("PT539", (0, -100, -80)), colour="steel", zone="underbody")
+    add("PT541", "PT541", "Main silencer (muffler)", (P.v("muff_x"), P.v("axle_y") - 300, ez + 35), ["muff_x", "axle_y"], "engine",
+        mate=m("PT540", (0, -100, -100)), colour="steel", zone="rear")
+    add("PT542", "PT542", "Exhaust tail funnel", (P.v("muff_x"), P.v("axle_y") - 760, ez + 35), ["muff_x"], "engine",
+        mate=m("PT541", (0, -100, 0)), colour="nut", zone="rear")
+    return out

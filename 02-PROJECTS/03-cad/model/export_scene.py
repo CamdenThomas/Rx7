@@ -33,7 +33,7 @@ import frame  # noqa: E402
 import placing  # noqa: E402
 
 ROOT = frame.ROOT
-ASSEMBLIES = ["corner", "chassis", "cabin", "bay", "fuel", "unibody", "skin"]     # skin: built by skin/build.py from the found model, not FreeCAD
+ASSEMBLIES = ["corner", "chassis", "cabin", "bay", "fuel", "powertrain", "unibody", "skin"]     # skin: built by skin/build.py from the found model, not FreeCAD
 KINDS = ("body", "part", "node")
 MATE_KINDS = ("welded", "bolted", "clipped", "pressed", "pivot", "sits-on", "fits-in", "slides")
 TODAY = "2026-10-13"

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T17:33:16",
+ "built": "2026-10-17T17:36:12",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -7423,6 +7423,1519 @@
    ],
    "assembly": "fuel",
    "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT086",
+   "name": "Eccentric shaft pulley",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT086.glb",
+   "bytes": 4332,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -20.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -20.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 160.0,
+    "y": 40.0,
+    "z": 160.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 150,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT086",
+   "record_name": "Eccentric shaft pulley",
+   "side": null,
+   "nodes": [
+    "part:PT086"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "engine front face, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "S-632 (the front pulley on the line between the strut towers)"
+    },
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT063",
+   "name": "Front housing (with the front cover)",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT063.glb",
+   "bytes": 12744,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -60.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -60.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 259.1,
+    "y": 125.0,
+    "z": 316.6
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 500
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT063",
+   "record_name": "Front housing",
+   "side": null,
+   "nodes": [
+    "part:PT063"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "generating radius",
+     "value_mm": 105.32,
+     "how": "derived",
+     "source": "SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b)"
+    },
+    {
+     "dim": "eccentricity",
+     "value_mm": 15.0,
+     "how": "factory",
+     "source": "SP-821"
+    },
+    {
+     "dim": "rotor housing width",
+     "value_mm": 69.8,
+     "how": "factory",
+     "source": "SP-838 (rotor width 69.8)"
+    },
+    {
+     "dim": "housing wall round the trochoid",
+     "value_mm": 48.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "engine front face, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "S-632 (the front pulley on the line between the strut towers)"
+    },
+    {
+     "dim": "side housing thickness",
+     "value_mm": 75.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the front cover drawn with it"
+  },
+  {
+   "id": "PT061-front",
+   "name": "Rotor housing, front",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT061-front.glb",
+   "bytes": 24348,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -185.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -185.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 279.1,
+    "y": 69.8,
+    "z": 336.6
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT061",
+   "record_name": "Rotor housings",
+   "side": "front",
+   "nodes": [
+    "part:PT061-front"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "generating radius",
+     "value_mm": 105.32,
+     "how": "derived",
+     "source": "SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b)"
+    },
+    {
+     "dim": "eccentricity",
+     "value_mm": 15.0,
+     "how": "factory",
+     "source": "SP-821"
+    },
+    {
+     "dim": "rotor housing width",
+     "value_mm": 69.8,
+     "how": "factory",
+     "source": "SP-838 (rotor width 69.8)"
+    },
+    {
+     "dim": "housing wall round the trochoid",
+     "value_mm": 48.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "engine front face, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "S-632 (the front pulley on the line between the strut towers)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT062",
+   "name": "Intermediate housing",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT062.glb",
+   "bytes": 12744,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -254.8,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -254.8,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 259.1,
+    "y": 60.0,
+    "z": 316.6
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT061-front",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT062",
+   "record_name": "Intermediate housing",
+   "side": null,
+   "nodes": [
+    "part:PT062"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "generating radius",
+     "value_mm": 105.32,
+     "how": "derived",
+     "source": "SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b)"
+    },
+    {
+     "dim": "eccentricity",
+     "value_mm": 15.0,
+     "how": "factory",
+     "source": "SP-821"
+    },
+    {
+     "dim": "rotor housing width",
+     "value_mm": 69.8,
+     "how": "factory",
+     "source": "SP-838 (rotor width 69.8)"
+    },
+    {
+     "dim": "housing wall round the trochoid",
+     "value_mm": 48.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "engine front face, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "S-632 (the front pulley on the line between the strut towers)"
+    },
+    {
+     "dim": "intermediate housing thickness",
+     "value_mm": 60.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT061-rear",
+   "name": "Rotor housing, rear",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT061-rear.glb",
+   "bytes": 24344,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -314.8,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -314.8,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 279.1,
+    "y": 69.8,
+    "z": 336.6
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT062",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT061",
+   "record_name": "Rotor housings",
+   "side": "rear",
+   "nodes": [
+    "part:PT061-rear"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "generating radius",
+     "value_mm": 105.32,
+     "how": "derived",
+     "source": "SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b)"
+    },
+    {
+     "dim": "eccentricity",
+     "value_mm": 15.0,
+     "how": "factory",
+     "source": "SP-821"
+    },
+    {
+     "dim": "rotor housing width",
+     "value_mm": 69.8,
+     "how": "factory",
+     "source": "SP-838 (rotor width 69.8)"
+    },
+    {
+     "dim": "housing wall round the trochoid",
+     "value_mm": 48.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "engine front face, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "S-632 (the front pulley on the line between the strut towers)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT064",
+   "name": "Rear housing",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT064.glb",
+   "bytes": 12744,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -384.6,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -384.6,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 259.1,
+    "y": 75.0,
+    "z": 316.6
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT061-rear",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT064",
+   "record_name": "Rear housing",
+   "side": null,
+   "nodes": [
+    "part:PT064"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "generating radius",
+     "value_mm": 105.32,
+     "how": "derived",
+     "source": "SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b)"
+    },
+    {
+     "dim": "eccentricity",
+     "value_mm": 15.0,
+     "how": "factory",
+     "source": "SP-821"
+    },
+    {
+     "dim": "rotor housing width",
+     "value_mm": 69.8,
+     "how": "factory",
+     "source": "SP-838 (rotor width 69.8)"
+    },
+    {
+     "dim": "housing wall round the trochoid",
+     "value_mm": 48.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "engine front face, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "S-632 (the front pulley on the line between the strut towers)"
+    },
+    {
+     "dim": "side housing thickness",
+     "value_mm": 75.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT077",
+   "name": "Oil pan",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT077.glb",
+   "bytes": 1680,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -110.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -110.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 260.0,
+    "y": 349.6,
+    "z": 95.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -150
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT077",
+   "record_name": "Oil pan",
+   "side": null,
+   "nodes": [
+    "part:PT077"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "oil pan depth",
+     "value_mm": 95.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "generating radius",
+     "value_mm": 105.32,
+     "how": "derived",
+     "source": "SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b)"
+    },
+    {
+     "dim": "eccentricity",
+     "value_mm": 15.0,
+     "how": "factory",
+     "source": "SP-821"
+    },
+    {
+     "dim": "housing wall round the trochoid",
+     "value_mm": 48.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT136",
+   "name": "Carburettor and intake manifold",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT136.glb",
+   "bytes": 2424,
+   "parent": null,
+   "place": {
+    "x": -40.0,
+    "y": -254.8,
+    "z": 540.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -40.0,
+    "y": -254.8,
+    "z": 540.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 150.0,
+    "y": 140.0,
+    "z": 175.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT062",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 200
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT136",
+   "record_name": "Carburettor (factory Nikki 4-barrel)",
+   "side": null,
+   "nodes": [
+    "part:PT136"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "which carburettor is on the car (the factory Nikki or the Weber, PT006) is the parts rows' business"
+  },
+  {
+   "id": "PT126",
+   "name": "Air cleaner assembly",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT126.glb",
+   "bytes": 5044,
+   "parent": null,
+   "place": {
+    "x": -40.0,
+    "y": -254.8,
+    "z": 660.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -40.0,
+    "y": -254.8,
+    "z": 660.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 380.0,
+    "y": 380.0,
+    "z": 70.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT136",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 150
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT126",
+   "record_name": "Air cleaner assembly (factory)",
+   "side": null,
+   "nodes": [
+    "part:PT126"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT101",
+   "name": "Exhaust manifold (with its heat insulator)",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT101.glb",
+   "bytes": 1664,
+   "parent": null,
+   "place": {
+    "x": 175.0,
+    "y": -254.8,
+    "z": 290.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 175.0,
+    "y": -254.8,
+    "z": 290.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 199.6,
+    "z": 120.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT062",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 150,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT101",
+   "record_name": "Exhaust manifold",
+   "side": null,
+   "nodes": [
+    "part:PT101"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "on the right, low - a guess"
+  },
+  {
+   "id": "PT331",
+   "name": "Converter housing",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "powertrain/PT331.glb",
+   "bytes": 7988,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -484.6,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -484.6,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 329.8,
+    "y": 230.0,
+    "z": 329.5
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT064",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -150,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT331",
+   "record_name": "Converter housing",
+   "side": null,
+   "nodes": [
+    "part:PT331"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "propeller shaft length",
+     "value_mm": 968.0,
+     "how": "factory",
+     "source": "chassis prop_len (SP-1396 (12A vehicle))"
+    },
+    {
+     "dim": "carrier nose length",
+     "value_mm": 290.0,
+     "how": "guess",
+     "source": "chassis nose_len ()"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT340",
+   "name": "Transmission case",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "powertrain/PT340.glb",
+   "bytes": 1652,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -699.6,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -699.6,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 220.0,
+    "y": 252.4,
+    "z": 230.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT331",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT340",
+   "record_name": "Transmission case",
+   "side": null,
+   "nodes": [
+    "part:PT340"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "propeller shaft length",
+     "value_mm": 968.0,
+     "how": "factory",
+     "source": "chassis prop_len (SP-1396 (12A vehicle))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT349",
+   "name": "Extension housing",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "powertrain/PT349.glb",
+   "bytes": 9088,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -952.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -952.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 150.0,
+    "y": 210.0,
+    "z": 150.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -150,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT349",
+   "record_name": "Extension housing",
+   "side": null,
+   "nodes": [
+    "part:PT349"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "propeller shaft length",
+     "value_mm": 968.0,
+     "how": "factory",
+     "source": "chassis prop_len (SP-1396 (12A vehicle))"
+    },
+    {
+     "dim": "carrier nose length",
+     "value_mm": 290.0,
+     "how": "guess",
+     "source": "chassis nose_len ()"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    }
+   ],
+   "note": "its output meets the 12A propeller shaft's front (chassis PT422)"
+  },
+  {
+   "id": "PT357",
+   "name": "Transmission oil pan",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "powertrain/PT357.glb",
+   "bytes": 1652,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -699.6,
+    "z": 215.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -699.6,
+    "z": 215.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 230.0,
+    "y": 207.4,
+    "z": 50.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT357",
+   "record_name": "Transmission oil pan",
+   "side": null,
+   "nodes": [
+    "part:PT357"
+   ],
+   "assembly": "powertrain",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT537",
+   "name": "Exhaust front pipe",
+   "kind": "part",
+   "system": "engine",
+   "zone": "underbody",
+   "glb": "powertrain/PT537.glb",
+   "bytes": 7244,
+   "parent": null,
+   "place": {
+    "x": 175.0,
+    "y": -254.8,
+    "z": 240.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 175.0,
+    "y": -254.8,
+    "z": 240.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 79.8,
+    "y": 272.1,
+    "z": 74.7
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT101",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": -100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT537",
+   "record_name": "Exhaust front pipe",
+   "side": null,
+   "nodes": [
+    "part:PT537"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "exhaust pipe height",
+     "value_mm": 190.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "exhaust pipe diameter",
+     "value_mm": 55.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT538",
+   "name": "Monolith catalytic converter",
+   "kind": "part",
+   "system": "engine",
+   "zone": "underbody",
+   "glb": "powertrain/PT538.glb",
+   "bytes": 4416,
+   "parent": null,
+   "place": {
+    "x": 150.0,
+    "y": -560.0,
+    "z": 210.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 150.0,
+    "y": -560.0,
+    "z": 210.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 139.7,
+    "y": 308.9,
+    "z": 129.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT537",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT538",
+   "record_name": "Monolith catalytic converter",
+   "side": null,
+   "nodes": [
+    "part:PT538"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "exhaust pipe height",
+     "value_mm": 190.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT539",
+   "name": "Catalytic converter",
+   "kind": "part",
+   "system": "engine",
+   "zone": "underbody",
+   "glb": "powertrain/PT539.glb",
+   "bytes": 5040,
+   "parent": null,
+   "place": {
+    "x": 90.0,
+    "y": -1150.0,
+    "z": 190.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 90.0,
+    "y": -1150.0,
+    "z": 190.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 200.0,
+    "y": 536.1,
+    "z": 110.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT537",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT539",
+   "record_name": "Catalytic converter",
+   "side": null,
+   "nodes": [
+    "part:PT539"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "exhaust pipe height",
+     "value_mm": 190.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT540",
+   "name": "Exhaust intermediate pipe",
+   "kind": "part",
+   "system": "engine",
+   "zone": "underbody",
+   "glb": "powertrain/PT540.glb",
+   "bytes": 11224,
+   "parent": null,
+   "place": {
+    "x": 90.0,
+    "y": -1350.0,
+    "z": 190.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 90.0,
+    "y": -1350.0,
+    "z": 190.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 255.7,
+    "y": 1173.8,
+    "z": 87.2
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT539",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT540",
+   "record_name": "Exhaust intermediate pipe",
+   "side": null,
+   "nodes": [
+    "part:PT540"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "exhaust pipe height",
+     "value_mm": 190.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "exhaust pipe diameter",
+     "value_mm": 55.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT541",
+   "name": "Main silencer (muffler)",
+   "kind": "part",
+   "system": "engine",
+   "zone": "rear",
+   "glb": "powertrain/PT541.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 300.0,
+    "y": -2720.0,
+    "z": 225.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 300.0,
+    "y": -2720.0,
+    "z": 225.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 160.0,
+    "y": 480.0,
+    "z": 160.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT540",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": -100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT541",
+   "record_name": "Main silencer (muffler)",
+   "side": null,
+   "nodes": [
+    "part:PT541"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "muffler, across",
+     "value_mm": 300.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT542",
+   "name": "Exhaust tail funnel",
+   "kind": "part",
+   "system": "engine",
+   "zone": "rear",
+   "glb": "powertrain/PT542.glb",
+   "bytes": 4384,
+   "parent": null,
+   "place": {
+    "x": 300.0,
+    "y": -3180.0,
+    "z": 225.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 300.0,
+    "y": -3180.0,
+    "z": 225.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 79.8,
+    "y": 225.4,
+    "z": 60.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT541",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT542",
+   "record_name": "Exhaust tail funnel",
+   "side": null,
+   "nodes": [
+    "part:PT542"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "muffler, across",
+     "value_mm": 300.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
    "note": ""
   },
   {

@@ -161,7 +161,7 @@ PT211,PT211,,,catalogue,6100A-1 BI-075-17,planned,PT202,all,"climate · engine_b
 PT212,PT212,,,catalogue,6100A-1 BI-075-18,planned,PT202,all,"climate · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",174,measure when off
 PT213,PT213,,,catalogue,6100A-1 BI-075-21 BI-075-20,planned,PT202,all,"climate · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",175,measure when off
 PT054,PT054,,,factory,SP-1088 SP-1089 SP-1090,planned,PT704,all,"transmission · underbody · 01-engine CP01 the 12A, automatic, Weber, exhaust out",228,nothing - factory dimension page; check when off
-PT340,PT340,,,catalogue,1920A-1 EC-064-01 EC-064-03,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),706,bench: open the unit
+PT340,PT340,,02-APP/app/public/design/00-CAR/powertrain/PT340.glb,guess,powertrain/params.py,rough,PT331,every dimension but the trochoid; the places are guesses (R11),Transmission case; STEP in model/out/powertrain.step. ,706,bench: open the unit
 PT354,PT354,,,catalogue,1920A-1 EC-064-38,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),711,bench: open the unit
 PT337,PT337,,,catalogue,1910A-1 EC-062-26 EC-062-25,planned,PT354,all,"transmission · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",176,measure when off
 PT358,PT358,,,catalogue,1920A-2 EC-065-11 EC-065-12,planned,PT340,all,"transmission · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",179,measure when off
@@ -171,9 +171,9 @@ PT339,PT339,,,catalogue,1910A-1 EC-062-33 EC-062-36,planned,PT338,all,"transmiss
 PT005,PT005,,,factory,SP-025,planned,PT025,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",180,nothing - factory dimension page; check when off
 PT074,PT074,,,catalogue,1030A-1 EC-026-10,planned,PT001,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",187,measure when off
 PT075,PT075,,,catalogue,1030A-1 EC-026-07,planned,PT074,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",181,measure when off
-PT077,PT077,,,found,grabcad-full-12-a-rotary-engine,planned,PT001,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",189,found model fits - check 3 sizes when off
+PT077,PT077,,02-APP/app/public/design/00-CAR/powertrain/PT077.glb,guess,powertrain/params.py,rough,PT063,every dimension but the trochoid; the places are guesses (R11),Oil pan; STEP in model/out/powertrain.step. ,189,found model fits - check 3 sizes when off
 PT078,PT078,,,catalogue,1040A-1 EC-027-21 EC-027-22,planned,PT077,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",182,measure when off
-PT101,PT101,,,catalogue,1310A-1 EC-032-05,planned,PT001,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",190,measure when off
+PT101,PT101,,02-APP/app/public/design/00-CAR/powertrain/PT101.glb,guess,powertrain/params.py,rough,PT062,every dimension but the trochoid; the places are guesses (R11),"Exhaust manifold (with its heat insulator); STEP in model/out/powertrain.step. on the right, low - a guess",190,measure when off
 PT102,PT102,,,catalogue,1310A-1 EC-032-01,planned,PT101,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",183,measure when off
 PT103,PT103,,,catalogue,1310A-1 EC-032-03,planned,PT101,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",184,measure when off
 PT110,PT110,,,catalogue,1400A-1 EC-044-15,planned,PT001,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",191,measure when off
@@ -206,8 +206,8 @@ PT194,PT194,,,catalogue,1500A-1 EC-046-30,planned,PT021,all,"cooling · engine_b
 PT023,PT023,,,catalogue,6600A-1 BI-095-07,planned,PT001,all,"cooling · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",215,measure when off
 PT621,PT621,,,catalogue,5540A-1 BI-049-14 BI-049-16,planned,PT614,all,electrical · dash · inside PT614 - when it is opened (D-517),589,bench: open the unit
 PT622,PT622,,,catalogue,5540A-1 BI-049-25 BI-049-01,planned,PT621,all,"electrical · dash · 01-engine CP01 the 12A, automatic, Weber, exhaust out",217,measure when off
-PT541,PT541,,,factory,SP-947 SP-948 SP-949 SP-950,planned,PT704,all,"engine · rear · 01-engine CP01 the 12A, automatic, Weber, exhaust out",219,nothing - factory dimension page; check when off
-PT542,PT542,,,catalogue,4000A-1 EC-103-40,planned,PT541,all,"engine · rear · 01-engine CP01 the 12A, automatic, Weber, exhaust out",218,measure when off
+PT541,PT541,,02-APP/app/public/design/00-CAR/powertrain/PT541.glb,guess,powertrain/params.py,rough,PT540,every dimension but the trochoid; the places are guesses (R11),Main silencer (muffler); STEP in model/out/powertrain.step. ,219,nothing - factory dimension page; check when off
+PT542,PT542,,02-APP/app/public/design/00-CAR/powertrain/PT542.glb,guess,powertrain/params.py,rough,PT541,every dimension but the trochoid; the places are guesses (R11),Exhaust tail funnel; STEP in model/out/powertrain.step. ,218,measure when off
 PT404,PT404,,,catalogue,1950A-1 EC-069-04 EC-069-05,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),718,bench: open the unit
 PT402,PT402,,,catalogue,1950A-1 EC-069-01 EC-069-03,planned,PT404,all,transmission · underbody · inside PT054 - when it is opened (D-517),719,bench: open the unit
 PT420,PT420,,,catalogue,4600A-1 EC-115-23,planned,PT402,all,"transmission · underbody · 01-engine CP01 the 12A, automatic, Weber, exhaust out",220,measure when off
@@ -217,9 +217,9 @@ PT119,PT119,,,catalogue,3900A-1 EC-102-12 EC-102-13,planned,PT117,all,"transmiss
 PT326,PT326,,,catalogue,1910A-1 EC-062-02 EC-062-03,planned,PT001,all,"transmission · underbody · 01-engine CP01 the 12A, automatic, Weber, exhaust out",223,measure when off
 PT298,PT298,,,catalogue,6600A-1 BI-095-20,planned,PT054,all,"transmission · underbody · 01-engine CP01 the 12A, automatic, Weber, exhaust out",225,measure when off
 PT299,PT299,,,catalogue,6600A-1 BI-095-21,planned,PT054,all,"transmission · underbody · 01-engine CP01 the 12A, automatic, Weber, exhaust out",226,measure when off
-PT537,PT537,,,catalogue,4000A-1 EC-103-06 EC-103-26,planned,PT704,all,"engine · underbody · 01-engine CP01 the 12A, automatic, Weber, exhaust out",229,measure when off
-PT539,PT539,,,catalogue,4000A-1 EC-103-01 EC-103-03,planned,PT704,all,"engine · underbody · 01-engine CP01 the 12A, automatic, Weber, exhaust out",230,measure when off
-PT540,PT540,,,factory,SP-946,planned,PT704,all,"engine · underbody · 01-engine CP01 the 12A, automatic, Weber, exhaust out",231,nothing - factory dimension page; check when off
+PT537,PT537,,02-APP/app/public/design/00-CAR/powertrain/PT537.glb,guess,powertrain/params.py,rough,PT101,every dimension but the trochoid; the places are guesses (R11),Exhaust front pipe; STEP in model/out/powertrain.step. ,229,measure when off
+PT539,PT539,,02-APP/app/public/design/00-CAR/powertrain/PT539.glb,guess,powertrain/params.py,rough,PT537,every dimension but the trochoid; the places are guesses (R11),Catalytic converter; STEP in model/out/powertrain.step. ,230,measure when off
+PT540,PT540,,02-APP/app/public/design/00-CAR/powertrain/PT540.glb,guess,powertrain/params.py,rough,PT539,every dimension but the trochoid; the places are guesses (R11),Exhaust intermediate pipe; STEP in model/out/powertrain.step. ,231,nothing - factory dimension page; check when off
 PT543,PT543,,,catalogue,4000A-1 EC-103-07 EC-103-21,planned,PT704,all,"engine · underbody · 01-engine CP01 the 12A, automatic, Weber, exhaust out",232,measure when off
 PT410,PT410,,02-APP/app/public/design/00-CAR/cabin/PT410.glb,guess,cabin/params.py,rough,PT861,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Shift lever (automatic selector); STEP in model/out/cabin.step. the 3N71B's selector; the BP swap's gear lever is 01-engine J4,237,measure when off
 PT417,PT417,,,catalogue,4600A-1 EC-115-20 EC-115-18,planned,PT410,all,transmission · dash · 01-engine CP03 shifter opening,236,measure when off
@@ -605,11 +605,11 @@ PT901,PT901,,,catalogue,5700A-1 BI-056-14,planned,PT891,all,body · cabin · ins
 PT902,PT902,,,catalogue,5700A-3 BI-058-08,planned,PT891,all,body · cabin · inside PT891 - when it is opened (D-517),617,bench: open the unit
 PT903,PT903,,,catalogue,5700A-3 BI-058-09,planned,PT891,all,body · cabin · inside PT891 - when it is opened (D-517),618,bench: open the unit
 PT061,PT061,,,found,grabcad-full-12-a-rotary-engine; SP-803 SP-804,planned,PT001,all,engine · engine_bay · inside PT001 - when it is opened (D-517),619,found model fits - check it when the unit is open
-PT062,PT062,,,found,grabcad-full-12-a-rotary-engine; SP-795 SP-796 SP-797,planned,PT001,all,engine · engine_bay · inside PT001 - when it is opened (D-517),620,found model fits - check it when the unit is open
-PT063,PT063,,,found,grabcad-full-12-a-rotary-engine; SP-791 SP-792 SP-793,planned,PT001,all,engine · engine_bay · inside PT001 - when it is opened (D-517),621,found model fits - check it when the unit is open
+PT062,PT062,,02-APP/app/public/design/00-CAR/powertrain/PT062.glb,guess,powertrain/params.py,rough,PT061-front,every dimension but the trochoid; the places are guesses (R11),Intermediate housing; STEP in model/out/powertrain.step. ,620,found model fits - check it when the unit is open
+PT063,PT063,,02-APP/app/public/design/00-CAR/powertrain/PT063.glb,guess,powertrain/params.py,rough,PT704,every dimension but the trochoid; the places are guesses (R11),Front housing (with the front cover); STEP in model/out/powertrain.step. the front cover drawn with it,621,found model fits - check it when the unit is open
 PT066,PT066,,,catalogue,1030A-1 EC-026-13,planned,PT063,all,engine · engine_bay · inside PT001 - when it is opened (D-517),622,bench: open the unit
 PT068,PT068,,,factory,SP-809 SP-810,planned,PT066,all,engine · engine_bay · inside PT001 - when it is opened (D-517),623,factory dimension page - check it when the unit is open
-PT064,PT064,,,found,grabcad-full-12-a-rotary-engine; SP-799 SP-800 SP-801,planned,PT001,all,engine · engine_bay · inside PT001 - when it is opened (D-517),624,found model fits - check it when the unit is open
+PT064,PT064,,02-APP/app/public/design/00-CAR/powertrain/PT064.glb,guess,powertrain/params.py,rough,PT061-rear,every dimension but the trochoid; the places are guesses (R11),Rear housing; STEP in model/out/powertrain.step. ,624,found model fits - check it when the unit is open
 PT065,PT065,,,factory,SP-805 SP-806,planned,PT064,all,engine · engine_bay · inside PT001 - when it is opened (D-517),625,factory dimension page - check it when the unit is open
 PT067,PT067,,,catalogue,1030A-1 EC-026-15,planned,PT064,all,engine · engine_bay · inside PT001 - when it is opened (D-517),626,bench: open the unit
 PT069,PT069,,,factory,SP-812 SP-813,planned,PT067,all,engine · engine_bay · inside PT001 - when it is opened (D-517),627,factory dimension page - check it when the unit is open
@@ -624,7 +624,7 @@ PT082,PT082,,,factory,SP-829,planned,PT079,all,engine · engine_bay · inside PT
 PT083,PT083,,,catalogue,1100A-1 EC-029-25,planned,PT079,all,engine · engine_bay · inside PT001 - when it is opened (D-517),636,bench: open the unit
 PT084,PT084,,,catalogue,1100A-1 EC-029-28,planned,PT079,all,engine · engine_bay · inside PT001 - when it is opened (D-517),637,bench: open the unit
 PT085,PT085,,,catalogue,1100A-1 EC-029-29,planned,PT079,all,engine · engine_bay · inside PT001 - when it is opened (D-517),638,bench: open the unit
-PT086,PT086,,,catalogue,1100A-1 EC-029-01,planned,PT079,all,engine · engine_bay · inside PT001 - when it is opened (D-517),639,bench: open the unit
+PT086,PT086,,02-APP/app/public/design/00-CAR/powertrain/PT086.glb,guess,powertrain/params.py,rough,PT063,every dimension but the trochoid; the places are guesses (R11),Eccentric shaft pulley; STEP in model/out/powertrain.step. ,639,bench: open the unit
 PT087,PT087,,,found,grabcad-full-12-a-rotary-engine,planned,PT079,all,engine · engine_bay · inside PT001 - when it is opened (D-517),640,found model fits - check it when the unit is open
 PT088,PT088,,,found,grabcad-full-12-a-rotary-engine; SP-838 SP-839 SP-840,planned,PT079,all,engine · engine_bay · inside PT001 - when it is opened (D-517),641,found model fits - check it when the unit is open
 PT089,PT089,,,factory,SP-842 SP-843,planned,PT088,all,engine · engine_bay · inside PT001 - when it is opened (D-517),642,factory dimension page - check it when the unit is open
@@ -681,7 +681,7 @@ PT285,PT285,,,catalogue,1840A-2 EC-060-02,planned,PT026,all,electrical · engine
 PT286,PT286,,,factory,SP-312,planned,PT026,all,electrical · engine_bay · inside PT026 - when it is opened (D-517),693,factory dimension page - check it when the unit is open
 PT287,PT287,,,catalogue,1840A-2 EC-060-22,planned,PT026,all,electrical · engine_bay · inside PT026 - when it is opened (D-517),694,bench: open the unit
 PT330,PT330,,,catalogue,1910A-1 EC-062-11,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),695,bench: open the unit
-PT331,PT331,,,catalogue,1910A-1 EC-062-12,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),696,bench: open the unit
+PT331,PT331,,02-APP/app/public/design/00-CAR/powertrain/PT331.glb,guess,powertrain/params.py,rough,PT064,every dimension but the trochoid; the places are guesses (R11),Converter housing; STEP in model/out/powertrain.step. ,696,bench: open the unit
 PT327,PT327,,,catalogue,1910A-1 EC-062-04,planned,PT331,all,transmission · underbody · inside PT054 - when it is opened (D-517),697,bench: open the unit
 PT328,PT328,,,catalogue,1910A-1 EC-062-05,planned,PT331,all,transmission · underbody · inside PT054 - when it is opened (D-517),698,bench: open the unit
 PT329,PT329,,,catalogue,1910A-1 EC-062-06,planned,PT331,all,transmission · underbody · inside PT054 - when it is opened (D-517),699,bench: open the unit
@@ -696,7 +696,7 @@ PT343,PT343,,,catalogue,1920A-1 EC-064-09,planned,PT340,all,transmission · unde
 PT344,PT344,,,catalogue,1920A-1 EC-064-11 EC-064-12,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),709,bench: open the unit
 PT345,PT345,,,catalogue,1920A-1 EC-064-13 EC-064-14,planned,PT344,all,transmission · underbody · inside PT054 - when it is opened (D-517),710,bench: open the unit
 PT355,PT355,,,factory,SP-1167 SP-1168,planned,PT354,all,transmission · underbody · inside PT054 - when it is opened (D-517),712,factory dimension page - check it when the unit is open
-PT357,PT357,,,catalogue,1920A-2 EC-065-09 EC-065-10,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),713,bench: open the unit
+PT357,PT357,,02-APP/app/public/design/00-CAR/powertrain/PT357.glb,guess,powertrain/params.py,rough,PT340,every dimension but the trochoid; the places are guesses (R11),Transmission oil pan; STEP in model/out/powertrain.step. ,713,bench: open the unit
 PT356,PT356,,,catalogue,1920A-2 EC-065-08,planned,PT357,all,transmission · underbody · inside PT054 - when it is opened (D-517),714,bench: open the unit
 PT360,PT360,,,catalogue,1930A-1 1920A-1 EC-066-01,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),715,bench: open the unit
 PT389,PT389,,,catalogue,1920A-1 1940A-1 EC-064-05,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),716,bench: open the unit
@@ -706,7 +706,7 @@ PT406,PT406,,,catalogue,1950A-1 EC-069-12 EC-069-13,planned,PT405,all,transmissi
 PT407,PT407,,,catalogue,1950A-1 EC-069-14 EC-069-15,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),722,bench: open the unit
 PT408,PT408,,,catalogue,1950A-1 EC-069-21 EC-069-20,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),723,bench: open the unit
 PT409,PT409,,,catalogue,1950A-1 EC-069-22,planned,PT408,all,transmission · underbody · inside PT054 - when it is opened (D-517),724,bench: open the unit
-PT349,PT349,,,factory,SP-1135,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),725,factory dimension page - check it when the unit is open
+PT349,PT349,,02-APP/app/public/design/00-CAR/powertrain/PT349.glb,guess,powertrain/params.py,rough,PT340,every dimension but the trochoid; the places are guesses (R11),Extension housing; STEP in model/out/powertrain.step. its output meets the 12A propeller shaft's front (chassis PT422),725,factory dimension page - check it when the unit is open
 PT341,PT341,,,factory,SP-1116,planned,PT349,all,transmission · underbody · inside PT054 - when it is opened (D-517),726,factory dimension page - check it when the unit is open
 PT346,PT346,,,catalogue,1920A-1 EC-064-26,planned,PT349,all,transmission · underbody · inside PT054 - when it is opened (D-517),727,bench: open the unit
 PT347,PT347,,,catalogue,1920A-1 EC-064-27 EC-064-28,planned,PT349,all,transmission · underbody · inside PT054 - when it is opened (D-517),728,bench: open the unit
@@ -763,7 +763,7 @@ PT235,PT235,,,factory,SP-1017,planned,PT230,all,climate · engine_bay · inside 
 PT236,PT236,,,factory,SP-1021,planned,PT235,all,climate · engine_bay · inside PT230 - when it is opened (D-517),779,factory dimension page - check it when the unit is open
 PT237,PT237,,,catalogue,6142AB-1 BI-087-31,planned,PT235,all,climate · engine_bay · inside PT230 - when it is opened (D-517),780,bench: open the unit
 PT238,PT238,,,catalogue,6142AB-1 BI-087-32,planned,PT235,all,climate · engine_bay · inside PT230 - when it is opened (D-517),781,bench: open the unit
-PT538,PT538,,,catalogue,4000A-1 EC-103-33 EC-103-29,planned,PT537,all,engine · underbody · inside PT537 - when it is opened (D-517),782,bench: open the unit
+PT538,PT538,,02-APP/app/public/design/00-CAR/powertrain/PT538.glb,guess,powertrain/params.py,rough,PT537,every dimension but the trochoid; the places are guesses (R11),Monolith catalytic converter; STEP in model/out/powertrain.step. ,782,bench: open the unit
 PT411,PT411,,,catalogue,4600A-1 EC-115-03 EC-115-05,planned,PT410,all,transmission · dash · inside PT410 - when it is opened (D-517),783,bench: open the unit
 PT414,PT414,,,catalogue,4600A-1 EC-115-13 EC-115-14,planned,PT410,all,transmission · dash · inside PT410 - when it is opened (D-517),784,bench: open the unit
 PT413,PT413,,,catalogue,4600A-1 EC-115-10 EC-115-11,planned,PT412,all,transmission · dash · inside PT412 - when it is opened (D-517),785,bench: open the unit
@@ -902,3 +902,7 @@ PT505-R,PT505,R,02-APP/app/public/design/00-CAR/chassis/PT505-R.glb,factory,"SP-
 PT512-R,PT512,R,02-APP/app/public/design/00-CAR/chassis/PT512-R.glb,guess,chassis/params.py,rough,PT056-R,"every dimension: the hard points are factory or FSM readings, the shapes guesses (R11)","Steering knuckle arm, right; STEP in model/out/chassis.step. ",561,measure in place
 PT518-R,PT518,R,02-APP/app/public/design/00-CAR/chassis/PT518-R.glb,guess,SP-1506; chassis/params.py,rough,PT514-R,"every dimension: the hard points are factory or FSM readings, the shapes guesses (R11)","Tension rod, right; STEP in model/out/chassis.step. ",552,nothing - factory dimension page; check in place
 PT988,PT988,,02-APP/app/public/design/00-CAR/cabin/PT988.glb,guess,cabin/params.py,rough,PT704,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),"Steering column and shaft; STEP in model/out/cabin.step. the column tube to the firewall, the shaft on to the gear box (PT053, chassis) through its joint",,
+PT061-front,PT061,front,02-APP/app/public/design/00-CAR/powertrain/PT061-front.glb,factory,powertrain/params.py,rough,PT063,every dimension but the trochoid; the places are guesses (R11),"Rotor housing, front; STEP in model/out/powertrain.step.",619,found model fits - check it when the unit is open
+PT061-rear,PT061,rear,02-APP/app/public/design/00-CAR/powertrain/PT061-rear.glb,factory,powertrain/params.py,rough,PT062,every dimension but the trochoid; the places are guesses (R11),"Rotor housing, rear; STEP in model/out/powertrain.step.",619,found model fits - check it when the unit is open
+PT136,PT136,,02-APP/app/public/design/00-CAR/powertrain/PT136.glb,guess,powertrain/params.py,rough,PT062,every dimension but the trochoid; the places are guesses (R11),"Carburettor and intake manifold; STEP in model/out/powertrain.step. which carburettor is on the car (the factory Nikki or the Weber, PT006) is the parts rows' business",,
+PT126,PT126,,02-APP/app/public/design/00-CAR/powertrain/PT126.glb,guess,powertrain/params.py,rough,PT136,every dimension but the trochoid; the places are guesses (R11),Air cleaner assembly; STEP in model/out/powertrain.step.,,
