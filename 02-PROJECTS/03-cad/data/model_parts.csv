@@ -255,7 +255,7 @@ PT007,PT007,,02-APP/app/public/design/00-CAR/fuel/PT007.glb,guess,fuel/params.py
 PT008,PT008,,,guess,,planned,PT704,all,fuel · no zone · 01-engine CP06 fuel system (the tank if it comes down - DS12),264,measure when off
 PT009,PT009,,02-APP/app/public/design/00-CAR/fuel/PT009.glb,guess,fuel/params.py,rough,PT704,every dimension and place: the tank is a box of its factory capacity (R11),Fuel filter; STEP in model/out/fuel.step. ,265,measure when off
 PT010,PT010,,,guess,,planned,PT704,all,fuel · no zone · 01-engine CP06 fuel system (the tank if it comes down - DS12),266,measure when off
-PT011,PT011,,,guess,,planned,PT704,all,fuel · no zone · 01-engine CP06 fuel system (the tank if it comes down - DS12),267,measure when off
+PT011,PT011,,02-APP/app/public/design/00-CAR/lines/PT011.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)","Fuel line (the 12A's feed, pump to carburettor); STEP in model/out/lines.step. ",267,measure when off
 PT020,PT020,,02-APP/app/public/design/00-CAR/bay/PT020.glb,catalogue,SP-1918; bay/params.py,rough,PT753,every dimension and place (R11),Radiator; STEP in model/out/bay.step. a replacement's core size; the car's own radiator is measured at 01-engine M03 item 3,277,found model fits - check 3 sizes when off
 PT182,PT182,,,catalogue,1500A-1 EC-046-32,planned,PT020,all,cooling · engine_bay · 01-engine CP07 cooling,268,measure when off
 PT183,PT183,,,catalogue,1500A-1 EC-046-33,planned,PT020,all,cooling · engine_bay · 01-engine CP07 cooling,269,measure when off
@@ -360,10 +360,10 @@ PT245,PT245,,,catalogue,6132AB-1 BI-081-31 BI-081-28,planned,PT704,all,climate �
 PT295,PT295,,,catalogue,6600A-1 BI-095-10 BI-095-11,planned,PT704,all,engine · engine_bay · stays on - measured in place,362,measure in place
 PT561,PT561,,,catalogue,4340A-1 EC-110-05,planned,PT560,all,brakes · engine_bay · stays on - measured in place,366,measure in place
 PT567,PT567,,,catalogue,4340A-1 EC-110-06 EC-110-09,planned,PT052,all,brakes · engine_bay · stays on - measured in place,367,measure in place
-PT568,PT568,,,catalogue,4360A-1 EC-111-11 EC-111-09,planned,PT704,all,brakes · engine_bay · stays on - measured in place,368,measure in place
-PT571,PT571,,,catalogue,4360A-1 EC-111-13,planned,PT568,all,brakes · engine_bay · stays on - measured in place,369,measure in place
-PT572,PT572,,,catalogue,4360A-1 EC-111-14,planned,PT568,all,brakes · engine_bay · stays on - measured in place,370,measure in place
-PT573,PT573,,,catalogue,4360A-1 EC-111-16,planned,PT568,all,brakes · engine_bay · stays on - measured in place,371,measure in place
+PT568,PT568,,02-APP/app/public/design/00-CAR/lines/PT568.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)",Brake pipe valve (proportioning valve); STEP in model/out/lines.step. ,368,measure in place
+PT571,PT571,,02-APP/app/public/design/00-CAR/lines/PT571.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)","Brake pipe, master cylinder to the valve; STEP in model/out/lines.step. ",369,measure in place
+PT572,PT572,,02-APP/app/public/design/00-CAR/lines/PT572.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)","Brake pipe, front right; STEP in model/out/lines.step. ",370,measure in place
+PT573,PT573,,02-APP/app/public/design/00-CAR/lines/PT573.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)","Brake pipe, front left; STEP in model/out/lines.step. ",371,measure in place
 PT714,PT714,,,found,fb-rx7-1983-modified-3dwarehouse-zxt; SP-1256 SP-1257 SP-1258,planned,PT704,all,body · front · stays on - measured in place,372,found model fits - check 3 sizes in place
 PT715,PT715,,,catalogue,5000A-1 BI-026-10,planned,PT714,all,body · front · stays on - measured in place,373,measure in place
 PT716,PT716,,,catalogue,5000A-1 BI-026-03 BI-026-05,planned,PT714,all,body · front · stays on - measured in place,374,measure in place
@@ -406,7 +406,7 @@ PT254,PT254,,,factory,SP-1041,planned,PT246,all,climate · dash · stays on - me
 PT206,PT206,,,catalogue,6110A-1 BI-076-17,planned,PT202,all,climate · dash · stays on - measured in place,415,measure in place
 PT209,PT209,,,catalogue,6110A-1 BI-076-12 BI-076-13,planned,PT202,all,climate · dash · stays on - measured in place,416,measure in place
 PT028,PT028,,,guess,,planned,PT704,all,engine · dash · stays on - measured in place,418,measure in place
-PT578,PT578,,,catalogue,4400A-1 EC-113-01 EC-113-02,planned,PT704,all,brakes · dash · stays on - measured in place,419,measure in place
+PT578,PT578,,02-APP/app/public/design/00-CAR/lines/PT578.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)",Parking brake lever; STEP in model/out/lines.step. ,419,measure in place
 PT579,PT579,,,catalogue,4400A-1 EC-113-04 EC-113-03,planned,PT578,all,brakes · dash · stays on - measured in place,420,measure in place
 PT580,PT580,,,catalogue,4400A-1 EC-113-05 EC-113-06,planned,PT578,all,brakes · dash · stays on - measured in place,421,measure in place
 PT581,PT581,,,catalogue,4400A-1 EC-113-07 EC-113-08,planned,PT578,all,brakes · dash · stays on - measured in place,422,measure in place
@@ -522,14 +522,14 @@ PT548,PT548,,,catalogue,4000A-2 EC-104-07 EC-104-09,planned,PT704,all,engine · 
 PT549,PT549,,,catalogue,4000A-2 EC-104-11,planned,PT704,all,engine · underbody · stays on - measured in place,533,measure in place
 PT550,PT550,,,catalogue,4000A-2 EC-104-12,planned,PT704,all,engine · underbody · stays on - measured in place,534,measure in place
 PT551,PT551,,,catalogue,4000A-2 EC-104-13,planned,PT704,all,engine · underbody · stays on - measured in place,535,measure in place
-PT574,PT574,,,catalogue,4360A-1 EC-111-17 EC-111-01,planned,PT568,all,brakes · underbody · stays on - measured in place,536,measure in place
+PT574,PT574,,02-APP/app/public/design/00-CAR/lines/PT574.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)","Brake pipe, rear (along the floor); STEP in model/out/lines.step. ",536,measure in place
 PT575,PT575,,,catalogue,4360A-1 EC-111-18,planned,PT568,all,brakes · underbody · stays on - measured in place,537,measure in place
-PT570,PT570,,,catalogue,4360A-1 EC-111-10 EC-111-06,planned,PT704,all,brakes · underbody · stays on - measured in place,538,measure in place
-PT576,PT576,,,catalogue,4360A-1 EC-111-07,planned,PT570,all,brakes · underbody · stays on - measured in place,539,measure in place
-PT577,PT577,,,catalogue,4360A-1 EC-111-08,planned,PT570,all,brakes · underbody · stays on - measured in place,540,measure in place
-PT584,PT584,,,catalogue,4400A-1 EC-113-13 EC-113-14,planned,PT578,all,brakes · underbody · stays on - measured in place,541,measure in place
-PT585,PT585,,,catalogue,4400A-1 EC-113-19 EC-113-22,planned,PT584,all,brakes · underbody · stays on - measured in place,542,measure in place
-PT586,PT586,,,catalogue,4400A-1 EC-113-21,planned,PT584,all,brakes · underbody · stays on - measured in place,543,measure in place
+PT570,PT570,,02-APP/app/public/design/00-CAR/lines/PT570.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)",Rear flexible brake hose; STEP in model/out/lines.step. ,538,measure in place
+PT576,PT576,,02-APP/app/public/design/00-CAR/lines/PT576.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)","Brake pipe, rear axle left; STEP in model/out/lines.step. ",539,measure in place
+PT577,PT577,,02-APP/app/public/design/00-CAR/lines/PT577.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)","Brake pipe, rear axle right; STEP in model/out/lines.step. ",540,measure in place
+PT584,PT584,,02-APP/app/public/design/00-CAR/lines/PT584.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)",Parking brake front cable; STEP in model/out/lines.step. ,541,measure in place
+PT585,PT585,,02-APP/app/public/design/00-CAR/lines/PT585.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)","Parking brake rear cable, right; STEP in model/out/lines.step. ",542,measure in place
+PT586,PT586,,02-APP/app/public/design/00-CAR/lines/PT586.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)","Parking brake rear cable, left; STEP in model/out/lines.step. ",543,measure in place
 PT460,PT460,,,catalogue,2800A-1 EC-091-09 EC-091-04,planned,PT704,all,suspension · underbody · stays on - measured in place,544,measure in place
 PT461,PT461,,,catalogue,2800A-1 EC-091-10 EC-091-04,planned,PT704,all,suspension · underbody · stays on - measured in place,545,measure in place
 PT464,PT464,,02-APP/app/public/design/00-CAR/chassis/PT464.glb,factory,SP-1495; chassis/params.py,rough,PT426,"every dimension: the hard points are factory or FSM readings, the shapes guesses (R11)",Rear stabilizer bar; STEP in model/out/chassis.step. ,546,nothing - factory dimension page; check in place
@@ -923,3 +923,5 @@ PT794-skin-L,PT794,L,02-APP/app/public/design/00-CAR/skin/PT794-skin-L.glb,found
 PT794-skin-R,PT794,R,02-APP/app/public/design/00-CAR/skin/PT794-skin-R.glb,found,found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py),rough,PT704-skin,"the found model's shape, scaled to the factory figures: nothing measured (R11)","Front door (outer skin), right (found FB model, cut along the body's lines); mesh only, no STEP. cut from the one-piece skin at the planes panel_of() names; its edges are the cuts, not the real seams",457,found model fits - check 3 sizes in place
 PT768-skin-L,PT768,L,02-APP/app/public/design/00-CAR/skin/PT768-skin-L.glb,found,found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py),rough,PT704-skin,"the found model's shape, scaled to the factory figures: nothing measured (R11)","Quarter panel, left (found FB model, cut along the body's lines); mesh only, no STEP. cut from the one-piece skin at the planes panel_of() names; its edges are the cuts, not the real seams",,
 PT768-skin-R,PT768,R,02-APP/app/public/design/00-CAR/skin/PT768-skin-R.glb,found,found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py),rough,PT704-skin,"the found model's shape, scaled to the factory figures: nothing measured (R11)","Quarter panel, right (found FB model, cut along the body's lines); mesh only, no STEP. cut from the one-piece skin at the planes panel_of() names; its edges are the cuts, not the real seams",,
+PT569-L,PT569,L,02-APP/app/public/design/00-CAR/lines/PT569-L.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)","Front flexible brake hose, left; STEP in model/out/lines.step.",306,measure when off
+PT569-R,PT569,R,02-APP/app/public/design/00-CAR/lines/PT569-R.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)","Front flexible brake hose, right; STEP in model/out/lines.step.",306,measure when off

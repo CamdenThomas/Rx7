@@ -638,3 +638,47 @@ MD-0636,PT751-skin-R,"hood to fender seam, across",590.0,guess,,,"params skin/fe
 MD-0637,PT744-skin,"hood front edge, lengthwise",820.0,guess,,,params skin/nose_y. the hood's front edge against the nose panel
 MD-0638,PT752-skin,"hood front edge, lengthwise",820.0,guess,,,params skin/nose_y. the hood's front edge against the nose panel
 MD-0639,PT774-skin,roof panel lower edge,1100.0,guess,,,params skin/roof_z. the roof panel's lower edge at the drip rails
+MD-0640,PT571,"firewall, lengthwise",-640.0,found,"bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))",,params lines/firewall_y.
+MD-0641,PT572,"firewall, lengthwise",-640.0,found,"bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))",,params lines/firewall_y.
+MD-0642,PT573,"firewall, lengthwise",-640.0,found,"bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))",,params lines/firewall_y.
+MD-0643,PT571,brake booster length,150.0,guess,bay booster_l (),,params lines/booster_l.
+MD-0644,PT571,brake booster axis height,620.0,guess,bay booster_z (S-632 (the photo: level with the top of the strut tower's base)),,params lines/booster_z. its axis
+MD-0645,PT571,"strut tower centre, across",510.0,derived,"bay strut_half (unibody strut_half (S-002 p.14-24 (FSM body checking dimensions) plan view (the tower circle, 40 px outboard of the rail at 2.7 mm/px)))",,params lines/strut_half.
+MD-0646,PT569-L,"front wheel centre, across",710.0,factory,chassis track_f_half (DT02 (SP-132)),,params lines/track_f_half.
+MD-0647,PT569-R,"front wheel centre, across",710.0,factory,chassis track_f_half (DT02 (SP-132)),,params lines/track_f_half.
+MD-0648,PT572,"front wheel centre, across",710.0,factory,chassis track_f_half (DT02 (SP-132)),,params lines/track_f_half.
+MD-0649,PT573,"front wheel centre, across",710.0,factory,chassis track_f_half (DT02 (SP-132)),,params lines/track_f_half.
+MD-0650,PT576,"rear wheel centre, across",699.8,factory,chassis track_r_half (DT03 (SP-132)),,params lines/track_r_half.
+MD-0651,PT577,"rear wheel centre, across",699.8,factory,chassis track_r_half (DT03 (SP-132)),,params lines/track_r_half.
+MD-0652,PT570,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params lines/axle_y.
+MD-0653,PT576,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params lines/axle_y.
+MD-0654,PT577,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params lines/axle_y.
+MD-0655,PT585,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params lines/axle_y.
+MD-0656,PT586,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params lines/axle_y.
+MD-0657,PT569-L,wheel centre height,294.5,derived,"chassis wheel_z (DT02 (tyre size, unloaded))",,params lines/wheel_z. confirm at the ride height
+MD-0658,PT569-R,wheel centre height,294.5,derived,"chassis wheel_z (DT02 (tyre size, unloaded))",,params lines/wheel_z. confirm at the ride height
+MD-0659,PT576,wheel centre height,294.5,derived,"chassis wheel_z (DT02 (tyre size, unloaded))",,params lines/wheel_z. confirm at the ride height
+MD-0660,PT578,"hip point, lengthwise",-1640.0,guess,cabin h_point_y (unibody door opening (-728 to -1927)),,params lines/h_point_y. two thirds back in the door opening
+MD-0661,PT578,front floor top,211.0,derived,cabin floor_z (unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09)),,params lines/floor_z. the datum line plus the floor's height above it and the sheet
+MD-0662,PT584,front floor top,211.0,derived,cabin floor_z (unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09)),,params lines/floor_z. the datum line plus the floor's height above it and the sheet
+MD-0663,PT578,tunnel height,250.0,guess,cabin tunnel_h (unibody tunnel_h ()),,params lines/tunnel_h.
+MD-0664,PT011,fuel tank capacity (L),63.0,factory,"fuel capacity (SP-027 / SP-1077 (S-004, S-002))",,params lines/capacity. litres
+MD-0665,PT011,eccentric shaft height,330.0,guess,powertrain shaft_z (),,"params lines/shaft_z. the eccentric shaft's height: the pan above the ground clearance, the air cleaner under the hood"
+MD-0666,PT571,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d.
+MD-0667,PT572,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d.
+MD-0668,PT573,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d.
+MD-0669,PT574,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d.
+MD-0670,PT576,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d.
+MD-0671,PT577,brake pipe diameter,4.76,catalogue,3/16 in brake pipe (the trade size for this era; confirm on the car),,params lines/pipe_d.
+MD-0672,PT569-L,brake hose diameter,10.0,guess,,,params lines/hose_d.
+MD-0673,PT569-R,brake hose diameter,10.0,guess,,,params lines/hose_d.
+MD-0674,PT570,brake hose diameter,10.0,guess,,,params lines/hose_d.
+MD-0675,PT584,parking brake cable diameter,6.0,guess,,,params lines/cable_d. the parking brake cables' outer
+MD-0676,PT585,parking brake cable diameter,6.0,guess,,,params lines/cable_d. the parking brake cables' outer
+MD-0677,PT586,parking brake cable diameter,6.0,guess,,,params lines/cable_d. the parking brake cables' outer
+MD-0678,PT011,fuel feed line diameter,8.0,factory,"SP-954 (feed line 8 mm, the 12A car)",,params lines/fuel_d.
+MD-0679,PT574,underbody line height,175.0,guess,,,"params lines/under_z. the underbody runs' height (under the floor, in its channels)"
+MD-0680,PT584,underbody line height,175.0,guess,,,"params lines/under_z. the underbody runs' height (under the floor, in its channels)"
+MD-0681,PT011,underbody line height,175.0,guess,,,"params lines/under_z. the underbody runs' height (under the floor, in its channels)"
+MD-0682,PT574,"underbody run, across",560.0,guess,,,params lines/sill_run_x. the rear brake pipe and the fuel line along the inner sills
+MD-0683,PT011,"underbody run, across",560.0,guess,,,params lines/sill_run_x. the rear brake pipe and the fuel line along the inner sills

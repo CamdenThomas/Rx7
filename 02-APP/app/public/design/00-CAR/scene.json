@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T17:47:41",
+ "built": "2026-10-17T17:49:09",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -9636,6 +9636,1866 @@
     {
      "dim": "licence lamp height",
      "value_mm": 520.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT568",
+   "name": "Brake pipe valve (proportioning valve)",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "engine_bay",
+   "glb": "lines/PT568.glb",
+   "bytes": 1636,
+   "parent": null,
+   "place": {
+    "x": -520.0,
+    "y": -580.0,
+    "z": 500.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -520.0,
+    "y": -580.0,
+    "z": 500.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lines/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 50.0,
+    "y": 40.0,
+    "z": 40.0
+   },
+   "origin": "the line's first point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lines (lines/params.py)",
+   "record": "PT568",
+   "record_name": "Brake pipe valve (proportioning valve)",
+   "side": null,
+   "nodes": [
+    "part:PT568"
+   ],
+   "assembly": "lines",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+    },
+    {
+     "dim": "brake pipe diameter",
+     "value_mm": 4.76,
+     "how": "catalogue",
+     "source": "3/16 in brake pipe (the trade size for this era; confirm on the car)"
+    },
+    {
+     "dim": "brake hose diameter",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "parking brake cable diameter",
+     "value_mm": 6.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel feed line diameter",
+     "value_mm": 8.0,
+     "how": "factory",
+     "source": "SP-954 (feed line 8 mm, the 12A car)"
+    },
+    {
+     "dim": "underbody line height",
+     "value_mm": 175.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "underbody run, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT571",
+   "name": "Brake pipe, master cylinder to the valve",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "engine_bay",
+   "glb": "lines/PT571.glb",
+   "bytes": 8820,
+   "parent": null,
+   "place": {
+    "x": -450.0,
+    "y": -430.0,
+    "z": 620.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -450.0,
+    "y": -430.0,
+    "z": 620.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lines/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 74.5,
+    "y": 152.3,
+    "z": 123.7
+   },
+   "origin": "the line's first point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lines (lines/params.py)",
+   "record": "PT571",
+   "record_name": "Brake pipe, front (from master cylinder)",
+   "side": null,
+   "nodes": [
+    "part:PT571"
+   ],
+   "assembly": "lines",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+    },
+    {
+     "dim": "brake pipe diameter",
+     "value_mm": 4.76,
+     "how": "catalogue",
+     "source": "3/16 in brake pipe (the trade size for this era; confirm on the car)"
+    },
+    {
+     "dim": "brake hose diameter",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "parking brake cable diameter",
+     "value_mm": 6.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel feed line diameter",
+     "value_mm": 8.0,
+     "how": "factory",
+     "source": "SP-954 (feed line 8 mm, the 12A car)"
+    },
+    {
+     "dim": "underbody line height",
+     "value_mm": 175.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "underbody run, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT573",
+   "name": "Brake pipe, front left",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "engine_bay",
+   "glb": "lines/PT573.glb",
+   "bytes": 9152,
+   "parent": null,
+   "place": {
+    "x": -520.0,
+    "y": -580.0,
+    "z": 500.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -520.0,
+    "y": -580.0,
+    "z": 500.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lines/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 54.5,
+    "y": 522.4,
+    "z": 63.6
+   },
+   "origin": "the line's first point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lines (lines/params.py)",
+   "record": "PT573",
+   "record_name": "Brake pipe, front left",
+   "side": "L",
+   "nodes": [
+    "part:PT573"
+   ],
+   "assembly": "lines",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+    },
+    {
+     "dim": "brake pipe diameter",
+     "value_mm": 4.76,
+     "how": "catalogue",
+     "source": "3/16 in brake pipe (the trade size for this era; confirm on the car)"
+    },
+    {
+     "dim": "brake hose diameter",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "parking brake cable diameter",
+     "value_mm": 6.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel feed line diameter",
+     "value_mm": 8.0,
+     "how": "factory",
+     "source": "SP-954 (feed line 8 mm, the 12A car)"
+    },
+    {
+     "dim": "underbody line height",
+     "value_mm": 175.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "underbody run, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT572",
+   "name": "Brake pipe, front right",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "engine_bay",
+   "glb": "lines/PT572.glb",
+   "bytes": 14676,
+   "parent": null,
+   "place": {
+    "x": -520.0,
+    "y": -580.0,
+    "z": 500.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -520.0,
+    "y": -580.0,
+    "z": 500.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lines/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1014.8,
+    "y": 562.8,
+    "z": 99.2
+   },
+   "origin": "the line's first point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lines (lines/params.py)",
+   "record": "PT572",
+   "record_name": "Brake pipe, front right",
+   "side": "R",
+   "nodes": [
+    "part:PT572"
+   ],
+   "assembly": "lines",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+    },
+    {
+     "dim": "brake pipe diameter",
+     "value_mm": 4.76,
+     "how": "catalogue",
+     "source": "3/16 in brake pipe (the trade size for this era; confirm on the car)"
+    },
+    {
+     "dim": "brake hose diameter",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "parking brake cable diameter",
+     "value_mm": 6.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel feed line diameter",
+     "value_mm": 8.0,
+     "how": "factory",
+     "source": "SP-954 (feed line 8 mm, the 12A car)"
+    },
+    {
+     "dim": "underbody line height",
+     "value_mm": 175.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "underbody run, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT569-L",
+   "name": "Front flexible brake hose, left",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "lines/PT569-L.glb",
+   "bytes": 7460,
+   "parent": null,
+   "place": {
+    "x": -470.0,
+    "y": -60.0,
+    "z": 554.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -470.0,
+    "y": -60.0,
+    "z": 554.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lines/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 118.9,
+    "y": 30.0,
+    "z": 224.5
+   },
+   "origin": "the line's first point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lines (lines/params.py)",
+   "record": "PT569",
+   "record_name": "Front flexible brake hoses",
+   "side": "L",
+   "nodes": [
+    "part:PT569-L"
+   ],
+   "assembly": "lines",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+    },
+    {
+     "dim": "brake pipe diameter",
+     "value_mm": 4.76,
+     "how": "catalogue",
+     "source": "3/16 in brake pipe (the trade size for this era; confirm on the car)"
+    },
+    {
+     "dim": "brake hose diameter",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "parking brake cable diameter",
+     "value_mm": 6.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel feed line diameter",
+     "value_mm": 8.0,
+     "how": "factory",
+     "source": "SP-954 (feed line 8 mm, the 12A car)"
+    },
+    {
+     "dim": "underbody line height",
+     "value_mm": 175.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "underbody run, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT569-R",
+   "name": "Front flexible brake hose, right",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "lines/PT569-R.glb",
+   "bytes": 7132,
+   "parent": null,
+   "place": {
+    "x": 470.0,
+    "y": -60.0,
+    "z": 554.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 470.0,
+    "y": -60.0,
+    "z": 554.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lines/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 118.9,
+    "y": 30.0,
+    "z": 224.5
+   },
+   "origin": "the line's first point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lines (lines/params.py)",
+   "record": "PT569",
+   "record_name": "Front flexible brake hoses",
+   "side": "R",
+   "nodes": [
+    "part:PT569-R"
+   ],
+   "assembly": "lines",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+    },
+    {
+     "dim": "brake pipe diameter",
+     "value_mm": 4.76,
+     "how": "catalogue",
+     "source": "3/16 in brake pipe (the trade size for this era; confirm on the car)"
+    },
+    {
+     "dim": "brake hose diameter",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "parking brake cable diameter",
+     "value_mm": 6.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel feed line diameter",
+     "value_mm": 8.0,
+     "how": "factory",
+     "source": "SP-954 (feed line 8 mm, the 12A car)"
+    },
+    {
+     "dim": "underbody line height",
+     "value_mm": 175.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "underbody run, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT574",
+   "name": "Brake pipe, rear (along the floor)",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "underbody",
+   "glb": "lines/PT574.glb",
+   "bytes": 20300,
+   "parent": null,
+   "place": {
+    "x": -520.0,
+    "y": -580.0,
+    "z": 500.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -520.0,
+    "y": -580.0,
+    "z": 500.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lines/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 564.4,
+    "y": 1584.5,
+    "z": 328.3
+   },
+   "origin": "the line's first point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lines (lines/params.py)",
+   "record": "PT574",
+   "record_name": "Brake pipe, rear (FA07-43-370)",
+   "side": null,
+   "nodes": [
+    "part:PT574"
+   ],
+   "assembly": "lines",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+    },
+    {
+     "dim": "brake pipe diameter",
+     "value_mm": 4.76,
+     "how": "catalogue",
+     "source": "3/16 in brake pipe (the trade size for this era; confirm on the car)"
+    },
+    {
+     "dim": "brake hose diameter",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "parking brake cable diameter",
+     "value_mm": 6.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel feed line diameter",
+     "value_mm": 8.0,
+     "how": "factory",
+     "source": "SP-954 (feed line 8 mm, the 12A car)"
+    },
+    {
+     "dim": "underbody line height",
+     "value_mm": 175.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "underbody run, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT570",
+   "name": "Rear flexible brake hose",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "underbody",
+   "glb": "lines/PT570.glb",
+   "bytes": 7064,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2160.0,
+    "z": 444.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -2160.0,
+    "z": 444.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lines/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 10.0,
+    "y": 224.3,
+    "z": 114.0
+   },
+   "origin": "the line's first point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lines (lines/params.py)",
+   "record": "PT570",
+   "record_name": "Rear flexible brake hose",
+   "side": null,
+   "nodes": [
+    "part:PT570"
+   ],
+   "assembly": "lines",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+    },
+    {
+     "dim": "brake pipe diameter",
+     "value_mm": 4.76,
+     "how": "catalogue",
+     "source": "3/16 in brake pipe (the trade size for this era; confirm on the car)"
+    },
+    {
+     "dim": "brake hose diameter",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "parking brake cable diameter",
+     "value_mm": 6.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel feed line diameter",
+     "value_mm": 8.0,
+     "how": "factory",
+     "source": "SP-954 (feed line 8 mm, the 12A car)"
+    },
+    {
+     "dim": "underbody line height",
+     "value_mm": 175.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "underbody run, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT576",
+   "name": "Brake pipe, rear axle left",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "underbody",
+   "glb": "lines/PT576.glb",
+   "bytes": 7740,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2380.0,
+    "z": 339.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -2380.0,
+    "z": 339.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lines/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 621.1,
+    "y": 24.5,
+    "z": 19.6
+   },
+   "origin": "the line's first point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lines (lines/params.py)",
+   "record": "PT576",
+   "record_name": "Brake pipe, rear axle left",
+   "side": "L",
+   "nodes": [
+    "part:PT576"
+   ],
+   "assembly": "lines",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+    },
+    {
+     "dim": "brake pipe diameter",
+     "value_mm": 4.76,
+     "how": "catalogue",
+     "source": "3/16 in brake pipe (the trade size for this era; confirm on the car)"
+    },
+    {
+     "dim": "brake hose diameter",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "parking brake cable diameter",
+     "value_mm": 6.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel feed line diameter",
+     "value_mm": 8.0,
+     "how": "factory",
+     "source": "SP-954 (feed line 8 mm, the 12A car)"
+    },
+    {
+     "dim": "underbody line height",
+     "value_mm": 175.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "underbody run, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT577",
+   "name": "Brake pipe, rear axle right",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "underbody",
+   "glb": "lines/PT577.glb",
+   "bytes": 8176,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2380.0,
+    "z": 339.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -2380.0,
+    "z": 339.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lines/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 621.1,
+    "y": 24.5,
+    "z": 19.6
+   },
+   "origin": "the line's first point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lines (lines/params.py)",
+   "record": "PT577",
+   "record_name": "Brake pipe, rear axle right",
+   "side": "R",
+   "nodes": [
+    "part:PT577"
+   ],
+   "assembly": "lines",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+    },
+    {
+     "dim": "brake pipe diameter",
+     "value_mm": 4.76,
+     "how": "catalogue",
+     "source": "3/16 in brake pipe (the trade size for this era; confirm on the car)"
+    },
+    {
+     "dim": "brake hose diameter",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "parking brake cable diameter",
+     "value_mm": 6.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel feed line diameter",
+     "value_mm": 8.0,
+     "how": "factory",
+     "source": "SP-954 (feed line 8 mm, the 12A car)"
+    },
+    {
+     "dim": "underbody line height",
+     "value_mm": 175.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "underbody run, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT578",
+   "name": "Parking brake lever",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "dash",
+   "glb": "lines/PT578.glb",
+   "bytes": 2124,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -1480.0,
+    "z": 501.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -1480.0,
+    "z": 501.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lines/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 60.0,
+    "y": 303.9,
+    "z": 129.5
+   },
+   "origin": "the line's first point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lines (lines/params.py)",
+   "record": "PT578",
+   "record_name": "Parking brake lever",
+   "side": null,
+   "nodes": [
+    "part:PT578"
+   ],
+   "assembly": "lines",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+    },
+    {
+     "dim": "brake pipe diameter",
+     "value_mm": 4.76,
+     "how": "catalogue",
+     "source": "3/16 in brake pipe (the trade size for this era; confirm on the car)"
+    },
+    {
+     "dim": "brake hose diameter",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "parking brake cable diameter",
+     "value_mm": 6.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel feed line diameter",
+     "value_mm": 8.0,
+     "how": "factory",
+     "source": "SP-954 (feed line 8 mm, the 12A car)"
+    },
+    {
+     "dim": "underbody line height",
+     "value_mm": 175.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "underbody run, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT584",
+   "name": "Parking brake front cable",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "underbody",
+   "glb": "lines/PT584.glb",
+   "bytes": 8944,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -1480.0,
+    "z": 501.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -1480.0,
+    "z": 501.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lines/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 6.0,
+    "y": 463.2,
+    "z": 339.6
+   },
+   "origin": "the line's first point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lines (lines/params.py)",
+   "record": "PT584",
+   "record_name": "Parking brake front cable",
+   "side": null,
+   "nodes": [
+    "part:PT584"
+   ],
+   "assembly": "lines",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+    },
+    {
+     "dim": "brake pipe diameter",
+     "value_mm": 4.76,
+     "how": "catalogue",
+     "source": "3/16 in brake pipe (the trade size for this era; confirm on the car)"
+    },
+    {
+     "dim": "brake hose diameter",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "parking brake cable diameter",
+     "value_mm": 6.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel feed line diameter",
+     "value_mm": 8.0,
+     "how": "factory",
+     "source": "SP-954 (feed line 8 mm, the 12A car)"
+    },
+    {
+     "dim": "underbody line height",
+     "value_mm": 175.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "underbody run, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT585",
+   "name": "Parking brake rear cable, right",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "underbody",
+   "glb": "lines/PT585.glb",
+   "bytes": 7236,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -1940.0,
+    "z": 165.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -1940.0,
+    "z": 165.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lines/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 603.6,
+    "y": 524.6,
+    "z": 75.5
+   },
+   "origin": "the line's first point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lines (lines/params.py)",
+   "record": "PT585",
+   "record_name": "Parking brake rear cable, right",
+   "side": "R",
+   "nodes": [
+    "part:PT585"
+   ],
+   "assembly": "lines",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+    },
+    {
+     "dim": "brake pipe diameter",
+     "value_mm": 4.76,
+     "how": "catalogue",
+     "source": "3/16 in brake pipe (the trade size for this era; confirm on the car)"
+    },
+    {
+     "dim": "brake hose diameter",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "parking brake cable diameter",
+     "value_mm": 6.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel feed line diameter",
+     "value_mm": 8.0,
+     "how": "factory",
+     "source": "SP-954 (feed line 8 mm, the 12A car)"
+    },
+    {
+     "dim": "underbody line height",
+     "value_mm": 175.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "underbody run, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT586",
+   "name": "Parking brake rear cable, left",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "underbody",
+   "glb": "lines/PT586.glb",
+   "bytes": 7636,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -1940.0,
+    "z": 165.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -1940.0,
+    "z": 165.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lines/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 603.6,
+    "y": 524.6,
+    "z": 75.5
+   },
+   "origin": "the line's first point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lines (lines/params.py)",
+   "record": "PT586",
+   "record_name": "Parking brake rear cable, left",
+   "side": "L",
+   "nodes": [
+    "part:PT586"
+   ],
+   "assembly": "lines",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+    },
+    {
+     "dim": "brake pipe diameter",
+     "value_mm": 4.76,
+     "how": "catalogue",
+     "source": "3/16 in brake pipe (the trade size for this era; confirm on the car)"
+    },
+    {
+     "dim": "brake hose diameter",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "parking brake cable diameter",
+     "value_mm": 6.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel feed line diameter",
+     "value_mm": 8.0,
+     "how": "factory",
+     "source": "SP-954 (feed line 8 mm, the 12A car)"
+    },
+    {
+     "dim": "underbody line height",
+     "value_mm": 175.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "underbody run, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT011",
+   "name": "Fuel line (the 12A's feed, pump to carburettor)",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "underbody",
+   "glb": "lines/PT011.glb",
+   "bytes": 18904,
+   "parent": null,
+   "place": {
+    "x": 520.0,
+    "y": -2480.0,
+    "z": 335.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 520.0,
+    "y": -2480.0,
+    "z": 335.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lines/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 604.7,
+    "y": 2201.6,
+    "z": 322.9
+   },
+   "origin": "the line's first point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lines (lines/params.py)",
+   "record": "PT011",
+   "record_name": "Fuel line, 3/8 in",
+   "side": null,
+   "nodes": [
+    "part:PT011"
+   ],
+   "assembly": "lines",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+    },
+    {
+     "dim": "brake pipe diameter",
+     "value_mm": 4.76,
+     "how": "catalogue",
+     "source": "3/16 in brake pipe (the trade size for this era; confirm on the car)"
+    },
+    {
+     "dim": "brake hose diameter",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "parking brake cable diameter",
+     "value_mm": 6.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel feed line diameter",
+     "value_mm": 8.0,
+     "how": "factory",
+     "source": "SP-954 (feed line 8 mm, the 12A car)"
+    },
+    {
+     "dim": "underbody line height",
+     "value_mm": 175.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "underbody run, across",
+     "value_mm": 560.0,
      "how": "guess",
      "source": ""
     }
