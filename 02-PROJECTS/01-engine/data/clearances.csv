@@ -2,8 +2,8 @@ id,interface,zone,value_mm,uncertainty_mm,margin_mm,verdict,settles,source,note
 CI01,BP sump against the FB front crossmember,bp/oil,,,15,open,RK07,,
 CI02,BP pan against the steering linkage (centre link),bp/oil,,,15,open,RK07,,
 CI03,BP exhaust manifold against the FB steering box and its shaft,exhaust,,,15,open,RK08,,
-CI04,Cam cover's highest point against the hood's underside,bp,,,15,open,RK09,,
-CI05,Crank pulley and front drive against the fan and radiator,radiator,,,15,open,RK16,,The radiator may move forward (D-654)
+CI04,Cam cover's highest point against the hood's underside,bp,41,35,15,watch,RK09,"The BP envelope (bp zone drawing folder; DM04 613 pan to cam top) stacked on the FB's ground clearance (03-cad DT07, 145), under the hood's outer surface sampled from the found FB model (786 at y +250, 829 at the front axle, 862 at y -450) less 30 for the hood's skin and inner frame (a guess)","2026-10-17, provisional: the crank at 371 puts the cam cover's top at 758. With the bellhousing face where the 12A's drive plate is (y -485) the cover's front sits at y -59, the hood's underside about 799 above it: 41. Set back to the firewall (bell face y -606, the gear lever under the selector's opening) it gains 11: 52. The uncertainty is DM04 (secondary) and the hood frame's depth; M03 item 6 (the clay) and the engine in hand settle it"
+CI05,Crank pulley and front drive against the fan and radiator,radiator,,,15,open,RK16,,"The radiator may move forward (D-654). 2026-10-17: with the model's bay (radiator support at y 600, the fan's plane at y 441) and the BP's drive front 540 ahead of its bellhousing face, the gap is 386 (bell face at y -485) to 507 (at -606) - but his reading of 660 from the firewall to the radiator's front (SP-1914) would leave about 30 before the fan. Stays open until M03 items 1-2 place the radiator and the firewall"
 CI06,"Front drive (alternator, PS pump, A/C) against the sway bar and frame rails",bp,,,15,open,,,
 CI07,5-speed case against the tunnel,trans,,,15,open,RK06,,The tunnel from the factory body until J4
 CI08,Gear lever against the floor opening,trans,,,15,open,RK06,,
@@ -12,7 +12,7 @@ CI10,Oil filter's removal path past the frame rail,bp/oil,,,15,open,RK14,,
 CI11,"Throttle body, intake manifold and filter against the strut tower, fender and brake booster",intake,,,15,open,,,
 CI12,Alternator against the frame rail and the steering shaft,bp,,,15,open,,,
 CI13,"Exhaust stub against the floor, the fuel lines and the steering shaft",exhaust,,,15,open,,,
-CI14,Engine width at the manifolds against the wheel wells,bp,,,15,watch,,,813 mm between the wheel wells (SP-1913) against about 584 mm: about 115 mm a side on forum figures
+CI14,Engine width at the manifolds against the wheel wells,bp,114,30,15,watch,,"His bay width between the wheel wells (SP-1913, 813, measured) against DM02 (584, secondary, across the manifolds, heat shield and throttle-cable mount)",2026-10-17: (813 - 584) / 2 = 114 a side at the bay's narrowest; the NB2 scan's 510 (DM12) would give 151. Watch: re-checked on the engine in hand
 CI15,Starter against the steering box and frame rail,bp,,,15,open,,,
 CI16,Cam angle sensor and coil pack at the head's rear against the firewall when the engine is set back,bp,,,15,open,,,The set-back for balance is limited here
 CI17,Clutch slave cylinder and its line against the tunnel and exhaust,trans,,,15,open,,,
