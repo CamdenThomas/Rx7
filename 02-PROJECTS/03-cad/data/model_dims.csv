@@ -682,3 +682,48 @@ MD-0680,PT584,underbody line height,175.0,guess,,,"params lines/under_z. the und
 MD-0681,PT011,underbody line height,175.0,guess,,,"params lines/under_z. the underbody runs' height (under the floor, in its channels)"
 MD-0682,PT574,"underbody run, across",560.0,guess,,,params lines/sill_run_x. the rear brake pipe and the fuel line along the inner sills
 MD-0683,PT011,"underbody run, across",560.0,guess,,,params lines/sill_run_x. the rear brake pipe and the fuel line along the inner sills
+MD-0684,PT796-L,door opening front,-728.0,found,unibody door_front_y (blueprint the-blueprints 83684 px 993),,params trim/door_front_y. won: the blueprint alone (the found shell's door cut is not modelled).
+MD-0685,PT796-R,door opening front,-728.0,found,unibody door_front_y (blueprint the-blueprints 83684 px 993),,params trim/door_front_y. won: the blueprint alone (the found shell's door cut is not modelled).
+MD-0686,PT910,door opening front,-728.0,found,unibody door_front_y (blueprint the-blueprints 83684 px 993),,params trim/door_front_y. won: the blueprint alone (the found shell's door cut is not modelled).
+MD-0687,PT796-L,door opening rear,-1927.0,found,unibody door_rear_y (blueprint the-blueprints 83684 px 1653),,params trim/door_rear_y. won: the blueprint alone.
+MD-0688,PT796-R,door opening rear,-1927.0,found,unibody door_rear_y (blueprint the-blueprints 83684 px 1653),,params trim/door_rear_y. won: the blueprint alone.
+MD-0689,PT910,door opening rear,-1927.0,found,unibody door_rear_y (blueprint the-blueprints 83684 px 1653),,params trim/door_rear_y. won: the blueprint alone.
+MD-0690,PT796-L,belt line height,855.0,found,"unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/belt_z. the side glass's lowest point, 853-855 (was 870.0, found)"
+MD-0691,PT796-R,belt line height,855.0,found,"unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/belt_z. the side glass's lowest point, 853-855 (was 870.0, found)"
+MD-0692,PT910,belt line height,855.0,found,"unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/belt_z. the side glass's lowest point, 853-855 (was 870.0, found)"
+MD-0693,PT910,sill top height,330.0,guess,unibody sill_top (),,params trim/sill_top.
+MD-0694,PT910,"sill inner face, across",690.0,guess,unibody sill_in (),,params trim/sill_in. the inner sill's face
+MD-0695,PT944,"sill inner face, across",690.0,guess,unibody sill_in (),,params trim/sill_in. the inner sill's face
+MD-0696,PT796-L,"sill outer face, across",800.0,guess,unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin)),,params trim/sill_out.
+MD-0697,PT796-R,"sill outer face, across",800.0,guess,unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin)),,params trim/sill_out.
+MD-0698,PT032-L,"sill outer face, across",800.0,guess,unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin)),,params trim/sill_out.
+MD-0699,PT032-R,"sill outer face, across",800.0,guess,unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin)),,params trim/sill_out.
+MD-0700,PT685-L,"windshield base, lengthwise",-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
+MD-0701,PT685-R,"windshield base, lengthwise",-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
+MD-0702,PT678,"windshield base, lengthwise",-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
+MD-0703,PT685-L,windshield base height,900.0,found,"unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_z. the glass is 902 high at -700 (was 880.0, found)"
+MD-0704,PT685-R,windshield base height,900.0,found,"unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_z. the glass is 902 high at -700 (was 880.0, found)"
+MD-0705,PT678,windshield base height,900.0,found,"unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_z. the glass is 902 high at -700 (was 880.0, found)"
+MD-0706,PT916,roof front edge,-1200.0,found,"unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/roof_front_y. the windshield top, 1196 at -1200 (was -1150.0, found)"
+MD-0707,PT955,roof front edge,-1200.0,found,"unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/roof_front_y. the windshield top, 1196 at -1200 (was -1150.0, found)"
+MD-0708,PT916,roof rear edge,-2230.0,found,"unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/roof_rear_y. the roof ends between -2200 (1199 high) and the hatch glass at -2300 (was -2220.0, found)"
+MD-0709,PT916,roof rear edge height,1190.0,found,"unibody roof_rear_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/roof_rear_z. the roof's rear edge height (was 1200.0, found)"
+MD-0710,PT944,floor kick-up,-1950.0,guess,unibody kick_y (),,"params trim/kick_y. where the front floor steps up to the rear floor, behind the seats"
+MD-0711,PT945,floor kick-up,-1950.0,guess,unibody kick_y (),,"params trim/kick_y. where the front floor steps up to the rear floor, behind the seats"
+MD-0712,PT945,rear (cargo) floor height,520.0,guess,unibody rear_floor_z (),,"params trim/rear_floor_z. the cargo floor, clear of the axle (DT03) and the tank"
+MD-0713,PT945,rear end panel,-3150.0,found,"unibody rear_panel_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/rear_panel_y. the tail is 800 high at -3150 and falls to 550 by -3300 (was -3260.0, guess)"
+MD-0714,PT904,"centre pillar top, lengthwise",-2010.0,found,unibody bpillar_top_y (blueprint the-blueprints 83684 px 1700),,params trim/bpillar_top_y. won: the blueprint alone. the door glass's rear top corner
+MD-0715,PT907,"centre pillar top, lengthwise",-2010.0,found,unibody bpillar_top_y (blueprint the-blueprints 83684 px 1700),,params trim/bpillar_top_y. won: the blueprint alone. the door glass's rear top corner
+MD-0716,PT239,radiator support,600.0,found,"unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/rad_y. the nose is 677 high at 600; at 720 it is only 620 (was 720.0, guess)"
+MD-0717,PT944,front floor top,211.0,derived,cabin floor_z (unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09)),,params trim/floor_z. the datum line plus the floor's height above it and the sheet
+MD-0718,PT655,"dash face, lengthwise",-1010.0,guess,cabin dash_face_y (),,params trim/dash_face_y. the dash's face towards the seats
+MD-0719,PT221,"dash face, lengthwise",-1010.0,guess,cabin dash_face_y (),,params trim/dash_face_y. the dash's face towards the seats
+MD-0720,PT246,"dash face, lengthwise",-1010.0,guess,cabin dash_face_y (),,params trim/dash_face_y. the dash's face towards the seats
+MD-0721,PT904,"seat centreline, across",351.0,found,cabin seat_x (found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920),,"params trim/seat_x. each seat's centreline, on the steering wheel's; the console between"
+MD-0722,PT907,"seat centreline, across",351.0,found,cabin seat_x (found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920),,"params trim/seat_x. each seat's centreline, on the steering wheel's; the console between"
+MD-0723,PT955,"seat centreline, across",351.0,found,cabin seat_x (found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920),,"params trim/seat_x. each seat's centreline, on the steering wheel's; the console between"
+MD-0724,PT796-L,door glass height above the belt,270.0,guess,,,"params trim/glass_up. the door glass above the belt, closed"
+MD-0725,PT796-R,door glass height above the belt,270.0,guess,,,"params trim/glass_up. the door glass above the belt, closed"
+MD-0726,PT916,headliner below the roof,40.0,guess,,,params trim/liner_drop. the headliner under the roof's skin
+MD-0727,PT685-L,wiper arm length,420.0,guess,,,params trim/wiper_l. each wiper arm and blade
+MD-0728,PT685-R,wiper arm length,420.0,guess,,,params trim/wiper_l. each wiper arm and blade

@@ -68,7 +68,7 @@ PT614,PT614,,02-APP/app/public/design/00-CAR/cabin/PT614.glb,guess,cabin/params.
 PT619,PT619,,,catalogue,5540A-1 BI-049-04 BI-049-05,planned,PT614,all,electrical · dash · 02-electrical S1 (3) strip,82,measure when off
 PT631,PT631,,,catalogue,6610A-1 BI-097-03 BI-097-05,planned,PT704,all,electrical · dash · 02-electrical S1 (3) strip,92,measure when off
 PT632,PT632,,,catalogue,6610A-1 BI-097-04,planned,PT631,all,electrical · dash · 02-electrical S1 (3) strip,83,measure when off
-PT655,PT655,,,catalogue,6680A-1 BI-104-11 BI-104-17,planned,PT704,all,electrical · dash · 02-electrical S1 (3) strip,95,measure when off
+PT655,PT655,,02-APP/app/public/design/00-CAR/trim/PT655.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),Radio; STEP in model/out/trim.step. ,95,measure when off
 PT656,PT656,,,catalogue,6680A-1 BI-104-22,planned,PT655,all,electrical · dash · 02-electrical S1 (3) strip,84,measure when off
 PT657,PT657,,,catalogue,6680A-1 BI-104-23 BI-104-24,planned,PT655,all,electrical · dash · 02-electrical S1 (3) strip,85,measure when off
 PT658,PT658,,,catalogue,6680A-3 BI-106-01,planned,PT655,all,electrical · dash · 02-electrical S1 (3) strip,86,measure when off
@@ -122,8 +122,8 @@ PT559,PT559,,,catalogue,4300A-1 EC-108-30,planned,PT558,all,body · cabin · 02-
 PT941,PT941,,,catalogue,6860A-1 BI-125-02,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip - carpet and pads last,137,measure when off
 PT942,PT942,,,catalogue,6860A-1 BI-125-03,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip - carpet and pads last,138,measure when off
 PT943,PT943,,,factory,SP-1325,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip - carpet and pads last,139,nothing - factory dimension page; check when off
-PT944,PT944,,,catalogue,6860A-1 BI-125-08 BI-125-09,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip - carpet and pads last,140,measure when off
-PT945,PT945,,,catalogue,6860A-1 BI-125-16 BI-125-17,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip - carpet and pads last,141,measure when off
+PT944,PT944,,02-APP/app/public/design/00-CAR/trim/PT944.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),Front floor carpet; STEP in model/out/trim.step. with its pad (PT941) as one,140,measure when off
+PT945,PT945,,02-APP/app/public/design/00-CAR/trim/PT945.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),Rear floor carpet; STEP in model/out/trim.step. ,141,measure when off
 PT024,PT024,,02-APP/app/public/design/00-CAR/bay/PT024.glb,catalogue,SP-061; bay/params.py,rough,PT288,every dimension and place (R11),Battery (NS70S); STEP in model/out/bay.step. the factory battery's place; the build moves the battery to the cargo bin (02-electrical Y73),145,nothing - factory dimension page; check when off
 PT288,PT288,,02-APP/app/public/design/00-CAR/bay/PT288.glb,guess,bay/params.py,rough,PT704,every dimension and place (R11),"Battery carrier, tray and clamp; STEP in model/out/bay.step. ",142,measure when off
 PT289,PT289,,,catalogue,1850A-1 EC-061-07 EC-061-09,planned,PT024,all,electrical · engine_bay · 02-electrical E8 backbone weekend,143,measure when off
@@ -307,7 +307,7 @@ PT506,PT506,,,catalogue,3400A-1 EC-098-12,planned,PT056,all,suspension · corner
 PT507,PT507,,,catalogue,3400A-1 EC-098-06,planned,PT056,all,suspension · corners · 01-engine CP10 front springs - the struts out,314,measure when off
 PT510,PT510,,,catalogue,3400A-1 EC-098-08,planned,PT056,all,suspension · corners · 01-engine CP10 front springs - the struts out,316,measure when off
 PT511,PT511,,,catalogue,3400A-1 EC-098-10,planned,PT056,all,suspension · corners · 01-engine CP10 front springs - the struts out,317,measure when off
-PT221,PT221,,,catalogue,6100A-1 BI-075-08; 6120A-1,planned,PT704,all,climate · dash · stays on - measured in place,417,measure in place
+PT221,PT221,,02-APP/app/public/design/00-CAR/trim/PT221.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),Heater blower unit; STEP in model/out/trim.step. ,417,measure in place
 PT039,PT039,,,factory,SP-736 SP-737 SP-738 SP-739,planned,PT221,all,climate · dash · 04-luxury I3 new blower motor,320,nothing - factory dimension page; check when off
 PT224,PT224,,,catalogue,6120A-1 BI-078-27,planned,PT039,all,climate · dash · 04-luxury I3 new blower motor,319,measure when off
 PT225,PT225,,,catalogue,6120A-1 BI-078-13,planned,PT221,all,climate · dash · 04-luxury I3 new blower motor,321,measure when off
@@ -317,9 +317,9 @@ PT807,PT807,,,catalogue,5830A-1 BI-069-33 BI-069-35,planned,PT794,all,"body · d
 PT808,PT808,,,catalogue,5830A-1 BI-069-19,planned,PT807,all,"body · doors · 04-luxury I12 / I13 door cards off, regulators out",325,measure when off
 PT809,PT809,,,catalogue,5830A-2 BI-070-04,planned,PT808,all,"body · doors · 04-luxury I12 / I13 door cards off, regulators out",323,measure when off
 PT810,PT810,,,catalogue,5830A-1 BI-069-24,planned,PT808,all,"body · doors · 04-luxury I12 / I13 door cards off, regulators out",324,measure when off
-PT910,PT910,,,catalogue,5840A-1 BI-072-03 BI-072-04,planned,PT704,all,"body · doors · 04-luxury I12 / I13 door cards off, regulators out",329,measure when off
+PT910,PT910,,02-APP/app/public/design/00-CAR/trim/PT910.glb,guess,trim/params.py,rough,PT794-skin-R,every size and place inside the body's figures (R11),"Door trim panel, right; STEP in model/out/trim.step. ",329,measure when off
 PT912,PT912,,,catalogue,5840A-2 BI-073-16 BI-073-17,planned,PT910,all,"body · doors · 04-luxury I12 / I13 door cards off, regulators out",327,measure when off
-PT911,PT911,,,catalogue,5840A-1 BI-072-32 BI-072-33,planned,PT704,all,"body · doors · 04-luxury I12 / I13 door cards off, regulators out",330,measure when off
+PT911,PT911,,02-APP/app/public/design/00-CAR/trim/PT911.glb,guess,trim/params.py,rough,PT794-skin-L,every size and place inside the body's figures (R11),"Door trim panel, left; STEP in model/out/trim.step. ",330,measure when off
 PT913,PT913,,,catalogue,5840A-2 BI-073-21 BI-073-22,planned,PT911,all,"body · doors · 04-luxury I12 / I13 door cards off, regulators out",328,measure when off
 PT587,PT587,,,found,fb-rx7-1983-modified-3dwarehouse-zxt,planned,PT704,all,lighting · front · stays on - measured in place,389,found model fits - check 3 sizes in place
 PT589,PT589,,,catalogue,5100A-1 BI-032-03 BI-032-04,planned,PT587,all,lighting · front · stays on - measured in place,391,measure in place
@@ -350,9 +350,9 @@ PT674,PT674,,02-APP/app/public/design/00-CAR/bay/PT674.glb,guess,bay/params.py,r
 PT675,PT675,,,catalogue,6720A-1 BI-113-10,planned,PT673,all,electrical · engine_bay · stays on - measured in place,352,measure in place
 PT676,PT676,,,catalogue,6720A-1 BI-113-03,planned,PT673,all,electrical · engine_bay · stays on - measured in place,353,measure in place
 PT677,PT677,,,catalogue,6720A-1 BI-113-04 BI-113-05,planned,PT676,all,electrical · engine_bay · stays on - measured in place,354,measure in place
-PT678,PT678,,,catalogue,6730A-1 BI-114-07,planned,PT704,all,electrical · engine_bay · stays on - measured in place,355,measure in place
-PT684,PT684,,,catalogue,6730A-1 BI-114-09 BI-114-10,planned,PT678,all,electrical · engine_bay · stays on - measured in place,356,measure in place
-PT240,PT240,,,factory,SP-1028 SP-1029 SP-1030,planned,PT704,all,climate · engine_bay · stays on - measured in place,357,nothing - factory dimension page; check in place
+PT678,PT678,,02-APP/app/public/design/00-CAR/trim/PT678.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),Wiper motor; STEP in model/out/trim.step. ,355,measure in place
+PT684,PT684,,02-APP/app/public/design/00-CAR/trim/PT684.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),Wiper linkage and pivots; STEP in model/out/trim.step. ,356,measure in place
+PT240,PT240,,02-APP/app/public/design/00-CAR/trim/PT240.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),A/C receiver-drier (on a car with A/C); STEP in model/out/trim.step. ,357,nothing - factory dimension page; check in place
 PT241,PT241,,,catalogue,6132AB-1 BI-081-02,planned,PT240,all,climate · engine_bay · stays on - measured in place,358,measure in place
 PT242,PT242,,,factory,SP-1033,planned,PT704,all,climate · engine_bay · stays on - measured in place,359,nothing - factory dimension page; check in place
 PT243,PT243,,,factory,SP-1034 SP-1035,planned,PT704,all,climate · engine_bay · stays on - measured in place,360,nothing - factory dimension page; check in place
@@ -390,7 +390,7 @@ PT595,PT595,,,found,sa-fb-1157-side-marker-housing-a-thingiverse-not-a-penguin,p
 PT597,PT597,,,catalogue,5105A-1 BI-034-05 BI-034-06,planned,PT595,all,lighting · front · stays on - measured in place,398,measure in place
 PT598,PT598,,,found,fb-rx7-1983-modified-3dwarehouse-zxt,planned,PT704,all,lighting · front · stays on - measured in place,399,found model fits - check 3 sizes in place
 PT600,PT600,,,catalogue,5105A-1 BI-034-10 BI-034-11,planned,PT598,all,lighting · front · stays on - measured in place,400,measure in place
-PT239,PT239,,,factory,SP-1024 SP-1027,planned,PT704,all,climate · front · stays on - measured in place,401,nothing - factory dimension page; check in place
+PT239,PT239,,02-APP/app/public/design/00-CAR/trim/PT239.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),A/C condenser (on a car with A/C); STEP in model/out/trim.step. ,401,nothing - factory dimension page; check in place
 PT763,PT763,,,catalogue,5310A-1 BI-042-39; 5310A-2,planned,PT704,all,body · dash · stays on - measured in place,402,measure in place
 PT707,PT707,,,catalogue,0900A-1 BI-025-24,planned,PT704,all,body · dash · stays on - measured in place,403,measure in place
 PT487,PT487,,,catalogue,3210A-1 EC-094-01 EC-094-02,planned,PT053,all,steering · dash · stays on - measured in place,404,measure in place
@@ -398,7 +398,7 @@ PT301,PT301,,,catalogue,6630A-1 BI-101-04 BI-101-05,planned,PT704,all,electrical
 PT303,PT303,,,catalogue,6630A-1 BI-101-12,planned,PT301,all,electrical · dash · stays on - measured in place,406,measure in place
 PT708,PT708,,,catalogue,0900A-1 BI-025-11 BI-025-12,planned,PT707,all,electrical · dash · stays on - measured in place,407,measure in place
 PT709,PT709,,,catalogue,0900A-1 BI-025-13,planned,PT707,all,electrical · dash · stays on - measured in place,408,measure in place
-PT246,PT246,,,factory,SP-1038,planned,PT704,all,climate · dash · stays on - measured in place,409,nothing - factory dimension page; check in place
+PT246,PT246,,02-APP/app/public/design/00-CAR/trim/PT246.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),A/C evaporator unit (on a car with A/C); STEP in model/out/trim.step. ,409,nothing - factory dimension page; check in place
 PT250,PT250,,,factory,SP-1040,planned,PT246,all,climate · dash · stays on - measured in place,410,nothing - factory dimension page; check in place
 PT252,PT252,,,catalogue,6152AB-1 BI-090-28,planned,PT246,all,climate · dash · stays on - measured in place,411,measure in place
 PT253,PT253,,,catalogue,6152AB-1 BI-090-06 BI-090-29,planned,PT246,all,climate · dash · stays on - measured in place,412,measure in place
@@ -413,13 +413,13 @@ PT581,PT581,,,catalogue,4400A-1 EC-113-07 EC-113-08,planned,PT578,all,brakes · 
 PT582,PT582,,,catalogue,4400A-1 EC-113-09,planned,PT578,all,brakes · dash · stays on - measured in place,423,measure in place
 PT583,PT583,,,catalogue,4400A-1 EC-113-10,planned,PT578,all,brakes · dash · stays on - measured in place,424,measure in place
 PT552,PT552,,,catalogue,4000A-2 EC-104-15,planned,PT704,all,body · cabin · stays on - measured in place,425,measure in place
-PT904,PT904,,,catalogue,5790A-1 BI-066-15 BI-066-16,planned,PT704,all,body · cabin · stays on - measured in place,426,measure in place
+PT904,PT904,,02-APP/app/public/design/00-CAR/trim/PT904.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),"Front seat belt, right; STEP in model/out/trim.step. ",426,measure in place
 PT905,PT905,,,catalogue,5790A-1 BI-066-24 BI-066-25,planned,PT904,all,body · cabin · stays on - measured in place,427,measure in place
 PT906,PT906,,,catalogue,5790A-1 BI-066-01 BI-066-02,planned,PT904,all,body · cabin · stays on - measured in place,428,measure in place
-PT907,PT907,,,catalogue,5790A-1 BI-066-38 BI-066-39,planned,PT704,all,body · cabin · stays on - measured in place,429,measure in place
+PT907,PT907,,02-APP/app/public/design/00-CAR/trim/PT907.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),"Front seat belt, left; STEP in model/out/trim.step. ",429,measure in place
 PT908,PT908,,,catalogue,5790A-2 BI-067-07 BI-067-08,planned,PT907,all,body · cabin · stays on - measured in place,430,measure in place
 PT909,PT909,,,catalogue,5790A-1 BI-066-01 BI-066-02,planned,PT907,all,body · cabin · stays on - measured in place,431,measure in place
-PT916,PT916,,,catalogue,6800A-3 BI-120-02 BI-120-04,planned,PT704,all,body · cabin · stays on - measured in place,432,measure in place
+PT916,PT916,,02-APP/app/public/design/00-CAR/trim/PT916.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),Headliner; STEP in model/out/trim.step. ,432,measure in place
 PT917,PT917,,,catalogue,6800A-1 BI-118-01 BI-118-02,planned,PT916,all,body · cabin · stays on - measured in place,433,measure in place
 PT918,PT918,,,catalogue,6800A-1 BI-118-12 BI-118-13,planned,PT916,all,body · cabin · stays on - measured in place,434,measure in place
 PT919,PT919,,,catalogue,6800A-1 BI-118-18 BI-118-19,planned,PT916,all,body · cabin · stays on - measured in place,435,measure in place
@@ -434,9 +434,9 @@ PT927,PT927,,,catalogue,6800A-2 BI-119-22 BI-119-23,planned,PT704,all,body · ca
 PT932,PT932,,,catalogue,6840A-1 BI-122-23 BI-122-24,planned,PT704,all,body · cabin · stays on - measured in place,444,measure in place
 PT933,PT933,,,catalogue,6840A-1 BI-122-32 BI-122-33,planned,PT704,all,body · cabin · stays on - measured in place,445,measure in place
 PT952,PT952,,,catalogue,6900A-3 BI-130-18 BI-130-19,planned,PT704,all,body · cabin · stays on - measured in place,446,measure in place
-PT955,PT955,,,catalogue,6900A-2 BI-129-12 BI-129-13,planned,PT704,all,body · cabin · stays on - measured in place,447,measure in place
-PT956,PT956,,,catalogue,6900A-2 BI-129-24 BI-129-25,planned,PT704,all,body · cabin · stays on - measured in place,448,measure in place
-PT957,PT957,,,catalogue,6900A-2 BI-129-04 BI-129-18;,planned,PT704,all,body · cabin · stays on - measured in place,449,measure in place
+PT955,PT955,,02-APP/app/public/design/00-CAR/trim/PT955.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),"Sun visor, right; STEP in model/out/trim.step. ",447,measure in place
+PT956,PT956,,02-APP/app/public/design/00-CAR/trim/PT956.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),"Sun visor, left; STEP in model/out/trim.step. ",448,measure in place
+PT957,PT957,,02-APP/app/public/design/00-CAR/trim/PT957.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),Interior mirror; STEP in model/out/trim.step. ,449,measure in place
 PT645,PT645,,,catalogue,6620A-1 BI-100-04,planned,PT704,all,electrical · cabin · stays on - measured in place,450,measure in place
 PT958,PT958,,,catalogue,6900A-1 BI-128-02,planned,PT957,all,lighting · cabin · stays on - measured in place,451,measure in place
 PT959,PT959,,,catalogue,6900A-1 BI-128-01,planned,PT958,all,lighting · cabin · stays on - measured in place,452,measure in place
@@ -925,3 +925,11 @@ PT768-skin-L,PT768,L,02-APP/app/public/design/00-CAR/skin/PT768-skin-L.glb,found
 PT768-skin-R,PT768,R,02-APP/app/public/design/00-CAR/skin/PT768-skin-R.glb,found,found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py),rough,PT704-skin,"the found model's shape, scaled to the factory figures: nothing measured (R11)","Quarter panel, right (found FB model, cut along the body's lines); mesh only, no STEP. cut from the one-piece skin at the planes panel_of() names; its edges are the cuts, not the real seams",,
 PT569-L,PT569,L,02-APP/app/public/design/00-CAR/lines/PT569-L.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)","Front flexible brake hose, left; STEP in model/out/lines.step.",306,measure when off
 PT569-R,PT569,R,02-APP/app/public/design/00-CAR/lines/PT569-R.glb,guess,lines/params.py,rough,PT704,"every route: the ends are other assemblies' points, the paths guesses (R11)","Front flexible brake hose, right; STEP in model/out/lines.step.",306,measure when off
+PT796-L,PT796,L,02-APP/app/public/design/00-CAR/trim/PT796-L.glb,guess,trim/params.py,rough,PT794-skin-L,every size and place inside the body's figures (R11),"Door glass, left; STEP in model/out/trim.step.",460,found model fits - check 3 sizes in place
+PT807-L,PT807,L,02-APP/app/public/design/00-CAR/trim/PT807-L.glb,guess,trim/params.py,rough,PT794-skin-L,every size and place inside the body's figures (R11),"Window regulator, left; STEP in model/out/trim.step.",326,measure when off
+PT032-L,PT032,L,02-APP/app/public/design/00-CAR/trim/PT032-L.glb,guess,trim/params.py,rough,PT794-skin-L,every size and place inside the body's figures (R11),"Outside mirror, left; STEP in model/out/trim.step. the head on its base (PT963 / PT964)",454,found model fits - check 3 sizes in place
+PT796-R,PT796,R,02-APP/app/public/design/00-CAR/trim/PT796-R.glb,guess,trim/params.py,rough,PT794-skin-R,every size and place inside the body's figures (R11),"Door glass, right; STEP in model/out/trim.step.",460,found model fits - check 3 sizes in place
+PT807-R,PT807,R,02-APP/app/public/design/00-CAR/trim/PT807-R.glb,guess,trim/params.py,rough,PT794-skin-R,every size and place inside the body's figures (R11),"Window regulator, right; STEP in model/out/trim.step.",326,measure when off
+PT032-R,PT032,R,02-APP/app/public/design/00-CAR/trim/PT032-R.glb,guess,trim/params.py,rough,PT794-skin-R,every size and place inside the body's figures (R11),"Outside mirror, right; STEP in model/out/trim.step. the head on its base (PT963 / PT964)",454,found model fits - check 3 sizes in place
+PT685-L,PT685,L,02-APP/app/public/design/00-CAR/trim/PT685-L.glb,guess,trim/params.py,rough,PT684,every size and place inside the body's figures (R11),"Wiper arm and blade, driver; STEP in model/out/trim.step.",387,measure in place
+PT685-R,PT685,R,02-APP/app/public/design/00-CAR/trim/PT685-R.glb,guess,trim/params.py,rough,PT684,every size and place inside the body's figures (R11),"Wiper arm and blade, passenger; STEP in model/out/trim.step.",387,measure in place

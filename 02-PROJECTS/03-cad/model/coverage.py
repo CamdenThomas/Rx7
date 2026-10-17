@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """coverage.py - what exists for every part of the car, derived (03-cad A01, R2 of CLAUDE.md).
 
-Reads 00-CAR parts and specs, 00-CAR cad and 03-cad blend, and sorts the 975 parts into tiers:
+Reads 00-CAR parts and specs, 00-CAR cad, 03-cad blend and model_parts, and sorts the parts into tiers:
+  modelled 03-cad model_parts has a solid for it (state rough or better): the build draws it
   file     parts.cad names a model file in the tree
   placed   parts.model_at_mm puts it in the combined model (03-cad blend, D-418 / D-421)
   dim      a specs row for the part in mm or in - a factory dimension to build or check it from
@@ -36,6 +37,7 @@ def coverage():
     parts = rows("00-CAR/data/parts.csv")
     specs = rows("00-CAR/data/specs.csv")
     cad = rows("00-CAR/data/cad.csv")
+    modelled = {r["part"] for r in rows("02-PROJECTS/03-cad/data/model_parts.csv") if r.get("state") not in ("", "planned")}
     dim_parts = {s["part"] for s in specs if s.get("part") and (s.get("unit") or "").strip().lower() in DIM_UNITS}
     subjects = [((c.get("subject") or "") + " " + (c.get("title") or "")).lower()
                 for c in cad if c.get("fits") in ("exact", "close")]
@@ -43,6 +45,8 @@ def coverage():
     for p in parts:
         words = [w for w in re.findall(r"[a-z]{4,}", (p.get("name") or "").lower()) if w not in STOP][:2]
         tiers = set()
+        if p["id"] in modelled:
+            tiers.add("modelled")
         if (p.get("cad") or "").strip():
             tiers.add("file")
         if (p.get("model_at_mm") or "").strip():
@@ -53,7 +57,7 @@ def coverage():
             tiers.add("found")
         if (p.get("catalogue") or "").strip():
             tiers.add("figure")
-        if not tiers & {"file", "placed", "dim", "figure"}:
+        if not tiers & {"modelled", "file", "placed", "dim", "figure"}:
             tiers.add("nothing")
         out.append((p, tiers))
     return out
@@ -78,10 +82,10 @@ def main():
         for tier in t:
             n[tier] += 1
             by_sys[p.get("system", "")][tier] += 1
-    print(f"parts {n['parts']}: file {n['file']} · placed {n['placed']} · dim {n['dim']} · found (hint) {n['found']} · figure {n['figure']} · nothing {n['nothing']}")
-    print("system                 parts  file placed  dim found figure nothing")
+    print(f"parts {n['parts']}: modelled {n['modelled']} · file {n['file']} · placed {n['placed']} · dim {n['dim']} · found (hint) {n['found']} · figure {n['figure']} · nothing {n['nothing']}")
+    print("system                 parts  model  file placed  dim found figure nothing")
     for s, c in sorted(by_sys.items(), key=lambda kv: -kv[1]["parts"]):
-        print(f"{s:22s} {c['parts']:5d} {c['file']:5d} {c['placed']:6d} {c['dim']:4d} {c['found']:5d} {c['figure']:6d} {c['nothing']:7d}")
+        print(f"{s:22s} {c['parts']:5d} {c['modelled']:6d} {c['file']:5d} {c['placed']:6d} {c['dim']:4d} {c['found']:5d} {c['figure']:6d} {c['nothing']:7d}")
     return 0
 
 

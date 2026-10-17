@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T17:49:09",
+ "built": "2026-10-17T17:51:30",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -11498,6 +11498,1870 @@
      "value_mm": 560.0,
      "how": "guess",
      "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT796-L",
+   "name": "Door glass, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "trim/PT796-L.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": -760.0,
+    "y": -1327.5,
+    "z": 855.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -760.0,
+    "y": -1327.5,
+    "z": 855.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.0,
+    "y": 1099.0,
+    "z": 270.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT794-skin-L",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": -60,
+     "y": 0,
+     "z": 200
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT796",
+   "record_name": "Door glass, R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT796-L"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "door opening front",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "door opening rear",
+     "value_mm": -1927.0,
+     "how": "found",
+     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
+    },
+    {
+     "dim": "belt line height",
+     "value_mm": 855.0,
+     "how": "found",
+     "source": "unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "door glass height above the belt",
+     "value_mm": 270.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "sill outer face, across",
+     "value_mm": 800.0,
+     "how": "guess",
+     "source": "unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT807-L",
+   "name": "Window regulator, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "trim/PT807-L.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": -730.0,
+    "y": -1327.5,
+    "z": 595.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -730.0,
+    "y": -1327.5,
+    "z": 595.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 300.0,
+    "z": 260.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT794-skin-L",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": -100,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT807",
+   "record_name": "Window regulators (manual), R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT807-L"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "door opening front",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "door opening rear",
+     "value_mm": -1927.0,
+     "how": "found",
+     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
+    },
+    {
+     "dim": "belt line height",
+     "value_mm": 855.0,
+     "how": "found",
+     "source": "unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT911",
+   "name": "Door trim panel, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "trim/PT911.glb",
+   "bytes": 1636,
+   "parent": null,
+   "place": {
+    "x": -670.0,
+    "y": -1327.5,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -670.0,
+    "y": -1327.5,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 12.0,
+    "y": 1139.0,
+    "z": 525.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT794-skin-L",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 150,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT911",
+   "record_name": "Door trim panel, left",
+   "side": "L",
+   "nodes": [
+    "part:PT911"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "door opening front",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "door opening rear",
+     "value_mm": -1927.0,
+     "how": "found",
+     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
+    },
+    {
+     "dim": "belt line height",
+     "value_mm": 855.0,
+     "how": "found",
+     "source": "unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill top height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "unibody sill_top ()"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT032-L",
+   "name": "Outside mirror, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "trim/PT032-L.glb",
+   "bytes": 5100,
+   "parent": null,
+   "place": {
+    "x": -840.0,
+    "y": -818.0,
+    "z": 895.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -840.0,
+    "y": -818.0,
+    "z": 895.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 166.7,
+    "y": 70.0,
+    "z": 85.2
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT794-skin-L",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": -150,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT032",
+   "record_name": "Power mirror heads",
+   "side": "L",
+   "nodes": [
+    "part:PT032-L"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "sill outer face, across",
+     "value_mm": 800.0,
+     "how": "guess",
+     "source": "unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin))"
+    },
+    {
+     "dim": "door opening front",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "belt line height",
+     "value_mm": 855.0,
+     "how": "found",
+     "source": "unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": "the head on its base (PT963 / PT964)"
+  },
+  {
+   "id": "PT956",
+   "name": "Sun visor, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "trim/PT956.glb",
+   "bytes": 1636,
+   "parent": null,
+   "place": {
+    "x": -351.0,
+    "y": -1320.0,
+    "z": 1150.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -351.0,
+    "y": -1320.0,
+    "z": 1150.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 320.0,
+    "y": 160.0,
+    "z": 12.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -120
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT956",
+   "record_name": "Sun visor, left",
+   "side": "L",
+   "nodes": [
+    "part:PT956"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "seat centreline, across",
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "cabin seat_x (found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920)"
+    },
+    {
+     "dim": "roof front edge",
+     "value_mm": -1200.0,
+     "how": "found",
+     "source": "unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT907",
+   "name": "Front seat belt, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "trim/PT907.glb",
+   "bytes": 2252,
+   "parent": null,
+   "place": {
+    "x": -660.0,
+    "y": -1970.0,
+    "z": 300.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -660.0,
+    "y": -1970.0,
+    "z": 300.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 60.0,
+    "y": 80.0,
+    "z": 730.4
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT907",
+   "record_name": "Front seat belt assembly, left",
+   "side": "L",
+   "nodes": [
+    "part:PT907"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "centre pillar top, lengthwise",
+     "value_mm": -2010.0,
+     "how": "found",
+     "source": "unibody bpillar_top_y (blueprint the-blueprints 83684 px 1700)"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "seat centreline, across",
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "cabin seat_x (found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT796-R",
+   "name": "Door glass, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "trim/PT796-R.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 760.0,
+    "y": -1327.5,
+    "z": 855.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 760.0,
+    "y": -1327.5,
+    "z": 855.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.0,
+    "y": 1099.0,
+    "z": 270.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT794-skin-R",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 60,
+     "y": 0,
+     "z": 200
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT796",
+   "record_name": "Door glass, R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT796-R"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "door opening front",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "door opening rear",
+     "value_mm": -1927.0,
+     "how": "found",
+     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
+    },
+    {
+     "dim": "belt line height",
+     "value_mm": 855.0,
+     "how": "found",
+     "source": "unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "door glass height above the belt",
+     "value_mm": 270.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "sill outer face, across",
+     "value_mm": 800.0,
+     "how": "guess",
+     "source": "unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT807-R",
+   "name": "Window regulator, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "trim/PT807-R.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 730.0,
+    "y": -1327.5,
+    "z": 595.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 730.0,
+    "y": -1327.5,
+    "z": 595.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 300.0,
+    "z": 260.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT794-skin-R",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 100,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT807",
+   "record_name": "Window regulators (manual), R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT807-R"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "door opening front",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "door opening rear",
+     "value_mm": -1927.0,
+     "how": "found",
+     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
+    },
+    {
+     "dim": "belt line height",
+     "value_mm": 855.0,
+     "how": "found",
+     "source": "unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT910",
+   "name": "Door trim panel, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "trim/PT910.glb",
+   "bytes": 1636,
+   "parent": null,
+   "place": {
+    "x": 670.0,
+    "y": -1327.5,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 670.0,
+    "y": -1327.5,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 12.0,
+    "y": 1139.0,
+    "z": 525.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT794-skin-R",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": -150,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT910",
+   "record_name": "Door trim panel, right",
+   "side": "R",
+   "nodes": [
+    "part:PT910"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "door opening front",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "door opening rear",
+     "value_mm": -1927.0,
+     "how": "found",
+     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
+    },
+    {
+     "dim": "belt line height",
+     "value_mm": 855.0,
+     "how": "found",
+     "source": "unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill top height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "unibody sill_top ()"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT032-R",
+   "name": "Outside mirror, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "trim/PT032-R.glb",
+   "bytes": 5056,
+   "parent": null,
+   "place": {
+    "x": 840.0,
+    "y": -818.0,
+    "z": 895.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 840.0,
+    "y": -818.0,
+    "z": 895.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 166.7,
+    "y": 70.0,
+    "z": 85.2
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT794-skin-R",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 150,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT032",
+   "record_name": "Power mirror heads",
+   "side": "R",
+   "nodes": [
+    "part:PT032-R"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "sill outer face, across",
+     "value_mm": 800.0,
+     "how": "guess",
+     "source": "unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin))"
+    },
+    {
+     "dim": "door opening front",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "belt line height",
+     "value_mm": 855.0,
+     "how": "found",
+     "source": "unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": "the head on its base (PT963 / PT964)"
+  },
+  {
+   "id": "PT955",
+   "name": "Sun visor, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "trim/PT955.glb",
+   "bytes": 1636,
+   "parent": null,
+   "place": {
+    "x": 351.0,
+    "y": -1320.0,
+    "z": 1150.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 351.0,
+    "y": -1320.0,
+    "z": 1150.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 320.0,
+    "y": 160.0,
+    "z": 12.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -120
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT955",
+   "record_name": "Sun visor, right",
+   "side": "R",
+   "nodes": [
+    "part:PT955"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "seat centreline, across",
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "cabin seat_x (found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920)"
+    },
+    {
+     "dim": "roof front edge",
+     "value_mm": -1200.0,
+     "how": "found",
+     "source": "unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT904",
+   "name": "Front seat belt, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "trim/PT904.glb",
+   "bytes": 2252,
+   "parent": null,
+   "place": {
+    "x": 660.0,
+    "y": -1970.0,
+    "z": 300.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 660.0,
+    "y": -1970.0,
+    "z": 300.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 60.0,
+    "y": 80.0,
+    "z": 730.4
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT904",
+   "record_name": "Front seat belt assembly, right",
+   "side": "R",
+   "nodes": [
+    "part:PT904"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "centre pillar top, lengthwise",
+     "value_mm": -2010.0,
+     "how": "found",
+     "source": "unibody bpillar_top_y (blueprint the-blueprints 83684 px 1700)"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "seat centreline, across",
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "cabin seat_x (found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT957",
+   "name": "Interior mirror",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "trim/PT957.glb",
+   "bytes": 5468,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -1160.0,
+    "z": 1120.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -1160.0,
+    "z": 1120.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 220.0,
+    "y": 35.3,
+    "z": 121.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT957",
+   "record_name": "Interior mirror with map lamp",
+   "side": null,
+   "nodes": [
+    "part:PT957"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "roof front edge",
+     "value_mm": -1200.0,
+     "how": "found",
+     "source": "unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT916",
+   "name": "Headliner",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "trim/PT916.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -1715.0,
+    "z": 1150.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -1715.0,
+    "z": 1150.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1080.0,
+    "y": 970.0,
+    "z": 8.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -200
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT916",
+   "record_name": "Headliner (ceiling top)",
+   "side": null,
+   "nodes": [
+    "part:PT916"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "roof front edge",
+     "value_mm": -1200.0,
+     "how": "found",
+     "source": "unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "roof rear edge",
+     "value_mm": -2230.0,
+     "how": "found",
+     "source": "unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "roof rear edge height",
+     "value_mm": 1190.0,
+     "how": "found",
+     "source": "unibody roof_rear_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "headliner below the roof",
+     "value_mm": 40.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT944",
+   "name": "Front floor carpet",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "trim/PT944.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -1339.0,
+    "z": 211.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -1339.0,
+    "z": 211.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1360.0,
+    "y": 1052.0,
+    "z": 12.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 150
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT944",
+   "record_name": "Front floor carpet",
+   "side": null,
+   "nodes": [
+    "part:PT944"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "door opening front",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "floor kick-up",
+     "value_mm": -1950.0,
+     "how": "guess",
+     "source": "unibody kick_y ()"
+    },
+    {
+     "dim": "front floor top",
+     "value_mm": 211.0,
+     "how": "derived",
+     "source": "cabin floor_z (unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    }
+   ],
+   "note": "with its pad (PT941) as one"
+  },
+  {
+   "id": "PT945",
+   "name": "Rear floor carpet",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "trim/PT945.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2550.0,
+    "z": 520.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -2550.0,
+    "z": 520.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1100.0,
+    "y": 1100.0,
+    "z": 12.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 150
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT945",
+   "record_name": "Rear floor carpet",
+   "side": null,
+   "nodes": [
+    "part:PT945"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "floor kick-up",
+     "value_mm": -1950.0,
+     "how": "guess",
+     "source": "unibody kick_y ()"
+    },
+    {
+     "dim": "rear (cargo) floor height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    },
+    {
+     "dim": "rear end panel",
+     "value_mm": -3150.0,
+     "how": "found",
+     "source": "unibody rear_panel_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT678",
+   "name": "Wiper motor",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "trim/PT678.glb",
+   "bytes": 4336,
+   "parent": null,
+   "place": {
+    "x": -420.0,
+    "y": -580.0,
+    "z": 780.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -420.0,
+    "y": -580.0,
+    "z": 780.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 80.0,
+    "y": 120.0,
+    "z": 80.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 100,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT678",
+   "record_name": "Wiper motor",
+   "side": null,
+   "nodes": [
+    "part:PT678"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT684",
+   "name": "Wiper linkage and pivots",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "trim/PT684.glb",
+   "bytes": 14048,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -640.0,
+    "z": 840.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -640.0,
+    "z": 840.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 560.7,
+    "y": 51.2,
+    "z": 60.7
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 80,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT684",
+   "record_name": "Wiper linkage and pivots",
+   "side": null,
+   "nodes": [
+    "part:PT684"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT685-L",
+   "name": "Wiper arm and blade, driver",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "front",
+   "glb": "trim/PT685-L.glb",
+   "bytes": 2448,
+   "parent": null,
+   "place": {
+    "x": -470.0,
+    "y": -670.0,
+    "z": 890.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -470.0,
+    "y": -670.0,
+    "z": 890.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 422.8,
+    "y": 95.9,
+    "z": 38.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT684",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT685",
+   "record_name": "Wiper arm",
+   "side": "L",
+   "nodes": [
+    "part:PT685-L"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "wiper arm length",
+     "value_mm": 420.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT685-R",
+   "name": "Wiper arm and blade, passenger",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "front",
+   "glb": "trim/PT685-R.glb",
+   "bytes": 2448,
+   "parent": null,
+   "place": {
+    "x": 80.0,
+    "y": -670.0,
+    "z": 890.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 80.0,
+    "y": -670.0,
+    "z": 890.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 422.8,
+    "y": 95.9,
+    "z": 38.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT684",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT685",
+   "record_name": "Wiper arm",
+   "side": "R",
+   "nodes": [
+    "part:PT685-R"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "wiper arm length",
+     "value_mm": 420.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT655",
+   "name": "Radio",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "trim/PT655.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -950.0,
+    "z": 700.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -950.0,
+    "z": 700.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 180.0,
+    "y": 155.0,
+    "z": 50.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -150,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT655",
+   "record_name": "Radio, Clarion AM/FM full control",
+   "side": null,
+   "nodes": [
+    "part:PT655"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT221",
+   "name": "Heater blower unit",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "trim/PT221.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 430.0,
+    "y": -810.0,
+    "z": 650.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 430.0,
+    "y": -810.0,
+    "z": 650.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 220.0,
+    "y": 200.0,
+    "z": 200.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -150,
+     "z": -100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT221",
+   "record_name": "Heater blower unit",
+   "side": null,
+   "nodes": [
+    "part:PT221"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT246",
+   "name": "A/C evaporator unit (on a car with A/C)",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "trim/PT246.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 200.0,
+    "y": -830.0,
+    "z": 580.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 200.0,
+    "y": -830.0,
+    "z": 580.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 260.0,
+    "y": 160.0,
+    "z": 220.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -150,
+     "z": -100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT246",
+   "record_name": "A/C evaporator unit",
+   "side": null,
+   "nodes": [
+    "part:PT246"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT239",
+   "name": "A/C condenser (on a car with A/C)",
+   "kind": "part",
+   "system": "climate",
+   "zone": "front",
+   "glb": "trim/PT239.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 595.0,
+    "z": 430.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 595.0,
+    "z": 430.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 560.0,
+    "y": 20.0,
+    "z": 300.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 150,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT239",
+   "record_name": "A/C condenser",
+   "side": null,
+   "nodes": [
+    "part:PT239"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "radiator support",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT240",
+   "name": "A/C receiver-drier (on a car with A/C)",
+   "kind": "part",
+   "system": "climate",
+   "zone": "engine_bay",
+   "glb": "trim/PT240.glb",
+   "bytes": 4332,
+   "parent": null,
+   "place": {
+    "x": 430.0,
+    "y": 520.0,
+    "z": 450.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 430.0,
+    "y": 520.0,
+    "z": 450.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (trim/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 60.0,
+    "y": 60.0,
+    "z": 180.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 80,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/trim (trim/params.py)",
+   "record": "PT240",
+   "record_name": "A/C receiver-drier",
+   "side": null,
+   "nodes": [
+    "part:PT240"
+   ],
+   "assembly": "trim",
+   "dims": [
+    {
+     "dim": "radiator support",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
     }
    ],
    "note": ""
