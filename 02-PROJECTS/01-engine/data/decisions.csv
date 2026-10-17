@@ -920,3 +920,16 @@ His words, 2026-10-17, in chat: ""emmisions is not tested for the engine and we 
 **Changes D-651:**
 - VL1's gate loses BP01 and BP02.
 - BR09's gate gains BP01."
+D-658,,"BP01: buy the engine first, inspect what is on it at delivery",2026-10-17,standing,,,,,"**BP01 is closed by ruling: the engine is bought without calling JDM Alliance first. What is on it (year, starter, clutch slave, compression, freight type) is read from the engine in hand at delivery.**
+
+His words, 2026-10-17, on the BP01 row in the app (answer: done): ""We will buy the engine first, then look what is on it""
+
+**Reading taken.** He did not make the call; he rules it out as a gate. The questions are not dropped, only moved: they are answered by inspecting the crate and the engine on arrival. D-656 made the seller's answers a condition of BR09; that condition is waived by him. Money was the deciding factor and is his to spend; the warranty (certified mechanic and ASE papers) is not relied on, as already noted in BP01.
+
+**Supersedes in part:** D-656 (BR09 waits on VL1 and BP01) and D-651 criterion 7 as it named the seller's answers - BR09 now waits on VL1 only.
+
+**Consequences in the data:**
+- BP01 is done. BR09 gate loses BP01. J6 (yard search for the small parts) has its gate met.
+- The unknowns stay marked `confirm` (R11) in the parts rows that cite BP01 (EN01, EN02, CL06, CL07, EM02, bp_items BI04/BI09/BI38, DV04, ecu_pins B08) until the engine is in hand: the year (1994-95 cam sensor only, or 1996-97 with a crank sensor), starter, slave cylinder, flywheel and clutch, compression, freight.
+- RK03 and RK11 are settled at delivery (BR09), not by the seller.
+- At delivery BR09 inspects the crate; the same pass reads the engine's year from its plate and the items above, then files them to the rows named."
