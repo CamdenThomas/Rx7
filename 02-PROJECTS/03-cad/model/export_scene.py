@@ -39,8 +39,8 @@ MATE_KINDS = ("welded", "bolted", "clipped", "pressed", "pivot", "sits-on", "fit
 TODAY = "2026-10-13"
 
 MISSING = [
-    {"what": "the bumpers and the hatch as parts of their own; the panels' real seams",
-     "why": "the hood, fenders, nose, doors, roof and quarters are cut from the found skin along the body's lines (skin assembly, 2026-10-17), so their edges are the cut planes; the bumpers and the hatch stay in PT704-skin, and the hatch panel and glass have no 00-CAR row yet"},
+    {"what": "the hatch as a part of its own; the panels' real seams",
+     "why": "the hood, fenders, nose, doors, roof, quarters and both bumper covers are cut from the found skin along the body's lines (skin assembly, 2026-10-17), so their edges are the cut planes; the hatch stays in PT704-skin and its panel and glass have no 00-CAR row yet"},
     {"what": "the suspension's bushes, the stabilizer links, the steering column and the brake lines", "why": "the chassis assembly's next pass; its hard points are guesses until M03's photos and the strip"},
     {"what": "the hatch aperture as one ring", "why": "drawn as its pieces: PT773-rear (header), PT772-L/-R (gutters), PT775 (the rear end panel's top)"},
     {"what": "the rear upper link brackets as their own part", "why": "no 00-CAR row: drawn with PT780-L/-R, the rear side frames"},

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T17:51:30",
+ "built": "2026-10-17T17:53:36",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -18370,7 +18370,7 @@
    "system": "body",
    "zone": "doors",
    "glb": "skin/PT704-skin.glb",
-   "bytes": 92672,
+   "bytes": 76308,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -18392,7 +18392,7 @@
    "confirm": true,
    "size_mm": {
     "x": 1655.5,
-    "y": 4204.4,
+    "y": 4193.2,
     "z": 988.3
    },
    "origin": "the car's origin (D-418); the glb is in the car's frame",
@@ -18675,18 +18675,36 @@
      "value_mm": 1100.0,
      "how": "guess",
      "source": ""
+    },
+    {
+     "dim": "bumper cover top line",
+     "value_mm": 520.0,
+     "how": "found",
+     "source": "found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py)"
+    },
+    {
+     "dim": "front bumper cover rear edge",
+     "value_mm": 760.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear end panel (the quarters' rear cut)",
+     "value_mm": -3150.0,
+     "how": "found",
+     "source": "unibody rear_panel_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
     }
    ],
    "note": "cut from the one-piece skin at the planes panel_of() names; its edges are the cuts, not the real seams"
   },
   {
    "id": "PT752-skin",
-   "name": "Nose panel (with the front bumper cover as the model has it) (found FB model, cut along the body's lines)",
+   "name": "Nose panel (found FB model, cut along the body's lines)",
    "kind": "part",
    "system": "body",
    "zone": "front",
    "glb": "skin/PT752-skin.glb",
-   "bytes": 22280,
+   "bytes": 6144,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -18707,9 +18725,9 @@
    "place_from": "found model on DT02 / DT03 (wheel centres within 1 mm), DT04, DT06",
    "confirm": true,
    "size_mm": {
-    "x": 1377.7,
-    "y": 100.0,
-    "z": 190.6
+    "x": 1344.1,
+    "y": 81.5,
+    "z": 13.7
    },
    "origin": "the car's origin; the glb is in the car's frame",
    "made_from": "found",
@@ -18781,6 +18799,24 @@
      "value_mm": 1100.0,
      "how": "guess",
      "source": ""
+    },
+    {
+     "dim": "bumper cover top line",
+     "value_mm": 520.0,
+     "how": "found",
+     "source": "found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py)"
+    },
+    {
+     "dim": "front bumper cover rear edge",
+     "value_mm": 760.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear end panel (the quarters' rear cut)",
+     "value_mm": -3150.0,
+     "how": "found",
+     "source": "unibody rear_panel_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
     }
    ],
    "note": "cut from the one-piece skin at the planes panel_of() names; its edges are the cuts, not the real seams"
@@ -18887,6 +18923,272 @@
      "value_mm": 1100.0,
      "how": "guess",
      "source": ""
+    },
+    {
+     "dim": "bumper cover top line",
+     "value_mm": 520.0,
+     "how": "found",
+     "source": "found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py)"
+    },
+    {
+     "dim": "front bumper cover rear edge",
+     "value_mm": 760.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear end panel (the quarters' rear cut)",
+     "value_mm": -3150.0,
+     "how": "found",
+     "source": "unibody rear_panel_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": "cut from the one-piece skin at the planes panel_of() names; its edges are the cuts, not the real seams"
+  },
+  {
+   "id": "PT714-skin",
+   "name": "Front bumper (cover) (found FB model, cut along the body's lines)",
+   "kind": "part",
+   "system": "body",
+   "zone": "front",
+   "glb": "skin/PT714-skin.glb",
+   "bytes": 30476,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "found model on DT02 / DT03 (wheel centres within 1 mm), DT04, DT06",
+   "confirm": true,
+   "size_mm": {
+    "x": 1441.6,
+    "y": 160.0,
+    "z": 205.7
+   },
+   "origin": "the car's origin; the glb is in the car's frame",
+   "made_from": "found",
+   "state": "rough",
+   "mate": {
+    "to": "PT704-skin",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 400.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/skin (found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py))",
+   "record": "PT714",
+   "record_name": "Front bumper",
+   "side": null,
+   "nodes": [
+    "part:PT714-skin"
+   ],
+   "assembly": "skin",
+   "dims": [
+    {
+     "dim": "found model, cm to mm",
+     "value_mm": 10.0,
+     "how": "found",
+     "source": "found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py)"
+    },
+    {
+     "dim": "found model, front axle to y 0",
+     "value_mm": -1210.0,
+     "how": "derived",
+     "source": "03-cad DT02 (front axle y = 0)"
+    },
+    {
+     "dim": "hood front edge, lengthwise",
+     "value_mm": 820.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "hood to fender seam, across",
+     "value_mm": 590.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base (the hood's rear cut)",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "roof front edge",
+     "value_mm": -1200.0,
+     "how": "found",
+     "source": "unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "roof rear edge",
+     "value_mm": -2230.0,
+     "how": "found",
+     "source": "unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "roof panel lower edge",
+     "value_mm": 1100.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "bumper cover top line",
+     "value_mm": 520.0,
+     "how": "found",
+     "source": "found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py)"
+    },
+    {
+     "dim": "front bumper cover rear edge",
+     "value_mm": 760.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear end panel (the quarters' rear cut)",
+     "value_mm": -3150.0,
+     "how": "found",
+     "source": "unibody rear_panel_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": "cut from the one-piece skin at the planes panel_of() names; its edges are the cuts, not the real seams"
+  },
+  {
+   "id": "PT722-skin",
+   "name": "Rear bumper (cover) (found FB model, cut along the body's lines)",
+   "kind": "part",
+   "system": "body",
+   "zone": "rear",
+   "glb": "skin/PT722-skin.glb",
+   "bytes": 20880,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "found model on DT02 / DT03 (wheel centres within 1 mm), DT04, DT06",
+   "confirm": true,
+   "size_mm": {
+    "x": 1506.6,
+    "y": 234.4,
+    "z": 218.2
+   },
+   "origin": "the car's origin; the glb is in the car's frame",
+   "made_from": "found",
+   "state": "rough",
+   "mate": {
+    "to": "PT704-skin",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 400.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/skin (found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py))",
+   "record": "PT722",
+   "record_name": "Rear bumper",
+   "side": null,
+   "nodes": [
+    "part:PT722-skin"
+   ],
+   "assembly": "skin",
+   "dims": [
+    {
+     "dim": "found model, cm to mm",
+     "value_mm": 10.0,
+     "how": "found",
+     "source": "found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py)"
+    },
+    {
+     "dim": "found model, front axle to y 0",
+     "value_mm": -1210.0,
+     "how": "derived",
+     "source": "03-cad DT02 (front axle y = 0)"
+    },
+    {
+     "dim": "hood front edge, lengthwise",
+     "value_mm": 820.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "hood to fender seam, across",
+     "value_mm": 590.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base (the hood's rear cut)",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "roof front edge",
+     "value_mm": -1200.0,
+     "how": "found",
+     "source": "unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "roof rear edge",
+     "value_mm": -2230.0,
+     "how": "found",
+     "source": "unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "roof panel lower edge",
+     "value_mm": 1100.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "bumper cover top line",
+     "value_mm": 520.0,
+     "how": "found",
+     "source": "found model 02-PROJECTS/03-cad/model/sa/rx7-fb.glb (found/blend.py)"
+    },
+    {
+     "dim": "front bumper cover rear edge",
+     "value_mm": 760.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear end panel (the quarters' rear cut)",
+     "value_mm": -3150.0,
+     "how": "found",
+     "source": "unibody rear_panel_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
     }
    ],
    "note": "cut from the one-piece skin at the planes panel_of() names; its edges are the cuts, not the real seams"
@@ -18898,7 +19200,7 @@
    "system": "body",
    "zone": "front",
    "glb": "skin/PT751-skin-L.glb",
-   "bytes": 29632,
+   "bytes": 31284,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -19004,7 +19306,7 @@
    "system": "body",
    "zone": "front",
    "glb": "skin/PT751-skin-R.glb",
-   "bytes": 30076,
+   "bytes": 31660,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -19110,7 +19412,7 @@
    "system": "body",
    "zone": "doors",
    "glb": "skin/PT794-skin-L.glb",
-   "bytes": 16800,
+   "bytes": 17864,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -19216,7 +19518,7 @@
    "system": "body",
    "zone": "doors",
    "glb": "skin/PT794-skin-R.glb",
-   "bytes": 16680,
+   "bytes": 17668,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -19322,7 +19624,7 @@
    "system": "body",
    "zone": "rear",
    "glb": "skin/PT768-skin-L.glb",
-   "bytes": 28248,
+   "bytes": 29160,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -19428,7 +19730,7 @@
    "system": "body",
    "zone": "rear",
    "glb": "skin/PT768-skin-R.glb",
-   "bytes": 27432,
+   "bytes": 28420,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -19672,8 +19974,8 @@
  "legs": [],
  "missing": [
   {
-   "what": "the bumpers and the hatch as parts of their own; the panels' real seams",
-   "why": "the hood, fenders, nose, doors, roof and quarters are cut from the found skin along the body's lines (skin assembly, 2026-10-17), so their edges are the cut planes; the bumpers and the hatch stay in PT704-skin, and the hatch panel and glass have no 00-CAR row yet"
+   "what": "the hatch as a part of its own; the panels' real seams",
+   "why": "the hood, fenders, nose, doors, roof, quarters and both bumper covers are cut from the found skin along the body's lines (skin assembly, 2026-10-17), so their edges are the cut planes; the hatch stays in PT704-skin and its panel and glass have no 00-CAR row yet"
   },
   {
    "what": "the suspension's bushes, the stabilizer links, the steering column and the brake lines",
