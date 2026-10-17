@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T17:40:24",
+ "built": "2026-10-17T17:41:31",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -8932,6 +8932,710 @@
     {
      "dim": "muffler, across",
      "value_mm": 300.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT589-L",
+   "name": "Headlamp assembly, left (raised)",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "front",
+   "glb": "lighting/PT589-L.glb",
+   "bytes": 8740,
+   "parent": null,
+   "place": {
+    "x": -592.0,
+    "y": 631.0,
+    "z": 580.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -592.0,
+    "y": 631.0,
+    "z": 580.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lighting/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 270.0,
+    "y": 192.0,
+    "z": 260.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "found",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 250
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lighting (lighting/params.py)",
+   "record": "PT589",
+   "record_name": "Headlamp assembly (halogen), R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT589-L",
+    "part:PT589-L#lamp"
+   ],
+   "assembly": "lighting",
+   "dims": [
+    {
+     "dim": "headlamp centre, across",
+     "value_mm": 592.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "headlamp front face, lengthwise",
+     "value_mm": 731.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "headlamp centre height, raised",
+     "value_mm": 580.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "headlamp unit width",
+     "value_mm": 270.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "headlamp unit height",
+     "value_mm": 260.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "headlamp lamp diameter",
+     "value_mm": 178.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "drawn raised, as the found model has it; the LED units sit in its halogen buckets (PT035)"
+  },
+  {
+   "id": "PT587-L",
+   "name": "Headlamp lid, left",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "front",
+   "glb": "lighting/PT587-L.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": -592.0,
+    "y": 631.0,
+    "z": 710.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -592.0,
+    "y": 631.0,
+    "z": 710.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lighting/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 280.0,
+    "y": 210.0,
+    "z": 6.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT589-L",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 150
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lighting (lighting/params.py)",
+   "record": "PT587",
+   "record_name": "Headlamp lid, R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT587-L"
+   ],
+   "assembly": "lighting",
+   "dims": [
+    {
+     "dim": "headlamp unit width",
+     "value_mm": 270.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "headlamp unit height",
+     "value_mm": 260.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT590-L",
+   "name": "Headlamp retractor motor and link, left",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "front",
+   "glb": "lighting/PT590-L.glb",
+   "bytes": 4344,
+   "parent": null,
+   "place": {
+    "x": -552.0,
+    "y": 481.0,
+    "z": 440.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -552.0,
+    "y": 481.0,
+    "z": 440.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lighting/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 70.0,
+    "y": 100.0,
+    "z": 70.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": -100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lighting (lighting/params.py)",
+   "record": "PT590",
+   "record_name": "Headlamp retractor motor and link assembly, R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT590-L"
+   ],
+   "assembly": "lighting",
+   "dims": [
+    {
+     "dim": "headlamp centre, across",
+     "value_mm": 592.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "headlamp front face, lengthwise",
+     "value_mm": 731.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "headlamp centre height, raised",
+     "value_mm": 580.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT595-L",
+   "name": "Front combination lamp, left",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "front",
+   "glb": "lighting/PT595-L.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": -560.0,
+    "y": 888.4,
+    "z": 380.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -560.0,
+    "y": 888.4,
+    "z": 380.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lighting/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 150.0,
+    "y": 60.0,
+    "z": 60.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 100,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lighting (lighting/params.py)",
+   "record": "PT595",
+   "record_name": "Front combination lamp, R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT595-L"
+   ],
+   "assembly": "lighting",
+   "dims": [
+    {
+     "dim": "front combination lamp, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front combination lamp height",
+     "value_mm": 380.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front overhang",
+     "value_mm": 928.4,
+     "how": "found",
+     "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT589-R",
+   "name": "Headlamp assembly, right (raised)",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "front",
+   "glb": "lighting/PT589-R.glb",
+   "bytes": 8740,
+   "parent": null,
+   "place": {
+    "x": 592.0,
+    "y": 631.0,
+    "z": 580.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 592.0,
+    "y": 631.0,
+    "z": 580.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lighting/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 270.0,
+    "y": 192.0,
+    "z": 260.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "found",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "pivot",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 250
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lighting (lighting/params.py)",
+   "record": "PT589",
+   "record_name": "Headlamp assembly (halogen), R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT589-R",
+    "part:PT589-R#lamp"
+   ],
+   "assembly": "lighting",
+   "dims": [
+    {
+     "dim": "headlamp centre, across",
+     "value_mm": 592.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "headlamp front face, lengthwise",
+     "value_mm": 731.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "headlamp centre height, raised",
+     "value_mm": 580.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "headlamp unit width",
+     "value_mm": 270.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "headlamp unit height",
+     "value_mm": 260.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "headlamp lamp diameter",
+     "value_mm": 178.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "drawn raised, as the found model has it; the LED units sit in its halogen buckets (PT035)"
+  },
+  {
+   "id": "PT587-R",
+   "name": "Headlamp lid, right",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "front",
+   "glb": "lighting/PT587-R.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 592.0,
+    "y": 631.0,
+    "z": 710.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 592.0,
+    "y": 631.0,
+    "z": 710.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lighting/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 280.0,
+    "y": 210.0,
+    "z": 6.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT589-R",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 150
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lighting (lighting/params.py)",
+   "record": "PT587",
+   "record_name": "Headlamp lid, R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT587-R"
+   ],
+   "assembly": "lighting",
+   "dims": [
+    {
+     "dim": "headlamp unit width",
+     "value_mm": 270.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "headlamp unit height",
+     "value_mm": 260.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT590-R",
+   "name": "Headlamp retractor motor and link, right",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "front",
+   "glb": "lighting/PT590-R.glb",
+   "bytes": 4344,
+   "parent": null,
+   "place": {
+    "x": 552.0,
+    "y": 481.0,
+    "z": 440.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 552.0,
+    "y": 481.0,
+    "z": 440.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lighting/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 70.0,
+    "y": 100.0,
+    "z": 70.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -100,
+     "z": -100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lighting (lighting/params.py)",
+   "record": "PT590",
+   "record_name": "Headlamp retractor motor and link assembly, R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT590-R"
+   ],
+   "assembly": "lighting",
+   "dims": [
+    {
+     "dim": "headlamp centre, across",
+     "value_mm": 592.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "headlamp front face, lengthwise",
+     "value_mm": 731.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "headlamp centre height, raised",
+     "value_mm": 580.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT595-R",
+   "name": "Front combination lamp, right",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "front",
+   "glb": "lighting/PT595-R.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 560.0,
+    "y": 888.4,
+    "z": 380.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 560.0,
+    "y": 888.4,
+    "z": 380.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lighting/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 150.0,
+    "y": 60.0,
+    "z": 60.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 100,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lighting (lighting/params.py)",
+   "record": "PT595",
+   "record_name": "Front combination lamp, R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT595-R"
+   ],
+   "assembly": "lighting",
+   "dims": [
+    {
+     "dim": "front combination lamp, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front combination lamp height",
+     "value_mm": 380.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front overhang",
+     "value_mm": 928.4,
+     "how": "found",
+     "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT605",
+   "name": "Licence lamp",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "rear",
+   "glb": "lighting/PT605.glb",
+   "bytes": 1636,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -3332.1,
+    "z": 520.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -3332.1,
+    "z": 520.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lighting/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 160.0,
+    "y": 60.0,
+    "z": 35.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lighting (lighting/params.py)",
+   "record": "PT605",
+   "record_name": "License lamp",
+   "side": null,
+   "nodes": [
+    "part:PT605"
+   ],
+   "assembly": "lighting",
+   "dims": [
+    {
+     "dim": "rear overhang",
+     "value_mm": 972.1,
+     "how": "found",
+     "source": "unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "licence lamp height",
+     "value_mm": 520.0,
      "how": "guess",
      "source": ""
     }

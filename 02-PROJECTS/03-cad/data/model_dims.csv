@@ -563,3 +563,29 @@ MD-0561,PT540,exhaust pipe height,190.0,guess,,,params powertrain/exh_z. the pip
 MD-0562,PT537,exhaust pipe diameter,55.0,guess,,,params powertrain/pipe_d.
 MD-0563,PT540,exhaust pipe diameter,55.0,guess,,,params powertrain/pipe_d.
 MD-0564,PT541,"muffler, across",300.0,guess,,,"params powertrain/muff_x. beside the tank's centre, under it"
+MD-0565,PT589-L,"headlamp centre, across",592.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,"params lighting/hl_x. the raised unit's centre, across (455-730)"
+MD-0566,PT589-R,"headlamp centre, across",592.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,"params lighting/hl_x. the raised unit's centre, across (455-730)"
+MD-0567,PT587-L,"headlamp centre, across",592.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,"params lighting/hl_x. the raised unit's centre, across (455-730)"
+MD-0568,PT587-R,"headlamp centre, across",592.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,"params lighting/hl_x. the raised unit's centre, across (455-730)"
+MD-0569,PT590-L,"headlamp centre, across",592.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,"params lighting/hl_x. the raised unit's centre, across (455-730)"
+MD-0570,PT590-R,"headlamp centre, across",592.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,"params lighting/hl_x. the raised unit's centre, across (455-730)"
+MD-0571,PT589-L,"headlamp front face, lengthwise",731.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,params lighting/hl_face_y. the raised lamp's front face
+MD-0572,PT589-R,"headlamp front face, lengthwise",731.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,params lighting/hl_face_y. the raised lamp's front face
+MD-0573,PT589-L,"headlamp centre height, raised",580.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,params lighting/hl_z. the raised unit's centre height (445-714)
+MD-0574,PT589-R,"headlamp centre height, raised",580.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,params lighting/hl_z. the raised unit's centre height (445-714)
+MD-0575,PT589-L,headlamp unit width,270.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,params lighting/hl_w. the unit across
+MD-0576,PT589-R,headlamp unit width,270.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,params lighting/hl_w. the unit across
+MD-0577,PT587-L,headlamp unit width,270.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,params lighting/hl_w. the unit across
+MD-0578,PT587-R,headlamp unit width,270.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,params lighting/hl_w. the unit across
+MD-0579,PT589-L,headlamp unit height,260.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,"params lighting/hl_h. the unit tall, raised"
+MD-0580,PT589-R,headlamp unit height,260.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,"params lighting/hl_h. the unit tall, raised"
+MD-0581,PT589-L,headlamp lamp diameter,178.0,guess,,,params lighting/lamp_d. a 7 in round sealed-beam size; the LED housings in the buckets (PT035) are the same size - confirm
+MD-0582,PT589-R,headlamp lamp diameter,178.0,guess,,,params lighting/lamp_d. a 7 in round sealed-beam size; the LED housings in the buckets (PT035) are the same size - confirm
+MD-0583,PT595-L,front overhang,928.4,found,"unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,params lighting/front_oh.
+MD-0584,PT595-R,front overhang,928.4,found,"unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,params lighting/front_oh.
+MD-0585,PT605,rear overhang,972.1,found,"unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,params lighting/rear_oh.
+MD-0586,PT595-L,"front combination lamp, across",560.0,guess,,,params lighting/comb_x. the front combination lamps in the bumper
+MD-0587,PT595-R,"front combination lamp, across",560.0,guess,,,params lighting/comb_x. the front combination lamps in the bumper
+MD-0588,PT595-L,front combination lamp height,380.0,guess,,,params lighting/comb_z.
+MD-0589,PT595-R,front combination lamp height,380.0,guess,,,params lighting/comb_z.
+MD-0590,PT605,licence lamp height,520.0,guess,,,params lighting/lic_z. over the rear plate
