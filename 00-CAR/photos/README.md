@@ -9,8 +9,7 @@ that shows it.*
 the car was looked at after its breakdown (00-CAR issues K-022, K-025): the bay, the fuse boxes, the
 plugs, the Ionic pack in the battery's place - and, since 2026-10-18, their 113 jpg copies, filed as
 `photos` rows PX-001 to PX-113 (each row's note names its HEIC). Three are cited by an issue: `IMG_2685`,
-`IMG_2757` and `IMG_2758`, the melted WASHER / R.WIPER fuse (K-025). They are unsorted until the
-photos table is filled.
+`IMG_2757` and `IMG_2758`, the melted WASHER / R.WIPER fuse (K-025).
 
 **Naming, once filed:** `YYYY-MM-DD_<zone>_<subject>.jpg`, the zone one of 00-CAR `zones` (engine_bay,
 front, dash, cabin, doors, cargo, rear, underbody, corners) - for example
