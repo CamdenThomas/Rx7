@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:42:45",
+ "built": "2026-10-17T18:44:18",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -100,8 +100,8 @@
    "confirm": true,
    "size_mm": {
     "x": 137.0,
-    "y": 228.0,
-    "z": 228.0
+    "y": 227.0,
+    "z": 227.0
    },
    "origin": "the hub's wheel-mounting face on the axis; +x outboard",
    "made_from": "factory",
@@ -127,9 +127,9 @@
     },
     {
      "dim": "brake disc outside diameter",
-     "value_mm": 228.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 227.0,
+     "how": "catalogue",
+     "source": "SP-1921 (S-635, a replacement rotor's listing)"
     },
     {
      "dim": "brake disc thickness",
@@ -177,7 +177,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "corner/PT050-FL.glb",
-   "bytes": 6412,
+   "bytes": 6512,
    "parent": "PT042-FL",
    "place": {
     "x": -21.0,
@@ -199,7 +199,7 @@
    "confirm": true,
    "size_mm": {
     "x": 74.0,
-    "y": 85.9,
+    "y": 85.7,
     "z": 109.9
    },
    "origin": "the disc's mid-plane on the axis; the body at cal_angle round it",
@@ -256,9 +256,9 @@
     },
     {
      "dim": "brake disc outside diameter",
-     "value_mm": 228.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 227.0,
+     "how": "catalogue",
+     "source": "SP-1921 (S-635, a replacement rotor's listing)"
     },
     {
      "dim": "brake disc thickness",
@@ -299,7 +299,7 @@
    "size_mm": {
     "x": 39.0,
     "y": 53.8,
-    "z": 93.0
+    "z": 92.6
    },
    "origin": "the disc's mid-plane on the axis",
    "made_from": "guess",
@@ -334,9 +334,9 @@
     },
     {
      "dim": "brake disc outside diameter",
-     "value_mm": 228.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 227.0,
+     "how": "catalogue",
+     "source": "SP-1921 (S-635, a replacement rotor's listing)"
     },
     {
      "dim": "brake disc thickness",
@@ -410,9 +410,9 @@
    "dims": [
     {
      "dim": "brake disc outside diameter",
-     "value_mm": 228.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 227.0,
+     "how": "catalogue",
+     "source": "SP-1921 (S-635, a replacement rotor's listing)"
     },
     {
      "dim": "caliper position round the disc",
@@ -748,8 +748,8 @@
    "confirm": true,
    "size_mm": {
     "x": 137.0,
-    "y": 228.0,
-    "z": 228.0
+    "y": 227.0,
+    "z": 227.0
    },
    "origin": "the hub's wheel-mounting face on the axis; +x outboard",
    "made_from": "factory",
@@ -775,9 +775,9 @@
     },
     {
      "dim": "brake disc outside diameter",
-     "value_mm": 228.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 227.0,
+     "how": "catalogue",
+     "source": "SP-1921 (S-635, a replacement rotor's listing)"
     },
     {
      "dim": "brake disc thickness",
@@ -825,7 +825,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "corner/PT050-FR.glb",
-   "bytes": 6416,
+   "bytes": 6516,
    "parent": "PT042-FR",
    "place": {
     "x": -21.0,
@@ -847,7 +847,7 @@
    "confirm": true,
    "size_mm": {
     "x": 74.0,
-    "y": 85.9,
+    "y": 85.7,
     "z": 109.9
    },
    "origin": "the disc's mid-plane on the axis; the body at cal_angle round it",
@@ -904,9 +904,9 @@
     },
     {
      "dim": "brake disc outside diameter",
-     "value_mm": 228.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 227.0,
+     "how": "catalogue",
+     "source": "SP-1921 (S-635, a replacement rotor's listing)"
     },
     {
      "dim": "brake disc thickness",
@@ -947,7 +947,7 @@
    "size_mm": {
     "x": 39.0,
     "y": 53.8,
-    "z": 93.0
+    "z": 92.6
    },
    "origin": "the disc's mid-plane on the axis",
    "made_from": "guess",
@@ -982,9 +982,9 @@
     },
     {
      "dim": "brake disc outside diameter",
-     "value_mm": 228.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 227.0,
+     "how": "catalogue",
+     "source": "SP-1921 (S-635, a replacement rotor's listing)"
     },
     {
      "dim": "brake disc thickness",
@@ -1058,9 +1058,9 @@
    "dims": [
     {
      "dim": "brake disc outside diameter",
-     "value_mm": 228.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 227.0,
+     "how": "catalogue",
+     "source": "SP-1921 (S-635, a replacement rotor's listing)"
     },
     {
      "dim": "caliper position round the disc",
@@ -16890,8 +16890,8 @@
     {
      "dim": "headlamp lamp diameter",
      "value_mm": 178.0,
-     "how": "guess",
-     "source": ""
+     "how": "catalogue",
+     "source": "SP-1922 (S-636, sellers' fitment for 1979-85)"
     }
    ],
    "note": "drawn raised, as the found model has it; the LED units sit in its halogen buckets (PT035)"
@@ -17207,8 +17207,8 @@
     {
      "dim": "headlamp lamp diameter",
      "value_mm": 178.0,
-     "how": "guess",
-     "source": ""
+     "how": "catalogue",
+     "source": "SP-1922 (S-636, sellers' fitment for 1979-85)"
     }
    ],
    "note": "drawn raised, as the found model has it; the LED units sit in its halogen buckets (PT035)"
@@ -55427,7 +55427,7 @@
    "confirm": true,
    "size_mm": {
     "x": 82.2,
-    "y": 11.4,
+    "y": 11.3,
     "z": 82.2
    },
    "origin": "the car's origin; the glb is built in the car's frame",
@@ -55619,7 +55619,7 @@
    "confirm": true,
    "size_mm": {
     "x": 82.2,
-    "y": 11.4,
+    "y": 11.3,
     "z": 82.2
    },
    "origin": "the car's origin; the glb is built in the car's frame",
@@ -55981,7 +55981,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "details/PT497-FL.glb",
-   "bytes": 4412,
+   "bytes": 4424,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -56045,7 +56045,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "details/PT498-FL.glb",
-   "bytes": 4424,
+   "bytes": 4428,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -56173,7 +56173,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "details/PT502-FL.glb",
-   "bytes": 4416,
+   "bytes": 4424,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -56237,7 +56237,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "details/PT497-FR.glb",
-   "bytes": 4412,
+   "bytes": 4420,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -56301,7 +56301,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "details/PT498-FR.glb",
-   "bytes": 4424,
+   "bytes": 4428,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -56429,7 +56429,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "details/PT502-FR.glb",
-   "bytes": 4412,
+   "bytes": 4420,
    "parent": null,
    "place": {
     "x": 0.0,

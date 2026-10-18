@@ -32,7 +32,7 @@ def params(dt):
     d("hl_z", 580.0, "found", FOUND, "the raised unit's centre height (445-714)", ["PT589"], "headlamp centre height, raised")
     d("hl_w", 270.0, "found", FOUND, "the unit across", ["PT589", "PT587"], "headlamp unit width")
     d("hl_h", 260.0, "found", FOUND, "the unit tall, raised", ["PT589"], "headlamp unit height")
-    d("lamp_d", 178.0, "guess", "", "a 7 in round sealed-beam size; the LED housings in the buckets (PT035) are the same size - confirm",
+    d("lamp_d", 178.0, "catalogue", "SP-1922 (S-636, sellers' fitment for 1979-85)", "7 in round; the LED housings in the buckets (PT035) are the same size",
       ["PT589", "PT035"], "headlamp lamp diameter")
     d("front_oh", B.v("front_oh"), B["front_oh"].how, "unibody front_oh (%s)" % B["front_oh"].source, "", ["PT595"], "front overhang")
     d("rear_oh", B.v("rear_oh"), B["rear_oh"].how, "unibody rear_oh (%s)" % B["rear_oh"].source, "", ["PT605"], "rear overhang")

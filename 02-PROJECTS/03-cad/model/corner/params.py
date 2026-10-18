@@ -58,7 +58,7 @@ def params(dt):
     P["nut_thread"] = Dim(12.0, "factory", "SP-124 (M12 x 1.5)", "", ["PT526"], "stud thread")
     P["disc_eff"] = Dim(202.0, "factory", "SP-113 (S-002 p.11-2)", "effective diameter",
                         ["PT042"], "brake disc effective diameter")
-    P["disc_od"] = Dim(228.0, "guess", "", "outside diameter, from the effective 202 + pad height",
+    P["disc_od"] = Dim(227.0, "catalogue", "SP-1921 (S-635, a replacement rotor's listing)", "outside diameter (the guess was 228)",
                        ["PT042"], "brake disc outside diameter")
     P["disc_th"] = Dim(18.0, "factory", "SP-113", "new; limit 17", ["PT042"], "brake disc thickness")
     P["hub_flange"] = Dim(140.0, "guess", "", "", ["PT042"], "hub flange diameter")

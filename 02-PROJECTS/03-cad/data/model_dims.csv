@@ -21,7 +21,7 @@ MD-0019,PT526-FL,nut across flats,19.0,catalogue,00-CAR PT526 note (Mazdatrix M1
 MD-0020,PT526-FL,nut height,22.0,guess,,,params corner/nut_h. open-top nut height
 MD-0021,PT526-FL,stud thread,12.0,factory,SP-124 (M12 x 1.5),,params corner/nut_thread. 
 MD-0022,PT042-FL,brake disc effective diameter,202.0,factory,SP-113 (S-002 p.11-2),,params corner/disc_eff. effective diameter
-MD-0023,PT042-FL,brake disc outside diameter,228.0,guess,,,"params corner/disc_od. outside diameter, from the effective 202 + pad height"
+MD-0023,PT042-FL,brake disc outside diameter,227.0,catalogue,"SP-1921 (S-635, a replacement rotor's listing)",,params corner/disc_od. outside diameter (the guess was 228)
 MD-0024,PT042-FL,brake disc thickness,18.0,factory,SP-113,,params corner/disc_th. new; limit 17
 MD-0025,PT042-FL,hub flange diameter,140.0,guess,,,params corner/hub_flange. 
 MD-0026,PT042-FL,hub barrel diameter,76.0,guess,,,params corner/hub_barrel. bearing barrel
@@ -285,7 +285,7 @@ MD-0287,PT526-FR,stud thread,12.0,factory,SP-124 (M12 x 1.5),,params corner/nut_
 MD-0288,PT526-RL,stud thread,12.0,factory,SP-124 (M12 x 1.5),,params corner/nut_thread. 
 MD-0289,PT526-RR,stud thread,12.0,factory,SP-124 (M12 x 1.5),,params corner/nut_thread. 
 MD-0290,PT042-FR,brake disc effective diameter,202.0,factory,SP-113 (S-002 p.11-2),,params corner/disc_eff. effective diameter
-MD-0291,PT042-FR,brake disc outside diameter,228.0,guess,,,"params corner/disc_od. outside diameter, from the effective 202 + pad height"
+MD-0291,PT042-FR,brake disc outside diameter,227.0,catalogue,"SP-1921 (S-635, a replacement rotor's listing)",,params corner/disc_od. outside diameter (the guess was 228)
 MD-0292,PT042-FR,brake disc thickness,18.0,factory,SP-113,,params corner/disc_th. new; limit 17
 MD-0293,PT042-FR,hub flange diameter,140.0,guess,,,params corner/hub_flange. 
 MD-0294,PT042-FR,hub barrel diameter,76.0,guess,,,params corner/hub_barrel. bearing barrel
@@ -573,8 +573,8 @@ MD-0577,PT587-L,headlamp unit width,270.0,found,"found model rx7-mk1-1978-dae-ca
 MD-0578,PT587-R,headlamp unit width,270.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,params lighting/hl_w. the unit across
 MD-0579,PT589-L,headlamp unit height,260.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,"params lighting/hl_h. the unit tall, raised"
 MD-0580,PT589-R,headlamp unit height,260.0,found,"found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)",,"params lighting/hl_h. the unit tall, raised"
-MD-0581,PT589-L,headlamp lamp diameter,178.0,guess,,,params lighting/lamp_d. a 7 in round sealed-beam size; the LED housings in the buckets (PT035) are the same size - confirm
-MD-0582,PT589-R,headlamp lamp diameter,178.0,guess,,,params lighting/lamp_d. a 7 in round sealed-beam size; the LED housings in the buckets (PT035) are the same size - confirm
+MD-0581,PT589-L,headlamp lamp diameter,178.0,catalogue,"SP-1922 (S-636, sellers' fitment for 1979-85)",,params lighting/lamp_d. 7 in round; the LED housings in the buckets (PT035) are the same size
+MD-0582,PT589-R,headlamp lamp diameter,178.0,catalogue,"SP-1922 (S-636, sellers' fitment for 1979-85)",,params lighting/lamp_d. 7 in round; the LED housings in the buckets (PT035) are the same size
 MD-0583,PT595-L,front overhang,928.4,found,"unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,params lighting/front_oh.
 MD-0584,PT595-R,front overhang,928.4,found,"unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,params lighting/front_oh.
 MD-0585,PT605,rear overhang,972.1,found,"unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,params lighting/rear_oh.
