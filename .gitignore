@@ -108,6 +108,7 @@ keystore.properties
 # on this PC in 00-CAR/library; each sources row's local_path names its file. Mazda's and the
 # vendors' copyrights keep them out of a public repository.
 00-CAR/library/
+00-CAR/photos/
 
 # The purchased 3D model (S-037) and what is built from it stay on this PC, in 03-cad/model/sa:
 # the repository is public and the model's licence does not allow passing it on. The renders in
@@ -126,8 +127,6 @@ keystore.properties
 # The simulation vendors' models and datasheets (00-CAR sources S-491..S-499): their licences keep them out of git
 02-PROJECTS/02-electrical/00-design/sim/vendor/
 
-# His working photo dumps (2026-10-16): photos stay out of git; the agent sorts them into the record by hand
-today-temp/
 
 # The engine swap's CAD files (2026-10-16, D-625): copies of the found models it uses and vendor drawings, kept on this PC like the model library; only the README is tracked
 02-PROJECTS/01-engine/cad/*
