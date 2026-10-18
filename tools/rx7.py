@@ -2118,6 +2118,7 @@ MANUAL_SHOWN = {
     "issues": ("issue", "status"),
     "drives": ("date", "odometer", "from", "to", "note"),
     "procedures": ("system", "title", "when", "tools"),
+    "diagnosis": ("symptom", "cause", "check", "remedy", "note"),
 }
 HELD_WHY = {"confirm": "marked confirm - not yet measured or checked on the car",
             "unverified": "its only source is not a factory document",
@@ -2269,9 +2270,39 @@ def circuit_body(rows: list) -> str:
     return "\n".join(out).strip() + "\n"
 
 
+def manual_references(car: Path, sources: dict) -> list:
+    """The Manual's References page (00-library L4): every 00-CAR docs row that is not a duplicate,
+    its pages counted by status, and each page that rows cite (pages.rows) with those rows."""
+    if not (car / "data" / "docs.csv").exists():
+        return []
+    pages = {}
+    if (car / "data" / "pages.csv").exists():
+        for p in read_table(car, "pages")[1]:
+            pages.setdefault((p.get("doc") or "").strip(), []).append(p)
+    out = []
+    for d in read_table(car, "docs")[1]:
+        if (d.get("duplicate_of") or "").strip():
+            continue
+        ps = sorted(pages.get(d["id"], []), key=lambda p: _int(p.get("n")) or 0)
+        cov = {}
+        for p in ps:
+            st = (p.get("status") or "").strip()
+            cov[st] = cov.get(st, 0) + 1
+        lst = [{"n": _int(p.get("n")) or 0, "printed": (p.get("printed") or "").strip(), "topic": (p.get("topic") or "").strip(),
+                "rows": (p.get("rows") or "").split()} for p in ps if (p.get("rows") or "").strip()]
+        src = (d.get("source") or "").strip()
+        out.append({"id": d["id"], "source": src, "title": (d.get("title") or "").strip() or sources.get(src, {}).get("title", ""),
+                    "scope": (d.get("scope") or "").strip(), "owner": (d.get("owner") or "").strip(),
+                    "file": (d.get("file") or "").strip(), "offline": (d.get("offline") or "").strip(),
+                    "url": sources.get(src, {}).get("url", ""), "pages": len(ps),
+                    "coverage": dict(sorted(cov.items(), key=lambda kv: -kv[1])), "rows": sum(len(x["rows"]) for x in lst), "list": lst})
+    out.sort(key=lambda r: (-r["rows"], r["id"]))
+    return out
+
+
 def manual_view(today_iso: str = "") -> dict:
     """The Manual, computed. Reads 00-CAR vehicle, systems, zones, parts, specs, service, terminals,
-    intervals, issues, drives, procedures and procedure_steps (and data/procedures/<id>.md), parts_history, catalogue
+    intervals, issues, diagnosis, drives, procedures and procedure_steps (and data/procedures/<id>.md), parts_history, catalogue
     (a part's Mazda number), sources and circuits (and the files they name, under CIRCUITS_DIR).
     Writes nothing (D-417)."""
     car = ROOT / "00-CAR"
@@ -2279,7 +2310,7 @@ def manual_view(today_iso: str = "") -> dict:
         return {}
     today_d = datetime.date.fromisoformat(today_iso) if today_iso else datetime.date.today()
     t = {n: read_table(car, n)[1] for n in ("vehicle", "systems", "zones", "parts", "specs", "service",
-                                            "intervals", "issues", "drives", "procedures", "parts_history")}
+                                            "intervals", "issues", "drives", "procedures", "parts_history", "diagnosis")}
     clean = lambda r: {k: (v or "").strip() for k, v in r.items()}
     held, shown = [], {}
     for name in MANUAL_SHOWN:
@@ -2401,7 +2432,11 @@ def manual_view(today_iso: str = "") -> dict:
                              "systems": r["systems"].split(), "source": r.get("source", ""), "note": r.get("note", ""),
                              "body": body})
 
-    return {"today": today_d.isoformat(), "odometer": odo,
+    for d in shown["diagnosis"]:
+        if d.get("part") not in part_ids:
+            d["part"] = ""
+    return {"today": today_d.isoformat(), "odometer": odo, "diagnosis": shown["diagnosis"],
+            "references": manual_references(car, sources),
             "vehicle": [r for r in shown["vehicle"] if r.get("key") != "mileage"],
             "systems": systems, "zones": zones, "parts": shown["parts"], "specs": shown["specs"],
             "service": sorted(shown["service"], key=lambda r: _as_date(r["date"]) or datetime.date.min, reverse=True),

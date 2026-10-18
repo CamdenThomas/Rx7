@@ -14,6 +14,8 @@
   import CarView from './manual/CarView.svelte';
   import Model from './manual/Model.svelte';
   import Diagrams from './manual/Diagrams.svelte';
+  import Diagnosis from './manual/Diagnosis.svelte';
+  import References from './manual/References.svelte';
   import Notes from './manual/Notes.svelte';
   import Specs from './manual/Specs.svelte';
   import Service from './manual/Service.svelte';
@@ -40,7 +42,7 @@
   let dialog = $state<'drive' | 'odo' | null>(null);
   let body = $state<HTMLElement>();
 
-  const TABS: ManualPage[] = ['state', 'trends', 'systems', 'car', 'model', 'specs', 'service', 'diagrams', 'notes'];
+  const TABS: ManualPage[] = ['state', 'trends', 'systems', 'car', 'model', 'specs', 'service', 'diagnosis', 'diagrams', 'references', 'notes'];
   const noteCount = $derived((app.snapshot?.inbox ?? []).filter((a) => a.area === '00-CAR' && a.kind === 'note').length);
   const on = (t: ManualPage) => (page === 'part' ? t === 'systems' : page === 'model-part' ? t === 'model' : page === t);
 
@@ -111,6 +113,10 @@
         <Service {m} />
       {:else if page === 'diagrams'}
         <Diagrams {m} {id} />
+      {:else if page === 'diagnosis'}
+        <Diagnosis {m} />
+      {:else if page === 'references'}
+        <References {m} />
       {:else if page === 'notes'}
         <Notes />
       {:else if page === 'connect'}

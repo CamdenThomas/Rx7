@@ -354,4 +354,39 @@ export interface Manual {
   sources: Record<string, { title: string; url: string; local_path: string }>;
   circuits: Circuit[];
   held: Held[];
+  /** 00-CAR diagnosis, held back like specs (00-library L4). */
+  diagnosis?: ManualDiagnosis[];
+  /** Every document the record was read from, with the rows each page became (00-library L4). */
+  references?: ManualRef[];
+}
+
+export interface ManualDiagnosis {
+  id: string;
+  system: string;
+  symptom: string;
+  cause: string;
+  check: string;
+  remedy: string;
+  part: string;
+  source: string;
+  page: string;
+  note: string;
+}
+
+export interface ManualRef {
+  id: string;
+  source: string;
+  title: string;
+  scope: string;
+  owner: string;
+  file: string;
+  offline: string;
+  url: string;
+  pages: number;
+  /** pages by status: parsed, cited, held, skipped … */
+  coverage: Record<string, number>;
+  /** how many rows cite its pages */
+  rows: number;
+  /** the pages with rows: printed page, topic, and each row as table:key or area:table:key */
+  list: { n: number; printed: string; topic: string; rows: string[] }[];
 }

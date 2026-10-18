@@ -5,7 +5,7 @@
  *  log and Scan (BL2, BL5) are reached from its header, not its tabs. The model (03-cad D-518,
  *  MG1) is #/manual/model, with a part isolated at #/manual/model/<id> and alone at
  *  #/manual/model-part/<id>. */
-export const MANUAL_PAGES = ['state', 'trends', 'systems', 'car', 'model', 'model-part', 'specs', 'service', 'diagrams', 'notes', 'part', 'connect', 'scan'] as const;
+export const MANUAL_PAGES = ['state', 'trends', 'systems', 'car', 'model', 'model-part', 'specs', 'service', 'diagrams', 'diagnosis', 'references', 'notes', 'part', 'connect', 'scan'] as const;
 export type ManualPage = (typeof MANUAL_PAGES)[number];
 
 export type Route =
