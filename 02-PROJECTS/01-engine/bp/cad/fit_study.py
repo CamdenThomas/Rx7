@@ -1,0 +1,97 @@
+"""fit_study.py - a provisional fit of the BP and the 5-speed in the FB as 03-cad models it: the gap from each
+envelope body to the car parts each clearances row names (01-engine clearances; 03-cad cad_plan CX20's first pass).
+
+    /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/01-engine/bp/cad/fit_study.py
+
+Reads the BP envelope (bp_envelope.step beside it, built by envelope.py from 01-engine dims), the 5-speed's
+(../../trans/cad/m15m_envelope.step) and the car's assemblies as 03-cad's last build wrote them
+(02-PROJECTS/03-cad/model/out/<assembly>.step, every solid labelled by its part id). Places the engine frame
+(origin on the crank at the bellhousing face, y forward) in the car's at x 0, the crank at CRANK_Z - the
+height that puts the pan's bottom at the car's lowest point (03-cad DT07, 145) - and the bellhousing face at
+each of BELL_Y. Prints, per clearances row and position, the smallest gap (negative: the bodies overlap, the
+depth of the overlap along its smallest side). Writes nothing to the record: the run that reads it does.
+The car's engine bay is guessed until 01-engine M03 is measured, so every gap carries that uncertainty.
+"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, "..", "..", "..", ".."))
+OUT = os.path.join(ROOT, "02-PROJECTS", "03-cad", "model", "out")
+
+CRANK_Z = 145.0 + 225.6            # DT07's lowest point plus the envelope's crank-to-pan depth (bp_envelope z min -225.6)
+BELL_Y = {"A (bell face where the 12A's drive plate is)": -485.0, "B (set back: the lever under the selector's opening)": -606.0}
+
+# clearances row -> (engine bodies, car parts by label prefix)
+ROWS = {
+    "CI01": (["pan"], ["PT517"]),
+    "CI02": (["pan"], ["PT488", "PT491"]),
+    "CI03": (["exhaust manifold"], ["PT053", "PT484", "PT988"]),
+    "CI05": (["crank pulley", "timing end", "alternator"], ["PT192", "PT020", "PT184"]),
+    "CI06": (["alternator", "crank pulley", "timing end"], ["PT521", "PT755"]),
+    "CI07": (["main case", "extension", "bellhousing"], ["PT778"]),
+    "CI11": (["intake"], ["PT754", "PT052", "PT051"]),
+    "CI12": (["alternator"], ["PT755", "PT988"]),
+    "CI14": (["intake", "exhaust manifold"], ["PT754", "PT761"]),
+}
+
+
+def load(path, doc_name):
+    import FreeCAD
+    import Import
+    doc = FreeCAD.newDocument(doc_name)
+    Import.insert(path, doc_name)
+    out = {}
+    for o in doc.Objects:
+        if hasattr(o, "Shape") and o.Shape.Solids:
+            out.setdefault(o.Label, []).append(o.Shape)
+    return out
+
+
+def gap(a, b):
+    """The smallest distance between two shapes; if they overlap, minus the overlap's smallest side."""
+    d = a.distToShape(b)[0]
+    if d > 1e-6:
+        return d
+    common = a.common(b)
+    if common.Volume < 1.0:
+        return 0.0
+    bb = common.BoundBox
+    return -min(bb.XLength, bb.YLength, bb.ZLength)
+
+
+def main():
+    import FreeCAD
+    eng = load(os.path.join(HERE, "bp_envelope.step"), "bp")
+    eng.update(load(os.path.join(ROOT, "02-PROJECTS", "01-engine", "trans", "cad", "m15m_envelope.step"), "m15m"))
+    car = {}
+    for asm in ("chassis", "bay", "unibody", "cabin"):
+        p = os.path.join(OUT, asm + ".step")
+        if os.path.exists(p):
+            car.update(load(p, asm))
+    print("crank height %.1f; car parts loaded: %d labels" % (CRANK_Z, len(car)))
+    for pos, by in BELL_Y.items():
+        print("\nposition %s: bell face y %.0f" % (pos, by))
+        for row, (bodies, prefixes) in ROWS.items():
+            best = None
+            for bname in bodies:
+                for sh in eng.get(bname, []):
+                    s = sh.copy()
+                    s.translate(FreeCAD.Vector(0, by, CRANK_Z))
+                    for lab, shapes in car.items():
+                        if not any(lab == pf or lab.startswith(pf + "-") for pf in prefixes):
+                            continue
+                        for cs in shapes:
+                            g = gap(s, cs)
+                            if best is None or g < best[0]:
+                                best = (g, bname, lab)
+            if best:
+                print("  %s  %7.1f  %s against %s" % (row, best[0], best[1], best[2]))
+            else:
+                print("  %s  (nothing to measure)" % row)
+    return 0
+
+
+rc = main()
+sys.stdout.flush()
+os._exit(rc)
