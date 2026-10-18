@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:44:18",
+ "built": "2026-10-17T18:45:42",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -56557,7 +56557,7 @@
    "system": "steering",
    "zone": "engine_bay",
    "glb": "details/PT475.glb",
-   "bytes": 4416,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -56575,12 +56575,12 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT053's box (the last build)",
+   "place_from": "inside PT053's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 45.6,
-    "y": 12.3,
-    "z": 45.6
+    "x": 76.0,
+    "y": 221.7,
+    "z": 76.0
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -56612,7 +56612,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT053's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT053's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT478",
@@ -56621,7 +56621,7 @@
    "system": "steering",
    "zone": "engine_bay",
    "glb": "details/PT478.glb",
-   "bytes": 7580,
+   "bytes": 7584,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -56639,12 +56639,12 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT053's box (the last build)",
+   "place_from": "inside PT053's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 57.0,
-    "y": 12.3,
-    "z": 57.0
+    "x": 47.5,
+    "y": 19.7,
+    "z": 47.5
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -56676,7 +56676,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT053's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT053's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT483",
@@ -56703,12 +56703,12 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT053's box (the last build)",
+   "place_from": "inside PT053's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 45.6,
-    "y": 12.3,
-    "z": 45.6
+    "x": 91.2,
+    "y": 49.3,
+    "z": 91.2
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -56740,7 +56740,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT053's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT053's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT485",
@@ -56749,7 +56749,7 @@
    "system": "steering",
    "zone": "engine_bay",
    "glb": "details/PT485.glb",
-   "bytes": 7584,
+   "bytes": 7568,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -56767,12 +56767,12 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT053's box (the last build)",
+   "place_from": "inside PT053's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 57.0,
+    "x": 38.0,
     "y": 12.3,
-    "z": 57.0
+    "z": 38.0
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -56804,7 +56804,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT053's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT053's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT486",
@@ -56813,7 +56813,7 @@
    "system": "steering",
    "zone": "engine_bay",
    "glb": "details/PT486.glb",
-   "bytes": 4416,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -56831,12 +56831,12 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT053's box (the last build)",
+   "place_from": "inside PT053's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 45.6,
-    "y": 12.3,
-    "z": 45.6
+    "x": 38.0,
+    "y": 24.6,
+    "z": 38.0
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -56868,7 +56868,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT053's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT053's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT487",
@@ -56877,7 +56877,7 @@
    "system": "steering",
    "zone": "dash",
    "glb": "details/PT487.glb",
-   "bytes": 7584,
+   "bytes": 7580,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -56895,12 +56895,12 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT053's box (the last build)",
+   "place_from": "inside PT053's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 57.0,
-    "y": 12.3,
-    "z": 57.0
+    "x": 38.0,
+    "y": 17.2,
+    "z": 38.0
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -56932,7 +56932,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT053's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT053's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT504-L",
@@ -57709,7 +57709,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT080.glb",
-   "bytes": 4416,
+   "bytes": 4412,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -57727,12 +57727,12 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT079's box (the last build)",
+   "place_from": "inside PT079's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 7.4,
-    "y": 93.5,
-    "z": 7.4
+    "x": 35.5,
+    "y": 39.0,
+    "z": 35.5
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -57764,7 +57764,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT079's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT079's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT081",
@@ -57773,7 +57773,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT081.glb",
-   "bytes": 7612,
+   "bytes": 7608,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -57791,12 +57791,12 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT079's box (the last build)",
+   "place_from": "inside PT079's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 44.4,
-    "y": 19.5,
-    "z": 44.4
+    "x": 81.4,
+    "y": 7.8,
+    "z": 81.4
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -57828,7 +57828,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT079's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT079's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT082",
@@ -57837,7 +57837,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT082.glb",
-   "bytes": 7600,
+   "bytes": 7556,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -57855,12 +57855,12 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT079's box (the last build)",
+   "place_from": "inside PT079's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 44.4,
-    "y": 19.5,
-    "z": 44.4
+    "x": 74.0,
+    "y": 7.8,
+    "z": 74.0
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -57892,7 +57892,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT079's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT079's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT083",
@@ -57901,7 +57901,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT083.glb",
-   "bytes": 4412,
+   "bytes": 4416,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -57919,12 +57919,12 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT079's box (the last build)",
+   "place_from": "inside PT079's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 35.5,
-    "y": 19.5,
-    "z": 35.5
+    "x": 106.6,
+    "y": 15.6,
+    "z": 106.6
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -57956,7 +57956,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT079's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT079's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT084",
@@ -57983,12 +57983,12 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT079's box (the last build)",
+   "place_from": "inside PT079's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 35.5,
-    "y": 19.5,
-    "z": 35.5
+    "x": 71.0,
+    "y": 11.7,
+    "z": 71.0
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -58020,7 +58020,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT079's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT079's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT085",
@@ -58029,7 +58029,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT085.glb",
-   "bytes": 4412,
+   "bytes": 4416,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -58047,12 +58047,12 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT079's box (the last build)",
+   "place_from": "inside PT079's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 35.5,
-    "y": 19.5,
-    "z": 35.5
+    "x": 82.9,
+    "y": 11.7,
+    "z": 82.9
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -58084,7 +58084,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT079's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT079's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT087",
@@ -58093,7 +58093,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT087.glb",
-   "bytes": 4412,
+   "bytes": 4352,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -58111,12 +58111,12 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT079's box (the last build)",
+   "place_from": "inside PT079's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 35.5,
-    "y": 19.5,
-    "z": 35.5
+    "x": 296.0,
+    "y": 15.6,
+    "z": 296.0
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -58148,7 +58148,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT079's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT079's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT089-front",
@@ -58733,7 +58733,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT105.glb",
-   "bytes": 4416,
+   "bytes": 4384,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -58751,12 +58751,12 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT104's box (the last build)",
+   "place_from": "inside PT104's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 4.5,
-    "y": 16.8,
-    "z": 16.8
+    "x": 36.0,
+    "y": 22.4,
+    "z": 22.4
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -58788,7 +58788,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT104's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT104's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT106",
@@ -58797,7 +58797,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT106.glb",
-   "bytes": 4412,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -58815,12 +58815,12 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT104's box (the last build)",
+   "place_from": "inside PT104's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 4.5,
-    "y": 16.8,
-    "z": 16.8
+    "x": 13.5,
+    "y": 28.0,
+    "z": 28.0
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -58852,7 +58852,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT104's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT104's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT107",
@@ -58861,7 +58861,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT107.glb",
-   "bytes": 4412,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -58879,12 +58879,12 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT104's box (the last build)",
+   "place_from": "inside PT104's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 4.5,
-    "y": 16.8,
-    "z": 16.8
+    "x": 9.0,
+    "y": 36.4,
+    "z": 36.4
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -58916,7 +58916,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT104's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT104's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT108",
@@ -58925,7 +58925,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT108.glb",
-   "bytes": 4412,
+   "bytes": 4384,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -58943,10 +58943,10 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT104's box (the last build)",
+   "place_from": "inside PT104's box, at its place in the unit's build (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 4.5,
+    "x": 27.0,
     "y": 16.8,
     "z": 16.8
    },
@@ -58980,7 +58980,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT104's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT104's box, at its place in the unit's build; replace it with the part when the work reaches it"
   },
   {
    "id": "PT119",
