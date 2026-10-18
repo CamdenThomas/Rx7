@@ -547,9 +547,7 @@ MD-0549,PT061-rear,housing wall round the trochoid,48.0,guess,,,params powertrai
 MD-0550,PT063,housing wall round the trochoid,48.0,guess,,,params powertrain/wall. the housing round the trochoid: its wall and water jacket
 MD-0551,PT064,housing wall round the trochoid,48.0,guess,,,params powertrain/wall. the housing round the trochoid: its wall and water jacket
 MD-0552,PT062,housing wall round the trochoid,48.0,guess,,,params powertrain/wall. the housing round the trochoid: its wall and water jacket
-MD-0553,PT063,side housing thickness,75.0,guess,,,params powertrain/side_t. the front and rear housings' thickness
-MD-0554,PT064,side housing thickness,75.0,guess,,,params powertrain/side_t. the front and rear housings' thickness
-MD-0555,PT062,intermediate housing thickness,60.0,guess,,,params powertrain/mid_t.
+MD-0555,PT062,intermediate housing thickness,50.0,factory,S-040 (DOC-061 p.3: intermediate),,params powertrain/mid_t.
 MD-0556,PT086,"engine front face, lengthwise",-20.0,guess,S-632 (the front pulley on the line between the strut towers),,params powertrain/front_y. the pulley's front face
 MD-0557,PT077,oil pan depth,95.0,guess,,,params powertrain/pan_depth. below the housings
 MD-0558,PT540,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params powertrain/axle_y.
@@ -812,16 +810,11 @@ MD-0855,PT088-rear,front y,-20.0,guess,powertrain front_y (S-632 (the front pull
 MD-0856,PT079,front y,-20.0,guess,powertrain front_y (S-632 (the front pulley on the line between the strut towers)),,params internals/front_y. the pulley's front face
 MD-0857,PT066,front y,-20.0,guess,powertrain front_y (S-632 (the front pulley on the line between the strut towers)),,params internals/front_y. the pulley's front face
 MD-0858,PT067,front y,-20.0,guess,powertrain front_y (S-632 (the front pulley on the line between the strut towers)),,params internals/front_y. the pulley's front face
-MD-0859,PT088-front,side t,75.0,guess,powertrain side_t (),,params internals/side_t. the front and rear housings' thickness
-MD-0860,PT088-rear,side t,75.0,guess,powertrain side_t (),,params internals/side_t. the front and rear housings' thickness
-MD-0861,PT079,side t,75.0,guess,powertrain side_t (),,params internals/side_t. the front and rear housings' thickness
-MD-0862,PT066,side t,75.0,guess,powertrain side_t (),,params internals/side_t. the front and rear housings' thickness
-MD-0863,PT067,side t,75.0,guess,powertrain side_t (),,params internals/side_t. the front and rear housings' thickness
-MD-0864,PT088-front,mid t,60.0,guess,powertrain mid_t (),,params internals/mid_t.
-MD-0865,PT088-rear,mid t,60.0,guess,powertrain mid_t (),,params internals/mid_t.
-MD-0866,PT079,mid t,60.0,guess,powertrain mid_t (),,params internals/mid_t.
-MD-0867,PT066,mid t,60.0,guess,powertrain mid_t (),,params internals/mid_t.
-MD-0868,PT067,mid t,60.0,guess,powertrain mid_t (),,params internals/mid_t.
+MD-0864,PT088-front,mid t,50.0,factory,powertrain mid_t (S-040 (DOC-061 p.3: intermediate)),,params internals/mid_t.
+MD-0865,PT088-rear,mid t,50.0,factory,powertrain mid_t (S-040 (DOC-061 p.3: intermediate)),,params internals/mid_t.
+MD-0866,PT079,mid t,50.0,factory,powertrain mid_t (S-040 (DOC-061 p.3: intermediate)),,params internals/mid_t.
+MD-0867,PT066,mid t,50.0,factory,powertrain mid_t (S-040 (DOC-061 p.3: intermediate)),,params internals/mid_t.
+MD-0868,PT067,mid t,50.0,factory,powertrain mid_t (S-040 (DOC-061 p.3: intermediate)),,params internals/mid_t.
 MD-0869,PT437,axle y,-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params internals/axle_y.
 MD-0870,PT440,axle y,-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params internals/axle_y.
 MD-0871,PT476,axle y,-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params internals/axle_y.
@@ -859,3 +852,15 @@ MD-0902,PT079,rotor journal diameter,74.0,factory,SP-823,,params internals/rotor
 MD-0903,PT088-front,rotor flank bulge,16.0,guess,,,params internals/flank. each rotor flank's bulge beyond the chord between its apexes
 MD-0904,PT088-rear,rotor flank bulge,16.0,guess,,,params internals/flank. each rotor flank's bulge beyond the chord between its apexes
 MD-0905,PT437,ring gear diameter,178.0,guess,SP-1423 (the case spread 185.4 bounds it),,params internals/ring_d. a 7 in crown wheel
+MD-0906,PT063,front housing thickness,40.0,factory,"S-040 1983 Technical Data (DOC-061 p.3: side housings' width, front)",,params powertrain/front_t.
+MD-0907,PT064,rear housing thickness,60.0,factory,S-040 (DOC-061 p.3: rear),,params powertrain/rear_t.
+MD-0908,PT088-front,front t,40.0,factory,"powertrain front_t (S-040 1983 Technical Data (DOC-061 p.3: side housings' width, front))",,params internals/front_t.
+MD-0909,PT088-rear,front t,40.0,factory,"powertrain front_t (S-040 1983 Technical Data (DOC-061 p.3: side housings' width, front))",,params internals/front_t.
+MD-0910,PT079,front t,40.0,factory,"powertrain front_t (S-040 1983 Technical Data (DOC-061 p.3: side housings' width, front))",,params internals/front_t.
+MD-0911,PT066,front t,40.0,factory,"powertrain front_t (S-040 1983 Technical Data (DOC-061 p.3: side housings' width, front))",,params internals/front_t.
+MD-0912,PT067,front t,40.0,factory,"powertrain front_t (S-040 1983 Technical Data (DOC-061 p.3: side housings' width, front))",,params internals/front_t.
+MD-0913,PT088-front,rear t,60.0,factory,powertrain rear_t (S-040 (DOC-061 p.3: rear)),,params internals/rear_t.
+MD-0914,PT088-rear,rear t,60.0,factory,powertrain rear_t (S-040 (DOC-061 p.3: rear)),,params internals/rear_t.
+MD-0915,PT079,rear t,60.0,factory,powertrain rear_t (S-040 (DOC-061 p.3: rear)),,params internals/rear_t.
+MD-0916,PT066,rear t,60.0,factory,powertrain rear_t (S-040 (DOC-061 p.3: rear)),,params internals/rear_t.
+MD-0917,PT067,rear t,60.0,factory,powertrain rear_t (S-040 (DOC-061 p.3: rear)),,params internals/rear_t.

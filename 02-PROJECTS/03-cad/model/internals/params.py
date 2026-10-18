@@ -25,7 +25,7 @@ def params(dt):
         b = src[skey]
         P[key] = Dim(b.value, b.how, "%s %s (%s)" % (sname, skey, b.source), b.note, parts, skey.replace("_", " "))
 
-    for k in ("R", "e", "b", "shaft_z", "front_y", "side_t", "mid_t"):
+    for k in ("R", "e", "b", "shaft_z", "front_y", "front_t", "rear_t", "mid_t"):
         take(k, PT, "powertrain", k, ["PT088", "PT079", "PT066", "PT067"])
     for k in ("axle_y", "wheel_z", "pinion_drop", "nose_len", "case_spread", "box_x", "box_y", "box_z"):
         take(k, C, "chassis", k, ["PT437", "PT440", "PT476", "PT477"])

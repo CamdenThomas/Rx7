@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:09:32",
+ "built": "2026-10-17T18:11:34",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -8723,7 +8723,7 @@
    "confirm": true,
    "size_mm": {
     "x": 259.1,
-    "y": 125.0,
+    "y": 90.0,
     "z": 316.6
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
@@ -8786,10 +8786,10 @@
      "source": "S-632 (the front pulley on the line between the strut towers)"
     },
     {
-     "dim": "side housing thickness",
-     "value_mm": 75.0,
-     "how": "guess",
-     "source": ""
+     "dim": "front housing thickness",
+     "value_mm": 40.0,
+     "how": "factory",
+     "source": "S-040 1983 Technical Data (DOC-061 p.3: side housings' width, front)"
     }
    ],
    "note": "the front cover drawn with it"
@@ -8805,7 +8805,7 @@
    "parent": null,
    "place": {
     "x": 0.0,
-    "y": -185.0,
+    "y": -150.0,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -8813,7 +8813,7 @@
    },
    "world": {
     "x": 0.0,
-    "y": -185.0,
+    "y": -150.0,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -8899,7 +8899,7 @@
    "parent": null,
    "place": {
     "x": 0.0,
-    "y": -254.8,
+    "y": -219.8,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -8907,7 +8907,7 @@
    },
    "world": {
     "x": 0.0,
-    "y": -254.8,
+    "y": -219.8,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -8917,7 +8917,7 @@
    "confirm": true,
    "size_mm": {
     "x": 259.1,
-    "y": 60.0,
+    "y": 50.0,
     "z": 316.6
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
@@ -8981,9 +8981,9 @@
     },
     {
      "dim": "intermediate housing thickness",
-     "value_mm": 60.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 50.0,
+     "how": "factory",
+     "source": "S-040 (DOC-061 p.3: intermediate)"
     }
    ],
    "note": ""
@@ -8995,11 +8995,11 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "powertrain/PT061-rear.glb",
-   "bytes": 24344,
+   "bytes": 24328,
    "parent": null,
    "place": {
     "x": 0.0,
-    "y": -314.8,
+    "y": -269.8,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -9007,7 +9007,7 @@
    },
    "world": {
     "x": 0.0,
-    "y": -314.8,
+    "y": -269.8,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -9093,7 +9093,7 @@
    "parent": null,
    "place": {
     "x": 0.0,
-    "y": -384.6,
+    "y": -339.6,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -9101,7 +9101,7 @@
    },
    "world": {
     "x": 0.0,
-    "y": -384.6,
+    "y": -339.6,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -9111,7 +9111,7 @@
    "confirm": true,
    "size_mm": {
     "x": 259.1,
-    "y": 75.0,
+    "y": 60.0,
     "z": 316.6
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
@@ -9174,10 +9174,10 @@
      "source": "S-632 (the front pulley on the line between the strut towers)"
     },
     {
-     "dim": "side housing thickness",
-     "value_mm": 75.0,
-     "how": "guess",
-     "source": ""
+     "dim": "rear housing thickness",
+     "value_mm": 60.0,
+     "how": "factory",
+     "source": "S-040 (DOC-061 p.3: rear)"
     }
    ],
    "note": ""
@@ -9211,7 +9211,7 @@
    "confirm": true,
    "size_mm": {
     "x": 260.0,
-    "y": 349.6,
+    "y": 289.6,
     "z": 95.0
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
@@ -9275,7 +9275,7 @@
    "parent": null,
    "place": {
     "x": -40.0,
-    "y": -254.8,
+    "y": -219.8,
     "z": 540.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -9283,7 +9283,7 @@
    },
    "world": {
     "x": -40.0,
-    "y": -254.8,
+    "y": -219.8,
     "z": 540.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -9339,7 +9339,7 @@
    "parent": null,
    "place": {
     "x": -40.0,
-    "y": -254.8,
+    "y": -219.8,
     "z": 660.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -9347,7 +9347,7 @@
    },
    "world": {
     "x": -40.0,
-    "y": -254.8,
+    "y": -219.8,
     "z": 660.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -9399,11 +9399,11 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "powertrain/PT101.glb",
-   "bytes": 1664,
+   "bytes": 1668,
    "parent": null,
    "place": {
     "x": 175.0,
-    "y": -254.8,
+    "y": -219.8,
     "z": 290.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -9411,7 +9411,7 @@
    },
    "world": {
     "x": 175.0,
-    "y": -254.8,
+    "y": -219.8,
     "z": 290.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -9421,7 +9421,7 @@
    "confirm": true,
    "size_mm": {
     "x": 90.0,
-    "y": 199.6,
+    "y": 189.6,
     "z": 120.0
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
@@ -9467,7 +9467,7 @@
    "parent": null,
    "place": {
     "x": 0.0,
-    "y": -484.6,
+    "y": -424.6,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -9475,7 +9475,7 @@
    },
    "world": {
     "x": 0.0,
-    "y": -484.6,
+    "y": -424.6,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -9543,7 +9543,7 @@
    "parent": null,
    "place": {
     "x": 0.0,
-    "y": -699.6,
+    "y": -639.6,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -9551,7 +9551,7 @@
    },
    "world": {
     "x": 0.0,
-    "y": -699.6,
+    "y": -639.6,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -9561,7 +9561,7 @@
    "confirm": true,
    "size_mm": {
     "x": 220.0,
-    "y": 252.4,
+    "y": 312.4,
     "z": 230.0
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
@@ -9683,7 +9683,7 @@
    "parent": null,
    "place": {
     "x": 0.0,
-    "y": -699.6,
+    "y": -639.6,
     "z": 215.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -9691,7 +9691,7 @@
    },
    "world": {
     "x": 0.0,
-    "y": -699.6,
+    "y": -639.6,
     "z": 215.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -9701,7 +9701,7 @@
    "confirm": true,
    "size_mm": {
     "x": 230.0,
-    "y": 207.4,
+    "y": 267.4,
     "z": 50.0
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
@@ -10090,7 +10090,7 @@
    "parent": null,
    "place": {
     "x": -170.0,
-    "y": -459.6,
+    "y": -399.6,
     "z": 260.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -10098,7 +10098,7 @@
    },
    "world": {
     "x": -170.0,
-    "y": -459.6,
+    "y": -399.6,
     "z": 260.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -10792,7 +10792,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "powertrain/PT114.glb",
-   "bytes": 2176,
+   "bytes": 2180,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -10813,9 +10813,9 @@
    "place_from": "the car's frame (powertrain/params.py)",
    "confirm": true,
    "size_mm": {
-    "x": 530.9,
-    "y": 135.3,
-    "z": 45.4
+    "x": 530.3,
+    "y": 118.5,
+    "z": 45.3
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "guess",
@@ -10853,10 +10853,10 @@
      "source": "S-632 (the front pulley on the line between the strut towers)"
     },
     {
-     "dim": "side housing thickness",
-     "value_mm": 75.0,
-     "how": "guess",
-     "source": ""
+     "dim": "front housing thickness",
+     "value_mm": 40.0,
+     "how": "factory",
+     "source": "S-040 1983 Technical Data (DOC-061 p.3: side housings' width, front)"
     }
    ],
    "note": "both sides, from the front housing down to the rubbers"
@@ -11008,11 +11008,11 @@
    "system": "engine",
    "zone": "underbody",
    "glb": "powertrain/PT537.glb",
-   "bytes": 7244,
+   "bytes": 7172,
    "parent": null,
    "place": {
     "x": 175.0,
-    "y": -254.8,
+    "y": -219.8,
     "z": 240.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -11020,7 +11020,7 @@
    },
    "world": {
     "x": 175.0,
-    "y": -254.8,
+    "y": -219.8,
     "z": 240.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -11030,8 +11030,8 @@
    "confirm": true,
    "size_mm": {
     "x": 79.8,
-    "y": 272.1,
-    "z": 74.7
+    "y": 306.3,
+    "z": 74.8
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "guess",
@@ -13940,7 +13940,7 @@
    "system": "fuel",
    "zone": "underbody",
    "glb": "lines/PT176.glb",
-   "bytes": 18904,
+   "bytes": 18868,
    "parent": null,
    "place": {
     "x": 520.0,
@@ -13962,7 +13962,7 @@
    "confirm": true,
    "size_mm": {
     "x": 604.7,
-    "y": 2201.6,
+    "y": 2241.6,
     "z": 322.9
    },
    "origin": "the line's first point in the car's frame; its glb is built there",
@@ -14070,11 +14070,11 @@
    "system": "fuel",
    "zone": "underbody",
    "glb": "lines/PT177.glb",
-   "bytes": 19204,
+   "bytes": 19064,
    "parent": null,
    "place": {
     "x": -10.0,
-    "y": -324.8,
+    "y": -284.8,
     "z": 490.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -14082,7 +14082,7 @@
    },
    "world": {
     "x": -10.0,
-    "y": -324.8,
+    "y": -284.8,
     "z": 490.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -14092,7 +14092,7 @@
    "confirm": true,
    "size_mm": {
     "x": 553.5,
-    "y": 2280.2,
+    "y": 2320.2,
     "z": 321.0
    },
    "origin": "the line's first point in the car's frame; its glb is built there",
@@ -22056,7 +22056,7 @@
    "confirm": true,
    "size_mm": {
     "x": 74.0,
-    "y": 449.6,
+    "y": 389.6,
     "z": 104.0
    },
    "origin": "the car's origin; the glb is built in the car's frame",
@@ -23098,7 +23098,7 @@
    "confirm": true,
    "size_mm": {
     "x": 30.0,
-    "y": 272.4,
+    "y": 332.4,
     "z": 30.0
    },
    "origin": "the car's origin; the glb is built in the car's frame",

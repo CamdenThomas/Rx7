@@ -4,7 +4,8 @@ Pure python: read by the build (FreeCAD) and by export_scene. This is the car be
 is the car as it is): the dead 12A, its automatic and its exhaust, all of which the swap removes
 (01-engine). The rotor housing's trochoid is derived from the record - a rotary's chamber displacement
 is 3 sqrt(3) R e b, so SP-010's 573 cc with SP-821's e = 15 and SP-838's b = 69.8 gives R = 105.4 -
-and the rest are guesses fitted to the bay (the SA bay photo S-632 puts the front pulley on the line
+the side housings' thicknesses are the 1983 Technical Data's (S-040: front 40, intermediate 50, rear 60);
+the rest are guesses fitted to the bay (the SA bay photo S-632 puts the front pulley on the line
 between the strut towers) and to the 12A propeller shaft (SP-1396), and say so. NOTHING here is
 measured on the car (R11). geometry.py builds every solid in the car's frame (CAR_FRAME).
 
@@ -42,8 +43,9 @@ def params(dt):
     d("R", disp * 1000.0 / (3 * math.sqrt(3) * e * b), "derived", "SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b)",
       "the trochoid's generating radius from the chamber displacement", ["PT061", "PT063", "PT064", "PT062"], "generating radius")
     d("wall", 48.0, "guess", "", "the housing round the trochoid: its wall and water jacket", ["PT061", "PT063", "PT064", "PT062"], "housing wall round the trochoid")
-    d("side_t", 75.0, "guess", "", "the front and rear housings' thickness", ["PT063", "PT064"], "side housing thickness")
-    d("mid_t", 60.0, "guess", "", "", ["PT062"], "intermediate housing thickness")
+    d("front_t", 40.0, "factory", "S-040 1983 Technical Data (DOC-061 p.3: side housings' width, front)", "", ["PT063"], "front housing thickness")
+    d("rear_t", 60.0, "factory", "S-040 (DOC-061 p.3: rear)", "", ["PT064"], "rear housing thickness")
+    d("mid_t", 50.0, "factory", "S-040 (DOC-061 p.3: intermediate)", "", ["PT062"], "intermediate housing thickness")
     d("shaft_z", 330.0, "guess", "", "the eccentric shaft's height: the pan above the ground clearance, the air cleaner under the hood",
       ["PT001", "PT054"], "eccentric shaft height")
     d("front_y", -20.0, "guess", "S-632 (the front pulley on the line between the strut towers)", "the pulley's front face",
@@ -65,8 +67,8 @@ def stack(P):
     """[(name, y front, y rear)] along the shaft, front to back, and the transmission's sections."""
     y = P.v("front_y")
     out = []
-    for nm, t in (("pulley", 40.0), ("front cover", 50.0), ("front housing", P.v("side_t")), ("front rotor housing", P.v("b")),
-                  ("intermediate housing", P.v("mid_t")), ("rear rotor housing", P.v("b")), ("rear housing", P.v("side_t")),
+    for nm, t in (("pulley", 40.0), ("front cover", 50.0), ("front housing", P.v("front_t")), ("front rotor housing", P.v("b")),
+                  ("intermediate housing", P.v("mid_t")), ("rear rotor housing", P.v("b")), ("rear housing", P.v("rear_t")),
                   ("drive plate", 25.0)):
         out.append((nm, y, y - t))
         y -= t
@@ -93,7 +95,7 @@ def parts(P):
     trochoid = ["R", "e", "b", "wall", "shaft_z", "front_y"]
     add("PT086", "PT086", "Eccentric shaft pulley", (0.0, yb["pulley"][0], z), ["front_y", "shaft_z"], "engine",
         mate=m("PT063", (0, 150, 0)), colour="nut")
-    add("PT063", "PT063", "Front housing (with the front cover)", (0.0, yb["front cover"][0], z), trochoid + ["side_t"], "engine",
+    add("PT063", "PT063", "Front housing (with the front cover)", (0.0, yb["front cover"][0], z), trochoid + ["front_t"], "engine",
         mate=m("PT704", (0, 0, 500)), note="the front cover drawn with it")
     add("PT061-front", "PT061", "Rotor housing, front", (0.0, yb["front rotor housing"][0], z), trochoid, "engine",
         made="factory", mate=m("PT063", (0, -100, 0)), side="front")
@@ -101,7 +103,7 @@ def parts(P):
         mate=m("PT061-front", (0, -100, 0)))
     add("PT061-rear", "PT061", "Rotor housing, rear", (0.0, yb["rear rotor housing"][0], z), trochoid, "engine",
         made="factory", mate=m("PT062", (0, -100, 0)), side="rear")
-    add("PT064", "PT064", "Rear housing", (0.0, yb["rear housing"][0], z), trochoid + ["side_t"], "engine",
+    add("PT064", "PT064", "Rear housing", (0.0, yb["rear housing"][0], z), trochoid + ["rear_t"], "engine",
         mate=m("PT061-rear", (0, -100, 0)))
     add("PT077", "PT077", "Oil pan", (0.0, yb["front housing"][0], z), ["pan_depth", "R", "e", "wall"], "engine",
         mate=m("PT063", (0, 0, -150)), colour="rail")
@@ -143,7 +145,7 @@ def parts(P):
         add(pid, pid, nm, (sx * 260.0, xm_y, P._C.v("xm_top_z") + 25), ["shaft_z", "front_y"], "engine",
             mate=m("PT517", (sx * 60, 0, 100), kind="sits-on"), colour="tyre", side="R" if sx > 0 else "L",
             note="on the front crossmember (chassis PT517); its place a guess until the 12A comes out (01-engine CD09)")
-    add("PT114", "PT114", "Engine mounting brackets", (0.0, yb["front housing"][0], z), ["shaft_z", "front_y", "side_t"], "engine",
+    add("PT114", "PT114", "Engine mounting brackets", (0.0, yb["front housing"][0], z), ["shaft_z", "front_y", "front_t"], "engine",
         mate=m("PT063", (0, 0, 120)), colour="rail", note="both sides, from the front housing down to the rubbers")
     add("PT117", "PT117", "Transmission mount member", (0.0, out_y + 90, z - 140), ["prop_len", "nose_len", "axle_y"], "transmission",
         mate=m("PT704", (0, 0, -150)), zone="underbody", colour="rail",
