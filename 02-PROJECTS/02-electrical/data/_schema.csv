@@ -105,7 +105,7 @@ loads,measured_a,str,no,,
 loads,basis,str,no,,
 log,id,key,yes,,
 log,date,date,no,,
-log,workflow,enum(answers|clean|closed|repair|session),no,,
+log,workflow,enum(answers|apply|build|cad|clean|closed|complete|decision|issue|merge|new|overhaul|parse|parts|plan|repair|review|service|session|source),no,,
 log,ids,text,no,,
 log,summary,text,no,,
 logic,id,key,yes,,
@@ -369,3 +369,5 @@ waves,money,text,no,,the estimate when it was ruled
 waves,after,text,no,,what has to be true before it starts
 work,wave,str,no,waves,"which wave it belongs to (D-643, D-644)"
 parts,wave,str,no,waves,"which wave it belongs to (D-643, D-644)"
+work,later,date,no,,"the day he put it off with Later in the app; blank when it is not put off - Bring back clears it (D-659; every project since 2026-10-18)"
+work,seq,int,no,,"the working order Claude planned - the TODO reads in it; a reading order, never a gate (D-659; every project since 2026-10-18)"

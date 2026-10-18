@@ -87,6 +87,11 @@ def waiting(rows):
 # declare exactly these, so the same column cannot mean different things in two projects.
 # (Inferring them per project from the values that happened to exist produced four false
 # refusals on 2026-09-11 - `blocked` work, a `standing` 01-engine decision. R7.)
+# The log's workflow names: the playbooks' and the kinds every area has used (2026-10-18), one
+# vocabulary, so `rx7.py log AREA KIND` means the same thing in every area.
+LOG_WORKFLOWS = ("answers", "apply", "build", "cad", "clean", "closed", "complete", "decision", "issue",
+                 "merge", "new", "overhaul", "parse", "parts", "plan", "repair", "review", "service",
+                 "session", "source")
 VOCAB = {
     ("decisions", "status"): "enum(" + "|".join(sorted(DEC_STATUS)) + ")",
     ("work", "state"): "enum(" + "|".join(sorted(WORK_STATE)) + ")",
@@ -94,7 +99,11 @@ VOCAB = {
     ("work", "reply"): "enum(" + "|".join(sorted(WORK_REPLY)) + ")",
     ("inbox", "kind"): "enum(" + "|".join(sorted(INBOX_KIND)) + ")",
     ("inbox", "device"): "enum(" + "|".join(sorted(INBOX_DEVICE)) + ")",
+    ("log", "workflow"): "enum(" + "|".join(sorted(LOG_WORKFLOWS)) + ")",
 }
+# Every work table declares these as well (D-659): the app's Later and Bring back write `later`,
+# and the TODO reads in `seq`; an area without them refused those answers until 2026-10-18.
+WORK_COLUMNS = ("later", "seq")
 
 # Tables whose columns the tool and the app depend on. An area that declares one must declare
 # every one of these columns (it may add its own).
@@ -979,6 +988,8 @@ def check_meta(area: Path) -> list[str]:
         if t in seen:
             p.append(f"{rel(area)}:_tables: {t!r} is declared twice (lines {seen[t]} and {i})")
         seen[t] = i
+        if not (r.get("purpose") or "").strip():
+            p.append(f"{rel(area)}:_tables: {t!r} has no purpose - the record describes itself (CLAUDE.md §1)")
     return p
 
 
@@ -1035,6 +1046,10 @@ def check_area(area: Path, keyidx) -> list[str]:
         for c in TOOL_COLUMNS.get(t, ()):
             if c not in declared:
                 p.append(f"{rel(area)}:_schema: {t} must declare {c!r} - the tool and the app read it")
+        if t == "work":
+            for c in WORK_COLUMNS:
+                if c not in declared:
+                    p.append(f"{rel(area)}:_schema: work must declare {c!r} - the app's Later and the reading order need it in every project (D-659)")
         if t in FOLDER_TABLES:
             if declared[0] != kc:
                 p.append(f"{rel(area)}:_schema: {t}'s key must be its first column (it names the file)")
@@ -1086,6 +1101,8 @@ def check_area(area: Path, keyidx) -> list[str]:
             continue
         for r in rows:
             k = (r.get(kc) or "").strip()
+            if t == "work" and (r.get("reply") or "").strip() == "value" and not (r.get("unit") or "").strip():
+                p.append(f"{rel(area)}:work:{k}: reply is value but unit is empty - say what number he types (D-406)")
             for col, v in r.items():
                 v = v or ""
                 # CLAUDE.md §1: 00-CAR states what IS, never how it was decided.
@@ -2524,6 +2541,12 @@ def cmd_status(args):
         dist = distance_to_done(a)
         if dist:
             print(done_line(dist))
+        if (a / "data" / "cad_plan.csv").exists():
+            counts, nxt = cad_queue(read_table(a, "cad_plan")[1])
+            line = "   cad jobs: " + " · ".join(f"{s} {counts.get(s, 0)}" for s in ("ready", "partial", "blocked", "done"))
+            if nxt:
+                line += f"   next {nxt.get('id')} (seq {nxt.get('seq')}): {(nxt.get('job') or '')[:60]}"
+            print(line + "   (playbook cad)")
         if full:
             print_queue(a.name, idx)
         else:
@@ -2544,6 +2567,20 @@ def cmd_status(args):
     if inbox or stuck:
         return RC_WAITING
     return RC_OK
+
+
+def cad_queue(rows):
+    """The CAD session's queue (03-cad cad_plan, D-657) as status shows it: how many jobs stand in
+    each state, and the next job a session takes - the lowest seq that is ready or partial. READY
+    cannot show these (their owner rows live in other projects, their gates are the inputs in hand),
+    so status does (R12; tidy.md 2026-10-18)."""
+    counts = {}
+    for r in rows:
+        st = (r.get("state") or "").strip() or "?"
+        counts[st] = counts.get(st, 0) + 1
+    nxt = sorted((r for r in rows if (r.get("state") or "").strip() in ("ready", "partial")),
+                 key=lambda r: _int(r.get("seq")) or 0)
+    return counts, (nxt[0] if nxt else None)
 
 
 def print_queue_brief(area: str, idx):
@@ -2616,14 +2653,38 @@ def cmd_tables(args):
     return RC_OK
 
 
+def archived_decision_row(key: str):
+    """A decision of an archived area, by id (D-660 and D-661 and every ruling archived with its
+    project): the area folder under 99-ARCHIVE and the row, or None. `get - decisions D-661` reads
+    it; nothing live may gate on it (the complete playbook)."""
+    for f in sorted((ROOT / "99-ARCHIVE").rglob("decisions.csv")):
+        hdr, body = read_csv_rows(f)
+        if "id" not in hdr:
+            continue
+        for row in body:
+            if row[hdr.index("id")].strip() == key:
+                return f.parent.parent, dict(zip(hdr, row))
+    return None
+
+
 def cmd_get(args):
     """One row. AREA may be `-` for a decision or block id, which are unique tree-wide; COLS
-    names the columns to print (a 7 KB decision body need not ride along, plan P22)."""
+    names the columns to print (a 7 KB decision body need not ride along, plan P22). A decision
+    no live area holds is looked for in the archive."""
     if args.area == "-":
         hits = [a for a in areas() if args.table in schema(a)[0]
                 and any((r.get(key_column(schema(a)[1][args.table]) or "id") or "").strip() == args.key
                         for r in read_table(a, args.table)[1])]
         if not hits:
+            arch = archived_decision_row(args.key) if args.table == "decisions" else None
+            if arch:
+                folder, row = arch
+                print(f"{'area':<18} {rel(folder)} (archived)")
+                for c, v in row.items():
+                    if args.cols and c not in args.cols:
+                        continue
+                    print(f"{c:<18} {v}")
+                return RC_OK
             print(f"{args.table}:{args.key} has no row in any area")
             return RC_WAITING
         if len(hits) > 1:
@@ -3022,6 +3083,40 @@ def cmd_dups(args):
     for ids in d:
         print(" ".join(ids))
     print(f"{len(d)} fact(s) held more than once" if d else "no fact is held twice")
+    return RC_WAITING if d else RC_OK
+
+
+# The cells that name a file on this machine, out of git: a source's file, a found model, a document
+# in transit, one of his photos (under PHOTOS_DIR).
+PATH_COLUMNS = (("sources", "local_path"), ("cad", "local_path"), ("docs", "path"), ("photos", "file"))
+
+
+def dangling_paths():
+    """Every path cell of 00-CAR that names no file on this machine. Advisory, never a refusal: the
+    files live out of git, so another clone or CI holds different ones; a row is wrong only where
+    this machine should have the file. Found twice by hand (the library's folders, then four
+    sources rows, 2026-10-18), so a command (R7)."""
+    car = ROOT / "00-CAR"
+    out = []
+    for table, col in PATH_COLUMNS:
+        if not (car / "data" / f"{table}.csv").exists():
+            continue
+        _, rows = read_table(car, table)
+        for r in rows:
+            v = (r.get(col) or "").strip()
+            if not v:
+                continue
+            p = ROOT / (f"{PHOTOS_DIR}/{v}" if table == "photos" else v)
+            if not p.exists():
+                out.append((f"00-CAR:{table}:{(r.get('id') or '').strip()}", col, v))
+    return out
+
+
+def cmd_paths(args):
+    d = dangling_paths()
+    for where, col, v in d:
+        print(f"{where} {col}: {v}")
+    print(f"{len(d)} path(s) name no file on this machine" if d else "every path names a file on this machine")
     return RC_WAITING if d else RC_OK
 
 
@@ -3845,19 +3940,20 @@ def cmd_selftest(args):
             sch = [["work", "id", "key", "yes", "", ""], ["work", "item", "text", "no", "", ""], ["work", "owner", "enum(agent|camden)", "no", "", ""],
                    ["work", "state", "enum(blocked|done|dropped|open)", "no", "", ""], ["work", "gate", "str", "no", "", ""], ["work", "note", "text", "no", "", ""],
                    ["work", "reply", "enum(check|choice|value)", "no", "", ""], ["work", "choices", "str", "no", "", ""], ["work", "unit", "str", "no", "", ""],
-                   ["work", "due", "date", "no", "", ""], ["work", "part", "str", "no", "00-CAR:parts", ""]]
+                   ["work", "due", "date", "no", "", ""], ["work", "part", "str", "no", "00-CAR:parts", ""],
+                   ["work", "later", "date", "no", "", ""], ["work", "seq", "int", "no", "", ""]]
             sch += [["blocks", c, "text" if c not in ("id", "opened") else ("key" if c == "id" else "date"), "yes", "", ""] for c in TOOL_COLUMNS["blocks"]]
             sch += [["decisions", c, "key" if c == "id" else "enum(inherited|standing|superseded|withdrawn)" if c == "status" else "text", "yes" if c == "id" else "no", "", ""] for c in TOOL_COLUMNS["decisions"]]
             sch += [["inbox", c, "key" if c == "id" else "enum(" + "|".join(sorted(INBOX_KIND)) + ")" if c == "kind" else "enum(desktop|phone)" if c == "device" else "text", "yes" if c in ("id", "target", "kind", "device", "at") else "no", "", ""] for c in TOOL_COLUMNS["inbox"]]
             sch += [["retired", "term", "key", "yes", "", ""], ["retired", "retired_by", "str", "no", "", ""], ["retired", "note", "str", "no", "", ""],
-                    ["log", "id", "key", "yes", "", ""], ["log", "date", "date", "no", "", ""], ["log", "workflow", "str", "no", "", ""], ["log", "ids", "str", "no", "", ""], ["log", "summary", "text", "no", "", ""]]
+                    ["log", "id", "key", "yes", "", ""], ["log", "date", "date", "no", "", ""], ["log", "workflow", VOCAB[("log", "workflow")], "no", "", ""], ["log", "ids", "str", "no", "", ""], ["log", "summary", "text", "no", "", ""]]
             if name == "00-CAR":
                 (d / "_tables.csv").write_text(csvtext(["table", "purpose"], [[t, t] for t in ("work", "blocks", "decisions", "inbox", "retired", "log", "parts")]), encoding="utf-8")
                 sch += [["parts", "id", "key", "yes", "", ""], ["parts", "name", "str", "no", "", ""]]
                 (d / "parts.csv").write_text(csvtext(["id", "name"], [["PT001", "Pump"]]), encoding="utf-8")
             (d / "_schema.csv").write_text(csvtext(["table", "column", "type", "required", "ref", "note"], sch), encoding="utf-8")
-            (d / "work.csv").write_text(csvtext(["id", "item", "owner", "state", "gate", "note", "reply", "choices", "unit", "due", "part"],
-                                                 [["A1", "first", "agent", "done", "", "", "", "", "", "", ""], ["A2", "second", "agent", "open", "A1", "", "", "", "", "", "PT001"]]), encoding="utf-8")
+            (d / "work.csv").write_text(csvtext(["id", "item", "owner", "state", "gate", "note", "reply", "choices", "unit", "due", "part", "later", "seq"],
+                                                 [["A1", "first", "agent", "done", "", "", "", "", "", "", "", "", ""], ["A2", "second", "agent", "open", "A1", "", "", "", "", "", "PT001", "", ""]]), encoding="utf-8")
             (d / "blocks.csv").write_text(csvtext(list(TOOL_COLUMNS["blocks"]), []), encoding="utf-8")
             (d / "decisions.csv").write_text(csvtext(list(TOOL_COLUMNS["decisions"]),
                                                       [["D-001", "s", "one", "2026-09-01", "standing", "", "", "", "", "**Decision.** one"]]), encoding="utf-8")
@@ -3909,7 +4005,15 @@ def cmd_selftest(args):
         expect("a dependency ring is refused",
                names(refusals(root, edit(one + "work.csv", lambda s: s.replace("agent,done,,", "agent,open,A2,"))), "ring"))
         expect("extra cells beyond the header are refused",
-               names(refusals(root, edit(one + "work.csv", lambda s: s + "A3,x,agent,open,,,,,,,,EXTRA\n")), "cells under"))
+               names(refusals(root, edit(one + "work.csv", lambda s: s + "A3,x,agent,open,,,,,,,,,,EXTRA\n")), "cells under"))
+        expect("a table with no purpose is refused",
+               names(refusals(root, edit(one + "_tables.csv", lambda s: s.replace("work,work", "work,"))), "no purpose"))
+        expect("a value row with no unit is refused",
+               names(refusals(root, edit(one + "work.csv", lambda s: s.replace("A2,second,agent,open,A1,,,,", "A2,second,agent,open,A1,,value,,"))), "unit is empty"))
+        expect("a work table without later and seq is refused",
+               names(refusals(root, edit(one + "_schema.csv", lambda s: s.replace("work,later,date,no,,\n", ""))), "must declare 'later'"))
+        expect("a log workflow outside the tool's vocabulary is refused",
+               names(refusals(root, edit(one + "_schema.csv", lambda s: s.replace(VOCAB[("log", "workflow")], "str"))), "log.workflow"))
         expect("a standing decision with a stub body is refused",
                names(refusals(root, edit(one + "decisions.csv", lambda s: s.replace("**Decision.** one", DECISION_STUB.replace("\n", " ")))), "stub"))
         expect("a closes token that is prose is refused",
@@ -4124,11 +4228,10 @@ def cmd_selftest(args):
         root = fixture(td)
         a1 = root / "02-PROJECTS" / "01-one"
         d = a1 / "data"
-        (d / "_schema.csv").write_text((d / "_schema.csv").read_text(encoding="utf-8") + "work,later,date,no,,\n", encoding="utf-8")
         hdr_, rows_ = read_table(a1, "work")
         rows_.append({"id": "Z9", "item": "x", "owner": "camden", "state": "open", "note": "old"})
         rows_.append({"id": "Z8", "item": "y", "owner": "camden", "state": "open", "gate": "Z9"})
-        write_table(a1, "work", hdr_ + ["later"], rows_)
+        write_table(a1, "work", hdr_, rows_)
         old = _use_tree(root)
         try:
             with contextlib.redirect_stdout(io.StringIO()):
@@ -4209,6 +4312,31 @@ def cmd_selftest(args):
         ids = [l.split(",")[0] for l in (d / "work.csv").read_text(encoding="utf-8").splitlines()[1:]]
         expect("eight agents adding at once under the lock: every row lands, no id twice",
                rcs == [0] * 8 and len(ids) == 10 and len(set(ids)) == 10 and "A10" in ids)
+
+    # --- the deep scan of 2026-10-18 (tidy.md §4): status shows the CAD queue, get reads the
+    # archive's decisions, paths lists what names no file ---
+    cq = [{"id": "CX02", "seq": "2", "state": "partial", "job": "b"}, {"id": "CX01", "seq": "1", "state": "done", "job": "a"},
+          {"id": "CX03", "seq": "3", "state": "ready", "job": "c"}, {"id": "CX04", "seq": "4", "state": "blocked", "job": "d"}]
+    counts, nxt = cad_queue(cq)
+    expect("the CAD queue counts every state and names the lowest ready or partial job",
+           counts == {"partial": 1, "done": 1, "ready": 1, "blocked": 1} and nxt["id"] == "CX02")
+    expect("an empty CAD queue names no next job", cad_queue([]) == ({}, None))
+    with tempfile.TemporaryDirectory() as td:
+        root = fixture(td)
+        ad = root / "99-ARCHIVE" / "2026-01-01_gone" / "data"
+        ad.mkdir(parents=True)
+        (ad / "decisions.csv").write_text(csvtext(["id", "title", "status", "body"], [["D-777", "Gone", "standing", "**x**"]]), encoding="utf-8")
+        d = root / "00-CAR" / "data"
+        (d / "sources.csv").write_text(csvtext(["id", "title", "local_path"], [["S-1", "a", "00-CAR/data/parts.csv"], ["S-2", "b", "nope/x.pdf"], ["S-3", "c", ""]]), encoding="utf-8")
+        old = _use_tree(root)
+        try:
+            hit = archived_decision_row("D-777")
+            expect("get reads an archived area's decision by id", bool(hit) and hit[1]["title"] == "Gone" and hit[0].name == "2026-01-01_gone")
+            expect("an id nobody has is not in the archive either", archived_decision_row("D-778") is None)
+            expect("paths lists the cell that names no file on this machine and nothing else",
+                   [(w, v) for w, _, v in dangling_paths()] == [("00-CAR:sources:S-2", "nope/x.pdf")])
+        finally:
+            _use_tree(old)
 
     n = len(passes) + len(fails)
     print(f"\n{len(fails)} failure(s) of {n}" if fails else f"\nselftest: all {n} pass")
@@ -4358,6 +4486,8 @@ def main(argv=None):
     p.set_defaults(fn=cmd_finish)
     p = sub.add_parser("dups", help="advisory: specs that hold the same fact twice (rc 2 if any)")
     p.set_defaults(fn=cmd_dups)
+    p = sub.add_parser("paths", help="advisory: 00-CAR path cells (sources, cad, docs, photos) naming no file on this machine (rc 2 if any)")
+    p.set_defaults(fn=cmd_paths)
     p = sub.add_parser("log", help="append a log row (several refs allowed)")
     p.add_argument("area"); p.add_argument("kind"); p.add_argument("what"); p.add_argument("refs", nargs="*")
     p.set_defaults(fn=cmd_log)

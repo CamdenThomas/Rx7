@@ -14,8 +14,9 @@ python tools/rx7.py status
   record contradicts itself, and it is the only thing that can stop a commit. `status` prints
   READY and BLOCKED per area — what can be started now, and what each waiting row waits on.
   `export` is the whole record as JSON for the app; `answer` is the one writer of Camden's
-  answers; `set`, `add` and `del` refuse a bad value before writing. `selftest` (165 tests)
-  covers the gate resolver, the checker, the id deriver and that writer. Beside it:
+  answers; `set`, `add` and `del` refuse a bad value before writing; `cites`, `dups` and
+  `paths` are the advisories (exit 2, never a refusal). `selftest` (174 tests) covers the gate
+  resolver, the checker, the id deriver and that writer. Beside it:
   `diagrams.py` and `box_sheets.py` draw the harness legs and the boxes' plan sheets for
   `rx7.py diagrams`; `hook_check.py` is the editor hook. The scripts that build drawings,
   boards, models and step-by-step briefs live beside what they build (`02-electrical/00-design/tools`,

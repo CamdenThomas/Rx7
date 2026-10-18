@@ -10,7 +10,7 @@ decisions,closes,str,no,,
 decisions,also,str,no,,
 log,id,key,yes,,
 log,date,date,no,,
-log,workflow,enum(answers|clean|closed|repair|session),no,,
+log,workflow,enum(answers|apply|build|cad|clean|closed|complete|decision|issue|merge|new|overhaul|parse|parts|plan|repair|review|service|session|source),no,,
 log,ids,text,no,,
 log,summary,text,no,,
 retired,term,key,yes,,
@@ -59,3 +59,5 @@ work,choices,str,no,,"for reply=choice: the choices, separated by |"
 work,unit,str,no,,for reply=value: the unit the value is in
 work,result,str,no,,"his answer as rx7.py apply set it: done, the value (in unit), or the choice (2026-09-26, plan P07)"
 work,settles,str,no,,"rows his answer flips, as <area>:<table>:<key> separated by spaces; blank means the PT ids named in item (2026-09-26, plan P07)"
+work,later,date,no,,"the day he put it off with Later in the app; blank when it is not put off - Bring back clears it (D-659; every project since 2026-10-18)"
+work,seq,int,no,,"the working order Claude planned - the TODO reads in it; a reading order, never a gate (D-659; every project since 2026-10-18)"

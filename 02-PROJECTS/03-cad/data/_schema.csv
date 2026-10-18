@@ -2,7 +2,7 @@ table,column,type,required,ref,note
 decisions,id,key,yes,,
 decisions,system,str,no,,
 decisions,title,str,no,,
-decisions,date,str,no,,
+decisions,date,date,no,,
 decisions,status,enum(inherited|standing|superseded|withdrawn),no,,vocabulary owned by tools/rx7.py - do not narrow it per project (2026-09-11)
 decisions,supersedes,str,no,,
 decisions,superseded_by,str,no,,
@@ -10,7 +10,7 @@ decisions,closes,str,no,,
 decisions,also,str,no,,
 log,id,key,yes,,
 log,date,str,no,,
-log,workflow,str,no,,
+log,workflow,enum(answers|apply|build|cad|clean|closed|complete|decision|issue|merge|new|overhaul|parse|parts|plan|repair|review|service|session|source),no,,
 log,ids,str,no,,
 log,summary,str,no,,
 retired,term,key,yes,,
@@ -101,3 +101,5 @@ cad_plan,method,text,no,,"how: the tool, the source geometry, the frame (03-cad 
 cad_plan,output,text,no,,the files and rows it writes
 cad_plan,accept,text,no,,when it is done
 cad_plan,wave,str,no,,"W1, W2 or later"
+work,later,date,no,,"the day he put it off with Later in the app; blank when it is not put off - Bring back clears it (D-659; every project since 2026-10-18)"
+work,seq,int,no,,"the working order Claude planned - the TODO reads in it; a reading order, never a gate (D-659; every project since 2026-10-18)"

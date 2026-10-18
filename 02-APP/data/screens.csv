@@ -22,3 +22,13 @@ manual.systems,manual,Systems,"The book view: system, then subsystem, then each 
 manual.car,manual,The car,"The location view: the car's zones on the 3D renders, each opening the parts that sit there",agent,"D-417. 00-CAR zones, parts; the S-037 renders"
 manual.part,manual.systems,A part,"One part: where it is, maker and part number with their links, every spec with its source, its service, the diagrams it appears on",agent,"D-417. 00-CAR parts, specs, service, intervals"
 manual.ask,manual,Ask,Select any words and ask Claude about exactly them; computed answers saved as presets later,camden,"D-417, his 4.1 and 4.2"
+manual.references,manual,References,"Every document the record read: its pages' coverage by status and the rows each page became (00-library L4, D-574)",agent,
+manual.diagnosis,manual,Diagnosis,"The factory troubleshooting tables by system: symptom, likely cause, the check that tells, the remedy (D-574)",agent,
+manual.trends,manual,Trends,"The car's state from its own logs: every logged channel across the pulled drives, drift, out-of-range flags, wear due (BL4, D-478)",agent,
+manual.connect,manual,Connect and log,"One press finds the ICU over Bluetooth, sets its clock, pulls every drive not yet pulled and shows the progress (BL2, D-494)",agent,
+manual.scan,manual,Bluetooth scan,"Every Bluetooth advertisement heard, and the Ionic battery's pack voltage when it is (BL5, D-330)",agent,
+manual.notes,manual,Notes,"His notes on words he selected in the Manual, kept with where he saw them, never applied; only he removes one (NT1, D-426)",agent,
+manual.model,manual,The model,"The part-by-part model of the car: a system or a part taken apart along its mates, each solid named by its 00-CAR id (MG1, D-477)",agent,
+manual.held,manual,Held back,"Every fact the Manual holds back and why - confirm, unverified, another car's - with the row that would settle it (D-417)",agent,
+project.overview,project,Overview,"One screen per project: his blocks, the steps he can start today with Done right there, the latest log entries (D-406)",agent,
+project.design,project,Design,"The project's design in 3D: every unit, board and connector spinnable, the harness as it will be built, a part moved by steps and its place saved (D-505, D-514, D-520, D-583)",agent,

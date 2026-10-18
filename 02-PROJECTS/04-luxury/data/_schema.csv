@@ -17,11 +17,11 @@ features,decisions,str,no,,
 features,note,text,no,,
 log,id,key,yes,,
 log,date,date,no,,
-log,workflow,str,no,,
+log,workflow,enum(answers|apply|build|cad|clean|closed|complete|decision|issue|merge|new|overhaul|parse|parts|plan|repair|review|service|session|source),no,,
 log,ids,text,no,,
 log,summary,text,no,,
 parts,id,key,yes,,
-parts,stage,enum(S0|S2|S3|S4|S5|S6|S7|S8|S9),no,stages.id,
+parts,stage,enum(S0|S2|S3|S4|S5|S6|S7|S8|S9|S10|S11),no,stages.id,"S10 (body and paint) and S11 (the interior) added 2026-10-18 so C03, C04 and X-016 can row their parts"
 parts,group,str,no,,
 parts,item,str,no,,
 parts,spec,text,no,,
@@ -116,3 +116,5 @@ ideas,about,str,no,,"what it concerns: a module, table or work id of this area -
 ideas,idea,text,no,,"Camden's words verbatim when by=camden, whole; never edited - a later version is a new row"
 ideas,status,enum(raw|kept|merged|dropped),no,,raw until he rules; it leaves raw only by a decision that carries his words
 ideas,note,text,no,,the agent's reading: what stands meanwhile and what the idea would touch if he ruled it
+work,later,date,no,,"the day he put it off with Later in the app; blank when it is not put off - Bring back clears it (D-659; every project since 2026-10-18)"
+work,seq,int,no,,"the working order Claude planned - the TODO reads in it; a reading order, never a gate (D-659; every project since 2026-10-18)"
