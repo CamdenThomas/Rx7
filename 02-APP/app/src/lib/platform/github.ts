@@ -1,6 +1,6 @@
-// The phone's way to the record: the repository on GitHub (D-403). Reading needs no key while
-// the repository is public; writing his answers needs a fine-grained token he makes for this
-// one repository, with "Contents: read and write".
+// The phone's way to the record: the repository on GitHub (D-403). The repository is private
+// (since 2026-10-17), so reading and writing both need the fine-grained token he makes for this
+// one repository, with "Contents: read and write"; the token is sent on every request.
 
 export type Fetch = (input: string, init?: RequestInit) => Promise<Response>;
 

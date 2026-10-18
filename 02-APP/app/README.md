@@ -1,8 +1,9 @@
 # Rx7 — the app
 
-The car's record, read and answered: a desktop app for the Fedora PC and an Android app for
-the Galaxy, from one codebase (D-403). The design, and why it is this way, is pitched in
-[`../README.md`](../README.md). This page is how to build it, test it and install it.
+The car's record, read and answered: a desktop app for the Mac and the Fedora PC, and an
+Android app for the Galaxy, from one codebase (D-403, D-454). The design, and why it is this
+way, is pitched in [`../README.md`](../README.md). This page is how to build it, test it and
+install it.
 
 ## How it is put together
 

@@ -276,7 +276,7 @@ ROWS.append(dict(
     parts="",
     before=["Nothing. This can be done today"],
     know=[
-        "The model library is the folder 02-PROJECTS/03-cad/model/library in the tree. It is kept out of git because the models' licences vary and the repository is public, so GitHub does not carry it from one machine to the other. [work Y27]",
+        "The model library is the folder 02-PROJECTS/03-cad/model/library in the tree. It is kept out of git because the models' licences vary, so GitHub does not carry it from one machine to the other. [work Y27]",
         "Each model has its own folder named after its row, for example 02-PROJECTS/03-cad/model/library/electrical/deutsch-dt04-2p-te, holding TE's STEP file and zip. [00-CAR cad deutsch-dt04-2p-te]",
         "An earlier ruling said TE's download needs a login. The model rows say it did not: obtained yes, login no. The files were simply on the other machine. [work Y27; D-514]",
         "TE's site refuses a scripted download but serves the same link to a normal browser. [00-CAR cad deutsch-dt04-2p-te]",

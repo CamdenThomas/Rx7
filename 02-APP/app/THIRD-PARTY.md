@@ -1,7 +1,7 @@
 # What the Rx7 app bundles, and under which licences
 
-Read on 2026-09-26 from each package's own `package.json` (plan P52). The app's own code has no
-licence stated yet: block REF.01 asks Camden which.
+Read on 2026-09-26 from each package's own `package.json` (plan P52). The app's own code is under
+the tree's `LICENSE` (all rights reserved, 2026-10-13); the repository is private.
 
 | Package | Version | Licence | What it is |
 | --- | --- | --- | --- |

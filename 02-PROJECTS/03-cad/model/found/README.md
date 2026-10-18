@@ -10,9 +10,10 @@ and wheels are right to within about 1 % overall. The bumpers, tail lamps, front
 dash differ from the FB, and there is no engine bay, underbody or chassis. Nothing about
 the car is measured from it (CLAUDE.md R11).
 
-**The model stays on this PC.** The repository is public and the model is a bought file,
-so the zip and everything built from it are in `.gitignore`. To restore it, put
-`1978-mazda-rx-7-mk1-sa.zip` back in this folder and build.
+**The model stays on this machine.** It is a bought file whose licence does not allow passing
+it on, so the zip and everything built from it are in `.gitignore`. To restore it, put
+`1978-mazda-rx-7-mk1-sa.zip` back in this folder and build. The two Blender scripts here run
+where Blender is installed - the Fedora PC; the Mac has none (`rx7.py doc machine`).
 
 | File | In git | What it is |
 | --- | --- | --- |
@@ -40,8 +41,10 @@ and a node is placed, correct its line and run the estimate again.
 Every free model, scan and drawing found for the car and the projects' parts is a row in
 `00-CAR` table `cad` (what it is, where from, its licence, its size, whether it is here).
 The files are in `LIBRARY/<category>/` and, like the SA model, never go in git: the
-licences vary and the repository is public. A row with `login=yes` needs an account to
-download; its `url` is kept so it can be fetched by hand into `LIBRARY/<category>/<id>/`.
+licences vary (CC-BY, CC-BY-NC, 3D Warehouse, manufacturer terms). A row with `login=yes` needs
+an account to download; its `url` is kept so it can be fetched by hand into
+`LIBRARY/<category>/<id>/`, and a row with `obtained=no` is one whose file is not on this
+machine (never downloaded, or deleted as reference nobody reads - the LS models, D-664).
 
 | File | In git | What it is |
 | --- | --- | --- |

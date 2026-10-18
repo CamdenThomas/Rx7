@@ -1,6 +1,6 @@
 # CLAUDE.md — the Rx7 tree
 
-_Rev 2026-10-13 (v4, core + playbooks — plan P24; D-519: the reference is the intake). This file is every rule that binds every
+_Rev 2026-10-18 (v4, core + playbooks — plan P24; D-519 three homes; D-661 no document kept once read; D-662 confirm and check). This file is every rule that binds every
 run. How each kind of run is done is a playbook, printed by `python3 tools/rx7.py playbook
 <name>`; the longer descriptions of the record are `rx7.py doc <topic>`. Nothing else
 instructs you: no skills, no slash commands, no account document. If a rule is not here or in
@@ -8,8 +8,8 @@ the playbook you were named, it is not a rule; if you need one that is missing, 
 block._
 
 **One tree, any clone, synced only through GitHub** (D-454): a clone of
-`github.com/CamdenThomas/Rx7` (public) on the Mac (`~/dev/Rx7`, most work) and on the Fedora
-PC (`~/docs/storage/Rx7`), plus the phone. Any instruction naming `Rx7-v3`, Windows paths,
+`github.com/CamdenThomas/Rx7` (private since 2026-10-17) on the Mac (`~/dev/Rx7`, most work) and on the Fedora
+PC (`~/docs/storage/Rx7`), plus the phone once the app is installed on it (02-APP F2). Any instruction naming `Rx7-v3`, Windows paths,
 `ANSWERS.md`, `/rx7-*` skills, the Claude Project, "the one Fedora machine" or `01-REFERENCE` as a home
 for anything is stale
 (`rx7.py doc machine` says what each machine has).
@@ -23,9 +23,9 @@ git pull --rebase
 python3 tools/rx7.py status
 ```
 
-Pull first, every run: Camden answers from his phone, and the app commits straight to GitHub
-(D-401, D-403). If the pull is refused by changes that are not yours, leave them alone and go
-on; never `--autostash`, never `stash`. `status` prints the record's verdict, each area's phase,
+Pull first, every run: Camden answers in the app, and the app commits straight to GitHub
+(D-401, D-403). If the pull is refused by changes that are not yours, leave them alone, say so
+in the report, and go on; never `--autostash`, never `stash`. `status` prints the record's verdict, each area's phase,
 **every agent row that is READY**, his rows and the blocked rows as counts, the open blocks and
 the inbox (`--all` for the long view, `-p AREA` for one area). Read nothing else until it has;
 then read the playbook you were named (`rx7.py playbook <name>`) and follow it.
@@ -39,7 +39,9 @@ it answers from the record, asks what it needs to answer, and writes and commits
 **How commands are written here.** The tree is the working directory. No `cd`, no `$?`, no
 `$VAR`, no heredocs: the harness refuses them and shows you a non-zero exit code itself. One
 Bash call per step, with the `rx7.py` calls that belong together joined by `&&`; long text goes
-in a scratch file and `col=@file`, or `col=-` from stdin. Never `Read` a whole data table.
+in a scratch file and `col=@file`, or `col=-` from stdin. A scratch file lives in the harness's
+scratchpad folder outside the tree, never in the tree: an app-started run sweeps the clone with
+`git add`, and a stray file at the root rides into its commit. Never `Read` a whole data table.
 
 ---
 
@@ -88,9 +90,9 @@ block` issue them.
 decision live in the record, and **the Rx7 app** (`02-APP/app`, desktop and Android) is how he
 reads and answers them. Do not write a Markdown page for him to read or type in: not a TODO,
 not an index, not a summary. Files that stay files: this one, the READMEs beside code and
-drawings (the tool, the firmware, the KiCad boards, the app, `02-APP/README.md`),
-`00-CAR/data/procedures/`, and `99-ARCHIVE`; the factory-circuit write-ups are `00-CAR`
-`circuit_paths` rows (D-522). The generated
+drawings (the tool, the firmware, the KiCad boards, the app, `02-APP/README.md`), and
+`99-ARCHIVE`; the factory-circuit write-ups are `00-CAR` `circuit_paths` rows (D-522) and a
+procedure's body is its `procedure_steps` rows. The generated
 files are the harness-leg drawings and the boxes' plan sheets, rebuilt whole by `rx7.py diagrams`
 (D-385, D-613): run it before you report whenever you changed `housings`, `cavities`, `devices`,
 `routes`, `boxes`, `fuses`, `relays`, `node_conductors` or `cables`.
@@ -108,9 +110,13 @@ declares `briefs` and `steps`, every open row of his has a `briefs` row (goal, w
 parts, before, know, done_when, if_not, record) and numbered `steps` rows (do, how, expect,
 caution) - `check` refuses one without. Add a row for him and you write both in the same pass;
 change a table a step quotes and you rewrite that step. A step is where a fact is used, never
-its home: every figure comes from a row and says which (`rx7.py doc work`). `02-electrical` has two tracks, design and build, split at the
-strip (`S1`) and the refit (`E35`); every build row gates on `phase:SOURCING`, which only the
-freeze moves, and the freeze does not close design (`rx7.py doc work`).
+its home: every figure comes from a row and says which (`rx7.py doc work`). A project with a
+`track` column (`02-electrical`, `01-engine`) has two lists, design and build; in electrical they
+split at the strip (`S1`) and the refit (`E35`) and every build row gates on `phase:SOURCING`,
+which only the freeze moves; in the engine the build waits on the clearance proof (`CD06`). The
+freeze does not close design (`rx7.py doc work`). A row of his also takes Later (`work.later`)
+and Not worth it (dropped, his words in the note) from the app (D-659); `work.seq` is the
+reading order, never a gate.
 
 **Exit codes are the only signal anything may branch on**: `0` valid or done; `1` the record
 contradicts itself — the only code that blocks a commit; `2` nothing to do, or something
@@ -259,7 +265,10 @@ was written by something that has never looked at the vehicle. A measured number
 your reasoning: where they disagree the row is wrong. Never conclude anything about a physical
 part from a description, a photograph or a datasheet nobody has confirmed is the part in the
 box — say what to measure, as a block. A dimension, resistance, pin letter or wire length that
-has not been measured carries `confirm` in its note until it has.
+has not been measured carries `confirm` in its note until it has. Two words, two meanings
+(D-662): `confirm` on a part's note means the part itself is in doubt and hides it from the
+Manual until he has looked; `check` marks one detail of a part that is itself certain and leaves
+the part shown.
 **R12** A gate holds references, never prose. Work is taken from READY, never from file order.
 If READY is empty, that is the report.
 

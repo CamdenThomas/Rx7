@@ -24,7 +24,7 @@ Owns no fact. Reads, through `rx7.py export`: 02-electrical devices (which rows 
 and fuses (how many relays and holders sit at each node), parts (quantities); 00-CAR cad
 (that a found model's row exists). Reads scene.json (export_glb.py's) for the node names. Writes
 nothing to the record. The found models' files are under 02-PROJECTS/03-cad/model/library/electrical/
-<cad id>/ (git-ignored: their licences vary and the repository is public).
+<cad id>/ (git-ignored: their licences vary, so none is passed on through git).
 
 Exit 0 built (or current, or the selftest passes) - 1 the manifest breaks its contract or an
 asset is stale - 2 under --check, assets not built on this machine - 3 a usage error or a tool

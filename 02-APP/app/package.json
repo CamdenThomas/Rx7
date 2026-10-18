@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Rx7 — the car's record, read and answered. Desktop (Fedora) and Android.",
+  "description": "Rx7 — the car's record, read and answered. Desktop (Mac, Fedora) and Android.",
   "scripts": {
     "dev": "npm run core && vite",
     "build": "npm run core && vite build",

@@ -68,9 +68,10 @@ jobs:
   # meta last, so a run cut off between the two leaves a meta that is older than its export,
   # never one that claims a commit the export does not hold.
   #
-  # Besides what `check` reads, `export` reads the factory-circuit write-ups (and the wiring
-  # diagram PDF, which must exist to be listed: 29 MB) and the photo names. Stdlib and the
-  # runner's own `gh`; the token is the run's own, with contents: write on this job only.
+  # Besides what `check` reads, `export` reads the photo names under 00-CAR/photos - which is
+  # git-ignored, so here it holds only its README and the export lists no photo; the desktop
+  # app serves the photos from its own clone. Stdlib and the runner's own `gh`; the token is
+  # the run's own, with contents: write on this job only.
   publish:
     needs: record
     if: github.ref == 'refs/heads/master'

@@ -1,9 +1,13 @@
 # 03-cad/model - the scripts that build the car model
 
-*Rev 2026-10-13 · owns: what this folder may hold, how the model is built, and the scene contract the
+*Rev 2026-10-18 · owns: what this folder may hold, how the model is built, and the scene contract the
 app's Manual model page is built against (C01's hand-over to 02-APP MG1). The project's design is
 `../data/`; D-477 opened it, D-516 (through the app), D-517 (every part as it comes off) and D-518
-(the unibody first) rule how it is built.*
+(the unibody first) rule how it is built. The whole car is in the model since 2026-10-17 (B01: 958
+of 989 parts across 17 assemblies - corner, chassis, cabin, bay, fuel, powertrain, lighting, lines,
+trim, hardware, fittings, internals, extras, harness, unibody, skin and details, the placeholders);
+sections 4 to 6 below keep the contract and the method, and their counts are as of 2026-10-13: read
+the figures from `out/*.meta.json` and the scene, not from here.*
 
 Scripts only. The model files - the glb files, the STEP files, anything made from a found model -
 stay out of git (D-477, D-418; 02-APP P55 is open on where they live): `out/` here is ignored, and so is every `.glb` under `02-APP/app/public/design/`. `scene.json`
@@ -44,8 +48,8 @@ model, and every dimension nobody measured carries `confirm` (R11). Today that i
 
 ## 2 · Building it
 
-From the tree's root; on the Mac every python3 call is
-`env DEVELOPER_DIR=/Library/Developer/CommandLineTools python3 …`.
+From the tree's root, with plain `python3` (the Mac needs no `DEVELOPER_DIR=` since 2026-10-18;
+`freecadcmd` is `/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd` there, `rx7.py doc machine`).
 
 ```
 python3 02-PROJECTS/03-cad/model/build.py                   every assembly and scene.json (seconds on the Mac)

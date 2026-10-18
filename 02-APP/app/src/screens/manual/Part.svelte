@@ -61,7 +61,8 @@
   }
 
   /** A held-back part still gets a page (plan P40): its row from 00-CAR, greyed, with the
-   *  reason the Manual holds it and the verify row that would settle it. */
+   *  reason the Manual holds it. (The verify project that once held the row to settle it is
+   *  archived, D-498; a part is settled by his check on the car, parts.checked.) */
   const heldPart = $derived.by(() => {
     if (p) return null;
     const t = app.snapshot?.tables.find((x) => x.area === '00-CAR' && x.table === 'parts');
@@ -69,8 +70,7 @@
     if (!t || !r) return null;
     const col = (c: string) => r[t.columns.indexOf(c)] ?? '';
     const held = m.held.find((h) => h.table === 'parts' && h.key === id);
-    const verify = (app.snapshot?.work ?? []).find((w) => w.area === '00-verify' && w.owner === 'camden' && w.status !== 'done' && new RegExp(`\\b${id}\\b`).test(w.item));
-    return { name: col('name'), maker: col('maker'), part_no: col('part_no') || col('oem_no'), system: col('system'), zone: col('zone'), note: col('note'), applies: col('applies'), why: held?.why ?? '', verify };
+    return { name: col('name'), maker: col('maker'), part_no: col('part_no') || col('oem_no'), system: col('system'), zone: col('zone'), note: col('note'), applies: col('applies'), why: held?.why ?? '' };
   });
   const catalogueRows = $derived((p?.catalogue ?? '').split(/\s+/).filter(Boolean));
 </script>
@@ -80,8 +80,7 @@
     <header>
       <h2>{heldPart.name} <span class="chip quiet">{heldPart.applies || 'held back'}</span></h2>
       <p class="where"><span>{heldPart.system}</span>{#if heldPart.zone}<span>{heldPart.zone}</span>{/if}<span class="id">{id}</span></p>
-      <p class="muted">{heldPart.applies ? `Not a fact about the car now (${heldPart.applies}).` : `The Manual holds this part back: ${heldPart.why || 'not yet checked on the car'}.`}
-        {#if heldPart.verify}It is your row <a href={href({ name: 'todo', area: '00-verify', id: heldPart.verify.id })}>{heldPart.verify.id}</a> in Verify.{/if}</p>
+      <p class="muted">{heldPart.applies ? `Not a fact about the car now (${heldPart.applies}).` : `The Manual holds this part back: ${heldPart.why || 'not yet checked on the car'}.`}</p>
       {#if heldPart.note}<p class="note">{heldPart.note}</p>{/if}
       <p class="faint small">{[heldPart.maker, heldPart.part_no].filter(Boolean).join(' · ')}</p>
     </header>

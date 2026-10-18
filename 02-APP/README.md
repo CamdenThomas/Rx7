@@ -1,4 +1,18 @@
-# 10 · GUI — Rx7, the app
+# Rx7, the app — the pitch as accepted
+
+_This is the pitch of 2026-09-25, kept as he accepted it (work row C3, D-403 to D-407). It reads
+as of that day. What changed since, 2026-10-18: the desktop app runs on the Mac first and the
+Fedora PC (D-454, F3); the phone app is built but not yet installed on his Galaxy (F2 open) and
+reads the export the GitHub Action publishes on every push (D-511); the Manual is no placeholder -
+Car state, Specs, Service, Systems with a page per part and its terminals, The car, Diagrams,
+References, Diagnosis, Trends from the ICU's logs over Bluetooth (BL2 to BL4), Notes, and the
+part-by-part model (MG1); the TODO page is a step-by-step manual with a brief and numbered steps
+on every row of his, and Later / Bring back / Not worth it (D-533, D-659); the Design page shows a
+project's design in 3D with the harness as it will be built (D-505, D-514, D-583); the CSP is on
+and the APK is signed for release (P42); photos are in `00-CAR/photos`. The code map and every
+build, test and install step are `app/README.md`._
+
+---
 
 The pitch, 2026-09-25. On 2026-09-24 you answered every question in the spec sheet and asked
 me to design, build, test, review and dial in the apps on my own, then pitch the design here.

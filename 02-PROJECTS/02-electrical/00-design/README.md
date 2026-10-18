@@ -43,15 +43,16 @@ harness. Paths in this README are from this folder.
 │   ├── cad/                      du-carrier (KiCad), du-hdmi-bridge (KiCad), du-assembly (FreeCAD)
 │   ├── data/                     as the CU's
 │   ├── diagrams/                 as the CU's
-│   ├── firmware/                 du, du_radio, du_sim, tach_simulator
-│   └── vendor/                   Bridgetek's ME817EV datasheet (S-500)
+│   └── firmware/                 du, du_radio, du_sim, tach_simulator
+│                                 (Bridgetek's ME817EV datasheet, S-500, was read into the record and deleted, D-661)
 ├── pmu/                          THE PMU BOX (D-596 to D-610): the PMU, its smart switches, fuses and
 │   │                             wake circuit, and at the swap the ECU - its contents in the record (D-612)
 │   ├── cad/                      (its board, enclosure and mock-up, Y69)
 │   ├── data/                     (its parameter tables, Y69)
 │   ├── diagrams/                 (its drawings)
 │   ├── firmware/                 pmu_sim (the bench stand-in), ladder_decode_test
-│   └── vendor/                   ECUMaster's manual, pinout and CAD package with the STEP (S-027, S-028, S-029)
+│   └── vendor/                   ECUMaster's PMU-24 STEP (S-029), the one vendor model in git; the manual and
+│                                 pinout (S-027, S-028) were read into the record and deleted (D-661)
 ├── bin-box/                      THE BIN BOX beside the battery (D-608, D-609): cad, data, diagrams - Y73
 ├── bay-junction/                 THE BAY JUNCTION, the jump post and power junction (D-609): cad, data, diagrams - Y74
 ├── amp-dock/                     THE AMPLIFIER DOCK and its upmix board (D-609): cad, data, diagrams - Y75
@@ -97,10 +98,10 @@ say DU and CU.
 
 ## 2 · The fence
 
-**This is not the visual layer.** CLAUDE.md §1 and §9 say the tree has exactly one
-generated document and that the visual layer of the record is a separate, later concern
-that must not be started yet. Nothing in the CAD is generated, nothing in here renders the
-record, and nothing in the drawings reads a CSV at build time. The CAD is a tool being used to
+**This is not the visual layer.** CLAUDE.md §1 and `rx7.py doc machine` say the tree's only
+generated files are the harness-leg drawings and the boxes' plan sheets, and that the visual
+layer of the record is the Rx7 app and nothing else. Nothing in the CAD is generated from the
+record, nothing in here renders the record, and nothing in the drawings reads a CSV at build time. The CAD is a tool being used to
 draw circuit boards, in the same category as the firmware — engineering artefacts for one
 component, not a view of the design.
 

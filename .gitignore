@@ -36,11 +36,15 @@ PICKS.md
 SPEC.md
 !99-ARCHIVE/**
 
-# Scratch
+# Scratch. Long text for a decision body or a block goes in the harness's scratchpad outside
+# the tree (CLAUDE.md §0); these two are belt and braces, because an app-started run sweeps the
+# clone with git add. tidy.md is the deep-scan plan of 2026-10-18 and goes when it is done.
 __pycache__/
 *.py[co]
 *.tmp
 *.typed-in.bak
+/.scratch/
+/tidy.md
 
 # IDE and OS state
 .idea/
@@ -104,30 +108,31 @@ fp-info-cache
 keystore.properties
 02-APP/app/fixture/
 
-# The source files (D-573): manuals, catalogues, datasheets and the research waves' raw output, kept
-# on this PC in 00-CAR/library; each sources row's local_path names its file. Mazda's and the
-# vendors' copyrights keep them out of a public repository.
-00-CAR/library/
-00-CAR/photos/
+# The library (D-573, D-661): a document is downloaded here, read into the car's tables and
+# deleted; what stays is a source's non-PDF file (the research waves' JSON, a listing's photos)
+# named by its sources row's local_path. Mazda's and the vendors' copyrights keep every document
+# out of git even while it is here. His photos (00-CAR/photos) are out of git for their size; the
+# photos table names them. Each folder's README is tracked.
+00-CAR/library/*
+!00-CAR/library/README.md
+00-CAR/photos/*
+!00-CAR/photos/README.md
 
-# The purchased 3D model (S-037) and what is built from it stay on this PC, in 03-cad/model/sa:
-# the repository is public and the model's licence does not allow passing it on. The renders in
-# 02-APP/app/public/car are committed; the model itself never is.
+# The purchased 3D model (S-037) and what is built from it stay on this machine, in 03-cad/model/sa:
+# the model's licence does not allow passing it on. The renders in 02-APP/app/public/car are
+# committed; the model itself never is.
 02-PROJECTS/03-cad/model/sa/
 
-# The free CAD library (03-cad/model/library): every downloaded model stays on this PC. Their
-# licences vary (CC-BY, CC-BY-NC, 3D Warehouse, manufacturer terms) and the repository is public,
-# so none is passed on. The catalogue is the record (00-CAR's cad table); the scripts that read
-# the files are committed.
+# The free CAD library (03-cad/model/library): every downloaded model stays on this machine. Their
+# licences vary (CC-BY, CC-BY-NC, 3D Warehouse, manufacturer terms), so none is passed on. The
+# catalogue is the record (00-CAR's cad table); the scripts that read the files are committed.
 02-PROJECTS/03-cad/model/library/
 
-# The raw copy of the Fedora PC model folder (2026-10-13, holds the bought SA model and a 1.6 GB
-# library.zip backup), merged into the folders above: never in git
-02-PROJECTS/03-cad/model/fedora-copy/
 # The simulation vendors' models and datasheets (00-CAR sources S-491..S-499): their licences keep them out of git
 02-PROJECTS/02-electrical/00-design/sim/vendor/
 
-
-# The engine swap's CAD files (2026-10-16, D-625): copies of the found models it uses and vendor drawings, kept on this PC like the model library; only the README is tracked
+# The engine swap's own CAD files (D-625, D-664): zone folders hold scripts and envelopes in git;
+# this folder is for a vendor drawing or a copy in transit, kept on this machine like the model
+# library; only the README is tracked
 02-PROJECTS/01-engine/cad/*
 !02-PROJECTS/01-engine/cad/README.md
