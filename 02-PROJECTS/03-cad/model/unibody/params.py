@@ -153,9 +153,15 @@ def params(dt):
     for key, value, why in HOME_FIT:
         old = P[key]
         P[key] = Dim(value, "found", HOME, "%s (was %s, %s)" % (why, old.value, old.how), old.parts, old.label)
+    for k, sa in SA_CHECK.items():
+        P[k].note = P[k].note + " The found SA (rx7-mk1-1978-dae-camden, its cabin the FB's) puts it at %s." % sa
     return P
 
 
+SA_CHECK = {   # the detailed SA model Camden found (2026-10-17), scaled to the wheelbase: a check, not a source
+    "door_front_y": "-730", "door_rear_y": "-1942", "belt_z": "857 (its door's top)",
+    "ws_base_y": "-656 (its windshield's foot on the centreline)", "ws_base_z": "886", "roof_front_y": "-1227 (its windshield's top)",
+}
 HOME = "the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)"
 HOME_FIT = [   # (key, value mm, what the slices show)
     ("front_oh", 928.4, "its front end with its trim; with rear_oh the overhangs still sum to DT04 less DT03"),

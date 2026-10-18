@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:00:20",
+ "built": "2026-10-17T18:01:43",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -21796,7 +21796,7 @@
    "system": "body",
    "zone": "doors",
    "glb": "skin/PT704-skin.glb",
-   "bytes": 76308,
+   "bytes": 69320,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -21818,7 +21818,7 @@
    "confirm": true,
    "size_mm": {
     "x": 1655.5,
-    "y": 4193.2,
+    "y": 4101.9,
     "z": 988.3
    },
    "origin": "the car's origin (D-418); the glb is in the car's frame",
@@ -21866,7 +21866,7 @@
    "system": "body",
    "zone": "cabin",
    "glb": "skin/PT729.glb",
-   "bytes": 16712,
+   "bytes": 16332,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -21948,7 +21948,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "skin/PT989-skin.glb",
-   "bytes": 14416,
+   "bytes": 15480,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -22094,7 +22094,7 @@
    "system": "body",
    "zone": "engine_bay",
    "glb": "skin/PT744-skin.glb",
-   "bytes": 16304,
+   "bytes": 16512,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -22115,9 +22115,9 @@
    "place_from": "found model on DT02 / DT03 (wheel centres within 1 mm), DT04, DT06",
    "confirm": true,
    "size_mm": {
-    "x": 1180.0,
-    "y": 1431.2,
-    "z": 268.7
+    "x": 1484.0,
+    "y": 1102.0,
+    "z": 201.9
    },
    "origin": "the car's origin; the glb is in the car's frame",
    "made_from": "found",
@@ -22156,15 +22156,33 @@
     },
     {
      "dim": "hood front edge, lengthwise",
-     "value_mm": 820.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 593.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
     },
     {
      "dim": "hood to fender seam, across",
-     "value_mm": 590.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 742.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
+    },
+    {
+     "dim": "hood half-width between the lamps",
+     "value_mm": 455.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
+    },
+    {
+     "dim": "headlamp rear edge, lengthwise",
+     "value_mm": 470.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
+    },
+    {
+     "dim": "hood rear edge, lengthwise",
+     "value_mm": -509.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
     },
     {
      "dim": "windshield base (the hood's rear cut)",
@@ -22218,7 +22236,7 @@
    "system": "body",
    "zone": "front",
    "glb": "skin/PT752-skin.glb",
-   "bytes": 6144,
+   "bytes": 46960,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -22239,9 +22257,9 @@
    "place_from": "found model on DT02 / DT03 (wheel centres within 1 mm), DT04, DT06",
    "confirm": true,
    "size_mm": {
-    "x": 1344.1,
-    "y": 81.5,
-    "z": 13.7
+    "x": 1523.1,
+    "y": 308.5,
+    "z": 378.4
    },
    "origin": "the car's origin; the glb is in the car's frame",
    "made_from": "found",
@@ -22280,15 +22298,33 @@
     },
     {
      "dim": "hood front edge, lengthwise",
-     "value_mm": 820.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 593.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
     },
     {
      "dim": "hood to fender seam, across",
-     "value_mm": 590.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 742.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
+    },
+    {
+     "dim": "hood half-width between the lamps",
+     "value_mm": 455.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
+    },
+    {
+     "dim": "headlamp rear edge, lengthwise",
+     "value_mm": 470.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
+    },
+    {
+     "dim": "hood rear edge, lengthwise",
+     "value_mm": -509.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
     },
     {
      "dim": "windshield base (the hood's rear cut)",
@@ -22342,7 +22378,7 @@
    "system": "body",
    "zone": "cabin",
    "glb": "skin/PT774-skin.glb",
-   "bytes": 18916,
+   "bytes": 21880,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -22404,15 +22440,33 @@
     },
     {
      "dim": "hood front edge, lengthwise",
-     "value_mm": 820.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 593.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
     },
     {
      "dim": "hood to fender seam, across",
-     "value_mm": 590.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 742.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
+    },
+    {
+     "dim": "hood half-width between the lamps",
+     "value_mm": 455.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
+    },
+    {
+     "dim": "headlamp rear edge, lengthwise",
+     "value_mm": 470.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
+    },
+    {
+     "dim": "hood rear edge, lengthwise",
+     "value_mm": -509.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
     },
     {
      "dim": "windshield base (the hood's rear cut)",
@@ -22466,7 +22520,7 @@
    "system": "body",
    "zone": "front",
    "glb": "skin/PT714-skin.glb",
-   "bytes": 30476,
+   "bytes": 25232,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -22528,15 +22582,33 @@
     },
     {
      "dim": "hood front edge, lengthwise",
-     "value_mm": 820.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 593.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
     },
     {
      "dim": "hood to fender seam, across",
-     "value_mm": 590.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 742.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
+    },
+    {
+     "dim": "hood half-width between the lamps",
+     "value_mm": 455.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
+    },
+    {
+     "dim": "headlamp rear edge, lengthwise",
+     "value_mm": 470.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
+    },
+    {
+     "dim": "hood rear edge, lengthwise",
+     "value_mm": -509.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
     },
     {
      "dim": "windshield base (the hood's rear cut)",
@@ -22590,7 +22662,7 @@
    "system": "body",
    "zone": "rear",
    "glb": "skin/PT722-skin.glb",
-   "bytes": 20880,
+   "bytes": 21412,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -22652,15 +22724,33 @@
     },
     {
      "dim": "hood front edge, lengthwise",
-     "value_mm": 820.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 593.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
     },
     {
      "dim": "hood to fender seam, across",
-     "value_mm": 590.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 742.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
+    },
+    {
+     "dim": "hood half-width between the lamps",
+     "value_mm": 455.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
+    },
+    {
+     "dim": "headlamp rear edge, lengthwise",
+     "value_mm": 470.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
+    },
+    {
+     "dim": "hood rear edge, lengthwise",
+     "value_mm": -509.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
     },
     {
      "dim": "windshield base (the hood's rear cut)",
@@ -22714,7 +22804,7 @@
    "system": "body",
    "zone": "front",
    "glb": "skin/PT751-skin-L.glb",
-   "bytes": 31284,
+   "bytes": 27784,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -22735,9 +22825,9 @@
    "place_from": "found model on DT02 / DT03 (wheel centres within 1 mm), DT04, DT06",
    "confirm": true,
    "size_mm": {
-    "x": 239.2,
-    "y": 1520.0,
-    "z": 650.9
+    "x": 374.2,
+    "y": 1420.3,
+    "z": 615.9
    },
    "origin": "the car's origin; the glb is in the car's frame",
    "made_from": "found",
@@ -22776,9 +22866,9 @@
     },
     {
      "dim": "hood to fender seam, across",
-     "value_mm": 590.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 742.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
     },
     {
      "dim": "windshield base (the hood's rear cut)",
@@ -22820,7 +22910,7 @@
    "system": "body",
    "zone": "front",
    "glb": "skin/PT751-skin-R.glb",
-   "bytes": 31660,
+   "bytes": 27992,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -22841,9 +22931,9 @@
    "place_from": "found model on DT02 / DT03 (wheel centres within 1 mm), DT04, DT06",
    "confirm": true,
    "size_mm": {
-    "x": 239.2,
-    "y": 1520.0,
-    "z": 650.9
+    "x": 374.2,
+    "y": 1420.4,
+    "z": 615.0
    },
    "origin": "the car's origin; the glb is in the car's frame",
    "made_from": "found",
@@ -22882,9 +22972,9 @@
     },
     {
      "dim": "hood to fender seam, across",
-     "value_mm": 590.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 742.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
     },
     {
      "dim": "windshield base (the hood's rear cut)",
@@ -22926,7 +23016,7 @@
    "system": "body",
    "zone": "doors",
    "glb": "skin/PT794-skin-L.glb",
-   "bytes": 17864,
+   "bytes": 20072,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -22988,9 +23078,9 @@
     },
     {
      "dim": "hood to fender seam, across",
-     "value_mm": 590.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 742.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
     },
     {
      "dim": "windshield base (the hood's rear cut)",
@@ -23032,7 +23122,7 @@
    "system": "body",
    "zone": "doors",
    "glb": "skin/PT794-skin-R.glb",
-   "bytes": 17668,
+   "bytes": 19948,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -23094,9 +23184,9 @@
     },
     {
      "dim": "hood to fender seam, across",
-     "value_mm": 590.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 742.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
     },
     {
      "dim": "windshield base (the hood's rear cut)",
@@ -23138,7 +23228,7 @@
    "system": "body",
    "zone": "rear",
    "glb": "skin/PT768-skin-L.glb",
-   "bytes": 29160,
+   "bytes": 31060,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -23200,9 +23290,9 @@
     },
     {
      "dim": "hood to fender seam, across",
-     "value_mm": 590.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 742.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
     },
     {
      "dim": "windshield base (the hood's rear cut)",
@@ -23244,7 +23334,7 @@
    "system": "body",
    "zone": "rear",
    "glb": "skin/PT768-skin-R.glb",
-   "bytes": 28420,
+   "bytes": 30700,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -23306,9 +23396,9 @@
     },
     {
      "dim": "hood to fender seam, across",
-     "value_mm": 590.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 742.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)"
     },
     {
      "dim": "windshield base (the hood's rear cut)",

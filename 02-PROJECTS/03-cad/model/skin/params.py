@@ -48,8 +48,11 @@ def params(dt):
                                ("rear_panel_y", ["PT768"], "rear end panel (the quarters' rear cut)")):
         b = B[key]
         P[key] = Dim(b.value, b.how, "unibody %s (%s)" % (key, b.source), b.note, parts_, label)
-    P["fender_x"] = Dim(590.0, "guess", "", "the hood's side seam with the fenders, across", ["PT744", "PT751"], "hood to fender seam, across")
-    P["nose_y"] = Dim(820.0, "guess", "", "the hood's front edge against the nose panel", ["PT744", "PT752"], "hood front edge, lengthwise")
+    P["fender_x"] = Dim(742.0, "found", "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)", "the hood's half-width behind the headlamps (was a 590 guess)", ["PT744", "PT751"], "hood to fender seam, across")
+    P["lamp_x"] = Dim(455.0, "found", "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)", "the hood's half-width between the headlamps (their inner edge)", ["PT744", "PT751"], "hood half-width between the lamps")
+    P["lamp_y"] = Dim(470.0, "found", "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)", "the headlamps' rear edge, where the hood narrows", ["PT744", "PT751"], "headlamp rear edge, lengthwise")
+    P["nose_y"] = Dim(593.0, "found", "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)", "the hood's front edge against the nose panel (was an 820 guess)", ["PT744", "PT752"], "hood front edge, lengthwise")
+    P["hood_rear_y"] = Dim(-509.0, "found", "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase; the SA and FB share the hood line and cowl)", "the hood's rear edge; the cowl lies between it and the windshield", ["PT744"], "hood rear edge, lengthwise")
     P["roof_z"] = Dim(1100.0, "guess", "", "the roof panel's lower edge at the drip rails", ["PT774"], "roof panel lower edge")
     P["bumper_top"] = Dim(520.0, "found", FOUND, "the bumper covers' top line at both ends (the paint below the nose and the tail lamps)",
                           ["PT714", "PT722"], "bumper cover top line")
@@ -71,9 +74,10 @@ def panel_of(P, x, y, z):
     if y > P.v("nose_y") and z > 300:
         return "PT752-skin"
     if y >= P.v("ws_base_y"):
-        if ax < P.v("fender_x") and z > 600:
-            return "PT744-skin"
-        if ax >= P.v("fender_x") and z > 200:
+        half = P.v("lamp_x") if y > P.v("lamp_y") else P.v("fender_x")
+        if ax < half and z > 600:
+            return "PT744-skin" if y > P.v("hood_rear_y") else "PT704-skin"     # the cowl stays with the shell
+        if ax >= half and z > 200:
             return "PT751-skin-" + sd
         return "PT704-skin"
     if P.v("door_rear_y") < y < P.v("door_front_y") and ax > 600 and z < P.v("belt_z"):
@@ -100,8 +104,9 @@ def glass_of(P, x, y, z):
 def cut_planes(P):
     """The planes the paint is split along before each piece is sorted: (axis, value)."""
     f = P.v("fender_x")
-    return ([(0, v) for v in (-f, f, -600.0, 600.0, -550.0, 550.0)] +
-            [(1, P.v(k)) for k in ("bumper_y", "nose_y", "ws_base_y", "door_front_y", "door_rear_y", "roof_front_y", "roof_rear_y", "rear_panel_y")] +
+    lx = P.v("lamp_x")
+    return ([(0, v) for v in (-f, f, -lx, lx, -600.0, 600.0, -550.0, 550.0)] +
+            [(1, P.v(k)) for k in ("bumper_y", "nose_y", "lamp_y", "hood_rear_y", "ws_base_y", "door_front_y", "door_rear_y", "roof_front_y", "roof_rear_y", "rear_panel_y")] +
             [(2, v) for v in (200.0, 250.0, 300.0, P.v("bumper_top"), 600.0, P.v("belt_z"), 1050.0, P.v("roof_z"))])
 
 
@@ -141,7 +146,7 @@ def parts(P):
     ]
     for pid, nm in PANELS:
         out.append(part(pid + "-skin", pid, name=nm + " (found FB model, cut along the body's lines)", kind="part", origin=(0.0, 0.0, 0.0),
-                        made_from="found", source=FOUND, place_from=FIT, dims=["scale", "y_shift", "nose_y", "fender_x", "ws_base_y",
+                        made_from="found", source=FOUND, place_from=FIT, dims=["scale", "y_shift", "nose_y", "fender_x", "lamp_x", "lamp_y", "hood_rear_y", "ws_base_y",
                         "roof_front_y", "roof_rear_y", "roof_z", "bumper_top", "bumper_y", "rear_panel_y"], mate=_mate("PT704-skin", (0.0, 0.0, 400.0), kind="bolted"),
                         colour="skin", zone={"PT744": "engine_bay", "PT752": "front", "PT774": "cabin", "PT714": "front", "PT722": "rear"}[pid], system="body",
                         origin_note="the car's origin; the glb is in the car's frame", confirm_text=conf,
