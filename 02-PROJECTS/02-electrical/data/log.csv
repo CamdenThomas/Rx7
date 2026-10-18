@@ -206,3 +206,4 @@ L-0194,2026-10-17,repair,D-645,"Deep scan (D-645): wave-1 gates freed (E26 E28 E
 L-0195,2026-10-17,repair,D-648,"Wave 1 narrowed (01-engine D-648): L2 and the road parts to W2, CU kits W3, door kits W4; W3 and W4 provisional"
 L-0196,2026-10-17,repair,D-649,"Savings (01-engine D-649): the uaEFI 121 for the EMU Black in live rows, P067 skipped unless needed, P209 dropped, P037 cheap, P207 P046 borrowed"
 L-0197,2026-10-17,repair,Y87 Y88 Y89,"Y87, Y88 done (EMU Black pins and CAN, the AEM's analog feed); Y89 the PMU's over-voltage guard added"
+L-0198,2026-10-18,clean,D-666,"D-601, D-606, D-617 and D-619 restated for the BP by D-666; 25 spare cavities on L1-E1 to L1-E3 say Spare with their history in src_note; Y66 and K3 re-gated on D-666; Y27's cells no longer say the repository is public"
