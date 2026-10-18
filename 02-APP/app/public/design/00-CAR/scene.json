@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:31:56",
+ "built": "2026-10-17T18:33:44",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -37414,6 +37414,3711 @@
    "note": "the factory wiring as it stands; 02-electrical replaces it whole"
   },
   {
+   "id": "PT930",
+   "name": "Front side trim (kick panel), right",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT930.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 6.0,
+    "y": 8.0,
+    "z": 329.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT930",
+   "record_name": "Front side trim (kick panel), right",
+   "side": null,
+   "nodes": [
+    "part:PT930"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT931",
+   "name": "Front side trim (kick panel), left",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT931.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 6.0,
+    "y": 8.0,
+    "z": 329.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT931",
+   "record_name": "Front side trim (kick panel), left",
+   "side": null,
+   "nodes": [
+    "part:PT931"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT934",
+   "name": "Front scuff plate, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT934.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 1159.0,
+    "z": 6.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT934",
+   "record_name": "Front scuff plate, right",
+   "side": null,
+   "nodes": [
+    "part:PT934"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT935",
+   "name": "Front scuff plate, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT935.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 1159.0,
+    "z": 6.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT935",
+   "record_name": "Front scuff plate, left",
+   "side": null,
+   "nodes": [
+    "part:PT935"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT920",
+   "name": "Front pillar trim, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT920.glb",
+   "bytes": 1716,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 217.9,
+    "y": 483.3,
+    "z": 209.2
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT920",
+   "record_name": "Front pillar trim, right",
+   "side": null,
+   "nodes": [
+    "part:PT920"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT921",
+   "name": "Front pillar trim, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT921.glb",
+   "bytes": 1716,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 217.9,
+    "y": 483.3,
+    "z": 209.2
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT921",
+   "record_name": "Front pillar trim, left",
+   "side": null,
+   "nodes": [
+    "part:PT921"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT922",
+   "name": "Center pillar trim, right (68 110A)",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT922.glb",
+   "bytes": 1716,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 162.8,
+    "y": 90.5,
+    "z": 220.6
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT922",
+   "record_name": "Center pillar trim, right (68 110A)",
+   "side": null,
+   "nodes": [
+    "part:PT922"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT923",
+   "name": "Center pillar trim, left (68 120C)",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT923.glb",
+   "bytes": 1720,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 162.8,
+    "y": 90.5,
+    "z": 220.6
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT923",
+   "record_name": "Center pillar trim, left (68 120C)",
+   "side": null,
+   "nodes": [
+    "part:PT923"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT924",
+   "name": "Center pillar trim, right (68 221)",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT924.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 10.0,
+    "y": 70.0,
+    "z": 505.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT924",
+   "record_name": "Center pillar trim, right (68 221)",
+   "side": null,
+   "nodes": [
+    "part:PT924"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT925",
+   "name": "Center pillar trim, left (68 241)",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT925.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 10.0,
+    "y": 70.0,
+    "z": 505.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT925",
+   "record_name": "Center pillar trim, left (68 241)",
+   "side": null,
+   "nodes": [
+    "part:PT925"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT926",
+   "name": "Center trim garnish, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT926.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 15.0,
+    "y": 70.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT926",
+   "record_name": "Center trim garnish, right",
+   "side": null,
+   "nodes": [
+    "part:PT926"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT927",
+   "name": "Center trim garnish, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT927.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 15.0,
+    "y": 70.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT927",
+   "record_name": "Center trim garnish, left",
+   "side": null,
+   "nodes": [
+    "part:PT927"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT928",
+   "name": "Rear pillar trim, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT928.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 36.0,
+    "y": 260.0,
+    "z": 295.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT928",
+   "record_name": "Rear pillar trim, right",
+   "side": null,
+   "nodes": [
+    "part:PT928"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT929",
+   "name": "Rear pillar trim, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT929.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 36.0,
+    "y": 260.0,
+    "z": 295.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT929",
+   "record_name": "Rear pillar trim, left",
+   "side": null,
+   "nodes": [
+    "part:PT929"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT941",
+   "name": "Floor pad, front (under carpet)",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT941.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1340.0,
+    "y": 1032.0,
+    "z": 4.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT941",
+   "record_name": "Floor pad, front (under carpet)",
+   "side": null,
+   "nodes": [
+    "part:PT941"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT942",
+   "name": "Floor pad, rear (under carpet)",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT942.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1050.0,
+    "y": 740.0,
+    "z": 4.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT942",
+   "record_name": "Floor pad, rear (under carpet)",
+   "side": null,
+   "nodes": [
+    "part:PT942"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT943",
+   "name": "Floor silencer (30 x 30 cm)",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT943.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 300.0,
+    "y": 300.0,
+    "z": 6.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT943",
+   "record_name": "Floor silencer (30 x 30 cm)",
+   "side": null,
+   "nodes": [
+    "part:PT943"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT952",
+   "name": "Coat hanger",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT952.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 20.0,
+    "y": 50.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT952",
+   "record_name": "Coat hanger",
+   "side": null,
+   "nodes": [
+    "part:PT952"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT552",
+   "name": "Floor service cover plug",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "placed/PT552.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 70.0,
+    "y": 70.0,
+    "z": 6.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT552",
+   "record_name": "Floor service cover plug",
+   "side": null,
+   "nodes": [
+    "part:PT552"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT936",
+   "name": "Wheel-arch trim (tire house), right",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT936.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 140.0,
+    "y": 702.0,
+    "z": 260.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT936",
+   "record_name": "Wheel-arch trim (tire house), right",
+   "side": null,
+   "nodes": [
+    "part:PT936"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT937",
+   "name": "Wheel-arch trim (tire house), left",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT937.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 140.0,
+    "y": 702.0,
+    "z": 260.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT937",
+   "record_name": "Wheel-arch trim (tire house), left",
+   "side": null,
+   "nodes": [
+    "part:PT937"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT938",
+   "name": "Cargo side trim, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT938.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 5.0,
+    "y": 870.0,
+    "z": 295.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT938",
+   "record_name": "Cargo side trim, right",
+   "side": null,
+   "nodes": [
+    "part:PT938"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT939",
+   "name": "Cargo side trim, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT939.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 5.0,
+    "y": 870.0,
+    "z": 295.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT939",
+   "record_name": "Cargo side trim, left",
+   "side": null,
+   "nodes": [
+    "part:PT939"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT940",
+   "name": "Cargo end trim",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT940.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1000.0,
+    "y": 5.0,
+    "z": 290.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT940",
+   "record_name": "Cargo end trim",
+   "side": null,
+   "nodes": [
+    "part:PT940"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT946",
+   "name": "Cargo floor mat",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT946.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1000.0,
+    "y": 890.0,
+    "z": 5.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT946",
+   "record_name": "Cargo floor mat",
+   "side": null,
+   "nodes": [
+    "part:PT946"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT947",
+   "name": "Cargo floor pad, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT947.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 300.0,
+    "y": 440.0,
+    "z": 3.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT947",
+   "record_name": "Cargo floor pad, left",
+   "side": null,
+   "nodes": [
+    "part:PT947"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT948",
+   "name": "Cargo side pads",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT948.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 3.0,
+    "y": 810.0,
+    "z": 170.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT948",
+   "record_name": "Cargo side pads",
+   "side": null,
+   "nodes": [
+    "part:PT948"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT953",
+   "name": "Cargo room strap A",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT953.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 900.0,
+    "y": 30.0,
+    "z": 3.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT953",
+   "record_name": "Cargo room strap A",
+   "side": null,
+   "nodes": [
+    "part:PT953"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT954",
+   "name": "Cargo room strap B",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT954.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 900.0,
+    "y": 30.0,
+    "z": 3.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT954",
+   "record_name": "Cargo room strap B",
+   "side": null,
+   "nodes": [
+    "part:PT954"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT965",
+   "name": "Tool bag",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT965.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 140.0,
+    "y": 250.0,
+    "z": 80.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT965",
+   "record_name": "Tool bag",
+   "side": null,
+   "nodes": [
+    "part:PT965"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT966",
+   "name": "Tool set",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT966.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 100.0,
+    "y": 210.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT966",
+   "record_name": "Tool set",
+   "side": null,
+   "nodes": [
+    "part:PT966"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT967",
+   "name": "Wheel nut wrench",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "cargo",
+   "glb": "placed/PT967.glb",
+   "bytes": 4344,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 16.0,
+    "y": 250.0,
+    "z": 16.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT967",
+   "record_name": "Wheel nut wrench",
+   "side": null,
+   "nodes": [
+    "part:PT967"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT611",
+   "name": "Cargo room lamp",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "cargo",
+   "glb": "placed/PT611.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 20.0,
+    "y": 100.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT611",
+   "record_name": "Cargo room lamp",
+   "side": null,
+   "nodes": [
+    "part:PT611"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT613",
+   "name": "Cargo room lamp lens",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "cargo",
+   "glb": "placed/PT613.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 4.0,
+    "y": 90.0,
+    "z": 34.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT613",
+   "record_name": "Cargo room lamp lens",
+   "side": null,
+   "nodes": [
+    "part:PT613"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT612",
+   "name": "Cargo room lamp bulb (5 W festoon)",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "cargo",
+   "glb": "placed/PT612.glb",
+   "bytes": 4344,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 10.0,
+    "y": 40.0,
+    "z": 10.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT612",
+   "record_name": "Cargo room lamp bulb (5 W festoon)",
+   "side": null,
+   "nodes": [
+    "part:PT612"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT030",
+   "name": "Hatch release solenoid",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT030.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 40.0,
+    "y": 50.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT030",
+   "record_name": "Hatch release solenoid",
+   "side": null,
+   "nodes": [
+    "part:PT030"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT037",
+   "name": "Rear defrost grid",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "placed/PT037.glb",
+   "bytes": 4888,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 880.0,
+    "y": 616.4,
+    "z": 257.7
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT037",
+   "record_name": "Rear defrost grid",
+   "side": null,
+   "nodes": [
+    "part:PT037"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT817",
+   "name": "Rear window weatherstrip",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT817.glb",
+   "bytes": 19380,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1092.0,
+    "y": 762.0,
+    "z": 332.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT817",
+   "record_name": "Rear window weatherstrip",
+   "side": null,
+   "nodes": [
+    "part:PT817"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT818",
+   "name": "Rear window moulding",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "placed/PT818.glb",
+   "bytes": 19240,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1109.6,
+    "y": 758.0,
+    "z": 328.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT818",
+   "record_name": "Rear window moulding",
+   "side": null,
+   "nodes": [
+    "part:PT818"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT688",
+   "name": "Rear wiper motor",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "placed/PT688.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 60.0,
+    "y": 50.0,
+    "z": 60.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT688",
+   "record_name": "Rear wiper motor",
+   "side": null,
+   "nodes": [
+    "part:PT688"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT689",
+   "name": "Rear wiper motor gear box",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "placed/PT689.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 44.0,
+    "y": 7.0,
+    "z": 44.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT689",
+   "record_name": "Rear wiper motor gear box",
+   "side": null,
+   "nodes": [
+    "part:PT689"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT690",
+   "name": "Rear wiper motor brush holder plate",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "placed/PT690.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 40.0,
+    "y": 7.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT690",
+   "record_name": "Rear wiper motor brush holder plate",
+   "side": null,
+   "nodes": [
+    "part:PT690"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT691",
+   "name": "Rear wiper motor brush",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "placed/PT691.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 36.0,
+    "y": 7.0,
+    "z": 36.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT691",
+   "record_name": "Rear wiper motor brush",
+   "side": null,
+   "nodes": [
+    "part:PT691"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT692",
+   "name": "Rear wiper motor stator yoke",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "placed/PT692.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 32.0,
+    "y": 7.0,
+    "z": 32.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT692",
+   "record_name": "Rear wiper motor stator yoke",
+   "side": null,
+   "nodes": [
+    "part:PT692"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT693",
+   "name": "Rear wiper motor rotor (armature)",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "placed/PT693.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 28.0,
+    "y": 7.0,
+    "z": 28.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT693",
+   "record_name": "Rear wiper motor rotor (armature)",
+   "side": null,
+   "nodes": [
+    "part:PT693"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT695",
+   "name": "Rear wiper arm",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "placed/PT695.glb",
+   "bytes": 1712,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 254.2,
+    "y": 89.9,
+    "z": 47.9
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT695",
+   "record_name": "Rear wiper arm",
+   "side": null,
+   "nodes": [
+    "part:PT695"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT696",
+   "name": "Rear wiper blade",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "placed/PT696.glb",
+   "bytes": 1712,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 236.6,
+    "y": 87.6,
+    "z": 44.9
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT696",
+   "record_name": "Rear wiper blade",
+   "side": null,
+   "nodes": [
+    "part:PT696"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT697",
+   "name": "Rear wiper blade refill",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "placed/PT697.glb",
+   "bytes": 1700,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 212.4,
+    "y": 71.9,
+    "z": 38.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT697",
+   "record_name": "Rear wiper blade refill",
+   "side": null,
+   "nodes": [
+    "part:PT697"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT702",
+   "name": "Rear washer hose",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "placed/PT702.glb",
+   "bytes": 10420,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 556.9,
+    "y": 437.1,
+    "z": 435.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT702",
+   "record_name": "Rear washer hose",
+   "side": null,
+   "nodes": [
+    "part:PT702"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT036",
+   "name": "Rear defrost switch",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "placed/PT036.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 24.0,
+    "z": 22.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT036",
+   "record_name": "Rear defrost switch",
+   "side": null,
+   "nodes": [
+    "part:PT036"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT634",
+   "name": "Power mirror remote control switch",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "placed/PT634.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 24.0,
+    "z": 22.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT634",
+   "record_name": "Power mirror remote control switch",
+   "side": null,
+   "nodes": [
+    "part:PT634"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT635",
+   "name": "Fuel lid opener switch",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "placed/PT635.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 24.0,
+    "z": 22.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT635",
+   "record_name": "Fuel lid opener switch",
+   "side": null,
+   "nodes": [
+    "part:PT635"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT034",
+   "name": "Headlamp retractor switch",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "dash",
+   "glb": "placed/PT034.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 24.0,
+    "z": 22.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT034",
+   "record_name": "Headlamp retractor switch",
+   "side": null,
+   "nodes": [
+    "part:PT034"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT636",
+   "name": "Motor antenna switch",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "placed/PT636.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 24.0,
+    "z": 22.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT636",
+   "record_name": "Motor antenna switch",
+   "side": null,
+   "nodes": [
+    "part:PT636"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT637",
+   "name": "Rear wiper switch",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "placed/PT637.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 24.0,
+    "z": 22.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT637",
+   "record_name": "Rear wiper switch",
+   "side": null,
+   "nodes": [
+    "part:PT637"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT659",
+   "name": "Tuner ornament (blank for cars without a radio)",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "placed/PT659.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 180.0,
+    "y": 8.0,
+    "z": 50.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT659",
+   "record_name": "Tuner ornament (blank for cars without a radio)",
+   "side": null,
+   "nodes": [
+    "part:PT659"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT711",
+   "name": "Glove box lock cylinder",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "placed/PT711.glb",
+   "bytes": 4336,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 20.0,
+    "y": 23.0,
+    "z": 20.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT711",
+   "record_name": "Glove box lock cylinder",
+   "side": null,
+   "nodes": [
+    "part:PT711"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT028",
+   "name": "Wideband O2 gauge and sensor",
+   "kind": "part",
+   "system": "engine",
+   "zone": "dash",
+   "glb": "placed/PT028.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 54.0,
+    "y": 60.0,
+    "z": 54.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT028",
+   "record_name": "Wideband O2 gauge and sensor",
+   "side": null,
+   "nodes": [
+    "part:PT028"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT977",
+   "name": "Wideband air-fuel gauge with its UEGO sensor (AEM 30-0300 X-Series)",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cabin",
+   "glb": "placed/PT977.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 54.0,
+    "y": 60.0,
+    "z": 54.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT977",
+   "record_name": "Wideband air-fuel gauge with its UEGO sensor (AEM 30-0300 X-Series)",
+   "side": null,
+   "nodes": [
+    "part:PT977"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT645",
+   "name": "Parking lamp switch",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cabin",
+   "glb": "placed/PT645.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 24.0,
+    "z": 22.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT645",
+   "record_name": "Parking lamp switch",
+   "side": null,
+   "nodes": [
+    "part:PT645"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT643",
+   "name": "Kick-down switch",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "cabin",
+   "glb": "placed/PT643.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 25.0,
+    "y": 40.0,
+    "z": 25.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT643",
+   "record_name": "Kick-down switch",
+   "side": null,
+   "nodes": [
+    "part:PT643"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT914",
+   "name": "Door glass weatherstrip, outer (both doors)",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "placed/PT914.glb",
+   "bytes": 2104,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1556.0,
+    "y": 1079.0,
+    "z": 10.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT914",
+   "record_name": "Door glass weatherstrip, outer (both doors)",
+   "side": null,
+   "nodes": [
+    "part:PT914"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT915",
+   "name": "Door glass weatherstrip, inner (both doors)",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "placed/PT915.glb",
+   "bytes": 2104,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1496.0,
+    "y": 1079.0,
+    "z": 10.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT915",
+   "record_name": "Door glass weatherstrip, inner (both doors)",
+   "side": null,
+   "nodes": [
+    "part:PT915"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT644",
+   "name": "Door switch, R and L",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "doors",
+   "glb": "placed/PT644.glb",
+   "bytes": 7488,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1590.0,
+    "y": 18.0,
+    "z": 18.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT644",
+   "record_name": "Door switch, R and L",
+   "side": null,
+   "nodes": [
+    "part:PT644"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT646",
+   "name": "Power window switch",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "doors",
+   "glb": "placed/PT646.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 15.0,
+    "y": 80.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT646",
+   "record_name": "Power window switch",
+   "side": null,
+   "nodes": [
+    "part:PT646"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
    "id": "PT704",
    "name": "Body shell (welded unit body)",
    "kind": "node",
@@ -67395,13 +71100,13 @@
    "note": "a placeholder - drawn by the details generator inside PT685-R's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT702",
-   "name": "Rear washer hose",
+   "id": "PT703",
+   "name": "Rear washer nozzle",
    "kind": "part",
    "system": "electrical",
    "zone": "cargo",
-   "glb": "details/PT702.glb",
-   "bytes": 7536,
+   "glb": "details/PT703.glb",
+   "bytes": 7604,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -67419,18 +71124,18 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT698's drawn parts's box (the last build)",
+   "place_from": "inside PT702's box (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 54.0,
-    "y": 54.0,
-    "z": 10.5
+    "x": 27.8,
+    "y": 261.5,
+    "z": 261.5
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
    "state": "rough",
    "mate": {
-    "to": "PT704",
+    "to": "PT702",
     "kind": "fits-in",
     "fasteners": [],
     "apart": {
@@ -67441,11 +71146,11 @@
    },
    "children": [],
    "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT702",
-   "record_name": "Rear washer hose",
+   "record": "PT703",
+   "record_name": "Rear washer nozzle",
    "side": null,
    "nodes": [
-    "part:PT702"
+    "part:PT703"
    ],
    "assembly": "details",
    "dims": [
@@ -67456,7 +71161,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT698's drawn parts's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT702's box; replace it with the part when the work reaches it"
   },
   {
    "id": "PT708",
@@ -74627,70 +78332,6 @@
    "note": "a placeholder - drawn by the details generator inside PT686-R's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT703",
-   "name": "Rear washer nozzle",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "cargo",
-   "glb": "details/PT703.glb",
-   "bytes": 7564,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT702's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 2.7,
-    "y": 7.5,
-    "z": 7.5
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT702",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT703",
-   "record_name": "Rear washer nozzle",
-   "side": null,
-   "nodes": [
-    "part:PT703"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT702's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT809-L",
    "name": "Window crank handle caps (L)",
    "kind": "part",
@@ -75649,4102 +79290,6 @@
     }
    ],
    "note": "a placeholder - drawn by the details generator inside PT959's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT552",
-   "name": "Floor service cover plug",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT552.glb",
-   "bytes": 4368,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT552",
-   "record_name": "Floor service cover plug",
-   "side": null,
-   "nodes": [
-    "part:PT552"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT643",
-   "name": "Kick-down switch",
-   "kind": "part",
-   "system": "transmission",
-   "zone": "cabin",
-   "glb": "details/PT643.glb",
-   "bytes": 4368,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT643",
-   "record_name": "Kick-down switch",
-   "side": null,
-   "nodes": [
-    "part:PT643"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT645",
-   "name": "Parking lamp switch",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "cabin",
-   "glb": "details/PT645.glb",
-   "bytes": 4368,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT645",
-   "record_name": "Parking lamp switch",
-   "side": null,
-   "nodes": [
-    "part:PT645"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT920",
-   "name": "Front pillar trim, right",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT920.glb",
-   "bytes": 4368,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT920",
-   "record_name": "Front pillar trim, right",
-   "side": null,
-   "nodes": [
-    "part:PT920"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT921",
-   "name": "Front pillar trim, left",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT921.glb",
-   "bytes": 4368,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT921",
-   "record_name": "Front pillar trim, left",
-   "side": null,
-   "nodes": [
-    "part:PT921"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT922",
-   "name": "Center pillar trim, right (68 110A)",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT922.glb",
-   "bytes": 4368,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT922",
-   "record_name": "Center pillar trim, right (68 110A)",
-   "side": null,
-   "nodes": [
-    "part:PT922"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT923",
-   "name": "Center pillar trim, left (68 120C)",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT923.glb",
-   "bytes": 4344,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT923",
-   "record_name": "Center pillar trim, left (68 120C)",
-   "side": null,
-   "nodes": [
-    "part:PT923"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT924",
-   "name": "Center pillar trim, right (68 221)",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT924.glb",
-   "bytes": 4368,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT924",
-   "record_name": "Center pillar trim, right (68 221)",
-   "side": null,
-   "nodes": [
-    "part:PT924"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT925",
-   "name": "Center pillar trim, left (68 241)",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT925.glb",
-   "bytes": 4368,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT925",
-   "record_name": "Center pillar trim, left (68 241)",
-   "side": null,
-   "nodes": [
-    "part:PT925"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT926",
-   "name": "Center trim garnish, right",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT926.glb",
-   "bytes": 4368,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT926",
-   "record_name": "Center trim garnish, right",
-   "side": null,
-   "nodes": [
-    "part:PT926"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT927",
-   "name": "Center trim garnish, left",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT927.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT927",
-   "record_name": "Center trim garnish, left",
-   "side": null,
-   "nodes": [
-    "part:PT927"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT930",
-   "name": "Front side trim (kick panel), right",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT930.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT930",
-   "record_name": "Front side trim (kick panel), right",
-   "side": null,
-   "nodes": [
-    "part:PT930"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT931",
-   "name": "Front side trim (kick panel), left",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT931.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT931",
-   "record_name": "Front side trim (kick panel), left",
-   "side": null,
-   "nodes": [
-    "part:PT931"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT934",
-   "name": "Front scuff plate, right",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT934.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT934",
-   "record_name": "Front scuff plate, right",
-   "side": null,
-   "nodes": [
-    "part:PT934"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT935",
-   "name": "Front scuff plate, left",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT935.glb",
-   "bytes": 4368,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT935",
-   "record_name": "Front scuff plate, left",
-   "side": null,
-   "nodes": [
-    "part:PT935"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT941",
-   "name": "Floor pad, front (under carpet)",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT941.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT941",
-   "record_name": "Floor pad, front (under carpet)",
-   "side": null,
-   "nodes": [
-    "part:PT941"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT942",
-   "name": "Floor pad, rear (under carpet)",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT942.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT942",
-   "record_name": "Floor pad, rear (under carpet)",
-   "side": null,
-   "nodes": [
-    "part:PT942"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT943",
-   "name": "Floor silencer (30 x 30 cm)",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT943.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT943",
-   "record_name": "Floor silencer (30 x 30 cm)",
-   "side": null,
-   "nodes": [
-    "part:PT943"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT952",
-   "name": "Coat hanger",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT952.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT952",
-   "record_name": "Coat hanger",
-   "side": null,
-   "nodes": [
-    "part:PT952"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT977",
-   "name": "Wideband air-fuel gauge with its UEGO sensor (AEM 30-0300 X-Series)",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "cabin",
-   "glb": "details/PT977.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cabin zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT977",
-   "record_name": "Wideband air-fuel gauge with its UEGO sensor (AEM 30-0300 X-Series)",
-   "side": null,
-   "nodes": [
-    "part:PT977"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cabin zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT030",
-   "name": "Hatch release solenoid",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT030.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT030",
-   "record_name": "Hatch release solenoid",
-   "side": null,
-   "nodes": [
-    "part:PT030"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT037",
-   "name": "Rear defrost grid",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "cargo",
-   "glb": "details/PT037.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT037",
-   "record_name": "Rear defrost grid",
-   "side": null,
-   "nodes": [
-    "part:PT037"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT611",
-   "name": "Cargo room lamp",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "cargo",
-   "glb": "details/PT611.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT611",
-   "record_name": "Cargo room lamp",
-   "side": null,
-   "nodes": [
-    "part:PT611"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT612",
-   "name": "Cargo room lamp bulb (5 W festoon)",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "cargo",
-   "glb": "details/PT612.glb",
-   "bytes": 10316,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 49.8,
-    "y": 49.6,
-    "z": 50.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT612",
-   "record_name": "Cargo room lamp bulb (5 W festoon)",
-   "side": null,
-   "nodes": [
-    "part:PT612"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT613",
-   "name": "Cargo room lamp lens",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "cargo",
-   "glb": "details/PT613.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT613",
-   "record_name": "Cargo room lamp lens",
-   "side": null,
-   "nodes": [
-    "part:PT613"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT688",
-   "name": "Rear wiper motor",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "cargo",
-   "glb": "details/PT688.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT688",
-   "record_name": "Rear wiper motor",
-   "side": null,
-   "nodes": [
-    "part:PT688"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT689",
-   "name": "Rear wiper motor gear box",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "cargo",
-   "glb": "details/PT689.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT689",
-   "record_name": "Rear wiper motor gear box",
-   "side": null,
-   "nodes": [
-    "part:PT689"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT690",
-   "name": "Rear wiper motor brush holder plate",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "cargo",
-   "glb": "details/PT690.glb",
-   "bytes": 4344,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT690",
-   "record_name": "Rear wiper motor brush holder plate",
-   "side": null,
-   "nodes": [
-    "part:PT690"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT691",
-   "name": "Rear wiper motor brush",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "cargo",
-   "glb": "details/PT691.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT691",
-   "record_name": "Rear wiper motor brush",
-   "side": null,
-   "nodes": [
-    "part:PT691"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT692",
-   "name": "Rear wiper motor stator yoke",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "cargo",
-   "glb": "details/PT692.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT692",
-   "record_name": "Rear wiper motor stator yoke",
-   "side": null,
-   "nodes": [
-    "part:PT692"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT693",
-   "name": "Rear wiper motor rotor (armature)",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "cargo",
-   "glb": "details/PT693.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT693",
-   "record_name": "Rear wiper motor rotor (armature)",
-   "side": null,
-   "nodes": [
-    "part:PT693"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT695",
-   "name": "Rear wiper arm",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "cargo",
-   "glb": "details/PT695.glb",
-   "bytes": 4344,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT695",
-   "record_name": "Rear wiper arm",
-   "side": null,
-   "nodes": [
-    "part:PT695"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT696",
-   "name": "Rear wiper blade",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "cargo",
-   "glb": "details/PT696.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT696",
-   "record_name": "Rear wiper blade",
-   "side": null,
-   "nodes": [
-    "part:PT696"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT697",
-   "name": "Rear wiper blade refill",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "cargo",
-   "glb": "details/PT697.glb",
-   "bytes": 4344,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT697",
-   "record_name": "Rear wiper blade refill",
-   "side": null,
-   "nodes": [
-    "part:PT697"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT817",
-   "name": "Rear window weatherstrip",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT817.glb",
-   "bytes": 7540,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 50.0,
-    "z": 50.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT817",
-   "record_name": "Rear window weatherstrip",
-   "side": null,
-   "nodes": [
-    "part:PT817"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT818",
-   "name": "Rear window moulding",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT818.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT818",
-   "record_name": "Rear window moulding",
-   "side": null,
-   "nodes": [
-    "part:PT818"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT928",
-   "name": "Rear pillar trim, right",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT928.glb",
-   "bytes": 4344,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT928",
-   "record_name": "Rear pillar trim, right",
-   "side": null,
-   "nodes": [
-    "part:PT928"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT929",
-   "name": "Rear pillar trim, left",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT929.glb",
-   "bytes": 4344,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT929",
-   "record_name": "Rear pillar trim, left",
-   "side": null,
-   "nodes": [
-    "part:PT929"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT936",
-   "name": "Wheel-arch trim (tire house), right",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT936.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT936",
-   "record_name": "Wheel-arch trim (tire house), right",
-   "side": null,
-   "nodes": [
-    "part:PT936"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT937",
-   "name": "Wheel-arch trim (tire house), left",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT937.glb",
-   "bytes": 4344,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT937",
-   "record_name": "Wheel-arch trim (tire house), left",
-   "side": null,
-   "nodes": [
-    "part:PT937"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT938",
-   "name": "Cargo side trim, right",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT938.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT938",
-   "record_name": "Cargo side trim, right",
-   "side": null,
-   "nodes": [
-    "part:PT938"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT939",
-   "name": "Cargo side trim, left",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT939.glb",
-   "bytes": 4344,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT939",
-   "record_name": "Cargo side trim, left",
-   "side": null,
-   "nodes": [
-    "part:PT939"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT940",
-   "name": "Cargo end trim",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT940.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT940",
-   "record_name": "Cargo end trim",
-   "side": null,
-   "nodes": [
-    "part:PT940"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT946",
-   "name": "Cargo floor mat",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT946.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT946",
-   "record_name": "Cargo floor mat",
-   "side": null,
-   "nodes": [
-    "part:PT946"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT947",
-   "name": "Cargo floor pad, left",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT947.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT947",
-   "record_name": "Cargo floor pad, left",
-   "side": null,
-   "nodes": [
-    "part:PT947"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT948",
-   "name": "Cargo side pads",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT948.glb",
-   "bytes": 4344,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT948",
-   "record_name": "Cargo side pads",
-   "side": null,
-   "nodes": [
-    "part:PT948"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT953",
-   "name": "Cargo room strap A",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT953.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT953",
-   "record_name": "Cargo room strap A",
-   "side": null,
-   "nodes": [
-    "part:PT953"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT954",
-   "name": "Cargo room strap B",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT954.glb",
-   "bytes": 4344,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT954",
-   "record_name": "Cargo room strap B",
-   "side": null,
-   "nodes": [
-    "part:PT954"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT965",
-   "name": "Tool bag",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT965.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT965",
-   "record_name": "Tool bag",
-   "side": null,
-   "nodes": [
-    "part:PT965"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT966",
-   "name": "Tool set",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT966.glb",
-   "bytes": 4344,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT966",
-   "record_name": "Tool set",
-   "side": null,
-   "nodes": [
-    "part:PT966"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT967",
-   "name": "Wheel nut wrench",
-   "kind": "part",
-   "system": "wheels",
-   "zone": "cargo",
-   "glb": "details/PT967.glb",
-   "bytes": 4348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT967",
-   "record_name": "Wheel nut wrench",
-   "side": null,
-   "nodes": [
-    "part:PT967"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT028",
-   "name": "Wideband O2 gauge and sensor",
-   "kind": "part",
-   "system": "engine",
-   "zone": "dash",
-   "glb": "details/PT028.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the dash zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT028",
-   "record_name": "Wideband O2 gauge and sensor",
-   "side": null,
-   "nodes": [
-    "part:PT028"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the dash zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT034",
-   "name": "Headlamp retractor switch",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "dash",
-   "glb": "details/PT034.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the dash zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT034",
-   "record_name": "Headlamp retractor switch",
-   "side": null,
-   "nodes": [
-    "part:PT034"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the dash zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT036",
-   "name": "Rear defrost switch",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "dash",
-   "glb": "details/PT036.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the dash zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT036",
-   "record_name": "Rear defrost switch",
-   "side": null,
-   "nodes": [
-    "part:PT036"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the dash zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT634",
-   "name": "Power mirror remote control switch",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "dash",
-   "glb": "details/PT634.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the dash zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT634",
-   "record_name": "Power mirror remote control switch",
-   "side": null,
-   "nodes": [
-    "part:PT634"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the dash zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT635",
-   "name": "Fuel lid opener switch",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "dash",
-   "glb": "details/PT635.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the dash zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT635",
-   "record_name": "Fuel lid opener switch",
-   "side": null,
-   "nodes": [
-    "part:PT635"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the dash zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT636",
-   "name": "Motor antenna switch",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "dash",
-   "glb": "details/PT636.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the dash zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT636",
-   "record_name": "Motor antenna switch",
-   "side": null,
-   "nodes": [
-    "part:PT636"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the dash zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT637",
-   "name": "Rear wiper switch",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "dash",
-   "glb": "details/PT637.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the dash zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT637",
-   "record_name": "Rear wiper switch",
-   "side": null,
-   "nodes": [
-    "part:PT637"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the dash zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT659",
-   "name": "Tuner ornament (blank for cars without a radio)",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "dash",
-   "glb": "details/PT659.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the dash zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT659",
-   "record_name": "Tuner ornament (blank for cars without a radio)",
-   "side": null,
-   "nodes": [
-    "part:PT659"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the dash zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT711",
-   "name": "Glove box lock cylinder",
-   "kind": "part",
-   "system": "body",
-   "zone": "dash",
-   "glb": "details/PT711.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the dash zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT711",
-   "record_name": "Glove box lock cylinder",
-   "side": null,
-   "nodes": [
-    "part:PT711"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the dash zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT644",
-   "name": "Door switch, R and L",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "doors",
-   "glb": "details/PT644.glb",
-   "bytes": 4368,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the doors zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 40.0,
-    "y": 20.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT644",
-   "record_name": "Door switch, R and L",
-   "side": null,
-   "nodes": [
-    "part:PT644"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the doors zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT646",
-   "name": "Power window switch",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "doors",
-   "glb": "details/PT646.glb",
-   "bytes": 4368,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the doors zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 40.0,
-    "y": 20.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT646",
-   "record_name": "Power window switch",
-   "side": null,
-   "nodes": [
-    "part:PT646"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the doors zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT914",
-   "name": "Door glass weatherstrip, outer (both doors)",
-   "kind": "part",
-   "system": "body",
-   "zone": "doors",
-   "glb": "details/PT914.glb",
-   "bytes": 7560,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the doors zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 50.0,
-    "y": 20.0,
-    "z": 50.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT914",
-   "record_name": "Door glass weatherstrip, outer (both doors)",
-   "side": null,
-   "nodes": [
-    "part:PT914"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the doors zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT915",
-   "name": "Door glass weatherstrip, inner (both doors)",
-   "kind": "part",
-   "system": "body",
-   "zone": "doors",
-   "glb": "details/PT915.glb",
-   "bytes": 7560,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the doors zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 50.0,
-    "y": 20.0,
-    "z": 50.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT915",
-   "record_name": "Door glass weatherstrip, inner (both doors)",
-   "side": null,
-   "nodes": [
-    "part:PT915"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the doors zone; replace it with the part when the work reaches it"
   },
   {
    "id": "PT012",
