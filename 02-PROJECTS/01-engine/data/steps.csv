@@ -500,3 +500,8 @@ TU06.02,TU06,2,Take the test,,,
 TU06.03,TU06,3,Keep the report,,,
 TU12.01,TU12,1,Bring the papers,"Title, insurance, the passed report",,
 TU12.02,TU12,2,Register,,,
+M32.01,M32,1,Find the idler arm,"Passenger side, behind the front wheel at the frame rail: a short arm on a vertical pin in a cast housing bolted to the rail, its outer end on the centre link that runs across to the steering box's pitman arm","The arm, its pin housing and its rubber dust boot in view",Engine off; nobody under the car - this is done from the wheel arch
+M32.02,M32,2,Look at the boot and the pin,"Wipe the boot; look for splits, a missing boot, rust weeping from the pin housing, a loose nut on the pin",A whole boot and a dry housing; or a split boot or rust - note which,
+M32.03,M32,3,Rock the wheel and feel the arm,Helper rocks the steering wheel a few centimetres each way while you hold the pin housing with one hand and the centre link with the other,"The link moves with the wheel and the arm pivots smoothly; any knock, free play before the link moves, or a stiff, notchy pivot is the fault",Keep fingers clear of the link's joints
+M32.04,M32,4,Photograph the arm,"One photo of the arm and boot, one close on the pin housing, with the torch; copy them to the computer and name them in your answer",Two photos,
+M32.05,M32,5,Answer in the app,"Pick the one that fits: sound, play or knock, torn boot or rust, already replaced; put the photo names and anything else you saw in the words",The row done; a play or torn answer makes a parts row in W1,
