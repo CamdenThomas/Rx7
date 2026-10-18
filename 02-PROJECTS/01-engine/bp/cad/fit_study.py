@@ -48,16 +48,31 @@ def load(path, doc_name):
     return out
 
 
+def _box_gap(a, b):
+    """The distance between two boxes (0 if they meet)."""
+    d = [max(a.XMin - b.XMax, b.XMin - a.XMax, 0.0), max(a.YMin - b.YMax, b.YMin - a.YMax, 0.0), max(a.ZMin - b.ZMax, b.ZMin - a.ZMax, 0.0)]
+    return (d[0] ** 2 + d[1] ** 2 + d[2] ** 2) ** 0.5
+
+
 def gap(a, b):
-    """The smallest distance between two shapes; if they overlap, minus the overlap's smallest side."""
-    d = a.distToShape(b)[0]
-    if d > 1e-6:
-        return d
-    common = a.common(b)
-    if common.Volume < 1.0:
-        return 0.0
-    bb = common.BoundBox
-    return -min(bb.XLength, bb.YLength, bb.ZLength)
+    """The smallest distance between two shapes, solid by solid; if they overlap, minus the overlap's smallest side.
+    distToShape can answer 0 for a fused compound that is nowhere near: the boxes' gap is a floor it may not undercut."""
+    best = None
+    for sa in (a.Solids or [a]):
+        for sb in (b.Solids or [b]):
+            floor = _box_gap(sa.BoundBox, sb.BoundBox)
+            d = sa.distToShape(sb)[0]
+            if floor > 0:
+                d = max(d, floor)
+            elif d <= 1e-6:
+                common = sa.common(sb)
+                if common.Volume >= 1.0:
+                    bb = common.BoundBox
+                    d = -min(bb.XLength, bb.YLength, bb.ZLength)
+                else:
+                    d = 0.0
+            best = d if best is None else min(best, d)
+    return best
 
 
 def main():
@@ -84,9 +99,11 @@ def main():
                         for cs in shapes:
                             g = gap(s, cs)
                             if best is None or g < best[0]:
-                                best = (g, bname, lab)
+                                best = (g, bname, lab, s.BoundBox, cs.BoundBox)
             if best:
-                print("  %s  %7.1f  %s against %s" % (row, best[0], best[1], best[2]))
+                a, b = best[3], best[4]
+                print("  %s  %7.1f  %s against %s   (engine y %.0f..%.0f z %.0f..%.0f; car y %.0f..%.0f z %.0f..%.0f)" % (
+                    row, best[0], best[1], best[2], a.YMin, a.YMax, a.ZMin, a.ZMax, b.YMin, b.YMax, b.ZMin, b.ZMax))
             else:
                 print("  %s  (nothing to measure)" % row)
     return 0

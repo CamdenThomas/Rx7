@@ -69,7 +69,7 @@ def build(P):
     t = (fw - col0[1]) / axis[1]
     col1 = tuple(col0[i] + axis[i] * t for i in range(3))
     column = L.rod(col0, col1, 32).fuse(L.beam(col0, tuple(col0[i] + axis[i] * 260 for i in range(3)), 120, 110))
-    box_in = (-370.0, -60.0, 400.0)                      # chassis params box_x, box_y + 90, box_z + 70: its input
+    box_in = (P.v("box_x"), P.v("box_y") + 90, P.v("box_z") + 70)      # the gear box's input (chassis' figures)
     column = column.fuse(L.rod(col1, box_in, 10)).fuse(L.ball(col1, 18))
     out["PT988"] = [("part:PT988", column, "rail")]
 

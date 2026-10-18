@@ -65,7 +65,7 @@ def params(dt):
     d("fspring_free", 326.0, "factory", "SP-1704 / SP-1457 / SP-1458 (325-334.5)", "free; installed it is shorter", ["PT505"], "front spring free length")
     d("insert_ext", 559.0, "catalogue", "SP-1467 (KYB 363010)", "the replacement insert, extended", ["PT503"], "front insert extended length")
     d("insert_comp", 381.0, "catalogue", "SP-1468", "", ["PT503"], "front insert compressed length")
-    d("karm_len", 140.0, "guess", "", "the knuckle arm, rearward from the strut's foot to the tie-rod end", ["PT512"], "knuckle arm length")
+    d("karm_len", 140.0, "guess", "", "the knuckle arm, forward from the strut's foot to the tie-rod end (front steer)", ["PT512"], "knuckle arm length")
     d("fbar_d", 23.0, "factory", "SP-1511", "", ["PT521"], "front stabilizer bar diameter")
     d("fbar_y", 230.0, "guess", "", "the bar's cross run ahead of the crossmember", ["PT521"], "front bar cross run, lengthwise")
     # ---- the crossmember and the steering linkage (guesses until M03's photos)
@@ -73,11 +73,14 @@ def params(dt):
     d("xm_y", -20.0, "guess", "", "the crossmember's centre, just behind the axle line", ["PT517"], "crossmember centre, lengthwise")
     d("xm_top_z", 250.0, "guess", "", "where it meets the rails' bottom", ["PT517"], "crossmember top at the rails")
     d("xm_low_z", 150.0, "guess", "", "its middle, dropped under the engine", ["PT517"], "crossmember bottom in the middle")
-    d("link_y", -170.0, "guess", "", "the centre link behind the crossmember (rear steer: the knuckle arms point back)", ["PT488", "PT491"], "centre link, lengthwise")
+    d("link_y", 170.0, "guess", "S-002 10A-2 (the structural view: the centre link in front of the gear box)",
+      "front steer: the centre link ahead of the axle and the crossmember - the 12A's pan fills the space behind the axle at the linkage's "
+      "height, so it cannot be there (was -170, rear steer, 2026-10-17)", ["PT488", "PT491"], "centre link, lengthwise")
     d("link_z", 200.0, "guess", "", "", ["PT488", "PT491"], "centre link height")
     d("link_half", 300.0, "guess", "", "the pitman and idler arms' ball joints", ["PT488"], "centre link half-length")
     d("box_x", -370.0, "guess", "", "on the left rail's inner face (left-hand drive)", ["PT053"], "steering box, across")
-    d("box_y", -150.0, "guess", "", "", ["PT053"], "steering box, lengthwise")
+    d("box_y", 120.0, "guess", "S-002 10A-2", "on the left rail ahead of the crossmember, its pitman arm down to the centre link (was -150)",
+      ["PT053"], "steering box, lengthwise")
     d("box_z", 330.0, "guess", "", "", ["PT053"], "steering box height")
     # ---- the rear axle (factory track and wheelbase; the links' body ends are the FSM's holes)
     d("track_r_half", dt["DT03"].num("x_mm"), "factory", "DT03 (SP-132)", "", ["PT426", "PT430"], "rear wheel centre, across")

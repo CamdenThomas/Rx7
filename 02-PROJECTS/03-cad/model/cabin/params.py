@@ -18,6 +18,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from partlib import Dim, Params, part  # noqa: E402
 from unibody.params import params as body_params  # noqa: E402
+from chassis.params import params as chassis_params  # noqa: E402
 
 
 def params(dt):
@@ -34,6 +35,9 @@ def params(dt):
 
     body("floor_z", "z_datum", ["PT891", "PT878", "PT553"], "front floor top", B.v("floor_rel") + 1.0,
          "the datum line plus the floor's height above it and the sheet")
+    C = chassis_params(dt)
+    for k in ("box_x", "box_y", "box_z"):                # the gear box the column's shaft reaches (chassis owns it)
+        P[k] = Dim(C[k].value, C[k].how, "chassis %s (%s)" % (k, C[k].source), C[k].note, ["PT988"], C[k].label)
     body("ws_base_y", "ws_base_y", ["PT823"], "windshield base, lengthwise")
     body("ws_base_z", "ws_base_z", ["PT823"], "windshield base height")
     body("firewall_y", "firewall_y", ["PT823", "PT202", "PT553"], "firewall, lengthwise")

@@ -73,8 +73,8 @@ def build(P):
         out["PT505-" + sd] = [("part:PT505-" + sd, L.coil(_along(seat, top, 4), spr_top, P.v("fspring_d"),
                                                             P.v("fspring_wire"), 6.5), "nut")]
         # the knuckle arm: from the knuckle's foot, rearward and a little inboard, to the tie-rod end
-        k_end = (s * (abs(bj[0]) - 40), bj[1] - P.v("karm_len"), P.v("link_z"))
-        out["PT512-" + sd] = [("part:PT512-" + sd, L.beam((bj[0], bj[1] - 20, bj[2] + 40), k_end, 30, 22), "rail")]
+        k_end = (s * (abs(bj[0]) - 40), bj[1] + P.v("karm_len"), P.v("link_z"))       # front steer: the arm points forward
+        out["PT512-" + sd] = [("part:PT512-" + sd, L.beam((bj[0], bj[1] + 20, bj[2] + 40), k_end, 30, 22), "rail")]
         # the lower arm: inner pivot to the ball joint, the ball joint itself
         piv = (s * P.v("arm_pivot_x"), xy, P.v("arm_pivot_z"))
         arm = L.beam(piv, bj, 50, 32).fuse(L.ball(bj, 24))

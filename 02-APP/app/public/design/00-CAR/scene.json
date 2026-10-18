@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:35:29",
+ "built": "2026-10-17T18:40:11",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -2750,7 +2750,7 @@
    "parent": null,
    "place": {
     "x": 0.0,
-    "y": -170.0,
+    "y": 170.0,
     "z": 200.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -2758,7 +2758,7 @@
    },
    "world": {
     "x": 0.0,
-    "y": -170.0,
+    "y": 170.0,
     "z": 200.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -2796,9 +2796,9 @@
    "dims": [
     {
      "dim": "centre link, lengthwise",
-     "value_mm": -170.0,
+     "value_mm": 170.0,
      "how": "guess",
-     "source": ""
+     "source": "S-002 10A-2 (the structural view: the centre link in front of the gear box)"
     },
     {
      "dim": "centre link height",
@@ -2826,7 +2826,7 @@
    "parent": null,
    "place": {
     "x": -370.0,
-    "y": -150.0,
+    "y": 120.0,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -2834,7 +2834,7 @@
    },
    "world": {
     "x": -370.0,
-    "y": -150.0,
+    "y": 120.0,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -2878,9 +2878,9 @@
     },
     {
      "dim": "steering box, lengthwise",
-     "value_mm": -150.0,
+     "value_mm": 120.0,
      "how": "guess",
-     "source": ""
+     "source": "S-002 10A-2"
     },
     {
      "dim": "steering box height",
@@ -2898,11 +2898,11 @@
    "system": "steering",
    "zone": "engine_bay",
    "glb": "chassis/PT484.glb",
-   "bytes": 1720,
+   "bytes": 1716,
    "parent": null,
    "place": {
     "x": -370.0,
-    "y": -150.0,
+    "y": 120.0,
     "z": 270.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -2910,7 +2910,7 @@
    },
    "world": {
     "x": -370.0,
-    "y": -150.0,
+    "y": 120.0,
     "z": 270.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -2919,9 +2919,9 @@
    "place_from": "the car's frame (chassis/params.py hard points)",
    "confirm": true,
    "size_mm": {
-    "x": 95.7,
-    "y": 62.7,
-    "z": 85.9
+    "x": 104.5,
+    "y": 90.6,
+    "z": 87.1
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "guess",
@@ -2954,9 +2954,9 @@
     },
     {
      "dim": "steering box, lengthwise",
-     "value_mm": -150.0,
+     "value_mm": 120.0,
      "how": "guess",
-     "source": ""
+     "source": "S-002 10A-2"
     },
     {
      "dim": "steering box height",
@@ -2980,11 +2980,11 @@
    "system": "steering",
    "zone": "engine_bay",
    "glb": "chassis/PT489.glb",
-   "bytes": 4976,
+   "bytes": 4968,
    "parent": null,
    "place": {
     "x": 370.0,
-    "y": -150.0,
+    "y": 120.0,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -2992,7 +2992,7 @@
    },
    "world": {
     "x": 370.0,
-    "y": -150.0,
+    "y": 120.0,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -3001,9 +3001,9 @@
    "place_from": "the car's frame (chassis/params.py hard points)",
    "confirm": true,
    "size_mm": {
-    "x": 107.1,
-    "y": 64.3,
-    "z": 166.7
+    "x": 111.0,
+    "y": 93.6,
+    "z": 167.3
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "guess",
@@ -3036,9 +3036,9 @@
     },
     {
      "dim": "steering box, lengthwise",
-     "value_mm": -150.0,
+     "value_mm": 120.0,
      "how": "guess",
-     "source": ""
+     "source": "S-002 10A-2"
     },
     {
      "dim": "centre link half-length",
@@ -3826,7 +3826,7 @@
    "system": "suspension",
    "zone": "corners",
    "glb": "chassis/PT512-L.glb",
-   "bytes": 1728,
+   "bytes": 1724,
    "parent": null,
    "place": {
     "x": -643.58,
@@ -4048,11 +4048,11 @@
    "system": "steering",
    "zone": "engine_bay",
    "glb": "chassis/PT491-L.glb",
-   "bytes": 21692,
+   "bytes": 21664,
    "parent": null,
    "place": {
     "x": -290.0,
-    "y": -170.0,
+    "y": 170.0,
     "z": 200.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -4060,7 +4060,7 @@
    },
    "world": {
     "x": -290.0,
-    "y": -170.0,
+    "y": 170.0,
     "z": 200.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -4070,7 +4070,7 @@
    "confirm": true,
    "size_mm": {
     "x": 345.5,
-    "y": 71.5,
+    "y": 52.0,
     "z": 32.0
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
@@ -4104,9 +4104,9 @@
     },
     {
      "dim": "centre link, lengthwise",
-     "value_mm": -170.0,
+     "value_mm": 170.0,
      "how": "guess",
-     "source": ""
+     "source": "S-002 10A-2 (the structural view: the centre link in front of the gear box)"
     },
     {
      "dim": "centre link height",
@@ -4900,7 +4900,7 @@
    "system": "suspension",
    "zone": "corners",
    "glb": "chassis/PT512-R.glb",
-   "bytes": 1728,
+   "bytes": 1724,
    "parent": null,
    "place": {
     "x": 643.58,
@@ -5122,11 +5122,11 @@
    "system": "steering",
    "zone": "engine_bay",
    "glb": "chassis/PT491-R.glb",
-   "bytes": 21708,
+   "bytes": 21652,
    "parent": null,
    "place": {
     "x": 290.0,
-    "y": -170.0,
+    "y": 170.0,
     "z": 200.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -5134,7 +5134,7 @@
    },
    "world": {
     "x": 290.0,
-    "y": -170.0,
+    "y": 170.0,
     "z": 200.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -5144,7 +5144,7 @@
    "confirm": true,
    "size_mm": {
     "x": 345.5,
-    "y": 71.5,
+    "y": 52.0,
     "z": 32.0
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
@@ -5178,9 +5178,9 @@
     },
     {
      "dim": "centre link, lengthwise",
-     "value_mm": -170.0,
+     "value_mm": 170.0,
      "how": "guess",
-     "source": ""
+     "source": "S-002 10A-2 (the structural view: the centre link in front of the gear box)"
     },
     {
      "dim": "centre link height",
@@ -8266,7 +8266,7 @@
    "system": "steering",
    "zone": "dash",
    "glb": "cabin/PT988.glb",
-   "bytes": 15264,
+   "bytes": 15268,
    "parent": null,
    "place": {
     "x": -351.0,
@@ -8288,8 +8288,8 @@
    "confirm": true,
    "size_mm": {
     "x": 120.0,
-    "y": 1014.0,
-    "z": 433.8
+    "y": 1283.0,
+    "z": 434.1
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "guess",
@@ -31350,9 +31350,9 @@
     },
     {
      "dim": "box y",
-     "value_mm": -150.0,
+     "value_mm": 120.0,
      "how": "guess",
-     "source": "chassis box_y ()"
+     "source": "chassis box_y (S-002 10A-2)"
     },
     {
      "dim": "box z",
@@ -31370,7 +31370,7 @@
    "system": "steering",
    "zone": "engine_bay",
    "glb": "internals/PT477.glb",
-   "bytes": 4340,
+   "bytes": 4336,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -31426,9 +31426,9 @@
     },
     {
      "dim": "box y",
-     "value_mm": -150.0,
+     "value_mm": 120.0,
      "how": "guess",
-     "source": "chassis box_y ()"
+     "source": "chassis box_y (S-002 10A-2)"
     },
     {
      "dim": "box z",
@@ -56557,7 +56557,7 @@
    "system": "steering",
    "zone": "engine_bay",
    "glb": "details/PT475.glb",
-   "bytes": 4420,
+   "bytes": 4416,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -56621,7 +56621,7 @@
    "system": "steering",
    "zone": "engine_bay",
    "glb": "details/PT478.glb",
-   "bytes": 7584,
+   "bytes": 7580,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -56685,7 +56685,7 @@
    "system": "steering",
    "zone": "engine_bay",
    "glb": "details/PT483.glb",
-   "bytes": 4416,
+   "bytes": 4412,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -67821,7 +67821,7 @@
    "system": "steering",
    "zone": "underbody",
    "glb": "details/PT490.glb",
-   "bytes": 7608,
+   "bytes": 7604,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -67842,9 +67842,9 @@
    "place_from": "inside PT489's box (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 38.6,
-    "y": 38.6,
-    "z": 8.3
+    "x": 56.2,
+    "y": 56.2,
+    "z": 8.4
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
@@ -67885,7 +67885,7 @@
    "system": "steering",
    "zone": "corners",
    "glb": "details/PT492-L.glb",
-   "bytes": 4428,
+   "bytes": 4424,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -67949,7 +67949,7 @@
    "system": "steering",
    "zone": "corners",
    "glb": "details/PT492-R.glb",
-   "bytes": 4424,
+   "bytes": 4420,
    "parent": null,
    "place": {
     "x": 0.0,

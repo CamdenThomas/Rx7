@@ -349,23 +349,23 @@ MD-0351,PT505-L,front spring wire diameter,12.0,factory,SP-1704 (1985),,params c
 MD-0352,PT505-R,front spring wire diameter,12.0,factory,SP-1704 (1985),,params chassis/fspring_wire. 
 MD-0353,PT505-L,front spring free length,326.0,factory,SP-1704 / SP-1457 / SP-1458 (325-334.5),,params chassis/fspring_free. free; installed it is shorter
 MD-0354,PT505-R,front spring free length,326.0,factory,SP-1704 / SP-1457 / SP-1458 (325-334.5),,params chassis/fspring_free. free; installed it is shorter
-MD-0355,PT512-L,knuckle arm length,140.0,guess,,,"params chassis/karm_len. the knuckle arm, rearward from the strut's foot to the tie-rod end"
-MD-0356,PT512-R,knuckle arm length,140.0,guess,,,"params chassis/karm_len. the knuckle arm, rearward from the strut's foot to the tie-rod end"
+MD-0355,PT512-L,knuckle arm length,140.0,guess,,,"params chassis/karm_len. the knuckle arm, forward from the strut's foot to the tie-rod end (front steer)"
+MD-0356,PT512-R,knuckle arm length,140.0,guess,,,"params chassis/karm_len. the knuckle arm, forward from the strut's foot to the tie-rod end (front steer)"
 MD-0357,PT521,front stabilizer bar diameter,23.0,factory,SP-1511,,params chassis/fbar_d. 
 MD-0358,PT521,"front bar cross run, lengthwise",230.0,guess,,,params chassis/fbar_y. the bar's cross run ahead of the crossmember
 MD-0359,PT517,crossmember half-length,440.0,derived,DT10 (holes A 800 apart) + half a rail,,params chassis/xm_half. bolted under the front rails
 MD-0360,PT517,"crossmember centre, lengthwise",-20.0,guess,,,"params chassis/xm_y. the crossmember's centre, just behind the axle line"
 MD-0361,PT517,crossmember top at the rails,250.0,guess,,,params chassis/xm_top_z. where it meets the rails' bottom
 MD-0362,PT517,crossmember bottom in the middle,150.0,guess,,,"params chassis/xm_low_z. its middle, dropped under the engine"
-MD-0363,PT488,"centre link, lengthwise",-170.0,guess,,,params chassis/link_y. the centre link behind the crossmember (rear steer: the knuckle arms point back)
-MD-0364,PT491-L,"centre link, lengthwise",-170.0,guess,,,params chassis/link_y. the centre link behind the crossmember (rear steer: the knuckle arms point back)
-MD-0365,PT491-R,"centre link, lengthwise",-170.0,guess,,,params chassis/link_y. the centre link behind the crossmember (rear steer: the knuckle arms point back)
+MD-0363,PT488,"centre link, lengthwise",170.0,guess,S-002 10A-2 (the structural view: the centre link in front of the gear box),,"params chassis/link_y. front steer: the centre link ahead of the axle and the crossmember - the 12A's pan fills the space behind the axle at the linkage's height, so it cannot be there (was -170, rear steer, 2026-10-17)"
+MD-0364,PT491-L,"centre link, lengthwise",170.0,guess,S-002 10A-2 (the structural view: the centre link in front of the gear box),,"params chassis/link_y. front steer: the centre link ahead of the axle and the crossmember - the 12A's pan fills the space behind the axle at the linkage's height, so it cannot be there (was -170, rear steer, 2026-10-17)"
+MD-0365,PT491-R,"centre link, lengthwise",170.0,guess,S-002 10A-2 (the structural view: the centre link in front of the gear box),,"params chassis/link_y. front steer: the centre link ahead of the axle and the crossmember - the 12A's pan fills the space behind the axle at the linkage's height, so it cannot be there (was -170, rear steer, 2026-10-17)"
 MD-0366,PT488,centre link height,200.0,guess,,,params chassis/link_z. 
 MD-0367,PT491-L,centre link height,200.0,guess,,,params chassis/link_z. 
 MD-0368,PT491-R,centre link height,200.0,guess,,,params chassis/link_z. 
 MD-0369,PT488,centre link half-length,300.0,guess,,,params chassis/link_half. the pitman and idler arms' ball joints
 MD-0370,PT053,"steering box, across",-370.0,guess,,,params chassis/box_x. on the left rail's inner face (left-hand drive)
-MD-0371,PT053,"steering box, lengthwise",-150.0,guess,,,params chassis/box_y. 
+MD-0371,PT053,"steering box, lengthwise",120.0,guess,S-002 10A-2,,"params chassis/box_y. on the left rail ahead of the crossmember, its pitman arm down to the centre link (was -150)"
 MD-0372,PT053,steering box height,330.0,guess,,,params chassis/box_z. 
 MD-0373,PT426,"rear wheel centre, across",699.8,factory,DT03 (SP-132),,params chassis/track_r_half. 
 MD-0374,PT430-L,"rear wheel centre, across",699.8,factory,DT03 (SP-132),,params chassis/track_r_half. 
@@ -839,10 +839,10 @@ MD-0889,PT437,box x,-370.0,guess,chassis box_x (),,params internals/box_x. on th
 MD-0890,PT440,box x,-370.0,guess,chassis box_x (),,params internals/box_x. on the left rail's inner face (left-hand drive)
 MD-0891,PT476,box x,-370.0,guess,chassis box_x (),,params internals/box_x. on the left rail's inner face (left-hand drive)
 MD-0892,PT477,box x,-370.0,guess,chassis box_x (),,params internals/box_x. on the left rail's inner face (left-hand drive)
-MD-0893,PT437,box y,-150.0,guess,chassis box_y (),,params internals/box_y.
-MD-0894,PT440,box y,-150.0,guess,chassis box_y (),,params internals/box_y.
-MD-0895,PT476,box y,-150.0,guess,chassis box_y (),,params internals/box_y.
-MD-0896,PT477,box y,-150.0,guess,chassis box_y (),,params internals/box_y.
+MD-0893,PT437,box y,120.0,guess,chassis box_y (S-002 10A-2),,"params internals/box_y. on the left rail ahead of the crossmember, its pitman arm down to the centre link (was -150)"
+MD-0894,PT440,box y,120.0,guess,chassis box_y (S-002 10A-2),,"params internals/box_y. on the left rail ahead of the crossmember, its pitman arm down to the centre link (was -150)"
+MD-0895,PT476,box y,120.0,guess,chassis box_y (S-002 10A-2),,"params internals/box_y. on the left rail ahead of the crossmember, its pitman arm down to the centre link (was -150)"
+MD-0896,PT477,box y,120.0,guess,chassis box_y (S-002 10A-2),,"params internals/box_y. on the left rail ahead of the crossmember, its pitman arm down to the centre link (was -150)"
 MD-0897,PT437,box z,330.0,guess,chassis box_z (),,params internals/box_z.
 MD-0898,PT440,box z,330.0,guess,chassis box_z (),,params internals/box_z.
 MD-0899,PT476,box z,330.0,guess,chassis box_z (),,params internals/box_z.
@@ -870,3 +870,6 @@ MD-0920,PT503-L,front insert extended length,559.0,catalogue,SP-1467 (KYB 363010
 MD-0921,PT503-R,front insert extended length,559.0,catalogue,SP-1467 (KYB 363010),,"params chassis/insert_ext. the replacement insert, extended"
 MD-0922,PT503-L,front insert compressed length,381.0,catalogue,SP-1468,,params chassis/insert_comp.
 MD-0923,PT503-R,front insert compressed length,381.0,catalogue,SP-1468,,params chassis/insert_comp.
+MD-0924,PT988,"steering box, across",-370.0,guess,chassis box_x (),,params cabin/box_x. on the left rail's inner face (left-hand drive)
+MD-0925,PT988,"steering box, lengthwise",120.0,guess,chassis box_y (S-002 10A-2),,"params cabin/box_y. on the left rail ahead of the crossmember, its pitman arm down to the centre link (was -150)"
+MD-0926,PT988,steering box height,330.0,guess,chassis box_z (),,params cabin/box_z.
