@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:29:19",
+ "built": "2026-10-17T18:30:31",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -35744,6 +35744,1606 @@
    "note": ""
   },
   {
+   "id": "PT309",
+   "name": "Front harness (factory)",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "front",
+   "glb": "harness/PT309.glb",
+   "bytes": 27304,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1268.0,
+    "y": 1553.5,
+    "z": 196.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT309",
+   "record_name": "Front harness",
+   "side": null,
+   "nodes": [
+    "part:PT309"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT321",
+   "name": "Engine harness (factory)",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "harness/PT321.glb",
+   "bytes": 14920,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 769.7,
+    "y": 533.5,
+    "z": 202.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT321",
+   "record_name": "Engine harness",
+   "side": null,
+   "nodes": [
+    "part:PT321"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT323",
+   "name": "Transmission harness (factory)",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "underbody",
+   "glb": "harness/PT323.glb",
+   "bytes": 7212,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 59.0,
+    "y": 793.2,
+    "z": 308.4
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT323",
+   "record_name": "Transmission harness",
+   "side": null,
+   "nodes": [
+    "part:PT323"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT325",
+   "name": "Instrument harness (factory)",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "harness/PT325.glb",
+   "bytes": 16124,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1316.1,
+    "y": 107.7,
+    "z": 323.6
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT325",
+   "record_name": "Instrument harness",
+   "side": null,
+   "nodes": [
+    "part:PT325"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT318",
+   "name": "Rear harness (factory)",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "rear",
+   "glb": "harness/PT318.glb",
+   "bytes": 28276,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1277.2,
+    "y": 2246.4,
+    "z": 394.4
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT318",
+   "record_name": "Rear harness",
+   "side": null,
+   "nodes": [
+    "part:PT318"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT245",
+   "name": "A/C wire harness, engine bay (factory)",
+   "kind": "part",
+   "system": "climate",
+   "zone": "engine_bay",
+   "glb": "harness/PT245.glb",
+   "bytes": 7512,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 366.0,
+    "y": 483.9,
+    "z": 27.2
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT245",
+   "record_name": "A/C wire harness (engine bay)",
+   "side": null,
+   "nodes": [
+    "part:PT245"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT226",
+   "name": "Blower wiring",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "harness/PT226.glb",
+   "bytes": 4412,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 431.4,
+    "y": 37.2,
+    "z": 87.1
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT226",
+   "record_name": "Blower wiring",
+   "side": null,
+   "nodes": [
+    "part:PT226"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT253",
+   "name": "A/C evaporator wire harnesses",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "harness/PT253.glb",
+   "bytes": 4412,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 203.4,
+    "y": 66.9,
+    "z": 96.6
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT253",
+   "record_name": "A/C evaporator wire harnesses",
+   "side": null,
+   "nodes": [
+    "part:PT253"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT310",
+   "name": "Fuse block",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "harness/PT310.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 40.0,
+    "y": 180.0,
+    "z": 120.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT310",
+   "record_name": "Fuse block",
+   "side": null,
+   "nodes": [
+    "part:PT310"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT311",
+   "name": "Fuse block cover",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "harness/PT311.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 6.0,
+    "y": 190.0,
+    "z": 126.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT311",
+   "record_name": "Fuse block cover",
+   "side": null,
+   "nodes": [
+    "part:PT311"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT312",
+   "name": "Fuses, 10 A",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "harness/PT312.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 8.0,
+    "y": 10.0,
+    "z": 20.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT312",
+   "record_name": "Fuses, 10 A",
+   "side": null,
+   "nodes": [
+    "part:PT312"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT313",
+   "name": "Fuses, 15 A",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "harness/PT313.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 8.0,
+    "y": 10.0,
+    "z": 20.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT313",
+   "record_name": "Fuses, 15 A",
+   "side": null,
+   "nodes": [
+    "part:PT313"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT314",
+   "name": "Fuses, 20 A",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "harness/PT314.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 8.0,
+    "y": 10.0,
+    "z": 20.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT314",
+   "record_name": "Fuses, 20 A",
+   "side": null,
+   "nodes": [
+    "part:PT314"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT315",
+   "name": "Fuse, 30 A",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "harness/PT315.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 8.0,
+    "y": 10.0,
+    "z": 20.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT315",
+   "record_name": "Fuse, 30 A",
+   "side": null,
+   "nodes": [
+    "part:PT315"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT316",
+   "name": "Fusible links, brown",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "harness/PT316.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 40.0,
+    "y": 60.0,
+    "z": 25.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT316",
+   "record_name": "Fusible links, brown",
+   "side": null,
+   "nodes": [
+    "part:PT316"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT317",
+   "name": "Fusible link, black",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "harness/PT317.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 30.0,
+    "z": 20.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT317",
+   "record_name": "Fusible link, black",
+   "side": null,
+   "nodes": [
+    "part:PT317"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT322",
+   "name": "Engine harness fusible link",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "harness/PT322.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 40.0,
+    "z": 20.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT322",
+   "record_name": "Engine harness fusible link",
+   "side": null,
+   "nodes": [
+    "part:PT322"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT324",
+   "name": "Short connector",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "harness/PT324.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 20.0,
+    "y": 20.0,
+    "z": 15.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT324",
+   "record_name": "Short connector",
+   "side": null,
+   "nodes": [
+    "part:PT324"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT255",
+   "name": "Resistor on bracket (engine bay)",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "harness/PT255.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 20.0,
+    "y": 50.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT255",
+   "record_name": "Resistor on bracket (engine bay)",
+   "side": null,
+   "nodes": [
+    "part:PT255"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT304",
+   "name": "Lamp checker relay",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "harness/PT304.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 30.0,
+    "z": 35.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT304",
+   "record_name": "Lamp checker relay",
+   "side": null,
+   "nodes": [
+    "part:PT304"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT306",
+   "name": "Choke and check relay",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "harness/PT306.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 30.0,
+    "z": 35.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT306",
+   "record_name": "Choke and check relay",
+   "side": null,
+   "nodes": [
+    "part:PT306"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT307",
+   "name": "Power antenna relay",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "harness/PT307.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 30.0,
+    "z": 35.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT307",
+   "record_name": "Power antenna relay",
+   "side": null,
+   "nodes": [
+    "part:PT307"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT308",
+   "name": "3-point relay",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "harness/PT308.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 30.0,
+    "z": 35.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT308",
+   "record_name": "3-point relay",
+   "side": null,
+   "nodes": [
+    "part:PT308"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT319",
+   "name": "Rear defogger cord",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "harness/PT319.glb",
+   "bytes": 4408,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 45.9,
+    "y": 55.9,
+    "z": 261.4
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT319",
+   "record_name": "Rear defogger cord",
+   "side": null,
+   "nodes": [
+    "part:PT319"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
+   "id": "PT320",
+   "name": "Rear wiper terminals",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "harness/PT320.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (harness/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 15.0,
+    "z": 15.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 50.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/harness (harness/params.py)",
+   "record": "PT320",
+   "record_name": "Rear wiper terminals",
+   "side": null,
+   "nodes": [
+    "part:PT320"
+   ],
+   "assembly": "harness",
+   "dims": [
+    {
+     "dim": "harness bundle diameter",
+     "value_mm": 18.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "the factory wiring as it stands; 02-electrical replaces it whole"
+  },
+  {
    "id": "PT704",
    "name": "Body shell (welded unit body)",
    "kind": "node",
@@ -53635,7 +55235,7 @@
    "system": "climate",
    "zone": "dash",
    "glb": "details/PT247.glb",
-   "bytes": 4412,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -53699,7 +55299,7 @@
    "system": "climate",
    "zone": "dash",
    "glb": "details/PT248.glb",
-   "bytes": 4412,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -53763,7 +55363,7 @@
    "system": "climate",
    "zone": "dash",
    "glb": "details/PT249.glb",
-   "bytes": 4412,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -53827,7 +55427,7 @@
    "system": "climate",
    "zone": "dash",
    "glb": "details/PT250.glb",
-   "bytes": 4368,
+   "bytes": 4364,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -53891,7 +55491,7 @@
    "system": "climate",
    "zone": "dash",
    "glb": "details/PT251.glb",
-   "bytes": 4412,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -53955,7 +55555,7 @@
    "system": "climate",
    "zone": "dash",
    "glb": "details/PT252.glb",
-   "bytes": 4412,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -54013,77 +55613,13 @@
    "note": "a placeholder - drawn by the details generator inside PT246's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT253",
-   "name": "A/C evaporator wire harnesses",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT253.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT246's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 62.4,
-    "y": 16.0,
-    "z": 16.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT246",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT253",
-   "record_name": "A/C evaporator wire harnesses",
-   "side": null,
-   "nodes": [
-    "part:PT253"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT246's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT254",
    "name": "A/C evaporator drain hose",
    "kind": "part",
    "system": "climate",
    "zone": "dash",
    "glb": "details/PT254.glb",
-   "bytes": 4364,
+   "bytes": 4368,
    "parent": null,
    "place": {
     "x": 0.0,
