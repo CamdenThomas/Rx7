@@ -31,7 +31,7 @@ work,state,enum(blocked|done|dropped|open),no,,vocabulary owned by tools/rx7.py 
 work,gate,str,no,,"references only - D-###, a block id like 00.18, a work id in this area, <area>:<work id>, or phase:<PHASE>; all must be met before the row can start, an empty cell is met, and prose belongs in note (2026-09-12)"
 work,note,str,no,,
 options,id,key,yes,,
-options,system,enum(engine|transmission|adapter|shifter|axle|mounts|ecu|accessory),yes,,ecu added 2026-09-27 for K1's engine-computer candidates; accessory (the front drive, DS01) added 2026-10-16
+options,system,enum(engine|transmission|adapter|shifter|axle|mounts|ecu|accessory),yes,,ecu added 2026-09-27 for K1's engine-computer candidates; accessory (the front drive
 options,item,str,yes,,
 options,donors,text,no,,which vehicles and years carry it
 options,block,enum(aluminum|iron|n/a),no,,
@@ -159,12 +159,12 @@ bp_items,why,text,no,,
 bp_items,then,text,no,,"what replaces it, what the deletion changes, or what the provision waits for"
 bp_items,note,text,no,,sources and what is confirm
 dims,id,key,yes,,DM + number
-dims,zone,str,yes,zones
+dims,zone,str,yes,zones,
 dims,dimension,str,yes,,"what is measured, from where to where"
-dims,value_mm,num,no
+dims,value_mm,num,no,,
 dims,confidence,enum(measured|factory|secondary|estimate),yes,,"measured = on the part in hand; factory = Mazda's manual; secondary = a forum or vendor figure; estimate = reasoned, not read"
 dims,source,str,no,,00-CAR sources id
-dims,note,text,no
+dims,note,text,no,,
 fb_items,id,key,yes,,FI + number
 fb_items,zone,str,no,zones,blank for a part outside the zones (the axle)
 fb_items,part,str,yes,,00-CAR parts id
@@ -172,15 +172,15 @@ fb_items,name,str,yes,,as 00-CAR names it
 fb_items,fate,enum(out|keep|modify|check),yes,,"out = comes off with the 12A or the automatic; keep = stays as it is; modify = stays, changed; check = the design row named in then decides"
 fb_items,then,text,no,,what replaces it or which row decides
 bp_devices,id,key,yes,,DV + number
-bp_devices,zone,str,yes,zones
-bp_devices,device,str,yes
-bp_devices,qty,int,no
+bp_devices,zone,str,yes,zones,
+bp_devices,device,str,yes,,
+bp_devices,qty,int,no,,
 bp_devices,where,text,no,,where it sits on the engine or the gearbox
 bp_devices,year,enum(both|9495|9697|option|turbo),yes,,"9495 = a 1994-95 BP only (cam sensor only); 9697 = a 1996-97 BP only (OBD-II, crank sensor); option = only if the engine in hand has it; turbo = a plugged spare for the turbo stage"
 bp_devices,conductors,int,no,,"conductors that cross the firewall to the dash for this device (all of them, qty included); grounds made in the bay are not counted"
 bp_devices,serves,enum(ECU|PMU|DCU|ICU|bay),no,,what at the dash reads or drives it; bay = never leaves the engine bay
 bp_devices,ecu_1994,str,no,,"the 1994 Miata ECU pin that served it (S-620), for reading the factory wiring"
-bp_devices,note,text,no
+bp_devices,note,text,no,,
 waves,id,key,yes,,W + number
 waves,name,str,yes,,
 waves,what,text,no,,what the wave builds
@@ -190,22 +190,22 @@ work,wave,str,no,waves,"which wave it belongs to (D-643, D-644)"
 parts,wave,str,no,waves,"which wave it belongs to (D-643, D-644)"
 bp_items,wave,str,no,waves,"which wave it belongs to (D-643, D-644)"
 risks,id,key,yes,,RK + number
-risks,zone,str,yes,zones
+risks,zone,str,yes,zones,
 risks,risk,text,yes,,what could be wrong
 risks,settles_at,str,no,,the work row where the parts in hand settle it
 risks,fallback,text,yes,,what is done if it goes wrong - agreed before the engine is bought
 risks,usd_low,int,no,,"the fallback's cost, low"
 risks,usd_high,int,no,,"the fallback's cost, high - the ceiling"
 risks,odds,enum(low|medium|high),no,,"how likely it is to happen, the agent's judgement with its reason in note"
-risks,note,text,no
+risks,note,text,no,,
 ecu_pins,id,key,yes,,B (black 39) or G (grey 24) and the pin number
-ecu_pins,connector,enum(black39|grey24),yes
-ecu_pins,pin,int,yes
+ecu_pins,connector,enum(black39|grey24),yes,,
+ecu_pins,pin,int,yes,,
 ecu_pins,function,str,yes,,as ECUMaster names it
 ecu_pins,use,text,no,,what the BP connects to it; blank when spare
 ecu_pins,device,str,no,,01-engine bp_devices id
 ecu_pins,wave,str,no,waves,when it is first connected
-ecu_pins,note,text,no
+ecu_pins,note,text,no,,
 clearances,id,key,yes,,CI + number
 clearances,interface,text,yes,,what against what
 clearances,zone,str,no,zones,
@@ -216,3 +216,25 @@ clearances,verdict,enum(open|pass|fail|watch),yes,,"open until the model gives a
 clearances,settles,str,no,,the risks row it settles
 clearances,source,text,no,,the model file and the inputs it used
 clearances,note,text,no,,
+briefs,id,key,yes,work,the work row's id
+briefs,goal,text,yes,,"what is true when the row is done, one sentence"
+briefs,where,str,no,,"desk, bench, or the place on the car"
+briefs,time,str,no,,"an honest estimate: 20 min, 2 h, a weekend"
+briefs,tools,text,no,,one per line; a tool that is a parts row names its id
+briefs,parts,list,no,parts,"the parts rows used, by id; the app shows their names and quantities"
+briefs,before,text,no,,"what must be true before starting, safety included; one per line"
+briefs,know,text,no,,"what to know about the car and the situation, one fact per line, each ending with where it comes from in square brackets (a row id, a source and page); an unmeasured one says confirm"
+briefs,done_when,text,yes,,the acceptance: what he sees or measures that says it is finished
+briefs,if_not,text,no,,what to do when a result is not what the steps expect
+briefs,record,text,no,,what to enter in the app when it is done
+briefs,why,text,no,,"what it is for: what it feeds and which rows wait on it, each with its id (D-659)"
+briefs,if_skipped,text,no,,"what the plan does without it if he marks it not worth it in the app, and what that costs or forecloses (D-659)"
+steps,id,key,yes,,"<work id>.<two digits>, in order"
+steps,work,str,yes,work,the work row it belongs to
+steps,n,int,yes,,"its place in the row, 1 first"
+steps,do,str,yes,,"the action, one short imperative line"
+steps,how,text,no,,"exactly how: the place, the housing and cavity, the colour and gauge, the torque, the order"
+steps,expect,text,no,,what he should see or measure when the step went right
+steps,caution,text,no,,"the one thing that hurts him or the car at this step, if any"
+work,later,date,no,,the day he put it off with Later in the app; blank when it is not put off - Bring back clears it (D-659)
+work,seq,int,no,,"the working order Claude planned, both tracks together - the TODO reads in it; a reading order, never a gate (D-659)"

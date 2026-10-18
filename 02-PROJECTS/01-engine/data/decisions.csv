@@ -933,3 +933,37 @@ His words, 2026-10-17, on the BP01 row in the app (answer: done): ""We will buy 
 - The unknowns stay marked `confirm` (R11) in the parts rows that cite BP01 (EN01, EN02, CL06, CL07, EM02, bp_items BI04/BI09/BI38, DV04, ecu_pins B08) until the engine is in hand: the year (1994-95 cam sensor only, or 1996-97 with a crank sensor), starter, slave cylinder, flywheel and clutch, compression, freight.
 - RK03 and RK11 are settled at delivery (BR09), not by the seller.
 - At delivery BR09 inspects the crate; the same pass reads the engine's year from its plate and the items above, then files them to the rows named."
+D-659,engine,The engine TODO as an ordered step-by-step manual of single-job rows; Later and Not worth it on every row of his; computer work is Claude's,2026-10-17,standing,,,,,"**The engine TODO is rewritten as one ordered, step-by-step manual of small single-job rows. Every row of his gets a brief and numbered steps (the D-533 format electrical uses), including what it is for and what happens if he skips it. Every job that can be done on a computer is a row of Claude's. Every row of his can be put off (Later) or dropped (Not worth it) from the app.**
+
+His words, 2026-10-18, in chat: ""please clean up the engine todo to toghten up everydetail and make it a real clean oraganzed sped by step list. and my tasks should have a delay or void for things i dont want to do or dont think are woth it. the notes under a vauge task is not working. small single resoinsability tasks avery possible task that can be done by you is anything that can be done on teh computer is everydatail of context and consaquence layed out for every small SRP task. list it in the order you think it would be ideal to complete the full prossess detail for detail.""
+
+**How it is read.**
+- ""Small single responsibility"" means one action or one measurement per row.
+  - A row that asked for fifteen readings (M03), or bundled a whole job (BR01, BR06, BD01, BD06, BD15, CP01-CP09, IN01-IN06, TU01), becomes one row per reading or action.
+  - Where an old id is referenced from another project or a decision, it keeps the last part of its job, so whatever waited on it still waits on the whole.
+- ""Everything that can be done on the computer"" becomes Claude's:
+  - downloading the TE drawings (was M03 item 15);
+  - reading pin letters off his connector photos (was part of K4);
+  - finding the yard and classified parts;
+  - building the EMU Black base map, reading his logs and preparing the emissions paperwork.
+- ""Context and consequence"" is two new brief columns:
+  - `why`: what the row feeds and what waits on it;
+  - `if_skipped`: what the plan does without it.
+- ""Delay or void"" is two answers on every row of his:
+  - **Later** stamps `work.later` with the day; the row moves to a Put off group at the end of his list until **Bring back** clears it.
+  - **Not worth it** drops the row. His typed words are kept in the note as the reason, and the rows that waited on it carry on as the brief's `if_skipped` said they would.
+  - `rx7.py apply` sets all three answers by rule.
+- ""The order I think ideal"" is a typed `work.seq`.
+  - The TODO reads in that order across both tracks, stage by stage.
+  - Gates still decide what can start: the order is a reading order, never a gate.
+
+**Small rulings made in the rewrite (rows only, nothing bought or cut):**
+- DS09 (front springs) is ruled from the engine and gearbox weighed on a crane scale (BD15), not from the front-axle weight (DS13). DS13 moves to the corner balance in W2 (TU05), where its scale already is. This ends the loop: DS11 waited on DS09, DS09 on DS13, and DS13 had been moved after the drive.
+- The power-steering pump stays bolted on (bp_items BI07, provision) with its belt off until luxury plumbs it. A dry pump must not spin.
+- The automatic comes out from below first (PR-194), then the 12A is lifted out alone (PR-025). Each is lighter than the pair.
+
+**Changes:**
+- 01-engine declares `briefs` and `steps`, and `work` gains `later` and `seq`.
+- M03 is split into single measurements. M01's first readings stand and its remaining questions are rows of their own.
+- Every open row of his has a brief and steps.
+- The app's TODO shows ""What it is for"" and ""If you skip it"", and takes Later / Bring back / Not worth it."

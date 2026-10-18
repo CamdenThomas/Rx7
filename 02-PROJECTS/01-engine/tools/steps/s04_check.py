@@ -1,0 +1,232 @@
+"""Stage 04 - the engine received and checked at home (D-640: home checks only, trusted as delivered).
+
+BD01, BD02, BD03 and BD06 each bundled several checks: one check per row now (D-659). Reading the
+connector pin letters off his photos is Claude's (K8); taking the photos is his (K4).
+"""
+from common import B, PHOTO, keep, row, stage
+
+S = stage("04", "Receive the engine and check it at home")
+TR = "build"
+
+row("BD20", "Photograph the engine and gearbox from every side as delivered", st=S, track=TR, zone="bp", gate="BR11",
+    brief=B("A full set of photos shows the package exactly as it came.", where="Garage", time="15 min",
+            know=["What the listing showed and what it did not (the PPF, driveshaft, downpipe, ECU and harness are not included) [BP01]"],
+            why="Claude checks the photos against the listing and the parts plan (bp_items) before anything is undone; they are also the record if a claim is needed.",
+            done_when="At least eight photos: front, back, both sides, top, the bellhousing joint, the gearbox's top with the lever, and every label or plate.",
+            record="Done; the photos' file names in the words.",
+            if_skipped="Claude cannot check the delivered parts against bp_items; a missing part is found later when it is needed."),
+    steps=[("Shoot each side", "Front (pulleys), back (gearbox output), left, right, top"),
+           ("Shoot the details", "Every label, sticker, stamped number and the cut harness ends"),
+           ("Copy them to the computer", "Downloads or 00-CAR/photos")])
+
+row("BD21", "Read which year the engine is: is there a crank sensor at the crank pulley?", st=S, track=TR, zone="bp", gate="BR11", reply="choice",
+    choices="1994-95 (no crank sensor at the pulley)|1996-97 (crank sensor at the pulley)|cannot tell",
+    brief=B("The engine's year group is known: 1994-95 with the cam sensor only, or 1996-97 with a crank sensor too.",
+            where="Garage, flashlight", time="10 min", tools=["Flashlight"],
+            know=["A 1994-95 BP reads the cam angle sensor only; a 1996-97 adds a crank sensor at the crank pulley and a downstream O2 [risks RK03]",
+                  "Both are designed for: the crank sensor's two conductors and the downstream O2's bung are planned either way [risks RK03, bp_devices]"],
+            why="Settles RK03; tells the leg (K5, CP51) whether the crank-sensor conductors are used and the base map (TU08) which trigger it has.",
+            done_when="One choice picked.",
+            if_not="If you cannot tell, photograph the crank pulley's front and the area behind it and pick 'cannot tell'; Claude reads the photo.",
+            record="Pick the choice; photo names in the words.",
+            if_skipped="The leg is built with both sets of conductors (already the plan) and the base map's trigger is set from the engine number instead."),
+    steps=[("Look at the crank pulley", "Bottom front of the engine: behind the crank pulley, a small sensor with a wire, aimed at teeth on the pulley's back", "A sensor there means 1996-97"),
+           ("Read the engine number", "Stamped on the block near the bellhousing joint, exhaust side; photograph it"),
+           ("Pick the year", "", "", "")])
+
+row("BD22", "Tick off what came with it: starter, clutch slave, O2 sensors, the gear lever, the flywheel and clutch inside", st=S, track=TR, zone="bp", gate="BR11",
+    brief=B("It is known which of the uncertain parts came with the package.", where="Garage", time="15 min", tools=["Flashlight"],
+            know=["Unknown until delivery: the starter, the clutch slave, the flywheel and clutch, the O2 sensors (D-658) [BR09]",
+                  "A missing starter or slave is risk RK11: a remanufactured Miata starter and the Dorman slave CS37904, about $40-180 [risks RK11, parts CL07]"],
+            why="BD01 needs the starter to crank the engine; BR05 buys what is missing; the slave decides RB07.",
+            done_when="Each of the six items marked present or missing in your words.",
+            record="Done, with a line per item in the words: starter yes/no, slave yes/no, upstream O2 yes/no, downstream O2 yes/no, gear lever yes/no, clutch inside yes/no (seen through the bellhousing's inspection hole).",
+            if_skipped="Each part is found when its job needs it; a missing starter stops BD01 on the day."),
+    steps=[("Starter", "Bolted to the bellhousing joint, intake side, low down"),
+           ("Clutch slave", "On the gearbox's left side, a small cylinder with a line, pushing the release fork"),
+           ("O2 sensors", "One in the exhaust manifold; a 1996-97 has a second further down if the pipe came with it"),
+           ("Gear lever", "Sticking up from the gearbox's top"),
+           ("Clutch inside", "Look through the bellhousing's lower opening with the flashlight: the flywheel's teeth and the clutch cover")])
+
+row("K4", "Photograph every connector on the engine and gearbox face-on, so the pin letters can be read", st=S, track=TR, zone="wiring", gate="BR11",
+    note="R11: every pin letter in the design is confirm until read off the parts. D-659: the photos are his; reading the letters off them is Claude's (K8)",
+    brief=B("Every connector's face is photographed sharp enough to read its pin letters or numbers.",
+            where="Garage, good light", time="30 min", tools=["Phone with macro or close focus", "Flashlight"],
+            know=["Keep the donor harness pieces intact: their pigtails are kept for their connector bodies [bp_items BI05]",
+                  "The devices the leg reaches are bp_devices DV01-DV24 [BP05]"],
+            why="Claude reads the letters into bp_devices and ecu_pins (K8); the leg is pinned to them (CP52).",
+            done_when="One sharp photo per connector of the face (where the pins are), plus one showing which device it belongs to.",
+            record="Done; photo names in the words.",
+            if_skipped="The leg is pinned from Mazda's 1994 pin-out (S-620) and the pins are rung out with a meter at CP52 instead - slower, same result."),
+    steps=[("Find each connector", "Injectors (4), coil pack, cam sensor, crank sensor (1996-97), idle valve, throttle sensor, coolant sensors, O2, alternator, starter, oil-pressure switch, neutral and reverse switches, speed sensor"),
+           ("Shoot the face", "Straight on, filling the frame, the letters moulded beside the cavities readable"),
+           ("Shoot it in place", "A wider photo showing the device it plugs into")])
+
+row("K8", "Read every connector's pin letters off K4's photos into bp_devices and ecu_pins", st=S, owner="agent", track=TR, zone="wiring", gate="K4",
+    note="D-659: was the reading half of K4. Each pin letter then loses its confirm (R11); a letter that disagrees with Mazda's pin-out (S-620) is written as read and flagged in the row's note")
+
+row("BD03", "Look at the timing belt: the upper timing cover off, the belt checked for cracks, glazing and missing teeth", st=S, track=TR, zone="bp", gate="BR11",
+    reply="choice", choices="looks good|cracked, glazed or a tooth missing|a sticker says it was changed",
+    brief=B("The belt's condition is known.", where="Garage", time="30 min", tools=["10 mm socket and ratchet", "Flashlight"],
+            know=["The belt interval is 60,000 mi; deflection 9.0-11.5 mm at 98 N between pulleys [00-CAR SP-1889]",
+                  "The BP is commonly called non-interference (confirm): a snapped belt strands the car rather than wrecking the engine [D-640]",
+                  "A new belt kit with water pump is about $46-117 [parts EN03]"],
+            why="Settles RK02; BD07 rules a new belt (RB02) only if this or BD25 calls for it.",
+            done_when="One choice picked, with photos of the belt.",
+            record="Pick the choice; photo names.",
+            if_skipped="BD07 rules from the mileage alone (61,000 claimed against the 60,000 interval) - most likely a new belt, about $50-120."),
+    steps=[("Take the upper cover off", "A few 10 mm bolts on the front of the cam end; lift the plastic cover away", "The belt's top run and both cam pulleys visible"),
+           ("Look along the belt", "Its back for cracks, its teeth for missing or rounded teeth, its sides for fraying; shiny glazed back is old"),
+           ("Look for a sticker", "Under the hood area or on the cover: a date or mileage written for a belt change"),
+           ("Photograph it", "The belt's teeth and back"),
+           ("Refit the cover", "Bolts snug - small bolts in plastic")])
+
+row("BD25", "Turn the engine by hand two full turns with a socket on the crank bolt", st=S, track=TR, zone="bp", gate="BD03", reply="choice",
+    choices="turns smoothly|a tight spot|will not turn",
+    brief=B("The engine is known to turn freely before the starter cranks it.", where="Garage", time="10 min",
+            tools=["A breaker bar and the socket for the crank pulley bolt (21 mm, confirm)"],
+            know=["Turn it clockwise seen from the front, the normal direction"],
+            why="Cranking a seized or tight engine with the starter can break something; BD01 waits on this.",
+            done_when="Two full turns of the crank, smoothly, or a choice saying otherwise.",
+            if_not="If it will not turn or has a hard spot, stop: do not crank it. Pick the choice; Claude raises it with BD07 (RK01).",
+            record="Pick the choice.",
+            if_skipped="BD01 cranks it with the starter without this check - a seized engine could break the starter or a timing part."),
+    steps=[("Put the socket on the crank bolt", "Bottom front of the engine, the centre of the crank pulley"),
+           ("Turn it clockwise", "Two full turns, slowly; feel for even resistance with four compression pulses", "Smooth, with a push-back as each cylinder compresses", "Never turn it backwards - the belt can jump a tooth")])
+
+row("BD01", "Compression test all four cylinders with the starter", st=S, track=TR, zone="bp", gate="BD25 BD22 BR13", reply="value",
+    unit="psi (cyl 1 x 2 x 3 x 4)",
+    note="D-625 / D-640: the first home check; the engine is trusted as delivered if it passes",
+    brief=B("Each cylinder's compression is known and compared to Mazda's figures.",
+            where="Garage, the engine on blocks or the stand", time="1 h",
+            tools=["Compression tester (BR13)", "Remote starter switch (BR13)", "A charged 12 V battery and jumper cables", "Spark plug socket 5/8 in (16 mm)"],
+            before=["BD25 done: the engine turns by hand", "The starter is on the engine (BD22)", "No fuel or ignition connected - the ECU and harness are not with it, so nothing can fire"],
+            know=["Standard 182 psi (1,255 kPa), minimum 128 psi (883 kPa), at most 28 psi (196 kPa) between cylinders, at 300 rpm [00-CAR SP-1883]",
+                  "The listing says it was compression-tested at about 61,000 miles [D-640]"],
+            why="The main check of the engine (RK01). If it fails, the package is resold before any car money is spent; BD07 rules from it.",
+            done_when="Four readings, each the highest after about five compression strokes.",
+            if_not="A cylinder under 128 psi or more than 28 psi below the best: squirt a teaspoon of engine oil into that cylinder and test it again; write both readings. Claude takes it to BD07.",
+            record="Four numbers in psi, cylinder 1 at the front (pulley end): e.g. 175 x 172 x 170 x 174.",
+            if_skipped="The engine is trusted without the main check: a bad engine is found only after the car is changed, when RK01's resale fallback is gone."),
+    steps=[("Take all four plugs out", "Coil pack wires off first (pull by the boot); 5/8 in plug socket", "", "Plugs out of a cold aluminium head only - never hot"),
+           ("Wire the starter", "Battery negative to the block; battery positive to the starter's big terminal; the remote switch from the positive to the small terminal (the solenoid)", "", "Keep the cables clear of the pulleys"),
+           ("Screw the gauge into cylinder 1", "Hand tight, the 14 mm adapter"),
+           ("Crank five strokes", "Press the remote switch; watch the needle climb in steps and stop", "The highest reading, about 128-182 psi"),
+           ("Repeat for 2, 3 and 4", "Release the gauge's pressure between cylinders"),
+           ("Plugs back in", "18 N·m (SP-1894) - or leave out until RB11 inspects them")])
+
+row("BD02", "Drain the engine oil into a clean pan and look at it", st=S, track=TR, zone="bp/oil", gate="BD01", reply="choice",
+    choices="clean or dark - normal|milky or brown foam (coolant in it)|glitter or metal flakes|sludge",
+    brief=B("The old oil's condition is known.", where="Garage", time="20 min",
+            tools=["Drain pan, clean, 6 qt", "17 mm wrench for the drain plug (confirm)", "A paper towel and a magnet"],
+            know=["Oil capacity 4.0 US qt with the filter [00-CAR SP-1876, SP-1886]",
+                  "Drain plug torque 30-41 N·m [00-CAR SP-1887]"],
+            why="Milky oil means a head gasket; metal means bearings (RK01). BD07 rules from it.",
+            done_when="The oil is drained and one choice picked, with a photo of the oil in the pan.",
+            if_not="If milky or metal, keep a jar of the oil and do not run the engine: Claude takes it to BD07.",
+            record="Pick the choice; photo names.",
+            if_skipped="The oil is changed anyway at RB10; only the early warning of a bad engine is lost."),
+    steps=[("Drain it", "Plug at the bottom of the oil pan; let it drain 15 minutes"),
+           ("Look and feel", "Pour some over a white towel; drag a magnet through the pan's bottom", "Dark brown or black, no foam, nothing on the magnet but fine grey paste"),
+           ("Plug back in", "New crush washer if you have one, 30-41 N·m (SP-1887)"),
+           ("Photograph the oil and the magnet", "")])
+
+row("BD24", "Drain the engine's coolant and look at it", st=S, track=TR, zone="radiator", gate="BD01", reply="choice",
+    choices="clean, green or blue|oily film|rusty brown|it was empty",
+    brief=B("The old coolant's condition is known.", where="Garage", time="15 min", tools=["Drain pan", "Pliers for hose clamps"],
+            know=["The engine was sold drained or full - unknown"],
+            why="Oil in the coolant means a head gasket or oil cooler leak (the oil cooler sits at the filter, bp_items BI14). BD07 rules from it.",
+            done_when="The coolant is out and one choice picked.",
+            record="Pick the choice.",
+            if_skipped="The coolant is replaced at IN17 anyway; only the early warning is lost."),
+    steps=[("Pull the lower hose stub", "The lowest coolant hose on the engine; let it drain into the pan"),
+           ("Look at it", "Colour, an oily rainbow film, rust"),
+           ("Dispose of it properly", "A parts store takes old coolant", "", "Coolant is poisonous and sweet - pets drink it")])
+
+row("BD26", "Unbolt the gearbox from the engine and slide it off, the hoist holding the engine", st=S, track=TR, zone="trans", gate="BD01 BD02 BD24 BD20",
+    brief=B("The engine and the gearbox are apart, each resting on blocks.", where="Garage", time="1-2 h, two people helps",
+            tools=["Hoist and leveler", "Socket set to 19 mm with extensions", "A floor jack or wood blocks for the gearbox", "Pry bar (gently)"],
+            before=["The engine hangs from the hoist by its hanger brackets", "The gearbox is supported under its case"],
+            know=["Engine-to-gearbox bolts: 64-89 N·m when they go back [00-CAR SP-1905]",
+                  "The clutch and flywheel are kept (D-640): they stay on the engine untouched [parts CL05, CL06]",
+                  "The starter comes off first: it bolts through the bellhousing joint [BD22]"],
+            why="The engine goes on the stand by its bellhousing face (BD27); the gearbox is checked alone (BD06, BD28-BD30) and measured (BD40-BD44).",
+            done_when="The gearbox sits on blocks beside the engine, its input shaft undamaged, and the clutch still on the flywheel.",
+            if_not="If it will not slide off, check for a missed bolt (there is usually one hidden low or behind the starter); never pry between the faces.",
+            record="Done; bolt count and lengths noted in the words (they go back in the same holes).",
+            if_skipped="The engine cannot go on the stand; the service is done with the gearbox attached, on blocks."),
+    steps=[("Take the starter off", "Two or three bolts through the bellhousing; set it aside with its bolts"),
+           ("Support both", "Hoist on the engine, slight tension; jack or blocks under the gearbox"),
+           ("Remove the bellhousing bolts", "Every bolt round the joint; bag them with a note of where each went"),
+           ("Slide the gearbox straight back", "Keep it level until the input shaft is fully out of the clutch", "It comes away about 100 mm", "Never let the gearbox hang on the input shaft - it bends the clutch disc")])
+
+row("BD27", "Bolt the engine onto the stand by its bellhousing face", st=S, track=TR, zone="bp", gate="BD26 BR01",
+    brief=B("The engine is on the stand, locked upright.", where="Garage", time="45 min",
+            tools=["Hoist", "Engine stand (BR01)", "Grade 8 bolts to suit the block's bellhousing holes (M10 or M12, confirm), with washers"],
+            know=["The flywheel and clutch are on the engine; the stand's arms bolt round them to the block's bellhousing holes [D-640]"],
+            why="The service (stage 08) and the measurements (stage 05) are done with the engine on the stand.",
+            done_when="All four stand arms bolted to the block, the engine turns on the stand and locks with the pin.",
+            if_not="If the arms foul the clutch cover, use longer bolts with spacers so the arms clear it.",
+            record="Done; bolt size in the words.",
+            if_skipped="Not worth it means servicing it on blocks: possible but harder."),
+    steps=[("Fit the stand's head", "Arms spread to four bellhousing bolt holes; bolts through spacers so the arms clear the clutch cover", "", "Each bolt threaded in at least 1.5 x its diameter"),
+           ("Lift and join", "Hoist the engine to the stand's height; roll the stand in; push the head's shaft into the stand"),
+           ("Lock it", "The pin in, then lower the hoist and take the chain off", "The engine sits upright, the stand not tipping")])
+
+row("BD06", "Drain the gearbox oil and look at it", st=S, track=TR, zone="trans", gate="BD26", reply="choice",
+    choices="clean|dark but no metal|metal flakes or chunks|milky",
+    brief=B("The gearbox oil's condition is known.", where="Garage", time="20 min", tools=["Drain pan", "Wrench or 1/2 in square drive for the drain plug (confirm)", "Magnet"],
+            know=["The gearbox holds 2.0 L (2.1 US qt) of SAE 75W-90 GL-4, 80W-90 above 10 C [00-CAR SP-1908]"],
+            why="Metal means worn gears or bearings (RK12's family); BD07 rules from it; the gearbox is refilled at RB15.",
+            done_when="Drained and one choice picked.", record="Pick the choice; photo names.",
+            if_skipped="The oil is changed at RB15 anyway; only the warning is lost."),
+    steps=[("Take the filler plug out first", "Side of the case; if it will not come out, do not drain - you could not refill it"),
+           ("Drain it", "Bottom plug; the drain plug's magnet shows what is in it"),
+           ("Look", "Fine grey paste on the magnet is normal; flakes or chips are not"),
+           ("Drain plug back in", "Snug; the fill comes at RB15")])
+
+row("BD28", "Turn the input shaft by hand and shift through every gear", st=S, track=TR, zone="trans", gate="BD06", reply="choice",
+    choices="every gear engages cleanly|a gear is notchy or will not engage|grinding or a tight spot",
+    brief=B("Every gear is known to engage.", where="Garage", time="15 min", tools=["Gloves"],
+            know=["The Miata 5-speed's ratios are 3.136, 1.888, 1.330, 1.000, 0.814 [00-CAR SP-1878]",
+                  "A worn clutch or gearbox is RK12 (the Exedy kit and a resurface, about $150-260; the gearbox comes out from below by design) [risks RK12]"],
+            why="BD07 rules the gearbox trusted (D-640) from this.",
+            done_when="Each of the five gears and reverse engaged while turning the input shaft by hand.",
+            record="Pick the choice; which gear in the words if not clean.",
+            if_skipped="The gearbox is trusted unchecked; a bad gear is found on the first drive, and the gearbox comes out from below (D-640)."),
+    steps=[("Turn the input shaft", "By hand, slowly, while a helper moves the lever"),
+           ("Go through each gear", "1 to 5 and reverse; the output shaft should turn in each", "Smooth engagement, no grinding")])
+
+row("BD29", "Feel the input shaft for play", st=S, track=TR, zone="trans", gate="BD06", reply="choice",
+    choices="no play|slight play|clunks up and down",
+    brief=B("The input shaft's bearing is known to be sound.", where="Garage", time="5 min",
+            know=["The input bearing is not serviced at home (D-640); play is a reason BD07 may call a shop"],
+            why="BD07 rules from it.", done_when="One choice picked.", record="Pick the choice.",
+            if_skipped="Same as BD28: found on the road if bad."),
+    steps=[("Grip the input shaft", "Move it up, down and sideways", "No noticeable movement; it turns smoothly")])
+
+row("BD30", "Look at the output seal and the case for leaks", st=S, track=TR, zone="trans", gate="BD06", reply="choice",
+    choices="dry|weeping at the output seal|weeping elsewhere",
+    brief=B("Any leak from the gearbox is known.", where="Garage", time="5 min", tools=["Flashlight"],
+            know=["Input and output seals are bought only if this finds them weeping [parts TR01]"],
+            why="BR05 buys seals only if this calls for them.", done_when="One choice picked.", record="Pick the choice; where, in the words.",
+            if_skipped="A weeping seal is found after install, from drips under the car."),
+    steps=[("Look at the output", "The rear end where the driveshaft's yoke goes: oil wetting the seal or the housing"),
+           ("Look round the case", "Joints and the shift tower")])
+
+keep("BD07", st=S, gate="BD01 BD02 BD24 BD03 BD25 BD06 BD28 BD29 BD30 BP03",
+     note_add="D-659: rules from the single checks BD01, BD02, BD24, BD03, BD25, BD06, BD28-BD30")
+
+row("BD08", "Rule it: trusted as delivered, or the fix BD07 names", st=S, track=TR, zone="bp", gate="BD07", reply="choice",
+    choices="trusted as delivered|do the fix BD07 names|stop - resell the package",
+    note="D-628 / D-640: home does what a shop does not have to; this picks the fix BD07's checks call for",
+    brief=B("The engine is ruled trusted, or the smallest fix is chosen, or the package is resold.",
+            where="Desk - the app", time="10 min",
+            know=["The engine and gearbox are trusted as delivered unless a home check says otherwise (D-640) [BD07]",
+                  "A bad engine's fallback is reselling the package before any car money is spent [risks RK01]"],
+            why="Opens the service (stage 08) and decides BR05 (what to buy for a fix).",
+            done_when="One choice picked after reading BD07's result.",
+            record="Pick the choice.",
+            if_skipped="Not worth it means trusted as delivered without a ruling - the same as picking the first choice."),
+    steps=[("Read BD07's result", "The TODO, row BD07: what each check showed and the fix it names"),
+           ("Pick", "Trusted, the fix, or stop")])
