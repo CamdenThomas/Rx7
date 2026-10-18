@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:26:52",
+ "built": "2026-10-17T18:28:23",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -26245,6 +26245,1258 @@
      "value_mm": 928.4,
      "how": "found",
      "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT791",
+   "name": "Floor heat insulators (over the exhaust)",
+   "kind": "part",
+   "system": "body",
+   "zone": "underbody",
+   "glb": "fittings/PT791.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 420.0,
+    "y": 540.0,
+    "z": 3.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 80.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT791",
+   "record_name": "Floor heat insulators (exhaust)",
+   "side": null,
+   "nodes": [
+    "part:PT791"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "kick y",
+     "value_mm": -1950.0,
+     "how": "guess",
+     "source": "unibody kick_y ()"
+    },
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT793",
+   "name": "Fuel tank insulators",
+   "kind": "part",
+   "system": "body",
+   "zone": "underbody",
+   "glb": "fittings/PT793.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 900.0,
+    "y": 400.0,
+    "z": 4.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 80.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT793",
+   "record_name": "Fuel tank insulators",
+   "side": null,
+   "nodes": [
+    "part:PT793"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "rear floor z",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    },
+    {
+     "dim": "tail y",
+     "value_mm": -3020.0,
+     "how": "found",
+     "source": "unibody tail_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT802-L",
+   "name": "Front door striker, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "fittings/PT802-L.glb",
+   "bytes": 1652,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 20.0,
+    "z": 50.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -120.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT802",
+   "record_name": "Front door strikers",
+   "side": "L",
+   "nodes": [
+    "part:PT802-L"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "door front y",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "door rear y",
+     "value_mm": -1927.0,
+     "how": "found",
+     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
+    },
+    {
+     "dim": "belt z",
+     "value_mm": 855.0,
+     "how": "found",
+     "source": "unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill top",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "unibody sill_top ()"
+    },
+    {
+     "dim": "sill in",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "sill out",
+     "value_mm": 800.0,
+     "how": "guess",
+     "source": "unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT802-R",
+   "name": "Front door striker, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "fittings/PT802-R.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 20.0,
+    "z": 50.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 120.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT802",
+   "record_name": "Front door strikers",
+   "side": "R",
+   "nodes": [
+    "part:PT802-R"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "door front y",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "door rear y",
+     "value_mm": -1927.0,
+     "how": "found",
+     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
+    },
+    {
+     "dim": "belt z",
+     "value_mm": 855.0,
+     "how": "found",
+     "source": "unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill top",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "unibody sill_top ()"
+    },
+    {
+     "dim": "sill in",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "sill out",
+     "value_mm": 800.0,
+     "how": "guess",
+     "source": "unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT763-L",
+   "name": "Instrument panel bracket, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "fittings/PT763-L.glb",
+   "bytes": 1652,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.0,
+    "y": 60.0,
+    "z": 120.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -120.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT763",
+   "record_name": "Instrument panel brackets, R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT763-L"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    },
+    {
+     "dim": "dash bottom z",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": "cabin dash_bottom_z ()"
+    },
+    {
+     "dim": "firewall y",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "cabin firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "seat x",
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "cabin seat_x (found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920)"
+    },
+    {
+     "dim": "ws base z",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT763-R",
+   "name": "Instrument panel bracket, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "fittings/PT763-R.glb",
+   "bytes": 1652,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.0,
+    "y": 60.0,
+    "z": 120.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 120.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT763",
+   "record_name": "Instrument panel brackets, R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT763-R"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    },
+    {
+     "dim": "dash bottom z",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": "cabin dash_bottom_z ()"
+    },
+    {
+     "dim": "firewall y",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "cabin firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "seat x",
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "cabin seat_x (found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920)"
+    },
+    {
+     "dim": "ws base z",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT785",
+   "name": "Jack bracket",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "fittings/PT785.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 110.0,
+    "y": 220.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 80.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT785",
+   "record_name": "Jack bracket",
+   "side": null,
+   "nodes": [
+    "part:PT785"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "rear floor z",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    },
+    {
+     "dim": "kick y",
+     "value_mm": -1950.0,
+     "how": "guess",
+     "source": "unibody kick_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT790",
+   "name": "Tie-down hook",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "fittings/PT790.glb",
+   "bytes": 8988,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 10.0,
+    "y": 45.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 80.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT790",
+   "record_name": "Tie-down hook",
+   "side": null,
+   "nodes": [
+    "part:PT790"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "rear floor z",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    },
+    {
+     "dim": "tail y",
+     "value_mm": -3020.0,
+     "how": "found",
+     "source": "unibody tail_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT759-L",
+   "name": "Splash shield, rear left",
+   "kind": "part",
+   "system": "body",
+   "zone": "rear",
+   "glb": "fittings/PT759-L.glb",
+   "bytes": 1676,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 3.0,
+    "y": 400.0,
+    "z": 220.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -120.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT759",
+   "record_name": "Splash shields (pair)",
+   "side": "L",
+   "nodes": [
+    "part:PT759-L"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "rear oh",
+     "value_mm": 972.1,
+     "how": "found",
+     "source": "unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "tail z",
+     "value_mm": 860.0,
+     "how": "found",
+     "source": "unibody tail_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT759-R",
+   "name": "Splash shield, rear right",
+   "kind": "part",
+   "system": "body",
+   "zone": "rear",
+   "glb": "fittings/PT759-R.glb",
+   "bytes": 1672,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 3.0,
+    "y": 400.0,
+    "z": 220.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 120.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT759",
+   "record_name": "Splash shields (pair)",
+   "side": "R",
+   "nodes": [
+    "part:PT759-R"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "rear oh",
+     "value_mm": 972.1,
+     "how": "found",
+     "source": "unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "tail z",
+     "value_mm": 860.0,
+     "how": "found",
+     "source": "unibody tail_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT760-L",
+   "name": "Seal rubber, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "fittings/PT760-L.glb",
+   "bytes": 4352,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 10.0,
+    "y": 1239.0,
+    "z": 10.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -120.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT760",
+   "record_name": "Seal rubbers, R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT760-L"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "door front y",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "door rear y",
+     "value_mm": -1927.0,
+     "how": "found",
+     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
+    },
+    {
+     "dim": "belt z",
+     "value_mm": 855.0,
+     "how": "found",
+     "source": "unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill top",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "unibody sill_top ()"
+    },
+    {
+     "dim": "sill in",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "sill out",
+     "value_mm": 800.0,
+     "how": "guess",
+     "source": "unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT760-R",
+   "name": "Seal rubber, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "fittings/PT760-R.glb",
+   "bytes": 4348,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 10.0,
+    "y": 1239.0,
+    "z": 10.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 120.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT760",
+   "record_name": "Seal rubbers, R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT760-R"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "door front y",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "door rear y",
+     "value_mm": -1927.0,
+     "how": "found",
+     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
+    },
+    {
+     "dim": "belt z",
+     "value_mm": 855.0,
+     "how": "found",
+     "source": "unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill top",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "unibody sill_top ()"
+    },
+    {
+     "dim": "sill in",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "sill out",
+     "value_mm": 800.0,
+     "how": "guess",
+     "source": "unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT765",
+   "name": "Rear drain hoses",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "fittings/PT765.glb",
+   "bytes": 7536,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1254.0,
+    "y": 14.0,
+    "z": 380.7
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 80.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT765",
+   "record_name": "Rear drain hoses",
+   "side": null,
+   "nodes": [
+    "part:PT765"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "rear floor z",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT786",
+   "name": "Floor drain plugs and hole covers",
+   "kind": "part",
+   "system": "body",
+   "zone": "underbody",
+   "glb": "fittings/PT786.glb",
+   "bytes": 7488,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 640.0,
+    "y": 40.0,
+    "z": 7.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 80.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT786",
+   "record_name": "Floor drain plugs and hole covers",
+   "side": null,
+   "nodes": [
+    "part:PT786"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "kick y",
+     "value_mm": -1950.0,
+     "how": "guess",
+     "source": "unibody kick_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT713",
+   "name": "Fuel filler lid lock",
+   "kind": "part",
+   "system": "body",
+   "zone": "rear",
+   "glb": "fittings/PT713.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 40.0,
+    "y": 30.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 80.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT713",
+   "record_name": "Fuel filler lid lock",
+   "side": null,
+   "nodes": [
+    "part:PT713"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "tail y",
+     "value_mm": -3020.0,
+     "how": "found",
+     "source": "unibody tail_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT816",
+   "name": "Back door room lamp switch",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "fittings/PT816.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 25.0,
+    "y": 20.0,
+    "z": 25.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 80.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT816",
+   "record_name": "Back door room lamp switch",
+   "side": null,
+   "nodes": [
+    "part:PT816"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "roof rear y",
+     "value_mm": -2230.0,
+     "how": "found",
+     "source": "unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "roof rear z",
+     "value_mm": 1190.0,
+     "how": "found",
+     "source": "unibody roof_rear_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "tail y",
+     "value_mm": -3020.0,
+     "how": "found",
+     "source": "unibody tail_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "tail z",
+     "value_mm": 860.0,
+     "how": "found",
+     "source": "unibody tail_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "roof half",
+     "value_mm": 560.0,
+     "how": "found",
+     "source": "unibody roof_half (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
     }
    ],
    "note": ""
@@ -72583,7 +73835,7 @@
    "system": "lighting",
    "zone": "cargo",
    "glb": "details/PT611.glb",
-   "bytes": 4364,
+   "bytes": 4368,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -72647,7 +73899,7 @@
    "system": "lighting",
    "zone": "cargo",
    "glb": "details/PT612.glb",
-   "bytes": 10328,
+   "bytes": 10324,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -72775,7 +74027,7 @@
    "system": "electrical",
    "zone": "cargo",
    "glb": "details/PT688.glb",
-   "bytes": 4364,
+   "bytes": 4368,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -73415,7 +74667,7 @@
    "system": "electrical",
    "zone": "cargo",
    "glb": "details/PT703.glb",
-   "bytes": 7560,
+   "bytes": 7564,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -73473,205 +74725,13 @@
    "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT765",
-   "name": "Rear drain hoses",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT765.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 200.0,
-    "y": 16.7,
-    "z": 16.7
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT765",
-   "record_name": "Rear drain hoses",
-   "side": null,
-   "nodes": [
-    "part:PT765"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT785",
-   "name": "Jack bracket",
-   "kind": "part",
-   "system": "body",
-   "zone": "cargo",
-   "glb": "details/PT785.glb",
-   "bytes": 4368,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT785",
-   "record_name": "Jack bracket",
-   "side": null,
-   "nodes": [
-    "part:PT785"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT816",
-   "name": "Back door room lamp switch",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "cargo",
-   "glb": "details/PT816.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT816",
-   "record_name": "Back door room lamp switch",
-   "side": null,
-   "nodes": [
-    "part:PT816"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT817",
    "name": "Rear window weatherstrip",
    "kind": "part",
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT817.glb",
-   "bytes": 7560,
+   "bytes": 7536,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -73735,7 +74795,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT818.glb",
-   "bytes": 4364,
+   "bytes": 4368,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -73863,7 +74923,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT929.glb",
-   "bytes": 4368,
+   "bytes": 4364,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -73927,7 +74987,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT936.glb",
-   "bytes": 4364,
+   "bytes": 4368,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74055,7 +75115,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT938.glb",
-   "bytes": 4368,
+   "bytes": 4364,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74119,7 +75179,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT939.glb",
-   "bytes": 4368,
+   "bytes": 4364,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74311,7 +75371,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT947.glb",
-   "bytes": 4368,
+   "bytes": 4364,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74375,7 +75435,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT948.glb",
-   "bytes": 4360,
+   "bytes": 4368,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74503,7 +75563,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT954.glb",
-   "bytes": 4368,
+   "bytes": 4364,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74631,7 +75691,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT966.glb",
-   "bytes": 4364,
+   "bytes": 4368,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74759,7 +75819,7 @@
    "system": "engine",
    "zone": "dash",
    "glb": "details/PT028.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74823,7 +75883,7 @@
    "system": "lighting",
    "zone": "dash",
    "glb": "details/PT034.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74887,7 +75947,7 @@
    "system": "electrical",
    "zone": "dash",
    "glb": "details/PT036.glb",
-   "bytes": 4368,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74951,7 +76011,7 @@
    "system": "electrical",
    "zone": "dash",
    "glb": "details/PT634.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75015,7 +76075,7 @@
    "system": "electrical",
    "zone": "dash",
    "glb": "details/PT635.glb",
-   "bytes": 4368,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75079,7 +76139,7 @@
    "system": "electrical",
    "zone": "dash",
    "glb": "details/PT636.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75143,7 +76203,7 @@
    "system": "electrical",
    "zone": "dash",
    "glb": "details/PT637.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75207,7 +76267,7 @@
    "system": "electrical",
    "zone": "dash",
    "glb": "details/PT659.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75271,7 +76331,7 @@
    "system": "body",
    "zone": "dash",
    "glb": "details/PT711.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75329,77 +76389,13 @@
    "note": "a placeholder - drawn by the details generator spread through the dash zone; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT763",
-   "name": "Instrument panel brackets, R and L",
-   "kind": "part",
-   "system": "body",
-   "zone": "dash",
-   "glb": "details/PT763.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the dash zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT763",
-   "record_name": "Instrument panel brackets, R and L",
-   "side": null,
-   "nodes": [
-    "part:PT763"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the dash zone; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT644",
    "name": "Door switch, R and L",
    "kind": "part",
    "system": "electrical",
    "zone": "doors",
    "glb": "details/PT644.glb",
-   "bytes": 4364,
+   "bytes": 4368,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75508,70 +76504,6 @@
    "side": null,
    "nodes": [
     "part:PT646"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the doors zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT802",
-   "name": "Front door strikers",
-   "kind": "part",
-   "system": "body",
-   "zone": "doors",
-   "glb": "details/PT802.glb",
-   "bytes": 4344,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the doors zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 9.0,
-    "y": 200.0,
-    "z": 9.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT802",
-   "record_name": "Front door strikers",
-   "side": null,
-   "nodes": [
-    "part:PT802"
    ],
    "assembly": "details",
    "dims": [
@@ -75847,7 +76779,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT099.glb",
-   "bytes": 7560,
+   "bytes": 7556,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -76103,7 +77035,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT152.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -76487,7 +77419,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT158.glb",
-   "bytes": 4412,
+   "bytes": 4416,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -76551,7 +77483,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT159.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -76871,7 +77803,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT295.glb",
-   "bytes": 4364,
+   "bytes": 4360,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -76935,7 +77867,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT297.glb",
-   "bytes": 4364,
+   "bytes": 4360,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -76999,7 +77931,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT544.glb",
-   "bytes": 4360,
+   "bytes": 4336,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -77191,7 +78123,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT547.glb",
-   "bytes": 4412,
+   "bytes": 4416,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -77236,134 +78168,6 @@
    "side": null,
    "nodes": [
     "part:PT547"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT759",
-   "name": "Splash shields (pair)",
-   "kind": "part",
-   "system": "body",
-   "zone": "engine_bay",
-   "glb": "details/PT759.glb",
-   "bytes": 4360,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT759",
-   "record_name": "Splash shields (pair)",
-   "side": null,
-   "nodes": [
-    "part:PT759"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT760",
-   "name": "Seal rubbers, R and L",
-   "kind": "part",
-   "system": "body",
-   "zone": "engine_bay",
-   "glb": "details/PT760.glb",
-   "bytes": 7556,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 50.0,
-    "z": 50.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT760",
-   "record_name": "Seal rubbers, R and L",
-   "side": null,
-   "nodes": [
-    "part:PT760"
    ],
    "assembly": "details",
    "dims": [
@@ -77575,7 +78379,7 @@
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT981.glb",
-   "bytes": 4416,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -77831,7 +78635,7 @@
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT985.glb",
-   "bytes": 4364,
+   "bytes": 4360,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -77895,7 +78699,7 @@
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT986.glb",
-   "bytes": 4412,
+   "bytes": 4416,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -78407,7 +79211,7 @@
    "system": "lighting",
    "zone": "rear",
    "glb": "details/PT609.glb",
-   "bytes": 10352,
+   "bytes": 10348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -78529,77 +79333,13 @@
    "note": "a placeholder - drawn by the details generator spread through the rear zone; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT713",
-   "name": "Fuel filler lid lock",
-   "kind": "part",
-   "system": "body",
-   "zone": "rear",
-   "glb": "details/PT713.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the rear zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT713",
-   "record_name": "Fuel filler lid lock",
-   "side": null,
-   "nodes": [
-    "part:PT713"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the rear zone; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT180",
    "name": "Fuel cut valve (factory)",
    "kind": "part",
    "system": "fuel",
    "zone": "underbody",
    "glb": "details/PT180.glb",
-   "bytes": 4416,
+   "bytes": 4392,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -78663,7 +79403,7 @@
    "system": "engine",
    "zone": "underbody",
    "glb": "details/PT550.glb",
-   "bytes": 4416,
+   "bytes": 4392,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -78708,262 +79448,6 @@
    "side": null,
    "nodes": [
     "part:PT550"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the underbody zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT786",
-   "name": "Floor drain plugs and hole covers",
-   "kind": "part",
-   "system": "body",
-   "zone": "underbody",
-   "glb": "details/PT786.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the underbody zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 38.4,
-    "y": 20.0,
-    "z": 38.4
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT786",
-   "record_name": "Floor drain plugs and hole covers",
-   "side": null,
-   "nodes": [
-    "part:PT786"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the underbody zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT790",
-   "name": "Tie-down hook",
-   "kind": "part",
-   "system": "body",
-   "zone": "underbody",
-   "glb": "details/PT790.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the underbody zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 8.0,
-    "y": 192.0,
-    "z": 8.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT790",
-   "record_name": "Tie-down hook",
-   "side": null,
-   "nodes": [
-    "part:PT790"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the underbody zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT791",
-   "name": "Floor heat insulators (exhaust)",
-   "kind": "part",
-   "system": "body",
-   "zone": "underbody",
-   "glb": "details/PT791.glb",
-   "bytes": 7560,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the underbody zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 48.0,
-    "y": 20.0,
-    "z": 48.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT791",
-   "record_name": "Floor heat insulators (exhaust)",
-   "side": null,
-   "nodes": [
-    "part:PT791"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the underbody zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT793",
-   "name": "Fuel tank insulators",
-   "kind": "part",
-   "system": "body",
-   "zone": "underbody",
-   "glb": "details/PT793.glb",
-   "bytes": 7560,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the underbody zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 48.0,
-    "y": 20.0,
-    "z": 48.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT793",
-   "record_name": "Fuel tank insulators",
-   "side": null,
-   "nodes": [
-    "part:PT793"
    ],
    "assembly": "details",
    "dims": [

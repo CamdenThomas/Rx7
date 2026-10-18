@@ -43,6 +43,22 @@ def build(P):
     fo, ro = v("front_oh"), v("rear_oh")
     o["PT750"] = L.beam((0, fo - 170, 215), (0, fo - 110, 200), 1150, 50)
     o["PT743"] = L.beam((0, v("tail_y") + 60, v("tail_z") + 50), (0, v("tail_y") - 20, v("tail_z") + 70), 1050, 15)
+    # the pieces on the shell: insulators, strikers, panel brackets, cargo hooks, rear shields, seals, drains, the lid lock, the hatch switch
+    o["PT791"] = L.beam((120, fy - 300, 245), (120, v("kick_y") + 100, 245), 420, 3)
+    o["PT793"] = L.beam((0, v("tail_y") + 300, v("rear_floor_z") - 10), (0, v("tail_y") - 100, v("rear_floor_z") - 10), 900, 4)
+    for sd, s in (("L", -1), ("R", 1)):
+        o["PT802-" + sd] = L.beam((s * (so - 30), yr - 15, 620), (s * (so - 30), yr + 5, 620), 30, 50)
+        o["PT763-" + sd] = L.beam((s * (si - 40), fw - 220, bzd + 130), (s * (si - 5), fw - 220, bzd + 130), 60, 120)
+        o["PT759-" + sd] = L.plate([(s * 640, -2420 - ro + 300, 300), (s * 640, -2420 - ro + 700, 300), (s * 640, -2420 - ro + 700, 520),
+                                    (s * 640, -2420 - ro + 300, 520)], 3, (s, 0, 0))
+        o["PT760-" + sd] = L.rods([(s * (so - 25), yf + 20, bz + 20), (s * (so - 25), yr - 20, bz + 20)], 5)
+    o["PT785"] = L.beam((480, v("kick_y") - 300, v("rear_floor_z") + 20), (480, v("kick_y") - 520, v("rear_floor_z") + 20), 110, 40)
+    o["PT790"] = L.rods([(-300, v("tail_y") + 80, v("rear_floor_z") + 5), (-300, v("tail_y") + 80, v("rear_floor_z") + 40), (-300, v("tail_y") + 40, v("rear_floor_z") + 40)], 5)
+    o["PT765"] = L.rods([(-600, v("tail_y") + 200, v("rear_floor_z") + 300), (-620, v("tail_y") + 200, v("rear_floor_z") - 80)], 7).fuse(
+        L.rods([(600, v("tail_y") + 200, v("rear_floor_z") + 300), (620, v("tail_y") + 200, v("rear_floor_z") - 80)], 7))
+    o["PT786"] = L.rod((-300, v("kick_y") + 400, 205), (-300, v("kick_y") + 400, 212), 20).fuse(L.rod((300, v("kick_y") + 400, 205), (300, v("kick_y") + 400, 212), 20))
+    o["PT713"] = L.beam((700, -2650, 740), (660, -2650, 740), 30, 30)
+    o["PT816"] = L.beam((0, v("tail_y") + 5, v("tail_z") - 120), (0, v("tail_y") - 15, v("tail_z") - 120), 25, 25)
     # the bumpers' insides: a box reinforcement behind each cover on two shock absorbers to the rails; plate holders, grille, bezels
     ry0 = -2420 - ro
     o["PT715"] = L.beam((-650, fo - 110, 400), (650, fo - 110, 400), 70, 90)
