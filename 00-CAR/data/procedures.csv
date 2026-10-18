@@ -1,32 +1,32 @@
 id,system,title,when,tools,source,applies
-PR-001,Climate,Recover the refrigerant before opening the A/C system,"before the compressor, condenser or lines are disturbed",a shop with recovery equipment,K-015,
+PR-001,Climate,Recover the refrigerant before opening the A/C system,"before the compressor, condenser or lines are disturbed",a shop with recovery equipment,"K-015,S-524",
 PR-002,Electrical,Keep a stored lithium battery above its BMS cutoff,monthly while the Ionic S9 waits unfitted,the Ionic app,Ionic battery care - 02-PROJECTS/02-electrical,
-PR-003,Body,Jack the car and set it on safety stands,before any work under the car,"floor jack, safety stands, wheel chocks",S-002,
+PR-003,Body,Jack the car and set it on safety stands,before any work under the car,"floor jack, safety stands, wheel chocks","S-002,S-524",
 PR-004,Body,Tow the car,whenever the car is moved by a tow truck or a rope,"tow truck with a wheel lift, or wheel dollies",S-002,
-PR-005,Engine,Change the engine oil and filter,"oil every 7,500 mi / 7.5 months, filter every 15,000 mi / 15 months (interval oil)","drain pan, band-type filter wrench",S-002,
-PR-006,Engine,Check the drive belts,"every 30,000 mi / 30 months (interval belts)",,S-002,
+PR-005,Engine,Change the engine oil and filter,"oil every 7,500 mi / 7.5 months, filter every 15,000 mi / 15 months (interval oil)","drain pan, band-type filter wrench","S-002,S-615,S-524",
+PR-006,Engine,Check the drive belts,"every 30,000 mi / 30 months (interval belts)",,"S-002,S-624",
 PR-007,Ignition,Check the spark plugs,"every 15,000 mi / 15 months; replace at 30,000 mi / 30 months (interval plugs)","plug socket, gap gauge, anti-seize",S-002,
 PR-008,Cooling,Check the cooling system for leaks,"every 15,000 mi / 15 months (interval coolant)",radiator cap tester,S-002,
-PR-009,Cooling,Replace the engine coolant,"every 30,000 mi / 30 months (interval coolant)",drain pan,S-002,
-PR-010,Brakes,"Check the brake pedal, parking brake and power brake unit",at the scheduled brake inspection,spring scale,S-002,
-PR-011,Steering,Check the steering gear oil level,at the scheduled steering inspection,a length of wire as a dipstick,S-002,
-PR-012,Suspension,Clean and repack the front wheel bearings,interval wheel_bearings,"solvent, lithium grease NLGI No. 2, new oil seals",S-002,
+PR-009,Cooling,Replace the engine coolant,"every 30,000 mi / 30 months (interval coolant)",drain pan,"S-002,S-615",
+PR-010,Brakes,"Check the brake pedal, parking brake and power brake unit",at the scheduled brake inspection,spring scale,"S-002,S-006,S-524",
+PR-011,Steering,Check the steering gear oil level,at the scheduled steering inspection,a length of wire as a dipstick,"S-002,S-006",
+PR-012,Suspension,Clean and repack the front wheel bearings,interval wheel_bearings,"solvent, lithium grease NLGI No. 2, new oil seals","S-002,S-524",
 PR-013,Driveline,Check or replace the rear axle oil,"level at 7,500 mi, replace every 30,000 mi / 30 months (interval diff)",,S-002,
-PR-014,Body,"Check the seat belts, buckles, retractors and anchors",at the scheduled body inspection,,S-002,
-PR-015,Brakes,"Scheduled chassis inspection: brakes, steering, suspension, exhaust shields, fasteners",at the scheduled chassis inspections,,S-002,
-PR-016,Fuel,"Check and set the idle speed (12A, factory carburettor)",at the scheduled idle speed check,tachometer,S-002,replaced
-PR-017,Fuel,"Check and adjust the throttle sensor (12A, factory carburettor)",at pre-delivery and when deceleration control is in doubt,"tachometer, two voltmeters",S-002,replaced
+PR-014,Body,"Check the seat belts, buckles, retractors and anchors",at the scheduled body inspection,,"S-002,S-524",
+PR-015,Brakes,"Scheduled chassis inspection: brakes, steering, suspension, exhaust shields, fasteners",at the scheduled chassis inspections,,"S-002,S-524",
+PR-016,Fuel,"Check and set the idle speed (12A, factory carburettor)",at the scheduled idle speed check,tachometer,"S-002,S-006",replaced
+PR-017,Fuel,"Check and adjust the throttle sensor (12A, factory carburettor)",at pre-delivery and when deceleration control is in doubt,"tachometer, two voltmeters","S-002,S-006,S-008,S-046,S-524",replaced
 PR-018,Fuel,Clean the choke system (factory carburettor),at the scheduled choke service,"carburettor spray cleaner, compressed air, spray lubricant",S-002,replaced
 PR-019,Electrical,Check the oil level warning system (1985 manual),at the scheduled electrical check,ohmmeter,S-002,other-car
 PR-020,Electrical,Check the coolant level warning system (1985 manual),at the scheduled electrical check,,S-002,other-car
-PR-021,Engine,"Check the sub-zero starting assist system (12A, factory carburettor)",seasonally,,S-002,replaced
+PR-021,Engine,"Check the sub-zero starting assist system (12A, factory carburettor)",seasonally,,"S-002,S-006",replaced
 PR-022,Transmission,"Check the automatic transmission fluid level (1985 manual, L4N71B)","at 7,500 mi, then every 30,000 mi / 30 months (interval atf)",,S-002,other-car
 PR-023,Ignition,Check and set the ignition timing (12A),at every tune-up,"tachometer, timing light",S-002,
 PR-024,Engine,Check the compression with a rotary compression tester,"when compression is in doubt: hard starting, rough idle, low power",rotary compression tester 49 0820 280K,S-002,
 PR-025,Engine,Remove the 12A engine from the car (1985 manual),before an engine overhaul,"hoist and lifting sling, jack, engine stand 49 0107 680A with hanger 49 1114 005",S-002,other-car
 PR-026,Engine,Strip the auxiliary parts from the 12A engine (1985 manual),"engine on the stand, before the internals",,S-002,other-car
 PR-027,Engine,Disassemble the 12A engine internals,"engine on the stand, auxiliary parts off","counter weight stopper 49 1881 055, box wrench 49 0820 035, counter weight puller, dowel puller 49 0813 215A, seal case 49 0813 250, oil seal remover 49 0813 225",S-002,
-PR-028,Engine,Clean the engine parts after disassembly,before inspection,"extra fine emery paper, ketone or thinner, cloth, brush, compressed air",S-002,
+PR-028,Engine,Clean the engine parts after disassembly,before inspection,"extra fine emery paper, ketone or thinner, cloth, brush, compressed air","S-002,S-615",
 PR-029,Engine,"Inspect the housings, rotors, seals and eccentric shaft",engine apart and clean,"straight edge, feeler gauges, dial indicator on gauge body 49 0727 570, micrometer, corner seal bore gauge",S-002,
 PR-030,Engine,Replace a main bearing or a rotor bearing,"bearing worn, or its clearance over the limit","main bearing puller and installer 49 0813 235, rotor bush puller and installer 49 0813 240, press",S-002,
 PR-031,Engine,Assemble the 12A engine internals,"parts inspected; new O-rings, sealing rubbers and gaskets to hand","engine stand, used inner oil seal as a press tool, rubber ring, dial indicator, torque wrench, box wrench 49 0820 035, counter weight stopper 49 1881 055",S-002,
@@ -37,7 +37,7 @@ PR-035,Engine,Measure the metering oil pump discharge (1985 12A),metering pump o
 PR-036,Engine,Remove and refit the oil pan with the engine in the car,"oil pan leaking or damaged, or the oil strainer to be cleaned","scraper (SP-1564), oil pan sealer or silicone sealer and gasket",S-002,
 PR-037,Engine,Overhaul the oil pump,oil pressure low and the valves found good,"feeler gauges, straight edge",S-002,
 PR-038,Engine,Check the oil pressure control valve,oil pressure out of range,rule,S-002,
-PR-039,Cooling,Check the fan drive and replace its clutch (1985 manual),"overheating, or fan noise",,S-002,other-car
+PR-039,Cooling,Check the fan drive and replace its clutch (1985 manual),"overheating, or fan noise",,"S-002,S-046",other-car
 PR-040,Cooling,"Remove, test and refit the thermostat",overheating or slow warm-up,"thermometer, pan of water, new gasket",S-002,
 PR-041,Cooling,Check the radiator and cap and pressure-test the cooling system,coolant loss or overheating,"radiator cap tester, compressed air",S-002,
 PR-042,Cooling,Remove and refit the radiator (1985 manual),radiator leaking or to be cleaned,,S-002,other-car
@@ -53,30 +53,30 @@ PR-051,Engine,Check and replace the air control valve (1985 manual),secondary ai
 PR-052,Engine,Check the switching solenoid valve and its signal (1985 manual),secondary air control in doubt,"tachometer, jumper wires, battery",S-002,other-car
 PR-053,Engine,Check the relief solenoid valve and its signal (1985 manual),secondary air control in doubt,"tachometer, jumper wires, battery",S-002,other-car
 PR-054,Engine,Check and replace the port air solenoid valve (1985 manual),secondary air control in doubt,"tachometer, voltmeter, jumper wire, rolling road",S-002,other-car
-PR-055,Engine,Check and replace the port air switching valve (1985 manual),secondary air control in doubt,"tachometer, voltmeter, jumper wire, rolling road",S-002,other-car
+PR-055,Engine,Check and replace the port air switching valve (1985 manual),secondary air control in doubt,"tachometer, voltmeter, jumper wire, rolling road","S-002,S-008",other-car
 PR-056,Engine,Check and replace the catalyst thermo sensor (1985 manual),secondary air control in doubt,ohmmeter,S-002,other-car
 PR-057,Engine,Check the heat hazard warning system and its sensor (1985 manual),heat hazard warning light in doubt,"jumper wire, test lamp, battery, thermometer, oil bath, aluminium foil",S-002,other-car
 PR-058,Engine,Check the No. 1 and No. 2 water temperature switches (1985 manual),"choke, hot start or emission control in doubt","ohmmeter, thermometer, water bath",S-002,other-car
-PR-059,Fuel,"Check the choke switch, choke magnet and choke relay (1985 manual, factory carburettor)",choke not holding or not releasing,"ohmmeter, battery",S-002,replaced
+PR-059,Fuel,"Check the choke switch, choke magnet and choke relay (1985 manual, factory carburettor)",choke not holding or not releasing,"ohmmeter, battery","S-002,S-524",replaced
 PR-060,Engine,Check the main air bleed control solenoid signal (1985 manual),mixture control in doubt,"tachometer, voltmeter, jumper wire, rolling road",S-002,other-car
 PR-061,Engine,"Check the shutter solenoid valve and its signal, and replace the coasting valve (1985 manual)",deceleration control in doubt,"tachometer, battery",S-002,other-car
 PR-062,Engine,Check the No. 1 and No. 2 anti-afterburn valves (1985 manual),afterburn on deceleration,,S-002,other-car
 PR-063,Fuel,"Check and adjust the dash pot (1985 manual, factory carburettor)",idle hanging or stalling on deceleration,tachometer,S-002,replaced
 PR-064,Ignition,Check the leading and trailing vacuum control solenoid valves and their signals (1985 manual),vacuum advance in doubt,"tachometer, jumper wire, battery",S-002,other-car
 PR-065,Fuel,Leak-test the evaporative line (1985 manual),fuel smell or a collapsed tank,"U-tube water pressure gauge, low-pressure compressed air",S-002,other-car
-PR-066,Fuel,Check and replace the check and cut valve (1985 manual),a collapsed tank or fuel smell,pressure gauge,S-002,
-PR-067,Fuel,"Check the charcoal canister, purge valve and air vent solenoid valve (1985 manual)",fuel smell or rough idle,,S-002,other-car
+PR-066,Fuel,Check and replace the check and cut valve (1985 manual),a collapsed tank or fuel smell,pressure gauge,"S-002,S-524",
+PR-067,Fuel,"Check the charcoal canister, purge valve and air vent solenoid valve (1985 manual)",fuel smell or rough idle,,"S-002,S-524",other-car
 PR-068,Fuel,Test the fuel pump pressure and volume (1985 manual),hard starting or fuel starvation at speed,"pressure gauge, hose restrictor, graduated container, jumper wire",S-002,other-car
 PR-069,Fuel,Replace the fuel pump (1985 manual),pump failed its test,,S-002,other-car
 PR-070,Fuel,Replace the fuel filter (1985 manual),at the scheduled fuel filter change,,S-002,
 PR-071,Fuel,"Remove, check and refit the fuel tank (1985 manual)","tank leaking, corroded or to be cleaned",,S-002,
 PR-072,Fuel,Check the fuel lines and replace the fuel cut valve and the fuel check valve (1985 manual),"fuel leak, or dirt or water in the fuel",,S-002,
-PR-073,Fuel,"Check the intake air control valve, idle compensator and altitude compensator (1985 manual, factory air cleaner and carburettor)",rough or wandering idle,,S-002,replaced
+PR-073,Fuel,"Check the intake air control valve, idle compensator and altitude compensator (1985 manual, factory air cleaner and carburettor)",rough or wandering idle,,"S-002,S-046,S-524",replaced
 PR-074,Fuel,"Check the accelerator linkage and adjust the cable (1985 manual, factory carburettor)","pedal low, slack or not reaching full throttle",,S-002,replaced
 PR-075,Fuel,"Remove and refit the carburettor (1985 manual, factory carburettor)",carburettor overhaul,,S-002,replaced
 PR-076,Fuel,"Strip, inspect, assemble and set the carburettor (1985 manual, factory carburettor)",carburettor overhaul,vacuum pump,S-002,replaced
 PR-077,Fuel,"Check the carburettor heater, choke diaphragms and choke delay valve (1985 manual, factory carburettor)",poor cold running,"tachometer, voltmeter, ohmmeter, jumper wire",S-002,replaced
-PR-078,Fuel,"Adjust the idle mixture (1985 manual, factory carburettor)",after a carburettor overhaul only,tachometer,S-002,replaced
+PR-078,Fuel,"Adjust the idle mixture (1985 manual, factory carburettor)",after a carburettor overhaul only,tachometer,"S-002,S-006",replaced
 PR-079,Fuel,"Check the automatic choke release and the hot start assist (1985 manual, factory carburettor)","choke not releasing, or hard hot starting","tachometer, ohmmeter, battery",S-002,replaced
 PR-080,Fuel,"Check and adjust the throttle opener and the air conditioning solenoid valve (1985 manual, factory carburettor)",idle drops with the air conditioner on,"tachometer, voltmeter, battery",S-002,replaced
 PR-081,Electrical,Check and charge the battery (1985 manual),"slow cranking, or at service","hydrometer, battery charger",S-002,
@@ -94,39 +94,39 @@ PR-092,Transmission,"Check and wash the torque converter (1985 manual, L4N71B)",
 PR-093,Driveline,Remove and inspect the propeller shaft (1985 manual),driveline noise or vibration; gearbox or rear axle removal,"stands, dial gauge, main shaft turning holder 49 0259 440",S-002,
 PR-094,Suspension,"Check the wheel bearings for play, front and rear (1985 manual)","irregular tyre wear, steering wheel vibration, pulling to one side, instability","stands, dial gauge",S-002,
 PR-095,Suspension,"Remove, inspect and refit a front hub and its bearings (1985 manual)",front bearing play or noise,"stands, wire, drift, solvent, grease",S-002,
-PR-096,Suspension,Adjust the front wheel bearing preload (1985 manual),after a front hub is refitted; excessive steering wheel play,"torque wrench, spring scale, new split pin",S-002,
-PR-097,Driveline,"Remove and refit a rear axle shaft (1985 manual, drum brake)","rear wheel bearing, oil seal or differential work","stands, rear axle shaft puller, oil seal installer",S-002,
-PR-098,Driveline,Replace a rear wheel bearing and its collar (1985 manual),rear wheel bearing play or noise,"grinder, chisel, press, bearing separator",S-002,
+PR-096,Suspension,Adjust the front wheel bearing preload (1985 manual),after a front hub is refitted; excessive steering wheel play,"torque wrench, spring scale, new split pin","S-002,S-524",
+PR-097,Driveline,"Remove and refit a rear axle shaft (1985 manual, drum brake)","rear wheel bearing, oil seal or differential work","stands, rear axle shaft puller, oil seal installer","S-002,S-524",
+PR-098,Driveline,Replace a rear wheel bearing and its collar (1985 manual),rear wheel bearing play or noise,"grinder, chisel, press, bearing separator","S-002,S-524",
 PR-099,Driveline,Remove and refit the differential (1985 manual),differential overhaul,"stands, wooden hammer, sealant",S-002,
 PR-100,Driveline,"Strip and inspect the differential (1985 manual, open type)","differential noise, heat or leakage","engine stand, coupling flange holder, bearing puller set, drift, micrometer",S-002,
-PR-101,Driveline,Set the drive pinion height (1985 manual),differential assembly,"pinion model set, gauge body, gauge block, dial indicator, surface plate",S-002,
-PR-102,Driveline,Fit the drive pinion and set its bearing preload (1985 manual),"differential assembly, after the pinion height is set","press, torque wrench, plastic hammer",S-002,
-PR-103,Driveline,"Assemble the differential gear case (1985 manual, open type)",differential assembly,"punch, locking agent, press, pipe",S-002,
-PR-104,Driveline,Fit the differential in the carrier and set the backlash (1985 manual),differential assembly,"dial indicator, differential wrench, torque wrench",S-002,
-PR-105,Driveline,Check the tooth contact of the drive pinion and ring gear (1985 manual),after the backlash is set,red lead,S-002,
+PR-101,Driveline,Set the drive pinion height (1985 manual),differential assembly,"pinion model set, gauge body, gauge block, dial indicator, surface plate","S-002,S-524",
+PR-102,Driveline,Fit the drive pinion and set its bearing preload (1985 manual),"differential assembly, after the pinion height is set","press, torque wrench, plastic hammer","S-002,S-524",
+PR-103,Driveline,"Assemble the differential gear case (1985 manual, open type)",differential assembly,"punch, locking agent, press, pipe","S-002,S-046,S-524",
+PR-104,Driveline,Fit the differential in the carrier and set the backlash (1985 manual),differential assembly,"dial indicator, differential wrench, torque wrench","S-002,S-524",
+PR-105,Driveline,Check the tooth contact of the drive pinion and ring gear (1985 manual),after the backlash is set,red lead,"S-002,S-524",
 PR-106,Steering,Check the steering wheel free play (1985 manual),excessive play at the steering wheel,,S-002,
-PR-107,Steering,"Remove and refit the steering gear (1985 manual, manual steering)",steering gear overhaul or replacement,"steering wheel puller, ball joint puller, pitman arm puller, stands, dial indicator, spring scale",S-002,
-PR-108,Steering,"Strip and inspect the steering gear (1985 manual, manual steering)","hard, rough or noisy steering traced to the gear","vice or engine stand, plastic hammer",S-002,
-PR-109,Steering,"Assemble the steering gear and set its preload (1985 manual, manual steering)",after the steering gear is stripped,"spring scale with attachment, punch, hammer, sealing agent, torque wrench",S-002,
+PR-107,Steering,"Remove and refit the steering gear (1985 manual, manual steering)",steering gear overhaul or replacement,"steering wheel puller, ball joint puller, pitman arm puller, stands, dial indicator, spring scale","S-002,S-524",
+PR-108,Steering,"Strip and inspect the steering gear (1985 manual, manual steering)","hard, rough or noisy steering traced to the gear","vice or engine stand, plastic hammer","S-002,S-524",
+PR-109,Steering,"Assemble the steering gear and set its preload (1985 manual, manual steering)",after the steering gear is stripped,"spring scale with attachment, punch, hammer, sealing agent, torque wrench","S-002,S-524",
 PR-110,Steering,"Remove, overhaul and refit the idler arm (1985 manual)",play in the idler arm bushes,"stands, ball joint puller, vice, spring scale, grease, new split pins",S-002,
 PR-111,Steering,Check a steering ball joint and replace its dust seal (1985 manual),steering play or noise; torn dust seal,"vice, boot installer, grease",S-002,
 PR-112,Steering,Replace the pitman arm (1985 manual),worn or bent pitman arm,"stands, ball joint puller, pitman arm puller, new split pin",S-002,
 PR-113,Steering,Replace a tie-rod (1985 manual),worn tie-rod ball joint,"stands, ball joint puller, new split pins",S-002,
 PR-114,Steering,Replace the centre link (1985 manual),worn centre link ball joints,"stands, ball joint puller, new split pins",S-002,
-PR-115,Steering,Check and adjust the front wheel alignment (1985 manual),"uneven tyre wear, pulling, after steering or suspension work","scribing block, measure, wheel aligning gauge, stands",S-002,
+PR-115,Steering,Check and adjust the front wheel alignment (1985 manual),"uneven tyre wear, pulling, after steering or suspension work","scribing block, measure, wheel aligning gauge, stands","S-002,S-524",
 PR-116,Steering,Replace the steering lock (1985 manual),faulty steering lock or key cylinder,"steering wheel puller, chisel, hammer, new steering lock with its bolts",S-002,
 PR-117,Brakes,Replace the front brake pads (1985 manual),pad lining at its limit; brake noise,"stands, pad kit with its grease, expand tool, vinyl tube",S-002,
 PR-118,Brakes,"Remove, overhaul and refit a front caliper (1985 manual)",sticking or leaking caliper,"stands, compressed air, hardwood block, seal kit, crocus cloth",S-002,
 PR-119,Brakes,Check a front brake disc (1985 manual),"pedal pulsation, scored disc","micrometer, dial indicator",S-002,
-PR-120,Brakes,"Remove, inspect and refit the rear brake shoes (1985 manual)",lining at its limit; rear brake noise or drag,stands,S-002,
-PR-121,Brakes,Overhaul a rear wheel cylinder (1985 manual),wheel cylinder boot wet with fluid,"brake pipe spanner, alcohol or brake fluid, multi-purpose grease",S-002,
+PR-120,Brakes,"Remove, inspect and refit the rear brake shoes (1985 manual)",lining at its limit; rear brake noise or drag,stands,"S-002,S-393,S-524",
+PR-121,Brakes,Overhaul a rear wheel cylinder (1985 manual),wheel cylinder boot wet with fluid,"brake pipe spanner, alcohol or brake fluid, multi-purpose grease","S-002,S-393,S-524",
 PR-122,Brakes,Adjust the rear brakes (1985 manual),after the rear shoes are refitted; long pedal travel,"stands, screwdriver",S-002,
-PR-123,Brakes,"Remove, overhaul and refit the brake master cylinder (1985 manual)",spongy or sinking pedal traced to the master cylinder,"brake pipe spanner, alcohol or brake fluid, compressed air",S-002,
+PR-123,Brakes,"Remove, overhaul and refit the brake master cylinder (1985 manual)",spongy or sinking pedal traced to the master cylinder,"brake pipe spanner, alcohol or brake fluid, compressed air","S-002,S-393,S-524",
 PR-124,Brakes,Check the power brake unit and its check valve on the car (1985 manual),"hard pedal, poor braking effect","pressure gauge, vacuum gauge, pedal force gauge",S-002,
-PR-125,Brakes,"Remove, overhaul and refit the power brake unit (1985 manual)",power brake unit fails its checks,"wrench for the rear shell, repair kit with silicone grease, push rod adjust gauge",S-002,
+PR-125,Brakes,"Remove, overhaul and refit the power brake unit (1985 manual)",power brake unit fails its checks,"wrench for the rear shell, repair kit with silicone grease, push rod adjust gauge","S-002,S-393,S-524",
 PR-126,Brakes,Bleed the brake system (1985 manual),after any brake line is opened; spongy pedal,"stands, vinyl tube, glass jar, brake fluid",S-002,
 PR-127,Brakes,Adjust the brake pedal height and free travel (1985 manual),pedal height or free travel out of specification,,S-002,
-PR-128,Brakes,Adjust the parking brake (1985 manual),excessive lever stroke; rear brakes dragging,stands,S-002,
+PR-128,Brakes,Adjust the parking brake (1985 manual),excessive lever stroke; rear brakes dragging,stands,"S-002,S-393,S-524",
 PR-129,Brakes,Replace the proportioning bypass valve and inspect the hydraulic lines (1985 manual),faulty valve; leaks,brake pipe spanner,S-002,
 PR-130,Suspension,Remove a front shock absorber and take its spring off (1985 manual),leaking or weak front shock absorber; spring or mounting block work,"stands, vice, coil spring compressor",S-002,
 PR-131,Suspension,"Test, strip, inspect and assemble a front shock absorber (1985 manual)",front shock absorber off the car,"vice with soft jaws, 52 mm spanner, pilot, shock absorber fluid, new cap nut and seal",S-002,
@@ -138,25 +138,25 @@ PR-136,Suspension,Remove and refit the rear coil springs (1985 manual),cracked o
 PR-137,Suspension,Remove and refit the Watt links (1985 manual),worn Watt link bushings; bent link,"stands, jack, torque wrench",S-002,
 PR-138,Suspension,Remove and refit the rear stabilizer bar (1985 manual),worn bushings; bent bar,"stands, jack, torque wrench",S-002,
 PR-139,Suspension,Remove and refit the rear upper and lower links (1985 manual),worn link bushings; bent link,"stands, jack, torque wrench",S-002,
-PR-140,Body,Inspect the seats and replace a seat belt and retractor (1985 manual),stiff seat adjuster; worn or damaged seat belt,"grease, torque wrench",S-002,
-PR-141,Body,"Remove, refit and adjust the hood and its lock (1985 manual)",hood misaligned or to come off,an assistant,S-002,
+PR-140,Body,Inspect the seats and replace a seat belt and retractor (1985 manual),stiff seat adjuster; worn or damaged seat belt,"grease, torque wrench","S-002,S-512",
+PR-141,Body,"Remove, refit and adjust the hood and its lock (1985 manual)",hood misaligned or to come off,an assistant,"S-002,S-512",
 PR-142,Body,Remove and refit the front bumper (1985 manual),bumper or its shock absorbers damaged,"stands, measure",S-002,
 PR-143,Body,Remove and refit the rear bumper (1985 manual),bumper or its shock absorbers damaged,"stands, measure",S-002,
-PR-144,Body,Adjust the door lock striker and the door glass (1985 manual),door fit or glass alignment off,,S-002,
-PR-145,Body,Remove and refit a door glass and its regulator (1985 manual),broken glass or regulator,,S-002,
-PR-146,Body,Remove and refit a door lock (1985 manual),"faulty door lock, key cylinder or outer handle",new outer handle nylon bush,S-002,
-PR-147,Body,"Remove, refit and adjust the rear glass hatch (1985 manual)","hatch glass, hinges or stays to be replaced; hatch misaligned",an assistant,S-002,
-PR-148,Body,"Remove and refit the top ceiling (1985 manual, full roof)",headliner sagging or damaged,"heat source, double-sided adhesive tape, glue",S-002,
+PR-144,Body,Adjust the door lock striker and the door glass (1985 manual),door fit or glass alignment off,,"S-002,S-512",
+PR-145,Body,Remove and refit a door glass and its regulator (1985 manual),broken glass or regulator,,"S-002,S-512",
+PR-146,Body,Remove and refit a door lock (1985 manual),"faulty door lock, key cylinder or outer handle",new outer handle nylon bush,"S-002,S-512",
+PR-147,Body,"Remove, refit and adjust the rear glass hatch (1985 manual)","hatch glass, hinges or stays to be replaced; hatch misaligned",an assistant,"S-002,S-512",
+PR-148,Body,"Remove and refit the top ceiling (1985 manual, full roof)",headliner sagging or damaged,"heat source, double-sided adhesive tape, glue","S-002,S-512",
 PR-149,Body,Replace a headlight unit and aim it (1985 manual),failed sealed beam,,S-002,
-PR-150,Body,Replace a headlight retractor hinge (1985 manual),worn or bent hinge,,S-002,
-PR-151,Body,Replace a headlight retractor motor and linkage and adjust the lid (1985 manual),failed retractor motor; lid not flush,,S-002,
-PR-152,Body,Remove and refit the windshield wiper motor (1985 manual),failed wiper motor or linkage,,S-002,
-PR-153,Body,Replace the windshield glass (1985 manual),cracked or leaking windshield,"window service tool set, piano wire, knife, primer, sealant gun, spatula, adhesive tape",S-002,
+PR-150,Body,Replace a headlight retractor hinge (1985 manual),worn or bent hinge,,"S-002,S-045",
+PR-151,Body,Replace a headlight retractor motor and linkage and adjust the lid (1985 manual),failed retractor motor; lid not flush,,"S-002,S-045",
+PR-152,Body,Remove and refit the windshield wiper motor (1985 manual),failed wiper motor or linkage,,"S-002,S-045,S-524",
+PR-153,Body,Replace the windshield glass (1985 manual),cracked or leaking windshield,"window service tool set, piano wire, knife, primer, sealant gun, spatula, adhesive tape","S-002,S-512",
 PR-154,Body,Replace a side window glass (1985 manual),cracked or leaking side window,"window service tool set, piano wire, primer, sealant gun",S-002,
 PR-155,Electrical,Check and replace the ignition switch (1985 manual),starting or accessory faults traced to the key switch,ohmmeter,S-002,
 PR-156,Electrical,"Check the speedometer, tachometer and voltmeter on the car (1985 manual)",a meter reads wrong or not at all,"speedometer tester, tachometer, voltage tester",S-002,
-PR-157,Electrical,"Check the fuel, water temperature and oil pressure gauges with the checker (1985 manual)",a gauge reads wrong or not at all,gauge checker 49 0839 285,S-002,
-PR-158,Electrical,Check the fuel tank unit and the water temperature gauge unit (1985 manual),the gauge checks good but the reading is wrong,"ohmmeter, container of water, thermometer",S-002,
+PR-157,Electrical,"Check the fuel, water temperature and oil pressure gauges with the checker (1985 manual)",a gauge reads wrong or not at all,gauge checker 49 0839 285,"S-002,S-524,S-045",
+PR-158,Electrical,Check the fuel tank unit and the water temperature gauge unit (1985 manual),the gauge checks good but the reading is wrong,"ohmmeter, container of water, thermometer","S-002,S-045,S-524",
 PR-159,Electrical,"Remove, strip and refit the combination meter (1985 manual)","a meter, gauge or warning bulb to replace",ohmmeter,S-002,
 PR-160,Electrical,Check the brake warning light and the brake fluid level sensor (1985 manual),"BRAKE light never lights, or lights with fluid full and the parking brake off","jump wire, ohmmeter",S-002,
 PR-161,Cooling,"Check the coolant level warning light, sensor and unit (1985 manual)","coolant level light never lights, or stays lit with the radiator full","ohmmeter, test bulb, battery leads",S-002,
@@ -169,33 +169,33 @@ PR-167,Electrical,Find why the headlights or the tail lights do not light (1985 
 PR-168,Electrical,"Find a fault in the stop lights and the instrument illumination, and check the panel light control (1985 manual)",stop lights or dash lighting out,"test light, voltmeter, battery, test bulb",S-002,
 PR-169,Electrical,"Find a fault in the turn signals, hazard lights and back-up lights (1985 manual)","turn signals, hazards or back-up lights out","voltmeter, test light, ohmmeter",S-002,
 PR-170,Electrical,"Find a fault in the door lock cylinder and ignition key cylinder lights, and check the door handle switch (1985 manual)",key lights do not come on when the outer handle is lifted,"jump wire, voltmeter, ohmmeter",S-002,
-PR-171,Electrical,"Check the rear window defroster switch and grid, and repair a broken grid line (1985 manual)",part or all of the rear glass does not clear,"ohmmeter, voltmeter, thinner or ethyl alcohol, masking tape, fine brush or drafting pen, silver paint",S-002,
+PR-171,Electrical,"Check the rear window defroster switch and grid, and repair a broken grid line (1985 manual)",part or all of the rear glass does not clear,"ohmmeter, voltmeter, thinner or ethyl alcohol, masking tape, fine brush or drafting pen, silver paint","S-002,S-524",
 PR-172,Electrical,"Check the power window circuit, switches and motors (1985 manual)",a power window does not work,"voltmeter, ohmmeter, battery leads",S-002,not-fitted
 PR-173,Body,"Check the remote fuel-door release circuit, switch and solenoid (1985 manual)",the fuel door will not release,"voltmeter, ohmmeter, battery leads",S-002,
 PR-174,Body,"Check the remote glass hatch release circuit, switch and solenoid (1985 manual)",the hatch will not release from the switch,"voltmeter, ohmmeter, battery leads",S-002,
-PR-175,Body,Check the remote control mirrors and their switch (1985 manual),a mirror will not move,ohmmeter,S-002,
-PR-176,Electrical,"Check the windshield wiper motor, the intermittent wiper relay and the washer motor (1985 manual)","wipers, intermittent or washer do not work","voltmeter, ohmmeter, jump wire, battery leads",S-002,
+PR-175,Body,Check the remote control mirrors and their switch (1985 manual),a mirror will not move,ohmmeter,"S-002,S-006",
+PR-176,Electrical,"Check the windshield wiper motor, the intermittent wiper relay and the washer motor (1985 manual)","wipers, intermittent or washer do not work","voltmeter, ohmmeter, jump wire, battery leads","S-002,S-045",
 PR-177,Electrical,"Check the rear wiper motor, its switch and the rear washer motor (1985 manual)",rear wiper or washer does not work,"voltmeter, ohmmeter, battery leads",S-002,not-fitted
 PR-178,Electrical,Check the cruise control system with the ACC checker (1985 manual),"cruise control does not set, hold or cancel","ACC checker 49 9200 010, ohmmeter",S-002,not-fitted
 PR-179,Transmission,"Check the overdrive electrical parts (1985 manual, L4N71B)","no overdrive, no 4-3 or no kick-down","voltmeter, ohmmeter, battery leads, air supply",S-002,other-car
-PR-180,Electrical,"Find why the radio gives no sound, and adjust the AM antenna trimmer (1985 manual)","no sound, or weak AM reception","voltmeter, ohmmeter, small screwdriver",S-002,
+PR-180,Electrical,"Find why the radio gives no sound, and adjust the AM antenna trimmer (1985 manual)","no sound, or weak AM reception","voltmeter, ohmmeter, small screwdriver","S-002,S-046",
 PR-181,Electrical,"Check, remove and overhaul the power antenna (1985 manual)",the antenna will not raise or lower,"voltmeter, ohmmeter, battery leads, punch",S-002,not-fitted
 PR-182,Climate,"Check the blower switch, its ground and the blower resistor (1985 manual)",blower dead or stuck on one speed,"ohmmeter, voltmeter",S-002,
 PR-183,Climate,Connect the heater control wires and set the fresh-recirculate door (1985 manual),after the heater unit or its controls have been out,screwdriver,S-002,other-car
 PR-184,Climate,"Check the A/C compressor clutch: supply, pulley, air gap and field coil","the compressor does not engage, or engages only when cold","multimeter, feeler gauges",S-203,
-PR-185,Climate,"Remove the A/C compressor clutch (armature, rotor pulley, field coil)","replacing the clutch, its bearing or the field coil, or reaching the shaft seal","armature plate spanner, armature puller, rotor pulley puller set with shaft protector, snap ring pliers, 3/4 in / 19 mm / 14 mm socket, #2 Phillips",S-203,
-PR-186,Climate,Fit the A/C compressor clutch and set its air gap,after PR-185,"rotor installer ring and driver (or arbor press), armature driver, clutch shims, snap ring pliers, feeler gauges, torque wrench",S-203,
+PR-185,Climate,"Remove the A/C compressor clutch (armature, rotor pulley, field coil)","replacing the clutch, its bearing or the field coil, or reaching the shaft seal","armature plate spanner, armature puller, rotor pulley puller set with shaft protector, snap ring pliers, 3/4 in / 19 mm / 14 mm socket, #2 Phillips","S-203,S-046",
+PR-186,Climate,Fit the A/C compressor clutch and set its air gap,after PR-185,"rotor installer ring and driver (or arbor press), armature driver, clutch shims, snap ring pliers, feeler gauges, torque wrench","S-203,S-046",
 PR-187,Climate,Match the oil in a replacement compressor to the old one,replacing the compressor without flushing the system,"measuring cup, socket for the armature nut, torque wrench",S-203,
 PR-188,Emissions,Check the emission controls in one pass round the engine bay (1981 revised check guide),"checking the factory emission system, or finding which parts of it the Weber conversion left","tachometer, testlight (3 W or less, two for the throttle sensor), stands for an automatic",S-007,replaced
 PR-189,Electrical,Check the oil level warning system (float-type sensor),"the OIL light misbehaves, after an engine is fitted, or at scheduled maintenance","ohmmeter, jumper to ground",S-008,
 PR-190,Body,Fit an outside electric mirror without pinching its harness,a door mirror comes off or is replaced,screwdriver,S-008,
-PR-191,Electrical,Replace the turn signal cancel cam,the turn signal does not cancel,"steering wheel puller, socket, flat screwdriver",S-046,
+PR-191,Electrical,Replace the turn signal cancel cam,the turn signal does not cancel,"steering wheel puller, socket, flat screwdriver","S-046,S-524",
 PR-192,Climate,Fit the dealer air conditioner (the order also takes it out),the A/C comes out for the engine bay work or goes back in,"metric and SAE sockets, screwdrivers, drill with a 1/4 in bit, refrigeration oil",S-048,
 PR-193,Climate,Adjust the A/C cut-out micro switch on the heater,"the compressor runs in heat or defrost, or after the heater controls were out",screwdriver,S-048,
 PR-194,Transmission,Remove the automatic transmission (3N71B),"the gearbox comes out for overhaul, or for the engine or the harness work behind it","stands, transmission jack, turning holder 49 0259 440, converter bolt wrench 49 0877 435",S-045,
 PR-195,Transmission,Refit the automatic transmission (3N71B),after PR-194,"converter bolt wrench 49 0877 435, torque wrench",S-045,
-PR-196,Transmission,Check the automatic transmission fluid level (3N71B),"at each scheduled check, and after any work on the gearbox",clean rag,S-045,
-PR-197,Transmission,Check the automatic transmission line pressure (3N71B),"shifting is harsh, slipping or late","pressure gauge 49 0378 400A, wheel chocks",S-045,
+PR-196,Transmission,Check the automatic transmission fluid level (3N71B),"at each scheduled check, and after any work on the gearbox",clean rag,"S-045,S-002,S-006",
+PR-197,Transmission,Check the automatic transmission line pressure (3N71B),"shifting is harsh, slipping or late","pressure gauge 49 0378 400A, wheel chocks","S-045,S-524",
 PR-198,Transmission,Check the governor pressure (3N71B),shift points are wrong,"pressure gauge 49 0378 400A, a helper to drive",S-045,
 PR-199,Transmission,Stall test the automatic transmission (3N71B),"slipping, poor take-off, or after an overhaul","tachometer, wheel chocks",S-045,
 PR-200,Transmission,Road test the shift points (3N71B),"after an overhaul, or a shifting complaint","a quiet road, a helper to read speeds",S-045,
@@ -208,3 +208,1152 @@ PR-206,Engine,Judge oil consumption before an overhaul,the owner reports high oi
 PR-207,Cooling,"Find the cause of overheating, and test the rotor housings' water seals","the car overheats, loses coolant or blows steam","cooling system pressure tester, cap tester, compressed air with a spark plug hole adapter, tape",S-050,
 PR-208,Engine,Judge low compression before an overhaul,"hard starting, rough idle or low power after ignition, emissions and fuel are cleared",rotary compression tester with recording paper,S-050,
 PR-209,Body,"Repair a hole, crack or gouge in a urethane bumper","a bumper cover is torn, cracked or gouged within the repairable range","knife, sandpaper #36 to #600, aluminium tape, two-part urethane repair adhesive, urethane primer and flexible top coat, heat lamp",S-047,
+PR-210,body,"Install glass with sealant (1985 section 14, step 4)",,,S-002,other-car
+PR-211,body,Install the door outer handle,,,S-512,other-car
+PR-212,body,Bond the new dam to the glass,,,"S-002,S-512",other-car
+PR-213,brakes,Assemble the caliper seal kit and grease it,,,S-002,other-car
+PR-214,brakes,Service the power-brake unit,,,S-002,other-car
+PR-215,climate,Replace the expansion valve O-ring or evaporator core,,,S-524,
+PR-216,climate,"A/C compressor disassembly, bulletin sections B-D","A/C compressor bulletin S-046 (1985), sections B-D; applicability to this car not stated",Snap ring pliers; spread-type snap ring pliers; pinch-type snap ring pliers; screwdriver; O-ring hook with small screwdriver; seal seat remover and installer tool,S-046,
+PR-217,climate,"A/C compressor tools, bulletin steps 6, E and F","A/C compressor bulletin S-046 (1985), steps 6, E.4 and F.1c; other year, held back",Seal remover and installer tool; rotor installer set (ring part and tool set driver),S-046,other-car
+PR-218,climate,Adjust the inside/outside air selector door (1985 Section 15),,,S-002,other-car
+PR-219,climate,Remove the A/C clutch rotor bearing (bulletin section B),,Clutch rotor bearing installer,S-046,
+PR-220,climate,Dealer A/C install - heater blower connector and hose clamp,,,S-048,
+PR-221,electrical,Audio system troubleshooting - materials,With the attached audio flow chart,Audio System Troubleshooting Procedures (plastic sheet); Service Bulletin Cat. 15 050/87 (FM Reception); Audio Customer Questionnaire; Workshop Manual,S-524,
+PR-222,electrical,Remove the combination meter assembly (figure 47U15X-030 order),,,S-002,other-car
+PR-223,electrical,Disassemble the combination meter (figure 47U15X-032 order),,,S-002,other-car
+PR-224,electrical,Replace the heat hazard sensor,,,S-002,other-car
+PR-225,electrical,Disassemble the power antenna,,,S-002,other-car
+PR-226,steering,Install the steering lock,,,S-524,
+PR-227,suspension,Install camber plate stud set,installing camber plate,,S-053,
+PR-228,driveline,Install the PPF bolt sleeve and differential mounting spacer,,,"S-624,S-625,S-615,S-623",not-fitted
+PR-229,cooling,Inspect the water pump (BP 1.8 engine),,,S-615,not-fitted
+PR-230,driveline,Remove and install the clutch pipe,,49 0259 7708 flare nut wrench,S-615,not-fitted
+PR-231,driveline,Inspect and overhaul the clutch master cylinder,,,S-615,not-fitted
+PR-232,driveline,Remove and overhaul the clutch release cylinder,,,S-615,not-fitted
+PR-233,engine,"Remove and install the rear oil seal, BP 1.8",,,S-615,not-fitted
+PR-234,engine,"Remove and install the front oil seal, BP 1.8",,,S-615,not-fitted
+PR-235,engine,"Remove the crossmember and oil pan (BP 1.8, figure 14)",,,"S-624,S-623",not-fitted
+PR-236,engine,Reach the air adjusting screw to adjust idle,,,S-615,not-fitted
+PR-237,engine,Install the oil pan and oil pump body gasket (Miata BP 1.8),,,"S-615,S-624,S-623",not-fitted
+PR-238,fuel,Check accelerator cable adjustment (1994 Miata BP 1.8),,,S-615,not-fitted
+PR-239,fuel,Replace the accelerator cable (1994 Miata BP 1.8),,,S-615,not-fitted
+PR-240,ignition,"Adjust ignition timing (crankshaft position sensor, BP 1.8)",,,"S-615,S-623",not-fitted
+PR-241,transmission,Assemble the extension housing parts (1994 Miata 5-speed),"Assembly note on page 5-28 (likely J-28, OCR garbled) not read; figure marked assemble in order shown",,S-615,not-fitted
+PR-242,transmission,"Mainshaft and countershaft parts (1994 Miata BP 1.8 5-speed) - parts list, no assembly order given","Assembly notes on page J-32 referenced for several parts, not read; callout 9 and 14 washers are SELECTIVE; callout 10 and 12 assembly note below figure; callout 33 snap ring marked NEW",,S-615,not-fitted
+PR-243,transmission,Press 3rd gear and 3rd/4th clutch hub onto mainshaft,,SST (special service tool; number not printed on page),S-615,not-fitted
+PR-244,transmission,"Install the Miata 5-speed oil seal (fig. 05U0JX-056, callout 1)",,SST,S-615,not-fitted
+PR-245,,Find a part in the 1981-83 RX-7 parts catalogue,A part is needed and its details are known,,S-005,
+PR-246,body,Recall campaign: affix the recall label and tag the returnable pellets,Owner letter recall for 1982/1983 RX-7,,S-524,
+PR-247,electrical,Disassemble the AEM AFR wideband gauge to change the bezel or faceplate,Only if changing the bezel or faceplate,,"S-035,S-528",not-fitted
+PR-248,body,Install the front bumper protector rubber,,,S-512,other-car
+PR-249,body,Install the rear bumper protector rubber,,,S-512,other-car
+PR-250,body,Check the weather-strip seal with the card test and the white grease test,,,S-524,
+PR-251,body,Bond the dam straight and secure,,,S-002,other-car
+PR-252,body,"Install the child restraint locking clip, front seat",Before fitting a child restraint in the front seat,,S-008,
+PR-253,body,"Remove a power window motor (power window type, 1985 manual)",,,S-002,other-car
+PR-254,,Pre-delivery inspection (1981 U.S. sheet),Within 3 days before the vehicle is delivered to the customer,,S-006,
+PR-255,body,"Adjust a door: hinges, then striker",When the door does not line up or close properly,,S-524,
+PR-256,body,Identify a plastic part's material before repair,Before repairing a plastic body part,,S-047,
+PR-257,body,"Fit a link onto a ball pivot (1985 manual, section 14)",,,S-002,other-car
+PR-258,lighting,"Refit the headlight wiring (1985 manual, p.14-18)",,,S-002,other-car
+PR-259,body,Install the windshield glass,,,"S-512,S-002",other-car
+PR-260,body,"Remove the glove box (dealer A/C install, step 16)",During an A/C installation,,S-048,
+PR-261,body,Jack the car at the front and rear,,Floor jack,"S-002,S-524",other-car
+PR-262,brakes,Grease the rear brake shoe contact points (1985 manual),,,S-002,other-car
+PR-263,steering,Clean the steering wheel horn pad,,,S-524,
+PR-264,body,Repair a hole or crack with aluminum tape (steps 3 and 4 only),Source applicability unknown; steps 1 and 2 are not in this group,,S-047,other-car
+PR-265,body,Fit the windshield spacers,,,"S-512,S-002",other-car
+PR-266,,Remove the rear wiper motor,,,S-006,
+PR-267,,Tow the car (1985 manual reference),,Proper towing equipment,S-002,other-car
+PR-268,brakes,Bleed the ABS hydraulic system,Before bleeding the ABS hydraulic system,,S-524,
+PR-269,brakes,Adjust the rear drum brake shoes (self-adjuster),,Offset screwdriver,"S-006,S-393,S-524",
+PR-270,climate,Handle R-12 disposable cans and can taps,,Safety can tap,S-524,
+PR-271,climate,"Remove, disassemble and refit the A/C evaporator core (bulletin 005/85)",,,S-046,
+PR-272,climate,Use A/C with heat to control humidity while heating,"While heating, to control window humidity",,S-524,
+PR-273,climate,Repair a broken rear-window defroster grid line (1985 figures 47U15X-072 to -074),A defroster grid line is broken,Ohmmeter,S-002,other-car
+PR-274,cooling,Check the A/C system for refrigerant leaks,,Electric leak detector (freon detector),S-524,
+PR-275,cooling,Check the coolant level sensor and its connector (1985 figures),,,S-002,other-car
+PR-276,cooling,"Install the A/C condenser, receiver-drier and hoses (dealer photos)","Source applicability unknown (dealer A/C install, S-048)",,S-048,
+PR-277,climate,Add or recover A/C refrigerant: tracer dye rules,When recharging or recovering the A/C system,,S-524,
+PR-278,climate,Work safely on the R-12 A/C system,Any work on the R-12 A/C system,Eye protection,S-524,
+PR-279,climate,Decide whether to replace the receiver-drier when replacing other A/C components,When replacing other A/C components,,S-524,
+PR-280,climate,Dealer A/C install: route the hoses under the harness and through the firewall,Dealer A/C install (source applicability unknown),,S-048,
+PR-281,climate,"Dealer A/C install: heater blower, instrument panel and control fittings",Dealer A/C install (source applicability unknown),,S-048,
+PR-282,climate,Renew the compressor shaft seal assembly,"Shaft seal removal (bulletin, step D1); bench work",,S-046,
+PR-283,climate,Remove the rotor pulley assembly with a puller,Bulletin photos for steps 5a-5e; overlaps PR-185,"Puller set: jaws, handle with bolts, center bolt",S-046,
+PR-284,climate,Hold the compressor rotor pulley in a vise,If a vise is used,Vise,S-046,other-car
+PR-285,climate,Adjust the evaporator thermostat,Evaporator thermostat setting,,S-046,other-car
+PR-286,electrical,Repair a broken rear window defroster grid line: cautions,Repairing the grid line (1985 manual),,S-002,other-car
+PR-287,driveline,Remove the drive pinion from the carrier,,Soft hammer,"S-524,S-002",
+PR-288,driveline,Install differential case left onto differential case right,,,"S-002,S-046",other-car
+PR-289,driveline,Assemble the limited-slip friction discs,During limited-slip differential assembly,,"S-002,S-524",not-fitted
+PR-290,electrical,Remove the combination meter (1980 manual),Before removing the column cover,,S-045,other-car
+PR-291,electrical,Check the choke and check relay with a battery and two ohmmeters (1985 Section 15),,"Battery, two ohmmeters",S-002,other-car
+PR-292,electrical,Fit the turn signal cancel cam (PT641),,,S-524,
+PR-293,electrical,Set up the checker box on a checking connector,,Checker box,S-046,
+PR-294,electrical,Check the oil level float sensor with an ohmmeter (1984 bulletin figs. 1-2),,ohmmeter,S-008,
+PR-295,electrical,Test the oil warning light with the sensor coupler (1984 bulletin figs. 3-5),,,S-008,
+PR-296,electrical,Hook the gauge checker to the gauge connector (1985 fig. 47U15X-028),,gauge checker,S-002,other-car
+PR-297,electrical,Release the gauge connector from the meter (1985 fig. 47U15X-031),,,S-002,other-car
+PR-298,fuel,"Apply battery power (1985 Section 4A fig. 47U04A-053, label OCR-garbled)",,,S-002,other-car
+PR-299,electrical,"Operate the cruise control: set, coast, resume and cancel",,,"S-004,S-524",
+PR-300,electrical,Replace a fuse,,,S-524,
+PR-301,electrical,Replace a fuse (1985 manual),,,S-002,other-car
+PR-302,electrical,Adjust the horns,,,S-045,other-car
+PR-303,electrical,Check the ignition switch and steering lock continuity,,Ohmmeter,S-045,other-car
+PR-304,electrical,Secure the unused wires of the AEM 10-pin connector,,,"S-035,S-528",not-fitted
+PR-305,electrical,Fit fuses and relays to the EMU Black power circuit,,,S-626,not-fitted
+PR-306,electrical,Verify the EMU Black sensors for the engine configuration,,,S-626,not-fitted
+PR-307,electrical,Check a switch with an ohmmeter (1985 manual),,Ohmmeter,S-002,other-car
+PR-308,electrical,Check terminal voltage at the harness-side connector (1985 fig. 47U15X-135),,Voltmeter,S-002,other-car
+PR-309,electrical,Request a warranty RMA from AEM,Before any RMA,,"S-035,S-528",not-fitted
+PR-310,electrical,Route and connect the AEM wideband sensor harness,,"Wire ties, crimp tool, solder or heatshrink",S-035,not-fitted
+PR-311,engine,Check the air leakage and links (1983 manual),,,S-524,
+PR-312,engine,"Adjust the idle air supply valve and air adjust screw (1984 bulletin, RE-EGI engine)",,Screwdriver,S-008,other-car
+PR-313,fuel,Fit the fuel check valve,,,S-002,other-car
+PR-314,electrical,Mount the AEM wideband gauge,,,S-035,not-fitted
+PR-315,steering,Remove the steering column,,,"S-524,S-002",
+PR-316,fuel,Install the fuel filter (1985 manual),,,S-002,other-car
+PR-317,fuel,Install the fuel pump (1985 manual),,,S-002,other-car
+PR-318,fuel,Install the fuel cut valve (1985 manual),,,S-002,other-car
+PR-319,fuel,Fuel tank safety precautions (1985 manual),Before working on the fuel tank or fuel area,,"S-002,S-045",other-car
+PR-320,fuel,Install the fuel gauge unit (1980 manual),,,S-045,other-car
+PR-321,suspension,"Remove the bearing outer race (1985 manual, section 9)",,,S-002,other-car
+PR-322,suspension,Remove the front strut assembly,,,S-524,
+PR-323,suspension,Service the front strut pressure tube,,,S-524,
+PR-324,suspension,Fabricate the rear swaybar linkage (Fig. 1),,,S-053,other-car
+PR-325,suspension,Fabricate the front swaybar linkage (Fig. 2),,,S-053,other-car
+PR-326,transmission,Loosen and tighten the flywheel lock nut (RX-7 manual),,,S-524,other-car
+PR-327,transmission,"Set the mainshaft rear bearing clearance, M-type (bulletin 001/90)",,,S-524,other-car
+PR-328,transmission,"Set the mainshaft rear bearing clearance, R-type (bulletin 001/90)",,,S-524,other-car
+PR-329,transmission,Assemble the A/T clutch and brake pack in the correct order (fig 7B:57),,,S-046,other-car
+PR-330,electrical,Unmate a connector using its Push and Pull arrows,,,S-537,
+PR-331,electrical,Inspect a DT header connector on a PCB,Before fitting the header or mating a plug to it,,S-537,not-fitted
+PR-332,electrical,Mate a DRC plug,When mating a DRC plug to its receptacle,,S-030,not-fitted
+PR-333,electrical,Attach an HD30 backshell to the wire bundle,,,S-030,not-fitted
+PR-334,electrical,Attach an HDP20 backshell to a connector,,,S-030,not-fitted
+PR-335,electrical,Cut a D-shaped mounting hole for a connector,,D hole punch,S-030,not-fitted
+PR-336,electrical,Inspect the front seal of a Deutsch DT plug connector,,,S-537,not-fitted
+PR-337,electrical,Mount a Deutsch DT connector to a PCB,,,S-537,not-fitted
+PR-338,engine,Position the wideband UEGO sensor in the exhaust,,,"S-528,S-533",not-fitted
+PR-339,engine,Install the LSU 4.9 wideband sensor,,,"S-534,S-533",not-fitted
+PR-340,cooling,Adjust the drive belt deflection with a new belt,When a new belt is used,,"S-623,S-615",not-fitted
+PR-341,driveline,Remove the 1994 Miata propeller shaft,,"Special service tool (SST), number not printed",S-615,not-fitted
+PR-342,cooling,Test the cooling fan motor current (Miata BP 1.8),,Ammeter,"S-623,S-615",not-fitted
+PR-343,cooling,Test the cooling fan relay (Miata BP 1.8),,,"S-623,S-615",not-fitted
+PR-344,electrical,Replace the brushes in the 1997 Miata generator brush holder,,,S-624,not-fitted
+PR-345,electrical,Service the battery safely,Before maintenance or recharging the battery,,S-615,
+PR-346,cooling,Remove the radiator (1994 MX-5 BP 1.8),,,S-615,not-fitted
+PR-347,cooling,"Remove, replace and install the thermostat (1994 MX-5 BP 1.8)",,,S-615,not-fitted
+PR-348,cooling,Remove the water pump (1994 MX-5 BP 1.8),Step 3 of a larger removal procedure; the callout numbers give the removal order. Figure ID not printed.,,S-615,not-fitted
+PR-349,cooling,"Remove the radiator hoses, fan connectors and radiator/fan assembly (1995-96 Miata engine)","Callouts 3, 5 and 6 of Fig. 3 (96C07941) only; the other callouts were not read. Engine variant not named on the page.",,"S-625,S-623,S-615,S-624",not-fitted
+PR-350,cooling,Tighten the water pump bolts (1996 MX-5 1.8L),Step 4 of the parent procedure,,"S-625,S-623",not-fitted
+PR-351,electrical,"Find an intermittent harness or connector fault by tapping, moving and wiggling",When checking a harness and its connectors for an intermittent fault,,S-615,
+PR-352,electrical,Alternator terminal precautions,When connecting or running the alternator,,S-624,not-fitted
+PR-353,electrical,Check the alternator before testing,Before testing the alternator,,"S-624,S-623",not-fitted
+PR-354,electrical,Service the main fuse block high-current fuses,Before servicing the main fuse block,,S-624,not-fitted
+PR-355,engine,Fit the crankshaft rear oil seal (Miata BP 1.8),,,"S-625,S-615,S-623,S-624",not-fitted
+PR-356,engine,Install the crankshaft and bearings (Miata BP 1.8),,,S-624,not-fitted
+PR-357,engine,Replace the connecting rod (Miata BP 1.8),,,S-615,not-fitted
+PR-358,engine,"Remove the timing belt and its covers, BP 1.8 (figure 45U0BX425)",,,S-615,not-fitted
+PR-359,engine,Align the camshaft sprocket timing marks,,,"S-623,S-625,S-624,S-615",not-fitted
+PR-360,engine,Match-mark the camshafts and sprockets,Before removing the camshafts or sprockets,,"S-625,S-624,S-623",not-fitted
+PR-361,engine,Loosen and tighten the camshaft cap bolts in sequence,,,"S-623,S-615,S-624,S-625",not-fitted
+PR-362,electrical,"No-load test of the starter motor, BP 1.8",,"Battery, voltmeter, ammeter, switch K","S-615,S-623,S-624",not-fitted
+PR-363,electrical,Replace a blown fuse,,,S-623,
+PR-364,electrical,Disconnect the battery on a Miata with audio anti-theft,"Before disconnecting the battery, for example for starter removal",,"S-623,S-615,S-624",not-fitted
+PR-365,engine,Tighten the cylinder head bolts in numeric order 1 to 10 (1995-96 MX-5 Miata BP 1.8),,,S-625,not-fitted
+PR-366,engine,Match-mark engine components before disassembly (MX-5 Miata BP 1.8),Before disassembly,,"S-623,S-624,S-625",not-fitted
+PR-367,engine,"Remove the cylinder head (MX-5 Miata BP 1.8, removal order)",,,"S-615,S-624",not-fitted
+PR-368,engine,Replace the EGR control valve,,,S-615,not-fitted
+PR-369,engine,Tighten the OCV case bolts in sequence (BP 1.8),Installing the OCV case (1996 timing belt procedure),,"S-623,S-624,S-625",not-fitted
+PR-370,engine,Remove the oil pan (Miata BP 1.8),,,"S-625,S-623,S-624,S-615",not-fitted
+PR-371,engine,Install the side oil pipe (Miata BP 1.8),,,"S-625,S-623,S-624",not-fitted
+PR-372,engine,Fit the OCV filter to the oil pipe (Miata BP 1.8),,,"S-625,S-623,S-624",not-fitted
+PR-373,engine,Fit the three-piece oil ring (Miata BP 1.8),,,"S-625,S-615",not-fitted
+PR-374,engine,Protect the oil pump body during seal work (Miata BP 1.8),,Rag,S-615,not-fitted
+PR-375,engine,Disassemble the external parts of the cylinder block (1994 BP 1.8),,,S-615,not-fitted
+PR-376,engine,Remove the engine assembly from the car (BP 1.8),Engine removal,,S-615,not-fitted
+PR-377,engine,Check intake manifold vacuum with a gauge (BP 1.8),,vacuum gauge,S-615,not-fitted
+PR-378,engine,Disconnect the idle air control valve connector for the idle test (BP 1.8),,,S-615,not-fitted
+PR-379,engine,Remove and refit the hydraulic lash adjusters (HLA) (BP 1.8),,,"S-615,S-623,S-624,S-625",not-fitted
+PR-380,engine,"Remove the air cleaner, throttle cable and drive belts (1995-96 BP 1.8, Fig. 3)",,,"S-625,S-623,S-624",not-fitted
+PR-381,engine,Check the piston and set the ring end gaps (1994 BP 1.8),,,"S-615,S-623,S-624,S-625",not-fitted
+PR-382,engine,Check crankshaft journal clearance with Plastigage (1994 BP 1.8),,Plastigage,S-615,not-fitted
+PR-383,engine,Fit a rubber sleeve on the connecting rod bolt (1994 BP 1.8),,,S-615,not-fitted
+PR-384,engine,Install the power plant frame (1994 BP 1.8),,,S-615,not-fitted
+PR-385,engine,Run the self test with the system selector,,System selector,S-615,not-fitted
+PR-386,engine,Clean the tensioner and idler,,,S-615,not-fitted
+PR-387,engine,Remove the throttle body (BP 1.8),,,S-615,not-fitted
+PR-388,engine,Replace the valve guides (BP 1.8),,,"S-625,S-623,S-624,S-615",not-fitted
+PR-389,engine,Tighten the valve cover bolts (BP 1.8),,,"S-625,S-623",not-fitted
+PR-390,engine,Connect a vacuum gauge to the intake manifold for the idle vacuum check (BP 1.8),,Vacuum gauge,S-615,not-fitted
+PR-391,engine,Measure the timing belt deflection,,spring-type deflection gauge (shape not identified at print size),"S-625,S-624",not-fitted
+PR-392,engine,Tighten the top oil pipe bolts (fig. 11),,,"S-625,S-623,S-624",not-fitted
+PR-393,fuel,Release fuel pressure before servicing the fuel system (1994 Miata),"Before servicing any fuel system component, or before fuel pump removal or replacement",,"S-623,S-615,S-624,S-625",not-fitted
+PR-394,fuel,Install the fuel pump and sender O-ring set (1994 Miata),When installing the fuel pump and sender assembly,,S-615,not-fitted
+PR-395,fuel,Work on BP 1.8 fuel lines: safety first,Before disconnecting any fuel line or fitting,,S-615,not-fitted
+PR-396,electrical,Bridge the data link connector F/P and GND terminals,,Jumper wire,S-615,not-fitted
+PR-397,fuel,Install the fuel line clamp,,,S-615,not-fitted
+PR-398,engine,Start the engine (1985 manual precaution),Before starting the engine,,S-002,other-car
+PR-399,wheels,Set tire inflation pressure from tire temperatures,Setting up or tuning the chassis,,S-053,
+PR-400,ignition,Check the ignition spark (BP 1.8),When checking ignition spark condition,Insulated pliers,S-615,not-fitted
+PR-401,ignition,Install the high-tension leads (BP 1.8),,,S-615,not-fitted
+PR-402,ignition,Check the crankshaft position sensor signal (BP 1.8),,,S-615,not-fitted
+PR-403,ignition,Fit the spark plug socket (BP 1.8),,,S-615,not-fitted
+PR-404,body,Jack up the vehicle - precautions (1985 manual),Before raising the vehicle,,S-002,other-car
+PR-405,,"General repair practice: protect, remove, disassemble, reassemble (1985 manual)",Before and during any repair,All necessary tools and measuring equipment,S-002,other-car
+PR-406,,Replace a broken pre-silencer hanger with the reinforced pre-silencer,Exhaust hanger found broken (bulletin),,S-524,
+PR-407,,Recall: dispose of old converter pellets and converter housing,Charcoal canister / converter recall work,,S-524,
+PR-408,electrical,"Check items 8-10: engine start, actuator operation, speed sensor output (1985 manual)",During the 1985 manual body electrical check sequence,,S-002,other-car
+PR-409,electrical,Adjust the antenna (AM reception sensitivity) (1985 manual),To obtain optimum antenna and radio reception sensitivity,,S-002,other-car
+PR-410,electrical,Assemble the AEM AFR wideband gauge,After changing the bezel or faceplate,,S-035,not-fitted
+PR-411,body,After road test: remove protective covers and check loose items,After road test,,"S-002,S-006",
+PR-412,body,Adjust the headlight aim (1985 manual),Before adjusting: tires inflated uniformly to the recommended pressure; vehicle on level ground without load (pressure value not printed),,"S-002,S-045",other-car
+PR-413,body,"Adjust the bonnet (1980 manual, 14-A-3)",,,S-512,other-car
+PR-414,body,"Adjust the bonnet lock (1980 manual, 14-A-4)",,,S-512,other-car
+PR-415,body,Check the body for air leakage (interior and engine compartment),,,S-524,
+PR-416,body,Lubricate the door hinges and door locks,Scheduled maintenance list,,S-524,
+PR-417,body,"Scheduled checks: cruise control, cigarette lighter and clock, door locks, belt anchor bolts (1985 manual)",Scheduled maintenance,,S-002,other-car
+PR-418,body,Remove and install the front bumper (1985 manual),,,S-002,other-car
+PR-419,body,Remove and install the rear bumper (1985 manual),,,S-002,other-car
+PR-420,body,"Remove and install a door lock (1985 manual, later removal steps)",,,S-002,other-car
+PR-421,body,Repair a damaged body frame part,,,S-047,
+PR-422,body,Scheduled exterior and body inspection (1985 manual),Scheduled maintenance; emergency locking retractors after road test,,S-002,other-car
+PR-423,body,Exterior inspection (1981 training manual),Scheduled inspection,,S-006,
+PR-424,body,Adjust the rear glass hatch lock and hinges (1980 manual),Hatch does not align with striker or body,,S-512,other-car
+PR-425,body,Discharge static before servicing ESD sensitive components,Before servicing any ESD sensitive component,,S-524,
+PR-426,body,Check the door weather-strip when wind noise is reported,Wind noise at the door,,S-524,
+PR-427,climate,Dealer A/C install: attach the lower evaporator case brackets to the firewall,,,S-048,
+PR-428,,Disconnect the clutch slave cylinder from the release lever or bearing,,,S-624,not-fitted
+PR-429,transmission,Remove the transmission (1994 Miata removal order),,,S-615,not-fitted
+PR-430,transmission,Install the transmission (1994 Miata installation order),,,S-615,not-fitted
+PR-431,body,"Pre-delivery body checks: covers, remote releases, doors, parking brake, mirrors (1985 scheduled maintenance)",before delivery,,S-002,other-car
+PR-432,body,Remove the bonnet (1980 manual 14-A-1),,none stated,S-512,other-car
+PR-433,body,Remove the front bumper (1980 manual 14-B-1),,none stated,S-512,other-car
+PR-434,body,Remove the rear bumper (1980 manual 14-C-1),,none stated,S-512,other-car
+PR-435,body,Paint rustproof steel panels,,,S-524,
+PR-436,body,Remove the dash center panel (1980 manual 15-L-1),,none stated,S-045,other-car
+PR-437,body,"Scheduled body and interior checks (hoist, horn, wipers, mirror) (1985 manual)",Scheduled maintenance,Hoist,S-002,other-car
+PR-438,body,Inspect underside lines and components for leaks,"Scheduled maintenance, on hoist",Hoist,"S-006,S-002",
+PR-439,body,"Install the front bumper (1980 manual, 14-B-3)",,,S-512,other-car
+PR-440,body,"Install the rear bumper (1980 manual, 14-C-3)",,,S-512,other-car
+PR-441,body,Remove and reinstall the glove box (dealer A/C install),"Dealer A/C install, step 16 (removal) and step 41 (reinstall)",,S-048,
+PR-442,body,"Install the center panel (1980 manual, 15-L-2)",,,S-045,other-car
+PR-443,climate,Attach the heater blower outlet and heater inlet seal plates (dealer A/C install),"Dealer A/C install, step 23",Phillips screwdriver,S-048,
+PR-444,body,Install a windshield glass (1980 and 1985 manuals),After removing the old glass,"Sharp knife, sealant gun, spatula","S-512,S-002",other-car
+PR-445,body,Remove and install the instrument cluster (1983 manual),,,S-524,
+PR-446,body,Pre-delivery interior inspection (1981 training manual),Before delivery,,S-006,
+PR-447,body,"Pre-delivery interior, leak and road-test checks (1985 manual)",Before delivery,,S-002,other-car
+PR-448,body,Raise a headlight by hand when the retractor fails (1985 manual),Retractor failure,,"S-002,S-045",other-car
+PR-449,body,Remove the windshield glass (1980 and 1985 manuals),To replace the windshield glass,Window service tool set 49 0305 870A; mould remover; piano wire; two bars; suitable protector,"S-512,S-002",other-car
+PR-450,body,Remove the windshield glass - tool and scope (14-D-1),Replacing the windshield glass,Window service tool set 49 0305 870A,"S-512,S-002",other-car
+PR-451,body,Replace a retractable headlight (1985 manual),,,S-002,other-car
+PR-452,body,Road test: check for noises and emergency locking retractors,,,S-006,
+PR-453,body,"Dealer A/C install - fit the seals at the heater, blower and evaporator",,,S-048,
+PR-454,body,Check the seat controls and head rests (1985 manual),"Scheduled maintenance, checking interior operation",,S-002,other-car
+PR-455,body,"Check the sunroof operation, if equipped (1985 manual)","Scheduled maintenance, if equipped",,S-002,other-car
+PR-456,body,Remedy seat static electricity with anti-static spray,If the customer complaint matches,Anti-static agent,S-524,
+PR-457,body,Finish smoothing the abraded part with sandpaper (body shop manual),After abrading with #120,Sandpaper,S-047,
+PR-458,body,Spray pattern coating on the bumper,Pattern coating of bumper (item 22),,S-047,
+PR-459,body,Install the steering wheel (1985 bulletin),Steps 7-8 of steering wheel installation,,S-046,
+PR-460,body,Remove the side (quarter) window glass,,,"S-002,S-512",other-car
+PR-461,body,Install the side (quarter) window glass,,,"S-512,S-002",other-car
+PR-462,body,White grease test of the door weather-strip seal,Evaluates the rest of the weather-strip sealing; use after the card test shows consistent resistance (card test step 2b),White grease spray,S-524,
+PR-463,body,Inspect a windshield stone chip,,Needle or small nail,S-524,
+PR-464,body,Remove the rear window wiper motor (1981 training manual),,,S-006,
+PR-465,body,Lubricate the weatherstripping with silicone,Interval not printed on this page,Silicone lubricant,S-524,
+PR-466,transmission,Remove the transmission (1994 Miata),,,S-615,not-fitted
+PR-467,body,Check the windshield washer fluid level,"Scheduled check, engine off, under the hood",,S-006,
+PR-468,body,Check the windshield washer fluid level (1985 manual),"Scheduled check, engine off, under the hood",,S-002,other-car
+PR-469,body,"Remove the top ceiling (1985 manual, non-sunroof order)","Top ceiling replacement. Step numbers 3, 4, 8, 9 and 10 are unclear in the print.",,S-002,other-car
+PR-470,body,Install the top ceiling (1980 and 1985 manuals),"After the top ceiling trim parts are removed. Step 2 of the 1980 manual is illegible on the scan, so the 1985 listing-wire step is used for step 2.",double-sided adhesive tape,"S-512,S-002",other-car
+PR-471,body,"Remove and install the top ceiling, sunroof type",Do the non-sunroof removal steps 1 to 8 (page 14-13) first,,"S-512,S-002",other-car
+PR-472,body,Prepare the car for towing (1985 manual),Before towing; the manual also gives tow-rope positions,,S-002,other-car
+PR-473,brakes,"Remove and refit a rear brake caliper (RX-7, 1983 manual)",,,"S-524,S-393",
+PR-474,brakes,Remove and refit a rear brake drum (1983 manual),,,"S-524,S-393",
+PR-475,brakes,Check the front brake disc (1985 manual),,Dial indicator,S-002,other-car
+PR-476,brakes,Adjust the rear brakes (1985 manual),,,S-002,other-car
+PR-477,brakes,Bleed the brake system (1985 manual),,"Vinyl tube, glass jar, brake fluid, stands",S-002,other-car
+PR-478,brakes,Cut the spindle boss and backing plate for a brake cooling duct,,Band saw,S-053,other-car
+PR-479,brakes,Clean and fit the caliper mounting bolts with adhesive (1983 manual),When refitting the caliper mounting bolts,"Wire brush, brake cleaner, air hose, adhesive",S-524,
+PR-480,brakes,Lubricate the caliper slide rails (1983 manual),,,S-524,
+PR-481,brakes,"Check the clutch pedal: operation, height and free play (1985 manual)",,,S-002,other-car
+PR-482,brakes,Check the clutch fluid level (1985 manual),,,S-002,other-car
+PR-483,brakes,"Disassemble a brake caliper, piston removed by air (1985 manual)",,"Compressed air, hard wood plate",S-002,other-car
+PR-484,brakes,"Disassemble a brake caliper, piston screwed out with wrench (1985 manual)",,49 FA18 602 disc brake piston wrench; 49 0636 100A valve spring lifter arm; 49 FA18 G01 spring compressor; 49 E301 144 removing plate,S-002,other-car
+PR-485,brakes,Correct brake judder (vibration or pulsation when braking),Customer complaint of vibration/pulsation while braking,On-car brake lathe,S-524,
+PR-486,brakes,Replace the rear brake pads (1981 training manual),,Special tool (notched piston tool),S-006,
+PR-487,brakes,"Disassemble, check and assemble the rear brake caliper (1985 manual)",,,S-002,other-car
+PR-488,brakes,Correct front brake judder (rotor vibration or pulsation),Customer complains of brake vibration or pulsation (judder),"chalk, on-car brake lathe",S-524,
+PR-489,brakes,Route brake cooling ducts from behind the grille,Brake cooling modification,,S-053,other-car
+PR-490,brakes,Check the brake master cylinder fluid level (1985 manual),Checking fluid levels,,S-002,other-car
+PR-491,brakes,Install the disc brake caliper piston (1985 manual),,Disc brake piston wrench 49 FA18 602,S-002,other-car
+PR-492,brakes,Remove a front brake caliper (1985 manual),,,S-002,
+PR-493,brakes,Remove the rear disc brake pads (1985 manual),,,S-002,other-car
+PR-494,brakes,Remove a rear disc brake caliper (1985 manual),,,S-002,other-car
+PR-495,brakes,Replace the front disc brake pads (1983 manual),,,"S-524,S-393",
+PR-496,brakes,Replace the rear disc brake pads (1983 manual),,Brake piston wrench 49 FA18 602,"S-524,S-393",
+PR-497,brakes,Remove and refit a front disc brake caliper (1983 manual),,,"S-393,S-524",
+PR-498,brakes,Remove and refit a front brake rotor (1983 manual),Caliper assembly removed first,,"S-524,S-393",
+PR-499,brakes,Overhaul a front disc brake caliper (1983 manual),,,"S-524,S-393",
+PR-500,brakes,Overhaul a rear disc brake caliper (1983 manual),,Disc brake piston wrench 49 FA18 602; spring compressor 49 FA18 601; valve spring lifter arm 49 0636 100A; removing plate 49 E301 144,S-524,
+PR-501,brakes,Protect caliper bolts and seal against road corrosion when reinstalling calipers (bulletin MT 0995-11),When reinstalling disk brake calipers,,S-524,
+PR-502,brakes,Remove the rear disc brake caliper and refit the pads (1985 manual),,Disc brake piston wrench 49 FA18 602,S-002,other-car
+PR-503,brakes,Inspect the disc brakes at scheduled maintenance (1985 manual),Scheduled maintenance,,S-002,other-car
+PR-504,brakes,Road test: check brake operation,after the underbody checks,,S-006,
+PR-505,brakes,Road test: check brake operation (1985 manual),after the underbody checks,,S-002,other-car
+PR-506,brakes,"Check the brake master cylinder fluid level, engine off","under hood, engine off",,S-006,
+PR-507,brakes,"Check the brake master cylinder fluid level, engine off (1985 manual)","under hood, engine off",,S-002,other-car
+PR-508,brakes,Adjust the rear brake star wheel (1985 manual),,screwdriver,S-002,other-car
+PR-509,brakes,Inspect and reassemble the power brake unit (1985 manual),power brake unit overhaul,wrench,S-002,other-car
+PR-510,brakes,Overhaul the rear disc brake caliper (1983 Mitchell),rear disc caliper overhaul,"disc brake piston wrench, spring compressor, valve spring lifter arm and removing plate",S-393,
+PR-511,climate,"Measure vent outlet air temperature (heater concern check sheet, item 1)",Heater concern,,S-524,
+PR-512,climate,"Find a minute, intermittent A/C leak with tracer dye","Minute, intermittent A/C leaks",Fluorescent A/C leak-detecting tracer dye and light,S-524,
+PR-513,climate,"Remove the A/C compressor shaft seal (service bulletin, section D)",,"Screwdriver, O-ring hook, pinch-type snap ring pliers, seal seat remover and installer tool",S-046,
+PR-514,climate,"Remove the seal assembly and replace the A/C compressor shaft seal (1985 bulletin, section E)",,"Seal remover and installer tool, seal sleeve protector",S-046,other-car
+PR-515,climate,"Adjust the evaporator thermostat (service bulletin, other model)",,,S-046,other-car
+PR-516,climate,Loosen and inspect the A/C compressor valve plate,,Gasket scraper,S-046,
+PR-517,climate,Prepare for the A/C performance test,Before testing A/C performance,Low and high pressure gauges,S-524,
+PR-518,climate,Place the A/C system in operation,After A/C service,Vacuum pump,S-524,
+PR-519,climate,Check the recirculation motor (1985 manual),,,S-002,other-car
+PR-520,climate,Test the mode-control switch (1985 manual),,Checker 49 9200 030,S-002,other-car
+PR-521,climate,Quick visual check of refrigerant charge with the sight glass,After the system is charged,,S-524,
+PR-522,climate,Dealer A/C install - fit grommets around the lines at the firewall,,,S-048,
+PR-523,climate,Dealer A/C install - check the fresh/recirculate door against the mode control lever,,,S-048,
+PR-524,climate,Inspect the compressor reed valves and discharge retainer,,,S-046,
+PR-525,cooling,Find an A/C refrigerant leak before replacing components (bulletin 033/88),"Poor cooling; bulletin dated 6/30/88, category 16, all models with A/C",Electric leak detector,S-524,
+PR-526,cooling,Leak-test the A/C after O-ring or component replacement (bulletin 033/88),After replacing an O-ring or component,,S-524,
+PR-527,cooling,Service the cooling system on the scheduled maintenance (1983 manual),"Coolant replacement; 67,500 mile service; 75,000 mile service",,S-524,
+PR-528,cooling,Dealer A/C install: mount the coolant level sensor clips,"During dealer A/C installation, step 35",,S-048,
+PR-529,climate,Check the heater/cooler air ducts for air leakage,,,S-524,
+PR-530,climate,Adjust the A/C system oil level when a component is replaced,When any A/C component is replaced,,S-524,
+PR-531,climate,Install a can tap on a flat type seal refrigerant can,,Can tap (cam-lock or one-piece),S-524,
+PR-532,climate,Install a 2-piece can tap on a refrigerant can,,2-piece can tap,S-524,
+PR-533,climate,Install a can tap on a screw type seal refrigerant can,,Can tap,S-524,
+PR-534,climate,"Isolate the compressor for removal (stem-type service valves, Tecumseh)",Systems with compressors equipped with stem-type service valves (Tecumseh),,S-524,
+PR-535,climate,Remove the compressor - discharge method (Schrader service valves),Vehicles with compressor equipped with Schrader service valves,,S-524,
+PR-536,climate,Check the blower control switch (1985 manual),,Ohmmeter,S-002,other-car
+PR-537,climate,Attach the A/C manifold gauge set,,A/C manifold gauge set,S-524,
+PR-538,climate,Check the G-03 and G-16 accessory connectors are correctly assembled,,,S-524,
+PR-539,climate,Fit plain washers under the A/C compressor bracket nuts (production from September 1983),Production from September 1983 (extended studs),,S-524,other-car
+PR-540,climate,Evacuate the A/C system before charging,"Always, before charging the A/C",Vacuum pump,S-524,
+PR-541,climate,Check the blower control resistor circuit (1985 manual),,Voltmeter; ignition switch ON,S-002,other-car
+PR-542,climate,Fit the air conditioner condenser (1984 bulletin),Installing the condenser,,S-008,other-car
+PR-543,climate,Remove and replace the A/C compressor clutch bearing,,"Snap ring pliers, clutch rotor bearing installer",S-046,
+PR-544,climate,"Fit the A/C compressor clutch: rotor pulley, shims, felt ring and front plate (1985 bulletin)",,"Rotor installer ring, driver and hammer",S-046,other-car
+PR-545,climate,"Fit the A/C compressor valve plate, gasket and cylinder head (other model)",,,S-046,other-car
+PR-546,climate,Check the A/C compressor drive belt tension,,,S-046,
+PR-547,climate,Handle a heater or A/C complaint with the diagnostic flow chart,Customer complaint about the heater or air conditioner,,S-524,
+PR-548,climate,Measure the vent outlet air temperature (heater output test),Heater output test,,S-524,
+PR-549,climate,Adjust the blower unit and heater unit linkages and wire,Blower unit and heater unit linkage adjustment,,S-524,
+PR-550,climate,Use the function selector to clear fogged windows,Windows fog while driving,,S-524,
+PR-551,climate,"After repairing an A/C leak: clean off the tracer dye, evacuate and recharge",After a leak found with A/C tracer dye is repaired,,S-524,
+PR-552,climate,"Check heater, defroster and A/C air flow in all modes",Interior inspection (A/C if equipped),,S-006,
+PR-553,climate,"Use the Logicon checker on the mode-control switch (logical control type, 1985 manual)",Testing the mode-control switch,Logicon checker,S-002,other-car
+PR-554,climate,Fit the foam rubber hose protector and stand-off bracket (dealer A/C install),"Dealer A/C install, hose routing near the hood latch",,S-048,
+PR-555,climate,Attach the manifold gauge set to the suction and discharge fittings,A/C service,Manifold gauge set,S-046,
+PR-556,cooling,Check for a stuck-open thermostat (coolant by-passing the thermostat),Coolant by-passing the thermostat / thermostat stuck,,S-524,
+PR-557,climate,Verify the A/C customer complaint,A/C complaint,,S-524,
+PR-558,cooling,"Under-hood checks, engine off: coolant and water hose clamps (1985 manual)",Scheduled maintenance,,S-002,other-car
+PR-559,cooling,"Under-hood checks, engine off: radiator coolant and hose clamps (1981 training manual)",Scheduled maintenance,,S-006,
+PR-560,cooling,Check the No. 1 and No. 2 water temperature switches (1983 manual),,"Thermometer, ohmmeter",S-524,
+PR-561,cooling,Disconnect the radiator fan motor before working near the fan,Before working near the radiator fan,,S-524,
+PR-562,cooling,Replace the engine coolant (1985 manual),Scheduled maintenance,,S-002,other-car
+PR-563,cooling,Disconnect and reconnect the No. 1 and No. 2 water temperature switch connectors during the emission test (1985 manual),Steps 14-20 of the section 4A test,Jumper wire,S-002,other-car
+PR-564,climate,A/C complaint diagnosis: work through the Customer Comment Sheet and Check Sheet,customer reports an A/C complaint,Customer Comment Sheet; diagnostic flow chart; Check Sheet,S-524,
+PR-565,climate,Re-verify a leak on a system previously dyed,vehicle previously had tracer dye installed,,S-524,
+PR-566,climate,Discharge the A/C system,before opening the refrigerant circuit,Approved recovery/recycling equipment; gauges; adapter D81L-19703-A,S-524,
+PR-567,climate,Disconnect A/C lines and fittings,after the system is discharged,Two wrenches; caps or plugs,S-524,
+PR-568,climate,Connect A/C lines and fittings,reconnecting lines,Two wrenches; new O-rings; clean refrigeration oil,S-524,
+PR-569,climate,Check the condenser fins,A/C inspection,,"S-524,S-046",
+PR-570,climate,Inspect compressor oil from a failed A/C component,an A/C component has failed; decide whether to replace the receiver-drier as a precaution,,S-524,
+PR-571,climate,Dealer A/C install: secure the discharge hose,"dealer A/C install, step 15",#8 hose clamp; hose protector,S-048,
+PR-572,climate,Dealer A/C install: route the suction hose 45 degree fitting under the hot start assist cable,"dealer A/C install, step 33",,S-048,
+PR-573,climate,Dealer A/C install: fit the evaporator drain hose,"dealer A/C install, step 38",Drain hose grommet; 90 degree elbow; hose clamp,S-048,
+PR-574,climate,Dealer A/C install: adjust the evaporator seal plates,"dealer A/C install, step 39; air leakage found",,S-048,
+PR-575,climate,Remove the evaporator from the vehicle,evaporator repair,Two wrenches,S-046,
+PR-576,climate,Disassemble the evaporator and remove the expansion valve,expansion valve and/or core replacement,Screwdriver; two wrenches,S-046,
+PR-577,climate,Install the evaporator,after evaporator service,Two wrenches; new O-rings; refrigerant oil,S-046,
+PR-578,climate,Compressor: re-install the external front housing snap ring,compressor front housing service,Spread-type pliers,S-046,
+PR-579,climate,Remove and install the compressor cylinder head and valve plate,compressor service,Small hammer; gasket scraper; parts kit gaskets,S-046,
+PR-580,driveline,Remove and refit the differential carrier (1983 manual),Rear axle service; all 1983 Mazda models,jack stands,S-524,
+PR-581,driveline,Disassemble the differential carrier (1983 manual),All 1983 Mazda models,repair stand,S-524,
+PR-582,driveline,Remove and install the differential (1985 manual),Before removing parts,wooden hammer; safety stands,S-002,other-car
+PR-583,driveline,Disassemble the differential and inspect parts (1985 manual),Differential overhaul,bearing puller set 49 0839 425C,S-002,other-car
+PR-584,driveline,Set the differential bearing preload by case spread,Differential bearing adjustment,,S-524,
+PR-585,driveline,"Reassemble the clutch slave cylinder (1983 manual, manual-gearbox RX-7)",After disassembly,,S-524,other-car
+PR-586,driveline,"Check and adjust the clutch pedal height and free play (1983 manual, manual-gearbox RX-7)",Clutch pedal service; RX7 and Pickup; Fig. 5,,S-524,other-car
+PR-587,driveline,"Disassemble the limited-slip differential internals (1985 bulletin, fig. 47U09X-031)",Step 4 of correction item A,,S-046,other-car
+PR-588,driveline,Remove the bearing outer races from the differential carrier (1985 manual),If necessary,Drift,S-002,
+PR-589,driveline,"Take the differential out of the carrier: mark caps, remove lock plates, caps and adjusters (1985 manual)",,,S-002,
+PR-590,driveline,Check differential clearance No.1 (LSD model) and adjust with an oversize friction disc (1985 manual),LSD model only,Micrometer,S-002,other-car
+PR-591,driveline,Check differential clearance No.2 (LSD model) and adjust with an oversize thrust washer (1985 manual),LSD model only,Micrometer,S-002,other-car
+PR-592,driveline,Disassemble the differential (1983 manual),,"puller, punch",S-524,
+PR-593,driveline,"Disassemble the limited-slip differential (1985 manual, LSD model)",,bearing puller set 49 0839 425C,S-002,other-car
+PR-594,driveline,"Assemble the limited-slip differential into case right (1985 manual and bulletin, LSD model)","Bulletin item B replaces the 1984 page 9-19 / 1985 page 9-22 assembly instructions (figs. 47U09X-054, 055, 056). The bulletin table gives 12A and 13B orders; the 12A order matches the manual.",,"S-046,S-002",other-car
+PR-595,driveline,Remove the differential gear assembly (1985 manual),,engine stand with attachments or differential carrier hanger,S-002,other-car
+PR-596,driveline,Check the differential oil level (1985 manual),Differential oil level check. The page names no tools or oil specification.,,S-002,other-car
+PR-597,driveline,"Disassemble the differential gear case (1985 manual, standard model)",,"Bearing puller set 49 0839 425C, drift",S-002,other-car
+PR-598,driveline,Measure the pinion gear to side gear clearance (1981 training manual),,,S-006,
+PR-599,driveline,Read the drive pinion adjustment value,Before setting the drive pinion height,,S-524,
+PR-600,driveline,Check the rear axle oil level,"Car on hoist, scheduled service",,"S-002,S-006",
+PR-601,driveline,Remove the drive pinion nut and rear bearing,Drive pinion overhaul,Coupling flange holder,"S-002,S-524",
+PR-602,driveline,Disassemble the limited-slip differential case (1983 and 1985 manuals),Limited-slip (GSL) models only,,"S-002,S-524",other-car
+PR-603,driveline,Inspect the limited-slip clutch parts,Limited-slip (GSL) models only,Micrometer,S-002,other-car
+PR-604,driveline,Adjust the limited-slip friction disc pre-load,Limited-slip (GSL) models only,,S-006,other-car
+PR-605,driveline,Remove and install the manual transmission (1983 manual),Manual transmission cars only,Wooden block (oil pan protection); transmission jack; jack under rear of engine,S-524,other-car
+PR-606,driveline,Check the manual transmission oil level,"Car on hoist, scheduled service; manual transmission cars only",,"S-002,S-006",other-car
+PR-607,driveline,Order clutch alignment pins when replacing the flywheel,"Flywheel replacement, manual clutch cars",,S-524,other-car
+PR-608,driveline,Substitute the GSL limited-slip disc-brake rear end (racing),First step to improve the rear end for IT or EP racing,,S-053,other-car
+PR-609,driveline,Increase the limited-slip preload (racing),To obtain about .010-.015 inch interference or preload,,S-053,other-car
+PR-610,driveline,Check rear axle alignment after welding,After any welding on the axle,,S-053,other-car
+PR-611,driveline,Convert to a floating axle (racing),GT cars; stops loss of negative camber in turns,,S-053,other-car
+PR-612,electrical,Disconnect a bulkhead-type connector (1985 manual),,,S-002,other-car
+PR-613,electrical,Remove and install the combination switch,,,"S-524,S-002",
+PR-614,electrical,Check the cruise control COAST switch and clutch switch continuity (1985 manual),,ohmmeter,S-002,other-car
+PR-615,electrical,Adjust the clutch switch and brake switch on removal (1985 manual),When removing these switches,,S-002,other-car
+PR-616,electrical,Replace the cancel cam on the combination switch,Cancel cam tabs broken off,screwdriver,S-524,
+PR-617,electrical,Check the combination switch continuity (1985 and 1980 manuals),,ohmmeter,"S-002,S-045",other-car
+PR-618,electrical,Check the cluster switch continuity (1985 manual),,ohmmeter,S-002,other-car
+PR-619,electrical,Remove and install the combination meter (1985 manual),,,S-002,other-car
+PR-620,electrical,Remove the combination meter (1980 manual),,,S-045,other-car
+PR-621,electrical,Check the combination meter (1980 manual),,ohmmeter,S-045,other-car
+PR-622,electrical,Check the control unit voltage (1985 Section 4A),,voltmeter,S-002,other-car
+PR-623,electrical,Configure the EMU Black,Before the first connection,"PC, USB-C cable",S-626,not-fitted
+PR-624,climate,Connect the A/C compressor clutch lead,,,S-048,
+PR-625,electrical,Audio system troubleshooting approach (1983 bulletin),Customer complaint about the audio system; the bulletin's flow chart (Fig. 1 on DOC-062.275) simplifies troubleshooting and holds the essentials of the procedures,,S-524,
+PR-626,electrical,Repair the battery clamp bolt threads,Battery clamp bolt or nut threads damaged,die,"S-524,S-046",
+PR-627,electrical,Battery current draw test,,Circuit tester set to DC mA range (at least 100 mA range),S-524,
+PR-628,electrical,Check the back-up light system (1985 manual),Back-up lights do not light; test light on the (RW) line,Test light,S-002,other-car
+PR-629,electrical,Check the EMU Black main board revision,Determines whether the 150 kOhm resistor is needed,EMU Black Client software,S-626,not-fitted
+PR-630,electrical,Bench test the AEM wideband 0-5V analog output,,Multimeter,S-035,not-fitted
+PR-631,electrical,Set the AEMnet CAN message ID on the AEM gauge,,,"S-035,S-528",not-fitted
+PR-632,climate,Fix the air conditioner indicator light: check the G-03 and G-16 accessory connectors,Air conditioner indicator light problem (service bulletin),,S-046,
+PR-633,electrical,Check cruise control voltages at the pins with the rear wheels raised (1981 training manual),,Voltmeter,S-006,
+PR-634,electrical,Dealer A/C install: remove and reinstall the battery,Start and end of the dealer A/C installation,,S-048,
+PR-635,climate,Dealer A/C install: route the blue and yellow harness terminals through the firewall,Dealer A/C install step 24,,S-048,
+PR-636,electrical,Disconnect the audio system power,Before disconnecting the battery or audio power for repairs,,S-524,
+PR-637,electrical,Test the cruise control unit at its connector terminals,Cruise control does not work,Voltmeter,"S-006,S-524",
+PR-638,electrical,Test a control unit against the Control Unit Testing chart,,,S-524,
+PR-639,electrical,"Check the CPU grounding (ground line B, G-17(F)) (1985 manual)",,Ohmmeter,S-002,other-car
+PR-640,electrical,Disassemble the power antenna (1985 manual),,,S-002,other-car
+PR-641,electrical,Free air calibration (ACAL) of the AEM wideband gauge,Sensor aging; new sensors should use resistor calibration,MODE and SEL buttons on the gauge face,"S-035,S-528",not-fitted
+PR-642,electrical,"Bench test the wideband gauge and sensor (AEM manual, other model)",Free air calibration may help when the sensor is extremely contaminated or damaged; the preferred calibration is the laboratory one via the integral trim resistor,Battery or bench supply (3 A minimum); unlit butane lighter,S-035,other-car
+PR-643,electrical,Check the fuses when there is no power to the radio (1985 bulletin),No power to the radio,,S-046,other-car
+PR-644,electrical,Check the graphic equalizer (1985 bulletin),Speakers do not work,,S-046,other-car
+PR-645,electrical,Inspect the engine harness near the thermostat and air hose to air cleaner (1985 bulletin),,,S-046,
+PR-646,electrical,Repair the rear harness (1985 bulletin),,,S-046,
+PR-647,electrical,"Replace the fuel and water temperature gauges (80 RX-7, 15-E-4)",,,S-045,other-car
+PR-648,electrical,Disconnect and earth the oil thermo unit connector on the oil pan (1985 manual),During the 1985 scheduled maintenance check,,S-002,other-car
+PR-649,electrical,Test the park switch (1983 manual),,"Jumper wire, battery voltage source",S-524,
+PR-650,electrical,Check the SET position of the combination switch (1985 manual),Checking the cruise control set switch,,S-002,other-car
+PR-651,electrical,Check the over drive cancel solenoid circuit (1985 manual),Checking the circuit,Voltmeter,S-002,other-car
+PR-652,electrical,Check the OD control switch circuit and continuity (1985 manual),Checking the circuit and the control switch,"Voltmeter, ohmmeter",S-002,other-car
+PR-653,electrical,"Test the mode-control switch with the Logicon checker (lever control type, 1985 manual)",How to use the checker,"Logicon checker 49 9200 030 with red and black power leads, 6P green and 3P white connectors",S-002,other-car
+PR-654,electrical,Separate the motor drive unit from the pole (1985 manual),,,S-002,other-car
+PR-655,electrical,"Check the oil level warning system (thermistor-type sensor, procedure B, 1978-80)","Thermistor-type oil level sensor, type B",,S-008,other-car
+PR-656,electrical,"Scheduled electrical operation checks (horn, wipers, lights, interior)","Scheduled service; the 1983 manual lists the horn, wiper and exterior light check at the 75,000 mile service",,"S-524,S-006",
+PR-657,electrical,Scheduled interior and hoist electrical checks (1985 manual),"Scheduled service, interior list and on-hoist list",,S-002,other-car
+PR-658,electrical,Check that locking connectors are secure,Whenever a locking connector is plugged in,,S-002,other-car
+PR-659,transmission,Check the inhibitor switch continuity (1985 manual),Checking the inhibitor switch circuit,,S-002,other-car
+PR-660,electrical,Replace an indicator light bulb (1985 manual),Indicator light bulb burnt out; bulb locations are shown in figure 47U15X-161,Screwdriver,S-002,other-car
+PR-661,electrical,Replace the ignition key switch (1985 manual),Ignition switch faulty,,S-002,other-car
+PR-662,electrical,Disassemble and assemble the meter (1985 manual),Meter repair,,S-002,other-car
+PR-663,transmission,Check the kick-down relay (1985 manual),Kick-down relay suspected faulty,"Ohmmeter, battery",S-002,other-car
+PR-664,electrical,Check the LED indications with the SW 4 lever (1984/85 correction),"Page 15:92 (1984), item 6 second bullet",,S-046,other-car
+PR-665,electrical,Adjust the horn (1980 manual),Horn tone or volume poor,Ammeter,S-045,other-car
+PR-666,electrical,Remove the power antenna (1985 manual),,,S-002,other-car
+PR-667,electrical,Assemble and refit the power antenna (1985 manual),,"punch or similar, band",S-002,other-car
+PR-668,electrical,Check the power antenna on the vehicle when it will not raise or lower (1985 manual),Antenna will not raise or lower; make checks 1 to 4 in order,,S-002,other-car
+PR-669,electrical,Find the cause of engine noise on the radio (1985 manual),Engine noise heard on the radio,Ohmmeter,S-002,other-car
+PR-670,body,Remove the front bumper (1980 manual),,,S-512,other-car
+PR-671,electrical,Replace a blown fuse,A fuse has blown,,S-524,
+PR-672,electrical,Inspect the printed meter circuit board (1985 manual),,Ohmmeter,S-002,other-car
+PR-673,electrical,Replace the combination switch (1980 manual),,none stated,S-045,other-car
+PR-674,body,Remove the center panel (1980 manual),,,S-045,other-car
+PR-675,climate,Dealer A/C install: fit the A/C relay and connect its coupler,,,S-048,
+PR-676,electrical,Repair a broken rear window defroster grid line (bulletin 015/95),Broken grid lines on rear window defroster. Bulletin 015/95 Cat. T Body Electrical System; copy goes in workshop manual,"Stencil, resin, small brush, glass cleaner, test light or voltage meter",S-524,
+PR-677,electrical,Check and repair the rear window defroster grid (1980 manual),Defroster not heating or grid line broken,"Voltmeter, solvent, adhesive tape, small brush or drawing pen",S-045,other-car
+PR-678,electrical,"Check the water temperature gauge with the checker (1980 manual, 15-E-2)",,Checker 49 0839 285,S-045,other-car
+PR-679,electrical,"Road test: check the meters, gauges and cruise control",During the road test,,S-006,
+PR-680,electrical,Road test: check the cruise control system (1985 manual),During the road test,,S-002,other-car
+PR-681,electrical,Disconnect the starting motor magnet switch connector (1985 manual),,,S-002,other-car
+PR-682,electrical,Turn on the cruise control with the main switch,,,S-524,
+PR-683,steering,"Find why the steering is too light at high speed (P/S control unit, 1985 manual)",Steering too light at high speed,"Voltmeter, ohmmeter",S-002,other-car
+PR-684,steering,Test the speed-sensor voltage at the P/S control unit (1985 manual),,"Voltmeter, safety stands",S-002,other-car
+PR-685,electrical,Check the speakers and speaker harness (1985 manual and bulletin),Speaker fault or no sound,"Ohmmeter or circuit tester, known good speaker","S-002,S-046",other-car
+PR-686,electrical,Find a cassette tape fault (1985 manual),Poor tape sound,,S-002,other-car
+PR-687,electrical,Stop engine noise heard on the tape (1985 manual),"Engine noise heard on tape (ENGINE NOISE flowchart, TAPE section)",,S-002,other-car
+PR-688,electrical,Find why seek tuning does not stop (1985 manual),Radio seek tuning does not stop (if equipped),,S-002,other-car
+PR-689,electrical,Find why there is no sound from any speaker (1985 bulletin),No sound from any speakers,"Known good tape, substitute pole antenna",S-046,other-car
+PR-690,electrical,Change the RX-7 joystick DIN code connections to AMP (1985 bulletin),,,S-046,other-car
+PR-691,body,Mark the completed repair under the lower steering column cover (bulletin step 18),After the repair,Felt tip pen,S-046,
+PR-692,electrical,"Bench-test the windshield wiper motor, low and high speed (1983 manual)",,"battery, jumper wires",S-524,
+PR-693,electrical,Bench-test the rear wiper motor (1983 manual),,"battery, jumper wires",S-524,
+PR-694,electrical,Remove and refit the rear wiper motor (1983 manual),,,S-524,
+PR-695,electrical,"Remove and refit the wiper switch (combination switch, 1983 manual)",,,S-524,
+PR-696,electrical,Dealer A/C install: route the relay yellow and blue wires and tie-wrap the wiring (step 29),,tie wraps,S-048,
+PR-697,electrical,"Under-hood checks, engine off: battery terminals, electrolyte level and specific gravity (1981 training manual)","Under hood, engine off",,S-006,
+PR-698,electrical,"Under-hood checks, engine off: battery terminal tightness (1985 manual)","Under hood, engine off",,S-002,other-car
+PR-699,electrical,Find a circuit and troubleshoot it using the Body Electrical section (1985 manual),,,S-002,other-car
+PR-700,electrical,Use a test light (1985 manual),Simple voltage checks and checking for short circuits,Test light,S-002,other-car
+PR-701,electrical,Probe the bulkhead connector for continuity or voltage (1985 manual),Continuity or voltage check,Tester probe,S-002,other-car
+PR-702,electrical,Remove and install connector terminals (1985 manual),Replacement of terminals,Push-tool or thin piece of metal; use the appropriate tools as shown in fig. 47U15X-011 / 57U15X-012,S-002,other-car
+PR-703,electrical,Inspect the voltmeter on the vehicle (1985 manual),,Voltage tester,S-002,other-car
+PR-704,electrical,Test the temperature gauge with a resistor at the sending unit wire,,Resistor,S-524,
+PR-705,electrical,Jack up the rear wheels for the voltage test (1985 manual),Vehicle prep for voltage test,Safety stands,S-002,other-car
+PR-706,electrical,Find a fault when the tape section has no sound (1985 manual),No sound from tape section,Voltmeter; ohmmeter / circuit tester,S-002,other-car
+PR-707,electrical,Troubleshoot no sound from either front or rear speakers (1985 bulletin flowchart),NO SOUND from either front or rear speakers,,S-046,other-car
+PR-708,electrical,Test the throttle sensor by substituting a known good sensor,,Known good throttle sensor,S-524,
+PR-709,electrical,Jumper the throttle sensor connector A and C terminals (1985 manual),,Jumper wire,S-002,other-car
+PR-710,electrical,Throttle sensor test: reconnect the brown connector (1985 bulletin step 8),,,"S-046,S-524",
+PR-711,electrical,Trace a circuit on the wiring diagram,,,S-524,
+PR-712,climate,Check the A/C compressor drive belt tension (deflection test),,,S-524,
+PR-713,engine,Replace the check and cut valve (Service Bulletin Cat. 4 No. 015/85),,,S-524,
+PR-714,engine,"Release a carbon trap, manual transmission (procedure I)",Carbon trap verified; manual transmission only,Flywheel Turning Tool 49FA 42 065,S-524,other-car
+PR-715,engine,"Release a carbon trap, automatic transmission (procedure II)",Carbon trap verified; automatic transmission,,S-524,
+PR-716,engine,Check the catalyst thermo sensor (1985 manual),,ohmmeter,S-002,other-car
+PR-717,engine,"Adjust the dash pot (1981 training manual, M/T only)",,,S-006,other-car
+PR-718,climate,Install the A/C compressor and drive belt (dealer install kit),,,S-048,
+PR-719,engine,Drain the oil filter before removal (shop tip),"Changing the oil filter; the filter is mounted face down, so removal is messy. Tip is from Import Service Magazine, not a Mazda procedure.",,S-524,
+PR-720,engine,"Check idle speed (12A, 1985 maintenance schedule)","Scheduled maintenance, idle check",,S-002,other-car
+PR-721,engine,Check the idle-up (1985 bulletin),How to adjust rpm (idle-up check),tachometer; jumper wire,S-046,
+PR-722,engine,Check the pre-monolith and main converter (1985 manual),Checking the converter,,S-002,other-car
+PR-723,engine,"Test the purge valve (rotary engine, 1983 manual)",,,S-524,
+PR-724,engine,"Under-hood checks, engine off: lines, belts, sub-zero starting, oil level (1985 manual)","Scheduled maintenance, engine off",,S-002,other-car
+PR-725,engine,"Under-hood checks, engine off: leaks, oil level, belts, spark plugs (1981 training manual)","Scheduled maintenance, engine off",,S-006,
+PR-726,engine,"Check the throttle opener, engine running at operating temperature (1981 training manual)","Scheduled maintenance, engine running at operating temperature",,S-006,
+PR-727,engine,Road test: check engine general performance (1981 training manual),Road test,,S-006,
+PR-728,engine,Check the sub-zero starting assist system (1985 manual),Pre-delivery check; except California,Not stated,S-002,other-car
+PR-729,engine,"Under-hood checks, engine running: set parking brake and block the wheels (1985 manual)",Engine running at normal operating temperature,,S-002,other-car
+PR-730,engine,"Replace the pre-monolith converters, main converter and exhaust pipe assembly (1985 manual)",,Not stated,S-002,other-car
+PR-731,engine,Replace the heat hazard sensor (1985 manual),Replacement,,S-002,other-car
+PR-732,engine,"Check the vacuum amplifier (1984 bulletin, corrected step 2)",See p.4A:36,Vacuum gauge,S-008,other-car
+PR-733,engine,"Check the vacuum diaphragm, step 4 corrected (1983-85 bulletin entries)","Entries 4:14 1983, 4A:59 1984, 4A:60 1985",,S-046,other-car
+PR-734,climate,Position the water pump pulley and fit the spark plug wire holder (dealer A/C install),A/C compressor installation,,S-048,
+PR-735,fuel,Clean the choke system,,STP Spray Cleaner or equivalent (1983 manual); Carb Spray Cleaner or equivalent (1985 manual); compressed air; spray lubricant,"S-524,S-002",
+PR-736,fuel,Prepare the car to check or adjust idle speed and idle mixture (1985 manual),Before checking or adjusting idle speed and idle mixture,Tachometer,S-002,other-car
+PR-737,fuel,Cold start test of the choke system (1981 training manual),,,S-006,
+PR-738,fuel,"Air flow test, relief valve to air cleaner (1981 training manual)",,,S-006,
+PR-739,fuel,Leak-test the evaporative line (1983 manual),,U-tube pressure gauge filled with water; low air pressure source,S-524,
+PR-740,fuel,Test the check and cut valve (1983 manual),,Pressure gauge with T fitting,S-524,
+PR-741,fuel,Check the dash pot (1981 training manual),,,S-006,
+PR-742,fuel,Replace the fuel pump (1985 manual),,,S-002,other-car
+PR-743,fuel,Replace the fuel filter (1985 manual),,,S-002,other-car
+PR-744,fuel,Replace the fuel filter (1985 manual),,,S-002,other-car
+PR-745,fuel,Remove and check the fuel tank (1985 manual),,,S-002,other-car
+PR-746,fuel,"Under-hood checks, engine off: choke control and wide open throttle position (1985 manual)","Scheduled maintenance, engine off",,S-002,other-car
+PR-747,fuel,"Under-hood checks, engine off: carburetor linkage, choke control and wide open throttle position (1981 training manual)","Scheduled maintenance, engine off",,S-006,
+PR-748,fuel,"Under-hood checks, engine off: carburetor float level (1981 training manual)","Scheduled maintenance, engine off",,S-006,
+PR-749,fuel,Correct the carburetor float level with the engine warm (1981 training manual),,,S-006,
+PR-750,fuel,Check and adjust the throttle sensor with a voltmeter (1984 bulletin),,Voltmeter,S-008,other-car
+PR-751,fuel,Check the throttle sensor with test lights at the coupler (1981 training manual),,Test lights,S-006,
+PR-752,ignition,"Clean the spark plugs, under-hood check with engine off (1985 manual)",Scheduled maintenance,,S-002,other-car
+PR-753,ignition,"Check the initial ignition timing, engine running (1985 manual)","Scheduled maintenance, engine at normal operating temperature",,S-002,other-car
+PR-754,ignition,Check the trailing vacuum control solenoid valve (green dot) (1983 manual),,Voltmeter and tachometer,S-524,
+PR-755,lighting,"Check the lights, retractable headlight mechanism and headlight cleaner (scheduled maintenance, 1985 manual)",Scheduled maintenance,,S-002,other-car
+PR-756,lighting,Remove the headlight retractor fuse before working on the headlights,Before any work on the headlights,,S-524,
+PR-757,lighting,"Replace a retractable headlight (1980 manual, 15-A-1)",,,S-045,other-car
+PR-758,lighting,Install and aim the fog light kit (1981 brochure),Owner installation of the kit,,S-051,other-car
+PR-759,lighting,"Under-hood checks, engine off: headlight cleaner fluid level (1985 manual)","Scheduled maintenance, engine off",,S-002,other-car
+PR-760,steering,Prepare the vehicle for alignment measurement (1983 manual),Before measuring wheel alignment,,S-524,
+PR-761,steering,Adjust the steering worm bearing preload (1983 manual),,,S-524,
+PR-762,steering,Remove the worm shaft and ball nut assembly (1985 manual),,,S-002,other-car
+PR-763,steering,Remove the steering column (1983 manual),,Steering wheel puller,S-524,
+PR-764,steering,Adjust the steering angle at the knuckle arm adjusting bolt (1985 manual),,,S-002,other-car
+PR-765,steering,Remove the steering wheel and column covers (1985 manual),,,S-002,other-car
+PR-766,steering,Tighten the spindle nut and fit a new split pin (1985 manual),,,S-002,other-car
+PR-767,suspension,Check the front suspension ball joint turning torque (1983 manual),,spring scale,S-524,
+PR-768,suspension,Adjust caster and camber by repositioning the strut support (RX7 and 626),Caster or camber is out of specification,jack stands,S-524,
+PR-769,suspension,Check and adjust camber and caster (1985 manual),Camber or caster is incorrect,wheel aligning gauge,S-002,other-car
+PR-770,suspension,Pull-test a suspension ball joint (1985 manual),,"vise, spring scale",S-002,other-car
+PR-771,suspension,Bump damping test for adjustable shocks,On the roughest track or a solo course,,S-053,
+PR-772,suspension,Check front bottoming with a tie-wrap on the shock shaft,,plastic tie-wrap,S-053,
+PR-773,suspension,Fit front coil-overs: grind off the brake-line bracket on the bottom perch,To get the perch low enough for minimum ride height,grinder,S-053,
+PR-774,suspension,Alternative bottom attachment: extend the bar with a welded bolt,,welder,S-053,
+PR-775,suspension,Mount a camber plate and refit it after removal,,,S-053,
+PR-776,suspension,Balance diagonal corner weights by adjusting ride height,,,S-053,
+PR-777,suspension,Calculate axle and side weight percentages from corner weights,,,S-053,
+PR-778,suspension,Center the rear axle,,,S-053,
+PR-779,suspension,Increase front ackerman and caster with the adjustable front trailing arms,,,S-053,
+PR-780,suspension,Remove the front bumper shock absorbers (1980 manual),Removing the front bumper,,S-512,other-car
+PR-781,suspension,Remove the rear bumper shock absorbers (1980 manual),Removing the rear bumper,,S-512,other-car
+PR-782,suspension,Remove and refit the upper/lower links and Watt links (1983 manual),Removing or installing the rear links,,S-524,
+PR-783,suspension,Correct the ride height with an adjusting plate (1985 manual),Ride height difference is out of spec,,S-002,other-car
+PR-784,suspension,"Remove, inspect and refit the rear upper and lower links (1985 manual)",,stands; jack,S-002,other-car
+PR-785,suspension,Balance front and rear handling with swaybars and rates (Early RX7 A to Z),Tail comes out at the limit,,S-053,
+PR-786,suspension,Weld the spring perch in place (Early RX7 A to Z),Before assembly,,S-053,
+PR-787,suspension,Set shock rebound (Early RX7 A to Z),Tuning the shocks,,S-053,
+PR-788,suspension,Adjust ride height (Early RX7 A to Z),Spring rates are nominally correct,,S-053,
+PR-789,suspension,Install a shock with silicone grease (Early RX7 A to Z),Fitting shocks,,S-053,
+PR-790,suspension,Set up rod ends and neutral weight jacking (Early RX7 A to Z),,,S-053,
+PR-791,steering,"Remove, inspect and refit the steering column and shaft (1983 manual)",,Puller for the center link,S-524,
+PR-792,steering,Inspect the steering gear boot after a non-red leak (1983 manual),Follows a non-red fluid leak,,S-524,
+PR-793,steering,"Inspect the underside on a hoist: steering linkage, suspension, exhaust (1981 training manual)",,Hoist,S-006,
+PR-794,steering,"Disassemble the steering gear (1985 manual, manual steering)",,Suitable wrench for the end cover lock nut,S-002,other-car
+PR-795,steering,Adjust the sector gear-to-rack backlash (1985 manual),,Dial indicator; attachment 49 0180 510A,S-002,other-car
+PR-796,steering,Remove and install the idler arm (1985 manual),,Puller 49 0118 850C,S-002,other-car
+PR-797,steering,Remove and install the pitman arm connection (1985 manual),,Puller 49 0118 850C,S-002,other-car
+PR-798,steering,Replace the center link (1985 manual),,Puller 49 0118 850C,S-002,other-car
+PR-799,steering,Remove and install the combination switch (1985 manual),,,S-002,other-car
+PR-800,steering,Remove and install the steering wheel and combination switch (1983 manual),,,S-524,
+PR-801,steering,Remove and install the steering lock (1983 manual),,"screwdriver, file",S-524,
+PR-802,steering,"Inspect steering rack boots, tie rod ends and wheel centering (1983 manual)",,,S-524,
+PR-803,steering,"Check and adjust front toe-in (1983 manual, incl. RX7)",,,S-524,
+PR-804,steering,Verify steering wheel effort (high or uneven effort complaint),Customer complaint of high or uneven steering effort; verify before any repair,pull scale,S-524,
+PR-805,steering,Correct an off-center steering wheel,Customer complains of steering wheel position; confirm the vehicle is not pulling,,S-524,
+PR-806,steering,Replace the steering lock assembly (1985 manual),,"suitable protector, chisel, hammer",S-002,other-car
+PR-807,steering,Check and adjust toe-in (1985 manual),,scribing block,S-002,other-car
+PR-808,steering,Replace the tie-rod (1985 manual),,puller 49 0118 850C,S-002,other-car
+PR-809,steering,"Under-hood checks, engine off: power steering fluid and steering gear box oil level (1985 manual)",,,S-002,other-car
+PR-810,steering,Check the tie rod ends and rack guide (1985 manual),,,S-002,other-car
+PR-811,steering,Align the steering wheel and column shaft marks on installation (1985 manual),,,S-002,other-car
+PR-812,suspension,Remove and install the rear coil springs (1983 manual),,"Stands, jack or support under rear axle housing",S-524,
+PR-813,suspension,"Remove, inspect and install the rear coil spring (1985 manual)",,Stands; jack,S-002,other-car
+PR-814,suspension,Inspect and install the front suspension arms (1985 manual),,,S-002,other-car
+PR-815,suspension,Remove and install the front lower control arm (1983 manual),,,S-524,
+PR-816,suspension,Prepare and fit Koni inserts (8042-1134 Sport),,250 grit paper,S-053,
+PR-817,suspension,Fit EP coil-overs and alter the spring seats,,,S-053,
+PR-818,suspension,Set the bar cut point and tune the jacking,After front Ackermann and corner weight adjustments,Blocks under each tire or a drive-on lift,S-053,
+PR-819,suspension,"Fit droop limiters (rear cable, front bolt)",,,S-053,
+PR-820,suspension,Level the car and set corner weights without a scale,,"Water level, shims",S-053,
+PR-821,suspension,Measure the corner weights,,Level scales,S-053,
+PR-822,suspension,Fix the Ground Control camber plate large-washer problem,,,S-053,
+PR-823,steering,Check the power steering fluid level and lines (1985 manual),if equipped,,S-002,other-car
+PR-824,steering,Road test: check the steering control (1985 manual),road test,,S-002,other-car
+PR-825,steering,Road test: check the steering control (1981 training manual),road test,,S-006,
+PR-826,steering,"Remove the steering gear: column and steering wheel steps (1985 manual, manual steering)",,"Puller (suitable, for steering wheel)",S-002,other-car
+PR-827,steering,Replace the pitman arm (1985 manual),removal and installation,Puller 49 0118 850C; puller 49 0223 695E,S-002,other-car
+PR-828,steering,Replace the steering center link: tighten nuts (1985 manual),,,S-002,other-car
+PR-829,steering,"Remove, overhaul and install the steering idler arm (1985 manual)",,Puller 49 0118 850C,S-002,other-car
+PR-830,steering,Adjust the sector gear-to-rack backlash (1985 manual),pitman arm in neutral (center) position,Dial indicator,S-002,other-car
+PR-831,steering,"Remove the oil seal from the steering gear (disassembly, 1985 manual)",disassembly,,S-002,other-car
+PR-832,body,Install a new steering lock assembly (1985 manual),,,S-002,other-car
+PR-833,steering,Remove and install the ignition switch,,,S-524,
+PR-834,steering,Remove the pitman arm from the sector shaft,,Puller,S-524,
+PR-835,steering,Find a power steering leak: fluid colour and lock-to-lock check,,,S-524,
+PR-836,suspension,Inspect the front suspension steering knuckle arm (1985 manual),inspection,,S-002,other-car
+PR-837,suspension,Inspect the shock absorbers for leakage (1983 manual),,,S-524,
+PR-838,suspension,Inspect the shock absorber length and replace it if out of specification (1980 and 1985 manuals),,,"S-002,S-512",other-car
+PR-839,suspension,Remove and install a rear shock absorber (1983 manual),,,S-524,
+PR-840,suspension,Remove and install a rear shock absorber (1985 manual),,,S-002,other-car
+PR-841,suspension,Install a front shock absorber (1985 manual),After removal,,S-002,other-car
+PR-842,suspension,Assemble a tube-to-spindle (modified spindle),Before assembly,,S-053,
+PR-843,suspension,Make the rear spring lower perch fit by removing a partial coil,When the rear spring lower perch does not fit,,S-053,
+PR-844,suspension,Clear the shock perch from underneath with spacer washers or a cut shock tower,When the shock and perch do not clear the cap screws and washers,,S-053,
+PR-845,suspension,Pre-alignment checks before adjusting wheel alignment (1983 manual),Before making any wheel alignment adjustment,,S-524,
+PR-846,suspension,Remove and install the front wheel bearings (1983 manual),,,S-524,
+PR-847,suspension,Tighten bolts and nuts on chassis and body (1985 scheduled maintenance),,,S-002,other-car
+PR-848,suspension,"Remove, inspect and install the watt links (1985 manual)",,Stands; jack,S-002,other-car
+PR-849,suspension,Remove and install the front wheel hub and bearings (1985 manual),,,S-002,other-car
+PR-850,suspension,Suspension tuning sequence (Early RX7 setup guide),,,S-053,other-car
+PR-851,wheels,Inspect the tires and wheels at scheduled service (1981-83 manuals),"Scheduled maintenance, with the car on a hoist",,"S-006,S-524",
+PR-852,wheels,Check the wheels and tires in the exterior and hoist checks (1985 manual),"Scheduled maintenance, exterior check and on-hoist check",,S-002,other-car
+PR-853,wheels,Fit tire chains,Before using tire chains in snow or ice,,S-524,
+PR-854,wheels,Remove the aluminum wheel center cap (1984 bulletin 001/84),If it is necessary to remove the center cap,Hammer or other suitable tool,S-008,other-car
+PR-855,suspension,Change the front suspension mounting block position to adjust camber and caster (1985 manual),Front alignment adjustment,,S-002,other-car
+PR-856,suspension,"Remove, inspect and refit the rear stabilizer bar, if equipped (1985 manual)",,"Stands; jack (stands at the lower link brackets, front sides; jack under the rear axle casing)",S-002,other-car
+PR-857,suspension,Remove the stabilizer bar (1983 manual),,,S-524,
+PR-858,suspension,"Remove, overhaul and refit a front strut (1983 manual)",,Vise; spring compressor,S-524,
+PR-859,suspension,Set up the front ride height and rear sway bar when using a thick turn-in spacer,If the front cannot be lowered to the maximum,,S-053,
+PR-860,suspension,"Modify the stock rear sway bar: body mount, new ends and clevis links",,Flat floor; welder; crossbar fixture,S-053,
+PR-861,suspension,Convert the strut tube (modification),,Welder,S-053,other-car
+PR-862,suspension,Move the sway bar attachment from the lower control arm to the strut body,,,S-053,other-car
+PR-863,suspension,Set up the front for roll control (Street Prepared),,,S-053,
+PR-864,suspension,Check strut inclination with the car on four level blocks,,Craftsman Magnetic Protractor or equivalent; or an alignment rack,S-053,
+PR-865,transmission,Adjust the link and wire (1983 manual),,,S-524,
+PR-866,transmission,Replace the manual transmission oil,"Scheduled service, manual transmission only",,"S-524,S-002",other-car
+PR-867,transmission,Inspect the clutch release bearing and fork (manual),,,S-524,other-car
+PR-868,transmission,Tighten the clutch pressure plate bolts (manual),Clutch installation,,S-524,other-car
+PR-869,transmission,Remove and install the pilot bearing (RX7 manual),,Puller 49 1285 071; installer 49 0823 072A; multipurpose grease,S-524,other-car
+PR-870,transmission,"Adjust the 5th gear shims, mainshaft (Type-M)",Manual transmission 5th gear assembly,SST (not otherwise stated),S-524,other-car
+PR-871,transmission,"Adjust the 5th gear shims, mainshaft (R-Type)",Manual transmission 5th gear assembly,Suitable pipe,S-524,other-car
+PR-872,transmission,Stake the counter shaft gear rear bearing lock nut (1985 bulletin),,,S-046,other-car
+PR-873,transmission,"Set and install the one-way clutch (bulletin 7B:66, 1984)",,,S-046,other-car
+PR-874,lighting,Configure the PMU blinkers module,Setting up turn signals on the ECUMaster PMU,,S-028,not-fitted
+PR-875,transmission,"Check the operation of the inhibitor switch (1981 training manual, A/T only)",Scheduled interior check,,S-006,
+PR-876,transmission,"Check the operation of the inhibitor switch (1985 manual, A/T only)",Scheduled interior check,,S-002,other-car
+PR-877,transmission,Check the manual transmission oil level (1985 manual),"Scheduled check, vehicle on hoist",,S-002,other-car
+PR-878,transmission,"Remove the clutch assembly (1983 manual, manual transmission)",,,S-524,other-car
+PR-879,transmission,"Inspect the clutch parts (1983 manual, manual transmission)",After clutch removal,,S-524,other-car
+PR-880,transmission,"Install the clutch assembly and release bearing (1983 manual, manual transmission)",,Clutch alignment tool 49 SE01 310,S-524,other-car
+PR-881,transmission,"Remove and install the clutch master cylinder (1983 manual, except GLC Wagon)",,,S-524,other-car
+PR-882,transmission,"Remove and install the clutch slave cylinder (1983 manual, except GLC Wagon)",,,S-524,other-car
+PR-883,transmission,"Overhaul the clutch master cylinder (1983 manual, except GLC Wagon)",,Screwdriver,S-524,other-car
+PR-884,transmission,"Disassemble the clutch slave cylinder (1983 manual, except GLC Wagon)",,Compressed air if required,S-524,other-car
+PR-885,transmission,"Remove and install the flywheel (1983 manual, RX7, manual transmission)",,Flywheel holding tool; box wrench 49 0820 035; puller 49 0823 300A,S-524,other-car
+PR-886,transmission,"Install 5th gear and measure C washer clearance (1983 manual, Type-M)",,,S-524,other-car
+PR-887,transmission,"Install 5th gear and adjust shim (1983 manual, R-Type)",,Not stated,S-524,other-car
+PR-888,transmission,Adjust the 4-3 and kick-down switch (1985 manual),,,S-002,other-car
+PR-889,electrical,Disconnect the negative battery terminal before modifying the wiring loom,Before any wiring loom modification,,"S-028,S-615",
+PR-890,electrical,Protect the PMU before welding on the vehicle,Before any welding on the vehicle,,S-028,not-fitted
+PR-891,electrical,Configure the wipers in PMU Client,,PMU Client,S-028,not-fitted
+PR-892,electrical,Upload a project to the PMU on-device flash,,PMU Client,S-028,not-fitted
+PR-893,electrical,Edit a table in PMU Client,,PMU Client,S-028,not-fitted
+PR-894,electrical,Add a CANbus keyboard in PMU Client,Setting up a CAN keypad on the PMU,PMU Client,S-028,other-car
+PR-895,electrical,"Set up the 5x3MT CANbus keyboard (13 buttons, 2 rotary encoders) and use its encoders to change ADU pages",Navigating ADU pages and adjusting four parameters with two rotary encoders (PMU manual example 21.2),PMU Client,S-028,not-fitted
+PR-896,electrical,Change ADU pages over CAN from the PMU keyboard encoder,ADU and PMU are on the same CAN bus,"PMU Client, ADU software",S-028,not-fitted
+PR-897,electrical,Add and close a panel in PMU Client,,PMU Client,S-028,not-fitted
+PR-898,electrical,Open the Autosave Channels panel and choose channels to autosave,,PMU Client,S-028,not-fitted
+PR-899,electrical,Add a channel to a graph (alternate method),,PMU Client,S-028,other-car
+PR-900,electrical,Configure a CANbus message object (MOB) and check the Base ID,Before defining CANbus inputs,PMU Client,S-028,not-fitted
+PR-901,electrical,Define a CANbus Input channel (PMU manual section 10.3),Reading a value from a received CAN frame,PMU Client,S-028,not-fitted
+PR-902,electrical,"Set up a CANbus Export (triggered transmission, save as .CANX)",Broadcasting PMU channels on CAN,PMU Client,S-028,not-fitted
+PR-903,electrical,Hand over control of the USBtoCAN adapter when opening a second program,Opening a new program (e.g. PMU Client while Light Client runs),,S-028,not-fitted
+PR-904,electrical,Add an analog input and wire a low-state button to it,,PMU Client,S-028,not-fitted
+PR-905,electrical,Calibrate a non-linear temperature sensor with the Wizard,,PMU Client,S-028,not-fitted
+PR-906,electrical,Add a channel or constant to a formula,,PMU Client,S-028,not-fitted
+PR-907,electrical,Calculate average rear axle speed (n_averageRearSpeed),Example Number channel,PMU Client,S-028,not-fitted
+PR-908,electrical,Split complex math into several Number channels,The order of operations cannot be kept in one channel,PMU Client,S-028,not-fitted
+PR-909,electrical,Auxiliary fuel pump control function (example),Switch the auxiliary pump on if the main pump faults or fuel pressure is low,PMU Client,S-028,not-fitted
+PR-910,electrical,Keep a bulb on for 120 s after the button is released,,PMU Client,S-028,not-fitted
+PR-911,electrical,Configure the blinkers in PMU Client,,PMU Client,S-028,not-fitted
+PR-912,electrical,Bench test the AEM 30-0300 wideband gauge and sensor,Before installing,"Car battery or bench supply, 3 A minimum; unlit butane lighter",S-528,not-fitted
+PR-913,electrical,"Mate a connector (2, 3, 4, 6, 8 and 12-pin)",Section 3.8,,S-537,not-fitted
+PR-914,electrical,Add a Delayed turn off panel in the PMU software,Setup,,S-028,not-fitted
+PR-915,electrical,Connect high-current devices to the PMU outputs,To lower PMU temperature,,S-028,not-fitted
+PR-916,electrical,Use the PMU Graph Log menu,,,S-028,not-fitted
+PR-917,electrical,"Use the PMU software File menu (open, save, merge, import log)",,,S-028,not-fitted
+PR-918,electrical,Update the PMU firmware,Can be run at any time,,S-028,not-fitted
+PR-919,electrical,Define project elements in the PMU software,Main window for defining the project,,S-028,not-fitted
+PR-920,electrical,Check a single bit with Extract bitfield (0x80 mask),,,S-028,not-fitted
+PR-921,electrical,Export keyboard config to CAN and import the .CANX file,,,S-028,not-fitted
+PR-922,electrical,Create a mathematical channel in the PMU software,,,S-028,not-fitted
+PR-923,electrical,Add a channel to a custom log group,,,S-028,not-fitted
+PR-924,electrical,Adjust a setting on the driver operation keypad,,,S-028,not-fitted
+PR-925,electrical,Assemble the AEM wideband gauge,,,S-528,not-fitted
+PR-926,electrical,Insert a Deutsch DT contact into its connector,,,S-030,not-fitted
+PR-927,electrical,Remove a contact from a Deutsch connector with a removal tool,,Removal tool of matching size,S-030,not-fitted
+PR-928,electrical,Remove a contact from a Deutsch DT/DTM/DTV connector (wedge type),,Needlenose pliers; screwdriver,S-030,not-fitted
+PR-929,electrical,Exchange data between PMUs and set up the standard CAN stream (PMU Client),Using more than one PMU,PMU Client,S-028,not-fitted
+PR-930,electrical,Switch between PMUs and monitor channels (PMU Client),,PMU Client,S-028,not-fitted
+PR-931,electrical,Read inputs A9-A16 across the full 0-20 V range,,PMU Client,S-028,not-fitted
+PR-932,electrical,Install PMU Client and make the first connection,,PC,S-028,not-fitted
+PR-933,electrical,Save a copy of the project to the hard drive (PMU Client),,PMU Client,S-028,not-fitted
+PR-934,electrical,Save a desktops template or restore the default desktop (PMU Client),,PMU Client,S-028,not-fitted
+PR-935,electrical,Check the installed PMU firmware and Client software versions,,PMU Client,S-028,not-fitted
+PR-936,electrical,Scale lambda in an EMU stream,Reading lambda from an EMU CAN stream,PMU Client,S-028,not-fitted
+PR-937,electrical,Import pre-defined CAN streams from a .CANX/.DBC file,,PMU Client,S-028,not-fitted
+PR-938,electrical,Create your own CAN stream and save it as .CANX,,PMU Client,S-028,not-fitted
+PR-939,electrical,Restore a previously lost connection (PMU Client),,PMU Client,S-028,not-fitted
+PR-940,electrical,Fill a manual calibration map / table (PMU Client),,PMU Client,S-028,not-fitted
+PR-941,electrical,Add a Power Output element (PMU Client),,PMU Client,S-028,not-fitted
+PR-942,electrical,Set an Operation to a channel or constant (PMU Client),,PMU Client,S-028,not-fitted
+PR-943,electrical,Mathematical channel calculation: handle accuracy (PMU Client),,PMU Client,S-028,not-fitted
+PR-944,electrical,Sum the output currents as channel n_c (PMU Client),,PMU Client,S-028,not-fitted
+PR-945,electrical,Convert lambda to AFR as channel n_AFR (PMU Client),,PMU Client,S-028,not-fitted
+PR-946,electrical,Import log files from the PMU memory,To view logs stored in the connected device's internal memory,"PC running PMU Client, device connected",S-028,not-fitted
+PR-947,electrical,"Toggle logging of an item (logging configuration, PMU Client)",,PMU Client,S-028,not-fitted
+PR-948,electrical,Merge projects (PMU Client),,PMU Client,S-028,not-fitted
+PR-949,electrical,Set up a second rotary encoder as a parameter controller (PMU Client),,PMU Client,S-028,not-fitted
+PR-950,electrical,Solder and mount a PCB header; clean after soldering,Building own boards,,S-537,not-fitted
+PR-951,,"Shop practice for removing, inspecting and reassembling parts (1994 MX-5 manual)",Any disassembly job,Large pliers (hose clamps),S-615,
+PR-952,,Test-run a vehicle on a dynamometer (1994 MX-5 manual precautions),Dyno running,"Fan, exhaust gas ventilation unit",S-615,
+PR-953,,Clean or remove parts with compressed air safely (1994 MX-5 manual),Using compressed air,"Protective eyewear, rag",S-615,
+PR-954,,Install the clutch cover and disc (1997 Miata),Swap clutch installation,Molybdenum disulfide grease,S-624,not-fitted
+PR-955,,Remove the clutch (1997 Miata),Swap clutch removal,,S-624,not-fitted
+PR-956,,"Inspect the flywheel, clutch cover and clutch disc (1997 Miata)",Clutch removed,Dial indicator,"S-624,S-623",not-fitted
+PR-957,engine,Remove and install the intake manifold (Miata engine),Swap engine work,,S-624,not-fitted
+PR-958,engine,Remove and install the exhaust manifold (Miata engine),Swap engine work,,S-624,not-fitted
+PR-959,engine,"Disconnect air cleaner, exhaust and clutch release cylinder during engine removal (Miata engine)",Pulling the swap engine,,S-624,not-fitted
+PR-960,electrical,Remove and install the alternator (1994 MX-5 BP 1.8),,,S-615,not-fitted
+PR-961,,Renew parts that have been removed (Miata manual general rule),Any part listed is removed during a repair,,S-615,
+PR-962,,Lubricate parts on reassembly (Miata manual general rule),"Reassembly, depending on location",,S-615,
+PR-963,,Protect parts held in a vise (Miata manual),When using a vise,"Vise, protective plates",S-615,
+PR-964,electrical,Use a jumper wire to bypass a switch (Miata manual),Making a temporary circuit,Jumper wire,S-615,
+PR-965,electrical,Connect a DC voltmeter to measure circuit voltage (Miata manual),Measuring circuit voltage,DC voltmeter,S-615,
+PR-966,,Handle lubricants safely (Miata manual),Working with oil,,S-615,
+PR-967,,Jack and support the vehicle (Miata manual),Lifting the vehicle,"Jack, safety stands",S-615,
+PR-968,engine,Troubleshooting work flow (1994 Miata manual),Diagnosing a customer complaint,,S-615,not-fitted
+PR-969,engine,"Troubleshoot: cranks normally but hard to start after warm-up (Miata BP 1.8, item 7)",Cranks normally but hard to start after warm-up,Self-diagnosis checker,S-615,not-fitted
+PR-970,,Inspect the three-way catalyst (Miata BP 1.8),Inspection,,S-615,not-fitted
+PR-971,cooling,Fill and bleed the cooling system (1995-96 Miata BP 1.8 engine),After the coolant has been drained or the engine or timing belt has been worked on,,S-625,not-fitted
+PR-972,cooling,Remove the air intake duct and disconnect the intake manifold hoses and connectors (Miata engine),During engine and intake manifold removal,,"S-624,S-623",not-fitted
+PR-973,cooling,Adjust the alternator belt deflection (1997 MX-5 Miata),Alternator belt deflection out of specification,,"S-624,S-615,S-623",not-fitted
+PR-974,cooling,"Check the accessories, brackets and drive belt tensioner for interference (1994-98 Miata)","After installing accessories, brackets or the drive belt tensioner",,"S-624,S-623",not-fitted
+PR-975,cooling,"Check the coolant level, engine cold (1994 Miata BP 1.8)",Routine check,,S-615,not-fitted
+PR-976,cooling,"Remove the radiator hose, reservoir hose and radiator/fan assembly (1994 Miata BP 1.8)",Engine removal,,S-615,not-fitted
+PR-977,cooling,"Steps after engine installation: battery, fluids, leak check (1994 Miata BP 1.8)",After installing the engine,,S-615,not-fitted
+PR-978,cooling,Test the cooling system for coolant leakage (1994 Miata BP 1.8),Suspected coolant leak,Radiator tester and SST,S-615,not-fitted
+PR-979,cooling,Check the coolant protection (1994 Miata BP 1.8),Checking antifreeze protection,Thermometer and hydrometer,S-615,not-fitted
+PR-980,cooling,Drain and flush the cooling system (1994 Miata BP 1.8),Coolant renewal,Drain container,S-615,not-fitted
+PR-981,cooling,Replace the coolant fan motor (Miata BP 1.8),Fan motor fails the current test or does not turn smoothly,,S-615,not-fitted
+PR-982,cooling,Inspect the coolant fan control system (Miata BP 1.8),Coolant fan or condenser fan not operating,SST (special service tool) connected to the data link connector,S-615,not-fitted
+PR-983,cooling,"Fill and bleed the cooling system (BP 1.8, after engine or timing belt work)",After engine installation or timing belt replacement,,"S-624,S-625,S-623,S-615",not-fitted
+PR-984,cooling,Check coolant quality (Miata BP 1.8),,,S-615,not-fitted
+PR-985,cooling,Check the radiator cap negative pressure valve (Miata),,,S-615,not-fitted
+PR-986,cooling,Remove and install the oil cooler (Miata BP 1.8),,,S-615,not-fitted
+PR-987,cooling,Drain and refill engine coolant during BP 1.8 engine removal and installation,Engine removal / installation,,"S-615,S-624,S-623",not-fitted
+PR-988,cooling,Install the radiator and reconnect the reservoir hose (Miata),,,S-615,not-fitted
+PR-989,driveline,"Remove the transmission to reach the clutch (1994 Miata BP 1.8, manual)",Clutch assembly removal,,S-623,not-fitted
+PR-990,driveline,Remove the clutch cover and disc (1994 MX-5 Miata BP 1.8),"Clutch unit removal; remove parts in the order shown in the manual figure, referring to the Removal Note",SST or equivalent flywheel holder,S-615,not-fitted
+PR-991,driveline,"Install the clutch disc and cover (1994 MX-5 Miata BP 1.8, manual)","Clutch unit installation; install in reverse order of removal, referring to the Installation Note",SST (clutch disc aligner); SST or equivalent flywheel holder,"S-615,S-623",not-fitted
+PR-992,driveline,Inspect the clutch cover (1994 MX-5 Miata BP 1.8),,emery paper,S-615,not-fitted
+PR-993,driveline,Inspect the clutch disc (1994 MX-5 Miata BP 1.8),,vernier calipers; dial indicator,S-615,not-fitted
+PR-994,driveline,Bleed the clutch system (1994 MX-5 Miata),After installing the clutch master cylinder or any clutch hydraulic part; refer to page H-9,SST for bleeder screw,S-615,not-fitted
+PR-995,driveline,Measure the clutch disengagement height (1997-98 Miata),Compare to the minimum table (Fig. 1),,S-624,not-fitted
+PR-996,driveline,Replace the clutch fluid (1994 MX-5 Miata),,"SST 49 0259 7708 (air bleeding), flare-nut wrench, suction pump, vinyl hose, clear container",S-615,not-fitted
+PR-997,driveline,Inspect and adjust the clutch pedal height (1994 MX-5 Miata),,,S-615,not-fitted
+PR-998,driveline,Inspect and adjust the clutch pedal free play (Miata),,,"S-615,S-624,S-623",not-fitted
+PR-999,driveline,"Remove, inspect and install the clutch pedal and spring (1994 MX-5 Miata)",,vise,S-615,not-fitted
+PR-1000,driveline,Remove and install the clutch master cylinder (1994 MX-5 Miata),,,"S-615,S-623,S-624",not-fitted
+PR-1001,driveline,Bleed the air from the clutch hydraulic system (1994 MX-5 Miata),After any hydraulic line is disconnected,,S-615,not-fitted
+PR-1002,driveline,Remove the clutch: first steps (1997 Miata),,,S-624,not-fitted
+PR-1003,driveline,Remove the flywheel (Miata BP 1.8),,SST or equivalent flywheel holder,S-615,not-fitted
+PR-1004,driveline,Install the flywheel (Miata BP 1.8),,SST or equivalent flywheel holder; sealant,S-615,not-fitted
+PR-1005,driveline,Inspect the flywheel (Miata BP 1.8),,emery paper,S-615,not-fitted
+PR-1006,driveline,Inspect the clutch switch (Miata),,ohmmeter,S-615,not-fitted
+PR-1007,driveline,Replace the clutch switch (Miata),,,S-615,not-fitted
+PR-1008,driveline,Remove the clutch pipe (Miata),,SST (clutch pipe wrench),S-615,not-fitted
+PR-1009,driveline,Install the clutch pipe (Miata),,SST (clutch pipe wrench); torque wrench,S-615,not-fitted
+PR-1010,driveline,Bleed the clutch release cylinder (Miata),,"vinyl hose, clear container with fluid",S-615,not-fitted
+PR-1011,driveline,Inspect the clutch release collar (Miata),,,S-615,not-fitted
+PR-1012,cooling,Remove and install the water pump (Miata BP 1.8),Drain the coolant first,,"S-623,S-625,S-624,S-615",not-fitted
+PR-1013,cooling,Remove and install the thermostat (Miata BP 1.8),,,S-615,not-fitted
+PR-1014,cooling,Inspect the thermostat (Miata BP 1.8),,Thermometer,S-615,not-fitted
+PR-1015,cooling,Install the water outlet pipe (Miata BP 1.8),,,S-615,not-fitted
+PR-1016,cooling,Refill the cooling system and bleed it (Miata BP 1.8),,,S-615,not-fitted
+PR-1017,cooling,Remove the radiator cap safely (Miata),Engine cold,Thick cloth,"S-624,S-615",not-fitted
+PR-1018,cooling,Test the radiator cap valve (Miata),,Radiator cap tester with SST,S-615,not-fitted
+PR-1019,cooling,Remove and install the radiator and fan assembly (Miata),,,S-615,not-fitted
+PR-1020,cooling,Inspect the radiator coolant level and specific gravity (Miata PDI),Engine off,,S-615,not-fitted
+PR-1021,driveline,Bleed the clutch hydraulic system (Miata BP 1.8 5-speed),Air in the clutch hydraulic system,"Vinyl hose, container of brake fluid, DOT 3 brake fluid, assistant","S-623,S-624",not-fitted
+PR-1022,driveline,Install the power plant frame (PPF) between the Miata 5-speed and differential,Fitting the BP 1.8 engine and 5-speed,Transmission jack,"S-615,S-625,S-623,S-624",not-fitted
+PR-1023,driveline,Remove the power plant frame (PPF) (1997 Miata),,,S-624,not-fitted
+PR-1024,driveline,Check the Miata 5-speed manual transmission oil level (1994 Miata),On a hoist,,"S-615,S-624",not-fitted
+PR-1025,driveline,"Disassemble, inspect and assemble the clutch cylinder piston and cups (1994 Miata)",Overhaul,"Cloth-wrapped Phillips screwdriver, compressed air",S-615,not-fitted
+PR-1026,driveline,"Remove, inspect and install the pilot bearing (1994 Miata)",Clutch or flywheel service,"SST, suitable pipe",S-615,not-fitted
+PR-1027,electrical,Prepare for on-vehicle starter testing (BP 1.8 direct-drive starter),Before testing the starter,,S-623,not-fitted
+PR-1028,driveline,"Remove, inspect and refit the propeller shaft (1994 Miata BP DOHC)","Swap driveline: propeller shaft removal, inspection and installation","SST holder, main shaft (prevents oil leakage; tool part number not printed)",S-615,not-fitted
+PR-1029,driveline,Remove the transmission: reamer bolt sleeve and engine bolts (1997 Miata),Swap driveline: separating the Miata 5-speed from the engine,"M14 x 1.5 bolt, M6 x 1 bolt",S-624,not-fitted
+PR-1030,driveline,Install the transmission and rear transmission-to-PPF bracket (1995-97 Miata BP 1.8),Swap driveline: fitting the Miata 5-speed to the engine,,"S-624,S-625,S-623",not-fitted
+PR-1031,driveline,Inspect the clutch release cylinder body (1994 Miata),Release cylinder overhaul,,S-615,not-fitted
+PR-1032,driveline,Replace the flywheel ring gear (1994 Miata),Ring gear replacement,Blow torch,S-615,not-fitted
+PR-1033,electrical,"Test the generator output (1994-97 Miata, BP 1.8)",Charging output in doubt,"Ammeter (100 A minimum), voltmeter","S-623,S-624",not-fitted
+PR-1034,electrical,"Disassemble the generator (1997 Miata, BP 1.8)",,"Soldering iron, vise, bearing puller",S-624,not-fitted
+PR-1035,electrical,"Check ignition timing and idle speed with the self-test connector (1994 Miata, BP 1.8)",,"SST, or jumper wire","S-615,S-623",not-fitted
+PR-1036,electrical,"Remove the intake manifold (1994 Miata, BP 1.8)",,,S-615,not-fitted
+PR-1037,electrical,Test the starter circuit when the starter does not operate (Miata BP 1.8 starter),Starter does not operate,Voltmeter,"S-623,S-624",not-fitted
+PR-1038,electrical,Solenoid return test (Miata BP 1.8 starter),"Starter solenoid check, starter and solenoid assembled","Battery leads, screwdriver","S-623,S-624",not-fitted
+PR-1039,electrical,Test the starter solenoid terminals with an ohmmeter (1994 Miata A/T),Solenoid test,Ohmmeter,S-623,other-car
+PR-1040,electrical,Remove and install the starter (Miata BP 1.8),,Vehicle hoist; tools for the mounting bolts,"S-615,S-624,S-623",not-fitted
+PR-1041,electrical,Remove and install the starter (1994 Miata A/T),,,S-623,other-car
+PR-1042,electrical,Adjust the starter pinion gap with solenoid shims (Miata BP 1.8 M/T),,,S-624,not-fitted
+PR-1043,electrical,Starter pull-out test (Miata BP 1.8),Starter performance inspection,Battery leads,S-615,not-fitted
+PR-1044,electrical,Disassemble and assemble the starter (Miata BP 1.8),,,S-615,not-fitted
+PR-1045,electrical,Inspect and service the starter armature commutator (Miata BP 1.8),Starter overhaul,"V blocks, dial gauge, lathe",S-615,not-fitted
+PR-1046,electrical,Inspect the starter brushes (Miata BP 1.8),Starter overhaul,,S-615,not-fitted
+PR-1047,electrical,Check the starter interlock switch (Miata 5-speed M/T),,Ohmmeter,S-615,not-fitted
+PR-1048,electrical,Check the alternator stator coil (Miata BP 1.8),Alternator inspection,Ohmmeter,"S-624,S-615,S-623",not-fitted
+PR-1049,electrical,Test the starter field winding (Miata direct drive M/T starter),Starter bench test,Ohmmeter,"S-623,S-624",not-fitted
+PR-1050,electrical,"Disconnect electrical connectors, ground wires, hoses and control cables during engine removal (Miata engine)",Engine removal,,"S-625,S-623,S-624,S-615",not-fitted
+PR-1051,electrical,"Disconnect electrical connectors, ground wires, hoses and control cables for cylinder head removal (Miata engine)",Cylinder head removal,,"S-624,S-623",not-fitted
+PR-1052,electrical,Install the brushes in the 1994 Miata Mitsubishi alternator brush holder,Alternator reassembly,Spring scale,S-623,not-fitted
+PR-1053,electrical,Overhaul the alternator: disassembly (1994 Miata Mitsubishi alternator),Alternator overhaul. Disassemble in the order shown in the figure; assemble in reverse order,200-watt soldering iron; vise; bearing puller,"S-623,S-615",not-fitted
+PR-1054,electrical,Disconnect the fuel pump connector (Miata BP 1.8 fuel pump replacement),Fuel pump replacement,,S-615,not-fitted
+PR-1055,electrical,Test the starter solenoid and adjust the pinion gap (Miata BP 1.8),Starter solenoid or pinion operation in doubt; pinion gap out of specification,"Battery, jumper leads, ohmmeter, feeler gauge or calipers","S-623,S-624,S-615",not-fitted
+PR-1056,engine,Remove the camshafts (BP 1.8),Camshaft removal on the Miata BP 1.8 swap engine,,"S-625,S-624,S-623,S-615",not-fitted
+PR-1057,engine,Install the camshafts (BP 1.8),After camshaft inspection or replacement,,"S-615,S-625,S-624",not-fitted
+PR-1058,engine,Inspect the camshaft (BP 1.8),With the camshafts removed,"V-blocks, dial gauge, micrometer","S-615,S-625",not-fitted
+PR-1059,engine,"Adjust the A/C compressor belt deflection (BP 1.8, 1994-98)",,,S-623,not-fitted
+PR-1060,engine,"Adjust the power steering pump belt deflection (BP 1.8, 1994-98)",,,"S-623,S-615,S-624",not-fitted
+PR-1061,engine,"Remove the air cleaner, cables, oil cooler hose and drive belts (1994 BP 1.8, figure step 1)",Start of engine or timing belt work,,"S-615,S-623,S-624",not-fitted
+PR-1062,engine,Inspect the air cleaner element (BP 1.8 troubleshooting and service),"Troubleshooting flowchart step, or routine inspection",,S-615,not-fitted
+PR-1063,engine,"Check that idle speed can be adjusted with the air adjusting screw (BP 1.8, GND and TEN terminals connected)","Idle speed troubleshooting, step 2",Jumper for GND and TEN terminals,S-615,not-fitted
+PR-1064,engine,Check starting by depressing the accelerator while cranking (BP 1.8 troubleshooting),"Hard-starting troubleshooting, step 3",,S-615,not-fitted
+PR-1065,engine,Check the air duct and air hoses are correctly installed (BP 1.8 troubleshooting),"Troubleshooting flowchart, step 6",,S-615,not-fitted
+PR-1066,engine,"Cancel stored trouble codes after repair (After-repair procedure, BP 1.8)","After repairing a fault, to clear stored code numbers. Troubleshooting flowcharts say 'perform the After-repair procedure' (page F-94; one page reads F-88, digit unclear).",SST connected to the data link connector,S-615,not-fitted
+PR-1067,engine,Align the timing belt at the tensioner set mark (1996 BP 1.8),Timing belt installation,,"S-625,S-623,S-624",not-fitted
+PR-1068,engine,Prepare to remove the engine (BP 1.8 Miata),"Before engine removal. Then remove the air cleaner, throttle cable and drive belts (see PR-380).",,S-623,not-fitted
+PR-1069,engine,Install the engine (BP 1.8 Miata),After engine work,,"S-623,S-624",not-fitted
+PR-1070,engine,"Finish after timing belt installation: battery, start and timing check (BP 1.8)",After the timing belt is installed and the radiator is filled (see PR-983),,S-615,not-fitted
+PR-1071,engine,Install the alternator (BP 1.8),Alternator installation,,S-615,not-fitted
+PR-1072,engine,"Steps after installation: undercover, battery, engine oil and leak check (BP 1.8)",After the installation job,,S-615,not-fitted
+PR-1073,engine,Inspect the intake system for air leakage (BP 1.8),System operation check,,S-615,not-fitted
+PR-1074,engine,Remove the main bearing caps (1994 Miata BP 1.8),Crankshaft removal,,S-615,not-fitted
+PR-1075,engine,Install the main bearing caps and tighten the bolts (Miata BP 1.8),Crankshaft installation,Plastigage,"S-625,S-624,S-615,S-623",not-fitted
+PR-1076,engine,Adjust the A/C belt deflection (1994 Miata),If necessary,,S-615,not-fitted
+PR-1077,engine,Adjust the P/S belt and P/S+A/C belt deflection (1994 Miata),,,S-615,not-fitted
+PR-1078,engine,Remove the auxiliary parts before mounting the engine on a stand (1994 Miata BP 1.8),Engine disassembly,,S-615,not-fitted
+PR-1079,engine,Install the alternator bracket (1994 Miata BP 1.8),Engine assembly,,S-615,not-fitted
+PR-1080,engine,Install the alternator drive belt (1994 Miata BP 1.8),Engine assembly,,S-615,not-fitted
+PR-1081,engine,Inspect the BAC valve air valve (1994 Miata BP 1.8),Engine cold only: engine coolant temperature below 20°C (68°F),"Tachometer, SST or jumper wire",S-615,not-fitted
+PR-1082,engine,Remove the camshaft pulleys (BP 1.8),Camshaft removal on the swap engine,Wrench for the camshaft's cast hexagon,S-615,not-fitted
+PR-1083,engine,Install the camshaft pulleys (BP 1.8),After the camshafts are fitted,Wrench for the camshaft's cast hexagon,S-615,not-fitted
+PR-1084,engine,Install the camshaft oil seals (BP 1.8),Camshaft installation,Pipe and hammer,"S-615,S-624",not-fitted
+PR-1085,engine,Remove the camshafts (BP 1.8),Cylinder head work on the swap engine,,"S-624,S-615",not-fitted
+PR-1086,engine,Check camshaft journal oil clearance with Plastigage (BP 1.8),Camshaft inspection,Plastigage,S-615,not-fitted
+PR-1087,engine,Adjust the A/C compressor belt deflection (BP 1.8),A/C belt adjustment on the swap engine,,"S-624,S-623",not-fitted
+PR-1088,engine,"Remove and install the generator, A/C compressor and bracket (BP 1.8)",Engine work on the swap engine,,"S-624,S-615",not-fitted
+PR-1089,engine,Compression test (BP 1.8),Checking the swap engine,Compression gauge,S-615,not-fitted
+PR-1090,engine,Code and clean parts during engine disassembly (BP 1.8),Engine teardown,"Steam cleaner, compressed air","S-615,S-624",not-fitted
+PR-1091,engine,"Measure rod side play and oil clearance, then remove the piston and rod assemblies (BP 1.8)",Disassembling the BP 1.8 short block,"Feeler gauge, Plastigage, hammer handle","S-623,S-624,S-615,S-625",not-fitted
+PR-1092,engine,"Check end play and main oil clearance, then remove the crankshaft (BP 1.8)",Disassembling the BP 1.8 short block,"Plastigage, micrometer","S-623,S-625,S-624,S-615",not-fitted
+PR-1093,engine,Inspect the crankshaft and bearings (BP 1.8),After removing the crankshaft,"V-blocks, dial indicator, micrometer","S-615,S-623,S-625,S-624",not-fitted
+PR-1094,engine,Install the connecting rod caps and check clearances (1994 BP 1.8),Assembling the BP 1.8 short block,Plastigage,S-615,not-fitted
+PR-1095,engine,Assemble the piston and connecting rod (1994 BP 1.8),Assembling the BP 1.8 short block,SST 49 0221 061A,"S-615,S-623,S-624,S-625",not-fitted
+PR-1096,engine,Install the crankshaft and check end play (1994 BP 1.8),Assembling the BP 1.8 short block,,"S-615,S-624,S-623",not-fitted
+PR-1097,engine,Seal and install the rear cover (1994 BP 1.8),After the rear oil seal is fitted to the cover,,S-615,not-fitted
+PR-1098,engine,Turn the crankshaft and check the timing marks when installing the timing belt (BP 1.8),Timing belt installation,,"S-624,S-615,S-625,S-623",not-fitted
+PR-1099,engine,Replace the crankshaft front seal (Miata BP 1.8),,"Crankshaft Lock Tool 49-D011-102, steering wheel puller, seal installer, hammer","S-625,S-623,S-624",not-fitted
+PR-1100,engine,Remove the crankshaft rear oil seal (Miata BP 1.8),Rear oil seal is replaced with the transmission and flywheel removed,,"S-623,S-624,S-625",not-fitted
+PR-1101,engine,Fit the crankshaft pulley boss during timing belt installation (Miata BP 1.8),,,"S-625,S-624,S-623,S-615",not-fitted
+PR-1102,engine,Install the crankshaft pulley and plate (1994 Miata BP 1.8),,,S-615,not-fitted
+PR-1103,engine,Prepare the crankshaft for oil clearance measurement with plastigage (1994 Miata BP 1.8),Before crankshaft installation,Plastigage,S-615,not-fitted
+PR-1104,engine,Remove the cylinder head (Miata BP 1.8),Head gasket or head work on the BP 1.8 engine,,"S-625,S-623,S-624,S-615",not-fitted
+PR-1105,engine,Inspect and clean the cylinder head (Miata BP 1.8),"After removal, before refitting",Tap for cleaning threads,"S-625,S-623,S-624,S-615",not-fitted
+PR-1106,engine,Install the cylinder head (Miata BP 1.8),Refitting the head after gasket replacement or head work,,"S-615,S-625,S-623,S-624",not-fitted
+PR-1107,engine,Replace the cylinder head gasket (1994 MX-5 BP 1.8),Head gasket replacement; manual page 6-16,,S-615,not-fitted
+PR-1108,engine,Disassemble the cylinder head and heat it for guide removal (Miata BP 1.8),Before valve guide removal,,"S-615,S-625,S-623,S-624",not-fitted
+PR-1109,engine,Apply silicone sealant to the cylinder head cover and camshaft seal cover cap (Miata BP 1.8),Installing the cover,Silicone sealant,"S-623,S-615",not-fitted
+PR-1110,engine,"Read the DTC codes (BP 1.8, 1994 manual)",,"SSTs, connected to the data link connector and a ground",S-615,not-fitted
+PR-1111,engine,"Check EGR system operation (BP 1.8, 1994 manual)",,SST Engine Signal Monitor 49 9200 162; SST adapter 49 G018 903; SST sheet 49 G018 904,S-615,not-fitted
+PR-1112,engine,"Inspect the EGR solenoid valve (vacuum) (BP 1.8, 1994 manual)",,,S-615,not-fitted
+PR-1113,engine,"Inspect the EGR solenoid valve (vent) (BP 1.8, 1994 manual)",,,S-615,not-fitted
+PR-1114,engine,"Check the EGR function sensor output voltage (BP 1.8, 1994 manual)","Ignition ON, engine OFF; PCME connector disconnected; SST on PCME; vacuum pump connected","SST, vacuum pump",S-615,not-fitted
+PR-1115,engine,"Check the EGR function sensor resistance (BP 1.8, 1994 manual)",Vacuum applied to the EGR control valve during measurement,"ohmmeter, vacuum pump",S-615,not-fitted
+PR-1116,engine,"Inspect the EGR control valve (BP 1.8, 1994 manual)",Engine idling; vacuum pump connected,vacuum pump,S-615,not-fitted
+PR-1117,engine,"Remove and install the EGR control valve (BP 1.8, 1994 manual)",Remove in the sequence shown; install in reverse order,,S-615,not-fitted
+PR-1118,engine,Remove the crankshaft sprocket (Miata BP 1.8),Swap engine prep or timing belt work on the BP,Crankshaft Lock Tool 49-D011-102 (1997-98); steering wheret puller,"S-623,S-624",not-fitted
+PR-1119,engine,Install and tighten the crankshaft sprocket (Miata BP 1.8),After the front seal and oil pump are fitted,Crankshaft Lock Tool 49-D011-102 (1997-98),"S-623,S-624,S-625",not-fitted
+PR-1120,engine,Lower the crossmember (Miata BP 1.8),Removing the oil pan or dropping the engine/crossmember,Transmission jack,"S-615,S-625",not-fitted
+PR-1121,engine,Check crankshaft thrust bearing end play (Miata BP 1.8),"During assembly, before the crankshaft is installed for good",,"S-625,S-623",not-fitted
+PR-1122,engine,Inspect the cylinder block (Miata BP 1.8),Rebuild or checking a used BP block for the swap,,"S-615,S-623,S-625",not-fitted
+PR-1123,engine,Rebore the cylinders to oversize (Miata BP 1.8),Bore wear or clearance out of specification,Ridge reamer,"S-615,S-625",not-fitted
+PR-1124,engine,Inspect and check the drive belts (Miata BP 1.8),Engine cold or at least 30 minutes after stopping,"SST 49 9200 020 (tension gauge, alternative method)","S-623,S-615",not-fitted
+PR-1125,engine,Install the dipstick pipe and dipstick (Miata BP 1.8),,,S-615,not-fitted
+PR-1126,engine,Check the hydraulic lash adjusters (HLA) by hand (BP 1.8),,,"S-625,S-623,S-624",not-fitted
+PR-1127,engine,"Adjust the idle speed with the SST at SELF TEST (1994 Miata, BP 1.8)",,"SST, air adjusting screw","S-615,S-623",not-fitted
+PR-1128,engine,"Inspect the idle air control valve resistance (1994 Miata, BP 1.8)",,Ohmmeter,S-615,not-fitted
+PR-1129,engine,"Hot restart idle: momentarily cut the vacuum to the pressure regulator (1994 Miata, BP 1.8, 5-speed)","Hot restart idle, fuel percolation prevention",,S-615,not-fitted
+PR-1130,engine,Install the idler (BP 1.8),,,S-615,not-fitted
+PR-1131,engine,Install the A/C idler (BP 1.8),,,S-615,not-fitted
+PR-1132,engine,"Remove, inspect and install the intake air system components (BP 1.8)",,,S-615,not-fitted
+PR-1133,engine,Inspect the intake air temperature sensor in the mass airflow sensor (BP 1.8),,,S-615,not-fitted
+PR-1134,engine,Remove the engine and drive-train (1994-96 BP 1.8),Before pulling the BP 1.8 from the donor Miata,,"S-625,S-615",not-fitted
+PR-1135,engine,Install the engine assembly (1994 Miata BP 1.8),,Engine hoist,S-615,not-fitted
+PR-1136,engine,Test engine compression (1994 Miata BP 1.8),,Compression gauge,"S-623,S-615",not-fitted
+PR-1137,engine,Mount the engine on the engine stand (1994 Miata BP 1.8),,SST engine stand,S-615,not-fitted
+PR-1138,engine,"Remove, test and install the engine coolant temperature sensor (1994 BP 1.8)",,"Ohmmeter, thermometer",S-615,not-fitted
+PR-1139,engine,Check the engine oil level (1994 Miata BP 1.8),"Vehicle on level ground; engine warmed to normal operating temperature, stopped, then wait five minutes",,S-615,not-fitted
+PR-1140,engine,Replace the engine oil (1994 Miata BP 1.8),"Engine warmed to normal operating temperature, then stopped",,"S-615,S-625,S-623",not-fitted
+PR-1141,engine,Remove the engine mount nuts and lift the engine (1994 Miata BP 1.8 / 5-speed),,Hoist,S-615,not-fitted
+PR-1142,engine,Remove the engine mount nuts and support the engine with a jack (1995-96 Miata 1.8L),,Jack,"S-625,S-623",not-fitted
+PR-1143,engine,Install the right and left engine mounts (1994 Miata BP 1.8),,,S-615,not-fitted
+PR-1144,engine,Remove the engine (1995-96 Miata BP 1.8),,Engine hoist,"S-615,S-624",not-fitted
+PR-1145,engine,Run the engine after installing the timing belt tensioner spring (1996 Miata 1.8L BP),,,S-625,not-fitted
+PR-1146,engine,Disconnect the heated oxygen sensor connector and see if the condition improves (BP 1.8 troubleshooting),"Engine troubleshooting, 1994 MX-5 Miata BP 1.8",,S-615,not-fitted
+PR-1147,engine,Check the air cleaner element is clean (BP 1.8 fuel economy troubleshooting),"Fuel economy complaint, 1994 MX-5 Miata BP 1.8",,S-615,not-fitted
+PR-1148,engine,Remove and install the exhaust manifold (BP 1.8),,,"S-625,S-623,S-615",not-fitted
+PR-1149,engine,Fill fluids and check for leaks after engine installation (BP 1.8),After reassembly or installation,,"S-625,S-623,S-624,S-615",not-fitted
+PR-1150,engine,Remove the fuel lines from the fuel rail and pressure regulator (BP 1.8),Removal step 2,,"S-623,S-624",not-fitted
+PR-1151,engine,Install the flywheel (BP 1.8),,SST (as shown in the manual),"S-625,S-623,S-624,S-615",not-fitted
+PR-1152,engine,Check the flywheel runout (BP 1.8),,Dial indicator,S-615,not-fitted
+PR-1153,engine,"Remove the engine and transaxle (BP 1.8, page headed Protege)","Removal and installation, Fig. 5. The page is headed Protege but the text applies to the Miata 1.8L.",,S-624,not-fitted
+PR-1154,engine,Check valve clearance to find a faulty HLA (BP 1.8),,,S-615,not-fitted
+PR-1155,engine,"Mount the engine on the engine stand (BP 1.8, 5-speed)",Before mounting the engine on the stand,SST 49 0107 680A and 49 LO10 1AO,S-615,not-fitted
+PR-1156,engine,Dismount the engine from the engine stand (BP 1.8),,SST (engine stand); SST (engine hanger),S-615,not-fitted
+PR-1157,engine,Engine tune-up preparation (BP 1.8),For inspection of ignition timing and idle speed,,S-615,not-fitted
+PR-1158,engine,Replace the oil filter (Miata BP 1.8),,Filter wrench (wrench-tightening type filter only),S-615,not-fitted
+PR-1159,engine,Remove the oil pan (Miata BP 1.8 / 5-speed),,,"S-615,S-625,S-623,S-624",not-fitted
+PR-1160,engine,Remove the oil pan baffle (Miata BP 1.8),After the oil pan is removed,Screwdriver,"S-625,S-623,S-615",not-fitted
+PR-1161,engine,Install the oil pan baffle (Miata BP 1.8),Before installing the oil pan,Silicone sealant,"S-625,S-615,S-623",not-fitted
+PR-1162,engine,Clean and check the oil jets (Miata BP 1.8),Cylinder block work; piston oil spraying,,"S-623,S-624,S-615",not-fitted
+PR-1163,engine,Check the PCV valve (1994 Miata BP 1.8),Periodic check; vacuum at the PCV valve decides the result,,S-615,not-fitted
+PR-1164,engine,Fit the piston rings and position the end gaps (Miata BP 1.8),Piston assembly,,"S-625,S-624,S-615",not-fitted
+PR-1165,engine,Install the piston and rod assembly into the block (Miata BP 1.8),"Engine assembly, after the rings are fitted",Piston ring compressor (commercially available); short rubber sleeves or hose for the rod bolts,"S-623,S-615",not-fitted
+PR-1166,engine,Service the piston oil jets (1996 Miata BP 1.8),Engine overhaul,,S-625,not-fitted
+PR-1167,engine,Remove the intake manifold (Miata BP 1.8),Engine swap,,"S-625,S-623,S-615",not-fitted
+PR-1168,engine,Install the intake manifold (Miata BP 1.8),Engine swap,,"S-615,S-625,S-623",not-fitted
+PR-1169,engine,Inspect the mass airflow sensor visually (BP 1.8),,,S-615,not-fitted
+PR-1170,engine,Check the mass airflow sensor voltage (BP 1.8),,"SSTs: Engine Signal Monitor, Adapter Harness, Sheet",S-615,not-fitted
+PR-1171,engine,Set No. 1 cylinder to TDC of the compression stroke (Miata BP 1.8),,,S-623,not-fitted
+PR-1172,engine,Measure the main journal diameters (1995-96 Miata BP 1.8),,,S-625,not-fitted
+PR-1173,engine,Install the new oil seal in the pump housing (Miata BP 1.8),,,S-624,not-fitted
+PR-1174,engine,Replace the front oil seal (1994 Miata BP 1.8),,"razor knife, screwdriver, rag, pipe, hammer",S-615,not-fitted
+PR-1175,engine,"Replace the rear oil seal (rear main seal, 1994 Miata BP 1.8)",,"razor knife, screwdriver, rag, pipe, hammer",S-615,not-fitted
+PR-1176,engine,Install the oil strainer with a new gasket (1994 Miata BP 1.8),,,S-615,not-fitted
+PR-1177,engine,Check the PCV hose and ventilation hose (1994 Miata BP 1.8),,pliers,S-615,not-fitted
+PR-1178,engine,Inspect the oil pressure (Miata BP 1.8),"Engine at normal operating temperature, oil pressure switch removed, SST fitted",SST for oil pressure inspection (number not printed),S-615,not-fitted
+PR-1179,engine,"Install the upper and side oil pipes and tighten the side oil pipe bolts (Miata BP 1.8, fig. 12)","Timing belt installation, step 9-10",,"S-625,S-623,S-624",not-fitted
+PR-1180,engine,Remove the oil pump housing and disassemble the pump (Miata BP 1.8),After the timing belt and related components are removed,Steering wheel puller; screwdriver protected with rag; manual impact screwdriver (if necessary),"S-623,S-625,S-624,S-615",not-fitted
+PR-1181,engine,"Inspect, reassemble and install the oil pump (Miata BP 1.8)",After the oil pump has been removed and disassembled,Feeler gauge; straightedge; pipe for the seal,"S-625,S-615,S-624",not-fitted
+PR-1182,engine,Install the oil ring spacer and rails (Miata BP 1.8),"Piston ring installation, step 2",,"S-625,S-624",not-fitted
+PR-1183,engine,"Check the Self-Diagnosis Checker for code 00 (1994 Miata, BP 1.8)","First step of PCME self-diagnosis, ignition ON",Self-Diagnosis Checker,S-615,not-fitted
+PR-1184,engine,"Check the switches with the Self-Diagnosis Checker monitor lamp (1994 Miata, BP 1.8)","After the code 00 check, ignition ON",Self-Diagnosis Checker,S-615,not-fitted
+PR-1185,engine,"Final checks in the driveability symptom 2 and 3 diagnosis: air leaks, EGR, compression, known-good PCME (1994 Miata, BP 1.8)",Later steps of the Symptom 2 and Symptom 3 diagnosis flowcharts,,S-615,not-fitted
+PR-1186,engine,"Inspect the timing belt tensioner, idler pulley and tensioner spring (Miata BP 1.8)",Timing belt inspection,,"S-625,S-623,S-615",not-fitted
+PR-1187,engine,Install the timing belt tensioner and tensioner spring (Miata BP 1.8),Timing belt installation,"Bar, rag",S-615,not-fitted
+PR-1188,engine,Assemble and fit the engine hanger SST (Miata BP 1.8),Engine support during removal or installation,"SST engine hanger, arms, bolts, plate, nuts, hooks",S-615,not-fitted
+PR-1189,engine,Install the thermostat housing (Miata BP 1.8),Thermostat housing installation,,S-615,not-fitted
+PR-1190,engine,Install the spark plugs (Miata BP 1.8),,,S-615,not-fitted
+PR-1191,engine,"Remove the timing belt (BP 1.8, 1995-96 Miata)",Before removing or replacing the timing belt on the BP 1.8 engine for the swap,,"S-625,S-623",not-fitted
+PR-1192,engine,"Inspect the timing belt (BP 1.8, 1996 Miata)",When the belt is removed,,S-625,not-fitted
+PR-1193,engine,"Install the timing belt (BP 1.8, 1995-96 Miata)",After removal or inspection of the timing belt,,S-625,not-fitted
+PR-1194,engine,Fit the pistons and piston rings (BP 1.8),,piston ring expander,"S-625,S-623,S-615",not-fitted
+PR-1195,engine,"Clean sealant from the oil pan, bolts, engine block and oil pan baffle (BP 1.8)",,,S-623,not-fitted
+PR-1196,engine,Install the PPF side mounting bolts and tighten the PPF mounting bolts (1997-98 Miata),,,"S-624,S-623",not-fitted
+PR-1197,engine,Check the pulleys for wobble (BP 1.8),Visual check with the engine running,,S-623,not-fitted
+PR-1198,engine,"Disassemble, inspect and assemble the oil pump (BP 1.8)",,manual impact screwdriver if necessary,"S-624,S-615",not-fitted
+PR-1199,engine,"Remove the pulley lock bolt, holding the pulley boss (BP 1.8, 1994)",,SST,S-615,not-fitted
+PR-1200,engine,"Remove the pulley lock bolt, holding the flywheel or drive plate (BP 1.8, 1994)",,SST (number not printed on this page),S-615,not-fitted
+PR-1201,engine,"Install the pulley key, pulley boss and pulley lock bolt (BP 1.8, 1994)",,SST,S-615,not-fitted
+PR-1202,engine,"Install the seal plate on the cylinder head (BP 1.8, 1994)",,,S-615,not-fitted
+PR-1203,engine,"Check the PRC solenoid valve on the vehicle at idle (BP 1.8, 5-speed)",PRC solenoid valve check with the engine running at idle,jumper wire,S-615,not-fitted
+PR-1204,engine,"Check the PRC solenoid valve off the vehicle (BP 1.8, 5-speed)",,,S-615,not-fitted
+PR-1205,engine,Remove the timing belt (Miata BP 1.8),Timing belt renewal or cylinder head work on the swap engine,,"S-624,S-615",not-fitted
+PR-1206,engine,Inspect the timing belt and tensioner (Miata BP 1.8),Before refitting a timing belt,,"S-623,S-624",not-fitted
+PR-1207,engine,Install the timing belt (Miata BP 1.8),After removal and inspection,,"S-624,S-615,S-623",not-fitted
+PR-1208,engine,Install the water inlet pipe and bypass pipe (Miata BP 1.8),,,S-615,not-fitted
+PR-1209,engine,"Remove, inspect and install the throttle body (1994 Miata BP 1.8)",,,S-615,not-fitted
+PR-1210,engine,Inspect the throttle position sensor idle switch (1994 Miata BP 1.8),"Ignition OFF, throttle closed",Feeler gauge 0.4 mm (0.016 in),"S-615,S-623",not-fitted
+PR-1211,engine,Check the throttle position sensor voltage at PCME terminal 2M (1994 Miata BP 1.8),,SSTs: Engine Signal Monitor and Adapter Harness,S-615,not-fitted
+PR-1212,engine,Adjust the throttle position sensor idle switch (1994 Miata BP 1.8),"Ignition OFF, throttle closed",,"S-615,S-623",not-fitted
+PR-1213,engine,Adjust the throttle position sensor to voltage specification (1994 Miata BP 1.8),Throttle fully closed,SSTs connected to the PCME connector,S-615,not-fitted
+PR-1214,engine,Replace a valve guide (BP 1.8),Valve stem-to-guide oil clearance is out of specification,"Valve Guide Remover, Valve Guide Installer (SST), depth micrometer or caliper","S-625,S-623,S-624,S-615",not-fitted
+PR-1215,engine,Check the valve installed height and shim the spring seat (BP 1.8),After servicing the valve seat,,"S-625,S-623",not-fitted
+PR-1216,engine,Remove the valve keepers and valve seal (BP 1.8),,"SST valve spring compressor, SST valve seal remover",S-615,not-fitted
+PR-1217,engine,Install the valve seal (BP 1.8),,SST valve seal installer,S-615,not-fitted
+PR-1218,engine,Install the valve cover gasket and valve cover (BP 1.8),,silicone sealer,"S-625,S-623,S-624",not-fitted
+PR-1219,engine,Remove the timing belt (Miata BP 1.8),,"SST pulley lock, bar, rag",S-615,not-fitted
+PR-1220,engine,Install the timing belt (Miata BP 1.8),,SST pulley lock,S-615,not-fitted
+PR-1221,engine,Inspect the timing belt and pulleys (Miata BP 1.8),,,S-615,not-fitted
+PR-1222,engine,Install the top and second piston rings (Miata BP 1.8),,piston ring expander,S-615,not-fitted
+PR-1223,engine,Check and adjust valve installed height (1997-98 Miata 1.8L),After servicing the valve seat,,S-624,not-fitted
+PR-1224,engine,Inspect the valves (Miata BP 1.8),,,S-615,not-fitted
+PR-1225,engine,Adjust the throttle position sensor test gap (1994 Miata),,feeler gauge,S-623,not-fitted
+PR-1226,engine,Support the engine when installing the transmission (1997 Miata),,"jack, wooden block","S-624,S-623",not-fitted
+PR-1227,engine,Inspect and correct the valve seats (Miata BP 1.8),cylinder head overhaul,"70-degree cutter or stone, 45-degree cutter or stone, 0-degree cutter, Prussian blue, lapping compound","S-625,S-623,S-624,S-615",not-fitted
+PR-1228,engine,"Inspect the valve train, valves and stem-to-guide clearance (Miata BP 1.8)",cylinder head overhaul,,"S-625,S-624,S-623,S-615",not-fitted
+PR-1229,engine,Inspect the valve springs (Miata BP 1.8),cylinder head overhaul,,"S-615,S-623,S-624,S-625",not-fitted
+PR-1230,engine,Measure valve stem protrusion (Miata BP 1.8),after valve seat service,,S-615,not-fitted
+PR-1231,engine,Install the valve and valve spring (Miata BP 1.8),cylinder head assembly,"SST valve spring compressor, plastic hammer",S-615,not-fitted
+PR-1232,engine,Install the valve stem oil seals (Miata BP 1.8),cylinder head assembly,Installer Set 49-L012-0A0,"S-623,S-624,S-625",not-fitted
+PR-1233,engine,Remove and install the water bypass pipe (Miata BP 1.8),,,S-615,not-fitted
+PR-1234,fuel,"Change the fuel to another brand when the driveability fault remains (BP 1.8, 1994 Miata)","Last step of the troubleshooting table, after a known good PCME does not improve the condition",,S-615,not-fitted
+PR-1235,fuel,"Check fuel cut operation during deceleration (BP 1.8, 1994 Miata)",Troubleshooting,,S-615,not-fitted
+PR-1236,fuel,"Check for fuel leaks or damage at the fuel and evaporative systems (BP 1.8, 1994 Miata)",Troubleshooting,,S-615,not-fitted
+PR-1237,fuel,"Avoid fuel leakage when disconnecting a fuel hose (BP 1.8, Miata)",Before disconnecting any fuel line hose,Shop rag,"S-625,S-615",not-fitted
+PR-1238,fuel,"Prime the fuel system before starting the engine (BP 1.8, Miata engine installation)","Installation step 3, before the first start",,"S-625,S-624",not-fitted
+PR-1239,fuel,Inspect the accelerator cable deflection and full throttle opening (1994 Miata),Inspection,,S-615,not-fitted
+PR-1240,fuel,Replace the accelerator cable (1994 Miata),Replacement; 7 steps,,S-615,not-fitted
+PR-1241,fuel,Inspect the two-way check valve (1994 Miata BP 1.8),,Vacuum pump,S-615,not-fitted
+PR-1242,fuel,Check fuel injector operation at idle (BP 1.8),Suspected injector fault,Screwdriver or sound scope,S-615,not-fitted
+PR-1243,fuel,Check fuel injector resistance (BP 1.8),No injector operating sound,Ohmmeter,S-615,not-fitted
+PR-1244,fuel,Remove the fuel injectors (BP 1.8),,,S-615,not-fitted
+PR-1245,fuel,Test the fuel injectors for leakage (BP 1.8),Injector suspected of leaking,"Wire, jumper wire",S-615,not-fitted
+PR-1246,fuel,Test the fuel injector injection volume (BP 1.8),,"SST (part number not stated on page), graduated container, wire",S-615,not-fitted
+PR-1247,fuel,Install the fuel injectors (BP 1.8),,,S-615,not-fitted
+PR-1248,fuel,"Fuel injector troubleshooting flowchart checks (1994 Miata, BP 1.8)",Engine troubleshooting reaches the injector checks,"Sound scope or screwdriver, voltmeter, ohmmeter",S-615,not-fitted
+PR-1249,fuel,Check that fuel line pressure holds after ignition OFF (BP 1.8),Fuel pressure hold inspection,"Fuel pressure gauge, hose clamps, jumper wire",S-615,not-fitted
+PR-1250,fuel,Measure fuel line pressure (BP 1.8),Fuel line pressure inspection,"Fuel pressure gauge, hose clamps, jumper wire",S-615,not-fitted
+PR-1251,fuel,Inspect fuel pump operation (BP 1.8),,Jumper wire,S-615,not-fitted
+PR-1252,fuel,Inspect fuel pump hold pressure (BP 1.8),Perform if the fuel pressure hold inspection is not as specified (see p. F-109),"Fuel pressure gauge, clamps, jumper wire",S-615,not-fitted
+PR-1253,fuel,Test fuel pump maximum pressure (BP 1.8),,"Fuel pressure gauge, clamps, jumper wire",S-615,not-fitted
+PR-1254,fuel,"Replace the fuel pump (BP 1.8, steps 3-8)",,,S-615,not-fitted
+PR-1255,fuel,Inspect the fuel pump relay (BP 1.8),,Battery voltage source and ground,S-615,not-fitted
+PR-1256,fuel,Replace the fuel pump relay (BP 1.8),,,S-615,not-fitted
+PR-1257,fuel,Inspect the fuel vapor valve (BP 1.8),,,S-615,not-fitted
+PR-1258,fuel,"Fuel volume test: replace injectors if out of spec (BP 1.8, step 7)",,,S-615,not-fitted
+PR-1259,fuel,Inspect the heated oxygen sensor on the vehicle (BP 1.8),,Voltmeter,S-615,not-fitted
+PR-1260,fuel,Check the heated oxygen sensor heater (BP 1.8),,Ohmmeter,S-615,not-fitted
+PR-1261,fuel,Replace the heated oxygen sensor (BP 1.8),,,S-615,not-fitted
+PR-1262,fuel,Prime the fuel system after servicing (BP 1.8),"After releasing fuel system pressure for repairs or inspection, to avoid excessive cranking at first start",Jumper wire,"S-625,S-624,S-615",not-fitted
+PR-1263,fuel,Check fuel pressure hold with the pressure regulator outlet blocked (BP 1.8),If the fuel pressure hold inspection is not as specified (page F-104),"Fuel pressure gauge, clamps, jumper wire",S-615,not-fitted
+PR-1264,fuel,Replace the fuel pressure regulator (BP 1.8),,,S-615,not-fitted
+PR-1265,fuel,"Remove the fuel hoses, injector connectors, fuel rail and injectors for intake manifold removal (BP 1.8)",,,"S-615,S-624",not-fitted
+PR-1266,fuel,Install the injectors and fuel rail (BP 1.8),Intake installation,,S-624,not-fitted
+PR-1267,fuel,Check the purge solenoid valve on the vehicle (BP 1.8),,,S-615,not-fitted
+PR-1268,fuel,Check the purge solenoid valve off the vehicle (BP 1.8),,Battery voltage source,S-615,not-fitted
+PR-1269,fuel,"Inspect the throttle position sensor idle switch continuity (A/T, 1994 Miata)",,"ohmmeter, feeler gauge",S-623,other-car
+PR-1270,fuel,"Adjust the throttle position sensor (A/T, 1994 Miata)",,"ohmmeter, feeler gauges",S-623,other-car
+PR-1271,fuel,Replace the throttle position sensor (1994 Miata BP 1.8),,,S-615,not-fitted
+PR-1272,fuel,Inspect the three-way check valve (1994 Miata BP 1.8),,vacuum pump,S-615,not-fitted
+PR-1273,ignition,"Remove the timing belt: take off the sensors, coils, leads and spark plugs first (MX-5 Miata)",,,"S-623,S-624",other-car
+PR-1274,ignition,"Misfire check: disconnect each high-tension lead at idle (BP 1.8, 1994 Miata)","Troubleshooting misfire, step 7-8",,S-615,not-fitted
+PR-1275,ignition,"Check for blue spark at the high-tension leads (BP 1.8, 1994 Miata)",Troubleshooting misfire,,S-615,not-fitted
+PR-1276,ignition,"Check resistance of the high-tension leads and ignition coil (BP 1.8, 1994 Miata)",Troubleshooting misfire,ohmmeter,S-615,not-fitted
+PR-1277,ignition,"On-board diagnosis troubleshooting (BP 1.8, 1994 Miata)",,"SST (as printed, not expanded in text)",S-615,not-fitted
+PR-1278,ignition,"Install the crankshaft position sensor (BP 1.8, 1994 Miata)",,,S-615,not-fitted
+PR-1279,ignition,"Install the ignition coil (BP 1.8, 1994 Miata)",,,S-615,not-fitted
+PR-1280,ignition,"Remove, install and inspect the high-tension leads (1994 Miata)",,ohmmeter,S-615,not-fitted
+PR-1281,ignition,"Inspect the crankshaft position sensor (BP 1.8, 1994 Miata)",,SSTs: Engine Signal Monitor and Adapter Harness; test fixture shown in figure,S-615,not-fitted
+PR-1282,ignition,"Replace the crank angle sensor (BP 1.8, 1994 Miata)",,,S-615,not-fitted
+PR-1283,ignition,"Check the ignition coil secondary winding (BP 1.8, 1994 Miata)",,ohmmeter,S-615,not-fitted
+PR-1284,ignition,"Check the ignition coil case insulation (BP 1.8, 1994 Miata)",,500 V megger,S-615,not-fitted
+PR-1285,ignition,"Replace the ignition coil (BP 1.8, 1994 Miata)",,,S-615,not-fitted
+PR-1286,ignition,"Inspect the igniter (BP 1.8, 1994 Miata)",,voltmeter,S-615,not-fitted
+PR-1287,ignition,Spark test a plug lead (Miata BP 1.8),"No or weak spark, misfire diagnosis","New spark plug, insulated pliers",S-615,not-fitted
+PR-1288,ignition,Inspect the spark plugs (Miata BP 1.8),Misfire or rough running,Plug cleaner or wire brush,S-615,not-fitted
+PR-1289,ignition,Remove and install the spark plugs (Miata BP 1.8),,,S-615,not-fitted
+PR-1290,ignition,Start misfire diagnosis: jumper data link TEN to GND and check the MIL (Miata BP 1.8),Misfire diagnosis,Jumper wire,S-615,not-fitted
+PR-1291,transmission,Remove the transmission and clutch (1994 Miata BP 1.8 5-speed),,,S-623,not-fitted
+PR-1292,transmission,Install the clutch (Miata BP 1.8),,,"S-623,S-624",not-fitted
+PR-1293,transmission,Remove and install the clutch release cylinder (Miata),,,"S-623,S-624",not-fitted
+PR-1294,transmission,Disassemble the 5-speed transmission (1994 Miata BP 1.8),,SST,S-615,not-fitted
+PR-1295,transmission,Inspect the 5-speed transmission parts (1994 Miata BP 1.8),,,S-615,not-fitted
+PR-1296,transmission,Assemble the bearing housing and shift forks (1994 Miata BP 1.8 5-speed),,SST,S-615,not-fitted
+PR-1297,transmission,Select the adjustment shim for bearing end play (1994 Miata BP 1.8 5-speed),,,S-615,not-fitted
+PR-1298,transmission,Install the clutch release collar and fork (1994 Miata 5-speed),,,S-615,not-fitted
+PR-1299,transmission,Fill the change control case and seal the boot panel (1994 Miata 5-speed),,,S-615,not-fitted
+PR-1300,transmission,"Replace the transmission rear oil seal on the vehicle (Miata 5-speed, extension housing)",,SST for the oil seal; safety stands,S-615,not-fitted
+PR-1301,transmission,Disassemble the mainshaft and countershaft (Miata 5-speed),,,S-615,not-fitted
+PR-1302,transmission,Assemble the mainshaft and countershaft (Miata BP 1.8 5-speed),,SST; suitable bar to press in the countershaft,S-615,not-fitted
+PR-1303,transmission,"Assemble the mainshaft gears and hubs (assembly note, Miata 5-speed)",,SST,S-615,not-fitted
+PR-1304,transmission,Remove the PPF (power plant frame) (1994 Miata),,jack; M14 x 1.5 long bolt; M6 x 1 bolt,"S-615,S-623",not-fitted
+PR-1305,transmission,Raise the transmission and position the PPF (1994 Miata),PPF installation,,S-623,not-fitted
+PR-1306,transmission,Inspect the pilot bearing (1994 Miata),,,S-623,not-fitted
+PR-1307,transmission,"Remove, inspect and install the release bearing and fork (Miata)",,,"S-623,S-624",not-fitted
+PR-1308,transmission,Fit a new oil seal in the transmission (Miata 5-speed),,SST (number not printed),S-615,not-fitted
+PR-1309,transmission,Fill the manual transmission with gear oil (Miata engine/transmission),before installing the M/T shift lever,,S-623,not-fitted
+PR-1310,transmission,"Inspect the neutral switch (MT, 1994 Miata)",,ohmmeter,S-615,not-fitted
+PR-1311,transmission,Disassemble the housing components (1994 Miata BP 5-speed),Overhaul of the 5-speed gearbox,,S-615,not-fitted
+PR-1312,transmission,"Remove the bearings (mainshaft rear, main drive gear, mainshaft front) (1994 Miata BP 5-speed)",Gearbox disassembly,SST for the mainshaft rear bearing; suitable pipe; press,S-615,not-fitted
+PR-1313,transmission,Remove the countershaft locknut (1994 Miata BP 5-speed),Gearbox disassembly,"SST, vise, suitable tool for uncrimping",S-615,not-fitted
+PR-1314,transmission,Remove the mainshaft locknut (1994 Miata BP 5-speed),Gearbox disassembly,"SST, vise",S-615,not-fitted
+PR-1315,transmission,"Inspect the gears, main drive gear and mainshaft (1994 Miata BP 5-speed)",Gearbox overhaul,,S-615,not-fitted
+PR-1316,transmission,Measure the hub sleeve to shift fork clearance and the intermediate housing pin height (1994 Miata BP 5-speed),Gearbox inspection,,S-615,not-fitted
+PR-1317,transmission,Install the mainshaft front bearing and select the adjustment shim (1994 Miata BP 5-speed),Gearbox assembly,"Suitable pipe, press",S-615,not-fitted
+PR-1318,transmission,"Install the mainshaft rear bearing, C-washers and snap ring (1994 Miata BP 5-speed)",Gearbox assembly,SST,S-615,not-fitted
+PR-1319,transmission,Install and stake the countershaft locknut (1994 Miata BP 5-speed),Gearbox assembly,"SST on mainshaft, vise, new locknut, chisel",S-615,not-fitted
+PR-1320,transmission,Install and stake the mainshaft locknut (1994 Miata BP 5-speed),Gearbox assembly,"SST, vise, new locknut, chisel",S-615,not-fitted
+PR-1321,transmission,Install the interlock pin (1994 Miata BP 5-speed),Gearbox assembly,SST,S-615,not-fitted
+PR-1322,transmission,Fit the intermediate housing to the bearing housing (1994 Miata BP 5-speed),Gearbox assembly,Plastic hammer,S-615,not-fitted
+PR-1323,transmission,Assemble the housing components and check gearshift operation (1994 Miata BP 5-speed),Gearbox assembly,,S-615,not-fitted
+PR-1324,transmission,Install the extension housing and main drive gear bearing (1994 Miata BP 5-speed),Gearbox assembly,SST,S-615,not-fitted
+PR-1325,transmission,Tilt the engine for transmission removal/installation (1994 Miata BP),Transmission removal or installation,"Wooden block, transmission jack",S-615,not-fitted
+PR-1326,transmission,Remove the transmission when removing the engine (Miata BP 1.8),Engine removal,,"S-615,S-625",not-fitted
+PR-1327,transmission,Remove the flywheel (MT) or drive plate (AT) (1994 Miata BP 1.8),Engine or clutch work,SST (part number not printed),S-615,not-fitted
+PR-1328,,Inspect the flywheel and clutch cover (1994 Miata),Clutch service,,S-623,not-fitted
+PR-1329,transmission,Fill and check the manual transmission oil (Miata BP),Manual transmission service,,"S-624,S-623",not-fitted
+PR-1330,transmission,Remove the Miata 5-speed transmission (1994 Miata BP 1.8),Engine swap: removing the donor 5-speed,"Transmission jack, safety stands, drain container","S-615,S-624",not-fitted
+PR-1331,transmission,Install the Miata 5-speed transmission (1994-97 Miata BP 1.8),Engine swap: fitting the 5-speed,"Transmission jack, safety stands","S-615,S-623,S-624",not-fitted
+PR-1332,transmission,Replace the Miata 5-speed transmission oil (1994 MX-5 BP 1.8),,"Drain container, sealant",S-615,not-fitted
+PR-1333,transmission,"Inspect and top up the Miata 5-speed oil: check plug removal, topping up, sealing (1994 MX-5 BP 1.8)",,Sealant,S-615,not-fitted
+PR-1334,transmission,Remove the transmission case from the intermediate housing and gear assembly (1994 Miata 5-speed),Transmission disassembly,SST,S-615,not-fitted
+PR-1335,transmission,Disassemble the shift fork and shift rod parts (1994 Miata 5-speed),,,S-615,not-fitted
+PR-1336,transmission,Assemble the shift forks and shift rods in the bearing housing (1994 Miata 5-speed),,"SST, screwdriver",S-615,not-fitted
+PR-1337,transmission,"Inspect the synchronizer rings (1st, 3rd, 4th, 5th, reverse) (1994 Miata 5-speed)",,,S-615,not-fitted
+PR-1338,transmission,Inspect the 2nd synchronizer assembly (1994 Miata 5-speed),,,S-615,not-fitted
+PR-1339,transmission,Inspect the reverse idler gear and shaft (1994 Miata 5-speed),,,S-615,not-fitted
+PR-1340,transmission,Measure the free length of the transmission springs (1994 Miata 5-speed),,,S-615,not-fitted
+PR-1341,transmission,Remove the reverse idler gear shaft (1994 Miata BP),,press,S-615,not-fitted
+PR-1342,transmission,Install the reverse idler gear shaft and gear (1994 Miata),,press,S-615,not-fitted
+PR-1343,transmission,Select the thrust lock washer on the mainshaft (1994 Miata 5-speed),,,S-615,not-fitted
+PR-1344,transmission,Install the rod cover and control rod roll pin (1994 Miata 5-speed),,,S-615,not-fitted
+PR-1345,transmission,Apply sealant to the case and front cover mating faces (1994 Miata 5-speed),,"SST (numbers not printed) for the oil seal, main drive gear bearing and countershaft front bearing",S-615,not-fitted
+PR-1346,transmission,Assemble the synchronizer assemblies (1994 Miata 5-speed),,,S-615,not-fitted
+PR-1347,transmission,Oil the shift lever (1994 Miata 5-speed),,,S-615,not-fitted
+PR-1348,suspension,Modify strut tower hole to clear a camber plate,Fitting a camber plate,,S-053,
+PR-1349,brakes,"Machine a brake rotor on the car, then clean the ABS reluctor and sensor",After on-car rotor machining,On-car brake lathe (SP-2056),S-524,
+PR-1350,brakes,"Check and assemble the caliper piston, seal and springs (1985 manual)",Checking and assembling the caliper,,S-002,other-car
+PR-1351,brakes,"Power brake unit: rear shell, push rod and front seal cautions (1985 manual)",Refitting and adjusting the power brake unit,,S-002,other-car
+PR-1352,electrical,Check the antenna plug and feeder with an ohmmeter,,Ohmmeter,S-002,other-car
+PR-1353,engine,"Replace the idle mixture adjustment screw and spring, and fit new anti-tampering cap",,,S-006,
+PR-1354,body,Select a key blank and cut a replacement key,,,S-521,
+PR-1355,climate,"Remove the A/C compressor clutch (1985 bulletin, steps 1-3)",,"Puller, screwdriver",S-046,
+PR-1356,climate,"Remove the A/C clutch rotor bearing (1985 bulletin, section B)",,,S-046,
+PR-1357,climate,Remove the two front snap rings on some compressors,,,S-046,
+PR-1358,electrical,Service the air bag (SRS) system,"Before servicing any air bag system, steering column or passenger side dash component",,S-524,

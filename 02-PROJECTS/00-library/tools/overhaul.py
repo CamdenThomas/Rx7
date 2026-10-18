@@ -294,7 +294,7 @@ def group(dry):
     docs = {d["id"]: d for d in table(CAR, "docs")}
     taken = set()
     for q in table(LIB, "queue"):
-        if q.get("kind") == "merge" and q.get("state") in ("open", "claimed", "done"):
+        if q.get("kind") == "merge" and q.get("state") in ("open", "claimed"):   # a fact a finished item left undecided is grouped again
             taken |= set(expand(q.get("rows")))
     facts = [f for f in facts if f["id"] not in taken]
     gs = groups(facts, docs)
@@ -522,6 +522,8 @@ def ingest(ctx, q, answer, usage, fs):
             continue
         source, page, conf = srcpage(allf)
         row = {c: str(fl.get(c, "") if fl.get(c) is not None else "").strip() for c in FIELDS[tbl]}
+        for c in row:                                  # 00-CAR never cites a decision or a block (CLAUDE.md 1)
+            row[c] = re.sub(r"[,;(]?\s*\b(D-\d{3,4}|block (?:\d{2}|CAR|REF|APP|VER)\.\d{2,3})\b\)?", "", row[c]).strip(" ,;")
         if "applies" in row:
             row["applies"] = APPLIES_MAP.get(row["applies"].lower(), "")
         if "system" in row and row["system"] not in ctx.systems:
@@ -800,9 +802,136 @@ def close(dry):
     return 0 if not st.get("new") else 2
 
 
+def conflicts(dry):
+    """Every conflict written onto the row it disagrees with (00-library D-660): the row keeps its value - the most
+    authoritative source's, as the merge chose it - and its note (catalogue: remarks) gains "Sources disagree: ...",
+    so a reader sees the other figure and where it was printed. A conflict a worker aimed at a row it was making
+    ("r3", "new ...") is resolved through the facts its note names. Facts stay state conflict, target the row."""
+    facts = table(LIB, "facts")
+    byid = {f["id"]: f for f in facts}
+    col = {"specs": "note", "intervals": "note", "diagnosis": "note", "terminals": "note", "catalogue": "remarks"}
+    keys = {t: {r["id"] for r in table(CAR, t)} for t in col}
+    fixed, adds, left = [], collections.defaultdict(list), 0
+    group_of = {}
+    for q in table(LIB, "queue"):
+        if q.get("kind") == "merge":
+            ids = expand(q.get("rows"))
+            for x in ids:
+                group_of[x] = ids
+    for f in facts:
+        if f.get("state") != "conflict":
+            continue
+        t = f.get("target") or ""
+        tb, _, k = t.partition(":")
+        if not (tb in keys and k in keys[tb]):
+            t = ""
+            for ref in re.findall(r"F-\d{6}", f.get("note") or ""):
+                o = byid.get(ref)
+                ot = (o or {}).get("target") or ""
+                otb, _, ok = ot.partition(":")
+                if o and o.get("state") in ("merged", "duplicate") and otb in keys and ok in keys[otb]:
+                    t = ot
+                    break
+            if not t:                                  # the row its group's same-topic facts became
+                mine = words(f.get("subject", ""), f.get("item", ""))
+                best = (0, "")
+                for o in (byid[x] for x in group_of.get(f["id"], ()) if x in byid):
+                    ot = o.get("target") or ""
+                    otb, _, ok = ot.partition(":")
+                    if o.get("state") == "merged" and otb in keys and ok in keys[otb]:
+                        ov = len(mine & words(o.get("subject", ""), o.get("item", "")))
+                        best = max(best, (ov, ot))
+                t = best[1] if best[0] >= 2 else ""
+            if not t:
+                left += 1
+                continue
+            fixed.append({"id": f["id"], "target": t})
+        tb, _, k = t.partition(":")
+        why = re.sub(r"\s+", " ", (f.get("note") or "").split(" · ")[-1]).strip()
+        if why and why not in adds[t]:
+            adds[t].append(why)
+    print("conflicts aimed at a new row, resolved: %d; left with no row: %d; rows noted: %d" % (len(fixed), left, len(adds)))
+    if dry:
+        return 0
+    if fixed:
+        write_set(LIB, "facts", "id", fixed, ["target"], "conflicts")
+    for tb, c in col.items():
+        rows = {r["id"]: r for r in table(CAR, tb)}
+        ups = []
+        for t, whys in adds.items():
+            if not t.startswith(tb + ":"):
+                continue
+            k = t.split(":", 1)[1]
+            text = "Sources disagree: " + " / ".join(whys)
+            if len(text) > 700:
+                text = text[:697] + "..."
+            if text not in (rows[k].get(c) or ""):
+                ups.append({"id": k, c + "+": text})
+        if ups:
+            write_set(CAR, tb, "id", ups, [c + "+"], "conflicts")
+    return 0
+
+
+def dedupe(dry):
+    """The specs rx7.py dups names (one item, value, part and applies held twice) made one (L3's last check):
+    the lowest id keeps, its source, page and note take the others', every cell in the tree that names a
+    dropped id (decisions excepted, R4 - their old cites resolve through the note) names the kept one, and the
+    dropped rows go. Writes 00-CAR specs, every table naming a spec, and 00-library facts (target)."""
+    groups = rx7.dup_specs()
+    if not groups:
+        print("no fact is held twice")
+        return 0
+    specs = {r["id"]: r for r in table(CAR, "specs")}
+    swap = {}
+    for ids in groups:
+        ids = sorted(ids, key=lambda k: int(re.sub(r"\D", "", k)))
+        keep, drop = ids[0], ids[1:]
+        r = specs[keep]
+        srcs = [x for x in re.split(r"[,;]\s*", r.get("source") or "") if x]
+        pages = [r.get("page") or ""]
+        notes = [r.get("note") or ""]
+        for d in drop:
+            o = specs[d]
+            srcs += [x for x in re.split(r"[,;]\s*", o.get("source") or "") if x and x not in srcs]
+            if o.get("page") and o["page"] not in pages:
+                pages.append(o["page"])
+            if o.get("note") and o["note"] not in notes:
+                notes.append(o["note"])
+            swap[d] = keep
+        r["source"] = ",".join(dict.fromkeys(srcs))
+        r["page"] = "; ".join(x for x in pages if x)
+        r["note"] = " · ".join(x for x in notes if x) + " · Also held as " + ", ".join(drop) + " until the library's overhaul joined them"
+    print("specs joined: %d groups, %d rows dropped" % (len(groups), len(swap)))
+    if dry:
+        return 0
+    tok = re.compile(r"\b(" + "|".join(map(re.escape, swap)) + r")\b")
+    for a in rx7.areas():
+        for p in sorted((a / "data").glob("*.csv")):
+            t = p.stem
+            if t.startswith("_") or t in ("decisions", "log", "retired"):
+                continue
+            hdr, rows = rx7.read_table(a, t)
+            hit = False
+            for row in rows:
+                for c, v in row.items():
+                    if v and tok.search(v) and not (a == CAR and t == "specs" and c == "id"):
+                        row[c] = tok.sub(lambda m: swap[m.group(1)], v)
+                        hit = True
+            if a == CAR and t == "specs":
+                for row in rows:
+                    if row["id"] in specs and row["id"] not in swap:
+                        row.update({k: specs[row["id"]][k] for k in ("source", "page", "note")})
+                rows = [row for row in rows if row["id"] not in swap]
+                hit = True
+            if hit:
+                rx7.write_table(a, t, hdr, rows)
+                print("  rewrote", rx7.rel(a), t)
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["sort", "group", "run", "close"])
+    ap.add_argument("stage", choices=["sort", "group", "run", "close", "conflicts", "dedupe"])
     ap.add_argument("--dry", action="store_true")
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--max-usd", type=float, default=0)
@@ -815,6 +944,10 @@ def main():
         return group(a.dry)
     if a.stage == "run":
         return run(a)
+    if a.stage == "dedupe":
+        return dedupe(a.dry)
+    if a.stage == "conflicts":
+        return conflicts(a.dry)
     return close(a.dry)
 
 

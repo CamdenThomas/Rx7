@@ -12,3 +12,7 @@ L-0010,2026-10-17,session,Q-02467,"run_session s10171910: 9 items done, 0 failed
 L-0011,2026-10-17,session,Q-02479,"run_session s10171912: 6 items done, 0 failed, 240 facts, $0.83"
 L-0012,2026-10-17,overhaul,Q-02485,"overhaul run o10171924: 11 merge items done, 4 failed, 609 facts settled, $0.26"
 L-0013,2026-10-17,overhaul,Q-02622,"overhaul run o10171934: 9 merge items done, 0 failed, 308 facts settled, $1.25"
+L-0014,2026-10-17,overhaul,Q-02487,"overhaul run o10171937: 707 merge items done, 1 failed, 31819 facts settled, $65.87"
+L-0015,2026-10-17,overhaul,Q-03214,"overhaul run o10172045: 1 merge items done, 0 failed, 59 facts settled, $0.02"
+L-0016,2026-10-17,overhaul,Q-03215,"overhaul run o10172047: 13 merge items done, 2 failed, 35 facts settled, $0.77"
+L-0017,2026-10-17,overhaul,D-660,"L3 and L4 done (D-660): every staged fact settled into 00-CAR, the conflicts written on their rows, 14 duplicate specs joined and refused by check; phase BUILDING; L5 (his: where the offline PDF copy goes) and L6 remain"

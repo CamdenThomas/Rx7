@@ -1687,6 +1687,11 @@ def run_check(sel=None):
         elif px:
             seen_prefix[px] = a
     problems += check_library(keyidx)
+    # one fact, one row (R2): since the library's overhaul joined them (00-library L3), a spec
+    # held twice is a contradiction, not an advisory
+    for ids in dup_specs():
+        problems.append(f"00-CAR:specs:{ids[1]}: states the same fact as {ids[0]} (item, value, part, applies) - "
+                        f"join them (overhaul.py dedupe) or tell them apart in item")
     for stray in ("BLOCKS.md", "DECISIONS.md"):
         if (ROOT / stray).exists():
             problems.append(f"{stray} exists - blocks and decisions live in the record now (D-405)")
@@ -2992,16 +2997,18 @@ def cmd_finish(args):
     return RC_OK
 
 
-def dup_specs():
+def dup_specs(rows=None):
     """Specs that state the same fact twice: one item, one value, one part, one `applies` (R2) - the
-    same figure for two parts (a union nut torque at each brake tube) is two facts. Advisory
-    until 00-library's merge closes them (D-574); then `check` refuses them."""
+    same figure for two parts (a union nut torque at each brake tube) is two facts. `check` refuses
+    them since 00-library's overhaul joined the last ones (L3). `rows` for the selftest."""
     car = ROOT / "00-CAR"
-    if not (car / "data" / "specs.csv").exists():
-        return []
+    if rows is None:
+        if not (car / "data" / "specs.csv").exists():
+            return []
+        rows = read_table(car, "specs")[1]
     norm = lambda x: re.sub(r"[^a-z0-9.]+", " ", (x or "").lower()).strip()
     seen = {}
-    for r in read_table(car, "specs")[1]:
+    for r in rows:
         k = (norm(r.get("item")), norm(r.get("value")), (r.get("part") or "").strip(), (r.get("applies") or "").strip())
         if k[0] and k[1]:
             seen.setdefault(k, []).append((r.get("id") or "").strip())
@@ -4103,6 +4110,12 @@ def cmd_selftest(args):
                procedure_body([{"do": "Block the wheels", "page": "p.G-2"},
                                {"do": "Jack", "how": "at the crossmember", "caution": "stands"}])
                == "1. **Block the wheels** (p.G-2)\n2. **Jack**\n   at the crossmember\n   **Caution:** stands")
+
+    # --- one fact, one spec row (00-library L3): check refuses a spec held twice ---
+    _sp = [{"id": "SP-1", "item": "Plug gap", "value": "1.0", "part": "PT1"}, {"id": "SP-2", "item": "plug  GAP", "value": "1.0", "part": "PT1"},
+           {"id": "SP-3", "item": "Plug gap", "value": "1.0", "part": "PT2"}, {"id": "SP-4", "item": "Plug gap", "value": "1.0", "part": "PT1", "applies": "other-car"}]
+    expect("a spec held twice (item, value, part, applies alike) is found; another part or another car is not",
+           dup_specs(_sp) == [["SP-1", "SP-2"]])
 
     # --- Later, Bring back, Not worth it (D-659): his answers that put a row off or drop it ---
     with tempfile.TemporaryDirectory() as td:

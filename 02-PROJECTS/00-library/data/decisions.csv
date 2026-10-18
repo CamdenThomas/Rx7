@@ -82,3 +82,49 @@ His words, 2026-10-17, in chat: ""i could not find the manuals you refrenced on 
 - The separate parts catalogues (S-617 to S-619) are not needed, since the 1994 PDF carries its own.
 
 build_queue.py holds the rule (MIATA_KEEP). A range is widened there if a design finds a gap."
+D-660,library,"The overhaul is done: every staged fact folded into the car's tables by topic; disagreements written on their rows, none needing Camden; duplicate specs joined and refused by check; References and Diagnosis pages in the app",2026-10-17,standing,,,,,"**The library's overhaul (L3) is done. All 50,283 staged facts are settled into the car's tables, read together by topic. The disagreements between documents are written on the rows they disagree with. None needed Camden. The References and Diagnosis pages (L4) are in the app.**
+
+His words, 2026-10-17, in chat: ""please finish the 12 failed items, and parse alll the gather information anf fold into car after everything is sorted, look at ll relavent information gathered and prosses it and enter it together to get the most accurate prossesing of all the details, maybe even a first pass over that data to group overlapping areas together so the parse can reason with a more complete imige as it prosses the data to car. please finish and close library or prossess and factor as much as you can and when you have prossessed it all please close the project as done""
+
+**How it was done** (overhaul.py, playbook overhaul):
+- **A free first pass** settled 16,996 facts with no model:
+  - repeats were joined into one canonical copy, taken from the most authoritative document;
+  - facts the record already held became duplicates of those rows;
+  - the rest were rejected with why: index lines, the 12A's own material (D-620), the Miata pages the swap does not use (D-634), the LS documents (D-632), captions, bulbs the car does not use.
+- **The rest were grouped by home table, system and topic** across every document: 729 groups, each worker seeing every page on its topic and the record's existing rows on it.
+- **Workers:** Haiku for the catalogue and notes, Sonnet for the rest. The manager wrote every row through rx7.py, with ids issued and source, page and confidence taken from the facts. 744 items ran; the failed ones were regrouped and rerun. $68.09 in all, under the $90 cap.
+- **The close:**
+  - repeated facts point at their canonical's row;
+  - 2,091 pages list the rows they became (pages.rows);
+  - the 14 specs held twice were joined (overhaul.py dedupe);
+  - `check` now refuses a spec held twice, with a selftest.
+
+**Result:**
+
+| Table | Before | After |
+|---|---|---|
+| specs | 1,907 | 8,222 |
+| procedures | 209 | 1,358 |
+| procedure_steps | 1,732 | 5,432 |
+| diagnosis | 0 | 1,439 |
+| intervals | 37 | 143 |
+| terminals | 546 | 743 |
+| catalogue | 3,734 | 4,250 |
+
+- Facts settled: 17,299 merged, 11,041 duplicate, 21,614 rejected, 329 conflict.
+- The Manual now shows 2,663 specs and 296 diagnosis rows. Another year's are held back with the reason.
+
+**The conflicts, ruled small (CLAUDE.md §3).** A conflict is two documents giving different figures for the same thing.
+- What they are:
+  - an OCR slip in one copy (e.g. 0.&1.2 read as 0.8-1.2);
+  - a 1994 against a 1997 Miata manual;
+  - an 1983 Technical Data figure against the 1982 one.
+- Settling them is a matter of which factory document governs. That is a document question and costs nothing to undo, so it is settled by rule, not asked.
+- The row keeps the value the merge took from the most authoritative source, and its note (the catalogue's remarks) gains ""Sources disagree: …"" naming the other figure and its page. 229 rows carry it.
+- Seven conflicts have no row to land on and stay as conflict facts with their notes.
+- None of the disagreements decides a purchase or a cut today. A figure a step quotes for the swap is the record's row, and where sources differ the note shows it beside the value.
+
+**Left open:**
+- L5: Camden names where the offline copy of the PDFs goes.
+- L6: the PDFs leave the tree once that copy exists. It waits on L5.
+- The project cannot be marked complete before L6. Its phase moves to BUILDING: its planning is long done and its work is execution."
