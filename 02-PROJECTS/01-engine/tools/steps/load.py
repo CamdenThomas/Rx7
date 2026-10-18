@@ -50,7 +50,8 @@ def main(dry):
                 problems.append(f"close {wid}: no such row")
                 continue
             r["state"] = x["state"]
-            r["note"] = rx7.appended(r, {"note": x["why"]})["note"]
+            if x["why"] not in (r.get("note") or ""):
+                r["note"] = rx7.appended(r, {"note": x["why"]})["note"]
             r["seq"] = ""
             r["stage"], r["stage_title"] = HISTORY[0], ""
             closed.add(wid)
@@ -110,7 +111,7 @@ def main(dry):
         first.setdefault(r["stage"], r)
     for code, r in first.items():
         r["stage_title"] = common.STAGES.get(code, "")
-    hist = next((r for r in rows if r["stage"] == HISTORY[0]), None)
+    hist = next((r for r in sorted(rows, key=lambda r: r["id"]) if r["stage"] == HISTORY[0]), None)
     if hist:
         hist["stage_title"] = HISTORY[1]
     # a gate on a row this load closed is met too early

@@ -41,7 +41,7 @@ row("BD35", "Measure each engine-mount boss: its place from the bellhousing face
             where="Garage", time="30 min", tools=[TAPE, CAL, "Thread pitch gauge, metric"],
             know=["The BP's engine-mount brackets are kept (bp_items BI10); bracket-to-block bolts 37-53 N·m, mount nut 57-78 N·m [00-CAR SP-1893]"],
             why="DS07 draws the mount plates to these bosses; " + WHY,
-            done_when="For each side: the boss's distance back from the bellhousing face is along the crank, its height above or below the crank centre, its sideways distance from the crank, and its bolt's diameter and pitch.",
+            done_when="For each side: the boss's distance back from the bellhousing face along the crank, its height above or below the crank centre, its sideways distance from the crank, and its bolt's diameter and pitch.",
             record="In the words, one line per side: along x up x out, bolt M__ x __.", if_skipped=SKIP),
     steps=[("Left boss", "Its bolt holes' centre: along the crank from the bellhousing face, up from the crank centre, out from it"),
            ("Right boss", "The same three numbers"),
