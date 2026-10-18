@@ -783,3 +783,7 @@ MD-0826,PT049-RL,rear wheel cylinder bore,19.05,factory,SP-116 (S-002 p.11-2),,p
 MD-0827,PT049-RR,rear wheel cylinder bore,19.05,factory,SP-116 (S-002 p.11-2),,params corner/wc_bore.
 MD-0828,PT045-FL,front pad thickness,10.0,guess,"SP-1779 (1980: lining 14, limit 6)",,"params corner/pad_t. the pad's lining and plate, part worn"
 MD-0829,PT045-FR,front pad thickness,10.0,guess,"SP-1779 (1980: lining 14, limit 6)",,"params corner/pad_t. the pad's lining and plate, part worn"
+MD-0830,PT734-L,wheel arch radius,351.0,found,unibody arch_r (blueprint the-blueprints 83684 front arch 193 px),,params hardware/arch_r. won: the blueprint alone (the found shell carries flares). the arch opening's radius; the rear taken the same
+MD-0831,PT734-R,wheel arch radius,351.0,found,unibody arch_r (blueprint the-blueprints 83684 front arch 193 px),,params hardware/arch_r. won: the blueprint alone (the found shell carries flares). the arch opening's radius; the rear taken the same
+MD-0832,PT734-L,wheelbase,2420.0,factory,"unibody wheelbase (DT03 (SP-131, S-004 p.14))",,params hardware/wheelbase.
+MD-0833,PT734-R,wheelbase,2420.0,factory,"unibody wheelbase (DT03 (SP-131, S-004 p.14))",,params hardware/wheelbase.

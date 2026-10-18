@@ -34,12 +34,12 @@ PT930,PT930,,,catalogue,6840A-1 BI-122-01 BI-122-03,planned,PT704,all,body · ca
 PT931,PT931,,,catalogue,6840A-1 BI-122-13 BI-122-14,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip,49,measure when off
 PT934,PT934,,,catalogue,6840A-2 BI-123-03 BI-123-04,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip,50,measure when off
 PT935,PT935,,,catalogue,6840A-2 BI-123-08 BI-123-09,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip,51,measure when off
-PT822,PT822,,,found,rx7-dash-scan-thingiverse-cabentley22,planned,PT704,all,body · dash · 02-electrical S1 (3) strip,73,found model fits - check 3 sizes when off
+PT822,PT822,,02-APP/app/public/design/00-CAR/fittings/PT822.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),Instrument panel frame; STEP in model/out/fittings.step. ,73,found model fits - check 3 sizes when off
 PT837,PT837,,,catalogue,5500A-1 BI-047-05 BI-047-06,planned,PT822,all,body · dash · 02-electrical S1 (3) strip,67,measure when off
 PT846,PT846,,,catalogue,5500A-2 BI-048-13 BI-048-14,planned,PT837,all,body · dash · 02-electrical S1 (3) strip,56,measure when off
 PT847,PT847,,,catalogue,5500A-2 BI-048-15 BI-048-16,planned,PT846,all,body · dash · 02-electrical S1 (3) strip,52,measure when off
-PT830,PT830,,,catalogue,5560A-2 BI-052-09 BI-052-10,planned,PT822,all,body · dash · 02-electrical S1 (3) strip,64,measure when off
-PT831,PT831,,,catalogue,5560A-2 BI-052-11 BI-052-12,planned,PT830,all,body · dash · 02-electrical S1 (3) strip,53,measure when off
+PT830,PT830,,02-APP/app/public/design/00-CAR/fittings/PT830.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),Glove box tray; STEP in model/out/fittings.step. ,64,measure when off
+PT831,PT831,,02-APP/app/public/design/00-CAR/fittings/PT831.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),Glove box lid; STEP in model/out/fittings.step. ,53,measure when off
 PT838,PT838,,,catalogue,5500A-1 BI-047-04,planned,PT837,all,body · dash · 02-electrical S1 (3) strip,54,measure when off
 PT839,PT839,,,catalogue,5500A-1 BI-047-19,planned,PT837,all,body · dash · 02-electrical S1 (3) strip,55,measure when off
 PT853,PT853,,02-APP/app/public/design/00-CAR/cabin/PT853.glb,guess,cabin/params.py,rough,PT704,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Front console; STEP in model/out/cabin.step. ,74,measure when off
@@ -65,7 +65,7 @@ PT832,PT832,,,catalogue,5560A-1 BI-051-21,planned,PT830,all,electrical · dash �
 PT473,PT473,,,catalogue,3200A-1 EC-093-10,planned,PT469,all,electrical · dash · 02-electrical S1 (3) strip,80,measure when off
 PT474,PT474,,,catalogue,3200A-1 EC-093-02,planned,PT469,all,electrical · dash · 02-electrical S1 (3) strip,81,measure when off
 PT614,PT614,,02-APP/app/public/design/00-CAR/cabin/PT614.glb,guess,cabin/params.py,rough,PT823,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Instrument cluster; STEP in model/out/cabin.step. ,91,measure when off
-PT619,PT619,,,catalogue,5540A-1 BI-049-04 BI-049-05,planned,PT614,all,electrical · dash · 02-electrical S1 (3) strip,82,measure when off
+PT619,PT619,,02-APP/app/public/design/00-CAR/fittings/PT619.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),Meter hood; STEP in model/out/fittings.step. ,82,measure when off
 PT631,PT631,,,catalogue,6610A-1 BI-097-03 BI-097-05,planned,PT704,all,electrical · dash · 02-electrical S1 (3) strip,92,measure when off
 PT632,PT632,,,catalogue,6610A-1 BI-097-04,planned,PT631,all,electrical · dash · 02-electrical S1 (3) strip,83,measure when off
 PT655,PT655,,02-APP/app/public/design/00-CAR/trim/PT655.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),Radio; STEP in model/out/trim.step. ,95,measure when off
@@ -330,9 +330,9 @@ PT739,PT739,,02-APP/app/public/design/00-CAR/hardware/PT739.glb,guess,hardware/p
 PT744,PT744,,,found,fb-rx7-1983-modified-3dwarehouse-zxt,planned,PT704,all,body · engine_bay · stays on - measured in place,336,found model fits - check 3 sizes in place
 PT745,PT745,,,catalogue,5230A-1 BI-041-04,planned,PT744,all,body · engine_bay · stays on - measured in place,337,measure in place
 PT746,PT746,,02-APP/app/public/design/00-CAR/hardware/PT746.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Hood stay (prop rod); STEP in model/out/hardware.step. ,338,measure in place
-PT749,PT749,,,catalogue,5230A-1 BI-041-14,planned,PT744,all,body · engine_bay · stays on - measured in place,339,measure in place
+PT749,PT749,,02-APP/app/public/design/00-CAR/fittings/PT749.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),Hood weatherstrip; STEP in model/out/fittings.step. ,339,measure in place
 PT747,PT747,,02-APP/app/public/design/00-CAR/hardware/PT747.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Hood lock (latch); STEP in model/out/hardware.step. ,340,measure in place
-PT748,PT748,,,catalogue,5230A-1 BI-041-12,planned,PT747,all,body · engine_bay · stays on - measured in place,341,measure in place
+PT748,PT748,,02-APP/app/public/design/00-CAR/fittings/PT748.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),Hood release cable; STEP in model/out/fittings.step. ,341,measure in place
 PT751,PT751,,,found,fb-rx7-1983-modified-3dwarehouse-zxt; SP-1280 SP-1281,planned,PT704,all,body · front · stays on - measured in place,382,found model fits - check 3 sizes in place
 PT758,PT758,,,catalogue,5310A-1 BI-042-25 BI-042-26,planned,PT751,all,body · engine_bay · stays on - measured in place,342,measure in place
 PT759,PT759,,,catalogue,5310A-1 BI-042-27,planned,PT704,all,body · engine_bay · stays on - measured in place,343,measure in place
@@ -372,8 +372,8 @@ PT718,PT718,,,catalogue,5000A-1 BI-026-11 BI-026-12,planned,PT714,all,body · fr
 PT719,PT719,,,catalogue,5000A-1 BI-026-06,planned,PT714,all,body · front · stays on - measured in place,377,measure in place
 PT720,PT720,,,found,fb-rx7-1983-modified-3dwarehouse-zxt,planned,PT714,all,body · front · stays on - measured in place,378,found model fits - check 3 sizes in place
 PT721,PT721,,,catalogue,5005A-1 BI-027-03 BI-027-04,planned,PT714,all,body · front · stays on - measured in place,379,measure in place
-PT750,PT750,,,found,fb-rx7-1983-modified-3dwarehouse-zxt,planned,PT714,all,body · front · stays on - measured in place,380,found model fits - check 3 sizes in place
-PT737,PT737,,,found,rx7-emblem-printables-lovc,planned,PT704,all,body · front · stays on - measured in place,381,found model fits - check 3 sizes in place
+PT750,PT750,,02-APP/app/public/design/00-CAR/fittings/PT750.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),Front spoiler (air dam); STEP in model/out/fittings.step. ,380,found model fits - check 3 sizes in place
+PT737,PT737,,02-APP/app/public/design/00-CAR/fittings/PT737.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),Front ornament (MAZDA); STEP in model/out/fittings.step. ,381,found model fits - check 3 sizes in place
 PT305,PT305,,,catalogue,6630A-1 BI-101-14 BI-101-15,planned,PT704,all,electrical · front · stays on - measured in place,383,measure in place
 PT647,PT647,,02-APP/app/public/design/00-CAR/bay/PT647.glb,guess,bay/params.py,rough,PT704,every dimension and place (R11),"Horn, high tone; STEP in model/out/bay.step. ",384,measure in place
 PT648,PT648,,02-APP/app/public/design/00-CAR/bay/PT648.glb,guess,bay/params.py,rough,PT704,every dimension and place (R11),"Horn, low tone; STEP in model/out/bay.step. ",385,measure in place
@@ -420,9 +420,9 @@ PT907,PT907,,02-APP/app/public/design/00-CAR/trim/PT907.glb,guess,trim/params.py
 PT908,PT908,,,catalogue,5790A-2 BI-067-07 BI-067-08,planned,PT907,all,body · cabin · stays on - measured in place,430,measure in place
 PT909,PT909,,,catalogue,5790A-1 BI-066-01 BI-066-02,planned,PT907,all,body · cabin · stays on - measured in place,431,measure in place
 PT916,PT916,,02-APP/app/public/design/00-CAR/trim/PT916.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),Headliner; STEP in model/out/trim.step. ,432,measure in place
-PT917,PT917,,,catalogue,6800A-1 BI-118-01 BI-118-02,planned,PT916,all,body · cabin · stays on - measured in place,433,measure in place
-PT918,PT918,,,catalogue,6800A-1 BI-118-12 BI-118-13,planned,PT916,all,body · cabin · stays on - measured in place,434,measure in place
-PT919,PT919,,,catalogue,6800A-1 BI-118-18 BI-118-19,planned,PT916,all,body · cabin · stays on - measured in place,435,measure in place
+PT917,PT917,,02-APP/app/public/design/00-CAR/fittings/PT917.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Roof trim garnish, front; STEP in model/out/fittings.step. ",433,measure in place
+PT918,PT918,,02-APP/app/public/design/00-CAR/fittings/PT918.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Roof side garnish, right; STEP in model/out/fittings.step. ",434,measure in place
+PT919,PT919,,02-APP/app/public/design/00-CAR/fittings/PT919.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Roof side garnish, left; STEP in model/out/fittings.step. ",435,measure in place
 PT920,PT920,,,catalogue,6800A-1 BI-118-38 BI-118-39,planned,PT704,all,body · cabin · stays on - measured in place,436,measure in place
 PT921,PT921,,,catalogue,6800A-2 BI-119-07 BI-119-08,planned,PT704,all,body · cabin · stays on - measured in place,437,measure in place
 PT922,PT922,,,catalogue,6800A-1 BI-118-28 BI-118-29,planned,PT704,all,body · cabin · stays on - measured in place,438,measure in place
@@ -431,8 +431,8 @@ PT924,PT924,,,catalogue,6800A-2 BI-119-17 BI-119-18,planned,PT704,all,body · ca
 PT925,PT925,,,catalogue,6800A-2 BI-119-27 BI-119-28,planned,PT704,all,body · cabin · stays on - measured in place,441,measure in place
 PT926,PT926,,,catalogue,6800A-2 BI-119-12 BI-119-13,planned,PT704,all,body · cabin · stays on - measured in place,442,measure in place
 PT927,PT927,,,catalogue,6800A-2 BI-119-22 BI-119-23,planned,PT704,all,body · cabin · stays on - measured in place,443,measure in place
-PT932,PT932,,,catalogue,6840A-1 BI-122-23 BI-122-24,planned,PT704,all,body · cabin · stays on - measured in place,444,measure in place
-PT933,PT933,,,catalogue,6840A-1 BI-122-32 BI-122-33,planned,PT704,all,body · cabin · stays on - measured in place,445,measure in place
+PT932,PT932,,02-APP/app/public/design/00-CAR/fittings/PT932.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Quarter trim, right; STEP in model/out/fittings.step. ",444,measure in place
+PT933,PT933,,02-APP/app/public/design/00-CAR/fittings/PT933.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Quarter trim, left; STEP in model/out/fittings.step. ",445,measure in place
 PT952,PT952,,,catalogue,6900A-3 BI-130-18 BI-130-19,planned,PT704,all,body · cabin · stays on - measured in place,446,measure in place
 PT955,PT955,,02-APP/app/public/design/00-CAR/trim/PT955.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),"Sun visor, right; STEP in model/out/trim.step. ",447,measure in place
 PT956,PT956,,02-APP/app/public/design/00-CAR/trim/PT956.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),"Sun visor, left; STEP in model/out/trim.step. ",448,measure in place
@@ -468,12 +468,12 @@ PT818,PT818,,,catalogue,6300A-1 BI-093-10,planned,PT037,all,body · cargo · sta
 PT765,PT765,,,catalogue,5340A-1 BI-044-02,planned,PT704,all,body · cargo · stays on - measured in place,478,measure in place
 PT785,PT785,,,catalogue,5360A-1 BI-045-01,planned,PT704,all,body · cargo · stays on - measured in place,479,measure in place
 PT811,PT811,,,catalogue,6230A-1 BI-092-03 BI-092-22,planned,PT704,all,body · cargo · stays on - measured in place,480,measure in place
-PT812,PT812,,,catalogue,6230A-1 BI-092-08,planned,PT704,all,body · cargo · stays on - measured in place,481,measure in place
+PT812,PT812,,02-APP/app/public/design/00-CAR/fittings/PT812.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),Back door (hatch) lock; STEP in model/out/fittings.step. ,481,measure in place
 PT712,PT712,,,catalogue,0900A-1 BI-025-22,planned,PT812,all,body · cargo · stays on - measured in place,482,measure in place
 PT813,PT813,,,catalogue,6230A-1 BI-092-10,planned,PT812,all,body · cargo · stays on - measured in place,483,measure in place
-PT814,PT814,,,catalogue,6230A-1 BI-092-11,planned,PT704,all,body · cargo · stays on - measured in place,484,measure in place
+PT814,PT814,,02-APP/app/public/design/00-CAR/fittings/PT814.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),Back door lock striker; STEP in model/out/fittings.step. ,484,measure in place
 PT815,PT815,,,factory,SP-1226 SP-1227 SP-1228 SP-1230,planned,PT704,all,body · cargo · stays on - measured in place,485,nothing - factory dimension page; check in place
-PT743,PT743,,,catalogue,5180A-1 BI-040-12,planned,PT704,all,body · cargo · stays on - measured in place,486,measure in place
+PT743,PT743,,02-APP/app/public/design/00-CAR/fittings/PT743.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),Rear spoiler; STEP in model/out/fittings.step. ,486,measure in place
 PT928,PT928,,,catalogue,6800A-2 BI-119-32 BI-119-33,planned,PT704,all,body · cargo · stays on - measured in place,487,measure in place
 PT929,PT929,,,catalogue,6800A-2 BI-119-37 BI-119-38,planned,PT704,all,body · cargo · stays on - measured in place,488,measure in place
 PT816,PT816,,,catalogue,6230A-1 BI-092-02,planned,PT704,all,electrical · cargo · stays on - measured in place,490,measure in place
@@ -494,7 +494,7 @@ PT725,PT725,,,factory,SP-1265 SP-1266,planned,PT722,all,body · rear · stays on
 PT726,PT726,,,catalogue,5010A-1 BI-028-06 BI-028-07,planned,PT722,all,body · rear · stays on - measured in place,505,measure in place
 PT727,PT727,,,catalogue,5010A-1 BI-028-16,planned,PT722,all,body · rear · stays on - measured in place,506,measure in place
 PT728,PT728,,,catalogue,5010A-1 BI-028-17,planned,PT722,all,body · rear · stays on - measured in place,507,measure in place
-PT738,PT738,,,found,rx7-emblem-printables-lovc,planned,PT704,all,body · rear · stays on - measured in place,508,found model fits - check 3 sizes in place
+PT738,PT738,,02-APP/app/public/design/00-CAR/fittings/PT738.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),Rear ornament (MAZDA); STEP in model/out/fittings.step. ,508,found model fits - check 3 sizes in place
 PT740,PT740,,02-APP/app/public/design/00-CAR/hardware/PT740.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Rear finisher panel; STEP in model/out/hardware.step. ,509,measure in place
 PT741,PT741,,,catalogue,5180A-1 BI-040-10 BI-040-11,planned,PT704,all,body · rear · stays on - measured in place,510,measure in place
 PT742,PT742,,,catalogue,5180A-1 BI-040-08 BI-040-09,planned,PT741,all,body · rear · stays on - measured in place,511,measure in place
@@ -967,3 +967,21 @@ PT049-RL,PT049,RL,02-APP/app/public/design/00-CAR/corner/PT049-RL.glb,factory,SP
 PT046-RR,PT046,RR,02-APP/app/public/design/00-CAR/corner/PT046-RR.glb,factory,"SP-115, SP-1350; corner/params.py",rough,PT445-RR,the shoes' width and arc,"Rear brake shoes, rear right; STEP in model/out/corner.step.",291,nothing - factory dimension page; check when off
 PT049-RR,PT049,RR,02-APP/app/public/design/00-CAR/corner/PT049-RR.glb,factory,SP-116; corner/params.py,rough,PT445-RR,its body's size,"Rear wheel cylinder, rear right; STEP in model/out/corner.step.",292,nothing - factory dimension page; check when off
 PT124,PT124,,02-APP/app/public/design/00-CAR/fuel/PT124.glb,guess,fuel/params.py,rough,PT704,every dimension and place: the tank is a box of its factory capacity (R11),Charcoal canister; STEP in model/out/fuel.step. in the bay's front left corner - a guess,,
+PT800-L,PT800,L,02-APP/app/public/design/00-CAR/fittings/PT800-L.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Front door hinges, left (upper and lower); STEP in model/out/fittings.step.",464,measure in place
+PT800-R,PT800,R,02-APP/app/public/design/00-CAR/fittings/PT800-R.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Front door hinges, right (upper and lower); STEP in model/out/fittings.step.",464,measure in place
+PT801-L,PT801,L,02-APP/app/public/design/00-CAR/fittings/PT801-L.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Front door lock, left; STEP in model/out/fittings.step.",465,measure in place
+PT801-R,PT801,R,02-APP/app/public/design/00-CAR/fittings/PT801-R.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Front door lock, right; STEP in model/out/fittings.step.",465,measure in place
+PT805-L,PT805,L,02-APP/app/public/design/00-CAR/fittings/PT805-L.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Door outer handle, left; STEP in model/out/fittings.step.",469,measure in place
+PT805-R,PT805,R,02-APP/app/public/design/00-CAR/fittings/PT805-R.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Door outer handle, right; STEP in model/out/fittings.step.",469,measure in place
+PT803-L,PT803,L,02-APP/app/public/design/00-CAR/fittings/PT803-L.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Door inner handle, left; STEP in model/out/fittings.step.",467,measure in place
+PT803-R,PT803,R,02-APP/app/public/design/00-CAR/fittings/PT803-R.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Door inner handle, right; STEP in model/out/fittings.step.",467,measure in place
+PT799-L,PT799,L,02-APP/app/public/design/00-CAR/fittings/PT799-L.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Door weatherstrip, left; STEP in model/out/fittings.step.",463,measure in place
+PT799-R,PT799,R,02-APP/app/public/design/00-CAR/fittings/PT799-R.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Door weatherstrip, right; STEP in model/out/fittings.step.",463,measure in place
+PT811-L,PT811,L,02-APP/app/public/design/00-CAR/fittings/PT811-L.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Back door (hatch) hinge, left; STEP in model/out/fittings.step.",480,measure in place
+PT811-R,PT811,R,02-APP/app/public/design/00-CAR/fittings/PT811-R.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Back door (hatch) hinge, right; STEP in model/out/fittings.step.",480,measure in place
+PT815-L,PT815,L,02-APP/app/public/design/00-CAR/fittings/PT815-L.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Back door damper stay, left; STEP in model/out/fittings.step.",485,nothing - factory dimension page; check in place
+PT815-R,PT815,R,02-APP/app/public/design/00-CAR/fittings/PT815-R.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Back door damper stay, right; STEP in model/out/fittings.step.",485,nothing - factory dimension page; check in place
+PT741-L,PT741,L,02-APP/app/public/design/00-CAR/fittings/PT741-L.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Body air extractor, left; STEP in model/out/fittings.step.",510,measure in place
+PT741-R,PT741,R,02-APP/app/public/design/00-CAR/fittings/PT741-R.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Body air extractor, right; STEP in model/out/fittings.step.",510,measure in place
+PT736-L,PT736,L,02-APP/app/public/design/00-CAR/fittings/PT736-L.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Side name badge, left; STEP in model/out/fittings.step.",582,measure in place
+PT736-R,PT736,R,02-APP/app/public/design/00-CAR/fittings/PT736-R.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Side name badge, right; STEP in model/out/fittings.step.",582,measure in place

@@ -2,7 +2,7 @@
 """build.py - build the car's model headless and hand it to the app (03-cad A04, B01; D-516, D-518).
 
     python3 02-PROJECTS/03-cad/model/build.py                  every assembly, then scene.json
-    python3 02-PROJECTS/03-cad/model/build.py --only corner    one assembly (corner | chassis | cabin | bay | fuel | powertrain | lighting | lines | trim | hardware | unibody | skin), then scene.json
+    python3 02-PROJECTS/03-cad/model/build.py --only corner    one assembly (corner | chassis | cabin | bay | fuel | powertrain | lighting | lines | trim | hardware | fittings | unibody | skin), then scene.json
     python3 02-PROJECTS/03-cad/model/build.py --only scene     scene.json alone, from the last build
     python3 02-PROJECTS/03-cad/model/build.py --selftest       hold scene.json to the contract
     python3 02-PROJECTS/03-cad/model/build.py --drafts DIR     also write the record drafts (model_parts,
@@ -29,12 +29,12 @@ sys.path.insert(0, HERE)
 import frame  # noqa: E402
 
 ROOT = frame.ROOT
-ASSEMBLIES = ["corner", "chassis", "cabin", "bay", "fuel", "powertrain", "lighting", "lines", "trim", "hardware", "unibody", "skin"]
+ASSEMBLIES = ["corner", "chassis", "cabin", "bay", "fuel", "powertrain", "lighting", "lines", "trim", "hardware", "fittings", "unibody", "skin"]
 OUT = os.path.join(HERE, "out")
 APP_DIR = os.path.join(ROOT, "02-APP", "app", "public", "design", "00-CAR")
 FREECADCMD = os.environ.get("FREECADCMD",
                             "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd")
-LINEAR = {"corner": 0.6, "chassis": 1.0, "cabin": 1.5, "bay": 1.0, "fuel": 1.5, "powertrain": 1.0, "lighting": 1.0, "lines": 1.0, "trim": 1.5, "hardware": 1.0, "unibody": 2.0}     # tessellation, mm
+LINEAR = {"corner": 0.6, "chassis": 1.0, "cabin": 1.5, "bay": 1.0, "fuel": 1.5, "powertrain": 1.0, "lighting": 1.0, "lines": 1.0, "trim": 1.5, "hardware": 1.0, "fittings": 1.0, "unibody": 2.0}     # tessellation, mm
 
 
 def build_assembly(asm, rows):

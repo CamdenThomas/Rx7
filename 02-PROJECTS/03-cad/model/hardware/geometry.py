@@ -30,7 +30,12 @@ def build(P):
         put("PT745-" + sd, L.beam((s * 540, wy + 40, wz - 70), (s * 540, wy + 140, wz - 40), 30, 40), "rail")
         put("PT758-" + sd, L.plate([(s * 640, 420, 260), (s * 640, -420, 260), (s * 640, -420, 520), (s * 640, 420, 520)], 3, (s, 0, 0)), "tyre")
         put("PT788-" + sd, L.rods([(s * 400, fo - 140, 240), (s * 400, fo - 80, 200), (s * 400, fo - 40, 240)], 8), "rail")
-        put("PT734-" + sd, L.beam((s * (hw - 8), fo - 120, 430), (s * (hw - 8), -2420 - ro + 200, 430), 12, 28), "tyre")
+        ar, wb = P.v("arch_r") + 20, P.v("wheelbase")
+        mould = None
+        for y0, y1 in ((fo - 160, ar), (-ar, -wb + ar), (-wb - ar, -wb - ro + 200)):      # broken round both arches
+            seg = L.beam((s * (hw - 8), y0, 430), (s * (hw - 8), y1, 430), 12, 28)
+            mould = seg if mould is None else mould.fuse(seg)
+        put("PT734-" + sd, mould, "tyre")
         put("PT733-" + sd, L.beam((s * (P.v("roof_half") + 10), P.v("roof_front_y"), 1130), (s * (P.v("roof_half") + 10), P.v("roof_rear_y"), 1130), 12, 10), "nut")
         put("PT731-" + sd, L.beam((s * 690, wy, wz - 10), (s * 600, cy, cz), 14, 10), "nut")
         put("PT459-" + sd, L.rod((s * P.v("rspring_x"), ay, P.v("rspring_top_z") - 70), (s * P.v("rspring_x"), ay, P.v("rspring_top_z")), 28), "tyre")

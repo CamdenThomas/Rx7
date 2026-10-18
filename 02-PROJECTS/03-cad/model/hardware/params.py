@@ -38,6 +38,8 @@ def params(dt):
                                ("front_oh", ["PT734", "PT788"], "front overhang"), ("rear_oh", ["PT734", "PT789", "PT740"], "rear overhang"),
                                ("rear_floor_z", ["PT532", "PT535"], "rear (cargo) floor height"), ("hood_z0", ["PT745", "PT747"], "hood line at the front axle")):
         take(key, B, "unibody", key, parts_, label)
+    take("arch_r", B, "unibody", "arch_r", ["PT734"], "wheel arch radius")
+    take("wheelbase", B, "unibody", "wheelbase", ["PT734"], "wheelbase")
     take("rad_y", Bay, "bay", "rad_y", ["PT182", "PT183", "PT195", "PT747", "PT746"], "radiator support, lengthwise")
     take("rad_z", Bay, "bay", "rad_z", ["PT182", "PT183"], "radiator core centre height")
     take("core_h", Bay, "bay", "core_h", ["PT182", "PT183"], "radiator core height")
@@ -77,7 +79,7 @@ def parts(P):
         add("PT745-" + sd, "PT745", "Hood hinge, %s" % nm, ["ws_base_y", "hood_z0"], zone="engine_bay", side=sd, apart=(0, 0, 120))
         add("PT758-" + sd, "PT758", "Front splash shield, %s" % nm, ["front_oh"], colour="tyre", zone="engine_bay", side=sd, apart=(s * 150, 0, 0))
         add("PT788-" + sd, "PT788", "Front towing hook, %s" % nm, ["front_oh"], zone="front", side=sd, apart=(0, 100, -50))
-        add("PT734-" + sd, "PT734", "Side protector mouldings, %s" % nm, ["half_w", "front_oh", "rear_oh"], colour="tyre", zone="doors", side=sd, apart=(s * 80, 0, 0))
+        add("PT734-" + sd, "PT734", "Side protector mouldings, %s" % nm, ["half_w", "front_oh", "rear_oh", "arch_r", "wheelbase"], colour="tyre", zone="doors", side=sd, apart=(s * 80, 0, 0))
         add("PT733-" + sd, "PT733", "Drip moulding, %s" % nm, ["roof_front_y", "roof_rear_y", "roof_half"], colour="nut", zone="cabin", side=sd, apart=(s * 60, 0, 60))
         add("PT731-" + sd, "PT731", "Windshield moulding, side, %s" % nm, ["ws_base_y", "ws_corner_y", "ws_corner_z"], colour="nut", zone="cabin", side=sd, apart=(s * 60, 0, 60))
         add("PT459-" + sd, "PT459", "Rear bump stopper, %s" % nm, ["rspring_x", "rspring_top_z", "axle_y"], system="suspension", colour="tyre", side=sd)
