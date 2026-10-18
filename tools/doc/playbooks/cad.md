@@ -28,6 +28,16 @@ before drawing anything. A `blocked` job is skipped; say what blocks it in the r
   (numpy and the OpenCascade kernel; reads STEP and IGES, writes STEP). Scan meshes (STL) are
   read with numpy. Plain shapes are enough: a box, a cylinder or a swept profile per part,
   sized from the record.
+- **The car's model** (03-cad/model, D-518): one assembly per folder (params.py, geometry.py), built
+  by `build.py --only NAME` (freecadcmd, see its docstring), then written into model_parts,
+  model_dims and model_mates by `sync_record.py NAME [NAME ...]` - never by hand. Every 00-CAR part
+  is in it (2026-10-17): drawn by an assembly, or a placeholder from the `details` assembly inside
+  its parent until an assembly draws it (declare it in an assembly and the placeholder retires on
+  the next details build and sync). `render_check.mjs OUT ASSEMBLY,...` draws only those
+  assemblies. A figure another assembly owns is read from its params, never typed again.
+- **Fit**: `bp/cad/fit_study.py` places the BP and 5-speed envelopes in the car's assemblies (their
+  STEPs in model/out) and prints each clearances row's gap at the two bellhousing positions; the
+  rows take its numbers with the car side's uncertainty until M03 is measured.
 - **Where files go**: the zone's drawing folder under 02-PROJECTS/01-engine (`bp/cad`,
   `trans/cad`, `mounts/cad`, `radiator/cad`, `exhaust/cad`, `intake/cad`, `fuel/lines/cad`,
   `wiring/cad`), or 02-electrical's box folders for the boxes. The build script sits beside
