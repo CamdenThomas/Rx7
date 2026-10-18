@@ -15,6 +15,7 @@ CAR_FRAME = True
 
 
 def _seat(P, x):
+    """{role: shape}: the base frame, cushion, back, recliner knuckle, hinge cover, two slide rails."""
     hz, hy = P.v("h_point_z"), P.v("h_point_y")
     w, cl, bh = P.v("cushion_w"), P.v("cushion_l"), P.v("back_h")
     rake = math.radians(P.v("back_rake"))
@@ -23,15 +24,26 @@ def _seat(P, x):
                        (x - w / 2, back_y, hz - 150)], w, (1, 0, 0))
     b0, b1 = (x, back_y - 60, hz - 60), (x, back_y - 60 - bh * math.sin(rake), hz - 60 + bh * math.cos(rake))
     back = L.beam(b0, b1, w - 20, 110, up=(0, 1, 0), w1=w - 120, h1=90)
-    base = L.beam((x, back_y + 40, P.v("floor_z") + 40), (x, back_y + cl - 40, P.v("floor_z") + 40), w - 120, 80)
-    return cushion.fuse(back).fuse(base)
+    fz = P.v("floor_z")
+    base = L.beam((x, back_y + 40, fz + 70), (x, back_y + cl - 40, fz + 70), w - 120, 60)
+    out_x = x + (w / 2 if x > 0 else -w / 2)          # the outboard side, where the recliner sits
+    knuckle = L.beam((out_x, back_y - 70, hz - 70), (out_x, back_y - 10, hz - 70), 14, 80)
+    cover = L.beam((out_x + (8 if x > 0 else -8), back_y - 90, hz - 70), (out_x + (8 if x > 0 else -8), back_y + 10, hz - 70), 10, 100)
+    rails = [L.beam((x + dx, back_y - 20, fz + 18), (x + dx, back_y + cl + 40, fz + 18), 35, 30) for dx in (-(w / 2 - 70), w / 2 - 70)]
+    return {"base": base, "cushion": cushion, "back": back, "knuckle": knuckle, "cover": cover, "rail_in": rails[0 if x > 0 else 1],
+            "rail_out": rails[1 if x > 0 else 0]}
 
 
 def build(P):
     out = {}
     sx = P.v("seat_x")
-    out["PT891"] = [("part:PT891", _seat(P, -sx), "tyre")]
-    out["PT878"] = [("part:PT878", _seat(P, sx), "tyre")]
+    for seat, x, ids in (("PT891", -sx, ("PT892", "PT895", "PT898", "PT901", "PT902", "PT903")),
+                         ("PT878", sx, ("PT879", "PT882", "PT885", "PT888", "PT889", "PT890"))):
+        sh = _seat(P, x)
+        out[seat] = [("part:" + seat, sh["base"], "rail")]
+        for pid, role, col in zip(ids, ("cushion", "back", "knuckle", "cover", "rail_in", "rail_out"),
+                                  ("tyre", "tyre", "rail", "rail", "steel", "steel")):
+            out[pid] = [("part:" + pid, sh[role], col)]
 
     # the steering wheel: a torus rim tilted to the column, a hub, four spokes
     ang = math.radians(P.v("column_angle"))

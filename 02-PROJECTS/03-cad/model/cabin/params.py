@@ -85,10 +85,20 @@ def parts(P):
 
     hz, hy, sx = P.v("h_point_z"), P.v("h_point_y"), P.v("seat_x")
     seat_dims = ["seat_x", "h_point_z", "h_point_y", "cushion_w", "cushion_l", "back_h", "back_rake", "floor_z"]
-    add("PT891", "PT891", "Front seat, left (driver)", (-sx, hy, hz), seat_dims, "body", src="SP-1920; cabin/params.py",
-        mate=m("PT704", (-150, 0, 450)), note="cushion, back and slides as one")
-    add("PT878", "PT878", "Front seat, right (passenger)", (sx, hy, hz), seat_dims, "body", src="SP-1920; cabin/params.py",
+    add("PT891", "PT891", "Front seat, left (driver) - its base frame", (-sx, hy, hz), seat_dims, "body", src="SP-1920; cabin/params.py",
+        mate=m("PT704", (-150, 0, 450)), note="the seat's riser frame; its cushion, back, recliners, covers and slides are its children")
+    add("PT878", "PT878", "Front seat, right (passenger) - its base frame", (sx, hy, hz), seat_dims, "body", src="SP-1920; cabin/params.py",
         mate=m("PT704", (150, 0, 450)))
+    for seat, s_, ids in (("PT891", -1, ("PT892", "PT895", "PT898", "PT901", "PT902", "PT903")),
+                          ("PT878", 1, ("PT879", "PT882", "PT885", "PT888", "PT889", "PT890"))):
+        nm = "left" if s_ < 0 else "right"
+        for pid, what, col, apart in ((ids[0], "Seat cushion", "tyre", (0, 0, 150)), (ids[1], "Seat back", "tyre", (0, -150, 150)),
+                                      (ids[2], "Seat recliner knuckle", "rail", (s_ * 120, 0, 0)), (ids[3], "Seat hinge cover", "rail", (s_ * 150, 0, 0)),
+                                      (ids[4], "Seat slide adjuster (inner)", "steel", (0, 0, -80)), (ids[5], "Seat slide adjuster (outer)", "steel", (0, 0, -80))):
+            out.append(part(pid, pid, name="%s, %s" % (what, nm), kind="part", parent=seat, origin=(0.0, 0.0, 0.0), made_from="guess",
+                            source="SP-1920; cabin/params.py", place_from="its seat's frame (cabin/params.py)", dims=seat_dims, colour=col,
+                            zone="cabin", system="body", mate=m(seat, apart, kind="bolted"),
+                            origin_note="the seat's hip point; its glb is built in the car's frame", confirm_text=conf))
     add("PT469", "PT469", "Steering wheel, 4-spoke", (-sx, P.v("wheel_y"), P.v("wheel_z")),
         ["wheel_d", "wheel_grip", "wheel_y", "wheel_z", "column_angle", "seat_x"], "steering", made="catalogue",
         src="SP-1919; cabin/params.py", mate=m("PT988", (0, -120, 40), kind="pressed"))

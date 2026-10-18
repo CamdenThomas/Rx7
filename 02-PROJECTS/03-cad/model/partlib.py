@@ -262,9 +262,10 @@ def ball(c, r):
     return Part.makeSphere(r, V(*c))
 
 
-def coil(p0, p1, mean_d, wire_d, turns, seg=12):
+def coil(p0, p1, mean_d, wire_d, turns, seg=12, balls=True):
     """A coil spring from p0 to p1 (its seats' centres), mean coil diameter mean_d: the helix as
-    straight wire segments (seg per turn) with a ball at each bend, one compound - light to mesh."""
+    straight wire segments (seg per turn) with a ball at each bend (balls=False leaves them out, for
+    a lighter mesh), one compound."""
     FreeCAD, Part = _fc()
     a, b = V(*p0), V(*p1)
     d = b - a
@@ -276,7 +277,8 @@ def coil(p0, p1, mean_d, wire_d, turns, seg=12):
     for q0, q1 in zip(pts[:-1], pts[1:]):
         e = q1 - q0
         solids.append(Part.makeCylinder(wire_d / 2, e.Length, q0, e))
-        solids.append(Part.makeSphere(wire_d / 2, q1))
+        if balls:
+            solids.append(Part.makeSphere(wire_d / 2, q1))
     sh = Part.makeCompound(solids)
     z = V(0, 0, 1)
     dn = V(d.x, d.y, d.z)
