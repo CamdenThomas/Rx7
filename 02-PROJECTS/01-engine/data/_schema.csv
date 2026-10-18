@@ -69,28 +69,6 @@ sightings,set_date,date,no,,when the yard set it on the lot
 sightings,seen,date,yes,,when the online inventory showed it
 sightings,url,str,no,,
 sightings,note,text,no,,
-ls_devices,id,key,yes,,
-ls_devices,device,str,yes,,
-ls_devices,qty,int,no,,
-ls_devices,where,text,no,,where it sits on the engine or in the bay
-ls_devices,gen,enum(both|gen3|gen4|option),no,,"gen3 = L33 / LM4 / LM7 (24x crank, 1x cam); gen4 = LH6 / LC9 (58x crank, 4x cam) - which one is set by the engine actually bought (D-393)"
-ls_devices,connector,text,no,,the factory connector - every pin letter is confirm until read off the part (R11)
-ls_devices,serves,enum(ECU|PMU|DCU|ICU|bay),no,,what at the dash reads or drives it; bay = never leaves the engine bay
-ls_devices,note,text,no,,
-ls_wires,id,key,yes,,
-ls_wires,device,str,yes,ls_devices.id,
-ls_wires,function,str,yes,,
-ls_wires,class,enum(power|driver|signal|ref5v|sensor_gnd|power_gnd|shield|motor|ladder),yes,,
-ls_wires,at_device,int,no,,wires of this function at the device(s)
-ls_wires,crosses,int,no,,conductors of this function that cross into the leg after the bay joins - 0 if it stays in the bay
-ls_wires,size,enum(12|16|-),no,,"Deutsch contact size of the leg cavity it needs: 12 = the DTP power housing, 16 = a DT signal housing"
-ls_wires,bay_join,text,no,,what is spliced or grounded in the bay before the leg
-ls_wires,dash_end,text,no,,where it lands at the dash
-ls_wires,awg,str,no,,"GXL (SAE J1128) for every conductor of the swap leg, as the electrical build buys (D-212): 20 AWG GXL, about 1.7 mm over the insulation, sits inside the DT size-16 seal's range where TXL sits at its floor (K6 - confirm both figures against the Deutsch and wire datasheets)"
-ls_wires,amps,num,no,,
-ls_wires,group,str,no,,twisted pair or shield group - a shield's drain goes to the ECU end only
-ls_wires,optional,enum(yes|no),no,,yes = only if that feature is kept
-ls_wires,note,text,no,,
 blocks,id,key,yes,,"<prefix>.<nn>, issued by rx7.py block (D-356)"
 blocks,title,str,yes,,
 blocks,opened,date,yes,,
@@ -113,14 +91,6 @@ work,choices,str,no,,"for reply=choice: the choices, separated by |"
 work,unit,str,no,,for reply=value: the unit the value is in
 work,result,str,no,,"his answer as rx7.py apply set it: done, the value (in unit), or the choice (2026-09-26, plan P07)"
 work,settles,str,no,,"rows his answer flips, as <area>:<table>:<key> separated by spaces; blank means the PT ids named in item (2026-09-26, plan P07)"
-ls_cavities,id,key,yes,,"housing and cavity, e.g. L1-E2 4"
-ls_cavities,housing,str,yes,,"L1-E1, L1-E2 or L1-E3, the PMU box's three engine circulars (electrical D-606, D-607): L1-E1 carries today's engine functions on the cavities the LS keeps, so today's leg and the LS leg plug into the same receptacle; L1-E2 the drivers, L1-E3 the timing and low-level analog"
-ls_cavities,cavity,int,yes,,
-ls_cavities,wire,str,no,ls_wires.id,the ls_wires row it carries - empty only on a reserved row (K6)
-ls_cavities,conductor,str,yes,,"which of the wire row's crossing conductors; on a reserved row, the dash-node conductor its receptacle already carries"
-ls_cavities,noise,str,no,,the housing's noise class
-ls_cavities,state,enum(free|pinned|reserved),no,,"pinned = the LS leg carries this conductor; reserved = a cavity of L1-E1 wired in the PMU box to one of today's functions for good, so the LS leg leaves it empty (electrical D-606); free = no conductor yet"
-ls_cavities,note,text,no,,
 parts,id,key,yes,,
 parts,system,str,yes,,"what it belongs to: fuel, cooling, clutch, ..."
 parts,item,str,yes,,
@@ -133,18 +103,6 @@ parts,work,str,no,,the design row that chose it and the build row that fits it
 parts,note,text,no,,
 work,track,enum(build|design),no,,"which list the row lives in (D-625): design = plan, sourcing the donors and parts, and the CAD model with its clearance proof - everything before the car is changed; build = the bench work and everything that changes the car, which waits on the clearance proof CD06"
 sightings,part,enum(engine|transmission|axle),no,,"which donor the car is a lead for (2026-10-16): the engine (code and block from the VIN), the CD009, or the Explorer 8.8; blank on rows from before is engine"
-ls_lines,id,key,yes,,
-ls_lines,system,enum(fuel|coolant|vapor|vacuum|crankcase|oil|ac|clutch|air|exhaust),yes,,
-ls_lines,line,str,yes,,what it is
-ls_lines,from_end,text,no,,where it starts
-ls_lines,to_end,text,no,,where it ends
-ls_lines,route,text,no,,"the planned path, hidden where it can be - proven in the CAD model (CD06, DR02) before anything is bought"
-ls_lines,material,text,no,,
-ls_lines,size,str,no,,AN size or hose bore in mm
-ls_lines,ends,text,no,,the fittings at each end
-ls_lines,finish,text,no,,"how it looks: colour and surface, matched to DR07"
-ls_lines,fate,enum(keep|new|delete|optional),yes,,keep = the donor part refitted; new = made or bought for the swap; delete = the truck had it and the FB does not (DR01)
-ls_lines,note,text,no,,every length and position is confirm until measured (R11)
 zones,id,key,yes,,"the zone's folder under 02-PROJECTS/01-engine, holding its cad/ and its files; a sub-zone is parent/child (D-631)"
 zones,name,str,yes,,
 zones,parent,str,no,zones,"the zone it sits inside, blank at the top"

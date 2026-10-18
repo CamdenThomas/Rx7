@@ -5,15 +5,11 @@ parts,"the swap's parts to buy beyond the options, one row per part, priced low 
 log,"what happened, one row per action"
 retired,terms that must no longer appear anywhere
 work,the work list; owner says who does it
-options,"every engine, transmission, adapter, shifter, axle and mount option researched for the LS + CD009 swap, with donors, prices and where to buy (D-393)"
-yards,"self-service junkyards near Fort Collins that can supply the donor engine: address, phone, online inventory, posted prices (D-393)"
-sightings,"specific donor vehicles seen in a yard's online inventory, with the VIN's engine code - a sighting is a lead, never a guarantee (D-393)"
-ls_devices,"every electrical part on or around the LS and the CD009, the start of the backwards design of the new engine leg (D-394)"
-ls_wires,"each device's wires, what is joined in the bay, and how many conductors cross into the leg to the dash post - the leg's size is a query over this table, never a typed number (D-394)"
-ls_cavities,"the LS leg at the PMU box, cavity by cavity (electrical D-606, D-607): every conductor of ls_wires that crosses, on the three HDP20 circulars L1-E1 (power, body and slow lines, today's engine on the same cavities), L1-E2 (the drivers) and L1-E3 (shielded timing and low-level analog)"
+options,"every engine, transmission, adapter, shifter, axle, ECU and accessory option researched for the swap, with donors, prices and where to buy (D-393) - the LS and CD009 rows are reference since the engine became the BP (D-629, D-664); the axle and ECU rows still serve the turbo stage (00-CAR planned P-010)"
+yards,"self-service junkyards near Fort Collins: address, phone, online inventory, posted prices (D-393) - the source of the Miata small parts (J6, BR27) and of a rear axle at the turbo stage"
+sightings,"specific donor vehicles seen in a yard's online inventory, with the VIN's engine code - a sighting is a lead, never a guarantee (D-393); the engine rows are reference since D-629, the axle rows live for the turbo stage (D-664)"
 blocks,"open questions only Camden can answer, one row each; deleted once a decision closes it (§4, D-405)"
 inbox,"his answers waiting to be applied, one file per answer per device (D-405)"
-ls_lines,"Every fluid, vapor and air line of the swap with its hidden route, material, fittings and finish - the plumbing half of the clean bay (D-628); the wiring half is ls_wires"
 zones,"the swap's zones - the engine, the gearbox, fuel, cooling, intake, exhaust, mounts and the wiring leg - one row each, with the folder that holds the zone's CAD and files; work and parts rows name their zone (D-631)"
 bp_items,"every part on the BP and its 5-speed as delivered, ruled keep, delete, replace, provision or check for the FB (DR01); the parts bought are parts rows"
 dims,"the BP's and the 5-speed's governing dimensions for the CAD envelopes (CD02, CD03) and the mounts, each with how it is known - a measurement on the parts in hand (BD15) replaces every other value (R11)"

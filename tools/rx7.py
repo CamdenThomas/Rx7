@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""rx7.py - the only tool in this tree. Standard library only.
+"""rx7.py - the one tool that reads and writes the record. Standard library only, one file: the
+phone loads this same file into Pyodide to write his answers, so it is never split into a package.
 
 THE RECORD IS CSV, AND IT DESCRIBES ITSELF.
 Every area (00-CAR, 02-APP, each project under 02-PROJECTS; 00-CAR/library is bulk, not an
@@ -114,16 +115,17 @@ FILE_KEY_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._~-]*$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}(-\d{2})?$")
 DATETIME_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:\d{2})?$")
 ID_RE = re.compile(r"^[A-Z]{1,4}-\d{1,4}$")
-# Blocks are numbered per project, <prefix>.<n>: `01.12` is the twelfth block raised for
-# 02-PROJECTS/02-electrical, `03.07` the seventh for 04-luxury (D-356). The prefix is
-# the project directory's two-digit number; 00-CAR and 01-REFERENCE (an area until
-# 2026-10-13, D-519) would collide with 00 and 01, so theirs are CAR and REF. The number has at least two digits, so no id is
-# shorter than `00.01` — but a bare `13.80` in prose is a voltage, so a block id is only
-# recognised where it is structure: a `blocks` key, `closes`, a gate. Never in prose.
-# Blocks were BLK-### until 2026-09-21; each old id is a `retired` row in its project.
-# The projects moved up one number on 2026-09-25 (D-427): a block id in a decision written
-# before then keeps its old project, and next_block_id never repeats it. Engine and luxury
-# then swapped to 02 and 03, and the app left the projects for 02-APP, prefix APP (D-428).
+# Blocks are numbered per project, <prefix>.<n>: `02.12` is the twelfth block raised for
+# 02-PROJECTS/02-electrical, `04.07` the seventh for 04-luxury (D-356). The prefix is
+# the project directory's two-digit number; 00-CAR and the areas that are not numbered projects
+# take a word (CAR, APP; REF and VER for the archived reference and verify areas). The number has
+# at least two digits, so no id is shorter than `00.01` — but a bare `13.80` in prose is a
+# voltage, so a block id is only recognised where it is structure: a `blocks` key, `closes`, a
+# gate. Never in prose. Blocks were BLK-### until 2026-09-21; each old id is a `retired` row in
+# its project. The projects were renumbered on 2026-09-25, 2026-10-14 and 2026-10-16 (`rx7.py doc
+# ids` has the history): a block id in a decision keeps the project it had when written,
+# `_project.inherits_blocks` names the prefixes an area carried before, and next_block_id never
+# repeats a number any area ever used.
 BLOCK_ID_RE = re.compile(r"^(\d{2}|CAR|REF|APP|VER)\.(\d{2,3})$")
 # 00-verify was a record-kind area like 00-CAR (D-427): it took a word, not the `00` that
 # electrical's history uses (plan P21). It and 01-REFERENCE are archived now

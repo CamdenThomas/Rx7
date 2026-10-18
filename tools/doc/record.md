@@ -20,27 +20,33 @@ marked `applies=replaced`, never deleted. A part's fitted date is read from the 
 visit whose `fitted` names it, and the odometer is read from the newest `drives` or `service`
 reading. Neither is ever typed.
 
-**Files that stay files.** `CLAUDE.md`. `02-APP/README.md`, where the app's design is
-pitched, at his request. Code and drawings with the READMEs that belong to them: the
-firmware, the KiCad boards, the tools, the app. `00-CAR/data/procedures/` waits for the Manual's
-plan (D-407); the factory-circuit write-ups are `00-CAR` `circuit_paths` rows (D-522). And `99-ARCHIVE`.
+**Files that stay files.** `CLAUDE.md`. `02-APP/README.md`, the app's pitch as he accepted it
+on 2026-09-25, kept at his request with a note on what changed since. Code and drawings with
+the READMEs that belong to them: the firmware, the KiCad boards, the tools, the app, the model
+scripts. The factory-circuit write-ups are `00-CAR` `circuit_paths` rows (D-522) and a
+procedure's body is its `procedure_steps` rows. And `99-ARCHIVE`.
 The old `01-REFERENCE` (then `01-INTAKE`) is gone (D-519, D-573): its tables - sources,
 catalogue, cad, suppliers, connector_dims, circuits - are `00-CAR`'s, and `blend` `03-cad`'s; its
-record's shell is `99-ARCHIVE/2026-10-13_01-REFERENCE`. Its files are out of git: the documents in
-`00-CAR/library` (`docs/`, `datasheets/`, `research/`, each named by a `sources` row's
-`local_path`), the found models in `02-PROJECTS/03-cad/model/library` (named by `cad.local_path`)
-and the bought SA model and what is built from it in `03-cad/model/sa`. His photos
-are `00-CAR/photos`; the PMU's and the EVE board's vendor files are under
-`02-electrical/00-design` (`pmu/vendor`, `display-unit/vendor`); the found-model scripts are
-`03-cad/model/found`, whose `paths.py` names the library's folder. Everything the intake held
-has been parsed into the car's tables; `06-intake`, the project that did it, is archived
-(`99-ARCHIVE/2026-10-14_06-intake`, D-569). A new file goes straight to `00-CAR/library` (or a
-project's own vendor folder, R10) and is parsed by a run in the project that wants it.
+record's shell is `99-ARCHIVE/2026-10-13_01-REFERENCE`. No document is kept once read (D-661): a
+manual, catalogue or datasheet is downloaded into `00-CAR/library` (out of git), read into the
+car's tables by the project that wants it, and deleted; its `sources` row keeps the link and
+`docs` and `pages` record what was read, page by page. What stays in the library is a source's
+non-PDF file (the research waves' JSON, a listing's photos, the Commons photographs of other
+cars), each named by its `sources` row's `local_path`. The found models are in
+`02-PROJECTS/03-cad/model/library` (named by `cad.local_path`) and the bought SA model and what
+is built from it in `03-cad/model/sa`, both out of git. His photos are `00-CAR/photos`, out of
+git, named by the `photos` table; the PMU's STEP is under `02-electrical/00-design/pmu/vendor`;
+the found-model scripts are `03-cad/model/found`, whose `paths.py` names the library's folder.
+The projects that read the bulk in - `06-intake` and `00-library` - are archived
+(`99-ARCHIVE/2026-10-14_06-intake`, D-569; `99-ARCHIVE/2026-10-18_00-library`, D-661).
 
-**The one generated file type left is the harness-leg drawings** (D-385): for each leg,
-`A-pin-ladder.svg` and `B-route-map.svg` in `02-PROJECTS/02-electrical/00-design/harness/diagrams/`,
-a pure projection of `housings`, `cavities`, `devices` and `routes`, read-only, rebuilt whole
-by `rx7.py diagrams`, and never looked at by `check`. The command refuses to write any sheet
+**The generated files are the harness-leg drawings and the boxes' plan sheets** (D-385,
+D-613): for each leg, `A-pin-ladder.svg` and `B-route-map.svg` in
+`02-PROJECTS/02-electrical/00-design/harness/diagrams/`, and for each box its `<box>-plan.svg` in
+the box's `diagrams/` with `boxes-plan.svg` for the overview - pure projections of `housings`,
+`cavities`, `devices`, `routes`, `boxes`, `fuses`, `relays`, `node_conductors` and `cables`,
+read-only, rebuilt whole by `rx7.py diagrams` (its drawing code is `tools/diagrams.py` and
+`tools/box_sheets.py`), and never looked at by `check`. The command refuses to write any sheet
 where a label touches a label or sits on a wire (rc 2). Fix that in the layout code, never
 by loosening the check. `00-design/harness/diagrams/README.md` holds the method and the options
 kept in reserve.
@@ -76,9 +82,11 @@ rx7.py status [-p AREA] [--all]          where everything stands (brief by defau
 rx7.py check [-p AREA]                   validate (rc 1 if the record contradicts itself; rc 2 if a
                                          finding waits on a block - the electrical checks, Y1)
 rx7.py tables AREA                       every declared table, row counts, purpose
-rx7.py get AREA TABLE KEY [COL ...]      one row; AREA may be - for a D- or block id
-rx7.py set AREA TABLE KEY col=val ...    change an existing row   (col=@file, col=- stdin)
-rx7.py add AREA TABLE col=val ...        add a row
+rx7.py get AREA TABLE KEY [COL ...]      one row; AREA may be - for a D- or block id (get - decisions D-123)
+rx7.py set AREA TABLE KEY col=val ...    change an existing row   (col=@file, col=- stdin; col+=text
+                                         adds to the cell after ' · '; --rows FILE sets many rows at once)
+rx7.py add AREA TABLE col=val ...        add a row (id=next issues the key; --rows FILE --sep '|' adds
+                                         many rows, the first line naming the columns, all checked first)
 rx7.py del AREA TABLE KEY                delete a row (blocks: --replaced-by; inbox: words saved)
 rx7.py sql AREA "select ..."             query one area, or every area with AREA -
 rx7.py find TEXT [-p AREA] [--word] [--limit N]   search every cell, with snippets
@@ -94,6 +102,8 @@ rx7.py picks [-p AREA]                   where every parts pick stands
 rx7.py cites [--table T]                 advisory: prose cites that no longer resolve, grouped
 rx7.py selftest [-v]                     the tool's own tests (in memory and a scratch folder)
 rx7.py log AREA KIND "what" [ref ...]    one log row (KIND = the area's log.workflow enum)
+rx7.py dups                              advisory: specs that hold the same fact twice (rc 2 if any)
+rx7.py claim AREA · rx7.py finish AREA Q-id   a queue item taken and closed (an area with a queue table, D-574)
 rx7.py playbook NAME · rx7.py doc TOPIC  print one playbook, one description
 ```
 

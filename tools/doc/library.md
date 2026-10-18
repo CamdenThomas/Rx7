@@ -1,8 +1,8 @@
 # The library plan - every document read into the record, then no PDFs (D-574)
 
-_The library project is complete and archived (D-661): its area, tools and staged facts are in `99-ARCHIVE/2026-10-18_00-library`. For a new library round, copy that folder back to `02-PROJECTS/00-library` (the paths below assume it is there) and empty its queue and facts first. No document is kept once read (D-661)._
+_The library project is complete and archived (D-661): its area, tools and staged facts are in `99-ARCHIVE/2026-10-18_00-library`. For a new library round, copy that folder back to `02-PROJECTS/00-library` (the paths below assume it is there) and empty its queue and facts first. No document is kept once read (D-661), and no offline copy was made: ruling A below, phase 5's L5 and every mention of an offline copy were dropped by D-661 - the 200 PDFs were deleted outright, and any one of them, like the 3,941 pages skipped by ruling (D-620: the 12A's material, the Miata pages the swap does not need, the LS documents), comes back only by re-downloading from its `sources.url` into `00-CAR/library`. Its decisions D-574 to D-576, D-620, D-660 and D-661 live in the archive's `decisions.csv`._
 
-_Rev 2026-10-14. Project `02-PROJECTS/00-library`. **To run an hour: `rx7.py playbook session`.** This is the whole plan: what exists, who
+_Rev 2026-10-14, read as above. Project `02-PROJECTS/00-library`. **To run an hour: `rx7.py playbook session`.** This is the whole plan: what exists, who
 does what, in what order, how an agent takes its next piece and marks it done, and when a phase
 is finished. Workers read only their playbook (`rx7.py playbook parse` / `merge`); the
 orchestrator reads this._

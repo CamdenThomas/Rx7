@@ -25,9 +25,10 @@ before drawing anything. A `blocked` job is skipped; say what blocks it in the r
   with how it is known: factory, found, guess, measured). A measured value replaces a guess
   in `params.py` with `made` measured and its source the 00-CAR specs id (R11).
 - **Geometry**: FreeCAD's own Python, `/Applications/FreeCAD.app/Contents/Resources/bin/python`
-  (numpy and the OpenCascade kernel; reads STEP and IGES, writes STEP). Scan meshes (STL) are
-  read with numpy. Plain shapes are enough: a box, a cylinder or a swept profile per part,
-  sized from the record.
+  (numpy and the OpenCascade kernel; reads STEP and IGES, writes STEP), and `freecadcmd` beside
+  it (not on PATH; `FREECADCMD` overrides). Scan meshes (STL) are read with numpy. Plain shapes
+  are enough: a box, a cylinder or a swept profile per part, sized from the record. Plain
+  `python3` runs rx7.py on the Mac: no `DEVELOPER_DIR=` since 2026-10-18 (`rx7.py doc machine`).
 - **The car's model** (03-cad/model, D-518): one assembly per folder (params.py, geometry.py), built
   by `build.py --only NAME` (freecadcmd, see its docstring), then written into model_parts,
   model_dims and model_mates by `sync_record.py NAME [NAME ...]` - never by hand. Every 00-CAR part

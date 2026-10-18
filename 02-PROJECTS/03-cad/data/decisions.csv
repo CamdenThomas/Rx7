@@ -85,3 +85,10 @@ His words, 2026-10-17, in chat: ""please do a strong push outlining the cad clea
 - The EMU Black's manuals are queued in the library.
 - Electrical V-002 is dropped (the 12A's alternator leaves with it).
 - CLAUDE.md section 6 and rx7.py's help name the cad playbook."
+D-665,model,"The raw Fedora copy of the model folder is deleted, merged since 2026-10-13 (deep-scan question 2)",2026-10-18,standing,,,,,"**The raw Fedora copy of the model folder, `02-PROJECTS/03-cad/model/fedora-copy/` (1.6 GB, his copy of 2026-10-13), is deleted from this Mac (the deep-scan question 2, ""follow recommendations"": (a) delete it). Its `.gitignore` rule and README go with it.**
+
+His words, 2026-10-18, in chat: ""the rest follow recomendations"".
+
+Why: B03 merged it on 2026-10-13 - 2,796 files moved into `model/library` and `model/sa`, 22 byte-identical duplicates dropped, none differing (its log row L-0006 and B03's note) - so every file it holds is already in its home, and the original folder is still on the Fedora PC. It was kept as a safety net while the merge was checked; the check is done.
+
+Consequences: the folder deleted; the three `.gitignore` lines about it removed; `tools/doc/machine.md`'s ""Only here"" column stops naming it. Nothing in the record cites it."

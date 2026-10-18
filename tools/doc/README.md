@@ -4,7 +4,7 @@
 (plan P24, 2026-09-26): `python3 tools/rx7.py playbook <name>` prints one playbook,
 `python3 tools/rx7.py doc <topic>` one description. They were the sections of CLAUDE.md v3
 that a run needed only when it was that kind of run; moving them out took the file every turn
-loads from about 10,800 tokens to about 3,600.
+loads from about 10,800 tokens to about 3,600 (about 5,500 since, as the rules grew).
 
 | Print with | File | Was |
 | --- | --- | --- |
