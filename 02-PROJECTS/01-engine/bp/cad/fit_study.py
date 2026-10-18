@@ -43,8 +43,9 @@ def load(path, doc_name):
     Import.insert(path, doc_name)
     out = {}
     for o in doc.Objects:
-        if hasattr(o, "Shape") and o.Shape.Solids:
-            out.setdefault(o.Label, []).append(o.Shape)
+        if o.TypeId.startswith("App::") or not hasattr(o, "Shape") or not o.Shape.Solids:
+            continue                              # the STEP's container holds every body again
+        out.setdefault(o.Label, []).append(o.Shape)
     return out
 
 

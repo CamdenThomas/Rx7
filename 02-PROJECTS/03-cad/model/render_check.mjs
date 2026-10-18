@@ -3,7 +3,7 @@
 //   node 02-PROJECTS/03-cad/model/render_check.mjs [OUT_DIR] [ASSEMBLY,ASSEMBLY...]
 //
 // The second argument, if given, draws only those assemblies' parts (e.g. corner,chassis) - to see
-// what the skin hides.
+// what the skin hides. RX7_DESIGN=<project> reads that project's scene instead of the car's.
 // Loads 02-APP/app/public/design/00-CAR/scene.json and every glb it names with the app's own
 // three.js (02-APP/app/node_modules/three, GLTFLoader), hangs each under its parent at its place
 // (mm, three.js Euler XYZ in degrees), prints the assembled box, and rasterises four orthographic
@@ -21,7 +21,7 @@ const ROOT = path.resolve(HERE, "..", "..", "..");
 const APP = path.join(ROOT, "02-APP", "app");
 const THREE = await import(pathToFileURL(path.join(APP, "node_modules", "three", "build", "three.module.js")).href);
 const { GLTFLoader } = await import(pathToFileURL(path.join(APP, "node_modules", "three", "examples", "jsm", "loaders", "GLTFLoader.js")).href);
-const DIR = path.join(APP, "public", "design", "00-CAR");
+const DIR = path.join(APP, "public", "design", process.env.RX7_DESIGN || "00-CAR");   // RX7_DESIGN=01-engine draws that project's scene
 const OUT = process.argv[2] || os.tmpdir();
 const scene = JSON.parse(fs.readFileSync(path.join(DIR, "scene.json"), "utf8"));
 if (process.argv[3]) {
