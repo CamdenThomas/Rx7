@@ -459,16 +459,16 @@ MD-0461,PT988,"seat centreline, across",351.0,found,found model rx7-mk1-1978-dae
 MD-0462,PT553,"seat centreline, across",351.0,found,found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920,,"params cabin/seat_x. each seat's centreline, on the steering wheel's; the console between"
 MD-0463,PT891,hip point height,390.0,derived,SP-1920 (headroom 940) against the roof liner (DT06 less 30),,params cabin/h_point_z. the hip point: the liner at about 1230 less 940 plus SAE's 102
 MD-0464,PT878,hip point height,390.0,derived,SP-1920 (headroom 940) against the roof liner (DT06 less 30),,params cabin/h_point_z. the hip point: the liner at about 1230 less 940 plus SAE's 102
-MD-0465,PT891,"hip point, lengthwise",-1640.0,guess,unibody door opening (-728 to -1927),,params cabin/h_point_y. two thirds back in the door opening
-MD-0466,PT878,"hip point, lengthwise",-1640.0,guess,unibody door opening (-728 to -1927),,params cabin/h_point_y. two thirds back in the door opening
+MD-0465,PT891,"hip point, lengthwise",-1480.0,found,"found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline)",,params cabin/h_point_y. about 100 ahead of the backrest's foot (y -1575); the guess was -1640
+MD-0466,PT878,"hip point, lengthwise",-1480.0,found,"found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline)",,params cabin/h_point_y. about 100 ahead of the backrest's foot (y -1575); the guess was -1640
 MD-0467,PT891,seat cushion width,500.0,guess,SP-1920 (hip room 1245 for two),,params cabin/cushion_w. 
 MD-0468,PT878,seat cushion width,500.0,guess,SP-1920 (hip room 1245 for two),,params cabin/cushion_w. 
-MD-0469,PT891,seat cushion length,500.0,guess,,,params cabin/cushion_l. front edge to the backrest
-MD-0470,PT878,seat cushion length,500.0,guess,,,params cabin/cushion_l. front edge to the backrest
+MD-0469,PT891,seat cushion length,430.0,guess,,,params cabin/cushion_l. front edge to the backrest; the SA's cushion front reads about -1300 (sparse)
+MD-0470,PT878,seat cushion length,430.0,guess,,,params cabin/cushion_l. front edge to the backrest; the SA's cushion front reads about -1300 (sparse)
 MD-0471,PT891,seat back height,640.0,guess,,,params cabin/back_h. the backrest with its head restraint
 MD-0472,PT878,seat back height,640.0,guess,,,params cabin/back_h. the backrest with its head restraint
-MD-0473,PT891,seat back rake (deg),22.0,guess,,,params cabin/back_rake. degrees back from vertical
-MD-0474,PT878,seat back rake (deg),22.0,guess,,,params cabin/back_rake. degrees back from vertical
+MD-0473,PT891,seat back rake (deg),17.0,found,"found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline)",,params cabin/back_rake. the backrest from its foot at -1575 to its top (965) at -1775; the guess was 22
+MD-0474,PT878,seat back rake (deg),17.0,found,"found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline)",,params cabin/back_rake. the backrest from its foot at -1575 to its top (965) at -1775; the guess was 22
 MD-0475,PT164,legroom,1041.0,catalogue,SP-1920 (S-630),,"params cabin/legroom. hip point to the accelerator heel point, plus 254 (SAE L34)"
 MD-0476,PT553,legroom,1041.0,catalogue,SP-1920 (S-630),,"params cabin/legroom. hip point to the accelerator heel point, plus 254 (SAE L34)"
 MD-0477,PT469,steering wheel diameter,381.0,catalogue,SP-1919 (S-629),,params cabin/wheel_d. 
@@ -626,7 +626,7 @@ MD-0656,PT586,"rear axle, lengthwise",-2420.0,factory,chassis axle_y (DT03 (SP-1
 MD-0657,PT569-L,wheel centre height,294.5,derived,"chassis wheel_z (DT02 (tyre size, unloaded))",,params lines/wheel_z. confirm at the ride height
 MD-0658,PT569-R,wheel centre height,294.5,derived,"chassis wheel_z (DT02 (tyre size, unloaded))",,params lines/wheel_z. confirm at the ride height
 MD-0659,PT576,wheel centre height,294.5,derived,"chassis wheel_z (DT02 (tyre size, unloaded))",,params lines/wheel_z. confirm at the ride height
-MD-0660,PT578,"hip point, lengthwise",-1640.0,guess,cabin h_point_y (unibody door opening (-728 to -1927)),,params lines/h_point_y. two thirds back in the door opening
+MD-0660,PT578,"hip point, lengthwise",-1480.0,found,"cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))",,params lines/h_point_y. about 100 ahead of the backrest's foot (y -1575); the guess was -1640
 MD-0661,PT578,front floor top,211.0,derived,cabin floor_z (unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09)),,params lines/floor_z. the datum line plus the floor's height above it and the sheet
 MD-0662,PT584,front floor top,211.0,derived,cabin floor_z (unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09)),,params lines/floor_z. the datum line plus the floor's height above it and the sheet
 MD-0663,PT578,tunnel height,250.0,guess,cabin tunnel_h (unibody tunnel_h ()),,params lines/tunnel_h. 
@@ -645,22 +645,22 @@ MD-0677,PT586,parking brake cable diameter,6.0,guess,,,params lines/cable_d. the
 MD-0679,PT574,underbody line height,175.0,guess,,,"params lines/under_z. the underbody runs' height (under the floor, in its channels)"
 MD-0680,PT584,underbody line height,175.0,guess,,,"params lines/under_z. the underbody runs' height (under the floor, in its channels)"
 MD-0682,PT574,"underbody run, across",560.0,guess,,,params lines/sill_run_x. the rear brake pipe and the fuel line along the inner sills
-MD-0686,PT910,door opening front,-728.0,found,unibody door_front_y (blueprint the-blueprints 83684 px 993),,params trim/door_front_y. won: the blueprint alone (the found shell's door cut is not modelled).
-MD-0689,PT910,door opening rear,-1927.0,found,unibody door_rear_y (blueprint the-blueprints 83684 px 1653),,params trim/door_rear_y. won: the blueprint alone.
-MD-0692,PT910,belt line height,855.0,found,"unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/belt_z. the side glass's lowest point, 853-855 (was 870.0, found)"
+MD-0686,PT910,door opening front,-728.0,found,unibody door_front_y (blueprint the-blueprints 83684 px 993),,"params trim/door_front_y. won: the blueprint alone (the found shell's door cut is not modelled).  The found SA (rx7-mk1-1978-dae-camden, its cabin the FB's) puts it at -730."
+MD-0689,PT910,door opening rear,-1927.0,found,unibody door_rear_y (blueprint the-blueprints 83684 px 1653),,"params trim/door_rear_y. won: the blueprint alone.  The found SA (rx7-mk1-1978-dae-camden, its cabin the FB's) puts it at -1942."
+MD-0692,PT910,belt line height,855.0,found,"unibody belt_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/belt_z. the side glass's lowest point, 853-855 (was 870.0, found) The found SA (rx7-mk1-1978-dae-camden, its cabin the FB's) puts it at 857 (its door's top)."
 MD-0693,PT910,sill top height,330.0,guess,unibody sill_top (),,params trim/sill_top.
 MD-0694,PT910,"sill inner face, across",690.0,guess,unibody sill_in (),,params trim/sill_in. the inner sill's face
 MD-0695,PT944,"sill inner face, across",690.0,guess,unibody sill_in (),,params trim/sill_in. the inner sill's face
 MD-0698,PT032-L,"sill outer face, across",800.0,guess,unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin)),,params trim/sill_out.
 MD-0699,PT032-R,"sill outer face, across",800.0,guess,unibody sill_out (blueprint the-blueprints 83684 plan (the rocker sits inside the door skin)),,params trim/sill_out.
-MD-0700,PT685-L,"windshield base, lengthwise",-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
-MD-0701,PT685-R,"windshield base, lengthwise",-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
-MD-0702,PT678,"windshield base, lengthwise",-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found)"
-MD-0703,PT685-L,windshield base height,900.0,found,"unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_z. the glass is 902 high at -700 (was 880.0, found)"
-MD-0704,PT685-R,windshield base height,900.0,found,"unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_z. the glass is 902 high at -700 (was 880.0, found)"
-MD-0705,PT678,windshield base height,900.0,found,"unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_z. the glass is 902 high at -700 (was 880.0, found)"
-MD-0706,PT916,roof front edge,-1200.0,found,"unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/roof_front_y. the windshield top, 1196 at -1200 (was -1150.0, found)"
-MD-0707,PT955,roof front edge,-1200.0,found,"unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/roof_front_y. the windshield top, 1196 at -1200 (was -1150.0, found)"
+MD-0700,PT685-L,"windshield base, lengthwise",-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found) The found SA (rx7-mk1-1978-dae-camden, its cabin the FB's) puts it at -656 (its windshield's foot on the centreline)."
+MD-0701,PT685-R,"windshield base, lengthwise",-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found) The found SA (rx7-mk1-1978-dae-camden, its cabin the FB's) puts it at -656 (its windshield's foot on the centreline)."
+MD-0702,PT678,"windshield base, lengthwise",-700.0,found,"unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_y. the windshield glass starts at -700 on the centreline (was -720.0, found) The found SA (rx7-mk1-1978-dae-camden, its cabin the FB's) puts it at -656 (its windshield's foot on the centreline)."
+MD-0703,PT685-L,windshield base height,900.0,found,"unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_z. the glass is 902 high at -700 (was 880.0, found) The found SA (rx7-mk1-1978-dae-camden, its cabin the FB's) puts it at 886."
+MD-0704,PT685-R,windshield base height,900.0,found,"unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_z. the glass is 902 high at -700 (was 880.0, found) The found SA (rx7-mk1-1978-dae-camden, its cabin the FB's) puts it at 886."
+MD-0705,PT678,windshield base height,900.0,found,"unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/ws_base_z. the glass is 902 high at -700 (was 880.0, found) The found SA (rx7-mk1-1978-dae-camden, its cabin the FB's) puts it at 886."
+MD-0706,PT916,roof front edge,-1200.0,found,"unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/roof_front_y. the windshield top, 1196 at -1200 (was -1150.0, found) The found SA (rx7-mk1-1978-dae-camden, its cabin the FB's) puts it at -1227 (its windshield's top)."
+MD-0707,PT955,roof front edge,-1200.0,found,"unibody roof_front_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/roof_front_y. the windshield top, 1196 at -1200 (was -1150.0, found) The found SA (rx7-mk1-1978-dae-camden, its cabin the FB's) puts it at -1227 (its windshield's top)."
 MD-0708,PT916,roof rear edge,-2230.0,found,"unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/roof_rear_y. the roof ends between -2200 (1199 high) and the hatch glass at -2300 (was -2220.0, found)"
 MD-0709,PT916,roof rear edge height,1190.0,found,"unibody roof_rear_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params trim/roof_rear_z. the roof's rear edge height (was 1200.0, found)"
 MD-0710,PT944,floor kick-up,-1950.0,guess,unibody kick_y (),,"params trim/kick_y. where the front floor steps up to the rear floor, behind the seats"

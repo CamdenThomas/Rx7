@@ -46,12 +46,12 @@ def params(dt):
       ["PT891", "PT878", "PT469", "PT988", "PT553"], "seat centreline, across")
     d("h_point_z", 390.0, "derived", "SP-1920 (headroom 940) against the roof liner (DT06 less 30)",
       "the hip point: the liner at about 1230 less 940 plus SAE's 102", ["PT891", "PT878"], "hip point height")
-    d("h_point_y", -1640.0, "guess", "unibody door opening (-728 to -1927)", "two thirds back in the door opening",
+    d("h_point_y", -1480.0, "found", "found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline)", "about 100 ahead of the backrest's foot (y -1575); the guess was -1640",
       ["PT891", "PT878"], "hip point, lengthwise")
     d("cushion_w", 500.0, "guess", "SP-1920 (hip room 1245 for two)", "", ["PT891", "PT878"], "seat cushion width")
-    d("cushion_l", 500.0, "guess", "", "front edge to the backrest", ["PT891", "PT878"], "seat cushion length")
+    d("cushion_l", 430.0, "guess", "", "front edge to the backrest; the SA's cushion front reads about -1300 (sparse)", ["PT891", "PT878"], "seat cushion length")
     d("back_h", 640.0, "guess", "", "the backrest with its head restraint", ["PT891", "PT878"], "seat back height")
-    d("back_rake", 22.0, "guess", "", "degrees back from vertical", ["PT891", "PT878"], "seat back rake (deg)")
+    d("back_rake", 17.0, "found", "found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline)", "the backrest from its foot at -1575 to its top (965) at -1775; the guess was 22", ["PT891", "PT878"], "seat back rake (deg)")
     d("legroom", 1041.0, "catalogue", "SP-1920 (S-630)", "hip point to the accelerator heel point, plus 254 (SAE L34)", ["PT164", "PT553"], "legroom")
     d("wheel_d", 381.0, "catalogue", "SP-1919 (S-629)", "", ["PT469"], "steering wheel diameter")
     d("wheel_grip", 28.0, "derived", "SP-1919 (89 round = 28 across)", "", ["PT469"], "steering wheel grip diameter")

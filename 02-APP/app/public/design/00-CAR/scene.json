@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:11:34",
+ "built": "2026-10-17T18:12:35",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -5674,11 +5674,11 @@
    "system": "body",
    "zone": "cabin",
    "glb": "cabin/PT891.glb",
-   "bytes": 2608,
+   "bytes": 2888,
    "parent": null,
    "place": {
     "x": -351.0,
-    "y": -1640.0,
+    "y": -1480.0,
     "z": 390.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -5686,7 +5686,7 @@
    },
    "world": {
     "x": -351.0,
-    "y": -1640.0,
+    "y": -1480.0,
     "z": 390.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -5696,8 +5696,8 @@
    "confirm": true,
    "size_mm": {
     "x": 500.0,
-    "y": 841.5,
-    "z": 729.3
+    "y": 720.2,
+    "z": 744.2
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "guess",
@@ -5736,9 +5736,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "unibody door opening (-728 to -1927)"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline)"
     },
     {
      "dim": "seat cushion width",
@@ -5748,7 +5748,7 @@
     },
     {
      "dim": "seat cushion length",
-     "value_mm": 500.0,
+     "value_mm": 430.0,
      "how": "guess",
      "source": ""
     },
@@ -5760,9 +5760,9 @@
     },
     {
      "dim": "seat back rake (deg)",
-     "value_mm": 22.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 17.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline)"
     },
     {
      "dim": "front floor top",
@@ -5780,11 +5780,11 @@
    "system": "body",
    "zone": "cabin",
    "glb": "cabin/PT878.glb",
-   "bytes": 2608,
+   "bytes": 2888,
    "parent": null,
    "place": {
     "x": 351.0,
-    "y": -1640.0,
+    "y": -1480.0,
     "z": 390.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -5792,7 +5792,7 @@
    },
    "world": {
     "x": 351.0,
-    "y": -1640.0,
+    "y": -1480.0,
     "z": 390.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -5802,8 +5802,8 @@
    "confirm": true,
    "size_mm": {
     "x": 500.0,
-    "y": 841.5,
-    "z": 729.3
+    "y": 720.2,
+    "z": 744.2
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "guess",
@@ -5842,9 +5842,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "unibody door opening (-728 to -1927)"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline)"
     },
     {
      "dim": "seat cushion width",
@@ -5854,7 +5854,7 @@
     },
     {
      "dim": "seat cushion length",
-     "value_mm": 500.0,
+     "value_mm": 430.0,
      "how": "guess",
      "source": ""
     },
@@ -5866,9 +5866,9 @@
     },
     {
      "dim": "seat back rake (deg)",
-     "value_mm": 22.0,
-     "how": "guess",
-     "source": ""
+     "value_mm": 17.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline)"
     },
     {
      "dim": "front floor top",
@@ -6470,7 +6470,7 @@
    "parent": null,
    "place": {
     "x": 0.0,
-    "y": -1540.0,
+    "y": -1380.0,
     "z": 461.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -6478,7 +6478,7 @@
    },
    "world": {
     "x": 0.0,
-    "y": -1540.0,
+    "y": -1380.0,
     "z": 461.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -6534,9 +6534,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "unibody door opening (-728 to -1927)"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline)"
     }
    ],
    "note": ""
@@ -12194,9 +12194,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
@@ -12324,9 +12324,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
@@ -12454,9 +12454,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
@@ -12584,9 +12584,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
@@ -12714,9 +12714,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
@@ -12844,9 +12844,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
@@ -12974,9 +12974,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
@@ -13104,9 +13104,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
@@ -13234,9 +13234,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
@@ -13364,9 +13364,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
@@ -13424,7 +13424,7 @@
    "parent": null,
    "place": {
     "x": 0.0,
-    "y": -1480.0,
+    "y": -1320.0,
     "z": 501.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -13432,7 +13432,7 @@
    },
    "world": {
     "x": 0.0,
-    "y": -1480.0,
+    "y": -1320.0,
     "z": 501.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -13494,9 +13494,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
@@ -13554,7 +13554,7 @@
    "parent": null,
    "place": {
     "x": 0.0,
-    "y": -1480.0,
+    "y": -1320.0,
     "z": 501.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -13562,7 +13562,7 @@
    },
    "world": {
     "x": 0.0,
-    "y": -1480.0,
+    "y": -1320.0,
     "z": 501.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -13624,9 +13624,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
@@ -13680,11 +13680,11 @@
    "system": "brakes",
    "zone": "underbody",
    "glb": "lines/PT585.glb",
-   "bytes": 7236,
+   "bytes": 7732,
    "parent": null,
    "place": {
     "x": 0.0,
-    "y": -1940.0,
+    "y": -1780.0,
     "z": 165.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -13692,7 +13692,7 @@
    },
    "world": {
     "x": 0.0,
-    "y": -1940.0,
+    "y": -1780.0,
     "z": 165.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -13701,8 +13701,8 @@
    "place_from": "the car's frame (lines/params.py)",
    "confirm": true,
    "size_mm": {
-    "x": 603.6,
-    "y": 524.6,
+    "x": 604.3,
+    "y": 684.0,
     "z": 75.5
    },
    "origin": "the line's first point in the car's frame; its glb is built there",
@@ -13754,9 +13754,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
@@ -13810,11 +13810,11 @@
    "system": "brakes",
    "zone": "underbody",
    "glb": "lines/PT586.glb",
-   "bytes": 7636,
+   "bytes": 7324,
    "parent": null,
    "place": {
     "x": 0.0,
-    "y": -1940.0,
+    "y": -1780.0,
     "z": 165.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -13822,7 +13822,7 @@
    },
    "world": {
     "x": 0.0,
-    "y": -1940.0,
+    "y": -1780.0,
     "z": 165.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -13831,8 +13831,8 @@
    "place_from": "the car's frame (lines/params.py)",
    "confirm": true,
    "size_mm": {
-    "x": 603.6,
-    "y": 524.6,
+    "x": 604.3,
+    "y": 684.0,
     "z": 75.5
    },
    "origin": "the line's first point in the car's frame; its glb is built there",
@@ -13884,9 +13884,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
@@ -14014,9 +14014,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
@@ -14144,9 +14144,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
@@ -14274,9 +14274,9 @@
     },
     {
      "dim": "hip point, lengthwise",
-     "value_mm": -1640.0,
-     "how": "guess",
-     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "cabin h_point_y (found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline))"
     },
     {
      "dim": "brake pipe diameter",
