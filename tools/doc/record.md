@@ -103,7 +103,7 @@ rx7.py cites [--table T]                 advisory: prose cites that no longer re
 rx7.py selftest [-v]                     the tool's own tests (in memory and a scratch folder)
 rx7.py log AREA KIND "what" [ref ...]    one log row (KIND = the area's log.workflow enum)
 rx7.py dups                              advisory: specs that hold the same fact twice (rc 2 if any)
-rx7.py paths                             advisory: 00-CAR path cells (sources, cad, docs, photos) naming no file on this machine (rc 2 if any)
+rx7.py paths                             advisory: 00-CAR path cells (sources, cad, docs, photos, parts.photo) naming no file on this machine (rc 2 if any)
 rx7.py claim AREA · rx7.py finish AREA Q-id   a queue item taken and closed (an area with a queue table, D-574)
 rx7.py playbook NAME · rx7.py doc TOPIC  print one playbook, one description
 ```

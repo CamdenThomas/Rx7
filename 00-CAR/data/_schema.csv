@@ -107,7 +107,7 @@ parts,bought,list,no,parts_history,the purchases it was made from
 parts,link,text,no,,the maker's or seller's page for it
 parts,support,text,no,,the maker's customer service: a phone number or a page
 parts,cad,str,no,,"its 3D model, a path in the tree"
-parts,photo,str,no,,a photo under 00-CAR/photos
+parts,photo,str,no,,"the photo that shows it, as a tree path (00-CAR/photos/<file>, the form the app opens); photos.file is its row"
 parts,note,text,no,,what is true of it now; a value nobody has checked carries confirm and holds the row out of the Manual (R11)
 parts,model_at_mm,text,no,,"where the combined 3D model puts it: x y z in mm, one point per unit split by ';' (left before right). A model estimate, never a measurement; written by 02-PROJECTS/03-cad/model/found/locate.py"
 parts,model_from,text,no,,what the point comes from
@@ -275,3 +275,12 @@ diagnosis,source,str,no,,S- ids
 diagnosis,page,str,no,,
 diagnosis,applies,enum(not-fitted|other-car|replaced),no,,as specs.applies: blank is this car now
 diagnosis,note,text,no,,
+photos,id,key,yes,,PX-001
+photos,file,str,yes,,"the file name under 00-CAR/photos - a jpg at about 2,000 px once filed (the app lists jpg, jpeg, png and webp); the HEIC original keeps its camera name beside it"
+photos,taken,date,no,,the day it was taken (the file's creation date)
+photos,zone,str,no,zones,"where on the car it was taken; blank until filed"
+photos,subject,str,no,,"a few words, the ones in the file name"
+photos,shows,text,no,,"one line: what is in the frame and what state it is in"
+photos,parts,list,no,parts,the 00-CAR parts the frame shows plainly
+photos,answers,text,no,,"the work rows (area:id) or issues (K-) it answers or illustrates, space-separated"
+photos,note,text,no,,

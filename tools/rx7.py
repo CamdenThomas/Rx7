@@ -3088,7 +3088,8 @@ def cmd_dups(args):
 
 # The cells that name a file on this machine, out of git: a source's file, a found model, a document
 # in transit, one of his photos (under PHOTOS_DIR).
-PATH_COLUMNS = (("sources", "local_path"), ("cad", "local_path"), ("docs", "path"), ("photos", "file"))
+PATH_COLUMNS = (("sources", "local_path"), ("cad", "local_path"), ("docs", "path"), ("photos", "file"),
+                ("parts", "photo"))
 
 
 def dangling_paths():
@@ -4486,7 +4487,7 @@ def main(argv=None):
     p.set_defaults(fn=cmd_finish)
     p = sub.add_parser("dups", help="advisory: specs that hold the same fact twice (rc 2 if any)")
     p.set_defaults(fn=cmd_dups)
-    p = sub.add_parser("paths", help="advisory: 00-CAR path cells (sources, cad, docs, photos) naming no file on this machine (rc 2 if any)")
+    p = sub.add_parser("paths", help="advisory: 00-CAR path cells (sources, cad, docs, photos, parts.photo) naming no file on this machine (rc 2 if any)")
     p.set_defaults(fn=cmd_paths)
     p = sub.add_parser("log", help="append a log row (several refs allowed)")
     p.add_argument("area"); p.add_argument("kind"); p.add_argument("what"); p.add_argument("refs", nargs="*")

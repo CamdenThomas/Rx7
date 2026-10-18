@@ -27,3 +27,4 @@ circuit_paths,"the factory circuits decoded from the 1982 wiring diagram (S-001)
 docs,"every document file the record draws on (PDFs today), one row each: which source it is, where it is on disk, its pages, its text layer, who takes its facts and how much it is worth; the file goes once every page is finished (D-574)"
 pages,"every page of every document in docs: what kind of page it is, what it covers, whether its facts are taken, and the rows that hold them (D-574) - the coverage map that proves nothing was missed"
 diagnosis,"the factory troubleshooting tables: symptom, likely cause, the check that tells and the remedy, by system, each citing its source and page (D-574)"
+photos,"his photographs of the car, one row each: the file under 00-CAR/photos (out of git), the day, the zone, the subject, what the frame shows, the parts in it and the rows or issues it answers; a part's photo column names the one that shows it (2026-10-18)"
