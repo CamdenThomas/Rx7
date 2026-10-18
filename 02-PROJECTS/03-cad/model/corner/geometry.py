@@ -84,7 +84,19 @@ def _corner(P, c, side, rear):
                                           (0, pcr * math.cos(a), pcr * math.sin(a))))
         r_bp = P.v("bp_dia") / 2
         plate_ = L.revolve_xr([(-2, 40), (0, 40), (0, ri - 6), (-14, r_bp), (-16, r_bp), (-2, ri - 4)])
+        # the shoes: two arcs inside the drum, on the plate; the wheel cylinder across their tops
+        ro_s = ri - 0.5
+        ri_s = ro_s - P.v("lining_t") - 4
+        x0, x1 = 6.0, 6.0 + P.v("shoe_w")
+        shoes = None
+        for start in (15.0, 195.0):
+            arc = L.revolve_xr([(x0, ri_s), (x1, ri_s), (x1, ro_s), (x0, ro_s)], 150.0)
+            arc.rotate(L.V(0, 0, 0), L.V(1, 0, 0), start)
+            shoes = arc if shoes is None else shoes.fuse(arc)
+        wcyl = L.beam((x0 + 10, -32, ro_s - 20), (x0 + 10, 32, ro_s - 20), 30, P.v("wc_bore") + 10, up=(1, 0, 0))
         return {
+            "PT046-" + c: [("part:PT046-" + c, shoes, "tyre")],
+            "PT049-" + c: [("part:PT049-" + c, wcyl, "nut")],
             "PT047-" + c: [("part:PT047-" + c, drum, "hub")],
             "PT445-" + c: [("part:PT445-" + c, plate_, "steel")],
             "PT525-" + c: [("part:PT525-" + c, wheel, "wheel")],
@@ -101,7 +113,20 @@ def _corner(P, c, side, rear):
     slot = L.cylinder_x(dod + 2, -P.v("disc_th") / 2 - 2, P.v("disc_th") / 2 + 2)
     keep = L.cylinder_x(rc + P.v("cal_h") / 2, -span, span)
     body = body.common(keep).cut(slot.cut(L.cylinder_x(dod - 30, -span, span)))
+    # the pads: two plates either side of the disc under the caliper; the adapter inboard of them
+    half_t = P.v("disc_th") / 2
+    pads = None
+    for sx in (-1, 1):
+        a0, a1 = half_t + 0.5, half_t + 0.5 + P.v("pad_t")
+        xa, xb = (a0, a1) if sx > 0 else (-a1, -a0)
+        pad = L.revolve_xr([(xa, dod - 52), (xb, dod - 52), (xb, dod - 4), (xa, dod - 4)], 50.0)
+        # centre the 50 deg arc on the caliper: revolve_xr starts at +z and turns towards -y
+        pad.rotate(L.V(0, 0, 0), L.V(1, 0, 0), side * P.v("cal_angle") - 25)
+        pads = pad if pads is None else pads.fuse(pad)
+    adapter = L.beam((-half_t - 30, cy, cz), (-half_t - 12, cy, cz), P.v("cal_w") + 30, 40)
     return {
+        "PT045-" + c: [("part:PT045-" + c, pads, "rail")],
+        "PT496-" + c: [("part:PT496-" + c, adapter, "hub")],
         "PT042-" + c: [("part:PT042-" + c, hub, "hub")],
         "PT050-" + c: [("part:PT050-" + c, body, "nut")],
         "PT525-" + c: [("part:PT525-" + c, wheel, "wheel")],

@@ -27,6 +27,10 @@ def build(P):
                    (w / 2 - 80, yf - 60, zt)], 25)
     pump = L.rod((520, yf + 60, zb + 30), (520, yf + 180, zb + 30), 30)
     filt = L.rod((440, yf + 110, zb + 30), (440, yf + 210, zb + 30), 28)
-    return {"PT167": [("part:PT167", tank, "hub")], "PT168": [("part:PT168", bands, "rail")],
+    sender = L.rod((0, (yf + yr) / 2, zt + 12), (0, (yf + yr) / 2, zt + 40), 45).fuse(L.rod((0, (yf + yr) / 2, zb + 10), (0, (yf + yr) / 2, zt + 12), 8))
+    hoses = L.rods([(400, yf - 40, zb + 40), (450, yf + 20, zb + 30), (520, yf + 60, zb + 30)], 8)
+    can = L.rod((-520, 250, 300), (-520, 250, 460), 55)
+    return {"PT169": [("part:PT169", sender, "nut")], "PT179": [("part:PT179", hoses, "tyre")], "PT124": [("part:PT124", can, "tyre")],
+            "PT167": [("part:PT167", tank, "hub")], "PT168": [("part:PT168", bands, "rail")],
             "PT792": [("part:PT792", prot, "rail")], "PT170": [("part:PT170", fill, "steel")],
             "PT007": [("part:PT007", pump, "nut")], "PT009": [("part:PT009", filt, "skin")]}

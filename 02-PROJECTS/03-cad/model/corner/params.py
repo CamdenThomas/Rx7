@@ -75,6 +75,10 @@ def params(dt):
     P["drum_od"] = Dim(228.0, "guess", "", "the drum's outside with its fins", ["PT047"], "rear drum outside diameter")
     P["drum_depth"] = Dim(48.0, "guess", "", "the shoe width 35-40 plus the hat", ["PT047"], "rear drum depth")
     P["bp_dia"] = Dim(250.0, "guess", "", "the backing plate's outside", ["PT445"], "rear backing plate diameter")
+    P["lining_t"] = Dim(4.0, "factory", "SP-1350 (rear lining, standard)", "", ["PT046"], "rear shoe lining thickness")
+    P["shoe_w"] = Dim(35.0, "guess", "", "the shoes' width", ["PT046"], "rear shoe width")
+    P["wc_bore"] = Dim(19.05, "factory", "SP-116 (S-002 p.11-2)", "", ["PT049"], "rear wheel cylinder bore")
+    P["pad_t"] = Dim(10.0, "guess", "SP-1779 (1980: lining 14, limit 6)", "the pad's lining and plate, part worn", ["PT045"], "front pad thickness")
     return P
 
 
@@ -107,6 +111,16 @@ def parts(P):
                             colour="steel", zone="corners", side=c, system="brakes",
                             origin_note="the plate's outer face on the axis",
                             confirm_text="its diameter and dish", note="bolted to the axle casing's flange (PT426)"))
+            out.append(part("PT046-" + c, "PT046", name="Rear brake shoes, " + nm, kind="part", parent="PT445-" + c,
+                            origin=(0.0, 0.0, 0.0), made_from="factory", source="SP-115, SP-1350; corner/params.py", place_from=dt,
+                            dims=["drum_id", "lining_t", "shoe_w"], mate={"to": "PT445-" + c, "kind": "pivot", "fasteners": ["PT450"],
+                            "apart": (s * 80.0, 0.0, 0.0), "offset": "on the plate, inside the drum"}, colour="tyre", zone="corners",
+                            side=c, system="brakes", origin_note="the plate's outer face on the axis", confirm_text="the shoes' width and arc"))
+            out.append(part("PT049-" + c, "PT049", name="Rear wheel cylinder, " + nm, kind="part", parent="PT445-" + c,
+                            origin=(0.0, 0.0, 0.0), made_from="factory", source="SP-116; corner/params.py", place_from=dt,
+                            dims=["wc_bore", "drum_id"], mate={"to": "PT445-" + c, "kind": "bolted", "fasteners": [],
+                            "apart": (s * 50.0, 0.0, 60.0), "offset": "at the top of the plate"}, colour="nut", zone="corners",
+                            side=c, system="brakes", origin_note="the plate's outer face on the axis", confirm_text="its body's size"))
         else:
             out.append(part(hub, "PT042", name="Front rotor hub, " + nm, kind="part",
                             origin=(s * (x + et), y, zc), rot=(0, 0, rz), made_from="factory",
@@ -125,6 +139,16 @@ def parts(P):
                             origin_note="the disc's mid-plane on the axis; the body at cal_angle round it",
                             confirm_text="its size and where round the disc it sits",
                             note="on its mounting adapter (PT496), on the knuckle"))
+            out.append(part("PT045-" + c, "PT045", name="Front brake pads, " + nm, kind="part", parent="PT050-" + c,
+                            origin=(0.0, 0.0, 0.0), made_from="guess", source="SP-1779; corner/params.py", place_from=dt,
+                            dims=["pad_t", "disc_od", "disc_th", "cal_angle"], mate={"to": "PT050-" + c, "kind": "slides", "fasteners": ["PT502"],
+                            "apart": (0.0, -60.0, 0.0), "offset": "either side of the disc"}, colour="rail", zone="corners", side=c,
+                            system="brakes", origin_note="the disc's mid-plane on the axis", confirm_text="the pads' shape and thickness"))
+            out.append(part("PT496-" + c, "PT496", name="Front caliper mounting adapter, " + nm, kind="part", parent="PT050-" + c,
+                            origin=(0.0, 0.0, 0.0), made_from="guess", source="corner/params.py", place_from=dt,
+                            dims=["disc_od", "cal_angle"], mate={"to": "PT050-" + c, "kind": "bolted", "fasteners": [],
+                            "apart": (0.0, -40.0, 0.0), "offset": "inboard of the disc"}, colour="hub", zone="corners", side=c,
+                            system="brakes", origin_note="the disc's mid-plane on the axis", confirm_text="its shape"))
         out.append(part("PT525-" + c, "PT525", name="Road wheel, " + nm, kind="part",
                         origin=(s * x, y, zc), rot=(0, 0, rz), made_from="factory",
                         source="SP-1513, SP-1520, SP-1519; corner/params.py", place_from=dt,

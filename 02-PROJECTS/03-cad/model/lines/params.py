@@ -87,7 +87,8 @@ def parts(P):
             ("PT585", "PT585", "Parking brake rear cable, right", "brakes", "underbody", "R", "rail"),
             ("PT586", "PT586", "Parking brake rear cable, left", "brakes", "underbody", "L", "rail"),
             ("PT176", "PT176", "Fuel main pipe (steel, tank to engine)", "fuel", "underbody", None, "nut"),
-            ("PT177", "PT177", "Fuel return pipe (steel)", "fuel", "underbody", None, "nut")):
+            ("PT177", "PT177", "Fuel return pipe (steel)", "fuel", "underbody", None, "nut"),
+            ("PT178", "PT178", "Evaporation pipe (steel, tank to the canister)", "fuel", "underbody", None, "nut")):
         add(pid, rec, nm, pts[pid][0], [k for k in P if k in ("pipe_d", "hose_d", "cable_d", "fuel_d", "return_d", "under_z", "sill_run_x", "firewall_y",
                                                               "axle_y", "track_f_half", "track_r_half", "h_point_y")],
             system=sys_, mate=m("PT704", (0, 0, -60)), colour=col, zone=zone, side=side)
@@ -132,6 +133,7 @@ def routes(P):
         "PT585": [equal, (300.0, ay + 300, uz + 30), (tr - 100, ay - 40, P.v("wheel_z") - 60)],
         "PT586": [equal, (-300.0, ay + 300, uz + 30), (-tr + 100, ay - 40, P.v("wheel_z") - 60)],
         "PT176": [pump, (sx, yf + 400, uz), (sx, fw - 200, uz), (sx - 60, fw + 100, uz + 150), (200.0, carb[1], carb[2] - 40), carb],
+        "PT178": [(0.0, yf + 20, zt - 10), (sx + 20, yf + 380, uz), (sx + 20, fw - 200, uz), (-520.0, 300.0, 330.0)],
         "PT177": [(carb[0] + 30, carb[1] - 40, carb[2]), (230.0, carb[1] - 40, carb[2] - 40), (sx - 80, fw + 100, uz + 150),
                   (sx - 20, fw - 200, uz), (sx - 20, yf + 400, uz), (pump[0] - 40, yf + 60, zt - 20)],
     }

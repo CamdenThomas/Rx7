@@ -101,6 +101,8 @@ def parts(P):
             ("PT183", "Radiator hose, lower", ["rad_y", "rad_z", "core_h", "shaft_z"], "cooling", "tyre", "engine_bay"),
             ("PT289", "Battery positive cable", ["bat_x", "bat_y", "bat_z", "shaft_z"], "electrical", "nut", "engine_bay"),
             ("PT290", "Battery ground cable", ["bat_x", "bat_y", "bat_z"], "electrical", "tyre", "engine_bay"),
+            ("PT210", "Heater hose no. 1 (engine to the heater's inlet)", ["shaft_z"], "climate", "tyre", "engine_bay"),
+            ("PT211", "Heater hose no. 2 (the heater's outlet back to the engine)", ["shaft_z"], "climate", "tyre", "engine_bay"),
             ("PT548", "Exhaust heat protector No. 1", ["exh_z"], "engine", "steel", "underbody"),
             ("PT549", "Exhaust heat protector No. 2", ["exh_z"], "engine", "steel", "underbody"),
             ("PT551", "Exhaust heat protector No. 4", ["exh_z", "muff_x", "axle_y"], "engine", "steel", "underbody"),

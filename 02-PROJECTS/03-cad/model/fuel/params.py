@@ -87,5 +87,10 @@ def parts(P):
         "fuel", mate=m("PT167", (150, 0, 150), kind="fits-in"), colour="steel", zone="rear")
     add("PT007", "PT007", "Fuel pump", (520.0, yf + 120, zb + 30), ["capacity"], "fuel", mate=m("PT704", (0, 0, -100)),
         colour="nut", note="the 12A's electric pump near the tank (SP-1059: within 24 in of the tank's top); the BP's is in the tank (01-engine)")
+    add("PT169", "PT169", "Fuel gauge sender unit", (0.0, (yf + yr) / 2, zt), tdims, "fuel", mate=m("PT167", (0, 0, 150)),
+        colour="nut", note="in the tank's top under the cargo floor's cover (DS12)")
+    add("PT179", "PT179", "Fuel hoses, tank and pump", (520.0, yf, zb + 30), ["capacity"], "fuel", mate=m("PT167", (0, 80, 0)), colour="tyre")
+    add("PT124", "PT124", "Charcoal canister", (-520.0, 250.0, 360.0), [], "fuel", mate=m("PT704", (-100, 0, 0)), colour="tyre",
+        zone="engine_bay", note="in the bay's front left corner - a guess")
     add("PT009", "PT009", "Fuel filter", (440.0, yf + 160, zb + 30), [], "fuel", mate=m("PT704", (0, 0, -100)), colour="skin")
     return out

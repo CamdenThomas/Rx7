@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:01:43",
+ "built": "2026-10-17T18:04:00",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -217,7 +217,10 @@
      "z": 0.0
     }
    },
-   "children": [],
+   "children": [
+    "PT045-FL",
+    "PT496-FL"
+   ],
    "source": "02-PROJECTS/03-cad/model/corner (SP-114; corner/params.py)",
    "record": "PT050",
    "record_name": "Front calipers",
@@ -265,6 +268,160 @@
     }
    ],
    "note": "on its mounting adapter (PT496), on the knuckle"
+  },
+  {
+   "id": "PT045-FL",
+   "name": "Front brake pads, front left",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "corner/PT045-FL.glb",
+   "bytes": 3736,
+   "parent": "PT050-FL",
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -709.0,
+    "y": 0.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 180
+   },
+   "place_from": "datum DT02",
+   "confirm": true,
+   "size_mm": {
+    "x": 39.0,
+    "y": 53.8,
+    "z": 93.0
+   },
+   "origin": "the disc's mid-plane on the axis",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT050-FL",
+    "kind": "slides",
+    "fasteners": [
+     "PT502"
+    ],
+    "apart": {
+     "x": 0.0,
+     "y": -60.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-1779; corner/params.py)",
+   "record": "PT045",
+   "record_name": "Front brake pads",
+   "side": "FL",
+   "nodes": [
+    "part:PT045-FL"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "front pad thickness",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": "SP-1779 (1980: lining 14, limit 6)"
+    },
+    {
+     "dim": "brake disc outside diameter",
+     "value_mm": 228.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "brake disc thickness",
+     "value_mm": 18.0,
+     "how": "factory",
+     "source": "SP-113"
+    },
+    {
+     "dim": "caliper position round the disc",
+     "value_mm": 90.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT496-FL",
+   "name": "Front caliper mounting adapter, front left",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "corner/PT496-FL.glb",
+   "bytes": 1648,
+   "parent": "PT050-FL",
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -709.0,
+    "y": 0.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 180
+   },
+   "place_from": "datum DT02",
+   "confirm": true,
+   "size_mm": {
+    "x": 18.0,
+    "y": 140.0,
+    "z": 40.0
+   },
+   "origin": "the disc's mid-plane on the axis",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT050-FL",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -40.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (corner/params.py)",
+   "record": "PT496",
+   "record_name": "Front caliper mounting adapters",
+   "side": "FL",
+   "nodes": [
+    "part:PT496-FL"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "brake disc outside diameter",
+     "value_mm": 228.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "caliper position round the disc",
+     "value_mm": 90.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
   },
   {
    "id": "PT525-FL",
@@ -708,7 +865,10 @@
      "z": 0.0
     }
    },
-   "children": [],
+   "children": [
+    "PT045-FR",
+    "PT496-FR"
+   ],
    "source": "02-PROJECTS/03-cad/model/corner (SP-114; corner/params.py)",
    "record": "PT050",
    "record_name": "Front calipers",
@@ -756,6 +916,160 @@
     }
    ],
    "note": "on its mounting adapter (PT496), on the knuckle"
+  },
+  {
+   "id": "PT045-FR",
+   "name": "Front brake pads, front right",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "corner/PT045-FR.glb",
+   "bytes": 3740,
+   "parent": "PT050-FR",
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 709.0,
+    "y": 0.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "datum DT02",
+   "confirm": true,
+   "size_mm": {
+    "x": 39.0,
+    "y": 53.8,
+    "z": 93.0
+   },
+   "origin": "the disc's mid-plane on the axis",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT050-FR",
+    "kind": "slides",
+    "fasteners": [
+     "PT502"
+    ],
+    "apart": {
+     "x": 0.0,
+     "y": -60.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-1779; corner/params.py)",
+   "record": "PT045",
+   "record_name": "Front brake pads",
+   "side": "FR",
+   "nodes": [
+    "part:PT045-FR"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "front pad thickness",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": "SP-1779 (1980: lining 14, limit 6)"
+    },
+    {
+     "dim": "brake disc outside diameter",
+     "value_mm": 228.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "brake disc thickness",
+     "value_mm": 18.0,
+     "how": "factory",
+     "source": "SP-113"
+    },
+    {
+     "dim": "caliper position round the disc",
+     "value_mm": 90.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT496-FR",
+   "name": "Front caliper mounting adapter, front right",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "corner/PT496-FR.glb",
+   "bytes": 1652,
+   "parent": "PT050-FR",
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 709.0,
+    "y": 0.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "datum DT02",
+   "confirm": true,
+   "size_mm": {
+    "x": 18.0,
+    "y": 140.0,
+    "z": 40.0
+   },
+   "origin": "the disc's mid-plane on the axis",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT050-FR",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -40.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (corner/params.py)",
+   "record": "PT496",
+   "record_name": "Front caliper mounting adapters",
+   "side": "FR",
+   "nodes": [
+    "part:PT496-FR"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "brake disc outside diameter",
+     "value_mm": 228.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "caliper position round the disc",
+     "value_mm": 90.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
   },
   {
    "id": "PT525-FR",
@@ -1185,7 +1499,10 @@
      "z": 0.0
     }
    },
-   "children": [],
+   "children": [
+    "PT046-RL",
+    "PT049-RL"
+   ],
    "source": "02-PROJECTS/03-cad/model/corner (corner/params.py)",
    "record": "PT445",
    "record_name": "Rear brake backing plates",
@@ -1209,6 +1526,154 @@
     }
    ],
    "note": "bolted to the axle casing's flange (PT426)"
+  },
+  {
+   "id": "PT046-RL",
+   "name": "Rear brake shoes, rear left",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "corner/PT046-RL.glb",
+   "bytes": 7792,
+   "parent": "PT445-RL",
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -667.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 180
+   },
+   "place_from": "datum DT03",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.0,
+    "y": 198.4,
+    "z": 192.2
+   },
+   "origin": "the plate's outer face on the axis",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT445-RL",
+    "kind": "pivot",
+    "fasteners": [
+     "PT450"
+    ],
+    "apart": {
+     "x": -80.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-115, SP-1350; corner/params.py)",
+   "record": "PT046",
+   "record_name": "Rear brake shoes",
+   "side": "RL",
+   "nodes": [
+    "part:PT046-RL"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "rear drum inside diameter",
+     "value_mm": 200.0,
+     "how": "factory",
+     "source": "SP-115 (S-002 p.11-2)"
+    },
+    {
+     "dim": "rear shoe lining thickness",
+     "value_mm": 4.0,
+     "how": "factory",
+     "source": "SP-1350 (rear lining, standard)"
+    },
+    {
+     "dim": "rear shoe width",
+     "value_mm": 35.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT049-RL",
+   "name": "Rear wheel cylinder, rear left",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "corner/PT049-RL.glb",
+   "bytes": 1672,
+   "parent": "PT445-RL",
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -667.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 180
+   },
+   "place_from": "datum DT03",
+   "confirm": true,
+   "size_mm": {
+    "x": 29.0,
+    "y": 64.0,
+    "z": 30.0
+   },
+   "origin": "the plate's outer face on the axis",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT445-RL",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -50.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-116; corner/params.py)",
+   "record": "PT049",
+   "record_name": "Rear wheel cylinders",
+   "side": "RL",
+   "nodes": [
+    "part:PT049-RL"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "rear wheel cylinder bore",
+     "value_mm": 19.05,
+     "how": "factory",
+     "source": "SP-116 (S-002 p.11-2)"
+    },
+    {
+     "dim": "rear drum inside diameter",
+     "value_mm": 200.0,
+     "how": "factory",
+     "source": "SP-115 (S-002 p.11-2)"
+    }
+   ],
+   "note": ""
   },
   {
    "id": "PT525-RL",
@@ -1638,7 +2103,10 @@
      "z": 0.0
     }
    },
-   "children": [],
+   "children": [
+    "PT046-RR",
+    "PT049-RR"
+   ],
    "source": "02-PROJECTS/03-cad/model/corner (corner/params.py)",
    "record": "PT445",
    "record_name": "Rear brake backing plates",
@@ -1662,6 +2130,154 @@
     }
    ],
    "note": "bolted to the axle casing's flange (PT426)"
+  },
+  {
+   "id": "PT046-RR",
+   "name": "Rear brake shoes, rear right",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "corner/PT046-RR.glb",
+   "bytes": 7792,
+   "parent": "PT445-RR",
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 667.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "datum DT03",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.0,
+    "y": 198.4,
+    "z": 192.2
+   },
+   "origin": "the plate's outer face on the axis",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT445-RR",
+    "kind": "pivot",
+    "fasteners": [
+     "PT450"
+    ],
+    "apart": {
+     "x": 80.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-115, SP-1350; corner/params.py)",
+   "record": "PT046",
+   "record_name": "Rear brake shoes",
+   "side": "RR",
+   "nodes": [
+    "part:PT046-RR"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "rear drum inside diameter",
+     "value_mm": 200.0,
+     "how": "factory",
+     "source": "SP-115 (S-002 p.11-2)"
+    },
+    {
+     "dim": "rear shoe lining thickness",
+     "value_mm": 4.0,
+     "how": "factory",
+     "source": "SP-1350 (rear lining, standard)"
+    },
+    {
+     "dim": "rear shoe width",
+     "value_mm": 35.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT049-RR",
+   "name": "Rear wheel cylinder, rear right",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "corner/PT049-RR.glb",
+   "bytes": 1672,
+   "parent": "PT445-RR",
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 667.8,
+    "y": -2420.0,
+    "z": 294.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "datum DT03",
+   "confirm": true,
+   "size_mm": {
+    "x": 29.0,
+    "y": 64.0,
+    "z": 30.0
+   },
+   "origin": "the plate's outer face on the axis",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT445-RR",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 50.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/corner (SP-116; corner/params.py)",
+   "record": "PT049",
+   "record_name": "Rear wheel cylinders",
+   "side": "RR",
+   "nodes": [
+    "part:PT049-RR"
+   ],
+   "assembly": "corner",
+   "dims": [
+    {
+     "dim": "rear wheel cylinder bore",
+     "value_mm": 19.05,
+     "how": "factory",
+     "source": "SP-116 (S-002 p.11-2)"
+    },
+    {
+     "dim": "rear drum inside diameter",
+     "value_mm": 200.0,
+     "how": "factory",
+     "source": "SP-115 (S-002 p.11-2)"
+    }
+   ],
+   "note": ""
   },
   {
    "id": "PT525-RR",
@@ -5996,6 +6612,356 @@
    "note": "the 3N71B's selector; the BP swap's gear lever is 01-engine J4"
   },
   {
+   "id": "PT620",
+   "name": "Tachometer",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "cabin/PT620.glb",
+   "bytes": 4332,
+   "parent": null,
+   "place": {
+    "x": -351.0,
+    "y": -998.0,
+    "z": 825.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -351.0,
+    "y": -998.0,
+    "z": 825.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 100.0,
+    "y": 33.0,
+    "z": 100.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT614",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -60,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT620",
+   "record_name": "Tachometer",
+   "side": null,
+   "nodes": [
+    "part:PT620"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "seat centreline, across",
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920"
+    }
+   ],
+   "note": "inside the cluster (PT614); the faces' layout is a guess"
+  },
+  {
+   "id": "PT621",
+   "name": "Speedometer",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "cabin/PT621.glb",
+   "bytes": 4332,
+   "parent": null,
+   "place": {
+    "x": -236.0,
+    "y": -998.0,
+    "z": 825.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -236.0,
+    "y": -998.0,
+    "z": 825.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 33.0,
+    "z": 90.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT614",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -60,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT621",
+   "record_name": "Speedometer",
+   "side": null,
+   "nodes": [
+    "part:PT621"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "seat centreline, across",
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920"
+    }
+   ],
+   "note": "inside the cluster (PT614); the faces' layout is a guess"
+  },
+  {
+   "id": "PT623",
+   "name": "Fuel and water temperature gauge",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "cabin/PT623.glb",
+   "bytes": 4332,
+   "parent": null,
+   "place": {
+    "x": -466.0,
+    "y": -998.0,
+    "z": 825.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -466.0,
+    "y": -998.0,
+    "z": 825.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 80.0,
+    "y": 33.0,
+    "z": 80.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT614",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -60,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT623",
+   "record_name": "Fuel and water temperature gauge",
+   "side": null,
+   "nodes": [
+    "part:PT623"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "seat centreline, across",
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920"
+    }
+   ],
+   "note": "inside the cluster (PT614); the faces' layout is a guess"
+  },
+  {
+   "id": "PT215",
+   "name": "Heater control panel",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT215.glb",
+   "bytes": 1632,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -1015.0,
+    "z": 650.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -1015.0,
+    "z": 650.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 180.0,
+    "y": 20.0,
+    "z": 60.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT215",
+   "record_name": "Heater control panel",
+   "side": null,
+   "nodes": [
+    "part:PT215"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT204",
+   "name": "Heater core",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT204.glb",
+   "bytes": 1636,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -790.0,
+    "z": 650.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -790.0,
+    "z": 650.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 180.0,
+    "y": 60.0,
+    "z": 150.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT202",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 150,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT204",
+   "record_name": "Heater core",
+   "side": null,
+   "nodes": [
+    "part:PT204"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "inside the heater unit (PT202)"
+  },
+  {
    "id": "PT202",
    "name": "Heater unit",
    "kind": "part",
@@ -7367,6 +8333,239 @@
     }
    ],
    "note": "the 12A's electric pump near the tank (SP-1059: within 24 in of the tank's top); the BP's is in the tank (01-engine)"
+  },
+  {
+   "id": "PT169",
+   "name": "Fuel gauge sender unit",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "underbody",
+   "glb": "fuel/PT169.glb",
+   "bytes": 7532,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2870.56,
+    "z": 505.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -2870.56,
+    "z": 505.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fuel/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 90.0,
+    "z": 230.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT167",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 150
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fuel (fuel/params.py)",
+   "record": "PT169",
+   "record_name": "Fuel gauge sender unit",
+   "side": null,
+   "nodes": [
+    "part:PT169"
+   ],
+   "assembly": "fuel",
+   "dims": [
+    {
+     "dim": "fuel tank capacity (L)",
+     "value_mm": 63.0,
+     "how": "factory",
+     "source": "SP-027 / SP-1077 (S-004, S-002)"
+    },
+    {
+     "dim": "fuel tank width",
+     "value_mm": 880.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel tank height",
+     "value_mm": 200.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel tank box fill (ratio)",
+     "value_mm": 0.85,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "Watt bracket to the tank",
+     "value_mm": 90.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "Watt pivot behind the axle",
+     "value_mm": -150.0,
+     "how": "guess",
+     "source": "chassis watt_y ()"
+    },
+    {
+     "dim": "rear (cargo) floor height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    },
+    {
+     "dim": "rear end panel, lengthwise",
+     "value_mm": -3150.0,
+     "how": "found",
+     "source": "unibody rear_panel_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": "in the tank's top under the cargo floor's cover (DS12)"
+  },
+  {
+   "id": "PT179",
+   "name": "Fuel hoses, tank and pump",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "underbody",
+   "glb": "fuel/PT179.glb",
+   "bytes": 7288,
+   "parent": null,
+   "place": {
+    "x": 520.0,
+    "y": -2660.0,
+    "z": 335.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 520.0,
+    "y": -2660.0,
+    "z": 335.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fuel/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 130.1,
+    "y": 112.1,
+    "z": 25.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT167",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 80,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fuel (fuel/params.py)",
+   "record": "PT179",
+   "record_name": "Fuel hoses, tank and pump",
+   "side": null,
+   "nodes": [
+    "part:PT179"
+   ],
+   "assembly": "fuel",
+   "dims": [
+    {
+     "dim": "fuel tank capacity (L)",
+     "value_mm": 63.0,
+     "how": "factory",
+     "source": "SP-027 / SP-1077 (S-004, S-002)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT124",
+   "name": "Charcoal canister",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "fuel/PT124.glb",
+   "bytes": 4336,
+   "parent": null,
+   "place": {
+    "x": -520.0,
+    "y": 250.0,
+    "z": 360.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -520.0,
+    "y": 250.0,
+    "z": 360.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fuel/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 110.0,
+    "y": 110.0,
+    "z": 160.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -100,
+     "y": 0,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fuel (fuel/params.py)",
+   "record": "PT124",
+   "record_name": "Charcoal canister",
+   "side": null,
+   "nodes": [
+    "part:PT124"
+   ],
+   "assembly": "fuel",
+   "dims": [],
+   "note": "in the bay's front left corner - a guess"
   },
   {
    "id": "PT009",
@@ -12359,6 +13558,136 @@
    "note": ""
   },
   {
+   "id": "PT178",
+   "name": "Evaporation pipe (steel, tank to the canister)",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "underbody",
+   "glb": "lines/PT178.glb",
+   "bytes": 12148,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2640.0,
+    "z": 495.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -2640.0,
+    "z": 495.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (lines/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1105.2,
+    "y": 2944.7,
+    "z": 325.7
+   },
+   "origin": "the line's first point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -60
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/lines (lines/params.py)",
+   "record": "PT178",
+   "record_name": "Evaporation pipes (steel)",
+   "side": null,
+   "nodes": [
+    "part:PT178"
+   ],
+   "assembly": "lines",
+   "dims": [
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "bay firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "front wheel centre, across",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "rear wheel centre, across",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rear axle, lengthwise",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    },
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1640.0,
+     "how": "guess",
+     "source": "cabin h_point_y (unibody door opening (-728 to -1927))"
+    },
+    {
+     "dim": "brake pipe diameter",
+     "value_mm": 4.76,
+     "how": "catalogue",
+     "source": "3/16 in brake pipe (the trade size for this era; confirm on the car)"
+    },
+    {
+     "dim": "brake hose diameter",
+     "value_mm": 10.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "parking brake cable diameter",
+     "value_mm": 6.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "fuel feed line diameter",
+     "value_mm": 8.0,
+     "how": "factory",
+     "source": "SP-954 (feed line 8 mm, the 12A car)"
+    },
+    {
+     "dim": "fuel return line diameter",
+     "value_mm": 6.0,
+     "how": "factory",
+     "source": "SP-955 (return line 6 mm, the 12A car)"
+    },
+    {
+     "dim": "underbody line height",
+     "value_mm": 175.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "underbody run, across",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
    "id": "PT807-L",
    "name": "Window regulator, left",
    "kind": "part",
@@ -16508,6 +17837,134 @@
      "value_mm": 330.0,
      "how": "guess",
      "source": "bay bat_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT210",
+   "name": "Heater hose no. 1 (engine to the heater's inlet)",
+   "kind": "part",
+   "system": "climate",
+   "zone": "engine_bay",
+   "glb": "hardware/PT210.glb",
+   "bytes": 10344,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 58.0,
+    "y": 603.6,
+    "z": 97.3
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT210",
+   "record_name": "Heater hose no. 1",
+   "side": null,
+   "nodes": [
+    "part:PT210"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT211",
+   "name": "Heater hose no. 2 (the heater's outlet back to the engine)",
+   "kind": "part",
+   "system": "climate",
+   "zone": "engine_bay",
+   "glb": "hardware/PT211.glb",
+   "bytes": 10300,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (hardware/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 57.8,
+    "y": 601.9,
+    "z": 118.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": -80
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/hardware (hardware/params.py)",
+   "record": "PT211",
+   "record_name": "Heater hose no. 2",
+   "side": null,
+   "nodes": [
+    "part:PT211"
+   ],
+   "assembly": "hardware",
+   "dims": [
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
     }
    ],
    "note": ""

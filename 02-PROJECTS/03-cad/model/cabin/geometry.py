@@ -94,6 +94,11 @@ def build(P):
     sel_y = fy - cl - 60
     out["PT410"] = [("part:PT410", L.rod((0, sel_y, tz + 20), (0, sel_y - 20, tz + 200), 7).fuse(L.ball((0, sel_y - 20, tz + 200), 18)), "nut")]
 
+    # the gauges in the cluster, the heater's control panel, its core
+    for pid, dx, r in (("PT620", 0.0, 50.0), ("PT621", 115.0, 45.0), ("PT623", -115.0, 40.0)):
+        out[pid] = [("part:" + pid, L.rod((-sx + dx, fy + 12, wz - 75), (-sx + dx, fy + 45, wz - 75), r), "skin")]
+    out["PT215"] = [("part:PT215", L.beam((0, fy - 5, bz + 90), (0, fy + 15, bz + 90), 180, 60), "nut")]
+    out["PT204"] = [("part:PT204", L.beam((-90, fw - 150, bz + 90), (90, fw - 150, bz + 90), 60, 150, up=(0, 0, 1)), "hub")]
     # the heater unit behind the dash, and the boxes behind the seats
     out["PT202"] = [("part:PT202", L.beam((0, fw - 40, bz + 90), (0, fw - 260, bz + 90), 360, 200), "rail")]
     ky, rz = P.v("kick_y"), P.v("rear_floor_z")

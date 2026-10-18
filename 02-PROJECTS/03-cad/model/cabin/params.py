@@ -113,6 +113,13 @@ def parts(P):
     add("PT410", "PT410", "Shift lever (automatic selector)", (0.0, P.v("dash_face_y") - P.v("console_len") - 60, P.v("floor_z") + P.v("tunnel_h")),
         ["console_len", "tunnel_h"], "transmission", mate=m("PT861", (0, 0, 200), kind="bolted"), colour="nut",
         note="the 3N71B's selector; the BP swap's gear lever is 01-engine J4")
+    for pid, nm, dx, r in (("PT620", "Tachometer", 0.0, 50.0), ("PT621", "Speedometer", 115.0, 45.0), ("PT623", "Fuel and water temperature gauge", -115.0, 40.0)):
+        add(pid, pid, nm, (-sx + dx, P.v("dash_face_y") + 12, P.v("ws_base_z") - 75), ["dash_face_y", "seat_x"], "electrical",
+            mate=m("PT614", (0, -60, 0), kind="fits-in"), colour="skin", zone="dash", note="inside the cluster (PT614); the faces' layout is a guess")
+    add("PT215", "PT215", "Heater control panel", (0.0, P.v("dash_face_y") - 5, P.v("dash_bottom_z") + 90), ["dash_face_y", "dash_bottom_z"],
+        "climate", mate=m("PT823", (0, -80, 0)), colour="nut", zone="dash")
+    add("PT204", "PT204", "Heater core", (0.0, P.v("firewall_y") - 150, P.v("dash_bottom_z") + 90), ["firewall_y", "dash_bottom_z"], "climate",
+        mate=m("PT202", (150, 0, 0), kind="fits-in"), colour="hub", zone="dash", note="inside the heater unit (PT202)")
     add("PT202", "PT202", "Heater unit", (0.0, P.v("firewall_y") - 150, P.v("dash_bottom_z") + 90),
         ["firewall_y", "dash_bottom_z"], "climate", mate=m("PT823", (0, -100, -150)), colour="rail", zone="dash")
     add("PT949", "PT949", "Storage boxes (behind the seats)", (0.0, P.v("kick_y") - 150, P.v("rear_floor_z")),
