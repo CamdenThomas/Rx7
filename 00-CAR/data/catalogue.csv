@@ -3733,3 +3733,10 @@ BI-131-15,BI,131,6930A-1,CAUTION PLATES,,,N233-69-036,1,CAL.,,unclear,CAL. with 
 BI-131-16,BI,131,6930A-1,CAUTION PLATES,69 044A,"LABEL, VACUUM DIAPHRAGM",N201-69-044A,1,'81 MODEL,,no,'81 MODEL
 BI-131-17,BI,131,6930A-1,CAUTION PLATES,,,N221-69-044,1,'82 MODEL,,yes,'82 MODEL
 BI-131-18,BI,131,6930A-1,CAUTION PLATES,,,N231-69-044A,1,'83 MODEL,,no,'83 MODEL
+BI-142-01,BI,142,0900A-1,,,"RETAINER, LOCK CYLINDER",B001-62-495,,,"body index no. 62495; loc 2-C3; part no. from PDF p.156 with context unknown, matched to index 62495",yes,"body index, this car (1981-83 FB)"
+BI-142-05,BI,142,1-G10,,,"PROTECTOR, PIPE",45715,,,"Index places it in section 1500A-1; number 45715 reads as 4500A-1 series. Section unclear, check against the microfiche.",unclear,Section conflict between index and part number series
+BI-143-21,BI,143,3230A-1,,32279,"SEAL, DUST",8531-32-279,,,loc 1-N8; listed twice in the index; part no. from part-number index,yes,BI index lists it for this car; no microfiche row yet
+BI-143-27,BI,143,3200A-1,,32984,"SET, CUP",8532-32-984,,,loc 1-L8; part no. from part-number index,yes,BI index lists it for this car; no microfiche row yet
+BI-214-19,BI,214,4000A-1,Exhaust system (hatchback),40061,"HANGER, SILENCER",3874-40-060,1,hatchback,loc 1-I9; D-code and part no. from EC microfiche p.60-350,yes,EC microfiche says it applies to all hatchbacks
+EC-60350-01,EC,60350,4000A-1,Exhaust system (hatchback),40081,BRACKET,3952-40-080A,,CAL. hatchback,EC microfiche p.60-350,unclear,CAL. (California) hatchbacks only; this car's emissions spec is not on record
+EC-60350-02,EC,60350,4000A-1,Exhaust system (hatchback),40081,BRACKET,8021-40-080C,,FED. hatchback,EC microfiche p.60-350,unclear,FED. (Federal) hatchbacks only; fits this car only if it is a federal car
