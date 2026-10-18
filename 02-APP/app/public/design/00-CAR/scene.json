@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:30:31",
+ "built": "2026-10-17T18:31:22",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -33936,6 +33936,76 @@
    "note": ""
   },
   {
+   "id": "PT132",
+   "name": "Starting assist motor",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "extras/PT132.glb",
+   "bytes": 4344,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 70.0,
+    "y": 100.0,
+    "z": 70.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT132",
+   "record_name": "Starting assist motor",
+   "side": null,
+   "nodes": [
+    "part:PT132"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    },
+    {
+     "dim": "firewall y",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "cabin firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    }
+   ],
+   "note": ""
+  },
+  {
    "id": "PT008",
    "name": "Fuel pressure regulator",
    "kind": "part",
@@ -48451,7 +48521,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "details/PT043-FL.glb",
-   "bytes": 7624,
+   "bytes": 7620,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -48573,6 +48643,70 @@
    "note": "a placeholder - drawn by the details generator inside PT042-FL's box; replace it with the part when the work reaches it"
   },
   {
+   "id": "PT495-FL",
+   "name": "Front hub grease caps (FL)",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "details/PT495-FL.glb",
+   "bytes": 4424,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT042-FL's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 65.8,
+    "y": 11.4,
+    "z": 65.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT042-FL",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT495",
+   "record_name": "Front hub grease caps",
+   "side": "FL",
+   "nodes": [
+    "part:PT495-FL"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT042-FL's box; replace it with the part when the work reaches it"
+  },
+  {
    "id": "PT043-FR",
    "name": "Front wheel bearings (FR)",
    "kind": "part",
@@ -48643,7 +48777,7 @@
    "system": "brakes",
    "zone": "corners",
    "glb": "details/PT044-FR.glb",
-   "bytes": 7620,
+   "bytes": 7616,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -48688,6 +48822,70 @@
    "side": "FR",
    "nodes": [
     "part:PT044-FR"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT042-FR's box; replace it with the part when the work reaches it"
+  },
+  {
+   "id": "PT495-FR",
+   "name": "Front hub grease caps (FR)",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "corners",
+   "glb": "details/PT495-FR.glb",
+   "bytes": 4424,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT042-FR's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 65.8,
+    "y": 11.4,
+    "z": 65.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT042-FR",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT495",
+   "record_name": "Front hub grease caps",
+   "side": "FR",
+   "nodes": [
+    "part:PT495-FR"
    ],
    "assembly": "details",
    "dims": [
@@ -62653,6 +62851,134 @@
    "note": "a placeholder - drawn by the details generator inside PT558's box; replace it with the part when the work reaches it"
   },
   {
+   "id": "PT561",
+   "name": "Brake fluid reservoir cap",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "engine_bay",
+   "glb": "details/PT561.glb",
+   "bytes": 4392,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT560's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 33.6,
+    "y": 6.0,
+    "z": 33.6
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT560",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT561",
+   "record_name": "Brake fluid reservoir cap",
+   "side": null,
+   "nodes": [
+    "part:PT561"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT560's box; replace it with the part when the work reaches it"
+  },
+  {
+   "id": "PT562",
+   "name": "Brake fluid level indicator",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "details/PT562.glb",
+   "bytes": 4392,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT560's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 33.6,
+    "y": 6.0,
+    "z": 33.6
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT560",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT562",
+   "record_name": "Brake fluid level indicator",
+   "side": null,
+   "nodes": [
+    "part:PT562"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT560's box; replace it with the part when the work reaches it"
+  },
+  {
    "id": "PT575",
    "name": "Brake pipe, rear (FA54-45-360)",
    "kind": "part",
@@ -66493,13 +66819,77 @@
    "note": "a placeholder - drawn by the details generator inside PT668's box; replace it with the part when the work reaches it"
   },
   {
+   "id": "PT038",
+   "name": "Washer fluid pump",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "front",
+   "glb": "details/PT038.glb",
+   "bytes": 7532,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT673's drawn parts's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 72.0,
+    "y": 72.0,
+    "z": 10.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT038",
+   "record_name": "Washer fluid pump",
+   "side": null,
+   "nodes": [
+    "part:PT038"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT673's drawn parts's box; replace it with the part when the work reaches it"
+  },
+  {
    "id": "PT675",
    "name": "Washer tank cap",
    "kind": "part",
    "system": "electrical",
    "zone": "engine_bay",
    "glb": "details/PT675.glb",
-   "bytes": 7556,
+   "bytes": 7532,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -66563,7 +66953,7 @@
    "system": "electrical",
    "zone": "engine_bay",
    "glb": "details/PT676.glb",
-   "bytes": 7556,
+   "bytes": 7532,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -73981,13 +74371,77 @@
    "note": "a placeholder - drawn by the details generator inside PT453-RR's box; replace it with the part when the work reaches it"
   },
   {
+   "id": "PT563",
+   "name": "Brake fluid level float",
+   "kind": "part",
+   "system": "brakes",
+   "zone": "engine_bay",
+   "glb": "details/PT563.glb",
+   "bytes": 4416,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT562's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 2.1,
+    "y": 3.8,
+    "z": 3.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT562",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT563",
+   "record_name": "Brake fluid level float",
+   "side": null,
+   "nodes": [
+    "part:PT563"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT562's box; replace it with the part when the work reaches it"
+  },
+  {
    "id": "PT677",
    "name": "Washer nozzle",
    "kind": "part",
    "system": "electrical",
    "zone": "engine_bay",
    "glb": "details/PT677.glb",
-   "bytes": 7608,
+   "bytes": 7604,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -79299,7 +79753,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT012.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -79363,7 +79817,7 @@
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT058.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -79427,7 +79881,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT099.glb",
-   "bytes": 7556,
+   "bytes": 7532,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -79491,7 +79945,7 @@
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT120.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -79555,7 +80009,7 @@
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT121.glb",
-   "bytes": 4416,
+   "bytes": 4392,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -79613,13 +80067,77 @@
    "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
   },
   {
+   "id": "PT134",
+   "name": "Starting fluid tank",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "details/PT134.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "spread through the engine_bay zone (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 20.0,
+    "y": 40.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT134",
+   "record_name": "Starting fluid tank",
+   "side": null,
+   "nodes": [
+    "part:PT134"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
+  },
+  {
    "id": "PT135",
    "name": "Starting assist thermo unit",
    "kind": "part",
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT135.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -79747,7 +80265,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT153.glb",
-   "bytes": 4416,
+   "bytes": 4392,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -79811,7 +80329,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT154.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -79875,7 +80393,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT155.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -79939,7 +80457,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT156.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -80003,7 +80521,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT157.glb",
-   "bytes": 4416,
+   "bytes": 4392,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -80067,7 +80585,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT158.glb",
-   "bytes": 4416,
+   "bytes": 4392,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -80195,7 +80713,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT160.glb",
-   "bytes": 4364,
+   "bytes": 4336,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -80259,7 +80777,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT161.glb",
-   "bytes": 4364,
+   "bytes": 4336,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -80323,7 +80841,7 @@
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT162.glb",
-   "bytes": 4364,
+   "bytes": 4336,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -80387,7 +80905,7 @@
    "system": "cooling",
    "zone": "engine_bay",
    "glb": "details/PT293.glb",
-   "bytes": 4364,
+   "bytes": 4336,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -80451,7 +80969,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT295.glb",
-   "bytes": 4360,
+   "bytes": 4336,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -80515,7 +81033,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT297.glb",
-   "bytes": 4360,
+   "bytes": 4336,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -80643,7 +81161,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT545.glb",
-   "bytes": 4416,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -80707,7 +81225,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT546.glb",
-   "bytes": 4416,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -80771,7 +81289,7 @@
    "system": "engine",
    "zone": "engine_bay",
    "glb": "details/PT547.glb",
-   "bytes": 4416,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -80835,7 +81353,7 @@
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT978.glb",
-   "bytes": 4416,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -80899,7 +81417,7 @@
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT979.glb",
-   "bytes": 4416,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -80963,7 +81481,7 @@
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT980.glb",
-   "bytes": 4416,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -81091,7 +81609,7 @@
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT982.glb",
-   "bytes": 7556,
+   "bytes": 7532,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -81155,7 +81673,7 @@
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT983.glb",
-   "bytes": 7556,
+   "bytes": 7532,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -81219,7 +81737,7 @@
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT984.glb",
-   "bytes": 4412,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -81283,7 +81801,7 @@
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT985.glb",
-   "bytes": 4360,
+   "bytes": 4336,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -81347,7 +81865,7 @@
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT986.glb",
-   "bytes": 4416,
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -81411,7 +81929,7 @@
    "system": "fuel",
    "zone": "engine_bay",
    "glb": "details/PT987.glb",
-   "bytes": 7556,
+   "bytes": 7532,
    "parent": null,
    "place": {
     "x": 0.0,

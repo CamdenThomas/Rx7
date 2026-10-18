@@ -9,7 +9,8 @@ children are spread along the parent box's longest axis, each sized from the par
   coil  springs
   ball  bulbs, knobs, buttons, switches' caps
   disc  everything else (gears, rotors, plates, pulleys, drums, covers, caps, lenses, cases ...)
-Service kits, sets of seals or gaskets, fluids and labels have no single solid and are left out. These are
+Service kits, sets of seals or gaskets, keys and labels have no single solid and are left out (a part named for
+the fluid it holds - the washer fluid pump, the brake fluid reservoir's cap - is drawn). These are
 PLACEHOLDERS: the part is in the model's tree where it belongs, its shape and place the generator's - every
 one confirm, to be replaced by a drawn part as the work reaches it. CAR_FRAME; origins at the car's.
 
@@ -30,8 +31,8 @@ from partlib import Dim, Params, part  # noqa: E402
 import placing  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
-SKIP = re.compile(r"\b(kit|kits|repair|label|fluid|grease|refrigerant|parts set|gasket set|o-ring set|seal set|seal sets|spring set|"
-                  r"shim kit|wiring|harness|terminal set)\b", re.I)
+SKIP = re.compile(r"\b(kit|kits|repair|label|parts set|gasket set|o-ring set|seal set|seal sets|spring set|"
+                  r"shim kit|wiring|harness|terminal set|key set|keys)\b", re.I)
 KINDS = (("ring", r"\b(bearing|bearings|seal|seals|bushing|bushings|washer|washers|gasket|gaskets|race|races|spacer|spacers|grommet|"
                   r"grommets|cushion|cushions|insulator|insulators|collar|collars|boot|boots|weatherstrip|welt|o-ring|seat|seats)\b"),
          ("rod", r"\b(bolt|bolts|screw|screws|pin|pins|stud|studs|rod|rods|shaft|lever|levers|cable|cables|cord|wire|hose|hoses|"

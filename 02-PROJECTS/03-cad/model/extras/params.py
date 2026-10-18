@@ -77,6 +77,7 @@ ITEMS = (  # id, record, name, system, zone, side, colour, dims
     ("PT212", "PT212", "Heater hose no. 3", "climate", "engine_bay", None, "tyre", ["firewall_y", "shaft_z"]),
     ("PT867", "PT867", "Defroster hoses", "climate", "dash", None, "tyre", ["ws_base_y", "ws_base_z", "dash_face_y"]),
     ("PT534", "PT534", "Spare tyre clamp", "wheels", "cargo", None, "rail", ["rear_floor_z"]),
+    ("PT132", "PT132", "Starting assist motor", "fuel", "engine_bay", None, "steel", ["shaft_z", "firewall_y"]),
     ("PT008", "PT008", "Fuel pressure regulator", "fuel", "engine_bay", None, "steel", ["shaft_z", "firewall_y"]),
     ("PT010", "PT010", "Fuel cut-off", "fuel", "dash", None, "rail", ["dash_face_y"]),
     ("PT011", "PT011", "Fuel line, 3/8 in (hose, pressure regulator to carburettor)", "fuel", "engine_bay", None, "tyre", ["shaft_z"]),

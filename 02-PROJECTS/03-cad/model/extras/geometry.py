@@ -81,6 +81,7 @@ def build(P):
     o["PT867"] = L.rods([(0, dfy + 250, v("dash_bottom_z") + 150), (-300, wy - 120, wz - 40), (-500, wy - 60, wz - 20)], 25).fuse(
         L.rods([(0, dfy + 250, v("dash_bottom_z") + 150), (300, wy - 120, wz - 40), (500, wy - 60, wz - 20)], 25))
     # the stragglers: regulator and hose by the carburettor, units under the dash, the rear washer, the plate and the labels
+    o["PT132"] = L.rod((-520, fw + 200, 560), (-520, fw + 300, 560), 35)
     o["PT008"] = L.rod((-250, fw + 120, z + 230), (-250, fw + 120, z + 300), 25)
     o["PT011"] = L.rods([(-250, fw + 120, z + 230), (-170, ym + 80, z + 240), (-60, ym + 40, z + 250)], 6)
     o["PT010"] = L.beam((-380, dfy + 60, dbz - 10), (-380, dfy + 100, dbz - 10), 40, 30)
