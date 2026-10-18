@@ -94,7 +94,9 @@ def prepare(q):
     d.mkdir(parents=True)
     text = sh(PAGE + ["text", doc["id"], q["pages"]]).stdout
     imgs = []
-    for p in bq.image_pages([pages[f"{doc['id']}.{n:03d}"] for n in ns], doc):
+    todo = [pages[f"{doc['id']}.{n:03d}"] for n in ns]
+    # a review retries a failed item: its pages' kinds were set by the failed reading, so every page is imaged
+    for p in (todo if q.get("kind") == "review" else bq.image_pages(todo, doc)):
         out = sh(PAGE + ["image", doc["id"], p["n"]]).stdout.strip()
         if out and Path(out).exists():
             dst = d / f"{p['id']}.png"

@@ -2672,13 +2672,65 @@ def appended(row, adds):
     return out
 
 
+def cmd_set_rows(args, a, spec):
+    """`set AREA TABLE --rows FILE`: many rows changed at once. The file's first column is the key column,
+    the others the columns to change (a header ending in + adds to the cell, as col+=); every row is
+    checked before any is written, so one refusal leaves the table as it was."""
+    declared = {c["column"] for c in spec}
+    kc = key_column(spec)
+    p = Path(args.rows).expanduser()
+    if not p.is_file():
+        die(f"--rows {args.rows}: no such file (nothing was written)")
+    many, why = rows_from_file(p.read_text(encoding="utf-8"), args.sep, _pairs(args.pairs or []))
+    if why:
+        die(f"--rows {args.rows}: {why} (nothing was written)")
+    hdr, rows = read_table(a, args.table)
+    by = {(r.get(kc) or "").strip(): r for r in rows}
+    keys, bad, changed = load_keys(), [], 0
+    plan = []
+    for vals in many:
+        key = (vals.pop(kc, None) or "").strip()
+        if not key:
+            die(f"--rows {args.rows}: the first column must be {kc} and every row needs one (nothing was written)")
+        hit = by.get(key)
+        if hit is None:
+            die(f"{args.table}:{key} has no row (nothing was written)")
+        adds = {k[:-1].strip(): v for k, v in vals.items() if k.endswith("+")}
+        vals = {k: v for k, v in vals.items() if not k.endswith("+")}
+        for k in list(vals) + list(adds):
+            if k not in declared:
+                die(f"{args.table} has no declared column {k!r} - add it to _schema.csv first")
+        vals.update(appended(hit, adds))
+        trial = dict(hit, **vals)
+        bad += value_problems(a, args.table, spec, trial, key, keys, only=set(vals))
+        plan.append((hit, vals))
+    if bad:
+        for x in bad[:50]:
+            print(x)
+        die(f"{len(bad)} problem(s) - nothing was written", RC_INVALID)
+    for hit, vals in plan:
+        if any((hit.get(k) or "") != v for k, v in vals.items()):
+            changed += 1
+        hit.update(vals)
+    write_table(a, args.table, hdr, rows)
+    print(f"{args.table}: {len(plan)} rows set, {changed} changed")
+    return RC_OK
+
+
 def cmd_set(args):
-    """col=value replaces a cell; col+=value adds to it after " · " (a note that grows keeps what it had)."""
+    """col=value replaces a cell; col+=value adds to it after " · " (a note that grows keeps what it had);
+    --rows FILE sets many rows at once (cmd_set_rows)."""
     a = resolve_area(args.area)
     _, cols = schema(a)
     spec = cols.get(args.table)
     if not spec:
         die(f"{args.table!r} is not a declared table in {rel(a)}")
+    if getattr(args, "rows", None):
+        if args.key and "=" in args.key:                  # no key was given: the first pair landed in its place
+            args.pairs = [args.key] + list(args.pairs or [])
+        return cmd_set_rows(args, a, spec)
+    if not args.key or not args.pairs:
+        die("set needs KEY col=value ..., or --rows FILE")
     declared = {c["column"] for c in spec}
     kc = key_column(spec)
     vals = _pairs(args.pairs)
@@ -4087,9 +4139,11 @@ def main(argv=None):
     p.set_defaults(fn=cmd_get)
 
     p = sub.add_parser("set", help="change columns on an existing row (col=@file reads a file, col=- reads stdin; col+=text adds to the cell after ' · '); refuses a bad value")
-    p.add_argument("area"); p.add_argument("table"); p.add_argument("key")
-    p.add_argument("pairs", nargs="+")
+    p.add_argument("area"); p.add_argument("table"); p.add_argument("key", nargs="?")
+    p.add_argument("pairs", nargs="*")
     p.add_argument("--amend", action="store_true", help="finish a decision body that was already written (R4 otherwise refuses)")
+    p.add_argument("--rows", metavar="FILE", help="many rows at once: the first column the key, the others the columns to set (col+ adds)")
+    p.add_argument("--sep", default="|", help="what separates the fields of a --rows line (default |)")
     p.set_defaults(fn=cmd_set)
 
     p = sub.add_parser("add", help="add a row (col=@file reads a file), or many rows from --rows FILE; refuses a bad value")

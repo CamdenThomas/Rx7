@@ -12,7 +12,10 @@ rows. You do not edit files and run no commands. The only tool you may use is **
 on the image files named below - read each one; a page's image shows what its text scrambles
 (tables, drawings, small print).
 
-The car is a 1982 Mazda RX-7 (FB body), 12A rotary, 3-speed automatic, GS trim, US.
+The car is a 1982 Mazda RX-7 (FB body), 12A rotary, 3-speed automatic, GS trim, US. Its projects
+also use other parts - the Miata BP engine and 5-speed (the engine swap), ECUMaster and other
+controllers, chips, regulators and connectors on the electrical boards - so a datasheet or another
+model's manual is never "not about the car": take its facts with applies `other-model`.
 
 **Take everything a mechanic could use:** every figure, setting, torque, clearance, limit,
 capacity, part number, step of a procedure, wire, terminal, symptom and cause, and what each
