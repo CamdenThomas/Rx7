@@ -29,7 +29,7 @@ def build(P):
         o["PT811-" + sd] = L.beam((s * 420, ry - 10, rz - 20), (s * 420, ry + 50, rz - 20), 40, 25)
         o["PT815-" + sd] = L.rods([(s * (v("roof_half") - 60), ry - 260, v("tail_z") + 40), (s * (v("roof_half") - 80), ry + 20, rz - 60)], 11)
         o["PT741-" + sd] = L.beam((s * (v("roof_half") + 5), ry - 120, 980), (s * (v("roof_half") + 5), ry - 20, 980), 10, 70)
-        o["PT736-" + sd] = L.beam((s * (v("sill_out") + 30), 150, 640), (s * (v("sill_out") + 30), 290, 640), 4, 25)
+        o["PT736-" + sd] = L.beam((s * (v("sill_out") + 6), -450, 560), (s * (v("sill_out") + 6), -310, 560), 4, 25)      # behind the front wheel
         o[("PT933" if s < 0 else "PT932")] = L.plate([(s * (si - 70), v("kick_y"), v("rear_floor_z")), (s * (si - 70), v("tail_y") + 100, v("rear_floor_z")),
                                                       (s * (si - 70), v("tail_y") + 100, v("tail_z")), (s * (si - 70), v("kick_y"), bz)], 6, (s, 0, 0))
         o[("PT919" if s < 0 else "PT918")] = L.beam((s * (v("roof_half") - 30), v("roof_front_y") - 20, 1135), (s * (v("roof_half") - 30), ry + 20, 1135), 40, 12)
