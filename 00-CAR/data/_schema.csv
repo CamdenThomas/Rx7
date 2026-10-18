@@ -261,7 +261,7 @@ pages,printed,str,no,,"the page number the page prints, e.g. 4A-16"
 pages,kind,enum(text|table|figure|photo|mixed|cover|blank|index|unknown),no,,from the text layer when there is one; unknown until an agent looks
 pages,topic,text,no,,"what the page covers, in a few words (its heading)"
 pages,scope,enum(this-car|other-year|other-model|none|unknown),no,,whom the page describes
-pages,status,enum(open|cited|parsed|held|indexed|duplicate|empty),yes,,"open: unread; cited: some rows cite it, not proven complete; parsed: every fact taken; held: taken as another year's (held back); indexed: other model, only described; duplicate; empty"
+pages,status,enum(open|cited|parsed|held|indexed|duplicate|empty|skipped),yes,,"open: unread; cited: some rows cite it, not proven complete; parsed: every fact taken; held: taken as another year's (held back); indexed: other model, only described; duplicate; empty; skipped: not read by ruling - the 12A's engine material, the Miata pages the swap does not need, the LS documents (widened 2026-10-17 so those pages count as finished without claiming they were read)"
 pages,rows,text,no,,"the rows that hold its facts, table:key or area:table:key, space-separated (check)"
 pages,note,text,no,,
 diagnosis,id,key,yes,,DG-001
