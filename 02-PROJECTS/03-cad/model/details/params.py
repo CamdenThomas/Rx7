@@ -42,6 +42,29 @@ KINDS = (("ring", r"\b(bearing|bearings|seal|seals|bushing|bushings|washer|washe
 COLOUR = {"ring": "tyre", "rod": "steel", "coil": "nut", "ball": "skin", "disc": "rail"}
 
 
+# Units whose insides are laid out by how such a unit is built, not spread evenly: parent record ->
+# {child record: (start, end, radius) along the parent box's longest axis, as fractions of its length / half-cross}.
+LAYOUT = {
+    "PT025": {"PT271": (-0.12, 0.0, 0.7), "PT272": (0.0, 0.18, 1.0), "PT266": (0.12, 0.17, 0.35), "PT264": (0.25, 0.55, 1.0),
+              "PT265": (0.22, 0.58, 0.72), "PT273": (0.6, 1.0, 1.0), "PT267": (0.8, 0.85, 0.3), "PT268": (0.88, 0.95, 0.8),
+              "PT269": (0.9, 0.98, 0.45), "PT270": (0.84, 0.9, 0.3)},
+    "PT026": {"PT279": (0.0, 0.3, 1.0), "PT282": (-0.08, 0.05, 0.45), "PT283": (0.05, 0.32, 0.4), "PT285": (0.2, 0.3, 0.5),
+              "PT284": (0.32, 0.42, 0.8), "PT281": (0.42, 0.47, 1.0), "PT276": (0.47, 0.85, 1.0), "PT277": (0.48, 0.84, 0.7),
+              "PT278": (0.85, 0.92, 0.8), "PT280": (0.92, 1.0, 1.0), "PT286": (0.94, 0.98, 0.3), "PT275": (0.1, 0.45, 0.55)},
+    "PT014": {"PT262": (-0.15, 0.0, 0.4), "PT259": (0.15, 0.3, 0.8), "PT257": (0.35, 0.45, 0.5), "PT256": (0.35, 0.45, 0.8),
+              "PT263": (0.5, 0.58, 0.6), "PT258": (0.55, 0.65, 0.9), "PT016": (0.72, 0.82, 0.55), "PT015": (0.7, 1.0, 1.0),
+              "PT260": (0.3, 0.5, 0.35), "PT261": (0.2, 0.3, 0.3), "PT017": (0.95, 1.1, 0.2)},
+    "PT021": {"PT190": (-0.2, -0.05, 1.05), "PT189": (-0.05, 0.05, 0.4), "PT185": (0.1, 0.4, 0.3), "PT186": (0.45, 0.5, 0.35),
+              "PT188": (0.6, 0.9, 1.0), "PT187": (0.9, 0.95, 0.9), "PT191": (-0.4, -0.2, 1.4), "PT194": (0.95, 1.05, 0.5)},
+    "PT136": {"PT138": (0.0, 0.15, 1.0), "PT139": (0.85, 1.0, 1.0), "PT122": (1.0, 1.05, 1.1), "PT140": (0.3, 0.5, 0.35),
+              "PT141": (0.2, 0.3, 0.25), "PT142": (0.4, 0.6, 0.6), "PT143": (0.35, 0.4, 0.2), "PT144": (0.5, 0.7, 0.3),
+              "PT145": (0.6, 0.75, 0.3), "PT146": (0.75, 0.85, 0.2), "PT147": (0.1, 0.25, 0.5), "PT123": (0.8, 0.85, 0.2)},
+    "PT614": {"PT615": (0.0, 1.0, 1.0), "PT616": (0.05, 0.1, 0.95), "PT617": (-0.02, 0.02, 1.0), "PT618": (0.0, 0.03, 0.3),
+              "PT624": (0.8, 0.9, 0.3), "PT625": (0.85, 0.95, 0.3), "PT626": (0.6, 0.7, 0.2), "PT627": (0.6, 0.7, 0.15),
+              "PT628": (0.7, 0.8, 0.2), "PT629": (0.7, 0.8, 0.2)},
+}
+
+
 def kind_of(name):
     for k, rx in KINDS:
         if re.search(rx, name, re.I):
@@ -163,6 +186,17 @@ def params(dt):
                           "parent_solid": sid, "kind": kind_of(r["name"]), "side": side, "system": r.get("system") or "body",
                           "zone": r.get("zone") or pzone or "cabin", "where": "inside %s's box" % (sid or par + "'s drawn parts")}
                     it["c"], it["ax"], it["r"], it["t"], it["ln"], it["cross"] = sizing(box, k, len(rs), it["kind"], P.v("fill"))
+                    lay = LAYOUT.get(par, {}).get(r["id"])
+                    if lay:                              # a unit laid out by its construction: its slot along the axis
+                        a0, a1, rf = lay
+                        lo, hi = box
+                        ax = it["ax"]
+                        c = [(lo[i] + hi[i]) / 2 for i in range(3)]
+                        c[ax] = lo[ax] + (a0 + a1) / 2 * it["ln"]
+                        it["c"], it["t"] = c, max(2.0, abs(a1 - a0) * it["ln"])
+                        it["r"] = max(2.0, rf * it["cross"] / 2)
+                        it["kind"] = "ring" if it["kind"] == "ring" else "disc"
+                        it["where"] += ", at its place in the unit's build"
                     items.append(it)
                     solids_of.setdefault(r["id"], []).append((it["id"], side, own_box(it), it["zone"]))
                 placed |= {r["id"] for r in rs}
