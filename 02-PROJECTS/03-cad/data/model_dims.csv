@@ -767,3 +767,4 @@ MD-0810,PT176,underbody line height,175.0,guess,,,"params lines/under_z. the und
 MD-0811,PT177,underbody line height,175.0,guess,,,"params lines/under_z. the underbody runs' height (under the floor, in its channels)"
 MD-0812,PT176,"underbody run, across",560.0,guess,,,params lines/sill_run_x. the rear brake pipe and the fuel line along the inner sills
 MD-0813,PT177,"underbody run, across",560.0,guess,,,params lines/sill_run_x. the rear brake pipe and the fuel line along the inner sills
+MD-0814,PT198,"radiator support, lengthwise",600.0,found,"unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))",,"params powertrain/rad_y. the nose is 677 high at 600; at 720 it is only 620 (was 720.0, guess)"

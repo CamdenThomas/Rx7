@@ -58,6 +58,19 @@ def build(P):
     out["PT126"] = [("part:PT126", L.rod((-40, ym, z + 290), (-40, ym, z + 360), 190), "tyre")]
     ex = L.beam((175, yb["front rotor housing"][0], z - 40), (175, yb["rear rotor housing"][1], z - 40), 90, 120)
     out["PT101"] = [("part:PT101", ex, "steel")]
+    # the accessories on the front cover, from the SA bay photo
+    fy = yb["front cover"][0]
+    out["PT021"] = [("part:PT021", L.rod((0, fy + 40, z + 150), (0, fy - 40, z + 150), 60).fuse(L.rod((0, fy + 40, z + 150), (0, fy + 55, z + 150), 68)), "hub")]
+    out["PT025"] = [("part:PT025", L.rod((190, fy + 30, z + 70), (190, fy - 140, z + 70), 62).fuse(L.rod((190, fy + 30, z + 70), (190, fy + 50, z + 70), 40)), "steel")]
+    out["PT014"] = [("part:PT014", L.rod((120, fy - 40, z + 120), (120, fy - 40, z + 250), 42), "tyre")]
+    out["PT013"] = [("part:PT013", L.rod((-250, fy - 120, z + 200), (-250, fy - 120, z + 290), 30).fuse(L.rod((-250, fy - 200, z + 200), (-250, fy - 200, z + 290), 30)), "tyre")]
+    out["PT003"] = [("part:PT003", L.rod((-140, fy - 40, z + 140), (-140, fy - 40, z + 250), 40), "skin")]
+    ys = yb["rear housing"][1]
+    out["PT026"] = [("part:PT026", L.rod((-170, ys + 60, z - 70), (-170, ys - 160, z - 70), 45), "steel")]
+    out["PT149"] = [("part:PT149", L.rod((-180, fy + 30, z), (-180, fy - 110, z), 55), "steel")]
+    out["PT002"] = [("part:PT002", L.beam((100, fy - 20, z + 60), (100, fy - 80, z + 60), 50, 50), "rail")]
+    ry = P.v("rad_y")
+    out["PT198"] = [("part:PT198", L.beam((-200, ry + 30, 290), (-200, ry + 55, 290), 300, 110), "hub")]
     # the automatic: the converter housing's bell, the case, the extension to the propeller shaft
     y0 = yb["drive plate"][1]
     bell = L.rod((0, y0, z), (0, y0 - 215, z), 165).fuse(L.rod((0, y0 - 215, z), (0, y0 - 230, z), 130))

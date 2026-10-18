@@ -10,7 +10,10 @@ measured on the car (R11). geometry.py builds every solid in the car's frame (CA
 
 Record: 00-CAR specs SP-010, SP-821, SP-838, SP-1396; datums DT15 (the automatic's engine side
 reference, from hole A); parts PT001, PT061-PT064, PT077, PT086, PT101, PT136, PT126, PT054,
-PT331, PT340, PT349, PT357, PT537-PT542.
+PT331, PT340, PT349, PT357, PT537-PT542; the accessories PT021 (water pump), PT025 (alternator), PT014
+(distributor), PT013 (coils), PT003 (oil filter), PT026 (starter), PT149 (air pump), PT002 (metering
+pump), PT198 (oil cooler) - placed as the SA bay photo (S-632) shows them: the alternator low on the right
+of the front cover, the distributor above it, the oil filter standing at the front left.
 """
 import math
 import os
@@ -19,6 +22,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from partlib import Dim, Params, part  # noqa: E402
 from chassis.params import params as chassis_params  # noqa: E402
+from unibody.params import params as body_params  # noqa: E402
 
 
 def params(dt):
@@ -46,6 +50,8 @@ def params(dt):
       ["PT001", "PT086"], "engine front face, lengthwise")
     d("pan_depth", 95.0, "guess", "", "below the housings", ["PT077"], "oil pan depth")
     take("axle_y", "axle_y", ["PT054", "PT540", "PT541"], "rear axle, lengthwise")
+    rb = body_params(dt)["rad_y"]
+    P["rad_y"] = Dim(rb.value, rb.how, "unibody rad_y (%s)" % rb.source, rb.note, ["PT198"], "radiator support, lengthwise")
     take("nose_len", "nose_len", ["PT054"], "carrier nose length")
     take("prop_len", "prop_len", ["PT054"], "propeller shaft length")
     d("exh_z", 190.0, "guess", "", "the pipe's centre under the floor; under the axle (its tube bottom about 259)", ["PT537", "PT540"], "exhaust pipe height")
@@ -112,6 +118,20 @@ def parts(P):
         mate=m("PT340", (0, -150, 0)), zone="underbody", note="its output meets the 12A propeller shaft's front (chassis PT422)")
     add("PT357", "PT357", "Transmission oil pan", (0.0, yb["drive plate"][1] - 215, z - 115), [], "transmission",
         mate=m("PT340", (0, 0, -100)), zone="underbody", colour="rail")
+    fy = yb["front cover"][0]
+    for pid, nm, org, sys_, col in (
+            ("PT021", "Water pump", (0.0, fy, z + 150), "cooling", "hub"),
+            ("PT025", "Alternator", (190.0, fy, z + 70), "electrical", "steel"),
+            ("PT014", "Distributor", (120.0, fy - 40, z + 190), "ignition", "tyre"),
+            ("PT013", "Ignition coils, leading and trailing", (-250.0, fy - 160, z + 230), "ignition", "tyre"),
+            ("PT003", "Oil filter", (-140.0, fy - 40, z + 190), "engine", "skin"),
+            ("PT026", "Starter motor", (-170.0, yb["rear housing"][1], z - 70), "electrical", "steel"),
+            ("PT149", "Air pump", (-180.0, fy, z), "engine", "steel"),
+            ("PT002", "Oil metering pump", (100.0, fy - 50, z + 60), "engine", "rail"),
+            ("PT198", "Engine oil cooler", (-200.0, P.v("rad_y") + 40, 290.0), "engine", "hub")):
+        add(pid, pid, nm, org, ["shaft_z", "front_y"] + (["rad_y"] if pid == "PT198" else []), sys_,
+            mate=m("PT063" if pid != "PT198" else "PT704", (0, 120, 0)), colour=col,
+            note="placed from the SA bay photo (S-632) and the housings; its size a guess")
     ez = P.v("exh_z")
     add("PT537", "PT537", "Exhaust front pipe", (175.0, yb["intermediate housing"][0], z - 90), ["exh_z", "pipe_d"], "engine",
         mate=m("PT101", (0, -100, -100)), colour="steel", zone="underbody")

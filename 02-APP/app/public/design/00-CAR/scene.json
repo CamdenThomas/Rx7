@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T17:59:04",
+ "built": "2026-10-17T18:00:20",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -8529,6 +8529,642 @@
    "assembly": "powertrain",
    "dims": [],
    "note": ""
+  },
+  {
+   "id": "PT021",
+   "name": "Water pump",
+   "kind": "part",
+   "system": "cooling",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT021.glb",
+   "bytes": 7504,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -60.0,
+    "z": 480.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -60.0,
+    "z": 480.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 136.0,
+    "y": 95.0,
+    "z": 136.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 120,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT021",
+   "record_name": "Water pump",
+   "side": null,
+   "nodes": [
+    "part:PT021"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "engine front face, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "S-632 (the front pulley on the line between the strut towers)"
+    }
+   ],
+   "note": "placed from the SA bay photo (S-632) and the housings; its size a guess"
+  },
+  {
+   "id": "PT025",
+   "name": "Alternator",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT025.glb",
+   "bytes": 7508,
+   "parent": null,
+   "place": {
+    "x": 190.0,
+    "y": -60.0,
+    "z": 400.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 190.0,
+    "y": -60.0,
+    "z": 400.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 124.0,
+    "y": 190.0,
+    "z": 124.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 120,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT025",
+   "record_name": "Alternator",
+   "side": null,
+   "nodes": [
+    "part:PT025"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "engine front face, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "S-632 (the front pulley on the line between the strut towers)"
+    }
+   ],
+   "note": "placed from the SA bay photo (S-632) and the housings; its size a guess"
+  },
+  {
+   "id": "PT014",
+   "name": "Distributor",
+   "kind": "part",
+   "system": "ignition",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT014.glb",
+   "bytes": 4336,
+   "parent": null,
+   "place": {
+    "x": 120.0,
+    "y": -100.0,
+    "z": 520.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 120.0,
+    "y": -100.0,
+    "z": 520.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 84.0,
+    "y": 84.0,
+    "z": 130.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 120,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT014",
+   "record_name": "Distributor",
+   "side": null,
+   "nodes": [
+    "part:PT014"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "engine front face, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "S-632 (the front pulley on the line between the strut towers)"
+    }
+   ],
+   "note": "placed from the SA bay photo (S-632) and the housings; its size a guess"
+  },
+  {
+   "id": "PT013",
+   "name": "Ignition coils, leading and trailing",
+   "kind": "part",
+   "system": "ignition",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT013.glb",
+   "bytes": 7480,
+   "parent": null,
+   "place": {
+    "x": -250.0,
+    "y": -220.0,
+    "z": 560.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -250.0,
+    "y": -220.0,
+    "z": 560.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 60.0,
+    "y": 140.0,
+    "z": 90.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 120,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT013",
+   "record_name": "Ignition coils, leading and trailing",
+   "side": null,
+   "nodes": [
+    "part:PT013"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "engine front face, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "S-632 (the front pulley on the line between the strut towers)"
+    }
+   ],
+   "note": "placed from the SA bay photo (S-632) and the housings; its size a guess"
+  },
+  {
+   "id": "PT003",
+   "name": "Oil filter",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT003.glb",
+   "bytes": 4336,
+   "parent": null,
+   "place": {
+    "x": -140.0,
+    "y": -100.0,
+    "z": 520.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -140.0,
+    "y": -100.0,
+    "z": 520.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 80.0,
+    "y": 80.0,
+    "z": 110.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 120,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT003",
+   "record_name": "Oil filter",
+   "side": null,
+   "nodes": [
+    "part:PT003"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "engine front face, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "S-632 (the front pulley on the line between the strut towers)"
+    }
+   ],
+   "note": "placed from the SA bay photo (S-632) and the housings; its size a guess"
+  },
+  {
+   "id": "PT026",
+   "name": "Starter motor",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT026.glb",
+   "bytes": 4336,
+   "parent": null,
+   "place": {
+    "x": -170.0,
+    "y": -459.6,
+    "z": 260.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -170.0,
+    "y": -459.6,
+    "z": 260.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 220.0,
+    "z": 90.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 120,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT026",
+   "record_name": "Starter motor",
+   "side": null,
+   "nodes": [
+    "part:PT026"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "engine front face, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "S-632 (the front pulley on the line between the strut towers)"
+    }
+   ],
+   "note": "placed from the SA bay photo (S-632) and the housings; its size a guess"
+  },
+  {
+   "id": "PT149",
+   "name": "Air pump",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT149.glb",
+   "bytes": 4336,
+   "parent": null,
+   "place": {
+    "x": -180.0,
+    "y": -60.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -180.0,
+    "y": -60.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 110.0,
+    "y": 140.0,
+    "z": 110.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 120,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT149",
+   "record_name": "Air pump",
+   "side": null,
+   "nodes": [
+    "part:PT149"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "engine front face, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "S-632 (the front pulley on the line between the strut towers)"
+    }
+   ],
+   "note": "placed from the SA bay photo (S-632) and the housings; its size a guess"
+  },
+  {
+   "id": "PT002",
+   "name": "Oil metering pump",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT002.glb",
+   "bytes": 1636,
+   "parent": null,
+   "place": {
+    "x": 100.0,
+    "y": -110.0,
+    "z": 390.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 100.0,
+    "y": -110.0,
+    "z": 390.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 50.0,
+    "y": 60.0,
+    "z": 50.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 120,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT002",
+   "record_name": "Oil metering pump",
+   "side": null,
+   "nodes": [
+    "part:PT002"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "engine front face, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "S-632 (the front pulley on the line between the strut towers)"
+    }
+   ],
+   "note": "placed from the SA bay photo (S-632) and the housings; its size a guess"
+  },
+  {
+   "id": "PT198",
+   "name": "Engine oil cooler",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT198.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": -200.0,
+    "y": 640.0,
+    "z": 290.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -200.0,
+    "y": 640.0,
+    "z": 290.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 300.0,
+    "y": 25.0,
+    "z": 110.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 120,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT198",
+   "record_name": "Engine oil cooler",
+   "side": null,
+   "nodes": [
+    "part:PT198"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "engine front face, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "S-632 (the front pulley on the line between the strut towers)"
+    },
+    {
+     "dim": "radiator support, lengthwise",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": "placed from the SA bay photo (S-632) and the housings; its size a guess"
   },
   {
    "id": "PT537",
