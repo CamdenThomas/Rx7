@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:25:02",
+ "built": "2026-10-17T18:26:52",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -9246,6 +9246,2954 @@
     }
    ],
    "note": "inside the heater unit (PT202)"
+  },
+  {
+   "id": "PT824",
+   "name": "Dash upper garnish (windscreen base)",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "cabin/PT824.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1260.0,
+    "y": 60.0,
+    "z": 12.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT824",
+   "record_name": "Dash upper garnish (windscreen base)",
+   "side": null,
+   "nodes": [
+    "part:PT824"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT826",
+   "name": "Dash side garnish, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "cabin/PT826.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 20.0,
+    "y": 130.0,
+    "z": 200.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT826",
+   "record_name": "Dash side garnish, right",
+   "side": null,
+   "nodes": [
+    "part:PT826"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT827",
+   "name": "Dash side garnish, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "cabin/PT827.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 20.0,
+    "y": 130.0,
+    "z": 200.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT827",
+   "record_name": "Dash side garnish, left",
+   "side": null,
+   "nodes": [
+    "part:PT827"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT828",
+   "name": "Dashboard insulator",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "cabin/PT828.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1220.0,
+    "y": 15.0,
+    "z": 250.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT828",
+   "record_name": "Dashboard insulator",
+   "side": null,
+   "nodes": [
+    "part:PT828"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT829",
+   "name": "Dash upper insulator",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "cabin/PT829.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1220.0,
+    "y": 150.0,
+    "z": 8.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT829",
+   "record_name": "Dash upper insulator",
+   "side": null,
+   "nodes": [
+    "part:PT829"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT834",
+   "name": "Glove side panel (lower dash, right)",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "cabin/PT834.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 300.0,
+    "y": 10.0,
+    "z": 120.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT834",
+   "record_name": "Glove side panel (lower dash, right)",
+   "side": null,
+   "nodes": [
+    "part:PT834"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT835",
+   "name": "Lower dash switch panel (driver side)",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "cabin/PT835.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 300.0,
+    "y": 10.0,
+    "z": 120.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT835",
+   "record_name": "Lower dash switch panel (driver side)",
+   "side": null,
+   "nodes": [
+    "part:PT835"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT837",
+   "name": "Dash centre panel (radio and heater surround)",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "cabin/PT837.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 240.0,
+    "y": 12.0,
+    "z": 230.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT837",
+   "record_name": "Dash center panel (radio and heater control surround)",
+   "side": null,
+   "nodes": [
+    "part:PT837"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT849",
+   "name": "Digital clock",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "cabin/PT849.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 36.0,
+    "z": 30.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT849",
+   "record_name": "Digital clock",
+   "side": null,
+   "nodes": [
+    "part:PT849"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT865",
+   "name": "Defroster nozzle, right",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT865.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 240.0,
+    "y": 70.0,
+    "z": 14.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT865",
+   "record_name": "Defroster nozzle, right",
+   "side": null,
+   "nodes": [
+    "part:PT865"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT866",
+   "name": "Defroster nozzle, left",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT866.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 240.0,
+    "y": 70.0,
+    "z": 14.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT866",
+   "record_name": "Defroster nozzle, left",
+   "side": null,
+   "nodes": [
+    "part:PT866"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT868",
+   "name": "Side demister duct, right",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT868.glb",
+   "bytes": 4412,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 387.2,
+    "y": 186.8,
+    "z": 148.4
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT868",
+   "record_name": "Side demister ducts, right",
+   "side": null,
+   "nodes": [
+    "part:PT868"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT869",
+   "name": "Side demister duct, left",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT869.glb",
+   "bytes": 4416,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 387.2,
+    "y": 186.8,
+    "z": 148.4
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT869",
+   "record_name": "Side demister ducts, left",
+   "side": null,
+   "nodes": [
+    "part:PT869"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT870",
+   "name": "Ventilation duct, centre",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT870.glb",
+   "bytes": 4388,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 60.0,
+    "y": 235.8,
+    "z": 117.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT870",
+   "record_name": "Ventilation duct, center",
+   "side": null,
+   "nodes": [
+    "part:PT870"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT871",
+   "name": "Ventilation duct, right",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT871.glb",
+   "bytes": 4412,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 382.7,
+    "y": 270.8,
+    "z": 119.4
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT871",
+   "record_name": "Ventilation duct, right",
+   "side": null,
+   "nodes": [
+    "part:PT871"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT872",
+   "name": "Ventilation duct No. 1, left",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT872.glb",
+   "bytes": 4412,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 245.1,
+    "y": 261.3,
+    "z": 118.8
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT872",
+   "record_name": "Ventilation duct No. 1, left",
+   "side": null,
+   "nodes": [
+    "part:PT872"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT873",
+   "name": "Ventilation duct No. 2, left",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT873.glb",
+   "bytes": 4408,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 448.6,
+    "y": 273.2,
+    "z": 119.5
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT873",
+   "record_name": "Ventilation duct No. 2, left",
+   "side": null,
+   "nodes": [
+    "part:PT873"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT874",
+   "name": "Ventilation duct No. 3, left",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT874.glb",
+   "bytes": 4404,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 621.3,
+    "y": 276.3,
+    "z": 119.7
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT874",
+   "record_name": "Ventilation duct No. 3, left",
+   "side": null,
+   "nodes": [
+    "part:PT874"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT877",
+   "name": "Side vent louvers",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT877.glb",
+   "bytes": 2100,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1350.0,
+    "y": 10.0,
+    "z": 60.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT877",
+   "record_name": "Side vent louvers",
+   "side": null,
+   "nodes": [
+    "part:PT877"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT854",
+   "name": "Automatic shift position indicator panel",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "dash",
+   "glb": "cabin/PT854.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 70.0,
+    "y": 120.0,
+    "z": 6.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT854",
+   "record_name": "Automatic shift position indicator panel",
+   "side": null,
+   "nodes": [
+    "part:PT854"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT857",
+   "name": "Parking brake lever cover, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "cabin/PT857.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 8.0,
+    "y": 260.0,
+    "z": 60.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT857",
+   "record_name": "Parking brake lever cover, right",
+   "side": null,
+   "nodes": [
+    "part:PT857"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline)"
+    },
+    {
+     "dim": "steering wheel centre, lengthwise",
+     "value_mm": -1112.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "steering wheel centre height",
+     "value_mm": 803.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "steering column angle (deg)",
+     "value_mm": 24.3,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT858",
+   "name": "Parking brake lever cover, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "cabin/PT858.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 8.0,
+    "y": 260.0,
+    "z": 60.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT858",
+   "record_name": "Parking brake lever cover, left",
+   "side": null,
+   "nodes": [
+    "part:PT858"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline)"
+    },
+    {
+     "dim": "steering wheel centre, lengthwise",
+     "value_mm": -1112.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "steering wheel centre height",
+     "value_mm": 803.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "steering column angle (deg)",
+     "value_mm": 24.3,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT859",
+   "name": "Console switch panel",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "cabin/PT859.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 160.0,
+    "y": 10.0,
+    "z": 50.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT859",
+   "record_name": "Console switch panel",
+   "side": null,
+   "nodes": [
+    "part:PT859"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT860",
+   "name": "Console coin box",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "cabin/PT860.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 80.0,
+    "z": 40.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT860",
+   "record_name": "Console coin box",
+   "side": null,
+   "nodes": [
+    "part:PT860"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT862",
+   "name": "Rear console lid",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "cabin/PT862.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 270.0,
+    "y": 480.0,
+    "z": 12.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT862",
+   "record_name": "Rear console lid",
+   "side": null,
+   "nodes": [
+    "part:PT862"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline)"
+    },
+    {
+     "dim": "steering wheel centre, lengthwise",
+     "value_mm": -1112.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "steering wheel centre height",
+     "value_mm": 803.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "steering column angle (deg)",
+     "value_mm": 24.3,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT203",
+   "name": "Heater case",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT203.glb",
+   "bytes": 2100,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 380.0,
+    "y": 240.0,
+    "z": 220.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT203",
+   "record_name": "Heater case",
+   "side": null,
+   "nodes": [
+    "part:PT203"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT206",
+   "name": "Heater water valve",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT206.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 44.0,
+    "y": 40.0,
+    "z": 44.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT206",
+   "record_name": "Heater water valve",
+   "side": null,
+   "nodes": [
+    "part:PT206"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT208",
+   "name": "Heater doors (shutters no. 1-3)",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT208.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 300.0,
+    "y": 10.0,
+    "z": 100.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT208",
+   "record_name": "Heater doors (shutters no. 1-3)",
+   "side": null,
+   "nodes": [
+    "part:PT208"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT222",
+   "name": "Blower fan case",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT222.glb",
+   "bytes": 7484,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 200.0,
+    "y": 150.0,
+    "z": 200.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT222",
+   "record_name": "Blower fan case",
+   "side": null,
+   "nodes": [
+    "part:PT222"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT227",
+   "name": "Fresh/recirculation door",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "cabin/PT227.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 140.0,
+    "y": 10.0,
+    "z": 80.0
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT227",
+   "record_name": "Fresh/recirculation door",
+   "side": null,
+   "nodes": [
+    "part:PT227"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "dash face, lengthwise",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "dash lower edge height",
+     "value_mm": 560.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "windshield base, lengthwise",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "windshield base height",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "sill inner face, across",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    },
+    {
+     "dim": "firewall, lengthwise",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421))"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT470",
+   "name": "Steering wheel core cover",
+   "kind": "part",
+   "system": "steering",
+   "zone": "cabin",
+   "glb": "cabin/PT470.glb",
+   "bytes": 4388,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 100.0,
+    "y": 82.2,
+    "z": 109.7
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT470",
+   "record_name": "Steering wheel core cover",
+   "side": null,
+   "nodes": [
+    "part:PT470"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline)"
+    },
+    {
+     "dim": "steering wheel centre, lengthwise",
+     "value_mm": -1112.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "steering wheel centre height",
+     "value_mm": 803.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "steering column angle (deg)",
+     "value_mm": 24.3,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
+  },
+  {
+   "id": "PT471",
+   "name": "Horn cap (horn pad)",
+   "kind": "part",
+   "system": "steering",
+   "zone": "cabin",
+   "glb": "cabin/PT471.glb",
+   "bytes": 4388,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (cabin/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 120.0,
+    "y": 76.7,
+    "z": 121.7
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT823",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": -80,
+     "z": 40
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/cabin (cabin/params.py)",
+   "record": "PT471",
+   "record_name": "Horn cap (horn pad)",
+   "side": null,
+   "nodes": [
+    "part:PT471"
+   ],
+   "assembly": "cabin",
+   "dims": [
+    {
+     "dim": "hip point, lengthwise",
+     "value_mm": -1480.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, its seats profiled at the driver's centreline)"
+    },
+    {
+     "dim": "steering wheel centre, lengthwise",
+     "value_mm": -1112.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "steering wheel centre height",
+     "value_mm": 803.0,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    },
+    {
+     "dim": "steering column angle (deg)",
+     "value_mm": 24.3,
+     "how": "found",
+     "source": "found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase)"
+    }
+   ],
+   "note": "its shape and place inside the dash's are guesses"
   },
   {
    "id": "PT202",
@@ -47421,134 +50369,6 @@
    "note": "a placeholder - drawn by the details generator inside PT198's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT203",
-   "name": "Heater case",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT203.glb",
-   "bytes": 4368,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT202's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 96.0,
-    "z": 96.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT202",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT203",
-   "record_name": "Heater case",
-   "side": null,
-   "nodes": [
-    "part:PT203"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT202's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT206",
-   "name": "Heater water valve",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT206.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT202's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 96.0,
-    "z": 96.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT202",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT206",
-   "record_name": "Heater water valve",
-   "side": null,
-   "nodes": [
-    "part:PT206"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT202's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT207",
    "name": "Heater unit hoses (inside the unit)",
    "kind": "part",
@@ -47600,70 +50420,6 @@
    "side": null,
    "nodes": [
     "part:PT207"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT202's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT208",
-   "name": "Heater doors (shutters no. 1-3)",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT208.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT202's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 96.0,
-    "z": 96.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT202",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT208",
-   "record_name": "Heater doors (shutters no. 1-3)",
-   "side": null,
-   "nodes": [
-    "part:PT208"
    ],
    "assembly": "details",
    "dims": [
@@ -47747,7 +50503,7 @@
    "system": "climate",
    "zone": "dash",
    "glb": "details/PT214.glb",
-   "bytes": 4364,
+   "bytes": 4336,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -48189,70 +50945,6 @@
    "note": "a placeholder - drawn by the details generator inside PT215's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT222",
-   "name": "Blower fan case",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT222.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT221's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 11.0,
-    "y": 96.0,
-    "z": 96.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT221",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT222",
-   "record_name": "Blower fan case",
-   "side": null,
-   "nodes": [
-    "part:PT222"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT221's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT225",
    "name": "Blower resistor",
    "kind": "part",
@@ -48304,70 +50996,6 @@
    "side": null,
    "nodes": [
     "part:PT225"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT221's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT227",
-   "name": "Fresh/recirculation door",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT227.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT221's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 11.0,
-    "y": 96.0,
-    "z": 96.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT221",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT227",
-   "record_name": "Fresh/recirculation door",
-   "side": null,
-   "nodes": [
-    "part:PT227"
    ],
    "assembly": "details",
    "dims": [
@@ -54333,141 +56961,13 @@
    "note": "a placeholder - drawn by the details generator inside PT464's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT470",
-   "name": "Steering wheel core cover",
-   "kind": "part",
-   "system": "steering",
-   "zone": "dash",
-   "glb": "details/PT470.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT469's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 19.0,
-    "y": 83.1,
-    "z": 83.1
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT469",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT470",
-   "record_name": "Steering wheel core cover",
-   "side": null,
-   "nodes": [
-    "part:PT470"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT469's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT471",
-   "name": "Horn cap (horn pad)",
-   "kind": "part",
-   "system": "steering",
-   "zone": "dash",
-   "glb": "details/PT471.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT469's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 19.1,
-    "y": 83.1,
-    "z": 83.1
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT469",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT471",
-   "record_name": "Horn cap (horn pad)",
-   "side": null,
-   "nodes": [
-    "part:PT471"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT469's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT473",
    "name": "Horn contact set",
    "kind": "part",
    "system": "electrical",
    "zone": "dash",
    "glb": "details/PT473.glb",
-   "bytes": 4412,
+   "bytes": 4416,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -54552,7 +57052,7 @@
    "place_from": "inside PT469's box (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 19.0,
+    "x": 19.1,
     "y": 83.1,
     "z": 83.1
    },
@@ -54587,6 +57087,70 @@
     }
    ],
    "note": "a placeholder - drawn by the details generator inside PT469's box; replace it with the part when the work reaches it"
+  },
+  {
+   "id": "PT472",
+   "name": "Steering wheel emblem",
+   "kind": "part",
+   "system": "steering",
+   "zone": "dash",
+   "glb": "details/PT472.glb",
+   "bytes": 4416,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT471's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 36.8,
+    "y": 36.8,
+    "z": 6.1
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT471",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT472",
+   "record_name": "Steering wheel emblem",
+   "side": null,
+   "nodes": [
+    "part:PT472"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT471's box; replace it with the part when the work reaches it"
   },
   {
    "id": "PT493",
@@ -62525,76 +65089,12 @@
    "note": "a placeholder - drawn by the details generator inside PT819-skin-R's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT824",
-   "name": "Dash upper garnish (windscreen base)",
+   "id": "PT825",
+   "name": "Defroster grilles (dash top)",
    "kind": "part",
-   "system": "body",
+   "system": "climate",
    "zone": "dash",
-   "glb": "details/PT824.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT824",
-   "record_name": "Dash upper garnish (windscreen base)",
-   "side": null,
-   "nodes": [
-    "part:PT824"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT826",
-   "name": "Dash side garnish, right",
-   "kind": "part",
-   "system": "body",
-   "zone": "dash",
-   "glb": "details/PT826.glb",
+   "glb": "details/PT825.glb",
    "bytes": 4416,
    "parent": null,
    "place": {
@@ -62613,18 +65113,18 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT822's box (the last build)",
+   "place_from": "inside PT824's box (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
+    "x": 3.6,
+    "y": 5.8,
+    "z": 5.8
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
    "state": "rough",
    "mate": {
-    "to": "PT822",
+    "to": "PT824",
     "kind": "fits-in",
     "fasteners": [],
     "apart": {
@@ -62635,11 +65135,11 @@
    },
    "children": [],
    "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT826",
-   "record_name": "Dash side garnish, right",
+   "record": "PT825",
+   "record_name": "Defroster grilles (dash top)",
    "side": null,
    "nodes": [
-    "part:PT826"
+    "part:PT825"
    ],
    "assembly": "details",
    "dims": [
@@ -62650,1095 +65150,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT827",
-   "name": "Dash side garnish, left",
-   "kind": "part",
-   "system": "body",
-   "zone": "dash",
-   "glb": "details/PT827.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT827",
-   "record_name": "Dash side garnish, left",
-   "side": null,
-   "nodes": [
-    "part:PT827"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT828",
-   "name": "Dashboard insulator",
-   "kind": "part",
-   "system": "body",
-   "zone": "dash",
-   "glb": "details/PT828.glb",
-   "bytes": 7560,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 36.0,
-    "z": 36.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT828",
-   "record_name": "Dashboard insulator",
-   "side": null,
-   "nodes": [
-    "part:PT828"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT829",
-   "name": "Dash upper insulator",
-   "kind": "part",
-   "system": "body",
-   "zone": "dash",
-   "glb": "details/PT829.glb",
-   "bytes": 7536,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 36.0,
-    "z": 36.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT829",
-   "record_name": "Dash upper insulator",
-   "side": null,
-   "nodes": [
-    "part:PT829"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT834",
-   "name": "Glove side panel (lower dash, right)",
-   "kind": "part",
-   "system": "body",
-   "zone": "dash",
-   "glb": "details/PT834.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT834",
-   "record_name": "Glove side panel (lower dash, right)",
-   "side": null,
-   "nodes": [
-    "part:PT834"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT835",
-   "name": "Lower dash switch panel (driver side)",
-   "kind": "part",
-   "system": "body",
-   "zone": "dash",
-   "glb": "details/PT835.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT835",
-   "record_name": "Lower dash switch panel (driver side)",
-   "side": null,
-   "nodes": [
-    "part:PT835"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT837",
-   "name": "Dash center panel (radio and heater control surround)",
-   "kind": "part",
-   "system": "body",
-   "zone": "dash",
-   "glb": "details/PT837.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT837",
-   "record_name": "Dash center panel (radio and heater control surround)",
-   "side": null,
-   "nodes": [
-    "part:PT837"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT849",
-   "name": "Digital clock",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "dash",
-   "glb": "details/PT849.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT849",
-   "record_name": "Digital clock",
-   "side": null,
-   "nodes": [
-    "part:PT849"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT865",
-   "name": "Defroster nozzle, right",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT865.glb",
-   "bytes": 4384,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT865",
-   "record_name": "Defroster nozzle, right",
-   "side": null,
-   "nodes": [
-    "part:PT865"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT866",
-   "name": "Defroster nozzle, left",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT866.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT866",
-   "record_name": "Defroster nozzle, left",
-   "side": null,
-   "nodes": [
-    "part:PT866"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT868",
-   "name": "Side demister ducts, right",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT868.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT868",
-   "record_name": "Side demister ducts, right",
-   "side": null,
-   "nodes": [
-    "part:PT868"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT869",
-   "name": "Side demister ducts, left",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT869.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT869",
-   "record_name": "Side demister ducts, left",
-   "side": null,
-   "nodes": [
-    "part:PT869"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT870",
-   "name": "Ventilation duct, center",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT870.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT870",
-   "record_name": "Ventilation duct, center",
-   "side": null,
-   "nodes": [
-    "part:PT870"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT871",
-   "name": "Ventilation duct, right",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT871.glb",
-   "bytes": 4388,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT871",
-   "record_name": "Ventilation duct, right",
-   "side": null,
-   "nodes": [
-    "part:PT871"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT872",
-   "name": "Ventilation duct No. 1, left",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT872.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT872",
-   "record_name": "Ventilation duct No. 1, left",
-   "side": null,
-   "nodes": [
-    "part:PT872"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT873",
-   "name": "Ventilation duct No. 2, left",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT873.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT873",
-   "record_name": "Ventilation duct No. 2, left",
-   "side": null,
-   "nodes": [
-    "part:PT873"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT874",
-   "name": "Ventilation duct No. 3, left",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT874.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT874",
-   "record_name": "Ventilation duct No. 3, left",
-   "side": null,
-   "nodes": [
-    "part:PT874"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT877",
-   "name": "Side vent louvers",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT877.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT822's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 18.0,
-    "y": 28.8,
-    "z": 28.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT822",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT877",
-   "record_name": "Side vent louvers",
-   "side": null,
-   "nodes": [
-    "part:PT877"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT822's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT824's box; replace it with the part when the work reaches it"
   },
   {
    "id": "PT832",
@@ -63869,6 +65281,646 @@
    "note": "a placeholder - drawn by the details generator inside PT830's box; replace it with the part when the work reaches it"
   },
   {
+   "id": "PT836",
+   "name": "Choke cable and knob (factory)",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "dash",
+   "glb": "details/PT836.glb",
+   "bytes": 4344,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT835's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 24.0,
+    "y": 3.0,
+    "z": 3.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT835",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT836",
+   "record_name": "Choke cable and knob (factory)",
+   "side": null,
+   "nodes": [
+    "part:PT836"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT835's box; replace it with the part when the work reaches it"
+  },
+  {
+   "id": "PT838",
+   "name": "Center panel switch decoration panel",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "details/PT838.glb",
+   "bytes": 4400,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT837's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 3.6,
+    "y": 5.8,
+    "z": 5.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT837",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT838",
+   "record_name": "Center panel switch decoration panel",
+   "side": null,
+   "nodes": [
+    "part:PT838"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
+  },
+  {
+   "id": "PT839",
+   "name": "Center panel decoration panel",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "details/PT839.glb",
+   "bytes": 4416,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT837's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 3.6,
+    "y": 5.8,
+    "z": 5.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT837",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT839",
+   "record_name": "Center panel decoration panel",
+   "side": null,
+   "nodes": [
+    "part:PT839"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
+  },
+  {
+   "id": "PT840",
+   "name": "Center panel illumination lamp case",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "dash",
+   "glb": "details/PT840.glb",
+   "bytes": 4416,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT837's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 3.6,
+    "y": 5.8,
+    "z": 5.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT837",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT840",
+   "record_name": "Center panel illumination lamp case",
+   "side": null,
+   "nodes": [
+    "part:PT840"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
+  },
+  {
+   "id": "PT841",
+   "name": "Center panel lamp box",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "dash",
+   "glb": "details/PT841.glb",
+   "bytes": 4404,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT837's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 3.6,
+    "y": 5.8,
+    "z": 5.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT837",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT841",
+   "record_name": "Center panel lamp box",
+   "side": null,
+   "nodes": [
+    "part:PT841"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
+  },
+  {
+   "id": "PT842",
+   "name": "Center panel illumination bulb (12V 3.4W)",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "dash",
+   "glb": "details/PT842.glb",
+   "bytes": 10312,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT837's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 5.0,
+    "y": 5.0,
+    "z": 5.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT837",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT842",
+   "record_name": "Center panel illumination bulb (12V 3.4W)",
+   "side": null,
+   "nodes": [
+    "part:PT842"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
+  },
+  {
+   "id": "PT843",
+   "name": "Illumination optical fibre",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "dash",
+   "glb": "details/PT843.glb",
+   "bytes": 4400,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT837's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 3.6,
+    "y": 5.8,
+    "z": 5.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT837",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT843",
+   "record_name": "Illumination optical fibre",
+   "side": null,
+   "nodes": [
+    "part:PT843"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
+  },
+  {
+   "id": "PT844",
+   "name": "Center panel illumination bulb and socket",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "dash",
+   "glb": "details/PT844.glb",
+   "bytes": 10328,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT837's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 5.0,
+    "y": 5.0,
+    "z": 5.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT837",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT844",
+   "record_name": "Center panel illumination bulb and socket",
+   "side": null,
+   "nodes": [
+    "part:PT844"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
+  },
+  {
+   "id": "PT846",
+   "name": "Ash tray",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "details/PT846.glb",
+   "bytes": 4416,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT837's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 3.6,
+    "y": 5.8,
+    "z": 5.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT837",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT846",
+   "record_name": "Ash tray",
+   "side": null,
+   "nodes": [
+    "part:PT846"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
+  },
+  {
+   "id": "PT848",
+   "name": "Ash tray illumination lens",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "dash",
+   "glb": "details/PT848.glb",
+   "bytes": 4400,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT837's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 3.6,
+    "y": 5.8,
+    "z": 5.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT837",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT848",
+   "record_name": "Ash tray illumination lens",
+   "side": null,
+   "nodes": [
+    "part:PT848"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
+  },
+  {
    "id": "PT852-R",
    "name": "Key cylinder illumination lamp cover and lens (R)",
    "kind": "part",
@@ -63933,13 +65985,13 @@
    "note": "a placeholder - drawn by the details generator inside PT850's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT854",
-   "name": "Automatic shift position indicator panel",
+   "id": "PT855",
+   "name": "Shift indicator bulb and socket",
    "kind": "part",
-   "system": "transmission",
+   "system": "lighting",
    "zone": "dash",
-   "glb": "details/PT854.glb",
-   "bytes": 4416,
+   "glb": "details/PT855.glb",
+   "bytes": 10312,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -63957,18 +66009,18 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT853's box (the last build)",
+   "place_from": "inside PT854's box (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 105.1,
-    "y": 14.5,
-    "z": 105.1
+    "x": 5.0,
+    "y": 5.0,
+    "z": 5.0
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
    "state": "rough",
    "mate": {
-    "to": "PT853",
+    "to": "PT854",
     "kind": "fits-in",
     "fasteners": [],
     "apart": {
@@ -63979,11 +66031,11 @@
    },
    "children": [],
    "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT854",
-   "record_name": "Automatic shift position indicator panel",
+   "record": "PT855",
+   "record_name": "Shift indicator bulb and socket",
    "side": null,
    "nodes": [
-    "part:PT854"
+    "part:PT855"
    ],
    "assembly": "details",
    "dims": [
@@ -63994,16 +66046,16 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT853's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT854's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT857",
-   "name": "Parking brake lever cover, right",
+   "id": "PT864",
+   "name": "Power mirror switch",
    "kind": "part",
    "system": "body",
    "zone": "dash",
-   "glb": "details/PT857.glb",
-   "bytes": 4416,
+   "glb": "details/PT864.glb",
+   "bytes": 4388,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -64021,18 +66073,18 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT853's box (the last build)",
+   "place_from": "inside PT859's box (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 21.9,
-    "y": 69.6,
-    "z": 21.9
+    "x": 3.0,
+    "y": 4.8,
+    "z": 4.8
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
    "state": "rough",
    "mate": {
-    "to": "PT853",
+    "to": "PT859",
     "kind": "fits-in",
     "fasteners": [],
     "apart": {
@@ -64043,11 +66095,11 @@
    },
    "children": [],
    "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT857",
-   "record_name": "Parking brake lever cover, right",
+   "record": "PT864",
+   "record_name": "Power mirror switch",
    "side": null,
    "nodes": [
-    "part:PT857"
+    "part:PT864"
    ],
    "assembly": "details",
    "dims": [
@@ -64058,263 +66110,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT853's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT858",
-   "name": "Parking brake lever cover, left",
-   "kind": "part",
-   "system": "body",
-   "zone": "dash",
-   "glb": "details/PT858.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT853's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 21.9,
-    "y": 69.6,
-    "z": 21.9
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT853",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT858",
-   "record_name": "Parking brake lever cover, left",
-   "side": null,
-   "nodes": [
-    "part:PT858"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT853's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT859",
-   "name": "Console switch panel",
-   "kind": "part",
-   "system": "body",
-   "zone": "dash",
-   "glb": "details/PT859.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT853's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 105.1,
-    "y": 14.5,
-    "z": 105.1
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT853",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT859",
-   "record_name": "Console switch panel",
-   "side": null,
-   "nodes": [
-    "part:PT859"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT853's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT860",
-   "name": "Console coin box",
-   "kind": "part",
-   "system": "body",
-   "zone": "dash",
-   "glb": "details/PT860.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT853's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 105.1,
-    "y": 14.5,
-    "z": 105.1
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT853",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT860",
-   "record_name": "Console coin box",
-   "side": null,
-   "nodes": [
-    "part:PT860"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT853's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT862",
-   "name": "Rear console lid",
-   "kind": "part",
-   "system": "body",
-   "zone": "cabin",
-   "glb": "details/PT862.glb",
-   "bytes": 4392,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT861's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 67.2,
-    "y": 24.0,
-    "z": 67.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT861",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT862",
-   "record_name": "Rear console lid",
-   "side": null,
-   "nodes": [
-    "part:PT862"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT861's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT859's box; replace it with the part when the work reaches it"
   },
   {
    "id": "PT863",
@@ -64379,6 +66175,70 @@
     }
    ],
    "note": "a placeholder - drawn by the details generator inside PT861's box; replace it with the part when the work reaches it"
+  },
+  {
+   "id": "PT875",
+   "name": "Center vent louver guide and holder",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "details/PT875.glb",
+   "bytes": 4416,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT870's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 28.8,
+    "y": 11.8,
+    "z": 28.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT870",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT875",
+   "record_name": "Center vent louver guide and holder",
+   "side": null,
+   "nodes": [
+    "part:PT875"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT870's box; replace it with the part when the work reaches it"
   },
   {
    "id": "PT880",
@@ -68157,70 +70017,6 @@
    "note": "a placeholder - drawn by the details generator inside PT453-RR's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT472",
-   "name": "Steering wheel emblem",
-   "kind": "part",
-   "system": "steering",
-   "zone": "dash",
-   "glb": "details/PT472.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT471's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 10.1,
-    "y": 10.1,
-    "z": 5.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT471",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT472",
-   "record_name": "Steering wheel emblem",
-   "side": null,
-   "nodes": [
-    "part:PT472"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT471's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT677",
    "name": "Washer nozzle",
    "kind": "part",
@@ -68669,396 +70465,12 @@
    "note": "a placeholder - drawn by the details generator inside PT808-R's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT825",
-   "name": "Defroster grilles (dash top)",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT825.glb",
-   "bytes": 4392,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT824's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 9.6,
-    "y": 2.0,
-    "z": 9.6
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT824",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT825",
-   "record_name": "Defroster grilles (dash top)",
-   "side": null,
-   "nodes": [
-    "part:PT825"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT824's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT836",
-   "name": "Choke cable and knob (factory)",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "dash",
-   "glb": "details/PT836.glb",
-   "bytes": 4392,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT835's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 3.0,
-    "y": 8.6,
-    "z": 3.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT835",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT836",
-   "record_name": "Choke cable and knob (factory)",
-   "side": null,
-   "nodes": [
-    "part:PT836"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT835's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT838",
-   "name": "Center panel switch decoration panel",
-   "kind": "part",
-   "system": "body",
-   "zone": "dash",
-   "glb": "details/PT838.glb",
-   "bytes": 4396,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT837's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 9.6,
-    "y": 2.0,
-    "z": 9.6
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT837",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT838",
-   "record_name": "Center panel switch decoration panel",
-   "side": null,
-   "nodes": [
-    "part:PT838"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT839",
-   "name": "Center panel decoration panel",
-   "kind": "part",
-   "system": "body",
-   "zone": "dash",
-   "glb": "details/PT839.glb",
-   "bytes": 4400,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT837's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 9.6,
-    "y": 2.0,
-    "z": 9.6
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT837",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT839",
-   "record_name": "Center panel decoration panel",
-   "side": null,
-   "nodes": [
-    "part:PT839"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT840",
-   "name": "Center panel illumination lamp case",
+   "id": "PT845",
+   "name": "Center panel illumination bulbs (1.4W)",
    "kind": "part",
    "system": "lighting",
    "zone": "dash",
-   "glb": "details/PT840.glb",
-   "bytes": 4400,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT837's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 9.6,
-    "y": 2.0,
-    "z": 9.6
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT837",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT840",
-   "record_name": "Center panel illumination lamp case",
-   "side": null,
-   "nodes": [
-    "part:PT840"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT841",
-   "name": "Center panel lamp box",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "dash",
-   "glb": "details/PT841.glb",
-   "bytes": 4400,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT837's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 9.6,
-    "y": 2.0,
-    "z": 9.6
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT837",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT841",
-   "record_name": "Center panel lamp box",
-   "side": null,
-   "nodes": [
-    "part:PT841"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT842",
-   "name": "Center panel illumination bulb (12V 3.4W)",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "dash",
-   "glb": "details/PT842.glb",
+   "glb": "details/PT845.glb",
    "bytes": 10328,
    "parent": null,
    "place": {
@@ -69077,327 +70489,7 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT837's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 6.0,
-    "y": 6.0,
-    "z": 6.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT837",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT842",
-   "record_name": "Center panel illumination bulb (12V 3.4W)",
-   "side": null,
-   "nodes": [
-    "part:PT842"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT843",
-   "name": "Illumination optical fibre",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "dash",
-   "glb": "details/PT843.glb",
-   "bytes": 4400,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT837's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 9.6,
-    "y": 2.0,
-    "z": 9.6
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT837",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT843",
-   "record_name": "Illumination optical fibre",
-   "side": null,
-   "nodes": [
-    "part:PT843"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT844",
-   "name": "Center panel illumination bulb and socket",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "dash",
-   "glb": "details/PT844.glb",
-   "bytes": 10328,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT837's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 6.0,
-    "y": 6.0,
-    "z": 6.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT837",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT844",
-   "record_name": "Center panel illumination bulb and socket",
-   "side": null,
-   "nodes": [
-    "part:PT844"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT846",
-   "name": "Ash tray",
-   "kind": "part",
-   "system": "body",
-   "zone": "dash",
-   "glb": "details/PT846.glb",
-   "bytes": 4400,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT837's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 9.6,
-    "y": 2.0,
-    "z": 9.6
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT837",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT846",
-   "record_name": "Ash tray",
-   "side": null,
-   "nodes": [
-    "part:PT846"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT848",
-   "name": "Ash tray illumination lens",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "dash",
-   "glb": "details/PT848.glb",
-   "bytes": 4396,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT837's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 9.6,
-    "y": 2.0,
-    "z": 9.6
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT837",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT848",
-   "record_name": "Ash tray illumination lens",
-   "side": null,
-   "nodes": [
-    "part:PT848"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT837's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT855",
-   "name": "Shift indicator bulb and socket",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "dash",
-   "glb": "details/PT855.glb",
-   "bytes": 10308,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT854's box (the last build)",
+   "place_from": "inside PT844's box (the last build)",
    "confirm": true,
    "size_mm": {
     "x": 5.0,
@@ -69408,7 +70500,7 @@
    "made_from": "guess",
    "state": "rough",
    "mate": {
-    "to": "PT854",
+    "to": "PT844",
     "kind": "fits-in",
     "fasteners": [],
     "apart": {
@@ -69419,11 +70511,11 @@
    },
    "children": [],
    "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT855",
-   "record_name": "Shift indicator bulb and socket",
+   "record": "PT845",
+   "record_name": "Center panel illumination bulbs (1.4W)",
    "side": null,
    "nodes": [
-    "part:PT855"
+    "part:PT845"
    ],
    "assembly": "details",
    "dims": [
@@ -69434,16 +70526,16 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT854's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT844's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT864",
-   "name": "Power mirror switch",
+   "id": "PT847",
+   "name": "Ash tray inner",
    "kind": "part",
    "system": "body",
    "zone": "dash",
-   "glb": "details/PT864.glb",
-   "bytes": 4416,
+   "glb": "details/PT847.glb",
+   "bytes": 4376,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -69461,18 +70553,82 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT859's box (the last build)",
+   "place_from": "inside PT846's box (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 7.9,
-    "y": 7.9,
+    "x": 3.2,
+    "y": 2.0,
+    "z": 3.2
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT846",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT847",
+   "record_name": "Ash tray inner",
+   "side": null,
+   "nodes": [
+    "part:PT847"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT846's box; replace it with the part when the work reaches it"
+  },
+  {
+   "id": "PT856",
+   "name": "Shift indicator bulb (12V 3.4W)",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "dash",
+   "glb": "details/PT856.glb",
+   "bytes": 10312,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT855's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 5.0,
+    "y": 5.0,
     "z": 5.0
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
    "state": "rough",
    "mate": {
-    "to": "PT859",
+    "to": "PT855",
     "kind": "fits-in",
     "fasteners": [],
     "apart": {
@@ -69483,11 +70639,11 @@
    },
    "children": [],
    "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT864",
-   "record_name": "Power mirror switch",
+   "record": "PT856",
+   "record_name": "Shift indicator bulb (12V 3.4W)",
    "side": null,
    "nodes": [
-    "part:PT864"
+    "part:PT856"
    ],
    "assembly": "details",
    "dims": [
@@ -69498,16 +70654,16 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT859's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT855's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT875",
-   "name": "Center vent louver guide and holder",
+   "id": "PT876",
+   "name": "Center vent louvers",
    "kind": "part",
    "system": "climate",
    "zone": "dash",
-   "glb": "details/PT875.glb",
-   "bytes": 4388,
+   "glb": "details/PT876.glb",
+   "bytes": 4384,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -69525,18 +70681,18 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT870's box (the last build)",
+   "place_from": "inside PT875's box (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 9.6,
-    "y": 2.0,
-    "z": 9.6
+    "x": 2.0,
+    "y": 6.6,
+    "z": 6.6
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
    "state": "rough",
    "mate": {
-    "to": "PT870",
+    "to": "PT875",
     "kind": "fits-in",
     "fasteners": [],
     "apart": {
@@ -69547,11 +70703,11 @@
    },
    "children": [],
    "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT875",
-   "record_name": "Center vent louver guide and holder",
+   "record": "PT876",
+   "record_name": "Center vent louvers",
    "side": null,
    "nodes": [
-    "part:PT875"
+    "part:PT876"
    ],
    "assembly": "details",
    "dims": [
@@ -69562,7 +70718,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT870's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT875's box; replace it with the part when the work reaches it"
   },
   {
    "id": "PT959",
@@ -69947,262 +71103,6 @@
     }
    ],
    "note": "a placeholder - drawn by the details generator inside PT418's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT845",
-   "name": "Center panel illumination bulbs (1.4W)",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "dash",
-   "glb": "details/PT845.glb",
-   "bytes": 10328,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT844's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 5.0,
-    "y": 5.0,
-    "z": 5.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT844",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT845",
-   "record_name": "Center panel illumination bulbs (1.4W)",
-   "side": null,
-   "nodes": [
-    "part:PT845"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT844's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT847",
-   "name": "Ash tray inner",
-   "kind": "part",
-   "system": "body",
-   "zone": "dash",
-   "glb": "details/PT847.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT846's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 2.0,
-    "y": 3.2,
-    "z": 3.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT846",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT847",
-   "record_name": "Ash tray inner",
-   "side": null,
-   "nodes": [
-    "part:PT847"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT846's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT856",
-   "name": "Shift indicator bulb (12V 3.4W)",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "dash",
-   "glb": "details/PT856.glb",
-   "bytes": 10308,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT855's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 5.0,
-    "y": 5.0,
-    "z": 5.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT855",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT856",
-   "record_name": "Shift indicator bulb (12V 3.4W)",
-   "side": null,
-   "nodes": [
-    "part:PT856"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT855's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT876",
-   "name": "Center vent louvers",
-   "kind": "part",
-   "system": "climate",
-   "zone": "dash",
-   "glb": "details/PT876.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT875's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 2.0,
-    "y": 3.2,
-    "z": 3.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT875",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT876",
-   "record_name": "Center vent louvers",
-   "side": null,
-   "nodes": [
-    "part:PT876"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT875's box; replace it with the part when the work reaches it"
   },
   {
    "id": "PT961",

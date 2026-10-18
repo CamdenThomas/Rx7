@@ -111,6 +111,46 @@ def build(P):
         out[pid] = [("part:" + pid, L.rod((-sx + dx, fy + 12, wz - 75), (-sx + dx, fy + 45, wz - 75), r), "skin")]
     out["PT215"] = [("part:PT215", L.beam((0, fy - 5, bz + 90), (0, fy + 15, bz + 90), 180, 60), "nut")]
     out["PT204"] = [("part:PT204", L.beam((-90, fw - 150, bz + 90), (90, fw - 150, bz + 90), 60, 150, up=(0, 0, 1)), "hub")]
+    # the dash's, consoles' and heater's pieces (their origins are the car's: drawn where they sit)
+    d = {}
+    hw = P.v("sill_in") - 20
+    d["PT824"] = L.beam((-hw + 40, wy - 40, wz - 25), (hw - 40, wy - 40, wz - 25), 60, 12)
+    d["PT826"] = L.beam((hw - 10, fy + 20, bz + 120), (hw - 10, fy + 150, bz + 120), 20, 200)
+    d["PT827"] = L.beam((-hw + 10, fy + 20, bz + 120), (-hw + 10, fy + 150, bz + 120), 20, 200)
+    d["PT828"] = L.beam((-hw + 60, fw - 50, bz + 150), (hw - 60, fw - 50, bz + 150), 15, 250)
+    d["PT829"] = L.beam((-hw + 60, wy - 120, wz - 55), (hw - 60, wy - 120, wz - 55), 150, 8)
+    d["PT834"] = L.beam((420, fy + 20, bz - 40), (420, fy + 30, bz - 40), 300, 120)
+    d["PT835"] = L.beam((-420, fy + 20, bz - 40), (-420, fy + 30, bz - 40), 300, 120)
+    d["PT837"] = L.beam((0, fy - 8, bz + 140), (0, fy + 4, bz + 140), 240, 230)
+    d["PT849"] = L.beam((0, fy - 6, wz - 140), (0, fy + 30, wz - 140), 90, 30)
+    for pid, x in (("PT865", 300), ("PT866", -300)):
+        d[pid] = L.beam((x, wy - 70, wz - 32), (x, wy - 140, wz - 32), 240, 14)
+    for pid, x in (("PT868", hw - 60), ("PT869", -hw + 60)):
+        d[pid] = L.rods([(x * 0.4, fy + 260, bz + 160), (x, fy + 120, wz - 80)], 25)
+    for pid, x in (("PT870", 0), ("PT871", 350), ("PT872", -200), ("PT873", -420), ("PT874", -600)):
+        d[pid] = L.rods([(0, fy + 280, bz + 120), (x, fy + 60, bz + 180)], 30)
+    d["PT877"] = L.beam((hw - 30, fy + 20, bz + 210), (hw - 30, fy + 30, bz + 210), 70, 60).fuse(
+        L.beam((-hw + 30, fy + 20, bz + 210), (-hw + 30, fy + 30, bz + 210), 70, 60))
+    cl = P.v("console_len")
+    d["PT854"] = L.beam((0, fy - cl - 120, tz + 42), (0, fy - cl, tz + 42), 70, 6)
+    d["PT859"] = L.beam((0, fy - 40, bz + 30), (0, fy - 30, bz + 30), 160, 50)
+    d["PT860"] = L.beam((0, fy - 150, tz + 45), (0, fy - 230, tz + 45), 90, 40)
+    hy = P.v("h_point_y")
+    for pid, dx in (("PT857", 40), ("PT858", -40)):
+        d[pid] = L.beam((dx, hy + 220, tz + 120), (dx, hy - 40, tz + 120), 8, 60)
+    d["PT862"] = L.beam((0, hy + 210, tz + 132), (0, hy + 210 - P.v("rconsole_len"), tz + 132), tw - 10, 12)
+    d["PT203"] = L.beam((0, fw - 30, bz + 90), (0, fw - 270, bz + 90), 380, 220).cut(L.beam((0, fw - 40, bz + 90), (0, fw - 260, bz + 90), 360, 200))
+    d["PT206"] = L.rod((120, fw + 20, bz + 140), (120, fw - 20, bz + 140), 22)
+    d["PT208"] = L.beam((0, fw - 200, bz + 150), (0, fw - 210, bz + 150), 300, 100)
+    d["PT222"] = L.rod((430, fy + 180, 600), (430, fy + 330, 600), 100).cut(L.rod((430, fy + 190, 600), (430, fy + 320, 600), 92))
+    d["PT227"] = L.beam((430, fy + 330, 680), (430, fy + 340, 680), 140, 80)
+    c = (-sx, P.v("wheel_y"), P.v("wheel_z"))
+    d["PT471"] = L.rod(tuple(c[i] - axis[i] * 15 for i in range(3)), tuple(c[i] + axis[i] * 15 for i in range(3)), 60)
+    d["PT470"] = L.rod(tuple(c[i] + axis[i] * 15 for i in range(3)), tuple(c[i] + axis[i] * 60 for i in range(3)), 50)
+    cols = {"PT828": "skin", "PT829": "skin", "PT837": "rail", "PT849": "nut", "PT877": "rail", "PT854": "rail", "PT859": "rail",
+            "PT203": "rail", "PT206": "steel", "PT208": "rail", "PT222": "rail", "PT227": "rail"}
+    for pid, sh in d.items():
+        out[pid] = [("part:" + pid, sh, cols.get(pid, "tyre"))]
     # the heater unit behind the dash, and the boxes behind the seats
     out["PT202"] = [("part:PT202", L.beam((0, fw - 40, bz + 90), (0, fw - 260, bz + 90), 360, 200), "rail")]
     ky, rz = P.v("kick_y"), P.v("rear_floor_z")

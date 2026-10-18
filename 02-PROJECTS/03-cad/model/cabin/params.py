@@ -130,6 +130,27 @@ def parts(P):
         "climate", mate=m("PT823", (0, -80, 0)), colour="nut", zone="dash")
     add("PT204", "PT204", "Heater core", (0.0, P.v("firewall_y") - 150, P.v("dash_bottom_z") + 90), ["firewall_y", "dash_bottom_z"], "climate",
         mate=m("PT202", (150, 0, 0), kind="fits-in"), colour="hub", zone="dash", note="inside the heater unit (PT202)")
+    # the dash's pieces, the consoles' pieces, the heater's insides and the wheel's pad: drawn in place of their placeholders
+    dash_dims = ["dash_face_y", "dash_bottom_z", "ws_base_y", "ws_base_z", "sill_in", "firewall_y"]
+    for pid, nm, col, zone, sys_ in (
+            ("PT824", "Dash upper garnish (windscreen base)", "tyre", "dash", "body"), ("PT826", "Dash side garnish, right", "tyre", "dash", "body"),
+            ("PT827", "Dash side garnish, left", "tyre", "dash", "body"), ("PT828", "Dashboard insulator", "skin", "dash", "body"),
+            ("PT829", "Dash upper insulator", "skin", "dash", "body"), ("PT834", "Glove side panel (lower dash, right)", "tyre", "dash", "body"),
+            ("PT835", "Lower dash switch panel (driver side)", "tyre", "dash", "body"), ("PT837", "Dash centre panel (radio and heater surround)", "rail", "dash", "body"),
+            ("PT849", "Digital clock", "nut", "dash", "electrical"), ("PT865", "Defroster nozzle, right", "tyre", "dash", "climate"),
+            ("PT866", "Defroster nozzle, left", "tyre", "dash", "climate"), ("PT868", "Side demister duct, right", "tyre", "dash", "climate"),
+            ("PT869", "Side demister duct, left", "tyre", "dash", "climate"), ("PT870", "Ventilation duct, centre", "tyre", "dash", "climate"),
+            ("PT871", "Ventilation duct, right", "tyre", "dash", "climate"), ("PT872", "Ventilation duct No. 1, left", "tyre", "dash", "climate"),
+            ("PT873", "Ventilation duct No. 2, left", "tyre", "dash", "climate"), ("PT874", "Ventilation duct No. 3, left", "tyre", "dash", "climate"),
+            ("PT877", "Side vent louvers", "rail", "dash", "climate"), ("PT854", "Automatic shift position indicator panel", "rail", "dash", "transmission"),
+            ("PT857", "Parking brake lever cover, right", "tyre", "cabin", "body"), ("PT858", "Parking brake lever cover, left", "tyre", "cabin", "body"),
+            ("PT859", "Console switch panel", "rail", "dash", "body"), ("PT860", "Console coin box", "tyre", "dash", "body"),
+            ("PT862", "Rear console lid", "tyre", "cabin", "body"), ("PT203", "Heater case", "rail", "dash", "climate"),
+            ("PT206", "Heater water valve", "steel", "dash", "climate"), ("PT208", "Heater doors (shutters no. 1-3)", "rail", "dash", "climate"),
+            ("PT222", "Blower fan case", "rail", "dash", "climate"), ("PT227", "Fresh/recirculation door", "rail", "dash", "climate"),
+            ("PT470", "Steering wheel core cover", "tyre", "cabin", "steering"), ("PT471", "Horn cap (horn pad)", "tyre", "cabin", "steering")):
+        add(pid, pid, nm, (0.0, 0.0, 0.0), dash_dims if zone == "dash" else ["h_point_y", "wheel_y", "wheel_z", "column_angle"], sys_,
+            mate=m("PT823", (0, -80, 40)), colour=col, zone=zone, note="its shape and place inside the dash's are guesses")
     add("PT202", "PT202", "Heater unit", (0.0, P.v("firewall_y") - 150, P.v("dash_bottom_z") + 90),
         ["firewall_y", "dash_bottom_z"], "climate", mate=m("PT823", (0, -100, -150)), colour="rail", zone="dash")
     add("PT949", "PT949", "Storage boxes (behind the seats)", (0.0, P.v("kick_y") - 150, P.v("rear_floor_z")),
