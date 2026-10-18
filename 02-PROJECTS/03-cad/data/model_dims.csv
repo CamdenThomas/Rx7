@@ -864,3 +864,9 @@ MD-0914,PT088-rear,rear t,60.0,factory,powertrain rear_t (S-040 (DOC-061 p.3: re
 MD-0915,PT079,rear t,60.0,factory,powertrain rear_t (S-040 (DOC-061 p.3: rear)),,params internals/rear_t.
 MD-0916,PT066,rear t,60.0,factory,powertrain rear_t (S-040 (DOC-061 p.3: rear)),,params internals/rear_t.
 MD-0917,PT067,rear t,60.0,factory,powertrain rear_t (S-040 (DOC-061 p.3: rear)),,params internals/rear_t.
+MD-0918,PT503-L,damper rod diameter,20.0,guess,,,params chassis/rod_d. the damper rod above the housing
+MD-0919,PT503-R,damper rod diameter,20.0,guess,,,params chassis/rod_d. the damper rod above the housing
+MD-0920,PT503-L,front insert extended length,559.0,catalogue,SP-1467 (KYB 363010),,"params chassis/insert_ext. the replacement insert, extended"
+MD-0921,PT503-R,front insert extended length,559.0,catalogue,SP-1467 (KYB 363010),,"params chassis/insert_ext. the replacement insert, extended"
+MD-0922,PT503-L,front insert compressed length,381.0,catalogue,SP-1468,,params chassis/insert_comp.
+MD-0923,PT503-R,front insert compressed length,381.0,catalogue,SP-1468,,params chassis/insert_comp.

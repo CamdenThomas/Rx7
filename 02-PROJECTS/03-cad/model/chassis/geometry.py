@@ -57,6 +57,15 @@ def build(P):
         strut = strut.fuse(L.rod((wc[0], 0.0, wz), (hub_in + s * 40, 0.0, wz), 17))
         strut = strut.fuse(L.beam((wc[0], 0.0, wz), (foot[0], foot[1], foot[2]), 60, 60))
         out["PT056-" + sd] = [("part:PT056-" + sd, strut, "steel")]
+        # the strut's own pieces: the insert inside the housing, the seats, the bump stop on the rod, the cap on top
+        ins_top = _along(seat, top, 10)
+        o_ins = L.rod(_along(seat, foot, P.v("insert_comp") - 80), ins_top, P.v("strut_d") / 2 - 6)
+        out["PT503-" + sd] = [("part:PT503-" + sd, o_ins, "steel")]
+        spr_top0 = _along(top, seat, 32)
+        out["PT506-" + sd] = [("part:PT506-" + sd, L.rod(spr_top0, _along(spr_top0, seat, 5), P.v("fspring_d") / 2 + 12), "rail")]
+        out["PT507-" + sd] = [("part:PT507-" + sd, L.rod(_along(seat, top, 4), _along(seat, top, 12), P.v("fspring_d") / 2 + 8), "tyre")]
+        out["PT511-" + sd] = [("part:PT511-" + sd, L.rod(_along(top, seat, 60), _along(top, seat, 130), 22), "tyre")]
+        out["PT509-" + sd] = [("part:PT509-" + sd, L.rod(_along(top, seat, -15), _along(top, seat, -45), 35), "nut")]
         # the top mount: a rubber block under the tower
         out["PT508-" + sd] = [("part:PT508-" + sd, L.rod(_along(top, seat, -15), _along(top, seat, 25), 65), "tyre")]
         # the spring: from the seat to under the top mount

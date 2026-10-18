@@ -186,6 +186,12 @@ def parts(P):
             note="the strut housing, its spindle and the insert's rod; the hub (PT042) turns on the spindle")
         add("PT508-" + sd, "PT508", "Front strut mounting block, %s" % nm, top, ["strut_top_z"], "suspension",
             mate=m("PT056-" + sd, (0, 0, 120)), zone="corners", side=sd, colour="tyre")
+        for pid, what, col in (("PT503", "Front strut damper insert", "steel"), ("PT506", "Front spring upper seat", "rail"),
+                               ("PT507", "Front spring rubber seat", "tyre"), ("PT511", "Front bound bumper", "tyre"),
+                               ("PT509", "Front strut damper cap", "nut")):
+            add(pid + "-" + sd, pid, "%s, %s" % (what, nm), top, ["strut_top_z", "insert_ext", "insert_comp", "strut_d", "rod_d", "seat_z",
+                "fspring_d"], "suspension", made="catalogue" if pid == "PT503" else "guess", src="SP-1467, SP-1468; chassis/params.py",
+                mate=m("PT056-" + sd, (0, 0, 200 if pid != "PT503" else 300), kind="fits-in"), zone="corners", side=sd, colour=col)
         add("PT505-" + sd, "PT505", "Front coil spring, %s" % nm, top,
             ["fspring_d", "fspring_wire", "fspring_free", "seat_z", "seat_d"], "suspension", made="factory",
             src="SP-1460, SP-1704; chassis/params.py", mate=m("PT056-" + sd, (s * 120, 0, 60), kind="sits-on"),

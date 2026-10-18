@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:23:44",
+ "built": "2026-10-17T18:25:02",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -3232,6 +3232,506 @@
    "note": ""
   },
   {
+   "id": "PT503-L",
+   "name": "Front strut damper insert, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT503-L.glb",
+   "bytes": 4428,
+   "parent": null,
+   "place": {
+    "x": -531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 97.1,
+    "y": 60.8,
+    "z": 312.8
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "catalogue",
+   "state": "rough",
+   "mate": {
+    "to": "PT056-L",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 300
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1467, SP-1468; chassis/params.py)",
+   "record": "PT503",
+   "record_name": "Front strut damper inserts",
+   "side": "L",
+   "nodes": [
+    "part:PT503-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "strut top mount height",
+     "value_mm": 740.0,
+     "how": "derived",
+     "source": "unibody strut_top (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "front insert extended length",
+     "value_mm": 559.0,
+     "how": "catalogue",
+     "source": "SP-1467 (KYB 363010)"
+    },
+    {
+     "dim": "front insert compressed length",
+     "value_mm": 381.0,
+     "how": "catalogue",
+     "source": "SP-1468"
+    },
+    {
+     "dim": "strut tube diameter",
+     "value_mm": 52.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "damper rod diameter",
+     "value_mm": 20.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front lower spring seat height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front coil diameter",
+     "value_mm": 123.0,
+     "how": "factory",
+     "source": "SP-1460 (coil diameters 123 and 65)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT506-L",
+   "name": "Front spring upper seat, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT506-L.glb",
+   "bytes": 4420,
+   "parent": null,
+   "place": {
+    "x": -531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 145.4,
+    "y": 147.0,
+    "z": 33.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT056-L",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 200
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1467, SP-1468; chassis/params.py)",
+   "record": "PT506",
+   "record_name": "Front spring upper seats",
+   "side": "L",
+   "nodes": [
+    "part:PT506-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "strut top mount height",
+     "value_mm": 740.0,
+     "how": "derived",
+     "source": "unibody strut_top (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "front insert extended length",
+     "value_mm": 559.0,
+     "how": "catalogue",
+     "source": "SP-1467 (KYB 363010)"
+    },
+    {
+     "dim": "front insert compressed length",
+     "value_mm": 381.0,
+     "how": "catalogue",
+     "source": "SP-1468"
+    },
+    {
+     "dim": "strut tube diameter",
+     "value_mm": 52.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "damper rod diameter",
+     "value_mm": 20.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front lower spring seat height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front coil diameter",
+     "value_mm": 123.0,
+     "how": "factory",
+     "source": "SP-1460 (coil diameters 123 and 65)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT507-L",
+   "name": "Front spring rubber seat, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT507-L.glb",
+   "bytes": 4424,
+   "parent": null,
+   "place": {
+    "x": -531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 138.1,
+    "y": 139.2,
+    "z": 35.3
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT056-L",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 200
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1467, SP-1468; chassis/params.py)",
+   "record": "PT507",
+   "record_name": "Front spring rubber seats",
+   "side": "L",
+   "nodes": [
+    "part:PT507-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "strut top mount height",
+     "value_mm": 740.0,
+     "how": "derived",
+     "source": "unibody strut_top (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "front insert extended length",
+     "value_mm": 559.0,
+     "how": "catalogue",
+     "source": "SP-1467 (KYB 363010)"
+    },
+    {
+     "dim": "front insert compressed length",
+     "value_mm": 381.0,
+     "how": "catalogue",
+     "source": "SP-1468"
+    },
+    {
+     "dim": "strut tube diameter",
+     "value_mm": 52.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "damper rod diameter",
+     "value_mm": 20.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front lower spring seat height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front coil diameter",
+     "value_mm": 123.0,
+     "how": "factory",
+     "source": "SP-1460 (coil diameters 123 and 65)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT511-L",
+   "name": "Front bound bumper, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT511-L.glb",
+   "bytes": 4428,
+   "parent": null,
+   "place": {
+    "x": -531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 56.2,
+    "y": 48.6,
+    "z": 77.3
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT056-L",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 200
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1467, SP-1468; chassis/params.py)",
+   "record": "PT511",
+   "record_name": "Front bound bumpers",
+   "side": "L",
+   "nodes": [
+    "part:PT511-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "strut top mount height",
+     "value_mm": 740.0,
+     "how": "derived",
+     "source": "unibody strut_top (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "front insert extended length",
+     "value_mm": 559.0,
+     "how": "catalogue",
+     "source": "SP-1467 (KYB 363010)"
+    },
+    {
+     "dim": "front insert compressed length",
+     "value_mm": 381.0,
+     "how": "catalogue",
+     "source": "SP-1468"
+    },
+    {
+     "dim": "strut tube diameter",
+     "value_mm": 52.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "damper rod diameter",
+     "value_mm": 20.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front lower spring seat height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front coil diameter",
+     "value_mm": 123.0,
+     "how": "factory",
+     "source": "SP-1460 (coil diameters 123 and 65)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT509-L",
+   "name": "Front strut damper cap, left",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT509-L.glb",
+   "bytes": 4416,
+   "parent": null,
+   "place": {
+    "x": -531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 74.3,
+    "y": 71.9,
+    "z": 43.2
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT056-L",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 200
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1467, SP-1468; chassis/params.py)",
+   "record": "PT509",
+   "record_name": "Front strut damper caps",
+   "side": "L",
+   "nodes": [
+    "part:PT509-L"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "strut top mount height",
+     "value_mm": 740.0,
+     "how": "derived",
+     "source": "unibody strut_top (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "front insert extended length",
+     "value_mm": 559.0,
+     "how": "catalogue",
+     "source": "SP-1467 (KYB 363010)"
+    },
+    {
+     "dim": "front insert compressed length",
+     "value_mm": 381.0,
+     "how": "catalogue",
+     "source": "SP-1468"
+    },
+    {
+     "dim": "strut tube diameter",
+     "value_mm": 52.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "damper rod diameter",
+     "value_mm": 20.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front lower spring seat height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front coil diameter",
+     "value_mm": 123.0,
+     "how": "factory",
+     "source": "SP-1460 (coil diameters 123 and 65)"
+    }
+   ],
+   "note": ""
+  },
+  {
    "id": "PT505-L",
    "name": "Front coil spring, left",
    "kind": "part",
@@ -3801,6 +4301,506 @@
      "value_mm": 740.0,
      "how": "derived",
      "source": "unibody strut_top (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT503-R",
+   "name": "Front strut damper insert, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT503-R.glb",
+   "bytes": 4424,
+   "parent": null,
+   "place": {
+    "x": 531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 97.1,
+    "y": 60.8,
+    "z": 312.8
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "catalogue",
+   "state": "rough",
+   "mate": {
+    "to": "PT056-R",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 300
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1467, SP-1468; chassis/params.py)",
+   "record": "PT503",
+   "record_name": "Front strut damper inserts",
+   "side": "R",
+   "nodes": [
+    "part:PT503-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "strut top mount height",
+     "value_mm": 740.0,
+     "how": "derived",
+     "source": "unibody strut_top (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "front insert extended length",
+     "value_mm": 559.0,
+     "how": "catalogue",
+     "source": "SP-1467 (KYB 363010)"
+    },
+    {
+     "dim": "front insert compressed length",
+     "value_mm": 381.0,
+     "how": "catalogue",
+     "source": "SP-1468"
+    },
+    {
+     "dim": "strut tube diameter",
+     "value_mm": 52.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "damper rod diameter",
+     "value_mm": 20.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front lower spring seat height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front coil diameter",
+     "value_mm": 123.0,
+     "how": "factory",
+     "source": "SP-1460 (coil diameters 123 and 65)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT506-R",
+   "name": "Front spring upper seat, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT506-R.glb",
+   "bytes": 4420,
+   "parent": null,
+   "place": {
+    "x": 531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 145.4,
+    "y": 147.0,
+    "z": 33.9
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT056-R",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 200
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1467, SP-1468; chassis/params.py)",
+   "record": "PT506",
+   "record_name": "Front spring upper seats",
+   "side": "R",
+   "nodes": [
+    "part:PT506-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "strut top mount height",
+     "value_mm": 740.0,
+     "how": "derived",
+     "source": "unibody strut_top (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "front insert extended length",
+     "value_mm": 559.0,
+     "how": "catalogue",
+     "source": "SP-1467 (KYB 363010)"
+    },
+    {
+     "dim": "front insert compressed length",
+     "value_mm": 381.0,
+     "how": "catalogue",
+     "source": "SP-1468"
+    },
+    {
+     "dim": "strut tube diameter",
+     "value_mm": 52.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "damper rod diameter",
+     "value_mm": 20.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front lower spring seat height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front coil diameter",
+     "value_mm": 123.0,
+     "how": "factory",
+     "source": "SP-1460 (coil diameters 123 and 65)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT507-R",
+   "name": "Front spring rubber seat, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT507-R.glb",
+   "bytes": 4424,
+   "parent": null,
+   "place": {
+    "x": 531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 138.1,
+    "y": 139.2,
+    "z": 35.3
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT056-R",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 200
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1467, SP-1468; chassis/params.py)",
+   "record": "PT507",
+   "record_name": "Front spring rubber seats",
+   "side": "R",
+   "nodes": [
+    "part:PT507-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "strut top mount height",
+     "value_mm": 740.0,
+     "how": "derived",
+     "source": "unibody strut_top (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "front insert extended length",
+     "value_mm": 559.0,
+     "how": "catalogue",
+     "source": "SP-1467 (KYB 363010)"
+    },
+    {
+     "dim": "front insert compressed length",
+     "value_mm": 381.0,
+     "how": "catalogue",
+     "source": "SP-1468"
+    },
+    {
+     "dim": "strut tube diameter",
+     "value_mm": 52.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "damper rod diameter",
+     "value_mm": 20.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front lower spring seat height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front coil diameter",
+     "value_mm": 123.0,
+     "how": "factory",
+     "source": "SP-1460 (coil diameters 123 and 65)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT511-R",
+   "name": "Front bound bumper, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT511-R.glb",
+   "bytes": 4428,
+   "parent": null,
+   "place": {
+    "x": 531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 56.2,
+    "y": 48.6,
+    "z": 77.3
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT056-R",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 200
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1467, SP-1468; chassis/params.py)",
+   "record": "PT511",
+   "record_name": "Front bound bumpers",
+   "side": "R",
+   "nodes": [
+    "part:PT511-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "strut top mount height",
+     "value_mm": 740.0,
+     "how": "derived",
+     "source": "unibody strut_top (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "front insert extended length",
+     "value_mm": 559.0,
+     "how": "catalogue",
+     "source": "SP-1467 (KYB 363010)"
+    },
+    {
+     "dim": "front insert compressed length",
+     "value_mm": 381.0,
+     "how": "catalogue",
+     "source": "SP-1468"
+    },
+    {
+     "dim": "strut tube diameter",
+     "value_mm": 52.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "damper rod diameter",
+     "value_mm": 20.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front lower spring seat height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front coil diameter",
+     "value_mm": 123.0,
+     "how": "factory",
+     "source": "SP-1460 (coil diameters 123 and 65)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT509-R",
+   "name": "Front strut damper cap, right",
+   "kind": "part",
+   "system": "suspension",
+   "zone": "corners",
+   "glb": "chassis/PT509-R.glb",
+   "bytes": 4416,
+   "parent": null,
+   "place": {
+    "x": 531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 531.77,
+    "y": -30.71,
+    "z": 740.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (chassis/params.py hard points)",
+   "confirm": true,
+   "size_mm": {
+    "x": 74.3,
+    "y": 71.9,
+    "z": 43.2
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT056-R",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 0,
+     "z": 200
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/chassis (SP-1467, SP-1468; chassis/params.py)",
+   "record": "PT509",
+   "record_name": "Front strut damper caps",
+   "side": "R",
+   "nodes": [
+    "part:PT509-R"
+   ],
+   "assembly": "chassis",
+   "dims": [
+    {
+     "dim": "strut top mount height",
+     "value_mm": 740.0,
+     "how": "derived",
+     "source": "unibody strut_top (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "front insert extended length",
+     "value_mm": 559.0,
+     "how": "catalogue",
+     "source": "SP-1467 (KYB 363010)"
+    },
+    {
+     "dim": "front insert compressed length",
+     "value_mm": 381.0,
+     "how": "catalogue",
+     "source": "SP-1468"
+    },
+    {
+     "dim": "strut tube diameter",
+     "value_mm": 52.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "damper rod diameter",
+     "value_mm": 20.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front lower spring seat height",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "front coil diameter",
+     "value_mm": 123.0,
+     "how": "factory",
+     "source": "SP-1460 (coil diameters 123 and 65)"
     }
    ],
    "note": ""
@@ -22233,6 +23233,716 @@
      "value_mm": 928.4,
      "how": "found",
      "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT715",
+   "name": "Front bumper reinforcement",
+   "kind": "part",
+   "system": "body",
+   "zone": "front",
+   "glb": "fittings/PT715.glb",
+   "bytes": 1664,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1300.0,
+    "y": 70.0,
+    "z": 90.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 80.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT715",
+   "record_name": "Front bumper reinforcement",
+   "side": null,
+   "nodes": [
+    "part:PT715"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "front oh",
+     "value_mm": 928.4,
+     "how": "found",
+     "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT717-L",
+   "name": "Front bumper shock absorber, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "front",
+   "glb": "fittings/PT717-L.glb",
+   "bytes": 4392,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 56.0,
+    "y": 188.0,
+    "z": 65.9
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -120.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT717",
+   "record_name": "Front bumper shock absorbers, R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT717-L"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "front oh",
+     "value_mm": 928.4,
+     "how": "found",
+     "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT717-R",
+   "name": "Front bumper shock absorber, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "front",
+   "glb": "fittings/PT717-R.glb",
+   "bytes": 4392,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 56.0,
+    "y": 188.0,
+    "z": 65.9
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 120.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT717",
+   "record_name": "Front bumper shock absorbers, R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT717-R"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "front oh",
+     "value_mm": 928.4,
+     "how": "found",
+     "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT719",
+   "name": "Front licence plate holder",
+   "kind": "part",
+   "system": "body",
+   "zone": "front",
+   "glb": "fittings/PT719.glb",
+   "bytes": 1664,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 320.0,
+    "y": 10.0,
+    "z": 170.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 80.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT719",
+   "record_name": "Front licence plate holder",
+   "side": null,
+   "nodes": [
+    "part:PT719"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "front oh",
+     "value_mm": 928.4,
+     "how": "found",
+     "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT720",
+   "name": "Radiator grille",
+   "kind": "part",
+   "system": "body",
+   "zone": "front",
+   "glb": "fittings/PT720.glb",
+   "bytes": 1664,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 600.0,
+    "y": 20.0,
+    "z": 70.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 80.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT720",
+   "record_name": "Radiator grille",
+   "side": null,
+   "nodes": [
+    "part:PT720"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "front oh",
+     "value_mm": 928.4,
+     "how": "found",
+     "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "rad y",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT721-L",
+   "name": "Front lamp bezel, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "front",
+   "glb": "fittings/PT721-L.glb",
+   "bytes": 1676,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 180.0,
+    "y": 20.0,
+    "z": 80.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -120.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT721",
+   "record_name": "Front lamp bezels, R and L",
+   "side": "L",
+   "nodes": [
+    "part:PT721-L"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "front oh",
+     "value_mm": 928.4,
+     "how": "found",
+     "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT721-R",
+   "name": "Front lamp bezel, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "front",
+   "glb": "fittings/PT721-R.glb",
+   "bytes": 1672,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 180.0,
+    "y": 20.0,
+    "z": 80.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 120.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT721",
+   "record_name": "Front lamp bezels, R and L",
+   "side": "R",
+   "nodes": [
+    "part:PT721-R"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "front oh",
+     "value_mm": 928.4,
+     "how": "found",
+     "source": "unibody front_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT723",
+   "name": "Rear bumper reinforcement",
+   "kind": "part",
+   "system": "body",
+   "zone": "rear",
+   "glb": "fittings/PT723.glb",
+   "bytes": 1664,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1300.0,
+    "y": 70.0,
+    "z": 90.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 80.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT723",
+   "record_name": "Rear bumper reinforcement",
+   "side": null,
+   "nodes": [
+    "part:PT723"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "rear oh",
+     "value_mm": 972.1,
+     "how": "found",
+     "source": "unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT725-L",
+   "name": "Rear bumper shock absorber, left",
+   "kind": "part",
+   "system": "body",
+   "zone": "rear",
+   "glb": "fittings/PT725-L.glb",
+   "bytes": 4396,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 56.0,
+    "y": 188.0,
+    "z": 65.9
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -120.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT725",
+   "record_name": "Rear bumper shock absorbers",
+   "side": "L",
+   "nodes": [
+    "part:PT725-L"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "rear oh",
+     "value_mm": 972.1,
+     "how": "found",
+     "source": "unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT725-R",
+   "name": "Rear bumper shock absorber, right",
+   "kind": "part",
+   "system": "body",
+   "zone": "rear",
+   "glb": "fittings/PT725-R.glb",
+   "bytes": 4396,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 56.0,
+    "y": 188.0,
+    "z": 65.9
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 120.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT725",
+   "record_name": "Rear bumper shock absorbers",
+   "side": "R",
+   "nodes": [
+    "part:PT725-R"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "rear oh",
+     "value_mm": 972.1,
+     "how": "found",
+     "source": "unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT728",
+   "name": "Rear licence plate holder",
+   "kind": "part",
+   "system": "body",
+   "zone": "rear",
+   "glb": "fittings/PT728.glb",
+   "bytes": 1664,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (fittings/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 320.0,
+    "y": 10.0,
+    "z": 170.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 80.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/fittings (fittings/params.py)",
+   "record": "PT728",
+   "record_name": "Rear licence plate holder",
+   "side": null,
+   "nodes": [
+    "part:PT728"
+   ],
+   "assembly": "fittings",
+   "dims": [
+    {
+     "dim": "rear oh",
+     "value_mm": 972.1,
+     "how": "found",
+     "source": "unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
     }
    ],
    "note": ""
@@ -41807,77 +43517,13 @@
    "note": "a placeholder - drawn by the details generator inside PT054's drawn parts's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT503-L",
-   "name": "Front strut damper inserts (L)",
-   "kind": "part",
-   "system": "suspension",
-   "zone": "corners",
-   "glb": "details/PT503-L.glb",
-   "bytes": 4420,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT056-L's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 72.0,
-    "y": 72.0,
-    "z": 28.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT056-L",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT503",
-   "record_name": "Front strut damper inserts",
-   "side": "L",
-   "nodes": [
-    "part:PT503-L"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT056-L's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT504-L",
    "name": "Front strut damper set (L)",
    "kind": "part",
    "system": "suspension",
    "zone": "corners",
    "glb": "details/PT504-L.glb",
-   "bytes": 4420,
+   "bytes": 4416,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -41935,269 +43581,13 @@
    "note": "a placeholder - drawn by the details generator inside PT056-L's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT506-L",
-   "name": "Front spring upper seats (L)",
-   "kind": "part",
-   "system": "suspension",
-   "zone": "corners",
-   "glb": "details/PT506-L.glb",
-   "bytes": 7612,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT056-L's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 90.0,
-    "y": 90.0,
-    "z": 28.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT056-L",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT506",
-   "record_name": "Front spring upper seats",
-   "side": "L",
-   "nodes": [
-    "part:PT506-L"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT056-L's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT507-L",
-   "name": "Front spring rubber seats (L)",
-   "kind": "part",
-   "system": "suspension",
-   "zone": "corners",
-   "glb": "details/PT507-L.glb",
-   "bytes": 7616,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT056-L's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 90.0,
-    "y": 90.0,
-    "z": 28.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT056-L",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT507",
-   "record_name": "Front spring rubber seats",
-   "side": "L",
-   "nodes": [
-    "part:PT507-L"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT056-L's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT511-L",
-   "name": "Front bound bumpers (L)",
-   "kind": "part",
-   "system": "suspension",
-   "zone": "corners",
-   "glb": "details/PT511-L.glb",
-   "bytes": 4420,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT056-L's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 72.0,
-    "y": 72.0,
-    "z": 28.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT056-L",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT511",
-   "record_name": "Front bound bumpers",
-   "side": "L",
-   "nodes": [
-    "part:PT511-L"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT056-L's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT503-R",
-   "name": "Front strut damper inserts (R)",
-   "kind": "part",
-   "system": "suspension",
-   "zone": "corners",
-   "glb": "details/PT503-R.glb",
-   "bytes": 4420,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT056-R's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 72.0,
-    "y": 72.0,
-    "z": 28.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT056-R",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT503",
-   "record_name": "Front strut damper inserts",
-   "side": "R",
-   "nodes": [
-    "part:PT503-R"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT056-R's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT504-R",
    "name": "Front strut damper set (R)",
    "kind": "part",
    "system": "suspension",
    "zone": "corners",
    "glb": "details/PT504-R.glb",
-   "bytes": 4420,
+   "bytes": 4416,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -42242,198 +43632,6 @@
    "side": "R",
    "nodes": [
     "part:PT504-R"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT056-R's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT506-R",
-   "name": "Front spring upper seats (R)",
-   "kind": "part",
-   "system": "suspension",
-   "zone": "corners",
-   "glb": "details/PT506-R.glb",
-   "bytes": 7612,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT056-R's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 90.0,
-    "y": 90.0,
-    "z": 28.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT056-R",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT506",
-   "record_name": "Front spring upper seats",
-   "side": "R",
-   "nodes": [
-    "part:PT506-R"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT056-R's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT507-R",
-   "name": "Front spring rubber seats (R)",
-   "kind": "part",
-   "system": "suspension",
-   "zone": "corners",
-   "glb": "details/PT507-R.glb",
-   "bytes": 7612,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT056-R's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 90.0,
-    "y": 90.0,
-    "z": 28.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT056-R",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT507",
-   "record_name": "Front spring rubber seats",
-   "side": "R",
-   "nodes": [
-    "part:PT507-R"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT056-R's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT511-R",
-   "name": "Front bound bumpers (R)",
-   "kind": "part",
-   "system": "suspension",
-   "zone": "corners",
-   "glb": "details/PT511-R.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT056-R's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 72.0,
-    "y": 72.0,
-    "z": 28.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT056-R",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT511",
-   "record_name": "Front bound bumpers",
-   "side": "R",
-   "nodes": [
-    "part:PT511-R"
    ],
    "assembly": "details",
    "dims": [
@@ -53711,134 +54909,6 @@
    "note": "a placeholder - drawn by the details generator inside PT491-R's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT509-L",
-   "name": "Front strut damper caps (L)",
-   "kind": "part",
-   "system": "suspension",
-   "zone": "corners",
-   "glb": "details/PT509-L.glb",
-   "bytes": 4420,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT508-L's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 6.8,
-    "y": 31.1,
-    "z": 31.1
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT508-L",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT509",
-   "record_name": "Front strut damper caps",
-   "side": "L",
-   "nodes": [
-    "part:PT509-L"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT508-L's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT509-R",
-   "name": "Front strut damper caps (R)",
-   "kind": "part",
-   "system": "suspension",
-   "zone": "corners",
-   "glb": "details/PT509-R.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT508-R's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 6.8,
-    "y": 31.1,
-    "z": 31.1
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT508-R",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT509",
-   "record_name": "Front strut damper caps",
-   "side": "R",
-   "nodes": [
-    "part:PT509-R"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT508-R's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT513-L",
    "name": "Steering stoppers (L)",
    "kind": "part",
@@ -59599,70 +60669,6 @@
    "note": "a placeholder - drawn by the details generator inside PT707's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT715",
-   "name": "Front bumper reinforcement",
-   "kind": "part",
-   "system": "body",
-   "zone": "front",
-   "glb": "details/PT715.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT714-skin's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 48.0,
-    "y": 76.8,
-    "z": 76.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT714-skin",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT715",
-   "record_name": "Front bumper reinforcement",
-   "side": null,
-   "nodes": [
-    "part:PT715"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT714-skin's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT716",
    "name": "Front bumper protectors (rubber strips)",
    "kind": "part",
@@ -59727,77 +60733,13 @@
    "note": "a placeholder - drawn by the details generator inside PT714-skin's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT717",
-   "name": "Front bumper shock absorbers, R and L",
-   "kind": "part",
-   "system": "body",
-   "zone": "front",
-   "glb": "details/PT717.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT714-skin's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 48.0,
-    "y": 76.8,
-    "z": 76.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT714-skin",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT717",
-   "record_name": "Front bumper shock absorbers, R and L",
-   "side": null,
-   "nodes": [
-    "part:PT717"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT714-skin's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT718",
    "name": "Front bumper slides, A and B, R and L",
    "kind": "part",
    "system": "body",
    "zone": "front",
    "glb": "details/PT718.glb",
-   "bytes": 4412,
+   "bytes": 4408,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -59855,262 +60797,6 @@
    "note": "a placeholder - drawn by the details generator inside PT714-skin's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT719",
-   "name": "Front licence plate holder",
-   "kind": "part",
-   "system": "body",
-   "zone": "front",
-   "glb": "details/PT719.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT714-skin's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 48.0,
-    "y": 76.8,
-    "z": 76.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT714-skin",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT719",
-   "record_name": "Front licence plate holder",
-   "side": null,
-   "nodes": [
-    "part:PT719"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT714-skin's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT720",
-   "name": "Radiator grille",
-   "kind": "part",
-   "system": "body",
-   "zone": "front",
-   "glb": "details/PT720.glb",
-   "bytes": 4408,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT714-skin's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 48.0,
-    "y": 76.8,
-    "z": 76.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT714-skin",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT720",
-   "record_name": "Radiator grille",
-   "side": null,
-   "nodes": [
-    "part:PT720"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT714-skin's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT721",
-   "name": "Front lamp bezels, R and L",
-   "kind": "part",
-   "system": "body",
-   "zone": "front",
-   "glb": "details/PT721.glb",
-   "bytes": 4404,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT714-skin's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 48.0,
-    "y": 76.8,
-    "z": 76.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT714-skin",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT721",
-   "record_name": "Front lamp bezels, R and L",
-   "side": null,
-   "nodes": [
-    "part:PT721"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT714-skin's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT723",
-   "name": "Rear bumper reinforcement",
-   "kind": "part",
-   "system": "body",
-   "zone": "rear",
-   "glb": "details/PT723.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT722-skin's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 65.5,
-    "y": 104.8,
-    "z": 104.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT722-skin",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT723",
-   "record_name": "Rear bumper reinforcement",
-   "side": null,
-   "nodes": [
-    "part:PT723"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT722-skin's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT724",
    "name": "Rear bumper protectors (rubber strips)",
    "kind": "part",
@@ -60162,70 +60848,6 @@
    "side": null,
    "nodes": [
     "part:PT724"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT722-skin's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT725",
-   "name": "Rear bumper shock absorbers",
-   "kind": "part",
-   "system": "body",
-   "zone": "rear",
-   "glb": "details/PT725.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT722-skin's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 65.5,
-    "y": 104.8,
-    "z": 104.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT722-skin",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT725",
-   "record_name": "Rear bumper shock absorbers",
-   "side": null,
-   "nodes": [
-    "part:PT725"
    ],
    "assembly": "details",
    "dims": [
@@ -60354,70 +60976,6 @@
    "side": null,
    "nodes": [
     "part:PT727"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT722-skin's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT728",
-   "name": "Rear licence plate holder",
-   "kind": "part",
-   "system": "body",
-   "zone": "rear",
-   "glb": "details/PT728.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT722-skin's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 65.5,
-    "y": 104.8,
-    "z": 104.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT722-skin",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT728",
-   "record_name": "Rear licence plate holder",
-   "side": null,
-   "nodes": [
-    "part:PT728"
    ],
    "assembly": "details",
    "dims": [
