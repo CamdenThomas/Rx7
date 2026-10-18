@@ -1,38 +1,38 @@
 table,purpose
-backbone,
+backbone,"the heavy runs from the battery to the PMU box and the starter (D-061, D-319, D-608): each run, the cable rows it is made of, its protection and why - the car's power spine"
 bringup_log,"what the firmware bench has done, dated (D-374)"
-cables,
+cables,"the heavy cable pieces (1/0, 2, 4, 6, 10 AWG) of the backbone and the amplifier feed, one row per piece: gauge, colour and length; a length nobody has measured carries confirm (R11)"
 can_fields,each frame's byte layout (D-374)
 can_messages,"the one bus map: every frame on CAN2, its sender, rate and timeout (D-374)"
-carts,
-cavities,
+carts,"the shopping carts at each store as last reviewed: the store's total, how many lines, its url and what the review found; the parts rows name their store"
+cavities,"every cavity of every housing: the conductor it carries, its source, gauge, colour and state (LIVE, CAPPED, PLUG, RESERVED), where it lands and the route it follows - the harness's wire schedule, one row per cavity"
 checks,"the measurements the design waits on - one row per reading, taken in the car or on the bench"
-colours,
+colours,"the solid wire colour families (D-212): one row per colour, which class of conductor wears it and at which gauges"
 dcu_channels,"the DCU carrier's every channel - power, bus, inputs, outputs - as icu_channels is the ICU's (D-374)"
 decisions,"every ruling, permanent, newest last; its full text is in body (D-405)"
-devices,
-fuses,
-grounds,
-housings,
-icu_channels,
+devices,"every electrical device the harness reaches, by leg: its factory identity, its terminals and how each is wired, its ground, its route, and the plug its leg ends in (D-543)"
+fuses,"every fuse and fusible protection in the design: rating, where it sits (box, block, position), what it feeds and from where, its state and the label on it"
+grounds,"every ground return and star stud by leg: what returns, at what gauge, how many and how long; a length nobody has measured carries confirm (R11)"
+housings,"every housing pair of the harness (Deutsch DT, DTP, DRC, HDP20, Molex CMC): the leg side and the box side, cavity count, wedgelocks, where it sits and which box holds its receptacle (D-612)"
+icu_channels,"the Display Unit carrier's (ICU, D-496) every channel - power, bus, inputs, display, radio - as dcu_channels is the Control Unit's: what arrives at the drop, what it looks like on the wire, the carrier stage, the Teensy pin, the calibration and the CAN frame"
 inputs,"the PMU's sixteen analog channels A1-A16 and what each one is - six of them are configured as outputs, so this table is the module's whole channel set, not only its inputs"
-ladders,
-loads,
+ladders,"every state of every resistor-ladder switch (D-019): the PMU input it sits on, the state's name and its resistance"
+loads,"every load the PMU drives: its channel and the channel's rating, the design current, the measured current once read, and the basis of the design figure"
 log,"what happened, one row per action"
-logic,
-migration,
+logic,"the PMU's output logic (D-166): one row per channel - its expression, inrush window, retry class and retry rule"
+migration,"the order the circuits move from the factory harness onto the PMU (D-023, E28): one row per circuit, its channel, and the readings taken as it moved"
 modules,"the car's CAN nodes - the PMU, the ICU, the DCU, the panel it reads, the wideband (D-374)"
-node_conductors,
+node_conductors,"every conductor inside the PMU box, the dash node: from what to what, gauge and colour - the box's internal wiring, one row each"
 panel_ribbon,"the 20-way ribbon from the control panel to the DCU, one row per conductor - the panel's whole interface (D-380)"
 params,named numbers the rest of the record derives from
 parts,every part this project buys or fits
-pins,
+pins,"the PMU-24's 39 pins and its studs: channel, name, type, gauge and colour, the circuit, the expected and enable currents, inrush, state - the module's whole pinout as designed, checked by rx7.py's electrical checks (Y1)"
 recovery,"the roadside procedure for a PMU fault - read in the dark, at the side of a road (D-322)"
-relays,
+relays,"every relay and smart switch (K1-K13 and the PMU box's PROFETs): function, type, where it sits, what each terminal carries, its state and label"
 retired,terms that must no longer appear anywhere
 routes,"leg -> grommet -> node run lengths; ft is measured at M-2 and the wire schedule derives from it, never from a hand estimate"
-rules,
-series,
+rules,"the named rules the logic, the checks and the steps refer to (flasher, pop-up cycle, cut-list, retry-class, health-band, torque ...): one row each with its definition"
+series,"the contact series the housings use (DTP, DT, DRC ...): contact size, the wire range it seals, its rating and which housings take it"
 wake_stages,"the two asleep-wake circuits on the dash node, part by part (D-375, D-381) - door on A6, horn/hazard/wink on A8"
 work,the work list; owner says who does it
 blocks,"open questions only Camden can answer, one row each; deleted once a decision closes it (§4, D-405)"
