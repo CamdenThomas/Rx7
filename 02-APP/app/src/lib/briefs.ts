@@ -68,6 +68,10 @@ export interface Brief {
   know: Fact[];
   done_when: string;
   if_not: string;
+  /** what it is for: what it feeds and what waits on it */
+  why: string;
+  /** what the plan does without it, if he marks it not worth it */
+  if_skipped: string;
   record: string;
 }
 
@@ -328,6 +332,7 @@ export function indexManuals(rec: RecordView): Map<string, AreaManual> {
         before: lines(b.before),
         know: lines(b.know).map((l) => parseFact(l, area, look)),
         done_when: b.done_when ?? '', if_not: b.if_not ?? '', record: b.record ?? '',
+        why: b.why ?? '', if_skipped: b.if_skipped ?? '',
       };
     }
     objects(look.table(area, 'steps')).forEach((s, i) => {
@@ -372,11 +377,14 @@ export interface Ordered {
   track: string;
   order: number;
   seq: number;
+  later?: string;
+  planned?: boolean;
 }
 
 /** Working order, as the TODO page lists it: the design track first in pure working order
  *  (`seq`), then everything else stage by stage (`order`). */
 export function workOrder(a: Ordered, b: Ordered): number {
+  if (a.planned && b.planned) return a.seq - b.seq;
   const da = a.track === 'design';
   const db = b.track === 'design';
   if (da !== db) return da ? -1 : 1;
@@ -385,7 +393,10 @@ export function workOrder(a: Ordered, b: Ordered): number {
 
 /** His open rows as one sequence, first to last. */
 export function myList<T extends Ordered>(rows: T[]): T[] {
-  return rows.filter((w) => w.owner === 'camden' && (w.status === 'ready' || w.status === 'waiting')).sort(workOrder);
+  // a row he put off (Later) goes to the end of his list, in the same order among themselves
+  return rows
+    .filter((w) => w.owner === 'camden' && (w.status === 'ready' || w.status === 'waiting'))
+    .sort((a, b) => Number(!!a.later) - Number(!!b.later) || workOrder(a, b));
 }
 
 /** The first row he can do now: his, ready, and not answered yet. */

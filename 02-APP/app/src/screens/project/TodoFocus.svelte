@@ -336,6 +336,12 @@
         </details>
       {/if}
 
+      {#if brief?.why}
+        <section data-part="why">
+          <h3 class="label">What it is for</h3>
+          <p class="para">{@html html(brief.why)}</p>
+        </section>
+      {/if}
       {#if brief?.done_when}
         <section data-part="done">
           <h3 class="label">Done when</h3>
@@ -352,6 +358,12 @@
         <section data-part="record">
           <h3 class="label">What to record</h3>
           <p class="para">{@html html(brief.record)}</p>
+        </section>
+      {/if}
+      {#if brief?.if_skipped}
+        <section data-part="skip">
+          <h3 class="label">If you skip it</h3>
+          <p class="para">{@html html(brief.if_skipped)}</p>
         </section>
       {/if}
     </div>

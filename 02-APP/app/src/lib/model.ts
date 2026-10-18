@@ -118,6 +118,10 @@ export interface WorkRow {
   reply: 'check' | 'value' | 'choice' | string;
   choices: string[];
   unit: string;
+  /** the day he put it off (Later in the app); '' when it is not put off */
+  later?: string;
+  /** true when the project types its working order (work.seq): the list reads in that order across tracks */
+  planned?: boolean;
 }
 
 export interface Decision {

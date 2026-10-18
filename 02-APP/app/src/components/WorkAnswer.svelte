@@ -3,9 +3,14 @@
   done, a value with its unit for a measurement, or one choice from a list. Up to four
   choices are buttons that save on the tap; longer lists keep the select (plan P31). The
   last choice he made in this project is offered again as "same as last".
+
+  Two more answers on every row of his (01-engine D-659): Later puts it off - it moves to the
+  end of his list until he brings it back - and Not worth it drops it, after the row's "If you
+  skip it" has shown him what the plan does without it. Both are answers like any other: words
+  typed ride along as the reason, and rx7.py apply sets them.
 -->
 <script lang="ts">
-  import { Check, Undo2, Repeat } from '@lucide/svelte';
+  import { Check, Undo2, Repeat, Clock, Ban, RotateCcw } from '@lucide/svelte';
   import { app } from '../lib/app.svelte';
   import { drafts } from '../lib/drafts.svelte';
   import type { WorkRow } from '../lib/model';
@@ -33,9 +38,12 @@
     saving = false;
   }
 
+  const WORDS: Record<string, string> = { done: 'Done', 'not done': 'Not done', later: 'Put off', skip: 'Not worth it', resume: 'Brought back' };
   const shown = $derived(
-    !answer ? '' : answer.choice === 'done' ? 'Done' : answer.choice === 'not done' ? 'Not done' : `${answer.choice}${row.reply === 'value' && row.unit ? ` ${row.unit}` : ''}`,
+    !answer ? '' : (WORDS[answer.choice] ?? `${answer.choice}${row.reply === 'value' && row.unit ? ` ${row.unit}` : ''}`),
   );
+  /** Not worth it asks once more on the same control, so one stray tap drops nothing. */
+  let sure = $state(false);
   const same = $derived(row.reply === 'choice' && row.choices.length > 4 ? lastChoice[row.area] : '');
 
   async function withdraw() {
@@ -75,6 +83,21 @@
       {#if same && row.choices.includes(same)}<button class="btn small ghost" disabled={saving} onclick={() => save(same)} title="Same as your last answer here"><Repeat size={13} /> {same}</button>{/if}
     {:else}
       <button class="btn small done" disabled={saving} onclick={() => save('done')}><Check size={14} /> Done</button>
+    {/if}
+    {#if !answer && big}
+      <span class="aside" role="group" aria-label="Put off or drop">
+        {#if row.later}
+          <button class="btn small ghost" disabled={saving} onclick={() => save('resume')} title="Back into the list in its place"><RotateCcw size={13} /> Bring back</button>
+        {:else}
+          <button class="btn small ghost" disabled={saving} onclick={() => save('later')} title="Move it to the end of your list until you bring it back"><Clock size={13} /> Later</button>
+        {/if}
+        {#if sure}
+          <button class="btn small ghost warn" disabled={saving} onclick={() => save('skip')}><Ban size={13} /> Drop it</button>
+          <button class="btn small ghost" onclick={() => (sure = false)}>Keep it</button>
+        {:else}
+          <button class="btn small ghost" disabled={saving} onclick={() => (sure = true)} title="Drop this row - the words you typed are kept as the reason"><Ban size={13} /> Not worth it</button>
+        {/if}
+      </span>
     {/if}
   </div>
 {/if}
@@ -120,6 +143,16 @@
     display: inline-flex;
     gap: 4px;
     flex-wrap: wrap;
+  }
+  .aside {
+    display: inline-flex;
+    gap: 4px;
+    flex-wrap: wrap;
+    margin-left: 4px;
+  }
+  .warn {
+    color: var(--accent);
+    border-color: currentColor;
   }
   .choice.last {
     border-color: var(--sky);

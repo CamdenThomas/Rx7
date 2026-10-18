@@ -575,6 +575,11 @@ def resolve_target(area: Path, target: str, kind: str = ""):
     raise ValueError(f"{target} is no block, pick or work row in {rel(area)}")
 
 
+# The two answers every row of his takes besides its own (01-engine D-659): put it off (later),
+# bring it back (resume), or drop it as not worth it (skip). His words ride along as the reason.
+WORK_ASIDE = ("later", "resume", "skip")
+
+
 def check_choice(kind: str, row: dict, choice: str):
     """Why this choice cannot answer that row, or None."""
     c = (choice or "").strip()
@@ -592,6 +597,8 @@ def check_choice(kind: str, row: dict, choice: str):
     if kind == "drive":
         return None if re.fullmatch(r"[1-9]\d{0,6}", c) else "an odometer reading is whole miles"
     if kind == "work":
+        if c in WORK_ASIDE:
+            return None
         reply = (row.get("reply") or "check").strip() or "check"
         if reply == "check" and c not in ("done", "not done"):
             return "a check is answered done or not done"
@@ -1966,6 +1973,12 @@ def work_view(a: Path, idx) -> list[dict]:
     # an unsplit project read stage by stage. `order` is the second, `seq` the first.
     seq = {w: n for n, w in enumerate(sorted(by_id, key=lambda w: (
         info[w]["track"] != "design", info[w]["part"], info[w]["depth"], natural(w))))}
+    # A project that types its working order (work.seq, D-659) reads in that order, both tracks
+    # together; rows it leaves blank follow in the derived order.
+    typed = {w: _int(by_id[w].get("seq")) for w in by_id if _int(by_id[w].get("seq")) is not None}
+    if typed:
+        seq = {w: n for n, w in enumerate(sorted(by_id, key=lambda w: (w not in typed, typed.get(w, 0), seq[w])))}
+        order = sorted(by_id, key=lambda w: seq[w])
     out = []
     for n, w in enumerate(order):
         r = by_id[w]
@@ -1979,6 +1992,7 @@ def work_view(a: Path, idx) -> list[dict]:
             "depth": info[w]["depth"],
             "reply": (r.get("reply") or "").strip() or "check",
             "choices": split_choices(r.get("choices", "")), "unit": (r.get("unit") or "").strip(),
+            "later": (r.get("later") or "").strip(), "planned": w in typed,
         })
     # Stage titles belong to the stage, and only one row of a stage may carry it.
     stage_titles = {}
@@ -2979,7 +2993,8 @@ def cmd_finish(args):
 
 
 def dup_specs():
-    """Specs that state the same fact twice: one item, one value, one `applies` (R2). Advisory
+    """Specs that state the same fact twice: one item, one value, one part, one `applies` (R2) - the
+    same figure for two parts (a union nut torque at each brake tube) is two facts. Advisory
     until 00-library's merge closes them (D-574); then `check` refuses them."""
     car = ROOT / "00-CAR"
     if not (car / "data" / "specs.csv").exists():
@@ -2987,7 +3002,7 @@ def dup_specs():
     norm = lambda x: re.sub(r"[^a-z0-9.]+", " ", (x or "").lower()).strip()
     seen = {}
     for r in read_table(car, "specs")[1]:
-        k = (norm(r.get("item")), norm(r.get("value")), (r.get("applies") or "").strip())
+        k = (norm(r.get("item")), norm(r.get("value")), (r.get("part") or "").strip(), (r.get("applies") or "").strip())
         if k[0] and k[1]:
             seen.setdefault(k, []).append((r.get("id") or "").strip())
     return [ids for ids in seen.values() if len(ids) > 1]
@@ -3297,10 +3312,43 @@ def settles_of(area: Path, row: dict):
     return [(car, "parts", i) for i in dict.fromkeys(ids)]
 
 
+def apply_aside(area: Path, row: dict, ans: dict, when: str):
+    """Later, Bring back or Not worth it on one of his rows (D-659): `later` takes the day (the row
+    moves to the end of his list), `resume` clears it, `skip` drops the row. His words, if any, go
+    into the note as the reason, so the inbox row may go. Rows gated on a dropped row are met by
+    it, so what they lose is the brief's `if_skipped`, written before he chose; the rows that named
+    it are printed for the run that reads the log."""
+    choice = (ans.get("choice") or "").strip()
+    words = " ".join((ans.get("text") or "").split())
+    hdr, rows = read_table(area, "work")
+    if choice in ("later", "resume") and "later" not in hdr:
+        raise ValueError(f"{rel(area)} work has no later column; a run reads it")
+    wid = (row.get("id") or "").strip()
+    tail = {"later": "Put off in the app", "resume": "Brought back in the app",
+            "skip": "Dropped in the app as not worth it"}[choice] + f" {when[:10]}" + (f": {words}" if words else ".")
+    for r in rows:
+        if (r.get("id") or "").strip() == wid:
+            if choice == "skip":
+                r["state"] = "dropped"
+            else:
+                r["later"] = when[:10] if choice == "later" else ""
+            r["note"] = appended(r, {"note": tail})["note"]
+    write_table(area, "work", hdr, rows)
+    if choice == "skip":
+        after = [(r.get("id") or "").strip() for r in rows if wid in parse_gate(r.get("gate", ""))]
+        if after:
+            print(f"  {wid} dropped: {', '.join(after)} no longer wait on it")
+    return [f"{rel(area)}/data/work.csv"]
+
+
 def apply_work(area: Path, row: dict, ans: dict, when: str):
     """Set one wordless work answer into its row and the rows it settles. Returns the paths it
     wrote (relative), or raises ValueError with the reason it must wait for a run."""
     choice = (ans.get("choice") or "").strip()
+    if (row.get("state") or "").strip() not in ("open", "blocked"):
+        raise ValueError(f"work row {row.get('id')} is {row.get('state') or 'blank'}, not open")
+    if choice in WORK_ASIDE:
+        return apply_aside(area, row, ans, when)
     if (row.get("state") or "").strip() != "open":
         raise ValueError(f"work row {row.get('id')} is {row.get('state') or 'blank'}, not open")
     why = check_choice("work", row, choice)
@@ -3394,7 +3442,7 @@ def cmd_apply(args):
             kind = (r.get("kind") or "").strip()
             target = (r.get("target") or "").strip()
             try:
-                if kind == "work" and not (r.get("text") or "").strip():
+                if kind == "work" and (not (r.get("text") or "").strip() or (r.get("choice") or "").strip() in WORK_ASIDE):
                     _k, row = resolve_target(a, target, "work")
                     apply_work(a, row, r, r.get("at") or now_iso())
                 elif kind == "drive":
@@ -4055,6 +4103,34 @@ def cmd_selftest(args):
                procedure_body([{"do": "Block the wheels", "page": "p.G-2"},
                                {"do": "Jack", "how": "at the crossmember", "caution": "stands"}])
                == "1. **Block the wheels** (p.G-2)\n2. **Jack**\n   at the crossmember\n   **Caution:** stands")
+
+    # --- Later, Bring back, Not worth it (D-659): his answers that put a row off or drop it ---
+    with tempfile.TemporaryDirectory() as td:
+        root = fixture(td)
+        a1 = root / "02-PROJECTS" / "01-one"
+        d = a1 / "data"
+        (d / "_schema.csv").write_text((d / "_schema.csv").read_text(encoding="utf-8") + "work,later,date,no,,\n", encoding="utf-8")
+        hdr_, rows_ = read_table(a1, "work")
+        rows_.append({"id": "Z9", "item": "x", "owner": "camden", "state": "open", "note": "old"})
+        rows_.append({"id": "Z8", "item": "y", "owner": "camden", "state": "open", "gate": "Z9"})
+        write_table(a1, "work", hdr_ + ["later"], rows_)
+        old = _use_tree(root)
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                apply_work(a1, {"id": "Z9", "state": "open"}, {"choice": "later", "text": "after the move"}, "2026-10-18T10:00")
+            z = {r["id"]: r for r in read_table(a1, "work")[1]}
+            expect("Later stamps the day and keeps his reason in the note, the row still open",
+                   z["Z9"]["later"] == "2026-10-18" and z["Z9"]["state"] == "open" and z["Z9"]["note"].endswith("Put off in the app 2026-10-18: after the move"))
+            with contextlib.redirect_stdout(io.StringIO()):
+                apply_work(a1, {"id": "Z9", "state": "open"}, {"choice": "resume"}, "2026-10-19T10:00")
+                apply_work(a1, {"id": "Z9", "state": "open"}, {"choice": "skip", "text": "not worth it"}, "2026-10-20T10:00")
+            z = {r["id"]: r for r in read_table(a1, "work")[1]}
+            expect("Bring back clears the day; Not worth it drops the row with his words",
+                   z["Z9"]["later"] == "" and z["Z9"]["state"] == "dropped" and "not worth it" in z["Z9"]["note"])
+            expect("Later and Not worth it answer any row of his, whatever its reply",
+                   check_choice("work", {"reply": "value"}, "skip") is None and check_choice("work", {"reply": "check"}, "later") is None)
+        finally:
+            _use_tree(old)
 
     # --- the library's many writers (D-574): next keys, the queue's claim and finish, the lock ---
     expect("next keys follow the commonest numbered pattern, padded", next_keys({"Q-0098", "Q-0099", "X"}, 2) == ["Q-0100", "Q-0101"])

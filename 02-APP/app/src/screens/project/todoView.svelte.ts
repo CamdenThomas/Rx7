@@ -39,7 +39,8 @@ export function visible(area: string, f: TodoFilter): WorkRow[] {
   const rows = app.work(area).filter((w) => (!f.track || w.track === f.track) && (f.who === 'all' || w.owner === f.who));
   const live = rows.filter((w) => w.status === 'ready' || w.status === 'waiting');
   const shown = f.readyOnly ? live.filter((w) => w.status === 'ready') : live;
-  return shown.sort(workOrder);
+  // a row he put off (Later) reads at the end, in its own group
+  return shown.sort((a, b) => Number(!!a.later) - Number(!!b.later) || workOrder(a, b));
 }
 
 /** His open rows as one sequence, whatever the filter: the numbers the list and a row show. */

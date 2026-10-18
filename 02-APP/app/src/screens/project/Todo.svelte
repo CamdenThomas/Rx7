@@ -69,15 +69,20 @@
   const groups = $derived.by(() => {
     const out: Group[] = [];
     const closedAll = all.filter((w) => (!f.track || w.track === f.track) && (f.who === 'all' || w.owner === f.who) && (w.status === 'done' || w.status === 'dropped'));
-    // The design track reads as one checklist per part; everything else stage by stage.
-    const byStage = (w: WorkRow) => w.track !== 'design';
-    const keyOf = (w: WorkRow) => `${w.part}/${byStage(w) ? w.stage : ''}`;
+    // The design track reads as one checklist per part; everything else stage by stage. A project
+    // that types its working order (work.seq, 01-engine D-659) reads stage by stage across both
+    // tracks, and what he put off (Later) is one group at the end.
+    const planned = rows.some((w) => w.planned);
+    const byStage = (w: WorkRow) => planned || w.track !== 'design';
+    const keyOf = (w: WorkRow) => (w.later ? 'later' : `${planned ? 0 : w.part}/${byStage(w) ? w.stage : ''}`);
     const at = new Map<string, Group>();
     for (const w of rows) {
       const key = keyOf(w);
       let g = at.get(key);
       if (!g) {
-        g = { key, part: w.part, stage: byStage(w) ? w.stage : '', title: byStage(w) ? w.stage_title : '', rows: [], closed: [] };
+        g = w.later
+          ? { key, part: 0, stage: '', title: 'Put off - Later in the app; Bring back on the row returns it', rows: [], closed: [] }
+          : { key, part: planned ? 0 : w.part, stage: byStage(w) ? w.stage : '', title: byStage(w) ? w.stage_title : '', rows: [], closed: [] };
         at.set(key, g);
         out.push(g);
       }
@@ -178,6 +183,8 @@
     {/if}
     {#if g.stage}
       <h3 class="stage"><span class="mono">Stage {g.stage}</span> · {g.title}</h3>
+    {:else if g.key === 'later'}
+      <h3 class="stage">{g.title}</h3>
     {/if}
     <ul class="rows">
       {#each g.rows as w (w.id)}
