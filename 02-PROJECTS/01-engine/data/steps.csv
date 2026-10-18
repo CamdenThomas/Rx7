@@ -63,6 +63,11 @@ M28.02,M28,2,Photograph it,Photo with the tape in frame and its numbers readable
 M29.01,M29,1,Outside size,"Length, width, height of the case",,
 M29.02,M29,2,Posts,Each post's centre from the nearest long and short edge; which is positive,,
 M29.03,M29,3,Photograph it,"From above, a tape along the long side",,
+M32.01,M32,1,Find the idler arm,"Passenger side, behind the front wheel at the frame rail: a short arm on a vertical pin in a cast housing bolted to the rail, its outer end on the centre link that runs across to the steering box's pitman arm","The arm, its pin housing and its rubber dust boot in view",Engine off; nobody under the car - this is done from the wheel arch
+M32.02,M32,2,Look at the boot and the pin,"Wipe the boot; look for splits, a missing boot, rust weeping from the pin housing, a loose nut on the pin",A whole boot and a dry housing; or a split boot or rust - note which,
+M32.03,M32,3,Rock the wheel and feel the arm,Helper rocks the steering wheel a few centimetres each way while you hold the pin housing with one hand and the centre link with the other,"The link moves with the wheel and the arm pivots smoothly; any knock, free play before the link moves, or a stiff, notchy pivot is the fault",Keep fingers clear of the link's joints
+M32.04,M32,4,Photograph the arm,"One photo of the arm and boot, one close on the pin housing, with the torch; copy them to the computer and name them in your answer",Two photos,
+M32.05,M32,5,Answer in the app,"Pick the one that fits: sound, play or knock, torn boot or rust, already replaced; put the photo names and anything else you saw in the words",The row done; a play or torn answer makes a parts row in W1,
 VL1.01,VL1,1,Open RV1's review,"In the app, TODO, row RV1: its result and the findings it raised",,
 VL1.02,VL1,2,Check the six criteria,Read the note's list (1) to (5) and (8); each should be shown met in RV1's result,,
 VL1.03,VL1,3,Tick it,Done when every criterion holds,,
@@ -338,6 +343,15 @@ CP32.01,CP32,1,Cover the electrics,Bags over the harness ends and the brake boos
 CP32.02,CP32,2,Degrease and rinse,Low pressure,,
 CP33.01,CP33,1,Wire-brush each spot,,,
 CP33.02,CP33,2,"Rust converter, then primer",Per the can,,
+SU01.01,SU01,1,Penetrating oil the day before,"Every bolt on the list: lower arm pivots, tension rod ends, stabilizer brackets and links, the strut's top nuts, the idler arm's bracket",Bolts that move,
+SU01.02,SU01,2,Stabilizer bar and tension rod brackets off,The link bolts' stacks noted as they come off; the bracket bolts; the bar and the tension rods down together,The bar and rods on the floor,The bar is heavy and springs when the last link lets go
+SU01.03,SU01,3,Lower arm bushings,"The lower arm off its pivot and the ball joint separated; the old bushing pressed out toward the front, the new one in from the front",A new bushing in each arm,The ball joint is the arm: do not split it
+SU01.04,SU01,4,Tension rod cushions,"The old cushions and retainers off each rod; the new ones on, flat face to the bracket",Four new cushions,
+SU01.05,SU01,5,Stabilizer bushings,"The mount bushings on the bar, split forward; the link bushings in their stacks",The bar on its new rubber,
+SU01.06,SU01,6,Strut mounts,"The strut's top nuts, the old mount off, rubber grease on the thrust bearing's faces, the new mount on",A new mount each side,A spring compressor if the spring must come off; stock springs under compression can kill
+SU01.07,SU01,7,Idler arm,"Its bushings packed with grease and pressed, or the whole arm if M32 said so; the bracket bolts 44-55 N·m; the centre link nut 25-35 N·m with a new split pin","The arm pivoting at 20-60 N at 135 mm, no play",
+SU01.08,SU01,8,Hang it all and torque at ride height,"Brackets first, then the bar and rods; a jack under each arm to ride height; every pivot bolt to its figure",Every bolt marked as torqued,A bolt torqued with the arm hanging is a torn bushing in a year
+SU01.09,SU01,9,Answer in the app,"Tick; what went in, what did not, and why",The row done,
 CP34.01,CP34,1,Print the template,"From CD09's result, at 100 % scale - check its scale bar with a ruler",,
 CP34.02,CP34,2,Tape it in place,Its reference line at the distance from the firewall CD09 gives,,
 CP34.03,CP34,3,Trace it,Marker round the outline,,
@@ -500,8 +514,3 @@ TU06.02,TU06,2,Take the test,,,
 TU06.03,TU06,3,Keep the report,,,
 TU12.01,TU12,1,Bring the papers,"Title, insurance, the passed report",,
 TU12.02,TU12,2,Register,,,
-M32.01,M32,1,Find the idler arm,"Passenger side, behind the front wheel at the frame rail: a short arm on a vertical pin in a cast housing bolted to the rail, its outer end on the centre link that runs across to the steering box's pitman arm","The arm, its pin housing and its rubber dust boot in view",Engine off; nobody under the car - this is done from the wheel arch
-M32.02,M32,2,Look at the boot and the pin,"Wipe the boot; look for splits, a missing boot, rust weeping from the pin housing, a loose nut on the pin",A whole boot and a dry housing; or a split boot or rust - note which,
-M32.03,M32,3,Rock the wheel and feel the arm,Helper rocks the steering wheel a few centimetres each way while you hold the pin housing with one hand and the centre link with the other,"The link moves with the wheel and the arm pivots smoothly; any knock, free play before the link moves, or a stiff, notchy pivot is the fault",Keep fingers clear of the link's joints
-M32.04,M32,4,Photograph the arm,"One photo of the arm and boot, one close on the pin housing, with the torch; copy them to the computer and name them in your answer",Two photos,
-M32.05,M32,5,Answer in the app,"Pick the one that fits: sound, play or knock, torn boot or rust, already replaced; put the photo names and anything else you saw in the words",The row done; a play or torn answer makes a parts row in W1,

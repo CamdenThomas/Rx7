@@ -37,3 +37,5 @@ keep("CF1", st=S)
 keep("SR04", st=S, gate="BP07 DS03 DR04 BP08 BP10 DS07 BP09 J7")
 keep("DS10", st=S)
 keep("RV1", st=S)
+
+keep("SL01", st=S, note_add="Placed in the stage files 2026-10-18 (D-664's pricing row)")
