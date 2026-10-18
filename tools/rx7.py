@@ -1687,7 +1687,7 @@ def run_check(sel=None):
 
 
 PAGE_ROW_RE = re.compile(r"^(?:(?P<area>[0-9A-Za-z-]+):)?(?P<table>[a-z_]+):(?P<key>\S+)$")
-PAGE_FINAL = ("parsed", "held", "indexed", "duplicate", "empty")
+PAGE_FINAL = ("parsed", "held", "indexed", "duplicate", "empty", "skipped")
 
 
 def check_library(keyidx):
