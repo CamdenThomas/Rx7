@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:06:16",
+ "built": "2026-10-17T18:07:56",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -21211,6 +21211,2240 @@
      "value_mm": -640.0,
      "how": "found",
      "source": "cabin firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT088-front",
+   "name": "Rotor, front",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "internals/PT088-front.glb",
+   "bytes": 6396,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 182.4,
+    "y": 68.8,
+    "z": 173.6
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT088",
+   "record_name": "Rotors, front and rear",
+   "side": "front",
+   "nodes": [
+    "part:PT088-front"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "R",
+     "value_mm": 105.32,
+     "how": "derived",
+     "source": "powertrain R (SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b))"
+    },
+    {
+     "dim": "e",
+     "value_mm": 15.0,
+     "how": "factory",
+     "source": "powertrain e (SP-821)"
+    },
+    {
+     "dim": "b",
+     "value_mm": 69.8,
+     "how": "factory",
+     "source": "powertrain b (SP-838 (rotor width 69.8))"
+    },
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    },
+    {
+     "dim": "rotor flank bulge",
+     "value_mm": 16.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT088-rear",
+   "name": "Rotor, rear",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "internals/PT088-rear.glb",
+   "bytes": 6404,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 182.4,
+    "y": 68.8,
+    "z": 173.6
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT088",
+   "record_name": "Rotors, front and rear",
+   "side": "rear",
+   "nodes": [
+    "part:PT088-rear"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "R",
+     "value_mm": 105.32,
+     "how": "derived",
+     "source": "powertrain R (SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b))"
+    },
+    {
+     "dim": "e",
+     "value_mm": 15.0,
+     "how": "factory",
+     "source": "powertrain e (SP-821)"
+    },
+    {
+     "dim": "b",
+     "value_mm": 69.8,
+     "how": "factory",
+     "source": "powertrain b (SP-838 (rotor width 69.8))"
+    },
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    },
+    {
+     "dim": "rotor flank bulge",
+     "value_mm": 16.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT079",
+   "name": "Eccentric shaft",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "internals/PT079.glb",
+   "bytes": 17024,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 74.0,
+    "y": 449.6,
+    "z": 104.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "factory",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT079",
+   "record_name": "Eccentric shaft",
+   "side": null,
+   "nodes": [
+    "part:PT079"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "main journal diameter",
+     "value_mm": 43.0,
+     "how": "factory",
+     "source": "SP-822"
+    },
+    {
+     "dim": "rotor journal diameter",
+     "value_mm": 74.0,
+     "how": "factory",
+     "source": "SP-823"
+    },
+    {
+     "dim": "e",
+     "value_mm": 15.0,
+     "how": "factory",
+     "source": "powertrain e (SP-821)"
+    },
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT066",
+   "name": "Front stationary gear",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "internals/PT066.glb",
+   "bytes": 7528,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 104.0,
+    "y": 24.0,
+    "z": 104.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT066",
+   "record_name": "Front stationary gear",
+   "side": null,
+   "nodes": [
+    "part:PT066"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT067",
+   "name": "Rear stationary gear",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "internals/PT067.glb",
+   "bytes": 7552,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 104.0,
+    "y": 24.0,
+    "z": 104.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT067",
+   "record_name": "Rear stationary gear",
+   "side": null,
+   "nodes": [
+    "part:PT067"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT087",
+   "name": "Drive plate and counterweight (the automatic's flywheel)",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "internals/PT087.glb",
+   "bytes": 4920,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 279.2,
+    "y": 25.0,
+    "z": 280.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT087",
+   "record_name": "Flywheel",
+   "side": null,
+   "nodes": [
+    "part:PT087"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT104",
+   "name": "Oil pump",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "internals/PT104.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 35.0,
+    "z": 60.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT104",
+   "record_name": "Oil pump",
+   "side": null,
+   "nodes": [
+    "part:PT104"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT330",
+   "name": "Torque converter",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "internals/PT330.glb",
+   "bytes": 4716,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 250.0,
+    "y": 100.0,
+    "z": 250.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT330",
+   "record_name": "Torque converter",
+   "side": null,
+   "nodes": [
+    "part:PT330"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT332",
+   "name": "Transmission oil pump",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "internals/PT332.glb",
+   "bytes": 4364,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 180.0,
+    "y": 30.0,
+    "z": 180.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT332",
+   "record_name": "Transmission oil pump",
+   "side": null,
+   "nodes": [
+    "part:PT332"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT336",
+   "name": "Input shaft",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "internals/PT336.glb",
+   "bytes": 4360,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 24.0,
+    "y": 300.0,
+    "z": 24.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT336",
+   "record_name": "Input shaft",
+   "side": null,
+   "nodes": [
+    "part:PT336"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT361",
+   "name": "Front clutch",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "internals/PT361.glb",
+   "bytes": 4364,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 140.0,
+    "y": 40.0,
+    "z": 140.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT361",
+   "record_name": "Front clutch",
+   "side": null,
+   "nodes": [
+    "part:PT361"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT360",
+   "name": "Brake band (kickdown band)",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "internals/PT360.glb",
+   "bytes": 7556,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 152.0,
+    "y": 30.0,
+    "z": 152.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT360",
+   "record_name": "Brake band (kickdown band)",
+   "side": null,
+   "nodes": [
+    "part:PT360"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT370",
+   "name": "Rear clutch",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "internals/PT370.glb",
+   "bytes": 4364,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 134.0,
+    "y": 40.0,
+    "z": 134.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT370",
+   "record_name": "Rear clutch",
+   "side": null,
+   "nodes": [
+    "part:PT370"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT374",
+   "name": "Front planetary carrier",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "internals/PT374.glb",
+   "bytes": 4360,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 120.0,
+    "y": 25.0,
+    "z": 120.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT374",
+   "record_name": "Front planetary carrier",
+   "side": null,
+   "nodes": [
+    "part:PT374"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT375",
+   "name": "Sun gear and connecting shell",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "internals/PT375.glb",
+   "bytes": 7552,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 128.0,
+    "y": 10.0,
+    "z": 128.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT375",
+   "record_name": "Sun gear and connecting shell",
+   "side": null,
+   "nodes": [
+    "part:PT375"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT378",
+   "name": "Rear planetary carrier",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "internals/PT378.glb",
+   "bytes": 4360,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 120.0,
+    "y": 25.0,
+    "z": 120.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT378",
+   "record_name": "Rear planetary carrier",
+   "side": null,
+   "nodes": [
+    "part:PT378"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT386",
+   "name": "Connecting drum (low and reverse)",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "internals/PT386.glb",
+   "bytes": 7556,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 144.0,
+    "y": 40.0,
+    "z": 144.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT386",
+   "record_name": "Connecting drum (low and reverse)",
+   "side": null,
+   "nodes": [
+    "part:PT386"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT390",
+   "name": "Low and reverse brake",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "internals/PT390.glb",
+   "bytes": 7556,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 170.0,
+    "y": 30.0,
+    "z": 170.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT390",
+   "record_name": "Low and reverse brake",
+   "side": null,
+   "nodes": [
+    "part:PT390"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT383",
+   "name": "Output shaft",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "internals/PT383.glb",
+   "bytes": 4348,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 272.4,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT383",
+   "record_name": "Output shaft",
+   "side": null,
+   "nodes": [
+    "part:PT383"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT351",
+   "name": "Control valve body",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "internals/PT351.glb",
+   "bytes": 1668,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 220.0,
+    "y": 200.0,
+    "z": 45.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT351",
+   "record_name": "Control valve body",
+   "side": null,
+   "nodes": [
+    "part:PT351"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT344",
+   "name": "Band servo",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "internals/PT344.glb",
+   "bytes": 4364,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 50.0,
+    "y": 60.0,
+    "z": 60.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT344",
+   "record_name": "Band servo",
+   "side": null,
+   "nodes": [
+    "part:PT344"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT408",
+   "name": "Parking pawl",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "internals/PT408.glb",
+   "bytes": 1664,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 20.0,
+    "y": 20.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT340",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT408",
+   "record_name": "Parking pawl",
+   "side": null,
+   "nodes": [
+    "part:PT408"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT437",
+   "name": "Final drive gear set (ring gear and drive pinion)",
+   "kind": "part",
+   "system": "driveline",
+   "zone": "underbody",
+   "glb": "internals/PT437.glb",
+   "bytes": 10676,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 77.0,
+    "y": 339.0,
+    "z": 178.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT434",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": -250.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT437",
+   "record_name": "Final drive gear set (ring gear and drive pinion)",
+   "side": null,
+   "nodes": [
+    "part:PT437"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "ring gear diameter",
+     "value_mm": 178.0,
+     "how": "guess",
+     "source": "SP-1423 (the case spread 185.4 bounds it)"
+    },
+    {
+     "dim": "case spread",
+     "value_mm": 185.45,
+     "how": "factory",
+     "source": "chassis case_spread (SP-1423 (185.428-185.500))"
+    },
+    {
+     "dim": "axle y",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT440",
+   "name": "Differential case",
+   "kind": "part",
+   "system": "driveline",
+   "zone": "underbody",
+   "glb": "internals/PT440.glb",
+   "bytes": 4352,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 97.7,
+    "y": 124.0,
+    "z": 124.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT434",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": -250.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT440",
+   "record_name": "Differential case",
+   "side": null,
+   "nodes": [
+    "part:PT440"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "ring gear diameter",
+     "value_mm": 178.0,
+     "how": "guess",
+     "source": "SP-1423 (the case spread 185.4 bounds it)"
+    },
+    {
+     "dim": "case spread",
+     "value_mm": 185.45,
+     "how": "factory",
+     "source": "chassis case_spread (SP-1423 (185.428-185.500))"
+    },
+    {
+     "dim": "axle y",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT441",
+   "name": "Differential side gears",
+   "kind": "part",
+   "system": "driveline",
+   "zone": "underbody",
+   "glb": "internals/PT441.glb",
+   "bytes": 7484,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 96.0,
+    "y": 60.0,
+    "z": 60.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT434",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": -250.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT441",
+   "record_name": "Differential side gears",
+   "side": null,
+   "nodes": [
+    "part:PT441"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "ring gear diameter",
+     "value_mm": 178.0,
+     "how": "guess",
+     "source": "SP-1423 (the case spread 185.4 bounds it)"
+    },
+    {
+     "dim": "case spread",
+     "value_mm": 185.45,
+     "how": "factory",
+     "source": "chassis case_spread (SP-1423 (185.428-185.500))"
+    },
+    {
+     "dim": "axle y",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT442",
+   "name": "Differential pinion gears",
+   "kind": "part",
+   "system": "driveline",
+   "zone": "underbody",
+   "glb": "internals/PT442.glb",
+   "bytes": 7484,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 44.0,
+    "y": 44.0,
+    "z": 80.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT434",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": -250.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT442",
+   "record_name": "Differential pinion gears",
+   "side": null,
+   "nodes": [
+    "part:PT442"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "ring gear diameter",
+     "value_mm": 178.0,
+     "how": "guess",
+     "source": "SP-1423 (the case spread 185.4 bounds it)"
+    },
+    {
+     "dim": "case spread",
+     "value_mm": 185.45,
+     "how": "factory",
+     "source": "chassis case_spread (SP-1423 (185.428-185.500))"
+    },
+    {
+     "dim": "axle y",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT443",
+   "name": "Differential pinion shaft",
+   "kind": "part",
+   "system": "driveline",
+   "zone": "underbody",
+   "glb": "internals/PT443.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 16.0,
+    "y": 16.0,
+    "z": 110.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT434",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": -250.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT443",
+   "record_name": "Differential pinion shaft",
+   "side": null,
+   "nodes": [
+    "part:PT443"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "ring gear diameter",
+     "value_mm": 178.0,
+     "how": "guess",
+     "source": "SP-1423 (the case spread 185.4 bounds it)"
+    },
+    {
+     "dim": "case spread",
+     "value_mm": 185.45,
+     "how": "factory",
+     "source": "chassis case_spread (SP-1423 (185.428-185.500))"
+    },
+    {
+     "dim": "axle y",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT444",
+   "name": "Differential side bearings",
+   "kind": "part",
+   "system": "driveline",
+   "zone": "underbody",
+   "glb": "internals/PT444.glb",
+   "bytes": 7512,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 185.4,
+    "y": 80.0,
+    "z": 80.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT434",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": -250.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT444",
+   "record_name": "Differential side bearings",
+   "side": null,
+   "nodes": [
+    "part:PT444"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "ring gear diameter",
+     "value_mm": 178.0,
+     "how": "guess",
+     "source": "SP-1423 (the case spread 185.4 bounds it)"
+    },
+    {
+     "dim": "case spread",
+     "value_mm": 185.45,
+     "how": "factory",
+     "source": "chassis case_spread (SP-1423 (185.428-185.500))"
+    },
+    {
+     "dim": "axle y",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT438",
+   "name": "Drive pinion front bearing",
+   "kind": "part",
+   "system": "driveline",
+   "zone": "underbody",
+   "glb": "internals/PT438.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 68.0,
+    "y": 20.0,
+    "z": 68.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT434",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": -250.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT438",
+   "record_name": "Drive pinion front bearing",
+   "side": null,
+   "nodes": [
+    "part:PT438"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "ring gear diameter",
+     "value_mm": 178.0,
+     "how": "guess",
+     "source": "SP-1423 (the case spread 185.4 bounds it)"
+    },
+    {
+     "dim": "case spread",
+     "value_mm": 185.45,
+     "how": "factory",
+     "source": "chassis case_spread (SP-1423 (185.428-185.500))"
+    },
+    {
+     "dim": "axle y",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT439",
+   "name": "Drive pinion rear bearing",
+   "kind": "part",
+   "system": "driveline",
+   "zone": "underbody",
+   "glb": "internals/PT439.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 80.0,
+    "y": 22.0,
+    "z": 80.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT434",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": -250.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT439",
+   "record_name": "Drive pinion rear bearing",
+   "side": null,
+   "nodes": [
+    "part:PT439"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "ring gear diameter",
+     "value_mm": 178.0,
+     "how": "guess",
+     "source": "SP-1423 (the case spread 185.4 bounds it)"
+    },
+    {
+     "dim": "case spread",
+     "value_mm": 185.45,
+     "how": "factory",
+     "source": "chassis case_spread (SP-1423 (185.428-185.500))"
+    },
+    {
+     "dim": "axle y",
+     "value_mm": -2420.0,
+     "how": "factory",
+     "source": "chassis axle_y (DT03 (SP-131))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT476",
+   "name": "Steering worm and ball nut",
+   "kind": "part",
+   "system": "steering",
+   "zone": "engine_bay",
+   "glb": "internals/PT476.glb",
+   "bytes": 4336,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 28.0,
+    "y": 120.0,
+    "z": 28.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT053",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT476",
+   "record_name": "Steering worm and ball nut",
+   "side": null,
+   "nodes": [
+    "part:PT476"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "box x",
+     "value_mm": -370.0,
+     "how": "guess",
+     "source": "chassis box_x ()"
+    },
+    {
+     "dim": "box y",
+     "value_mm": -150.0,
+     "how": "guess",
+     "source": "chassis box_y ()"
+    },
+    {
+     "dim": "box z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "chassis box_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT477",
+   "name": "Steering sector shaft",
+   "kind": "part",
+   "system": "steering",
+   "zone": "engine_bay",
+   "glb": "internals/PT477.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "its housing's assembly (internals/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 30.0,
+    "z": 90.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT053",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": -250.0,
+     "z": 0.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/internals (internals/params.py)",
+   "record": "PT477",
+   "record_name": "Steering sector shaft",
+   "side": null,
+   "nodes": [
+    "part:PT477"
+   ],
+   "assembly": "internals",
+   "dims": [
+    {
+     "dim": "box x",
+     "value_mm": -370.0,
+     "how": "guess",
+     "source": "chassis box_x ()"
+    },
+    {
+     "dim": "box y",
+     "value_mm": -150.0,
+     "how": "guess",
+     "source": "chassis box_y ()"
+    },
+    {
+     "dim": "box z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "chassis box_z ()"
     }
    ],
    "note": ""

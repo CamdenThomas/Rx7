@@ -607,17 +607,17 @@ PT903,PT903,,,catalogue,5700A-3 BI-058-09,planned,PT891,all,body · cabin · ins
 PT061,PT061,,,found,grabcad-full-12-a-rotary-engine; SP-803 SP-804,planned,PT001,all,engine · engine_bay · inside PT001 - when it is opened (D-517),619,found model fits - check it when the unit is open
 PT062,PT062,,02-APP/app/public/design/00-CAR/powertrain/PT062.glb,guess,powertrain/params.py,rough,PT061-front,every dimension but the trochoid; the places are guesses (R11),Intermediate housing; STEP in model/out/powertrain.step. ,620,found model fits - check it when the unit is open
 PT063,PT063,,02-APP/app/public/design/00-CAR/powertrain/PT063.glb,guess,powertrain/params.py,rough,PT704,every dimension but the trochoid; the places are guesses (R11),Front housing (with the front cover); STEP in model/out/powertrain.step. the front cover drawn with it,621,found model fits - check it when the unit is open
-PT066,PT066,,,catalogue,1030A-1 EC-026-13,planned,PT063,all,engine · engine_bay · inside PT001 - when it is opened (D-517),622,bench: open the unit
+PT066,PT066,,02-APP/app/public/design/00-CAR/internals/PT066.glb,guess,internals/params.py,rough,PT063,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Front stationary gear; STEP in model/out/internals.step. ,622,bench: open the unit
 PT068,PT068,,,factory,SP-809 SP-810,planned,PT066,all,engine · engine_bay · inside PT001 - when it is opened (D-517),623,factory dimension page - check it when the unit is open
 PT064,PT064,,02-APP/app/public/design/00-CAR/powertrain/PT064.glb,guess,powertrain/params.py,rough,PT061-rear,every dimension but the trochoid; the places are guesses (R11),Rear housing; STEP in model/out/powertrain.step. ,624,found model fits - check it when the unit is open
 PT065,PT065,,,factory,SP-805 SP-806,planned,PT064,all,engine · engine_bay · inside PT001 - when it is opened (D-517),625,factory dimension page - check it when the unit is open
-PT067,PT067,,,catalogue,1030A-1 EC-026-15,planned,PT064,all,engine · engine_bay · inside PT001 - when it is opened (D-517),626,bench: open the unit
+PT067,PT067,,02-APP/app/public/design/00-CAR/internals/PT067.glb,guess,internals/params.py,rough,PT063,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Rear stationary gear; STEP in model/out/internals.step. ,626,bench: open the unit
 PT069,PT069,,,factory,SP-812 SP-813,planned,PT067,all,engine · engine_bay · inside PT001 - when it is opened (D-517),627,factory dimension page - check it when the unit is open
 PT070,PT070,,,catalogue,1030A-1 EC-026-17,planned,PT064,all,engine · engine_bay · inside PT001 - when it is opened (D-517),628,bench: open the unit
 PT071,PT071,,,found,grabcad-full-12-a-rotary-engine,planned,PT001,all,engine · engine_bay · inside PT001 - when it is opened (D-517),629,found model fits - check it when the unit is open
 PT072,PT072,,,catalogue,1040A-1 EC-027-29,planned,PT071,all,engine · engine_bay · inside PT001 - when it is opened (D-517),630,bench: open the unit
 PT073,PT073,,,catalogue,1040A-1 EC-027-28,planned,PT071,all,engine · engine_bay · inside PT001 - when it is opened (D-517),631,bench: open the unit
-PT079,PT079,,,found,grabcad-full-12-a-rotary-engine; SP-821 SP-822 SP-823,planned,PT001,all,engine · engine_bay · inside PT001 - when it is opened (D-517),632,found model fits - check it when the unit is open
+PT079,PT079,,02-APP/app/public/design/00-CAR/internals/PT079.glb,factory,internals/params.py,rough,PT063,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Eccentric shaft; STEP in model/out/internals.step. ,632,found model fits - check it when the unit is open
 PT080,PT080,,,catalogue,1100A-1 EC-029-09 EC-029-10,planned,PT079,all,engine · engine_bay · inside PT001 - when it is opened (D-517),633,bench: open the unit
 PT081,PT081,,,catalogue,1100A-1 EC-029-22,planned,PT079,all,engine · engine_bay · inside PT001 - when it is opened (D-517),634,bench: open the unit
 PT082,PT082,,,factory,SP-829,planned,PT079,all,engine · engine_bay · inside PT001 - when it is opened (D-517),635,factory dimension page - check it when the unit is open
@@ -625,7 +625,7 @@ PT083,PT083,,,catalogue,1100A-1 EC-029-25,planned,PT079,all,engine · engine_bay
 PT084,PT084,,,catalogue,1100A-1 EC-029-28,planned,PT079,all,engine · engine_bay · inside PT001 - when it is opened (D-517),637,bench: open the unit
 PT085,PT085,,,catalogue,1100A-1 EC-029-29,planned,PT079,all,engine · engine_bay · inside PT001 - when it is opened (D-517),638,bench: open the unit
 PT086,PT086,,02-APP/app/public/design/00-CAR/powertrain/PT086.glb,guess,powertrain/params.py,rough,PT063,every dimension but the trochoid; the places are guesses (R11),Eccentric shaft pulley; STEP in model/out/powertrain.step. ,639,bench: open the unit
-PT087,PT087,,,found,grabcad-full-12-a-rotary-engine,planned,PT079,all,engine · engine_bay · inside PT001 - when it is opened (D-517),640,found model fits - check it when the unit is open
+PT087,PT087,,02-APP/app/public/design/00-CAR/internals/PT087.glb,guess,internals/params.py,rough,PT063,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Drive plate and counterweight (the automatic's flywheel); STEP in model/out/internals.step. ,640,found model fits - check it when the unit is open
 PT088,PT088,,,found,grabcad-full-12-a-rotary-engine; SP-838 SP-839 SP-840,planned,PT079,all,engine · engine_bay · inside PT001 - when it is opened (D-517),641,found model fits - check it when the unit is open
 PT089,PT089,,,factory,SP-842 SP-843,planned,PT088,all,engine · engine_bay · inside PT001 - when it is opened (D-517),642,factory dimension page - check it when the unit is open
 PT090,PT090,,,factory,SP-846 SP-847 SP-848 SP-849,planned,PT088,all,engine · engine_bay · inside PT001 - when it is opened (D-517),643,factory dimension page - check it when the unit is open
@@ -638,7 +638,7 @@ PT096,PT096,,,catalogue,1110A-1 EC-030-08,planned,PT095,all,engine · engine_bay
 PT097,PT097,,,catalogue,1110A-1 EC-030-09,planned,PT095,all,engine · engine_bay · inside PT001 - when it is opened (D-517),650,bench: open the unit
 PT098,PT098,,,factory,SP-872 SP-873 SP-874 SP-875,planned,PT088,all,engine · engine_bay · inside PT001 - when it is opened (D-517),651,factory dimension page - check it when the unit is open
 PT099,PT099,,,catalogue,1110A-1 EC-030-12 EC-030-14,planned,PT098,all,engine · engine_bay · inside PT001 - when it is opened (D-517),652,bench: open the unit
-PT104,PT104,,,catalogue,1400A-1 EC-044-01,planned,PT001,all,engine · engine_bay · inside PT001 - when it is opened (D-517),653,bench: open the unit
+PT104,PT104,,02-APP/app/public/design/00-CAR/internals/PT104.glb,guess,internals/params.py,rough,PT063,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Oil pump; STEP in model/out/internals.step. ,653,bench: open the unit
 PT105,PT105,,,factory,SP-885 SP-886 SP-887 SP-888,planned,PT104,all,engine · engine_bay · inside PT001 - when it is opened (D-517),654,factory dimension page - check it when the unit is open
 PT106,PT106,,,catalogue,1400A-1 EC-044-08,planned,PT104,all,engine · engine_bay · inside PT001 - when it is opened (D-517),655,bench: open the unit
 PT107,PT107,,,factory,SP-893,planned,PT104,all,engine · engine_bay · inside PT001 - when it is opened (D-517),656,factory dimension page - check it when the unit is open
@@ -680,31 +680,31 @@ PT284,PT284,,,catalogue,1840A-2 EC-060-12 EC-060-14,planned,PT026,all,electrical
 PT285,PT285,,,catalogue,1840A-2 EC-060-02,planned,PT026,all,electrical · engine_bay · inside PT026 - when it is opened (D-517),692,bench: open the unit
 PT286,PT286,,,factory,SP-312,planned,PT026,all,electrical · engine_bay · inside PT026 - when it is opened (D-517),693,factory dimension page - check it when the unit is open
 PT287,PT287,,,catalogue,1840A-2 EC-060-22,planned,PT026,all,electrical · engine_bay · inside PT026 - when it is opened (D-517),694,bench: open the unit
-PT330,PT330,,,catalogue,1910A-1 EC-062-11,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),695,bench: open the unit
+PT330,PT330,,02-APP/app/public/design/00-CAR/internals/PT330.glb,guess,internals/params.py,rough,PT340,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Torque converter; STEP in model/out/internals.step. ,695,bench: open the unit
 PT331,PT331,,02-APP/app/public/design/00-CAR/powertrain/PT331.glb,guess,powertrain/params.py,rough,PT064,every dimension but the trochoid; the places are guesses (R11),Converter housing; STEP in model/out/powertrain.step. ,696,bench: open the unit
 PT327,PT327,,,catalogue,1910A-1 EC-062-04,planned,PT331,all,transmission · underbody · inside PT054 - when it is opened (D-517),697,bench: open the unit
 PT328,PT328,,,catalogue,1910A-1 EC-062-05,planned,PT331,all,transmission · underbody · inside PT054 - when it is opened (D-517),698,bench: open the unit
 PT329,PT329,,,catalogue,1910A-1 EC-062-06,planned,PT331,all,transmission · underbody · inside PT054 - when it is opened (D-517),699,bench: open the unit
-PT332,PT332,,,factory,SP-1101 SP-1102 SP-1103 SP-1104,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),700,factory dimension page - check it when the unit is open
+PT332,PT332,,02-APP/app/public/design/00-CAR/internals/PT332.glb,guess,internals/params.py,rough,PT340,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Transmission oil pump; STEP in model/out/internals.step. ,700,factory dimension page - check it when the unit is open
 PT333,PT333,,,factory,SP-1109,planned,PT332,all,transmission · underbody · inside PT054 - when it is opened (D-517),701,factory dimension page - check it when the unit is open
 PT334,PT334,,,factory,SP-1111 SP-1112,planned,PT332,all,transmission · underbody · inside PT054 - when it is opened (D-517),702,factory dimension page - check it when the unit is open
 PT335,PT335,,,factory,SP-1113,planned,PT334,all,transmission · underbody · inside PT054 - when it is opened (D-517),703,factory dimension page - check it when the unit is open
 PT380,PT380,,,factory,SP-965 SP-966,planned,PT334,all,transmission · underbody · inside PT054 - when it is opened (D-517),704,factory dimension page - check it when the unit is open
-PT336,PT336,,,catalogue,1910A-1 EC-062-24,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),705,bench: open the unit
+PT336,PT336,,02-APP/app/public/design/00-CAR/internals/PT336.glb,guess,internals/params.py,rough,PT340,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Input shaft; STEP in model/out/internals.step. ,705,bench: open the unit
 PT342,PT342,,,catalogue,1920A-1 EC-064-08 EC-064-16,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),707,bench: open the unit
 PT343,PT343,,,catalogue,1920A-1 EC-064-09,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),708,bench: open the unit
-PT344,PT344,,,catalogue,1920A-1 EC-064-11 EC-064-12,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),709,bench: open the unit
+PT344,PT344,,02-APP/app/public/design/00-CAR/internals/PT344.glb,guess,internals/params.py,rough,PT340,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Band servo; STEP in model/out/internals.step. ,709,bench: open the unit
 PT345,PT345,,,catalogue,1920A-1 EC-064-13 EC-064-14,planned,PT344,all,transmission · underbody · inside PT054 - when it is opened (D-517),710,bench: open the unit
 PT355,PT355,,,factory,SP-1167 SP-1168,planned,PT354,all,transmission · underbody · inside PT054 - when it is opened (D-517),712,factory dimension page - check it when the unit is open
 PT357,PT357,,02-APP/app/public/design/00-CAR/powertrain/PT357.glb,guess,powertrain/params.py,rough,PT340,every dimension but the trochoid; the places are guesses (R11),Transmission oil pan; STEP in model/out/powertrain.step. ,713,bench: open the unit
 PT356,PT356,,,catalogue,1920A-2 EC-065-08,planned,PT357,all,transmission · underbody · inside PT054 - when it is opened (D-517),714,bench: open the unit
-PT360,PT360,,,catalogue,1930A-1 1920A-1 EC-066-01,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),715,bench: open the unit
+PT360,PT360,,02-APP/app/public/design/00-CAR/internals/PT360.glb,guess,internals/params.py,rough,PT340,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Brake band (kickdown band); STEP in model/out/internals.step. ,715,bench: open the unit
 PT389,PT389,,,catalogue,1920A-1 1940A-1 EC-064-05,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),716,bench: open the unit
 PT403,PT403,,,catalogue,1950A-1 EC-069-02,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),717,bench: open the unit
 PT405,PT405,,,catalogue,1950A-1 EC-069-08,planned,PT404,all,transmission · underbody · inside PT054 - when it is opened (D-517),720,bench: open the unit
 PT406,PT406,,,catalogue,1950A-1 EC-069-12 EC-069-13,planned,PT405,all,transmission · underbody · inside PT054 - when it is opened (D-517),721,bench: open the unit
 PT407,PT407,,,catalogue,1950A-1 EC-069-14 EC-069-15,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),722,bench: open the unit
-PT408,PT408,,,catalogue,1950A-1 EC-069-21 EC-069-20,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),723,bench: open the unit
+PT408,PT408,,02-APP/app/public/design/00-CAR/internals/PT408.glb,guess,internals/params.py,rough,PT340,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Parking pawl; STEP in model/out/internals.step. ,723,bench: open the unit
 PT409,PT409,,,catalogue,1950A-1 EC-069-22,planned,PT408,all,transmission · underbody · inside PT054 - when it is opened (D-517),724,bench: open the unit
 PT349,PT349,,02-APP/app/public/design/00-CAR/powertrain/PT349.glb,guess,powertrain/params.py,rough,PT340,every dimension but the trochoid; the places are guesses (R11),Extension housing; STEP in model/out/powertrain.step. its output meets the 12A propeller shaft's front (chassis PT422),725,factory dimension page - check it when the unit is open
 PT341,PT341,,,factory,SP-1116,planned,PT349,all,transmission · underbody · inside PT054 - when it is opened (D-517),726,factory dimension page - check it when the unit is open
@@ -712,10 +712,10 @@ PT346,PT346,,,catalogue,1920A-1 EC-064-26,planned,PT349,all,transmission · unde
 PT347,PT347,,,catalogue,1920A-1 EC-064-27 EC-064-28,planned,PT349,all,transmission · underbody · inside PT054 - when it is opened (D-517),728,bench: open the unit
 PT348,PT348,,,catalogue,1920A-1 EC-064-29,planned,PT347,all,transmission · underbody · inside PT054 - when it is opened (D-517),729,bench: open the unit
 PT350,PT350,,,catalogue,1920A-1 EC-064-31,planned,PT349,all,transmission · underbody · inside PT054 - when it is opened (D-517),730,bench: open the unit
-PT351,PT351,,,factory,SP-1140 SP-1141 SP-1142 SP-1143,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),731,factory dimension page - check it when the unit is open
+PT351,PT351,,02-APP/app/public/design/00-CAR/internals/PT351.glb,guess,internals/params.py,rough,PT340,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Control valve body; STEP in model/out/internals.step. ,731,factory dimension page - check it when the unit is open
 PT352,PT352,,,catalogue,1920A-1 EC-064-35,planned,PT351,all,transmission · underbody · inside PT054 - when it is opened (D-517),732,bench: open the unit
 PT353,PT353,,,catalogue,1920A-1 EC-064-36 EC-064-37,planned,PT351,all,transmission · underbody · inside PT054 - when it is opened (D-517),733,bench: open the unit
-PT361,PT361,,,factory,SP-1181,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),734,factory dimension page - check it when the unit is open
+PT361,PT361,,02-APP/app/public/design/00-CAR/internals/PT361.glb,guess,internals/params.py,rough,PT340,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Front clutch; STEP in model/out/internals.step. ,734,factory dimension page - check it when the unit is open
 PT362,PT362,,,catalogue,1930A-1 EC-066-03,planned,PT361,all,transmission · underbody · inside PT054 - when it is opened (D-517),735,bench: open the unit
 PT369,PT369,,,factory,SP-1199 SP-1200,planned,PT361,all,transmission · underbody · inside PT054 - when it is opened (D-517),736,factory dimension page - check it when the unit is open
 PT381,PT381,,,factory,SP-967 SP-968,planned,PT361,all,transmission · underbody · inside PT054 - when it is opened (D-517),737,factory dimension page - check it when the unit is open
@@ -725,27 +725,27 @@ PT365,PT365,,,factory,SP-1190,planned,PT054,all,transmission · underbody · ins
 PT366,PT366,,,catalogue,1930A-1 EC-066-10 EC-066-11,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),741,bench: open the unit
 PT367,PT367,,,catalogue,1930A-1 EC-066-12,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),742,bench: open the unit
 PT368,PT368,,,factory,SP-1196,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),743,factory dimension page - check it when the unit is open
-PT370,PT370,,,factory,SP-1201,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),744,factory dimension page - check it when the unit is open
+PT370,PT370,,02-APP/app/public/design/00-CAR/internals/PT370.glb,guess,internals/params.py,rough,PT340,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Rear clutch; STEP in model/out/internals.step. ,744,factory dimension page - check it when the unit is open
 PT371,PT371,,,catalogue,1930A-1 EC-066-23,planned,PT370,all,transmission · underbody · inside PT054 - when it is opened (D-517),745,bench: open the unit
 PT372,PT372,,,catalogue,1930A-1 EC-066-24,planned,PT370,all,transmission · underbody · inside PT054 - when it is opened (D-517),746,bench: open the unit
 PT373,PT373,,,catalogue,1930A-1 EC-066-25 EC-066-26,planned,PT370,all,transmission · underbody · inside PT054 - when it is opened (D-517),747,bench: open the unit
-PT374,PT374,,,factory,SP-1207,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),748,factory dimension page - check it when the unit is open
-PT375,PT375,,,catalogue,1930A-1 EC-066-29 EC-066-32,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),749,bench: open the unit
+PT374,PT374,,02-APP/app/public/design/00-CAR/internals/PT374.glb,guess,internals/params.py,rough,PT340,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Front planetary carrier; STEP in model/out/internals.step. ,748,factory dimension page - check it when the unit is open
+PT375,PT375,,02-APP/app/public/design/00-CAR/internals/PT375.glb,guess,internals/params.py,rough,PT340,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Sun gear and connecting shell; STEP in model/out/internals.step. ,749,bench: open the unit
 PT376,PT376,,,catalogue,1930A-1 EC-066-30,planned,PT375,all,transmission · underbody · inside PT054 - when it is opened (D-517),750,bench: open the unit
 PT377,PT377,,,catalogue,1930A-1 EC-066-31,planned,PT375,all,transmission · underbody · inside PT054 - when it is opened (D-517),751,bench: open the unit
-PT378,PT378,,,factory,SP-963 SP-964,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),752,factory dimension page - check it when the unit is open
+PT378,PT378,,02-APP/app/public/design/00-CAR/internals/PT378.glb,guess,internals/params.py,rough,PT340,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Rear planetary carrier; STEP in model/out/internals.step. ,752,factory dimension page - check it when the unit is open
 PT379,PT379,,,catalogue,1930A-1 1930A-2 EC-066-36,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),753,bench: open the unit
-PT383,PT383,,,catalogue,1940A-1 EC-068-38 EC-068-39,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),754,bench: open the unit
+PT383,PT383,,02-APP/app/public/design/00-CAR/internals/PT383.glb,guess,internals/params.py,rough,PT340,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Output shaft; STEP in model/out/internals.step. ,754,bench: open the unit
 PT384,PT384,,,catalogue,1940A-1 EC-068-01 EC-068-02,planned,PT383,all,transmission · underbody · inside PT054 - when it is opened (D-517),755,bench: open the unit
 PT385,PT385,,,catalogue,1940A-1 EC-068-05 EC-068-06,planned,PT383,all,transmission · underbody · inside PT054 - when it is opened (D-517),756,bench: open the unit
 PT398,PT398,,,catalogue,1940A-1 EC-068-29 EC-068-31,planned,PT383,all,transmission · underbody · inside PT054 - when it is opened (D-517),757,bench: open the unit
 PT399,PT399,,,factory,SP-981 SP-982,planned,PT398,all,transmission · underbody · inside PT054 - when it is opened (D-517),758,factory dimension page - check it when the unit is open
 PT400,PT400,,,catalogue,1940A-1 EC-068-32 EC-068-37,planned,PT398,all,transmission · underbody · inside PT054 - when it is opened (D-517),759,bench: open the unit
 PT401,PT401,,,factory,SP-979 SP-980,planned,PT400,all,transmission · underbody · inside PT054 - when it is opened (D-517),760,factory dimension page - check it when the unit is open
-PT386,PT386,,,catalogue,1940A-1 EC-068-07 EC-068-08,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),761,bench: open the unit
+PT386,PT386,,02-APP/app/public/design/00-CAR/internals/PT386.glb,guess,internals/params.py,rough,PT340,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Connecting drum (low and reverse); STEP in model/out/internals.step. ,761,bench: open the unit
 PT387,PT387,,,catalogue,1940A-1 EC-068-11 EC-068-12,planned,PT386,all,transmission · underbody · inside PT054 - when it is opened (D-517),762,bench: open the unit
 PT388,PT388,,,catalogue,1940A-1 EC-068-09 EC-068-10,planned,PT387,all,transmission · underbody · inside PT054 - when it is opened (D-517),763,bench: open the unit
-PT390,PT390,,,catalogue,1940A-1 EC-068-28,planned,PT054,all,transmission · underbody · inside PT054 - when it is opened (D-517),764,bench: open the unit
+PT390,PT390,,02-APP/app/public/design/00-CAR/internals/PT390.glb,guess,internals/params.py,rough,PT340,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Low and reverse brake; STEP in model/out/internals.step. ,764,bench: open the unit
 PT391,PT391,,,catalogue,1940A-1 EC-068-13,planned,PT390,all,transmission · underbody · inside PT054 - when it is opened (D-517),765,bench: open the unit
 PT392,PT392,,,catalogue,1940A-1 EC-068-14 EC-068-15,planned,PT391,all,transmission · underbody · inside PT054 - when it is opened (D-517),766,bench: open the unit
 PT393,PT393,,,catalogue,1940A-1 EC-068-16 EC-068-17,planned,PT390,all,transmission · underbody · inside PT054 - when it is opened (D-517),767,bench: open the unit
@@ -776,14 +776,14 @@ PT048,PT048,,,factory,SP-1354,planned,PT430,all,brakes · corners · inside PT43
 PT431,PT431,,,factory,SP-1403,planned,PT430,all,driveline · corners · inside PT430 - when it is opened (D-517),792,factory dimension page - check it when the unit is open
 PT433,PT433,,,catalogue,2600A-1 EC-086-10,planned,PT430,all,driveline · corners · inside PT430 - when it is opened (D-517),793,bench: open the unit
 PT436,PT436,,,catalogue,2700A-1 EC-089-02,planned,PT434,all,driveline · underbody · inside PT434 - when it is opened (D-517),794,bench: open the unit
-PT437,PT437,,,factory,SP-1409 SP-1410 SP-1411 SP-1414,planned,PT434,all,driveline · underbody · inside PT434 - when it is opened (D-517),795,factory dimension page - check it when the unit is open
-PT438,PT438,,,catalogue,2700A-1 EC-089-12,planned,PT434,all,driveline · underbody · inside PT434 - when it is opened (D-517),796,bench: open the unit
-PT439,PT439,,,catalogue,2700A-1 EC-089-13,planned,PT434,all,driveline · underbody · inside PT434 - when it is opened (D-517),797,bench: open the unit
-PT440,PT440,,,factory,SP-1417,planned,PT434,all,driveline · underbody · inside PT434 - when it is opened (D-517),798,factory dimension page - check it when the unit is open
-PT441,PT441,,,factory,SP-1418 SP-1419,planned,PT440,all,driveline · underbody · inside PT434 - when it is opened (D-517),799,factory dimension page - check it when the unit is open
-PT442,PT442,,,catalogue,2700A-2 EC-090-01,planned,PT440,all,driveline · underbody · inside PT434 - when it is opened (D-517),800,bench: open the unit
-PT443,PT443,,,catalogue,2700A-2 EC-090-05 EC-090-07,planned,PT440,all,driveline · underbody · inside PT434 - when it is opened (D-517),801,bench: open the unit
-PT444,PT444,,,factory,SP-1423,planned,PT440,all,driveline · underbody · inside PT434 - when it is opened (D-517),802,factory dimension page - check it when the unit is open
+PT437,PT437,,02-APP/app/public/design/00-CAR/internals/PT437.glb,guess,internals/params.py,rough,PT434,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Final drive gear set (ring gear and drive pinion); STEP in model/out/internals.step. ,795,factory dimension page - check it when the unit is open
+PT438,PT438,,02-APP/app/public/design/00-CAR/internals/PT438.glb,guess,internals/params.py,rough,PT434,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Drive pinion front bearing; STEP in model/out/internals.step. ,796,bench: open the unit
+PT439,PT439,,02-APP/app/public/design/00-CAR/internals/PT439.glb,guess,internals/params.py,rough,PT434,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Drive pinion rear bearing; STEP in model/out/internals.step. ,797,bench: open the unit
+PT440,PT440,,02-APP/app/public/design/00-CAR/internals/PT440.glb,guess,internals/params.py,rough,PT434,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Differential case; STEP in model/out/internals.step. ,798,factory dimension page - check it when the unit is open
+PT441,PT441,,02-APP/app/public/design/00-CAR/internals/PT441.glb,guess,internals/params.py,rough,PT434,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Differential side gears; STEP in model/out/internals.step. ,799,factory dimension page - check it when the unit is open
+PT442,PT442,,02-APP/app/public/design/00-CAR/internals/PT442.glb,guess,internals/params.py,rough,PT434,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Differential pinion gears; STEP in model/out/internals.step. ,800,bench: open the unit
+PT443,PT443,,02-APP/app/public/design/00-CAR/internals/PT443.glb,guess,internals/params.py,rough,PT434,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Differential pinion shaft; STEP in model/out/internals.step. ,801,bench: open the unit
+PT444,PT444,,02-APP/app/public/design/00-CAR/internals/PT444.glb,guess,internals/params.py,rough,PT434,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Differential side bearings; STEP in model/out/internals.step. ,802,factory dimension page - check it when the unit is open
 PT043,PT043,,,catalogue,3300A-1 EC-097-03 EC-097-07,planned,PT042,all,brakes · corners · inside PT042 - when it is opened (D-517),803,bench: open the unit
 PT044,PT044,,,catalogue,3300A-1 EC-097-05,planned,PT042,all,brakes · corners · inside PT042 - when it is opened (D-517),804,bench: open the unit
 PT497,PT497,,,catalogue,3300A-1 EC-097-11 EC-097-12,planned,PT050,all,brakes · corners · inside PT050 - when it is opened (D-517),805,bench: open the unit
@@ -791,8 +791,8 @@ PT503,PT503,,,factory,SP-1467 SP-1468,planned,PT056,all,suspension · corners ·
 PT504,PT504,,,factory,SP-1464,planned,PT056,all,suspension · corners · inside PT056 - when it is opened (D-517),807,factory dimension page - check it when the unit is open
 PT223,PT223,,,catalogue,6120A-1 BI-078-09 BI-078-22,planned,PT039,all,climate · dash · inside PT039 - when it is opened (D-517),808,bench: open the unit
 PT475,PT475,,,catalogue,3210A-1 EC-094-08,planned,PT053,all,steering · engine_bay · inside PT053 - when it is opened (D-517),809,bench: open the unit
-PT476,PT476,,,catalogue,3210A-1 EC-094-10,planned,PT053,all,steering · engine_bay · inside PT053 - when it is opened (D-517),810,bench: open the unit
-PT477,PT477,,,catalogue,3210A-1 EC-094-13,planned,PT053,all,steering · engine_bay · inside PT053 - when it is opened (D-517),811,bench: open the unit
+PT476,PT476,,02-APP/app/public/design/00-CAR/internals/PT476.glb,guess,internals/params.py,rough,PT053,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Steering worm and ball nut; STEP in model/out/internals.step. ,810,bench: open the unit
+PT477,PT477,,02-APP/app/public/design/00-CAR/internals/PT477.glb,guess,internals/params.py,rough,PT053,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Steering sector shaft; STEP in model/out/internals.step. ,811,bench: open the unit
 PT478,PT478,,,catalogue,3210A-1 EC-094-19,planned,PT053,all,steering · engine_bay · inside PT053 - when it is opened (D-517),812,bench: open the unit
 PT480,PT480,,,catalogue,3210A-1 EC-094-15,planned,PT053,all,steering · engine_bay · inside PT053 - when it is opened (D-517),813,bench: open the unit
 PT481,PT481,,,catalogue,3210A-1 EC-094-17,planned,PT053,all,steering · engine_bay · inside PT053 - when it is opened (D-517),814,bench: open the unit
@@ -985,3 +985,5 @@ PT741-L,PT741,L,02-APP/app/public/design/00-CAR/fittings/PT741-L.glb,guess,fitti
 PT741-R,PT741,R,02-APP/app/public/design/00-CAR/fittings/PT741-R.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Body air extractor, right; STEP in model/out/fittings.step.",510,measure in place
 PT736-L,PT736,L,02-APP/app/public/design/00-CAR/fittings/PT736-L.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Side name badge, left; STEP in model/out/fittings.step.",582,measure in place
 PT736-R,PT736,R,02-APP/app/public/design/00-CAR/fittings/PT736-R.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),"Side name badge, right; STEP in model/out/fittings.step.",582,measure in place
+PT088-front,PT088,front,02-APP/app/public/design/00-CAR/internals/PT088-front.glb,factory,internals/params.py,rough,PT063,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),"Rotor, front; STEP in model/out/internals.step.",641,found model fits - check it when the unit is open
+PT088-rear,PT088,rear,02-APP/app/public/design/00-CAR/internals/PT088-rear.glb,factory,internals/params.py,rough,PT063,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),"Rotor, rear; STEP in model/out/internals.step.",641,found model fits - check it when the unit is open

@@ -787,3 +787,75 @@ MD-0830,PT734-L,wheel arch radius,351.0,found,unibody arch_r (blueprint the-blue
 MD-0831,PT734-R,wheel arch radius,351.0,found,unibody arch_r (blueprint the-blueprints 83684 front arch 193 px),,params hardware/arch_r. won: the blueprint alone (the found shell carries flares). the arch opening's radius; the rear taken the same
 MD-0832,PT734-L,wheelbase,2420.0,factory,"unibody wheelbase (DT03 (SP-131, S-004 p.14))",,params hardware/wheelbase.
 MD-0833,PT734-R,wheelbase,2420.0,factory,"unibody wheelbase (DT03 (SP-131, S-004 p.14))",,params hardware/wheelbase.
+MD-0834,PT088-front,R,105.32,derived,"powertrain R (SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b))",,params internals/R. the trochoid's generating radius from the chamber displacement
+MD-0835,PT088-rear,R,105.32,derived,"powertrain R (SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b))",,params internals/R. the trochoid's generating radius from the chamber displacement
+MD-0836,PT079,R,105.32,derived,"powertrain R (SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b))",,params internals/R. the trochoid's generating radius from the chamber displacement
+MD-0837,PT066,R,105.32,derived,"powertrain R (SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b))",,params internals/R. the trochoid's generating radius from the chamber displacement
+MD-0838,PT067,R,105.32,derived,"powertrain R (SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b))",,params internals/R. the trochoid's generating radius from the chamber displacement
+MD-0839,PT088-front,e,15.0,factory,powertrain e (SP-821),,params internals/e. the rotor journal's eccentricity
+MD-0840,PT088-rear,e,15.0,factory,powertrain e (SP-821),,params internals/e. the rotor journal's eccentricity
+MD-0841,PT079,e,15.0,factory,powertrain e (SP-821),,params internals/e. the rotor journal's eccentricity
+MD-0842,PT066,e,15.0,factory,powertrain e (SP-821),,params internals/e. the rotor journal's eccentricity
+MD-0843,PT067,e,15.0,factory,powertrain e (SP-821),,params internals/e. the rotor journal's eccentricity
+MD-0844,PT088-front,b,69.8,factory,powertrain b (SP-838 (rotor width 69.8)),,params internals/b. the rotor housing's width taken as the rotor's
+MD-0845,PT088-rear,b,69.8,factory,powertrain b (SP-838 (rotor width 69.8)),,params internals/b. the rotor housing's width taken as the rotor's
+MD-0846,PT079,b,69.8,factory,powertrain b (SP-838 (rotor width 69.8)),,params internals/b. the rotor housing's width taken as the rotor's
+MD-0847,PT066,b,69.8,factory,powertrain b (SP-838 (rotor width 69.8)),,params internals/b. the rotor housing's width taken as the rotor's
+MD-0848,PT067,b,69.8,factory,powertrain b (SP-838 (rotor width 69.8)),,params internals/b. the rotor housing's width taken as the rotor's
+MD-0849,PT088-front,shaft z,330.0,guess,powertrain shaft_z (),,"params internals/shaft_z. the eccentric shaft's height: the pan above the ground clearance, the air cleaner under the hood"
+MD-0850,PT088-rear,shaft z,330.0,guess,powertrain shaft_z (),,"params internals/shaft_z. the eccentric shaft's height: the pan above the ground clearance, the air cleaner under the hood"
+MD-0851,PT079,shaft z,330.0,guess,powertrain shaft_z (),,"params internals/shaft_z. the eccentric shaft's height: the pan above the ground clearance, the air cleaner under the hood"
+MD-0852,PT066,shaft z,330.0,guess,powertrain shaft_z (),,"params internals/shaft_z. the eccentric shaft's height: the pan above the ground clearance, the air cleaner under the hood"
+MD-0853,PT067,shaft z,330.0,guess,powertrain shaft_z (),,"params internals/shaft_z. the eccentric shaft's height: the pan above the ground clearance, the air cleaner under the hood"
+MD-0854,PT088-front,front y,-20.0,guess,powertrain front_y (S-632 (the front pulley on the line between the strut towers)),,params internals/front_y. the pulley's front face
+MD-0855,PT088-rear,front y,-20.0,guess,powertrain front_y (S-632 (the front pulley on the line between the strut towers)),,params internals/front_y. the pulley's front face
+MD-0856,PT079,front y,-20.0,guess,powertrain front_y (S-632 (the front pulley on the line between the strut towers)),,params internals/front_y. the pulley's front face
+MD-0857,PT066,front y,-20.0,guess,powertrain front_y (S-632 (the front pulley on the line between the strut towers)),,params internals/front_y. the pulley's front face
+MD-0858,PT067,front y,-20.0,guess,powertrain front_y (S-632 (the front pulley on the line between the strut towers)),,params internals/front_y. the pulley's front face
+MD-0859,PT088-front,side t,75.0,guess,powertrain side_t (),,params internals/side_t. the front and rear housings' thickness
+MD-0860,PT088-rear,side t,75.0,guess,powertrain side_t (),,params internals/side_t. the front and rear housings' thickness
+MD-0861,PT079,side t,75.0,guess,powertrain side_t (),,params internals/side_t. the front and rear housings' thickness
+MD-0862,PT066,side t,75.0,guess,powertrain side_t (),,params internals/side_t. the front and rear housings' thickness
+MD-0863,PT067,side t,75.0,guess,powertrain side_t (),,params internals/side_t. the front and rear housings' thickness
+MD-0864,PT088-front,mid t,60.0,guess,powertrain mid_t (),,params internals/mid_t.
+MD-0865,PT088-rear,mid t,60.0,guess,powertrain mid_t (),,params internals/mid_t.
+MD-0866,PT079,mid t,60.0,guess,powertrain mid_t (),,params internals/mid_t.
+MD-0867,PT066,mid t,60.0,guess,powertrain mid_t (),,params internals/mid_t.
+MD-0868,PT067,mid t,60.0,guess,powertrain mid_t (),,params internals/mid_t.
+MD-0869,PT437,axle y,-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params internals/axle_y.
+MD-0870,PT440,axle y,-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params internals/axle_y.
+MD-0871,PT476,axle y,-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params internals/axle_y.
+MD-0872,PT477,axle y,-2420.0,factory,chassis axle_y (DT03 (SP-131)),,params internals/axle_y.
+MD-0873,PT437,wheel z,294.5,derived,"chassis wheel_z (DT02 (tyre size, unloaded))",,params internals/wheel_z. confirm at the ride height
+MD-0874,PT440,wheel z,294.5,derived,"chassis wheel_z (DT02 (tyre size, unloaded))",,params internals/wheel_z. confirm at the ride height
+MD-0875,PT476,wheel z,294.5,derived,"chassis wheel_z (DT02 (tyre size, unloaded))",,params internals/wheel_z. confirm at the ride height
+MD-0876,PT477,wheel z,294.5,derived,"chassis wheel_z (DT02 (tyre size, unloaded))",,params internals/wheel_z. confirm at the ride height
+MD-0877,PT437,pinion drop,30.0,guess,chassis pinion_drop (),,params internals/pinion_drop. the hypoid pinion's axis below the axle's
+MD-0878,PT440,pinion drop,30.0,guess,chassis pinion_drop (),,params internals/pinion_drop. the hypoid pinion's axis below the axle's
+MD-0879,PT476,pinion drop,30.0,guess,chassis pinion_drop (),,params internals/pinion_drop. the hypoid pinion's axis below the axle's
+MD-0880,PT477,pinion drop,30.0,guess,chassis pinion_drop (),,params internals/pinion_drop. the hypoid pinion's axis below the axle's
+MD-0881,PT437,nose len,290.0,guess,chassis nose_len (),,params internals/nose_len. the axle centre to the companion flange's face
+MD-0882,PT440,nose len,290.0,guess,chassis nose_len (),,params internals/nose_len. the axle centre to the companion flange's face
+MD-0883,PT476,nose len,290.0,guess,chassis nose_len (),,params internals/nose_len. the axle centre to the companion flange's face
+MD-0884,PT477,nose len,290.0,guess,chassis nose_len (),,params internals/nose_len. the axle centre to the companion flange's face
+MD-0885,PT437,case spread,185.45,factory,chassis case_spread (SP-1423 (185.428-185.500)),,params internals/case_spread. between the side-bearing cap pilots; sizes the carrier's body
+MD-0886,PT440,case spread,185.45,factory,chassis case_spread (SP-1423 (185.428-185.500)),,params internals/case_spread. between the side-bearing cap pilots; sizes the carrier's body
+MD-0887,PT476,case spread,185.45,factory,chassis case_spread (SP-1423 (185.428-185.500)),,params internals/case_spread. between the side-bearing cap pilots; sizes the carrier's body
+MD-0888,PT477,case spread,185.45,factory,chassis case_spread (SP-1423 (185.428-185.500)),,params internals/case_spread. between the side-bearing cap pilots; sizes the carrier's body
+MD-0889,PT437,box x,-370.0,guess,chassis box_x (),,params internals/box_x. on the left rail's inner face (left-hand drive)
+MD-0890,PT440,box x,-370.0,guess,chassis box_x (),,params internals/box_x. on the left rail's inner face (left-hand drive)
+MD-0891,PT476,box x,-370.0,guess,chassis box_x (),,params internals/box_x. on the left rail's inner face (left-hand drive)
+MD-0892,PT477,box x,-370.0,guess,chassis box_x (),,params internals/box_x. on the left rail's inner face (left-hand drive)
+MD-0893,PT437,box y,-150.0,guess,chassis box_y (),,params internals/box_y.
+MD-0894,PT440,box y,-150.0,guess,chassis box_y (),,params internals/box_y.
+MD-0895,PT476,box y,-150.0,guess,chassis box_y (),,params internals/box_y.
+MD-0896,PT477,box y,-150.0,guess,chassis box_y (),,params internals/box_y.
+MD-0897,PT437,box z,330.0,guess,chassis box_z (),,params internals/box_z.
+MD-0898,PT440,box z,330.0,guess,chassis box_z (),,params internals/box_z.
+MD-0899,PT476,box z,330.0,guess,chassis box_z (),,params internals/box_z.
+MD-0900,PT477,box z,330.0,guess,chassis box_z (),,params internals/box_z.
+MD-0901,PT079,main journal diameter,43.0,factory,SP-822,,params internals/main_j.
+MD-0902,PT079,rotor journal diameter,74.0,factory,SP-823,,params internals/rotor_j.
+MD-0903,PT088-front,rotor flank bulge,16.0,guess,,,params internals/flank. each rotor flank's bulge beyond the chord between its apexes
+MD-0904,PT088-rear,rotor flank bulge,16.0,guess,,,params internals/flank. each rotor flank's bulge beyond the chord between its apexes
+MD-0905,PT437,ring gear diameter,178.0,guess,SP-1423 (the case spread 185.4 bounds it),,params internals/ring_d. a 7 in crown wheel
