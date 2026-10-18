@@ -128,3 +128,30 @@ His words, 2026-10-17, in chat: ""please finish the 12 failed items, and parse a
 - L5: Camden names where the offline copy of the PDFs goes.
 - L6: the PDFs leave the tree once that copy exists. It waits on L5.
 - The project cannot be marked complete before L6. Its phase moves to BUILDING: its planning is long done and its work is execution."
+D-661,library,"No offline PDF copy: every document file deleted now that the record holds them; L5 dropped, L6 done, the library complete",2026-10-17,standing,,,,,"**No offline copy of the PDFs is kept. Every document file is deleted now that the record holds what they say: L5 is dropped and L6 is done. The library project is complete and archived.**
+
+His words, 2026-10-18, in chat: ""do we need a copy of the pdfs at all, they all came from online and we already took all the information out of them i say we just delete all the pdf files? close l5 asd library""
+
+**What was checked before deleting:**
+- Every page of every document is finished (D-660):
+  - 2,826 parsed, 393 duplicates, 123 empty, 438 described;
+  - 3,941 skipped by ruling: the 12A's own material (D-620), the LS documents (D-632), the Miata pages the swap does not use (D-634).
+- No code in the tree opens a PDF.
+- 185 of the 200 documents have a download link in their sources row. 15 have none recorded:
+  - vendor catalogues and datasheets: the Candela lamp catalogue, Schrader and Dill valves, Ilco keys, Sanden, the Weber float instructions, two TI regulators;
+  - the AEM wideband manual, the 1983 full manual, and the 1985 manual's section 12;
+  - the 1980 manual's body section.
+  Their titles stay in docs and sources, so each can be found again by name.
+- The skipped pages were never read into the record. That is by ruling, and each document can be downloaded again from its link if one is ever wanted.
+
+**What changed:**
+- All 200 docs rows are `file` gone, with `path`, `ocr` and `offline` empty. Their PDFs are deleted from the tree, along with the OCR text made from them.
+- The five vendor PDFs that were tracked in git are removed from it: the ME817 datasheet and the PMU-24 manual, pin-out and drawings.
+- The 143 sources rows that named a deleted PDF in `local_path` have it emptied. Their note says the file was deleted after the library read it.
+- The 16 PDFs in 01-engine's LS-era CAD folder are deleted too, as ""all the pdf files"".
+- Not touched: the non-PDF source files in 00-CAR/library (the research output, the BP listing photos the CAD uses, the image and web-page sources), 00-CAR/photos, and the CAD models.
+
+**Complete (playbook complete):**
+- The library's process moves to 99-ARCHIVE/2026-10-18_00-library: its decisions, work, log, queue, the 50,283 staged facts, and its tools.
+- `docs` and `pages`, which describe what was read, stay in 00-CAR.
+- The playbooks session, parse, merge and overhaul are kept, so a future library round can be started from the archive."

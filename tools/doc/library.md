@@ -1,5 +1,7 @@
 # The library plan - every document read into the record, then no PDFs (D-574)
 
+_The library project is complete and archived (D-661): its area, tools and staged facts are in `99-ARCHIVE/2026-10-18_00-library`. For a new library round, copy that folder back to `02-PROJECTS/00-library` (the paths below assume it is there) and empty its queue and facts first. No document is kept once read (D-661)._
+
 _Rev 2026-10-14. Project `02-PROJECTS/00-library`. **To run an hour: `rx7.py playbook session`.** This is the whole plan: what exists, who
 does what, in what order, how an agent takes its next piece and marks it done, and when a phase
 is finished. Workers read only their playbook (`rx7.py playbook parse` / `merge`); the

@@ -1,5 +1,7 @@
 # Playbook: overhaul - the library's phase 3 (L3, D-576)
 
+_The library project is complete and archived (D-661): its area, tools and staged facts are in `99-ARCHIVE/2026-10-18_00-library`. For a new library round, copy that folder back to `02-PROJECTS/00-library` (the paths below assume it is there) and empty its queue and facts first. No document is kept once read (D-661)._
+
 Every staged fact (00-library `facts`) folded into the record once, judged with everything that speaks of the same
 thing in view. Run by an orchestrating session (CLAUDE.md §0, §6, §8 bind it); the merge workers below are queue
 workers like parse's - they read their prompt and answer, the manager script does every write.

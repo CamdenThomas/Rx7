@@ -1,5 +1,7 @@
 # Playbook: parse - one queue item of 00-library (D-574)
 
+_The library project is complete and archived (D-661): its area, tools and staged facts are in `99-ARCHIVE/2026-10-18_00-library`. For a new library round, copy that folder back to `02-PROJECTS/00-library` (the paths below assume it is there) and empty its queue and facts first. No document is kept once read (D-661)._
+
 `run_session.py` hands this text, the item's brief, the pages' text and the names of the page
 images to a small worker (`claude -p`, Haiku or Sonnet), started in an empty folder: the worker
 never touches the record. Everything below the line is the worker's whole instruction. Run by

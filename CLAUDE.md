@@ -60,14 +60,15 @@ The record is CSV, and it describes itself (`rx7.py doc record` has the long for
 An **area** is any directory holding `data/_tables.csv`, at `ROOT/<area>` or
 `ROOT/02-PROJECTS/<project>`: `00-CAR` (the car: its state and every truth about it - parts,
 specs, sources, the catalogue, the found models, the circuits - PERMANENT), `02-APP` (the Rx7 app
-and its own work, D-428), and each project under `02-PROJECTS` (`00-library`, `01-engine` - the LS swap, first since the
+and its own work, D-428), and each project under `02-PROJECTS` (`01-engine` - the BP swap, first since the
 12A died, `02-electrical`, `03-cad`, `04-luxury` - the fancy parts, the body and paint, the
-interior; it took in `04-beauty` on 2026-10-14, D-570; numbered in this order since D-618). **Three homes** (D-519): CAR holds state and
+interior; it took in `04-beauty` on 2026-10-14, D-570; numbered in this order since D-618; `00-library`, which read every document into the car, is complete and archived, D-661). **Three homes** (D-519): CAR holds state and
 truth, APP the app and the view of everything, PROJECTS the work in progress until it merges into
-the car. There is no intake folder any more (D-573): a manual, catalogue or datasheet is kept
-out of git in `00-CAR/library` (`docs/`, `datasheets/`, `research/`), each `sources` row's
-`local_path` naming its file; the found 3D models and the bought SA model are `03-cad`'s, in
-`02-PROJECTS/03-cad/model/library` and `model/sa`. A new file goes straight there and is
+the car. There is no intake folder any more (D-573), and no document is kept once read (D-661): a new
+manual, catalogue or datasheet is downloaded into `00-CAR/library` (out of git), read into the
+car's tables, then deleted, its `sources` row keeping the link and `docs` the record of what was
+read; the found 3D models and the bought SA model are `03-cad`'s, in
+`02-PROJECTS/03-cad/model/library` and `model/sa`. A new file is
 parsed into the car's tables by the project that wants it. A car-level ruling that belongs to no project is a decision in `00-CAR`;
 `00-CAR`'s other tables state what **is** and never cite a `D-` or a block id.
 
@@ -268,10 +269,10 @@ If READY is empty, that is the report.
 
 Every run is one playbook: **plan** (§3 small work from READY, blocks for the rest), **apply**
 (his answers), **source**, **build**, **review**, **complete**, **service**, **new** (a project),
-**parts** (a parts round), **session** (an hour of the library's parsing), **parse** and **merge** (its workers), **overhaul** (its phase 3, folding every staged fact into the car, D-576), **cad** (a CAD session over 03-cad's `cad_plan`, D-657). `rx7.py playbook <name>` prints it; read it before step 1. Planning is
+**parts** (a parts round), **session**, **parse**, **merge** and **overhaul** (the library's parsing, its workers and its fold into the car - archived with it, D-661, and kept for a new library round), **cad** (a CAD session over 03-cad's `cad_plan`, D-657). `rx7.py playbook <name>` prints it; read it before step 1. Planning is
 open in every project at every phase (D-398). Every run starts with §0 and ends the same way:
 `check` clean, `rx7.py diagrams` if a harness table changed, a `log` row, commits and a push,
-and the §8 report. **Queue workers** (playbooks **parse** and **merge**, 00-library, D-574) are the
+and the §8 report. **Queue workers** (playbooks **parse** and **merge**, the library's, D-574) are the
 exception: one small item each, launched by an orchestrating run that does §0, the commits and the
 report for them; a worker never pulls, commits or reports (`rx7.py doc library`).
 

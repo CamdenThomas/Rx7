@@ -1,5 +1,7 @@
 # Playbook: merge - one merge item of 00-library (D-574, phase 3)
 
+_The library project is complete and archived (D-661): its area, tools and staged facts are in `99-ARCHIVE/2026-10-18_00-library`. For a new library round, copy that folder back to `02-PROJECTS/00-library` (the paths below assume it is there) and empty its queue and facts first. No document is kept once read (D-661)._
+
 You move a batch of staged facts (00-library `facts`, state new) into their home tables, one
 fact once. This needs judgement: run it on a stronger model than the parse workers.
 

@@ -1,5 +1,7 @@
 # Playbook: session - one hour of the library's parsing (00-library, D-574, D-575, D-576)
 
+_The library project is complete and archived (D-661): its area, tools and staged facts are in `99-ARCHIVE/2026-10-18_00-library`. For a new library round, copy that folder back to `02-PROJECTS/00-library` (the paths below assume it is there) and empty its queue and facts first. No document is kept once read (D-661)._
+
 Camden starts a fresh chat and says something like "begin the next hour of the library". You
 run **one** session of `run_session.py`, check what it did, and report. You read no PDF, launch no
 subagent and do no parsing yourself - the script and its `claude -p` workers do all of it. The
