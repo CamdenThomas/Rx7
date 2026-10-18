@@ -2663,7 +2663,17 @@ def next_keys(existing, n):
     return [f"{pre}{top + i:0{width}d}" for i in range(1, n + 1)]
 
 
+def appended(row, adds):
+    """{col: new value} for `col+=text`: the cell's text, " · ", the new text (just the new text if empty)."""
+    out = {}
+    for k, v in adds.items():
+        old = (row.get(k) or "").strip()
+        out[k] = (old + " · " + v) if old else v
+    return out
+
+
 def cmd_set(args):
+    """col=value replaces a cell; col+=value adds to it after " · " (a note that grows keeps what it had)."""
     a = resolve_area(args.area)
     _, cols = schema(a)
     spec = cols.get(args.table)
@@ -2672,7 +2682,10 @@ def cmd_set(args):
     declared = {c["column"] for c in spec}
     kc = key_column(spec)
     vals = _pairs(args.pairs)
-    for k in vals:
+    # `col+=text` adds to what the cell holds (" · " between) instead of replacing it - for notes that grow
+    adds = {k[:-1].strip(): v for k, v in vals.items() if k.endswith("+")}
+    vals = {k: v for k, v in vals.items() if not k.endswith("+")}
+    for k in list(vals) + list(adds):
         if k not in declared:
             die(f"{args.table} has no declared column {k!r} - add it to _schema.csv first")
     hdr, rows = read_table(a, args.table)
@@ -2683,6 +2696,7 @@ def cmd_set(args):
             break
     if hit is None:
         die(f"{args.table}:{args.key} has no row - use `add`")
+    vals.update(appended(hit, adds))
     if args.table == "decisions" and "body" in vals and (hit.get("body") or "").strip() \
             and not STUB_RE.search(hit.get("body") or "") and not getattr(args, "amend", False):
         die(f"decisions:{args.key} already has a body - a decision is never edited (R4); supersede "
@@ -3583,6 +3597,9 @@ def cmd_selftest(args):
     expect("a choice row takes one of its choices", check_choice("work", {"reply": "choice", "choices": "a|b"}, "c"))
     expect("a value row takes any value", check_choice("work", {"reply": "value"}, "55.2") is None)
 
+    expect("col+= adds to a cell after ' · ' and keeps what it had", appended({"note": "first"}, {"note": "second"}) == {"note": "first · second"})
+    expect("col+= on an empty cell is just the new text", appended({"note": ""}, {"note": "only"}) == {"note": "only"})
+
     import tempfile
     with tempfile.TemporaryDirectory() as td:
         area = Path(td) / "02-PROJECTS" / "07-test"
@@ -4069,7 +4086,7 @@ def main(argv=None):
     p.add_argument("area"); p.add_argument("table"); p.add_argument("key"); p.add_argument("cols", nargs="*")
     p.set_defaults(fn=cmd_get)
 
-    p = sub.add_parser("set", help="change columns on an existing row (col=@file reads a file, col=- reads stdin); refuses a bad value")
+    p = sub.add_parser("set", help="change columns on an existing row (col=@file reads a file, col=- reads stdin; col+=text adds to the cell after ' · '); refuses a bad value")
     p.add_argument("area"); p.add_argument("table"); p.add_argument("key")
     p.add_argument("pairs", nargs="+")
     p.add_argument("--amend", action="store_true", help="finish a decision body that was already written (R4 otherwise refuses)")
