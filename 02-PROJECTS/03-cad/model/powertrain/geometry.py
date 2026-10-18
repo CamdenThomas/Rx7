@@ -71,6 +71,27 @@ def build(P):
     out["PT002"] = [("part:PT002", L.beam((100, fy - 20, z + 60), (100, fy - 80, z + 60), 50, 50), "rail")]
     ry = P.v("rad_y")
     out["PT198"] = [("part:PT198", L.beam((-200, ry + 30, 290), (-200, ry + 55, 290), 300, 110), "hub")]
+    # the belts: a loop round the eccentric shaft pulley and the pulleys it drives, at the pulleys' plane
+    py = yb["pulley"][0] - 20
+    def belt(pts):
+        return L.rods(pts + [pts[0]], 6)
+    out["PT005"] = [("part:PT005", belt([(0, py, z - 82), (82, py, z), (232, py, z + 70), (190, py, z + 112), (0, py, z + 218), (-82, py, z)]), "tyre")]
+    out["PT151"] = [("part:PT151", belt([(-30, py - 12, z - 80), (-235, py - 12, z - 30), (-235, py - 12, z + 30), (-60, py - 12, z + 60)]), "tyre")]
+    out["PT022"] = [("part:PT022", L.rod((0, fy - 30, z + 210), (0, fy - 80, z + 210), 32), "hub")]
+    out["PT193"] = [("part:PT193", L.rod((0, fy + 60, z + 150), (0, fy + 120, z + 150), 55), "hub")]
+    # the mounts
+    C = P._C
+    xm_y, xm_z = C.v("xm_y"), C.v("xm_top_z")
+    for pid, sx in (("PT115", 1), ("PT116", -1)):
+        out[pid] = [("part:" + pid, L.rod((sx * 260, xm_y, xm_z + 5), (sx * 260, xm_y, xm_z + 55), 35), "tyre")]
+    br = None
+    yfh = (yb["front housing"][0] + yb["front housing"][1]) / 2
+    for sx in (1, -1):
+        b = L.beam((sx * 150, yfh, z - 20), (sx * 260, xm_y, xm_z + 55), 40, 12, up=(0, 1, 0))
+        br = b if br is None else br.fuse(b)
+    out["PT114"] = [("part:PT114", br, "rail")]
+    out["PT117"] = [("part:PT117", L.beam((-320, out_y + 90, z - 140), (320, out_y + 90, z - 140), 60, 40), "rail")]
+    out["PT118"] = [("part:PT118", L.rod((0, out_y + 90, z - 120), (0, out_y + 90, z - 70), 32), "tyre")]
     # the automatic: the converter housing's bell, the case, the extension to the propeller shaft
     y0 = yb["drive plate"][1]
     bell = L.rod((0, y0, z), (0, y0 - 215, z), 165).fuse(L.rod((0, y0 - 215, z), (0, y0 - 230, z), 130))

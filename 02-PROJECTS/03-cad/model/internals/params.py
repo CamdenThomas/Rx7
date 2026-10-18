@@ -1,5 +1,5 @@
 """internals/params.py - what is inside the housings: the 12A's rotors, eccentric shaft, stationary gears and drive
-plate; the 3N71B's converter, pump, clutches, planetaries, band, shafts and valve body; the differential's
+plate (PT326); the 3N71B's converter, pump, clutches, planetaries, band, shafts and valve body; the differential's
 gears, case and bearings; the steering box's worm and sector (03-cad B01).
 
 Pure python: read by the build (FreeCAD) and by export_scene. Places come from the assemblies that own the
@@ -43,7 +43,7 @@ ITEMS = (  # id, record, name, system, zone, side, colour
     ("PT079", "PT079", "Eccentric shaft", "engine", "engine_bay", None, "nut"),
     ("PT066", "PT066", "Front stationary gear", "engine", "engine_bay", None, "nut"),
     ("PT067", "PT067", "Rear stationary gear", "engine", "engine_bay", None, "nut"),
-    ("PT087", "PT087", "Drive plate and counterweight (the automatic's flywheel)", "engine", "engine_bay", None, "rail"),
+    ("PT326", "PT326", "Drive plate (flexplate) with adapter (the automatic's; the flywheel PT087 is the manual car's)", "engine", "engine_bay", None, "rail"),
     ("PT104", "PT104", "Oil pump", "engine", "engine_bay", None, "rail"),
     ("PT330", "PT330", "Torque converter", "transmission", "underbody", None, "hub"),
     ("PT332", "PT332", "Transmission oil pump", "transmission", "underbody", None, "rail"),

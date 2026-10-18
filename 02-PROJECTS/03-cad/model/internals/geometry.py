@@ -56,7 +56,7 @@ def build(P):
         ym = (y0 + y1) / 2
         o[pid] = L.rod((0, ym + 12, z), (0, ym - 12, z), 52).cut(L.rod((0, ym + 13, z), (0, ym - 13, z), P.v("main_j") / 2 + 1))
     y0, y1 = yb["drive plate"]
-    o["PT087"] = L.rod((0, y0, z), (0, y1, z), 140)
+    o["PT326"] = L.rod((0, y0, z), (0, y1, z), 140)
     fy = yb["front cover"][0]
     o["PT104"] = L.beam((0, fy - 10, z - 120), (0, fy - 45, z - 120), 90, 60)
     # the automatic: bell from the drive plate's back, case to out_y + 210

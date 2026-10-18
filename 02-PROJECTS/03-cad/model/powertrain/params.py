@@ -52,6 +52,7 @@ def params(dt):
     take("axle_y", "axle_y", ["PT054", "PT540", "PT541"], "rear axle, lengthwise")
     rb = body_params(dt)["rad_y"]
     P["rad_y"] = Dim(rb.value, rb.how, "unibody rad_y (%s)" % rb.source, rb.note, ["PT198"], "radiator support, lengthwise")
+    P._C = C
     take("nose_len", "nose_len", ["PT054"], "carrier nose length")
     take("prop_len", "prop_len", ["PT054"], "propeller shaft length")
     d("exh_z", 190.0, "guess", "", "the pipe's centre under the floor; under the axle (its tube bottom about 259)", ["PT537", "PT540"], "exhaust pipe height")
@@ -132,6 +133,24 @@ def parts(P):
         add(pid, pid, nm, org, ["shaft_z", "front_y"] + (["rad_y"] if pid == "PT198" else []), sys_,
             mate=m("PT063" if pid != "PT198" else "PT704", (0, 120, 0)), colour=col,
             note="placed from the SA bay photo (S-632) and the housings; its size a guess")
+    for pid, nm, col in (("PT005", "Alternator belt", "tyre"), ("PT151", "Air pump V-belt", "tyre"), ("PT022", "Thermostat (in its housing)", "hub"),
+                         ("PT193", "Fan drive (viscous coupling)", "hub")):
+        add(pid, pid, nm, (0.0, fy, z), ["shaft_z", "front_y"], {"PT022": "cooling", "PT193": "cooling"}.get(pid, "engine"),
+            mate=m("PT086" if pid in ("PT005", "PT151") else "PT021", (0, 100, 0)), colour=col, note="its run round the pulleys a guess")
+    # the mounts: brackets on the front housing to rubbers on the crossmember; the transmission's member under its extension
+    xm_y = P._C.v("xm_y")
+    for pid, nm, sx in (("PT115", "Engine mount rubber, right", 1), ("PT116", "Engine mount rubber, left", -1)):
+        add(pid, pid, nm, (sx * 260.0, xm_y, P._C.v("xm_top_z") + 25), ["shaft_z", "front_y"], "engine",
+            mate=m("PT517", (sx * 60, 0, 100), kind="sits-on"), colour="tyre", side="R" if sx > 0 else "L",
+            note="on the front crossmember (chassis PT517); its place a guess until the 12A comes out (01-engine CD09)")
+    add("PT114", "PT114", "Engine mounting brackets", (0.0, yb["front housing"][0], z), ["shaft_z", "front_y", "side_t"], "engine",
+        mate=m("PT063", (0, 0, 120)), colour="rail", note="both sides, from the front housing down to the rubbers")
+    add("PT117", "PT117", "Transmission mount member", (0.0, out_y + 90, z - 140), ["prop_len", "nose_len", "axle_y"], "transmission",
+        mate=m("PT704", (0, 0, -150)), zone="underbody", colour="rail",
+        note="under the extension by the transmission's length; DT15's l1 (897 from hole A for the automatic) would put the mount area at "
+             "y -317 with hole A at unibody's guessed 580 - on the engine, not under the gearbox: one of the two readings is wrong (the strip settles it)")
+    add("PT118", "PT118", "Transmission mount rubber", (0.0, out_y + 90, z - 95), ["prop_len"], "transmission",
+        mate=m("PT117", (0, 0, 60), kind="sits-on"), zone="underbody", colour="tyre")
     ez = P.v("exh_z")
     add("PT537", "PT537", "Exhaust front pipe", (175.0, yb["intermediate housing"][0], z - 90), ["exh_z", "pipe_d"], "engine",
         mate=m("PT101", (0, -100, -100)), colour="steel", zone="underbody")
