@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:28:23",
+ "built": "2026-10-17T18:29:19",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -33936,6 +33936,1118 @@
    "note": ""
   },
   {
+   "id": "PT008",
+   "name": "Fuel pressure regulator",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "extras/PT008.glb",
+   "bytes": 4344,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 50.0,
+    "y": 50.0,
+    "z": 70.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT008",
+   "record_name": "Fuel pressure regulator",
+   "side": null,
+   "nodes": [
+    "part:PT008"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    },
+    {
+     "dim": "firewall y",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "cabin firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT010",
+   "name": "Fuel cut-off",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "dash",
+   "glb": "extras/PT010.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 40.0,
+    "y": 40.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT010",
+   "record_name": "Fuel cut-off",
+   "side": null,
+   "nodes": [
+    "part:PT010"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT011",
+   "name": "Fuel line, 3/8 in (hose, pressure regulator to carburettor)",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "extras/PT011.glb",
+   "bytes": 9232,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 198.0,
+    "y": 362.5,
+    "z": 32.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT011",
+   "record_name": "Fuel line, 3/8 in",
+   "side": null,
+   "nodes": [
+    "part:PT011"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT029",
+   "name": "Interval wiper control unit",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "extras/PT029.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 70.0,
+    "y": 60.0,
+    "z": 25.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT029",
+   "record_name": "Interval wiper control unit",
+   "side": null,
+   "nodes": [
+    "part:PT029"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT296",
+   "name": "Emission control unit",
+   "kind": "part",
+   "system": "engine",
+   "zone": "dash",
+   "glb": "extras/PT296.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 160.0,
+    "y": 120.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT296",
+   "record_name": "Emission control unit",
+   "side": null,
+   "nodes": [
+    "part:PT296"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT300",
+   "name": "Horn relay",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "extras/PT300.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 30.0,
+    "z": 35.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT300",
+   "record_name": "Horn relay",
+   "side": null,
+   "nodes": [
+    "part:PT300"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "rad y",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT667",
+   "name": "Audio diode",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "extras/PT667.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 15.0,
+    "y": 20.0,
+    "z": 10.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT667",
+   "record_name": "Audio diode",
+   "side": null,
+   "nodes": [
+    "part:PT667"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT699",
+   "name": "Rear washer tank",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "extras/PT699.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 140.0,
+    "z": 180.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT699",
+   "record_name": "Rear washer tank",
+   "side": null,
+   "nodes": [
+    "part:PT699"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "roof rear y",
+     "value_mm": -2230.0,
+     "how": "found",
+     "source": "unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "rear floor z",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT700",
+   "name": "Rear washer tank cap",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "extras/PT700.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 36.0,
+    "y": 36.0,
+    "z": 20.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT700",
+   "record_name": "Rear washer tank cap",
+   "side": null,
+   "nodes": [
+    "part:PT700"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "roof rear y",
+     "value_mm": -2230.0,
+     "how": "found",
+     "source": "unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "rear floor z",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT701",
+   "name": "Rear washer pump",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "extras/PT701.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 30.0,
+    "z": 60.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT701",
+   "record_name": "Rear washer pump",
+   "side": null,
+   "nodes": [
+    "part:PT701"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "roof rear y",
+     "value_mm": -2230.0,
+     "how": "found",
+     "source": "unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "rear floor z",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT968",
+   "name": "Model plate",
+   "kind": "part",
+   "system": "body",
+   "zone": "engine_bay",
+   "glb": "extras/PT968.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 110.0,
+    "y": 2.0,
+    "z": 60.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT968",
+   "record_name": "Model plate",
+   "side": null,
+   "nodes": [
+    "part:PT968"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "firewall y",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "cabin firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT969",
+   "name": "Tire pressure label",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "extras/PT969.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 2.0,
+    "y": 70.0,
+    "z": 2.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT969",
+   "record_name": "Tire pressure label",
+   "side": null,
+   "nodes": [
+    "part:PT969"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "door rear y",
+     "value_mm": -1927.0,
+     "how": "found",
+     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT970",
+   "name": "Temporary spare tire label",
+   "kind": "part",
+   "system": "body",
+   "zone": "cargo",
+   "glb": "extras/PT970.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 120.0,
+    "y": 80.0,
+    "z": 1.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT970",
+   "record_name": "Temporary spare tire label",
+   "side": null,
+   "nodes": [
+    "part:PT970"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "rear floor z",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT971",
+   "name": "Caution label (MVSS)",
+   "kind": "part",
+   "system": "body",
+   "zone": "doors",
+   "glb": "extras/PT971.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 2.0,
+    "y": 60.0,
+    "z": 2.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT971",
+   "record_name": "Caution label (MVSS)",
+   "side": null,
+   "nodes": [
+    "part:PT971"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "door rear y",
+     "value_mm": -1927.0,
+     "how": "found",
+     "source": "unibody door_rear_y (blueprint the-blueprints 83684 px 1653)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT972",
+   "name": "Fuel label",
+   "kind": "part",
+   "system": "body",
+   "zone": "rear",
+   "glb": "extras/PT972.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 2.0,
+    "y": 40.0,
+    "z": 2.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT972",
+   "record_name": "Fuel label",
+   "side": null,
+   "nodes": [
+    "part:PT972"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "rear floor z",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT973",
+   "name": "Emission control label",
+   "kind": "part",
+   "system": "body",
+   "zone": "engine_bay",
+   "glb": "extras/PT973.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 150.0,
+    "y": 80.0,
+    "z": 1.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT973",
+   "record_name": "Emission control label",
+   "side": null,
+   "nodes": [
+    "part:PT973"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "rad y",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT974",
+   "name": "Vacuum hose routing label",
+   "kind": "part",
+   "system": "body",
+   "zone": "engine_bay",
+   "glb": "extras/PT974.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 150.0,
+    "y": 80.0,
+    "z": 1.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT974",
+   "record_name": "Vacuum hose routing label",
+   "side": null,
+   "nodes": [
+    "part:PT974"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "rad y",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))"
+    }
+   ],
+   "note": ""
+  },
+  {
    "id": "PT536",
    "name": "Jack handle",
    "kind": "part",
@@ -64357,6 +65469,70 @@
    "note": "a placeholder - drawn by the details generator inside PT685-R's box; replace it with the part when the work reaches it"
   },
   {
+   "id": "PT702",
+   "name": "Rear washer hose",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "details/PT702.glb",
+   "bytes": 7536,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT698's drawn parts's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 54.0,
+    "y": 54.0,
+    "z": 10.5
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT702",
+   "record_name": "Rear washer hose",
+   "side": null,
+   "nodes": [
+    "part:PT702"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT698's drawn parts's box; replace it with the part when the work reaches it"
+  },
+  {
    "id": "PT708",
    "name": "Ignition switch",
    "kind": "part",
@@ -71461,6 +72637,70 @@
    "note": "a placeholder - drawn by the details generator inside PT686-R's box; replace it with the part when the work reaches it"
   },
   {
+   "id": "PT703",
+   "name": "Rear washer nozzle",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "details/PT703.glb",
+   "bytes": 7564,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT702's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 2.7,
+    "y": 7.5,
+    "z": 7.5
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT702",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT703",
+   "record_name": "Rear washer nozzle",
+   "side": null,
+   "nodes": [
+    "part:PT703"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT702's box; replace it with the part when the work reaches it"
+  },
+  {
    "id": "PT809-L",
    "name": "Window crank handle caps (L)",
    "kind": "part",
@@ -73707,7 +74947,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT030.glb",
-   "bytes": 4368,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -73771,7 +75011,7 @@
    "system": "electrical",
    "zone": "cargo",
    "glb": "details/PT037.glb",
-   "bytes": 4368,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -73835,7 +75075,7 @@
    "system": "lighting",
    "zone": "cargo",
    "glb": "details/PT611.glb",
-   "bytes": 4368,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -73899,7 +75139,7 @@
    "system": "lighting",
    "zone": "cargo",
    "glb": "details/PT612.glb",
-   "bytes": 10324,
+   "bytes": 10316,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -73963,7 +75203,7 @@
    "system": "lighting",
    "zone": "cargo",
    "glb": "details/PT613.glb",
-   "bytes": 4368,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74027,7 +75267,7 @@
    "system": "electrical",
    "zone": "cargo",
    "glb": "details/PT688.glb",
-   "bytes": 4368,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74091,7 +75331,7 @@
    "system": "electrical",
    "zone": "cargo",
    "glb": "details/PT689.glb",
-   "bytes": 4368,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74155,7 +75395,7 @@
    "system": "electrical",
    "zone": "cargo",
    "glb": "details/PT690.glb",
-   "bytes": 4368,
+   "bytes": 4344,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74219,7 +75459,7 @@
    "system": "electrical",
    "zone": "cargo",
    "glb": "details/PT691.glb",
-   "bytes": 4368,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74283,7 +75523,7 @@
    "system": "electrical",
    "zone": "cargo",
    "glb": "details/PT692.glb",
-   "bytes": 4368,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74347,7 +75587,7 @@
    "system": "electrical",
    "zone": "cargo",
    "glb": "details/PT693.glb",
-   "bytes": 4368,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74411,7 +75651,7 @@
    "system": "electrical",
    "zone": "cargo",
    "glb": "details/PT695.glb",
-   "bytes": 4368,
+   "bytes": 4344,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74475,7 +75715,7 @@
    "system": "electrical",
    "zone": "cargo",
    "glb": "details/PT696.glb",
-   "bytes": 4368,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74539,7 +75779,7 @@
    "system": "electrical",
    "zone": "cargo",
    "glb": "details/PT697.glb",
-   "bytes": 4368,
+   "bytes": 4344,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74597,141 +75837,13 @@
    "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT702",
-   "name": "Rear washer hose",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "cargo",
-   "glb": "details/PT702.glb",
-   "bytes": 7564,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 50.0,
-    "z": 50.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT702",
-   "record_name": "Rear washer hose",
-   "side": null,
-   "nodes": [
-    "part:PT702"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT703",
-   "name": "Rear washer nozzle",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "cargo",
-   "glb": "details/PT703.glb",
-   "bytes": 7564,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the cargo zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 50.0,
-    "z": 50.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT703",
-   "record_name": "Rear washer nozzle",
-   "side": null,
-   "nodes": [
-    "part:PT703"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the cargo zone; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT817",
    "name": "Rear window weatherstrip",
    "kind": "part",
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT817.glb",
-   "bytes": 7536,
+   "bytes": 7540,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74795,7 +75907,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT818.glb",
-   "bytes": 4368,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74859,7 +75971,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT928.glb",
-   "bytes": 4368,
+   "bytes": 4344,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74923,7 +76035,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT929.glb",
-   "bytes": 4364,
+   "bytes": 4344,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -74987,7 +76099,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT936.glb",
-   "bytes": 4368,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75051,7 +76163,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT937.glb",
-   "bytes": 4368,
+   "bytes": 4344,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75115,7 +76227,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT938.glb",
-   "bytes": 4364,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75179,7 +76291,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT939.glb",
-   "bytes": 4364,
+   "bytes": 4344,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75243,7 +76355,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT940.glb",
-   "bytes": 4368,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75307,7 +76419,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT946.glb",
-   "bytes": 4364,
+   "bytes": 4340,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75371,7 +76483,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT947.glb",
-   "bytes": 4364,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75435,7 +76547,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT948.glb",
-   "bytes": 4368,
+   "bytes": 4344,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75499,7 +76611,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT953.glb",
-   "bytes": 4364,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75563,7 +76675,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT954.glb",
-   "bytes": 4364,
+   "bytes": 4344,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75627,7 +76739,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT965.glb",
-   "bytes": 4364,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75691,7 +76803,7 @@
    "system": "body",
    "zone": "cargo",
    "glb": "details/PT966.glb",
-   "bytes": 4368,
+   "bytes": 4344,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -75755,7 +76867,7 @@
    "system": "wheels",
    "zone": "cargo",
    "glb": "details/PT967.glb",
-   "bytes": 4364,
+   "bytes": 4348,
    "parent": null,
    "place": {
     "x": 0.0,
