@@ -4,14 +4,15 @@
 
 Reads 01-engine dims DM01 (bellhousing face to the pulley's back, the block), DM03 (to the pulley's
 front), DM04 (pan bottom to cam cover top), DM07 (bore), DM09 (bore pitch), DM10 (deck length),
-DM11 (to the front of the drive), DM12 (width across the manifolds) through rx7.py, and 00-CAR specs
+DM11 (to the front of the drive), DM12 (width across the manifolds), DM14 (crank axis to the deck,
+Mazda's 221.5) through rx7.py, and 00-CAR specs
 SP-1871 to SP-1912 only as the notes below say. Writes bp_envelope.step beside itself: one body per
 block, head, cam cover, pan, intake, exhaust manifold, timing end, crank pulley, alternator.
 
 The engine's frame: origin on the crank axis at the bellhousing face; y forward (to the pulley), x to
 the engine's right, z up. The photos (00-CAR S-631) put the intake on the right and the exhaust on
-the left. Figures no row gives are ESTIMATES named here (crank to deck 221, head 134 from Mazda's
-133.8-134.0, widths): the envelope errs outward and every clearance against it carries 15 mm (D-651).
+the left. Figures no row gives are ESTIMATES named here (head 134 from Mazda's 133.8-134.0, the
+widths): the envelope errs outward and every clearance against it carries 15 mm (D-651).
 """
 import os
 import sys
@@ -22,7 +23,6 @@ sys.path.insert(0, os.path.join(ROOT, "02-PROJECTS", "03-cad", "model"))
 import frame  # noqa: E402
 import partlib as L  # noqa: E402
 
-DECK_Z = 221.0        # crank axis to the deck - estimate (B-series figure; not in the record)
 HEAD_H = 134.0        # deck to the cam carrier top: Mazda 133.8-134.0 (S-615 TD p.1110)
 COVER_H = 32.0        # the cam cover above the head - estimate from photo 10
 BLOCK_W, HEAD_W, PAN_W = 210.0, 215.0, 250.0     # estimates
@@ -34,6 +34,7 @@ def dims():
 
 
 def build(D):
+    DECK_Z = D["DM14"]                          # crank axis to the deck, Mazda's
     block_len, pulley_front, overall = D["DM01"], D["DM03"], D["DM11"]
     deck = D["DM10"]
     top = DECK_Z + HEAD_H + COVER_H
@@ -64,7 +65,7 @@ def build(D):
 
 def main():
     D = dims()
-    need = ["DM01", "DM03", "DM04", "DM09", "DM10", "DM11", "DM12"]
+    need = ["DM01", "DM03", "DM04", "DM09", "DM10", "DM11", "DM12", "DM14"]
     missing = [k for k in need if k not in D]
     if missing:
         print("dims rows missing: %s" % missing, file=sys.stderr)
