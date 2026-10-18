@@ -45,6 +45,16 @@ ITEMS = [
     ("PT702", "tyre"), ("PT036", "rail"), ("PT634", "rail"), ("PT635", "rail"), ("PT034", "rail"), ("PT636", "rail"), ("PT637", "rail"), ("PT659", "tyre"),
     ("PT711", "nut"), ("PT028", "rail"), ("PT977", "rail"), ("PT645", "rail"), ("PT643", "rail"), ("PT914", "tyre"), ("PT915", "tyre"), ("PT644", "rail"),
     ("PT646", "rail"),
+    # the engine bay, the lamps on the body's sides, the transmission's own
+    ("PT594", "rail"), ("PT229", "rail"), ("PT041", "tyre"), ("PT074", "steel"), ("PT076", "nut"), ("PT110", "hub"), ("PT004", "nut"), ("PT291", "nut"),
+    ("PT023", "nut"), ("PT294", "nut"), ("PT295", "nut"), ("PT012", "tyre"), ("PT019", "nut"), ("PT058", "skin"), ("PT121", "tyre"), ("PT293", "rail"),
+    ("PT675", "tyre"), ("PT676", "tyre"), ("PT038", "rail"), ("PT305", "rail"), ("PT598", "nut"), ("PT600", "nut"), ("PT599", "skin"), ("PT608", "nut"),
+    ("PT610", "nut"), ("PT609", "skin"), ("PT550", "steel"), ("PT099", "nut"), ("PT109", "rail"), ("PT120", "rail"), ("PT135", "rail"), ("PT134", "skin"),
+    ("PT152", "rail"), ("PT153", "tyre"), ("PT154", "rail"), ("PT155", "rail"), ("PT156", "rail"), ("PT157", "steel"), ("PT158", "tyre"), ("PT159", "rail"),
+    ("PT160", "rail"), ("PT161", "rail"), ("PT162", "rail"), ("PT297", "rail"), ("PT544", "rail"), ("PT545", "steel"), ("PT546", "tyre"), ("PT547", "steel"),
+    ("PT978", "nut"), ("PT979", "nut"), ("PT980", "nut"), ("PT981", "nut"), ("PT982", "nut"), ("PT983", "nut"), ("PT984", "nut"), ("PT985", "nut"),
+    ("PT986", "nut"), ("PT987", "tyre"), ("PT298", "rail"), ("PT299", "rail"), ("PT180", "rail"), ("PT363", "rail"), ("PT365", "nut"), ("PT366", "rail"),
+    ("PT367", "steel"), ("PT368", "tyre"), ("PT379", "nut"),
 ]
 
 

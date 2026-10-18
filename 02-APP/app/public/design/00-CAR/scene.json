@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:33:44",
+ "built": "2026-10-17T18:35:29",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -41119,6 +41119,3825 @@
    "note": ""
   },
   {
+   "id": "PT594",
+   "name": "Headlamp retractor relay",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "front",
+   "glb": "placed/PT594.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 30.0,
+    "z": 35.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT594",
+   "record_name": "Headlamp retractor relay",
+   "side": null,
+   "nodes": [
+    "part:PT594"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT229",
+   "name": "A/C compressor mounting and adjusting arms",
+   "kind": "part",
+   "system": "climate",
+   "zone": "engine_bay",
+   "glb": "placed/PT229.glb",
+   "bytes": 1692,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 78.3,
+    "y": 15.0,
+    "z": 78.3
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT229",
+   "record_name": "A/C compressor mounting and adjusting arms",
+   "side": null,
+   "nodes": [
+    "part:PT229"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT041",
+   "name": "A/C belt",
+   "kind": "part",
+   "system": "climate",
+   "zone": "engine_bay",
+   "glb": "placed/PT041.glb",
+   "bytes": 20292,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 332.0,
+    "y": 10.0,
+    "z": 338.4
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT041",
+   "record_name": "A/C belt",
+   "side": null,
+   "nodes": [
+    "part:PT041"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT074",
+   "name": "Oil filler pipe",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT074.glb",
+   "bytes": 4420,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 69.4,
+    "y": 49.9,
+    "z": 206.5
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT074",
+   "record_name": "Oil filler pipe",
+   "side": null,
+   "nodes": [
+    "part:PT074"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT076",
+   "name": "Oil dipstick",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT076.glb",
+   "bytes": 4412,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 47.9,
+    "y": 8.0,
+    "z": 321.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT076",
+   "record_name": "Oil dipstick",
+   "side": null,
+   "nodes": [
+    "part:PT076"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT110",
+   "name": "Oil filter body",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT110.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 70.0,
+    "y": 30.0,
+    "z": 50.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT110",
+   "record_name": "Oil filter body",
+   "side": null,
+   "nodes": [
+    "part:PT110"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT004",
+   "name": "Oil pressure sender",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT004.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 18.0,
+    "y": 25.0,
+    "z": 18.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT004",
+   "record_name": "Oil pressure sender",
+   "side": null,
+   "nodes": [
+    "part:PT004"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT291",
+   "name": "Oil level sensor",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT291.glb",
+   "bytes": 4332,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 18.0,
+    "y": 25.0,
+    "z": 18.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT291",
+   "record_name": "Oil level sensor",
+   "side": null,
+   "nodes": [
+    "part:PT291"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT023",
+   "name": "Water temperature gauge sender",
+   "kind": "part",
+   "system": "cooling",
+   "zone": "engine_bay",
+   "glb": "placed/PT023.glb",
+   "bytes": 4332,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 18.0,
+    "y": 25.0,
+    "z": 18.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT023",
+   "record_name": "Water temperature gauge sender",
+   "side": null,
+   "nodes": [
+    "part:PT023"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT294",
+   "name": "Temperature switch",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT294.glb",
+   "bytes": 4336,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 18.0,
+    "y": 25.0,
+    "z": 18.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT294",
+   "record_name": "Temperature switch",
+   "side": null,
+   "nodes": [
+    "part:PT294"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT295",
+   "name": "Thermo switch (18 890)",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT295.glb",
+   "bytes": 4336,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 18.0,
+    "y": 25.0,
+    "z": 18.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT295",
+   "record_name": "Thermo switch (18 890)",
+   "side": null,
+   "nodes": [
+    "part:PT295"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT012",
+   "name": "Vacuum lines and fittings",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT012.glb",
+   "bytes": 9132,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 413.9,
+    "y": 299.9,
+    "z": 75.9
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT012",
+   "record_name": "Vacuum lines and fittings",
+   "side": null,
+   "nodes": [
+    "part:PT012"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT019",
+   "name": "Spark plugs",
+   "kind": "part",
+   "system": "ignition",
+   "zone": "engine_bay",
+   "glb": "placed/PT019.glb",
+   "bytes": 13784,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.0,
+    "y": 135.8,
+    "z": 76.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT019",
+   "record_name": "Spark plugs",
+   "side": null,
+   "nodes": [
+    "part:PT019"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT058",
+   "name": "Air filter",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "placed/PT058.glb",
+   "bytes": 7836,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 299.5,
+    "y": 299.8,
+    "z": 45.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT058",
+   "record_name": "Air filter",
+   "side": null,
+   "nodes": [
+    "part:PT058"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT121",
+   "name": "Fuel hoses, engine bay (main and return)",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "placed/PT121.glb",
+   "bytes": 7840,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 517.9,
+    "y": 345.2,
+    "z": 290.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT121",
+   "record_name": "Fuel hoses, engine bay (main and return)",
+   "side": null,
+   "nodes": [
+    "part:PT121"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT293",
+   "name": "Coolant level warning unit",
+   "kind": "part",
+   "system": "cooling",
+   "zone": "engine_bay",
+   "glb": "placed/PT293.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 30.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT293",
+   "record_name": "Coolant level warning unit",
+   "side": null,
+   "nodes": [
+    "part:PT293"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT675",
+   "name": "Washer tank cap",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "placed/PT675.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 40.0,
+    "y": 40.0,
+    "z": 20.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT675",
+   "record_name": "Washer tank cap",
+   "side": null,
+   "nodes": [
+    "part:PT675"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT676",
+   "name": "Washer pipe (hose)",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "engine_bay",
+   "glb": "placed/PT676.glb",
+   "bytes": 7548,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 375.6,
+    "y": 1002.9,
+    "z": 405.5
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT676",
+   "record_name": "Washer pipe (hose)",
+   "side": null,
+   "nodes": [
+    "part:PT676"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT038",
+   "name": "Washer fluid pump",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "front",
+   "glb": "placed/PT038.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 30.0,
+    "z": 60.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT038",
+   "record_name": "Washer fluid pump",
+   "side": null,
+   "nodes": [
+    "part:PT038"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT305",
+   "name": "Oscillator unit",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "front",
+   "glb": "placed/PT305.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 40.0,
+    "y": 30.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT305",
+   "record_name": "Oscillator unit",
+   "side": null,
+   "nodes": [
+    "part:PT305"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT598",
+   "name": "Front side turn lamp, R and L",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "front",
+   "glb": "placed/PT598.glb",
+   "bytes": 2120,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1638.8,
+    "y": 100.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT598",
+   "record_name": "Front side turn lamp, R and L",
+   "side": null,
+   "nodes": [
+    "part:PT598"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT600",
+   "name": "Front side turn lamp lens, R and L",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "front",
+   "glb": "placed/PT600.glb",
+   "bytes": 2120,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1648.8,
+    "y": 96.0,
+    "z": 28.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT600",
+   "record_name": "Front side turn lamp lens, R and L",
+   "side": null,
+   "nodes": [
+    "part:PT600"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT599",
+   "name": "Front side turn lamp bulb, 194 (3.8 W)",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "front",
+   "glb": "placed/PT599.glb",
+   "bytes": 19400,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1628.8,
+    "y": 9.9,
+    "z": 10.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT599",
+   "record_name": "Front side turn lamp bulb, 194 (3.8 W)",
+   "side": null,
+   "nodes": [
+    "part:PT599"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT608",
+   "name": "Rear side turn lamp, R and L",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "rear",
+   "glb": "placed/PT608.glb",
+   "bytes": 2124,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1638.8,
+    "y": 100.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT608",
+   "record_name": "Rear side turn lamp, R and L",
+   "side": null,
+   "nodes": [
+    "part:PT608"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT610",
+   "name": "Rear side turn lamp lens, R and L",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "rear",
+   "glb": "placed/PT610.glb",
+   "bytes": 2124,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1648.8,
+    "y": 96.0,
+    "z": 28.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT610",
+   "record_name": "Rear side turn lamp lens, R and L",
+   "side": null,
+   "nodes": [
+    "part:PT610"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT609",
+   "name": "Rear side turn lamp bulb, 194 (3.8 W)",
+   "kind": "part",
+   "system": "lighting",
+   "zone": "rear",
+   "glb": "placed/PT609.glb",
+   "bytes": 19400,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1628.8,
+    "y": 9.9,
+    "z": 10.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT609",
+   "record_name": "Rear side turn lamp bulb, 194 (3.8 W)",
+   "side": null,
+   "nodes": [
+    "part:PT609"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT550",
+   "name": "Exhaust heat protector, upper",
+   "kind": "part",
+   "system": "engine",
+   "zone": "underbody",
+   "glb": "placed/PT550.glb",
+   "bytes": 1648,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 260.0,
+    "y": 500.0,
+    "z": 2.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT550",
+   "record_name": "Exhaust heat protector, upper",
+   "side": null,
+   "nodes": [
+    "part:PT550"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT099",
+   "name": "Rotor oil seal springs",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT099.glb",
+   "bytes": 7528,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 100.0,
+    "y": 4.0,
+    "z": 100.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT099",
+   "record_name": "Rotor oil seal springs",
+   "side": null,
+   "nodes": [
+    "part:PT099"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT109",
+   "name": "Oil pressure regulator",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT109.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 25.0,
+    "y": 30.0,
+    "z": 25.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT109",
+   "record_name": "Oil pressure regulator",
+   "side": null,
+   "nodes": [
+    "part:PT109"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT120",
+   "name": "Fuel return check valve",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "placed/PT120.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 20.0,
+    "y": 40.0,
+    "z": 20.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT120",
+   "record_name": "Fuel return check valve",
+   "side": null,
+   "nodes": [
+    "part:PT120"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT135",
+   "name": "Starting assist thermo unit",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "placed/PT135.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 24.0,
+    "y": 30.0,
+    "z": 24.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT135",
+   "record_name": "Starting assist thermo unit",
+   "side": null,
+   "nodes": [
+    "part:PT135"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT134",
+   "name": "Starting fluid tank",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "placed/PT134.glb",
+   "bytes": 4344,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 80.0,
+    "y": 80.0,
+    "z": 120.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT134",
+   "record_name": "Starting fluid tank",
+   "side": null,
+   "nodes": [
+    "part:PT134"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT152",
+   "name": "Air control valve",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT152.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.0,
+    "y": 40.0,
+    "z": 35.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT152",
+   "record_name": "Air control valve",
+   "side": null,
+   "nodes": [
+    "part:PT152"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT153",
+   "name": "Air injection hoses",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT153.glb",
+   "bytes": 9348,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 359.5,
+    "y": 57.1,
+    "z": 113.4
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT153",
+   "record_name": "Air injection hoses",
+   "side": null,
+   "nodes": [
+    "part:PT153"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT154",
+   "name": "Air injection check valve",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT154.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.0,
+    "y": 40.0,
+    "z": 35.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT154",
+   "record_name": "Air injection check valve",
+   "side": null,
+   "nodes": [
+    "part:PT154"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT155",
+   "name": "Shutter valve actuator (diaphragm)",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT155.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.0,
+    "y": 40.0,
+    "z": 35.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT155",
+   "record_name": "Shutter valve actuator (diaphragm)",
+   "side": null,
+   "nodes": [
+    "part:PT155"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT156",
+   "name": "Three-way solenoid valves (vacuum switching)",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT156.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.0,
+    "y": 40.0,
+    "z": 35.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT156",
+   "record_name": "Three-way solenoid valves (vacuum switching)",
+   "side": null,
+   "nodes": [
+    "part:PT156"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT157",
+   "name": "Emission vacuum pipe assembly",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT157.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 450.0,
+    "y": 8.0,
+    "z": 8.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT157",
+   "record_name": "Emission vacuum pipe assembly",
+   "side": null,
+   "nodes": [
+    "part:PT157"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT158",
+   "name": "Emission vacuum hoses and tubes",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT158.glb",
+   "bytes": 4416,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 324.3,
+    "y": 319.6,
+    "z": 105.9
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT158",
+   "record_name": "Emission vacuum hoses and tubes",
+   "side": null,
+   "nodes": [
+    "part:PT158"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT159",
+   "name": "Vacuum actuator",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT159.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.0,
+    "y": 40.0,
+    "z": 35.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT159",
+   "record_name": "Vacuum actuator",
+   "side": null,
+   "nodes": [
+    "part:PT159"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT160",
+   "name": "Anti-afterburn valve",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT160.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.0,
+    "y": 40.0,
+    "z": 35.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT160",
+   "record_name": "Anti-afterburn valve",
+   "side": null,
+   "nodes": [
+    "part:PT160"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT161",
+   "name": "Vacuum delay valve",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT161.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.0,
+    "y": 40.0,
+    "z": 35.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT161",
+   "record_name": "Vacuum delay valve",
+   "side": null,
+   "nodes": [
+    "part:PT161"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT162",
+   "name": "Altitude compensator",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "placed/PT162.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.0,
+    "y": 40.0,
+    "z": 35.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT162",
+   "record_name": "Altitude compensator",
+   "side": null,
+   "nodes": [
+    "part:PT162"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT297",
+   "name": "Throttle sensor",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT297.glb",
+   "bytes": 1664,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 15.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT297",
+   "record_name": "Throttle sensor",
+   "side": null,
+   "nodes": [
+    "part:PT297"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT544",
+   "name": "Air injection check valve",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT544.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 35.0,
+    "y": 40.0,
+    "z": 35.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT544",
+   "record_name": "Air injection check valve",
+   "side": null,
+   "nodes": [
+    "part:PT544"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT545",
+   "name": "Air injection pipe",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT545.glb",
+   "bytes": 4412,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 40.1,
+    "y": 75.6,
+    "z": 25.9
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT545",
+   "record_name": "Air injection pipe",
+   "side": null,
+   "nodes": [
+    "part:PT545"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT546",
+   "name": "Air injection hose",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT546.glb",
+   "bytes": 4416,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 94.8,
+    "y": 112.7,
+    "z": 76.3
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT546",
+   "record_name": "Air injection hose",
+   "side": null,
+   "nodes": [
+    "part:PT546"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT547",
+   "name": "Pre-air pipe",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "placed/PT547.glb",
+   "bytes": 4416,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 31.0,
+    "y": 261.5,
+    "z": 26.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT547",
+   "record_name": "Pre-air pipe",
+   "side": null,
+   "nodes": [
+    "part:PT547"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT978",
+   "name": "Weber 45 DCOE main jets",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "placed/PT978.glb",
+   "bytes": 4360,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 8.0,
+    "y": 8.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT978",
+   "record_name": "Weber 45 DCOE main jets",
+   "side": null,
+   "nodes": [
+    "part:PT978"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT979",
+   "name": "Weber 45 DCOE idle jets",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "placed/PT979.glb",
+   "bytes": 4360,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 8.0,
+    "y": 8.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT979",
+   "record_name": "Weber 45 DCOE idle jets",
+   "side": null,
+   "nodes": [
+    "part:PT979"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT980",
+   "name": "Weber 45 DCOE air corrector jets",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "placed/PT980.glb",
+   "bytes": 4360,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 8.0,
+    "y": 8.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT980",
+   "record_name": "Weber 45 DCOE air corrector jets",
+   "side": null,
+   "nodes": [
+    "part:PT980"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT981",
+   "name": "Weber 45 DCOE emulsion tubes",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "placed/PT981.glb",
+   "bytes": 4360,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 8.0,
+    "y": 8.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT981",
+   "record_name": "Weber 45 DCOE emulsion tubes",
+   "side": null,
+   "nodes": [
+    "part:PT981"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT982",
+   "name": "Weber 45 DCOE pump jets with gaskets",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "placed/PT982.glb",
+   "bytes": 4360,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 8.0,
+    "y": 8.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT982",
+   "record_name": "Weber 45 DCOE pump jets with gaskets",
+   "side": null,
+   "nodes": [
+    "part:PT982"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT983",
+   "name": "Weber 45 DCOE needle valve with gasket",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "placed/PT983.glb",
+   "bytes": 4360,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 8.0,
+    "y": 8.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT983",
+   "record_name": "Weber 45 DCOE needle valve with gasket",
+   "side": null,
+   "nodes": [
+    "part:PT983"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT984",
+   "name": "Weber 45 DCOE float with fulcrum pin",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "placed/PT984.glb",
+   "bytes": 4360,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 8.0,
+    "y": 8.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT984",
+   "record_name": "Weber 45 DCOE float with fulcrum pin",
+   "side": null,
+   "nodes": [
+    "part:PT984"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT985",
+   "name": "Weber 45 DCOE chokes (main venturis) and auxiliary venturis",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "placed/PT985.glb",
+   "bytes": 4360,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 8.0,
+    "y": 8.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT985",
+   "record_name": "Weber 45 DCOE chokes (main venturis) and auxiliary venturis",
+   "side": null,
+   "nodes": [
+    "part:PT985"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT986",
+   "name": "Weber 45 DCOE starter jets and starter valves",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "placed/PT986.glb",
+   "bytes": 4356,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 8.0,
+    "y": 8.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT986",
+   "record_name": "Weber 45 DCOE starter jets and starter valves",
+   "side": null,
+   "nodes": [
+    "part:PT986"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT987",
+   "name": "Weber 45 DCOE cover gasket and jets inspection cover gasket",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "placed/PT987.glb",
+   "bytes": 1668,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 140.0,
+    "y": 130.0,
+    "z": 2.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT987",
+   "record_name": "Weber 45 DCOE cover gasket and jets inspection cover gasket",
+   "side": null,
+   "nodes": [
+    "part:PT987"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT298",
+   "name": "Inhibitor switch (neutral safety and reverse lamp)",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "placed/PT298.glb",
+   "bytes": 1668,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 40.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT298",
+   "record_name": "Inhibitor switch (neutral safety and reverse lamp)",
+   "side": null,
+   "nodes": [
+    "part:PT298"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT299",
+   "name": "Downshift (kickdown) solenoid",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "placed/PT299.glb",
+   "bytes": 4364,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 40.0,
+    "y": 30.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT299",
+   "record_name": "Downshift (kickdown) solenoid",
+   "side": null,
+   "nodes": [
+    "part:PT299"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT180",
+   "name": "Fuel cut valve (factory)",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "underbody",
+   "glb": "placed/PT180.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 40.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT180",
+   "record_name": "Fuel cut valve (factory)",
+   "side": null,
+   "nodes": [
+    "part:PT180"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT363",
+   "name": "Clutch pistons (front and rear)",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "placed/PT363.glb",
+   "bytes": 7556,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 124.0,
+    "y": 7.0,
+    "z": 124.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT363",
+   "record_name": "Clutch pistons (front and rear)",
+   "side": null,
+   "nodes": [
+    "part:PT363"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT365",
+   "name": "Clutch piston return springs",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "placed/PT365.glb",
+   "bytes": 7552,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 90.0,
+    "y": 3.0,
+    "z": 90.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT365",
+   "record_name": "Clutch piston return springs",
+   "side": null,
+   "nodes": [
+    "part:PT365"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT366",
+   "name": "Clutch dished plates",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "placed/PT366.glb",
+   "bytes": 7556,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 120.0,
+    "y": 2.0,
+    "z": 120.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT366",
+   "record_name": "Clutch dished plates",
+   "side": null,
+   "nodes": [
+    "part:PT366"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT367",
+   "name": "Clutch driven plates (steels)",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "placed/PT367.glb",
+   "bytes": 7560,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 128.0,
+    "y": 8.0,
+    "z": 128.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT367",
+   "record_name": "Clutch driven plates (steels)",
+   "side": null,
+   "nodes": [
+    "part:PT367"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT368",
+   "name": "Clutch drive plates (frictions)",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "placed/PT368.glb",
+   "bytes": 7556,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 116.0,
+    "y": 8.0,
+    "z": 116.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT368",
+   "record_name": "Clutch drive plates (frictions)",
+   "side": null,
+   "nodes": [
+    "part:PT368"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
+   "id": "PT379",
+   "name": "Thrust needle bearings and races",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "placed/PT379.glb",
+   "bytes": 7552,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (placed/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 80.0,
+    "y": 3.0,
+    "z": 80.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/placed (placed/params.py)",
+   "record": "PT379",
+   "record_name": "Thrust needle bearings and races",
+   "side": null,
+   "nodes": [
+    "part:PT379"
+   ],
+   "assembly": "placed",
+   "dims": [],
+   "note": ""
+  },
+  {
    "id": "PT704",
    "name": "Body shell (welded unit body)",
    "kind": "node",
@@ -48252,646 +52071,6 @@
    "note": ""
   },
   {
-   "id": "PT004",
-   "name": "Oil pressure sender",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT004.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT001's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 29.5,
-    "y": 251.2,
-    "z": 251.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT004",
-   "record_name": "Oil pressure sender",
-   "side": null,
-   "nodes": [
-    "part:PT004"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT001's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT019",
-   "name": "Spark plugs",
-   "kind": "part",
-   "system": "ignition",
-   "zone": "engine_bay",
-   "glb": "details/PT019.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT001's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 29.5,
-    "y": 251.2,
-    "z": 251.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT019",
-   "record_name": "Spark plugs",
-   "side": null,
-   "nodes": [
-    "part:PT019"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT001's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT023",
-   "name": "Water temperature gauge sender",
-   "kind": "part",
-   "system": "cooling",
-   "zone": "engine_bay",
-   "glb": "details/PT023.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT001's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 29.5,
-    "y": 251.2,
-    "z": 251.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT023",
-   "record_name": "Water temperature gauge sender",
-   "side": null,
-   "nodes": [
-    "part:PT023"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT001's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT074",
-   "name": "Oil filler pipe",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT074.glb",
-   "bytes": 4420,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT001's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 141.6,
-    "y": 52.3,
-    "z": 52.3
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT074",
-   "record_name": "Oil filler pipe",
-   "side": null,
-   "nodes": [
-    "part:PT074"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT001's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT076",
-   "name": "Oil dipstick",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT076.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT001's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 29.5,
-    "y": 251.2,
-    "z": 251.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT076",
-   "record_name": "Oil dipstick",
-   "side": null,
-   "nodes": [
-    "part:PT076"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT001's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT109",
-   "name": "Oil pressure regulator",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT109.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT001's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 29.5,
-    "y": 251.2,
-    "z": 251.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT109",
-   "record_name": "Oil pressure regulator",
-   "side": null,
-   "nodes": [
-    "part:PT109"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT001's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT110",
-   "name": "Oil filter body",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT110.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT001's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 29.5,
-    "y": 251.2,
-    "z": 251.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT110",
-   "record_name": "Oil filter body",
-   "side": null,
-   "nodes": [
-    "part:PT110"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT001's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT229",
-   "name": "A/C compressor mounting and adjusting arms",
-   "kind": "part",
-   "system": "climate",
-   "zone": "engine_bay",
-   "glb": "details/PT229.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT001's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 29.5,
-    "y": 251.2,
-    "z": 251.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT229",
-   "record_name": "A/C compressor mounting and adjusting arms",
-   "side": null,
-   "nodes": [
-    "part:PT229"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT001's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT291",
-   "name": "Oil level sensor",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT291.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT001's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 29.5,
-    "y": 251.2,
-    "z": 251.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT291",
-   "record_name": "Oil level sensor",
-   "side": null,
-   "nodes": [
-    "part:PT291"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT001's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT294",
-   "name": "Temperature switch",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT294.glb",
-   "bytes": 4416,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT001's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 29.5,
-    "y": 251.2,
-    "z": 251.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT294",
-   "record_name": "Temperature switch",
-   "side": null,
-   "nodes": [
-    "part:PT294"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT001's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT111",
    "name": "Metering pump driven gear",
    "kind": "part",
@@ -52156,70 +55335,6 @@
    "note": "a placeholder - drawn by the details generator inside PT039's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT041",
-   "name": "A/C belt",
-   "kind": "part",
-   "system": "climate",
-   "zone": "engine_bay",
-   "glb": "details/PT041.glb",
-   "bytes": 4392,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT040's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 196.8,
-    "y": 76.2,
-    "z": 196.8
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT041",
-   "record_name": "A/C belt",
-   "side": null,
-   "nodes": [
-    "part:PT041"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT040's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT043-FL",
    "name": "Front wheel bearings (FL)",
    "kind": "part",
@@ -53820,518 +56935,6 @@
    "note": "a placeholder - drawn by the details generator inside PT053's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT298",
-   "name": "Inhibitor switch (neutral safety and reverse lamp)",
-   "kind": "part",
-   "system": "transmission",
-   "zone": "underbody",
-   "glb": "details/PT298.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT054's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 158.2,
-    "y": 78.1,
-    "z": 158.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT298",
-   "record_name": "Inhibitor switch (neutral safety and reverse lamp)",
-   "side": null,
-   "nodes": [
-    "part:PT298"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT054's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT299",
-   "name": "Downshift (kickdown) solenoid",
-   "kind": "part",
-   "system": "transmission",
-   "zone": "underbody",
-   "glb": "details/PT299.glb",
-   "bytes": 4408,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT054's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 158.2,
-    "y": 78.1,
-    "z": 158.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT299",
-   "record_name": "Downshift (kickdown) solenoid",
-   "side": null,
-   "nodes": [
-    "part:PT299"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT054's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT363",
-   "name": "Clutch pistons (front and rear)",
-   "kind": "part",
-   "system": "transmission",
-   "zone": "underbody",
-   "glb": "details/PT363.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT054's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 158.2,
-    "y": 78.1,
-    "z": 158.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT363",
-   "record_name": "Clutch pistons (front and rear)",
-   "side": null,
-   "nodes": [
-    "part:PT363"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT054's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT365",
-   "name": "Clutch piston return springs",
-   "kind": "part",
-   "system": "transmission",
-   "zone": "underbody",
-   "glb": "details/PT365.glb",
-   "bytes": 76736,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT054's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 44.8,
-    "y": 200.7,
-    "z": 40.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT365",
-   "record_name": "Clutch piston return springs",
-   "side": null,
-   "nodes": [
-    "part:PT365"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT054's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT366",
-   "name": "Clutch dished plates",
-   "kind": "part",
-   "system": "transmission",
-   "zone": "underbody",
-   "glb": "details/PT366.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT054's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 158.2,
-    "y": 78.1,
-    "z": 158.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT366",
-   "record_name": "Clutch dished plates",
-   "side": null,
-   "nodes": [
-    "part:PT366"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT054's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT367",
-   "name": "Clutch driven plates (steels)",
-   "kind": "part",
-   "system": "transmission",
-   "zone": "underbody",
-   "glb": "details/PT367.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT054's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 158.2,
-    "y": 78.1,
-    "z": 158.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT367",
-   "record_name": "Clutch driven plates (steels)",
-   "side": null,
-   "nodes": [
-    "part:PT367"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT054's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT368",
-   "name": "Clutch drive plates (frictions)",
-   "kind": "part",
-   "system": "transmission",
-   "zone": "underbody",
-   "glb": "details/PT368.glb",
-   "bytes": 4412,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT054's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 158.2,
-    "y": 78.1,
-    "z": 158.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT368",
-   "record_name": "Clutch drive plates (frictions)",
-   "side": null,
-   "nodes": [
-    "part:PT368"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT054's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT379",
-   "name": "Thrust needle bearings and races",
-   "kind": "part",
-   "system": "transmission",
-   "zone": "underbody",
-   "glb": "details/PT379.glb",
-   "bytes": 7604,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT054's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 197.7,
-    "y": 78.1,
-    "z": 197.7
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT379",
-   "record_name": "Thrust needle bearings and races",
-   "side": null,
-   "nodes": [
-    "part:PT379"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT054's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT504-L",
    "name": "Front strut damper set (L)",
    "kind": "part",
@@ -54970,6 +57573,70 @@
     }
    ],
    "note": "a placeholder - drawn by the details generator inside PT071's box; replace it with the part when the work reaches it"
+  },
+  {
+   "id": "PT075",
+   "name": "Oil filler cap",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "details/PT075.glb",
+   "bytes": 4416,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT074's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 23.9,
+    "y": 23.9,
+    "z": 10.3
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT074",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT075",
+   "record_name": "Oil filler cap",
+   "side": null,
+   "nodes": [
+    "part:PT075"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT074's box; replace it with the part when the work reaches it"
   },
   {
    "id": "PT078",
@@ -61242,6 +63909,70 @@
     }
    ],
    "note": "a placeholder - drawn by the details generator inside PT361's box; replace it with the part when the work reaches it"
+  },
+  {
+   "id": "PT364",
+   "name": "Clutch piston seals",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "details/PT364.glb",
+   "bytes": 7596,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "inside PT363's box (the last build)",
+   "confirm": true,
+   "size_mm": {
+    "x": 2.1,
+    "y": 4.2,
+    "z": 4.2
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT363",
+    "kind": "fits-in",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 40.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
+   "record": "PT364",
+   "record_name": "Clutch piston seals",
+   "side": null,
+   "nodes": [
+    "part:PT364"
+   ],
+   "assembly": "details",
+   "dims": [
+    {
+     "dim": "spread",
+     "value_mm": 0.8,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a placeholder - drawn by the details generator inside PT363's box; replace it with the part when the work reaches it"
   },
   {
    "id": "PT371",
@@ -70524,77 +73255,13 @@
    "note": "a placeholder - drawn by the details generator inside PT668's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT038",
-   "name": "Washer fluid pump",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "front",
-   "glb": "details/PT038.glb",
-   "bytes": 7532,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT673's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 72.0,
-    "y": 72.0,
-    "z": 10.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT038",
-   "record_name": "Washer fluid pump",
-   "side": null,
-   "nodes": [
-    "part:PT038"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT673's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT675",
-   "name": "Washer tank cap",
+   "id": "PT677",
+   "name": "Washer nozzle",
    "kind": "part",
    "system": "electrical",
    "zone": "engine_bay",
-   "glb": "details/PT675.glb",
-   "bytes": 7532,
+   "glb": "details/PT677.glb",
+   "bytes": 7608,
    "parent": null,
    "place": {
     "x": 0.0,
@@ -70612,18 +73279,18 @@
     "ry": 0.0,
     "rz": 0.0
    },
-   "place_from": "inside PT673's drawn parts's box (the last build)",
+   "place_from": "inside PT676's box (the last build)",
    "confirm": true,
    "size_mm": {
-    "x": 72.0,
-    "y": 72.0,
-    "z": 10.0
+    "x": 225.4,
+    "y": 50.1,
+    "z": 225.4
    },
    "origin": "the car's origin; the glb is built in the car's frame",
    "made_from": "guess",
    "state": "rough",
    "mate": {
-    "to": "PT704",
+    "to": "PT676",
     "kind": "fits-in",
     "fasteners": [],
     "apart": {
@@ -70634,11 +73301,11 @@
    },
    "children": [],
    "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT675",
-   "record_name": "Washer tank cap",
+   "record": "PT677",
+   "record_name": "Washer nozzle",
    "side": null,
    "nodes": [
-    "part:PT675"
+    "part:PT677"
    ],
    "assembly": "details",
    "dims": [
@@ -70649,71 +73316,7 @@
      "source": ""
     }
    ],
-   "note": "a placeholder - drawn by the details generator inside PT673's drawn parts's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT676",
-   "name": "Washer pipe (hose)",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "engine_bay",
-   "glb": "details/PT676.glb",
-   "bytes": 7532,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT673's drawn parts's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 72.0,
-    "y": 72.0,
-    "z": 10.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT676",
-   "record_name": "Washer pipe (hose)",
-   "side": null,
-   "nodes": [
-    "part:PT676"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT673's drawn parts's box; replace it with the part when the work reaches it"
+   "note": "a placeholder - drawn by the details generator inside PT676's box; replace it with the part when the work reaches it"
   },
   {
    "id": "PT679",
@@ -76028,70 +78631,6 @@
    "note": "a placeholder - drawn by the details generator inside PT033-R's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT075",
-   "name": "Oil filler cap",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT075.glb",
-   "bytes": 4408,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT074's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 34.9,
-    "y": 15.7,
-    "z": 34.9
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT074",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT075",
-   "record_name": "Oil filler cap",
-   "side": null,
-   "nodes": [
-    "part:PT075"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT074's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT091-front",
    "name": "Apex seal side pieces (front)",
    "kind": "part",
@@ -77372,70 +79911,6 @@
    "note": "a placeholder - drawn by the details generator inside PT358's box; replace it with the part when the work reaches it"
   },
   {
-   "id": "PT364",
-   "name": "Clutch piston seals",
-   "kind": "part",
-   "system": "transmission",
-   "zone": "underbody",
-   "glb": "details/PT364.glb",
-   "bytes": 7612,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT363's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 48.1,
-    "y": 48.1,
-    "z": 9.9
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT363",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT364",
-   "record_name": "Clutch piston seals",
-   "side": null,
-   "nodes": [
-    "part:PT364"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT363's box; replace it with the part when the work reaches it"
-  },
-  {
    "id": "PT388",
    "name": "One-way clutch outer race",
    "kind": "part",
@@ -78138,70 +80613,6 @@
     }
    ],
    "note": "a placeholder - drawn by the details generator inside PT562's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT677",
-   "name": "Washer nozzle",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "engine_bay",
-   "glb": "details/PT677.glb",
-   "bytes": 7604,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "inside PT676's box (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 3.6,
-    "y": 7.2,
-    "z": 7.2
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT676",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT677",
-   "record_name": "Washer nozzle",
-   "side": null,
-   "nodes": [
-    "part:PT677"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator inside PT676's box; replace it with the part when the work reaches it"
   },
   {
    "id": "PT687-L",
@@ -79290,2886 +81701,6 @@
     }
    ],
    "note": "a placeholder - drawn by the details generator inside PT959's box; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT012",
-   "name": "Vacuum lines and fittings",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT012.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT012",
-   "record_name": "Vacuum lines and fittings",
-   "side": null,
-   "nodes": [
-    "part:PT012"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT058",
-   "name": "Air filter",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "engine_bay",
-   "glb": "details/PT058.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT058",
-   "record_name": "Air filter",
-   "side": null,
-   "nodes": [
-    "part:PT058"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT099",
-   "name": "Rotor oil seal springs",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT099.glb",
-   "bytes": 7532,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 50.0,
-    "z": 50.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT099",
-   "record_name": "Rotor oil seal springs",
-   "side": null,
-   "nodes": [
-    "part:PT099"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT120",
-   "name": "Fuel return check valve",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "engine_bay",
-   "glb": "details/PT120.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT120",
-   "record_name": "Fuel return check valve",
-   "side": null,
-   "nodes": [
-    "part:PT120"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT121",
-   "name": "Fuel hoses, engine bay (main and return)",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "engine_bay",
-   "glb": "details/PT121.glb",
-   "bytes": 4392,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 200.0,
-    "y": 16.7,
-    "z": 16.7
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT121",
-   "record_name": "Fuel hoses, engine bay (main and return)",
-   "side": null,
-   "nodes": [
-    "part:PT121"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT134",
-   "name": "Starting fluid tank",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "engine_bay",
-   "glb": "details/PT134.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT134",
-   "record_name": "Starting fluid tank",
-   "side": null,
-   "nodes": [
-    "part:PT134"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT135",
-   "name": "Starting assist thermo unit",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "engine_bay",
-   "glb": "details/PT135.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT135",
-   "record_name": "Starting assist thermo unit",
-   "side": null,
-   "nodes": [
-    "part:PT135"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT152",
-   "name": "Air control valve",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT152.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT152",
-   "record_name": "Air control valve",
-   "side": null,
-   "nodes": [
-    "part:PT152"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT153",
-   "name": "Air injection hoses",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT153.glb",
-   "bytes": 4392,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 200.0,
-    "y": 16.7,
-    "z": 16.7
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT153",
-   "record_name": "Air injection hoses",
-   "side": null,
-   "nodes": [
-    "part:PT153"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT154",
-   "name": "Air injection check valve",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT154.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT154",
-   "record_name": "Air injection check valve",
-   "side": null,
-   "nodes": [
-    "part:PT154"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT155",
-   "name": "Shutter valve actuator (diaphragm)",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT155.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT155",
-   "record_name": "Shutter valve actuator (diaphragm)",
-   "side": null,
-   "nodes": [
-    "part:PT155"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT156",
-   "name": "Three-way solenoid valves (vacuum switching)",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT156.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT156",
-   "record_name": "Three-way solenoid valves (vacuum switching)",
-   "side": null,
-   "nodes": [
-    "part:PT156"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT157",
-   "name": "Emission vacuum pipe assembly",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT157.glb",
-   "bytes": 4392,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 200.0,
-    "y": 16.7,
-    "z": 16.7
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT157",
-   "record_name": "Emission vacuum pipe assembly",
-   "side": null,
-   "nodes": [
-    "part:PT157"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT158",
-   "name": "Emission vacuum hoses and tubes",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT158.glb",
-   "bytes": 4392,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 200.0,
-    "y": 16.7,
-    "z": 16.7
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT158",
-   "record_name": "Emission vacuum hoses and tubes",
-   "side": null,
-   "nodes": [
-    "part:PT158"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT159",
-   "name": "Vacuum actuator",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT159.glb",
-   "bytes": 4340,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT159",
-   "record_name": "Vacuum actuator",
-   "side": null,
-   "nodes": [
-    "part:PT159"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT160",
-   "name": "Anti-afterburn valve",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT160.glb",
-   "bytes": 4336,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT160",
-   "record_name": "Anti-afterburn valve",
-   "side": null,
-   "nodes": [
-    "part:PT160"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT161",
-   "name": "Vacuum delay valve",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT161.glb",
-   "bytes": 4336,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT161",
-   "record_name": "Vacuum delay valve",
-   "side": null,
-   "nodes": [
-    "part:PT161"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT162",
-   "name": "Altitude compensator",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "engine_bay",
-   "glb": "details/PT162.glb",
-   "bytes": 4336,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT162",
-   "record_name": "Altitude compensator",
-   "side": null,
-   "nodes": [
-    "part:PT162"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT293",
-   "name": "Coolant level warning unit",
-   "kind": "part",
-   "system": "cooling",
-   "zone": "engine_bay",
-   "glb": "details/PT293.glb",
-   "bytes": 4336,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT293",
-   "record_name": "Coolant level warning unit",
-   "side": null,
-   "nodes": [
-    "part:PT293"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT295",
-   "name": "Thermo switch (18 890)",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT295.glb",
-   "bytes": 4336,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT295",
-   "record_name": "Thermo switch (18 890)",
-   "side": null,
-   "nodes": [
-    "part:PT295"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT297",
-   "name": "Throttle sensor",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT297.glb",
-   "bytes": 4336,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT297",
-   "record_name": "Throttle sensor",
-   "side": null,
-   "nodes": [
-    "part:PT297"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT544",
-   "name": "Air injection check valve",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT544.glb",
-   "bytes": 4336,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT544",
-   "record_name": "Air injection check valve",
-   "side": null,
-   "nodes": [
-    "part:PT544"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT545",
-   "name": "Air injection pipe",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT545.glb",
-   "bytes": 4388,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 200.0,
-    "y": 16.7,
-    "z": 16.7
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT545",
-   "record_name": "Air injection pipe",
-   "side": null,
-   "nodes": [
-    "part:PT545"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT546",
-   "name": "Air injection hose",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT546.glb",
-   "bytes": 4388,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 200.0,
-    "y": 16.7,
-    "z": 16.7
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT546",
-   "record_name": "Air injection hose",
-   "side": null,
-   "nodes": [
-    "part:PT546"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT547",
-   "name": "Pre-air pipe",
-   "kind": "part",
-   "system": "engine",
-   "zone": "engine_bay",
-   "glb": "details/PT547.glb",
-   "bytes": 4388,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 200.0,
-    "y": 16.7,
-    "z": 16.7
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT547",
-   "record_name": "Pre-air pipe",
-   "side": null,
-   "nodes": [
-    "part:PT547"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT978",
-   "name": "Weber 45 DCOE main jets",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "engine_bay",
-   "glb": "details/PT978.glb",
-   "bytes": 4388,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 200.0,
-    "y": 16.7,
-    "z": 16.7
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT978",
-   "record_name": "Weber 45 DCOE main jets",
-   "side": null,
-   "nodes": [
-    "part:PT978"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT979",
-   "name": "Weber 45 DCOE idle jets",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "engine_bay",
-   "glb": "details/PT979.glb",
-   "bytes": 4388,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 200.0,
-    "y": 16.7,
-    "z": 16.7
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT979",
-   "record_name": "Weber 45 DCOE idle jets",
-   "side": null,
-   "nodes": [
-    "part:PT979"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT980",
-   "name": "Weber 45 DCOE air corrector jets",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "engine_bay",
-   "glb": "details/PT980.glb",
-   "bytes": 4388,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 200.0,
-    "y": 16.7,
-    "z": 16.7
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT980",
-   "record_name": "Weber 45 DCOE air corrector jets",
-   "side": null,
-   "nodes": [
-    "part:PT980"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT981",
-   "name": "Weber 45 DCOE emulsion tubes",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "engine_bay",
-   "glb": "details/PT981.glb",
-   "bytes": 4388,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 200.0,
-    "y": 16.7,
-    "z": 16.7
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT981",
-   "record_name": "Weber 45 DCOE emulsion tubes",
-   "side": null,
-   "nodes": [
-    "part:PT981"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT982",
-   "name": "Weber 45 DCOE pump jets with gaskets",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "engine_bay",
-   "glb": "details/PT982.glb",
-   "bytes": 7532,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 50.0,
-    "z": 50.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT982",
-   "record_name": "Weber 45 DCOE pump jets with gaskets",
-   "side": null,
-   "nodes": [
-    "part:PT982"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT983",
-   "name": "Weber 45 DCOE needle valve with gasket",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "engine_bay",
-   "glb": "details/PT983.glb",
-   "bytes": 7532,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 50.0,
-    "z": 50.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT983",
-   "record_name": "Weber 45 DCOE needle valve with gasket",
-   "side": null,
-   "nodes": [
-    "part:PT983"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT984",
-   "name": "Weber 45 DCOE float with fulcrum pin",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "engine_bay",
-   "glb": "details/PT984.glb",
-   "bytes": 4388,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 200.0,
-    "y": 16.7,
-    "z": 16.7
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT984",
-   "record_name": "Weber 45 DCOE float with fulcrum pin",
-   "side": null,
-   "nodes": [
-    "part:PT984"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT985",
-   "name": "Weber 45 DCOE chokes (main venturis) and auxiliary venturis",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "engine_bay",
-   "glb": "details/PT985.glb",
-   "bytes": 4336,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT985",
-   "record_name": "Weber 45 DCOE chokes (main venturis) and auxiliary venturis",
-   "side": null,
-   "nodes": [
-    "part:PT985"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT986",
-   "name": "Weber 45 DCOE starter jets and starter valves",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "engine_bay",
-   "glb": "details/PT986.glb",
-   "bytes": 4388,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 200.0,
-    "y": 16.7,
-    "z": 16.7
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT986",
-   "record_name": "Weber 45 DCOE starter jets and starter valves",
-   "side": null,
-   "nodes": [
-    "part:PT986"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT987",
-   "name": "Weber 45 DCOE cover gasket and jets inspection cover gasket",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "engine_bay",
-   "glb": "details/PT987.glb",
-   "bytes": 7532,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the engine_bay zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 50.0,
-    "z": 50.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT987",
-   "record_name": "Weber 45 DCOE cover gasket and jets inspection cover gasket",
-   "side": null,
-   "nodes": [
-    "part:PT987"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the engine_bay zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT305",
-   "name": "Oscillator unit",
-   "kind": "part",
-   "system": "electrical",
-   "zone": "front",
-   "glb": "details/PT305.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the front zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT305",
-   "record_name": "Oscillator unit",
-   "side": null,
-   "nodes": [
-    "part:PT305"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the front zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT594",
-   "name": "Headlamp retractor relay",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "front",
-   "glb": "details/PT594.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the front zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT594",
-   "record_name": "Headlamp retractor relay",
-   "side": null,
-   "nodes": [
-    "part:PT594"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the front zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT598",
-   "name": "Front side turn lamp, R and L",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "front",
-   "glb": "details/PT598.glb",
-   "bytes": 4360,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the front zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT598",
-   "record_name": "Front side turn lamp, R and L",
-   "side": null,
-   "nodes": [
-    "part:PT598"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the front zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT599",
-   "name": "Front side turn lamp bulb, 194 (3.8 W)",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "front",
-   "glb": "details/PT599.glb",
-   "bytes": 10312,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the front zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 49.8,
-    "y": 49.6,
-    "z": 50.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT599",
-   "record_name": "Front side turn lamp bulb, 194 (3.8 W)",
-   "side": null,
-   "nodes": [
-    "part:PT599"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the front zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT600",
-   "name": "Front side turn lamp lens, R and L",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "front",
-   "glb": "details/PT600.glb",
-   "bytes": 4360,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the front zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT600",
-   "record_name": "Front side turn lamp lens, R and L",
-   "side": null,
-   "nodes": [
-    "part:PT600"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the front zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT608",
-   "name": "Rear side turn lamp, R and L",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "rear",
-   "glb": "details/PT608.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the rear zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT608",
-   "record_name": "Rear side turn lamp, R and L",
-   "side": null,
-   "nodes": [
-    "part:PT608"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the rear zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT609",
-   "name": "Rear side turn lamp bulb, 194 (3.8 W)",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "rear",
-   "glb": "details/PT609.glb",
-   "bytes": 10348,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the rear zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 48.5,
-    "y": 48.3,
-    "z": 48.6
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT609",
-   "record_name": "Rear side turn lamp bulb, 194 (3.8 W)",
-   "side": null,
-   "nodes": [
-    "part:PT609"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the rear zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT610",
-   "name": "Rear side turn lamp lens, R and L",
-   "kind": "part",
-   "system": "lighting",
-   "zone": "rear",
-   "glb": "details/PT610.glb",
-   "bytes": 4364,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the rear zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 20.0,
-    "y": 40.0,
-    "z": 40.0
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT610",
-   "record_name": "Rear side turn lamp lens, R and L",
-   "side": null,
-   "nodes": [
-    "part:PT610"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the rear zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT180",
-   "name": "Fuel cut valve (factory)",
-   "kind": "part",
-   "system": "fuel",
-   "zone": "underbody",
-   "glb": "details/PT180.glb",
-   "bytes": 4392,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the underbody zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 38.4,
-    "y": 20.0,
-    "z": 38.4
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT180",
-   "record_name": "Fuel cut valve (factory)",
-   "side": null,
-   "nodes": [
-    "part:PT180"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the underbody zone; replace it with the part when the work reaches it"
-  },
-  {
-   "id": "PT550",
-   "name": "Exhaust heat protector, upper",
-   "kind": "part",
-   "system": "engine",
-   "zone": "underbody",
-   "glb": "details/PT550.glb",
-   "bytes": 4392,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "world": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "spread through the underbody zone (the last build)",
-   "confirm": true,
-   "size_mm": {
-    "x": 38.4,
-    "y": 20.0,
-    "z": 38.4
-   },
-   "origin": "the car's origin; the glb is built in the car's frame",
-   "made_from": "guess",
-   "state": "rough",
-   "mate": {
-    "to": "PT704",
-    "kind": "fits-in",
-    "fasteners": [],
-    "apart": {
-     "x": 0.0,
-     "y": 0.0,
-     "z": 40.0
-    }
-   },
-   "children": [],
-   "source": "02-PROJECTS/03-cad/model/details (details/params.py (a placeholder))",
-   "record": "PT550",
-   "record_name": "Exhaust heat protector, upper",
-   "side": null,
-   "nodes": [
-    "part:PT550"
-   ],
-   "assembly": "details",
-   "dims": [
-    {
-     "dim": "spread",
-     "value_mm": 0.8,
-     "how": "guess",
-     "source": ""
-    }
-   ],
-   "note": "a placeholder - drawn by the details generator spread through the underbody zone; replace it with the part when the work reaches it"
   }
  ],
  "links": [],
