@@ -23,7 +23,7 @@ apart, and Part 4 starts at E35. A row's part is derived from its gate, never ty
 that needs the car apart gates on S1. What S1 itself waits on is block `01.12` (2026-09-26).
 
 **His rows are a manual, not a list** (D-533, D-659). A project that declares `briefs` and `steps`
-(today `02-electrical` and `01-engine`; every project with rows of his is meant to) holds, for
+(every project with rows of his, since 2026-10-18: `02-electrical`, `01-engine`, `04-luxury`, `02-APP`, `03-cad`) holds, for
 every open row of his:
 
 - one `briefs` row keyed by the work id: `goal` (what is true when it is done), `where`,

@@ -1,0 +1,159 @@
+id,goal,where,time,tools,parts,before,know,done_when,if_not,record,why,if_skipped
+B02,"Every rust spot, dent, crack and bad paint on the car is photographed and written down by zone, and every window's film is known, so the body work can be priced and 00-CAR K-007 closed.","Around the car outside, then under it on stands; the cargo floor and the spare well with the mat up",2 h,"A torch
+A flat screwdriver, to press bubbles gently
+A magnet - filler does not hold it
+Your phone camera
+A ruler to lay beside each spot
+Jack, stands and chocks for the underside",,"The car clean enough to see the paint, in daylight
+Stands under the car before you go under it - never a jack alone","FB RX-7s rust first at the rear wheel arches and the lower rear quarters, the bottom of the hatch and its glass surround, the sills, the floor pans and the spare-wheel well, the battery tray, the bottoms of the front fenders and the doors, and the lower corners of the windshield frame [B02 note]
+The rust's extent has never been surveyed [00-CAR K-007]
+Already seen: paint lifting in patches on the left quarter below the quarter window, rust staining on the driver's sill lip, the window frames' black finish flaking at the mirrors [00-CAR photos PX-097 PX-073 PX-100]
+The hatch glass carries aftermarket tint film that is bubbling, and the defog grid is lifting with it [00-CAR K-026]
+The car is to be reshaped, then repainted Dark Metallic Emerald Green, seamless [D-425, D-475, D-527]","One photo and one line per finding, every zone covered (engine bay, front, dash, cabin, doors, cargo, rear, underbody, corners), and a yes or no for film on each window.","If a bubble gives under the screwdriver, say so for that spot: it is rot that needs metal, not surface rust. If you cannot get under the car safely, do the outside and the cargo floor now and say the underside is still to do.","Tick the row; in your words each finding as zone, place, size in mm, solid or soft, and the photo names. The agent writes a 00-CAR issues row per finding and files the photos in the photos table.",The body routes (D-527) and the paint (D-475) are priced from this; a soft spot found now changes what the body shop quotes. Closes 00-CAR K-007.,"The body shop surveys it at quote time with the car already there and no record of its own; a soft spot found then is a surprise in the price, and K-007 stays open."
+B03,"The two-character interior trim code is in the record, read off the car's own plate.","Under the hood, at the plate you read the paint code from",5 min,"A torch
+A rag",,Hood up and on its prop,"The paint code K3 came off the same plate [D-527]
+The 1985 manual draws the chassis number plate on top of the firewall in the engine bay; owners describe a screw-on data plate under the hood, the chassis number stamped into the firewall, and a door-post sticker with the VIN and build date [00-CAR PT968]
+The VIN stamping is on the cowl top; the certification label with the VIN and build date is on the driver's door post [00-CAR photos PX-077 PX-072]
+About fifty 00-CAR parts rows doubt only which colour variant is fitted; the trim code settles them from the catalogue [B03 note]","The two characters typed in the app, exactly as stamped.","If the plate has no TRIM field, photograph the whole plate and say so; the colour variants are then settled from the interior as it is (red velour, PX-011).",The two characters; a photo of the plate helps.,Drops the colour doubt from about fifty 00-CAR parts rows (B03 note); the interior plan (D-571) starts from what is fitted.,The fifty rows keep their confirm until each part is in hand; nothing else waits.
+I1,"The factory heater control head and its three lever cables are out, and the three HVAC servos (LP19) sit on the heater box's cable arms, each moving its door through the full travel.","The centre stack and under the dash, both sides of the heater box",A day,"Phillips and small sockets
+A trim tool
+A torch
+Labels and a marker
+The servo brackets, made at the bench first
+A servo tester and a 6 V bench supply",LP19,"Electrical's shakedown is finished (02-electrical E34): modules join a finished car [D-081]
+The DCU and the panel's electronics are already in from electrical E26 [D-374]
+Battery disconnected at the negative post","The three cables run from the control head's levers to the heater box doors: mode, temperature, fresh or recirculated [00-CAR PT220 PT209 PT227]
+The servos are FEETECH FS5115M, 15.5 kg-cm at 6 V, 3.3 V signal; four bought, three plus a spare [LP19]
+The servo headers are on the DCU, SN15 [I1 note]
+The centre stack today: the heater control panel, the Clarion radio, the cassette deck, the AEM gauge, the selector [00-CAR photos PX-003]","Each servo moves its door end to end on the servo tester with no binding, and the control head is out and boxed with its cables.","A cable arm that binds under the servo's pull: do not force it; free the door at the heater box first (dust, a sagging seal). A servo that stalls at a door's stop is the wrong horn length, not a fault.",Tick; which door each servo drives and its SN15 header; anything broken on the way out.,"The first climate row: I3 (blower), I6 (PMU) and I7 (commissioning) wait on it; the centre stack comes apart once (I1 item).","Climate stays on the factory levers; the DCU panel's climate keys do nothing, and the control head stays in the stack, which the faceplate (I8, D-488) does not allow for."
+I3,"The new blower motor is in the blower case on the L3-BLW feed, its final stage in the old resistor pack's hole, and the DCU's PWM pigtail reaches it.","Under the glovebox, at the blower case",3 h,"Phillips and 8 and 10 mm sockets
+A torch
+The bench supply
+A clamp meter",LP17 LP18,"I1 done: the centre stack is apart
+Battery off at the negative post","The blower case hangs under the glovebox beside the heater case [00-CAR PT221, photos PX-010]
+The motor is a Four Seasons 35483, two-wire, Mazda 8871-76-453 interchange [LP17]
+The final stage is a Pololu G2 24v21: 21 A continuous, PWM run at 25-40 kHz, a Schottky across the motor, conformal-coated [LP18]
+The final stage mounts in the old resistor pack's hole, for airflow [D-308, 02-electrical D-257]
+Electrical runs the DCU's PWM pigtail (SN14) to the final stage at E39 [D-451]","The blower pushes air out of the vents at full and part speed from the panel, and is silent at part speed.","Air into the case instead of out: swap the two motor leads at the final stage. A whine at part speed means the PWM frequency is below 20 kHz: a setting, not a part.",Tick; the motor's current at full speed from the clamp meter.,I6 sets O16's limit from it; I7 commissions on it.,"The factory blower and resistor pack stay; the DCU cannot set speed smoothly, and the PWM pigtail (E39) hangs unused."
+I6,"The PMU feeds the blower on O16 with the motor's limit, and O4 switches defog on the 0x400 defog key.","The desk, the Windows laptop beside the car",1 h,"The Windows laptop with the PMU client [02-electrical D-376]
+The USB lead to the PMU",,I3 done and the electrical shakedown finished (02-electrical E34),"The key bits are 0x400 bytes 0-1 [02-electrical F-016]
+O16's limit comes from the motor's sheet [D-126]
+The hatch and fuel-door keys are electrical's, not this row's [D-450]","The blower runs from the panel with O16's current on the diagnostics page under its limit, and the defog key toggles O4.",O16 trips at full speed: the limit is under the motor's running current - raise it one step and say so.,Tick; the O16 limit you set and the full-speed current the page shows.,I7 commissions on it.,The blower and the defog have no feed; climate cannot be commissioned (I7).
+I7,"Climate works from the panel: the servo endpoints set, the blower silent at part speed, every comfort switch back to off through a DCU reset, and defog, hatch and fuel-door keys working.","The driver's seat, the laptop beside you",2 h,"The Windows laptop with the PMU client
+A stopwatch",,I6 done,"Silent at part speed is what the >= 20 kHz final stage is for [D-308]
+The endpoints are stored with the climate memory, SN15 [I7 note]","Every door reaches both stops from the panel, the blower is silent at part speed, a DCU reset leaves every comfort switch off, and the three keys work.","A door that stops short: the endpoint, not the servo - re-store it. A switch still on after a reset: the DCU's default, a software fix.",Tick; anything that did not pass and what it did instead.,I8 closes the stack over a working climate.,The stack is closed (I8) over an uncommissioned climate; opening it again is the centre stack apart twice.
+I8,"The panel's faceplate and knobs are on, and the centre stack is closed.",The centre stack,1 h,"Phillips
+A trim tool",LP20,I7 done,"The faceplate is factory-style: a flat plate with its own caps over the panel's switches, lit through the caps [D-488]
+The faceplate is the front of the Control Unit, not a plate over a separate panel [02-electrical D-479]
+Illumination from the panel's own lights, dimmed with the dash [02-electrical D-458]","The plate flush in the stack, every key lit and dimming with the dash, every knob turning its encoder.","A cap that sticks: the plate sits too deep on that key - a shim, not force.",Tick.,The stack's last row; I9 (the binnacle) can follow in any order.,"The panel's switches stay bare in the stack; usable, unfinished."
+I9,"The binnacle bezel is shaped over the display plate, finished, and refitted, with the display unchanged behind it.","The bench, then the dash","A weekend, with curing time","Foam, fibreglass cloth, epoxy, filler, primer and finish (LP29)
+Sanding blocks, 80 to 400 grit
+Gloves, a respirator, a drop sheet
+Phillips",LP29,"H-006 done and the electrical shakedown finished (02-electrical E34)
+Work outside or with the doors open: epoxy and dust","The display has been the car's instrument on its plain plate since the electrical build [02-electrical D-268]
+Nothing electrical changes: the ribbon and the button stay as they are [D-159]
+The bezel is a foam plug, fibreglass cloth, epoxy, filler, primer and finish over the binnacle plate [LP29]
+The factory meter hood is the shape to match [00-CAR PT619, photos PX-075]","The bezel sits on the plate with no gap at the dash, the display fully in view from the seat, the finish even.","A gap at the dash: filler and another sand, not shims. The display partly hidden: the plug was too tall - cut it back before the skin.",Tick; a photo from the driver's seat.,I10 checks the display through it.,"The display stays on its plain plate: works, looks unfinished."
+I10,"The display is legible through the new bezel in noon sun and at night, and its instant-on time is measured.","The driver's seat, at noon and after dark","30 min, on two occasions",A stopwatch,,I9 done,Instant-on is the target: the display up before the engine [D-192],"Readable in both lights without leaning, and the key-on to first-frame time written down, three tries.",Washed out at noon: say where the sun was; a shade lip on the bezel is a small change. Slow to come up: the time is what it is - say it.,Tick; the three times in seconds; what was hard to read and when.,A display that cannot be read in sun is an electrical finding (02-electrical D-268's build); the bezel's shape may change.,The display is used unchecked; a legibility fault shows up on the road.
+I11,"The floor is deadened under the carpet and the new seats are in on their rails, plugged into electrical's under-seat feeds, each seat's current measured.","The cabin, seats and carpet out",A weekend,"14 mm socket and a breaker bar for the seat bolts
+A roller for the butyl
+A knife and a straight edge
+Degreaser and rags
+A clamp meter",LP33 LP52,"I1 done
+Battery off at the negative post
+The seats' installation sheet in hand: floor width, bolt positions, headroom are confirm [LP52]","The seats are RECARO Ergomed ES with the Climate Package, power-adjusted, own switch pack, power and ground only [LP52, D-530]
+The under-seat feeds are electrical's A14 [D-450]
+The heated nozzles and park de-icer are cancelled; L2-F1 17 stays a sealing plug [D-329]
+Measure each seat's current before closing up: V-101's figures are confirm [I11 note]
+The deadening is Noico 80 mil butyl, Noico Red 150 mil closed-cell foam and 1 lb MLV [LP33]
+The seats today are red velour on the factory rails [00-CAR photos PX-011]","Carpet down over three layers, both seats bolted and sliding, each seat's current at full heat and full fan written down.","A seat whose bolt pattern misses the floor's: stop - an adapter rail is a parts row, not a drilled floor. A current above the feed's fuse: say the number; electrical re-sizes the feed.",Tick; each seat's current at full heat and full fan; the heated and ventilated feel after ten minutes.,Electrical's A14 feeds are sized from the currents; the seat heating keys on the panel are live after this.,"The red velour seats stay; the under-seat feeds hang capped, and the floor is undeadened under a carpet that comes up once."
+I12,"Both door cards are off, a heat pad is bonded to each mirror's glass, and both mirrors are plugged into electrical's door harness.","Each door, card off",3 h,"A trim tool
+Phillips
+A heat gun or a hair dryer
+The pads' adhesive (LP34)
+Isopropyl and rags",LP34,"W-332 answered: the mirror pins are known
+The electrical shakedown finished (02-electrical E34)
+Battery off at the negative post","The FB mirror heads are kept: one motor plus a clutch coil each [D-359]
+Mirror heat is a bonded resistive pad on the F14 feed [D-332]
+The DCU drives the mirrors through DP-DCU 19-22 and a tail from the PMU box to L4-S2 [02-electrical D-360 D-472]
+Every mirror pin label is confirm until W-332 is in [W-332]
+The door cards: a cloth insert, a chrome inner handle, a window crank, an armrest [00-CAR photos PX-005 PX-017]","Each glass back on its clip with a pad behind it, the pad's leads in the door, and each mirror on the door harness.","A glass that will not come off its clip cold: warm it; one that cracks is the mirror glass row's problem (a parts row), not a reason to force the next one.",Tick; any clip or card fastener broken.,I13 (regulators) uses the same open doors; I14 tests both.,No mirror heat: the F14 feed stays capped; the thumbstick still moves the mirrors.
+I13,"Both windows run on the new regulators and motors, plugged into electrical's door harness at D1 / D2 1-2.","Each door, card still off",3 h,"10 mm socket
+Phillips
+Tape to hold the glass up",LP36,I12 done: the cards are off,"The window keys are panel keys: the DCU drives K5-K8's coils high-side [02-electrical D-363]
+The motor power is the PMU's MOTOR_BUS on O1 [02-electrical D-357]
+Today's regulators are manual, with crank handles [00-CAR PT807 PT808]","Each glass runs full travel by hand on the motor's lead before the card goes back, with no rub.","A glass that rubs the channel: the regulator's rail alignment, adjust at its slots before the card goes back.",Tick.,I14 tests them; the window keys on the panel are live after it.,The windows stay manual with cranks; the panel's window keys do nothing and K5-K8 idle.
+I14,Mirrors and windows work from the panel and the door cards are back on.,"The driver's seat, the laptop beside you",1 h,"The Windows laptop with the PMU client
+A trim tool",,I13 done,"Enable the window logic in the PMU client first [I14 note]
+Read each motor's current on the diagnostics page and compare with W-332 [I14 note]
+Up and down on one side at once must never both run [I14 item]","Thumbstick moves each mirror on both axes, the press toggles side, heat warms the glass; every window up and down; up plus down on one side runs only one; each motor's current near W-332's figure.","Both windows run on up plus down: stop - the interlock is wrong in the DCU, a software fix before anything else. A current far from W-332's: say the number.",Tick; each motor's current from the page.,The last door row.,The cards go back untested; a fault means the cards off again.
+I15,"The lighting is finished: custom tail lights on D-384's path, the headlamp units on their plates, every bulb LED, and every lamp channel's soft fuse set from a measurement.","Front and rear of the car, then the laptop",A weekend,"Phillips and 10 mm
+The Windows laptop with the PMU client
+A clamp meter
+A wall and tape for the headlamp aim",LP38 LP39 LP40 LP41 LP42 LP43 LP53 LP54,"The electrical shakedown finished on stock bulbs (02-electrical E34) [I15 note]
+X-009 ruled, V-063 and V-066 measured","A limit set for a filament does not protect an LED [D-122]
+The tail-light path is chosen after the aperture is measured [D-384, V-063]
+The headlamps are Grote 94401-5 4x6 LED units on adapter plates in the pop-up buckets [D-358, LP41, LP42]
+Every lamp position, its LED and the part that covers it is a lamps row [D-397, lamps]","Every lamp lights from the panel and the stalk, the headlamps aimed, and each lamp channel's limit set just above its measured current.","A channel that trips with LEDs: its limit is the filament's - measure and re-set, never raise blindly.",Tick; each channel's measured current and the limit you set.,The last lighting row; the lamps table's fates close with it.,The car runs on the shakedown's stock bulbs and filament limits; the tail-light reshape (D-425) waits.
+I16,"The concealed radar subsystem is mounted on electrical's runs: sensors at the nose and in the hatch, the module behind the dash, the alert line into the DCU, nothing visible.","The nose, the hatch, behind the dash",A day,"Phillips and 10 mm
+A trim tool
+Cable ties
+A known radar source to test against",LP44,"Z-002 done and the electrical shakedown finished (02-electrical E34)
+Round X-014 picked the system: nothing is uncapped until it is [I16 note]","The design: front sensors on L2-RDR, rear sensors on L4-HRD, the module on N103 behind the dash, the alert line to the DCU's SN30 through electrical's adapter leads A20 [D-508]
+Escort MAX Ci 360c class, sold through installers [D-502, LP44]
+Fully concealed: nothing on the windshield, nothing visible but the warning on the cluster [D-383]","Every sensor mounted, every capped run either in use or recapped, and the cluster warns on a drive past a known source.","No warning at the source: the alert line's polarity at SN30 (12 V active-high or open-collector, LP44) before anything else.","Tick; where each sensor sits, in your words.",The last luxury row of the radar; the cluster's warning is electrical's display.,The runs stay capped; nothing else waits.
+V-063,"The tail-light aperture is measured: width, height, depth and the mounting, in mm, with a photo.","The rear of the car, the lamp out",30 min,"A tape and a steel rule
+Calipers for the holes
+10 mm socket
+Your phone camera and the ruler",,The measurement day: the car apart to 02-electrical C1,"D-107's 55 cm² of red against FMVSS 108's 50 has no margin for a wrong assumption [V-063 note]
+The tail-light path is chosen after this measurement [D-384]
+The lamps as fitted: the rear combination lamps, one bulb row per function [00-CAR PT601, photos PX-070]","Four numbers and the hole pattern typed, and a photo with the ruler in the opening.",An opening that is not a rectangle: measure the largest rectangle that fits and photograph the shape.,"Width, height, depth; the mounting holes' centres and stud sizes; the photo name.","D-384 picks the tail-light path from it; LP38, LP39 and LP40 are sized from it; I15 fits them.",The tail lights stay stock; the reshape (D-425) waits on the number.
+V-066,"What headlamps are fitted today is known, and the bucket's inner diameter and mounting-hole pattern are measured in mm.","The front of the car, lamps raised",30 min,"Calipers and a steel rule
+Phillips
+Your phone camera and the ruler",,The measurement day: the car apart to 02-electrical C1,"The record says round halogen today, 60/50 W [lamps LA01]
+D-358 ruled 4x6 LED units on adapter plates; this row sizes the plate [D-358, LP42]
+The retractor motors raise the buckets; a knob on each motor raises them by hand [00-CAR PT033]","Round or rectangular and whether an LED housing is already in; the bucket's inner diameter two ways and its holes' count, centres and screw size typed; a photo.","A bucket that is not round: the largest circle that fits, and the photo shows the shape.",The lamp fitted; the diameter; the hole pattern; the photo name.,LP42's plates are made or bought to it; I15 fits them.,"The plates cannot be sized; I15 fits the units on guessed plates, re-made if wrong."
+V-067,"Every bulb's number is read off the bulb itself, the festoons' lengths measured, the rear turn lens colour known, and the switch panel's and lighter's fate said.","Around the car, each lamp opened",1 h,"A torch
+A steel rule
+Phillips and a trim tool",,The measurement day: the car apart to 02-electrical S1,"The trade numbers in the record come from an aftermarket chart and are unverified [D-397, V-067 note]
+The positions to pull: front turn and park LA02, front markers LA04, rear markers LA05, plate LA06, dome LA10, map LA11, luggage LA12, glove box LA13, key ring LA14 [lamps]
+LA20 (switch panel) and LA21 (lighter) get a fate from your answer [lamps LA20 LA21]
+The rear turn signal lens's colour decides the rear turn LEDs [V-067 note]
+The console switch panel and the lighter today [00-CAR photos PX-004 PX-003]","A number against every LA id, lengths for the festoons, the rear lens colour, and stay or go for the switch panel and the lighter.","A bulb with no number on it: its base shape and size in words, and a photo.",Per LA id the number; the festoon lengths in mm; red or amber; stay or go.,"The LED picks (LP43, LP53, LP54) are confirmed or changed from it; LA20 and LA21 get their fate.",The LEDs are bought to chart numbers; a wrong base is a returned part.
+V-103,"The front speaker opening's diameter is measured in mm, at the cut-out.","The kick panel, driver's side",15 min,"Calipers
+A steel rule and a tape
+Phillips and a trim tool",,,"The front speakers chosen: Audison Prima AP 4 100 mm midbass and AP 1 tweeter [LP58, D-528]
+The factory front speaker is a 4 in dual cone [00-CAR PT662]
+Measure the cut-out, not the old speaker [V-103 note]",The number typed in the app.,"A hole that is not round: the smaller of the two ways, and say the shape.",The number in mm.,The audio parts (LP58 to LP62) are confirmed or changed from it; nothing is bought before [D-449].,The speaker is bought to the catalogue's size; a wrong one is a returned part.
+V-104,The depth behind the front speaker's mounting face is measured in mm.,"The kick panel, driver's side, speaker out",15 min,"Calipers
+A steel rule and a tape
+Phillips and a trim tool",,,"A speaker's magnet has to fit in this [V-104 note]
+The AP 4's depth is on its sheet [LP58]",The number typed in the app.,"A hole that is not round: the smaller of the two ways, and say the shape.",The number in mm.,The audio parts (LP58 to LP62) are confirmed or changed from it; nothing is bought before [D-449].,The speaker is bought to the catalogue's size; a wrong one is a returned part.
+V-105,"The rear speaker opening's diameter is measured in mm, at the cut-out in the cargo side trim.","The cargo side trim, driver's side",15 min,"Calipers
+A steel rule and a tape
+Phillips and a trim tool",,,"The surround speakers chosen: Audison Prima APX 5 130 mm coaxial, or APX 6.5 if the opening is 6.5 in [LP59, D-528]
+The grille is in the cargo side trim [00-CAR PT663, photos PX-020 PX-021]",The number typed in the app.,"A hole that is not round: the smaller of the two ways, and say the shape.",The number in mm.,The audio parts (LP58 to LP62) are confirmed or changed from it; nothing is bought before [D-449].,The speaker is bought to the catalogue's size; a wrong one is a returned part.
+V-106,The depth behind the rear speaker's mounting face to the body is measured in mm.,"The cargo side trim, driver's side, speaker out",15 min,"Calipers
+A steel rule and a tape
+Phillips and a trim tool",,,The APX 5's depth is on its sheet [LP59],The number typed in the app.,"A hole that is not round: the smaller of the two ways, and say the shape.",The number in mm.,The audio parts (LP58 to LP62) are confirmed or changed from it; nothing is bought before [D-449].,The speaker is bought to the catalogue's size; a wrong one is a returned part.
+V-107,The driver-side cargo bin's inside length and width are measured in mm.,"The driver-side cargo bin, lid open",15 min,"Calipers
+A steel rule and a tape
+Phillips and a trim tool",,,"The sub box replaces this bin; its volume sets the sub [V-107 note, LP61 LP62]
+The bins behind the seats [00-CAR PT949, photos PX-022]",The number typed in the app.,"A hole that is not round: the smaller of the two ways, and say the shape.",The number in mm.,The audio parts (LP58 to LP62) are confirmed or changed from it; nothing is bought before [D-449].,The speaker is bought to the catalogue's size; a wrong one is a returned part.
+V-108,The driver-side cargo bin's inside depth is measured in mm.,"The driver-side cargo bin, lid open",15 min,"Calipers
+A steel rule and a tape
+Phillips and a trim tool",,,The box's volume comes from V-107 and this [LP62],The number typed in the app.,"A hole that is not round: the smaller of the two ways, and say the shape.",The number in mm.,The audio parts (LP58 to LP62) are confirmed or changed from it; nothing is bought before [D-449].,The speaker is bought to the catalogue's size; a wrong one is a returned part.
+V-109,The clear width between the seats where the centre speaker would sit is measured in mm.,Between the front seats,15 min,"Calipers
+A steel rule and a tape
+Phillips and a trim tool",,,"The centre speaker is an Audison Prima APX 4: cut-out 93 mm, depth 41 mm, firing up between the seats [LP60, D-529]",The number typed in the app.,"A hole that is not round: the smaller of the two ways, and say the shape.",The number in mm.,The audio parts (LP58 to LP62) are confirmed or changed from it; nothing is bought before [D-449].,The speaker is bought to the catalogue's size; a wrong one is a returned part.
+V-110,The height from the console between the seats up to the headliner is measured in mm.,Between the front seats,15 min,"Calipers
+A steel rule and a tape
+Phillips and a trim tool",,,"The centre speaker fires up at the roof [LP60, D-449]",The number typed in the app.,"A hole that is not round: the smaller of the two ways, and say the shape.",The number in mm.,The audio parts (LP58 to LP62) are confirmed or changed from it; nothing is bought before [D-449].,The speaker is bought to the catalogue's size; a wrong one is a returned part.
+W-332,"Each mirror head's pins are known at the door plug: the motor pair, the clutch coil and what it returns to, the resistances, the stall current, and which clutch state moves the glass up and down.","Each door, at the mirror's plug behind the door card",1 h,"A multimeter
+The Ionic battery or a 12 V supply, through the meter's 10 A range
+Jumper leads with small clips
+Paper to draw the plug",,"The mirror unplugged at the door plug
+Battery off at the negative post for the car; the test supply is your own","Each FB mirror is one motor plus a clutch coil [D-359]
+D-360 shares one clutch line between both mirrors and assumes each clutch coil returns to ground; if it returns through a motor pin, D-360 is wrong and becomes a block before anything is crimped [02-electrical D-360]
+Every mirror pin label in the record is confirm until this is in [W-332 note]
+The mirror remote control switch is on the lower dash [00-CAR PT634, photos PX-016]","Per side: a drawn plug with the motor pair and the clutch pins named, the clutch coil's return, the motor's resistance and stall current at 12 V, the clutch coil's resistance, and which clutch state moves the glass up and down.","If the clutch coil's one end is a motor pin, say so first: that is the finding D-360 waits for. A motor that does not run on 12 V: reverse the leads; still nothing, the head is faulty - say so.","Everything above, per side, in your words.",Settles D-360's assumption before electrical crimps L3-S3 5-8; I12 plugs the mirrors on it.,"D-360 stands on its assumption; if wrong, it is found at I14 with the harness crimped."

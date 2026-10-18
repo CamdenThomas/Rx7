@@ -1,0 +1,9 @@
+id,goal,where,time,tools,parts,before,know,done_when,if_not,record,why,if_skipped
+B02,"Every part the A05 plan lists is measured and photographed as it comes off, so the model is true where it was guessed.","The bench beside the car, as each part comes off during the strip (02-electrical S1) and the builds","10 min per part, over the whole strip","Digital calipers, 150 mm
+A steel rule and a tape
+A ruler to lay in every photo
+Your phone camera
+A flat background - a sheet of card",,A05 planned and block 05.03 ruled [D-525],"By hand: calipers, a tape and photos against a ruler; nothing bought; true to about a millimetre on simple parts, weak on curved ones [D-525]
+The parts plan lists every part to model, grouped by system and zone, in build order, with what each needs from you [A05, D-517, D-518]
+An unmeasured size stays confirm until it is measured [R11]
+Your photos have a home: the photos table, named date_zone_subject under 00-CAR/photos [00-CAR photos]","For each part: overall length, width and thickness or diameter, every mounting hole's centre and size, in mm, and two photos with the ruler - in place, then on the card.","A curved part the calipers cannot describe (a panel, a trim piece): photograph it square-on from each side with the ruler and say it needs photo-to-3D later [D-525].","The numbers per part in your words, with the part's 00-CAR id where the plan shows it; the photo names. The agent writes the datums and marks the model's sizes measured.",Every model size that says confirm waits on this; B01's first pass is built on the guesses it replaces.,"The model stays at factory figures and found models; every size marked confirm stays so, and a bracket made from the model may not fit."
