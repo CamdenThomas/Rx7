@@ -17,10 +17,10 @@ PT216,PT216,,,catalogue,6100A-1 BI-075-12 BI-075-13,planned,PT215,all,"climate �
 PT218,PT218,,,catalogue,6115A-1 BI-077-08,planned,PT215,all,"climate · dash · 02-electrical S1 (1) if it comes easily, else 04-luxury I1",31,measure when off
 PT219,PT219,,,catalogue,6115A-1 BI-077-10 BI-077-11,planned,PT215,all,"climate · dash · 02-electrical S1 (1) if it comes easily, else 04-luxury I1",32,measure when off
 PT220,PT220,,,catalogue,6115A-1 BI-077-21 BI-077-22,planned,PT215,all,"climate · dash · 02-electrical S1 (1) if it comes easily, else 04-luxury I1",33,measure when off
-PT850,PT850,,,catalogue,5500A-2 BI-048-08 BI-048-12,planned,PT704,all,body · dash · 02-electrical S1 (2) shrouds off,35,measure when off
-PT851,PT851,,,catalogue,5500A-2 BI-048-11,planned,PT704,all,body · dash · 02-electrical S1 (2) shrouds off,36,measure when off
+PT850,PT850,,02-APP/app/public/design/00-CAR/extras/PT850.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),"Steering column cover, right half; STEP in model/out/extras.step. ",35,measure when off
+PT851,PT851,,02-APP/app/public/design/00-CAR/extras/PT851.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),"Steering column cover, left half; STEP in model/out/extras.step. ",36,measure when off
 PT852,PT852,,,catalogue,5500A-2 BI-048-09 BI-048-10,planned,PT850,all,lighting · dash · 02-electrical S1 (2) shrouds off,37,measure when off
-PT638,PT638,,,catalogue,6611A-1 BI-098-04 BI-098-02,planned,PT704,all,"electrical · dash · 02-electrical S1 (2) measured in place, shrouds off - CK17/CK18",41,measure in place
+PT638,PT638,,02-APP/app/public/design/00-CAR/extras/PT638.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Combination switch (steering column); STEP in model/out/extras.step. ,41,measure in place
 PT640,PT640,,,catalogue,6611A-1 BI-098-07,planned,PT638,all,"electrical · dash · 02-electrical S1 (2) measured in place, shrouds off - CK17/CK18",38,measure in place
 PT641,PT641,,,found,fb-turn-signal-canceler-bridge-printables-themagicd,planned,PT638,all,"electrical · dash · 02-electrical S1 (2) measured in place, shrouds off - CK17/CK18",39,found model fits - check 3 sizes in place
 PT642,PT642,,,catalogue,6611A-1 BI-098-03,planned,PT638,all,"electrical · dash · 02-electrical S1 (2) measured in place, shrouds off - CK17/CK18",40,measure in place
@@ -66,7 +66,7 @@ PT473,PT473,,,catalogue,3200A-1 EC-093-10,planned,PT469,all,electrical · dash �
 PT474,PT474,,,catalogue,3200A-1 EC-093-02,planned,PT469,all,electrical · dash · 02-electrical S1 (3) strip,81,measure when off
 PT614,PT614,,02-APP/app/public/design/00-CAR/cabin/PT614.glb,guess,cabin/params.py,rough,PT823,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Instrument cluster; STEP in model/out/cabin.step. ,91,measure when off
 PT619,PT619,,02-APP/app/public/design/00-CAR/fittings/PT619.glb,guess,fittings/params.py,rough,PT704,the anchors are the body's and cabin's figures; every fitting's size and place is a guess (R11),Meter hood; STEP in model/out/fittings.step. ,82,measure when off
-PT631,PT631,,,catalogue,6610A-1 BI-097-03 BI-097-05,planned,PT704,all,electrical · dash · 02-electrical S1 (3) strip,92,measure when off
+PT631,PT631,,02-APP/app/public/design/00-CAR/extras/PT631.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Cigar lighter; STEP in model/out/extras.step. ,92,measure when off
 PT632,PT632,,,catalogue,6610A-1 BI-097-04,planned,PT631,all,electrical · dash · 02-electrical S1 (3) strip,83,measure when off
 PT655,PT655,,02-APP/app/public/design/00-CAR/trim/PT655.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),Radio; STEP in model/out/trim.step. ,95,measure when off
 PT656,PT656,,,catalogue,6680A-1 BI-104-22,planned,PT655,all,electrical · dash · 02-electrical S1 (3) strip,84,measure when off
@@ -78,8 +78,8 @@ PT849,PT849,,,catalogue,5500A-2 BI-048-02 BI-048-04,planned,PT822,all,electrical
 PT036,PT036,,,catalogue,6610A-1 BI-097-09,planned,PT704,all,electrical · dash · 02-electrical S1 (3) strip,90,measure when off
 PT634,PT634,,,catalogue,6610A-1 BI-097-10,planned,PT704,all,electrical · dash · 02-electrical S1 (3) strip,93,measure when off
 PT635,PT635,,,catalogue,6610A-1 BI-097-12,planned,PT704,all,electrical · dash · 02-electrical S1 (3) strip,94,measure when off
-PT660,PT660,,,catalogue,6680A-2 BI-105-03,planned,PT704,all,electrical · dash · 02-electrical S1 (3) strip,96,measure when off
-PT661,PT661,,,catalogue,6680A-2 BI-105-09,planned,PT704,all,electrical · dash · 02-electrical S1 (3) strip,97,measure when off
+PT660,PT660,,02-APP/app/public/design/00-CAR/extras/PT660.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Main amplifier; STEP in model/out/extras.step. ,96,measure when off
+PT661,PT661,,02-APP/app/public/design/00-CAR/extras/PT661.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Front power amplifier; STEP in model/out/extras.step. ,97,measure when off
 PT840,PT840,,,catalogue,5500A-1 BI-047-01,planned,PT837,all,lighting · dash · 02-electrical S1 (3) strip,98,measure when off
 PT841,PT841,,,catalogue,5500A-1 BI-047-16,planned,PT837,all,lighting · dash · 02-electrical S1 (3) strip,99,measure when off
 PT843,PT843,,,catalogue,5500A-1 BI-047-18,planned,PT837,all,lighting · dash · 02-electrical S1 (3) strip,100,measure when off
@@ -101,7 +101,7 @@ PT872,PT872,,,catalogue,5580A-1 BI-055-10,planned,PT822,all,climate · dash · 0
 PT873,PT873,,,catalogue,5580A-1 BI-055-11,planned,PT822,all,climate · dash · 02-electrical S1 (3) strip,115,measure when off
 PT874,PT874,,,catalogue,5580A-1 BI-055-12,planned,PT822,all,climate · dash · 02-electrical S1 (3) strip,116,measure when off
 PT877,PT877,,,catalogue,5580A-1 BI-055-16 BI-055-17,planned,PT822,all,climate · dash · 02-electrical S1 (3) strip,117,measure when off
-PT867,PT867,,,catalogue,5580A-1 BI-055-07,planned,PT704,all,climate · dash · 02-electrical S1 (3) strip,118,measure when off
+PT867,PT867,,02-APP/app/public/design/00-CAR/extras/PT867.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Defroster hoses; STEP in model/out/extras.step. ,118,measure when off
 PT662,PT662,,,factory,SP-498,planned,PT704,all,electrical · no zone · 02-electrical S1 (3) strip,121,nothing - factory dimension page; check when off
 PT663,PT663,,,catalogue,6680A-2 BI-105-29,planned,PT662,all,electrical · no zone · 02-electrical S1 (3) strip,120,measure when off
 PT949,PT949,,02-APP/app/public/design/00-CAR/cabin/PT949.glb,guess,cabin/params.py,rough,PT704,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Storage boxes (behind the seats); STEP in model/out/cabin.step. ,132,found model fits - check 3 sizes when off
@@ -117,7 +117,7 @@ PT947,PT947,,,catalogue,6860A-1 BI-125-06,planned,PT704,all,body · cargo · 02-
 PT948,PT948,,,catalogue,6860A-1 BI-125-07,planned,PT704,all,body · cargo · 02-electrical S1 (3) strip,131,measure when off
 PT953,PT953,,,catalogue,6900A-2 BI-129-29 BI-129-30,planned,PT704,all,body · cargo · 02-electrical S1 (3) strip,133,measure when off
 PT954,PT954,,,catalogue,6900A-3 BI-130-02 BI-130-03,planned,PT704,all,body · cargo · 02-electrical S1 (3) strip,134,measure when off
-PT558,PT558,,,catalogue,4300A-1 EC-108-19,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip - carpet and pads last,136,measure when off
+PT558,PT558,,02-APP/app/public/design/00-CAR/extras/PT558.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Foot rest; STEP in model/out/extras.step. ,136,measure when off
 PT559,PT559,,,catalogue,4300A-1 EC-108-30,planned,PT558,all,body · cabin · 02-electrical S1 (3) strip - carpet and pads last,135,measure when off
 PT941,PT941,,,catalogue,6860A-1 BI-125-02,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip - carpet and pads last,137,measure when off
 PT942,PT942,,,catalogue,6860A-1 BI-125-03,planned,PT704,all,body · cabin · 02-electrical S1 (3) strip - carpet and pads last,138,measure when off
@@ -140,7 +140,7 @@ PT594,PT594,,,catalogue,5103A-1 BI-033-29,planned,PT704,all,lighting · front ·
 PT310,PT310,,,catalogue,6700A-1 BI-107-13,planned,PT309,all,electrical · dash · 02-electrical E30 factory harness out,155,measure when off
 PT311,PT311,,,catalogue,6700A-1 BI-107-18 BI-107-19,planned,PT310,all,electrical · dash · 02-electrical E30 factory harness out,154,measure when off
 PT325,PT325,,,catalogue,6702A-1 BI-110-01,planned,PT027,all,electrical · dash · 02-electrical E30 factory harness out,156,measure when off
-PT630,PT630,,,catalogue,5540A-1 BI-049-22,planned,PT704,all,electrical · dash · 02-electrical E30 factory harness out,157,measure when off
+PT630,PT630,,02-APP/app/public/design/00-CAR/extras/PT630.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Warning chime; STEP in model/out/extras.step. ,157,measure when off
 PT304,PT304,,,catalogue,6630A-1 BI-101-13,planned,PT027,all,lighting · dash · 02-electrical E30 factory harness out,158,measure when off
 PT318,PT318,,,catalogue,6700A-1 BI-107-24,planned,PT027,all,electrical · rear · 02-electrical E30 factory harness out,160,measure when off
 PT319,PT319,,,catalogue,6700A-1 BI-107-25 BI-107-27,planned,PT318,all,electrical · cargo · 02-electrical E30 factory harness out,159,measure when off
@@ -150,24 +150,24 @@ PT667,PT667,,,catalogue,6680A-2 BI-105-30,planned,PT704,all,electrical · no zon
 PT001,PT001,,,found,grabcad-full-12-a-rotary-engine,planned,PT704,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",198,found model fits - check 3 sizes when off
 PT025,PT025,,02-APP/app/public/design/00-CAR/powertrain/PT025.glb,guess,powertrain/params.py,rough,PT063,every dimension but the trochoid; the places are guesses (R11),Alternator; STEP in model/out/powertrain.step. placed from the SA bay photo (S-632) and the housings; its size a guess,165,found model fits - check 3 sizes when off
 PT026,PT026,,02-APP/app/public/design/00-CAR/powertrain/PT026.glb,guess,powertrain/params.py,rough,PT063,every dimension but the trochoid; the places are guesses (R11),Starter motor; STEP in model/out/powertrain.step. placed from the SA bay photo (S-632) and the housings; its size a guess,166,nothing - factory dimension page; check when off
-PT228,PT228,,,catalogue,1580A-1 EC-049-03 EC-049-02,planned,PT001,all,"climate · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",167,measure when off
+PT228,PT228,,02-APP/app/public/design/00-CAR/extras/PT228.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),A/C compressor bracket and strap; STEP in model/out/extras.step. ,167,measure when off
 PT229,PT229,,,factory,SP-730,planned,PT001,all,"climate · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",168,nothing - factory dimension page; check when off
 PT041,PT041,,,factory,SP-999 SP-1000 SP-1001,planned,PT704,all,"climate · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",169,nothing - factory dimension page; check when off
-PT230,PT230,,,found,grabcad-sanden-refrigerant-compressor; SP-1002 SP-1010 SP-1011,planned,PT704,all,"climate · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",170,found model fits - check 3 sizes when off
-PT244,PT244,,,factory,SP-1037,planned,PT704,all,"climate · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",171,nothing - factory dimension page; check when off
+PT230,PT230,,02-APP/app/public/design/00-CAR/extras/PT230.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),A/C compressor and clutch (on a car with A/C); STEP in model/out/extras.step. ,170,found model fits - check 3 sizes when off
+PT244,PT244,,02-APP/app/public/design/00-CAR/extras/PT244.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),A/C suction and discharge hoses; STEP in model/out/extras.step. ,171,nothing - factory dimension page; check when off
 PT202,PT202,,02-APP/app/public/design/00-CAR/cabin/PT202.glb,guess,cabin/params.py,rough,PT823,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Heater unit; STEP in model/out/cabin.step. ,414,measure in place
 PT210,PT210,,02-APP/app/public/design/00-CAR/hardware/PT210.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Heater hose no. 1 (engine to the heater's inlet); STEP in model/out/hardware.step. ,172,measure when off
 PT211,PT211,,02-APP/app/public/design/00-CAR/hardware/PT211.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Heater hose no. 2 (the heater's outlet back to the engine); STEP in model/out/hardware.step. ,173,measure when off
-PT212,PT212,,,catalogue,6100A-1 BI-075-18,planned,PT202,all,"climate · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",174,measure when off
-PT213,PT213,,,catalogue,6100A-1 BI-075-21 BI-075-20,planned,PT202,all,"climate · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",175,measure when off
+PT212,PT212,,02-APP/app/public/design/00-CAR/extras/PT212.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Heater hose no. 3; STEP in model/out/extras.step. ,174,measure when off
+PT213,PT213,,02-APP/app/public/design/00-CAR/extras/PT213.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Heater pipe; STEP in model/out/extras.step. ,175,measure when off
 PT054,PT054,,,factory,SP-1088 SP-1089 SP-1090,planned,PT704,all,"transmission · underbody · 01-engine CP01 the 12A, automatic, Weber, exhaust out",228,nothing - factory dimension page; check when off
 PT340,PT340,,02-APP/app/public/design/00-CAR/powertrain/PT340.glb,guess,powertrain/params.py,rough,PT331,every dimension but the trochoid; the places are guesses (R11),Transmission case; STEP in model/out/powertrain.step. ,706,bench: open the unit
 PT354,PT354,,,catalogue,1920A-1 EC-064-38,planned,PT340,all,transmission · underbody · inside PT054 - when it is opened (D-517),711,bench: open the unit
 PT337,PT337,,,catalogue,1910A-1 EC-062-26 EC-062-25,planned,PT354,all,"transmission · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",176,measure when off
 PT358,PT358,,,catalogue,1920A-2 EC-065-11 EC-065-12,planned,PT340,all,"transmission · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",179,measure when off
 PT359,PT359,,,catalogue,1920A-2 EC-065-13,planned,PT358,all,"transmission · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",177,measure when off
-PT338,PT338,,,catalogue,1910A-1 EC-062-28 EC-062-30,planned,PT054,all,"transmission · underbody · 01-engine CP01 the 12A, automatic, Weber, exhaust out",227,measure when off
-PT339,PT339,,,catalogue,1910A-1 EC-062-33 EC-062-36,planned,PT338,all,"transmission · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",178,measure when off
+PT338,PT338,,02-APP/app/public/design/00-CAR/extras/PT338.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),ATF cooler pipes; STEP in model/out/extras.step. ,227,measure when off
+PT339,PT339,,02-APP/app/public/design/00-CAR/extras/PT339.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),ATF cooler hoses; STEP in model/out/extras.step. ,178,measure when off
 PT005,PT005,,02-APP/app/public/design/00-CAR/powertrain/PT005.glb,guess,powertrain/params.py,rough,PT086,every dimension but the trochoid; the places are guesses (R11),Alternator belt; STEP in model/out/powertrain.step. its run round the pulleys a guess,180,nothing - factory dimension page; check when off
 PT074,PT074,,,catalogue,1030A-1 EC-026-10,planned,PT001,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",187,measure when off
 PT075,PT075,,,catalogue,1030A-1 EC-026-07,planned,PT074,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",181,measure when off
@@ -175,7 +175,7 @@ PT077,PT077,,02-APP/app/public/design/00-CAR/powertrain/PT077.glb,guess,powertra
 PT078,PT078,,,catalogue,1040A-1 EC-027-21 EC-027-22,planned,PT077,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",182,measure when off
 PT101,PT101,,02-APP/app/public/design/00-CAR/powertrain/PT101.glb,guess,powertrain/params.py,rough,PT062,every dimension but the trochoid; the places are guesses (R11),"Exhaust manifold (with its heat insulator); STEP in model/out/powertrain.step. on the right, low - a guess",190,measure when off
 PT102,PT102,,,catalogue,1310A-1 EC-032-01,planned,PT101,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",183,measure when off
-PT103,PT103,,,catalogue,1310A-1 EC-032-03,planned,PT101,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",184,measure when off
+PT103,PT103,,02-APP/app/public/design/00-CAR/extras/PT103.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Hot air duct; STEP in model/out/extras.step. ,184,measure when off
 PT110,PT110,,,catalogue,1400A-1 EC-044-15,planned,PT001,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",191,measure when off
 PT003,PT003,,02-APP/app/public/design/00-CAR/powertrain/PT003.glb,guess,powertrain/params.py,rough,PT063,every dimension but the trochoid; the places are guesses (R11),Oil filter; STEP in model/out/powertrain.step. placed from the SA bay photo (S-632) and the housings; its size a guess,185,nothing - factory dimension page; check when off
 PT004,PT004,,,catalogue,6600A-1 BI-095-02,planned,PT001,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",186,measure when off
@@ -189,7 +189,7 @@ PT200,PT200,,,catalogue,1500A-1 EC-046-04 EC-046-03,planned,PT198,all,"engine ·
 PT201,PT201,,,catalogue,1500A-1 EC-046-06 EC-046-07,planned,PT198,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",197,measure when off
 PT012,PT012,,,guess,,planned,PT704,all,"engine · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",199,measure when off
 PT013,PT013,,02-APP/app/public/design/00-CAR/powertrain/PT013.glb,guess,powertrain/params.py,rough,PT063,every dimension but the trochoid; the places are guesses (R11),"Ignition coils, leading and trailing; STEP in model/out/powertrain.step. placed from the SA bay photo (S-632) and the housings; its size a guess",203,measure when off
-PT018,PT018,,,catalogue,1800A-1 EC-056-08,planned,PT013,all,"ignition · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",200,measure when off
+PT018,PT018,,02-APP/app/public/design/00-CAR/extras/PT018.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Coil wires; STEP in model/out/extras.step. ,200,measure when off
 PT014,PT014,,02-APP/app/public/design/00-CAR/powertrain/PT014.glb,guess,powertrain/params.py,rough,PT063,every dimension but the trochoid; the places are guesses (R11),Distributor; STEP in model/out/powertrain.step. placed from the SA bay photo (S-632) and the housings; its size a guess,204,found model fits - check 3 sizes when off
 PT015,PT015,,,catalogue,1820A-1 EC-057-07 EC-057-09,planned,PT014,all,"ignition · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",201,measure when off
 PT017,PT017,,,catalogue,1800A-1 EC-056-07 EC-056-08,planned,PT014,all,"ignition · engine_bay · 01-engine CP01 the 12A, automatic, Weber, exhaust out",202,measure when off
@@ -224,7 +224,7 @@ PT543,PT543,,02-APP/app/public/design/00-CAR/hardware/PT543.glb,guess,hardware/p
 PT410,PT410,,02-APP/app/public/design/00-CAR/cabin/PT410.glb,guess,cabin/params.py,rough,PT861,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Shift lever (automatic selector); STEP in model/out/cabin.step. the 3N71B's selector; the BP swap's gear lever is 01-engine J4,237,measure when off
 PT417,PT417,,,catalogue,4600A-1 EC-115-20 EC-115-18,planned,PT410,all,transmission · dash · 01-engine CP03 shifter opening,236,measure when off
 PT416,PT416,,,catalogue,4600A-1 EC-115-17,planned,PT417,all,transmission · dash · 01-engine CP03 shifter opening,233,measure when off
-PT412,PT412,,,catalogue,4600A-1 EC-115-06 EC-115-07,planned,PT410,all,transmission · dash · 01-engine CP03 shifter opening,234,measure when off
+PT412,PT412,,02-APP/app/public/design/00-CAR/extras/PT412.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Shift knob; STEP in model/out/extras.step. ,234,measure when off
 PT415,PT415,,,catalogue,4600A-1 EC-115-16,planned,PT410,all,transmission · dash · 01-engine CP03 shifter opening,235,measure when off
 PT418,PT418,,,catalogue,4600A-1 EC-115-21,planned,PT417,all,transmission · underbody · 01-engine CP03 shifter opening,240,measure when off
 PT419,PT419,,,catalogue,4600A-1 EC-115-22,planned,PT418,all,transmission · underbody · 01-engine CP03 shifter opening,238,measure when off
@@ -235,7 +235,7 @@ PT554,PT554,,,catalogue,4300A-1 EC-108-09,planned,PT553,all,brakes · cabin · 0
 PT555,PT555,,,catalogue,4300A-1 EC-108-11,planned,PT553,all,brakes · cabin · 01-engine CP05 manual pedal box,243,measure when off
 PT556,PT556,,,catalogue,4300A-1 EC-108-13,planned,PT553,all,brakes · cabin · 01-engine CP05 manual pedal box,244,measure when off
 PT164,PT164,,02-APP/app/public/design/00-CAR/cabin/PT164.glb,factory,SP-1074; cabin/params.py,rough,PT704,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),Accelerator pedal and arm; STEP in model/out/cabin.step. ,249,nothing - factory dimension page; check when off
-PT166,PT166,,,factory,SP-1076,planned,PT164,all,fuel · engine_bay · 01-engine CP09 pedal at the dash,246,nothing - factory dimension page; check when off
+PT166,PT166,,02-APP/app/public/design/00-CAR/extras/PT166.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Accelerator cable; STEP in model/out/extras.step. ,246,nothing - factory dimension page; check when off
 PT643,PT643,,,factory,SP-1221,planned,PT704,all,transmission · cabin · 01-engine CP09 pedal at the dash,247,nothing - factory dimension page; check when off
 PT165,PT165,,,catalogue,4160A-1 EC-106-09,planned,PT164,all,fuel · cabin · 01-engine CP09 pedal at the dash,248,measure when off
 PT167,PT167,,02-APP/app/public/design/00-CAR/fuel/PT167.glb,factory,fuel/params.py,rough,PT704,every dimension and place: the tank is a box of its factory capacity (R11),Fuel tank; STEP in model/out/fuel.step. 421 long as a box; its sender opening is DS12,257,nothing - factory dimension page; check when off
@@ -308,7 +308,7 @@ PT507,PT507,,,catalogue,3400A-1 EC-098-06,planned,PT056,all,suspension · corner
 PT510,PT510,,,catalogue,3400A-1 EC-098-08,planned,PT056,all,suspension · corners · 01-engine CP10 front springs - the struts out,316,measure when off
 PT511,PT511,,,catalogue,3400A-1 EC-098-10,planned,PT056,all,suspension · corners · 01-engine CP10 front springs - the struts out,317,measure when off
 PT221,PT221,,02-APP/app/public/design/00-CAR/trim/PT221.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),Heater blower unit; STEP in model/out/trim.step. ,417,measure in place
-PT039,PT039,,,factory,SP-736 SP-737 SP-738 SP-739,planned,PT221,all,climate · dash · 04-luxury I3 new blower motor,320,nothing - factory dimension page; check when off
+PT039,PT039,,02-APP/app/public/design/00-CAR/extras/PT039.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Blower motor; STEP in model/out/extras.step. ,320,nothing - factory dimension page; check when off
 PT224,PT224,,,catalogue,6120A-1 BI-078-27,planned,PT039,all,climate · dash · 04-luxury I3 new blower motor,319,measure when off
 PT225,PT225,,,catalogue,6120A-1 BI-078-13,planned,PT221,all,climate · dash · 04-luxury I3 new blower motor,321,measure when off
 PT226,PT226,,,catalogue,6120A-1 BI-078-20,planned,PT221,all,climate · dash · 04-luxury I3 new blower motor,322,measure when off
@@ -354,8 +354,8 @@ PT678,PT678,,02-APP/app/public/design/00-CAR/trim/PT678.glb,guess,trim/params.py
 PT684,PT684,,02-APP/app/public/design/00-CAR/trim/PT684.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),Wiper linkage and pivots; STEP in model/out/trim.step. ,356,measure in place
 PT240,PT240,,02-APP/app/public/design/00-CAR/trim/PT240.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),A/C receiver-drier (on a car with A/C); STEP in model/out/trim.step. ,357,nothing - factory dimension page; check in place
 PT241,PT241,,,catalogue,6132AB-1 BI-081-02,planned,PT240,all,climate · engine_bay · stays on - measured in place,358,measure in place
-PT242,PT242,,,factory,SP-1033,planned,PT704,all,climate · engine_bay · stays on - measured in place,359,nothing - factory dimension page; check in place
-PT243,PT243,,,factory,SP-1034 SP-1035,planned,PT704,all,climate · engine_bay · stays on - measured in place,360,nothing - factory dimension page; check in place
+PT242,PT242,,02-APP/app/public/design/00-CAR/extras/PT242.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),"A/C liquid hose, condenser to receiver-drier; STEP in model/out/extras.step. ",359,nothing - factory dimension page; check in place
+PT243,PT243,,02-APP/app/public/design/00-CAR/extras/PT243.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),"A/C liquid hose, receiver-drier to evaporator; STEP in model/out/extras.step. ",360,nothing - factory dimension page; check in place
 PT245,PT245,,,catalogue,6132AB-1 BI-081-31 BI-081-28,planned,PT704,all,climate · engine_bay · stays on - measured in place,361,measure in place
 PT295,PT295,,,catalogue,6600A-1 BI-095-10 BI-095-11,planned,PT704,all,engine · engine_bay · stays on - measured in place,362,measure in place
 PT561,PT561,,,catalogue,4340A-1 EC-110-05,planned,PT560,all,brakes · engine_bay · stays on - measured in place,366,measure in place
@@ -392,9 +392,9 @@ PT598,PT598,,,found,fb-rx7-1983-modified-3dwarehouse-zxt,planned,PT704,all,light
 PT600,PT600,,,catalogue,5105A-1 BI-034-10 BI-034-11,planned,PT598,all,lighting · front · stays on - measured in place,400,measure in place
 PT239,PT239,,02-APP/app/public/design/00-CAR/trim/PT239.glb,guess,trim/params.py,rough,PT704,every size and place inside the body's figures (R11),A/C condenser (on a car with A/C); STEP in model/out/trim.step. ,401,nothing - factory dimension page; check in place
 PT763,PT763,,,catalogue,5310A-1 BI-042-39; 5310A-2,planned,PT704,all,body · dash · stays on - measured in place,402,measure in place
-PT707,PT707,,,catalogue,0900A-1 BI-025-24,planned,PT704,all,body · dash · stays on - measured in place,403,measure in place
+PT707,PT707,,02-APP/app/public/design/00-CAR/extras/PT707.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Steering lock and ignition key cylinder; STEP in model/out/extras.step. ,403,measure in place
 PT487,PT487,,,catalogue,3210A-1 EC-094-01 EC-094-02,planned,PT053,all,steering · dash · stays on - measured in place,404,measure in place
-PT301,PT301,,,catalogue,6630A-1 BI-101-04 BI-101-05,planned,PT704,all,electrical · dash · stays on - measured in place,405,measure in place
+PT301,PT301,,02-APP/app/public/design/00-CAR/extras/PT301.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Central processing unit (warning and flasher control); STEP in model/out/extras.step. ,405,measure in place
 PT303,PT303,,,catalogue,6630A-1 BI-101-12,planned,PT301,all,electrical · dash · stays on - measured in place,406,measure in place
 PT708,PT708,,,catalogue,0900A-1 BI-025-11 BI-025-12,planned,PT707,all,electrical · dash · stays on - measured in place,407,measure in place
 PT709,PT709,,,catalogue,0900A-1 BI-025-13,planned,PT707,all,electrical · dash · stays on - measured in place,408,measure in place
@@ -481,9 +481,9 @@ PT611,PT611,,,catalogue,5125A-1 BI-038-01,planned,PT704,all,lighting · cargo ·
 PT613,PT613,,,catalogue,5125A-1 BI-038-03,planned,PT611,all,lighting · cargo · stays on - measured in place,492,measure in place
 PT532,PT532,,02-APP/app/public/design/00-CAR/hardware/PT532.glb,factory,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),"Spare wheel (mini, 4-T x 15); STEP in model/out/hardware.step. ",493,measure in place
 PT533,PT533,,02-APP/app/public/design/00-CAR/hardware/PT533.glb,factory,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Spare tyre (T135/70 D 15); STEP in model/out/hardware.step. ,494,measure in place
-PT534,PT534,,,catalogue,3700A-2 EC-101-14,planned,PT532,all,wheels · cargo · stays on - measured in place,495,measure in place
+PT534,PT534,,02-APP/app/public/design/00-CAR/extras/PT534.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Spare tyre clamp; STEP in model/out/extras.step. ,495,measure in place
 PT535,PT535,,02-APP/app/public/design/00-CAR/hardware/PT535.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Jack; STEP in model/out/hardware.step. ,496,measure in place
-PT536,PT536,,,catalogue,3700A-2 EC-101-16,planned,PT535,all,wheels · cargo · stays on - measured in place,497,measure in place
+PT536,PT536,,02-APP/app/public/design/00-CAR/extras/PT536.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Jack handle; STEP in model/out/extras.step. ,497,measure in place
 PT173,PT173,,02-APP/app/public/design/00-CAR/hardware/PT173.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Fuel filler lid; STEP in model/out/hardware.step. ,498,measure in place
 PT031,PT031,,,catalogue,4200A-1 EC-107-28,planned,PT173,all,body · rear · stays on - measured in place,499,measure in place
 PT713,PT713,,,catalogue,0900A-1 BI-025-02,planned,PT704,all,body · rear · stays on - measured in place,500,measure in place
@@ -606,7 +606,7 @@ PT902,PT902,,,catalogue,5700A-3 BI-058-08,planned,PT891,all,body · cabin · ins
 PT903,PT903,,,catalogue,5700A-3 BI-058-09,planned,PT891,all,body · cabin · inside PT891 - when it is opened (D-517),618,bench: open the unit
 PT061,PT061,,,found,grabcad-full-12-a-rotary-engine; SP-803 SP-804,planned,PT001,all,engine · engine_bay · inside PT001 - when it is opened (D-517),619,found model fits - check it when the unit is open
 PT062,PT062,,02-APP/app/public/design/00-CAR/powertrain/PT062.glb,guess,powertrain/params.py,rough,PT061-front,every dimension but the trochoid; the places are guesses (R11),Intermediate housing; STEP in model/out/powertrain.step. ,620,found model fits - check it when the unit is open
-PT063,PT063,,02-APP/app/public/design/00-CAR/powertrain/PT063.glb,guess,powertrain/params.py,rough,PT704,every dimension but the trochoid; the places are guesses (R11),Front housing (with the front cover); STEP in model/out/powertrain.step. the front cover drawn with it,621,found model fits - check it when the unit is open
+PT063,PT063,,02-APP/app/public/design/00-CAR/powertrain/PT063.glb,guess,powertrain/params.py,rough,PT704,every dimension but the trochoid; the places are guesses (R11),Front housing; STEP in model/out/powertrain.step. ,621,found model fits - check it when the unit is open
 PT066,PT066,,02-APP/app/public/design/00-CAR/internals/PT066.glb,guess,internals/params.py,rough,PT063,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Front stationary gear; STEP in model/out/internals.step. ,622,bench: open the unit
 PT068,PT068,,,factory,SP-809 SP-810,planned,PT066,all,engine · engine_bay · inside PT001 - when it is opened (D-517),623,factory dimension page - check it when the unit is open
 PT064,PT064,,02-APP/app/public/design/00-CAR/powertrain/PT064.glb,guess,powertrain/params.py,rough,PT061-rear,every dimension but the trochoid; the places are guesses (R11),Rear housing; STEP in model/out/powertrain.step. ,624,found model fits - check it when the unit is open
@@ -614,7 +614,7 @@ PT065,PT065,,,factory,SP-805 SP-806,planned,PT064,all,engine · engine_bay · in
 PT067,PT067,,02-APP/app/public/design/00-CAR/internals/PT067.glb,guess,internals/params.py,rough,PT063,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Rear stationary gear; STEP in model/out/internals.step. ,626,bench: open the unit
 PT069,PT069,,,factory,SP-812 SP-813,planned,PT067,all,engine · engine_bay · inside PT001 - when it is opened (D-517),627,factory dimension page - check it when the unit is open
 PT070,PT070,,,catalogue,1030A-1 EC-026-17,planned,PT064,all,engine · engine_bay · inside PT001 - when it is opened (D-517),628,bench: open the unit
-PT071,PT071,,,found,grabcad-full-12-a-rotary-engine,planned,PT001,all,engine · engine_bay · inside PT001 - when it is opened (D-517),629,found model fits - check it when the unit is open
+PT071,PT071,,02-APP/app/public/design/00-CAR/powertrain/PT071.glb,guess,powertrain/params.py,rough,PT063,every dimension but the trochoid; the places are guesses (R11),Front cover; STEP in model/out/powertrain.step. ,629,found model fits - check it when the unit is open
 PT072,PT072,,,catalogue,1040A-1 EC-027-29,planned,PT071,all,engine · engine_bay · inside PT001 - when it is opened (D-517),630,bench: open the unit
 PT073,PT073,,,catalogue,1040A-1 EC-027-28,planned,PT071,all,engine · engine_bay · inside PT001 - when it is opened (D-517),631,bench: open the unit
 PT079,PT079,,02-APP/app/public/design/00-CAR/internals/PT079.glb,factory,internals/params.py,rough,PT063,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Eccentric shaft; STEP in model/out/internals.step. ,632,found model fits - check it when the unit is open
@@ -789,7 +789,7 @@ PT044,PT044,,,catalogue,3300A-1 EC-097-05,planned,PT042,all,brakes · corners ·
 PT497,PT497,,,catalogue,3300A-1 EC-097-11 EC-097-12,planned,PT050,all,brakes · corners · inside PT050 - when it is opened (D-517),805,bench: open the unit
 PT503,PT503,,,factory,SP-1467 SP-1468,planned,PT056,all,suspension · corners · inside PT056 - when it is opened (D-517),806,factory dimension page - check it when the unit is open
 PT504,PT504,,,factory,SP-1464,planned,PT056,all,suspension · corners · inside PT056 - when it is opened (D-517),807,factory dimension page - check it when the unit is open
-PT223,PT223,,,catalogue,6120A-1 BI-078-09 BI-078-22,planned,PT039,all,climate · dash · inside PT039 - when it is opened (D-517),808,bench: open the unit
+PT223,PT223,,02-APP/app/public/design/00-CAR/extras/PT223.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Blower fan wheel; STEP in model/out/extras.step. ,808,bench: open the unit
 PT475,PT475,,,catalogue,3210A-1 EC-094-08,planned,PT053,all,steering · engine_bay · inside PT053 - when it is opened (D-517),809,bench: open the unit
 PT476,PT476,,02-APP/app/public/design/00-CAR/internals/PT476.glb,guess,internals/params.py,rough,PT053,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Steering worm and ball nut; STEP in model/out/internals.step. ,810,bench: open the unit
 PT477,PT477,,02-APP/app/public/design/00-CAR/internals/PT477.glb,guess,internals/params.py,rough,PT053,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),Steering sector shaft; STEP in model/out/internals.step. ,811,bench: open the unit
@@ -904,7 +904,7 @@ PT518-R,PT518,R,02-APP/app/public/design/00-CAR/chassis/PT518-R.glb,guess,SP-150
 PT988,PT988,,02-APP/app/public/design/00-CAR/cabin/PT988.glb,guess,cabin/params.py,rough,PT704,every dimension: the cabin is guessed between the body's figures and a few published ones (R11),"Steering column and shaft; STEP in model/out/cabin.step. the column tube to the firewall, the shaft on to the gear box (PT053, chassis) through its joint",,
 PT061-front,PT061,front,02-APP/app/public/design/00-CAR/powertrain/PT061-front.glb,factory,powertrain/params.py,rough,PT063,every dimension but the trochoid; the places are guesses (R11),"Rotor housing, front; STEP in model/out/powertrain.step.",619,found model fits - check it when the unit is open
 PT061-rear,PT061,rear,02-APP/app/public/design/00-CAR/powertrain/PT061-rear.glb,factory,powertrain/params.py,rough,PT062,every dimension but the trochoid; the places are guesses (R11),"Rotor housing, rear; STEP in model/out/powertrain.step.",619,found model fits - check it when the unit is open
-PT136,PT136,,02-APP/app/public/design/00-CAR/powertrain/PT136.glb,guess,powertrain/params.py,rough,PT062,every dimension but the trochoid; the places are guesses (R11),"Carburettor and intake manifold; STEP in model/out/powertrain.step. which carburettor is on the car (the factory Nikki or the Weber, PT006) is the parts rows' business",,
+PT136,PT136,,02-APP/app/public/design/00-CAR/powertrain/PT136.glb,guess,powertrain/params.py,rough,PT100,every dimension but the trochoid; the places are guesses (R11),"Carburettor; STEP in model/out/powertrain.step. which carburettor is on the car (the factory Nikki or the Weber, PT006) is the parts rows' business",,
 PT126,PT126,,02-APP/app/public/design/00-CAR/powertrain/PT126.glb,guess,powertrain/params.py,rough,PT136,every dimension but the trochoid; the places are guesses (R11),Air cleaner assembly; STEP in model/out/powertrain.step.,,
 PT589-L,PT589,L,02-APP/app/public/design/00-CAR/lighting/PT589-L.glb,found,lighting/params.py,rough,PT704,the raised headlamps' box is the found SA's; the lamps' size and every other place are guesses (R11),"Headlamp assembly, left (raised); STEP in model/out/lighting.step. drawn raised, as the found model has it; the LED units sit in its halogen buckets (PT035)",391,measure in place
 PT590-L,PT590,L,02-APP/app/public/design/00-CAR/lighting/PT590-L.glb,guess,lighting/params.py,rough,PT704,the raised headlamps' box is the found SA's; the lamps' size and every other place are guesses (R11),"Headlamp retractor motor and link, left; STEP in model/out/lighting.step.",392,measure in place
@@ -988,3 +988,21 @@ PT736-R,PT736,R,02-APP/app/public/design/00-CAR/fittings/PT736-R.glb,guess,fitti
 PT088-front,PT088,front,02-APP/app/public/design/00-CAR/internals/PT088-front.glb,factory,internals/params.py,rough,PT063,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),"Rotor, front; STEP in model/out/internals.step.",641,found model fits - check it when the unit is open
 PT088-rear,PT088,rear,02-APP/app/public/design/00-CAR/internals/PT088-rear.glb,factory,internals/params.py,rough,PT063,the rotor is exact to the record's trochoid; every other inside part is sized by guess (R11),"Rotor, rear; STEP in model/out/internals.step.",641,found model fits - check it when the unit is open
 PT151,PT151,,02-APP/app/public/design/00-CAR/powertrain/PT151.glb,guess,powertrain/params.py,rough,PT086,every dimension but the trochoid; the places are guesses (R11),Air pump V-belt; STEP in model/out/powertrain.step. its run round the pulleys a guess,,
+PT100,PT100,,02-APP/app/public/design/00-CAR/powertrain/PT100.glb,guess,powertrain/params.py,rough,PT062,every dimension but the trochoid; the places are guesses (R11),"Intake manifold; STEP in model/out/powertrain.step. a runner to each rotor's port, its shape a guess",,
+PT129,PT129,,02-APP/app/public/design/00-CAR/extras/PT129.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Air intake pipe (snorkel); STEP in model/out/extras.step.,,
+PT130,PT130,,02-APP/app/public/design/00-CAR/extras/PT130.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Hot air hose; STEP in model/out/extras.step.,,
+PT133,PT133,,02-APP/app/public/design/00-CAR/extras/PT133.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Starting assist cable; STEP in model/out/extras.step.,,
+PT662-L,PT662,L,02-APP/app/public/design/00-CAR/extras/PT662-L.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),"Front speaker, left; STEP in model/out/extras.step.",121,nothing - factory dimension page; check when off
+PT662-R,PT662,R,02-APP/app/public/design/00-CAR/extras/PT662-R.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),"Front speaker, right; STEP in model/out/extras.step.",121,nothing - factory dimension page; check when off
+PT664-L,PT664,L,02-APP/app/public/design/00-CAR/extras/PT664-L.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),"Rear speaker, left; STEP in model/out/extras.step.",334,nothing - factory dimension page; check when off
+PT664-R,PT664,R,02-APP/app/public/design/00-CAR/extras/PT664-R.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),"Rear speaker, right; STEP in model/out/extras.step.",334,nothing - factory dimension page; check when off
+PT668,PT668,,02-APP/app/public/design/00-CAR/extras/PT668.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Power antenna (with its mast); STEP in model/out/extras.step.,,
+PT649,PT649,,02-APP/app/public/design/00-CAR/extras/PT649.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),Auto cruise control unit; STEP in model/out/extras.step.,,
+PT529-FL,PT529,FL,02-APP/app/public/design/00-CAR/extras/PT529-FL.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),"Wheel centre cap, FL; STEP in model/out/extras.step.",573,measure in place
+PT529-FR,PT529,FR,02-APP/app/public/design/00-CAR/extras/PT529-FR.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),"Wheel centre cap, FR; STEP in model/out/extras.step.",573,measure in place
+PT529-RL,PT529,RL,02-APP/app/public/design/00-CAR/extras/PT529-RL.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),"Wheel centre cap, RL; STEP in model/out/extras.step.",573,measure in place
+PT529-RR,PT529,RR,02-APP/app/public/design/00-CAR/extras/PT529-RR.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),"Wheel centre cap, RR; STEP in model/out/extras.step.",573,measure in place
+PT531-FL,PT531,FL,02-APP/app/public/design/00-CAR/extras/PT531-FL.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),"Tyre valve, FL; STEP in model/out/extras.step.",575,nothing - factory dimension page; check in place
+PT531-FR,PT531,FR,02-APP/app/public/design/00-CAR/extras/PT531-FR.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),"Tyre valve, FR; STEP in model/out/extras.step.",575,nothing - factory dimension page; check in place
+PT531-RL,PT531,RL,02-APP/app/public/design/00-CAR/extras/PT531-RL.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),"Tyre valve, RL; STEP in model/out/extras.step.",575,nothing - factory dimension page; check in place
+PT531-RR,PT531,RR,02-APP/app/public/design/00-CAR/extras/PT531-RR.glb,guess,extras/params.py,rough,PT704,the anchors are other assemblies' points; every size and place here is a guess (R11),"Tyre valve, RR; STEP in model/out/extras.step.",575,nothing - factory dimension page; check in place

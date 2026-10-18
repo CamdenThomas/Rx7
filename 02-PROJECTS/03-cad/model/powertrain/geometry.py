@@ -40,8 +40,8 @@ def build(P):
     wall = P.v("wall")
     out = {}
     out["PT086"] = [("part:PT086", L.rod((0, yb["pulley"][0], z), (0, yb["pulley"][1], z), 80), "nut")]
-    fh = _housing(P, yb["front cover"][0], yb["front housing"][1], wall - 10, z)
-    out["PT063"] = [("part:PT063", fh, "hub")]
+    out["PT063"] = [("part:PT063", _housing(P, *yb["front housing"], wall - 10, z), "hub")]
+    out["PT071"] = [("part:PT071", _housing(P, *yb["front cover"], wall - 25, z), "hub")]
     for pid, nm in (("PT061-front", "front rotor housing"), ("PT061-rear", "rear rotor housing")):
         h = _housing(P, yb[nm][0], yb[nm][1], wall, z).cut(_housing(P, yb[nm][0] + 1, yb[nm][1] - 1, 0.0, z))
         out[pid] = [("part:" + pid, h, "hub")]
@@ -53,8 +53,11 @@ def build(P):
                  260, P.v("pan_depth"))
     out["PT077"] = [("part:PT077", pan, "rail")]
     ym = (yb["intermediate housing"][0] + yb["intermediate housing"][1]) / 2
-    carb = L.beam((-40, ym + 60, z + 160), (-40, ym - 60, z + 160), 150, 90).fuse(L.beam((-40, ym + 70, z + 245), (-40, ym - 70, z + 245), 150, 90))
-    out["PT136"] = [("part:PT136", carb, "nut")]
+    manifold = L.beam((-40, ym + 60, z + 160), (-40, ym - 60, z + 160), 150, 90)
+    for yy in (yb["front rotor housing"][0] - 35, yb["rear rotor housing"][0] - 35):       # a runner to each rotor's port
+        manifold = manifold.fuse(L.beam((-40, ym, z + 160), (-150, yy, z + 40), 45, 40))
+    out["PT100"] = [("part:PT100", manifold, "hub")]
+    out["PT136"] = [("part:PT136", L.beam((-40, ym + 70, z + 245), (-40, ym - 70, z + 245), 150, 90), "nut")]
     out["PT126"] = [("part:PT126", L.rod((-40, ym, z + 290), (-40, ym, z + 360), 190), "tyre")]
     ex = L.beam((175, yb["front rotor housing"][0], z - 40), (175, yb["rear rotor housing"][1], z - 40), 90, 120)
     out["PT101"] = [("part:PT101", ex, "steel")]

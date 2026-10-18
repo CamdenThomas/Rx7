@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:12:35",
+ "built": "2026-10-17T18:14:21",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -8696,7 +8696,7 @@
   },
   {
    "id": "PT063",
-   "name": "Front housing (with the front cover)",
+   "name": "Front housing",
    "kind": "part",
    "system": "engine",
    "zone": "engine_bay",
@@ -8705,7 +8705,7 @@
    "parent": null,
    "place": {
     "x": 0.0,
-    "y": -60.0,
+    "y": -110.0,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -8713,7 +8713,7 @@
    },
    "world": {
     "x": 0.0,
-    "y": -60.0,
+    "y": -110.0,
     "z": 330.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -8723,7 +8723,7 @@
    "confirm": true,
    "size_mm": {
     "x": 259.1,
-    "y": 90.0,
+    "y": 40.0,
     "z": 316.6
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
@@ -8792,7 +8792,101 @@
      "source": "S-040 1983 Technical Data (DOC-061 p.3: side housings' width, front)"
     }
    ],
-   "note": "the front cover drawn with it"
+   "note": ""
+  },
+  {
+   "id": "PT071",
+   "name": "Front cover",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT071.glb",
+   "bytes": 12744,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -60.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": -60.0,
+    "z": 330.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 229.1,
+    "y": 50.0,
+    "z": 286.6
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT063",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": 0,
+     "y": 150,
+     "z": 0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT071",
+   "record_name": "Front cover",
+   "side": null,
+   "nodes": [
+    "part:PT071"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "generating radius",
+     "value_mm": 105.32,
+     "how": "derived",
+     "source": "SP-010, SP-821, SP-838 (V = 3 sqrt3 R e b)"
+    },
+    {
+     "dim": "eccentricity",
+     "value_mm": 15.0,
+     "how": "factory",
+     "source": "SP-821"
+    },
+    {
+     "dim": "rotor housing width",
+     "value_mm": 69.8,
+     "how": "factory",
+     "source": "SP-838 (rotor width 69.8)"
+    },
+    {
+     "dim": "housing wall round the trochoid",
+     "value_mm": 48.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "engine front face, lengthwise",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "S-632 (the front pulley on the line between the strut towers)"
+    }
+   ],
+   "note": ""
   },
   {
    "id": "PT061-front",
@@ -9265,18 +9359,18 @@
    "note": ""
   },
   {
-   "id": "PT136",
-   "name": "Carburettor and intake manifold",
+   "id": "PT100",
+   "name": "Intake manifold",
    "kind": "part",
-   "system": "fuel",
+   "system": "engine",
    "zone": "engine_bay",
-   "glb": "powertrain/PT136.glb",
-   "bytes": 2424,
+   "glb": "powertrain/PT100.glb",
+   "bytes": 3020,
    "parent": null,
    "place": {
     "x": -40.0,
     "y": -219.8,
-    "z": 540.0,
+    "z": 490.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -9284,7 +9378,71 @@
    "world": {
     "x": -40.0,
     "y": -219.8,
-    "z": 540.0,
+    "z": 490.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (powertrain/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 207.9,
+    "y": 172.6,
+    "z": 179.4
+   },
+   "origin": "the part's reference point in the car's frame; its glb is built there",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT062",
+    "kind": "bolted",
+    "fasteners": [],
+    "apart": {
+     "x": -150,
+     "y": 0,
+     "z": 100
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/powertrain (powertrain/params.py)",
+   "record": "PT100",
+   "record_name": "Intake manifold (factory)",
+   "side": null,
+   "nodes": [
+    "part:PT100"
+   ],
+   "assembly": "powertrain",
+   "dims": [
+    {
+     "dim": "eccentric shaft height",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": ""
+    }
+   ],
+   "note": "a runner to each rotor's port, its shape a guess"
+  },
+  {
+   "id": "PT136",
+   "name": "Carburettor",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "powertrain/PT136.glb",
+   "bytes": 1636,
+   "parent": null,
+   "place": {
+    "x": -40.0,
+    "y": -219.8,
+    "z": 575.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": -40.0,
+    "y": -219.8,
+    "z": 575.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -9294,13 +9452,13 @@
    "size_mm": {
     "x": 150.0,
     "y": 140.0,
-    "z": 175.0
+    "z": 90.0
    },
    "origin": "the part's reference point in the car's frame; its glb is built there",
    "made_from": "guess",
    "state": "rough",
    "mate": {
-    "to": "PT062",
+    "to": "PT100",
     "kind": "bolted",
     "fasteners": [],
     "apart": {
@@ -24081,6 +24239,3198 @@
      "value_mm": 330.0,
      "how": "guess",
      "source": "chassis box_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT230",
+   "name": "A/C compressor and clutch (on a car with A/C)",
+   "kind": "part",
+   "system": "climate",
+   "zone": "engine_bay",
+   "glb": "extras/PT230.glb",
+   "bytes": 4344,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 124.0,
+    "y": 160.0,
+    "z": 124.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT230",
+   "record_name": "A/C compressor and clutch (Sankyo)",
+   "side": null,
+   "nodes": [
+    "part:PT230"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    },
+    {
+     "dim": "front y",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "powertrain front_y (S-632 (the front pulley on the line between the strut towers))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT228",
+   "name": "A/C compressor bracket and strap",
+   "kind": "part",
+   "system": "climate",
+   "zone": "engine_bay",
+   "glb": "extras/PT228.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 60.0,
+    "y": 100.0,
+    "z": 70.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT228",
+   "record_name": "A/C compressor bracket and strap (factory listing)",
+   "side": null,
+   "nodes": [
+    "part:PT228"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    },
+    {
+     "dim": "front y",
+     "value_mm": -20.0,
+     "how": "guess",
+     "source": "powertrain front_y (S-632 (the front pulley on the line between the strut towers))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT244",
+   "name": "A/C suction and discharge hoses",
+   "kind": "part",
+   "system": "climate",
+   "zone": "engine_bay",
+   "glb": "extras/PT244.glb",
+   "bytes": 11988,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 411.9,
+    "y": 415.6,
+    "z": 101.5
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT244",
+   "record_name": "A/C suction and discharge hose assembly",
+   "side": null,
+   "nodes": [
+    "part:PT244"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    },
+    {
+     "dim": "firewall y",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "cabin firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT242",
+   "name": "A/C liquid hose, condenser to receiver-drier",
+   "kind": "part",
+   "system": "climate",
+   "zone": "engine_bay",
+   "glb": "extras/PT242.glb",
+   "bytes": 4404,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 134.3,
+    "y": 61.2,
+    "z": 18.5
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT242",
+   "record_name": "A/C liquid hose, condenser to receiver-drier",
+   "side": null,
+   "nodes": [
+    "part:PT242"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "rad y",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT243",
+   "name": "A/C liquid hose, receiver-drier to evaporator",
+   "kind": "part",
+   "system": "climate",
+   "zone": "engine_bay",
+   "glb": "extras/PT243.glb",
+   "bytes": 8196,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 211.7,
+    "y": 1132.4,
+    "z": 52.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT243",
+   "record_name": "A/C liquid hose, receiver-drier to evaporator",
+   "side": null,
+   "nodes": [
+    "part:PT243"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "rad y",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))"
+    },
+    {
+     "dim": "firewall y",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "cabin firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT338",
+   "name": "ATF cooler pipes",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "underbody",
+   "glb": "extras/PT338.glb",
+   "bytes": 19012,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 204.7,
+    "y": 1146.3,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT338",
+   "record_name": "ATF cooler pipes",
+   "side": null,
+   "nodes": [
+    "part:PT338"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "rad y",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))"
+    },
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT339",
+   "name": "ATF cooler hoses",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "engine_bay",
+   "glb": "extras/PT339.glb",
+   "bytes": 8724,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 79.9,
+    "y": 126.2,
+    "z": 39.2
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT339",
+   "record_name": "ATF cooler hoses",
+   "side": null,
+   "nodes": [
+    "part:PT339"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "rad y",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))"
+    },
+    {
+     "dim": "rad z",
+     "value_mm": 430.0,
+     "how": "guess",
+     "source": "bay rad_z ()"
+    },
+    {
+     "dim": "core h",
+     "value_mm": 273.0,
+     "how": "catalogue",
+     "source": "bay core_h (SP-1918)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT129",
+   "name": "Air intake pipe (snorkel)",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "extras/PT129.glb",
+   "bytes": 7712,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 265.5,
+    "y": 678.8,
+    "z": 295.6
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT129",
+   "record_name": "Air intake pipe (snorkel)",
+   "side": null,
+   "nodes": [
+    "part:PT129"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "rad y",
+     "value_mm": 600.0,
+     "how": "found",
+     "source": "bay rad_y (unibody rad_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13)))"
+    },
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT130",
+   "name": "Hot air hose",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "extras/PT130.glb",
+   "bytes": 8276,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 268.8,
+    "y": 109.0,
+    "z": 308.5
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT130",
+   "record_name": "Hot air hose",
+   "side": null,
+   "nodes": [
+    "part:PT130"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT103",
+   "name": "Hot air duct",
+   "kind": "part",
+   "system": "engine",
+   "zone": "engine_bay",
+   "glb": "extras/PT103.glb",
+   "bytes": 1656,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 110.0,
+    "y": 189.6,
+    "z": 20.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT103",
+   "record_name": "Hot air duct",
+   "side": null,
+   "nodes": [
+    "part:PT103"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT166",
+   "name": "Accelerator cable",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "extras/PT166.glb",
+   "bytes": 13296,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 243.8,
+    "y": 559.8,
+    "z": 37.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT166",
+   "record_name": "Accelerator cable",
+   "side": null,
+   "nodes": [
+    "part:PT166"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "firewall y",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "cabin firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "pedal y",
+     "value_mm": -900.0,
+     "how": "guess",
+     "source": "cabin pedal_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT133",
+   "name": "Starting assist cable",
+   "kind": "part",
+   "system": "fuel",
+   "zone": "engine_bay",
+   "glb": "extras/PT133.glb",
+   "bytes": 7668,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 125.8,
+    "y": 776.5,
+    "z": 16.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT133",
+   "record_name": "Starting assist cable",
+   "side": null,
+   "nodes": [
+    "part:PT133"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "firewall y",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "cabin firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT018",
+   "name": "Coil wires",
+   "kind": "part",
+   "system": "ignition",
+   "zone": "engine_bay",
+   "glb": "extras/PT018.glb",
+   "bytes": 14304,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 425.9,
+    "y": 208.7,
+    "z": 188.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT018",
+   "record_name": "Coil wires",
+   "side": null,
+   "nodes": [
+    "part:PT018"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT850",
+   "name": "Steering column cover, right half",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "extras/PT850.glb",
+   "bytes": 1692,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 60.0,
+    "y": 277.2,
+    "z": 212.2
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT850",
+   "record_name": "Steering column cover, right half",
+   "side": "R",
+   "nodes": [
+    "part:PT850"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "wheel y",
+     "value_mm": -1112.0,
+     "how": "found",
+     "source": "cabin wheel_y (found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase))"
+    },
+    {
+     "dim": "wheel z",
+     "value_mm": 294.5,
+     "how": "derived",
+     "source": "chassis wheel_z (DT02 (tyre size, unloaded))"
+    },
+    {
+     "dim": "column angle",
+     "value_mm": 24.3,
+     "how": "found",
+     "source": "cabin column_angle (found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase))"
+    },
+    {
+     "dim": "seat x",
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "cabin seat_x (found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT851",
+   "name": "Steering column cover, left half",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "extras/PT851.glb",
+   "bytes": 1692,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 60.0,
+    "y": 277.2,
+    "z": 212.2
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT851",
+   "record_name": "Steering column cover, left half",
+   "side": "L",
+   "nodes": [
+    "part:PT851"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "wheel y",
+     "value_mm": -1112.0,
+     "how": "found",
+     "source": "cabin wheel_y (found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase))"
+    },
+    {
+     "dim": "wheel z",
+     "value_mm": 294.5,
+     "how": "derived",
+     "source": "chassis wheel_z (DT02 (tyre size, unloaded))"
+    },
+    {
+     "dim": "column angle",
+     "value_mm": 24.3,
+     "how": "found",
+     "source": "cabin column_angle (found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase))"
+    },
+    {
+     "dim": "seat x",
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "cabin seat_x (found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT638",
+   "name": "Combination switch (steering column)",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "extras/PT638.glb",
+   "bytes": 1696,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 260.0,
+    "y": 52.0,
+    "z": 67.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT638",
+   "record_name": "Combination switch (steering column)",
+   "side": null,
+   "nodes": [
+    "part:PT638"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "wheel y",
+     "value_mm": -1112.0,
+     "how": "found",
+     "source": "cabin wheel_y (found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase))"
+    },
+    {
+     "dim": "wheel z",
+     "value_mm": 294.5,
+     "how": "derived",
+     "source": "chassis wheel_z (DT02 (tyre size, unloaded))"
+    },
+    {
+     "dim": "column angle",
+     "value_mm": 24.3,
+     "how": "found",
+     "source": "cabin column_angle (found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT707",
+   "name": "Steering lock and ignition key cylinder",
+   "kind": "part",
+   "system": "body",
+   "zone": "dash",
+   "glb": "extras/PT707.glb",
+   "bytes": 4388,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 30.0,
+    "y": 32.0,
+    "z": 32.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT707",
+   "record_name": "Steering lock and ignition key cylinder",
+   "side": null,
+   "nodes": [
+    "part:PT707"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "wheel y",
+     "value_mm": -1112.0,
+     "how": "found",
+     "source": "cabin wheel_y (found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase))"
+    },
+    {
+     "dim": "wheel z",
+     "value_mm": 294.5,
+     "how": "derived",
+     "source": "chassis wheel_z (DT02 (tyre size, unloaded))"
+    },
+    {
+     "dim": "column angle",
+     "value_mm": 24.3,
+     "how": "found",
+     "source": "cabin column_angle (found model rx7-mk1-1978-dae-camden (an SA, scaled 0.6817 to the wheelbase))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT412",
+   "name": "Shift knob",
+   "kind": "part",
+   "system": "transmission",
+   "zone": "dash",
+   "glb": "extras/PT412.glb",
+   "bytes": 10312,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 47.8,
+    "y": 47.7,
+    "z": 48.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT412",
+   "record_name": "Shift knob",
+   "side": null,
+   "nodes": [
+    "part:PT412"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    },
+    {
+     "dim": "console len",
+     "value_mm": 260.0,
+     "how": "guess",
+     "source": "cabin console_len ()"
+    },
+    {
+     "dim": "tunnel h",
+     "value_mm": 250.0,
+     "how": "guess",
+     "source": "cabin tunnel_h (unibody tunnel_h ())"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT558",
+   "name": "Foot rest",
+   "kind": "part",
+   "system": "body",
+   "zone": "cabin",
+   "glb": "extras/PT558.glb",
+   "bytes": 1692,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 70.0,
+    "y": 105.1,
+    "z": 68.6
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT558",
+   "record_name": "Foot rest",
+   "side": null,
+   "nodes": [
+    "part:PT558"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "pedal y",
+     "value_mm": -900.0,
+     "how": "guess",
+     "source": "cabin pedal_y ()"
+    },
+    {
+     "dim": "floor z",
+     "value_mm": 211.0,
+     "how": "derived",
+     "source": "cabin floor_z (unibody z_datum (S-002 p.14-24 (FSM body checking dimensions); DT09))"
+    },
+    {
+     "dim": "seat x",
+     "value_mm": 351.0,
+     "how": "found",
+     "source": "cabin seat_x (found model rx7-mk1-1978-dae-camden (its steering wheel's centre); SP-1920)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT660",
+   "name": "Main amplifier",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "extras/PT660.glb",
+   "bytes": 1640,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 150.0,
+    "y": 140.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT660",
+   "record_name": "Main amplifier, Clarion 5 W x 2",
+   "side": null,
+   "nodes": [
+    "part:PT660"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT661",
+   "name": "Front power amplifier",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "extras/PT661.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 150.0,
+    "y": 140.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT661",
+   "record_name": "Front power amplifier, Clarion 25 W x 2",
+   "side": null,
+   "nodes": [
+    "part:PT661"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT662-L",
+   "name": "Front speaker, left",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "doors",
+   "glb": "extras/PT662-L.glb",
+   "bytes": 4348,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 45.0,
+    "y": 110.0,
+    "z": 110.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT662",
+   "record_name": "Front speaker, 4 in dual cone",
+   "side": "L",
+   "nodes": [
+    "part:PT662-L"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "door front y",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "sill in",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT662-R",
+   "name": "Front speaker, right",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "doors",
+   "glb": "extras/PT662-R.glb",
+   "bytes": 4348,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 45.0,
+    "y": 110.0,
+    "z": 110.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT662",
+   "record_name": "Front speaker, 4 in dual cone",
+   "side": "R",
+   "nodes": [
+    "part:PT662-R"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "door front y",
+     "value_mm": -728.0,
+     "how": "found",
+     "source": "unibody door_front_y (blueprint the-blueprints 83684 px 993)"
+    },
+    {
+     "dim": "sill in",
+     "value_mm": 690.0,
+     "how": "guess",
+     "source": "unibody sill_in ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT664-L",
+   "name": "Rear speaker, left",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "extras/PT664-L.glb",
+   "bytes": 4352,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 40.0,
+    "y": 120.0,
+    "z": 120.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT664",
+   "record_name": "Rear speaker",
+   "side": "L",
+   "nodes": [
+    "part:PT664-L"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "roof rear y",
+     "value_mm": -2230.0,
+     "how": "found",
+     "source": "unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "roof half",
+     "value_mm": 560.0,
+     "how": "found",
+     "source": "unibody roof_half (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT664-R",
+   "name": "Rear speaker, right",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "cargo",
+   "glb": "extras/PT664-R.glb",
+   "bytes": 4348,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 40.0,
+    "y": 120.0,
+    "z": 120.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT664",
+   "record_name": "Rear speaker",
+   "side": "R",
+   "nodes": [
+    "part:PT664-R"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "roof rear y",
+     "value_mm": -2230.0,
+     "how": "found",
+     "source": "unibody roof_rear_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "roof half",
+     "value_mm": 560.0,
+     "how": "found",
+     "source": "unibody roof_half (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT668",
+   "name": "Power antenna (with its mast)",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "rear",
+   "glb": "extras/PT668.glb",
+   "bytes": 7528,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 36.0,
+    "y": 36.0,
+    "z": 370.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT668",
+   "record_name": "Power antenna",
+   "side": null,
+   "nodes": [
+    "part:PT668"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "rear oh",
+     "value_mm": 972.1,
+     "how": "found",
+     "source": "unibody rear_oh (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "tail z",
+     "value_mm": 860.0,
+     "how": "found",
+     "source": "unibody tail_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT630",
+   "name": "Warning chime",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "extras/PT630.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 50.0,
+    "y": 50.0,
+    "z": 40.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT630",
+   "record_name": "Warning chime",
+   "side": null,
+   "nodes": [
+    "part:PT630"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT631",
+   "name": "Cigar lighter",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "extras/PT631.glb",
+   "bytes": 4336,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 24.0,
+    "y": 43.0,
+    "z": 24.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT631",
+   "record_name": "Cigar lighter",
+   "side": null,
+   "nodes": [
+    "part:PT631"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT301",
+   "name": "Central processing unit (warning and flasher control)",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "extras/PT301.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 120.0,
+    "y": 100.0,
+    "z": 30.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT301",
+   "record_name": "Central processing unit (warning and flasher control unit)",
+   "side": null,
+   "nodes": [
+    "part:PT301"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT649",
+   "name": "Auto cruise control unit",
+   "kind": "part",
+   "system": "electrical",
+   "zone": "dash",
+   "glb": "extras/PT649.glb",
+   "bytes": 1644,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 140.0,
+    "y": 100.0,
+    "z": 60.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT649",
+   "record_name": "Auto cruise control",
+   "side": null,
+   "nodes": [
+    "part:PT649"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT039",
+   "name": "Blower motor",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "extras/PT039.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 100.0,
+    "y": 90.0,
+    "z": 90.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT039",
+   "record_name": "Blower motor",
+   "side": null,
+   "nodes": [
+    "part:PT039"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT223",
+   "name": "Blower fan wheel",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "extras/PT223.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 70.0,
+    "y": 130.0,
+    "z": 130.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT223",
+   "record_name": "Blower fan wheel",
+   "side": null,
+   "nodes": [
+    "part:PT223"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT213",
+   "name": "Heater pipe",
+   "kind": "part",
+   "system": "climate",
+   "zone": "engine_bay",
+   "glb": "extras/PT213.glb",
+   "bytes": 7944,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 55.4,
+    "y": 177.2,
+    "z": 74.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT213",
+   "record_name": "Heater pipe",
+   "side": null,
+   "nodes": [
+    "part:PT213"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "firewall y",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "cabin firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT212",
+   "name": "Heater hose no. 3",
+   "kind": "part",
+   "system": "climate",
+   "zone": "engine_bay",
+   "glb": "extras/PT212.glb",
+   "bytes": 7860,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 77.9,
+    "y": 546.4,
+    "z": 107.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT212",
+   "record_name": "Heater hose no. 3",
+   "side": null,
+   "nodes": [
+    "part:PT212"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "firewall y",
+     "value_mm": -640.0,
+     "how": "found",
+     "source": "cabin firewall_y (unibody firewall_y (00-CAR zones engine_bay / dash boundary -642 (the combined model, D-421)))"
+    },
+    {
+     "dim": "shaft z",
+     "value_mm": 330.0,
+     "how": "guess",
+     "source": "powertrain shaft_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT867",
+   "name": "Defroster hoses",
+   "kind": "part",
+   "system": "climate",
+   "zone": "dash",
+   "glb": "extras/PT867.glb",
+   "bytes": 13960,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 1015.1,
+    "y": 109.5,
+    "z": 217.3
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT867",
+   "record_name": "Defroster hoses",
+   "side": null,
+   "nodes": [
+    "part:PT867"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "ws base y",
+     "value_mm": -700.0,
+     "how": "found",
+     "source": "unibody ws_base_y (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "ws base z",
+     "value_mm": 900.0,
+     "how": "found",
+     "source": "unibody ws_base_z (the home-page FB model, sliced (03-cad skin/stations.py, 2026-10-13))"
+    },
+    {
+     "dim": "dash face y",
+     "value_mm": -1010.0,
+     "how": "guess",
+     "source": "cabin dash_face_y ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT534",
+   "name": "Spare tyre clamp",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "cargo",
+   "glb": "extras/PT534.glb",
+   "bytes": 7512,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 80.0,
+    "y": 80.0,
+    "z": 85.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT534",
+   "record_name": "Spare tyre clamp",
+   "side": null,
+   "nodes": [
+    "part:PT534"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "rear floor z",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT536",
+   "name": "Jack handle",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "cargo",
+   "glb": "extras/PT536.glb",
+   "bytes": 4340,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 18.0,
+    "y": 320.0,
+    "z": 18.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT536",
+   "record_name": "Jack handle",
+   "side": null,
+   "nodes": [
+    "part:PT536"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "rear floor z",
+     "value_mm": 520.0,
+     "how": "guess",
+     "source": "unibody rear_floor_z ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT529-FL",
+   "name": "Wheel centre cap, FL",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "extras/PT529-FL.glb",
+   "bytes": 4348,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 25.0,
+    "y": 150.0,
+    "z": 150.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT529",
+   "record_name": "Wheel centre caps (steel)",
+   "side": "FL",
+   "nodes": [
+    "part:PT529-FL"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "track f half",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "track r half",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "offset",
+     "value_mm": 20.0,
+     "how": "catalogue",
+     "source": "corner offset (SP-1520 (S-020, secondary))"
+    },
+    {
+     "dim": "disc t",
+     "value_mm": 4.0,
+     "how": "guess",
+     "source": "corner disc_t ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT529-FR",
+   "name": "Wheel centre cap, FR",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "extras/PT529-FR.glb",
+   "bytes": 4344,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 25.0,
+    "y": 150.0,
+    "z": 150.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT529",
+   "record_name": "Wheel centre caps (steel)",
+   "side": "FR",
+   "nodes": [
+    "part:PT529-FR"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "track f half",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "track r half",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "offset",
+     "value_mm": 20.0,
+     "how": "catalogue",
+     "source": "corner offset (SP-1520 (S-020, secondary))"
+    },
+    {
+     "dim": "disc t",
+     "value_mm": 4.0,
+     "how": "guess",
+     "source": "corner disc_t ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT529-RL",
+   "name": "Wheel centre cap, RL",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "extras/PT529-RL.glb",
+   "bytes": 4376,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 25.0,
+    "y": 150.0,
+    "z": 150.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT529",
+   "record_name": "Wheel centre caps (steel)",
+   "side": "RL",
+   "nodes": [
+    "part:PT529-RL"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "track f half",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "track r half",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "offset",
+     "value_mm": 20.0,
+     "how": "catalogue",
+     "source": "corner offset (SP-1520 (S-020, secondary))"
+    },
+    {
+     "dim": "disc t",
+     "value_mm": 4.0,
+     "how": "guess",
+     "source": "corner disc_t ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT529-RR",
+   "name": "Wheel centre cap, RR",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "extras/PT529-RR.glb",
+   "bytes": 4376,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 25.0,
+    "y": 150.0,
+    "z": 150.0
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT529",
+   "record_name": "Wheel centre caps (steel)",
+   "side": "RR",
+   "nodes": [
+    "part:PT529-RR"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "track f half",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "track r half",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "offset",
+     "value_mm": 20.0,
+     "how": "catalogue",
+     "source": "corner offset (SP-1520 (S-020, secondary))"
+    },
+    {
+     "dim": "disc t",
+     "value_mm": 4.0,
+     "how": "guess",
+     "source": "corner disc_t ()"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT531-FL",
+   "name": "Tyre valve, FL",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "extras/PT531-FL.glb",
+   "bytes": 4428,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 48.0,
+    "y": 19.8,
+    "z": 19.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT531",
+   "record_name": "Tyre valves",
+   "side": "FL",
+   "nodes": [
+    "part:PT531-FL"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "track f half",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "track r half",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rim dia",
+     "value_mm": 330.2,
+     "how": "factory",
+     "source": "corner rim_dia (SP-1513 (S-038 T:6), SP-126)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT531-FR",
+   "name": "Tyre valve, FR",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "extras/PT531-FR.glb",
+   "bytes": 4424,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 48.0,
+    "y": 19.8,
+    "z": 19.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT531",
+   "record_name": "Tyre valves",
+   "side": "FR",
+   "nodes": [
+    "part:PT531-FR"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "track f half",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "track r half",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rim dia",
+     "value_mm": 330.2,
+     "how": "factory",
+     "source": "corner rim_dia (SP-1513 (S-038 T:6), SP-126)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT531-RL",
+   "name": "Tyre valve, RL",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "extras/PT531-RL.glb",
+   "bytes": 4424,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 48.0,
+    "y": 19.8,
+    "z": 19.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT531",
+   "record_name": "Tyre valves",
+   "side": "RL",
+   "nodes": [
+    "part:PT531-RL"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "track f half",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "track r half",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rim dia",
+     "value_mm": 330.2,
+     "how": "factory",
+     "source": "corner rim_dia (SP-1513 (S-038 T:6), SP-126)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "PT531-RR",
+   "name": "Tyre valve, RR",
+   "kind": "part",
+   "system": "wheels",
+   "zone": "corners",
+   "glb": "extras/PT531-RR.glb",
+   "bytes": 4420,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "world": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "the car's frame (extras/params.py)",
+   "confirm": true,
+   "size_mm": {
+    "x": 48.0,
+    "y": 19.8,
+    "z": 19.8
+   },
+   "origin": "the car's origin; the glb is built in the car's frame",
+   "made_from": "guess",
+   "state": "rough",
+   "mate": {
+    "to": "PT704",
+    "kind": "clipped",
+    "fasteners": [],
+    "apart": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 60.0
+    }
+   },
+   "children": [],
+   "source": "02-PROJECTS/03-cad/model/extras (extras/params.py)",
+   "record": "PT531",
+   "record_name": "Tyre valves",
+   "side": "RR",
+   "nodes": [
+    "part:PT531-RR"
+   ],
+   "assembly": "extras",
+   "dims": [
+    {
+     "dim": "track f half",
+     "value_mm": 710.0,
+     "how": "factory",
+     "source": "chassis track_f_half (DT02 (SP-132))"
+    },
+    {
+     "dim": "track r half",
+     "value_mm": 699.8,
+     "how": "factory",
+     "source": "chassis track_r_half (DT03 (SP-132))"
+    },
+    {
+     "dim": "rim dia",
+     "value_mm": 330.2,
+     "how": "factory",
+     "source": "corner rim_dia (SP-1513 (S-038 T:6), SP-126)"
     }
    ],
    "note": ""

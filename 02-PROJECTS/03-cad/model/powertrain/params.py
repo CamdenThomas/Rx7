@@ -95,8 +95,9 @@ def parts(P):
     trochoid = ["R", "e", "b", "wall", "shaft_z", "front_y"]
     add("PT086", "PT086", "Eccentric shaft pulley", (0.0, yb["pulley"][0], z), ["front_y", "shaft_z"], "engine",
         mate=m("PT063", (0, 150, 0)), colour="nut")
-    add("PT063", "PT063", "Front housing (with the front cover)", (0.0, yb["front cover"][0], z), trochoid + ["front_t"], "engine",
-        mate=m("PT704", (0, 0, 500)), note="the front cover drawn with it")
+    add("PT063", "PT063", "Front housing", (0.0, yb["front housing"][0], z), trochoid + ["front_t"], "engine",
+        mate=m("PT704", (0, 0, 500)))
+    add("PT071", "PT071", "Front cover", (0.0, yb["front cover"][0], z), trochoid, "engine", mate=m("PT063", (0, 150, 0)))
     add("PT061-front", "PT061", "Rotor housing, front", (0.0, yb["front rotor housing"][0], z), trochoid, "engine",
         made="factory", mate=m("PT063", (0, -100, 0)), side="front")
     add("PT062", "PT062", "Intermediate housing", (0.0, yb["intermediate housing"][0], z), trochoid + ["mid_t"], "engine",
@@ -107,8 +108,10 @@ def parts(P):
         mate=m("PT061-rear", (0, -100, 0)))
     add("PT077", "PT077", "Oil pan", (0.0, yb["front housing"][0], z), ["pan_depth", "R", "e", "wall"], "engine",
         mate=m("PT063", (0, 0, -150)), colour="rail")
-    add("PT136", "PT136", "Carburettor and intake manifold", (-40.0, yb["intermediate housing"][0], z + 210), ["shaft_z"], "fuel",
-        mate=m("PT062", (0, 0, 200)), colour="nut", note="which carburettor is on the car (the factory Nikki or the Weber, PT006) is the parts rows' business")
+    add("PT100", "PT100", "Intake manifold", (-40.0, yb["intermediate housing"][0], z + 160), ["shaft_z"], "engine",
+        mate=m("PT062", (-150, 0, 100)), colour="hub", note="a runner to each rotor's port, its shape a guess")
+    add("PT136", "PT136", "Carburettor", (-40.0, yb["intermediate housing"][0], z + 245), ["shaft_z"], "fuel",
+        mate=m("PT100", (0, 0, 200)), colour="nut", note="which carburettor is on the car (the factory Nikki or the Weber, PT006) is the parts rows' business")
     add("PT126", "PT126", "Air cleaner assembly", (-40.0, yb["intermediate housing"][0], z + 330), ["shaft_z"], "fuel",
         mate=m("PT136", (0, 0, 150)), colour="tyre")
     add("PT101", "PT101", "Exhaust manifold (with its heat insulator)", (175.0, yb["intermediate housing"][0], z - 40), ["shaft_z"], "engine",
