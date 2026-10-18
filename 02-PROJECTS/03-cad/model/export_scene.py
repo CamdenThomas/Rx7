@@ -41,7 +41,10 @@ TODAY = "2026-10-13"
 MISSING = [
     {"what": "the hatch as a part of its own; the panels' real seams",
      "why": "the hood, fenders, nose, doors, roof, quarters and both bumper covers are cut from the found skin along the body's lines (skin assembly, 2026-10-17), so their edges are the cut planes; the hatch stays in PT704-skin and its panel and glass have no 00-CAR row yet"},
-    {"what": "the suspension's bushes, the stabilizer links, the steering column and the brake lines", "why": "the chassis assembly's next pass; its hard points are guesses until M03's photos and the strip"},
+    {"what": "drawn shapes for the parts the details assembly holds as placeholders",
+     "why": "every part whose parent is drawn has a placeholder inside it (ring, rod, coil, ball or disc by its name, details assembly); each is replaced by a drawn part as the work reaches it"},
+    {"what": "the service kits, sets, labels' backing, keys and the assembly rows (the 12A, the automatic, the rear axle, the A/C system, the harness, the washers)",
+     "why": "a kit or set has no single solid; an assembly row is drawn through its parts"},
     {"what": "the hatch aperture as one ring", "why": "drawn as its pieces: PT773-rear (header), PT772-L/-R (gutters), PT775 (the rear end panel's top)"},
     {"what": "the rear upper link brackets as their own part", "why": "no 00-CAR row: drawn with PT780-L/-R, the rear side frames"},
 ]
