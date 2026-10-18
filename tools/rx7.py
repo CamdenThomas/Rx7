@@ -2667,8 +2667,8 @@ def appended(row, adds):
     """{col: new value} for `col+=text`: the cell's text, " · ", the new text (just the new text if empty)."""
     out = {}
     for k, v in adds.items():
-        old = (row.get(k) or "").strip()
-        out[k] = (old + " · " + v) if old else v
+        old, v = (row.get(k) or "").strip(), (v or "").strip()
+        out[k] = (old + " · " + v) if old and v else (old or v)
     return out
 
 
@@ -4193,7 +4193,7 @@ def main(argv=None):
     p.add_argument("-p", "--area")
     p.set_defaults(fn=cmd_apply)
 
-    for name, hlp in (("playbook", "print one playbook (plan, apply, source, build, review, complete, service, new, parts, session, parse, merge, cad)"),
+    for name, hlp in (("playbook", "print one playbook (plan, apply, source, build, review, complete, service, new, parts, session, parse, merge, overhaul, cad)"),
                       ("doc", "print one description (record, work, blocks, ids, machine, library)")):
         p = sub.add_parser(name, help=hlp)
         p.add_argument("name", nargs="?")
