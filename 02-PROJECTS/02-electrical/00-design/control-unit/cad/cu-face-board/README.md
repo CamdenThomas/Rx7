@@ -1,6 +1,6 @@
 # Control panel — the KiCad project
 
-> **OUTDATED by the overhaul (D-612).** This is the last drawn state from before the boxes: the CU's connector is the DRC 64 with a DTP comfort inlet (D-594, D-612), the seats' heat and cool are its + side switches and the radar receiver is inside it (D-597), the face is the eighth pass (D-602), the CUR is on four I2C wires (D-604). It is kept as it is until row Y70 redraws it; the brief is `00-design/diagrams/overhaul-plan.html`, and the record (`../data/`) is what it must match.
+> **Being redrawn to the CU plan (Y96-Y105, 2026-10-19).** This is the last drawn state (rev 0.05, 180 x 47.3). Ruled since: 170 x 19.4 behind the 171 x 22 face (D-705, D-706), held by the encoders' nuts; twelve APEM TLL62BGV (four keys in a 2 x 2 grid, two under each rocker), two Bourns PEL12S lit seat encoders, the PEC11R centre encoder, a 1.47 in IPS screen on SPI, the IS31FL3236A's green APT1608SGC lights (D-718); the plate header J3 and the joystick gone (D-615, Y80). The schematic is Y99, the board Y102.
 
 *Rev 2026-10-13 (sheet and board rev 0.04, provisional - Y20, D-492; the encoders' lug slots corrected at Y44, D-549) · owns: what this KiCad project
 is for and what it may claim. The panel's design is `../../../../data/panel_ribbon.csv`, the cavities of
