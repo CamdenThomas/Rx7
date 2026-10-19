@@ -317,7 +317,16 @@ def derive(P, src):
     D.face_w_typed = P["FACE_W"] is not None
     D.face_w = P["FACE_W"] if D.face_w_typed else D.body_w_need + 2 * BZX
     D.xc = D.face_w / 2.0
-    D.bx0, D.bx1 = BZX, D.face_w - BZX
+    bzx = BZX
+    if D.face_w_typed and BZX < 0 and D.face_w - 2 * BZX < D.body_w_need - eps:
+        # the face is set in from the body (the body behind the dash, D-604): a typed face does
+        # not cap the body, which grows about the face's centre to what the carrier and the rear
+        # plate's connectors need (the face's overlap is then what is left, not BEZEL_OVERLAP_X)
+        bzx = (D.face_w - D.body_w_need) / 2.0
+        D.notes.append("the body is %s wide behind the %s face - what the carrier and the rear plate "
+                       "need - so the face is set in %s a side, not BEZEL_OVERLAP_X %s"
+                       % (n(D.body_w_need), n(D.face_w), n(-bzx), n(BZX)))
+    D.bx0, D.bx1 = bzx, D.face_w - bzx
     # how far inside the face's edge the front frame's opening begins: flush with the body's
     # inside, or FRAME_LAND where the face is set in further than the wall is thick
     land = P["FRAME_LAND"]
