@@ -60,7 +60,7 @@
 <text x="406.0" y="405.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
 <text x="730.0" y="405.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16</text>
 <rect x="30.0" y="454.0" width="360.0" height="940.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="476.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L2-F1  ·  HDP26-24-21SE / HDP24-24-21PE · mixed-contact circular  ·  PMU box</text>
+<text x="42.0" y="476.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L2-F1  ·  HDP26-24-21SE / HDP24-24-21PE · mixed-contact circular  ·  distribution panel</text>
 <line x1="30" y1="488.0" x2="390" y2="488.0" stroke="#d0d7de"/>
 <circle cx="50" cy="505.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="509.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
@@ -129,12 +129,12 @@
 <circle cx="50" cy="761.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="765.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
 <text x="70.0" y="765.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Horns, both</text>
-<text x="380.0" y="765.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O11</text>
+<text x="380.0" y="765.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K17 87</text>
 <path d="M390.0,761.0 L720.0,761.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,761.0 L720.0,761.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="751.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-7  ·  14 AWG ORN  ·  RT08</text>
 <rect x="720.0" y="747.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="765.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Splice at the nose → each horn's terminal GY</text>
+<text x="730.0" y="765.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Splice at the nose - each horn's terminal GY; fed by the horn relay K17 on F45 (D-690)</text>
 <line x1="30" y1="778.0" x2="390" y2="778.0" stroke="#d0d7de"/>
 <circle cx="50" cy="795.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="799.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
@@ -221,9 +221,9 @@
 <text x="730.0" y="1080.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">47 kΩ baseline to the front star ground at the L2-F1 plug (D-368; A4 / A5's baselines are at the</text>
 <text x="730.0" y="1096.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">inhibitor switch since D-487) - covers the run to the park contact; a break in the brake branch reads</text>
 <text x="730.0" y="1112.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">as brake never pressed. Wiper motor D-02 park terminal L through 12 kΩ. Terminal LB is left</text>
-<text x="730.0" y="1128.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">unconnected (capped). D-610: the series resistor sits on the PMU box's board at this wire's end, not</text>
-<text x="730.0" y="1144.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">in the harness; D-610: the 47 kΩ baseline stays at the far end, potted into the switch's sealed pigtail,</text>
-<text x="730.0" y="1160.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">so a broken wire still reads as a fault</text>
+<text x="730.0" y="1128.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">unconnected (capped). D-610: the series resistor sits on the distribution panel's board at this wire's</text>
+<text x="730.0" y="1144.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end, not in the harness; D-610: the 47 kΩ baseline stays at the far end, potted into the switch's</text>
+<text x="730.0" y="1160.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">sealed pigtail, so a broken wire still reads as a fault</text>
 <line x1="30" y1="1170.0" x2="390" y2="1170.0" stroke="#d0d7de"/>
 <circle cx="50" cy="1192.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="1196.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">16</text>
@@ -249,13 +249,21 @@
 <line x1="30" y1="1258.0" x2="390" y2="1258.0" stroke="#d0d7de"/>
 <circle cx="50" cy="1275.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="1279.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">18</text>
-<text x="70.0" y="1279.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="1279.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="70.0" y="1279.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Spare conductor (D-692)</text>
+<path d="M390.0,1275.0 L720.0,1275.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1275.0 L720.0,1275.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1265.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-18  ·  16 AWG GRY  ·  RT06  ·  capped at the far end</text>
+<rect x="720.0" y="1261.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1279.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Capped and labelled SPARE at the nose splice (RT06), for anything later at the front</text>
 <line x1="30" y1="1292.0" x2="390" y2="1292.0" stroke="#d0d7de"/>
 <circle cx="50" cy="1309.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="1313.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">19</text>
-<text x="70.0" y="1313.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="1313.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="70.0" y="1313.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Spare conductor (D-692)</text>
+<path d="M390.0,1309.0 L720.0,1309.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1309.0 L720.0,1309.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1299.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-19  ·  16 AWG GRY  ·  RT06  ·  capped at the far end</text>
+<rect x="720.0" y="1295.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1313.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Capped and labelled SPARE at the nose splice (RT06)</text>
 <line x1="30" y1="1326.0" x2="390" y2="1326.0" stroke="#d0d7de"/>
 <circle cx="50" cy="1343.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="1347.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">20</text>

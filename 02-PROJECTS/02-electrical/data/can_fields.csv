@@ -87,3 +87,14 @@ id,msg,bytes,field,encoding,note
 0x400/4,0x400,4,Screen knob detents,"int8, a rolling count of the screen knob's detents while it is on pages, clockwise up, wrapping","D-580: the Display Unit steps its page by the difference from the last frame, so a lost frame loses no step; turns while the knob is on brightness do not count here"
 0x400/5,0x400,5,Display level,"uint8, % 10-100 - the Display Unit's own brightness, set from the screen knob after a click","D-580: the display runs at its day level times this; with IC14 on, 0x300 byte 6 scales it too (D-579). On a timeout the Display Unit keeps its last level"
 0x400/6,0x400,6,reserved,,
+0x600/0-1,0x600,0-1,RPM,"uint16, 1 rpm, 0-16000 (SP-6010)",The display's rpm since D-696
+0x600/2,0x600,2,Throttle position,"uint8, 0.5 % per bit (SP-6010)",
+0x600/3,0x600,3,Intake air temperature,"int8, °C (SP-6010)",
+0x600/4-5,0x600,4-5,MAP,"uint16, kPa (SP-6010)",
+0x602/0-1,0x602,0-1,Vehicle speed,"uint16, km/h, 0-400 (SP-5769)",Y82: the display may take road speed from here at W2 instead of the drive-boss sensor
+0x602/3,0x602,3,Oil temperature,"uint8, °C, 0-160 (SP-6011)",The display's oil temperature at the turbo stage (IC07 a footprint)
+0x602/4,0x602,4,Oil pressure,"uint8, 0.0625 bar per bit, 0-12 bar (SP-6011)",The display's oil pressure since D-683 (IC02 a footprint); the PMU reads none of it
+0x602/6-7,0x602,6-7,Coolant temperature,"int16, °C, -40 to 250 (SP-5744)",The display's water temperature since D-604 (IC01 a footprint)
+0x603/2,0x603,2,Lambda,"uint8, 0.0078125 per bit, 0-2 (SP-6012)",
+0x604/2-3,0x604,2-3,Battery voltage (the ECU's reading),"uint16, 0.027 V per bit (SP-5851)",Logged beside the PMU's own; the PMU's is the one the charge warning uses (D-676)
+0x606/4-7,0x606,4-7,Output flags 1-4,four 8-bit bitfields (SP-5910 to SP-5913); the fuel pump and coolant fan states among them - the bits per DOC-198.013-014,"FAN_RLY follows the coolant-fan bit, fail-on when the frame is lost (logic FAN_RLY, D-251)"

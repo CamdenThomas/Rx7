@@ -16,7 +16,7 @@
 <text x="64.0" y="504.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">(MIDI), the start relay K9 (D-609)</text>
 <rect x="420.0" y="130.0" width="330.0" height="150.0" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
 <text x="434.0" y="156.0" font-size="16" text-anchor="start" font-weight="700" fill="#1f2328">Display Unit</text>
-<text x="434.0" y="178.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-ICU · DRC16-24SA · 19 of 24 in use</text>
+<text x="434.0" y="178.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-ICU · DRC16-24SA · 16 of 24 in use</text>
 <text x="434.0" y="198.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the 12.3-inch display, the BT817 board, the DU carrier</text>
 <text x="434.0" y="214.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">(ICU in the tables, D-496), the radio; the AEM wideband</text>
 <text x="434.0" y="230.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">gauge whole, in its case, on its own feed and ground,</text>
@@ -29,20 +29,20 @@
 <text x="874.0" y="230.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">keys, the 4-way mirror control, the 9 mm</text>
 <text x="874.0" y="246.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">screen-knob encoder; an IS31FL3218 for the</text>
 <rect x="420.0" y="430.0" width="330.0" height="230.0" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
-<text x="434.0" y="456.0" font-size="16" text-anchor="start" font-weight="700" fill="#1f2328">PMU box</text>
-<text x="434.0" y="478.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L1-E1 · circular · 7 of 29 in use</text>
-<text x="434.0" y="494.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L2-F1 · circular · 17 of 21 in use</text>
+<text x="434.0" y="456.0" font-size="16" text-anchor="start" font-weight="700" fill="#1f2328">Distribution panel</text>
+<text x="434.0" y="478.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L1-E1 · circular · 13 of 29 in use</text>
+<text x="434.0" y="494.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L2-F1 · circular · 19 of 21 in use</text>
 <text x="434.0" y="510.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-COL · hard-wired bundle · 14 of 14 in use</text>
 <text x="434.0" y="526.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-DASH · hard-wired bundle · 2 of 2 in use</text>
 <text x="434.0" y="542.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-HU · hard-wired bundle · 3 of 3 in use</text>
-<text x="434.0" y="558.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-R1 · circular · 13 of 21 in use</text>
-<text x="434.0" y="578.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the PMU-24 DL on its own 39-way plug, its case one</text>
-<text x="434.0" y="594.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">outside wall (D-596); eight smart high-side switches in</text>
-<text x="434.0" y="610.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">place of K1-K4, K11, K12, K14, K15 and K13 a relay in a</text>
-<text x="434.0" y="626.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">socket (D-597, D-352); the windows' two H-bridges in</text>
+<text x="434.0" y="558.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-R1 · circular · 15 of 21 in use</text>
+<text x="434.0" y="578.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">Front zone (D-689): block A, a Bussmann RTMR</text>
+<text x="434.0" y="594.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">15305-5-6-4 (fuse bus fed by F30 from the stud, 5 micro</text>
+<text x="434.0" y="610.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">relays, 10 mini fuses) - fuses F1, F2, F3, F12, F19, F22,</text>
+<text x="434.0" y="626.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">F23, F43, F44, F45 and relays K1, K2, K3, K12, K17; block</text>
 <rect x="860.0" y="470.0" width="290.0" height="170.0" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
 <text x="874.0" y="496.0" font-size="16" text-anchor="start" font-weight="700" fill="#1f2328">Control Unit</text>
-<text x="874.0" y="518.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DCU · DRC26-24SA+DRC26-40SA · 41 of 64 …</text>
+<text x="874.0" y="518.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DCU · DRC26-24SA+DRC26-40SA · 43 of 64 …</text>
 <text x="874.0" y="534.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DCU-P · DTP06-2S · 2 of 2 in use</text>
 <text x="874.0" y="554.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the CU carrier (DCU in the tables), the face board</text>
 <text x="874.0" y="570.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">behind the eighth-pass face (D-602), the seats'</text>
@@ -61,16 +61,16 @@
 <text x="1304.0" y="790.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">digital link between them inside (D-503, D-609)</text>
 <path d="M585.0,430.0 L585.0,280.0" fill="none" stroke="#1f2328" stroke-width="6" stroke-linejoin="round"/>
 <path d="M585.0,430.0 L585.0,280.0" fill="none" stroke="#b8bec6" stroke-width="4" stroke-linejoin="round"/>
-<text x="600.0" y="345.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">17 wires</text>
+<text x="600.0" y="345.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">0 wires</text>
 <text x="600.0" y="362.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">hard-wired at the box</text>
 <text x="600.0" y="379.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU at the DU</text>
 <path d="M750.0,560.0 L860.0,560.0" fill="none" stroke="#1f2328" stroke-width="6" stroke-linejoin="round"/>
 <path d="M750.0,560.0 L860.0,560.0" fill="none" stroke="#b8bec6" stroke-width="4" stroke-linejoin="round"/>
-<text x="805.0" y="590.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">13 wires</text>
+<text x="805.0" y="590.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">0 wires</text>
 <text x="805.0" y="607.0" font-size="11" text-anchor="middle" font-weight="400" fill="#57606a">DP-DCU, DP-DCU-P</text>
 <path d="M750.0,450.0 L900.0,450.0 L900.0,280.0" fill="none" stroke="#1f2328" stroke-width="6" stroke-linejoin="round"/>
 <path d="M750.0,450.0 L900.0,450.0 L900.0,280.0" fill="none" stroke="#b8bec6" stroke-width="4" stroke-linejoin="round"/>
-<text x="915.0" y="345.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">5 wires</text>
+<text x="915.0" y="345.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">0 wires</text>
 <text x="915.0" y="362.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">winks · hazard</text>
 <path d="M1090.0,470.0 L1090.0,280.0" fill="none" stroke="#1f2328" stroke-width="6" stroke-linejoin="round"/>
 <path d="M1090.0,470.0 L1090.0,280.0" fill="none" stroke="#b8bec6" stroke-width="4" stroke-linejoin="round"/>

@@ -23,7 +23,7 @@ from diagrams import FAINT, MUTED, RULE, TEXT, Refused, Sheet, shorten, table, t
 
 DESIGN = D.AREA / "00-design"
 W = D.DX + D.RW + 30            # every box sheet is as wide as a leg's pin ladder
-SLUG = {"PMU-BOX": "pmu-box", "DU": "du", "CU": "cu", "CUR": "cur", "BIN-BOX": "bin-box",
+SLUG = {"DIST": "dist", "DU": "du", "CU": "cu", "CUR": "cur", "BIN-BOX": "bin-box",
         "BAY-JCT": "bay-junction", "AMP-DOCK": "amp-dock"}
 
 
@@ -148,7 +148,7 @@ def box_sheet(box):
         y += 16
         for h in housings:
             y = D.housing_block(s, h, by_h.get(h["code"], []), ends, route_of, used, y)
-    if box["id"] == "PMU-BOX":
+    if box["id"] == "DIST":
         nc = table("node_conductors")
         y = grid(s, 30, y, [("Id", 60), ("From", 430), ("To", 470), ("AWG", 70), ("Colour", 80), ("Note", 140)],
                  [(n["id"], n["src"], n["dst"], n["awg"], n["colour"], shorten(n.get("note") or "", 124, 11))
@@ -174,13 +174,13 @@ def other_end(c, own, hbox, hcodes):
             b = hbox.get(m.group(1))
             if b and b != own:
                 return b
-        if "PMU box" in t:
-            return "PMU-BOX"
+        if "PMU box" in t or "distribution panel" in t:
+            return "DIST"
         if re.search(r"\bCUR\b", t) and own != "CUR":
             return "CUR"
         return None
     if re.match(r"^(O\d+|F\d+|K\d+|A\d+|N\d+|GND|CAN2|WAKE)", src):
-        return "PMU-BOX" if own != "PMU-BOX" else None
+        return "DIST" if own != "DIST" else None
     if src.startswith("SN"):
         if own != "CU":
             return "CU"
@@ -214,7 +214,7 @@ def overview():
 
     # where each box is drawn: layout only, no fact - the zones follow boxes.where
     POS = {"BAY-JCT": (50, 420, 250, 170), "DU": (420, 130, 330, 150), "CUR": (860, 130, 290, 150),
-           "PMU-BOX": (420, 430, 330, 230), "CU": (860, 470, 290, 170),
+           "DIST": (420, 430, 330, 230), "CU": (860, 470, 290, 170),
            "BIN-BOX": (1290, 400, 350, 170), "AMP-DOCK": (1290, 690, 350, 150)}
     s = Sheet("The boxes - overview")
     s.text(30, 40, "THE BOXES · OVERVIEW", 20, weight=700)
@@ -266,7 +266,7 @@ def overview():
     label(1105, 380, [f"{n('CU', 'CUR')} wires", "I²C"])
     # bin box - PMU box: the feed
     s.wire([(700, 660), (700, 700), (1220, 700), (1220, 500), (1290, 500)], "RED", width=6)
-    label(960, 726, [" · ".join(cl("BIN-BOX", "PMU-BOX")) or "the feed", "the PMU box's feed"], anchor="middle")
+    label(960, 726, [" · ".join(cl("BIN-BOX", "DIST")) or "the feed", "the PMU box's feed"], anchor="middle")
     # bin box - amplifier dock
     s.wire([(1465, 570), (1465, 690)], "RED", width=6)
     label(1480, 620, [" · ".join(cl("AMP-DOCK", "BIN-BOX")) or "two leads", "two bolted leads"])

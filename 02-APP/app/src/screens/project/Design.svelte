@@ -143,7 +143,7 @@
     for (const w of scene?.wires ?? []) {
       if (w.kind === 'inside') continue;
       const leg =
-        w.kind === 'cable' ? 'Heavy cables - battery, starter, feeds' : w.kind === 'lead' ? 'The PMU-24 and ECU leads into the PMU box' : (scene?.legs.find((l) => l.id === w.leg)?.name ?? (w.leg || 'No leg'));
+        w.kind === 'cable' ? 'Heavy cables - battery, starter, feeds' : w.kind === 'lead' ? 'The PMU-24 and ECU leads into the distribution panel' : (scene?.legs.find((l) => l.id === w.leg)?.name ?? (w.leg || 'No leg'));
       const hs = out.get(leg) ?? new Map<string, Wire[]>();
       const k = w.kind === 'cable' ? 'cables' : w.housing || '(spliced)';
       hs.set(k, [...(hs.get(k) ?? []), w]);

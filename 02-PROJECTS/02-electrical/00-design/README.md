@@ -16,9 +16,9 @@ stages · 12. The bench mule · 13. The design in 3D for the app
 ## 1 · The folders (D-496, D-497, D-611)
 
 One folder per part, each holding the same four kinds of thing, and four shared folders. The parts
-are the boxes of the record's `boxes` table (D-612) - the PMU box, the DU, the CU (the CUR is a part
-of the CU and sits inside it), the bin box, the bay junction and the amplifier dock - and the
-harness. Paths in this README are from this folder.
+are the boxes of the record's `boxes` table (D-612) - the distribution panel (the PMU box until
+D-689), the DU, the CU (the CUR is a part of the CU and sits inside it), the bin box, the bay
+junction and the amplifier dock - and the harness. Paths in this README are from this folder.
 
 > **The CAD is outdated by the overhaul (D-612).** The record now holds the boxes, their plugs and
 > cavities and the PMU box's connections; every board, mock-up and enclosure below is the last drawn
@@ -45,12 +45,13 @@ harness. Paths in this README are from this folder.
 │   ├── diagrams/                 as the CU's
 │   └── firmware/                 du, du_radio, du_sim, tach_simulator
 │                                 (Bridgetek's ME817EV datasheet, S-500, was read into the record and deleted, D-661)
-├── pmu/                          THE PMU BOX (D-596 to D-610): the PMU, its smart switches, fuses and
-│   │                             wake circuit, and at the swap the ECU - its contents in the record (D-612)
-│   ├── cad/                      (its board, enclosure and mock-up, Y69)
+├── distribution-panel/           THE DISTRIBUTION PANEL (D-689; was the PMU box, D-596 to D-610): two Bussmann RTMR
+│   │                             relay-and-fuse blocks and three sockets at the front, the feed stud, the big-fuse bank,
+│   │                             the ground bar and one small board behind; the PMU-24 and the EMU Black beside it (D-674)
+│   ├── cad/                      (the plate, the cover, the small board and the mock-up, Y69)
 │   ├── data/                     (its parameter tables, Y69)
-│   ├── diagrams/                 (its drawings)
-│   ├── firmware/                 pmu_sim (the bench stand-in), ladder_decode_test
+│   ├── diagrams/                 dist-plan.svg, drawn by rx7.py diagrams, and its drawings
+│   ├── firmware/                 pmu_sim (the bench stand-in for the PMU), ladder_decode_test
 │   └── vendor/                   ECUMaster's PMU-24 STEP (S-029), the one vendor model in git; the manual and
 │                                 pinout (S-027, S-028) were read into the record and deleted (D-661)
 ├── bin-box/                      THE BIN BOX beside the battery (D-608, D-609): cad, data, diagrams - Y73
@@ -133,7 +134,7 @@ The fence, in full:
 ## 3 · Version and the bring-up log
 
 `ICU_FW_VERSION` in `display-unit/firmware/du/du.ino`, `DCU_FW_VERSION` in
-`control-unit/firmware/cu/cu.ino` and `PMU_SIM_VERSION` in `pmu/firmware/pmu_sim/pmu_sim.ino`,
+`control-unit/firmware/cu/cu.ino` and `PMU_SIM_VERSION` in `distribution-panel/firmware/pmu_sim/pmu_sim.ino`,
 printed at boot. Bump it on any behaviour change, log it in `../data/bringup_log.csv`
 (`rx7.py add 02-PROJECTS/02-electrical bringup_log …`), tag the commit.
 
@@ -233,7 +234,7 @@ First run, 2026-10-09: every record pin on every sheet matched. The 106 mismatch
 │       ├── can_map.h            a copy of icu/can_map.h - never edited here
 │       └── cu.ino              Teensy host on the H-002 pin map. DCU_FW_VERSION lives here
 │
-├── pmu/firmware/                THE PMU's BENCH SIDE (D-497)
+├── distribution-panel/firmware/ THE PMU's BENCH SIDE (D-497; the folder was pmu/ until D-689)
 │   ├── pmu_sim/                 PMU SIMULATOR — the spare Teensy
 │   │   ├── pmu_sim.ino          CAN TX + serial console + scripted drive cycle
 │   │   ├── can_map.h            a copy of icu/can_map.h - never edited here (run.sh refuses drift)
@@ -367,7 +368,7 @@ and out-of-range each have their own look.
 
 `can_map_test`, `can_loopback_test`, `ladder_decode_test` and `tach_simulator`
 were the Stage 2–5 bring-up steps. **All passed.** The full ICU firmware has
-absorbed their function. `ladder_decode_test` (Stage 4, `pmu/firmware/`, the PMU's ladder windows)
+absorbed their function. `ladder_decode_test` (Stage 4, `distribution-panel/firmware/`, the PMU's ladder windows)
 and `tach_simulator` (Stage 5, `display-unit/firmware/`, the display unit's RPM input) are kept
 because each is a working, isolated test rig — the tach simulator in particular is still the
 fastest way to feed an RPM signal to a board with one jumper wire.
@@ -441,7 +442,7 @@ tool crash. It needs `kicad-cli` (KiCad 10) and `freecadcmd` (FreeCAD 1.1); `KIC
 |---|---|---|
 | `cu-carrier.glb`, `cu-face-board.glb`, `cur-board.glb`, `du-carrier.glb` | each board's `.kicad_pcb` | `kicad-cli pcb export glb --subst-models` with tracks, pads, zones, silkscreen and soldermask; two nodes, `pcb:board` and `pcb:parts`. DNP parts are drawn (the worst case the mock-ups check). Copper and mask edges under 0.1 mm tall are dropped: invisible, and half the copper's vertices |
 | `control-unit.glb`, `display-unit.glb` | the mock-ups, `cu-assembly` and `du-assembly` | `export_glb_fc.py` calls the mock-up's own library `tools/<assembly>.py` (derive, validate, build_insides, build_case - what `tools/mockup.py` calls), so the geometry is the mock-up's and no number is typed twice. One node per solid: `case:<part>` and `inside:<name>`. The solids a board's glb stands for (the carrier and the face board) and the keep-outs are left out |
-| `pmu.glb` | `pmu/vendor/PMU CAD info/PMU-24.STEP` | read by FreeCAD, each face coloured as the STEP colours it, meshed at 0.03 mm and 0.15 rad (`PMU_LINEAR`, `PMU_ANGULAR`); one node per vendor part, `part:<label>` |
+| `pmu.glb` | `distribution-panel/vendor/PMU CAD info/PMU-24.STEP` | read by FreeCAD, each face coloured as the STEP colours it, meshed at 0.03 mm and 0.15 rad (`PMU_LINEAR`, `PMU_ANGULAR`); one node per vendor part, `part:<label>` |
 | `scene.json` | the record and the assets | every part, place, connector and link (below) |
 
 Every glb is in **millimetres, z up, in the part's own frame** - not glTF's metres and y up - so

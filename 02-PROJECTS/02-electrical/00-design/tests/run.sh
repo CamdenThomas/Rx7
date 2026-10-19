@@ -21,8 +21,8 @@ DU=../display-unit/firmware/du
 RADIO=../display-unit/firmware/du_radio
 TACH=../display-unit/firmware/tach_simulator
 CU=../control-unit/firmware/cu
-PMU_SIM=../pmu/firmware/pmu_sim
-LADDER=../pmu/firmware/ladder_decode_test
+PMU_SIM=../distribution-panel/firmware/pmu_sim
+LADDER=../distribution-panel/firmware/ladder_decode_test
 # Mac (D-454): a CLT 26.6 toolchain beside a MacOSX27.0 SDK cannot link - pin the SDK that
 # matches, until the Command Line Tools are updated and the old SDK is gone. No-op elsewhere.
 [ "$(uname)" = Darwin ] && [ -z "$SDKROOT" ] && [ -d /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk ] && export SDKROOT=/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk

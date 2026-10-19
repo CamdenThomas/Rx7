@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="1074" viewBox="0 0 1310 1074" font-family="Noto Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="1106" viewBox="0 0 1310 1106" font-family="Noto Sans, sans-serif">
 <title>Control Unit Remote - plan sheet</title>
 <rect width="100%" height="100%" fill="#fff"/>
 <text x="30.0" y="40.0" font-size="20" text-anchor="start" font-weight="700" fill="#1f2328">CONTROL UNIT REMOTE · PLAN SHEET</text>
@@ -12,11 +12,11 @@
 <text x="30.0" y="182.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the CUR board (the CUR board, rev 1.00, D-615): the hazard, both winks, the hatch and fuel-door keys, the 4-way mirror control, the 9 mm screen-knob encoder; an IS31FL3218 for the lights and a PCA9555 on its own 3.3</text>
 <text x="30.0" y="200.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">V regulator so the keys, the mirror control and the knob ride the I2C bus (D-604)</text>
 <text x="30.0" y="228.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">HOW IT JOINS THE HARNESS</text>
-<text x="30.0" y="246.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">a sealed nine-wire pigtail through its rear cover's grommet to an inline DRC 24, DP-CUR (D-597, D-615): four wires to the CU, five to the PMU box</text>
+<text x="30.0" y="246.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">a sealed nine-wire pigtail through its rear cover's grommet to an inline DRC 24, DP-CUR (D-597, D-615): four wires to the CU, five to the distribution panel</text>
 <text x="30.0" y="274.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ALSO IN ITS DIAGRAMS FOLDER</text>
 <text x="30.0" y="292.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">cur-face-concept.html</text>
 <text x="30.0" y="320.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ITS PLUGS, CAVITY BY CAVITY</text>
-<rect x="30.0" y="336.0" width="360.0" height="642.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="30.0" y="336.0" width="360.0" height="674.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
 <text x="42.0" y="358.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">DP-CUR  ·  DRC16-24SA  ·  On the CUR's pigtail, about 150 mm behind the CUR</text>
 <line x1="30" y1="370.0" x2="390" y2="370.0" stroke="#d0d7de"/>
 <circle cx="50" cy="402.5" r="11" fill="#fff" stroke="#1f2328"/>
@@ -70,85 +70,87 @@
 <text x="730.0" y="559.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="575.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 4; from the CU's DP-DCU 47 (D-604)</text>
 <line x1="30" y1="596.0" x2="390" y2="596.0" stroke="#d0d7de"/>
-<circle cx="50" cy="626.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="630.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
-<text x="70.0" y="630.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Wink LEFT - NC pole</text>
-<text x="380.0" y="630.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K2 85</text>
-<path d="M390.0,626.0 L720.0,626.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,626.0 L720.0,626.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="616.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-5  ·  16 AWG BLU  ·  RT10</text>
-<rect x="720.0" y="599.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<circle cx="50" cy="634.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="638.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
+<text x="70.0" y="638.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Wink LEFT - NC pole</text>
+<text x="380.0" y="638.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K2 85</text>
+<path d="M390.0,634.0 L720.0,634.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,634.0 L720.0,634.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="624.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-5  ·  16 AWG BLU  ·  RT10</text>
+<rect x="720.0" y="599.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="614.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="630.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 5; Wink L switch NC terminal on J1</text>
-<text x="730.0" y="646.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pin 5, the wire's far end K2's switch input in the PMU box (D-604); wink L switch common on J1 pin 8</text>
-<line x1="30" y1="656.0" x2="390" y2="656.0" stroke="#d0d7de"/>
-<circle cx="50" cy="686.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="690.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
-<text x="70.0" y="690.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Wink RIGHT - NC pole</text>
-<text x="380.0" y="690.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K1 85</text>
-<path d="M390.0,686.0 L720.0,686.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,686.0 L720.0,686.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="676.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-6  ·  16 AWG BLU  ·  RT10</text>
-<rect x="720.0" y="659.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="674.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
-<text x="730.0" y="690.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 6; Wink R switch NC terminal on J1</text>
-<text x="730.0" y="706.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pin 6, the wire's far end K1's switch input in the PMU box (D-604); wink R switch common on J1 pin 8</text>
-<line x1="30" y1="716.0" x2="390" y2="716.0" stroke="#d0d7de"/>
-<circle cx="50" cy="754.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="758.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
-<text x="70.0" y="758.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Wink request - the 18 k / 33 k ladder</text>
-<text x="380.0" y="758.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">A8</text>
-<path d="M390.0,754.0 L720.0,754.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,754.0 L720.0,754.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="744.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-7  ·  16 AWG GRY  ·  RT10</text>
-<rect x="720.0" y="719.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="734.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
-<text x="730.0" y="750.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 7; the wink resistors on the CUR</text>
-<text x="730.0" y="766.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">board reach it on J1 pin 7: wink L NO through 18 kΩ, wink R NO through 33 kΩ (D-499); the wire's far</text>
-<text x="730.0" y="782.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end is A8 in the PMU box</text>
-<line x1="30" y1="792.0" x2="390" y2="792.0" stroke="#d0d7de"/>
-<circle cx="50" cy="830.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="834.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
-<text x="70.0" y="825.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Wink and hazard commons - the PMU box's</text>
-<text x="70.0" y="842.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">ground star</text>
-<text x="380.0" y="834.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
-<path d="M390.0,830.0 L720.0,830.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,830.0 L720.0,830.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="820.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-8  ·  16 AWG BLK  ·  RT10</text>
-<rect x="720.0" y="795.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="810.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
-<text x="730.0" y="826.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 8; wink L switch common on J1 pin</text>
-<text x="730.0" y="842.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">8; wink R switch common on J1 pin 8; the hazard's return too - the wire's far end is the PMU box's</text>
-<text x="730.0" y="858.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground star (D-603), never the board's GND</text>
-<line x1="30" y1="868.0" x2="390" y2="868.0" stroke="#d0d7de"/>
-<circle cx="50" cy="906.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="910.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
-<text x="70.0" y="910.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Hazard switch - the A8 ladder</text>
-<text x="380.0" y="910.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">A8</text>
-<path d="M390.0,906.0 L720.0,906.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,906.0 L720.0,906.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="896.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-9  ·  16 AWG GRY  ·  RT10</text>
-<rect x="720.0" y="871.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="886.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
-<text x="730.0" y="902.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 9; the hazard on J1 pin 9: through</text>
-<text x="730.0" y="918.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4.7 kΩ to the latching button, the 47 kΩ baseline beside it to the winks' commons (D-368, D-589); the</text>
-<text x="730.0" y="934.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wire's far end is A8 in the PMU box</text>
-<line x1="30" y1="944.0" x2="390" y2="944.0" stroke="#d0d7de"/>
-<circle cx="50" cy="961.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="965.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328"></text>
-<text x="70.0" y="965.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">10–24: spare, sealing plugs</text>
-<text x="406.0" y="965.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<path d="M30.0,1014.0 L66.0,1014.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M30.0,1014.0 L66.0,1014.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="76.0" y="1018.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
-<path d="M123.6,1014.0 L159.6,1014.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M123.6,1014.0 L159.6,1014.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="169.6" y="1018.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLU</text>
-<path d="M217.3,1014.0 L253.3,1014.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M217.3,1014.0 L253.3,1014.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="263.3" y="1018.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
-<path d="M309.9,1014.0 L345.9,1014.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M309.9,1014.0 L345.9,1014.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
-<text x="355.9" y="1018.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PNK</text>
-<text x="30.0" y="1044.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
+<text x="730.0" y="646.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pin 5, the wire's far end K2's switch input in the distribution panel (D-604); wink L switch common on</text>
+<text x="730.0" y="662.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">J1 pin 8</text>
+<line x1="30" y1="672.0" x2="390" y2="672.0" stroke="#d0d7de"/>
+<circle cx="50" cy="710.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="714.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
+<text x="70.0" y="714.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Wink RIGHT - NC pole</text>
+<text x="380.0" y="714.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K1 85</text>
+<path d="M390.0,710.0 L720.0,710.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,710.0 L720.0,710.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="700.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-6  ·  16 AWG BLU  ·  RT10</text>
+<rect x="720.0" y="675.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="690.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
+<text x="730.0" y="706.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 6; Wink R switch NC terminal on J1</text>
+<text x="730.0" y="722.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pin 6, the wire's far end K1's switch input in the distribution panel (D-604); wink R switch common</text>
+<text x="730.0" y="738.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">on J1 pin 8</text>
+<line x1="30" y1="748.0" x2="390" y2="748.0" stroke="#d0d7de"/>
+<circle cx="50" cy="786.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="790.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
+<text x="70.0" y="790.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Wink request - the 18 k / 33 k ladder</text>
+<text x="380.0" y="790.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">A8</text>
+<path d="M390.0,786.0 L720.0,786.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,786.0 L720.0,786.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="776.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-7  ·  16 AWG GRY  ·  RT10</text>
+<rect x="720.0" y="751.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="766.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
+<text x="730.0" y="782.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 7; the wink resistors on the CUR</text>
+<text x="730.0" y="798.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">board reach it on J1 pin 7: wink L NO through 18 kΩ, wink R NO through 33 kΩ (D-499); the wire's far</text>
+<text x="730.0" y="814.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end is A8 in the distribution panel</text>
+<line x1="30" y1="824.0" x2="390" y2="824.0" stroke="#d0d7de"/>
+<circle cx="50" cy="862.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="866.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
+<text x="70.0" y="857.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Wink and hazard commons - the distribution</text>
+<text x="70.0" y="874.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">panel's ground star</text>
+<text x="380.0" y="866.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
+<path d="M390.0,862.0 L720.0,862.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,862.0 L720.0,862.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="852.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-8  ·  16 AWG BLK  ·  RT10</text>
+<rect x="720.0" y="827.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="842.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
+<text x="730.0" y="858.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 8; wink L switch common on J1 pin</text>
+<text x="730.0" y="874.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">8; wink R switch common on J1 pin 8; the hazard's return too - the wire's far end is the distribution</text>
+<text x="730.0" y="890.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">panel's ground star (D-603), never the board's GND</text>
+<line x1="30" y1="900.0" x2="390" y2="900.0" stroke="#d0d7de"/>
+<circle cx="50" cy="938.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="942.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
+<text x="70.0" y="942.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Hazard switch - the A8 ladder</text>
+<text x="380.0" y="942.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">A8</text>
+<path d="M390.0,938.0 L720.0,938.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,938.0 L720.0,938.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="928.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-9  ·  16 AWG GRY  ·  RT10</text>
+<rect x="720.0" y="903.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="918.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
+<text x="730.0" y="934.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 9; the hazard on J1 pin 9: through</text>
+<text x="730.0" y="950.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4.7 kΩ to the latching button, the 47 kΩ baseline beside it to the winks' commons (D-368, D-589); the</text>
+<text x="730.0" y="966.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wire's far end is A8 in the distribution panel</text>
+<line x1="30" y1="976.0" x2="390" y2="976.0" stroke="#d0d7de"/>
+<circle cx="50" cy="993.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="997.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328"></text>
+<text x="70.0" y="997.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">10–24: spare, sealing plugs</text>
+<text x="406.0" y="997.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<path d="M30.0,1046.0 L66.0,1046.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M30.0,1046.0 L66.0,1046.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="76.0" y="1050.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
+<path d="M123.6,1046.0 L159.6,1046.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M123.6,1046.0 L159.6,1046.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="169.6" y="1050.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLU</text>
+<path d="M217.3,1046.0 L253.3,1046.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M217.3,1046.0 L253.3,1046.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="263.3" y="1050.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
+<path d="M309.9,1046.0 L345.9,1046.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M309.9,1046.0 L345.9,1046.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
+<text x="355.9" y="1050.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PNK</text>
+<text x="30.0" y="1076.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
 </svg>

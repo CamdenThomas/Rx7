@@ -49,7 +49,7 @@ import export_glb as G  # noqa: E402
 EST = "estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
 PLATE = ("BAY-JCT",)                     # Y74: the bay junction is one plate, no enclosure
 THROUGH_LID = {"DISCONNECT": 22.0}       # its knob's height above the lid (D-319): it stands on a riser
-BOXES = ("PMU-BOX", "BIN-BOX", "BAY-JCT", "AMP-DOCK")
+BOXES = ("DIST", "BIN-BOX", "BAY-JCT", "AMP-DOCK")
 WALL, FLOOR, LID, MARGIN, GAP, HEADROOM = 3.0, 3.0, 4.0, 14.0, 10.0, 18.0
 
 # rgba, metallic, roughness - display colours
@@ -224,7 +224,7 @@ def read_record():
 # lists row by row: (id, name, model, why). A model is a GENERIC name, or devices/<name> (the
 # devices builder's).
 BOX_EXTRAS = {
-    "PMU-BOX": [
+    "DIST": [
         ("BOARD", "The PMU box's board (P244): the smart switches, the H-bridges, the wake circuit", "board", "boxes.holds: eight smart high-side switches ... the windows' two H-bridges ... the wake circuit"),
         ("FEED-STUD", "The 2 AWG feed stud (C03 in from the bin box)", "stud", "boxes.joins: the 2 AWG feed on a stud"),
         ("GND-STAR", "The ground star (one heavy lead out to a chassis point)", "gnd-bus", "boxes.holds: the ground star; boxes.joins: one heavy ground lead from its star"),
@@ -398,9 +398,9 @@ def build(out_dir):
             else:
                 ports.append({"code": h["code"], "kind": "receptacle", "variant": h["box_side"],
                               "plug": h["leg_side"], "housing": h["code"]})
-        if bid == "PMU-BOX":
+        if bid == "DIST":
             # the hard-wired links that leave with a plug only at their far end (boxes.joins)
-            ports.append({"code": "PMU-BOX-DROPS", "kind": "gland", "model": "gland", "housing": "",
+            ports.append({"code": "DIST-DROPS", "kind": "gland", "model": "gland", "housing": "",
                           "carries": "the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, "
                                      "D2, DP-DIAG, L3-BLW, L3-MOD (boxes.joins)"})
             # the PMU-24's and the ECU's own leads, from outside the box (D-674)
