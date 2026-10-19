@@ -10,7 +10,7 @@
 -->
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { ArrowLeft, ChevronRight, Expand, Maximize, Tags } from '@lucide/svelte';
+  import { ArrowLeft, ChevronRight, Expand, Eye, EyeOff, Maximize, Tags } from '@lucide/svelte';
   import DesignCanvas from '../../components/DesignCanvas.svelte';
   import {
     builtLabel,
@@ -20,6 +20,10 @@
     defaultToggles,
     drawnIds,
     family,
+    harnessOnly,
+    isHarnessOnly,
+    wireById,
+    wiresTouching,
     housingsOf,
     isConnector,
     KIND_LABEL,
@@ -36,6 +40,7 @@
     type Scene,
     type Selection,
     type Toggles,
+    type Wire,
   } from '../../lib/design';
   import type { LoadState, Mode } from '../../lib/designView';
   import { href } from '../../lib/router.svelte';
@@ -78,7 +83,16 @@
   let hidden = $state(new Set<string>());
   let side = $state<'top' | 'bottom'>('top');
   // the assembly's layers; a new scene starts from its own defaults (legs on, links off)
-  let toggles = $state<Toggles>({ legs: false, links: true, connectors: true, labels: true });
+  let toggles = $state<Toggles>({ legs: false, links: true, connectors: true, labels: true, wires: false, devices: true, boxes: true, car: false });
+  // parts hidden one by one (the eye in the parts list), and a box's page pulled apart (D-672)
+  let hiddenParts = $state(new Set<string>());
+  let explode = $state(0);
+  function hidePart(pid: string) {
+    const h = new Set(hiddenParts);
+    if (h.has(pid)) h.delete(pid);
+    else h.add(pid);
+    hiddenParts = h;
+  }
   let toggledFor: Scene | null = null;
   $effect(() => {
     if (scene && scene !== toggledFor) {
@@ -91,12 +105,13 @@
   let status = $state<Record<string, LoadState>>({});
   let canvas = $state<ReturnType<typeof DesignCanvas>>();
 
-  // A new part view starts with everything shown, from the top.
+  // A new part view starts with everything shown, from the top, put together.
   $effect(() => {
     void id;
     hidden = new Set();
     side = 'top';
     found = null;
+    explode = 0;
   });
 
   const name = (pid: string) => (scene && partById(scene, pid)?.name) || pid || '(none)';
@@ -121,6 +136,23 @@
   const selLeg = $derived(scene && selection?.kind === 'leg' ? scene.legs.find((l) => l.id === selection!.id) : undefined);
   const selPart = $derived(scene && selection?.kind === 'part' ? partById(scene, selection.id) : undefined);
   const selLink = $derived(scene && selection?.kind === 'link' ? scene.links.find((l) => l.id === selection!.id) : undefined);
+  const selWire = $derived(scene && selection?.kind === 'wire' ? wireById(scene, selection.id) : undefined);
+  // the wires listed by leg, then by housing (version 3, D-672)
+  const wireGroups = $derived.by(() => {
+    const out = new Map<string, Map<string, Wire[]>>();
+    for (const w of scene?.wires ?? []) {
+      if (w.kind === 'inside') continue;
+      const leg = scene?.legs.find((l) => l.id === w.leg)?.name ?? (w.leg || 'No leg');
+      const hs = out.get(leg) ?? new Map<string, Wire[]>();
+      const k = w.housing || '(spliced)';
+      hs.set(k, [...(hs.get(k) ?? []), w]);
+      out.set(leg, hs);
+    }
+    return [...out].map(([leg, hs]) => ({ leg, housings: [...hs].map(([code, wires]) => ({ code, wires: wires.sort((a, b) => a.cav - b.cav) })) }));
+  });
+  const wireCount = $derived(scene ? scene.wires.filter((w) => w.kind !== 'inside').length : 0);
+  const wireOf = (code: string, cav: string) => scene?.wires.find((w) => w.housing === code && String(w.cav) === cav && w.kind !== 'splice');
+  const legName = (lid: string) => scene?.legs.find((l) => l.id === lid)?.name ?? lid;
 
   let viewEl = $state<HTMLElement>();
   function choose(next: Selection) {
@@ -187,11 +219,14 @@
         <thead><tr><th>Cav</th><th>Circuit</th><th>AWG</th><th>Colour</th><th>State</th></tr></thead>
         <tbody>
           {#each h.cavities as c, i (i)}
+            {@const w = wireOf(h.code, c.cav)}
             <tr class:idle={!!c.state && c.state !== 'LIVE'}>
               <td class="mono">{c.cav}</td>
-              <td>{c.circuit || '-'}</td>
+              <td>
+                {#if w}<button class="linkish" onclick={() => chooseFromList({ kind: 'wire', id: w.id })}>{c.circuit || '-'}</button>{:else}{c.circuit || '-'}{/if}
+              </td>
               <td class="num">{c.awg}</td>
-              <td>{c.colour}</td>
+              <td>{#if w}<span class="wire-swatch" style="--w: {w.hex}"></span>{/if}{c.colour}</td>
               <td>{c.state.toLowerCase()}</td>
             </tr>
           {/each}
@@ -241,7 +276,7 @@
   </div>
 {:else if scene}
   <p class="meta faint small">
-    Exported {builtLabel(scene.built)} · {partCount} parts · {scene.links.length} links
+    Exported {builtLabel(scene.built)} · {partCount} parts · {scene.wires.length ? `${wireCount} wires` : `${scene.links.length} links`}
     {#if housings.length}· {housings.length} housings{/if}
     {#if scene.legs.length}· {scene.legs.length} legs{/if}
     {#if scene.frame.ruling}· car frame {scene.frame.ruling}{/if}
@@ -282,6 +317,7 @@
             {hidden}
             {side}
             {toggles}
+            {explode}
             onstatus={(pid, s) => (status = { ...status, [pid]: s })}
             onnodes={(f) => (found = f)}
           />
@@ -291,29 +327,56 @@
             <button class="btn" aria-pressed={side === 'top'} class:cool={side === 'top'} onclick={() => (side = 'top')}>Top</button>
             <button class="btn" aria-pressed={side === 'bottom'} class:cool={side === 'bottom'} onclick={() => (side = 'bottom')}>Bottom</button>
           {/if}
-          {#if part.nodes.case.length}
+          {#if part.box && part.nodes.case.includes('case:lid')}
+            <button class="btn" aria-pressed={!hidden.has('node:case:lid')} class:cool={!hidden.has('node:case:lid')} onclick={() => toggle('node:case:lid')}>Lid</button>
+            <button class="btn" aria-pressed={!hidden.has('node:case:walls')} class:cool={!hidden.has('node:case:walls')} onclick={() => toggle('node:case:walls')}>Walls</button>
+          {:else if part.nodes.case.length}
             <button class="btn" aria-pressed={!hidden.has('case')} class:cool={!hidden.has('case')} disabled={found?.case === false} onclick={() => toggle('case')}>
               Case{found?.case === false ? ' (not in the model)' : ''}
             </button>
+          {/if}
+          {#if scene.wires.length && (part.box || wiresTouching(scene, family(scene, part.id)).length)}
+            <button class="btn" aria-pressed={!hidden.has('wires')} class:cool={!hidden.has('wires')} onclick={() => toggle('wires')}>Wires</button>
           {/if}
           {#if part.nodes.inside.length}
             <button class="btn" aria-pressed={!hidden.has('inside')} class:cool={!hidden.has('inside')} disabled={found?.inside === false} onclick={() => toggle('inside')}>
               Insides{found?.inside === false ? ' (not in the model)' : ''}
             </button>
           {/if}
-          {#each listedChildren(scene, part.id) as c (c.id)}
-            <button class="btn" aria-pressed={!hidden.has(c.id)} class:cool={!hidden.has(c.id)} onclick={() => toggle(c.id)}>{c.name}</button>
-          {/each}
+          {#if !part.box}
+            {#each listedChildren(scene, part.id) as c (c.id)}
+              <button class="btn" aria-pressed={!hidden.has(c.id)} class:cool={!hidden.has(c.id)} onclick={() => toggle(c.id)}>{c.name}</button>
+            {/each}
+          {/if}
           {#if ownHousings(part.id).length && !isConnector(part)}
             <button class="btn" aria-pressed={!hidden.has('connectors')} class:cool={!hidden.has('connectors')} onclick={() => toggle('connectors')}>Connectors</button>
           {/if}
           <button class="btn icon" aria-pressed={toggles.labels} class:cool={toggles.labels} aria-label="Labels" title="Labels" onclick={() => flip('labels')}><Tags size={17} /></button>
           <button class="btn icon" aria-label="Fit to view" title="Fit to view" onclick={() => canvas?.fit()}><Maximize size={17} /></button>
         </div>
+        {#if part.box}
+          <label class="explode small">
+            <span>Pull apart</span>
+            <input type="range" min="0" max="1" step="0.05" bind:value={explode} aria-label="Pull the box apart" />
+          </label>
+        {/if}
         <p class="faint small hint">Drag to turn it, pinch or scroll to zoom, two fingers to move it.</p>
       </div>
 
       <aside class="side">
+        {#if part.box}
+          {@const b = scene.boxes.find((x) => x.part === part.id)}
+          {#if b}
+            <details open>
+              <summary>What the record puts in it</summary>
+              <dl class="facts">
+                {#if b.where}<dt>Where</dt><dd>{b.where}</dd>{/if}
+                {#if b.holds}<dt>Holds</dt><dd>{b.holds}</dd>{/if}
+                {#if b.joins}<dt>Joins</dt><dd>{b.joins}</dd>{/if}
+              </dl>
+            </details>
+          {/if}
+        {/if}
         <details open>
           <summary>About</summary>
           {@render partFacts(part)}
@@ -355,13 +418,50 @@
             <ul class="list">
               {#each listedChildren(scene, part.id) as c (c.id)}
                 <li>
-                  <a class="item" href={href({ name: 'design', area, id: c.id })}>
-                    <span class="row-main">{c.name}<span class="chip">{KIND_LABEL[c.kind]}</span>{@render confirmChip(c.confirm)}<ChevronRight size={16} class="go" /></span>
-                  </a>
+                  <div class="pair">
+                    <a class="item" href={href({ name: 'design', area, id: c.id })}>
+                      <span class="row-main">{c.name}<span class="chip">{KIND_LABEL[c.kind]}</span>{@render confirmChip(c.confirm)}<ChevronRight size={16} class="go" /></span>
+                      {#if c.ref}<span class="row-sub faint mono">{c.ref}</span>{/if}
+                    </a>
+                    <button class="btn ghost icon open" aria-pressed={!hidden.has(c.id)} aria-label={hidden.has(c.id) ? `Show ${c.name}` : `Hide ${c.name}`} onclick={() => toggle(c.id)}>
+                      {#if hidden.has(c.id)}<EyeOff size={17} />{:else}<Eye size={17} />{/if}
+                    </button>
+                  </div>
                 </li>
               {/each}
             </ul>
           </details>
+        {/if}
+        {#if scene.wires.some((w) => w.parent === part.id)}
+          {@const inside = scene.wires.filter((w) => w.parent === part.id)}
+          <details>
+            <summary>Wiring inside it <span class="n">{inside.length}</span></summary>
+            <ul class="list">
+              {#each inside as w (w.id)}
+                <li class="item static">
+                  <span class="row-main"><span class="wire-swatch" style="--w: {w.hex}"></span><span class="mono code">{w.id}</span><span class="faint small">{w.awg} AWG · {w.colour}</span></span>
+                  <span class="row-sub">{w.from.label}</span>
+                  <span class="row-sub faint">→ {w.to.label}</span>
+                </li>
+              {/each}
+            </ul>
+          </details>
+        {/if}
+        {#if scene.wires.length}
+          {@const reach = wiresTouching(scene, family(scene, part.id)).filter((w) => w.parent !== part.id)}
+          {#if reach.length}
+            <details>
+              <summary>Wires that reach it <span class="n">{reach.length}</span></summary>
+              <ul class="list">
+                {#each reach as w (w.id)}
+                  <li class="item static">
+                    <span class="row-main"><span class="wire-swatch" style="--w: {w.hex}"></span>{w.circuit}</span>
+                    <span class="row-sub faint">{w.housing ? `${w.housing} ${w.cav} · ` : ''}{w.awg} AWG {w.colour} · {w.from.label} → {w.to.label}</span>
+                  </li>
+                {/each}
+              </ul>
+            </details>
+          {/if}
         {/if}
         {#if linksOf(part.id).length}
           <details open>
@@ -395,6 +495,7 @@
             {mode}
             {selection}
             {toggles}
+            {hiddenParts}
             onpick={choose}
             onstatus={(pid, s) => (status = { ...status, [pid]: s })}
           />
@@ -402,9 +503,9 @@
         <div class="controls" role="group" aria-label="View controls">
           {#if selection}
             <button class="btn primary" onclick={() => (selection = null)}><ArrowLeft size={16} /> Show everything</button>
-            <span class="muted small sel">{selPart?.name ?? selLink?.code ?? selHousing?.code ?? selLeg?.name ?? ''}</span>
+            <span class="muted small sel">{selPart?.name ?? selLink?.code ?? selHousing?.code ?? selLeg?.name ?? selWire?.circuit ?? ''}</span>
           {:else}
-            <span class="faint small sel">Tap a part, a link{scene.legs.length ? ', a leg' : ''}{housings.length ? ' or a connector' : ''} to isolate it.</span>
+            <span class="faint small sel">Tap a part{scene.wires.length ? ', a wire' : ', a link'}{scene.legs.length ? ', a leg' : ''}{housings.length ? ' or a connector' : ''} to isolate it.</span>
           {/if}
           <button class="btn icon" aria-pressed={toggles.labels} class:cool={toggles.labels} aria-label="Labels" title="Labels" onclick={() => flip('labels')}><Tags size={17} /></button>
           <button class="btn icon" aria-label="Fit to view" title="Fit to view" onclick={() => canvas?.fit()}><Maximize size={17} /></button>
@@ -412,8 +513,15 @@
         </div>
         {#if scene.legs.length || housings.length}
           <div class="controls layers" role="group" aria-label="Layers">
+            {#if scene.wires.length}
+              <button class="btn" aria-pressed={isHarnessOnly(toggles)} class:primary={isHarnessOnly(toggles)} onclick={() => (toggles = isHarnessOnly(toggles) ? defaultToggles(scene) : harnessOnly(toggles))}>Harness only</button>
+              <button class="btn" aria-pressed={toggles.car} class:cool={toggles.car} onclick={() => flip('car')}>Car</button>
+              <button class="btn" aria-pressed={toggles.devices} class:cool={toggles.devices} onclick={() => flip('devices')}>Devices</button>
+              <button class="btn" aria-pressed={toggles.boxes} class:cool={toggles.boxes} onclick={() => flip('boxes')}>Boxes</button>
+              <button class="btn" aria-pressed={toggles.wires} class:cool={toggles.wires} onclick={() => flip('wires')}>Wires</button>
+            {/if}
             {#if scene.legs.length}
-              <button class="btn" aria-pressed={toggles.legs} class:cool={toggles.legs} onclick={() => flip('legs')}>Legs</button>
+              <button class="btn" aria-pressed={toggles.legs} class:cool={toggles.legs} onclick={() => flip('legs')}>{scene.wires.length ? 'Bundles' : 'Legs'}</button>
             {/if}
             {#if scene.links.length}
               <button class="btn" aria-pressed={toggles.links} class:cool={toggles.links} onclick={() => flip('links')}>Links</button>
@@ -437,6 +545,29 @@
             {@render linkRow(selLink)}
             <p class="faint small">A straight line from plug to plug - not the wire's run or length (the harness drawings are).</p>
           </section>
+        {:else if selWire}
+          <section class="panel picked" aria-label="Isolated wire">
+            <div class="row-main"><span class="wire-swatch big" style="--w: {selWire.hex}"></span><strong>{selWire.circuit}</strong></div>
+            <dl class="facts">
+              <dt>From</dt><dd>{selWire.from.label || 'not said'}</dd>
+              <dt>To</dt><dd>{selWire.to.label || 'not said'}</dd>
+              {#if selWire.housing}<dt>Cavity</dt><dd class="mono">{selWire.housing} · {selWire.cav}</dd>{/if}
+              <dt>Wire</dt><dd>{selWire.awg} AWG · {selWire.colour || 'colour not said'} · {selWire.state.toLowerCase()}</dd>
+              {#if selWire.src}<dt>Source</dt><dd>{selWire.src}</dd>{/if}
+              {#if selWire.lands_on}<dt>The record says it lands on</dt><dd>{selWire.lands_on}</dd>{/if}
+              {#if selWire.resolved}<dt>Drawn to its end</dt><dd class="faint">{selWire.resolved}</dd>{/if}
+              {#if selWire.leg}<dt>Leg</dt><dd>{legName(selWire.leg)}</dd>{/if}
+            </dl>
+            <div class="row-main">
+              {#if selWire.housing && housings.some((h) => h.code === selWire.housing)}
+                <button class="btn small" onclick={() => chooseFromList({ kind: 'housing', id: selWire.housing })}>Its connector</button>
+              {/if}
+              {#each [selWire.from.part, selWire.to.part].filter((x): x is string => !!x && !!partById(scene, x)) as end (end)}
+                <a class="btn small ghost" href={href({ name: 'design', area, id: end })}>{name(end)} <ChevronRight size={15} /></a>
+              {/each}
+            </div>
+            <p class="faint small">Where it runs is a judgement along the body, not a measured route (R11).</p>
+          </section>
         {:else if selHousing}
           <section class="panel picked" aria-label="Isolated housing">
             <div class="row-main"><strong class="mono">{selHousing.code}</strong>{@render confirmChip(selHousing.confirm)}</div>
@@ -459,12 +590,31 @@
           </section>
         {/if}
 
+        {#if scene.boxes.length}
+          <details open>
+            <summary>Boxes <span class="n">{scene.boxes.length}</span></summary>
+            <ul class="list">
+              {#each scene.boxes as b (b.id)}
+                <li>
+                  <a class="item" href={href({ name: 'design', area, id: b.part })}>
+                    <span class="row-main">{b.name}<span class="chip quiet mono">{b.id}</span><ChevronRight size={16} class="go" /></span>
+                    <span class="row-sub faint">{b.items.length} inside · {b.ports.length} plug{b.ports.length === 1 ? '' : 's'} and gland{b.ports.length === 1 ? '' : 's'} · open it to see everything inside</span>
+                  </a>
+                </li>
+              {/each}
+            </ul>
+          </details>
+        {/if}
+
         <details open>
           <summary>Parts <span class="n">{partCount}</span></summary>
           <ul class="list">
             {#each listedTop(scene) as p (p.id)}
               <li>
                 <div class="pair">
+                  <button class="btn ghost icon open" aria-pressed={!hiddenParts.has(p.id)} aria-label={hiddenParts.has(p.id) ? `Show ${p.name}` : `Hide ${p.name}`} onclick={() => hidePart(p.id)}>
+                    {#if hiddenParts.has(p.id)}<EyeOff size={17} />{:else}<Eye size={17} />{/if}
+                  </button>
                   <button class="item" class:on={selection?.kind === 'part' && selection.id === p.id} aria-pressed={selection?.kind === 'part' && selection.id === p.id} onclick={() => chooseFromList({ kind: 'part', id: p.id })}>
                     <span class="row-main">{p.name}<span class="chip">{KIND_LABEL[p.kind]}</span>{@render confirmChip(p.confirm)}</span>
                     {#if stateWord(p.id) || (!p.glb && p.kind !== 'node')}
@@ -489,6 +639,33 @@
           </ul>
         </details>
 
+        {#if wireCount}
+          <details>
+            <summary>Wires <span class="n">{wireCount}</span></summary>
+            {#each wireGroups as g (g.leg)}
+              <div class="leg-group">
+                <p class="leg-head static label">{g.leg}</p>
+                {#each g.housings as hg (hg.code)}
+                  <details class="housing">
+                    <summary class="item"><span class="row-main"><span class="mono code">{hg.code}</span><span class="faint small">{hg.wires.length}</span></span></summary>
+                    <ul class="list sub">
+                      {#each hg.wires as w (w.id)}
+                        <li>
+                          <button class="item" class:on={selection?.kind === 'wire' && selection.id === w.id} aria-pressed={selection?.kind === 'wire' && selection.id === w.id} onclick={() => chooseFromList({ kind: 'wire', id: w.id })}>
+                            <span class="row-main"><span class="wire-swatch" style="--w: {w.hex}"></span>{w.circuit}</span>
+                            <span class="row-sub faint">{w.cav ? `cav ${w.cav} · ` : ''}{w.awg} AWG {w.colour} → {w.to.label}</span>
+                          </button>
+                        </li>
+                      {/each}
+                    </ul>
+                  </details>
+                {/each}
+              </div>
+            {/each}
+          </details>
+        {/if}
+
+        {#if scene.links.length || !scene.wires.length}
         <details open>
           <summary>Links <span class="n">{scene.links.length}</span></summary>
           {#if scene.links.length}
@@ -505,6 +682,7 @@
             <p class="faint small pad">No links in the scene.</p>
           {/if}
         </details>
+        {/if}
 
         {#if housings.length}
           <details open>
@@ -775,6 +953,41 @@
   }
   .layers {
     margin-top: -2px;
+  }
+  .wire-swatch {
+    display: inline-block;
+    width: 18px;
+    height: 6px;
+    border-radius: 3px;
+    background: var(--w);
+    box-shadow: 0 0 0 1px color-mix(in oklab, var(--foam) 25%, transparent);
+    margin-right: 6px;
+    vertical-align: middle;
+    flex: none;
+  }
+  .wire-swatch.big {
+    width: 26px;
+    height: 9px;
+  }
+  .linkish {
+    padding: 0;
+    border: none;
+    background: none;
+    color: var(--sky);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-color: color-mix(in oklab, var(--sky) 40%, transparent);
+  }
+  .explode {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .explode input {
+    flex: 1;
+    max-width: 260px;
   }
   .swatch {
     width: 12px;

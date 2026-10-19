@@ -1,0 +1,260 @@
+{
+ "version": 3,
+ "built": "2026-10-18T20:00:00-06:00",
+ "project": "stub",
+ "frame": {
+  "units": "mm",
+  "x": "right",
+  "y": "forward",
+  "z": "up",
+  "glb": "mm, z up, the part's own frame"
+ },
+ "parts": [
+  {
+   "id": "pmu-box",
+   "name": "PMU box",
+   "kind": "unit",
+   "box": "PMU-BOX",
+   "glb": null,
+   "place": {
+    "x": -420,
+    "y": -955,
+    "z": 330
+   },
+   "size_mm": {
+    "x": 470,
+    "y": 360,
+    "z": 70
+   },
+   "children": [
+    "pmu-box-f1"
+   ],
+   "nodes": {
+    "case": [
+     "case:walls",
+     "case:lid"
+    ],
+    "inside": []
+   },
+   "confirm": true
+  },
+  {
+   "id": "pmu-box-f1",
+   "name": "F1 10 A - Head unit memory",
+   "kind": "module",
+   "parent": "pmu-box",
+   "ref": "fuses F1",
+   "glb": null,
+   "place": {
+    "x": 10,
+    "y": 0,
+    "z": 3
+   },
+   "size_mm": {
+    "x": 13,
+    "y": 7,
+    "z": 22
+   }
+  },
+  {
+   "id": "L2-F1:receptacle",
+   "name": "L2-F1 receptacle",
+   "kind": "connector",
+   "housing": "L2-F1",
+   "half": "receptacle",
+   "leg": "L2 Front",
+   "parent": "pmu-box",
+   "mate": "L2-F1:plug",
+   "family": "HDP24-24-21PE",
+   "glb": null,
+   "place": {
+    "x": 0,
+    "y": 180,
+    "z": 34
+   },
+   "size_mm": {
+    "x": 44,
+    "y": 46,
+    "z": 44
+   },
+   "cavities": [
+    {
+     "cav": 5,
+     "circuit": "Wiper LO",
+     "awg": "14",
+     "colour": "ORN",
+     "state": "LIVE"
+    }
+   ]
+  },
+  {
+   "id": "L2-F1:plug",
+   "name": "L2-F1 plug",
+   "kind": "connector",
+   "housing": "L2-F1",
+   "half": "plug",
+   "leg": "L2 Front",
+   "parent": "pmu-box",
+   "mate": "L2-F1:receptacle",
+   "family": "HDP26-24-21SE",
+   "glb": null,
+   "place": {
+    "x": 0,
+    "y": 180,
+    "z": 34,
+    "rz": 180
+   },
+   "size_mm": {
+    "x": 41,
+    "y": 62,
+    "z": 41
+   },
+   "cavities": [
+    {
+     "cav": 5,
+     "circuit": "Wiper LO",
+     "awg": "14",
+     "colour": "ORN",
+     "state": "LIVE"
+    }
+   ]
+  },
+  {
+   "id": "dev-dv15",
+   "name": "Wiper motor - D-02",
+   "kind": "module",
+   "device": "DV15",
+   "glb": null,
+   "place": {
+    "x": -330,
+    "y": -600,
+    "z": 790
+   },
+   "size_mm": {
+    "x": 100,
+    "y": 75,
+    "z": 140
+   }
+  }
+ ],
+ "links": [],
+ "missing": [],
+ "notes": [
+  "Version 3 stub."
+ ],
+ "legs": [
+  {
+   "id": "L2",
+   "name": "L2 Front",
+   "path": [
+    {
+     "x": -300,
+     "y": -700,
+     "z": 400
+    },
+    {
+     "x": -300,
+     "y": -600,
+     "z": 760
+    }
+   ],
+   "branches": [],
+   "runs": [],
+   "radius_mm": 5
+  }
+ ],
+ "wires": [
+  {
+   "id": "L2-F1-5",
+   "kind": "harness",
+   "circuit": "Wiper LO",
+   "housing": "L2-F1",
+   "cav": 5,
+   "awg": "14",
+   "colour": "ORN",
+   "hex": "#ef6c00",
+   "state": "LIVE",
+   "leg": "L2",
+   "radius_mm": 1.2,
+   "path": [
+    {
+     "x": -420,
+     "y": -700,
+     "z": 400
+    },
+    {
+     "x": -300,
+     "y": -700,
+     "z": 400
+    },
+    {
+     "x": -300,
+     "y": -600,
+     "z": 760
+    },
+    {
+     "x": -330,
+     "y": -600,
+     "z": 790
+    }
+   ],
+   "from": {
+    "part": "L2-F1:plug",
+    "label": "L2-F1 cavity 5"
+   },
+   "to": {
+    "part": "dev-dv15",
+    "label": "Wiper motor - D-02"
+   },
+   "lands_on": "Wiper motor D-02, terminal LW",
+   "src": "O8",
+   "resolved": "read from the cavity's lands_on"
+  },
+  {
+   "id": "N26",
+   "kind": "inside",
+   "parent": "pmu-box",
+   "circuit": "PMU pin 9 (O8) -> Receptacle L2-F1 5",
+   "awg": "14",
+   "colour": "ORN",
+   "hex": "#ef6c00",
+   "radius_mm": 1.2,
+   "path": [
+    {
+     "x": 10,
+     "y": 0,
+     "z": 30
+    },
+    {
+     "x": 0,
+     "y": 150,
+     "z": 30
+    }
+   ],
+   "from": {
+    "part": "pmu-box-f1",
+    "label": "PMU pin 9 (O8)"
+   },
+   "to": {
+    "part": "L2-F1:receptacle",
+    "label": "Receptacle L2-F1 5"
+   }
+  }
+ ],
+ "boxes": [
+  {
+   "id": "PMU-BOX",
+   "part": "pmu-box",
+   "name": "PMU box",
+   "holds": "the PMU-24 and the fuse banks",
+   "joins": "plugs L2-F1",
+   "where": "under the dash",
+   "items": [
+    "pmu-box-f1"
+   ],
+   "ports": [
+    "L2-F1"
+   ]
+  }
+ ]
+}

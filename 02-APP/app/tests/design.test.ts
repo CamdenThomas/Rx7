@@ -31,6 +31,12 @@ import {
   listedChildren,
   listedTop,
   waysOf,
+  harnessOnly,
+  isHarnessOnly,
+  layerOf,
+  partShown,
+  wireShown,
+  wiresTouching,
 } from '../src/lib/design';
 import {
   childrenOf,
@@ -91,7 +97,7 @@ describe('the scene file is read defensively', () => {
 
   it('forgives and lists: unknown kind, duplicate, lost parent, ring, bad link, old version', () => {
     const r = parseScene({
-      version: 3,
+      version: 4,
       parts: [
         { id: 'a', kind: 'gizmo' },
         { id: 'a' },
@@ -115,7 +121,7 @@ describe('the scene file is read defensively', () => {
     expect(r.scene.missing).toEqual([{ part: '', what: 'a plain string', why: '' }]);
     expect(r.scene.notes).toEqual(['n']);
     const text = r.problems.join('\n');
-    for (const w of ['version 3', "kind 'gizmo'", 'listed twice', "'nowhere'", 'ring', "'ghost'", 'part 6 has no id']) expect(text).toContain(w);
+    for (const w of ['version 4', "kind 'gizmo'", 'listed twice', "'nowhere'", 'ring', "'ghost'", 'part 6 has no id']) expect(text).toContain(w);
   });
 });
 
@@ -502,11 +508,12 @@ describe('the harness as built (02-electrical D-583)', () => {
 
 describe('the layers', () => {
   it('start with the legs on and the straight links off when there are legs; v1 as it was', () => {
-    expect(defaultToggles(s2)).toEqual({ legs: true, links: false, connectors: true, labels: true });
-    expect(defaultToggles(s)).toEqual({ legs: false, links: true, connectors: true, labels: true });
+    const v3 = { wires: false, devices: true, boxes: true, car: false };
+    expect(defaultToggles(s2)).toEqual({ legs: true, links: false, connectors: true, labels: true, ...v3 });
+    expect(defaultToggles(s)).toEqual({ legs: false, links: true, connectors: true, labels: true, ...v3 });
   });
   it('a layer turned off still shows what is isolated', () => {
-    const off = { legs: false, links: false, connectors: false, labels: true };
+    const off = { legs: false, links: false, connectors: false, labels: true, wires: false, devices: true, boxes: true, car: false };
     const f = focusOf(s2, { kind: 'leg', id: 'L3' });
     expect(linkShown(off, null, 'L3-S1')).toBe(false);
     expect(linkShown(off, f, 'L3-S1')).toBe(true);
@@ -592,5 +599,89 @@ describe('the car: a scene of separate solids', () => {
     expect(drawnIds(m)).toContain('bracket');
     expect(drawnIds(m)).not.toContain('h:cur-board');
     expect(drawnId(m, 'h:cur-board')).toBe('h:cur');
+  });
+});
+
+// ------------------------------------------------------------------ version 3 (02-electrical D-672, M3D4-M3D6)
+
+const v3raw = {
+  version: 3,
+  parts: [
+    { id: 'pmu-box', kind: 'unit', box: 'PMU-BOX', glb: 'boxes/PMU-BOX.glb', place: { x: -420, y: -955, z: 330 }, children: ['pmu-box-f1'] },
+    { id: 'pmu-box-f1', kind: 'module', parent: 'pmu-box', ref: 'fuses F1', glb: 'boxes/parts/blade-fuse-red.glb', place: { x: 10, y: 0, z: 3 } },
+    { id: 'L2-F1:receptacle', kind: 'connector', housing: 'L2-F1', half: 'receptacle', parent: 'pmu-box', mate: 'L2-F1:plug', family: 'HDP24-24-21PE', place: { x: 0, y: 180, z: 34 } },
+    { id: 'L2-F1:plug', kind: 'connector', housing: 'L2-F1', half: 'plug', parent: 'pmu-box', mate: 'L2-F1:receptacle', family: 'HDP26-24-21SE', place: { x: 0, y: 180, z: 34, rz: 180 } },
+    { id: 'dev-dv15', kind: 'module', device: 'DV15', glb: 'devices/motor-gear.glb', place: { x: -330, y: -600, z: 790 } },
+    { id: 'leg-l2', kind: 'node', place: { x: 0, y: 700, z: 400 } },
+  ],
+  links: [],
+  legs: [{ id: 'L2', name: 'L2 Front', path: [{ x: 0, y: 0, z: 0 }, { x: 0, y: 100, z: 0 }], branches: [], runs: [] }],
+  wires: [
+    { id: 'L2-F1-5', kind: 'harness', circuit: 'Wiper LO', housing: 'L2-F1', cav: 5, awg: '14', colour: 'ORN', hex: '#ef6c00', state: 'LIVE', leg: 'L2', radius_mm: 1.2,
+      path: [{ x: 0, y: 0, z: 0 }, { x: 0, y: 100, z: 0 }], from: { part: 'L2-F1:plug', label: 'L2-F1 cavity 5' }, to: { part: 'dev-dv15', label: 'Wiper motor' } },
+    { id: 'N26', kind: 'inside', parent: 'pmu-box', circuit: 'PMU pin 9 -> L2-F1 5', awg: '14', hex: 'not a colour', radius_mm: 1.2,
+      path: [{ x: 0, y: 0, z: 10 }, { x: 0, y: 150, z: 10 }], from: { part: 'pmu-box-f1', label: 'PMU pin 9' }, to: { part: 'L2-F1:receptacle', label: 'Receptacle L2-F1 5' } },
+    { id: 'lost', parent: 'nowhere', path: [{ x: 0, y: 0, z: 0 }, { x: 1, y: 0, z: 0 }], from: { part: 'ghost' } },
+  ],
+  boxes: [
+    { id: 'PMU-BOX', part: 'pmu-box', name: 'PMU box', items: ['pmu-box-f1', 'gone'], ports: ['L2-F1'] },
+    { id: 'NOPE', part: 'no-such-part' },
+  ],
+};
+const p3 = parseScene(v3raw);
+if (!p3.ok) throw new Error(p3.reason);
+const s3: Scene = p3.scene;
+
+describe('version 3: every wire, the boxes, the layers', () => {
+  it('reads the wires and the boxes, forgiving what does not hold', () => {
+    expect(s3.version).toBe(3);
+    expect(s3.wires.map((w) => w.id)).toEqual(['L2-F1-5', 'N26', 'lost']);
+    expect(s3.wires[1]).toMatchObject({ kind: 'inside', parent: 'pmu-box', hex: '#9aa4ad' });
+    expect(s3.wires[2].path).toEqual([]); // a frame that is not in the scene: not drawn
+    expect(s3.wires[2].from.part).toBeNull();
+    expect(s3.boxes.map((b) => b.id)).toEqual(['PMU-BOX']);
+    expect(s3.boxes[0].items).toEqual(['pmu-box-f1']);
+    const text = p3.problems.join('\n');
+    expect(text).toContain("'nowhere'");
+    expect(text).toContain('NOPE');
+    expect(s3.parts.find((p) => p.id === 'pmu-box-f1')!.ref).toBe('fuses F1');
+  });
+
+  it('a wire isolates itself, its connector and its two ends; a housing brings its wires and where they land', () => {
+    const f = focusOf(s3, { kind: 'wire', id: 'L2-F1-5' })!;
+    expect([...f.wires]).toEqual(['L2-F1-5']);
+    expect([...f.parts].sort()).toEqual(['L2-F1:plug', 'L2-F1:receptacle', 'dev-dv15']);
+    const h = focusOf(s3, { kind: 'housing', id: 'L2-F1' })!;
+    expect([...h.wires].sort()).toEqual(['L2-F1-5', 'N26']);
+    expect(h.parts.has('dev-dv15')).toBe(true);
+    expect([...focusOf(s3, { kind: 'leg', id: 'L2' })!.wires]).toEqual(['L2-F1-5']);
+    expect(wiresTouching(s3, new Set(['pmu-box'])).map((w) => w.id)).toEqual(['N26']);
+  });
+
+  it('Harness only hides every part but the bundles, the wires and the connectors', () => {
+    const t = defaultToggles(s3);
+    expect(t).toMatchObject({ wires: true, devices: true, boxes: true, car: false });
+    const h = harnessOnly(t);
+    expect(isHarnessOnly(h)).toBe(true);
+    expect(isHarnessOnly(t)).toBe(false);
+    const part = (id: string) => s3.parts.find((p) => p.id === id)!;
+    expect(layerOf(part('L2-F1:plug'))).toBe('connectors');
+    expect(layerOf(part('dev-dv15'))).toBe('devices');
+    expect(layerOf(part('leg-l2'))).toBe('devices');
+    expect(layerOf(part('pmu-box'))).toBe('boxes');
+    expect(partShown(h, null, part('pmu-box'))).toBe(false);
+    expect(partShown(h, null, part('dev-dv15'))).toBe(false);
+    expect(partShown(h, null, part('L2-F1:plug'))).toBe(true);
+    expect(wireShown(h, null, 'L2-F1-5')).toBe(true);
+  });
+
+  it('a part hidden by its eye stays hidden, unless it is what is isolated', () => {
+    const t = defaultToggles(s3);
+    const dev = s3.parts.find((p) => p.id === 'dev-dv15')!;
+    expect(partShown(t, null, dev, new Set(['dev-dv15']))).toBe(false);
+    const f = focusOf(s3, { kind: 'wire', id: 'L2-F1-5' });
+    expect(partShown(t, f, dev, new Set(['dev-dv15']))).toBe(true);
+    expect(wireShown({ ...t, wires: false }, f, 'L2-F1-5')).toBe(true);
+    expect(wireShown({ ...t, wires: false }, f, 'N26')).toBe(false);
   });
 });

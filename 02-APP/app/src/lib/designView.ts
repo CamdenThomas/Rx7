@@ -15,6 +15,10 @@ import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment
 import { CSS2DObject, CSS2DRenderer } from 'three/examples/jsm/renderers/CSS2DRenderer.js';
 import { CAR_TO_THREE, corners, fitView, glbMatrix, linkEnds, matrixUnder, placeMatrix, worldMatrix } from './designMath';
 import {
+  CAR_BASE,
+  fetchScene,
+  partShown,
+  wireShown,
   apartOffset,
   childrenOf,
   connectorShown,
@@ -45,6 +49,7 @@ import {
   type Scene,
   type Selection,
   type Toggles,
+  type Wire,
 } from './design';
 
 export type Mode = { kind: 'assembly' } | { kind: 'part'; id: string } | { kind: 'board'; id: string };
@@ -69,6 +74,11 @@ const LABEL_REACH = 160;
 // With nothing isolated, link, node and housing labels show only nearer the camera than
 // this share of the distance the modelled parts were framed from - zoom in and they appear.
 const LABEL_NEAR = 0.85;
+// On a box's page, how much of each outside wire is drawn from where it meets the box (mm).
+const STUB = 260;
+// The engine around the harness (01-engine's scene) and the car's body (00-CAR's, its body
+// system), drawn faint behind the harness when the Car layer is on (D-672).
+const ENGINE_BASE = '/design/01-engine/';
 
 interface Loaded {
   group: THREE.Group; // the part's frame
@@ -99,6 +109,12 @@ export class DesignView {
   private parts = new Map<string, Loaded>();
   private linkObjs = new Map<string, { line: THREE.Line; label: CSS2DObject; dots: CSS2DObject[] }>();
   private legObjs = new Map<string, THREE.Mesh[]>();
+  private wireLayer = new THREE.Group();
+  private wireObjs = new Map<string, THREE.Mesh>();
+  private context = new THREE.Group();
+  private contextState: 'none' | 'loading' | 'ready' = 'none';
+  private hiddenParts = new Set<string>();
+  private explode = 0;
   private tags: Tag[] = [];
   private glbs = new Map<string, Promise<THREE.Object3D>>(); // one load per file, cloned per part
   private sel: Selection = null;
@@ -135,7 +151,7 @@ export class DesignView {
     this.scene.add(new THREE.HemisphereLight(0xe0fbfc, 0x293241, 0.6));
     this.root.matrixAutoUpdate = false;
     this.root.matrix.copy(CAR_TO_THREE);
-    this.root.add(this.linkLayer, this.legLayer);
+    this.root.add(this.linkLayer, this.legLayer, this.wireLayer, this.context);
     this.scene.add(this.root);
 
     this.controls = new OrbitControls(this.camera, this.renderer.domElement);
@@ -165,6 +181,7 @@ export class DesignView {
         this.addPart(p, this.root, p.parent ? worldMatrix(this.s, id) : placeMatrix(p.place));
       }
       this.drawLegs();
+      this.drawWires();
       this.drawLinks();
     } else {
       const p = partById(this.s, m.id);
@@ -178,6 +195,7 @@ export class DesignView {
       };
       childrenOf(this.s, p.id).forEach(under);
       this.drawConnectors(p);
+      this.drawWires();
       if (m.kind === 'board') this.fitDir = new THREE.Vector3(0, 1, 0.0001);
     }
     this.fit();
@@ -201,6 +219,14 @@ export class DesignView {
       this.tag(label, 'node', p.id);
       this.hooks.status(p.id, { state: 'none' });
       return;
+    }
+    // a box's page names everything inside it (D-672)
+    const viewed = this.mode.kind === 'assembly' ? null : partById(this.s, this.mode.id);
+    if (viewed?.box && p.id !== viewed.id && !isConnector(p)) {
+      const label = this.label(p.name, 'd3-part');
+      label.center.set(0.5, 1.2);
+      group.add(label);
+      this.tag(label, 'part', p.id);
     }
     if (this.mode.kind === 'assembly') {
       const conn = isConnector(p);
@@ -384,6 +410,38 @@ export class DesignView {
     }
   }
 
+  /** Every conductor (version 3, D-672): a tube of its own along its path, in its colour, as
+   *  thick as its gauge. In the assembly, each in the car's frame or its box's; on a part's page,
+   *  the part's own wiring and a short stub of each outside wire that reaches it. */
+  private drawWires() {
+    const asm = this.mode.kind === 'assembly';
+    const viewed = asm ? null : (this.mode as { id: string }).id;
+    const fam = viewed ? family(this.s, viewed) : null;
+    const inv = viewed && partById(this.s, viewed) ? worldMatrix(this.s, viewed).clone().invert() : null;
+    for (const w of this.s.wires) {
+      if (w.path.length < 2) continue;
+      let pts = w.path.map((q) => new THREE.Vector3(q.x, q.y, q.z));
+      let m: THREE.Matrix4;
+      if (asm) m = w.parent ? worldMatrix(this.s, w.parent) : new THREE.Matrix4();
+      else if (w.parent === viewed) m = new THREE.Matrix4();
+      else if (w.parent && fam!.has(w.parent)) m = matrixUnder(this.s, w.parent, viewed!);
+      else {
+        const atFrom = !!w.from.part && fam!.has(w.from.part);
+        const atTo = !!w.to.part && fam!.has(w.to.part);
+        if ((!atFrom && !atTo) || w.parent || !inv) continue;
+        if (atTo && !atFrom) pts = pts.reverse();
+        pts = clip(pts, STUB);
+        m = inv;
+      }
+      const mesh = wireTube(pts, w);
+      if (!mesh) continue;
+      mesh.matrixAutoUpdate = false;
+      mesh.matrix.copy(m);
+      this.wireLayer.add(mesh);
+      this.wireObjs.set(w.id, mesh);
+    }
+  }
+
   /** The harness as straight labelled lines, connector to connector (no route, no length) -
    *  only for a scene with no legs: a leg draws the wires where they run (D-583). */
   private drawLinks() {
@@ -468,10 +526,78 @@ export class DesignView {
     this.fit();
   }
 
-  /** The assembly's layers: legs, links, connectors, labels. */
+  /** The assembly's layers: legs, links, connectors, labels; wires, devices, boxes, the car. */
   setToggles(t: Toggles) {
     this.toggles = { ...t };
+    if (t.car && this.contextState === 'none') void this.loadContext();
+    this.context.visible = !!t.car;
     this.applyFocus();
+  }
+
+  /** Parts hidden one by one from the parts list (the eye beside each, D-672). */
+  setHiddenParts(ids: Set<string>) {
+    this.hiddenParts = new Set(ids);
+    this.applyFocus();
+  }
+
+  /** A box's page pulled apart: each part inside moves out from the box's centre by `t` (0 as
+   *  built, 1 spread), so what sits under what can be seen. A view only. */
+  setExplode(t: number) {
+    if (this.mode.kind === 'assembly') return;
+    this.explode = t;
+    const viewed = this.mode.id;
+    for (const [id, e] of this.parts) {
+      if (id === viewed) continue;
+      const v = new THREE.Vector3().setFromMatrixPosition(e.base);
+      const o = new THREE.Vector3(v.x * 0.9 * t, v.y * 0.9 * t, (Math.max(v.z, 0) * 1.5 + 50) * t);
+      e.group.matrix.copy(e.base).premultiply(new THREE.Matrix4().makeTranslation(o.x, o.y, o.z));
+      e.group.matrixWorldNeedsUpdate = true;
+    }
+    this.wireLayer.visible = t === 0 && !this.wiresOff;
+    this.request();
+  }
+  private wiresOff = false;
+
+  /** The car around the harness (D-672): the engine's envelope from 01-engine's scene and the
+   *  body from the car's, faint, never picked; fetched the first time the layer is turned on. */
+  private async loadContext() {
+    this.contextState = 'loading';
+    const add = async (base: string, keep: (p: Part) => boolean, opacity: number, colour: number) => {
+      const r = await fetchScene(base);
+      if (r.state !== 'ok' || this.dead) return;
+      const cs = r.scene;
+      const reading = frameGlb(cs.frame.glb);
+      for (const p of cs.parts) {
+        if (!p.glb || !keep(p)) continue;
+        const g = new THREE.Group();
+        g.matrixAutoUpdate = false;
+        g.matrix.copy(worldMatrix(cs, p.id));
+        this.context.add(g);
+        this.model(new URL(p.glb, new URL(base, location.href)).href)
+          .then((model) => {
+            if (this.dead) return dispose(model);
+            const holder = new THREE.Group();
+            holder.matrixAutoUpdate = false;
+            holder.matrix.copy(glbMatrix(reading ?? glbReading(new THREE.Box3().setFromObject(model).getSize(new THREE.Vector3()), p.size_mm)));
+            model.traverse((o) => {
+              const mesh = o as THREE.Mesh;
+              if (!mesh.isMesh) return;
+              const mat = new THREE.MeshStandardMaterial({ color: colour, transparent: true, opacity, depthWrite: false, roughness: 0.9 });
+              mesh.material = mat;
+            });
+            holder.add(model);
+            g.add(holder);
+            this.request();
+          })
+          .catch(() => undefined);
+      }
+    };
+    await Promise.all([
+      add(ENGINE_BASE, (p) => !p.glb!.startsWith('..'), 0.35, 0x8d99ae),
+      add(CAR_BASE, (p) => p.system === 'body', 0.1, 0xb8c2cc),
+    ]);
+    this.contextState = 'ready';
+    this.request();
   }
 
   private faded(id: string): boolean {
@@ -520,18 +646,38 @@ export class DesignView {
     const asm = this.mode.kind === 'assembly';
     for (const [id, e] of this.parts) {
       const faded = this.faded(id);
-      if (asm && isConnector(partById(this.s, id))) e.group.visible = connectorShown(t, f, id);
+      const p = partById(this.s, id);
+      if (asm && p) e.group.visible = isConnector(p) ? connectorShown(t, f, id) && !this.hiddenParts.has(id) : partShown(t, f, p, this.hiddenParts);
       e.group.traverse((o) => {
         if (o instanceof CSS2DObject && !o.userData.tag) o.visible = !faded;
       });
       if (e.model) this.fade(e.model, faded);
     }
+    // with the wires drawn the tape goes see-through, so each wire shows inside its bundle
+    const thin = asm && t.wires && this.wireObjs.size > 0;
     for (const [id, meshes] of this.legObjs) {
       const on = legShown(t, f, id);
       const faded = !!f && !f.legs.has(id);
       for (const m of meshes) {
         m.visible = on;
-        this.fade(m, faded);
+        const mat = m.material as THREE.MeshStandardMaterial;
+        mat.transparent = thin || faded;
+        mat.opacity = faded ? FADE : thin ? 0.22 : 1;
+        mat.depthWrite = !(thin || faded);
+        mat.needsUpdate = true;
+      }
+    }
+    if (asm) {
+      for (const [id, m] of this.wireObjs) {
+        m.visible = wireShown(t, f, id);
+        const mat = m.material as THREE.MeshStandardMaterial;
+        const faded = !!f && !f.wires.has(id);
+        const picked = this.sel?.kind === 'wire' && this.sel.id === id;
+        mat.transparent = faded;
+        mat.opacity = faded ? 0.06 : 1;
+        mat.depthWrite = !faded;
+        mat.emissive.setHex(picked ? 0x553311 : 0x000000);
+        mat.needsUpdate = true;
       }
     }
     for (const [id, o] of this.linkObjs) {
@@ -568,7 +714,7 @@ export class DesignView {
       if (t.labels) {
         switch (tg.kind) {
           case 'part':
-            want = !this.faded(tg.id);
+            want = !this.faded(tg.id) && visibleUp(tg.obj.parent);
             rank = 0;
             break;
           case 'leg':
@@ -629,9 +775,11 @@ export class DesignView {
     const p = partById(this.s, this.mode.id);
     const own = p && this.parts.get(p.id)?.model;
     if (p && own) {
-      for (const o of this.named(own, p.nodes.case)) o.visible = !hidden.has('case');
+      for (const o of this.named(own, p.nodes.case)) o.visible = !hidden.has('case') && !hidden.has(`node:${o.userData.name ?? o.name}`);
       for (const o of this.named(own, p.nodes.inside)) o.visible = !hidden.has('inside');
     }
+    this.wiresOff = hidden.has('wires');
+    this.wireLayer.visible = !this.wiresOff && this.explode === 0;
     for (const [id, e] of this.parts) {
       if (id === p?.id) continue;
       const conn = isConnector(partById(this.s, id));
@@ -708,9 +856,15 @@ export class DesignView {
     const ndc = new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
     const ray = new THREE.Raycaster();
     ray.setFromCamera(ndc, this.camera);
-    const targets = [...[...this.parts.values()].map((p) => p.group), this.legLayer];
+    const targets = [...[...this.parts.values()].map((p) => p.group), this.legLayer, this.wireLayer];
     for (const hit of ray.intersectObjects(targets, true)) {
       if (!(hit.object as THREE.Mesh).isMesh || !visibleUp(hit.object)) continue;
+      const mat = (hit.object as THREE.Mesh).material as THREE.Material;
+      if (mat.transparent && mat.opacity < 0.3 && !hit.object.userData.wireId) continue; // see-through tape: the wire behind it
+      if (hit.object.userData.wireId) {
+        this.hooks.pick({ kind: 'wire', id: hit.object.userData.wireId as string });
+        return;
+      }
       if (hit.object.userData.legId) {
         this.hooks.pick({ kind: 'leg', id: hit.object.userData.legId as string });
         return;
@@ -825,4 +979,33 @@ function tapeTexture(): THREE.CanvasTexture | null {
   t.wrapS = t.wrapT = THREE.RepeatWrapping;
   t.colorSpace = THREE.SRGBColorSpace;
   return (tapeCache = t);
+}
+
+/** The first `len` mm of a path. */
+function clip(pts: THREE.Vector3[], len: number): THREE.Vector3[] {
+  const out = [pts[0]];
+  let run = 0;
+  for (let i = 1; i < pts.length; i++) {
+    const d = pts[i].distanceTo(pts[i - 1]);
+    if (run + d >= len) {
+      out.push(pts[i - 1].clone().lerp(pts[i], (len - run) / Math.max(d, 1e-6)));
+      break;
+    }
+    out.push(pts[i]);
+    run += d;
+  }
+  return out;
+}
+
+/** One conductor's tube: straight runs between its points (the export rounded its bends), a
+ *  few sides round, in its colour. */
+function wireTube(pts: THREE.Vector3[], w: Wire): THREE.Mesh | null {
+  const curve = new THREE.CurvePath<THREE.Vector3>();
+  for (let i = 0; i + 1 < pts.length; i++) if (pts[i].distanceTo(pts[i + 1]) > 0.01) curve.add(new THREE.LineCurve3(pts[i], pts[i + 1]));
+  if (!curve.curves.length) return null;
+  const length = curve.getLength();
+  const geo = new THREE.TubeGeometry(curve, Math.min(500, Math.max(4, Math.round(length / 10))), Math.max(0.4, w.radius_mm), 6, false);
+  const mesh = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: new THREE.Color(w.hex), roughness: 0.45, metalness: 0.0 }));
+  mesh.userData.wireId = w.id;
+  return mesh;
 }

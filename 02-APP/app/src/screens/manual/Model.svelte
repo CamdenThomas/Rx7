@@ -64,7 +64,7 @@
   let status = $state<Record<string, LoadState>>({});
   let canvas = $state<ReturnType<typeof DesignCanvas>>();
   let viewEl = $state<HTMLElement>();
-  let toggles = $state<Toggles>({ legs: true, links: false, connectors: true, labels: true });
+  let toggles = $state<Toggles>({ legs: true, links: false, connectors: true, labels: true, wires: false, devices: true, boxes: true, car: false });
   let toggledFor: Scene | null = null;
   $effect(() => {
     if (scene && scene !== toggledFor) {

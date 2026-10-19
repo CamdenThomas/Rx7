@@ -61,6 +61,44 @@ export interface Part {
   /** set on the parts of a scene merged in as a layer (mergeScenes): drawn by that scene's
    *  own rules, not the car's */
   layer?: string;
+  /** version 3 (02-electrical D-672): the box this part is (PMU-BOX, CU ...), the record row an
+   *  item inside a box stands for (fuses F1), and the devices entry a far-end device is */
+  box: string;
+  ref: string;
+  device: string;
+}
+/** One conductor (version 3, D-672): from its cavity, along its leg, to what it lands on - in
+ *  the car's frame, or (`parent`) in a box's frame for the box's own wiring. */
+export interface Wire {
+  id: string;
+  kind: string; // harness, splice (a branch of a splice), inside (a box's own wiring)
+  parent: string | null;
+  circuit: string;
+  housing: string;
+  cav: number;
+  awg: string;
+  colour: string;
+  hex: string;
+  state: string;
+  leg: string;
+  path: Xyz[];
+  radius_mm: number;
+  from: { part: string | null; label: string };
+  to: { part: string | null; label: string };
+  lands_on: string;
+  src: string;
+  resolved: string;
+}
+/** A box (version 3): its part, what the record says it holds and joins, its insides and ports. */
+export interface BoxInfo {
+  id: string;
+  part: string;
+  name: string;
+  holds: string;
+  joins: string;
+  where: string;
+  items: string[];
+  ports: string[];
 }
 /** How a car part is held to another (the car scene's `mate` object): what to, how, with
  *  what, and which way and how far it moves when the car is taken apart (mm, car frame). */
@@ -143,6 +181,9 @@ export interface Scene {
   /** the car itself (03-cad D-518): every part a separate solid, drawn on its own */
   car: boolean;
   systems: { id: string; name: string }[];
+  /** version 3 (02-electrical D-672) */
+  wires: Wire[];
+  boxes: BoxInfo[];
 }
 export type Parsed = { ok: true; scene: Scene; problems: string[] } | { ok: false; reason: string };
 
@@ -165,7 +206,7 @@ export function parseScene(raw: unknown): Parsed {
   if (!Array.isArray(raw.parts)) return { ok: false, reason: 'the file has no parts list' };
   const problems: string[] = [];
   const version = num(raw.version, 0);
-  if (version !== 1 && version !== 2) problems.push(`the scene says version ${raw.version ?? '(none)'}; this page reads versions 1 and 2`);
+  if (version !== 1 && version !== 2 && version !== 3) problems.push(`the scene says version ${raw.version ?? '(none)'}; this page reads versions 1, 2 and 3`);
 
   const parts: Part[] = [];
   const seen = new Set<string>();
@@ -222,6 +263,9 @@ export function parseScene(raw: unknown): Parsed {
       joint: isObj(p.mate)
         ? { to: str(p.mate.to), kind: str(p.mate.kind), fasteners: strs(p.mate.fasteners), apart: xyz(p.mate.apart) }
         : null,
+      box: str(p.box),
+      ref: str(p.ref),
+      device: str(p.device),
     });
   });
 
@@ -346,9 +390,57 @@ export function parseScene(raw: unknown): Parsed {
   const frame: Record<string, string> = {};
   if (isObj(raw.frame)) for (const [k, v] of Object.entries(raw.frame)) frame[k] = str(v);
 
+  const end2 = (v: unknown) => (isObj(v) ? { part: str(v.part) || null, label: str(v.label) } : { part: null, label: '' });
+  const wires: Wire[] = [];
+  const wireIds = new Set<string>();
+  arr(raw.wires).forEach((w, i) => {
+    if (!isObj(w)) return;
+    const id = str(w.id) || `wire ${i + 1}`;
+    if (wireIds.has(id)) {
+      problems.push(`wire ${id} is listed twice; the second is left out`);
+      return;
+    }
+    wireIds.add(id);
+    const wire: Wire = {
+      id,
+      kind: str(w.kind) || 'harness',
+      parent: str(w.parent) || null,
+      circuit: str(w.circuit),
+      housing: str(w.housing),
+      cav: num(w.cav),
+      awg: str(w.awg),
+      colour: str(w.colour),
+      hex: /^#[0-9a-f]{6}$/i.test(str(w.hex)) ? str(w.hex) : '#9aa4ad',
+      state: str(w.state),
+      leg: str(w.leg),
+      path: pts(w.path),
+      radius_mm: num(w.radius_mm, 0.8) > 0 ? num(w.radius_mm, 0.8) : 0.8,
+      from: end2(w.from),
+      to: end2(w.to),
+      lands_on: str(w.lands_on),
+      src: str(w.src),
+      resolved: str(w.resolved),
+    };
+    if (wire.path.length < 2) problems.push(`wire ${id}: its path has fewer than two points; not drawn`);
+    if (wire.parent && !byId.has(wire.parent)) {
+      problems.push(`wire ${id}: its frame '${wire.parent}' is not in the scene; not drawn`);
+      wire.path = [];
+    }
+    for (const e of [wire.from, wire.to]) if (e.part && !byId.has(e.part)) e.part = null;
+    wires.push(wire);
+  });
+  const boxes: BoxInfo[] = arr(raw.boxes)
+    .filter(isObj)
+    .map((b) => ({ id: str(b.id), part: str(b.part), name: str(b.name) || str(b.id), holds: str(b.holds), joins: str(b.joins), where: str(b.where), items: strs(b.items).filter((x) => byId.has(x)), ports: strs(b.ports) }))
+    .filter((b) => {
+      if (b.id && byId.has(b.part)) return true;
+      problems.push(`box ${b.id || '(no id)'}: its part '${b.part}' is not in the scene`);
+      return false;
+    });
+
   return {
     ok: true,
-    scene: { version, built: str(raw.built), project: str(raw.project), frame, parts, links, missing, notes: strs(raw.notes), legs, car: raw.car === true, systems },
+    scene: { version, built: str(raw.built), project: str(raw.project), frame, parts, links, missing, notes: strs(raw.notes), legs, car: raw.car === true, systems, wires, boxes },
     problems,
   };
 }
@@ -430,6 +522,7 @@ export type Selection =
   | { kind: 'link'; id: string }
   | { kind: 'housing'; id: string }
   | { kind: 'leg'; id: string }
+  | { kind: 'wire'; id: string }
   | null;
 
 /** Tapping what is already isolated restores the whole assembly; tapping anything else
@@ -444,7 +537,15 @@ export interface Focus {
   parts: Set<string>;
   links: Set<string>;
   legs: Set<string>;
+  /** the conductors left at full strength (version 3) */
+  wires: Set<string>;
 }
+
+/** The wires that touch any of these parts at either end, or are drawn in one's frame. */
+export function wiresTouching(s: Scene, ids: Set<string>): Wire[] {
+  return s.wires.filter((w) => (w.from.part && ids.has(w.from.part)) || (w.to.part && ids.has(w.to.part)) || (w.parent && ids.has(w.parent)));
+}
+export const wireById = (s: Scene, id: string) => s.wires.find((w) => w.id === id);
 
 /** What an isolated thing leaves at full strength (everything else fades). A part brings
  *  its connectors and the links that touch it; a link its two ends; a housing its two
@@ -459,26 +560,40 @@ export function focusOf(s: Scene, sel: Selection): Focus | null {
     const inside = family(s, sel.id);
     const links = s.links.filter((l) => inside.has(l.from.part) || inside.has(l.to.part)).map((l) => l.id);
     const own = s.car ? [] : [...family(s, rootOf(s, sel.id))].filter((id) => isConnector(partById(s, id)));
-    return { parts: new Set([drawnId(s, sel.id), ...own]), links: new Set(links), legs: new Set() };
+    const wires = wiresTouching(s, new Set([...inside, ...own])).map((w) => w.id);
+    return { parts: new Set([drawnId(s, sel.id), ...own]), links: new Set(links), legs: new Set(), wires: new Set(wires) };
+  }
+  if (sel.kind === 'wire') {
+    const w = wireById(s, sel.id);
+    if (!w) return null;
+    // a spliced conductor brings every branch of its splice (one cavity, several ends)
+    const all = w.housing ? s.wires.filter((x) => x.housing === w.housing && x.cav === w.cav && x.kind !== 'inside') : [w];
+    const ends = all.flatMap((x) => [x.from.part, x.to.part, x.parent]).filter((p): p is string => !!p && !!partById(s, p)).map((p) => drawnId(s, p));
+    const halves = w.housing ? s.parts.filter((p) => isConnector(p) && p.housing === w.housing).map((p) => p.id) : [];
+    return { parts: new Set([...ends, ...halves]), links: new Set(), legs: new Set(), wires: new Set(all.map((x) => x.id)) };
   }
   if (sel.kind === 'link') {
     const l = s.links.find((x) => x.id === sel.id);
     if (!l) return null;
     const parts = [l.from.part, l.to.part].filter((p) => partById(s, p)).map((p) => drawnId(s, p));
-    return { parts: new Set(parts), links: new Set([l.id]), legs: new Set() };
+    return { parts: new Set(parts), links: new Set([l.id]), legs: new Set(), wires: new Set() };
   }
   if (sel.kind === 'housing') {
     const h = housingsOf(s).find((x) => x.code === sel.id);
     if (!h) return null;
     const parts = [h.plug, h.receptacle].filter((p): p is Part => !!p).map((p) => p.id);
-    return { parts: new Set(parts), links: new Set(s.links.filter((l) => l.code === h.code).map((l) => l.id)), legs: new Set() };
+    const wires = s.wires.filter((w) => w.housing === h.code || (w.to.part && parts.includes(w.to.part)) || (w.from.part && parts.includes(w.from.part)));
+    // a housing brings the parts its conductors land on, so you see where each goes
+    const ends = wires.flatMap((w) => [w.from.part, w.to.part]).filter((p): p is string => !!p && !!partById(s, p)).map((p) => drawnId(s, p));
+    return { parts: new Set([...parts, ...ends]), links: new Set(s.links.filter((l) => l.code === h.code).map((l) => l.id)), legs: new Set(), wires: new Set(wires.map((w) => w.id)) };
   }
   const leg = s.legs.find((x) => x.id === sel.id);
   if (!leg) return null;
   const codes = new Set(leg.housings);
   const parts = s.parts.filter((p) => isConnector(p) && (codes.has(p.housing) || legKey(p.leg) === legKey(leg.name))).map((p) => p.id);
   for (const b of leg.branches) if (partById(s, b.to)) parts.push(b.to);
-  return { parts: new Set(parts), links: new Set(s.links.filter((l) => codes.has(l.code)).map((l) => l.id)), legs: new Set([leg.id]) };
+  const wires = s.wires.filter((w) => w.leg === leg.id).map((w) => w.id);
+  return { parts: new Set(parts), links: new Set(s.links.filter((l) => codes.has(l.code)).map((l) => l.id)), legs: new Set([leg.id]), wires: new Set(wires) };
 }
 
 // ------------------------------------------------------------------ housings and legs
@@ -529,7 +644,8 @@ export function housingsOf(s: Scene): Housing[] {
     // both halves' families, the plug's first (DT06-12S + DT04-12P)
     const families = [...new Set([h.plug?.family, h.receptacle?.family].filter((f): f is string => !!f))];
     h.family = families.join(' + ');
-    h.ways = waysOf(families[0] ?? '') ?? (h.cavities.length || null);
+    // an HDP20's name says its shell size, not its ways: its cavities count them (D-672)
+    h.ways = /^HDP/.test(families[0] ?? '') ? h.cavities.length || null : (waysOf(families[0] ?? '') ?? (h.cavities.length || null));
     const mounted = [h.receptacle, h.plug].find((p) => p?.parent);
     h.where = mounted?.parent ? (partById(s, mounted.parent)?.name ?? mounted.parent) : nearestNode(s, (h.plug ?? h.receptacle)!.id) ?? (h.plug ?? h.receptacle)!.place_from;
   }
@@ -768,13 +884,41 @@ export interface Toggles {
   links: boolean;
   connectors: boolean;
   labels: boolean;
+  /** version 3 (D-672): each conductor; the far-end devices; the boxes and units with what is
+   *  inside them; the car's body and the engine around the harness (fetched when first shown) */
+  wires: boolean;
+  devices: boolean;
+  boxes: boolean;
+  car: boolean;
 }
 
 /** The assembly's starting toggles: the legs on when the scene has them, and then the
- *  straight links off (the legs carry the harness); connectors and labels on. */
+ *  straight links off (the legs carry the harness); connectors and labels on; every wire, every
+ *  device and every box on; the car's body off until asked for. */
 export function defaultToggles(s: Scene): Toggles {
-  return { legs: s.legs.length > 0, links: s.legs.length === 0, connectors: true, labels: true };
+  return { legs: s.legs.length > 0, links: s.legs.length === 0, connectors: true, labels: true, wires: s.wires.length > 0, devices: true, boxes: true, car: false };
 }
+
+/** Harness only (D-672): every part hidden but the harness - the bundles, the wires and the
+ *  connectors. */
+export const harnessOnly = (t: Toggles): Toggles => ({ ...t, devices: false, boxes: false, car: false, legs: true, wires: true, connectors: true, links: false });
+export const isHarnessOnly = (t: Toggles) => !t.devices && !t.boxes && !t.car && t.legs && t.wires && t.connectors;
+
+/** Which layer a drawn part belongs to: a connector, a far-end device (or a node, the place one
+ *  stands), or a box, unit or board with everything inside it. */
+export function layerOf(p: Part | undefined): 'connectors' | 'devices' | 'boxes' {
+  if (!p) return 'boxes';
+  if (p.kind === 'connector') return 'connectors';
+  if (p.kind === 'node' || p.device) return 'devices';
+  return 'boxes';
+}
+/** Shown under the toggles and the per-part hides: an isolated part always. */
+export function partShown(t: Toggles, f: Focus | null, p: Part, hidden: Set<string> = new Set()): boolean {
+  if (f?.parts.has(p.id)) return true;
+  if (hidden.has(p.id)) return false;
+  return t[layerOf(p)];
+}
+export const wireShown = (t: Toggles, f: Focus | null, id: string) => (f?.wires.has(id) ? true : t.wires);
 
 /** A scene with legs draws its harness as the legs, never as straight links (02-electrical
  *  D-583): a link stays data - what mates what - and is listed, not drawn. */

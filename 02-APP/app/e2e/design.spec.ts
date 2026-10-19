@@ -118,3 +118,42 @@ test('version 2: legs on, links off; connectors by leg open their cavities; a le
   await expect(page.locator('details.housing table')).toContainText('Wink left');
   expect(errors).toEqual([]);
 });
+
+test('version 3: Harness only, a wire isolated with its ends, a box opened to its insides (D-672)', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await stubScene(page, stub2, 'v3/');
+  await page.goto(`/?claude=fake#/p/${stub2}/design`);
+
+  await expect(page.getByText(/1 wires/)).toBeVisible();
+  const only = page.getByRole('button', { name: 'Harness only' });
+  await only.click();
+  await expect(only).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByRole('button', { name: 'Devices' })).toHaveAttribute('aria-pressed', 'false');
+  await only.click();
+  await expect(page.getByRole('button', { name: 'Devices' })).toHaveAttribute('aria-pressed', 'true');
+
+  // A part hidden by its eye, and shown again.
+  const eye = page.getByRole('button', { name: 'Hide Wiper motor - D-02' });
+  await eye.click();
+  await expect(page.getByRole('button', { name: 'Show Wiper motor - D-02' })).toBeVisible();
+
+  // The wire, from the list: its two ends, its gauge and colour, the record's words.
+  await page.locator('summary', { hasText: /^Wires/ }).click();
+  await page.locator('summary', { hasText: 'L2-F1' }).last().click();
+  await page.getByRole('button', { name: /Wiper LO/ }).click();
+  const wire = page.getByRole('region', { name: 'Isolated wire' });
+  await expect(wire).toContainText('L2-F1 cavity 5');
+  await expect(wire).toContainText('14 AWG');
+  await expect(wire).toContainText('Wiper motor D-02, terminal LW');
+
+  // The box's own page: its lid and walls, what is inside it, its wiring.
+  await page.getByRole('link', { name: /PMU box/ }).first().click();
+  await expect(page.getByRole('button', { name: 'Lid', exact: true })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Walls', exact: true })).toBeVisible();
+  await expect(page.getByText('the PMU-24 and the fuse banks')).toBeVisible();
+  await expect(page.getByRole('link', { name: /F1 10 A - Head unit memory/ })).toBeVisible();
+  await page.locator('summary', { hasText: 'Wiring inside it' }).click();
+  await expect(page.getByText('Receptacle L2-F1 5').first()).toBeVisible();
+  expect(errors).toEqual([]);
+});

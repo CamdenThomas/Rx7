@@ -21,6 +21,8 @@
     toggles,
     apart = 0,
     dimmed,
+    hiddenParts,
+    explode = 0,
     onpick,
     onstatus,
     onnodes,
@@ -36,6 +38,10 @@
     apart?: number;
     /** parts faded by a filter (the model page's Systems and Zone) */
     dimmed?: Set<string>;
+    /** parts hidden one by one from the Design page's list (D-672) */
+    hiddenParts?: Set<string>;
+    /** a box's page pulled apart, 0 to 1 */
+    explode?: number;
     onpick?: (sel: Selection) => void;
     onstatus?: (id: string, s: LoadState) => void;
     onnodes?: (found: { case: boolean; inside: boolean }) => void;
@@ -92,6 +98,14 @@
   $effect(() => {
     const d = dimmed;
     if (d) view?.setDimmed(d);
+  });
+  $effect(() => {
+    const h = hiddenParts;
+    if (h) view?.setHiddenParts(h);
+  });
+  $effect(() => {
+    const x = explode;
+    if (mode.kind !== 'assembly') view?.setExplode(x);
   });
 
   /** Frame the view again; `all` takes in every far end of the harness too. */
