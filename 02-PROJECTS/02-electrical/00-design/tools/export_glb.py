@@ -1810,7 +1810,7 @@ def child_place(kid, um, km, notes):
     b = um["boards"]
     if kid in ("cu-carrier", "du-carrier"):
         mv, turn = b["carrier"]["move"], b["carrier"]["turn"]
-        return _place(mv[0], mv[1], mv[2], rz=turn)
+        return _place(mv[0], mv[1], mv[2], rx=b["carrier"].get("tilt", 0.0), rz=turn)
     if kid in ("cu-face-board", "cur-board"):    # a board standing behind its unit's face
         x0, x1, y0, y1, z0, z1 = b["panel" if kid == "cu-face-board" else "plate"]
         return _place((x0 + x1) / 2.0 - bc[0], y1, (z0 + z1) / 2.0 - bc[1], rx=90)

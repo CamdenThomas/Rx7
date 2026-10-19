@@ -147,13 +147,19 @@ TABLE = [
      "ribbon not bought"),
 
     # --------------------------------------------------------------------------- the carrier --
-    ("CARRIER_LAYOUT", "behind", "", "'behind' = the carrier lies flat on the floor behind "
-     "everything on the display plate; 'below' = it slides under the BT817 board, which then "
-     "stands over its front part (shorter, taller inside)", "depth is C4's to say"),
-    ("CARRIER_X", "right", "", "'left', 'centre', 'right' (against that wall with GAP; 'left' puts "
+    ("CARRIER_LAYOUT", "upright", "", "'upright' (his I-009, Y72) = the carrier stands parallel to "
+     "the display behind what is on the display plate, its parts forward, its connector edge down, "
+     "so DP-ICU (the DRC 24) goes through the floor and the plug mates from below - the unit is "
+     "shallower by the carrier's length; its bosses stand on the rear plate's inside. 'behind' = "
+     "the carrier lies flat on the floor behind everything on the display plate; 'below' = it "
+     "slides under the BT817 board, which then stands over its front part (shorter, taller "
+     "inside)", "depth is C4's to say; DP-ICU on the back needs a straight DRC, which the carrier does not carry (D-587)"),
+    ("CARRIER_X", 184.0, "", "'left', 'centre', 'right' (against that wall with GAP; 'left' puts "
      "the XIAO's u.FL end at the left wall), or a number: the board's left edge from the inside of "
-     "the left wall. 'right' since D-585: the DT13s bottom-back-right as the driver sees the unit",
-     "his ruling (D-585)"),
+     "the left wall. 'right' from D-585 (the DT13s bottom-back-right as the driver sees the unit) "
+     "while the carrier lay flat; 184 since Y72: upright, its plug is at the bottom, its right end "
+     "10 mm off the right wall so the wall's bosses and lugs clear it, and J4 under the BT817 "
+     "board's CN8 (the ribbon short)", "his ruling (D-585), read for the upright carrier"),
     ("CARRIER_STEP", True, "", "use ../du-carrier/du-carrier.step when it is there; False = "
      "always the stand-in blocks from probe.json (faster, and what a clone without the STEP gets)",
      ""),
@@ -185,7 +191,7 @@ TABLE = [
 
     # ------------------------------------------------------------------------ the RF window --
     ("RF_REF", "U8", "", "the radio on the carrier (the XIAO ESP32-C3, IC24)", ""),
-    ("RF_WINDOW_ON", "lid", "", "the wall thinned to RF_WALL over the radio's span plus "
+    ("RF_WINDOW_ON", "right", "", "the wall thinned to RF_WALL over the radio's span plus "
      "RF_KEEPOUT: 'left' / 'right' side wall, 'lid', 'floor' or 'rear' (plate). Its FPC antenna is "
      "stuck inside it. The lid since D-585 moved the carrier to the right wall: the radio, at the "
      "carrier's left edge, has the whole board between it and that wall", "where the binnacle leaves the radio a view (D-491); the dash top over the unit is plastic - confirm"),
@@ -283,38 +289,52 @@ _LEFT_DRIVERS = [("HDMI bridge", "TFP410-class HDMI encoder (P119)", 50.0, 40.0,
 # The layout before D-585 / D-580: the carrier at the left wall, the driver boards right, the radio's
 # window in the left wall, the page button fitted. The sets written for it keep it, so each still
 # tests the rule it was written for.
-_OLD = {"CARRIER_X": "left", "DRIVER_BOARDS": _RIGHT_DRIVERS, "RF_WINDOW_ON": "left",
-        "BUTTON_FITTED": True}
+_OLD = {"CARRIER_LAYOUT": "behind", "CARRIER_X": "left", "DRIVER_BOARDS": _RIGHT_DRIVERS,
+        "RF_WINDOW_ON": "left", "BUTTON_FITTED": True}
 
 
 def _old(**over):
     return dict(_OLD, **over)
 
 
+# The layout before Y72 (D-585): the carrier flat on the floor at the right wall, the radio's window
+# in the lid. The sets written for it keep it, so each still tests the rule it was written for.
+_FLAT = {"CARRIER_LAYOUT": "behind", "CARRIER_X": "right", "RF_WINDOW_ON": "lid"}
+
+
+def _flat(**over):
+    return dict(_FLAT, **over)
+
+
 SELFTEST = [
     # ---- D-585: the carrier at the right wall (its DT13s bottom-back-right from the seat), the
     #      radio's window in the lid, no page button (D-580)
-    ("the defaults: carrier behind at the right wall, one height, front install", {}, "clear"),
-    ("a bigger display module, 320 x 130", {"DISP_W": 320.0, "DISP_H": 130.0}, "clear"),
+    ("the defaults: carrier upright 10 mm off the right wall (I-009), DP-ICU through the floor, one height, front install", {}, "clear"),
+    ("the layout before Y72: carrier behind at the right wall, the radio's window in the lid", _flat(), "clear"),
+    ("upright: the radio's window in the lid - the board itself is in the way", {"RF_WINDOW_ON": "lid"}, "fails"),
+    ("upright: the drawn carrier without its STEP (stand-in blocks)", {"CARRIER_STEP": False}, "clear"),
+    ("upright: a bigger display module, 320 x 130", {"DISP_W": 320.0, "DISP_H": 130.0}, "clear"),
+    ("upright at the right wall: into the side wall's bosses and lugs", {"CARRIER_X": "right"}, "fails"),
+    ("a bigger display module, 320 x 130, flat", _flat(DISP_W=320.0, DISP_H=130.0), "clear"),
     ("WALL 2.5", {"WALL": 2.5}, "clear"),
+    ("WALL 2.5, flat", _flat(WALL=2.5), "clear"),
     ("an aperture it slides into", {"ENVELOPE": {"OPENING_W": 315.0, "OPENING_H": 140.0,   # 140 since Y72: the gauge inside makes the body 138 tall
                                                  "DEPTH": 220.0}}, "clear"),
     ("an aperture too shallow", {"ENVELOPE": {"OPENING_W": 315.0, "OPENING_H": 134.0,
                                               "DEPTH": 120.0}}, "refused"),
     ("the RF window in the left wall: nothing between, but about 190 mm from the radio",
-     {"RF_WINDOW_ON": "left"}, "clear"),
+     _flat(RF_WINDOW_ON="left"), "clear"),
     ("the RF window in the right wall: the carrier between the radio and it",
-     {"RF_WINDOW_ON": "right"}, "fails"),
+     _flat(RF_WINDOW_ON="right"), "fails"),
     ("CARRIER_LAYOUT below: the BT817 board over the radio, under the lid's window",
-     {"CARRIER_LAYOUT": "below"}, "fails"),
-    ("a BT817 board 10 mm taller: the right side screw boss is in its way", {"BT_H": 86.0},
+     _flat(CARRIER_LAYOUT="below"), "fails"),
+    ("a BT817 board 10 mm taller: the right side screw boss is in its way", _flat(BT_H=86.0),
      "fails"),
     ("the drawn carrier without its STEP: the stand-in blocks stand under the lid's window",
-     {"CARRIER_STEP": False}, "fails"),
+     _flat(CARRIER_STEP=False), "fails"),
     ("the page button fitted again, beside the display on the carrier's side: onto the BT817",
-     {"BUTTON_FITTED": True}, "refused"),
-    ("the page button fitted again, left of the display", {"BUTTON_FITTED": True,
-                                                           "BUTTON_X": -170.0}, "refused"),   # refused since Y72: the AEM gauge sits at the left (DRIVER_BOARDS x0 14), where the button would go
+     _flat(BUTTON_FITTED=True), "refused"),
+    ("the page button fitted again, left of the display", _flat(BUTTON_FITTED=True, BUTTON_X=-170.0), "refused"),   # refused since Y72: the AEM gauge sits at the left (DRIVER_BOARDS x0 14), where the button would go
     # ---- the layout before D-585 (_OLD), each set as it was written
     ("before D-585: carrier left, button fitted", _old(), "clear"),
     ("CARRIER_LAYOUT below: the carrier under the BT817 board", _old(CARRIER_LAYOUT="below"),

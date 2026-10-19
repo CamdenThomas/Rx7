@@ -50,7 +50,7 @@ ZERO_OK = ("DISP_TAPE", "DISP_BACK_CLEAR", "DISP_CLEAR", "WINDOW_MARGIN", "BEZEL
            "BEZEL_OVERLAP", "GAP", "LUG_EMBED", "INSERT_SKIN", "BOARD_JSON_EDGE", "OUTLINE_TOL",
            "COURTYARD_MATCH", "SEAL_SQUEEZE_MAX", "VOLUME_EPS", "EPS", "GASKET_R", "RF_KEEPOUT",
            "BT_X")
-LAYOUTS = ("behind", "below")
+LAYOUTS = ("behind", "below", "upright")
 SIDES = ("left", "centre", "right")
 RF_WALLS = ("left", "right", "lid", "floor", "rear")
 NAME = "du-assembly"
@@ -141,6 +141,8 @@ def check_types(P, U):
             bad.append("%s is missing from the parameters." % name)
             continue
         v = P[name]
+        if name == "CARRIER_X":
+            continue                                   # a word or a number: checked below
         if not num(U.P[name]) and U.P[name] is not None:
             continue                                   # a table or a word: checked below
         if v is None:
@@ -262,6 +264,8 @@ def derive(P, src):
     edge = P["CONTROL_EDGE"]
     D.button_derived = P["BUTTON_X"] is None
     cx = P["CARRIER_X"]
+    upright = P["CARRIER_LAYOUT"] == "upright"        # I-009, Y72: parallel to the display, DP-ICU through the floor
+    D.upright = upright
     if D.button_derived:                               # beside the display, on the carrier's side
         side = -1.0 if cx == "left" or (num(cx) and cx + D.carrier_w / 2.0 < dw / 2.0) else 1.0
         bx = side * (dw / 2.0 + P["BUTTON_GAP"] + max(hr, br))
@@ -318,19 +322,37 @@ def derive(P, src):
     D.body_w = D.bx1 - D.bx0
 
     # ---- the carrier across, and what stands on the display plate
-    if cx == "left":
-        dx = D.ix0 + G - c_left
-    elif cx == "right":
-        dx = D.ix1 - G - c_right
-    elif cx == "centre":
-        dx = (D.ix0 + D.ix1) / 2.0 - (bx0b + bx1b) / 2.0
+    if upright:
+        # the board stands turned a half turn (X = Xc - x), its parts forward, its connector edge
+        # down: the same width, mirrored
+        if cx == "left":
+            Xc = D.ix0 + G + c_right
+        elif cx == "right":
+            Xc = D.ix1 - G + c_left
+        elif cx == "centre":
+            Xc = (D.ix0 + D.ix1) / 2.0 + (c_left + c_right) / 2.0
+        else:
+            Xc = D.ix0 + cx + bx1b
+        D.Xc, dx = Xc, None
+        D.dx = None
+        D.cx0, D.cx1 = Xc - bx1b, Xc - bx0b
+        D.kx0, D.kx1 = Xc - c_right, Xc - c_left
+        j4 = refs["J4"]
+        D.j4x = Xc - (j4[0] + j4[1]) / 2.0
     else:
-        dx = D.ix0 + cx - bx0b
-    D.dx = dx
-    D.cx0, D.cx1 = bx0b + dx, bx1b + dx               # the board's edges
-    D.kx0, D.kx1 = c_left + dx, c_right + dx          # everything on it
-    j4 = refs["J4"]
-    D.j4x = (j4[0] + j4[1]) / 2.0 + dx
+        if cx == "left":
+            dx = D.ix0 + G - c_left
+        elif cx == "right":
+            dx = D.ix1 - G - c_right
+        elif cx == "centre":
+            dx = (D.ix0 + D.ix1) / 2.0 - (bx0b + bx1b) / 2.0
+        else:
+            dx = D.ix0 + cx - bx0b
+        D.dx = dx
+        D.cx0, D.cx1 = bx0b + dx, bx1b + dx               # the board's edges
+        D.kx0, D.kx1 = c_left + dx, c_right + dx          # everything on it
+        j4 = refs["J4"]
+        D.j4x = (j4[0] + j4[1]) / 2.0 + dx
     bw, bh = P["BT_W"], P["BT_H"]
     if P["BT_X"] is None:
         xc = D.j4x - P["BT_CN8"][0]
@@ -346,6 +368,8 @@ def derive(P, src):
                               x1=D.ix0 + x0 + w, h=h, depth=dep, z_typed=z0,
                               param="DRIVER_BOARDS '%s' z0" % name))
     below = P["CARRIER_LAYOUT"] == "below"
+    upright = P["CARRIER_LAYOUT"] == "upright"        # I-009, Y72: parallel to the display, DP-ICU through the floor
+    D.upright = upright
     for it in plate_items:
         it.over_carrier = _overlap(it.x0, it.x1, D.kx0 - G, D.kx1 + G)
 
@@ -368,8 +392,13 @@ def derive(P, src):
         else:
             it.z0_f = G
         it.z1_f = it.z0_f + it.h
-    tops_f = [(D.cz0_f + D.dt_top + P["TOP_GAP"], "the DT13s + TOP_GAP"),
-              (D.ktop_f + P["TOP_GAP"], "the room kept above the carrier + TOP_GAP")]
+    if upright:
+        # the carrier stands on its connector edge: its far edge is its height above the floor
+        D.up_top_f = D.carrier_d + (conns[0].y_flange - by1b)
+        tops_f = [(D.up_top_f + P["TOP_GAP"], "the upright carrier's top edge + TOP_GAP")]
+    else:
+        tops_f = [(D.cz0_f + D.dt_top + P["TOP_GAP"], "the DT13s + TOP_GAP"),
+                  (D.ktop_f + P["TOP_GAP"], "the room kept above the carrier + TOP_GAP")]
     tops_f += [(it.z1_f + P["RIM_H"] + G, "the %s under the lid's front beam" % it.name)
                for it in plate_items]
 
@@ -467,25 +496,65 @@ def derive(P, src):
     dy = D.cy0 - by0b
     D.dy = dy
     D.cy1 = by1b + dy
+    if upright:
+        # the carrier's front is its tallest part's face (the DRC's body reaches forward); the
+        # board's underside stands on bosses on the rear plate's inside; its connector edge is at
+        # the floor, the DRC's flange on the floor's inside face
+        D.Yc = D.cy0 + pr["content"]["ztop"]
+        D.cy1 = D.Yc
+        D.dy = dy = None
+        D.Zc = D.zf + conns[0].y_flange
+        D.cz0, D.cz1 = D.Zc - by1b, D.Zc - by0b           # the connector edge, the top edge
+        D.ktop = D.cz1
 
     def box_of(ref):
         r = refs[ref]
+        if upright:
+            return [D.Xc - r[1], D.Xc - r[0], D.Yc - r[5], D.Yc - r[4], D.Zc - r[3], D.Zc - r[2]]
         return [r[0] + dx, r[1] + dx, r[2] + dy, r[3] + dy, D.cz0 + r[4], D.cz0 + r[5]]
     D.box_of = box_of
     D.ref_boxes = {ref: box_of(ref) for ref in refs}
     for c in conns:
-        c.X, c.Z = c.xb + dx, D.cz0 + c.zc
-        c.yf = c.y_flange + dy                         # the flange's front face
-        c.tip = c.y_tip + dy
         c.box = box_of(c.ref)
-    D.y_plate0 = max(c.yf for c in conns)              # the plate's inner face = flange fronts
+        if upright:
+            # through the floor: its centre across (X) and back (Y); the flange on the floor's
+            # inside face, the nose's tip below it
+            c.where = "floor"
+            c.X, c.Y, c.Z = D.Xc - c.xb, D.Yc - c.zc, D.zf
+            c.yf = D.zf
+            c.tip = D.zf - (c.y_tip - c.y_flange)
+        else:
+            c.where = "plate"
+            c.X, c.Z = c.xb + dx, D.cz0 + c.zc
+            c.yf = c.y_flange + dy                     # the flange's front face
+            c.tip = c.y_tip + dy
+    if upright:
+        D.y_plate0 = D.Yc + P["BOSS_H"]                # the board's underside stands off the plate
+    else:
+        D.y_plate0 = max(c.yf for c in conns)          # the plate's inner face = flange fronts
     D.y_plate1 = D.y_plate0 + P["PLATE"]
     D.y_end = D.y_plate1 + P["PLATE_LIP"]
-    D.y_tip = max(c.tip for c in conns)
-    D.y_plugs = D.y_plate1 + P["PLUG_L"] + P["CABLE_BEND"]
+    if upright:
+        D.y_tip = D.y_plate1
+        D.y_plugs = D.y_end
+        D.z_plugs_below = P["PLUG_L"] + P["CABLE_BEND"]   # the mated plug hangs under the floor
+    else:
+        D.y_tip = max(c.tip for c in conns)
+        D.y_plugs = D.y_plate1 + P["PLUG_L"] + P["CABLE_BEND"]
     gr, cc = P["PLUG_GROW"], P["CUTOUT_CLEAR"]
     for c in conns:
         t = c.te
+        if upright:
+            c.cut = [c.X - t["w"] / 2.0 - cc, c.X + t["w"] / 2.0 + cc,
+                     c.Y - t["h"] / 2.0 - cc, c.Y + t["h"] / 2.0 + cc]
+            c.holes = L.screw_points(t, c.X, c.Y)      # (X, Y) in the floor
+            hy = [y for (_, y) in c.holes]
+            c.reach = [min(x for (x, _) in c.holes) - t["hole"] / 2.0, max(x for (x, _) in c.holes) + t["hole"] / 2.0,
+                       min(c.cut[2], min(hy) - t["hole"] / 2.0), max(c.cut[3], max(hy) + t["hole"] / 2.0)]
+            c.plug = [c.X - t["w"] / 2.0 - gr, c.X + t["w"] / 2.0 + gr,
+                      c.Y - t["h"] / 2.0 - gr, c.Y + t["h"] / 2.0 + gr]
+            c.fl = [D.Xc - c.flange[1], D.Xc - c.flange[0], D.Yc - c.flange[3], D.Yc - c.flange[2]]
+            continue
         c.cut = [c.X - t["w"] / 2.0 - cc, c.X + t["w"] / 2.0 + cc,
                  c.Z - t["h"] / 2.0 - cc, c.Z + t["h"] / 2.0 + cc]
         c.holes = L.screw_points(t, c.X, c.Z)          # two for a DT13, four for the DRC (D-587)
@@ -495,8 +564,13 @@ def derive(P, src):
         c.plug = [c.X - t["w"] / 2.0 - gr, c.X + t["w"] / 2.0 + gr,
                   c.Z - t["h"] / 2.0 - gr, c.Z + t["h"] / 2.0 + gr]
         c.fl = [c.flange[0] + dx, c.flange[1] + dx, D.cz0 + c.flange[2], D.cz0 + c.flange[3]]
-    D.holes = [(h["ref"], h["x"] + dx, h["y"] + dy) for h in board["holes"]
-               if h["ref"].startswith("H")]
+    if upright:
+        # the carrier's holes as (ref, X, Z) on the rear plate, where its bosses stand
+        D.holes = [(h["ref"], D.Xc - h["x"], D.Zc - h["y"]) for h in board["holes"]
+                   if h["ref"].startswith("H")]
+    else:
+        D.holes = [(h["ref"], h["x"] + dx, h["y"] + dy) for h in board["holes"]
+                   if h["ref"].startswith("H")]
     # the sealed glands through the rear plate (GLANDS, D-596): their bores and bodies
     # a gland's x is measured from the wall the carrier is NOT against (its DRC is at the other
     # end of the plate): from the left wall with the carrier right, from the right wall with it left
@@ -535,7 +609,10 @@ def derive(P, src):
 
     # ---- the RF window: the wall over the radio's span plus RF_KEEPOUT, as far as the inside
     xa = list(D.ref_boxes[P["RF_REF"]])
-    xa[4] = max(xa[4], D.cz1)                          # the module sits on the board; its pin
+    if upright:                                        # the module sits on the board's front face;
+        xa[3] = min(xa[3], D.Yc - D.board_top)         # its pin tails behind are not the radio
+    else:
+        xa[4] = max(xa[4], D.cz1)                      # the module sits on the board; its pin
     D.xiao = xa                                        # tails below are not the radio
     k = P["RF_KEEPOUT"]
     sc = P["SLOT_CLEAR"]
@@ -722,6 +799,9 @@ def validate(P, src, U):
     if P["PLATE"] > L.TE_PANEL_MAX + eps:
         bad("PLATE %s is thicker than TE allows for a DT13's panel (%s, 114-151046 3.11): lower "
             "PLATE." % (n(P["PLATE"]), n(L.TE_PANEL_MAX)))
+    if D.get("upright") and P["FLOOR"] > L.TE_PANEL_MAX + eps:
+        bad("FLOOR %s is thicker than TE allows for the DRC's panel (%s): with the carrier upright "
+            "the floor is its panel - lower FLOOR." % (n(P["FLOOR"]), n(L.TE_PANEL_MAX)))
     rf_wall = {"left": "WALL", "right": "WALL", "floor": "FLOOR", "lid": "LID",
                "rear": "PLATE"}[P["RF_WINDOW_ON"]]
     for a, b, what in (("SLOT_DEPTH", "WALL", "the plate's channel cuts through the side wall"),
@@ -743,16 +823,23 @@ def validate(P, src, U):
     pe = P["PLATE_EDGE"]
     m_plate, m_side = [], []
     for c in D.conns:
-        mm = {"left": c.reach[0] - D.ix0, "right": D.ix1 - c.reach[1],
-              "bottom": c.reach[2] - D.zf, "top": D.z_rim - c.reach[3]}
+        if D.get("upright"):
+            mm = {"left": c.reach[0] - D.ix0, "right": D.ix1 - c.reach[1],
+                  "front": c.reach[2] - (D.y_frame + WL), "back": D.y_plate0 - P["SLOT_CLEAR"] / 2.0 - c.reach[3]}
+            fixes = {"left": "move the carrier right (CARRIER_X)", "right": "move the carrier left (CARRIER_X)",
+                     "front": "raise CARRIER_FRONT_GAP", "back": "raise BOSS_H"}
+            plate_name = "floor"
+        else:
+            mm = {"left": c.reach[0] - D.ix0, "right": D.ix1 - c.reach[1],
+                  "bottom": c.reach[2] - D.zf, "top": D.z_rim - c.reach[3]}
+            fixes = {"left": "move the carrier right (CARRIER_X)", "right": "move the carrier left (CARRIER_X)",
+                     "bottom": "raise BOSS_H", "top": "raise TOP_GAP"}
+            plate_name = "rear plate"
         m_plate.append(min(mm.values()))
         for side, v in mm.items():
             if v < pe - eps:
-                fix = {"left": "move the carrier right (CARRIER_X)",
-                       "right": "move the carrier left (CARRIER_X)",
-                       "bottom": "raise BOSS_H", "top": "raise TOP_GAP"}[side]
-                bad("The cut-out for %s comes %s from the rear plate's %s edge, less than "
-                    "PLATE_EDGE %s: %s by %s." % (c.name, n(v), side, n(pe), fix, n(pe - v)))
+                bad("The cut-out for %s comes %s from the %s's %s edge, less than "
+                    "PLATE_EDGE %s: %s by %s." % (c.name, n(v), plate_name, side, n(pe), fixes[side], n(pe - v)))
     seq = sorted(D.conns, key=lambda c: c.X)
     for a, b in zip(seq, seq[1:]):
         m_plate.append(b.reach[0] - a.reach[1])
@@ -831,6 +918,17 @@ def _bx(b):
     return L.box(b[0], b[1], b[2], b[3], b[4], b[5])
 
 
+def _standin_floor(P, D, c):
+    """The DRC standing on the upright carrier, through the floor: the body from probe.json's
+    extent, the flange on the floor's inside face, the nose with TE's corner radius through it."""
+    b = c.box
+    body = L.box(b[0], b[1], b[2], b[3], D.zf, b[5])
+    flange = L.box(c.fl[0], c.fl[1], c.fl[2], c.fl[3], D.zf, D.zf + P["DT13_FLANGE_T"])
+    h = c.housing
+    nose = L.rrect_prism(h[1] - h[0], h[3] - h[2], c.te["r"], c.X, c.Y, c.tip, D.zf)
+    return L.fuse([body, flange, nose])
+
+
 def _standin_dt13(P, D, c):
     """A DT13 as three blocks from probe.json: the body on the board (as wide and as tall as the
     model's whole extent - generous) up to the flange's front face, the flange, and the nose with
@@ -890,9 +988,11 @@ def build_insides(P, D, src, standin=False):
         D.carrier_real = real
     dt = {c.ref: c for c in D.conns}
     if real:
-        mv = V(D.dx, D.dy, D.cz0)
         for ref, s in src["step"]:
-            t = s.translated(mv)
+            if D.get("upright"):      # a half turn about x then z: X = Xc - x, Y = Yc - z, Z = Zc - y
+                t = s.rotated(V(0, 0, 0), V(1, 0, 0), -90).rotated(V(0, 0, 0), V(0, 0, 1), 180).translated(V(D.Xc, D.Yc, D.Zc))
+            else:
+                t = s.translated(V(D.dx, D.dy, D.cz0))
             if ref in dt:
                 out.append(_item("%s %s (%s)" % (ref, dt[ref].name, dt[ref].part), t, "carrier",
                                  ref=ref, dt13=True))
@@ -900,28 +1000,48 @@ def build_insides(P, D, src, standin=False):
                 out.append(_item("carrier: " + ref, t, "carrier", ref=ref,
                                  group="carrier board" if ref == "board" else "carrier parts"))
     else:
-        out.append(_item("carrier board (stand-in)",
-                         L.box(D.cx0, D.cx1, D.cy0, D.cy1, D.cz0, D.cz1), "carrier", ref="board"))
+        if D.get("upright"):
+            out.append(_item("carrier board (stand-in)",
+                             L.box(D.cx0, D.cx1, D.Yc - D.board_top, D.Yc, D.cz0, D.cz1), "carrier", ref="board"))
+        else:
+            out.append(_item("carrier board (stand-in)",
+                             L.box(D.cx0, D.cx1, D.cy0, D.cy1, D.cz0, D.cz1), "carrier", ref="board"))
         for c in D.conns:
             out.append(_item("%s %s (%s, stand-in)" % (c.ref, c.name, c.part),
-                             _standin_dt13(P, D, c), "carrier", ref=c.ref, dt13=True))
+                             _standin_floor(P, D, c) if D.get("upright") else _standin_dt13(P, D, c),
+                             "carrier", ref=c.ref, dt13=True))
         for ref, b in sorted(D.ref_boxes.items()):
             if ref in dt:
                 continue
             out.append(_item("carrier: %s (stand-in)" % ref, _bx(b), "carrier", ref=ref,
                              group="carrier parts"))
-    out.append(_item("keep-out: above the carrier",
-                     L.box(D.cx0, D.cx1, D.cy0, D.cy1, D.cz1, D.ktop), "keepout"))
-    if P["CARRIER_BOT_H"] > 0:
-        under = L.box(D.cx0, D.cx1, D.cy0, D.cy1, D.cz0 - P["CARRIER_BOT_H"], D.cz0)
-        r = P["BOSS_D"] / 2.0                          # the bosses stand in this room: square
-        under = L.cut(under, [L.box(x - r, x + r, y - r, y + r,    # notches, no slivers
-                                    D.cz0 - P["CARRIER_BOT_H"] - oc, D.cz0 + oc)
-                              for (_, x, y) in D.holes])
-        out.append(_item("keep-out: below the carrier", under, "keepout"))
+    if D.get("upright"):
+        # the room in front of the board's parts, and behind its underside up to the plate
+        out.append(_item("keep-out: above the carrier",
+                         L.box(D.cx0, D.cx1, D.Yc - D.board_top - P["CARRIER_TOP_H"], D.Yc - D.board_top, D.cz0, D.cz1), "keepout"))
+        if P["CARRIER_BOT_H"] > 0:
+            under = L.box(D.cx0, D.cx1, D.Yc, D.Yc + P["CARRIER_BOT_H"], D.cz0, D.cz1)
+            r = P["BOSS_D"] / 2.0
+            under = L.cut(under, [L.box(x - r, x + r, D.Yc - oc, D.Yc + P["CARRIER_BOT_H"] + oc, z - r, z + r)
+                                  for (_, x, z) in D.holes])
+            out.append(_item("keep-out: below the carrier", under, "keepout"))
+    else:
+        out.append(_item("keep-out: above the carrier",
+                         L.box(D.cx0, D.cx1, D.cy0, D.cy1, D.cz1, D.ktop), "keepout"))
+        if P["CARRIER_BOT_H"] > 0:
+            under = L.box(D.cx0, D.cx1, D.cy0, D.cy1, D.cz0 - P["CARRIER_BOT_H"], D.cz0)
+            r = P["BOSS_D"] / 2.0                          # the bosses stand in this room: square
+            under = L.cut(under, [L.box(x - r, x + r, y - r, y + r,    # notches, no slivers
+                                        D.cz0 - P["CARRIER_BOT_H"] - oc, D.cz0 + oc)
+                                  for (_, x, y) in D.holes])
+            out.append(_item("keep-out: below the carrier", under, "keepout"))
 
     # ---- the mated plugs: room, not parts
     for c in D.conns:
+        if D.get("upright"):
+            out.append(_item("keep-out: mated plug on %s, under the floor" % c.name,
+                             L.box(c.plug[0], c.plug[1], c.plug[2], c.plug[3], D.zb - D.z_plugs_below, D.zb), "keepout"))
+            continue
         out.append(_item("keep-out: mated plug on %s" % c.name,
                          L.box(c.plug[0], c.plug[1], D.y_plate1, D.y_plugs, c.plug[2], c.plug[3]),
                          "keepout"))
@@ -956,7 +1076,8 @@ def build_case(P, D):
     shell = L.cut(shell, inner)
     adds, bores = [], []
     fb = feats["body"]
-    for (ref, x, y) in D.holes:
+    upright = bool(D.get("upright"))
+    for (ref, x, y) in ([] if upright else D.holes):
         adds.append(L.cyl(P["BOSS_D"] / 2.0, x, y, zb, D.cz0))
         bores.append(L.cyl(P["INSERT_BORE"] / 2.0, x, y, D.cz0 - P["INSERT_DEPTH"], D.cz0 + oc))
         r = P["BOSS_D"] / 2.0
@@ -986,6 +1107,15 @@ def build_case(P, D):
     cuts = [channel] + bores
     if on in ("left", "right", "floor"):
         cuts.append(_bx(pocket))
+    if upright:
+        # the DRC through the floor: TE's cut-out and its four screw holes
+        for c in D.conns:
+            t = c.te
+            w, h = c.cut[1] - c.cut[0], c.cut[3] - c.cut[2]
+            cuts.append(L.rrect_prism(w, h, t["r"], c.X, c.Y, zb - oc, zf + oc))
+            cuts += [L.cyl(t["hole"] / 2.0, x, y, zb - oc, zf + oc) for (x, y) in c.holes]
+            fb.append(("the floor round %s's cut-out" % c.name, [c.fl[0], c.fl[1], c.fl[2], c.fl[3], zb, zf],
+                       "CARRIER_X, CARRIER_FRONT_GAP, CUTOUT_CLEAR"))
     body = L.cut(L.fuse([shell] + adds), cuts)
     fb += [("the beam under the lid's front edge", [ix0, ix1, D.y_frame, D.y_frame + WL, z_beam,
                                                     z_rim], "RIM_H, or what stands on the "
@@ -998,7 +1128,7 @@ def build_case(P, D):
     plate = L.box(ix0 - sd + sc / 2.0, ix1 + sd - sc / 2.0, D.y_plate0, D.y_plate1,
                   zf - P["FLOOR_GROOVE"] + sc / 2.0, z_rim)
     cuts = []
-    for c in D.conns:
+    for c in ([] if upright else D.conns):
         t = c.te
         w, h = c.cut[1] - c.cut[0], c.cut[3] - c.cut[2]
         cuts.append(L.rrect_xz(w, h, t["r"], c.X, c.Z, D.y_plate0 - oc, D.y_plate1 + oc))
@@ -1007,6 +1137,14 @@ def build_case(P, D):
         feats["rear_plate"].append(("the plate round %s's cut-out" % c.name,
                                     [c.fl[0], c.fl[1], D.y_plate0, D.y_plate1, c.fl[2], c.fl[3]],
                                     "CUTOUT_CLEAR, or the carrier"))
+    if upright:
+        # the carrier's bosses stand on the plate's inside face; its inserts bore into them
+        r = P["BOSS_D"] / 2.0
+        plate = L.fuse([plate] + [L.cyl_y(r, x, z, D.Yc, D.y_plate0 + 0.01) for (_, x, z) in D.holes])
+        cuts += [L.cyl_y(P["INSERT_BORE"] / 2.0, x, z, D.Yc - oc, D.Yc + P["INSERT_DEPTH"]) for (_, x, z) in D.holes]
+        for (ref, x, z) in D.holes:
+            feats["rear_plate"].append(("carrier boss " + ref, [x - r, x + r, D.Yc, D.y_plate0, z - r, z + r],
+                                        "BOSS_D, BOSS_H, or the carrier's holes"))
     for g in D.get("glands", []):
         cuts.append(L.cyl_y(g.bore / 2.0, g.X, g.Z, D.y_plate0 - oc, D.y_plate1 + oc))
         feats["rear_plate"].append(("the plate round the %s gland" % g.name, g.reach[:2] + [D.y_plate0, D.y_plate1] + g.reach[2:],
@@ -1070,7 +1208,10 @@ def metal(P, D):
     out = []
     ib, idp = P["INSERT_BORE"] / 2.0, P["INSERT_DEPTH"]
     for (ref, x, y) in D.holes:
-        out.append(("carrier insert " + ref, [x - ib, x + ib, y - ib, y + ib, D.cz0 - idp, D.cz0]))
+        if D.get("upright"):          # (ref, X, Z) on the rear plate, the insert boring back into it
+            out.append(("carrier insert " + ref, [x - ib, x + ib, D.Yc, D.Yc + idp, y - ib, y + ib]))
+        else:
+            out.append(("carrier insert " + ref, [x - ib, x + ib, y - ib, y + ib, D.cz0 - idp, D.cz0]))
     for k, (x, y) in enumerate(D.lugs):
         out.append(("lid insert %d" % (k + 1), [x - ib, x + ib, y - ib, y + ib, D.z_rim - idp,
                                                 D.z_lid]))
@@ -1165,7 +1306,7 @@ def check(P, D, M, insides, case, feats):
             if not c:
                 continue
             vol, thin, box, pieces = c
-            if it["dt13"] and part == "rear_plate" and thin <= P["SEAL_SQUEEZE_MAX"]:
+            if it["dt13"] and part == ("body" if D.get("upright") else "rear_plate") and thin <= P["SEAL_SQUEEZE_MAX"]:
                 squeeze[it["name"]] = squeeze.get(it["name"], 0.0) + vol
                 continue
             if thin < L.CONTACT:
@@ -1288,7 +1429,11 @@ def numbers(P, D):
         "rf_window": {"on": P["RF_WINDOW_ON"], "x": rf[:2], "y": rf[2:4], "z": rf[4:],
                       "radio_to_window": D.rf_reach,
                       "nearest_metal": list(D.rf_metal) if D.get("rf_metal") else None},
-        "cutouts": [{"name": c.name, "ref": c.ref, "part": c.part, "x": c.X, "z": c.Z,
+        "carrier_upright": bool(D.get("upright")),
+        "carrier_underside_y": D.get("Yc"),
+        "plugs_below_the_floor": D.get("z_plugs_below"),
+        "cutouts": [{"name": c.name, "ref": c.ref, "part": c.part, "x": c.X, "z": c.Z, "y": c.get("Y"),
+                     "through": c.get("where", "plate"),
                      "w": c.te["w"], "h": c.te["h"], "r": c.te["r"],
                      "screw_pitch": c.te["pitch"], "screw_vpitch": c.te.get("vpitch"),
                      "screw_hole": c.te["hole"],

@@ -165,7 +165,10 @@ def run_unit():
     elif D.get("bxl") is not None:               # the CUR since Y71: its board behind the face
         boards["plate"] = [D.bxl, D.bxr, D.y_b0, D.y_b1, D.bzb, D.bzt]
     else:
-        boards["carrier"] = {"move": [D.dx, D.dy, D.cz0], "turn": 0}
+        if D.get("upright"):              # the carrier standing (Y72): a half turn about x, then about z
+            boards["carrier"] = {"move": [D.Xc, D.Yc, D.Zc], "turn": 180, "tilt": 90}
+        else:
+            boards["carrier"] = {"move": [D.dx, D.dy, D.cz0], "turn": 0}
     if not D.get("carrier_real", True):
         meta["notes"].append("the carrier in the mock-up was a stand-in (its STEP was not used)")
     meta.update({"bytes": info["bytes"], "bbox": info["bbox"], "vertices": info["vertices"],
