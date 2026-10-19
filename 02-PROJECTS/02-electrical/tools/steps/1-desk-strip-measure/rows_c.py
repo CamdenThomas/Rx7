@@ -20,8 +20,8 @@ def _csv(*path):
         return list(csv.DictReader(f))
 
 
-DK = _csv("00-design", "bench-revA-digikey-cart.csv")
-MO = _csv("00-design", "bench-revA-mouser-cart.csv")
+DK = _csv("00-design", "data", "bench-revA-digikey-cart.csv")
+MO = _csv("00-design", "data", "bench-revA-mouser-cart.csv")
 _PARTS = {r["id"]: r for r in _csv("data", "parts.csv")}
 BOARDS = [("P103", "du-carrier", "110 x 84"), ("P144", "cu-carrier", "180 x 80"),
           ("P175", "panel", "180 x 47.3"), ("P195", "upper-board", "130 x 36")]
@@ -98,7 +98,7 @@ ROWS.append(dict(
         "Two listings of that kit were found by one search on 2026-10-13; neither seller's page was read, so both prices are as listed and est: Newegg's VSDISPLAY kit with the VS-56S2 board (HDMI, USB and SD in) at $237.99, and VSDISPLAY's own eBay listing at $171.88, whose title names an HD board. Your ruling expected about $110 to $250. [parts P118; D-550]",
         "The same panel is sold in kits with other boards - VGA and DVI only, or USB Type-C only. Those do not take the bridge's HDMI lead: the board in the kit must have an HDMI input. [parts P118; D-550]",
         "The bridge (P119) is not bought: it is a small board the agent draws - a TFP410 chip, the BT817 board's 50-pin RGB cable in, HDMI out - and you order it with the next boards, in a row of its own that follows the drawing. This row and the DU's build do not wait for it: the display is lit when that board is back, and until then the BT817 board's own screen stands in. [D-550; D-553; work Y46; parts P119; S-500 p.1]",
-        "There is no page button any more: its job is the climate unit's screen knob, which rides in the panel's parts (Y18), not in this kit. [D-580; parts P120, P219]",
+        "There is no page button any more: its job is the Control Unit's screen knob, which rides in the panel's parts (Y18), not in this kit. [D-580; parts P120, P219]",
         "The BT817 evaluation board is ordered and the three Teensy 4.1 boards are in hand. [parts P117, P142]",
     ],
     done_when="The kit's lines and the display are paid for and the row is ticked. The bridge board is ordered later, in a row of its own.",
@@ -120,7 +120,7 @@ ROWS.append(dict(
          "One display kit ordered; its outline, thickness and supply voltage noted.",
          "A kit whose board has only VGA, DVI or Type-C in is the wrong one. Over $250: stop and say so in the app - your ruling expected $110 to $250."),
         ("Leave the bridge out",
-         "Nothing to buy for P119: the agent draws the bridge board and it is ordered with the next boards. The page button (P120) is gone (D-580): its job is the climate unit's screen knob. The carrier, the Teensy, the radio and the BT817 board are built and run without the bridge.",
+         "Nothing to buy for P119: the agent draws the bridge board and it is ordered with the next boards. The page button (P120) is gone (D-580): its job is the Control Unit's screen knob. The carrier, the Teensy, the radio and the BT817 board are built and run without the bridge.",
          "No bridge and no button in any cart.", ""),
         ("Pay with Y18's cart",
          "The kit's lines are paid when you pay the Digi-Key cart in Y18.",
@@ -308,7 +308,7 @@ ROWS.append(dict(
 
 ROWS.append(dict(
     id="V-114",
-    goal="The review's measurements are taken at the car and written down: CK19, CK20, CK21, CK22, CK23, CK24, CK08, CK09, CK10, then CK17 and CK18 with the column covers off.",
+    goal="The review's measurements are taken at the car and written down: CK20, CK21, CK22, CK23, CK24, CK08, CK09, CK10, then CK17 and CK18 with the column covers off.",
     where="engine bay, the nose, the hatch, and the steering column",
     time="a day - confirm",
     tools=[
@@ -334,7 +334,7 @@ ROWS.append(dict(
         "Both manual raise knobs on the pop-up motors work. [00-CAR PT033]",
         "Wiper motor (plug D-02): L, LB, LW, LR on a four-way and B on a single plug. LW is the low brush, LR the high brush, B the ground; the diagram reads L as the fed common brush and LB as the park switch's output. The design had L and LB the other way round. [00-CAR PT678-L, PT678-LB, PT678-LW, PT678-LR, PT678-B; checks CK09]",
         "Headlamps (plugs E-08 left, E-09 right): RY low beam, RL high beam, B ground. LED units fitted by a previous owner sit in the factory buckets. [00-CAR PT035, PT035-RY, PT035-RL]",
-        "Oil pressure sender C-09: the 1985 book gives open circuit at 0 psi, about 197 ohm at the gauge's first mark and 141 ohm at 60 psi. The 1982 gauge's scale is not recorded. [00-CAR SP-787; checks CK19]",
+        "Oil pressure sender C-09: the 1985 book gives open circuit at 0 psi, about 197 ohm at the gauge's first mark and 141 ohm at 60 psi. The 1982 gauge's scale is not recorded, and is not needed: oil pressure reaches the display from the ECU's stream (D-683). [00-CAR SP-787]",
         "Release solenoids: hatch on wire GR, fuel door on wire GB, each fed from LR (20 A constant) through its dash switch and grounded at the rear. Nobody knows their current; the new branch fuse is 10 A. [00-CAR PT030-GR, PT031-GB, PT635-LR, SP-218; fuses F33; checks CK20]",
         "Rear defogger grid G-25: wire LG in, B to ground. Its dash switch is broken and the grid is peeling in places. The design assumes 10 to 13 A. [00-CAR K-020, K-026; loads LD10; checks CK21]",
         "Washer pump D-01: LB is its 12 V feed, LY its switched ground. It does not work today and nobody knows why. [00-CAR PT038-LB, PT038-LY, K-022]",
@@ -347,14 +347,7 @@ ROWS.append(dict(
     steps=[
         ("Get the car and the tools ready",
          "Lever in P, handbrake on, wheels chocked, bonnet up, engine cold. Make a page per check in the notepad.",
-         "Tools laid out; notepad headed CK19 to CK18.", ""),
-        ("CK19: oil sender, engine off",
-         "At the engine's rear housing pull the push-on lead (wire BrY) off the oil pressure sender C-09 - it is the upper one; the water temperature sender is directly below. Meter on ohms, one probe on the sender's terminal, one on the engine block.",
-         "Open circuit at 0 psi (the 1985 figure).", ""),
-        ("CK19: oil sender, warm idle",
-         "Leave the lead off the sender. Start the engine and let it warm. At idle, read ohms from the sender's terminal to the block. Then stop the engine and push the lead back on.",
-         "A resistance that falls as pressure rises; the 1985 book gives about 197 ohm at the first mark and 141 ohm at 60 psi.",
-         "Belt and fan are turning: sleeves and leads clear. Garage door open."),
+         "Tools laid out; notepad headed CK20 to CK18.", ""),
         ("CK20: release solenoid current",
          "At the hatch release switch's plug on the dash (wires LR and GR) and the fuel-door switch's plug (LR and GB): unplug the switch and bridge LR to the other wire through the ammeter for half a second. LR is live with the key out. Or use the clamp meter round the GR or GB wire while you press the switch.",
          "The hatch pops, then the fuel door; a current for each in amps. Unknown: the factory fuse is 20 A.",
@@ -424,7 +417,7 @@ ROWS.append(dict(
 
 
 # ------------------------------------------------------------------ Y48 (D-561): the display bridge board's order
-BR = _csv("00-design", "bench-revA-bridge-digikey-cart.csv")
+BR = _csv("00-design", "data", "bench-revA-bridge-digikey-cart.csv")
 ROWS.append(dict(
     id="Y48",
     goal="The display bridge board and its parts are ordered: five boards from the fab and the fourteen lines of its Digi-Key file - in the same carts as Y18 if those are not paid yet.",

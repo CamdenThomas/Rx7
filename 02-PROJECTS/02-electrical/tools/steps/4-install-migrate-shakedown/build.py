@@ -4,10 +4,9 @@ import csv, io, os, re, statistics, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import common  # noqa: E402
-import p1, p2, p3, p4, p5  # noqa: E402,F401
+import p3, p4, p5  # noqa: E402,F401  (p1 and p2 - E24 to E28 - left this phase: D-697)
 
-WANT = ["E24", "E25", "E26", "E27", "E28", "E29", "E30", "E2", "Q-110", "Q-028", "E36", "E37",
-        "E38", "E39", "E40", "E41", "E35", "E31", "E32", "E33", "E34", "E48"]
+WANT = ["E30", "E2", "E37", "E39", "E40", "E35", "E31", "E32", "E33", "E34", "E48"]  # E24-E29, E36, E41 are phase 5's; E38, Q-110, Q-028 dropped (D-697, D-702)
 BH = ["id", "goal", "where", "time", "tools", "parts", "before", "know", "done_when", "if_not", "record"]
 SH = ["id", "work", "n", "do", "how", "expect", "caution"]
 

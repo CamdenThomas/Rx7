@@ -4,7 +4,7 @@ ROWS = []
 
 ROWS.append(dict(
     id="Q-014",
-    goal="Every space the dash node could use is measured in mm, the PMU has been tried in them, and you know where the wideband gauge hides and that its sensor lead reaches.",
+    goal="Every space the distribution panel could use is measured in mm, the PMU has been tried in them, and you know where the wideband gauge hides and that its sensor lead reaches.",
     where="behind and under the dash, both footwells",
     time="1.5 h - confirm",
     tools=[
@@ -21,18 +21,18 @@ ROWS.append(dict(
         "This is the first measurement of the day: the dash post's place comes from it",
     ],
     know=[
-        "The dash node is the heart of the new harness. On carrier panels cut to these spaces go: the PMU, two busbars, fuse blocks A and B, the inline fuse holders, seven relay sockets (K1, K2, K3, K4, K11, K12, K13), the wake strip, a small perfboard and the hidden wideband gauge. [work E13]",
+        "The distribution panel is the heart of the new harness: on one plate go the two RTMR relay-and-fuse blocks, three single relay sockets, the big-fuse bank, the feed stud, the ground bar and a small board; the PMU-24 and the EMU Black sit beside it on their own leads. [boxes DIST; D-689; work Y69]",
         "The PMU is 131 x 112 x 32.5 mm. Its 39-way plug locks with a lever that must be free to swing. [S-028 p.8; work E13, E16]",
-        "The node's rules: low and close to the floor; the PMU's lever arc clear; 60 mm clear behind every receptacle; the fuse blocks reachable; the PMU stood off for air. [work E13]",
+        "The node's rules: low and close to the floor; the PMU's lever arc clear; 60 mm clear behind every receptacle; the fuse blocks reachable; the PMU stood off for air. [work Y69]",
         "Water: nothing mounts in the lowest 50 mm of the footwell, and the PMU's plug faces down or sideways, never up. [rules water-ingress]",
-        "Leave panel room for four more 12-way receptacles beside the engine leg's two, for the future engine swap. [work E13]",
+        "Leave panel room for four more 12-way receptacles beside the engine leg's two, for the future engine swap. [work Y69]",
         "The wideband gauge (AEM 30-0300) is kept, out of sight, as the sensor's controller. Its sensor lead is a fixed length and is never cut or extended, so where the gauge hides is settled by whether the lead reaches the exhaust bung. [D-244; modules WBO]",
         "The spaces to measure: the centre-stack cavity, the glovebox region, and the floor under the dash on both sides. [work Q-014]",
         "The panel stock is bought after today, cut to cardboard patterns made in the car. [parts P090; work E13]",
         "Nothing here has been measured; fit is assumed and these numbers place the parts. [D-455]",
     ],
     done_when="Width x height x depth in mm for the centre-stack cavity and the glovebox region, the flat floor area each side, a yes or no on the PMU's lever and on 60 mm behind the receptacles, a cardboard pattern of each usable space, and the wideband's hiding place with 'lead reaches' or not.",
-    if_not="No space takes the PMU low with its lever clear: say so and give the best place with what is in the way. The sensor lead does not reach: the gauge's place moves, never the lead - find the nearest place it does reach. Water marks in a space: write it; the node goes elsewhere.",
+    if_not="No space takes the PMU low with its lever clear: say so and give the best place with what is in the way. The sensor lead does not reach: the gauge's place moves, never the lead - find the nearest place it does reach. Water marks in a space: write it; the panel goes elsewhere.",
     record="Q-014 takes a value: the centre-stack cavity as width x height x depth in mm. In words: the glovebox region's three numbers, the two floor areas, the lever and the 60 mm answers, and where the wideband gauge hides.",
     steps=[
         ("Measure the centre-stack cavity",
@@ -82,7 +82,7 @@ ROWS.append(dict(
         "Battery negative disconnected",
     ],
     know=[
-        "The design's road speed today is a bought Hall sensor on the transmission's speedometer drive, the cable deleted, wired through the tunnel on L4-S 3 and L4-S 4. [D-272; parts P113; cavities L4-S 3, L4-S 4]",
+        "The design's road speed today is a bought Hall sensor on the transmission's speedometer drive, the cable deleted, wired through the tunnel: its supply on L4-R1 14, its signal straight to the Display Unit on DP-ICU 14. [D-272; parts P113; cavities L4-R1 14, DP-ICU 14]",
         "The 1982 component list carries a vehicle speed switch, B-29: a reed switch inside the speedometer head that pulses to ground on a single BR wire. It fed cruise control. [work Q-115; 00-CAR PT652-B-25_BR]",
         "This GS left the factory without cruise control, so the switch may not be in this speedometer at all. [00-CAR PT649]",
         "If it is there and works, road speed needs one wire from behind the dash to the ICU's speed input, and the tunnel run and the bought sensor are not needed. [work Q-115; D-409; cavities DP-ICU 14]",
@@ -129,8 +129,8 @@ ROWS.append(dict(
     know=[
         "Each motor's plug is a four-way, not two wires: WR, YG, R, RY. Cross-shaped, YG at the top, WR left, RY right, R bottom. [00-CAR PT033-WR; D-348]",
         "The diagram: R (up) and RY (down) each go through a diode to a cam switch that drives a relay inside the motor; the relay connects WR to the motor; YG is at 12 V while it runs. [00-CAR SP-584]",
-        "The design follows it. One WR feed from output O1 on L2-P 3, split at the nose to both motors, 12 AWG. Up commands on R: L2-S 1 left, L2-S 2 right. Down commands on RY: L2-P 4 left, L2-S 6 right. All four commands 14 AWG. YG capped at each motor. [cavities L2-P 3, L2-P 4, L2-S 1, L2-S 2, L2-S 6; D-487; D-460]",
-        "Relays K1 and K2 at the dash node steer 12 V to R or RY, behind a 5 A fuse, F37. [relays K1, K2; fuses F37]",
+        "The design follows it. One WR feed from output O1 on L2-F1 3, split at the nose to both motors, 12 AWG. Up commands on R: L2-F1 13 left, L2-F1 14 right. Down commands on RY: L2-F1 4 left, L2-F1 17 right. All four commands 14 AWG. YG capped at each motor. [cavities L2-F1 3, L2-F1 4, L2-F1 13, L2-F1 14, L2-F1 17; D-487; D-460]",
+        "Relays K1 and K2 on the distribution panel steer 12 V to R or RY, behind a 5 A fuse, F37. [relays K1, K2; fuses F37]",
         "The PMU tells a moving lamp from O1's current: above idle only while a motor turns. CK08's two currents set that threshold. [rules pop-up-cycle; checks CK08]",
         "If the motor is not what the diagram shows - no relay inside, or YG a contact to ground - the leg is re-pinned from the measurement. Do not pin the front leg before this row. [D-487; work V-081]",
     ],
@@ -169,7 +169,7 @@ ROWS.append(dict(
         "The panel is planned at about 150 x 100 mm; its stock is bought after today. [work V-055; parts P091]",
         "The run to it from the dash post is along the sill; from it a branch goes through each door's jamb boot. [routes RT19, RT20]",
         "Water: nothing mounts in the lowest 50 mm of the footwell. [rules water-ingress]",
-        "The dash node allows 60 mm clear behind every receptacle for the wires to leave; the same room is wanted here. [work E13]",
+        "The distribution panel allows 60 mm clear behind every receptacle for the wires to leave; the same room is wanted here. [work Y69]",
         "While you are here the luxury project wants the diameter of the speaker hole in the kick panel - the cut-out, not the old speaker (luxury V-103). [04-luxury work V-103]",
     ],
     done_when="The flat space's width and height in mm, its depth to the trim, and a yes or no on the 150 x 100 mm card sitting flat there.",
@@ -282,7 +282,7 @@ ROWS.append(dict(
     ],
     know=[
         "The factory circuit: a 20 A always-live fuse feeds wire LR to both dash switches. The hatch switch (H-13) sends GR to the hatch solenoid; the fuel-door switch (H-15) sends GB to its solenoid. Both solenoids ground on a B wire at the rear ground point X-15. [00-CAR PT030-GR, PT030-B, PT031-GB, PT031-B, PT635-LR, PT635-GB, SP-218]",
-        "The new design keeps both solenoids and feeds them on new wires: L4-M 3 to the hatch and L4-M 4 to the fuel door, 14 AWG, through relays K3 and K4 at the dash node behind a 10 A fuse, F33. [cavities L4-M 3, L4-M 4; relays K3, K4; fuses F33; D-451]",
+        "The new design keeps both solenoids and feeds them on new wires: L4-R1 7 to the hatch and L4-R1 8 to the fuel door, 14 AWG, through relays K3 and K4 on the distribution panel behind a 10 A fuse, F33. [cavities L4-R1 7, L4-R1 8; relays K3, K4; fuses F33; D-451]",
         "Each solenoid keeps its own factory ground; its continuity to the body is to be confirmed. [devices DV48, DV49]",
         "The hatch latch switch is broken; the solenoid itself is fitted and believed to work. [00-CAR K-016; devices DV48]",
         "The 1985 manual's figure of the hatch lock shows a switch built into the lock body, with contact points A and B beside the key cylinder. Whether the 1982 lock is the same is not confirmed. [00-CAR PT812; S-002 p.14-12]",

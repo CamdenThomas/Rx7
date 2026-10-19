@@ -1,3 +1,19 @@
+
+import csv as _csv, os as _os
+_PINS = [r for r in _csv.DictReader(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..', '..', 'data', 'pins.csv'), encoding='utf-8', newline='')) if r['type'] == 'output' and r['state'] == 'LIVE']
+_PINS.sort(key=lambda r: int(r['ch'][1:]))
+
+
+def _est_line():
+    return 'Expected running amps: ' + ' - '.join('%s %s' % (r['ch'], r['est_a']) for r in _PINS if r['est_a']) + ' [pins est_a]'
+
+
+def _limits_line():
+    by = {}
+    for r in _PINS:
+        by.setdefault(r['enable_basis'] or 'unset', []).append('%s %s' % (r['ch'], r['enable_a']))
+    return 'Each live output\'s limit today, by how it was set: ' + '; '.join('%s - %s' % (k, ', '.join(v)) for k, v in sorted(by.items())) + ' [pins enable_a, enable_basis]'
+
 from common import brief, steps, CLIENT, CANCABLE, METER
 
 # ---------------------------------------------------------------- E35
@@ -30,7 +46,7 @@ brief(
         "The factory cluster left with the old harness. What goes in the instrument opening is the new instrument unit, on its plate, with one plug in its rear wall [D-268, D-587; housings DP-ICU]",
         "The Control Unit sits in the centre-stack opening, single-DIN tall, with one plug in its rear wall: DP-DCU, 48 ways, at the end of the L3 leg's Control Unit branch [housings DP-DCU; D-582]",
         "Behind the dash, capped and waiting: the future-module receptacle L3-MOD and the radar receptacle L3-RDR. In the glovebox: the laptop port DP-DIAG [housings L3-MOD, L3-RDR, DP-DIAG]",
-        "Behind the driver kick panel: the sill node, with D1 and D2, relays K5 to K8 and the fuse holders F8, F9 (empty) and F14. Behind both kick panels: a capped speaker receptacle [devices DV43; housings L3-SPF-L, L3-SPF-R]",
+        "Behind the driver kick panel: the A-pillar boots, with D1 and D2, relays K5 to K8 and the fuse holders F8, F9 (empty) and F14. Behind both kick panels: a capped speaker receptacle [devices DV43; housings L3-SPF-L, L3-SPF-R]",
         "Under the carpet: the seat harnesses to four capped receptacles under the seats, the audio cables along both sills, the sill run, and in the tunnel the 2 AWG feed, two 1/0 cables, the rear leg and a pull string [routes RT27, RT28, RT30, RT32, RT19, RT15]",
         "Water: every conductor enters a node from below or with a drip loop; nothing in the lowest 50 mm of the footwell. Whatever the look at the cowl drains found at the measurement day applies now [rules water-ingress; checks CK04]",
         "The factory dash parts, from the manual's exploded view: steering wheel and nut, upper and lower column covers, grilles, switch panels, ventilator louvers, glove compartment and lid, centre panel, radio cover, meter hood, the instrument panel itself on 4 bolts with sets of 2 and 3 bolts beside it, coin box, rear console, shift lever knob [S-002 p.14-2]",
@@ -43,17 +59,17 @@ brief(
 )
 steps("E35", [
     ("Walk every cabin connector before anything covers it",
-     "Disconnect OPEN. At the dash post: every leg plug latched, wedgelocks in, sealing plugs in every empty cavity. At the instrument unit and the climate unit: every tail latched. At the sill node: D1 and D2 latched, relays seated, F14 in, F8 and F9 empty and labelled. Tug each plug once.",
+     "Disconnect OPEN. At the dash post: every leg plug latched, wedgelocks in, sealing plugs in every empty cavity. At the instrument unit and the climate unit: every tail latched. At the A-pillar boots: D1 and D2 latched, relays seated, F14 in, F8 and F9 empty and labelled. Tug each plug once.",
      "Nothing pulls off; nothing unlabelled"),
-    ("Check the water rule at the node",
-     "Every bundle arrives at the dash node, the PMU and each receptacle from below or through a drip loop. The PMU's connector faces down or sideways. Nothing sits in the lowest 50 mm of the footwell. Busbar cover on.",
+    ("Check the water rule at the panel",
+     "Every bundle arrives at the distribution panel, the PMU and each receptacle from below or through a drip loop. The PMU's connector faces down or sideways. Nothing sits in the lowest 50 mm of the footwell. Busbar cover on.",
      "A drip run down any bundle would fall off before it reached a connector"),
     ("Final-wrap and tie down every cabin loom",
      "Cloth tape over each bundle, half-overlapped, from the dash post outward: the dash leg to the column and centre stack, the tails to both units, the sill run, the rear leg into the tunnel, the seat harnesses, the audio cables. Clear heat-shrink over any label a wrap would hide. Clip or tie every run so nothing hangs or rubs.",
      "No loose wire anywhere in the cabin; every label still readable",
      "Do not wrap the engine-bay looms today. They wait for E33."),
     ("Photograph the finished runs",
-     "Every node, every plug group and every run where it lies: dash node from each side, both units' rear walls, the column, the sill node, the tunnel, under each seat, both sills, the rear node. These photos are the as-built record.",
+     "Every node, every plug group and every run where it lies: distribution panel from each side, both units' rear walls, the column, the A-pillar boots, the tunnel, under each seat, both sills, the rear node. These photos are the as-built record.",
      "A photo of everything trim is about to hide"),
     ("Check what the carpet will cover",
      "Tunnel: the heavy cables, the rear leg and the pull string lie flat and clipped. Sills: the audio cables on one side apart from the power bundle. Under each seat: the 4-way and the 2-way receptacles capped, labelled and tied where a hand reaches through the carpet's opening. No cable across a seat-rail bolt hole.",
@@ -62,7 +78,7 @@ steps("E35", [
      "Lay it from the tunnel outward. Bring each seat receptacle up through or beside the carpet as it was placed.",
      "Carpet flat; four receptacles reachable"),
     ("Sill plates and kick panels",
-     "Driver side first: look once more at the sill node, then fit the kick panel over it. The speaker receptacle behind each kick panel stays capped and reachable. Sill plates on with their own screws from the bags.",
+     "Driver side first: look once more at the A-pillar boots, then fit the kick panel over it. The speaker receptacle behind each kick panel stays capped and reachable. Sill plates on with their own screws from the bags.",
      "Both kick panels and both sill plates on; no screw through a cable",
      "Know where the cables run under each plate before driving a screw."),
     ("Close the disconnect and run a quick function check",
@@ -72,7 +88,7 @@ steps("E35", [
      "Climate unit seated in its opening with every rear plug latched and no loom trapped behind it. Head unit in, its wires as joined at MG02. The comfort fuse block's cover can still be opened. Centre panel, heater wire, knobs and ash tray per the bags.",
      "Centre stack in; the climate panel and head unit work"),
     ("Dash",
-     "Offer the instrument panel up over the node. Before it seats, check the tails to the instrument unit and the glovebox are not trapped and the two capped receptacles behind the dash are tied back. The manual shows 4 fixing bolts for the panel - confirm on the car. Then grilles, garnishes, ventilator louvers and switch panels from their bags. The left plate goes to the left of the steering wheel on its own cable.",
+     "Offer the instrument panel up over the panel. Before it seats, check the tails to the instrument unit and the glovebox are not trapped and the two capped receptacles behind the dash are tied back. The manual shows 4 fixing bolts for the panel - confirm on the car. Then grilles, garnishes, ventilator louvers and switch panels from their bags. The left plate goes to the left of the steering wheel on its own cable.",
      "Dash fixed; nothing rattles; no loom visible",
      "Do not use a bolt to pull the dash into place. If it will not seat, something is behind it."),
     ("Glovebox",
@@ -125,24 +141,24 @@ brief(
     [
         "Four conditions: a cold start on a cold morning; a night drive; a wet drive; a long drive. Logging on for all of them [work E31]",
         "The instrument unit writes every drive to its card: a thinned record once a second of every channel, and the full bus log. The app pulls the thinned log over Bluetooth, an hour's drive in under a minute [log_channels; params log_pull_s_per_hour; D-493]",
-        "Battery voltage: charging should sit between 13.8 and 14.6 V. The pack's ceiling is 14.6 V; the factory regulator's own band reaches 15.2 V, so watch the top. The PMU warns below 12.0 V and above 15.0 V [work E42; checks CK03; 00-CAR SP-081; rules voltage]",
+        "Battery voltage: charging should sit between 13.8 and 14.4 V. The regulator P259 holds 14.4 V or lower, under the pack's 14.6 V ceiling, and the clamp P260 is the backstop; the PMU shows CHARGE HIGH above 14.5 V, warns below 12.0 V and faults above 15.0 V [work E42; checks CK03, CK30; rules voltage; D-676]",
         "Cranking sags to about 10.5 V. Loads are shed only after about 10 s under 11.5 V and never during START, so the display must not reboot on a crank [rules voltage; D-463]",
         "The pack heats itself in the cold only from a charging source; how much it draws is not published. That is what to watch in the battery app on the cold morning [00-CAR SP-233]",
         "Per-channel current is logged for all 22 outputs. Each channel's peak is compared with its limit [log_channels LC15; work E31]",
         "Limits in the record's own figures: water temperature 105 C, oil pressure 1.0 bar low mark, redline 7000 rpm [params hot_water_c, low_oil_bar, redline_rpm]",
         "Fault channels that must stay zero: global fault, trip state, input faults; and CAN health must stay good [log_channels LC05, LC14, LC09, LC26]",
-        "Stuck-on check: commanded off, each of O2, O3, O5, O7 and O12 must read zero volts. Battery volts on an output that is off is a shorted switch, and only the master disconnect kills it [checks CK07]",
+        "Stuck-on check: commanded off, each of O2, O3, O5, O12 and O13 must read zero volts. Battery volts on an output that is off is a shorted switch, and only the master disconnect kills it [checks CK07]",
         "Ground offset between the engine block and the dash ground bus should be under 50 mV, idling and at full electrical load [checks CK05]",
         "An engine that starts and dies about 3 s later with zero oil pressure shown is the oil gate doing its job, not a PMU fault [recovery RC02]",
         "With a dead module the car has no lights, wipers or horn: a limp home is daylight, dry and short. If stopped and dark, beacons out first [recovery RC09]",
     ],
-    "All four drives are done; each one's log is in the app; no drive shows a fault flag, a tripped or retrying output, an input fault or a lost bus; charging stayed at or under 14.6 V; every channel's peak is under its limit; the stuck-on and ground-offset checks pass.",
-    "A fault on the road: recovery RC01 first - stop, engine off, disconnect open - then RC02 to tell a soft fault from a dead module. A tripped channel: do not raise its limit on the roadside beyond what gets you home, and write down what you changed (RC05). Charging above 14.6 V: stop the shakedown - the fix is the alternator's regulator, never the battery. Ground offset over 50 mV: note it; it decides a sensor return wire at the engine swap. Anything that fails in a way the new harness cannot be made to cure: the boxed factory harness is the fallback, and that is a decision to raise in the app, not to take alone.",
+    "All four drives are done; each one's log is in the app; no drive shows a fault flag, a tripped or retrying output, an input fault or a lost bus; charging stayed at or under 14.4 V; every channel's peak is under its limit; the stuck-on and ground-offset checks pass.",
+    "A fault on the road: recovery RC01 first - stop, engine off, disconnect open - then RC02 to tell a soft fault from a dead module. A tripped channel: do not raise its limit on the roadside beyond what gets you home, and write down what you changed (RC05). Charging above 14.4 V: stop the shakedown - the fix is the alternator's regulator, never the battery. Ground offset over 50 mV: note it; it decides a sensor return wire at the engine swap. Anything that fails in a way the new harness cannot be made to cure: the boxed factory harness is the fallback, and that is a decision to raise in the app, not to take alone.",
     "Tick E31 in the app when all four drives are logged. No value. The drives themselves are logged from the app; the stuck-on and ground-offset readings go in a note.",
 )
 steps("E31", [
     ("Before the first drive: the stuck-on check",
-     "In the garage, engine off, key at RUN, client connected. For each of O2 (low beam), O3 (high beam), O5 (fuel pump), O7 (brake) and O12 (ignition) in turn: make sure it is commanded off and read its measured voltage.",
+     "In the garage, engine off, key at RUN, client connected. For each of O2 (low beam), O3 (high beam), O5 (fuel pump), O12 (ignition) and O13 (the engine computer) in turn: make sure it is commanded off and read its measured voltage.",
      "Zero on all five",
      "Battery volts on an output that is off is a shorted switch. Open the master disconnect and do not drive."),
     ("Before the first drive: the ground offset",
@@ -154,7 +170,7 @@ steps("E31", [
      "Everything for RC01 to RC10 is in the car"),
     ("Cold start on a cold morning",
      "Car left out or in an unheated garage overnight. Take Q-028's reading first if it is still open. Battery app open on the phone. Key to RUN, wait for the pump's 3 s prime, start. Watch the display through the crank, then the battery app as the alternator starts charging.",
-     "The display stays up through the crank; the engine starts and the pump holds on; charging rises into 13.8 to 14.6 V. Note what the battery app shows - heater, charge current, temperature: the pack's cold behaviour is not published",
+     "The display stays up through the crank; the engine starts and the pump holds on; charging rises into 13.8 to 14.4 V. Note what the battery app shows - heater, charge current, temperature: the pack's cold behaviour is not published",
      "A cold lithium pack can refuse charge until its heater has worked. That is the pack protecting itself, not a harness fault."),
     ("Short first drive, then pull the log",
      "A few miles close to home, daylight, dry. Back in the garage, pull the thinned log in the app.",
@@ -164,15 +180,15 @@ steps("E31", [
      "Every lamp and tell-tale works; the display is readable and not dazzling; no flicker in the headlamps",
      "A headlamp output that latches off raises a warning. If the lamps go out, hazards on and stop."),
     ("Wet drive",
-     "In real rain: wipers LOW, HIGH and INT; switch off mid-sweep and watch them park; WASH held and released. Afterwards look in both footwells and at the dash node for water.",
-     "All modes work and park at the bottom; no water near the node, the PMU or any receptacle",
-     "Water at the node means a cowl or windscreen leak reaching the electrics. Do not drive in the wet again until its path is fixed."),
+     "In real rain: wipers LOW, HIGH and INT; switch off mid-sweep and watch them park; WASH held and released. Afterwards look in both footwells and at the distribution panel for water.",
+     "All modes work and park at the bottom; no water near the panel, the PMU or any receptacle",
+     "Water at the panel means a cowl or windscreen leak reaching the electrics. Do not drive in the wet again until its path is fixed."),
     ("Long drive",
      "An hour or more, mixed roads, everything used at least once: lights, wipers, defog, head unit, USB charging. Note anything odd with the time it happened.",
      "No warning, no reboot of the display, no output that needed a second try"),
     ("Review every drive's log",
      "In the app, for each drive: battery voltage (lowest during the crank, highest while charging); global fault, trip state and input faults; CAN health; water temperature and oil pressure; then each output's peak current against its limit - the limits are those entered at E26.",
-     "Voltage never above 14.6 V charging; fault channels zero; water under 105 C; oil above its low mark when running; every peak under its limit",
+     "Voltage never above 14.4 V charging; fault channels zero; water under 105 C; oil above its low mark when running; every peak under its limit",
      "A channel whose peak sits at its limit is one that will trip on a cold day. Note it for E32."),
     ("Write down what you saw",
      "A note in the app: the two garage readings, the lowest cranking voltage, the highest charging voltage, and any channel whose peak was close to its limit.",
@@ -197,9 +213,9 @@ brief(
         "The class factors: motors, stall current x 1.1; lamps, running current x 1.35; resistive loads, cold current x 1.2; electronics, running current x 1.5 [work E32]",
         "How to take each baseline: lamps warm, after two seconds, not the switch-on surge; motors mid-travel, not stalled [checks CK01]",
         "A reading more than about 20 percent under the expected figure is a tired part, not a bad reading: that gap is the replacement list. A reading over the expected figure is a fault to find before the limit is set [checks CK01]",
-        "Expected running amps: O1 9.5 - O2 7.4 - O3 8.9 - O4 11.5 - O5 2.0 - O6 4.4 - O7 3.9 - O8 4.0 - O9 5.5 - O10 10.0 - O11 6.0 - O12 10 - O17 4.2 - O18 4.2 - O19 3.9 - O20 1.5 - O21 0.2 - O22 0.2 [pins est_a]",
+        _est_line(),
         "The headlamps are LED units a previous owner fitted, so O2 and O3 will read far under the halogen figures. That is the lamp, not a fault [00-CAR PT035]",
-        "Limits still at the channel's cap: O1 25.0, O4 25.0, O8 13.0, O9 13.0, O10 13.0, O11 13.0, O12 25.0, O19 7.0, O20 7.0, O21 7.0, O22 7.0. O2 and O3 sit at 13.0, the 14 AWG branch's ceiling. Already set from a measurement: O5 4.0, O6 7.5, O7 11, O17 4.5, O18 4.5 [pins enable_a, enable_basis]",
+        _limits_line(),
         "No limit may go above what the pin and wire carry: 25 A pins, 15 A pins, 7 A pins; 13 A on the headlamp branches [pins hw_max_a; D-243]",
         "Pop-up stall was measured at 12.8 and 13.1 A per side. Both on O1 is 25.9 A, and x 1.1 is 28.5 A - above the pin - so O1 stays at 25.0 [loads LD08; pins 38]",
         "Wiper stall is a design range, 12 to 20 A, never measured [loads LD07]",
@@ -216,23 +232,23 @@ steps("E32", [
      "Client live; supply voltage in the charging range",
      "Garage door open."),
     ("Measure the lamp outputs",
-     "One at a time, on for at least two seconds before reading: O6 tail and park - O7 brake - O17 left turn and O18 right turn (read the top of the flash) - O19 reverse - O20 dash illumination with the Control Unit's dash lights at full (100 %) - O2 low beam - O3 high beam. Write each figure down.",
+     "One at a time, on for at least two seconds before reading: O6 tail and park, with the Control Unit's dash lights at full (100 %) on its illumination tap - O17 left turn and O18 right turn (read the top of the flash) - O2 low beam - O3 high beam. Write each figure down. The brake, horn and reverse lamps have no channel: their fuses are the test.",
      "Eight figures; bulbs near their expected amps, the LED headlamps far under"),
     ("Measure the motor outputs mid-travel",
      "O8 wipers LOW and O9 wipers HIGH, on wet glass, mid-sweep. O1 while both pop-ups are travelling, and again while one winks. Write each down.",
      "O8 about 4 A, O9 about 5.5 A; O1 with both moving 8 to 12 A",
      "Hands clear of the arms and the lamp buckets."),
     ("Measure the rest",
-     "O4 defog: the reading in the first seconds after switch-on from cold, and again after a minute. O5 fuel pump, engine running. O10 accessory with the head unit on and both USB ports charging. O11 horn, a one-second press. O12 ignition at idle and at 3000 rpm. O21 while cranking and O22 any time: expect zero.",
+     "O4 defog: the reading in the first seconds after switch-on from cold, and again after a minute. O5 fuel pump, engine running. O10 accessory with the head unit on and both USB-C ports charging. O12 ignition at idle and at 3000 rpm. O13 the engine computer and its injectors at idle. O14 the fan relay's coil while the ECU calls the fan. O21 while cranking and O22 any time: expect zero.",
      "A figure for each; O5 about 2 to 2.4 A; O21 and O22 zero"),
     ("Compare each figure with what was expected",
      "More than about 20 percent under: mark the part as tired - a bulb, a motor, the grid. Over the expected figure: stop and find out why before going on.",
      "A short list of tired parts, or none; nothing over"),
     ("Work out the new limits for the lamp outputs",
-     "Running current x 1.35 for O19 and O20, and check O6, O7, O17 and O18 the same way against the limits they already have. O2 and O3: x 1.35, never above 13.0.",
+     "Running current x 1.35 for O6, O17 and O18 against the limits they already have. O2 and O3: x 1.35, never above 13.0.",
      "A new limit for each lamp output, none above its pin or its wire"),
     ("Work out the new limits for the others",
-     "O4 defog, a resistive load: the cold reading x 1.2. O10 accessory, electronics: the loaded reading x 1.5, never above 15. O1 stays at 25.0. O8 and O9: the factor is on stall current, which nobody has measured - leave both at 13.0 and note it. O5 already has a measured limit: leave it. O11, O12, O21, O22: the record does not say which class they are - leave them at their caps and note it.",
+     "O4 defog, a resistive load: the cold reading x 1.2. O10 accessory, electronics: the loaded reading x 1.5, never above 15. O1 stays at 25.0. O8 and O9: the factor is on stall current, which nobody has measured - leave both at 13.0 and note it. O5 already has a measured limit: leave it. O12, O13, O14, O21, O22: the record does not say which class they are - leave them at their caps and note it.",
      "A new limit for O4 and O10; the rest left with a reason"),
     ("Enter the limits and set the warning bands",
      "Type each new Max Current. For each lamp output set Min Current to half its baseline, unless the baseline is under four times the pin's floor - about 0.5 to 2 A on the 25 A pins, 0.2 A on the 15 A pins, 0.1 A on the 7 A pins. For the motor outputs set the over-current warning function at one and a half times the baseline. O21 and O22 get no band.",
@@ -253,7 +269,7 @@ steps("E32", [
 brief(
     "E33",
     "After the first heat cycles every heavy lug and stud has been re-torqued and paint-marked, the cranking voltage drops are still under 0.5 V, the engine-bay looms are final-wrapped and tied down, and every grommet is sealed.",
-    "cargo bin, dash node, engine bay, front star on the radiator support, driver sill",
+    "cargo bin, the distribution panel, engine bay, front star on the radiator support, the A-pillar boots",
     "half a day - confirm",
     [
         "torque wrench 1/4 in drive, 2-20 N-m (P046), and a larger one for the battery posts and the starter stud",
@@ -274,7 +290,7 @@ brief(
     [
         "Every heavy connection is torqued to its maker's figure, read off the maker's sheet. The record holds no figure yet - confirm each from the sheet [rules torque]",
         "Cargo bin: both battery post clamps; the master disconnect's input stud (the 1/0 from the battery) and output stud (the 2 AWG lug, the starter's fuse holder, and the amplifier's holder if fitted); both studs of the Class-T block; the rear ground stud, where the battery negative, the cranking return and the rear returns land [backbone B1, B2, B5, B7, B8; cables C01, C05, C11, C12]",
-        "Dash node: the busbar stud with the main feed and the link to the PMU; the PMU's +12 V stud and its 39-way connector's screws; the ground bus to the dash star; the fuse holders at the bar [cables C03, C10; grounds G14; rules torque]",
+        "Distribution panel: the feed stud with C03's lug and the link to the PMU; the PMU's +12 V stud and its 39-way connector's screws; the ground bus to the dash star; the fuse holders at the bar [cables C03, C10; grounds G14; rules torque]",
         "Engine bay: the starter's main stud with the 1/0 cable and the two bolt-down fuse holders F17 and F18; the starter's small S terminal; the alternator's output stud; on the block, the 1/0 cranking return and the 2 AWG strap, both ends; relay K9's socket [backbone B2, B3, B4, B6, B7; cables C04, C06, C07, C08, C09]",
         "Star studs: front on the radiator support, dash, rear in the cargo bin, and the sill [grounds G05, G14, G23, G33]",
         "Voltage drop while cranking: battery + post to the starter's main stud, and battery - post to the engine block, each joint 0.1 V or less and each end to end 1.0 V or under (D-539). A joint over 0.1 V means a bad crimp. The first readings are on rows E43 and E44 [work E12, E43, E44]",
@@ -291,7 +307,7 @@ brief(
 steps("E33", [
     ("Engine cold; open the disconnect",
      "Master disconnect OFF. Boots off the battery terminals only when you reach them.",
-     "0 V at the dash busbar",
+     "0 V at the feed stud",
      "Lithium battery: a tool across the posts welds. One terminal at a time."),
     ("Cargo bin: battery, disconnect, Class-T",
      "Each to its maker's figure: both battery post clamps; the disconnect's input stud; its output stud with everything stacked on it; both nuts of the Class-T block. Paint-mark each. Boots and covers back on.",
@@ -302,7 +318,7 @@ steps("E33", [
     ("Dash node",
      "Reach in from the footwell. Busbar stud; the PMU's +12 V stud; the 39-way connector's screws; the ground bus's lug to the dash star. Torque and paint-mark each. Busbar cover back on.",
      "All tight; cover on",
-     "The disconnect stays open: the busbar is always-hot otherwise."),
+     "The disconnect stays open: the feed stud is always-hot otherwise."),
     ("Engine bay: starter and alternator",
      "Starter main stud with the 1/0 lug and both fuse holders; the fuses' own bolts in F17 and F18; the small S terminal; the alternator's output stud. Torque and paint-mark.",
      "All tight"),
@@ -348,11 +364,11 @@ brief(
         "The configuration in the PMU is the one saved at E32",
     ],
     [
-        "The limp-home kit: three fused jumpers with the node's own terminals on their ends - 10 A for the pump, 20 A for ignition, 5 A with a pushbutton for cranking - the USB-to-CAN cable with the current configuration file, a work light and the printed recovery table. It lives in the glovebox beside the laptop port [parts P139]",
+        "The limp-home kit: three fused jumpers with the panel's own terminals on their ends - 10 A for the pump, 20 A for ignition, 5 A with a pushbutton for cranking - the USB-to-CAN cable with the current configuration file, a work light and the printed recovery table. It lives in the glovebox beside the laptop port [parts P139]",
         "None of the kit is ever fitted to the car. A limp-home wire left in place is the next fault [recovery RC10]",
         "The bag also holds the beacons: with a dead module the car has no lights, and being stopped and dark is the real hazard [recovery RC09, RC10]",
         "The recovery procedure is ten rows, RC01 to RC10. Printed from the record, the copy in the glovebox cannot drift from the design [recovery; D-344]",
-        "The pin table and the cavity table go in the car as printouts, with the fuse and output map: one copy at the dash node and one in the glovebox, laminated [work E34; rules fuse-lid-card]",
+        "The pin table and the cavity table go in the car as printouts, with the fuse and output map: one copy at the distribution panel and one in the glovebox, laminated [work E34; rules fuse-lid-card]",
         "A plastic size-16 contact removal tool lives in the car. The DTP power plugs need the size-12 tool [parts P032, P033]",
         "Spare contacts: size-16 sockets and pins, the 14 AWG versions, and size-12 sockets and pins [parts P022, P023, P024, P025, P026, P027]",
         "Five blade fuses of each value in the car. The values fitted are 2, 3, 5, 7.5 and 10 A, with 20 A for the window feeds when they are fused [work E34; fuses F2, F3, F15, F1, F8]",
@@ -372,8 +388,8 @@ steps("E34", [
      "All ten rows, RC01 to RC10, in order, large enough to read by torchlight. Laminate it or sleeve it.",
      "One sheet, readable in the dark with the work light"),
     ("Print the pin table, the cavity table and the fuse map",
-     "The PMU pin table (pin, channel, name, circuit), the cavity table (housing, cavity, circuit, colour, where it lands), and the fuse map (fuse, rating, where, what it feeds). Two copies of the fuse and output map, laminated: one fixed at the dash node, one for the glovebox.",
-     "Printouts in hand; one map at the node"),
+     "The PMU pin table (pin, channel, name, circuit), the cavity table (housing, cavity, circuit, colour, where it lands), and the fuse map (fuse, rating, where, what it feeds). Two copies of the fuse and output map, laminated: one fixed at the distribution panel, one for the glovebox.",
+     "Printouts in hand; one map at the panel"),
     ("Pack the limp-home kit",
      "Into the bag: the 10 A jumper, the 20 A jumper, the 5 A pushbutton jumper, the USB-to-CAN cable, the copy of the configuration file, the work light, the printed recovery table, the beacons.",
      "Bag packed; every jumper's fuse is good"),

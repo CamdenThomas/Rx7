@@ -1,6 +1,6 @@
 # tools/steps - the writers of Camden's TODO briefs and steps (D-533)
 
-Four folders, one per phase of the list. Each `build.py` regenerates that phase's `briefs.csv`
+Five folders, one per phase of the list; the fifth, `5-panel-legs`, is D-697's rewrite for the distribution panel and owns E6, E7, E9-E12, E20-E22, E24-E29, E36, E41 and E50-E55 - the older phases no longer name those ids (D-702). Each `build.py` regenerates that phase's `briefs.csv`
 and `steps.csv` beside itself from the record's tables and the prose in its row files; they
 reproduce the loaded rows exactly (checked 2026-10-13). To change a row: edit its text in the
 phase's row file (or the table it quotes), then from the tree root
@@ -8,10 +8,10 @@ phase's row file (or the table it quotes), then from the tree root
     python3 02-PROJECTS/02-electrical/tools/steps/<phase>/build.py      # phase 1 takes the parts table's path
     python3 02-PROJECTS/02-electrical/tools/steps/load.py 02-PROJECTS/02-electrical/tools/steps/<phase>
 
-`plugs.py`, beside the four folders, words the plug of every part from `devices` (`plug`, `plug_from`,
+`plugs.py`, beside the five folders, words the plug of every part from `devices` (`plug`, `plug_from`,
 `leg_end`, `plug_seen`; D-543): the LOOK steps of S1, V-115 and V-116, the End steps of the legs
 (E20-E23), E26's switch move, every migration row of E28 and the ends of E36-E41 quote it, so rebuild
-all four phases after a device row's plug changes. A row a ruling drops comes out of its phase's row
+every phase after a device row's plug changes. A row a ruling drops comes out of its phase's row
 file and list, and its briefs and steps rows are deleted with `rx7.py del` (the loader only replaces
 the ids a phase still names).
 

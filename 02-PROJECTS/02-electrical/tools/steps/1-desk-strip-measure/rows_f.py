@@ -10,7 +10,7 @@ ROWS = []
 
 # The parts whose plugs V-115 looks at as they sit, by place, and V-116's two (D-543). The dash and cabin are S1's.
 V115_LOOK = {
-    "engine": ["DV01", "DV02", "DV04", "DV05", "DV06", "DV07", "DV08", "DV51"],
+    "engine": ["DV01", "DV02", "DV04", "DV07", "DV08"],
     "nose": ["DV10", "DV11", "DV12", "DV13", "DV14", "DV15", "DV16"],
     "rear": ["DV33", "DV34", "DV36", "DV37", "DV38", "DV40", "DV48", "DV49"],
 }
@@ -126,7 +126,7 @@ ROWS.append(dict(
         "Its wires by the usual colours: red (ACC), yellow (battery, memory), orange (illumination), black (ground), blue / white (remote, to the amplifier), and the speaker pairs. [devices DV28]",
         "In the new harness the red goes to L3-M 1, the yellow to L3-M 2 through fuse F1, the orange to L3-S1 8 and the black to dash ground. [devices DV28; fuses F1]",
         "The wideband is an AEM 30-0300 X-Series gauge: it has a +12 V wire, a ground, an AEMnet lead ending in a small 2-way plug, and a fixed sensor lead that runs to the exhaust. [devices DV44]",
-        "In the new harness the gauge is fed from fuse F20 and its AEMnet pair joins CAN2 at the dash node. [fuses F20; migration MG25]",
+        "In the new harness the gauge sits inside the Display Unit, fed from fuse F20 on DP-ICU 18, and its AEMnet pair joins CAN2 there. [fuses F20; cavities DP-ICU 18; migration MG25]",
         "The migration moves the head unit at MG02 and the wideband at MG25; both steps wait on what this row finds. [migration MG02, MG25; work E28]",
         "Every leg ends in the plug its part needs. The new head unit and the gauge are not factory parts, so each takes its maker's own lead; what matters today is what is on the car to join them to. [D-543; devices DV28, DV44]",
     ],
