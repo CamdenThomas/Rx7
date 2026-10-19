@@ -1,6 +1,6 @@
 # du-assembly - the ICU as one unit, mocked up
 
-> **OUTDATED by the overhaul (D-612).** This is the last drawn state from before the boxes: the AEM wideband gauge goes inside the DU on DP-ICU 18 / 19 with a gland for its sensor lead (D-596). It is kept as it is until row Y72 redraws it; the brief is `00-design/diagrams/overhaul-plan.html`, and the record (`../data/`) is what it must match.
+> **Redrawn at the CAD pass (Y72, D-698, 2026-10-19), as far as the record allows:** the connector is the DRC 24 (DP-ICU, D-587) through the rear plate, the AEM wideband gauge sits inside whole on DP-ICU 18 / 19 (D-596) with a sealed gland for its sensor lead in the rear plate (`GLANDS` in the parameter table), the BT817 board is drawn, the page button is gone (D-580). **Still to do (Y72 stays open):** the carrier turned parallel to the display so the unit is shallower (his I-009) - a new `CARRIER_LAYOUT` the build does not have yet; today's layout is `behind`. The record (`../data/`) is what it must match.
 
 *Rev 2026-10-12 (Y19, first pass) · owns: what this folder is, what it may claim, and how to rebuild
 it. Read `../../../README.md` first: it is the fence. The design is the record's (D-491, D-270, D-268,

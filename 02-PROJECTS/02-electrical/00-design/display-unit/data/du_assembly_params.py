@@ -35,13 +35,21 @@ ENVELOPE = None                      # C4, M-1 - confirm
 #    = as low as it goes clear of the carrier)
 # Since D-585 the carrier is at the right wall (its DT13s bottom-back-right from the driver's seat),
 # so the two boards are at the left; _RIGHT_DRIVERS below is where they were with the carrier left.
+# The sealed glands through the rear plate (D-596, Y72): the AEM gauge's sensor lead leaves the unit
+# through one, beside the gauge. Each row: (name, what, x from the inside of the left wall to its
+# centre, z above the floor's inside, the plate's bore, the gland body's diameter, how far its body
+# stands outside the plate). An M16 cable gland class - no part chosen, confirm.
+GLANDS = [
+    ("gauge sensor lead", "the AEM gauge's sensor lead to the exhaust (DV44), sealed where it leaves (D-596)", 40.0, 40.0, 16.5, 22.0, 18.0),
+]
+
 DRIVER_BOARDS = [
     ("HDMI bridge", "TFP410-class HDMI encoder (P119)", 50.0, 40.0, 20.0, 1.0, None),
     ("scaler", "the display's scaler board, HDMI in, flex out (P118)", 90.0, 60.0, 20.0, 57.0, None),
     # D-596, Y72: the AEM wideband gauge goes inside the DU whole, out of sight, on DP-ICU 18 / 19;
     # a block the size of its 52 mm can with its 60 mm bezel and its 10-way plug behind (DV44;
     # devices aem-gauge-52: the depth an estimate, the install drawing not read - confirm)
-    ("AEM gauge", "AEM 30-0300 X-Series wideband gauge, whole (DV44)", 60.0, 60.0, 46.0, 1.0, 68.0),
+    ("AEM gauge", "AEM 30-0300 X-Series wideband gauge, whole (DV44)", 60.0, 60.0, 46.0, 14.0, 68.0),
 ]
 _RIGHT_DRIVERS = [
     ("HDMI bridge", "TFP410-class HDMI encoder (P119)", 50.0, 40.0, 20.0, 125.0, None),
@@ -248,6 +256,8 @@ TABLE = [
     ("VIEW_DEFLECTION", 0.05, "mm", "how closely a curve is followed in the SVG views", ""),
 
     # ------------------------------------------------------------------------------ the tables --
+    ("GLANDS", GLANDS, "mm", "the sealed glands through the rear plate (table above, D-596)",
+     "no gland chosen; the lead's diameter is AEM's to say"),
     ("DRIVER_BOARDS", DRIVER_BOARDS, "mm", "the display chain's other boards (table above)",
      "chain ii's boards are not chosen (P118, P119)"),
     ("CONNECTOR_NAMES", CONNECTOR_NAMES, "", "the record's name for each DT13 (housings)", ""),
@@ -287,7 +297,7 @@ SELFTEST = [
     ("the defaults: carrier behind at the right wall, one height, front install", {}, "clear"),
     ("a bigger display module, 320 x 130", {"DISP_W": 320.0, "DISP_H": 130.0}, "clear"),
     ("WALL 2.5", {"WALL": 2.5}, "clear"),
-    ("an aperture it slides into", {"ENVELOPE": {"OPENING_W": 315.0, "OPENING_H": 134.0,
+    ("an aperture it slides into", {"ENVELOPE": {"OPENING_W": 315.0, "OPENING_H": 140.0,   # 140 since Y72: the gauge inside makes the body 138 tall
                                                  "DEPTH": 220.0}}, "clear"),
     ("an aperture too shallow", {"ENVELOPE": {"OPENING_W": 315.0, "OPENING_H": 134.0,
                                               "DEPTH": 120.0}}, "refused"),
@@ -304,7 +314,7 @@ SELFTEST = [
     ("the page button fitted again, beside the display on the carrier's side: onto the BT817",
      {"BUTTON_FITTED": True}, "refused"),
     ("the page button fitted again, left of the display", {"BUTTON_FITTED": True,
-                                                           "BUTTON_X": -170.0}, "clear"),
+                                                           "BUTTON_X": -170.0}, "refused"),   # refused since Y72: the AEM gauge sits at the left (DRIVER_BOARDS x0 14), where the button would go
     # ---- the layout before D-585 (_OLD), each set as it was written
     ("before D-585: carrier left, button fitted", _old(), "clear"),
     ("CARRIER_LAYOUT below: the carrier under the BT817 board", _old(CARRIER_LAYOUT="below"),

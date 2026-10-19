@@ -43,7 +43,7 @@ from FreeCAD import Vector as V
 import enclosure_lib as L
 import parts
 
-KINDS = {"window": ("w", "h"), "knob": ("d",), "key": ("w", "h"), "slot": ("w", "h")}
+KINDS = {"window": ("w", "h"), "knob": ("d",), "key": ("w", "h"), "slot": ("w", "h"), "usb": ("w", "h", "tilt")}
 NONE_OK = ("FACE_W", "FACE_H", "PANEL_RIBBON_X", "PANEL_W", "PANEL_H", "HEAD_UNIT_NOSE_R",
            "HEAD_UNIT_SIDE_HOLES")
 NEG_OK = ("BEZEL_OVERLAP_X", "BEZEL_OVERLAP_Z")        # negative = the face set in from the body
@@ -175,6 +175,17 @@ def check_types(P, U):
         if not (isinstance(row, (tuple, list)) and len(row) == 3 and isinstance(row[1], int)
                 and isinstance(row[2], bool)):
             bad.append("UPPER_CONNECTORS row %r is not (name, ways, fitted True/False)." % (row,))
+    xkeys = ("flange_w", "flange_h", "cut_w", "cut_h", "r", "pitch", "hole", "inside", "outside", "z_c", "gap")
+    for row in P.get("REAR_EXTRA", []):
+        if not (isinstance(row, dict) and isinstance(row.get("name"), str) and isinstance(row.get("part"), str)
+                and row.get("where") in ("beside", "wider") and all(num(row.get(k)) and row[k] >= 0 for k in xkeys)):
+            bad.append("REAR_EXTRA row %r is not {name, part, where beside|wider, %s} in mm." % (row.get("name"), ", ".join(xkeys)))
+    for row in P.get("INSIDE_RESERVED", []):
+        if not (isinstance(row, (tuple, list)) and len(row) == 5 and all(num(v) and v > 0 for v in row[2:])):
+            bad.append("INSIDE_RESERVED row %r is not (name, what, w, d, h) in mm." % (row,))
+    um = P.get("USB_MODULE")
+    if not (isinstance(um, (tuple, list)) and len(um) == 3 and all(num(v) and v > 0 for v in um)):
+        bad.append("USB_MODULE must be (width, depth, height) in mm.")
     if P["CONTROLS_ANCHOR"] not in ANCHORS:
         bad.append("CONTROLS_ANCHOR is %r: it must be one of %s."
                    % (P["CONTROLS_ANCHOR"], ", ".join(repr(a) for a in ANCHORS)))
@@ -287,6 +298,16 @@ def derive(P, src):
     BZX, BZZ = P["BEZEL_OVERLAP_X"], P["BEZEL_OVERLAP_Z"]
     eps = P["EPS"]
     D.body_w_need = W + 2 * (G + WL)
+    # what the rear plate must carry beside the header (REAR_EXTRA, D-612): with "wider" the body
+    # grows on the carrier's right by what they need, the carrier staying against the left wall
+    extras_room = 0.0
+    xr = [r for r in P.get("REAR_EXTRA", [])]
+    if xr and hdr is not None:
+        xr_w = sum(r["gap"] + r["flange_w"] for r in xr)
+        if any(r["where"] == "wider" for r in xr):
+            extras_room = max(0.0, hdr["flange_w"] / 2.0 - W / 2.0 + xr_w + P["PLATE_EDGE"] - G)
+        D.extras_room = extras_room
+        D.body_w_need += extras_room
     D.face_w_typed = P["FACE_W"] is not None
     D.face_w = P["FACE_W"] if D.face_w_typed else D.body_w_need + 2 * BZX
     D.xc = D.face_w / 2.0
@@ -298,10 +319,12 @@ def derive(P, src):
     D.in_top, D.in_bot = max(BZZ + P["LID"], land), max(BZZ + P["FLOOR"], land)
     D.ix0, D.ix1 = D.bx0 + WL, D.bx1 - WL
     D.body_w = D.bx1 - D.bx0
-    D.cx0, D.cx1 = D.xc - W / 2.0, D.xc + W / 2.0
+    # the carrier's centre: the face's, unless the extras' room on the right pushes it left
+    D.xcar = D.xc - extras_room / 2.0 if extras_room else D.xc
+    D.cx0, D.cx1 = D.xcar - W / 2.0, D.xcar + W / 2.0
 
     def ux(xb):
-        return D.xc + xcb - xb
+        return D.xcar + xcb - xb
 
     def uy(yb):
         return D.cy0 + yb_front - yb
@@ -360,7 +383,26 @@ def derive(P, src):
         c.X, c.Z, c.z_top = ux(c.xb), D.uz0 + c.zc, D.uz0 + c.top
         c.dX = c.X - c.twin.X
     D.ups = ups
-    D.conns = lows + ups
+    # the extras through the rear plate beside the header (D-612), on its right, each after the last
+    extras = []
+    if xr and hdr is not None:
+        h0 = lows[0]
+        x_right = h0.X + hdr["flange_w"] / 2.0
+        for k, r in enumerate(xr):
+            X = x_right + r["gap"] + r["flange_w"] / 2.0
+            Z = D.cz0 + r["z_c"]
+            te = {"w": r["cut_w"], "h": r["cut_h"], "r": r["r"], "pitch": r["pitch"], "hole": r["hole"], "page": r.get("page", "confirm")}
+            extras.append(NS(ref="X%d" % (k + 1), name=r["name"], part=r["part"], te=te, fitted=True, row="extra",
+                             xb=None, X=X, Z=Z, zc=r["z_c"], past=0.0, tip=r["outside"], inward=0.0, top=r["z_c"] + r["flange_h"] / 2.0,
+                             z_top=D.cz0 + r["z_c"] + r["flange_h"] / 2.0, dX=0.0,
+                             flange=[r["flange_w"] / 2.0, -r["flange_w"] / 2.0, r["z_c"] - r["flange_h"] / 2.0, r["z_c"] + r["flange_h"] / 2.0],
+                             housing=[0, 0, 0, 0], body=[0, 0], court=[X - r["flange_w"] / 2.0, X + r["flange_w"] / 2.0], court_in=0.0,
+                             inside=r["inside"], where=r["where"], flange_w=r["flange_w"], flange_h=r["flange_h"]))
+            x_right = X + r["flange_w"] / 2.0
+            D.notes.append("REAR_EXTRA: %s (%s) through the rear plate on the header's right, %s - a stand-in from its row, not a model (D-612)"
+                           % (r["name"], r["part"], "the body grown %s for it" % n(extras_room) if r["where"] == "wider" else "beside it"))
+    D.extras = extras
+    D.conns = lows + ups + extras
     D.fitted = [c for c in D.conns if c.fitted]
     D.dt_top = max(c.top for c in lows)
 
@@ -382,6 +424,16 @@ def derive(P, src):
             c.seen = c.hole = c.behind = ("rect", size["w"] + 2 * k, size["h"] + 2 * k)
         elif kind == "slot":
             c.seen = c.hole = c.behind = ("rect", size["w"], size["h"])
+        elif kind == "usb":
+            # the opening is tilted `tilt` degrees down through the face: taller on the face by the
+            # tilt; the module behind it tilts the same, so its reach is its height and depth turned
+            t = math.radians(size["tilt"])
+            mw, md, mh = P["USB_MODULE"]
+            k = P["KEY_CLEAR"]
+            h_face = size["h"] / math.cos(t) + P["FACE_T"] * math.tan(t)
+            c.seen = c.hole = ("rect", size["w"] + 2 * k, h_face + 2 * k)
+            c.behind = ("rect", max(mw, size["w"] + 2 * k), mh * math.cos(t) + md * math.sin(t) + 2 * k)
+            c.tilt = size["tilt"]
         else:
             b = P["SCREEN_BORDER"]
             c.seen = c.hole = ("rect", size["w"], size["h"])
@@ -506,7 +558,10 @@ def derive(P, src):
         c.plug = [c.X - t["w"] / 2.0 - gr, c.X + t["w"] / 2.0 + gr,
                   c.Z - t["h"] / 2.0 - gr, c.Z + t["h"] / 2.0 + gr]
         z0 = D.uz0 if c.row == "upper" else D.cz0
-        c.fl = [ux(c.flange[1]), ux(c.flange[0]), z0 + c.flange[2], z0 + c.flange[3]]
+        if c.row == "extra":
+            c.fl = [c.X - c.flange_w / 2.0, c.X + c.flange_w / 2.0, z0 + c.flange[2], z0 + c.flange[3]]
+        else:
+            c.fl = [ux(c.flange[1]), ux(c.flange[0]), z0 + c.flange[2], z0 + c.flange[3]]
 
     # ---- the panel board and its ribbon header. A drawn board (PANEL_W, PANEL_H) is centred on
     #      the face; one not drawn yet (None) is the face less PANEL_MARGIN on those sides.
@@ -532,6 +587,20 @@ def derive(P, src):
         a = (hx, D.y_panel1 + D.j4_h, hz)
         b = ((D.j4[0] + D.j4[1]) / 2.0, (D.j4[2] + D.j4[3]) / 2.0, D.j4[5])
         D.ribbon = math.sqrt(sum((p - q) ** 2 for p, q in zip(a, b)))
+
+    # ---- room kept inside for the rulings' later parts (INSIDE_RESERVED, D-597): above the carrier's
+    #      rear half, under the lid, between the walls - the build says whether each fits
+    D.reserved = []
+    aw = D.ix1 - D.ix0 - 2 * G
+    ad = (D.cy1 - D.cy0) / 2.0
+    ah = D.z_rim - (D.cz1 + P["CARRIER_TOP_H"]) - P["TOP_GAP"]
+    for (name, what, w, d, h) in P.get("INSIDE_RESERVED", []):
+        fits = w <= aw + eps and d <= ad + eps and h <= ah + eps
+        box = [D.xc - w / 2.0, D.xc + w / 2.0, D.cy1 - d, D.cy1, D.cz1 + P["CARRIER_TOP_H"], D.cz1 + P["CARRIER_TOP_H"] + h]
+        D.reserved.append(NS(name=name, what=what, size=(w, d, h), fits=fits, room=(aw, ad, ah), box=box))
+        D.notes.append("INSIDE_RESERVED: %s %s x %s x %s %s the room above the carrier's rear half (%s x %s x %s): %s"
+                       % (name, n(w), n(d), n(h), "fits" if fits else "does NOT fit", n(aw), n(ad), n(ah),
+                          "kept as a reserved zone" if fits else what))
 
     # ---- the lid's lugs and the side screws' bosses
     lr = P["LUG_D"] / 2.0
@@ -1034,7 +1103,15 @@ def build_insides(P, D, src, standin=False):
         face = L.box(0.0, D.face_w, 0.0, D.y_face, 0.0, D.face_h)
     holes = []
     for c in D.controls:
-        if c.hole[0] == "circ":
+        if c.kind == "usb":
+            # a w x h slot through the face along an axis tilted `tilt` down: cut long enough to pass
+            # the face at the tilt, turned about the opening's centre on the face's front
+            w, h = c.size["w"], c.size["h"]
+            ln = D.y_face / math.cos(math.radians(c.tilt)) + 2 * oc
+            cut = L.box(c.X - w / 2.0, c.X + w / 2.0, -oc, -oc + ln, c.Z - h / 2.0, c.Z + h / 2.0)
+            cut.rotate(V(c.X, 0.0, c.Z), V(1, 0, 0), c.tilt)
+            holes.append(cut)
+        elif c.hole[0] == "circ":
             holes.append(L.cyl_y(c.hole[1] / 2.0, c.X, c.Z, -oc, D.y_face + oc))
         else:
             holes.append(L.box(c.X - c.hole[1] / 2.0, c.X + c.hole[1] / 2.0, -oc, D.y_face + oc,
@@ -1055,6 +1132,17 @@ def build_insides(P, D, src, standin=False):
             k = P["PADDLE_CLEAR"]
             shape = L.box(c.X - s["w"] / 2.0 + k, c.X + s["w"] / 2.0 - k, -P["PADDLE_PROUD"],
                           D.y_panel0, c.Z - s["h"] / 2.0 + k, c.Z + s["h"] / 2.0 - k)
+        elif c.kind == "usb":
+            # the port's module behind the face, tilted the same way; the plug's room in front of it
+            mw, md, mh = P["USB_MODULE"]
+            t = math.radians(c.tilt)
+            y_in = D.y_face / math.cos(t) + (mh / 2.0) * math.tan(t) + 0.3     # its corners clear the face's back
+            shape = L.box(c.X - mw / 2.0, c.X + mw / 2.0, y_in, y_in + md, c.Z - mh / 2.0, c.Z + mh / 2.0)
+            shape.rotate(V(c.X, 0.0, c.Z), V(1, 0, 0), c.tilt)
+            room = L.box(c.X - s["w"] / 2.0 - 2.0, c.X + s["w"] / 2.0 + 2.0, -P["USB_CABLE"], 0.0,
+                         c.Z - s["h"] / 2.0 - 2.0, c.Z + s["h"] / 2.0 + 2.0)
+            room.rotate(V(c.X, 0.0, c.Z), V(1, 0, 0), c.tilt)
+            out.append(_item("keep-out: the plug in " + c.name, room, "keepout"))
         else:
             shape = L.box(c.X - c.behind[1] / 2.0, c.X + c.behind[1] / 2.0, D.y_face,
                           D.y_face + P["SCREEN_T"], c.Z - c.behind[2] / 2.0,
@@ -1138,6 +1226,16 @@ def build_insides(P, D, src, standin=False):
         for k, (x, y) in enumerate(D.standoffs):
             out.append(_item("upper board standoff %d" % (k + 1),
                              L.cyl(P["UPPER_STANDOFF_D"] / 2.0, x, y, D.cz1, D.uz0)))
+
+    # ---- what else goes through the rear plate (REAR_EXTRA): a flange on the plate's inside, the
+    #      body through it, the shroud outside - a stand-in from its row
+    for c in D.get("extras", []):
+        fl = L.box(c.fl[0], c.fl[1], D.y_plate0 - P["PLATE"], D.y_plate0, c.fl[2], c.fl[3])
+        body = L.rrect_xz(c.te["w"] - 0.6, c.te["h"] - 0.6, max(c.te["r"] - 0.3, 0.1), c.X, c.Z, D.y_plate0 - c.inside, D.y_plate1 + c.tip)
+        out.append(_item("%s (%s, stand-in)" % (c.name, c.part), L.fuse([fl, body]), "part", ref=c.ref, dt13=True))
+    for r in D.get("reserved", []):
+        if r.fits:
+            out.append(_item("reserved: %s" % r.name, L.box(*r.box), "keepout"))
 
     # ---- the mated plugs: room, not parts
     for c in D.fitted:

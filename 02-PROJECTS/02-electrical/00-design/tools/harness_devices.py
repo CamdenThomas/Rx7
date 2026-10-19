@@ -636,11 +636,11 @@ def _qty(rec, pid):
 
 ENTRIES = {
     # the common parts
-    "P003": {"model": "relay-micro-iso", "kind": "module", "node": "pmu-box",
+    "P003": {"model": "relay-micro-iso", "kind": "module", "node": "dist",
              "count": lambda r: _count_relays(r, "Dash node"),
              "node_note": "the dash node (the PMU stands for it in the scene)",
              "also": [("sill-node", lambda r: _count_relays(r, "Sill node"), "K5-K8")]},
-    "P006": {"model": "socket-micro-iso-panel", "kind": "module", "node": "pmu-box",
+    "P006": {"model": "socket-micro-iso-panel", "kind": "module", "node": "dist",
              "count": lambda r: _count_relays(r, "Dash node"),
              "node_note": "the dash node", "also": [("sill-node",
                                                      lambda r: _count_relays(r, "Sill node"),
@@ -650,16 +650,16 @@ ENTRIES = {
              "node_note": "K9, on the inner fender (L1)"},
     "P005": {"model": "socket-mini-weatherproof", "kind": "module", "node": "leg-l1",
              "count": lambda r: _qty(r, "P005"), "node_note": "K9's socket"},
-    "P001": {"model": "atc-block-4", "kind": "module", "node": "pmu-box",
+    "P001": {"model": "atc-block-4", "kind": "module", "node": "dist",
              "count": lambda r: _qty(r, "P001"), "node_note": "blocks A and B at the dash node"},
-    "P002": {"model": "inline-atc-sealed", "kind": "module", "node": "pmu-box",
+    "P002": {"model": "inline-atc-sealed", "kind": "module", "node": "dist",
              "count": lambda r: _count_fuses(r, "Dash node", "inline"),
              "node_note": "the dash node's sealed inline holders",
              "also": [("sill-node", lambda r: _count_fuses(r, "Sill node", "inline"),
                        "the sill's inline holders"),
                       ("leg-l3", lambda r: _count_fuses(r, "Behind the lower dash", "inline"),
                        "F24 in the L3 leg")]},
-    "P189": {"model": "inline-maxi-sealed", "kind": "module", "node": "pmu-box",
+    "P189": {"model": "inline-maxi-sealed", "kind": "module", "node": "dist",
              "count": lambda r: _count_fuses(r, "Dash node", "MAXI"),
              "node_note": "at the busbar stud and K11"},
     "P053": {"model": "midi-block", "kind": "module", "node": "leg-l1",
@@ -673,8 +673,8 @@ ENTRIES = {
              "node_note": "the cargo bin, beside the master disconnect"},
     "P049": {"model": "disconnect", "kind": "module", "node": "leg-l4",
              "count": lambda r: _qty(r, "P049"), "node_note": "the cargo bin, on the battery +"},
-    "P007": {"model": "busbar-10", "kind": "module", "node": "pmu-box",
-             "count": lambda r: _qty(r, "P007"), "node_note": "the dash node's always-hot bar"},
+    "P007": {"model": "busbar-10", "kind": "module", "node": "dist", "count": 0,
+             "node_note": "dropped by D-612: the feed stud and the ground bar are the distribution panel's (D-689)"},
     "00-CAR:P-002": {"model": "battery-ionic-s9", "kind": "module", "node": "leg-l4",
                      "count": 1, "node_note": "the passenger-side cargo bin (D-002, D-449)"},
     "P142": {"model": "teensy41", "kind": "module", "node": "du-carrier", "count": 1,
@@ -737,6 +737,9 @@ ENTRIES = {
     "DV22": {"model": "combination-switch", "node": "leg-l3", "count": 0,
              "node_note": "drawn by DV19's"},
     "DV25": {"model": "sender-threaded", "node": "leg-l3"},
+    # the review's devices (D-690, D-653): the 5-speed's reverse switch on the gearbox, the clutch pedal switch
+    "DV69": {"model": "sender-threaded", "node": "leg-l1", "node_note": "the 5-speed's reverse switch on the gearbox's side (D-690)"},
+    "DV70": {"model": "switch-small", "node": "leg-l3", "node_note": "the clutch pedal switch in the pedal box, the crank interlock (D-653)"},
     "DV26": {"model": "switch-small", "node": "leg-l3"},
     "DV27": {"model": "blower-motor", "node": "hvac-case"},
     "DV28": {"model": "head-unit-2din", "node": "centre-stack",
@@ -783,6 +786,8 @@ ENTRIES = {
 
 # Devices with no model of their own, and why. Every devices row is in ENTRIES or here.
 NO_MODEL = {
+    "DV71": "the EMU Black is the scene's own part (emu-black, harness_v3.py) beside the distribution panel at its vendor size (D-674)",
+    "DV72": "the Sterling APD12 is drawn inside the bay junction by its CAD pass (the bay-junction drawing folder's plate.py, D-676)",
     "DV09": "a ground strap: a cable, the harness's (routes), not a device",
     "DV17": "the front star node: a stud on the radiator support - the scene's node",
     "DV42": "the rear star node: a stud in the cargo bin - the scene's rear-node",

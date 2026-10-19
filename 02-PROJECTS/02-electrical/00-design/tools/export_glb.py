@@ -118,6 +118,8 @@ ASSETS = list(BOARDS) + list(UNITS) + ["pmu"]
 # one line each: (node id, the 00-CAR zone, fx fy fz as fractions across that zone's first box).
 # The zone box is the record's (zones.model_box_mm); the fractions are not, so every node made
 # from this table is provisional and confirm.
+# a housing at the distribution panel (housings.where since D-689; "Dash post" and "PMU box" before it)
+AT_PANEL = ("Dash post", "PMU box", "distribution panel")
 WHERE = {
     "L1 Engine": ("leg-l1", "engine_bay", (0.5, 0.5, 0.5), "L1 Engine - the leg's far end"),
     "L2 Front": ("leg-l2", "front", (0.5, 0.5, 0.5), "L2 Front - the leg's far end"),
@@ -267,6 +269,9 @@ SPOTS = {
     "DV12": [(-600, 880, 330), (600, 880, 330)], "DV13": [(-800, 800, 380), (800, 800, 380)],
     "DV14": [(-380, 830, 280), (380, 830, 280)], "DV15": [(-330, -600, 790)],
     "DV16": [(480, 420, 450)],
+    # the review's devices (D-690, D-653): the 5-speed's reverse switch on the gearbox's side at the
+    # tunnel's front; the clutch pedal switch beside the brake pedal switch in the pedal box
+    "DV69": [(60, -620, 300)], "DV70": [(-340, -775, 515)],
     "DV18": [(-330, -930, 640)], "DV19": [(-365, -960, 700)], "DV25": [(-300, -770, 520)],
     "DV26": [(60, -1450, 330)], "DV27": [(430, -820, 520)], "DV28": [(0, -995, 640)],
     "DV29": [(0, -1150, 470)], "DV44": [(-200, -900, 560)], "DV50": [(-200, -760, 470)],
@@ -1101,7 +1106,7 @@ def assemble(rec, metas, built, out=None):
             else:
                 to = {"part": "pmu", "connector": code}
                 post.append(code)
-        elif where in ("Dash post", "PMU box"):        # the PMU box's plugs and bundles run where the post's did (D-600)
+        elif where in AT_PANEL:        # the PMU box's plugs and bundles run where the post's did (D-600)
             frm = {"part": "pmu", "connector": code}
             post.append(code)
             leg = (h.get("leg") or "").strip()
@@ -1346,12 +1351,12 @@ def harness_v2(rec, scene, metas, out):
     rec_rot, plug_rot = _place(rz=180), _place()
     rows = []
     for lid in ("L1", "L2", "L3", "L4"):
-        row = [h for h in housings if (h.get("where") or "").strip() == "Dash post" and
+        row = [h for h in housings if (h.get("where") or "").strip() in AT_PANEL and
                (h.get("leg") or "").startswith(LEG_NAMES[lid])]
         if row:
             rows.append((lid, row))
     post_codes = {h["code"] for _, r in rows for h in r}
-    stray = [h["code"] for h in housings if (h.get("where") or "").strip() == "Dash post" and
+    stray = [h["code"] for h in housings if (h.get("where") or "").strip() in AT_PANEL and
              h["code"] not in post_codes]
     if stray:
         raise Fail("dash-post housings on no leg row: %s" % ", ".join(stray))
@@ -1402,7 +1407,7 @@ def harness_v2(rec, scene, metas, out):
     far = []
     for h in housings:
         where = (h.get("where") or "").strip()
-        if where == "Dash post" or any(where.startswith(k) for k in UNIT_OF):
+        if where in AT_PANEL or any(where.startswith(k) for k in UNIT_OF):
             continue
         nid = where_node.get(where)
         if nid is None or nid not in parts:
@@ -1749,7 +1754,7 @@ def harness_v2(rec, scene, metas, out):
                              "conductors": len(it[2])})
             if it[3]:
                 taken.add(it[3])
-        hs = [h for h in housings if (h.get("where") or "").strip() == "Dash post" and
+        hs = [h for h in housings if (h.get("where") or "").strip() in AT_PANEL and
               (h.get("leg") or "").startswith(LEG_NAMES[lid])]
         for h in hs:
             taken.add(h["code"])

@@ -1,4 +1,5 @@
-"""The four boxes nobody had drawn, in 3D for the app (02-electrical D-672, work rows Y69, Y73, Y74,
+"""The four boxes in 3D for the app - each from its CAD pass's drawing where one exists (DRAWN below:
+tools/box_cad.py writes the same manifest entry and glbs), else a mock-up layout from the record (02-electrical D-672, work rows Y69, Y73, Y74,
 Y75 at their first, mock-up level): the PMU box, the bin box, the bay junction and the amplifier
 dock, each an enclosure with its lid, everything the record puts inside it laid out on its floor,
 and its plugs and glands on one wall. One command, from the tree's root:
@@ -50,6 +51,11 @@ EST = "estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD p
 PLATE = ("BAY-JCT",)                     # Y74: the bay junction is one plate, no enclosure
 THROUGH_LID = {"DISCONNECT": 22.0}       # its knob's height above the lid (D-319): it stands on a riser
 BOXES = ("DIST", "BIN-BOX", "BAY-JCT", "AMP-DOCK")
+# a box the CAD pass has drawn (tools/box_cad.py): its script under the part's cad/ and the manifest
+# entry it writes beside its parameter table; when the entry exists it replaces the layout below
+DRAWN = {"DIST": ("distribution-panel", "panel"), "BIN-BOX": ("bin-box", "bin_box"),
+         "BAY-JCT": ("bay-junction", "plate"), "AMP-DOCK": ("amp-dock", "dock")}
+FREECADCMD = os.environ.get("FREECADCMD") or "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd"
 WALL, FLOOR, LID, MARGIN, GAP, HEADROOM = 3.0, 3.0, 4.0, 14.0, 10.0, 18.0
 
 # rgba, metallic, roughness - display colours
@@ -171,12 +177,12 @@ GENERIC = {
         {"name": "body", "prims": [cyl("black", 13, 0, 0, -6, 8, 24, axis="y")]},
         {"name": "nut", "prims": [cyl("black", 16, 0, 0, -10, -6, 6, axis="y")]}],
         "an M25 class gland - " + EST),
-    "emu-black": ("ECUMaster EMU Black (01-engine parts EC01) - outside the PMU box (D-674)", lambda: [
-        {"name": "case", "prims": [box("black", -65, 65, -55, 55, 0, 38)]},
-        {"name": "lid", "prims": [box("grey", -60, 60, -50, 50, 38, 40)]},
-        {"name": "black 39-way", "prims": [box("black", 66, 74, -40, 2, 8, 30)]},
-        {"name": "grey 24-way", "prims": [box("grey", 66, 74, 8, 40, 8, 30)]}],
-        "a 130 x 110 x 40 aluminium case with its two plugs on one end - " + EST),
+    "emu-black": ("ECUMaster EMU Black (01-engine parts EC01) - beside the distribution panel (D-674)", lambda: [
+        {"name": "case", "prims": [box("black", -45.5, 45.5, -75, 75, 0, 30)]},
+        {"name": "lid", "prims": [box("grey", -42, 42, -71, 71, 30, 32)]},
+        {"name": "black 39-way", "prims": [box("black", 46, 54, -60, -8, 6, 26)]},
+        {"name": "grey 24-way", "prims": [box("grey", 46, 54, 8, 50, 6, 26)]}],
+        "a 91 x 150 x 32 case (its vendor IGES's size, 00-CAR cad ecumaster-emu-black-cad-ecumaster) with its two plugs on one end - the plugs' places " + EST),
     "battery-tray": ("Battery tray with its hold-down lip", lambda: [
         {"name": "tray", "prims": [box("black", -122, 122, -92, 92, 0, 4),
                                    box("black", -122, 122, -92, -88, 4, 24), box("black", -122, 122, 88, 92, 4, 24),
@@ -225,11 +231,13 @@ def read_record():
 # devices builder's).
 BOX_EXTRAS = {
     "DIST": [
-        ("BOARD", "The PMU box's board (P244): the smart switches, the H-bridges, the wake circuit", "board", "boxes.holds: eight smart high-side switches ... the windows' two H-bridges ... the wake circuit"),
-        ("FEED-STUD", "The 2 AWG feed stud (C03 in from the bin box)", "stud", "boxes.joins: the 2 AWG feed on a stud"),
-        ("GND-STAR", "The ground star (one heavy lead out to a chassis point)", "gnd-bus", "boxes.holds: the ground star; boxes.joins: one heavy ground lead from its star"),
-        ("K13-SOCKET", "K13's panel socket (P006)", "devices/socket-micro-iso-panel", "boxes.holds: K13 a relay in a socket"),
-        ("WAKE", "The wake circuit, the A15 / A16 and oil-pressure pull-ups, the pop-up diodes, the TVS", "strip", "boxes.holds: the wake circuit (wake_stages) and the A15 / A16 pull-ups ... the main-feed TVS (P136)"),
+        ("BOARD", "The distribution panel's small board (P244): the A8 wake stage, the bias and series resistors, the diodes, the TVS", "board", "boxes.holds: one small board (P244) - D-689"),
+        ("FEED-STUD", "The 2 AWG feed stud (C03 in from the bin box, C10 to the PMU's stud)", "stud", "boxes.holds: the feed stud"),
+        ("GND-BAR", "The ground bar (N57, N58 out on 4 AWG, D-677)", "gnd-bus", "boxes.holds: the ground bar"),
+        ("K11-SOCKET", "K11's panel socket (P006)", "devices/socket-micro-iso-panel", "boxes.holds: three single sockets (P006) - K11, K13, K16"),
+        ("K13-SOCKET", "K13's panel socket (P006)", "devices/socket-micro-iso-panel", "boxes.holds: three single sockets (P006) - K11, K13, K16"),
+        ("K16-SOCKET", "K16's panel socket (P006)", "devices/socket-micro-iso-panel", "boxes.holds: three single sockets (P006) - K11, K13, K16"),
+        ("TVS", "The main-feed TVS (P136), on the small board", "strip", "boxes.holds: the main-feed TVS (P136)"),
     ],
     "BIN-BOX": [
         ("BATTERY-TRAY", "The battery's tray and hold-down", "battery-tray", "Y73: a mock-up round the Ionic S9 and its tray"),
@@ -306,7 +314,31 @@ def _pack(items, width):
     return {k: (v[0] - wmax / 2.0, v[1] - dmax / 2.0) for k, v in out.items()}, (wmax, dmax)
 
 
-def build(out_dir):
+def drawn_entry(bid, out_dir, draw=False):
+    """The CAD pass's manifest entry for a box, or None. With `draw`, its script is run first
+    (freecadcmd) so the entry and the glbs are fresh."""
+    part, name = DRAWN[bid]
+    script = os.path.join(DESIGN, part, "cad", name + ".py")
+    mpath = os.path.join(DESIGN, part, "data", name + "-manifest.json")
+    if not os.path.exists(script):
+        return None
+    if draw:
+        if not os.path.exists(FREECADCMD):
+            raise SystemExit("--draw needs freecadcmd at %s (or FREECADCMD)" % FREECADCMD)
+        r = subprocess.run([FREECADCMD, script, "--out", out_dir], cwd=ROOT, capture_output=True, text=True)
+        if r.returncode != 0:
+            raise SystemExit("%s refused (rc %d):\n%s" % (os.path.relpath(script, ROOT), r.returncode, (r.stdout + r.stderr)[-1200:]))
+    if not os.path.exists(mpath):
+        return None
+    entry = json.load(open(mpath))
+    missing = [f for f in [entry["glb"]] + [it["glb"] for it in entry["items"]] if not os.path.exists(os.path.join(out_dir, f))]
+    if missing:
+        print("  %s: drawn, but %d of its glbs are not under %s (run with --draw): the layout below stands in" % (bid, len(missing), out_dir))
+        return None
+    return entry
+
+
+def build(out_dir, draw=False):
     rec = read_record()
     cman = json.load(open(os.path.join(out_dir, "connectors", "manifest.json")))
     dman = json.load(open(os.path.join(out_dir, "devices", "manifest.json")))
@@ -340,6 +372,11 @@ def build(out_dir):
     for bid in BOXES:
         if bid not in boxes:
             raise SystemExit("02-electrical boxes has no row %s" % bid)
+        entry = drawn_entry(bid, out_dir, draw)
+        if entry is not None:
+            entry["holds"], entry["joins"], entry["where"] = boxes[bid]["holds"], boxes[bid]["joins"], boxes[bid]["where"]
+            manifest[bid] = entry
+            continue
         items = []
         for f in sorted((f for f in rec["fuses"] if f.get("box") == bid),
                         key=lambda f: (fuse_model(f), int("".join(c for c in f["id"] if c.isdigit()) or 0))):
@@ -503,7 +540,8 @@ def build(out_dir):
                                    "and housings - the layout a judgement, every size an estimate or a "
                                    "vendor's (confirm until the box's CAD pass)"}
     manifest["_meta"] = {"built": datetime.datetime.now().astimezone().replace(microsecond=0).isoformat(),
-                         "work": "Y69 Y73 Y74 Y75 (mock-up level), D-672",
+                         "work": "Y69 Y73 Y74 Y75 - drawn boxes from their CAD pass (box_cad.py), the rest at mock-up level (D-672)",
+                         "drawn": [b for b in BOXES if manifest[b].get("drawn")],
                          "parts": {k: {"glb": v["glb"], "what": v["what"], "source": v["source"]}
                                    for k, v in built.items()}}
     with open(os.path.join(bdir, "manifest.json"), "w") as fh:
@@ -518,6 +556,8 @@ def selftest(man):
     probs = []
     for bid in BOXES:
         m = man[bid]
+        if m.get("drawn"):
+            continue                        # its own script checked it (box_cad.py)
         sx, sy = m["size_mm"]["x"] / 2.0, m["size_mm"]["y"] / 2.0
         boxes = []
         for it in m["items"]:
@@ -544,6 +584,7 @@ def main(argv):
     ap.add_argument("--out", default=OUT_DEFAULT)
     ap.add_argument("--check", action="store_true", help="0 when built here, 2 when not")
     ap.add_argument("--selftest", action="store_true", help="hold the layout to its contract")
+    ap.add_argument("--draw", action="store_true", help="run each drawn box's CAD script first (freecadcmd)")
     a = ap.parse_args(argv)
     if a.check:
         return 0 if os.path.exists(os.path.join(a.out, "boxes", "manifest.json")) else 2
@@ -553,15 +594,16 @@ def main(argv):
             print("  " + p)
         print("selftest: %s" % ("%d problem(s)" % len(probs) if probs else "passed"))
         return 1 if probs else 0
-    man = build(os.path.abspath(a.out))
+    man = build(os.path.abspath(a.out), draw=a.draw)
     probs = selftest(man)
     for p in probs:
         print("  problem: " + p)
     for bid in BOXES:
         m = man[bid]
         s = m["size_mm"]
-        print("%-9s %5.0f x %5.0f x %5.0f mm  %2d inside, %d on its wall" % (
-            bid, s["x"], s["y"], s["z"], len(m["items"]), len(m["ports"])))
+        print("%-9s %5.0f x %5.0f x %5.0f mm  %2d inside, %d on its wall%s" % (
+            bid, s["x"], s["y"], s["z"], len(m["items"]), len(m["ports"]),
+            "  (drawn: %s)" % m["drawn"]["script"] if m.get("drawn") else "  (mock-up layout)"))
     return 1 if probs else 0
 
 

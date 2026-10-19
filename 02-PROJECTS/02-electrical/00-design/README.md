@@ -418,6 +418,16 @@ outputs at the last count; the simulator prints the number at boot.
 
 ## 13 · The design in 3D for the app (`tools/export_glb.py`, D-505, Y23)
 
+> **The boxes since the CAD pass (D-698, 2026-10-19).** The distribution panel, the bin box and the bay
+> junction are drawn by their own scripts on `tools/box_cad.py` - `distribution-panel/cad/panel.py`,
+> `bin-box/cad/bin_box.py`, `bay-junction/cad/plate.py`, each from the parameter table in its part's
+> `data/` (every figure with how it is known; all confirm, nothing measured). A script writes the STEP
+> beside itself (git-ignored, rebuilt by running it under `freecadcmd`), a report and a manifest entry
+> in `data/`, and the app's `boxes/<BOX>.glb` with one glb per part; `tools/harness_boxes.py` takes that
+> entry (its `DRAWN` table) over its own mock-up layout, and `--draw` runs the scripts first. The
+> amplifier dock stays a mock-up layout until the amplifier is picked (luxury X-012, Y75). The Display
+> Unit and the Control Unit are their FreeCAD mock-ups as before (`tools/mockup.py`), redrawn at Y72 / Y70.
+
 The app's Design page (02-APP M3D1) shows this folder in 3D: every unit, every board, the PMU and
 one labelled line per housing. It draws nothing itself; one command exports what is drawn here:
 

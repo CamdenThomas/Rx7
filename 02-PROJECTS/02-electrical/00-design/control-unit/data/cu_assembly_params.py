@@ -78,6 +78,7 @@ _HU = {row[0]: row[1] for row in HEAD_UNIT}
 #   knob     KNOB_HOLE_D bushing hole              a cylinder d across, KNOB_PROUD in front
 #   key      w x h + KEY_CLEAR a side              a cap w x h, KEY_PROUD in front
 #   slot     w x h opening                         a paddle, PADDLE_PROUD in front
+#   usb      w x h opening, tilted `tilt` down     a USB-C module (USB_MODULE) behind it, tilted the same
 CONTROLS = [
     # name                 kind      x       z      size                       sketch (x, z)
     ("screen",            "window",   0.0, 15.0, {"w": 44.0, "h": 23.6}),   # top-left (68, 3.2)
@@ -90,6 +91,12 @@ CONTROLS = [
     ("seat knob right",   "knob",    50.0, 30.0, {"d": 22.0}),              # (140, 30)
     ("window switch left",  "slot", -78.0, 30.0, {"w": 12.0, "h": 24.0}),   # (12, 30)
     ("window switch right", "slot",  78.0, 30.0, {"w": 12.0, "h": 24.0}),   # (168, 30)
+    # D-691, his words: two USB-C ports, one on either side - the driver's the head unit's pass-through
+    # (P267), the passenger's a PD charger (P268) - angled downward so the cable points down, not out.
+    # kind usb: a w x h opening in the face tilted `tilt` degrees down, the port's module behind it.
+    # inboard of the window switches' paddles and the panel board's corner standoffs, below the keys
+    ("USB-C driver",    "usb", -66.0, 50.0, {"w": 10.0, "h": 4.0, "tilt": 30.0}),
+    ("USB-C passenger", "usb",  66.0, 50.0, {"w": 10.0, "h": 4.0, "tilt": 30.0}),
 ]
 
 # The upper connector row (D-480): (name, ways, fitted). The first stands directly above the lower
@@ -99,25 +106,46 @@ CONTROLS = [
 # so the two-row unit can still be built (the self-test's _TWO_ROWS sets).
 UPPER_CONNECTORS = []
 
-# The one rear header (D-582): a Molex CMC 48-way right-angle PCB header, 500762-0481, on the
-# carrier's connector edge in place of its three DT13s, mated by a CMC 48 wire-side receptacle. No
-# model of it is in the tree: these numbers make a stand-in block. Every one is confirm - the outline
-# is one distributor's listing (about 69.9 long, 27 high, 49 deep) and the rest is a judgement
-# until Molex's drawing (5007620481_sd.pdf) is read at Y54. All in mm; heights up from the carrier's
-# underside, x across it, "past" / "tip" beyond its connector edge, "inward" onto it.
+# The one rear header (D-594, D-612; it was a Molex CMC 48 at D-582): TE's DRC 64-way right-angle PCB
+# header on the carrier's connector edge - one flange with the 24-way and the 40-way shrouds, mated
+# by the DRC26-24SA and DRC26-40SA plugs (P248). No vendor model is in the tree: these numbers are
+# the connectors builder's stand-in of it (connectors/DRC23-64-right-angle-header.glb, 149 x 40 x 50,
+# Y90) - every one is confirm until TE's drawing is read (Y54). All in mm; heights up from the
+# carrier's underside, x across it, "past" / "tip" beyond its connector edge, "inward" onto it.
 REAR_HEADER = {
-    "name": "DP-DCU", "part": "CMC48-500762-0481",
-    "w": 70.0,          # the body's width across the board (listing: 69.9 long)
-    "top": 27.0,        # its top above the carrier's underside (listing: 27 high)
-    "inward": 30.0,     # how far the body reaches onto the board from its edge (of 49 deep)
+    "name": "DP-DCU", "part": "DRC23-64",
+    "w": 149.0,         # the body's width across the board (the stand-in's 149)
+    "top": 47.6,        # its top above the carrier's underside (1.6 board + the stand-in's 46)
+    "inward": 26.0,     # how far the body reaches onto the board from its edge
     "past": 4.0,        # the sealing flange's front face beyond the board edge = the plate's inside
-    "tip": 15.0,        # the mating shroud's tip beyond the board edge (49 - 30 - 4)
-    "cut_w": 62.0, "cut_h": 22.0, "r": 2.0,   # the rear plate's cut-out for the shroud
-    "pitch": 76.0, "hole": 3.4,               # two M3 screws through the flange, either side
-    "flange_w": 84.0, "flange_z0": 0.0, "flange_z1": 27.0,
-    "nose_z0": 3.5, "nose_z1": 24.5,          # the shroud's section, up from the underside
-    "page": "Molex 5007620481_sd.pdf, not read - confirm",
+    "tip": 14.0,        # the shrouds' tips beyond the board edge
+    "cut_w": 142.0, "cut_h": 38.0, "r": 3.0,  # the rear plate's cut-out for both shrouds
+    "pitch": 156.0, "hole": 3.4,              # the flange's screws, either side
+    "flange_w": 166.0, "flange_z0": 1.6, "flange_z1": 47.6,
+    "nose_z0": 5.0, "nose_z1": 43.0,          # the shrouds' section, up from the underside
+    "page": "TE DRC 64-way header drawing not read - the connectors builder's stand-in (Y90) - confirm",
 }
+
+# What else goes through the rear plate beside the header (D-612): the comfort feed's inlet
+# DP-DCU-P, a Deutsch DTP04-2P flange receptacle (P133) panel-mounted on the plate, its two size-12
+# pins' leads to the carrier's comfort inlet pads. Each row: name, part, where ("beside" = on the
+# header's right, "wider" = the same, growing the body to make the room), its flange and cut-out
+# (the DTP04-2P flange and its cut-out are estimates from the connectors builder's 22 x 22 body -
+# TE's flange drawing not read, confirm), its reach inside and outside the plate, its centre height.
+REAR_EXTRA = [
+    {"name": "DP-DCU-P", "part": "DTP04-2P", "where": "wider",
+     "flange_w": 30.0, "flange_h": 26.0, "cut_w": 21.0, "cut_h": 21.0, "r": 2.0, "pitch": 26.0, "hole": 3.4,
+     "inside": 31.0, "outside": 16.0, "z_c": 20.0, "gap": 4.0,
+     "page": "DTP04-2P flange receptacle: the connectors builder's 22 x 47 x 22 (Y90); TE's drawing not read - confirm"},
+]
+
+# Room kept inside for what the rulings put in the unit but no board carries yet (D-597): drawn as a
+# reserved zone above the carrier's rear half - the build says whether it fits. The radar receiver
+# (luxury LP44) is "once picked small enough": the class drawn at Y28 is 110 x 80 x 40 and the report
+# says what room there is.
+INSIDE_RESERVED = [
+    ("radar receiver", "the radar receiver inside the CU, once picked small enough (D-597; luxury LP44 class 110 x 80 x 40)", 110.0, 80.0, 40.0),
+]
 
 TABLE = HEAD_UNIT + [
     # ------------------------------------------------------------------------------ the face --
@@ -169,6 +197,16 @@ TABLE = HEAD_UNIT + [
      "round: what the faceplate's rim rests on. Where the face is set in further than the wall "
      "is thick (3.5 a side against WALL 3) the frame's opening is this much inside the face's "
      "edge instead of flush with the body's inside", ""),
+    ("USB_MODULE", (16.0, 5.0, 5.0), "mm", "a USB-C receptacle on its carrier between the face and the "
+     "panel board (PANEL_GAP): its width across, its depth back from the face, its height - the "
+     "driver's the head unit's pass-through (P267), the passenger's the PD charger's port (P268); "
+     "the charger's own board sits behind the panel board", "no module in hand (D-691)"),
+    ("USB_CABLE", 20.0, "mm", "room kept in front of a port's opening for the plug's body, along the "
+     "tilt", "a USB-C plug's overmould is about 20 long"),
+    ("REAR_EXTRA", REAR_EXTRA, "", "what else goes through the rear plate beside the header (table "
+     "above, D-612)", "the DTP04-2P flange is not drawn from TE's sheet"),
+    ("INSIDE_RESERVED", INSIDE_RESERVED, "mm", "room kept inside for the rulings' later parts (table "
+     "above, D-597)", "the radar receiver is not picked"),
     ("CONTROLS", CONTROLS, "mm", "the controls on the face (table above)",
      "a concept he is still changing (I-001 to I-006)"),
     ("KNOB_PROUD", 15.0, "mm", "how far a knob stands in front of the face", "no knob chosen"),
@@ -386,7 +424,7 @@ def _hu(**over):
 _ENV = {"OPENING_W": 190.0, "OPENING_H": 102.0, "DEPTH": 210.0, "BEHIND_H": None}
 SELFTEST = [
     # ---- D-582: single-DIN tall, one rear header - the defaults, and what they refuse
-    ("the defaults: single-DIN tall, one CMC 48 header, the sketch's empty bands cropped", {},
+    ("the defaults: one DRC 64 header with the comfort inlet beside it, the two USB-C ports, the sketch's empty bands cropped", {},
      "clear"),
     ("the sketch kept whole (no crop): the face is the sketch's 60", {"SKETCH_CROP": False},
      "clear"),

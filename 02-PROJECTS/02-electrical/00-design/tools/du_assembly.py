@@ -497,6 +497,16 @@ def derive(P, src):
         c.fl = [c.flange[0] + dx, c.flange[1] + dx, D.cz0 + c.flange[2], D.cz0 + c.flange[3]]
     D.holes = [(h["ref"], h["x"] + dx, h["y"] + dy) for h in board["holes"]
                if h["ref"].startswith("H")]
+    # the sealed glands through the rear plate (GLANDS, D-596): their bores and bodies
+    # a gland's x is measured from the wall the carrier is NOT against (its DRC is at the other
+    # end of the plate): from the left wall with the carrier right, from the right wall with it left
+    D.glands = []
+    mirror = cx == "left" or (num(cx) and cx + D.carrier_w / 2.0 < (D.ix1 - D.ix0) / 2.0)
+    for (name, what, x, z, bore, body_d, outside) in P.get("GLANDS", []):
+        X = D.ix1 - x if mirror else D.ix0 + x
+        D.glands.append(NS(name=name, what=what, X=X, Z=D.zf + z, bore=bore, body_d=body_d,
+                           outside=outside, reach=[X - body_d / 2.0, X + body_d / 2.0,
+                                                   D.zf + z - body_d / 2.0, D.zf + z + body_d / 2.0]))
 
     # ---- the ribbon, the flex, the button's lead: straight lines
     jb = D.ref_boxes["J4"]
@@ -915,6 +925,13 @@ def build_insides(P, D, src, standin=False):
         out.append(_item("keep-out: mated plug on %s" % c.name,
                          L.box(c.plug[0], c.plug[1], D.y_plate1, D.y_plugs, c.plug[2], c.plug[3]),
                          "keepout"))
+    # ---- the sealed glands through the rear plate (GLANDS, D-596): the body outside, the nut inside
+    for g in D.get("glands", []):
+        body = L.fuse([L.cyl_y(g.body_d / 2.0, g.X, g.Z, D.y_plate1, D.y_plate1 + g.outside),
+                       L.cyl_y(g.bore / 2.0 - 0.3, g.X, g.Z, D.y_plate0 - 0.5, D.y_plate1 + 0.5),
+                       L.cyl_y(g.body_d / 2.0, g.X, g.Z, D.y_plate0 - 6.0, D.y_plate0)])
+        out.append(_item("gland: %s (placeholder)" % g.name, body))
+
     return out
 
 
@@ -990,6 +1007,10 @@ def build_case(P, D):
         feats["rear_plate"].append(("the plate round %s's cut-out" % c.name,
                                     [c.fl[0], c.fl[1], D.y_plate0, D.y_plate1, c.fl[2], c.fl[3]],
                                     "CUTOUT_CLEAR, or the carrier"))
+    for g in D.get("glands", []):
+        cuts.append(L.cyl_y(g.bore / 2.0, g.X, g.Z, D.y_plate0 - oc, D.y_plate1 + oc))
+        feats["rear_plate"].append(("the plate round the %s gland" % g.name, g.reach[:2] + [D.y_plate0, D.y_plate1] + g.reach[2:],
+                                    "GLANDS x, z, bore"))
     if on == "rear":
         cuts.append(_bx(pocket))
     plate = L.cut(plate, cuts)
