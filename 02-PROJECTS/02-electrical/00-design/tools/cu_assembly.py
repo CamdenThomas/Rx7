@@ -208,10 +208,16 @@ def check_types(P, U):
         keys = ("w", "top", "inward", "past", "tip", "cut_w", "cut_h", "r", "pitch", "hole",
                 "flange_w", "flange_z0", "flange_z1", "nose_z0", "nose_z1")
         if not (isinstance(hdr, dict) and isinstance(hdr.get("name"), str)
-                and isinstance(hdr.get("part"), str) and all(num(hdr.get(k)) and hdr[k] >= 0
-                                                             for k in keys)):
-            bad.append("REAR_HEADER must be None or {name, part, %s}, numbers in mm."
+                and isinstance(hdr.get("part"), str)
+                and all(num(hdr.get(k)) and (hdr[k] >= 0 or k == "flange_z0") for k in keys)):
+            bad.append("REAR_HEADER must be None or {name, part, %s}, numbers in mm (only "
+                       "flange_z0 may be negative: a flange that hangs below the board)."
                        % ", ".join(keys))
+        elif hdr["flange_z0"] < -P["BOSS_H"]:
+            # a header drawn for a thicker board (the DRC 64 is dimensioned on a 2.54 board, this
+            # carrier is 1.6) hangs its flange below the carrier: it has the bosses' height to do so
+            bad.append("REAR_HEADER flange_z0 %s is below the carrier's bosses (BOSS_H %s): the flange "
+                       "would reach the floor." % (hdr["flange_z0"], P["BOSS_H"]))
     env = P["ENVELOPE"]
     if env is not None:
         ok = isinstance(env, dict) and all(num(env.get(k)) and env[k] > 0

@@ -106,24 +106,26 @@ CONTROLS = [
 # so the two-row unit can still be built (the self-test's _TWO_ROWS sets).
 UPPER_CONNECTORS = []
 
-# The one rear header (D-594, D-612; it was a Molex CMC 48 at D-582): TE's DRC 64-way right-angle PCB
+# The one rear header (D-594, D-612; it was a Molex CMC 48 at D-582): TE's DRC23-64PAA right-angle PCB
 # header on the carrier's connector edge - one flange with the 24-way and the 40-way shrouds, mated
-# by the DRC26-24SA and DRC26-40SA plugs (P248). No vendor model is in the tree: these numbers are
-# the connectors builder's stand-in of it (connectors/DRC23-64-right-angle-header.glb, 149 x 40 x 50,
-# Y90) - every one is confirm until TE's drawing is read (Y54). All in mm; heights up from the
-# carrier's underside, x across it, "past" / "tip" beyond its connector edge, "inward" onto it.
+# by the DRC26-24SA and DRC26-40SA plugs (P248). The numbers are Deutsch's drawing DRC23-64PAA rev C
+# (00-CAR SP-8269, S-647), read 2026-10-19. The drawing measures its 38.10 flange from the underside
+# of a 2.54 (0.100 in) board; this carrier is 1.6, so the flange hangs 0.94 below the board. Heights
+# are up from the carrier's underside, x across, "past" / "tip" beyond the connector edge (the
+# 20.83 is the flange's rear face to the shrouds' tips; the flange's own thickness is not on the
+# sheet - estimated 6.4, confirm on the part), "inward" onto the board.
 REAR_HEADER = {
-    "name": "DP-DCU", "part": "DRC23-64",
-    "w": 149.0,         # the body's width across the board (the stand-in's 149)
-    "top": 47.6,        # its top above the carrier's underside (1.6 board + the stand-in's 46)
-    "inward": 26.0,     # how far the body reaches onto the board from its edge
-    "past": 4.0,        # the sealing flange's front face beyond the board edge = the plate's inside
-    "tip": 14.0,        # the shrouds' tips beyond the board edge
-    "cut_w": 142.0, "cut_h": 38.0, "r": 3.0,  # the rear plate's cut-out for both shrouds
-    "pitch": 156.0, "hole": 3.4,              # the flange's screws, either side
-    "flange_w": 166.0, "flange_z0": 1.6, "flange_z1": 47.6,
-    "nose_z0": 5.0, "nose_z1": 43.0,          # the shrouds' section, up from the underside
-    "page": "TE DRC 64-way header drawing not read - the connectors builder's stand-in (Y90) - confirm",
+    "name": "DP-DCU", "part": "DRC23-64PAA",
+    "w": 149.0,         # the flange envelope across the board, 149.00 min
+    "top": 37.2,        # the flange's top: 38.10 up from 2.54 below the board's top (1.6 - 2.54 + 38.10)
+    "inward": 24.5,     # the body onto the board from the flange's rear face (24.51)
+    "past": 6.4,        # the flange's thickness beyond the board edge - estimate, confirm
+    "tip": 14.4,        # the shrouds' tips beyond the flange's front face (20.83 less the flange)
+    "cut_w": 124.0, "cut_h": 30.0, "r": 8.36,  # the recommended panel cut-out (123.95 x 29.97, R8.36)
+    "pitch": 134.62, "hole": 5.6,             # two 5.59 holes 134.62 apart, M5 thread-forming screws
+    "flange_w": 149.0, "flange_z0": -0.9, "flange_z1": 37.2,   # the 149.00 x 38.10 flange
+    "nose_z0": 3.1, "nose_z1": 33.1,          # the cut-out's 29.97 about the flange's centre line (18.1)
+    "page": "Deutsch drawing DRC23-64PAA rev C (00-CAR SP-8269)",
 }
 
 # What else goes through the rear plate beside the header (D-612): the comfort feed's inlet
