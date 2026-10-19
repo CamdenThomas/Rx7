@@ -2919,3 +2919,82 @@ His words (chat, 2026-10-19): ""lets perfect and pick each switch so cad can rep
 - No green OLED fits the 22 mm face (the 128 x 64 green panels found stand 27 mm tall), so the screen's primary is a colour IPS panel drawn green, its runner-up a white OLED behind a green window.
 - The window switch's primary is a rocker paddle over two of the key switches, as a car's own window switch works; a true lever (NKK G28) is the runner-up, because NKK's lit toggles are never momentary.
 - The CAD (the mock-up's control sizes, the face board's footprints, Y94) follows the accepted picks."
+D-709,,"The Control Unit's connection is a sealed pigtail to two inline DRC 24s keyed A and B, plugged inside into two board connectors; the case loses its hump and is one flat 25.4 mm box (block 02.23)",2026-10-19,standing,,,02.23,,"**The Control Unit's back carries no header: a sealed pigtail leaves through a grommet and ends in two inline DRC 24 connectors (size-16 contacts, 13 A), keyed A and B so they cannot be swapped; inside, the pigtail plugs into two latching wire-to-board connectors on the carrier. With no 38 mm header the case loses its hump and is one flat box, 25.4 tall.**
+
+His answers (chat, 2026-10-19), asked block 02.23 here: ""Pigtail to inline plug""; then, asked what the pigtail ends in: ""Two inline DRC 24s (Recommended)""; and how it meets the carrier inside: ""Board connectors (Recommended)"".
+
+**What follows.**
+- Supersedes D-594's DRC 64 header on the CU (and its two plugs DRC26-24SA / -40SA, P248) and D-612's DP-DCU-P comfort inlet (P133 on the CU); D-588's one Deutsch family stands - the DRC 24 is the Display Unit's and the CUR's.
+- DP-DCU becomes two housings on the pigtail, A and B, 24 cavities each; the comfort power comes in on two fused feeds and two returns (13 A size-16 contacts), so 47 of 48 cavities carry the 43 circuits of today plus the feeds; one spare. The cavity map, the harness side (two DRC16-24SA plugs at the L3 branch's end) and the fuses in the distribution panel are redrawn to it.
+- D-706's hump is gone: the case is 178 x 25.4 front to back, top and bottom flat; the carrier's tallest part stays under 13 mm.
+- The B key of the DRC 24 inline receptacle and its plug is confirmed at the parts round; the inside connectors (Molex Micro-Fit 3.0 class, about 5 A a pin, two of them) and the pigtail's grommet, length and conductors are picked there too. The comfort feeds' gauge sets which inside contacts carry them (several pins in parallel inside the case are a confirm against the maker's derating).
+- Block 02.23 is closed; P248 and P133 leave the CU at the next parts pass."
+D-710,,"The radar receiver leaves the Control Unit: its own place, managed by the Display Unit as a sensor whose warning the DU shows - tentative, perfected with the radar's pick (block 02.24)",2026-10-19,standing,,,02.24,,"**The radar receiver leaves the Control Unit: tentatively it gets its own place (behind the glovebox or under the passenger dash), and the Display Unit manages it like a sensor - it reads the receiver's alert and shows the radar or laser warning. The CU carries no radar wires and no radar input.**
+
+His words (chat, 2026-10-19), asked block 02.24 here: ""id honestly rather the DU manage this treat it like a sensor and the DU can display the warning if i am being radared/lazered. CU has so much going on and less space, lets tentitivly plan on its own place but managed by the DU we can perfect it later in that project""
+
+**What follows.**
+- Supersedes D-597's ""the radar receiver inside the CU once picked small enough"" and the CU half of SN30 (the alert read on the CU's second expander). DP-DCU 49-54 (the sensors' runs to the CU) leave the CU's pigtail, so it uses 41 of its 48 cavities.
+- Where the receiver sits, its sensors' runs and the Display Unit's input for the alert are the radar's work, perfected later with the radar's pick (luxury Z-002, A20): a new work row carries it, tentative.
+- The CU mock-up drops its reserved radar room."
+D-711,,"The Control Unit is updated from the glovebox: its own shielded USB cable from the Teensy, beside the pigtail, to a sealed socket next to the engine computer's (block 02.25)",2026-10-19,standing,,,02.25,,"**The Control Unit's firmware is updated from the glovebox: a shielded USB cable from the Teensy leaves the CU through the pigtail's grommet and runs to a sealed USB socket in the glovebox, beside the engine computer's (D-691). A laptop plugged in there updates the CU.**
+
+His answer (chat, 2026-10-19), asked block 02.25 here: ""Glovebox USB socket (Recommended)"".
+
+**Reading taken (CLAUDE.md §3).** The Teensy 4.1 talks USB at 480 Mbit/s, which does not survive unshielded pins in an inline connector, so the USB rides its own shielded cable beside the pigtail, not through the DRC 24s. Its socket in the glovebox is a sealed panel-mount part with a cap, picked at the parts round beside P266. The cable's length runs from the CU's back to the glovebox along the dash's L3 route (confirm when the route is measured). The carrier's Teensy keeps its own USB socket for the bench."
+D-712,,"The stereo and the Control Unit hang on one pair of side brackets; the CU's sides carry two M5 inserts each, clear of the carrier (block 02.26)",2026-10-19,standing,,,02.26,,"**One pair of side brackets carries the stereo and the Control Unit as one stack: the stereo's own side screws above, and below them two M5 threaded inserts in each side wall of the CU, placed in the case's ends where the carrier does not reach. The brackets screw to the dash frame.**
+
+His answer (chat, 2026-10-19), asked block 02.26 here: ""Shared side brackets (Recommended)"".
+
+**What follows.** The CU's side bosses come back (the mock-up's SIDE_SCREWS, M5 heat-set inserts as D-542 had them), placed clear of the carrier: the carrier is shortened or notched where a boss stands. The stereo's side-hole pattern is not published (luxury LP55): the bracket is drawn from the stereo measured in hand, and until then the CU's bosses carry the head unit's frame (HEAD_UNIT_SIDE_HOLES) as confirm. The bracket pair is a printed or bent-aluminium part drawn with the CU."
+D-713,,"The Control Unit's knobs are printed clear resin painted black, the symbol and a ring left clear for the green light (block 02.27)",2026-10-19,standing,,,02.27,,"**The Control Unit's three 14 mm knobs are printed in clear resin and painted black, with the symbol and a thin ring left clear so the encoders' green light shows through; the centre knob, whose shaft is not lit, carries the same finish and a clear index line lit by its ring.**
+
+His answer (chat, 2026-10-19), asked block 02.27 here: ""Printed clear, painted (Recommended)"".
+
+**What follows.** The knobs are the CAD's own parts (luxury LP20's knobs): a D-hole for the encoders' flatted shaft, a grip, the symbol cut through the paint (the seat symbol on the seat knobs). A printed trial checks the light through the resin and the fit on the shaft before the paint."
+D-714,,"The Control Unit's face page's fourteen tagged choices ruled as drawn, climate off on a held centre-knob push among them (block 02.28)",2026-10-19,standing,,,02.28,,"**Every tagged choice on the Control Unit's face page (cu-face-concept.html, the ninth pass at 22 mm) is the design.**
+
+His answer (chat, 2026-10-19), asked block 02.28 here with the fourteen tags listed: ""Approve all (Recommended)"".
+
+**What is now ruled, tag by tag.**
+1. The face 171 wide (the stereo's face, D-705), 3 mm of face at each end.
+2. 22 mm tall, 1.6 mm above and below the tallest control.
+3. The screen in its 34.4 x 17.2 window, 128 x 64 content or better (the part is the picks' P201).
+4. The four keys in a 2 x 2 grid: fan mode and recirculate on top, rear-glass defog and mirror defog below.
+5. A key's symbol glows soft with the lamps on, full while its function is on (lamps on or off); ""the lamps"" are the park and head lamps.
+6. The centre knob's ring lights only with the lamps, at the same soft level, never brighter; the screen shows what the knob sets.
+7. The seat knobs turn only, off in the middle, three clicks each way, cool left and heat right; six level lights in a tight arc above each, one more outward a click.
+8. The window switches spring back to centre (now a rocker paddle, picks PK051).
+9. One equal gap between neighbours.
+10. The easy-to-press minimums (a key 4.5 tall, a knob 12 across, the screen 15 tall) stand as the rule a face change is checked against.
+11. The box behind: now D-709's flat 25.4 box.
+12. Climate off: holding the centre knob's push 0.7 s or more and letting go without turning switches the climate off - the blower and the compressor stop, the screen and the fan-mode and recirculate keys go dark; the seats, both defoggers and the windows keep working; turning does nothing while off; a click or another hold turns it back on at the last settings. Holding and turning sets the dash-light level (amends D-578's ""hold its push and turning it"" from hold-then-turn to hold-and-turn); the screen lights only to show the level, then goes dark again.
+13. The USB-C sockets upright in their pockets, tilted 30 degrees down.
+14. The wrap as D-707 has it.
+
+**What follows.** The firmware gains the climate-off state and the hold-and-turn (panel.h's knob, screen.h, lights.h), with host tests; the face board and the CAD follow 1-11, 13 and 14."
+D-715,,"The Control Unit is brought up in the car, not at a desk: USB-only first, then on its harness with the PMU's programmable current limits as the limiter, one feed at a time; no bench supply bought (block 02.29)",2026-10-19,superseded,,D-716,02.29,,"**No bench supply is bought: the Control Unit's boards are first powered and tested in the car, on the harness and the distribution panel already working by then. The logic comes up first on the Teensy's USB alone; then the CU is plugged into its harness and fed through the PMU's own outputs, whose programmable current limits and current readings are the limiter and the meter.**
+
+His words (chat, 2026-10-19), asked block 02.29 here: ""the car backboke will alredy be in the car and established by the time i make this part, i do not want to spend 80 or andy on a power line at me desk when one already is made in the car just outside. we should test carfully but in the car with already established resourses. we are thousands over budget already so every 80 counts especially if it only saves me being cold or at a desk""
+
+**Reading taken (CLAUDE.md §3).** ""Test carefully"" is read as a staged bring-up in the car: (1) on the bench, USB only - the Teensy, the expanders, the LED driver, the face board's keys, knobs and lights, with the 12 V side unpowered; (2) in the car, the CU's logic feed (F22's output) set to its lowest current limit in the PMU's configuration for the first plug-in, its current read in the PMU's software; (3) then the comfort feeds one at a time, each limited low first, each load (a seat, the mirror heat, the servos) tried alone before the next. Every step has its expected current and what to do if it is wrong. D-649 stands (no bench supply bought). F5 and F6 are rewritten to this order."
+D-716,,"The Control Unit's in-car bring-up is limited by low fuses in its feeds' own holders and a series lamp, not the PMU's limits - its feeds are F22 and the relay K16 (supersedes D-715's limiter)",2026-10-19,standing,D-715,,,,"**Supersedes D-715's limiter (its ruling stands: no bench supply, the CU brought up in the car, USB first, one feed at a time). The CU's feeds are not PMU outputs: its logic comes through the plain fuse F22 (DP-DCU 9) and its comfort power through the relay K16, which the PMU's O15 only switches on. So the first plug-in is limited with what the car already has: a low fuse in the feed's own holder (1 A in F22's place for the logic, then the comfort feed's fuse at a low value), with a 12 V lamp in series for the very first moments, and the current read with a multimeter in the fuse's place.**
+
+His words stand as D-715 quotes them (chat, 2026-10-19): ""we should test carfully but in the car with already established resourses ... every 80 counts"".
+
+**Why this supersedes.** D-715 said the PMU's programmable current limits would be the limiter on the CU's feeds; the record (cavities DP-DCU 9 from F22, relays K16) shows neither feed is a PMU output. The steps of D-715's reading stand with this limiter in place of the PMU's. The fuse values, the lamp and the expected currents of each step are written into F5 and F6."
+D-717,,The Control Unit's face is wrapped in thin black automotive vinyl (block 02.30),2026-10-19,standing,,,02.30,,"**The Control Unit's face is wrapped in thin black automotive vinyl, about 0.6 mm, on a heat-rated contact adhesive (D-707's wrap, its material now chosen).**
+
+His answer (chat, 2026-10-19), asked block 02.30 here: ""Vinyl (Recommended)"".
+
+**What follows.** Luxury LP20's wrap is vinyl; the vinyl itself (a thin, stretchable automotive grade) and the adhesive are picked at the parts round. The CAD's face texture is vinyl grain; the printed face stays 0.6 mm undersize on every edge."
+D-718,,"Parts round 1 for the Control Unit accepted: PEL12S seat knobs, PEC11R centre knob, APEM TLL62BGV keys and window rockers, a 1.47 in IPS screen, Kingbright APT1608SGC lights",2026-10-19,standing,,,,,"**Parts round 1 for the Control Unit's controls is accepted whole: the seat knobs are Bourns PEL12S-4225G-N2024 (lit green shaft), the centre knob Bourns PEC11R-4225F-S0024 (push, unlit, its ring lights it), the four keys APEM TLL62BGV (6 x 6, green LED in the stem), each window switch a printed rocker over two APEM TLL62BGV, the screen a 1.47 in 172 x 320 IPS LCD (ST7789) drawn green, and the face's own lights Kingbright APT1608SGC (0603, 568 nm).**
+
+His answers (chat, 2026-10-19), asked each pick here: PK045 ""Yes, PEL12S (Recommended)""; PK047 ""Yes, PEC11R (Recommended)""; PK049 ""Yes, APEM TLL62BGV (Recommended)""; PK051 ""Yes, the lit rocker (Recommended)""; PK053 ""Yes, the 1.47\"" IPS (Recommended)""; PK054 ""Yes, APT1608SGC (Recommended)"". The runners-up are unused.
+
+**What follows.**
+- Parts P270-P273, P201 and P192 name these products and are chosen; the APEM count is twelve (four keys, eight under the two rockers). P155 keeps only the matrix diodes.
+- The face is one green, the 568-570 nm yellow-green.
+- The screen is SPI, not I2C: the face board and the carrier (Y54, Y94) give it four signal lines (the ribbon's freed 17-19 and spare 25) and its backlight a dimmable channel, and the firmware gains its driver. Its exact panel number and outline are confirmed before the face board is drawn.
+- The light map is redrawn: four key LEDs, four rocker LEDs (two a paddle), two seat-shaft LEDs, the four ring LEDs, twelve level dots and a glow at each USB-C pocket - 28 of the IS31FL3236A's 36 channels.
+- Still to confirm before the boards: the encoders' collar threads (the face's holes), the APEM stem's drawing (the caps' fit), every price."
