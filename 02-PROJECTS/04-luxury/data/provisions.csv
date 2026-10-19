@@ -1,39 +1,39 @@
 id,kind,ref,feature,role,expect,note
-PV31,cavity,DP-DCU 10,FT15,"outside-air thermistor at the nose, grounded at the front star — ends in the L2-OAT receptacle (electrical D-274)",CAPPED,
+PV31,cavity,DP-DCU-B 12,FT15,"outside-air thermistor at the nose, grounded at the front star — ends in the L2-OAT receptacle (electrical D-274)",CAPPED,
 PV38,cavity,L3-BLW 1,FT12,blower motor + (O16 via L3-BLW 1),CAPPED,
 PV39,cavity,L3-BLW 2,FT12,blower return — the final stage inserts here,CAPPED,
 PV40,housing,L3-BLW,FT12,DTP-2 at the HVAC case,,
 PV41,pin,O16,FT12,"blower feed — configured, DISABLED until the motor exists",LIVE,
-PV42,cavity,DP-DCU-P 1,FT31,"The comfort feed into the control unit: K16 on F41 from the distribution panel (electrical D-614) - the seats' heat and cool pads, the servo rail and the mirror heat, about 21 A (electrical D-694)",CAPPED,
+PV42,cavity,DP-DCU-A 1 / 3,FT31,"The comfort feed into the control unit: K16 on F41 from the distribution panel (electrical D-614) - the seats' heat and cool pads, the servo rail and the mirror heat, about 21 A (electrical D-694)",CAPPED,
 PV43,pin,O15,FT31,"comfort enable: O15 drives K16's coil (electrical D-614, D-694); the comfort current is on F41",LIVE,
-PV44,cavity,DP-DCU 23,FT23,"the CU's mirror-heat high side, DP-DCU 23, run straight to the doors' D1 7 / D2 7 (electrical D-369, D-610)",CAPPED,electrical D-254 → D-369 → D-610
+PV44,cavity,DP-DCU-A 9,FT23,"the CU's mirror-heat high side, DP-DCU-A 9, run straight to the doors' D1 7 / D2 7 (electrical D-369, D-610)",CAPPED,electrical D-254 → D-369 → D-610
 PV45,fuse,F14,FT23,"mirror-heat fuse at the sill - a sealed inline holder; electrical fits the fuse too (D-450, 02-electrical D-451), rating confirm - sized after V-101",,"electrical D-283; rated 5 A by electrical D-382 (fuses F14), R11"
 PV46,pin,O4,FT16,"defog output — wired to the grid, configured, live from electrical MG27 (D-374, D-442; R10)",LIVE,
 PV47,cavity,L4-R1 1,FT16,the grid feed,LIVE,
 PV48,cavity,L4-R1 7,FT17,"hatch solenoid — the conductor reaches the existing factory solenoid; the post end is electrical's trigger now (02-electrical A11, D-450) (D-180, electrical D-274)",CAPPED,
 PV49,cavity,L4-R1 8,FT18,"fuel-door solenoid — the conductor reaches the existing factory solenoid; the post end is electrical's trigger now (02-electrical A11, D-450) (D-180, electrical D-274)",CAPPED,
-PV51,cavity,D1 4,FT23,"mirror motor common, shared by both mirrors (spliced at the sill to DP-DCU 19) - RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274). Pin function inside the door is confirm - W-332",RESERVED,"D-359, electrical D-360"
-PV52,cavity,D1 5,FT23,"LEFT mirror motor (DP-DCU 20) - RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274). Pin function inside the door is confirm - W-332",RESERVED,"D-359, electrical D-360"
-PV53,cavity,D1 6,FT23,"LEFT mirror clutch coil (DP-DCU 22) - RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274). Pin function inside the door is confirm - W-332",RESERVED,"D-359, electrical D-360"
-PV54,cavity,D2 4,FT23,"mirror motor common, shared by both mirrors (spliced at the sill to DP-DCU 19) - RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274). Pin function inside the door is confirm - W-332",RESERVED,"D-359, electrical D-360"
-PV55,cavity,D2 5,FT23,"RIGHT mirror motor (DP-DCU 21) - RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274). Pin function inside the door is confirm - W-332",RESERVED,"D-359, electrical D-360"
-PV56,cavity,D2 6,FT23,"RIGHT mirror clutch coil (DP-DCU 22) - RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274). Pin function inside the door is confirm - W-332",RESERVED,"D-359, electrical D-360"
+PV51,cavity,D1 4,FT23,"mirror motor common, shared by both mirrors (spliced at the sill to DP-DCU-A 10) - RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274). Pin function inside the door is confirm - W-332",RESERVED,"D-359, electrical D-360"
+PV52,cavity,D1 5,FT23,"LEFT mirror motor (DP-DCU-A 11) - RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274). Pin function inside the door is confirm - W-332",RESERVED,"D-359, electrical D-360"
+PV53,cavity,D1 6,FT23,"LEFT mirror clutch coil (DP-DCU-A 13) - RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274). Pin function inside the door is confirm - W-332",RESERVED,"D-359, electrical D-360"
+PV54,cavity,D2 4,FT23,"mirror motor common, shared by both mirrors (spliced at the sill to DP-DCU-A 10) - RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274). Pin function inside the door is confirm - W-332",RESERVED,"D-359, electrical D-360"
+PV55,cavity,D2 5,FT23,"RIGHT mirror motor (DP-DCU-A 12) - RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274). Pin function inside the door is confirm - W-332",RESERVED,"D-359, electrical D-360"
+PV56,cavity,D2 6,FT23,"RIGHT mirror clutch coil (DP-DCU-A 13) - RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274). Pin function inside the door is confirm - W-332",RESERVED,"D-359, electrical D-360"
 PV57,cavity,D1 7,FT23,"mirror heat — RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274)",RESERVED,
 PV58,cavity,D2 7,FT23,"mirror heat — RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274)",RESERVED,
-PV59,cavity,DP-DCU 19,FT23,"DCU mirror line - motor common, both mirrors: from DP-DCU 19 by the DCU tail, linked in the distribution panel (electrical D-472), capped there; spliced at the sill to D1 4 and D2 4",CAPPED,electrical D-255 / D-360 / D-472
-PV60,cavity,DP-DCU 20,FT23,"DCU mirror line - LEFT motor: from DP-DCU 20 by the DCU tail (electrical D-472), capped there; sill → D1 5",CAPPED,electrical D-255 / D-360 / D-472
-PV61,cavity,DP-DCU 22,FT23,"DCU mirror line - LEFT clutch coil: from DP-DCU 22 by the DCU tail, spliced in the distribution panel (electrical D-472), capped there; sill → D1 6",CAPPED,electrical D-255 / D-360 / D-472
-PV62,cavity,DP-DCU 21,FT23,"DCU mirror line - RIGHT motor: from DP-DCU 21 by the DCU tail (electrical D-472), capped there; sill → D2 5",CAPPED,electrical D-255 / D-360 / D-472
-PV63,cavity,DP-DCU 22,FT23,"DCU mirror line - RIGHT clutch coil: from DP-DCU 22 by the DCU tail, spliced in the distribution panel (electrical D-472), capped there; sill → D2 6",CAPPED,electrical D-255 / D-360 / D-472
-PV64,housing,DP-DCU,FT23,"the CU's mirror lines on DP-DCU 19-22, run to the doors through the A-pillar boots (electrical D-610)",,
-PV65,cavity,DP-DCU 15,FT24,"Window DRV up command - DP-DCU 15, the DCU tail from the distribution panel to DP-DCU 15 (electrical D-472; it no longer passes L3-S2); the DCU drives it from the panel key (D-355). The L3-WIN console receptacle is deleted",LIVE,electrical D-350 / D-362 / D-472
-PV66,cavity,DP-DCU 16,FT24,"Window DRV down command - DP-DCU 16, the DCU tail to DP-DCU 16 (electrical D-472); the DCU drives it from the panel key (D-355)",LIVE,electrical D-350 / D-362 / D-472
-PV67,cavity,DP-DCU 17,FT24,"Window PASS up command - DP-DCU 17, the DCU tail to DP-DCU 17 (electrical D-472); the DCU drives it from the panel key (D-355)",LIVE,electrical D-350 / D-362 / D-472
-PV68,cavity,DP-DCU 18,FT24,"Window PASS down command - DP-DCU 18, the DCU tail to DP-DCU 18 (electrical D-472); the DCU drives it from the panel key (D-355)",LIVE,electrical D-350 / D-362 / D-472
-PV69,cavity,DP-DCU 15,FT24,window DRV up command → the coil of K5 in the distribution panel (electrical D-680),LIVE,
-PV70,cavity,DP-DCU 16,FT24,window DRV down command → the coil of K6 (electrical D-680),LIVE,
-PV71,cavity,DP-DCU 17,FT24,window PASS up command → the coil of K7 (electrical D-680),LIVE,
-PV72,cavity,DP-DCU 18,FT24,window PASS down command → the coil of K8 (electrical D-680),LIVE,
+PV59,cavity,DP-DCU-A 10,FT23,"DCU mirror line - motor common, both mirrors: from DP-DCU-A 10 by the DCU tail, linked in the distribution panel (electrical D-472), capped there; spliced at the sill to D1 4 and D2 4",CAPPED,electrical D-255 / D-360 / D-472
+PV60,cavity,DP-DCU-A 11,FT23,"DCU mirror line - LEFT motor: from DP-DCU-A 11 by the DCU tail (electrical D-472), capped there; sill → D1 5",CAPPED,electrical D-255 / D-360 / D-472
+PV61,cavity,DP-DCU-A 13,FT23,"DCU mirror line - LEFT clutch coil: from DP-DCU-A 13 by the DCU tail, spliced in the distribution panel (electrical D-472), capped there; sill → D1 6",CAPPED,electrical D-255 / D-360 / D-472
+PV62,cavity,DP-DCU-A 12,FT23,"DCU mirror line - RIGHT motor: from DP-DCU-A 12 by the DCU tail (electrical D-472), capped there; sill → D2 5",CAPPED,electrical D-255 / D-360 / D-472
+PV63,cavity,DP-DCU-A 13,FT23,"DCU mirror line - RIGHT clutch coil: from DP-DCU-A 13 by the DCU tail, spliced in the distribution panel (electrical D-472), capped there; sill → D2 6",CAPPED,electrical D-255 / D-360 / D-472
+PV64,housing,DP-DCU,FT23,"the CU's mirror lines on DP-DCU-A 10-13, run to the doors through the A-pillar boots (electrical D-610)",,
+PV65,cavity,DP-DCU-A 14,FT24,"Window DRV up command - DP-DCU-A 14, the DCU tail from the distribution panel to DP-DCU-A 14 (electrical D-472; it no longer passes L3-S2); the DCU drives it from the panel key (D-355). The L3-WIN console receptacle is deleted",LIVE,electrical D-350 / D-362 / D-472
+PV66,cavity,DP-DCU-A 15,FT24,"Window DRV down command - DP-DCU-A 15, the DCU tail to DP-DCU-A 15 (electrical D-472); the DCU drives it from the panel key (D-355)",LIVE,electrical D-350 / D-362 / D-472
+PV67,cavity,DP-DCU-A 16,FT24,"Window PASS up command - DP-DCU-A 16, the DCU tail to DP-DCU-A 16 (electrical D-472); the DCU drives it from the panel key (D-355)",LIVE,electrical D-350 / D-362 / D-472
+PV68,cavity,DP-DCU-A 17,FT24,"Window PASS down command - DP-DCU-A 17, the DCU tail to DP-DCU-A 17 (electrical D-472); the DCU drives it from the panel key (D-355)",LIVE,electrical D-350 / D-362 / D-472
+PV69,cavity,DP-DCU-A 14,FT24,window DRV up command → the coil of K5 in the distribution panel (electrical D-680),LIVE,
+PV70,cavity,DP-DCU-A 15,FT24,window DRV down command → the coil of K6 (electrical D-680),LIVE,
+PV71,cavity,DP-DCU-A 16,FT24,window PASS up command → the coil of K7 (electrical D-680),LIVE,
+PV72,cavity,DP-DCU-A 17,FT24,window PASS down command → the coil of K8 (electrical D-680),LIVE,
 PV73,relay,K5,FT24,"the window relay pairs K5 / K6 and K7 / K8 in the distribution panel's block B, fed by F39 / F40 (electrical D-680, D-685)",LIVE,
 PV74,cavity,D1 1,FT24,"window motor leg — RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274)",RESERVED,
 PV75,cavity,D1 2,FT24,"window motor leg — RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274)",RESERVED,
@@ -45,12 +45,12 @@ PV80,relay,K7,FT24,"window relay K7, fitted (electrical D-680)",LIVE,
 PV81,relay,K8,FT24,"window relay K8, fitted (electrical D-680)",LIVE,
 PV82,fuse,F8,FT24,"the driver window's fuse F39, 20 A, in the distribution panel's big-fuse bank (electrical D-685)",LIVE,
 PV83,fuse,F9,FT24,"the passenger window's fuse F40, 20 A, in the big-fuse bank (electrical D-685)",LIVE,
-PV84,cavity,DP-DCU 52,FT28,dash ↔ hatch pass-through — ends in the L3-RDR receptacle (electrical D-274),CAPPED,
-PV85,cavity,DP-DCU 53,FT28,dash ↔ hatch pass-through — ends in the L3-RDR receptacle (electrical D-274),CAPPED,
-PV86,cavity,DP-DCU 54,FT28,dash ↔ hatch pass-through — ends in the L3-RDR receptacle (electrical D-274),CAPPED,
-PV87,cavity,DP-DCU 52,FT28,dash ↔ hatch pass-through — ends in the L4-RDR receptacle (electrical D-274),CAPPED,
-PV88,cavity,DP-DCU 53,FT28,dash ↔ hatch pass-through — ends in the L4-RDR receptacle (electrical D-274),CAPPED,
-PV89,cavity,DP-DCU 54,FT28,dash ↔ hatch pass-through — ends in the L4-RDR receptacle (electrical D-274),CAPPED,
+PV84,cavity,"the radar's former DP-DCU 52 (removed, D-731)",FT28,dash ↔ hatch pass-through — ends in the L3-RDR receptacle (electrical D-274),CAPPED,
+PV85,cavity,"the radar's former DP-DCU 53 (removed, D-731)",FT28,dash ↔ hatch pass-through — ends in the L3-RDR receptacle (electrical D-274),CAPPED,
+PV86,cavity,"the radar's former DP-DCU 54 (removed, D-731)",FT28,dash ↔ hatch pass-through — ends in the L3-RDR receptacle (electrical D-274),CAPPED,
+PV87,cavity,"the radar's former DP-DCU 52 (removed, D-731)",FT28,dash ↔ hatch pass-through — ends in the L4-RDR receptacle (electrical D-274),CAPPED,
+PV88,cavity,"the radar's former DP-DCU 53 (removed, D-731)",FT28,dash ↔ hatch pass-through — ends in the L4-RDR receptacle (electrical D-274),CAPPED,
+PV89,cavity,"the radar's former DP-DCU 54 (removed, D-731)",FT28,dash ↔ hatch pass-through — ends in the L4-RDR receptacle (electrical D-274),CAPPED,
 PV90,cavity,L3-MOD 1,FT32,future module +12 V switched — ends in the L3-MOD receptacle (electrical D-274),CAPPED,
 PV91,cavity,L3-MOD 2,FT32,future module ground — ends in the L3-MOD receptacle (electrical D-274),CAPPED,
 PV92,cavity,L3-HU 1,FT29,head unit ACC + USB-C,LIVE,
@@ -60,26 +60,26 @@ PV95,cavity,L3-COL 13,FT30,parking-brake switch → the brake-warning node,LIVE,
 PV96,pin,CAN2H,FT31,"the vehicle bus, 500 kbps — software termination at the PMU, 120 Ω at both physical ends inside the dash (D-318: CAN never leaves the dashboard); the DCU is its next node, and the panel is not a node (D-355)",LIVE,
 PV97,pin,CAN2L,FT31,the vehicle bus,LIVE,
 PV99,cavity,L2-OAT 1,FT15,Outside-air thermistor — signal — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
-PV100,cavity,DP-DCU-P 1,FT31,"The comfort feed into the control unit (electrical D-612, D-694); no comfort fuse block (electrical D-597)",CAPPED,
+PV100,cavity,DP-DCU-A 1 / 3,FT31,"The comfort feed into the control unit (electrical D-612, D-694); no comfort fuse block (electrical D-597)",CAPPED,
 PV106,cavity,L3-MOD 1,FT32,Future module +12 V switched — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
 PV107,cavity,L3-MOD 2,FT32,Future module ground — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
-PV108,cavity,DP-DCU 52,FT28,Radar pass-through A — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
-PV109,cavity,DP-DCU 53,FT28,Radar pass-through B — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
-PV110,cavity,DP-DCU 54,FT28,Radar pass-through C — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
+PV108,cavity,"the radar's former DP-DCU 52 (removed, D-731)",FT28,Radar pass-through A — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
+PV109,cavity,"the radar's former DP-DCU 53 (removed, D-731)",FT28,Radar pass-through B — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
+PV110,cavity,"the radar's former DP-DCU 54 (removed, D-731)",FT28,Radar pass-through C — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
 PV111,cavity,L4-RDR 1,FT28,Radar pass-through A — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
 PV112,cavity,L4-RDR 2,FT28,Radar pass-through B — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
 PV113,cavity,L4-RDR 3,FT28,Radar pass-through C — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
-PV123,cavity,DP-DCU 19,FT23,"Mirror motor common, both mirrors - the DCU tail from the distribution panel to DP-DCU 19 (electrical D-472; it no longer passes L3-S3)",LIVE,"D-359, electrical D-360 / D-472"
-PV124,cavity,DP-DCU 20,FT23,Mirror LEFT motor - the DCU tail to DP-DCU 20 (electrical D-472),LIVE,"D-359, electrical D-360 / D-472"
-PV125,cavity,DP-DCU 21,FT23,Mirror RIGHT motor - the DCU tail to DP-DCU 21 (electrical D-472),LIVE,"D-359, electrical D-360 / D-472"
-PV126,cavity,DP-DCU 22,FT23,"Mirror clutch coils, both mirrors - the DCU tail, spliced in the distribution panel to DP-DCU 22 and DP-DCU 22 (electrical D-472)",LIVE,"D-359, electrical D-360 / D-472"
-PV127,housing,DP-DCU,FT28,the radar receiver inside the CU (electrical D-597): its front and rear sensor runs on DP-DCU 49-54,,electrical D-584 → D-597
-PV128,cavity,DP-DCU 9,FT28,"radar receiver power - from the CU's carrier, inside the CU (electrical D-597)",CAPPED,electrical D-584 → D-597
-PV129,cavity,DP-DCU 11,FT28,radar receiver ground - the CU's carrier,CAPPED,electrical D-584 → D-597
-PV130,cavity,DP-DCU 48,FT28,radar alert - inside the CU to SN30 (electrical D-597),CAPPED,electrical D-584 → D-597
-PV131,cavity,DP-DCU 49,FT28,radar front sensor A - L2-RDR 1 to the CU direct,CAPPED,electrical D-584 → D-597
-PV132,cavity,DP-DCU 50,FT28,radar front sensor B - L2-RDR 2 to the CU direct,CAPPED,electrical D-584 → D-597
-PV133,cavity,DP-DCU 51,FT28,radar front sensor C - L2-RDR 3 to the CU direct,CAPPED,electrical D-584 → D-597
+PV123,cavity,DP-DCU-A 10,FT23,"Mirror motor common, both mirrors - the DCU tail from the distribution panel to DP-DCU-A 10 (electrical D-472; it no longer passes L3-S3)",LIVE,"D-359, electrical D-360 / D-472"
+PV124,cavity,DP-DCU-A 11,FT23,Mirror LEFT motor - the DCU tail to DP-DCU-A 11 (electrical D-472),LIVE,"D-359, electrical D-360 / D-472"
+PV125,cavity,DP-DCU-A 12,FT23,Mirror RIGHT motor - the DCU tail to DP-DCU-A 12 (electrical D-472),LIVE,"D-359, electrical D-360 / D-472"
+PV126,cavity,DP-DCU-A 13,FT23,"Mirror clutch coils, both mirrors - the DCU tail, spliced in the distribution panel to DP-DCU-A 13 and DP-DCU-A 13 (electrical D-472)",LIVE,"D-359, electrical D-360 / D-472"
+PV127,housing,DP-DCU,FT28,"the radar receiver inside the CU (electrical D-597): its front and rear sensor runs on the radar's former DP-DCU 49-54 (removed, D-731)",,electrical D-584 → D-597
+PV128,cavity,DP-DCU-A 18,FT28,"radar receiver power - from the CU's carrier, inside the CU (electrical D-597)",CAPPED,electrical D-584 → D-597
+PV129,cavity,DP-DCU-A 19,FT28,radar receiver ground - the CU's carrier,CAPPED,electrical D-584 → D-597
+PV130,cavity,DP-DCU-A / -B,FT28,radar alert - inside the CU to SN30 (electrical D-597),CAPPED,electrical D-584 → D-597
+PV131,cavity,"the radar's former DP-DCU 49 (removed, D-731)",FT28,radar front sensor A - L2-RDR 1 to the CU direct,CAPPED,electrical D-584 → D-597
+PV132,cavity,"the radar's former DP-DCU 50 (removed, D-731)",FT28,radar front sensor B - L2-RDR 2 to the CU direct,CAPPED,electrical D-584 → D-597
+PV133,cavity,"the radar's former DP-DCU 51 (removed, D-731)",FT28,radar front sensor C - L2-RDR 3 to the CU direct,CAPPED,electrical D-584 → D-597
 PV136,housing,L4-AMP,FT29,"the amplifier dock's one plug in the passenger-side bin; the upmix is its connector board (D-503, electrical D-609)",,electrical D-584 → D-609
 PV137,housing,L4-AMP,FT29,"upmix box +12 V through F38, 3 A, at a tap of the amplifier's feed",CAPPED,electrical D-584 → D-609
 PV138,housing,L4-AMP,FT29,upmix box ground to the rear star G41,CAPPED,electrical D-584 → D-609

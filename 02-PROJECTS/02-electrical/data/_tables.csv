@@ -47,3 +47,4 @@ steps,"the numbered steps of a work row, in order: what to do, exactly how (the 
 boxes,"the sealed boxes the overhaul made of the dash zone, the battery bin and the engine bay's power point (D-596 to D-612): what each holds, how it joins the harness, its part folder in 00-design - one row each; the fuses, switches and plugs name their box"
 waves,"the project's waves: what each builds, its money and what it waits on - every work and parts row names its wave (D-643, D-644)"
 picks,"part suggestions for this project's parts rows: one row per product proposed, with why, drawbacks and Camden's verdict in his own words; shown in the app's Picks page (D-388, D-405; declared here 2026-10-19 for the Control Unit's controls)"
+panel_lights,"the Control Unit face's lights, one row per IS31FL3236A channel (U2 on the face board, 0x3C): what each lights, which part, what it follows - the face board's sheet and lights.h are drawn from it (D-718; declared 2026-10-19, Y98)"

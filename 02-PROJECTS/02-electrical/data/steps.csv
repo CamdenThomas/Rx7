@@ -63,7 +63,7 @@ On the panel board: one key, one encoder and the LED driver (P155, P173, P192) a
 F5.03,F5,3,"Solder the carrier, power parts first","Input protection and the logic buck first, then the servo buck.
 Then the small parts by height, the power switches and the bridge driver, then sockets, headers and the rear header last.
 Leave out every part the BOM marks not fitted.",Every joint wetted; no bridges under the magnifier.,The power switches have exposed pads underneath: they need hot air or a hot plate.
-F5.04,F5,4,"Check the carrier's power sections with the meter, unpowered","Nothing connected. Meter on ohms, none of these may be a short: DP-DCU 9 to DP-DCU 11 (logic 12 V); the Teensy socket's VIN pad to ground (the 5 V rail); DP-DCU 5 to DP-DCU 6 (comfort 12 V); the +5 V pin of a servo header to its ground pin (the servo rail).
+F5.04,F5,4,"Check the carrier's power sections with the meter, unpowered","Nothing connected. Meter on ohms, none of these may be a short: DP-DCU-A 18 to DP-DCU-A 19 (logic 12 V); the Teensy socket's VIN pad to ground (the 5 V rail); DP-DCU-A / -B to DP-DCU-A / -B (comfort 12 V); the +5 V pin of a servo header to its ground pin (the servo rail).
 Meter on diode test across each input diode: it conducts from the connector pin toward the board and blocks the other way.
 Neither buck is powered on the bench: there is no 12 V source here by design.","Four rails, none shorted; the input diodes the right way round.",This is the only check these 12 V sections get before the car: do every reading.
 F5.05,F5,5,Solder the panel board,"Keys, encoders, the LED driver and its lights, the screen's header, and the 2 x 13 ribbon header. Small parts first, the keys and encoders last so they sit square to the faceplate side.",Every key clicks and every encoder turns freely after soldering.,
@@ -73,11 +73,11 @@ F6.01,F6,1,Run the host suites,"In a terminal on the Mac: go to the tests folder
 F6.02,F6,2,Flash the DCU firmware,"Arduino IDE (Teensyduino) on the Mac: Board Teensy 4.1, CPU 600 MHz, library ACAN_T4 (not FlexCAN_T4). Open the sketch, plug the Teensy in by USB, Upload.
 The sketch is cu.ino in the control unit's firmware folder. The same USB lead powers the unit from here on.",The serial monitor prints the DCU firmware version at boot.,
 F6.03,F6,3,Read the rails on USB,"Meter on DC volts: the Teensy socket's VIN pad to ground; a 3V3 pin to ground; then, at the panel end of the ribbon, pin 26 to pin 21 or 23 (ground).",About 5 V on VIN and at the panel; 3.3 V on +3V3; nothing warm.,"If VIN reads nothing with the Teensy running, its USB-to-VIN link is open: stop and note it - do not bridge it without asking."
-F6.04,F6,4,Connect the bench bus,"The PMU simulator Teensy with its transceiver module (P143), on its own USB lead: CAN H to DP-DCU 12, CAN L to DP-DCU 13, 120 Ω (P070) across the pair at each end.",The unit's frames show on the simulator: the panel-key frame 0x400 about twice a second.,"If no frame passes on USB power, note it and go on: the bus is proven again in the car at E26."
-F6.05,F6,5,Read every key,"Press each panel key in turn: fan mode, recirculate, rear defog, mirror defog, the two window switches up and down, and the CUR's hatch and fuel-door keys if the CUR is connected (its link is DP-DCU 36-47).","Each press and release registers once, on its own key. No output moves: none has 12 V.",
+F6.04,F6,4,Connect the bench bus,"The PMU simulator Teensy with its transceiver module (P143), on its own USB lead: CAN H to DP-DCU-A 20, CAN L to DP-DCU-A 21, 120 Ω (P070) across the pair at each end.",The unit's frames show on the simulator: the panel-key frame 0x400 about twice a second.,"If no frame passes on USB power, note it and go on: the bus is proven again in the car at E26."
+F6.05,F6,5,Read every key,"Press each panel key in turn: fan mode, recirculate, rear defog, mirror defog, the two window switches up and down, and the CUR's hatch and fuel-door keys if the CUR is connected (its link is DP-DCU-B 15-18).","Each press and release registers once, on its own key. No output moves: none has 12 V.",
 F6.06,F6,6,Read the encoders and the thumbstick,Turn the centre knob and press it; turn each seat knob. Move the mirror stick in both axes and press it. Set the stick's centre and dead-band.,Each click counts once in the right direction; the stick rests at centre and reads both ways on both axes.,
 F6.07,F6,7,Check the screen and the lights,"The screen in its window lights and draws. Each lit key and symbol comes on with its function. With the left plate connected, its five symbols too.","A readable screen; every light works, none stuck on.",
-F6.08,F6,8,Check the temperature inputs,A 10 kΩ NTC (P154) on DP-DCU 33 / 34 and one from DP-DCU 10 to ground: compare each reading with the thermometer.,"Both within a degree or two of the thermometer - confirm. If a reading is absurd on USB power, note it: it is read again in the car at E39.",
+F6.08,F6,8,Check the temperature inputs,A 10 kΩ NTC (P154) on DP-DCU-B 9-10 and one from DP-DCU-B 12 to ground: compare each reading with the thermometer.,"Both within a degree or two of the thermometer - confirm. If a reading is absurd on USB power, note it: it is read again in the car at E39.",
 F6.09,F6,9,Restart it a few times,"Unplug and replug the USB lead three times, then upload the firmware once more, which restarts the Teensy.","It comes back the same way each time: version printed, screen up, no key registering by itself.",
 F6.10,F6,10,Write down what waits for the car,"Nothing below can be tried on USB; each is proven at the row named, into its real load:
 first 12 V on the unit, every command off at power-up and through a reset, the window commands, the mirror-heat feed, the wake request and the sleeping current: E26
@@ -112,7 +112,7 @@ E37.08,E37,8,Test every wire,Meter on continuity. With D1 still unplugged at the
 E37.09,E37,9,Close the driver door up,"Seat the boot at both ends. Water shield back on and sealed all round. Trim panel, arm rest, handle cover, winder handle. Latch D1 at the A-pillar boot.",Door trimmed; D1 latched,
 E37.10,E37,10,Do the passenger door the same way,Plug D2. Same cavities. The only difference is at the panel: its window legs are K7 / K8's and its fuse is F40.,"Passenger door wired, tested, trimmed; D2 latched",
 E37.11,E37,11,Leave the window fuses out and close the disconnect,F39 and F40 in the big-fuse bank stay empty until the regulators are fitted. Disconnect ON.,F39 and F40 empty; nothing in either door is live,
-E39.01,E39,1,Open the disconnect and check the breakout's runs,"The ten 20 AWG conductors of DP-DCU 26-35 were cut and pinned at E20: nine run from behind the Control Unit across the dash rail and down the centre to the HVAC case; the tenth, blue (cavity 35), goes down behind the centre stack to where the dash lamps' grounds meet - the select lever's and the switch panel's lamp plugs. Lay each on its route with slack; keep the bundle away from the blower's 12 AWG feed where you can.",Nine wires reach the HVAC case with slack; the tenth reaches the lamps' splice,Three blue signal wires look alike: read each label before it is cut to length.
+E39.01,E39,1,Open the disconnect and check the breakout's runs,"The ten 20 AWG conductors of DP-DCU-B 1-3, 5-11 were cut and pinned at E20: nine run from behind the Control Unit across the dash rail and down the centre to the HVAC case; the tenth, blue (cavity 35), goes down behind the centre stack to where the dash lamps' grounds meet - the select lever's and the switch panel's lamp plugs. Lay each on its route with slack; keep the bundle away from the blower's 12 AWG feed where you can.",Nine wires reach the HVAC case with slack; the tenth reaches the lamps' splice,Three blue signal wires look alike: read each label before it is cut to length.
 E39.02,E39,2,Split the 5 V and the ground into three at the HVAC case,"Cut each of the three servo extension leads so the servo-side plug keeps its tail. Join all three +5 V tails to the pink wire with one sealed butt splice, and all three ground tails to the black wire with another. Use the splice size that takes the combined strands.",One pink into three; one black into three,
 E39.03,E39,3,Join each signal wire to its servo lead,Mode: cavity 26's blue to the first lead's signal wire. Blend: cavity 27's. Recirculate: cavity 28's. A sealed butt splice each. Shrink them.,"Three servo plugs, each with signal, 5 V and ground",
 E39.04,E39,4,Label and park the three servo leads,"Label each plug MODE, BLEND, RECIRC. Tie each near its door's cable on the HVAC case, plug end covered.","Three labelled leads, out of the way of the pedals and the HVAC doors",
@@ -126,7 +126,7 @@ E40.02,E40,2,Route it up the hinge loop,"From the rear node alongside the tail-l
 E40.03,E40,3,Mount and cap L4-HRD,Clip the receptacle behind the hatch trim where a hand can reach it with the trim off. Dust cap (P036) on. Label it L4-HRD. Plug the other end into L4-RDR at the rear node.,Capped receptacle in the hatch; plug latched at the rear node,
 E40.04,E40,4,Test the rear run end to end,"With the Control Unit's plug DP-DCU unplugged, meter on continuity from its cavities 52, 53 and 54 to L4-HRD 1, 2 and 3 in the hatch. A helper or the long lead makes this a one-person job. Then each to its neighbours and to the body.",Three beeps; no crosses; nothing to the body,
 E40.05,E40,5,Mount and cap L2-RDR,"The front run's receptacle, on the front leg since E21: mount it behind the front bumper beam, facing down or sideways so it cannot fill with water, with a coil of slack. Dust cap on. Label it.",Capped receptacle behind the bumper,
-E40.06,E40,6,Test the front run,"Continuity from DP-DCU 49, 50 and 51 to L2-RDR 1, 2 and 3. Then each to its neighbours and to the body.",Three beeps; no crosses,
+E40.06,E40,6,Test the front run,"Continuity from the radar's former DP-DCU 49 (removed, D-731), 50 and 51 to L2-RDR 1, 2 and 3. Then each to its neighbours and to the body.",Three beeps; no crosses,
 E40.07,E40,7,Close the disconnect,Disconnect ON; the car as before. Nothing here is live until a sensor and the receiver's firmware exist.,As before,
 E35.01,E35,1,Walk every cabin connector before anything covers it,"Disconnect OPEN. At the dash post: every leg plug latched, wedgelocks in, sealing plugs in every empty cavity. At the instrument unit and the climate unit: every tail latched. At the A-pillar boots: D1 and D2 latched, relays seated, F14 in, F8 and F9 empty and labelled. Tug each plug once.",Nothing pulls off; nothing unlabelled,
 E35.02,E35,2,Check the water rule at the panel,"Every bundle arrives at the distribution panel, the PMU and each receptacle from below or through a drip loop. The PMU's connector faces down or sideways. Nothing sits in the lowest 50 mm of the footwell. Busbar cover on.",A drip run down any bundle would fall off before it reached a connector,
@@ -678,7 +678,7 @@ F2 · DIAG · 2 A - Diagnostic port +12 V - DP-DIAG 3
 F3 · SWITCH · 5 A - Key supply - ignition switch B terminal (and through it the K13 back-stop coil and the EMU Black's ignition signal G18, D-681) - L3-COL 10. The light …
 F12 · INTERIOR · 5 A - Interior / spot lamp H-06 - L4-R1 12, always-hot as the factory had it; the lamp's own DOOR / OFF / ON switch decides (D-462); the jamb switches are …
 F19 · COURTESY · 3 A - Courtesy lamps - glove box (L3-DASH 2) + luggage (L4-R1 15)
-F22 · CU-CONST · 3 A - CU logic, constant - DP-DCU 9
+F22 · CU-CONST · 3 A - CU logic, constant - DP-DCU-A 18
 F23 · WAKE · 3 A - The A8 wake stage's excitation rail (the hazard and the winks; the door stage is gone, D-686) - split off F3 by D-410
 F43 · BRAKE · 10 A - The brake lamps, hardwired (D-679): through the pedal switch F-11 (L3-COL 5 out, L3-COL 6 back) to the stop filaments at L4-R1 6; no PMU in the path
 F44 · ECU-CONST · 5 A - The EMU Black's constant +12 V, pin B13 (D-681; required for proper operation, 00-CAR SP-4151) - through the panel's gland on the ECU's black lead
@@ -693,12 +693,12 @@ F33 · RELEASE · 10 A - K3 / K4 terminals 30 and 86 - the hatch and fuel-door s
 F37 · POPUP-CMD · 5 A - K1 / K2 terminal 30 - the 12 V the changeovers steer to R or RY, the four commands into the motors' own relays (N12-N15 - L2-F1 13 / 14 / 17 and …
 F42 · AC-CLUTCH · 7.5 A - L1-E1 4 - the A/C clutch relay's contact feed (N127); no fuse fitted until the luxury stage's A/C
 F46 · REVERSE · 7.5 A - The reverse lamps, hardwired (D-690): to the 5-speed's reverse switch on L1-E1 10, back on L1-E1 17, out to L4-R1 11
-F47 · USB · 5 A - The CU's passenger-side USB-C charger module, DP-DCU 55 (D-691): a 16 AWG tap into a size-20 contact, so its own fuse ahead of it
+F47 · USB · 5 A - The CU's passenger-side USB-C charger module, DP-DCU-B 19 (D-691): a 16 AWG tap into a size-20 contact, so its own fuse ahead of it
 THE BIG-FUSE BANK at the feed stud:
 F30 · BLOCK-A-FEED · 40 A - Block A's fuse bus (N03)
 F39 · WIN-D · 20 A - The driver window's relay pair K5 / K6, terminals 87 (N16) - off the mini bank since D-685
 F40 · WIN-P · 20 A - The passenger window's relay pair K7 / K8, terminals 87 (N16) - off the mini bank since D-685
-F41 · COMFORT · 25 A - K16, the comfort relay, to DP-DCU-P 1, the CU's comfort inlet (N126, N17): the seats' heat and cool (2 x 5 A + 2 x 2.5 A), the servo rail and the …","One label per line, in order",
+F41 · COMFORT · 25 A - K16, the comfort relay, to DP-DCU-A 1 / 3, the CU's comfort inlet (N126, N17): the seats' heat and cool (2 x 5 A + 2 x 2.5 A), the servo rail and the …","One label per line, in order",
 E6.08,E6,8,Keep them in order,"Stick them in rows on a card: relays, block A, block B, the bank. They go on the panel at E51.","A card with every label, nothing missing against the two lists",
 E6.09,E6,9,Tick the row,,,
 E7.01,E7,1,Lay out the kit and print the labels,"The E24 resistor kit (P069), the 1N4148s (P161), 4 in offcuts of 16 AWG GRAY (P010), 3:1 adhesive heat-shrink (P077). Print one label per line of the lists below.","Labels in a row, parts in reach",
@@ -807,34 +807,34 @@ K2 · POPUP-R - Pop-up RH up / down command - a changeover: 12 V to R (up) or RY
   K2 87a: RY (down) of the RH motor E-04 - L2-F1 17 (N15) - no dynamic brake (SP-584, D-460)
 K3 · HATCH-REL - Hatch release select - fitted and wired this build (D-451); the CU grounds its coil through the release pulse (D-370, …
   K3 86: O10 release branch (N85) through F33 (10 A) - powered whenever O10 is on (D-465)
-  K3 85: DP-DCU 24 - the CU grounds it to pick the hatch (D-370)
+  K3 85: DP-DCU-B 13 - the CU grounds it to pick the hatch (D-370)
   K3 30: O10 release branch (N85) through F33 (10 A, D-465)
   K3 87: L4-R1 7 - hatch solenoid (N88)
 K4 · FUEL-REL - Fuel-door release select - fitted and wired this build (D-451); the CU grounds its coil through the release pulse …
   K4 86: O10 release branch (N85) through F33 (10 A) - powered whenever O10 is on (D-465)
-  K4 85: DP-DCU 25 - the CU grounds it to pick the fuel door (D-370)
+  K4 85: DP-DCU-B 14 - the CU grounds it to pick the fuel door (D-370)
   K4 30: O10 release branch (N85) through F33 (10 A, D-465)
   K4 87: L4-R1 8 - fuel-door solenoid (N89)
 K5 · WIN-D-UP - Driver window UP - half of a reversing pair with K6 (D-680); the motor's leg A ends at D1 1 until luxury fits the …
-  K5 86: DP-DCU 15 - the CU's window-up command, 12 V (N120, dcu_channels SN22)
+  K5 86: DP-DCU-A 14 - the CU's window-up command, 12 V (N120, dcu_channels SN22)
   K5 85: The ground bar (N121)
   K5 30: D1 1 - the driver window motor, leg A (N118)
   K5 87: F39 - the driver window fuse, big-fuse bank (N16)
   K5 87a: The ground bar (N121) - at rest both legs are grounded
 K6 · WIN-D-DN - Driver window DOWN - half of a reversing pair with K5 (D-680); the motor's leg B ends at D1 2
-  K6 86: DP-DCU 16 - the CU's window-down command, 12 V (N120)
+  K6 86: DP-DCU-A 15 - the CU's window-down command, 12 V (N120)
   K6 85: The ground bar (N121)
   K6 30: D1 2 - the driver window motor, leg B (N118)
   K6 87: F39 (N16)
   K6 87a: The ground bar (N121)
 K7 · WIN-P-UP - Passenger window UP - half of a reversing pair with K8 (D-680); leg A at D2 1
-  K7 86: DP-DCU 17 - the CU's window-up command, 12 V (N120)
+  K7 86: DP-DCU-A 16 - the CU's window-up command, 12 V (N120)
   K7 85: The ground bar (N121)
   K7 30: D2 1 - the passenger window motor, leg A (N119)
   K7 87: F40 - the passenger window fuse, big-fuse bank (N16)
   K7 87a: The ground bar (N121)
 K8 · WIN-P-DN - Passenger window DOWN - half of a reversing pair with K7 (D-680); leg B at D2 2
-  K8 86: DP-DCU 18 - the CU's window-down command, 12 V (N120)
+  K8 86: DP-DCU-A 17 - the CU's window-down command, 12 V (N120)
   K8 85: The ground bar (N121)
   K8 30: D2 2 - the passenger window motor, leg B (N119)
   K8 87: F40 (N16)
@@ -858,7 +858,7 @@ K16 · COMFORT - Comfort feed relay - the CU's comfort inlet (D-614), enabled by
   K16 86: O15 (N110)
   K16 85: The ground bar
   K16 30: The feed stud through F41 (25 A, N126)
-  K16 87: DP-DCU-P 1 (N17)
+  K16 87: DP-DCU-A 1 / 3 (N17)
 K17 · HORN - Horn relay (D-690): the steering-wheel pad grounds the coil, the relay feeds both horns - instant, asleep or awake, PMU …
   K17 86: F45 (15 A, block A) (N134)
   K17 85: L3-COL 7 - the horn pad, which grounds it through the column (N135)
@@ -866,14 +866,14 @@ K17 · HORN - Horn relay (D-690): the steering-wheel pad grounds the coil, the r
   K17 87: L2-F1 7 - the horns (N136)",Every terminal wired as its row says; a relay plugged in only at E55,"K1 and K2 are changeovers: 87 is up (R), 87a is down (RY) - do not swap them"
 E52.04,E52,4,The ground bar,"Every conductor that lands on the bar from inside the panel:
 N07 · K11 terminal 85 → The ground bar · 16 BLK
-N102 · Receptacle DP-DCU-P 2 → The ground bar · 12 BLK - The CU's comfort return (D-382, D-612): one 12 AWG on the DTP 2-way's size-12 contact, …
+N102 · Receptacle DP-DCU-A 2 / 4 → The ground bar · 12 BLK - The CU's comfort return (D-382, D-612): one 12 AWG on the DTP 2-way's size-12 contact, …
 N121 · K5, K6, K7, K8 terminals 85 and 87a → The ground bar · 14 BLK - D-680: the coils' returns and the pairs' rest-state grounds
 N132 · The EMU Black's ECU ground, black 39 pin 28 (B28) → The ground bar · 16 BLK - D-681: the ECU's logic ground at the panel; its power grounds go to the block (N133)
 Then the two lugs: N57 (PMU pin 25, 10 AWG, 6 in or less) and N58 (the 4 AWG chassis lead, P261) - lugs, heavy-wall shrink, torque, paint.",Every return on the bar; the two lugs torqued and marked,
 E52.05,E52,5,The small board's conductors,"From the board's labelled terminals (E50) to the PMU's pins and the panel:
 N06 · K11 terminal 86 → PMU pin 8 (O22) — tapped at the wake-strip input 5 · 16 RED
 N09 · PMU pin 39 (O2) tap and PMU pin 26 (O3) tap, each through a 1N5819 (anode to the output) on the small board → K1 terminal 86 and K2 terminal 86 (block A) · 14 RED - The pop-up coils' lamps-up command (D-482): the lamps are up whenever either beam is lit; …
-N24 · PMU pin 4 (O10) tap → K12 terminal 86; receptacle DP-ICU 1 (live); receptacle DP-DCU 55 (the CU's USB-C charger, N139); the hatch … · 16 RED - DP-DCU 9 left this output for F22 when it went constant (D-350); the USB charger joined …
+N24 · PMU pin 4 (O10) tap → K12 terminal 86; receptacle DP-ICU 1 (live); receptacle DP-DCU-B 19 (the CU's USB-C charger, N139); the hatch … · 16 RED - DP-DCU-A 18 left this output for F22 when it went constant (D-350); the USB charger joined …
 N36 · Wake stage 2 collector (A8 horn/hazard/wink) → Wake strip input 4 · 16 BLU
 N38 · Wake strip common rail (after the five 1N5819: ACC, RUN, the A8 stage, O22, the CU request) → PMU pin 7 (+12V SW) · 16 BLU - 10 kOhm bleed from this rail to the ground bar (D-056). Inputs 3 (door) and 6 (brake) are …
 N39 · PMU pin 15 (+5 V) → 100 kOhm to PMU pin 35 (A15) and 100 kOhm to PMU pin 22 (A16), on the small board · 16 PNK - Bias so a broken wire reads 0, not OFF (D-167). The 100 ohm oil-node pull-up is gone with …
@@ -890,7 +890,7 @@ STUD · +12V BATT · RED 2 AWG · Always-hot bus → PMU stud
 1 · BP_ECU (O13) · RED 12 AWG · Receptacle L1-E1 2 (12 AWG)
 2 · IGNITION (O12) · RED 12 AWG · Ignition - the BP coil pack's +12 V on L1-E1 1 (bp_devices DV02); and the O12 splice's fused branches in …
 3 · SPARE (O11) · ORN 14 AWG · CAPPED - pinned, capped at the panel
-4 · ACCESSORY (O10) · ORN 14 AWG · Accessory bus - head unit (ACC), the CU's USB-C charger (DP-DCU 55, D-691), K12 coil, the ICU's logic rail …
+4 · ACCESSORY (O10) · ORN 14 AWG · Accessory bus - head unit (ACC), the CU's USB-C charger (DP-DCU-B 19, D-691), K12 coil, the ICU's logic rail …
 5 · WIPE_HIGH (O9) · ORN 14 AWG · Wiper HIGH brush
 6 · TURN_L (O17) · RED 16 AWG · Turn LEFT front + rear + tell-tale sense (DP-ICU 16) — flashed in the PMU
 7 · +12V SW · BLU 16 AWG · Wake strip common rail (N38)
@@ -1159,52 +1159,52 @@ DP-ICU 19 · BLK 16 AWG · from GND · AEM wideband gauge ground (its own, D-596
 DP-ICU 21 · BLK 16 AWG · from GND · Ground
 DP-ICU 22 · RED 16 AWG · from O3 · High-beam tell-tale sense",Every conductor of the tail leaves the panel labelled,
 E54.10,E54,10,Start the DP-DCU tail at the panel,"DP-DCU - D-594: one Deutsch DRC 64-way right-angle header, a 24-way and a 40-way plug, size-20 contacts. Its conductors from the panel, labelled, far ends bare for E20:
-DP-DCU 1 · RED 16 AWG · from SN16 · Driver seat heat + (SN16, D-597)
-DP-DCU 2 · RED 16 AWG · from SN16 · Passenger seat heat + (SN16)
-DP-DCU 3 · RED 16 AWG · from SN16 · Driver seat cool + (SN16)
-DP-DCU 4 · RED 16 AWG · from SN16 · Passenger seat cool + (SN16)
-DP-DCU 9 · RED 20 AWG · from F22 · +12 V constant - DCU logic
-DP-DCU 10 · GRY 20 AWG · from L2-OAT 1 · Outside-air temperature, from the nose direct
-DP-DCU 11 · BLK 20 AWG · from GND · Ground
-DP-DCU 12 · YEL 20 tw AWG · from CAN2H · CAN2 H
-DP-DCU 13 · GRN 20 tw AWG · from CAN2L · CAN2 L
-DP-DCU 14 · BLU 20 AWG · from WAKE 7 · DCU wake request
-DP-DCU 15 · BLU 20 AWG · from SN22 · Window DRV up command
-DP-DCU 16 · BLU 20 AWG · from SN22 · Window DRV down command
-DP-DCU 17 · BLU 20 AWG · from SN22 · Window PASS up command
-DP-DCU 18 · BLU 20 AWG · from SN22 · Window PASS down command
-DP-DCU 19 · GRY 20 AWG · from SN17 · Mirror motor common (both mirrors)
-DP-DCU 20 · GRY 20 AWG · from SN17 · Mirror LEFT motor
-DP-DCU 21 · GRY 20 AWG · from SN17 · Mirror RIGHT motor
-DP-DCU 22 · GRY 20 AWG · from SN17 · Mirror clutch coils (both mirrors)
-DP-DCU 23 · RED 20 AWG · from SN16 · Mirror heat feed (DCU high-side)
-DP-DCU 24 · BLU 20 AWG · from K3 85 · Hatch release select - K3 coil return
-DP-DCU 25 · BLU 20 AWG · from K4 85 · Fuel-door release select - K4 coil return
-DP-DCU 26 · BLU 20 AWG · from SN15 · Servo signal - mode door
-DP-DCU 27 · BLU 20 AWG · from SN15 · Servo signal - blend door
-DP-DCU 28 · BLU 20 AWG · from SN15 · Servo signal - recirculate door
-DP-DCU 29 · PNK 20 AWG · from SN15 · Servo +5 V rail - the three door servos
-DP-DCU 30 · BLK 20 AWG · from SN15 · Servo ground - the three door servos
-DP-DCU 31 · BLU 20 AWG · from SN14 · Blower duty (PWM)
-DP-DCU 32 · BLK 20 AWG · from SN14 · Blower duty ground
-DP-DCU 33 · GRY 20 AWG · from SN11 · Cabin temperature sensor
-DP-DCU 34 · BLK 20 AWG · from SN11 · Cabin temperature sensor - return
-DP-DCU 35 · BLU 20 AWG · from SN31 · Dash-light return (dimmed, low side)
-DP-DCU 44 · GRY 20 AWG · from SN17 (the I2C bus) · PNL_SDA - I2C to the CUR board's LED driver
-DP-DCU 45 · GRY 20 AWG · from SN17 (the I2C bus) · PNL_SCL
-DP-DCU 46 · BLK 20 AWG · from SN17 (the I2C bus) · GND - the CUR board's lights and logic return
-DP-DCU 47 · PNK 20 AWG · from SN17 (the I2C bus) · +5V_PNL - the CUR board's LED supply
-DP-DCU 49 · GRY 20 AWG · Radar front sensor A - to the radar receiver inside the CU
-DP-DCU 50 · GRY 20 AWG · Radar front sensor B - to the radar receiver inside the CU
-DP-DCU 51 · GRY 20 AWG · Radar front sensor C - to the radar receiver inside the CU
-DP-DCU 52 · GRY 20 AWG · Radar rear sensor A - to the radar receiver inside the CU
-DP-DCU 53 · GRY 20 AWG · Radar rear sensor B - to the radar receiver inside the CU
-DP-DCU 54 · GRY 20 AWG · Radar rear sensor C - to the radar receiver inside the CU
-DP-DCU 55 · RED 16 AWG · from F47 · The CU's passenger-side USB-C charger, feed (SN33, D-691)
-DP-DCU 56 · BLK 16 AWG · from GND · The CU's passenger-side USB-C charger, return (SN33, D-691)",Every conductor of the tail leaves the panel labelled,
+DP-DCU-A 5 · RED 16 AWG · from SN16 · Driver seat heat + (SN16, D-597)
+DP-DCU-A 7 · RED 16 AWG · from SN16 · Passenger seat heat + (SN16)
+DP-DCU-A 6 · RED 16 AWG · from SN16 · Driver seat cool + (SN16)
+DP-DCU-A 8 · RED 16 AWG · from SN16 · Passenger seat cool + (SN16)
+DP-DCU-A 18 · RED 20 AWG · from F22 · +12 V constant - DCU logic
+DP-DCU-B 12 · GRY 20 AWG · from L2-OAT 1 · Outside-air temperature, from the nose direct
+DP-DCU-A 19 · BLK 20 AWG · from GND · Ground
+DP-DCU-A 20 · YEL 20 tw AWG · from CAN2H · CAN2 H
+DP-DCU-A 21 · GRN 20 tw AWG · from CAN2L · CAN2 L
+DP-DCU-A 22 · BLU 20 AWG · from WAKE 7 · DCU wake request
+DP-DCU-A 14 · BLU 20 AWG · from SN22 · Window DRV up command
+DP-DCU-A 15 · BLU 20 AWG · from SN22 · Window DRV down command
+DP-DCU-A 16 · BLU 20 AWG · from SN22 · Window PASS up command
+DP-DCU-A 17 · BLU 20 AWG · from SN22 · Window PASS down command
+DP-DCU-A 10 · GRY 20 AWG · from SN17 · Mirror motor common (both mirrors)
+DP-DCU-A 11 · GRY 20 AWG · from SN17 · Mirror LEFT motor
+DP-DCU-A 12 · GRY 20 AWG · from SN17 · Mirror RIGHT motor
+DP-DCU-A 13 · GRY 20 AWG · from SN17 · Mirror clutch coils (both mirrors)
+DP-DCU-A 9 · RED 20 AWG · from SN16 · Mirror heat feed (DCU high-side)
+DP-DCU-B 13 · BLU 20 AWG · from K3 85 · Hatch release select - K3 coil return
+DP-DCU-B 14 · BLU 20 AWG · from K4 85 · Fuel-door release select - K4 coil return
+DP-DCU-B 1 · BLU 20 AWG · from SN15 · Servo signal - mode door
+DP-DCU-B 2 · BLU 20 AWG · from SN15 · Servo signal - blend door
+DP-DCU-B 3 · BLU 20 AWG · from SN15 · Servo signal - recirculate door
+DP-DCU-B 5 · PNK 20 AWG · from SN15 · Servo +5 V rail - the three door servos
+DP-DCU-B 6 · BLK 20 AWG · from SN15 · Servo ground - the three door servos
+DP-DCU-B 7 · BLU 20 AWG · from SN14 · Blower duty (PWM)
+DP-DCU-B 8 · BLK 20 AWG · from SN14 · Blower duty ground
+DP-DCU-B 9 · GRY 20 AWG · from SN11 · Cabin temperature sensor
+DP-DCU-B 10 · BLK 20 AWG · from SN11 · Cabin temperature sensor - return
+DP-DCU-B 11 · BLU 20 AWG · from SN31 · Dash-light return (dimmed, low side)
+DP-DCU-B 15 · GRY 20 AWG · from SN17 (the I2C bus) · PNL_SDA - I2C to the CUR board's LED driver
+DP-DCU-B 16 · GRY 20 AWG · from SN17 (the I2C bus) · PNL_SCL
+DP-DCU-B 17 · BLK 20 AWG · from SN17 (the I2C bus) · GND - the CUR board's lights and logic return
+DP-DCU-B 18 · PNK 20 AWG · from SN17 (the I2C bus) · +5V_PNL - the CUR board's LED supply
+the radar's former DP-DCU 49 (removed, D-731) · GRY 20 AWG · Radar front sensor A - to the radar receiver inside the CU
+the radar's former DP-DCU 50 (removed, D-731) · GRY 20 AWG · Radar front sensor B - to the radar receiver inside the CU
+the radar's former DP-DCU 51 (removed, D-731) · GRY 20 AWG · Radar front sensor C - to the radar receiver inside the CU
+the radar's former DP-DCU 52 (removed, D-731) · GRY 20 AWG · Radar rear sensor A - to the radar receiver inside the CU
+the radar's former DP-DCU 53 (removed, D-731) · GRY 20 AWG · Radar rear sensor B - to the radar receiver inside the CU
+the radar's former DP-DCU 54 (removed, D-731) · GRY 20 AWG · Radar rear sensor C - to the radar receiver inside the CU
+DP-DCU-B 19 · RED 16 AWG · from F47 · The CU's passenger-side USB-C charger, feed (SN33, D-691)
+DP-DCU-B 20 · BLK 16 AWG · from GND · The CU's passenger-side USB-C charger, return (SN33, D-691)",Every conductor of the tail leaves the panel labelled,
 E54.11,E54,11,Start the DP-DCU-P tail at the panel,"DP-DCU-P - The CU's comfort power inlet (D-612): O15's feed and its return on size-12 contacts, because the DRC header's size-20 contacts are rated 7. Its conductors from the panel, labelled, far ends bare for E20:
-DP-DCU-P 1 · RED 12 AWG · from K16 87 · Comfort feed: the servo rail, the mirror heat, the seats' heat and cool (D-612)
-DP-DCU-P 2 · BLK 12 AWG · from GND · Comfort return to the distribution panel's ground star",Every conductor of the tail leaves the panel labelled,
+DP-DCU-A 1 / 3 · RED 12 AWG · from K16 87 · Comfort feed: the servo rail, the mirror heat, the seats' heat and cool (D-612)
+DP-DCU-A 2 / 4 · BLK 12 AWG · from GND · Comfort return to the distribution panel's ground star",Every conductor of the tail leaves the panel labelled,
 E54.12,E54,12,Start the DP-CUR tail at the panel,"DP-CUR - D-597: the CUR on one DRC 24; D-615: on a sealed pigtail, its inline receptacle mating the harness's DRC16-24SA plug, because a PCB-mount …. Its conductors from the panel, labelled, far ends bare for E20:
 DP-CUR 1 · GRY 16 AWG · from SN17 (the I2C bus) · PNL_SDA - I2C data to the CUR board's LED driver and I/O expander
 DP-CUR 2 · GRY 16 AWG · from SN17 (the I2C bus) · PNL_SCL - I2C clock to the CUR board
@@ -1216,28 +1216,28 @@ DP-CUR 7 · GRY 16 AWG · from A8 · Wink request - the 18 k / 33 k ladder
 DP-CUR 8 · BLK 16 AWG · from GND · Wink and hazard commons - the distribution panel's ground star
 DP-CUR 9 · GRY 16 AWG · from A8 · Hazard switch - the A8 ladder",Every conductor of the tail leaves the panel labelled,
 E54.13,E54,13,Start the L3-SD tail at the panel,"L3-SD - One plug per seat (D-610), a Deutsch DT 4-way since D-694: 1 heat +, 2 cool + (the CU's high-side switches), 3 the pads' return to the …. Its conductors from the panel, labelled, far ends bare for E20:
-L3-SD 1 · RED 16 AWG · from DP-DCU 1 · Driver seat heat +
-L3-SD 2 · RED 16 AWG · from DP-DCU 3 · Driver seat cool +
+L3-SD 1 · RED 16 AWG · from DP-DCU-A 5 · Driver seat heat +
+L3-SD 2 · RED 16 AWG · from DP-DCU-A 6 · Driver seat cool +
 L3-SD 3 · BLK 14 AWG · Driver seat pads' return",Every conductor of the tail leaves the panel labelled,
 E54.14,E54,14,Start the L3-SP tail at the panel,"L3-SP - As L3-SD, the passenger seat (D-694). Its conductors from the panel, labelled, far ends bare for E20:
-L3-SP 1 · RED 16 AWG · from DP-DCU 2 · Passenger seat heat +
-L3-SP 2 · RED 16 AWG · from DP-DCU 4 · Passenger seat cool +
+L3-SP 1 · RED 16 AWG · from DP-DCU-A 7 · Passenger seat heat +
+L3-SP 2 · RED 16 AWG · from DP-DCU-A 8 · Passenger seat cool +
 L3-SP 3 · BLK 14 AWG · Passenger seat pads' return",Every conductor of the tail leaves the panel labelled,
 E54.15,E54,15,Start the D1 tail at the panel,"D1 - Driver door, at the A-pillar boot (D-610) - RESERVED: pinned on the harness side, sealing plugs in the door plug; the door harness comes …. Its conductors from the panel, labelled, far ends bare for E20:
 D1 1 · RED 14 AWG · from K5 30 · Driver window motor, leg A
 D1 2 · RED 14 AWG · from K6 30 · Driver window motor, leg B
-D1 4 · GRY 16 AWG · from DP-DCU 19 · Mirror motor common
-D1 5 · GRY 16 AWG · from DP-DCU 20 · Mirror motor
-D1 6 · GRY 16 AWG · from DP-DCU 22 · Mirror clutch coil
-D1 7 · RED 16 AWG · from DP-DCU 23 · Mirror heat
+D1 4 · GRY 16 AWG · from DP-DCU-A 10 · Mirror motor common
+D1 5 · GRY 16 AWG · from DP-DCU-A 11 · Mirror motor
+D1 6 · GRY 16 AWG · from DP-DCU-A 13 · Mirror clutch coil
+D1 7 · RED 16 AWG · from DP-DCU-A 9 · Mirror heat
 D1 8 · BLK 16 AWG · from GND · Door ground",Every conductor of the tail leaves the panel labelled,
 E54.16,E54,16,Start the D2 tail at the panel,"D2 - Passenger door, at the A-pillar boot (D-610) - RESERVED: pinned on the harness side, sealing plugs in the door plug; the door harness comes …. Its conductors from the panel, labelled, far ends bare for E20:
 D2 1 · RED 14 AWG · from K7 30 · Passenger window motor, leg A
 D2 2 · RED 14 AWG · from K8 30 · Passenger window motor, leg B
-D2 4 · GRY 16 AWG · from DP-DCU 19 · Mirror motor common
-D2 5 · GRY 16 AWG · from DP-DCU 21 · Mirror motor
-D2 6 · GRY 16 AWG · from DP-DCU 22 · Mirror clutch coil
-D2 7 · RED 16 AWG · from DP-DCU 23 · Mirror heat
+D2 4 · GRY 16 AWG · from DP-DCU-A 10 · Mirror motor common
+D2 5 · GRY 16 AWG · from DP-DCU-A 12 · Mirror motor
+D2 6 · GRY 16 AWG · from DP-DCU-A 13 · Mirror clutch coil
+D2 7 · RED 16 AWG · from DP-DCU-A 9 · Mirror heat
 D2 8 · BLK 16 AWG · from GND · Door ground",Every conductor of the tail leaves the panel labelled,
 E54.17,E54,17,Start the DP-DIAG tail at the panel,"DP-DIAG - CAN1 laptop port + 2 A constant. Its conductors from the panel, labelled, far ends bare for E20:
 DP-DIAG 1 · YEL 16 tw AWG · from CAN1H · CAN1 H
@@ -1336,53 +1336,53 @@ DP-ICU 21 · #16 socket · BLK 16 AWG · LIVE · Ground → the ICU tail (D-270,
 DP-ICU 22 · #16 socket · RED 16 AWG · LIVE · High-beam tell-tale sense → the ICU tail (D-270, D-587) — the display draws it
 Each wire: strip, crimp the socket at its size, push in from the wire side until it clicks, tug; sealing plugs in the spares; the wedgelock or the jackscrew's plug body closed.",Every contact clicked and tugged; the spares plugged; the code DP-ICU on the shell,DRC size-20 sockets take 16-20 AWG: a 16 AWG strand outside the barrel will not seal
 E20.04,E20,4,Pin the DP-DCU plug at the tail's end,"DP-DCU: D-594: one Deutsch DRC 64-way right-angle header, a 24-way and a 40-way plug, size-20 contacts. 1-4 the seats' heat and cool on the + side (D-597, D-694), 5-8 …. Contacts by cavity (sockets):
-DP-DCU 1 · #16 socket · RED 16 AWG · LIVE · Driver seat heat + (SN16, D-597) → L3-SD 1
-DP-DCU 2 · #16 socket · RED 16 AWG · LIVE · Passenger seat heat + (SN16) → L3-SP 1
-DP-DCU 3 · #16 socket · RED 16 AWG · LIVE · Driver seat cool + (SN16) → L3-SD 2
-DP-DCU 4 · #16 socket · RED 16 AWG · LIVE · Passenger seat cool + (SN16) → L3-SP 2
-DP-DCU 9 · #16 socket · RED 20 AWG · LIVE · +12 V constant - DCU logic → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its tail to the distribution …
-DP-DCU 10 · #16 socket · GRY 20 AWG · LIVE · Outside-air temperature, from the nose direct → The outside-air thermistor at the nose, L2-OAT 1 (D-274), its run direct to the CU (D-612)
-DP-DCU 11 · #16 socket · BLK 20 AWG · LIVE · Ground → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its tail to the distribution …
-DP-DCU 12 · #16 socket · YEL 20 tw AWG · LIVE · CAN2 H → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its tail to the distribution …
-DP-DCU 13 · #16 socket · GRN 20 tw AWG · LIVE · CAN2 L → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its tail to the distribution …
-DP-DCU 14 · #16 socket · BLU 20 AWG · LIVE · DCU wake request → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its tail to the distribution …
-DP-DCU 15 · #16 socket · BLU 20 AWG · LIVE · Window DRV up command → the distribution panel: the windows' H-bridge inputs (D-610)
-DP-DCU 16 · #16 socket · BLU 20 AWG · LIVE · Window DRV down command → the distribution panel: the windows' H-bridge inputs (D-610)
-DP-DCU 17 · #16 socket · BLU 20 AWG · LIVE · Window PASS up command → the distribution panel: the windows' H-bridge inputs (D-610)
-DP-DCU 18 · #16 socket · BLU 20 AWG · LIVE · Window PASS down command → the distribution panel: the windows' H-bridge inputs (D-610)
-DP-DCU 19 · #16 socket · GRY 20 AWG · LIVE · Mirror motor common (both mirrors) → the doors' mirror pins, D1 / D2 (D-610)
-DP-DCU 20 · #16 socket · GRY 20 AWG · LIVE · Mirror LEFT motor → the doors' mirror pins, D1 / D2 (D-610)
-DP-DCU 21 · #16 socket · GRY 20 AWG · LIVE · Mirror RIGHT motor → the doors' mirror pins, D1 / D2 (D-610)
-DP-DCU 22 · #16 socket · GRY 20 AWG · LIVE · Mirror clutch coils (both mirrors) → the doors' mirror pins, D1 / D2 (D-610)
-DP-DCU 23 · #16 socket · RED 20 AWG · LIVE · Mirror heat feed (DCU high-side) → D1 7 · D2 7 - the mirrors' heat (D-610)
-DP-DCU 24 · #16 socket · BLU 20 AWG · LIVE · Hatch release select - K3 coil return → the distribution panel: K3's smart switch input (D-597)
-DP-DCU 25 · #16 socket · BLU 20 AWG · LIVE · Fuel-door release select - K4 coil return → the distribution panel: K4's smart switch input (D-597)
-DP-DCU 26 · #16 socket · BLU 20 AWG · LIVE · Servo signal - mode door → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
-DP-DCU 27 · #16 socket · BLU 20 AWG · LIVE · Servo signal - blend door → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
-DP-DCU 28 · #16 socket · BLU 20 AWG · LIVE · Servo signal - recirculate door → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
-DP-DCU 29 · #16 socket · PNK 20 AWG · LIVE · Servo +5 V rail - the three door servos → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
-DP-DCU 30 · #16 socket · BLK 20 AWG · LIVE · Servo ground - the three door servos → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
-DP-DCU 31 · #16 socket · BLU 20 AWG · LIVE · Blower duty (PWM) → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
-DP-DCU 32 · #16 socket · BLK 20 AWG · LIVE · Blower duty ground → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
-DP-DCU 33 · #16 socket · GRY 20 AWG · LIVE · Cabin temperature sensor → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
-DP-DCU 34 · #16 socket · BLK 20 AWG · LIVE · Cabin temperature sensor - return → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
-DP-DCU 35 · #16 socket · BLU 20 AWG · LIVE · Dash-light return (dimmed, low side) → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
-DP-DCU 44 · #16 socket · GRY 20 AWG · LIVE · PNL_SDA - I2C to the CUR board's LED driver → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its CUR breakout: the cable …
-DP-DCU 45 · #16 socket · GRY 20 AWG · LIVE · PNL_SCL → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its CUR breakout: the cable …
-DP-DCU 46 · #16 socket · BLK 20 AWG · LIVE · GND - the CUR board's lights and logic return → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its CUR breakout: the cable …
-DP-DCU 47 · #16 socket · PNK 20 AWG · LIVE · +5V_PNL - the CUR board's LED supply → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its CUR breakout: the cable …
-DP-DCU 49 · #16 socket · GRY 20 AWG · CAPPED · Radar front sensor A - to the radar receiver inside the CU → L2-RDR 1
-DP-DCU 50 · #16 socket · GRY 20 AWG · CAPPED · Radar front sensor B - to the radar receiver inside the CU → L2-RDR 2
-DP-DCU 51 · #16 socket · GRY 20 AWG · CAPPED · Radar front sensor C - to the radar receiver inside the CU → L2-RDR 3
-DP-DCU 52 · #16 socket · GRY 20 AWG · CAPPED · Radar rear sensor A - to the radar receiver inside the CU → L4-RDR 1
-DP-DCU 53 · #16 socket · GRY 20 AWG · CAPPED · Radar rear sensor B - to the radar receiver inside the CU → L4-RDR 2
-DP-DCU 54 · #16 socket · GRY 20 AWG · CAPPED · Radar rear sensor C - to the radar receiver inside the CU → L4-RDR 3
-DP-DCU 55 · #16 socket · RED 16 AWG · LIVE · The CU's passenger-side USB-C charger, feed (SN33, D-691) → The 12 V-to-USB-C PD charger module behind the CU's face (DV29), inside the CU
-DP-DCU 56 · #16 socket · BLK 16 AWG · LIVE · The CU's passenger-side USB-C charger, return (SN33, D-691) → The charger module's ground, inside the CU
+DP-DCU-A 5 · #16 socket · RED 16 AWG · LIVE · Driver seat heat + (SN16, D-597) → L3-SD 1
+DP-DCU-A 7 · #16 socket · RED 16 AWG · LIVE · Passenger seat heat + (SN16) → L3-SP 1
+DP-DCU-A 6 · #16 socket · RED 16 AWG · LIVE · Driver seat cool + (SN16) → L3-SD 2
+DP-DCU-A 8 · #16 socket · RED 16 AWG · LIVE · Passenger seat cool + (SN16) → L3-SP 2
+DP-DCU-A 18 · #16 socket · RED 20 AWG · LIVE · +12 V constant - DCU logic → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its tail to the distribution …
+DP-DCU-B 12 · #16 socket · GRY 20 AWG · LIVE · Outside-air temperature, from the nose direct → The outside-air thermistor at the nose, L2-OAT 1 (D-274), its run direct to the CU (D-612)
+DP-DCU-A 19 · #16 socket · BLK 20 AWG · LIVE · Ground → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its tail to the distribution …
+DP-DCU-A 20 · #16 socket · YEL 20 tw AWG · LIVE · CAN2 H → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its tail to the distribution …
+DP-DCU-A 21 · #16 socket · GRN 20 tw AWG · LIVE · CAN2 L → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its tail to the distribution …
+DP-DCU-A 22 · #16 socket · BLU 20 AWG · LIVE · DCU wake request → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its tail to the distribution …
+DP-DCU-A 14 · #16 socket · BLU 20 AWG · LIVE · Window DRV up command → the distribution panel: the windows' H-bridge inputs (D-610)
+DP-DCU-A 15 · #16 socket · BLU 20 AWG · LIVE · Window DRV down command → the distribution panel: the windows' H-bridge inputs (D-610)
+DP-DCU-A 16 · #16 socket · BLU 20 AWG · LIVE · Window PASS up command → the distribution panel: the windows' H-bridge inputs (D-610)
+DP-DCU-A 17 · #16 socket · BLU 20 AWG · LIVE · Window PASS down command → the distribution panel: the windows' H-bridge inputs (D-610)
+DP-DCU-A 10 · #16 socket · GRY 20 AWG · LIVE · Mirror motor common (both mirrors) → the doors' mirror pins, D1 / D2 (D-610)
+DP-DCU-A 11 · #16 socket · GRY 20 AWG · LIVE · Mirror LEFT motor → the doors' mirror pins, D1 / D2 (D-610)
+DP-DCU-A 12 · #16 socket · GRY 20 AWG · LIVE · Mirror RIGHT motor → the doors' mirror pins, D1 / D2 (D-610)
+DP-DCU-A 13 · #16 socket · GRY 20 AWG · LIVE · Mirror clutch coils (both mirrors) → the doors' mirror pins, D1 / D2 (D-610)
+DP-DCU-A 9 · #16 socket · RED 20 AWG · LIVE · Mirror heat feed (DCU high-side) → D1 7 · D2 7 - the mirrors' heat (D-610)
+DP-DCU-B 13 · #16 socket · BLU 20 AWG · LIVE · Hatch release select - K3 coil return → the distribution panel: K3's smart switch input (D-597)
+DP-DCU-B 14 · #16 socket · BLU 20 AWG · LIVE · Fuel-door release select - K4 coil return → the distribution panel: K4's smart switch input (D-597)
+DP-DCU-B 1 · #16 socket · BLU 20 AWG · LIVE · Servo signal - mode door → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
+DP-DCU-B 2 · #16 socket · BLU 20 AWG · LIVE · Servo signal - blend door → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
+DP-DCU-B 3 · #16 socket · BLU 20 AWG · LIVE · Servo signal - recirculate door → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
+DP-DCU-B 5 · #16 socket · PNK 20 AWG · LIVE · Servo +5 V rail - the three door servos → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
+DP-DCU-B 6 · #16 socket · BLK 20 AWG · LIVE · Servo ground - the three door servos → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
+DP-DCU-B 7 · #16 socket · BLU 20 AWG · LIVE · Blower duty (PWM) → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
+DP-DCU-B 8 · #16 socket · BLK 20 AWG · LIVE · Blower duty ground → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
+DP-DCU-B 9 · #16 socket · GRY 20 AWG · LIVE · Cabin temperature sensor → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
+DP-DCU-B 10 · #16 socket · BLK 20 AWG · LIVE · Cabin temperature sensor - return → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
+DP-DCU-B 11 · #16 socket · BLU 20 AWG · LIVE · Dash-light return (dimmed, low side) → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its HVAC breakout down RT14. …
+DP-DCU-B 15 · #16 socket · GRY 20 AWG · LIVE · PNL_SDA - I2C to the CUR board's LED driver → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its CUR breakout: the cable …
+DP-DCU-B 16 · #16 socket · GRY 20 AWG · LIVE · PNL_SCL → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its CUR breakout: the cable …
+DP-DCU-B 17 · #16 socket · BLK 20 AWG · LIVE · GND - the CUR board's lights and logic return → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its CUR breakout: the cable …
+DP-DCU-B 18 · #16 socket · PNK 20 AWG · LIVE · +5V_PNL - the CUR board's LED supply → In the DRC 64's plugs at the end of the L3 leg's Control Unit branch (D-594), in its CUR breakout: the cable …
+the radar's former DP-DCU 49 (removed, D-731) · #16 socket · GRY 20 AWG · CAPPED · Radar front sensor A - to the radar receiver inside the CU → L2-RDR 1
+the radar's former DP-DCU 50 (removed, D-731) · #16 socket · GRY 20 AWG · CAPPED · Radar front sensor B - to the radar receiver inside the CU → L2-RDR 2
+the radar's former DP-DCU 51 (removed, D-731) · #16 socket · GRY 20 AWG · CAPPED · Radar front sensor C - to the radar receiver inside the CU → L2-RDR 3
+the radar's former DP-DCU 52 (removed, D-731) · #16 socket · GRY 20 AWG · CAPPED · Radar rear sensor A - to the radar receiver inside the CU → L4-RDR 1
+the radar's former DP-DCU 53 (removed, D-731) · #16 socket · GRY 20 AWG · CAPPED · Radar rear sensor B - to the radar receiver inside the CU → L4-RDR 2
+the radar's former DP-DCU 54 (removed, D-731) · #16 socket · GRY 20 AWG · CAPPED · Radar rear sensor C - to the radar receiver inside the CU → L4-RDR 3
+DP-DCU-B 19 · #16 socket · RED 16 AWG · LIVE · The CU's passenger-side USB-C charger, feed (SN33, D-691) → The 12 V-to-USB-C PD charger module behind the CU's face (DV29), inside the CU
+DP-DCU-B 20 · #16 socket · BLK 16 AWG · LIVE · The CU's passenger-side USB-C charger, return (SN33, D-691) → The charger module's ground, inside the CU
 Each wire: strip, crimp the socket at its size, push in from the wire side until it clicks, tug; sealing plugs in the spares; the wedgelock or the jackscrew's plug body closed.",Every contact clicked and tugged; the spares plugged; the code DP-DCU on the shell,DRC size-20 sockets take 16-20 AWG: a 16 AWG strand outside the barrel will not seal
 E20.05,E20,5,Pin the DP-DCU-P plug at the tail's end,"DP-DCU-P: The CU's comfort power inlet (D-612): O15's feed and its return on size-12 contacts, because the DRC header's size-20 contacts are rated 7.5 A and the feed's …. Contacts by cavity (sockets):
-DP-DCU-P 1 · #16 socket · RED 12 AWG · CAPPED · Comfort feed: the servo rail, the mirror heat, the seats' … → 
-DP-DCU-P 2 · #16 socket · BLK 12 AWG · CAPPED · Comfort return to the distribution panel's ground star → 
+DP-DCU-A 1 / 3 · #16 socket · RED 12 AWG · CAPPED · Comfort feed: the servo rail, the mirror heat, the seats' … → 
+DP-DCU-A 2 / 4 · #16 socket · BLK 12 AWG · CAPPED · Comfort return to the distribution panel's ground star → 
 Each wire: strip, crimp the socket at its size, push in from the wire side until it clicks, tug; sealing plugs in the spares; the wedgelock or the jackscrew's plug body closed.",Every contact clicked and tugged; the spares plugged; the code DP-DCU-P on the shell,DRC size-20 sockets take 16-20 AWG: a 16 AWG strand outside the barrel will not seal
 E20.06,E20,6,Pin the DP-CUR plug at the tail's end,"DP-CUR: D-597: the CUR on one DRC 24; D-615: on a sealed pigtail, its inline receptacle mating the harness's DRC16-24SA plug, because a PCB-mount DRC 24 (74 mm) cannot …. Contacts by cavity (sockets):
 DP-CUR 1 · #16 socket · GRY 16 AWG · LIVE · PNL_SDA - I2C data to the CUR board's LED driver and I/O … → On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG conductor through …
@@ -1446,10 +1446,10 @@ Horn pad - Steering wheel (kept). Terminals: contact -> L3-COL 7 -> K17 terminal
 E20.15,E20,15,End L3-COL at the pedals,"Brake pedal switch - F-11 (new, P085) - the brake lamps' switch, hardwired (D-679). Terminals: Terminal 1 <- L3-COL 5 (F43, 10 A, always-hot); Terminal 2 -> L3-COL 6 -> the panel's splice -> L4-R1 6, the stop lamps; No ladder, no PMU: the lamps light the instant the pedal moves, asleep or awake. The wake plunger of D-278 is gone. Plug: Not picked (02-electrical P085, any 2-terminal type, Standard SLS-52 class, not carted), so its plug cannot be known until it is. The factory switch F-11 has a 2-way connector, 2 wires on the diagram (GW, W) - confirm (diagram; leg end: new-connector). L3-COL 5 to one terminal, L3-COL 6 to the other - no resistor.
 Clutch pedal switch - The crank interlock on the FB manual pedal box (01-engine BP10, D-653): a plain switch closed with the pedal down. Terminals: Terminal 1 -> L3-COL 14 -> the PMU's A4 through 8.2 kOhm on the panel's small board; a 47 kOhm baseline potted at the switch (D-610); Terminal 2 -> the column ground. Plug: Not picked (the pedal box is the engine project's, CL02): a 2-terminal switch, its plug unknown until picked - confirm (unknown; leg end: new-connector). L3-COL 14 to one terminal through nothing (the 8.2 kΩ is on the panel's board); the 47 kΩ baseline potted across the two terminals at the switch; the other terminal to the column ground.
 Parking brake switch - C-04 (kept). Terminals: BR → L3-COL 13. Plug: Factory single-way connector C-04, 1 wire on the diagram (BR); the switch grounds through its body. Whether it is a bare push-on terminal or a 1-way housing, and which half is on the part: not known - confirm (diagram; leg end: factory-plug). L3-COL 13 and the tap to L3-HU 3.",Three ends made and labelled,
-E20.16,E20,16,End L3-DASH and L3-HU,"Dash illumination lamps - E-06 heater panel, E-07 select lever, E-10 switch panel. Terminals: RL → L3-DASH 1; B → one splice → DP-DCU 35, the DCU's dash-light return, 16 AWG BLU (D-577). Plug: E-06 heater panel: 2-way connector, 2 wires on the diagram (RL, B). E-07 select lever: two single-way connectors (RL, B). E-10 switch panel: drawn as a bulb socket with 2 wires (RL, B); housing style, colour and which … (diagram; leg end: factory-plug). L3-DASH 1 to the lamps' RL; their B to one splice back to DP-DCU 35 (the dimmer's return).
+E20.16,E20,16,End L3-DASH and L3-HU,"Dash illumination lamps - E-06 heater panel, E-07 select lever, E-10 switch panel. Terminals: RL → L3-DASH 1; B → one splice → DP-DCU-B 11, the DCU's dash-light return, 16 AWG BLU (D-577). Plug: E-06 heater panel: 2-way connector, 2 wires on the diagram (RL, B). E-07 select lever: two single-way connectors (RL, B). E-10 switch panel: drawn as a bulb socket with 2 wires (RL, B); housing style, colour and which … (diagram; leg end: factory-plug). L3-DASH 1 to the lamps' RL; their B to one splice back to DP-DCU-B 11 (the dimmer's return).
 Glove box lamp - H-01 + switch H-02. Terminals: + → L3-DASH 2; − via the lid switch → dash ground. Plug: H-01 lamp: drawn as a bulb socket with 2 wires on the diagram (LO, BL). H-02 lid switch: one single-way connector (BL) and a ring terminal (B); housing style, colour and which half is on the part: not known - confirm (diagram; leg end: factory-plug).
 Head unit - Aftermarket - Pioneer DMH-W4660NEX (luxury LP55). Terminals: Red (ACC) -> L3-HU 1; Yellow (BATT) -> L3-HU 2 (F1 through K11, D-688); Orange (ILLUM) -> L3-DASH 1 (the O6 tap, D-687); Black -> the distribution panel's ground bar, 14 AWG BLK; REM (blue / white) -> the amplifier dock, L4-AMP 23, along RT30; pre-outs (RCA, front pair) -> the multicore P168 to the amplifier dock, L4-AMP 19-22 (balanced in at the upmix, luxury D-700); rear USB-C -> its own …. Plug: Pioneer DMH-W4660NEX (luxury LP55): the maker's installation sheet was not reached, so the unit's power connector, its ways and whether its power cord is in the box are not known - confirm (unknown; leg end: new-connector).
-The USB-C module of the old plan is gone from L3-HU 1: it is the CU's port (DP-DCU 55 / 56).",Each end made; the head unit's leads left cut to length and insulated until the unit is in (W2),
+The USB-C module of the old plan is gone from L3-HU 1: it is the CU's port (DP-DCU-B 19-20).",Each end made; the head unit's leads left cut to length and insulated until the unit is in (W2),
 E20.17,E20,17,Make the column and dash returns,"Every L3 return comes back to the panel's ground bar:
 G14 · The distribution panel's ground bar -> the chassis ground point outside the panel (D-603, … · 4 AWG x1 · about 1 ft - 4 AWG since D-677: it carries the blower, the comfort …
 G15 · Blower motor return — L3-BLW 2 → the distribution panel's ground star (through the final … · 12 AWG x1 · about 4 ft - confirm — hand estimate, not measured D-603: every dash …
@@ -1460,7 +1460,7 @@ G19 · Glove box lamp switch → the distribution panel's ground star · 16 AWG 
 G20 · Wink switch commons → the distribution panel's ground star · 16 AWG x2 · about 3 ft - confirm — hand estimate, not measured D-603: every dash …
 G21 · Brake pedal switch → the distribution panel's ground star · 16 AWG x1 · about 3 ft - confirm — hand estimate, not measured D-603: every dash …
 G22 · Turn / hazard / wiper stalk returns → the distribution panel's ground star · 16 AWG x3 · about 2 ft - confirm — hand estimate, not measured. The A1 / A2 / A8 …
-G36 · The CU's comfort return - DP-DCU-P 2 -> the distribution panel's ground bar · 12 AWG x1 · about 3 ft - D-382: the comfort current never shares the logic ground …
+G36 · The CU's comfort return - DP-DCU-A 2 / 4 -> the distribution panel's ground bar · 12 AWG x1 · about 3 ft - D-382: the comfort current never shares the logic ground …
 G42 · The seats' pads' returns - L3-SD 3 / L3-SP 3 -> a floor stud under each seat · 14 AWG x2 · about 1 ft - D-677, D-694: the pads' return (about 7.5 A per seat with …","One return per line, lugged or pinned, labelled",
 E20.18,E20,18,"Test: continuity end to end, every conductor","Meter on the beeper from each far end to its panel end (E54's labels), then to one neighbour.",Beeps to its own panel end only,
 E20.19,E20,19,Test: isolation,"Ohms from each conductor to the ground bar with everything unplugged: open, except the returns.",Open,
@@ -1547,7 +1547,7 @@ Washer pump - D-01. Terminals: LB (+) → L2-F1 8; LY (−) → front star, 16 A
 E21.08,E21,8,End the leg at the front lamps and the horns,"Front combo lamps - F-05 LH, F-06 RH. Terminals: GR / GO (turn) → L2-F1 9 (LH) · L2-F1 10 (RH); RG (park) → L2-F1 11 splice; B → front star, 16 AWG BLK. Plug: Factory connector F-05 / F-06, 3 wires on the diagram (RG, GR or GO, B); housing style, colour and which half is on the part: not known. The LED bulbs (luxury LP53) go in the lamp's own bulb holder, so the plug does not … (diagram; leg end: factory-plug).
 Front side markers - F-12 LH, F-13 RH. Terminals: RG → L2-F1 11 splice; B → front star, 16 AWG BLK. Plug: Factory connector F-12 / F-13, 2 wires on the diagram (B, RG); housing style, colour and which half is on the part: not known. The LED bulb (luxury LP53) goes in the lamp's own holder - confirm (diagram; leg end: factory-plug).
 Horns - F-09 LH, F-10 RH. Terminals: GY -> L2-F1 7 splice <- K17 87 on F45 (D-690); case -> front star, 14 AWG BLK ring under each mounting bolt. Plug: Single terminal per horn, 1 wire on the diagram (GY), labelled a single spade in 00-CAR's terminals rows; the case grounds through the bracket. Terminal size: not known - confirm (diagram; leg end: ring-or-spade).",Every lamp and horn end made,
-E21.09,E21,9,Fit the branch-end receptacles L2-OAT and L2-RDR,"L2-OAT (DT04-2P, P130) at the nose ahead of the radiator: cavity 1 the thermistor's signal to DP-DCU 10, cavity 2 a plug; L2-RDR (DT04-4P, P129) behind the bumper: 1-3 to DP-DCU 49-51, 4 a plug. Pin contacts, wedgelocks, dust caps (P125, P036).",Both receptacles capped,
+E21.09,E21,9,Fit the branch-end receptacles L2-OAT and L2-RDR,"L2-OAT (DT04-2P, P130) at the nose ahead of the radiator: cavity 1 the thermistor's signal to DP-DCU-B 12, cavity 2 a plug; L2-RDR (DT04-4P, P129) behind the bumper: 1-3 to the radar's former DP-DCU 49-51 (removed, D-731), 4 a plug. Pin contacts, wedgelocks, dust caps (P125, P036).",Both receptacles capped,
 E21.10,E21,10,Cap the two spares,"L2-F1 U (18) and L2-F1 V (19) end at the nose splice's bundle, each sealed under adhesive shrink and labelled SPARE / SPARE with its moulded letter.","Two capped, labelled spares",
 E21.11,E21,11,Make the ground returns to the front star,"Every L2 return goes to the front star stud on a ring:
 G05 · Front star stud → chassis · 10 AWG x1 · about 2 ft - confirm — hand estimate, not measured
@@ -1633,7 +1633,7 @@ Luggage lamp - H-11 + switch H-12. Terminals: + → L4-R1 15; − via the lid sw
 Interior / spot lamp - H-06. Terminals: + (LY) -> L4-R1 12, always-hot through F12 (D-462); - through its own DOOR / OFF / ON switch: ON -> roof-rail ground, 16 AWG BLK; DOOR -> RY, 16 AWG BLK, down the C-pillar with the lamp's run (RT23) and forward along the sill to both jamb switches (DV41), straight, no diodes (D-686; 00-CAR PT957 / SP-720: the factory grounds RY at the door switches PT644). Plug: H-06 on the mirror assembly: two single-way connectors on the diagram (LY, RY), read as bullet terminals in 00-CAR's terminals rows; no ground wire is drawn. Which half is on the lamp: not known - confirm (diagram; leg end: factory-plug).",Each end made; the solenoids' + leads through the hinge loop and behind the quarter trim,
 E22.08,E22,8,Make the jamb switch ends,"Door jamb switches - New plunger switches x2 (B-pillar), plain (D-686). Terminals: Each: one terminal <- the dome lamp's RY (DV39), the body grounds the switch in the jamb when the door opens - the factory circuit (00-CAR PT644). No resistor, no diodes: the door ladder A6 and the door wake are gone (D-686). Plug: New generic adjustable plunger pin switches (02-electrical P084, an unnamed 6-pack): no maker's sheet, so the terminal type and size are not known. One terminal each, the body grounding in the jamb - confirm (unknown; leg end: ring-or-spade).","One wire per switch, the lamp's RY; nothing else",
 E22.09,E22,9,End the tunnel run,"Road-speed pulse generator - Hall pulse generator on the transmission's speedo-drive boss in place of the cable — Dakota Digital SEN-01-4160 / …. Terminals: signal → DP-ICU 14, 18 in service loop; +12 V ← L4-R1 14 (an O10 tap); ground → rear star, 16 AWG BLK (G35). Plug: Not picked (02-electrical P113, Dakota Digital SEN-01-4160 / AutoMeter 5291 class, not carted, bought after M-2), so its plug cannot be known until it is; the devices row gives it 3 conductors (signal, +12 V, ground) - … (unknown; leg end: new-connector).",The road-speed sensor's three leads made (Y82 decides whether the sensor or the ECU's stream serves W2),
-E22.10,E22,10,Fit the branch-end receptacles L4-RDR and L4-HRD,"L4-RDR (DT04-4P) at the rear node and L4-HRD (DT04-4P) in the hatch behind the trim: 1-3 the radar pass-through to DP-DCU 52-54, 4 a plug; pin contacts, wedgelocks, dust caps.",Both capped,
+E22.10,E22,10,Fit the branch-end receptacles L4-RDR and L4-HRD,"L4-RDR (DT04-4P) at the rear node and L4-HRD (DT04-4P) in the hatch behind the trim: 1-3 the radar pass-through to the radar's former DP-DCU 52-54 (removed, D-731), 4 a plug; pin contacts, wedgelocks, dust caps.",Both capped,
 E22.11,E22,11,Cap the three spares,"L4-R1 S (16) and L4-R1 T (17) end at the rear node in the cargo bin, L4-R1 U (18) in the hatch after the hinge loop, each sealed and labelled SPARE / SPARE with its moulded letter.","Three capped, labelled spares",
 E22.12,E22,12,Make the ground returns,"Every L4 return goes to the rear star stud on a ring, except the roof-rail ground:
 G23 · Rear star stud → chassis · 10 AWG x1 · about 2 ft - confirm — hand estimate, not measured

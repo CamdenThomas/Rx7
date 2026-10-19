@@ -42,12 +42,12 @@
 <text x="434.0" y="626.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">F23, F43, F44, F45 and relays K1, K2, K3, K12, K17; block</text>
 <rect x="860.0" y="470.0" width="290.0" height="170.0" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
 <text x="874.0" y="496.0" font-size="16" text-anchor="start" font-weight="700" fill="#1f2328">Control Unit</text>
-<text x="874.0" y="518.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DCU · DRC26-24SA+DRC26-40SA · 43 of 64 …</text>
-<text x="874.0" y="534.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DCU-P · DTP06-2S · 2 of 2 in use</text>
-<text x="874.0" y="554.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the CU carrier (DCU in the tables), the face board</text>
-<text x="874.0" y="570.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">behind the eighth-pass face (D-602), the seats'</text>
-<text x="874.0" y="586.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">heat and cool on + side smart switches with no</text>
-<text x="874.0" y="602.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">fuses (D-597), the radar receiver once picked</text>
+<text x="874.0" y="518.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DCU-A · DRC16-24SA · 22 of 24 in use</text>
+<text x="874.0" y="534.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DCU-B · DRC16-24SB · 20 of 24 in use</text>
+<text x="874.0" y="554.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the CU carrier (DCU in the tables) on its</text>
+<text x="874.0" y="570.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">low-profile Teensy, the two seats' BTS7008-2EPA</text>
+<text x="874.0" y="586.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">high-side switches, the mirror driver and the</text>
+<text x="874.0" y="602.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">comfort feeds (D-719); the face board behind the</text>
 <rect x="1290.0" y="400.0" width="350.0" height="170.0" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
 <text x="1304.0" y="426.0" font-size="16" text-anchor="start" font-weight="700" fill="#1f2328">Bin box</text>
 <text x="1304.0" y="452.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the master disconnect, its knob through the lid (D-319); the</text>
