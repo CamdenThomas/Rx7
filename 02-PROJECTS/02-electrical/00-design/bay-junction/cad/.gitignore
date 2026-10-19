@@ -1,0 +1,3 @@
+# the drawing is rebuilt from the script beside it; the manifest and report in ../data are what the app reads
+*.step
+*.FCStd

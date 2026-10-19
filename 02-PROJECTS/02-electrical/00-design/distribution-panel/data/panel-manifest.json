@@ -1,0 +1,900 @@
+{
+ "glb": "boxes/DIST.glb",
+ "bytes": 4652,
+ "bbox_mm": [
+  [
+   -341.1,
+   -145.0,
+   0.0
+  ],
+  [
+   365.911,
+   151.0,
+   125.8
+  ]
+ ],
+ "size_mm": {
+  "x": 707.0,
+  "y": 296.0,
+  "z": 125.8
+ },
+ "plate_mm": {
+  "x": 420.0,
+  "y": 290.0,
+  "t": 3.0
+ },
+ "nodes": {
+  "case": [
+   "case:walls",
+   "case:lid",
+   "case:plug-wall"
+  ],
+  "inside": []
+ },
+ "name": "Distribution panel",
+ "holds": "Front zone (D-689): block A, a Bussmann RTMR 15305-5-6-4 (fuse bus fed by F30 from the stud, 5 micro relays, 10 mini fuses) - fuses F1, F2, F3, F12, F19, F22, F23, F43, F44, F45 and relays K1, K2, K3, K12, K17; block B, a Bussmann RTMR 15305-4-0-4 (no bus, each fuse fed on its own cavity, 5 micro relays, 10 mini fuses) - fuses F13, F15, F16, F20, F24, F33, F37, F42, F46 and relays K4, K5, K6, K7, K8; three single sockets (P006) - K11, K13, K16. Back zone: the feed stud (C03 in, C10 to the PMU's stud), the big-fuse bank F30, F39, F40, F41 (P241), the ground bar (N57, N58 out on 4 AWG, D-677), the main-feed TVS (P136), and one small board (P244): the A8 wake stage (wake_stages WS00-WS03, WS20-WS2A), the five wake-strip diodes and their bleed (N38), the A15 / A16 bias resistors (N39), the ladders' series resistors for the switches with their own wire (the horn pad is a relay now; the clutch pedal switch's 8.2 k, the pop-up diodes N09). No smart switch, no H-bridge, no custom power board (D-678, D-680, D-689)",
+ "joins": "plugs L1-E1, L1-E2, L1-E3 (engine, wired for the BP from day one, D-653), L2-F1 (front), L4-R1 (rear); hard-wired, with a plug only at the far end: L3-COL, L3-DASH, L3-HU and the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, D2, DP-DIAG, L3-BLW, L3-MOD; the 2 AWG feed on a stud; the 4 AWG ground lead from its bar to the chassis ground point (D-677); the PMU-24's 39-way lead and the EMU Black's two leads (black 39-way, grey 24-way) in through glands (D-674); the EMU Black's USB-C on a short extension to the glovebox (D-691)",
+ "where": "under the dash, driver-side footwell, one mounting plate: its front zone (the two relay-and-fuse blocks and three relay sockets) faces the footwell under a removable cover so every relay and fuse comes out by hand; its back zone (the feed stud, the big-fuse bank, the ground bar, the TVS and the small board) sits behind on the same plate; the PMU-24 and the EMU Black beside it on their own leads (D-674); the space assumed until M-1 (D-603); rules water-ingress",
+ "items": [
+  {
+   "id": "BLOCK-A",
+   "ref": "parts P262",
+   "name": "Bussmann RTMR 15305-5-6-4, deep cover - fuses F1, F2, F3, F12, F19, F22, F23, F43, F44, F45; relays K1, K2, K3, K12, K17 (fuse bus fed by F30 from the stud)",
+   "glb": "boxes/parts/DIST-BLOCK-A.glb",
+   "place": [
+    -145.3,
+    -90.0,
+    3.0
+   ],
+   "size_mm": [
+    105.4,
+    86.0,
+    112.8
+   ],
+   "top": 115.8,
+   "what": "a sealed relay-and-fuse block: 5 micro 280 relays and 10 mini fuses, Metri-Pack 280 rear terminals (P262)",
+   "source": "00-CAR SP-8258 to SP-8261 (Eaton's RTMR sheet, S-639); the size SP-8260, secondary - confirm",
+   "why": "boxes.holds: the front zone's two RTMR blocks (D-689)",
+   "on": "plate",
+   "bytes": 5196
+  },
+  {
+   "id": "BLOCK-B",
+   "ref": "parts P262",
+   "name": "Bussmann RTMR 15305-4-0-4, deep cover - fuses F13, F15, F16, F20, F24, F33, F37, F42, F46, F47; relays K4, K5, K6, K7, K8 (no bus - each fuse fed on its own cavity)",
+   "glb": "boxes/parts/DIST-BLOCK-B.glb",
+   "place": [
+    -29.9,
+    -90.0,
+    3.0
+   ],
+   "size_mm": [
+    105.4,
+    86.0,
+    112.8
+   ],
+   "top": 115.8,
+   "what": "a sealed relay-and-fuse block: 5 micro 280 relays and 10 mini fuses, Metri-Pack 280 rear terminals (P262)",
+   "source": "00-CAR SP-8258 to SP-8261 (Eaton's RTMR sheet, S-639); the size SP-8260, secondary - confirm",
+   "why": "boxes.holds: the front zone's two RTMR blocks (D-689)",
+   "on": "plate",
+   "bytes": 5196
+  },
+  {
+   "id": "K11-SOCKET",
+   "ref": "parts P006",
+   "name": "K11's panel-mount micro relay socket (P006)",
+   "glb": "boxes/parts/DIST-K11-SOCKET.glb",
+   "place": [
+    46.3,
+    -115.75,
+    3.0
+   ],
+   "size_mm": [
+    27.0,
+    34.5,
+    24.6
+   ],
+   "top": 27.6,
+   "what": "a panel-mount ISO micro 280 socket with its terminals",
+   "source": "harness_devices.py's stand-in size; TE's drawing not read - confirm",
+   "why": "boxes.holds: three single sockets (P006) - K11, K13, K16",
+   "on": "plate",
+   "bytes": 1804
+  },
+  {
+   "id": "K11",
+   "ref": "relays K11",
+   "name": "K11 HEAD-UNIT - ISO micro 280 relay (P003) in its socket",
+   "glb": "boxes/parts/DIST-K11.glb",
+   "place": [
+    46.3,
+    -115.75,
+    23.6
+   ],
+   "size_mm": [
+    15.5,
+    23.0,
+    36.6
+   ],
+   "top": 60.2,
+   "what": "Song Chuan 871 micro relay",
+   "source": "harness_devices.py's stand-in from the ISO 280 outline - confirm",
+   "why": "02-electrical relays K11 (box DIST, single socket)",
+   "on": "K11-SOCKET",
+   "bytes": 5048
+  },
+  {
+   "id": "K13-SOCKET",
+   "ref": "parts P006",
+   "name": "K13's panel-mount micro relay socket (P006)",
+   "glb": "boxes/parts/DIST-K13-SOCKET.glb",
+   "place": [
+    79.3,
+    -115.75,
+    3.0
+   ],
+   "size_mm": [
+    27.0,
+    34.5,
+    24.6
+   ],
+   "top": 27.6,
+   "what": "a panel-mount ISO micro 280 socket with its terminals",
+   "source": "harness_devices.py's stand-in size; TE's drawing not read - confirm",
+   "why": "boxes.holds: three single sockets (P006) - K11, K13, K16",
+   "on": "plate",
+   "bytes": 1804
+  },
+  {
+   "id": "K13",
+   "ref": "relays K13",
+   "name": "K13 FUEL-PUMP - ISO micro 280 relay (P003) in its socket",
+   "glb": "boxes/parts/DIST-K13.glb",
+   "place": [
+    79.3,
+    -115.75,
+    23.6
+   ],
+   "size_mm": [
+    15.5,
+    23.0,
+    36.6
+   ],
+   "top": 60.2,
+   "what": "Song Chuan 871 micro relay",
+   "source": "harness_devices.py's stand-in from the ISO 280 outline - confirm",
+   "why": "02-electrical relays K13 (box DIST, single socket)",
+   "on": "K13-SOCKET",
+   "bytes": 5048
+  },
+  {
+   "id": "K16-SOCKET",
+   "ref": "parts P006",
+   "name": "K16's panel-mount micro relay socket (P006)",
+   "glb": "boxes/parts/DIST-K16-SOCKET.glb",
+   "place": [
+    112.3,
+    -115.75,
+    3.0
+   ],
+   "size_mm": [
+    27.0,
+    34.5,
+    24.6
+   ],
+   "top": 27.6,
+   "what": "a panel-mount ISO micro 280 socket with its terminals",
+   "source": "harness_devices.py's stand-in size; TE's drawing not read - confirm",
+   "why": "boxes.holds: three single sockets (P006) - K11, K13, K16",
+   "on": "plate",
+   "bytes": 1804
+  },
+  {
+   "id": "K16",
+   "ref": "relays K16",
+   "name": "K16 COMFORT - ISO micro 280 relay (P003) in its socket",
+   "glb": "boxes/parts/DIST-K16.glb",
+   "place": [
+    112.3,
+    -115.75,
+    23.6
+   ],
+   "size_mm": [
+    15.5,
+    23.0,
+    36.6
+   ],
+   "top": 60.2,
+   "what": "Song Chuan 871 micro relay",
+   "source": "harness_devices.py's stand-in from the ISO 280 outline - confirm",
+   "why": "02-electrical relays K16 (box DIST, single socket)",
+   "on": "K16-SOCKET",
+   "bytes": 5048
+  },
+  {
+   "id": "FEED-STUD",
+   "ref": "cables C03, C10",
+   "name": "The feed stud: C03 (2 AWG from the bin box) in, C10 (2 AWG) to the PMU's stud, the big-fuse bank's leads",
+   "glb": "boxes/parts/DIST-FEED-STUD.glb",
+   "place": [
+    -178.0,
+    -10.0,
+    3.0
+   ],
+   "size_mm": [
+    40.0,
+    30.0,
+    47.0
+   ],
+   "top": 50.0,
+   "what": "an insulated bolt-down stud base with a 3/8 in stud",
+   "source": "estimate (panel_params FEED_*); no part picked",
+   "why": "boxes.holds: the feed stud (C03 in, C10 to the PMU's stud)",
+   "on": "plate",
+   "bytes": 4936
+  },
+  {
+   "id": "F30",
+   "ref": "fuses F30",
+   "name": "F30 40 A BLOCK-A-FEED - a bolt-mount MIDI / MAXI holder of the big-fuse bank (P241)",
+   "glb": "boxes/parts/DIST-F30.glb",
+   "place": [
+    -130.0,
+    -10.0,
+    3.0
+   ],
+   "size_mm": [
+    40.0,
+    22.0,
+    32.0
+   ],
+   "top": 35.0,
+   "what": "a bolt-mount holder with its MAXI fuse",
+   "source": "estimate (panel_params BIG_*); the holder is Y69's part to pick",
+   "why": "02-electrical fuses F30 (the big-fuse bank at the feed stud, D-689)",
+   "on": "plate",
+   "bytes": 2220
+  },
+  {
+   "id": "F39",
+   "ref": "fuses F39",
+   "name": "F39 20 A WIN-D - a bolt-mount MIDI / MAXI holder of the big-fuse bank (P241)",
+   "glb": "boxes/parts/DIST-F39.glb",
+   "place": [
+    -82.0,
+    -10.0,
+    3.0
+   ],
+   "size_mm": [
+    40.0,
+    22.0,
+    32.0
+   ],
+   "top": 35.0,
+   "what": "a bolt-mount holder with its MAXI fuse",
+   "source": "estimate (panel_params BIG_*); the holder is Y69's part to pick",
+   "why": "02-electrical fuses F39 (the big-fuse bank at the feed stud, D-689)",
+   "on": "plate",
+   "bytes": 2220
+  },
+  {
+   "id": "F40",
+   "ref": "fuses F40",
+   "name": "F40 20 A WIN-P - a bolt-mount MIDI / MAXI holder of the big-fuse bank (P241)",
+   "glb": "boxes/parts/DIST-F40.glb",
+   "place": [
+    -34.0,
+    -10.0,
+    3.0
+   ],
+   "size_mm": [
+    40.0,
+    22.0,
+    32.0
+   ],
+   "top": 35.0,
+   "what": "a bolt-mount holder with its MAXI fuse",
+   "source": "estimate (panel_params BIG_*); the holder is Y69's part to pick",
+   "why": "02-electrical fuses F40 (the big-fuse bank at the feed stud, D-689)",
+   "on": "plate",
+   "bytes": 2220
+  },
+  {
+   "id": "F41",
+   "ref": "fuses F41",
+   "name": "F41 25 A COMFORT - a bolt-mount MIDI / MAXI holder of the big-fuse bank (P241)",
+   "glb": "boxes/parts/DIST-F41.glb",
+   "place": [
+    14.0,
+    -10.0,
+    3.0
+   ],
+   "size_mm": [
+    40.0,
+    22.0,
+    32.0
+   ],
+   "top": 35.0,
+   "what": "a bolt-mount holder with its MAXI fuse",
+   "source": "estimate (panel_params BIG_*); the holder is Y69's part to pick",
+   "why": "02-electrical fuses F41 (the big-fuse bank at the feed stud, D-689)",
+   "on": "plate",
+   "bytes": 2220
+  },
+  {
+   "id": "GND-BAR",
+   "ref": "node_conductors N57, N58",
+   "name": "The ground bar: every return screw, the 4 AWG lead to the chassis ground point (N58), the PMU's pin 25 lead (N57)",
+   "glb": "boxes/parts/DIST-GND-BAR.glb",
+   "place": [
+    97.0,
+    -10.0,
+    3.0
+   ],
+   "size_mm": [
+    110.0,
+    12.0,
+    37.0
+   ],
+   "top": 40.0,
+   "what": "a copper bar on insulators with two 3/8 studs",
+   "source": "estimate (panel_params GND_*)",
+   "why": "boxes.holds: the ground bar (N57, N58 out on 4 AWG, D-677)",
+   "on": "plate",
+   "bytes": 8076
+  },
+  {
+   "id": "BOARD",
+   "ref": "parts P244",
+   "name": "The small board (P244): the A8 wake stage, the wake-strip diodes and bleed, the A15 / A16 bias resistors, the ladders' series resistors, the pop-up diodes",
+   "glb": "boxes/parts/DIST-BOARD.glb",
+   "place": [
+    -153.0,
+    47.0,
+    3.0
+   ],
+   "size_mm": [
+    90.0,
+    60.0,
+    9.6
+   ],
+   "top": 12.6,
+   "what": "one through-hole board on four standoffs",
+   "source": "estimate (panel_params BOARD_*); drawn at Y69 from its rows",
+   "why": "boxes.holds: one small board (P244)",
+   "on": "plate",
+   "bytes": 14444
+  },
+  {
+   "id": "TVS",
+   "ref": "parts P136",
+   "name": "The main-feed TVS (P136), on the board across the feed stud and the ground bar",
+   "glb": "boxes/parts/DIST-TVS.glb",
+   "place": [
+    -153.0,
+    47.0,
+    12.6
+   ],
+   "size_mm": [
+    22.0,
+    9.0,
+    9.0
+   ],
+   "top": 21.6,
+   "what": "an axial 5 kW load-dump TVS",
+   "source": "estimate (panel_params TVS_*); the part is not chosen",
+   "why": "boxes.holds: the main-feed TVS (P136)",
+   "on": "BOARD",
+   "bytes": 4412
+  },
+  {
+   "id": "L1-E1",
+   "ref": "housings L1-E1",
+   "name": "L1-E1 - HDP24-24-29PE receptacle (its plug HDP26-24-29SE)",
+   "glb": "boxes/parts/DIST-L1-E1.glb",
+   "place": [
+    -173.0,
+    119.0,
+    13.0
+   ],
+   "size_mm": [
+    50.0,
+    34.0,
+    50.0
+   ],
+   "top": 63.0,
+   "what": "an HDP24 24-shell flange receptacle in the plug wall",
+   "source": "the connectors' manifest (44 x 46 x 44); TE's drawing (Y79) not read - confirm",
+   "why": "boxes.joins: plug L1-E1",
+   "on": "wall",
+   "bytes": 6540
+  },
+  {
+   "id": "L1-E2",
+   "ref": "housings L1-E2",
+   "name": "L1-E2 - HDP24-24-31PE receptacle (its plug HDP26-24-31SE)",
+   "glb": "boxes/parts/DIST-L1-E2.glb",
+   "place": [
+    -119.0,
+    119.0,
+    13.0
+   ],
+   "size_mm": [
+    50.0,
+    34.0,
+    50.0
+   ],
+   "top": 63.0,
+   "what": "an HDP24 24-shell flange receptacle in the plug wall",
+   "source": "the connectors' manifest (44 x 46 x 44); TE's drawing (Y79) not read - confirm",
+   "why": "boxes.joins: plug L1-E2",
+   "on": "wall",
+   "bytes": 6540
+  },
+  {
+   "id": "L1-E3",
+   "ref": "housings L1-E3",
+   "name": "L1-E3 - HDP24-24-31PE receptacle (its plug HDP26-24-31SE)",
+   "glb": "boxes/parts/DIST-L1-E3.glb",
+   "place": [
+    -65.0,
+    119.0,
+    13.0
+   ],
+   "size_mm": [
+    50.0,
+    34.0,
+    50.0
+   ],
+   "top": 63.0,
+   "what": "an HDP24 24-shell flange receptacle in the plug wall",
+   "source": "the connectors' manifest (44 x 46 x 44); TE's drawing (Y79) not read - confirm",
+   "why": "boxes.joins: plug L1-E3",
+   "on": "wall",
+   "bytes": 6540
+  },
+  {
+   "id": "L2-F1",
+   "ref": "housings L2-F1",
+   "name": "L2-F1 - HDP24-24-21PE receptacle (its plug HDP26-24-21SE)",
+   "glb": "boxes/parts/DIST-L2-F1.glb",
+   "place": [
+    -11.0,
+    119.0,
+    13.0
+   ],
+   "size_mm": [
+    50.0,
+    34.0,
+    50.0
+   ],
+   "top": 63.0,
+   "what": "an HDP24 24-shell flange receptacle in the plug wall",
+   "source": "the connectors' manifest (44 x 46 x 44); TE's drawing (Y79) not read - confirm",
+   "why": "boxes.joins: plug L2-F1",
+   "on": "wall",
+   "bytes": 6540
+  },
+  {
+   "id": "L4-R1",
+   "ref": "housings L4-R1",
+   "name": "L4-R1 - HDP24-24-21PE receptacle (its plug HDP26-24-21SE)",
+   "glb": "boxes/parts/DIST-L4-R1.glb",
+   "place": [
+    43.0,
+    119.0,
+    13.0
+   ],
+   "size_mm": [
+    50.0,
+    34.0,
+    50.0
+   ],
+   "top": 63.0,
+   "what": "an HDP24 24-shell flange receptacle in the plug wall",
+   "source": "the connectors' manifest (44 x 46 x 44); TE's drawing (Y79) not read - confirm",
+   "why": "boxes.joins: plug L4-R1",
+   "on": "wall",
+   "bytes": 6540
+  },
+  {
+   "id": "L3-COL-GLAND",
+   "ref": "housings L3-COL",
+   "name": "L3-COL gland - the L3-COL bundle (hard-wired, a plug only at its far end)",
+   "glb": "boxes/parts/DIST-L3-COL-GLAND.glb",
+   "place": [
+    87.0,
+    138.5,
+    14.0
+   ],
+   "size_mm": [
+    22.0,
+    25.0,
+    22.0
+   ],
+   "top": 36.0,
+   "what": "an M20-class cable gland through the plug wall",
+   "source": "estimate (panel_params GLAND_*)",
+   "why": "boxes.joins: the L3-COL bundle (hard-wired, a plug only at its far end)",
+   "on": "wall",
+   "bytes": 4448
+  },
+  {
+   "id": "L3-DASH-GLAND",
+   "ref": "housings L3-DASH",
+   "name": "L3-DASH gland - the L3-DASH bundle (hard-wired, a plug only at its far end)",
+   "glb": "boxes/parts/DIST-L3-DASH-GLAND.glb",
+   "place": [
+    117.0,
+    138.5,
+    14.0
+   ],
+   "size_mm": [
+    22.0,
+    25.0,
+    22.0
+   ],
+   "top": 36.0,
+   "what": "an M20-class cable gland through the plug wall",
+   "source": "estimate (panel_params GLAND_*)",
+   "why": "boxes.joins: the L3-DASH bundle (hard-wired, a plug only at its far end)",
+   "on": "wall",
+   "bytes": 4452
+  },
+  {
+   "id": "L3-HU-GLAND",
+   "ref": "housings L3-HU",
+   "name": "L3-HU gland - the L3-HU bundle (hard-wired, a plug only at its far end)",
+   "glb": "boxes/parts/DIST-L3-HU-GLAND.glb",
+   "place": [
+    147.0,
+    138.5,
+    14.0
+   ],
+   "size_mm": [
+    22.0,
+    25.0,
+    22.0
+   ],
+   "top": 36.0,
+   "what": "an M20-class cable gland through the plug wall",
+   "source": "estimate (panel_params GLAND_*)",
+   "why": "boxes.joins: the L3-HU bundle (hard-wired, a plug only at its far end)",
+   "on": "wall",
+   "bytes": 4444
+  },
+  {
+   "id": "DIST-DROPS-GLAND",
+   "ref": "boxes DIST",
+   "name": "DIST-DROPS gland - the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, D2, DP-DIAG, L3-BLW, L3-MOD (boxes.joins)",
+   "glb": "boxes/parts/DIST-DIST-DROPS-GLAND.glb",
+   "place": [
+    177.0,
+    138.5,
+    14.0
+   ],
+   "size_mm": [
+    22.0,
+    25.0,
+    22.0
+   ],
+   "top": 36.0,
+   "what": "an M20-class cable gland through the plug wall",
+   "source": "estimate (panel_params GLAND_*)",
+   "why": "boxes.joins: the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, D2, DP-DIAG, L3-BLW, L3-MOD (boxes.joins)",
+   "on": "wall",
+   "bytes": 4464
+  },
+  {
+   "id": "PMU-LEAD-GLAND",
+   "ref": "boxes DIST",
+   "name": "PMU-LEAD gland - the PMU-24's 39-way lead (D-674)",
+   "glb": "boxes/parts/DIST-PMU-LEAD-GLAND.glb",
+   "place": [
+    198.0,
+    83.0,
+    14.0
+   ],
+   "size_mm": [
+    18.0,
+    22.0,
+    22.0
+   ],
+   "top": 36.0,
+   "what": "an M20-class gland at the plate's edge, the lead strain-relieved",
+   "source": "estimate (panel_params GLAND_*)",
+   "why": "boxes.joins: the PMU-24's 39-way lead (D-674)",
+   "on": "plate",
+   "bytes": 4472
+  },
+  {
+   "id": "ECU-LEAD-GLAND",
+   "ref": "boxes DIST",
+   "name": "ECU-LEAD gland - the EMU Black's two leads, black 39-way and grey 24-way (D-674)",
+   "glb": "boxes/parts/DIST-ECU-LEAD-GLAND.glb",
+   "place": [
+    -198.0,
+    83.0,
+    14.0
+   ],
+   "size_mm": [
+    18.0,
+    22.0,
+    22.0
+   ],
+   "top": 36.0,
+   "what": "an M20-class gland at the plate's edge, the lead strain-relieved",
+   "source": "estimate (panel_params GLAND_*)",
+   "why": "boxes.joins: the EMU Black's two leads, black 39-way and grey 24-way (D-674)",
+   "on": "plate",
+   "bytes": 4472
+  },
+  {
+   "id": "PMU-BRACKET",
+   "ref": "boxes DIST",
+   "name": "The PMU-24's own bracket plate, beside the panel",
+   "glb": "boxes/parts/DIST-PMU-BRACKET.glb",
+   "place": [
+    297.96,
+    0.0,
+    0.0
+   ],
+   "size_mm": [
+    135.91,
+    203.7,
+    3.0
+   ],
+   "top": 3.0,
+   "what": "a plate the PMU bolts to, beside the panel",
+   "source": "estimate (panel_params PMU_*)",
+   "why": "D-674: the PMU-24 beside the panel on its own lead",
+   "on": "beside",
+   "bytes": 1796
+  },
+  {
+   "id": "ECU-BRACKET",
+   "ref": "boxes DIST",
+   "name": "The EMU Black's own bracket plate, beside the panel",
+   "glb": "boxes/parts/DIST-ECU-BRACKET.glb",
+   "place": [
+    -285.55,
+    0.0,
+    0.0
+   ],
+   "size_mm": [
+    111.1,
+    170.0,
+    3.0
+   ],
+   "top": 3.0,
+   "what": "a plate the ECU bolts to, beside the panel",
+   "source": "estimate (panel_params ECU_GAP, PMU_BRACKET_*)",
+   "why": "D-674: the EMU Black beside the panel on its own leads",
+   "on": "beside",
+   "bytes": 1784
+  }
+ ],
+ "ports": [
+  {
+   "code": "L1-E1",
+   "kind": "receptacle",
+   "housing": "L1-E1",
+   "variant": "HDP24-24-29PE",
+   "plug": "HDP26-24-29SE",
+   "carries": "",
+   "glb": "connectors/HDP24-24-29PE.glb",
+   "place": [
+    -173.0,
+    145.0,
+    38.0
+   ],
+   "face": "+y"
+  },
+  {
+   "code": "L1-E2",
+   "kind": "receptacle",
+   "housing": "L1-E2",
+   "variant": "HDP24-24-31PE",
+   "plug": "HDP26-24-31SE",
+   "carries": "",
+   "glb": "connectors/HDP24-24-31PE.glb",
+   "place": [
+    -119.0,
+    145.0,
+    38.0
+   ],
+   "face": "+y"
+  },
+  {
+   "code": "L1-E3",
+   "kind": "receptacle",
+   "housing": "L1-E3",
+   "variant": "HDP24-24-31PE",
+   "plug": "HDP26-24-31SE",
+   "carries": "",
+   "glb": "connectors/HDP24-24-31PE.glb",
+   "place": [
+    -65.0,
+    145.0,
+    38.0
+   ],
+   "face": "+y"
+  },
+  {
+   "code": "L2-F1",
+   "kind": "receptacle",
+   "housing": "L2-F1",
+   "variant": "HDP24-24-21PE",
+   "plug": "HDP26-24-21SE",
+   "carries": "",
+   "glb": "connectors/HDP24-24-21PE.glb",
+   "place": [
+    -11.0,
+    145.0,
+    38.0
+   ],
+   "face": "+y"
+  },
+  {
+   "code": "L4-R1",
+   "kind": "receptacle",
+   "housing": "L4-R1",
+   "variant": "HDP24-24-21PE",
+   "plug": "HDP26-24-21SE",
+   "carries": "",
+   "glb": "connectors/HDP24-24-21PE.glb",
+   "place": [
+    43.0,
+    145.0,
+    38.0
+   ],
+   "face": "+y"
+  },
+  {
+   "code": "L3-COL",
+   "kind": "gland",
+   "housing": "L3-COL",
+   "variant": "",
+   "plug": "",
+   "carries": "the L3-COL bundle (hard-wired, a plug only at its far end)",
+   "glb": "boxes/parts/gland.glb",
+   "place": [
+    87.0,
+    145.0,
+    25.0
+   ],
+   "face": "+y"
+  },
+  {
+   "code": "L3-DASH",
+   "kind": "gland",
+   "housing": "L3-DASH",
+   "variant": "",
+   "plug": "",
+   "carries": "the L3-DASH bundle (hard-wired, a plug only at its far end)",
+   "glb": "boxes/parts/gland.glb",
+   "place": [
+    117.0,
+    145.0,
+    25.0
+   ],
+   "face": "+y"
+  },
+  {
+   "code": "L3-HU",
+   "kind": "gland",
+   "housing": "L3-HU",
+   "variant": "",
+   "plug": "",
+   "carries": "the L3-HU bundle (hard-wired, a plug only at its far end)",
+   "glb": "boxes/parts/gland.glb",
+   "place": [
+    147.0,
+    145.0,
+    25.0
+   ],
+   "face": "+y"
+  },
+  {
+   "code": "DIST-DROPS",
+   "kind": "gland",
+   "housing": "",
+   "variant": "",
+   "plug": "",
+   "carries": "the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, D2, DP-DIAG, L3-BLW, L3-MOD (boxes.joins)",
+   "glb": "boxes/parts/gland.glb",
+   "place": [
+    177.0,
+    145.0,
+    25.0
+   ],
+   "face": "+y"
+  },
+  {
+   "code": "PMU-LEAD",
+   "kind": "gland",
+   "housing": "",
+   "variant": "",
+   "plug": "",
+   "carries": "the PMU-24's 39-way lead (D-674)",
+   "glb": "boxes/parts/gland.glb",
+   "place": [
+    198.0,
+    83.0,
+    25.0
+   ],
+   "face": "+x"
+  },
+  {
+   "code": "ECU-LEAD",
+   "kind": "gland",
+   "housing": "",
+   "variant": "",
+   "plug": "",
+   "carries": "the EMU Black's two leads, black 39-way and grey 24-way (D-674)",
+   "glb": "boxes/parts/gland.glb",
+   "place": [
+    -198.0,
+    83.0,
+    25.0
+   ],
+   "face": "-x"
+  }
+ ],
+ "beside": [
+  {
+   "id": "PMU",
+   "name": "ECUMaster PMU-24 DL, its 39-way toward the panel",
+   "place": [
+    297.96,
+    0.0,
+    3.0
+   ],
+   "size_mm": [
+    115.91,
+    183.7,
+    40.0
+   ],
+   "what": "the PMU-24, its vendor STEP (66 bodies)",
+   "source": "ECUMaster's PMU-24 STEP (00-CAR cad ecumaster-pmu24-cad-ecumaster)",
+   "why": "boxes.where: the PMU-24 beside the panel on its own lead (D-674)"
+  },
+  {
+   "id": "ECU",
+   "name": "ECUMaster EMU Black, its two connectors toward the panel",
+   "place": [
+    -285.55,
+    0.0,
+    3.0
+   ],
+   "size_mm": [
+    91.1,
+    150.0,
+    32.1
+   ],
+   "what": "the EMU Black as a block of its vendor size (its IGES holds surfaces, no solid)",
+   "source": "00-CAR cad ecumaster-emu-black-cad-ecumaster (91 x 150 x 32)",
+   "why": "boxes.where: the EMU Black beside the panel on its own leads (D-674)"
+  }
+ ],
+ "origin": "the plate's centre; x across, +y the plug wall, z up (out of the plate)",
+ "confirm": true,
+ "drawn": {
+  "script": "panel",
+  "step": "02-PROJECTS/02-electrical/00-design/distribution-panel/cad/panel.step",
+  "built": "2026-10-19T00:36:37-06:00"
+ },
+ "notes": [
+  "the PMU's STEP is 115.9 x 183.7 x 40.0 mm with its connector; the app's scene draws it from pmu.glb at its own place",
+  "tail PMU -> L1-E1: 416 mm straight, cut 540 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
+  "tail ECU -> L1-E1: 118 mm straight, cut 160 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
+  "tail PMU -> L1-E2: 364 mm straight, cut 480 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
+  "tail ECU -> L1-E2: 152 mm straight, cut 200 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
+  "tail PMU -> L1-E3: 312 mm straight, cut 410 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
+  "tail ECU -> L1-E3: 195 mm straight, cut 260 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
+  "tail PMU -> L2-F1: 262 mm straight, cut 340 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
+  "tail PMU -> L4-R1: 214 mm straight, cut 280 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car"
+ ],
+ "source": "panel (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
+}
