@@ -38,6 +38,10 @@ ENVELOPE = None                      # C4, M-1 - confirm
 DRIVER_BOARDS = [
     ("HDMI bridge", "TFP410-class HDMI encoder (P119)", 50.0, 40.0, 20.0, 1.0, None),
     ("scaler", "the display's scaler board, HDMI in, flex out (P118)", 90.0, 60.0, 20.0, 57.0, None),
+    # D-596, Y72: the AEM wideband gauge goes inside the DU whole, out of sight, on DP-ICU 18 / 19;
+    # a block the size of its 52 mm can with its 60 mm bezel and its 10-way plug behind (DV44;
+    # devices aem-gauge-52: the depth an estimate, the install drawing not read - confirm)
+    ("AEM gauge", "AEM 30-0300 X-Series wideband gauge, whole (DV44)", 60.0, 60.0, 46.0, 1.0, 68.0),
 ]
 _RIGHT_DRIVERS = [
     ("HDMI bridge", "TFP410-class HDMI encoder (P119)", 50.0, 40.0, 20.0, 125.0, None),

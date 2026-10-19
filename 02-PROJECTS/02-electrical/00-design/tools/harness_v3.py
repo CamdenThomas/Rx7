@@ -42,6 +42,30 @@ TOP_BOX = {
 }
 UNIT_BOX = {"CU": "control-unit", "DU": "display-unit", "CUR": "cur"}
 
+# The heavy cables (02-electrical cables): each from its part to its part, by way of points along
+# the underbody (judgement, R11). ("box id", "item") a part inside a box; ("dev", key) a device;
+# ("part", id) a scene part; ("at", (x, y, z)) a point. Inside one box: drawn in its frame.
+CABLE_OD = {"1/0": 12.5, "2": 9.0, "4": 7.5, "6": 6.0, "10": 3.6}
+CABLE_ENDS = {
+    "C12": (("BIN-BOX", "BATTERY"), ("BIN-BOX", "DISCONNECT"), []),
+    "C01": (("BIN-BOX", "DISCONNECT"), ("BIN-BOX", "Class-T"), []),
+    "C03": (("BIN-BOX", "STUD-C03"), ("PMU-BOX", "FEED-STUD"),
+            [(450, -2300, 230), (150, -2050, 230), (150, -1150, 230), (-300, -1000, 300)]),
+    "C04": (("BIN-BOX", "STUD-C04"), ("BAY-JCT", "JUMP-POST"),
+            [(450, -2300, 185), (-450, -2000, 160), (-450, 0, 200)]),
+    "C05": (("BIN-BOX", "STUD-C05"), ("part", "rear-node"), []),
+    "C06": (("at", (-110.0, -150.0, 300.0)), ("at", (-300.0, -300.0, 250.0)), []),
+    "C07": (("dev", "01-engine:DV16"), ("BAY-JCT", "F18"), []),
+    "C08": (("BAY-JCT", "JUMP-POST"), ("BAY-JCT", "K9"), []),
+    "C09": (("BAY-JCT", "K9"), ("dev", "01-engine:DV17"), []),
+    "C10": (("PMU-BOX", "FEED-STUD"), ("part", "pmu"), []),
+    "C11": (("BIN-BOX", "NEG-BUS"), ("BAY-JCT", "GND-POST"),
+            [(430, -2300, 170), (-470, -2000, 145), (-470, 0, 185)]),
+    "C13": (("BIN-BOX", "F34"), ("AMP-DOCK", "AMP"), []),
+    "C14": (("AMP-DOCK", "AMP"), ("BIN-BOX", "NEG-BUS"), []),
+    "C15": (("BAY-JCT", "JUMP-POST"), ("dev", "01-engine:DV17"), []),
+}
+
 # The BP's devices on its envelope: the engine frame (01-engine swap_scene.py: the bellhousing
 # face at y 0, the crank on the axis, the intake on +x) and the envelope's place in the car
 # (fit_study position A: the bell face at y -485, the crank at z 370.6). One spot per instance,
@@ -378,6 +402,31 @@ def harness_v3(rec, scene, metas, out):
     for p in new:
         parts[p["id"]] = p
     new = []
+
+    # ---- the PMU-24 and the EMU Black beside the PMU box, on their own leads (D-674)
+    pb = parts["pmu-box"]
+    bxyz = _v(pb["place"])
+    bW, bD = bman["PMU-BOX"]["size_mm"]["x"], bman["PMU-BOX"]["size_mm"]["y"]
+    lo, hi = metas["pmu"]["bbox"]
+    parts["pmu"] = {
+        "id": "pmu", "name": "ECUMaster PMU-24 DL - beside the PMU box (D-674)", "kind": "module",
+        "glb": "pmu.glb", "bytes": metas["pmu"]["bytes"], "parent": None,
+        # turned half a turn so its 39-way plug (its model's -x end) faces the box
+        "place": G._place(bxyz[0] - bW / 2.0 - 25.0 + lo[0], bxyz[1] + (lo[1] + hi[1]) / 2.0, bxyz[2] - lo[2],
+                          rz=180.0),
+        "place_from": "provisional", "confirm": True,
+        "place_note": "against the PMU box's outboard wall, its plug toward the box's gland (a judgement)",
+        "size_mm": G._size(metas["pmu"]), "origin": "the vendor STEP's own origin (ECUMaster's frame)",
+        "connectors": [], "children": [], "source": metas["pmu"]["source"], "nodes": metas["pmu"].get("nodes", {})}
+    eg = "boxes/parts/emu-black.glb"
+    parts["emu-black"] = {
+        "id": "emu-black", "name": "ECUMaster EMU Black (01-engine EC01) - beside the PMU box (D-674)",
+        "kind": "module", "glb": eg, "bytes": os.path.getsize(os.path.join(out, eg)), "parent": None,
+        "place": G._place(bxyz[0] - bW / 2.0 + 80.0, bxyz[1] - bD / 2.0 - 25.0 - 74.0, bxyz[2], rz=90.0),
+        "place_from": "provisional", "confirm": True,
+        "place_note": "behind the PMU box, its plugs toward the box's gland (a judgement)",
+        "size_mm": {"x": 139, "y": 110, "z": 40}, "origin": "the case's base centre; its plugs at +x",
+        "connectors": [], "children": [], "source": "harness_boxes.py GENERIC emu-black (an estimate)"}
 
     # ---- the far ends: nodes, devices (SPOTS; the BP's on its envelope), far housings
     for key, (nid, zone, f, label) in G.WHERE.items():
@@ -888,6 +937,10 @@ def harness_v3(rec, scene, metas, out):
         if "wake" in words.lower() or "pull-up" in words or "TVS" in words or "diode" in words.lower():
             order.append("WAKE")
         for k in order:
+            if k == "PMU-24":                # outside the box since D-674: its lead's gland
+                gp = next((q for q in b["ports"] if q["code"] == "PMU-LEAD"), None)
+                if gp:
+                    return [gp["place"][0] + 25.0, gp["place"][1], gp["place"][2]], "%s-pmu-lead" % pid
             for it in b["items"]:
                 if it["id"] == k:
                     return [it["place"][0] + it["size_mm"][0] * 0.0, it["place"][1], it["top"]], \
@@ -910,6 +963,87 @@ def harness_v3(rec, scene, metas, out):
             "radius_mm": round(awg_od(aw) / 2.0, 2), "leg": "", "resolved": "node_conductors %s" % nc["id"],
             "from": {"part": pa, "label": nc.get("src") or ""}, "to": {"part": pb, "label": nc.get("dst") or ""},
             "path": [_p(q) for q in path]})
+
+    # ---- the PMU's and the ECU's leads into the box (D-674): each pin its own conductor
+    def lead(unit_pt, gid, rows, prefix, label):
+        g = world(gid, (0.0, 0.0, 0.0))
+        n = len(rows)
+        for k, r in enumerate(rows):
+            a, b = slot_at(k, n, 9.0)
+            s0 = _add(unit_pt, [0.0, a, b])
+            path = fillet(dedupe([s0] + ortho(s0, g)[1:-1] + [_add(g, [0.0, a * 0.5, b * 0.5])]), 10.0)
+            wires.append({"id": "%s-%s" % (prefix, r["pin"]), "kind": "lead", "parent": None,
+                          "circuit": r["circuit"], "housing": prefix, "cav": 0, "awg": r["awg"],
+                          "colour": r["colour"], "state": "LIVE", "lands_on": r["to"], "src": label,
+                          "hex": colour_hex(r["colour"]), "radius_mm": round(awg_od(r["awg"]) / 2.0, 2),
+                          "leg": "", "resolved": "%s's own lead, hard-wired inside the box (D-674)" % label,
+                          "from": {"part": unit_pt and r["unit"], "label": "%s pin %s" % (label, r["pin"])},
+                          "to": {"part": gid, "label": "into the PMU box: %s" % (r["to"] or "-")},
+                          "path": [_p(q) for q in path]})
+    cb = metas["pmu"].get("connector_box") or [lo, hi]
+    pmu_face = world("pmu", (cb[0][0] - 6.0, (cb[0][1] + cb[1][1]) / 2.0, (cb[0][2] + cb[1][2]) / 2.0))
+    prow = [{"pin": r["pin"], "circuit": ("%s %s" % (r.get("name") or "", r.get("circuit") or "")).strip(),
+             "awg": r.get("awg") or "16", "colour": r.get("colour") or "", "to": r.get("goes_to_fixed") or "",
+             "unit": "pmu"} for r in rec[("02-electrical", "pins")]
+            if (r.get("state") or "") == "LIVE" and (r.get("pin") or "").isdigit()]
+    lead(pmu_face, "pmu-box-pmu-lead", prow, "PMU", "PMU-24")
+    ep = world("emu-black", (74.0, 0.0, 20.0))
+    erow = [{"pin": "%s%s" % ("B" if r["connector"].startswith("black") else "G", r["pin"]),
+             "circuit": "%s - %s" % (r.get("function") or "", r.get("use") or ""), "awg": "20", "colour": "GRY",
+             "to": r.get("device") or "", "unit": "emu-black"} for r in rec[("01-engine", "ecu_pins")]
+            if (r.get("use") or "").strip() and (r.get("wave") or "") in ("W1", "W2")]
+    lead(ep, "pmu-box-ecu-lead", erow, "ECU", "EMU Black")
+
+    # ---- the heavy cables (02-electrical cables): bolted end to bolted end
+    box_pid = {b["id"]: b["part"] for b in boxes_out}
+
+    def cable_end(e):
+        kind, ref = e
+        if kind == "at":
+            return list(ref), None, None
+        if kind == "dev":
+            pid = (dev_by_key.get(ref) or [None])[0]
+            return (dev_point(pid), pid, None) if pid else (None, None, None)
+        if kind == "part":
+            return (dev_point(ref), ref, None) if ref in parts else (None, None, None)
+        bpid = box_pid[kind]
+        iid = "%s-%s" % (bpid, G._slug(ref))
+        if iid not in parts:
+            return None, None, None
+        sz = parts[iid]["size_mm"]
+        local = _add(_v(parts[iid]["place"]), [0.0, 0.0, 0.8 * (sz.get("z") or 20.0)])
+        return world(iid, (0.0, 0.0, 0.8 * (sz.get("z") or 20.0))), iid, (bpid, local)
+
+    for cr in rec[("02-electrical", "cables")]:
+        ends = CABLE_ENDS.get(cr["id"])
+        if not ends:
+            continue
+        a, pa, la = cable_end(ends[0])
+        b, pb2, lb = cable_end(ends[1])
+        if a is None or b is None:
+            continue
+        od = CABLE_OD.get((cr.get("awg") or "").strip(), 8.0)
+        inside = la and lb and la[0] == lb[0]
+        if inside:                          # within one box: in its frame, lifted over its parts
+            A, B = la[1], lb[1]
+            top = max(A[2], B[2]) + 15.0
+            pts = [A, [A[0], A[1], top], [B[0], B[1], top], B]
+            parent = la[0]
+        else:
+            pts = [a] + [list(v) for v in ends[2]] + [b]
+            parent = None
+        path = [pts[0]]
+        for q in pts[1:]:
+            path += ortho(path[-1], q)[1:]
+        wires.append({"id": cr["id"], "kind": "cable", "parent": parent, "circuit": cr.get("run") or "",
+                      "housing": "", "cav": 0, "awg": cr.get("awg") or "", "colour": cr.get("colour") or "",
+                      "state": "LIVE", "lands_on": "", "src": "02-electrical cables %s" % cr["id"],
+                      "hex": colour_hex(cr.get("colour")), "radius_mm": od / 2.0, "leg": "",
+                      "resolved": "the cable's run (cables %s); its length %s ft is the record's, confirm" % (
+                          cr["id"], cr.get("ft") or "not set"),
+                      "from": {"part": pa, "label": (cr.get("run") or "").split("->")[0].strip()},
+                      "to": {"part": pb2, "label": (cr.get("run") or "").split("->")[-1].strip()},
+                      "path": [_p(q) for q in fillet(dedupe(path), 30.0)]})
 
     order = [p["id"] for p in scene["parts"] if p["id"] in parts]
     rest = [k for k in parts if k not in order]

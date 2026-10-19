@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="1272" viewBox="0 0 1310 1272" font-family="Noto Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="1276" viewBox="0 0 1310 1276" font-family="Noto Sans, sans-serif">
 <title>Display Unit - plan sheet</title>
 <rect width="100%" height="100%" fill="#fff"/>
 <text x="30.0" y="40.0" font-size="20" text-anchor="start" font-weight="700" fill="#1f2328">DISPLAY UNIT · PLAN SHEET</text>
@@ -12,7 +12,7 @@
 <text x="30.0" y="192.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">HOW IT JOINS THE HARNESS</text>
 <text x="30.0" y="210.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">DP-ICU, a DRC 24-way (D-587); a sealed gland for the gauge's sensor lead</text>
 <text x="30.0" y="238.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ITS PLUGS, CAVITY BY CAVITY</text>
-<rect x="30.0" y="254.0" width="360.0" height="922.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="30.0" y="254.0" width="360.0" height="926.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
 <text x="42.0" y="276.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">DP-ICU · DRC16-24SA · ICU unit rear wall, behind the display, bottom right as the driver sees it …</text>
 <line x1="30" y1="288.0" x2="390" y2="288.0" stroke="#d0d7de"/>
 <circle cx="50" cy="305.0" r="11" fill="#fff" stroke="#1f2328"/>
@@ -135,128 +135,129 @@
 <text x="406.0" y="707.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
 <text x="730.0" y="707.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare in the Display Unit's one plug (D-587)</text>
 <line x1="30" y1="720.0" x2="390" y2="720.0" stroke="#d0d7de"/>
-<circle cx="50" cy="742.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="746.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">13</text>
-<text x="70.0" y="746.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">Oil temperature (LS option)</text>
-<text x="380.0" y="746.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">L1-E1 24</text>
-<text x="406.0" y="746.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="738.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 — the ICU's oil-temperature channel IC07 lands here when the swap's rebuilt</text>
-<text x="730.0" y="754.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">leg brings a sender (D-264)</text>
-<line x1="30" y1="764.0" x2="390" y2="764.0" stroke="#d0d7de"/>
-<circle cx="50" cy="805.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="809.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">14</text>
-<text x="70.0" y="783.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Road speed</text>
-<text x="70.0" y="800.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">— pulse</text>
-<text x="70.0" y="817.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">generator</text>
-<text x="70.0" y="834.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">signal</text>
-<text x="380.0" y="809.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">the road-speed pulse generator (rear), direct</text>
-<path d="M390.0,805.0 L720.0,805.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,805.0 L720.0,805.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="795.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-14  ·  16 AWG GRY  ·  RT21</text>
-<rect x="720.0" y="767.0" width="560.0" height="76.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="809.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the ICU tail (D-270, D-587) — channel IC08; pulses per mile is a config value (D-272)</text>
-<line x1="30" y1="846.0" x2="390" y2="846.0" stroke="#d0d7de"/>
-<circle cx="50" cy="868.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="872.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">15</text>
-<text x="70.0" y="872.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Phase-2 sensor signal spare</text>
-<text x="380.0" y="872.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">L1-E1 11</text>
-<path d="M390.0,868.0 L720.0,868.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,868.0 L720.0,868.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="858.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-15  ·  16 AWG GRY  ·  capped at the far end</text>
-<rect x="720.0" y="849.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="864.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The ICU's spare input (DRC13 pin 15) — nothing reads it until the swap brings a sensor; wired to</text>
-<text x="730.0" y="880.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L1-E1 11 in the PMU box (D-271)</text>
-<line x1="30" y1="890.0" x2="390" y2="890.0" stroke="#d0d7de"/>
-<circle cx="50" cy="907.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="911.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">16</text>
-<text x="70.0" y="911.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Turn LEFT tell-tale sense</text>
-<text x="380.0" y="911.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O17</text>
-<path d="M390.0,907.0 L720.0,907.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,907.0 L720.0,907.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="897.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-16  ·  16 AWG RED</text>
-<rect x="720.0" y="893.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="911.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the ICU tail (D-270, D-587) — the tell-tale follows the real lamps (D-258); the display draws it</text>
-<line x1="30" y1="924.0" x2="390" y2="924.0" stroke="#d0d7de"/>
-<circle cx="50" cy="941.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="945.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">17</text>
-<text x="70.0" y="945.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Turn RIGHT tell-tale sense</text>
-<text x="380.0" y="945.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O18</text>
-<path d="M390.0,941.0 L720.0,941.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,941.0 L720.0,941.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="931.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-17  ·  16 AWG RED</text>
-<rect x="720.0" y="927.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="945.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the ICU tail (D-270, D-587) — the display draws it</text>
-<line x1="30" y1="958.0" x2="390" y2="958.0" stroke="#d0d7de"/>
-<circle cx="50" cy="982.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="986.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">18</text>
-<text x="70.0" y="977.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">AEM wideband gauge +12 V (its own feed,</text>
-<text x="70.0" y="994.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">D-596)</text>
-<text x="380.0" y="986.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F20</text>
-<path d="M390.0,982.0 L720.0,982.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,982.0 L720.0,982.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="972.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-18  ·  16 AWG RED</text>
-<rect x="720.0" y="961.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="986.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the gauge's pin 1 inside the DU</text>
-<line x1="30" y1="1006.0" x2="390" y2="1006.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1023.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1027.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">19</text>
-<text x="70.0" y="1027.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">AEM wideband gauge ground (its own, D-596)</text>
-<text x="380.0" y="1027.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
-<path d="M390.0,1023.0 L720.0,1023.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,1023.0 L720.0,1023.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1013.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-19  ·  16 AWG BLK</text>
-<rect x="720.0" y="1009.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1027.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the gauge's pin 2 inside the DU</text>
-<line x1="30" y1="1040.0" x2="390" y2="1040.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1057.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1061.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">20</text>
-<text x="70.0" y="1061.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="406.0" y="1061.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="1061.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare in the Display Unit's one plug (D-587)</text>
-<line x1="30" y1="1074.0" x2="390" y2="1074.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1091.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1095.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">21</text>
-<text x="70.0" y="1095.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Ground</text>
-<text x="380.0" y="1095.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
-<path d="M390.0,1091.0 L720.0,1091.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,1091.0 L720.0,1091.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1081.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-21  ·  16 AWG BLK</text>
-<rect x="720.0" y="1077.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1095.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the ICU tail (D-270, D-587)</text>
-<line x1="30" y1="1108.0" x2="390" y2="1108.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1125.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1129.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">22</text>
-<text x="70.0" y="1129.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">High-beam tell-tale sense</text>
-<text x="380.0" y="1129.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O3</text>
-<path d="M390.0,1125.0 L720.0,1125.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,1125.0 L720.0,1125.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1115.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-22  ·  16 AWG RED</text>
-<rect x="720.0" y="1111.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1129.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the ICU tail (D-270, D-587) — the display draws it</text>
-<line x1="30" y1="1142.0" x2="390" y2="1142.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1159.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1163.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328"></text>
-<text x="70.0" y="1163.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">23–24: spare, sealing plugs</text>
-<text x="406.0" y="1163.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="1163.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare in the Display Unit's one plug (D-587)</text>
-<path d="M30.0,1212.0 L66.0,1212.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M30.0,1212.0 L66.0,1212.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="76.0" y="1216.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<path d="M123.6,1212.0 L159.6,1212.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M123.6,1212.0 L159.6,1212.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="169.6" y="1216.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
-<path d="M217.3,1212.0 L253.3,1212.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M217.3,1212.0 L253.3,1212.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="263.3" y="1216.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
-<path d="M309.9,1212.0 L345.9,1212.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M309.9,1212.0 L345.9,1212.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
-<text x="355.9" y="1216.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRN</text>
-<path d="M405.6,1212.0 L441.6,1212.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M405.6,1212.0 L441.6,1212.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
-<text x="451.6" y="1216.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">YEL</text>
-<path d="M496.1,1212.0 L532.1,1212.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M496.1,1212.0 L532.1,1212.0" fill="none" stroke="#6b7280" stroke-width="5" stroke-linejoin="round"/>
-<path d="M496.1,1212.0 L532.1,1212.0" fill="none" stroke="#e5e7eb" stroke-width="2" stroke-dasharray="3 3"/>
-<text x="542.1" y="1216.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">shielded core</text>
-<text x="30.0" y="1242.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
+<circle cx="50" cy="744.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="748.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">13</text>
+<text x="70.0" y="739.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">Oil temperature (turbo stage option,</text>
+<text x="70.0" y="756.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">01-engine DV15)</text>
+<text x="380.0" y="748.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">L1-E1 24</text>
+<text x="406.0" y="748.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="740.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 — the ICU's oil-temperature channel IC07 lands here when the swap's rebuilt</text>
+<text x="730.0" y="756.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">leg brings a sender (D-264)</text>
+<line x1="30" y1="768.0" x2="390" y2="768.0" stroke="#d0d7de"/>
+<circle cx="50" cy="809.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="813.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">14</text>
+<text x="70.0" y="787.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Road speed</text>
+<text x="70.0" y="804.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">— pulse</text>
+<text x="70.0" y="821.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">generator</text>
+<text x="70.0" y="838.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">signal</text>
+<text x="380.0" y="813.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">the road-speed pulse generator (rear), direct</text>
+<path d="M390.0,809.0 L720.0,809.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,809.0 L720.0,809.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="799.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-14  ·  16 AWG GRY  ·  RT21</text>
+<rect x="720.0" y="771.0" width="560.0" height="76.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="813.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the ICU tail (D-270, D-587) — channel IC08; pulses per mile is a config value (D-272)</text>
+<line x1="30" y1="850.0" x2="390" y2="850.0" stroke="#d0d7de"/>
+<circle cx="50" cy="872.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="876.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">15</text>
+<text x="70.0" y="876.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Phase-2 sensor signal spare</text>
+<text x="380.0" y="876.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">L1-E1 11</text>
+<path d="M390.0,872.0 L720.0,872.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,872.0 L720.0,872.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="862.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-15  ·  16 AWG GRY  ·  capped at the far end</text>
+<rect x="720.0" y="853.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="868.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The ICU's spare input (DRC13 pin 15) — nothing reads it until the swap brings a sensor; wired to</text>
+<text x="730.0" y="884.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L1-E1 11 in the PMU box (D-271)</text>
+<line x1="30" y1="894.0" x2="390" y2="894.0" stroke="#d0d7de"/>
+<circle cx="50" cy="911.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="915.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">16</text>
+<text x="70.0" y="915.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Turn LEFT tell-tale sense</text>
+<text x="380.0" y="915.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O17</text>
+<path d="M390.0,911.0 L720.0,911.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,911.0 L720.0,911.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="901.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-16  ·  16 AWG RED</text>
+<rect x="720.0" y="897.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="915.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the ICU tail (D-270, D-587) — the tell-tale follows the real lamps (D-258); the display draws it</text>
+<line x1="30" y1="928.0" x2="390" y2="928.0" stroke="#d0d7de"/>
+<circle cx="50" cy="945.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="949.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">17</text>
+<text x="70.0" y="949.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Turn RIGHT tell-tale sense</text>
+<text x="380.0" y="949.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O18</text>
+<path d="M390.0,945.0 L720.0,945.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,945.0 L720.0,945.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="935.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-17  ·  16 AWG RED</text>
+<rect x="720.0" y="931.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="949.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the ICU tail (D-270, D-587) — the display draws it</text>
+<line x1="30" y1="962.0" x2="390" y2="962.0" stroke="#d0d7de"/>
+<circle cx="50" cy="986.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="990.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">18</text>
+<text x="70.0" y="981.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">AEM wideband gauge +12 V (its own feed,</text>
+<text x="70.0" y="998.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">D-596)</text>
+<text x="380.0" y="990.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F20</text>
+<path d="M390.0,986.0 L720.0,986.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,986.0 L720.0,986.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="976.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-18  ·  16 AWG RED</text>
+<rect x="720.0" y="965.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="990.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the gauge's pin 1 inside the DU</text>
+<line x1="30" y1="1010.0" x2="390" y2="1010.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1027.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1031.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">19</text>
+<text x="70.0" y="1031.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">AEM wideband gauge ground (its own, D-596)</text>
+<text x="380.0" y="1031.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
+<path d="M390.0,1027.0 L720.0,1027.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1027.0 L720.0,1027.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1017.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-19  ·  16 AWG BLK</text>
+<rect x="720.0" y="1013.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1031.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the gauge's pin 2 inside the DU</text>
+<line x1="30" y1="1044.0" x2="390" y2="1044.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1061.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1065.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">20</text>
+<text x="70.0" y="1065.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="406.0" y="1065.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="1065.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare in the Display Unit's one plug (D-587)</text>
+<line x1="30" y1="1078.0" x2="390" y2="1078.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1095.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1099.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">21</text>
+<text x="70.0" y="1099.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Ground</text>
+<text x="380.0" y="1099.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
+<path d="M390.0,1095.0 L720.0,1095.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1095.0 L720.0,1095.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1085.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-21  ·  16 AWG BLK</text>
+<rect x="720.0" y="1081.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1099.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the ICU tail (D-270, D-587)</text>
+<line x1="30" y1="1112.0" x2="390" y2="1112.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1129.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1133.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">22</text>
+<text x="70.0" y="1133.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">High-beam tell-tale sense</text>
+<text x="380.0" y="1133.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O3</text>
+<path d="M390.0,1129.0 L720.0,1129.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1129.0 L720.0,1129.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1119.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-22  ·  16 AWG RED</text>
+<rect x="720.0" y="1115.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1133.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the ICU tail (D-270, D-587) — the display draws it</text>
+<line x1="30" y1="1146.0" x2="390" y2="1146.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1163.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1167.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328"></text>
+<text x="70.0" y="1167.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">23–24: spare, sealing plugs</text>
+<text x="406.0" y="1167.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="1167.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare in the Display Unit's one plug (D-587)</text>
+<path d="M30.0,1216.0 L66.0,1216.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M30.0,1216.0 L66.0,1216.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="76.0" y="1220.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<path d="M123.6,1216.0 L159.6,1216.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M123.6,1216.0 L159.6,1216.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="169.6" y="1220.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
+<path d="M217.3,1216.0 L253.3,1216.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M217.3,1216.0 L253.3,1216.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="263.3" y="1220.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
+<path d="M309.9,1216.0 L345.9,1216.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M309.9,1216.0 L345.9,1216.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
+<text x="355.9" y="1220.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRN</text>
+<path d="M405.6,1216.0 L441.6,1216.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M405.6,1216.0 L441.6,1216.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
+<text x="451.6" y="1220.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">YEL</text>
+<path d="M496.1,1216.0 L532.1,1216.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M496.1,1216.0 L532.1,1216.0" fill="none" stroke="#6b7280" stroke-width="5" stroke-linejoin="round"/>
+<path d="M496.1,1216.0 L532.1,1216.0" fill="none" stroke="#e5e7eb" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="542.1" y="1220.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">shielded core</text>
+<text x="30.0" y="1246.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
 </svg>

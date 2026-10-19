@@ -2572,3 +2572,29 @@ D-673,design,"The Design page's version 3 as built: the boxes drawn from their r
 6. **The car's body and the BP envelope** are a Car layer the app fetches from 00-CAR's and 01-engine's own scenes - no copy in the electrical scene.
 
 Nobody was asked: each is CLAUDE.md §3's small path - no part, wire or money changes; undoing one is a constant or a row."
+D-674,design,"The PMU-24 and the ECU mount outside the PMU box, beside it, each on its own short lead through a gland; the box keeps only the relays, switches, fuses and wake circuit",2026-10-18,standing,,,,,"**The PMU-24 and the ECU (the EMU Black, engine D-629) are mounted outside the PMU box, beside it; the box holds only the relays and smart switches, the H-bridges (or what block 02 rules for the windows), both fuse banks, the wake circuit and the pull-ups, the ground star and the feed stud. D-596's ""its case one outside wall"" and D-601's ""the ECU goes inside the PMU box"" are superseded in that one respect; everything else in them stands - one box, its insides hard-wired, the engine circulars on its wall.**
+
+His words, 2026-10-18, in chat: ""please consider the pmu and ecu outside the box and only the other relays and things in the box""
+
+**Reading taken (CLAUDE.md §3, the one that keeps the most open).** The PMU and the ECU are their own sealed units (ECUMaster's cases); outside the box they are reachable for their USB and CAN connectors, they shed their own heat in open air, and the box can shrink to the relays, switches and fuses. Each joins the box by its own short lead - the PMU's 39-way plug (its pigtail) and the EMU Black's two plugs (black 39-way, grey 24-way, `ecu_pins`) - entering through a gland on the box's wall and hard-wired inside, so the conductors and the engine circulars (L1-E1 to L1-E3, D-600, D-606) are unchanged: nothing is added between the units and the box but the lead's length. Both units sit against the box, so the leads stay short.
+
+**What follows.**
+- `boxes PMU-BOX` holds and joins say so; the heat budget (Y69) no longer counts the PMU's or the ECU's own dissipation.
+- The Design page draws the PMU-24 and the EMU Black beside the box with their leads into it (harness_boxes.py).
+- Y69's item read with this: the enclosure no longer has the PMU as a wall."
+D-675,design,"The boxes' mock-ups finished as far as the record allows: bin box and bay junction done, the PMU box without the PMU and ECU, the gauge in the DU, every heavy cable drawn, C15 at 4.2 ft",2026-10-18,standing,,,,,"**The boxes' mock-ups are finished as far as the record allows (D-672, D-673, D-674): the bin box and the bay junction are done; the PMU box's enclosure is redrawn without the PMU and the ECU; the AEM gauge is inside the Display Unit; every heavy cable is drawn. What is left of the box design waits on things only he or a supplier can give.**
+
+Done, the choices taken (all reversible by a row or a constant):
+- **Bin box (Y73):** the Ionic S9 in a tray, the master disconnect on a riser so its knob stands 22 mm through the lid (D-319), the Class-T, the MRBF holder, F34 and F38, the four studs (C03, C04, C11, C05), the negative bus; the battery leads (C12, and C05 out), the amplifier dock's two leads (C13, C14) drawn. Its enclosure is a bought or made box not yet picked - its size is the mock-up's, confirm until M-4.
+- **Bay junction (Y74):** one plate with a 10 mm lip, no lid (the posts are covered, the MIDI has its cover, K9 sits in its weatherproof socket): the jump post, the ground post, F17 and F18, K9. On the left inner fender, clear of the BP's envelope. **C15 set at 4.2 ft**: 2.74 ft along its drawn route to the BP's starter, times 1.5 (CLAUDE.md §3) - not measured, confirm.
+- **PMU box (part of Y69):** the PMU-24 against its outboard wall and the EMU Black behind it, each lead entering through its own gland (D-674); the box keeps the relays, smart switches, bridges, fuse banks, wake circuit and ground star. The PMU's 39-way lead and the ECU's used pins are drawn conductor by conductor.
+- **Display Unit (part of Y72):** the AEM gauge is a block of its can, bezel and plug on the display plate's back, above the scaler board; the mock-up's checks pass with it in.
+- **Heavy cables:** every cables row drawn on its route (C01-C15 but C02, which is no cable), each its gauge's thickness; the routes along the underbody are judgement.
+
+Left, and why:
+- **Y69, the PMU box's board** - waits on block 02.19 (the window bridges on the board or ECUMaster's module) and Y79 (TE's HDP20 cavity map, its drawing server down); its parts P239-P244 are unpicked.
+- **Y70, the Control Unit** - waits on Y54 (the carrier's DRC 64 edge).
+- **Y72** - the gauge's sensor-lead gland through the DU's wall and its AEMnet onto CAN2 are not yet drawn.
+- **Y75, the amplifier dock** - waits on the amplifier's pick (luxury X-012); its mock-up stands.
+
+Nobody was asked: each is CLAUDE.md §3's small path."

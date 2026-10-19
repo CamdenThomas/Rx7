@@ -47,6 +47,8 @@ sys.path.insert(0, HERE)
 import export_glb as G  # noqa: E402
 
 EST = "estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
+PLATE = ("BAY-JCT",)                     # Y74: the bay junction is one plate, no enclosure
+THROUGH_LID = {"DISCONNECT": 22.0}       # its knob's height above the lid (D-319): it stands on a riser
 BOXES = ("PMU-BOX", "BIN-BOX", "BAY-JCT", "AMP-DOCK")
 WALL, FLOOR, LID, MARGIN, GAP, HEADROOM = 3.0, 3.0, 4.0, 14.0, 10.0, 18.0
 
@@ -169,6 +171,17 @@ GENERIC = {
         {"name": "body", "prims": [cyl("black", 13, 0, 0, -6, 8, 24, axis="y")]},
         {"name": "nut", "prims": [cyl("black", 16, 0, 0, -10, -6, 6, axis="y")]}],
         "an M25 class gland - " + EST),
+    "emu-black": ("ECUMaster EMU Black (01-engine parts EC01) - outside the PMU box (D-674)", lambda: [
+        {"name": "case", "prims": [box("black", -65, 65, -55, 55, 0, 38)]},
+        {"name": "lid", "prims": [box("grey", -60, 60, -50, 50, 38, 40)]},
+        {"name": "black 39-way", "prims": [box("black", 66, 74, -40, 2, 8, 30)]},
+        {"name": "grey 24-way", "prims": [box("grey", 66, 74, 8, 40, 8, 30)]}],
+        "a 130 x 110 x 40 aluminium case with its two plugs on one end - " + EST),
+    "battery-tray": ("Battery tray with its hold-down lip", lambda: [
+        {"name": "tray", "prims": [box("black", -122, 122, -92, 92, 0, 4),
+                                   box("black", -122, 122, -92, -88, 4, 24), box("black", -122, 122, 88, 92, 4, 24),
+                                   box("black", -122, -118, -88, 88, 4, 24), box("black", 118, 122, -88, 88, 4, 24)]}],
+        "a tray 4 mm round the Ionic S9's 230 x 170 base - " + EST),
     "strip": ("Terminal strip (the wake circuit and the pull-ups)", lambda: [
         {"name": "strip", "prims": [box("black", -30, 30, -8, 8, 0, 14)]}] +
         [{"name": "screw %d" % (k + 1), "prims": [cyl("metal", 2, -25 + 10 * k, 0, 14, 16, 8)]}
@@ -212,7 +225,6 @@ def read_record():
 # devices builder's).
 BOX_EXTRAS = {
     "PMU-BOX": [
-        ("PMU-24", "ECUMaster PMU-24 DL - its case one outside wall", "pmu", "boxes.holds: the PMU-24 DL on its own 39-way plug, its case one outside wall"),
         ("BOARD", "The PMU box's board (P244): the smart switches, the H-bridges, the wake circuit", "board", "boxes.holds: eight smart high-side switches ... the windows' two H-bridges ... the wake circuit"),
         ("FEED-STUD", "The 2 AWG feed stud (C03 in from the bin box)", "stud", "boxes.joins: the 2 AWG feed on a stud"),
         ("GND-STAR", "The ground star (one heavy lead out to a chassis point)", "gnd-bus", "boxes.holds: the ground star; boxes.joins: one heavy ground lead from its star"),
@@ -220,6 +232,7 @@ BOX_EXTRAS = {
         ("WAKE", "The wake circuit, the A15 / A16 and oil-pressure pull-ups, the pop-up diodes, the TVS", "strip", "boxes.holds: the wake circuit (wake_stages) and the A15 / A16 pull-ups ... the main-feed TVS (P136)"),
     ],
     "BIN-BOX": [
+        ("BATTERY-TRAY", "The battery's tray and hold-down", "battery-tray", "Y73: a mock-up round the Ionic S9 and its tray"),
         ("BATTERY", "Ionic S9 LiFePO4 battery (00-CAR planned P-002)", "devices/battery-ionic-s9", "boxes.joins: two booted battery leads tightened onto the battery's brass terminals"),
         ("DISCONNECT", "Master disconnect (P049), its knob through the lid", "devices/disconnect", "boxes.holds: the master disconnect, its knob through the lid"),
         ("NEG-BUS", "The negative bus", "gnd-bus", "boxes.holds: a negative bus"),
@@ -345,6 +358,7 @@ def build(out_dir):
         # the board stands under the switches, a relay in its socket; the other items on the floor
         on_board = [it for it in items if it["model"] in ("smart-switch", "h-bridge")]
         socketed = {it["id"] for it in items if any(o["id"] == it["id"] + "-SOCKET" for o in items)}
+        socketed |= {it["id"] for it in items if it["id"].endswith("-TRAY")}   # under what it holds
         floor = [it for it in items if it not in on_board and it["model"] != "board"
                  and it["id"] not in socketed]
         board_item = next((it for it in items if it["model"] == "board"), None)
@@ -361,10 +375,16 @@ def build(out_dir):
             for it in on_board:
                 it["on_board"] = pos[it["id"]]
         items.sort(key=lambda it: 0 if it["id"].endswith("-SOCKET") else 1)
+        tray = {it["id"][:-5]: it for it in items if it["id"].endswith("-TRAY")}
         sizes = {}
         for it in floor:
             lo, hi = model_info(it["model"])["bbox"]
             sizes[it["id"]] = (hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2])
+            if it["id"] in tray:                 # its tray's footprint and its own height above it
+                tl, th = model_info(tray[it["id"]]["model"])["bbox"]
+                sizes[it["id"]] = (th[0] - tl[0], th[1] - tl[1], hi[2] - lo[2] + 4.0)
+            if it["id"] in THROUGH_LID:          # only what stands below the lid counts
+                sizes[it["id"]] = (sizes[it["id"]][0], sizes[it["id"]][1], 0.0)
         area = sum(s[0] * s[1] for s in sizes.values())
         width = max(max(s[0] for s in sizes.values()), math.sqrt(area) * 1.5)
         pos, (fw, fd) = _pack([(it["id"], sizes[it["id"]][0], sizes[it["id"]][1]) for it in floor], width)
@@ -383,11 +403,18 @@ def build(out_dir):
             ports.append({"code": "PMU-BOX-DROPS", "kind": "gland", "model": "gland", "housing": "",
                           "carries": "the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, "
                                      "D2, DP-DIAG, L3-BLW, L3-MOD (boxes.joins)"})
+            # the PMU-24's and the ECU's own leads, from outside the box (D-674)
+            ports.append({"code": "PMU-LEAD", "kind": "gland", "model": "gland", "housing": "",
+                          "carries": "the PMU-24's 39-way lead (D-674)", "wall": "-x"})
+            ports.append({"code": "ECU-LEAD", "kind": "gland", "model": "gland", "housing": "",
+                          "carries": "the EMU Black's two leads (D-674)", "wall": "-y"})
         if bid in ("BIN-BOX", "BAY-JCT"):
             ports.append({"code": "%s-CABLES" % bid, "kind": "gland", "model": "gland", "housing": "",
                           "carries": "the heavy cables (boxes.joins)"})
 
         def port_w(p):
+            if p.get("wall"):
+                return -GAP                     # on another wall: takes no room on this one
             if p["kind"] == "gland":
                 return 34.0
             b = cman[p["variant"]]["bbox_mm"]
@@ -399,16 +426,16 @@ def build(out_dir):
             (cman[p["variant"]]["bbox_mm"][1][2] - cman[p["variant"]]["bbox_mm"][0][2])
             for p in ports if p["kind"] == "receptacle") if any(p["kind"] == "receptacle" for p in ports) else 0)
         H = tall + HEADROOM + FLOOR
+        plate = bid in PLATE          # Y74: one plate, its parts covered on it, no enclosure
         x0, x1, y0, y1 = -W / 2, W / 2, -D / 2, D / 2
+        wh = 10.0 if plate else H          # a plate's lip, an enclosure's walls
         walls = [box("floor", x0, x1, y0, y1, 0, FLOOR),
-                 box("wall", x0, x1, y0, y0 + WALL, FLOOR, H), box("wall", x0, x1, y1 - WALL, y1, FLOOR, H),
-                 box("wall", x0, x0 + WALL, y0 + WALL, y1 - WALL, FLOOR, H),
-                 box("wall", x1 - WALL, x1, y0 + WALL, y1 - WALL, FLOOR, H)]
-        lid = [box("lid", x0 - 1, x1 + 1, y0 - 1, y1 + 1, H, H + LID)]
-        if bid == "BIN-BOX":            # the disconnect's knob through the lid
-            pass
+                 box("wall", x0, x1, y0, y0 + WALL, FLOOR, wh), box("wall", x0, x1, y1 - WALL, y1, FLOOR, wh),
+                 box("wall", x0, x0 + WALL, y0 + WALL, y1 - WALL, FLOOR, wh),
+                 box("wall", x1 - WALL, x1, y0 + WALL, y1 - WALL, FLOOR, wh)]
+        lid = [] if plate else [box("lid", x0 - 1, x1 + 1, y0 - 1, y1 + 1, H, H + LID)]
         info = write(os.path.join(bdir, "%s.glb" % bid),
-                     [{"name": "case:walls", "prims": walls}, {"name": "case:lid", "prims": lid}],
+                     [{"name": "case:walls", "prims": walls}] + ([{"name": "case:lid", "prims": lid}] if lid else []),
                      bid, {"source": "harness_boxes.py from 02-electrical boxes %s" % bid, "confirm": True})
         placed = []
         tops = {}
@@ -419,12 +446,19 @@ def build(out_dir):
                 bx, by = pos[board_item["id"]]
                 cx, cy = it["on_board"]
                 at = [bx + cx - (lo[0] + hi[0]) / 2, by + cy - (lo[1] + hi[1]) / 2, FLOOR + 1.6 - lo[2]]
+            elif it["id"].endswith("-TRAY") and it["id"][:-5] in pos:
+                cx, cy = pos[it["id"][:-5]]
+                at = [cx - (lo[0] + hi[0]) / 2, cy - (lo[1] + hi[1]) / 2, FLOOR - lo[2]]
             elif it["id"] + "-SOCKET" in pos:      # a relay sits in its socket
                 cx, cy = pos[it["id"] + "-SOCKET"]
                 at = [cx - (lo[0] + hi[0]) / 2, cy - (lo[1] + hi[1]) / 2, None]
             else:
                 cx, cy = pos[it["id"]]
                 at = [cx - (lo[0] + hi[0]) / 2, cy - (lo[1] + hi[1]) / 2, FLOOR - lo[2]]
+                if it["id"] == "BATTERY":            # the battery stands in its tray
+                    at[2] += 4.0
+                if it["id"] in THROUGH_LID:          # its knob through the lid (D-319): on a riser
+                    at[2] = H + LID + THROUGH_LID[it["id"]] - hi[2]
             if at[2] is None:
                 sock = next(o for o in placed if o["id"] == it["id"] + "-SOCKET")
                 at[2] = sock["top"] - lo[2] - 4.0 if lo[2] >= 0 else sock["top"] - 2.0
@@ -435,11 +469,23 @@ def build(out_dir):
                            "what": mi["what"], "source": mi["source"], "why": it["why"]})
         # the ports along the plug wall (+y), mid-height
         x = -pw / 2.0
-        zc = FLOOR + (H - FLOOR) / 2.0
+        zc = FLOOR + (min(wh, H) - FLOOR) / 2.0 if not plate else FLOOR + 20.0
         port_out = []
         for p in ports:
             w = port_w(p)
             q = dict(p)
+            if p["kind"] == "gland":
+                q["glb"] = built["gland"]["glb"]
+            if p.get("wall") == "-x":             # a lead from a unit beside the box
+                q["place"] = [round(x0, 2), 0.0, round(zc, 2)]
+                q["face"] = "-x"
+                port_out.append(q)
+                continue
+            if p.get("wall") == "-y":
+                q["place"] = [round(x0 + 60.0, 2), round(y0, 2), round(zc, 2)]
+                q["face"] = "-y"
+                port_out.append(q)
+                continue
             q["place"] = [round(x + w / 2.0, 2), round(y1, 2), round(zc, 2)]
             q["face"] = "+y"
             if p["kind"] == "gland":
@@ -466,20 +512,57 @@ def build(out_dir):
     return manifest
 
 
+def selftest(man):
+    """[problems]: every item inside its box's floor, no two floor items overlapping, every port on
+    a wall, every glb on disk."""
+    probs = []
+    for bid in BOXES:
+        m = man[bid]
+        sx, sy = m["size_mm"]["x"] / 2.0, m["size_mm"]["y"] / 2.0
+        boxes = []
+        for it in m["items"]:
+            x, y = it["place"][0], it["place"][1]
+            w, d = it["size_mm"][0] / 2.0, it["size_mm"][1] / 2.0
+            if abs(x) > sx + 1 or abs(y) > sy + 1:
+                probs.append("%s: %s stands outside the box" % (bid, it["id"]))
+            boxes.append((it["id"], x, y, it["size_mm"], it["place"][2]))
+        for i, a in enumerate(boxes):
+            for b in boxes[i + 1:]:
+                if a[4] > 3.5 or b[4] > 3.5 or "-SOCKET" in a[0] + b[0] or "-TRAY" in a[0] + b[0]:
+                    continue                    # on a board, a socket, a tray or a riser
+                if abs(a[1] - b[1]) * 2 < (a[3][0] + b[3][0]) - 0.5 and abs(a[2] - b[2]) * 2 < (a[3][1] + b[3][1]) - 0.5:
+                    probs.append("%s: %s and %s overlap" % (bid, a[0], b[0]))
+        for p in m["ports"]:
+            x, y = p["place"][0], p["place"][1]
+            if not (abs(abs(y) - sy) < 1.5 or abs(abs(x) - sx) < 1.5):
+                probs.append("%s: port %s is on no wall" % (bid, p["code"]))
+    return probs
+
+
 def main(argv):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--out", default=OUT_DEFAULT)
     ap.add_argument("--check", action="store_true", help="0 when built here, 2 when not")
+    ap.add_argument("--selftest", action="store_true", help="hold the layout to its contract")
     a = ap.parse_args(argv)
     if a.check:
         return 0 if os.path.exists(os.path.join(a.out, "boxes", "manifest.json")) else 2
+    if a.selftest:
+        probs = selftest(json.load(open(os.path.join(a.out, "boxes", "manifest.json"))))
+        for p in probs:
+            print("  " + p)
+        print("selftest: %s" % ("%d problem(s)" % len(probs) if probs else "passed"))
+        return 1 if probs else 0
     man = build(os.path.abspath(a.out))
+    probs = selftest(man)
+    for p in probs:
+        print("  problem: " + p)
     for bid in BOXES:
         m = man[bid]
         s = m["size_mm"]
         print("%-9s %5.0f x %5.0f x %5.0f mm  %2d inside, %d on its wall" % (
             bid, s["x"], s["y"], s["z"], len(m["items"]), len(m["ports"])))
-    return 0
+    return 1 if probs else 0
 
 
 if __name__ == "__main__":

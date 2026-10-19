@@ -1,22 +1,22 @@
 {
  "PMU-BOX": {
   "glb": "boxes/PMU-BOX.glb",
-  "bytes": 6996,
+  "bytes": 7000,
   "bbox_mm": [
    [
     -236.0,
-    -181.0,
+    -135.75,
     0.0
    ],
    [
     236.0,
-    181.0,
+    135.75,
     69.0
    ]
   ],
   "size_mm": {
    "x": 470.0,
-   "y": 360.0,
+   "y": 269.5,
    "z": 69.0
   },
   "nodes": {
@@ -27,8 +27,8 @@
    "inside": []
   },
   "name": "PMU box",
-  "holds": "the PMU-24 DL on its own 39-way plug, its case one outside wall (D-596); eight smart high-side switches in place of K1-K4, K11, K12, K14, K15 and K13 a relay in a socket (D-597, D-352); the windows' two H-bridges in place of K5-K8 (D-610); the big-fuse bank F30, F31, F32, F35, F36 and the mini-blade bank F1, F2, F3, F5, F12, F13, F15, F16, F19, F20, F21, F22, F23, F24, F33, F37 (D-597, D-599); the wake circuit (wake_stages) and the A15 / A16 pull-ups, the oil-pressure pull-up with A7's tap, the pop-up diodes, the main-feed TVS (P136), the ground star; at the swap the ECU, the EMU Black, on its own pigtails (D-601)",
-  "joins": "plugs L1-E1, L1-E2, L1-E3 (engine, wired for the swap from day one, D-606, D-607), L2-F1 (front), L4-R1 (rear); hard-wired, with a plug only at the far end: L3-COL, L3-DASH, L3-HU and the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, D2, DP-DIAG, L3-BLW, L3-MOD; the 2 AWG feed on a stud; one heavy ground lead from its star to a chassis ground point outside it (D-603)",
+  "holds": "the PMU-24 DL on its own 39-way plug, its case one outside wall (D-596); eight smart high-side switches in place of K1-K4, K11, K12, K14, K15 and K13 a relay in a socket (D-597, D-352); the windows' two H-bridges in place of K5-K8 (D-610); the big-fuse bank F30, F31, F32, F35, F36 and the mini-blade bank F1, F2, F3, F5, F12, F13, F15, F16, F19, F20, F21, F22, F23, F24, F33, F37 (D-597, D-599); the wake circuit (wake_stages) and the A15 / A16 pull-ups, the oil-pressure pull-up with A7's tap, the pop-up diodes, the main-feed TVS (P136), the ground star; at the swap the ECU, the EMU Black, on its own pigtails (D-601) · D-674: the PMU-24 and the ECU are outside the box now, beside it, each on its own short lead through a gland - the box holds only the relays and smart switches, the bridges, both fuse banks, the wake circuit, the pull-ups, the ground star and the feed stud",
+  "joins": "plugs L1-E1, L1-E2, L1-E3 (engine, wired for the swap from day one, D-606, D-607), L2-F1 (front), L4-R1 (rear); hard-wired, with a plug only at the far end: L3-COL, L3-DASH, L3-HU and the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, D2, DP-DIAG, L3-BLW, L3-MOD; the 2 AWG feed on a stud; one heavy ground lead from its star to a chassis ground point outside it (D-603) · D-674: the PMU-24's 39-way lead and the EMU Black's two leads (black 39-way, grey 24-way) in through glands",
   "where": "under the dash, driver-side footwell, its lid reachable for the fuses and its plugs facing down or sideways (rules water-ingress) - the space assumed until M-1 (D-603)",
   "items": [
    {
@@ -37,8 +37,8 @@
     "name": "K13's panel socket (P006)",
     "glb": "devices/socket-micro-iso-panel.glb",
     "place": [
-     117.75,
-     71.5,
+     -1.5,
+     100.5,
      3.0
     ],
     "size_mm": [
@@ -57,8 +57,8 @@
     "name": "F39 20 A - The driver window's H-bridge (K5 / K6)",
     "glb": "boxes/parts/blade-fuse-amber.glb",
     "place": [
-     3.0,
-     -104.0,
+     37.5,
+     -58.75,
      3.0
     ],
     "size_mm": [
@@ -77,8 +77,8 @@
     "name": "F40 20 A - The passenger window's H-bridge (K7 / K8)",
     "glb": "boxes/parts/blade-fuse-amber.glb",
     "place": [
-     26.0,
-     -104.0,
+     60.5,
+     -58.75,
      3.0
     ],
     "size_mm": [
@@ -97,8 +97,8 @@
     "name": "F2 2 A - Diagnostic port +12 V",
     "glb": "boxes/parts/blade-fuse-grey.glb",
     "place": [
-     49.0,
-     -104.0,
+     83.5,
+     -58.75,
      3.0
     ],
     "size_mm": [
@@ -117,8 +117,8 @@
     "name": "F1 10 A - Head unit memory / constant",
     "glb": "boxes/parts/blade-fuse-red.glb",
     "place": [
-     72.0,
-     -104.0,
+     106.5,
+     -58.75,
      3.0
     ],
     "size_mm": [
@@ -137,8 +137,8 @@
     "name": "F33 10 A - K3 / K4 terminals 30 and 86",
     "glb": "boxes/parts/blade-fuse-red.glb",
     "place": [
-     95.0,
-     -104.0,
+     -106.5,
+     13.75,
      3.0
     ],
     "size_mm": [
@@ -157,8 +157,8 @@
     "name": "F3 5 A - Key supply",
     "glb": "boxes/parts/blade-fuse-tan.glb",
     "place": [
-     118.0,
-     -104.0,
+     -83.5,
+     13.75,
      3.0
     ],
     "size_mm": [
@@ -177,8 +177,8 @@
     "name": "F5 no fuse - L1-E1 12 (N68), the phase-2 sensor supply (D-271)",
     "glb": "boxes/parts/blade-fuse-tan.glb",
     "place": [
-     141.0,
-     -104.0,
+     -60.5,
+     13.75,
      3.0
     ],
     "size_mm": [
@@ -197,8 +197,8 @@
     "name": "F12 5 A - Interior / spot lamp H-06",
     "glb": "boxes/parts/blade-fuse-tan.glb",
     "place": [
-     -141.0,
-     -31.5,
+     -37.5,
+     13.75,
      3.0
     ],
     "size_mm": [
@@ -217,8 +217,8 @@
     "name": "F13 no fuse - Two held consumers, no fuse this build: L3-MOD 1 → L3-MOD 1,",
     "glb": "boxes/parts/blade-fuse-tan.glb",
     "place": [
-     -118.0,
-     -31.5,
+     -14.5,
+     13.75,
      3.0
     ],
     "size_mm": [
@@ -237,8 +237,8 @@
     "name": "F15 7.5 A - Alternator excitation",
     "glb": "boxes/parts/blade-fuse-tan.glb",
     "place": [
-     -95.0,
-     -31.5,
+     8.5,
+     13.75,
      3.0
     ],
     "size_mm": [
@@ -257,8 +257,8 @@
     "name": "F16 5 A - The display's backlight, ignition",
     "glb": "boxes/parts/blade-fuse-tan.glb",
     "place": [
-     -72.0,
-     -31.5,
+     31.5,
+     13.75,
      3.0
     ],
     "size_mm": [
@@ -277,8 +277,8 @@
     "name": "F20 5 A - The AEM wideband gauge's own feed inside the DU, DP-ICU 18 (",
     "glb": "boxes/parts/blade-fuse-tan.glb",
     "place": [
-     -49.0,
-     -31.5,
+     54.5,
+     13.75,
      3.0
     ],
     "size_mm": [
@@ -297,8 +297,8 @@
     "name": "F21 5 A - Kick-down switch supply",
     "glb": "boxes/parts/blade-fuse-tan.glb",
     "place": [
-     -26.0,
-     -31.5,
+     77.5,
+     13.75,
      3.0
     ],
     "size_mm": [
@@ -317,8 +317,8 @@
     "name": "F37 5 A - K1 / K2 terminal 30",
     "glb": "boxes/parts/blade-fuse-tan.glb",
     "place": [
-     -3.0,
-     -31.5,
+     100.5,
+     13.75,
      3.0
     ],
     "size_mm": [
@@ -337,8 +337,8 @@
     "name": "F42 7.5 A - L1-E1 4",
     "glb": "boxes/parts/blade-fuse-tan.glb",
     "place": [
-     20.0,
-     -31.5,
+     -106.5,
+     34.25,
      3.0
     ],
     "size_mm": [
@@ -357,8 +357,8 @@
     "name": "F19 3 A - Courtesy lamps",
     "glb": "boxes/parts/blade-fuse-violet.glb",
     "place": [
-     43.0,
-     -31.5,
+     -83.5,
+     34.25,
      3.0
     ],
     "size_mm": [
@@ -377,8 +377,8 @@
     "name": "F22 3 A - DCU logic, constant",
     "glb": "boxes/parts/blade-fuse-violet.glb",
     "place": [
-     66.0,
-     -31.5,
+     -60.5,
+     34.25,
      3.0
     ],
     "size_mm": [
@@ -397,8 +397,8 @@
     "name": "F23 3 A - Wake stages' excitation rail (the door and A8 stages)",
     "glb": "boxes/parts/blade-fuse-violet.glb",
     "place": [
-     89.0,
-     -31.5,
+     -37.5,
+     34.25,
      3.0
     ],
     "size_mm": [
@@ -417,8 +417,8 @@
     "name": "F24 3 A - Light switch E-01 common and the brake-wake plunger, by thei",
     "glb": "boxes/parts/blade-fuse-violet.glb",
     "place": [
-     112.0,
-     -31.5,
+     -14.5,
+     34.25,
      3.0
     ],
     "size_mm": [
@@ -437,8 +437,8 @@
     "name": "F30 40 A - The mini-blade bank's always-hot side (N03)",
     "glb": "boxes/parts/maxi-fuse-amber.glb",
     "place": [
-     -130.5,
-     -11.0,
+     19.0,
+     34.25,
      3.0
     ],
     "size_mm": [
@@ -457,8 +457,8 @@
     "name": "F31 40 A - K11 terminal 30 (N04)",
     "glb": "boxes/parts/maxi-fuse-amber.glb",
     "place": [
-     -86.5,
-     -11.0,
+     63.0,
+     34.25,
      3.0
     ],
     "size_mm": [
@@ -477,8 +477,8 @@
     "name": "F32 40 A - The mini-blade bank's K11-switched side (N05)",
     "glb": "boxes/parts/maxi-fuse-amber.glb",
     "place": [
-     -42.5,
-     -11.0,
+     -96.0,
+     62.25,
      3.0
     ],
     "size_mm": [
@@ -497,8 +497,8 @@
     "name": "F35 25 A - Driver seat power feed: K14 30 → L3-SD 1 (N106, N108). D-469",
     "glb": "boxes/parts/maxi-fuse-grey.glb",
     "place": [
-     1.5,
-     -11.0,
+     -52.0,
+     62.25,
      3.0
     ],
     "size_mm": [
@@ -517,8 +517,8 @@
     "name": "F36 25 A - Passenger seat power feed: K15 30 → L3-SP 1 (N107, N109)",
     "glb": "boxes/parts/maxi-fuse-grey.glb",
     "place": [
-     45.5,
-     -11.0,
+     -8.0,
+     62.25,
      3.0
     ],
     "size_mm": [
@@ -537,8 +537,8 @@
     "name": "F41 25 A - K16, the comfort switch, → DP-DCU-P 1, the CU's comfort inle",
     "glb": "boxes/parts/maxi-fuse-grey.glb",
     "place": [
-     89.5,
-     -11.0,
+     36.0,
+     62.25,
      3.0
     ],
     "size_mm": [
@@ -557,8 +557,8 @@
     "name": "K1 - Pop-up LH up / down command",
     "glb": "boxes/parts/smart-switch.glb",
     "place": [
-     -128.5,
-     -146.0,
+     -94.0,
+     -100.75,
      4.6
     ],
     "size_mm": [
@@ -577,8 +577,8 @@
     "name": "K2 - Pop-up RH up / down command",
     "glb": "boxes/parts/smart-switch.glb",
     "place": [
-     -96.5,
-     -146.0,
+     -62.0,
+     -100.75,
      4.6
     ],
     "size_mm": [
@@ -597,8 +597,8 @@
     "name": "K3 - Hatch release select",
     "glb": "boxes/parts/smart-switch.glb",
     "place": [
-     -64.5,
-     -146.0,
+     -30.0,
+     -100.75,
      4.6
     ],
     "size_mm": [
@@ -617,8 +617,8 @@
     "name": "K4 - Fuel-door release select",
     "glb": "boxes/parts/smart-switch.glb",
     "place": [
-     -32.5,
-     -146.0,
+     2.0,
+     -100.75,
      4.6
     ],
     "size_mm": [
@@ -637,8 +637,8 @@
     "name": "K5 - Window DRV up",
     "glb": "boxes/parts/h-bridge.glb",
     "place": [
-     -128.5,
-     -118.0,
+     -94.0,
+     -72.75,
      4.6
     ],
     "size_mm": [
@@ -657,8 +657,8 @@
     "name": "K6 - Window DRV down",
     "glb": "boxes/parts/h-bridge.glb",
     "place": [
-     -96.5,
-     -118.0,
+     -62.0,
+     -72.75,
      4.6
     ],
     "size_mm": [
@@ -677,8 +677,8 @@
     "name": "K7 - Window PASS up",
     "glb": "boxes/parts/h-bridge.glb",
     "place": [
-     -64.5,
-     -118.0,
+     -30.0,
+     -72.75,
      4.6
     ],
     "size_mm": [
@@ -697,8 +697,8 @@
     "name": "K8 - Window PASS down",
     "glb": "boxes/parts/h-bridge.glb",
     "place": [
-     -32.5,
-     -118.0,
+     2.0,
+     -72.75,
      4.6
     ],
     "size_mm": [
@@ -717,8 +717,8 @@
     "name": "K11 - Head-unit constant master",
     "glb": "boxes/parts/smart-switch.glb",
     "place": [
-     -128.5,
-     -90.0,
+     -94.0,
+     -44.75,
      4.6
     ],
     "size_mm": [
@@ -737,8 +737,8 @@
     "name": "K12 - Washer pump",
     "glb": "boxes/parts/smart-switch.glb",
     "place": [
-     -96.5,
-     -90.0,
+     -62.0,
+     -44.75,
      4.6
     ],
     "size_mm": [
@@ -757,8 +757,8 @@
     "name": "K13 - Fuel pump series",
     "glb": "devices/relay-micro-iso.glb",
     "place": [
-     117.75,
-     71.5,
+     -1.5,
+     100.5,
      25.6
     ],
     "size_mm": [
@@ -777,8 +777,8 @@
     "name": "K14 - Driver seat power feed",
     "glb": "boxes/parts/smart-switch.glb",
     "place": [
-     -64.5,
-     -90.0,
+     -30.0,
+     -44.75,
      4.6
     ],
     "size_mm": [
@@ -797,8 +797,8 @@
     "name": "K15 - Passenger seat power feed",
     "glb": "boxes/parts/smart-switch.glb",
     "place": [
-     -32.5,
-     -90.0,
+     2.0,
+     -44.75,
      4.6
     ],
     "size_mm": [
@@ -817,8 +817,8 @@
     "name": "K16 - Comfort feed switch",
     "glb": "boxes/parts/smart-switch.glb",
     "place": [
-     -128.5,
-     -62.0,
+     -94.0,
+     -16.75,
      4.6
     ],
     "size_mm": [
@@ -832,33 +832,13 @@
     "why": "02-electrical relays K16 (box PMU-BOX)"
    },
    {
-    "id": "PMU-24",
-    "ref": "boxes PMU-BOX",
-    "name": "ECUMaster PMU-24 DL - its case one outside wall",
-    "glb": "pmu.glb",
-    "place": [
-     -125.75,
-     71.5,
-     17.6
-    ],
-    "size_mm": [
-     111.75,
-     131.0,
-     39.6
-    ],
-    "top": 42.6,
-    "what": "PMU-24",
-    "source": "ECUMaster's PMU-24 STEP (pmu.glb, export_glb.py)",
-    "why": "boxes.holds: the PMU-24 DL on its own 39-way plug, its case one outside wall"
-   },
-   {
     "id": "BOARD",
     "ref": "boxes PMU-BOX",
     "name": "The PMU box's board (P244): the smart switches, the H-bridges, the wake circuit",
     "glb": "boxes/parts/pmu-box-board.glb",
     "place": [
-     -80.5,
-     -104.0,
+     -46.0,
+     -58.75,
      3.0
     ],
     "size_mm": [
@@ -877,8 +857,8 @@
     "name": "The 2 AWG feed stud (C03 in from the bin box)",
     "glb": "boxes/parts/stud.glb",
     "place": [
-     -14.75,
-     71.5,
+     74.0,
+     62.25,
      3.0
     ],
     "size_mm": [
@@ -897,8 +877,8 @@
     "name": "The ground star (one heavy lead out to a chassis point)",
     "glb": "boxes/parts/gnd-bus.glb",
     "place": [
-     50.25,
-     71.5,
+     -69.0,
+     100.5,
      3.0
     ],
     "size_mm": [
@@ -917,8 +897,8 @@
     "name": "The wake circuit, the A15 / A16 and oil-pressure pull-ups, the pop-up diodes, the TVS",
     "glb": "boxes/parts/strip.glb",
     "place": [
-     -117.5,
-     155.0,
+     52.0,
+     100.5,
      3.0
     ],
     "size_mm": [
@@ -941,7 +921,7 @@
     "housing": "L1-E1",
     "place": [
      -196.0,
-     180.0,
+     134.75,
      34.0
     ],
     "face": "+y"
@@ -954,7 +934,7 @@
     "housing": "L1-E2",
     "place": [
      -142.0,
-     180.0,
+     134.75,
      34.0
     ],
     "face": "+y"
@@ -967,7 +947,7 @@
     "housing": "L1-E3",
     "place": [
      -88.0,
-     180.0,
+     134.75,
      34.0
     ],
     "face": "+y"
@@ -980,7 +960,7 @@
     "housing": "L2-F1",
     "place": [
      -34.0,
-     180.0,
+     134.75,
      34.0
     ],
     "face": "+y"
@@ -993,7 +973,7 @@
     "housing": "L4-R1",
     "place": [
      20.0,
-     180.0,
+     134.75,
      34.0
     ],
     "face": "+y"
@@ -1003,39 +983,39 @@
     "kind": "gland",
     "model": "gland",
     "housing": "L3-COL",
+    "glb": "boxes/parts/gland.glb",
     "place": [
      69.0,
-     180.0,
+     134.75,
      34.0
     ],
-    "face": "+y",
-    "glb": "boxes/parts/gland.glb"
+    "face": "+y"
    },
    {
     "code": "L3-DASH",
     "kind": "gland",
     "model": "gland",
     "housing": "L3-DASH",
+    "glb": "boxes/parts/gland.glb",
     "place": [
      113.0,
-     180.0,
+     134.75,
      34.0
     ],
-    "face": "+y",
-    "glb": "boxes/parts/gland.glb"
+    "face": "+y"
    },
    {
     "code": "L3-HU",
     "kind": "gland",
     "model": "gland",
     "housing": "L3-HU",
+    "glb": "boxes/parts/gland.glb",
     "place": [
      157.0,
-     180.0,
+     134.75,
      34.0
     ],
-    "face": "+y",
-    "glb": "boxes/parts/gland.glb"
+    "face": "+y"
    },
    {
     "code": "PMU-BOX-DROPS",
@@ -1043,13 +1023,43 @@
     "model": "gland",
     "housing": "",
     "carries": "the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, D2, DP-DIAG, L3-BLW, L3-MOD (boxes.joins)",
+    "glb": "boxes/parts/gland.glb",
     "place": [
      201.0,
-     180.0,
+     134.75,
      34.0
     ],
-    "face": "+y",
-    "glb": "boxes/parts/gland.glb"
+    "face": "+y"
+   },
+   {
+    "code": "PMU-LEAD",
+    "kind": "gland",
+    "model": "gland",
+    "housing": "",
+    "carries": "the PMU-24's 39-way lead (D-674)",
+    "wall": "-x",
+    "glb": "boxes/parts/gland.glb",
+    "place": [
+     -235.0,
+     0.0,
+     34.0
+    ],
+    "face": "-x"
+   },
+   {
+    "code": "ECU-LEAD",
+    "kind": "gland",
+    "model": "gland",
+    "housing": "",
+    "carries": "the EMU Black's two leads (D-674)",
+    "wall": "-y",
+    "glb": "boxes/parts/gland.glb",
+    "place": [
+     -175.0,
+     -134.75,
+     34.0
+    ],
+    "face": "-y"
    }
   ],
   "origin": "the floor's centre; x across, +y the plug wall, z up",
@@ -1061,20 +1071,20 @@
   "bytes": 6996,
   "bbox_mm": [
    [
-    -183.0,
-    -169.0,
+    -190.0,
+    -176.0,
     0.0
    ],
    [
-    183.0,
-    169.0,
-    231.0
+    190.0,
+    176.0,
+    235.0
    ]
   ],
   "size_mm": {
-   "x": 364.0,
-   "y": 336.0,
-   "z": 231.0
+   "x": 378.0,
+   "y": 350.0,
+   "z": 235.0
   },
   "nodes": {
    "case": [
@@ -1094,8 +1104,8 @@
     "name": "Class-T 150 A - The whole PMU system",
     "glb": "devices/class-t-block.glb",
     "place": [
-     -102.5,
-     -130.0,
+     -109.5,
+     -137.0,
      3.0
     ],
     "size_mm": [
@@ -1114,8 +1124,8 @@
     "name": "F34 confirm - from the amplifier's current when luxury 03.13 / X-012 picks it, up to about 100 A on the 4 AWG - The amplifier DV60 + through C13 (4 AWG)",
     "glb": "devices/inline-atc-sealed.glb",
     "place": [
-     54.0,
-     -130.0,
+     47.0,
+     -137.0,
      3.0
     ],
     "size_mm": [
@@ -1134,8 +1144,8 @@
     "name": "F38 3 A - The upmix board on the amplifier dock (D-503, D-609), inside",
     "glb": "devices/inline-atc-sealed.glb",
     "place": [
-     -81.0,
-     -80.0,
+     -88.0,
+     -87.0,
      3.0
     ],
     "size_mm": [
@@ -1154,8 +1164,8 @@
     "name": "MRBF 250 A - Starter main cable",
     "glb": "devices/mrbf-holder.glb",
     "place": [
-     39.0,
-     -80.0,
+     32.0,
+     -87.0,
      3.0
     ],
     "size_mm": [
@@ -1169,6 +1179,26 @@
     "why": "02-electrical fuses MRBF (box BIN-BOX)"
    },
    {
+    "id": "BATTERY-TRAY",
+    "ref": "boxes BIN-BOX",
+    "name": "The battery's tray and hold-down",
+    "glb": "boxes/parts/battery-tray.glb",
+    "place": [
+     -50.0,
+     34.0,
+     3.0
+    ],
+    "size_mm": [
+     244.0,
+     184.0,
+     24.0
+    ],
+    "top": 27.0,
+    "what": "Battery tray with its hold-down lip",
+    "source": "a tray 4 mm round the Ionic S9's 230 x 170 base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
+    "why": "Y73: a mock-up round the Ionic S9 and its tray"
+   },
+   {
     "id": "BATTERY",
     "ref": "boxes BIN-BOX",
     "name": "Ionic S9 LiFePO4 battery (00-CAR planned P-002)",
@@ -1176,14 +1206,14 @@
     "place": [
      -50.0,
      34.0,
-     3.0
+     7.0
     ],
     "size_mm": [
      230.0,
      170.0,
      206.0
     ],
-    "top": 209.0,
+    "top": 213.0,
     "what": "battery-ionic-s9",
     "source": "devices/manifest.json battery-ionic-s9 (harness_devices.py)",
     "why": "boxes.joins: two booted battery leads tightened onto the battery's brass terminals"
@@ -1194,16 +1224,16 @@
     "name": "Master disconnect (P049), its knob through the lid",
     "glb": "devices/disconnect.glb",
     "place": [
-     120.0,
+     127.0,
      34.0,
-     3.0
+     187.0
     ],
     "size_mm": [
      90.0,
      90.0,
      70.0
     ],
-    "top": 73.0,
+    "top": 257.0,
     "what": "disconnect",
     "source": "devices/manifest.json disconnect (harness_devices.py)",
     "why": "boxes.holds: the master disconnect, its knob through the lid"
@@ -1214,8 +1244,8 @@
     "name": "The negative bus",
     "glb": "boxes/parts/gnd-bus.glb",
     "place": [
-     -121.0,
-     140.0,
+     -128.0,
+     147.0,
      3.0
     ],
     "size_mm": [
@@ -1234,8 +1264,8 @@
     "name": "Stud: the 2 AWG PMU feed (C03)",
     "glb": "boxes/parts/stud.glb",
     "place": [
-     -56.0,
-     140.0,
+     -63.0,
+     147.0,
      3.0
     ],
     "size_mm": [
@@ -1254,8 +1284,8 @@
     "name": "Stud: the 1/0 starter feed (C04)",
     "glb": "boxes/parts/stud.glb",
     "place": [
-     -24.0,
-     140.0,
+     -31.0,
+     147.0,
      3.0
     ],
     "size_mm": [
@@ -1274,8 +1304,8 @@
     "name": "Stud: the 1/0 cranking return (C11)",
     "glb": "boxes/parts/stud.glb",
     "place": [
-     8.0,
-     140.0,
+     1.0,
+     147.0,
      3.0
     ],
     "size_mm": [
@@ -1294,8 +1324,8 @@
     "name": "Stud: the chassis bond to the rear ground stud (C05)",
     "glb": "boxes/parts/stud.glb",
     "place": [
-     40.0,
-     140.0,
+     33.0,
+     147.0,
      3.0
     ],
     "size_mm": [
@@ -1316,13 +1346,13 @@
     "model": "gland",
     "housing": "",
     "carries": "the heavy cables (boxes.joins)",
+    "glb": "boxes/parts/gland.glb",
     "place": [
      0.0,
-     168.0,
-     115.0
+     175.0,
+     117.0
     ],
-    "face": "+y",
-    "glb": "boxes/parts/gland.glb"
+    "face": "+y"
    }
   ],
   "origin": "the floor's centre; x across, +y the plug wall, z up",
@@ -1331,17 +1361,17 @@
  },
  "BAY-JCT": {
   "glb": "boxes/BAY-JCT.glb",
-  "bytes": 6984,
+  "bytes": 5928,
   "bbox_mm": [
    [
-    -69.0,
-    -80.0,
+    -68.0,
+    -79.0,
     0.0
    ],
    [
-    69.0,
-    80.0,
-    71.0
+    68.0,
+    79.0,
+    10.0
    ]
   ],
   "size_mm": {
@@ -1489,13 +1519,13 @@
     "model": "gland",
     "housing": "",
     "carries": "the heavy cables (boxes.joins)",
+    "glb": "boxes/parts/gland.glb",
     "place": [
      0.0,
      79.0,
-     35.0
+     23.0
     ],
-    "face": "+y",
-    "glb": "boxes/parts/gland.glb"
+    "face": "+y"
    }
   ],
   "origin": "the floor's centre; x across, +y the plug wall, z up",
@@ -1595,7 +1625,7 @@
   "source": "harness_boxes.py: a mock-up from 02-electrical boxes, fuses, relays and housings - the layout a judgement, every size an estimate or a vendor's (confirm until the box's CAD pass)"
  },
  "_meta": {
-  "built": "2026-10-18T20:15:40-06:00",
+  "built": "2026-10-18T20:41:18-06:00",
   "work": "Y69 Y73 Y74 Y75 (mock-up level), D-672",
   "parts": {
    "blade-fuse-tan": {
@@ -1672,6 +1702,16 @@
     "glb": "boxes/parts/gland.glb",
     "what": "Cable gland: a hard-wired bundle's way out of the box",
     "source": "an M25 class gland - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
+   },
+   "emu-black": {
+    "glb": "boxes/parts/emu-black.glb",
+    "what": "ECUMaster EMU Black (01-engine parts EC01) - outside the PMU box (D-674)",
+    "source": "a 130 x 110 x 40 aluminium case with its two plugs on one end - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
+   },
+   "battery-tray": {
+    "glb": "boxes/parts/battery-tray.glb",
+    "what": "Battery tray with its hold-down lip",
+    "source": "a tray 4 mm round the Ionic S9's 230 x 170 base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
    },
    "strip": {
     "glb": "boxes/parts/strip.glb",

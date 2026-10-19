@@ -883,7 +883,8 @@ def read_record():
             ("02-electrical", "cavities"), ("02-electrical", "modules"),
             ("02-electrical", "parts"), ("02-electrical", "boxes"), ("02-electrical", "fuses"),
             ("02-electrical", "relays"), ("02-electrical", "node_conductors"),
-            ("01-engine", "bp_devices")}
+            ("01-engine", "bp_devices"), ("02-electrical", "pins"), ("02-electrical", "cables"),
+            ("01-engine", "ecu_pins")}
     out = {}
     for t in data["tables"]:
         key = (t["area"], t["table"])
