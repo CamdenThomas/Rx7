@@ -396,7 +396,7 @@
 <line x1="30" y1="2715.0" x2="390" y2="2715.0" stroke="#d0d7de"/>
 <circle cx="50" cy="2732.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="2736.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
-<text x="70.0" y="2736.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Start relay K9 coil</text>
+<text x="70.0" y="2736.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#20 Start relay K9 coil</text>
 <text x="380.0" y="2736.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O21</text>
 <path d="M390.0,2732.0 L720.0,2732.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,2732.0 L720.0,2732.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
@@ -406,7 +406,7 @@
 <line x1="30" y1="2749.0" x2="390" y2="2749.0" stroke="#d0d7de"/>
 <circle cx="50" cy="2781.5" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="2785.5" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
-<text x="70.0" y="2768.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Alternator excitation - the BP's alternator</text>
+<text x="70.0" y="2768.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#20 Alternator excitation - the BP's alternator</text>
 <text x="70.0" y="2785.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(DV16, HO11); the PMU's over-voltage guard</text>
 <text x="70.0" y="2802.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">switches it (electrical Y89)</text>
 <text x="380.0" y="2785.5" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F15</text>
@@ -418,7 +418,7 @@
 <line x1="30" y1="2814.0" x2="390" y2="2814.0" stroke="#d0d7de"/>
 <circle cx="50" cy="2838.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="2842.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
-<text x="70.0" y="2833.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Alternator charge-lamp sense - the BP</text>
+<text x="70.0" y="2833.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#20 Alternator charge-lamp sense - the BP</text>
 <text x="70.0" y="2850.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">alternator's L terminal (DV16)</text>
 <path d="M390.0,2838.0 L720.0,2838.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,2838.0 L720.0,2838.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
@@ -429,7 +429,7 @@
 <line x1="30" y1="2862.0" x2="390" y2="2862.0" stroke="#d0d7de"/>
 <circle cx="50" cy="2886.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="2890.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
-<text x="70.0" y="2881.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Oil pressure signal - the BP's 0-5 V transducer</text>
+<text x="70.0" y="2881.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#20 Oil pressure signal - the BP's 0-5 V transducer</text>
 <text x="70.0" y="2898.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">on its tee (DV14), to the ECU alone (D-683)</text>
 <path d="M390.0,2886.0 L720.0,2886.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,2886.0 L720.0,2886.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
@@ -439,7 +439,7 @@
 <line x1="30" y1="2910.0" x2="390" y2="2910.0" stroke="#d0d7de"/>
 <circle cx="50" cy="2927.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="2931.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
-<text x="70.0" y="2931.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Brake fluid level switch</text>
+<text x="70.0" y="2931.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#20 Brake fluid level switch</text>
 <path d="M390.0,2927.0 L720.0,2927.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,2927.0 L720.0,2927.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="2917.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-9  ·  16 AWG GRY  ·  RT26</text>
@@ -448,7 +448,7 @@
 <line x1="30" y1="2944.0" x2="390" y2="2944.0" stroke="#d0d7de"/>
 <circle cx="50" cy="2968.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="2972.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">10</text>
-<text x="70.0" y="2963.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Reverse lamps - the feed to the 5-speed's</text>
+<text x="70.0" y="2963.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#20 Reverse lamps - the feed to the 5-speed's</text>
 <text x="70.0" y="2980.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">reverse switch (D-690)</text>
 <text x="380.0" y="2972.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F46</text>
 <path d="M390.0,2968.0 L720.0,2968.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
@@ -551,33 +551,33 @@
 <line x1="30" y1="3518.0" x2="390" y2="3518.0" stroke="#d0d7de"/>
 <circle cx="50" cy="3535.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="3539.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">24</text>
-<text x="70.0" y="3539.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#20 Oil temperature signal, turbo stage (DV15)</text>
+<text x="70.0" y="3539.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Oil temperature signal, turbo stage (DV15)</text>
 <text x="406.0" y="3539.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
 <line x1="30" y1="3552.0" x2="390" y2="3552.0" stroke="#d0d7de"/>
 <circle cx="50" cy="3569.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="3573.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">25</text>
-<text x="70.0" y="3573.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#20 Oil temperature return, turbo stage (DV15)</text>
+<text x="70.0" y="3573.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Oil temperature return, turbo stage (DV15)</text>
 <text x="406.0" y="3573.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
 <line x1="30" y1="3586.0" x2="390" y2="3586.0" stroke="#d0d7de"/>
 <circle cx="50" cy="3610.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="3614.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">26</text>
-<text x="70.0" y="3605.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#20 Alternator set-point - the 160 A unit (D-457,</text>
+<text x="70.0" y="3605.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Alternator set-point - the 160 A unit (D-457,</text>
 <text x="70.0" y="3622.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">block 01.74)</text>
 <text x="406.0" y="3614.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
 <line x1="30" y1="3634.0" x2="390" y2="3634.0" stroke="#d0d7de"/>
 <circle cx="50" cy="3651.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="3655.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">27</text>
-<text x="70.0" y="3655.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#20 Neutral switch (DV18)</text>
+<text x="70.0" y="3655.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Neutral switch (DV18)</text>
 <text x="406.0" y="3655.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
 <line x1="30" y1="3668.0" x2="390" y2="3668.0" stroke="#d0d7de"/>
 <circle cx="50" cy="3685.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="3689.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">28</text>
-<text x="70.0" y="3689.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#20 Neutral switch return (DV18)</text>
+<text x="70.0" y="3689.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Neutral switch return (DV18)</text>
 <text x="406.0" y="3689.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
 <line x1="30" y1="3702.0" x2="390" y2="3702.0" stroke="#d0d7de"/>
 <circle cx="50" cy="3726.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="3730.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">29</text>
-<text x="70.0" y="3721.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#20 Second intake air temperature, after the</text>
+<text x="70.0" y="3721.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Second intake air temperature, after the</text>
 <text x="70.0" y="3738.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">intercooler (DV23)</text>
 <text x="406.0" y="3730.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
 <rect x="30.0" y="3786.0" width="360.0" height="946.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
@@ -849,160 +849,160 @@
 <text x="42.0" y="5769.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L2-F1  ·  HDP26-24-21SE / HDP24-24-21PE · mixed-contact circular  ·  distribution panel</text>
 <line x1="30" y1="5781.0" x2="390" y2="5781.0" stroke="#d0d7de"/>
 <circle cx="50" cy="5798.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5802.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
+<text x="50.0" y="5802.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">B</text>
 <text x="70.0" y="5802.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Headlight LOW, both</text>
 <text x="380.0" y="5802.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O2</text>
 <path d="M390.0,5798.0 L720.0,5798.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,5798.0 L720.0,5798.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="5788.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-1  ·  12 AWG RED  ·  RT07</text>
+<text x="406.0" y="5788.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-B  ·  12 AWG RED  ·  RT07</text>
 <rect x="720.0" y="5784.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="5802.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Splice at the nose → 14 AWG branch to each lamp plug, terminal RY</text>
 <line x1="30" y1="5815.0" x2="390" y2="5815.0" stroke="#d0d7de"/>
 <circle cx="50" cy="5832.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5836.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">2</text>
+<text x="50.0" y="5836.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">D</text>
 <text x="70.0" y="5836.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Headlight HIGH, both</text>
 <text x="380.0" y="5836.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O3</text>
 <path d="M390.0,5832.0 L720.0,5832.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,5832.0 L720.0,5832.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="5822.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-2  ·  12 AWG RED  ·  RT07</text>
+<text x="406.0" y="5822.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-D  ·  12 AWG RED  ·  RT07</text>
 <rect x="720.0" y="5818.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="5836.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Splice at the nose → 14 AWG branch to each lamp plug, terminal RL</text>
 <line x1="30" y1="5849.0" x2="390" y2="5849.0" stroke="#d0d7de"/>
 <circle cx="50" cy="5879.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5883.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">3</text>
+<text x="50.0" y="5883.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">E</text>
 <text x="70.0" y="5883.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Pop-up motor feed (WR), both motors</text>
 <text x="380.0" y="5883.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O1</text>
 <path d="M390.0,5879.0 L720.0,5879.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,5879.0 L720.0,5879.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="5869.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-3  ·  12 AWG RED  ·  RT07</text>
+<text x="406.0" y="5869.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-E  ·  12 AWG RED  ·  RT07</text>
 <rect x="720.0" y="5852.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="5867.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Splice at the nose → 12 AWG branch to motor E-03 terminal WR and motor E-04 terminal WR, as the</text>
 <text x="730.0" y="5883.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">headlights on L2-F1 1 / 2 (D-487; one feed per motor until then) - each motor's own relay switches it</text>
 <text x="730.0" y="5899.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">and its cam stops it (SP-584; confirm at CK08)</text>
 <line x1="30" y1="5909.0" x2="390" y2="5909.0" stroke="#d0d7de"/>
 <circle cx="50" cy="5939.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5943.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">4</text>
+<text x="50.0" y="5943.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">G</text>
 <text x="70.0" y="5943.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Pop-up LH down command (RY)</text>
 <text x="380.0" y="5943.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K1 87a</text>
 <path d="M390.0,5939.0 L720.0,5939.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,5939.0 L720.0,5939.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="5929.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-4  ·  14 AWG RED  ·  RT07</text>
+<text x="406.0" y="5929.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-G  ·  14 AWG RED  ·  RT07</text>
 <rect x="720.0" y="5912.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="5927.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Motor E-03 terminal RY - the down command into the motor's own relay (SP-584, D-460); N14 at the</text>
 <text x="730.0" y="5943.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">node. A command, not the motor current, but behind O1's 25 A soft fuse, so 14 AWG; in the power</text>
 <text x="730.0" y="5959.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plug because the signal plug had one spare cavity for four commands (D-487)</text>
 <line x1="30" y1="5969.0" x2="390" y2="5969.0" stroke="#d0d7de"/>
 <circle cx="50" cy="5986.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5990.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
+<text x="50.0" y="5990.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">A</text>
 <text x="70.0" y="5990.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wiper LOW brush</text>
 <text x="380.0" y="5990.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O8</text>
 <path d="M390.0,5986.0 L720.0,5986.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,5986.0 L720.0,5986.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="5976.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-5  ·  14 AWG ORN  ·  RT09</text>
+<text x="406.0" y="5976.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-A  ·  14 AWG ORN  ·  RT09</text>
 <rect x="720.0" y="5972.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="5990.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Wiper motor D-02, terminal LW</text>
 <line x1="30" y1="6003.0" x2="390" y2="6003.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6020.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6024.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
+<text x="50.0" y="6024.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">C</text>
 <text x="70.0" y="6024.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wiper HIGH brush</text>
 <text x="380.0" y="6024.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O9</text>
 <path d="M390.0,6020.0 L720.0,6020.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,6020.0 L720.0,6020.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6010.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-6  ·  14 AWG ORN  ·  RT09</text>
+<text x="406.0" y="6010.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-C  ·  14 AWG ORN  ·  RT09</text>
 <rect x="720.0" y="6006.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6024.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Wiper motor D-02, terminal LR</text>
 <line x1="30" y1="6037.0" x2="390" y2="6037.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6054.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6058.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
+<text x="50.0" y="6058.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">F</text>
 <text x="70.0" y="6058.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Horns, both</text>
 <text x="380.0" y="6058.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K17 87</text>
 <path d="M390.0,6054.0 L720.0,6054.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,6054.0 L720.0,6054.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6044.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-7  ·  14 AWG ORN  ·  RT08</text>
+<text x="406.0" y="6044.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-F  ·  14 AWG ORN  ·  RT08</text>
 <rect x="720.0" y="6040.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6058.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Splice at the nose - each horn's terminal GY; fed by the horn relay K17 on F45 (D-690)</text>
 <line x1="30" y1="6071.0" x2="390" y2="6071.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6088.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6092.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
+<text x="50.0" y="6092.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">H</text>
 <text x="70.0" y="6092.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Washer pump feed</text>
 <text x="380.0" y="6092.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K12 87</text>
 <path d="M390.0,6088.0 L720.0,6088.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,6088.0 L720.0,6088.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6078.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-8  ·  14 AWG ORN  ·  RT09</text>
+<text x="406.0" y="6078.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-H  ·  14 AWG ORN  ·  RT09</text>
 <rect x="720.0" y="6074.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6092.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Washer motor D-01, terminal LB</text>
 <line x1="30" y1="6105.0" x2="390" y2="6105.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6122.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6126.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
+<text x="50.0" y="6126.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">J</text>
 <text x="70.0" y="6126.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Turn LEFT front</text>
 <text x="380.0" y="6126.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O17</text>
 <path d="M390.0,6122.0 L720.0,6122.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,6122.0 L720.0,6122.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6112.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-9  ·  16 AWG RED  ·  RT08</text>
+<text x="406.0" y="6112.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-J  ·  16 AWG RED  ·  RT08</text>
 <rect x="720.0" y="6108.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6126.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Front combo lamp F-05, terminal GR</text>
 <line x1="30" y1="6139.0" x2="390" y2="6139.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6156.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6160.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">10</text>
+<text x="50.0" y="6160.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">K</text>
 <text x="70.0" y="6160.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Turn RIGHT front</text>
 <text x="380.0" y="6160.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O18</text>
 <path d="M390.0,6156.0 L720.0,6156.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,6156.0 L720.0,6156.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6146.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-10  ·  16 AWG RED  ·  RT08</text>
+<text x="406.0" y="6146.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-K  ·  16 AWG RED  ·  RT08</text>
 <rect x="720.0" y="6142.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6160.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Front combo lamp F-06, terminal GO</text>
 <line x1="30" y1="6173.0" x2="390" y2="6173.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6190.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6194.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">11</text>
+<text x="50.0" y="6194.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">L</text>
 <text x="70.0" y="6194.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Park + side markers, front</text>
 <text x="380.0" y="6194.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O6</text>
 <path d="M390.0,6190.0 L720.0,6190.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,6190.0 L720.0,6190.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6180.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-11  ·  14 AWG ORN  ·  RT08</text>
+<text x="406.0" y="6180.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-L  ·  14 AWG ORN  ·  RT08</text>
 <rect x="720.0" y="6176.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6194.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Splice at the nose → F-05 RG, F-06 RG, F-12 RG, F-13 RG</text>
 <line x1="30" y1="6207.0" x2="390" y2="6207.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6229.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6233.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">12</text>
+<text x="50.0" y="6233.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">M</text>
 <text x="70.0" y="6233.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wiper park feed — future motor family</text>
 <text x="380.0" y="6233.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F13</text>
 <path d="M390.0,6229.0 L720.0,6229.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
 <path d="M390.0,6229.0 L720.0,6229.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="6219.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-12  ·  16 AWG RED  ·  RT09  ·  capped at the far end</text>
+<text x="406.0" y="6219.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-M  ·  16 AWG RED  ·  RT09  ·  capped at the far end</text>
 <rect x="720.0" y="6210.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6225.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Held as the fused park feed a self-parking motor needs; the bank's always-hot side position F13 is its</text>
 <text x="730.0" y="6241.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">protection when it is taken up (D-317)</text>
 <line x1="30" y1="6251.0" x2="390" y2="6251.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6281.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6285.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">13</text>
+<text x="50.0" y="6285.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">N</text>
 <text x="70.0" y="6285.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Pop-up LH up command (R)</text>
 <text x="380.0" y="6285.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K1 87</text>
 <path d="M390.0,6281.0 L720.0,6281.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,6281.0 L720.0,6281.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6271.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-13  ·  14 AWG RED  ·  RT07</text>
+<text x="406.0" y="6271.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-N  ·  14 AWG RED  ·  RT07</text>
 <rect x="720.0" y="6254.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6269.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Motor E-03 terminal R - the up command into the motor's own relay (SP-584, D-460); N12 at the</text>
 <text x="730.0" y="6285.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">node; 14 AWG behind O1's 25 A soft fuse (D-487). Was A4's transit contact with its 3.3 kΩ and 47 kΩ</text>
 <text x="730.0" y="6301.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">baseline: YG is capped at the motor, and the PMU reads a moving lamp from O1's current</text>
 <line x1="30" y1="6311.0" x2="390" y2="6311.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6333.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6337.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">14</text>
+<text x="50.0" y="6337.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">P</text>
 <text x="70.0" y="6337.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Pop-up RH up command (R)</text>
 <text x="380.0" y="6337.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K2 87</text>
 <path d="M390.0,6333.0 L720.0,6333.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,6333.0 L720.0,6333.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6323.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-14  ·  14 AWG RED  ·  RT07</text>
+<text x="406.0" y="6323.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-P  ·  14 AWG RED  ·  RT07</text>
 <rect x="720.0" y="6314.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6329.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Motor E-04 terminal R - the up command (SP-584, D-460); N13 at the node; 14 AWG (D-487). Was A5's</text>
 <text x="730.0" y="6345.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">transit contact: YG is capped at the motor</text>
 <line x1="30" y1="6355.0" x2="390" y2="6355.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6409.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6413.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">15</text>
+<text x="50.0" y="6413.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">R</text>
 <text x="70.0" y="6413.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wiper park sense</text>
 <text x="380.0" y="6413.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">A3</text>
 <path d="M390.0,6409.0 L720.0,6409.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,6409.0 L720.0,6409.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6399.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-15  ·  16 AWG GRY  ·  RT09</text>
+<text x="406.0" y="6399.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-R  ·  16 AWG GRY  ·  RT09</text>
 <rect x="720.0" y="6358.0" width="560.0" height="102.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6373.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">47 kΩ baseline to the front star ground at the L2-F1 plug (D-368; A4 / A5's baselines are at the</text>
 <text x="730.0" y="6389.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">inhibitor switch since D-487) - covers the run to the park contact; a break in the brake branch reads</text>
@@ -1012,221 +1012,221 @@
 <text x="730.0" y="6453.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">sealed pigtail, so a broken wire still reads as a fault</text>
 <line x1="30" y1="6463.0" x2="390" y2="6463.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6485.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6489.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">16</text>
+<text x="50.0" y="6489.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">S</text>
 <text x="70.0" y="6489.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wiper park return — future motor family</text>
 <text x="380.0" y="6489.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">A3</text>
 <path d="M390.0,6485.0 L720.0,6485.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
 <path d="M390.0,6485.0 L720.0,6485.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="6475.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-16  ·  16 AWG GRY  ·  RT09  ·  capped at the far end</text>
+<text x="406.0" y="6475.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-S  ·  16 AWG GRY  ·  RT09  ·  capped at the far end</text>
 <rect x="720.0" y="6466.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6481.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Run to the wiper branch and left unpinned there: a DIN 72552 motor's park return is pinned into</text>
 <text x="730.0" y="6497.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">this cavity at the branch, no leg re-run (D-317)</text>
 <line x1="30" y1="6507.0" x2="390" y2="6507.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6529.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6533.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">17</text>
+<text x="50.0" y="6533.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">T</text>
 <text x="70.0" y="6533.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Pop-up RH down command (RY)</text>
 <text x="380.0" y="6533.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K2 87a</text>
 <path d="M390.0,6529.0 L720.0,6529.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,6529.0 L720.0,6529.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6519.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-17  ·  14 AWG RED  ·  RT07</text>
+<text x="406.0" y="6519.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-T  ·  14 AWG RED  ·  RT07</text>
 <rect x="720.0" y="6510.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6525.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Motor E-04 terminal RY - the down command (SP-584, D-460); N15 at the node; 14 AWG (D-487). Was</text>
 <text x="730.0" y="6541.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">a sealing plug since D-329</text>
 <line x1="30" y1="6551.0" x2="390" y2="6551.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6568.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6572.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">18</text>
+<text x="50.0" y="6572.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">U</text>
 <text x="70.0" y="6572.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Spare conductor (D-692)</text>
 <path d="M390.0,6568.0 L720.0,6568.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
 <path d="M390.0,6568.0 L720.0,6568.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="6558.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-18  ·  16 AWG GRY  ·  RT06  ·  capped at the far end</text>
+<text x="406.0" y="6558.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-U  ·  16 AWG GRY  ·  RT06  ·  capped at the far end</text>
 <rect x="720.0" y="6554.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6572.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Capped and labelled SPARE at the nose splice (RT06), for anything later at the front</text>
 <line x1="30" y1="6585.0" x2="390" y2="6585.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6602.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6606.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">19</text>
+<text x="50.0" y="6606.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">V</text>
 <text x="70.0" y="6606.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Spare conductor (D-692)</text>
 <path d="M390.0,6602.0 L720.0,6602.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
 <path d="M390.0,6602.0 L720.0,6602.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="6592.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-19  ·  16 AWG GRY  ·  RT06  ·  capped at the far end</text>
+<text x="406.0" y="6592.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L2-F1-V  ·  16 AWG GRY  ·  RT06  ·  capped at the far end</text>
 <rect x="720.0" y="6588.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6606.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Capped and labelled SPARE at the nose splice (RT06)</text>
 <line x1="30" y1="6619.0" x2="390" y2="6619.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6636.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6640.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328"></text>
+<text x="50.0" y="6640.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">W</text>
 <text x="70.0" y="6640.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 20–21: spare, sealing plugs</text>
 <text x="406.0" y="6640.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
 <rect x="30.0" y="6689.0" width="360.0" height="736.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
 <text x="42.0" y="6711.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L4-R1  ·  HDP26-24-21SE / HDP24-24-21PE · mixed-contact circular  ·  distribution panel</text>
 <line x1="30" y1="6723.0" x2="390" y2="6723.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6740.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6744.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
+<text x="50.0" y="6744.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">B</text>
 <text x="70.0" y="6744.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Rear defog grid</text>
 <text x="380.0" y="6744.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O4</text>
 <path d="M390.0,6740.0 L720.0,6740.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,6740.0 L720.0,6740.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6730.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-1  ·  12 AWG RED  ·  RT24</text>
+<text x="406.0" y="6730.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-B  ·  12 AWG RED  ·  RT24</text>
 <rect x="720.0" y="6726.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6744.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Grid G-25 terminal LG; grid terminal B → rear star ground (12 AWG)</text>
 <line x1="30" y1="6757.0" x2="390" y2="6757.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6774.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6778.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">2</text>
+<text x="50.0" y="6778.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">D</text>
 <text x="70.0" y="6778.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Fuel pump +</text>
 <text x="380.0" y="6778.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K13 87</text>
 <path d="M390.0,6774.0 L720.0,6774.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,6774.0 L720.0,6774.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6764.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-2  ·  12 AWG RED  ·  RT17</text>
+<text x="406.0" y="6764.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-D  ·  12 AWG RED  ·  RT17</text>
 <rect x="720.0" y="6760.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6778.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Carter P4070 + ; pump − → its OWN 12 AWG to the rear star ground</text>
 <line x1="30" y1="6791.0" x2="390" y2="6791.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6808.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6812.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328"></text>
+<text x="50.0" y="6812.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">E</text>
 <text x="70.0" y="6812.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 3–4: spare, sealing plugs</text>
 <text x="406.0" y="6812.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
 <line x1="30" y1="6825.0" x2="390" y2="6825.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6842.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6846.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
+<text x="50.0" y="6846.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">A</text>
 <text x="70.0" y="6846.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Tail · licence · rear markers</text>
 <text x="380.0" y="6846.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O6</text>
 <path d="M390.0,6842.0 L720.0,6842.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,6842.0 L720.0,6842.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6832.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-5  ·  14 AWG ORN  ·  RT16</text>
+<text x="406.0" y="6832.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-A  ·  14 AWG ORN  ·  RT16</text>
 <rect x="720.0" y="6828.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6846.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Splice at the hatch → F-07 RG, F-08 RG, F-04 RG (×2), F-14 RG, F-15 RG</text>
 <line x1="30" y1="6859.0" x2="390" y2="6859.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6881.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6885.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
+<text x="50.0" y="6885.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">C</text>
 <text x="70.0" y="6885.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Brake lamps</text>
 <text x="380.0" y="6885.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">L3-COL 6</text>
 <path d="M390.0,6881.0 L720.0,6881.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,6881.0 L720.0,6881.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6871.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-6  ·  14 AWG ORN  ·  RT14/RT16</text>
+<text x="406.0" y="6871.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-C  ·  14 AWG ORN  ·  RT14/RT16</text>
 <rect x="720.0" y="6862.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6877.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Splice - F-07 G, F-08 G - the stop filaments, fed from F43 through the brake pedal switch (L3-COL 5</text>
 <text x="730.0" y="6893.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">out, L3-COL 6 back), no PMU in the path (D-679)</text>
 <line x1="30" y1="6903.0" x2="390" y2="6903.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6933.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6937.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
+<text x="50.0" y="6937.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">F</text>
 <text x="70.0" y="6937.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Hatch release solenoid</text>
 <text x="380.0" y="6937.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K3 87</text>
 <path d="M390.0,6933.0 L720.0,6933.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
 <path d="M390.0,6933.0 L720.0,6933.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="6923.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-7  ·  14 AWG ORN  ·  RT18  ·  capped at the far end</text>
+<text x="406.0" y="6923.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-F  ·  14 AWG ORN  ·  RT18  ·  capped at the far end</text>
 <rect x="720.0" y="6906.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6921.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The hatch-release solenoid's + terminal, through the hinge loop with the tail-lamp conductors — it</text>
 <text x="730.0" y="6937.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">exists and is believed to work (Camden 2026-09-08, DV48); fed through K3 in the distribution panel,</text>
 <text x="730.0" y="6953.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">fitted this build (D-451, D-370) (D-274)</text>
 <line x1="30" y1="6963.0" x2="390" y2="6963.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6985.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="6989.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
+<text x="50.0" y="6989.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">H</text>
 <text x="70.0" y="6989.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Fuel-door release solenoid</text>
 <text x="380.0" y="6989.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K4 87</text>
 <path d="M390.0,6985.0 L720.0,6985.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
 <path d="M390.0,6985.0 L720.0,6985.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="6975.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-8  ·  14 AWG ORN  ·  RT25  ·  capped at the far end</text>
+<text x="406.0" y="6975.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-H  ·  14 AWG ORN  ·  RT25  ·  capped at the far end</text>
 <rect x="720.0" y="6966.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6981.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The fuel-door solenoid's + terminal behind the quarter trim — it exists (Camden 2026-09-08, DV49;</text>
 <text x="730.0" y="6997.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">K-017 corrected); fed through K4 in the distribution panel, fitted this build (D-451, D-370) (D-274)</text>
 <line x1="30" y1="7007.0" x2="390" y2="7007.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7024.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="7028.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
+<text x="50.0" y="7028.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">J</text>
 <text x="70.0" y="7028.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Turn LEFT rear</text>
 <text x="380.0" y="7028.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O17</text>
 <path d="M390.0,7024.0 L720.0,7024.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7024.0 L720.0,7024.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7014.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-9  ·  16 AWG RED  ·  RT16</text>
+<text x="406.0" y="7014.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-J  ·  16 AWG RED  ·  RT16</text>
 <rect x="720.0" y="7010.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7028.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Rear combo F-07, terminal GR</text>
 <line x1="30" y1="7041.0" x2="390" y2="7041.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7058.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="7062.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">10</text>
+<text x="50.0" y="7062.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">K</text>
 <text x="70.0" y="7062.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Turn RIGHT rear</text>
 <text x="380.0" y="7062.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O18</text>
 <path d="M390.0,7058.0 L720.0,7058.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7058.0 L720.0,7058.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7048.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-10  ·  16 AWG RED  ·  RT16</text>
+<text x="406.0" y="7048.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-K  ·  16 AWG RED  ·  RT16</text>
 <rect x="720.0" y="7044.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7062.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Rear combo F-08, terminal GO</text>
 <line x1="30" y1="7075.0" x2="390" y2="7075.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7097.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="7101.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">11</text>
+<text x="50.0" y="7101.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">L</text>
 <text x="70.0" y="7101.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Reverse lamps</text>
 <text x="380.0" y="7101.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">L1-E1 17</text>
 <path d="M390.0,7097.0 L720.0,7097.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7097.0 L720.0,7097.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7087.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-11  ·  16 AWG RED  ·  RT05/RT16</text>
+<text x="406.0" y="7087.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-L  ·  16 AWG RED  ·  RT05/RT16</text>
 <rect x="720.0" y="7078.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7093.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Splice - F-07 RW, F-08 RW - the reverse lamps, fed from F46 through the 5-speed's reverse switch</text>
 <text x="730.0" y="7109.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(L1-E1 10 out, L1-E1 17 back), no PMU in the path (D-690)</text>
 <line x1="30" y1="7119.0" x2="390" y2="7119.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7141.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="7145.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">12</text>
+<text x="50.0" y="7145.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">M</text>
 <text x="70.0" y="7145.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Interior / spot lamp - always-hot (D-462)</text>
 <text x="380.0" y="7145.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F12</text>
 <path d="M390.0,7141.0 L720.0,7141.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7141.0 L720.0,7141.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7131.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-12  ·  16 AWG RED  ·  RT23</text>
+<text x="406.0" y="7131.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-M  ·  16 AWG RED  ·  RT23</text>
 <rect x="720.0" y="7122.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7137.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Interior/spot lamp H-06 LY (00-CAR PT957); the lamp's − through its own DOOR / OFF / ON switch:</text>
 <text x="730.0" y="7153.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ON → roof-rail ground, DOOR → RY to both jamb switches through a 1N4007 each (D-486)</text>
 <line x1="30" y1="7163.0" x2="390" y2="7163.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7185.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="7189.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">13</text>
-<text x="70.0" y="7189.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="50.0" y="7189.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">N</text>
+<text x="70.0" y="7189.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
 <text x="406.0" y="7189.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
 <text x="730.0" y="7181.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - the door ladder A6 is gone (D-686); the jamb switches work the dome lamp</text>
 <text x="730.0" y="7197.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">alone on the lamp's own wire (DV39, DV41)</text>
 <line x1="30" y1="7207.0" x2="390" y2="7207.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7231.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="7235.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">14</text>
+<text x="50.0" y="7235.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">P</text>
 <text x="70.0" y="7226.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Road speed — pulse generator supply +12</text>
 <text x="70.0" y="7243.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">V</text>
 <text x="380.0" y="7235.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O10</text>
 <path d="M390.0,7231.0 L720.0,7231.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7231.0 L720.0,7231.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7221.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-14  ·  16 AWG RED  ·  RT21</text>
+<text x="406.0" y="7221.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-P  ·  16 AWG RED  ·  RT21</text>
 <rect x="720.0" y="7210.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7227.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Pulse generator supply — an O10 tap (N73), so the sensor lives and dies with the ICU; sensor</text>
 <text x="730.0" y="7243.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground → rear star, G35 (D-272)</text>
 <line x1="30" y1="7255.0" x2="390" y2="7255.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7272.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="7276.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">15</text>
+<text x="50.0" y="7276.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">R</text>
 <text x="70.0" y="7276.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Courtesy — luggage lamp</text>
 <text x="380.0" y="7276.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F19</text>
 <path d="M390.0,7272.0 L720.0,7272.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7272.0 L720.0,7272.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7262.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-15  ·  16 AWG RED  ·  RT18</text>
+<text x="406.0" y="7262.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-R  ·  16 AWG RED  ·  RT18</text>
 <rect x="720.0" y="7258.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7276.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Luggage lamp H-11 +; lamp − → lid switch H-12 → rear star ground</text>
 <line x1="30" y1="7289.0" x2="390" y2="7289.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7306.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="7310.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">16</text>
+<text x="50.0" y="7310.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">S</text>
 <text x="70.0" y="7310.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Spare conductor (D-692)</text>
 <path d="M390.0,7306.0 L720.0,7306.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
 <path d="M390.0,7306.0 L720.0,7306.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="7296.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-16  ·  16 AWG GRY  ·  RT15  ·  capped at the far end</text>
+<text x="406.0" y="7296.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-S  ·  16 AWG GRY  ·  RT15  ·  capped at the far end</text>
 <rect x="720.0" y="7292.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7310.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Capped and labelled SPARE at the rear node in the cargo bin (RT15)</text>
 <line x1="30" y1="7323.0" x2="390" y2="7323.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7340.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="7344.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">17</text>
+<text x="50.0" y="7344.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">T</text>
 <text x="70.0" y="7344.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Spare conductor (D-692)</text>
 <path d="M390.0,7340.0 L720.0,7340.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
 <path d="M390.0,7340.0 L720.0,7340.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="7330.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-17  ·  16 AWG GRY  ·  RT15  ·  capped at the far end</text>
+<text x="406.0" y="7330.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-T  ·  16 AWG GRY  ·  RT15  ·  capped at the far end</text>
 <rect x="720.0" y="7326.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7344.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Capped and labelled SPARE at the rear node (RT15)</text>
 <line x1="30" y1="7357.0" x2="390" y2="7357.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7374.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="7378.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">18</text>
+<text x="50.0" y="7378.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">U</text>
 <text x="70.0" y="7378.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Spare conductor (D-692)</text>
 <path d="M390.0,7374.0 L720.0,7374.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
 <path d="M390.0,7374.0 L720.0,7374.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="7364.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-18  ·  16 AWG GRY  ·  RT18  ·  capped at the far end</text>
+<text x="406.0" y="7364.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-U  ·  16 AWG GRY  ·  RT18  ·  capped at the far end</text>
 <rect x="720.0" y="7360.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7378.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Capped and labelled SPARE in the hatch behind the trim, after the hinge loop (RT15 then RT18)</text>
 <line x1="30" y1="7391.0" x2="390" y2="7391.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7408.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="7412.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328"></text>
+<text x="50.0" y="7412.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">V</text>
 <text x="70.0" y="7412.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 19–21: spare, sealing plugs</text>
 <text x="406.0" y="7412.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
 <rect x="30.0" y="7461.0" width="360.0" height="718.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>

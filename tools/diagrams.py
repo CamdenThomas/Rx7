@@ -282,7 +282,7 @@ def housing_block(s, h, rows, ends, route_of, used, y):
         cy = ry + rh / 2
         live = c["state"] in ("LIVE", "CAPPED")
         s.add(f'<circle cx="{HX + 20}" cy="{cy:.1f}" r="11" fill="#fff" stroke="{TEXT}"/>')
-        s.text(HX + 20, cy + 4, c["cav"], 11, anchor="middle", weight=700, pad=0)
+        s.text(HX + 20, cy + 4, c.get("mark") or c["cav"], 11, anchor="middle", weight=700, pad=0)
         lcol = TEXT if live else FAINT
         ly0 = cy - (len(left) - 1) * 8.5 + 4
         for i, t in enumerate(left):
@@ -297,7 +297,7 @@ def housing_block(s, h, rows, ends, route_of, used, y):
             rts = sorted({route_of.get(d["id"], "") for d, _, _ in devs} - {""}) or \
                 [r for r in [(c.get("route") or "").strip()] if r]
             awg = (c["awg"] or "").replace(" sh", "")
-            bits = [f"{c['housing']}-{c['cav']}", f"{awg} AWG {colour}".strip()]
+            bits = [f"{c['housing']}-{c.get('mark') or c['cav']}", f"{awg} AWG {colour}".strip()]
             if rts:
                 bits.append("/".join(rts))
             if c["state"] == "CAPPED":
@@ -478,7 +478,7 @@ def route_map(leg, folder):
     s.text(X0 - 75, sy0 - 14, "PMU box", 13, anchor="middle", weight=700)
     for (l, i) in stack:
         c = wires[l][i][0]
-        s.text(X0 - 10, start_y[(l, i)] + 4, f"{c['housing']} {c['cav']}", 10, anchor="end", weight=700, pad=0)
+        s.text(X0 - 10, start_y[(l, i)] + 4, f"{c['housing']} {c.get('mark') or c['cav']}", 10, anchor="end", weight=700, pad=0)
 
     # internal routes: a marker where the bundle splits, tagged on its left, above the bundle
     # (the wires only diverge to its right); via and length go in the route table below
@@ -501,7 +501,7 @@ def route_map(leg, folder):
         s.text(XE + 20, ys[0] - 18, head, 12, weight=700, fill="#0b5cad")
         for (c, end, also), yy in zip(wires[l], ys):
             w = s.text(XE + 20, yy + 4, end, 11, weight=700)
-            tail = f"{c['housing']} {c['cav']} · {c['circuit']}"
+            tail = f"{c['housing']} {c.get('mark') or c['cav']} · {c['circuit']}"
             if also:
                 tail += f" · also on {'/'.join(also)}"
             if c["state"] == "CAPPED":

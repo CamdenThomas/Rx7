@@ -18,7 +18,7 @@ DV16,bp,Alternator (FD 100 A),1,"Front of the engine, its bracket",both,2,PMU,,"
 DV17,bp,Starter solenoid,1,Bellhousing,both,1,PMU,,The solenoid wire; the battery cable is the electrical project's
 DV18,trans,Neutral switch,1,Gearbox case,both,2,PMU,,The crank interlock and the ECU's idle strategy (electrical Y81)
 DV19,trans,Reverse lamp switch,1,Gearbox case,both,2,bay,,"The reverse switch feeds the reverse lamps directly: F46 out on electrical L1-E1 10, back on L1-E1 17 to L4-R1 11 (electrical D-690, DV69); it crosses to the panel but no computer reads it (A5 is spare)"
-DV20,trans,Road speed sensor on the speedometer drive,1,Gearbox tail housing,both,3,ICU,1M,A Hall sensor on the drive boss (D-272's method) or the ECU on CAN (electrical Y82)
+DV20,trans,Road speed sensor on the speedometer drive,1,Gearbox tail housing,both,3,ICU,1M,"The Hall pulse generator on the drive boss (D-272's method, electrical D-703): its signal to the Display Unit direct (DP-ICU 14, supply L4-R1 14); the EMU Black's vehicle-speed input taps the same sensor on L1-E3 9-11 when this project wants it (traction or launch) - until then those cavities stay RESERVED. CK28 reads the boss and its thread; P113 is bought to it"
 DV21,bp,A/C compressor clutch,1,Front of the engine,both,1,ECU,1J,"Unplugged until the luxury stage's A/C (bp_items BI08, D-489)"
 DV22,bp,Boost control solenoid,1,Near the turbo,turbo,2,ECU,,Wired and plugged now (D-630)
 DV23,intake,Second intake air temperature sensor (after the intercooler),1,Charge pipe,turbo,2,ECU,,Wired and plugged now (D-630)

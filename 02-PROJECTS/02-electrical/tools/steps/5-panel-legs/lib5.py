@@ -49,6 +49,21 @@ def cavs(h):
     return sorted([r for r in CAV if r['housing'] == h], key=lambda r: int(r['cav']))
 
 
+def mark(r):
+    """What is moulded at the cavity: the letter of a lettered insert with the record's ordinal in
+    brackets (the HDP20 24-21, D-704), else the number."""
+    m = (r.get('mark') or '').strip()
+    return '%s (%s)' % (m, r['cav']) if m and m != r['cav'] else r['cav']
+
+
+def mk(h, n):
+    """'L2-F1 R (15)': the housing and the moulded mark of the record's cavity n."""
+    for r in CAV:
+        if r['housing'] == h and int(r['cav']) == int(n):
+            return '%s %s' % (h, mark(r))
+    return '%s %s' % (h, n)
+
+
 def wire(r):
     if r['colour'] == 'shielded':
         return 'shielded cable, 16 AWG core (P074)'
@@ -109,7 +124,7 @@ def box_cavs(h, states=('LIVE', 'CAPPED', 'RESERVED')):
     for r in cavs(h):
         if r['state'] not in states:
             continue
-        out.append('%s %s · #%s %s · %s%s → %s' % (h, r['cav'], r['contact'] or '16', contact_part(r['contact'] or '16', 'pin').split(' ')[0] and '', short(r['circuit'], 70),
+        out.append('%s %s · #%s %s · %s%s → %s' % (h, mark(r), r['contact'] or '16', contact_part(r['contact'] or '16', 'pin').split(' ')[0] and '', short(r['circuit'], 70),
                                                    (' · from ' + r['src']) if r['src'] else '', short(r['lands_on'], 90)))
     return [re.sub(r'\s+', ' ', o) for o in out]
 

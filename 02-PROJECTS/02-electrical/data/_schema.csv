@@ -360,6 +360,7 @@ boxes,note,text,no,,
 housings,series,enum(DRC16|DRC20|DT|DTP|HD|HW),no,,"the contact a conductor in it is crimped in (D-612): DT / DTP / DRC16 / DRC20 by the family; HD, a mixed-contact Deutsch circular, takes its size from each cavity's contact; HW, a bundle hard-wired at a box with no plug at the box. Blank: DT, or DTP where a side names a DTP part"
 housings,box,str,no,boxes.id,"the box the housing's box side sits in, where it is one (D-612)"
 cavities,contact,enum(12|16|20|8),no,,"the contact size in a mixed-contact (HD) housing, from TE's insert drawing C-0425-014-2400 (D-606, D-612); blank elsewhere; 8 added (D-614): a size-8 contact, 60 A"
+cavities,mark,str,no,,the marking moulded into the housing at this cavity when it is not the ordinal: the HDP20 24-21 insert is lettered A-X (00-CAR SP-8265); blank = the number itself. Every label and step prints the mark (D-704)
 fuses,box,str,no,boxes.id,the box it sits in (D-612)
 relays,box,str,no,boxes.id,the box it sits in (D-612)
 waves,id,key,yes,,W + number

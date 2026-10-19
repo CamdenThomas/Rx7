@@ -11,402 +11,6 @@ V-118,"The three PMU software questions (division in a function, the delayed-tur
 CK06: if the Delayed turn off field reaches 30 minutes, the keep-alive expression moves into it and rules sleep gets simpler; the wiring does not change either way [checks CK06]
 CK13: the CAN map's timeouts are 250 and 500 ms; if the field takes only whole seconds, the frames the PMU receives are re-timed [checks CK13]
 All three are 'does this field exist and what does it accept' questions - no hardware [D-684]","Each of CK06, CK13 and CK15 has a value in its checks row: what the field accepted","If the program greys a field out until a PMU is connected, note that in the row's value and the check waits for first power in the car (E25)","Tick this row; the three readings go in checks CK06, CK13 and CK15 (value, taken)"
-E6,"The label printer is set up, one test label has survived wrap, shrink and tug, and a printed label exists for every fuse and relay position of the distribution panel.",bench,1.5 h - confirm,"Label printer, Brother PT-D220 (P041)
-Heat gun (P042)
-Scissors",P041 P075 P076 P008,E5 is done,"Every wire is labelled at both ends with printed laminated tape, never tape-and-marker, the moment it is cut; a capped far end reads <cavity> / CAPPED; the spare conductors read SPARE / SPARE with their cavity number [rules label-format]
-The panel labels go beside each position on the blocks' covers and the sockets, from relays.label and fuses.label [rules label-format]
-The distribution panel has 24 fuse positions and 13 relay positions, in two Bussmann RTMR blocks, three single sockets and the big-fuse bank [boxes DIST, D-689]","A TEST / L0-X0 label wrapped on a 16 AWG offcut, under clear shrink, that stays put when tugged; and one printed label for each relay and each fuse position, kept in order on a card.",A label that slides or unwraps after shrinking: wrap it tighter with more overlap and rub it down before the shrink. Tape that is not TZe-FX231 (the flexible one) lifts off round wire: do not use it.,Tick the row.
-E7,"Every resistor and diode that sits at a switch - the ladders' values at the column switches and the clutch switch's baseline - is soldered to 4 in leads, heat-shrunk, measured, labelled with its switch and position, and bagged; the small board's own parts are E50's.",bench,"an evening, about 3 h - confirm","Soldering iron and solder (P044)
-Multimeter on ohms (P045)
-Heat gun (P042)
-Wire strippers and flush cutters (P043)
-Label printer (P041)
-Potting compound (P252)
-Small bags and a marker",P069 P161 P077 P010 P075 P252,"E6 is done: the label printer works
-Eye protection when cutting leads","A switch's series resistor goes onto the distribution panel's small board wherever the switch has its own wire; a part that must stay at the far end is potted into a short sealed pigtail at its switch, so the pigtail is part of the switch [D-610]
-The far-end parts are the 47 kΩ baselines, which let the PMU see a broken wire as a fault, and the ladders at the column switches, whose contacts share one wire [D-368, D-610]
-The key ladder A16: ACC 33 kΩ, IG 15 kΩ, ST 6.8 kΩ, all summed onto L3-COL 1 [ladders A16, devices DV18]
-The light switch ladder A15: PARK 33 kΩ, HEAD 15 kΩ, DIMMER-HI 8.2 kΩ, PASS 3.3 kΩ onto L3-COL 2 [ladders A15, devices DV19]
-The turn stalk A1: LEFT 1.8 kΩ, RIGHT 10 kΩ, OFF 47 kΩ onto L3-COL 3 [ladders A1, devices DV20]
-The wiper stalk A2: HIGH 4.7 kΩ, LOW 10 kΩ, INT 18 kΩ, OFF 47 kΩ, WASH 470 Ω + 1N4148 onto L3-COL 4 [ladders A2, devices DV22]
-The clutch pedal switch A4: 8.2 kΩ on the panel's small board (E50), only the 47 kΩ baseline potted at the switch [N40, devices DV70]
-The wiper park sense A3: 12 kΩ on the panel's small board (E50), the 47 kΩ baseline potted at the wiper motor's park pigtail [grounds G13, devices DV15]
-The brake pedal switch, the horn pad, the door jambs and the reverse switch carry no resistor any more: they are hardwired [D-679, D-686, D-690]
-The hazard and the winks' resistors are on the CUR board, not pigtails [devices DV21, DV24]
-Every part is measured within 1 % of its value; the in-car check allows 2 % in all [D-142]","One labelled bag per switch position in the lists above, each with a resistor (and its diode where named) on two 4 in leads under heat-shrink, each measured within 1 % of its value and the reading written on the bag; the two 47 kΩ baselines bagged for the clutch switch and the wiper park.",A part that reads outside 1 % of its marked value: bin it and make another. A diode that reads open both ways or short both ways: bin it. A value the E24 kit (P069) does not hold: make it from two in series and write both on the bag.,Tick the row. Note any value you could not make in the app.
-E50,"The distribution panel's small board is built and measured: the A8 wake stage, the wake strip's five diodes and their bleed, the A15 / A16 bias resistors, the clutch switch's series resistor, the wiper park's series resistor, the pop-up coils' two diodes and the main-feed TVS, each on a labelled terminal.",bench,"an evening, about 4 h - confirm","Soldering iron and solder (P044)
-Multimeter: ohms, continuity beeper, DC volts (P045)
-Wire strippers 10-22 AWG, flush cutters, needle-nose (P043)
-Heat gun (P042)
-Label printer with flexible-ID tape (P041)
-Paint pen and cavity wax (P082)
-Magnifier (P218)
-The E24 resistor kit (P069)
-A small terminal strip or the drawn board (P244)",P244 P069 P071 P072 P158 P160 P136 P161 P212 P077 P252,"E7 is done: the switches' pigtails are bagged
-The board drawn at Y69 (P244) is in hand, or a perfboard laid out to the same list if the board is not yet made
-Eye protection when clipping leads","The small board is the only electronics the panel carries since the smart switches and the bridges went: no power device on it [D-689]
-The wake strip: five 1N5819 diodes, band (cathode) toward the common rail, one per wake source - the key's ACC and RUN, the A8 stage, O22's latch and the CU's request - and a 10 kΩ bleed from the rail to the ground bar [N38, D-056]
-The A8 wake stage: WS00 · Q0 2N3904  · from base via WS01 from O22 · to collector to both Q1 bases - Awake (O22 on) it pulls the A8 excitation follower's base low, so the excitation is off …; WS01 · R 10k · from O22 · to Q0 base - Q0 base drive; WS02 · R 100k · from Q0 base · to ground - Q0 off when O22 is off (asleep); WS20 · R 100k · from F23 wake supply (+12 V, constant) · to Q12 base - Q1's base pull-up; Q0 pulls this low while awake; WS21 · Q12 2N3904  · from collector F23 +12 V · to emitter to WS22 - Excitation follower: on only while asleep (O22 off); WS22 · R 220k · from Q12 emitter · to A8 line (pin 19, N43) - Excitation: asleep, ~11.3 V through 220k into the ladder; WS23 · R 1M · from F23 wake supply (+12 V, constant) · to U1B IN+ (threshold divider, top) - Threshold divider: IN+ at 0.115 x F23; WS24 · R 130k · from U1B IN+ · to ground - Threshold divider, bottom (1 %); WS25 · U1B LM2903 (P160), the other half  · from IN- = A8 line (pin 19, N43); IN+ = WS23 / WS24 node; V+ = … · to OUT (open collector) → WS26 pull-up and WS27 - Sense comparator: output RISES on any A8 press (hazard or either wink; the horn left A8 …; WS26 · R 47k · from F23 +12 V · to U1B OUT (the comparator's open collector, WS25) - Collector pull-up - the pulse's source resistance; WS27 · C 2.2 µF film (P158) · from U1B OUT (WS25, on WS26's pull-up) · to Q32 base - The edge: a press makes a pulse, a held switch makes nothing more (D-375); WS28 · R 1M · from Q32 base · to ground - Base pull-down: Q3 off between pulses; WS29 · D 1N4148  · from anode ground · to cathode Q32 base - Base clamp, as WS19; WS2A · Q32 2N3904  · from collector F23 +12 V · to emitter to wake strip input 4 (N36) - Output follower: drives the strip's diode into the 10 kΩ drain at ~10 V for the length of …; WS03 · C 100 nF · from U1 V+ (F23) · to ground - Comparator supply decoupling, at the package [wake_stages]
-The bias resistors: 100 kΩ from PMU pin 15 (+5 V) to pin 35 (A15) and 100 kΩ to pin 22 (A16), so a broken ladder wire reads 0, not OFF [N39, D-167]
-The clutch switch's series resistor: 8.2 kΩ in the A4 line between pin 17 and L3-COL 14 [N40, ladders A4]
-The wiper park's series resistor: 12 kΩ in the A3 line between pin 30 and L2-F1 15 [N42, ladders A3]
-The pop-up coils' command: two 1N5819, anode to O2 (pin 39) and to O3 (pin 26), cathodes joined to K1 86 and K2 86 [N09, D-482]
-The main-feed TVS P136 across the PMU's feed stud and the ground bar: 18-20 V standoff, 5 kW class [parts P136]
-Nothing on this board is powered on the bench: first power is E24 [D-541]",Every part of the lists is on the board on its own labelled terminals; each resistor reads within 1 % of its value; each diode reads forward one way only; the TVS reads open both ways on the ohms range; the board's terminals are labelled with the node conductor ids they take.,"A diode in backwards: the band is the cathode, it faces the rail on the wake strip and faces K1 / K2 on the pop-up pair. A value you cannot make from the kit: two in series, both on the label.",Tick the row.
-E51,"The distribution panel's plate carries its two RTMR blocks, three relay sockets, the big-fuse bank, the feed stud and the ground bar, each fixed and labelled, the blocks' covers on and off freely, nothing wired yet.",bench,half a day - confirm,"Drill and bits, the M6 and #10-32 hardware the parts need
-Torque wrench 1/4 in drive (P046)
-Paint pen (P082)
-The labels from E6",P243 P262 P006 P241 P050 P058 P059 P082,"E50 is done: the small board exists
-Y69 done: the plate's layout is drawn - where each block, socket, the bank, the stud and the bar sit, and the cover's outline (the plate P243 is made to it)
-Eye protection for drilling","The panel is one plate with two zones: the front zone (the blocks and sockets) faces the footwell under a removable cover so every relay and fuse comes out by hand; the back zone (the feed stud, the big-fuse bank, the ground bar, the TVS and the small board) sits behind on the same plate [boxes DIST, D-689]
-Block A is a Bussmann RTMR 15305-5-6-4: fuse bus only, 5 micro relays, 10 mini fuses; block B a 15305-4-0-4: no bus, 5 micro relays, 10 mini fuses; each about 105 x 86 mm and 113 mm tall with its deep cover [00-CAR SP-8258, SP-8260]
-The blocks mount on #10-32 threaded inserts (M5 optional); the bussed block's M6 stud takes 80 A; 30 A per output terminal [00-CAR SP-8259]
-Three single sockets (P006) take K11, K13 and K16 [relays K11, K13, K16]
-The big-fuse bank holds F30, F39, F40 and F41 at the feed stud [fuses F30, F39, F40, F41]
-The feed stud takes the 2 AWG feed C03 and the short 2 AWG link C10 to the PMU's stud, both lugged [cables C03, C10]
-The ground bar takes PMU pin 25's 10 AWG (N57), the 4 AWG lead to the chassis ground point (N58) and every dash return [N57, N58, D-677]
-The RTMR blocks sit with their covers on and their cavity plugs in, facing down or sideways, never up [rules water-ingress]","Both blocks, the three sockets, the bank, the stud and the bar are fixed to the plate as Y69 drew them; each block's cover goes on and comes off by hand; every relay and fuse position carries its label from E6; the small board is fixed in the back zone with its terminals reachable.",A block that does not sit flat: check the plate for a burr. A label that will not stay on a cover: clean the cover with alcohol first.,Tick the row. Note the fixings used (not in the record) in the app.
-E52,"Every conductor between the feed stud, the big-fuse bank, the two blocks' fuse inputs and relay terminals, the sockets, the small board and the ground bar is made, terminated and seated: Metri-Pack 280 terminals and seals in every used block cavity, a plug in every empty one.",bench,a weekend - confirm,"Soldering iron and solder (P044)
-Multimeter: ohms, continuity beeper, DC volts (P045)
-Wire strippers 10-22 AWG, flush cutters, needle-nose (P043)
-Heat gun (P042)
-Label printer with flexible-ID tape (P041)
-Paint pen and cavity wax (P082)
-Magnifier (P218)
-Metri-Pack 280 crimp tool and the 12094429 removal tool (P264)
-Hydraulic lug crimper for the 4 AWG and 2 AWG (P037)
-Ratchet crimper for ring terminals (P171)
-Torque wrench (P046)",P263 P264 P262 P003 P006 P241 P190 P191 P015 P016 P017 P018 P012 P013 P014 P009 P010 P011 P008 P019 P079 P077 P075 P261 P070,"E51 is done: everything is fixed to the plate
-D4 passed on the Metri-Pack tool (P264) as on the Deutsch crimper: three practice crimps pulled at 16 and 14 AWG [rules crimp]
-Eye protection for crimping and clipping","Block A's ten fuses are fed by its internal bus from its M6 stud; block B has no bus - every fuse input is its own cavity, fed by its own wire [00-CAR SP-8258, D-689]
-The relay bus is not used: every relay's 86, 85, 30, 87 and 87a is its own wire into its own cavity [00-CAR SP-8258]
-Every cavity takes a Delphi Metri-Pack 280 tangless sealed female terminal with its silicone seal sized to the wire: 12110847 for 16-18 AWG, 12129409 for 14-16, 12110845 for 12-14; a 12010300 plug in every empty cavity or the block is not sealed [00-CAR SP-8261, parts P263]
-Strip the wire to the terminal's window, crimp the wire wings then the seal wings, tug, push in from the rear until it clicks [rules crimp]
-A wire whose cavity is the only thing behind the Class-T: the feed stud to F30 (N03), F39 / F40 (N16) and F41 (N126) are short and 10-12 AWG [N03, N16, N126, D-467]
-The ground bar carries PMU pin 25 on 10 AWG (N57) and the 4 AWG chassis lead (N58) - both lugged, torqued, paint-marked [N57, N58, rules torque]
-The block's conductors, one row each: see the steps; every one is a node_conductors row [node_conductors]","Every row of the lists below is made, both ends labelled, seated and tugged; every empty block cavity plugged; the ground bar's lugs torqued and marked; a meter on the beeper confirms each conductor end to end and nothing else.","A terminal that will not click in: the wrong size for the cavity, or the seal not seated - pull it with the removal tool, never the wire. A conductor that beeps to a neighbour: a strand outside a wing - redo the crimp.",Tick the row.
-E53,"The PMU-24's 39-way lead and the EMU Black's black 39-way and grey 24-way leads are terminated: every pin the tables use lands on its panel conductor through the glands, labelled at both ends, and the three leads are proven pin to conductor.",bench,a weekend - confirm,"Soldering iron and solder (P044)
-Multimeter: ohms, continuity beeper, DC volts (P045)
-Wire strippers 10-22 AWG, flush cutters, needle-nose (P043)
-Heat gun (P042)
-Label printer with flexible-ID tape (P041)
-Paint pen and cavity wax (P082)
-Magnifier (P218)
-Open-barrel ratchet crimper with 1.5 mm and 2.8 mm dies for the PMU's SICMA terminals (P039)
-The ECU's own terminals and the crimper that fits them - confirm with the terminals in hand",P039 P009 P010 P011 P008 P015 P019 P020 P021 P074 P077 P075 P070,"E52 is done: the blocks and the bank are wired
-D3 done: the two spare 39-way housings carry full terminal sets
-D4 passed on the SICMA dies (P039)
-The EMU Black's connectors and terminals in hand (00-CAR SP-2318 to SP-2321): confirm the crimper before the first crimp","The PMU-24 and the EMU Black sit outside the panel, beside it, each on its own short lead through a gland, hard-wired inside; nothing is between the units and the panel but the lead's length [D-674]
-The 39-way is 3 rows of 13, numbered left to right, top to bottom; cavity 1 marked with the paint pen first; LARGE cavities take the 2.8 mm die, small the 1.5 mm [D-045, pins cav_size]
-The 120 Ω CAN1 terminator is soldered across the CAN1 pair 50 mm back from the 39-way, its two joints 20 mm apart under heat-shrink [N56]
-The EMU Black's pins in use: 43 of them, listed in the steps from 01-engine ecu_pins; its black 39-way is custom and its grey 24-way a Sicma FCI 211PC249S8033 [01-engine ecu_pins, 00-CAR SP-2318]
-The ECU's CAN pair joins the panel's CAN2 splice with its terminator switched off in its software [N140, D-682]
-The ECU's three power grounds go to L1-E1 14 / 15 / 16 and the block, its ECU ground to the bar [N132, N133, D-681]
-The leads enter through the panel's glands and are sealed with neutral-cure RTV [rules harness-support]","Every pin of the three leads that a table names is crimped, seated and labelled with its conductor id; every unused cavity is empty and noted; a meter from each pin to its panel conductor beeps and to its neighbours does not.","A SICMA terminal that will not latch: wrong die or a bent lock tang - cut it off and crimp another from the spare housings' sets. An ECU pin whose use you cannot find: it is spare - leave it empty, do not guess.",Tick the row.
-E54,"The box side of the five circulars (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) is pinned - every used cavity a crimped pin on its panel conductor, every spare a sealing plug - and the hard-wired dash bundles and unit tails leave the panel cut to length, labelled, their panel ends landed.",bench,a weekend - confirm,"Soldering iron and solder (P044)
-Multimeter: ohms, continuity beeper, DC volts (P045)
-Wire strippers 10-22 AWG, flush cutters, needle-nose (P043)
-Heat gun (P042)
-Label printer with flexible-ID tape (P041)
-Paint pen and cavity wax (P082)
-Magnifier (P218)
-Deutsch solid-contact 4-indent crimper, sizes 12 / 16 / 20 (P038) - the size-20 die confirmed
-Contact removal tools, size 16 (P031, P032), size 12 (P033), size 20 (P253)",P230 P232 P228 P234 P235 P236 P237 P238 P015 P012 P013 P009 P010 P011 P008 P019 P020 P021 P075 P076 P077,"E53 is done: the leads are terminated
-Y79 done: which cavity number of each HDP20 insert is which contact size is confirmed against TE's drawing - do not pin a circular before it
-G13: the dash tails' cut lengths are derived from the measured routes (C1, M-2)
-Eye protection for crimping","The five circulars are Deutsch HDP20 shell-24 receptacles on the panel's edge: L1-E1 insert 24-29 (4 #12, 19 #16, 6 #20), L1-E2 and L1-E3 insert 24-31 (31 #16, keyed apart), L2-F1 and L4-R1 insert 24-21 (4 #12, 17 #16, keyed apart); box side pins, leg side sockets [housings L1-E1, L1-E2, L1-E3, L2-F1, L4-R1]
-A cavity number is the one moulded into the housing: read it off the part, never from a drawing [rules cavity-numbers]
-Size-12 contacts take 10-14 AWG (25 A), size-16 14-20 AWG (13 A), size-20 16-20 AWG (7.5 A) [series HD12, HD16, HD20]
-A spare cavity gets sealing plugs in both halves, never a capped wire - except the five spare conductors of the front and rear legs, which are the leg side's work (E21, E22) [D-218, D-692]
-The dash bundles L3-COL, L3-DASH and L3-HU are hard-wired at the panel: no plug here, each far end its switch's own plug [housings L3-COL, D-600]
-The unit tails leave the panel hard-wired too: DP-ICU to the DU, DP-DCU and DP-DCU-P to the CU, DP-CUR to the CUR, L3-SD / L3-SP to the seats, D1 / D2 to the doors, DP-DIAG to the glovebox, L3-BLW to the HVAC case, L3-MOD behind the dash; the plug is at the far end only [D-600, D-612]
-The cut length of every tail is 1.5 x its route's measured length; no service loop is added [rules cut-list]
-Every wire is labelled at both ends the moment it is cut [rules label-format]","Every used cavity of the five circulars holds a crimped pin on its conductor and every spare a plug; the dust caps are on; every dash bundle and unit tail leaves the panel labelled, its panel end landed on its conductor or terminal; a meter from each cavity to its panel conductor beeps.","A contact in the wrong cavity: release it with its removal tool, never pull the wire. A number you cannot read on the insert: stop; Y79's drawing says which is which. A tail that comes up short against its route: stop and re-measure.",Tick the row.
-E55,"The distribution panel is proven on the bench, unpowered: every circular cavity and every tail reaches what the tables say and nothing else, every relay and fuse is in, the leads are through their glands, and the whole panel is photographed before it goes in the car.",bench,half a day - confirm,"Multimeter: continuity beeper, ohms (P045)
-Long meter lead (P208)
-Camera
-The E6 label card",P003 P190 P191 P141 P213,"E54 is done
-The panel is NOT powered on the bench: first power is E24 in the car (D-541)","Continuity: each of the 39 PMU cavities reaches every receptacle cavity, relay terminal, fuse or strip position the tables say, and nothing else [pins, node_conductors]
-Isolation: the feed stud to the ground bar reads open (the TVS conducts only above its standoff); each relay coil reads its coil resistance (123 Ω for P003) [parts P003]
-The relays: K1, K2, K3, K4, K5, K6, K7, K8, K11, K12, K13, K16, K17 [relays]
-The fuses, with their ratings: F1 10 A, F2 2 A, F3 5 A, F12 5 A, F19 3 A, F22 3 A, F23 3 A, F43 10 A, F44 5 A, F45 10 A, F13 empty, F15 7.5 A, F16 5 A, F20 5 A, F24 3 A, F33 10 A, F37 5 A, F42 7.5 A, F46 7.5 A, F47 5 A, F30 40 A, F39 20 A, F40 20 A, F41 25 A [fuses]
-Every gland sealed with neutral-cure RTV, never acetic [rules harness-support]","Every continuity line beeps and every isolation line is open; every relay and every fuse is in, each under its label; the glands are sealed; the photographs are in the app.",A short between the feed stud and the bar: pull the TVS and test again - backwards it shorts; then each block's bus. A relay coil reading open: the relay or a coil wire - swap the relay with a spare first.,"Tick the row. Photographs: the front zone with covers off, the back zone, each lead at its gland."
-E9,"The bin box is built beside the battery: the master disconnect with its knob through the lid, the Class-T block, the 2151 dual MRBF block on the disconnect's output stud, F38's holder, the negative bus and the four studs under the lid; the rear ground stud is made on bare metal; the three short battery cables are made, booted and bolted - with the fuses out, the switch OFF and the negative lug still off the battery.",passenger-side cargo bin,a weekend - confirm,"Hydraulic lug crimper, 8 AWG to 1/0, with dies (P037), at the dies that passed at D4
-Heat gun (P042)
-Torque wrench 1/4 in drive (P046) and the 3/8 in drive one (P207) where a figure is above 20 N·m
-Cable cutter or fine hacksaw for 1/0
-Knife for stripping heavy cable
-Drill and bits for the box and the studs
-Grinder or abrasive for the ground stud's bare metal
-Paint pen and cavity wax (P082)",P245 P049 P047 P048 P051 P052 P002 P058 P059 P082 P095 P096 P097 P061 P098 P064 P066 P077 P075 P094,"E8 is done: the Ionic is held down, booted, unconnected
-Y73 done: the bin box is drawn packed round the battery (his words: snug like tetris) and its enclosure picked (P245)
-The torque figures read at D1 are in front of you
-Rings and watch off; both battery terminals booted whenever you are not on them
-Eye protection for grinding and crimping
-The Class-T and MRBF fuses stay OUT all weekend","The bin box holds the master disconnect (its knob through the lid), the Class-T 150 A, the 2151 dual MRBF block with the starter's 250 A and the amplifier's F34, F38 and a negative bus; it joins the battery by two booted leads and leaves on four bolted studs under the lid: the 2 AWG PMU feed (C03), the 1/0 starter feed (C04), the 1/0 cranking return (C11), the chassis bond (C05) [boxes BIN-BOX, D-608, D-609]
-The master disconnect is on the POSITIVE and carries both legs: one switch that genuinely kills the car [backbone B1, D-319]
-The cable between the post and the disconnect (C12) is the one length that can never be protected: keep it inches long [cables C12, backbone B1]
-C01: the disconnect's output stud to the Class-T, 2 AWG, about 1 ft; C12: the + post to the disconnect's input, 1/0, about 1 ft; C05: the - post to the negative bus, the bond stud and the rear ground stud, 1/0, about 3 ft - none measured, confirm [cables C01, C12, C05]
-The MRBF holder bolts straight onto the disconnect's output stud with C01's lug under it; no cable (C02 is 0 ft) [cables C02, D-560]
-Torque: the Class-T block 8.1 N·m, the disconnect 15.8 N·m, the MRBF holder 8.5 N·m - makers' maximums, confirm against the sheet in the box; the 3/8 ground studs never above 26.7 N·m [rules torque]
-Every heavy joint is torqued to its figure and paint-marked; cavity wax over the ground stud [rules torque]","The bin box is built and fixed in the tray beside the battery as Y73 drew it; the rear ground stud is on bare metal, waxed; C12, C01 and C05 made with a lug, heavy-wall shrink and a boot at each end, labelled; C12 and C01 bolted and torqued; C05 bolted at the bus and the stud with its battery end off and insulated; switch OFF, both fuses out; the meter shows continuity through the switch ON and none OFF.","A lug that turns on its cable or shows strands: cut it off and crimp a new one. A hole that does not match its stud: stop, note the sizes, do not drill a lug out. No continuity through the switch when ON: check each nut before suspecting the switch.","Tick the row. Note the three cables' real cut lengths (C12, C01, C05) and the torque at each stud in the app."
-E10,"The starter feed, the cranking return and the PMU feed run from the bin box through the tunnel to the engine bay and the dash; the bay junction is built - the jump post, the ground post, F17 and F18, K9 in its socket and the load-dump clamp - and its short leads made; the front star stud and the engine strap are in; everything still dead, fuses out.","cargo bin, the tunnel, under the car, engine bay and the distribution panel's place",a weekend - confirm,"Hydraulic lug crimper, 8 AWG to 1/0, with dies (P037)
-Ratchet crimper for insulated and heat-shrink terminals (P171)
-Heat gun (P042)
-Torque wrench 1/4 in drive (P046) and the 3/8 in drive one (P207)
-Cable cutter, knife, string for laying routes
-Grinder or abrasive for the star stud
-Drill for the bay junction plate
-Jack stands and wheel chocks
-Paint pen and cavity wax (P082)",P246 P050 P053 P054 P055 P004 P005 P210 P211 P260 P058 P059 P082 P081 P096 P097 P061 P062 P063 P098 P064 P065 P066 P077 P017 P079 P075,"E9 is done: the bin box built, switch OFF, both fuses out, the negative lug off the battery
-Y74 done: the bay junction is drawn with the clamp and the ECU grounds' landing
-The console and tunnel trim are out (S1) and the tunnel was measured for three heavy cables (C1, M-2)
-Car on jack stands, wheels chocked, for the starter and the block
-Engine cold
-Eye protection for grinding and crimping","The bay junction is one plate with a 10 mm lip: a covered positive jump post where the 1/0 starter feed arrives, a ground post beside it bonded to the block, F17 and F18 in a MIDI block, K9 in its weatherproof socket, and the Sterling APD12 clamp across the post and the ground post [boxes BAY-JCT, D-609, D-676]
-C04: the MRBF to the bin box's starter stud to the jump post, 1/0 RED, about 18 ft; C11: the negative bus to the ground post at the bay junction, 1/0 BLACK, about 18 ft; C03: the Class-T to the bin box's PMU stud to the panel's feed stud through the tunnel, 2 AWG RED, about 16 ft - none measured, confirm; the tunnel carries all three beside the L4 bundle [cables C03, C04, C11, routes RT15]
-C15: the jump post to the starter's B+ stud, 1/0, about 4.2 ft; C07: the alternator B+ to F18 to the jump post, 6 AWG, about 4 ft; C08 / C09: F17 to K9 30 and K9 87 to the starter S, 10 AWG [cables C15, C07, C08, C09]
-F17 30 A and F18 100 A are MIDI fuses in the block at the jump post; F18 serves the BP's 65 A alternator and is replaced with the 160 A unit at W2 [fuses F17, F18]
-K9 is a sealed mini ISO relay in a Chief 75340 socket: 30 from F17, 87 to the starter S, 86 from L1-E1 5 (O21), 85 to the block ground [relays K9]
-The clamp P260 carries no main current: two light leads, + to the jump post, - to the ground post; it is the backstop for the day the pack's protection opens while the alternator charges [devices DV72, D-676]
-The engine's power grounds (the ECU's three 16 AWG) land on the ground post too, with the BP leg at E27 [grounds G43, D-681]
-The front star stud is 3/8 stainless on the radiator support with a 10 AWG ring to a bare-metal bolt; the block strap C06 is 2 AWG, 24 in or less [devices DV17, cables C06]
-Every run is P-clipped at most every 300 mm and within 75 mm of every connector and each side of every grommet; grommets sealed with neutral-cure RTV [rules harness-support]","C04, C11 and C03 lie loomed and clipped through the tunnel with every end lugged, shrunk, booted and labelled; the bay junction is built and fixed on the left inner fender as Y74 drew it, C04 on the jump post, C11 on the ground post, C15 to the starter, F18 and C07 to the alternator, K9 in its socket wired, the clamp across the posts; C03 reaches the panel's place and is taped and labelled; the front star stud and C06 are in; a meter shows nothing live and each run continuous.",A cable that comes up short: do not join heavy cable - re-run it from the reel and note the real length. A cable that cannot be clipped clear of the exhaust or a moving part: stop and re-route. No continuity where a run should be continuous: a lug not crimped through - cut and redo.,"Tick the row. Note the real lengths of C03, C04, C11, C15, C06 and C07, the bolts used, and the torques, in the app."
-E11,"The backbone is powered for the first time: the Class-T and MRBF fuses in, the battery connected negative last, the disconnect ON, the jump post and the bin box's studs at the pack's voltage, nothing else connected - and the Ionic app's three readings taken.",the cargo bin and the engine bay,an afternoon - confirm,"Spanners for the studs and the battery clamps
-Torque wrench (P046)
-Multimeter on DC volts (P045)
-Phone with the Ionic app
-Paint pen (P082)",P048 P052 P066 P094,"E10 is done and its meter checks passed
-Disconnect OFF, both big fuses out, the negative lug still off the battery, until the steps say otherwise
-C03's dash end taped and clear of everything (the panel is not in yet, E24)
-Rings and watch off; extinguisher within reach
-The factory harness is out or disconnected from every stud: nothing but the backbone is on the battery (D-647)","With the fuses in and the disconnect ON, the jump post, the bin box's four studs and C03's taped end are live at the pack's voltage; C03 feeds nothing until E24 [backbone B1, B2]
-The pack: charge to 14.6 V at most, cut-off at 8.0 V; a LiFePO4 gives no slow-crank warning [00-CAR SP-231, SP-232]
-The Ionic app pairs over Bluetooth LE from the cargo bin and beyond [D-318]
-The three readings have their own rows: E45 (V), E46 (%), E47 (C) [work E45, E46, E47]","Both fuses in with covers on; the battery connected, negative last, boots on; with the disconnect ON the jump post and C03's end read the pack's voltage and the bin box's studs read 0 V to the body on the negative side; the app paired and its three readings entered.","A spark or a blown fuse when the disconnect goes ON: switch OFF at once, pull the negative lug, find the short before trying again - do not fit the spare fuse to see. The app does not pair: the battery's own button (a long press) wakes its BMS.","Tick the row. Then enter the three readings in their own rows: E45 (V), E46 (%), E47 (C)."
-E12,"The BP starts and runs on the new wiring (the engine's IN06), the alternator charges the Ionic at or under 14.4 V with the clamp in place (CK03, CK30), both cranking voltage drops are entered with every joint at 0.1 V or less (D-539), and the key stops it.",the garage with the door open; the cargo bin and the engine bay; the car stationary,a day - confirm,"Multimeter on DC volts (P045), with min/max hold if it has it
-Long meter lead (P208)
-The Windows laptop on DP-DIAG (the PMU client) and on the glovebox USB (the EMU Black client)
-An assistant on the key
-Wheel chocks
-Extinguisher within reach",P208,"E27 done: the panel, L3, L4 and the BP leg are in; the fuel pump and key-on connected; the ECU alive
-The engine project's IN05 done: the base map loaded and the crank and cam signals seen while cranking
-Garage door open; belt and fan clear of leads, sleeves and tools
-Clutch down for every crank - the crank interlock is the clutch pedal switch (A4)
-Neutral; wheels chocked: the seats are out and it is not driven
-Extinguisher within reach","The fuel pump is the engine computer's: it primes for a few seconds at key-on and runs while the engine turns, through K13; the key kills it [logic FUEL_PUMP, D-683]
-The regulator P259 holds the alternator at 14.4 V or lower; above it the regulator is the wrong part, not the battery; the PMU shows CHARGE HIGH above 14.5 V [checks CK03, rules voltage]
-The clamp P260 is insurance, never exercised on purpose: never open the disconnect or a battery terminal with the engine running [checks CK30]
-Each single joint read while cranking must be 0.1 V or less; the two end-to-end readings fail by themselves only above 1.0 V [D-539]
-The readings have their own rows: E42 (charge V), E43 (+ side drop), E44 (- side drop) [work E42, E43, E44]
-An engine that starts and dies after a few seconds is the ECU's pump logic cutting on low oil pressure: read its codes over the glovebox USB [recovery RC02]","The engine starts and idles; the battery reads 14.4 V or under at 2,000 rpm, lights on and off, with no CHARGE HIGH; each cranking drop is 1.0 V or under end to end with every joint 0.1 V or less; the key stops the engine; the three readings are entered in E42, E43 and E44.",It does not crank: clutch down? disconnect ON? MRBF in? K9 in and its 86 wired (E27)? It cranks but does not charge (the voltage does not rise above the resting figure): stop running it - the excitation on F15 or the alternator; the ECU shows no rpm: the engine project's IN05 again.,"Tick the row. Then enter E42 (V, both readings), E43 (V) and E44 (V) in their own rows."
-E20,"The dash leg L3 is finished: the hard-wired bundles L3-COL, L3-DASH and L3-HU and the unit and seat tails from the panel are cut to their measured routes, pinned into their far-end plugs and receptacles, ended at the column switches, the pedals and the lamps with the potted pigtails from E7, and tested end to end.","bench - a board or floor long enough for the full-scale layout, with the panel on it",a weekend - confirm,"Deutsch solid-contact 4-indent crimper, sizes 12 / 16 / 20 (P038)
-Wire strippers 10-22 AWG, flush cutters (P043)
-Ratchet crimper for heat-shrink butt splices, rings and spades (P171)
-Heat gun (P042)
-Soldering iron and solder (P044)
-Multimeter: continuity beeper, ohms (P045)
-Label printer with flexible-ID tape (P041)
-Contact removal tools, size 16 (P031, P032), size 12 (P033), size 20 (P253)
-Tape measure, and a board or floor long enough to lay the leg full-scale
-Paint pen (P082)",P227 P248 P249 P133 P100 P129 P124 P127 P101 P130 P123 P125 P036 P102 P235 P236 P234 P028 P029 P237 P078 P079 P069 P252 P084 P085 P086 P015 P016 P012 P013 P009 P010 P011 P008 P019 P020 P021 P075 P076 P077,"E55 - the panel passed continuity and isolation
-G13 - the cut lengths are derived from the measured routes (C1, M-2)
-E7 - the switches' potted pigtails are built and bagged
-CK10 read: the ignition switch IG contact holds through START
-CK17 and CK18 read: the light switch and stalk contact tables - the ladders are built to what they found
-V-117 and Y45 done: the DRC receptacles' numbering read against the boards
-Eye protection for crimping and clipping","Cut length is 1.5 x the measured route; the margin is that factor, no extra loop is added [rules cut-list, D-202]
-Every wire is labelled at both ends the moment it is cut, printed tape, the same pair read in opposite order; a capped far end reads <cavity> / CAPPED; a spare reads SPARE / SPARE with its cavity number [rules label-format]
-The leg side of a circular is the PLUG (HDP26, socket contacts); the panel side is the receptacle (HDP24, pin contacts); a branch-end receptacle (DT04 / DTP04) takes PIN contacts and the device's lead takes the DT06 / DTP06 plug [housings, series HD, DT]
-A CAPPED wire is cut, labelled and terminated exactly like a LIVE one [D-218]
-Cavity numbers are the ones moulded into the housing: read them off the part [rules cavity-numbers]
-Size-12 contacts take 10-14 AWG and carry 25 A; size-16 14-20 AWG and 13 A; size-20 16-20 AWG and 7.5 A [series HD12, HD16, HD20]
-Every run ends in the plug its part needs: the device rows name that plug and how the end is made - the factory plug cut from the boxed harness with 150 mm of lead and spliced on, a new mating connector, a ring or spade, or one of our own Deutsch pairs [devices plug, leg_end; D-543]
-The factory harness comes out whole in W1 and is boxed; a device that keeps its factory plug gets it cut from the boxed harness with 150 mm of lead and joined with a sealed butt splice, staggered and sleeved, when that circuit is connected (E27 for the run-and-drive circuits, E28 for the road) [D-537, D-647, rules device-end]
-No plug named here has been seen yet unless its line says seen: it is the 1982 diagram's wire count or a maker's sheet. Your looks at the car (S1, V-115, V-116) come first [devices plug_seen; R11]
-The L3 bundles have no plug at the panel (hard-wired): L3-COL to the column, the pedals and the key; L3-DASH the dash lamps and the glovebox lamp; L3-HU the head unit [housings L3-COL, L3-DASH, L3-HU]
-The unit tails end in their plugs: DP-ICU a DRC16-24SA (size-16 sockets) at the DU, DP-DCU a DRC26-24SA and a DRC26-40SA (size-20 sockets) at the CU, DP-DCU-P a DTP06-2S, DP-CUR a DRC16-24SA on the CUR's pigtail, L3-SD / L3-SP DT04-4P receptacles under the seats, D1 / D2 DT04-8P receptacles at the A-pillar boots, DP-DIAG DT04-4P in the glovebox, L3-BLW DTP04-2P at the HVAC case, L3-MOD DT04-2P behind the dash [housings]
-The routes: RT10 distribution panel → Steering column, the pedals, behind the lower dash: NOT measured - confirm; RT11 distribution panel → Centre stack, across the dash rail: NOT measured - confirm; RT12 distribution panel → Glovebox, across the dash rail, passenger side: NOT measured - confirm; RT13 distribution panel → Binnacle, up behind the cluster aperture: NOT measured - confirm; RT14 distribution panel → HVAC case and pedal box, down the centre: NOT measured - confirm; RT22 distribution panel → Behind the dash, along the dash rail beside the distribution panel: NOT measured - confirm; RT27 distribution panel and the CU → Under the driver's seat, down the tunnel side and under the carpet: NOT measured - confirm; RT28 distribution panel and the CU → Under the passenger's seat, down the tunnel side and under the carpet: NOT measured - confirm; RT19 distribution panel → Each door, at the A-pillar boot, under the dash to the A-pillar, then the door's boot: about 3.8 ft from the model - NOT measured, confirm [routes]
-The column switches keep their factory plugs, cut from the boxed harness; the ignition switch (P086), the brake pedal switch (P085) and the clutch pedal switch are new [devices DV18, DV19, DV20, DV22, DV25, DV70, D-543]","Every L3 conductor is continuous from its panel end to its own far end and to nothing else, isolation is open, each ladder state fitted reads within 2 % of its value, every end is labelled, the receptacles are dust-capped, and the bundles are taped every 150 mm but not wrapped.","A contact in the wrong cavity: release it with the removal tool, never pull the wire. A ladder state off by more than 2 %: measure the pigtail alone, then the joint. A length that comes up short on the layout: stop, re-measure the route, raise a note.",Tick the row.
-E21,"Harness leg L2, the front leg, is cut, labelled, pinned into its HDP20 plug L2-F1, spliced at the nose, ended at every front device, its two spare conductors capped and labelled, and tested.",bench - a board or floor long enough for the full-scale layout,a weekend - confirm,"Deutsch solid-contact 4-indent crimper, sizes 12 / 16 / 20 (P038)
-Wire strippers 10-22 AWG, flush cutters (P043)
-Ratchet crimper for heat-shrink butt splices, rings and spades (P171)
-Heat gun (P042)
-Soldering iron and solder (P044)
-Multimeter: continuity beeper, ohms (P045)
-Label printer with flexible-ID tape (P041)
-Contact removal tools, size 16 (P031, P032), size 12 (P033), size 20 (P253)
-Tape measure, and a board or floor long enough to lay the leg full-scale
-Paint pen (P082)",P229 P234 P235 P237 P238 P129 P124 P130 P123 P125 P036 P078 P079 P069 P252 P015 P013 P012 P014 P009 P010 P008 P075 P076 P077,"E20 - leg L3 is built
-CK08 read (V-114): the pop-up motor matches the 1982 diagram - do NOT pin the pop-up cavities before that reading
-CK09 read: which wiper motor terminal is the park contact
-CK23 read: which headlamp wire is low beam
-CK22: the washer pump runs on 12 V
-G13 - the cut lengths are derived from the measured routes
-Eye protection","Cut length is 1.5 x the measured route; the margin is that factor, no extra loop is added [rules cut-list, D-202]
-Every wire is labelled at both ends the moment it is cut, printed tape, the same pair read in opposite order; a capped far end reads <cavity> / CAPPED; a spare reads SPARE / SPARE with its cavity number [rules label-format]
-The leg side of a circular is the PLUG (HDP26, socket contacts); the panel side is the receptacle (HDP24, pin contacts); a branch-end receptacle (DT04 / DTP04) takes PIN contacts and the device's lead takes the DT06 / DTP06 plug [housings, series HD, DT]
-A CAPPED wire is cut, labelled and terminated exactly like a LIVE one [D-218]
-Cavity numbers are the ones moulded into the housing: read them off the part [rules cavity-numbers]
-Size-12 contacts take 10-14 AWG and carry 25 A; size-16 14-20 AWG and 13 A; size-20 16-20 AWG and 7.5 A [series HD12, HD16, HD20]
-Every run ends in the plug its part needs: the device rows name that plug and how the end is made - the factory plug cut from the boxed harness with 150 mm of lead and spliced on, a new mating connector, a ring or spade, or one of our own Deutsch pairs [devices plug, leg_end; D-543]
-The factory harness comes out whole in W1 and is boxed; a device that keeps its factory plug gets it cut from the boxed harness with 150 mm of lead and joined with a sealed butt splice, staggered and sleeved, when that circuit is connected (E27 for the run-and-drive circuits, E28 for the road) [D-537, D-647, rules device-end]
-No plug named here has been seen yet unless its line says seen: it is the 1982 diagram's wire count or a maker's sheet. Your looks at the car (S1, V-115, V-116) come first [devices plug_seen; R11]
-L2-F1 is an HDP26-24-21SE plug, insert 24-21 (4 #12, 17 #16), keyed apart from L4-R1; which number is which size is Y79's confirmed reading [housings L2-F1]
-The routes: RT06 distribution panel → Nose splice, Cowl grommet, then along the inner wing: about 11.4 ft from the model - NOT measured, confirm; RT07 Nose splice → Each headlight bucket and pop-up motor, across the radiator support: about 3.4 ft from the model - NOT measured, confirm; RT08 Nose splice → Front combo lamps, side markers, horns, radiator support and both inner wings: about 6.1 ft from the model - NOT measured, confirm; RT09 Nose splice → Wiper motor D-02 and washer pump D-01, back along the cowl: NOT measured - confirm; RT29 Nose splice → Front bumper, radar sensor, along the bumper beam: NOT measured - confirm [routes]
-The horns are fed by the horn relay K17 on F45 through L2-F1 7: no PMU output [D-690, cavities L2-F1 7]
-The two spare conductors L2-F1 18 and 19 run with the leg to the nose splice, capped and labelled SPARE at both ends [D-692]
-The wiper park contact's 47 kΩ baseline is potted into the motor's park pigtail (E7's bag A3 BASELINE); the 12 kΩ is on the panel's board [grounds G13, N42]","Every L2 cavity is continuous to its own far end and nothing else, isolation is open, L2-F1 15 reads 47 kΩ to the front star ring with the park contact open, the nose splices are sealed, the branch receptacles are dust-capped, the two spares are capped and labelled, and the leg is bundled but not wrapped.","If CK08 did not match the diagram, stop: the pop-up cavities are redrawn first (raise a note). A splice that fails a tug: cut it out and redo it. A short length: stop and re-measure the route.",Tick the row.
-E22,"Harness leg L4, the rear leg, is cut, labelled, pinned into its HDP20 plug L4-R1, ended at every rear device, its three spare conductors capped and labelled, the door plugs D1 / D2 pinned on the harness side (their runs come from the panel's tails, E20), and tested.",bench - a board or floor long enough for the full-scale layout,a weekend - confirm,"Deutsch solid-contact 4-indent crimper, sizes 12 / 16 / 20 (P038)
-Wire strippers 10-22 AWG, flush cutters (P043)
-Ratchet crimper for heat-shrink butt splices, rings and spades (P171)
-Heat gun (P042)
-Soldering iron and solder (P044)
-Multimeter: continuity beeper, ohms (P045)
-Label printer with flexible-ID tape (P041)
-Contact removal tools, size 16 (P031, P032), size 12 (P033), size 20 (P253)
-Tape measure, and a board or floor long enough to lay the leg full-scale
-Paint pen (P082)",P229 P234 P235 P237 P238 P129 P124 P101 P127 P125 P036 P162 P078 P079 P084 P015 P016 P012 P013 P014 P009 P010 P011 P008 P075 P076 P077,"E21 - leg L2 is built
-G13 - the cut lengths are derived from the measured routes
-CK20 read: the hatch and fuel-door solenoid currents
-CK21 read: the defog grid
-E9 - the rear ground stud is in the cargo bin
-Eye protection","Cut length is 1.5 x the measured route; the margin is that factor, no extra loop is added [rules cut-list, D-202]
-Every wire is labelled at both ends the moment it is cut, printed tape, the same pair read in opposite order; a capped far end reads <cavity> / CAPPED; a spare reads SPARE / SPARE with its cavity number [rules label-format]
-The leg side of a circular is the PLUG (HDP26, socket contacts); the panel side is the receptacle (HDP24, pin contacts); a branch-end receptacle (DT04 / DTP04) takes PIN contacts and the device's lead takes the DT06 / DTP06 plug [housings, series HD, DT]
-A CAPPED wire is cut, labelled and terminated exactly like a LIVE one [D-218]
-Cavity numbers are the ones moulded into the housing: read them off the part [rules cavity-numbers]
-Size-12 contacts take 10-14 AWG and carry 25 A; size-16 14-20 AWG and 13 A; size-20 16-20 AWG and 7.5 A [series HD12, HD16, HD20]
-Every run ends in the plug its part needs: the device rows name that plug and how the end is made - the factory plug cut from the boxed harness with 150 mm of lead and spliced on, a new mating connector, a ring or spade, or one of our own Deutsch pairs [devices plug, leg_end; D-543]
-The factory harness comes out whole in W1 and is boxed; a device that keeps its factory plug gets it cut from the boxed harness with 150 mm of lead and joined with a sealed butt splice, staggered and sleeved, when that circuit is connected (E27 for the run-and-drive circuits, E28 for the road) [D-537, D-647, rules device-end]
-No plug named here has been seen yet unless its line says seen: it is the 1982 diagram's wire count or a maker's sheet. Your looks at the car (S1, V-115, V-116) come first [devices plug_seen; R11]
-L4-R1 is an HDP26-24-21SE plug, insert 24-21 (4 #12, 17 #16), keyed apart from L2-F1 [housings L4-R1]
-The routes: RT15 distribution panel → Rear node, cargo bin, Tunnel: about 7.7 ft from the model - NOT measured, confirm; RT16 Rear node → Tail lamps, licence lamps, rear markers, along the quarter, both sides: about 9.1 ft from the model - NOT measured, confirm; RT17 Rear node → Fuel pump and tank sender, under the floor to the tank: NOT measured - confirm; RT18 Rear node → Hatch release, luggage lamp, the radar pass-through, through the hinge loop: about 7.8 ft from the model - NOT measured, confirm; RT21 distribution panel → Transmission speedometer boss, Tunnel, with RT15: NOT measured - confirm; RT23 Rear node → Roof rail, interior lamp, up the C-pillar trim: NOT measured - confirm; RT24 Rear node → Hatch glass, defog grid, through the hatch hinge loop with the tail-lamp conductors: NOT measured - confirm; RT25 Rear node → Fuel-door solenoid, quarter trim, behind the driver-side quarter trim: NOT measured - confirm; RT19 distribution panel → Each door, at the A-pillar boot, under the dash to the A-pillar, then the door's boot: about 3.8 ft from the model - NOT measured, confirm [routes]
-The brake lamps are fed from the pedal switch through L4-R1 6 and the reverse lamps from the gearbox switch through L4-R1 11: no PMU output on either [D-679, D-690]
-The door jamb switches are plain: one wire each, the dome lamp's RY, no resistor, no diode [devices DV41, D-686]
-The three spares L4-R1 16, 17, 18 run with the leg: 16 and 17 capped at the rear node, 18 on through the hinge loop into the hatch [D-692]
-The fuel pump is the Walbro 255 in its in-tank hanger; its two terminals are the hanger's plate [devices DV34]","Every L4 cavity is continuous to its own far end and nothing else, isolation is open, each solenoid's ground is proved, the three spares are capped and labelled, D1 / D2 are pinned on the harness side with sealing plugs in the door halves, and the leg is bundled but not wrapped.",A solenoid with no continuity to the body: do not add a ground wire on your own - raise a note with the reading. A short length: stop and re-measure the route.,Tick the row.
-E24,"The distribution panel, the PMU-24 and the EMU Black are fixed under the dash and grounded; the panel is powered for the first time from the Class-T through the 2 AWG feed, through a 5 A guard; the PMU shows in the laptop client with every output disabled and the EMU Black in its client over the glovebox USB; the panel's sleeping-current readings are taken.",under the dash where Y69 placed the panel; the cargo bin for the fuses and the disconnect; the glovebox for the laptop ports,a day - confirm,"Camden's Windows laptop with ECUMaster's PMU client and EMU Black client (D-376)
-USB-to-CAN interface cable (P138) and the glovebox USB extension (P266)
-An inline ATC fuse holder with a 5 A blade fuse on two short 16 AWG leads with ring terminals (P073): the first-power guard
-A wake jumper: the second holder of the pair (P073) with a 3 A fuse (P141), from the guarded bus to L3-COL 9's panel end
-Multimeter: DC volts, ohms, mA range, clip leads (P045)
-Torque wrench 1/4 in drive (P046)
-Hydraulic lug crimper (P037) for the 4 AWG and 2 AWG lugs
-Paint pen (P082)",P073 P141 P045 P261 P064 P079 P059 P082 P066 P266 P138,"E55 done: the panel proven on the bench
-E22 done: the legs built
-The interior is out (S1) and the panel's place under the dash is bare; Y69's CAD says where it sits
-Master disconnect OPEN before any lug is touched
-Rings and watch off; boots on the battery terminals
-No leg plugged into the panel
-The fire extinguisher within reach of the driver's door","The panel is one plate: the blocks and sockets face the footwell under their cover, the back zone behind; the PMU-24 and the EMU Black sit beside it on their own leads through the glands [boxes DIST, D-674, D-689]
-The PMU is powered, configured and proven here in the car, on its real wiring; never on a bench rig. The order keeps a fault small: the 5 A guard in place of the Class-T fuse, then the panel with every block fuse out, then the client with every output disabled, then the fuses back a group at a time, then the 150 A fuse [D-541]
-The 2 AWG feed C03 lands on the panel's feed stud; the short 2 AWG link C10 goes from the stud to the PMU's own stud, 8 in or less [cables C03, C10]
-The panel's ground bar to the chassis ground point on 4 AWG within 300 mm, bare metal, star washer, torque, wax; PMU pin 25 to the bar on 10 AWG, 6 in or less [N58, N57, D-677]
-The PMU wakes on pin 7: with no leg plugged in, a jumper from the guarded bus to L3-COL 9's panel end feeds the RUN wake input (N34), K13's coil (N71) and the EMU Black's ignition signal (N131) at once [N34, N71, N131]
-The EMU Black's constant comes from F44 and its ignition signal from the key's IG wire, so it boots on the jumper too; its USB-C reaches the glovebox on P266 [D-681, D-691]
-Water enters from below or not at all: the PMU's 39-way and the ECU's two plugs face down or sideways; the blocks' covers on [rules water-ingress]
-The sleeping current: the PMU's own (R6) and the panel's with the ECU on F44 (E19), read here before the dash closes; target 30 mA, accept 50 mA [D-280, LD17]","The panel, the PMU and the ECU do not move when pushed; the PMU showed in the client through the 5 A guard with every output disabled and the ECU in its client; R6's and E19's readings are on the pad and E19's is 50 mA or less; with the 150 A Class-T back in and the disconnect closed both units still answer; nothing is warm, nothing smells.","The 5 A fuse blows: open the disconnect and find the short at the panel with E55's isolation test before another fuse goes in. Never fit the Class-T fuse to find out. The PMU stays dark with the jumper in: 12 V at the PMU stud, then at pin 7 (RC06). The ECU dark: 12 V at F44's output and at G18's branch. E19 over 50 mA: find the branch before going on.",Tick E24 in the app. No value on this row: R6 and E19 open when it is ticked and take the two readings. A note with what the wake rail drew (CK12 ii).
-E25,"The whole PMU configuration from the record is entered in the client and saved as RevA-01, with every output still disabled and no current limit set.","in the car: laptop on the passenger side, plugged into DP-DIAG in the glovebox",3 to 4 h - confirm,"Camden's Windows laptop with ECUMaster's PMU client (D-376)
-USB-to-CAN interface cable (P138)
-The record open on the Mac beside it: rx7.py sql over pins, inputs, ladders, logic, rules, can_messages, can_fields",P138,"E24 done: the PMU answers over DP-DIAG in the car
-V-118 done: CK06, CK13 and CK15 answered at the desk
-F-009 done in this same sitting: what the client can build is known
-The wake jumper from E24 in: with no leg plugged in it is what keeps the PMU awake
-No harness leg plugged in","Every configuration saved to the PMU is named Rev<letter>-<two digits>; the first is RevA-01 [rules config-revision]
-The outputs, from the pins table: O13 BP_ECU; O12 IGNITION; O10 ACCESSORY; O9 WIPE_HIGH; O17 TURN_L; O22 KEEP_ALIVE; O8 WIPE_LOW; O6 TAIL_PARK; O5 FUEL_PUMP; O4 DEFOG; O14 FAN_RLY; O21 START_RLY; O3 HEAD_HIGH; O15 COMFORT; O16 BLOWER; O18 TURN_R; O1 MOTOR_BUS; O2 HEAD_LOW; the spares (O7, O11, O19, O20) are named SPARE and left disabled [pins]
-The inputs: A1 the turn stalk, A2 the wiper stalk, A3 the wiper park, A4 the clutch pedal switch, A7 the alternator's L line (engine_running), A8 the hazard and winks, A15 the light switch, A16 the key; A5 and A6 spare [inputs]
-The ladders' states are entered by name without windows; the windows come from live readings at E26 [D-142, ladders]
-The logic rows, one per output: HEAD_LOW; HEAD_HIGH; TAIL_PARK; TURN_L; TURN_R; MOTOR_BUS; WIPE_LOW; WIPE_HIGH; BLOWER; DEFOG; FUEL_PUMP; IGNITION; ACCESSORY; COMFORT; START_RLY; KEEP_ALIVE; BP_ECU; FAN_RLY [logic]
-The rules the logic refers to: flasher, pop-up-cycle, wiper-park, washer, crank, motor-bus, voltage, retry, sleep, health-band, retry-class, ladder-decode [rules]
-The frames the PMU sends (0x100-0x130) and reads (the ICU's 0x200-0x222, the CU's 0x300-0x400, the gauge's 0x180 ext, the ECU's 0x600-0x607) [can_messages]
-The charge warning: above 14.5 V at the battery CHARGE HIGH and a logged flag, a fault above 15.0 V; nothing cut [rules voltage, D-676]
-The stuck-on warning: for O2, O3, O5, O12 and O13 a function against o.voltage and o.active that annunciates only [checks CK07]","RevA-01 is saved in the PMU and on the laptop; every output is named, has its expression and retry setting, and is disabled; no Max Current limit is entered; the client reports no error on any function.","The client refuses a function as written: use the fallback its check names - CK15 for the division, CK13 for timeouts, CK06 for the keep-alive timer - and say which in a note. An expression the record has that the client cannot hold: a note, never a guess.",Tick E25 in the app. No value. A note for every place the client forced a different form than the record's expression.
-E26,"The dash leg L3 is plugged in - the column switches, the pedals, the key and the dash lamps on their bundles - and every switch position that W1 carries lands in its own decode window; the DU's and the CU's plugs stay blanked (W2, W3); the enable-at limits and inrush settings are entered; still no output is enabled.","the distribution panel, the steering column, the pedal box and the glovebox",half a day - confirm,"Camden's Windows laptop with ECUMaster's PMU client (D-376)
-USB-to-CAN interface cable (P138)
-Multimeter: DC volts, ohms (P045)
-Fuse puller",P138 P141,"E25 done: RevA-01 saved
-E24's wake jumper still in until the key is wired
-R6 and E19 entered: the panel's sleeping current passed
-V-114's column checks done (CK10, CK17, CK18) and the plugs of the column switches seen
-The factory harness out whole (E30) and boxed: the column switches' plugs cut from it with 150 mm of lead (D-537)
-Master disconnect OPEN while a bundle end is joined","L3 has no plug at the panel: its bundles were started at E54 and ended at E20; this row joins the switches and lamps and reads the inputs [housings L3-COL, D-600]
-The key ladder A16 and the light switch A15 are 12 V-type ladders read on conductance against the measured supply; the stalks A1 / A2, the wiper park A3, the clutch switch A4 and the hazard / winks A8 are ground-type ladders with their 47 kΩ baselines [rules ladder-decode, inputs]
-In W1 the CUR is not fitted, so A8 reads only its baseline (IDLE); the hazard and the winks are read at W3 [D-647, housings DP-CUR]
-The wiper park A3 is read at E28 with the wiper motor (L2 is W2) [cavities L2-F1 15]
-A dead switch feed must read as a FAULT: pull F3 with the key at ACC, and F24 with the lights at PARK, and read both [D-410, rules ladder-decode]
-The enable-at limits are pins.enable_a, one per output; inrush pins.inrush_x and inrush_ms [pins]
-The DU's and the CU's plugs stay blanked until their waves; the seats' and doors' receptacles capped [D-643]","Every position of the key, the light switch, the dimmer, pass, the turn stalk, the wiper stalk, wash and the clutch pedal shows its own named state in the client with no overlap and no FAULT; A8 reads IDLE; pulling F3 and F24 each gives a FAULT; the enable-at and inrush settings are entered; a new revision is saved; nothing is enabled.","A reading between two windows, or two positions reading the same: a wiring fault at that switch - a resistor on the wrong contact or a missing ground. Unplug the switch, measure ohms from the bundle's panel end to the column ground in each position, compare with the ladders table.",Tick E26 in the app. No value. The readings live in the configuration; save it as a new revision and note the revision name.
-E27,"The rear leg L4 and the doors' runs are routed, clipped, grommeted and plugged into the panel, every far end capped and labelled; the engine project's BP leg is plugged into L1-E1, L1-E2 and L1-E3; the fuel pump, its relay and key-on are connected and proven; nothing else is connected (W1 is headless, off the road).","the tunnel, the cargo area, the doors' A-pillar boots, the firewall and the engine bay; the distribution panel",a weekend - confirm,"Camden's Windows laptop on DP-DIAG and on the glovebox USB
-Multimeter (P045)
-Jack stands and wheel chocks
-Grommet kit, P-clips, cloth tape (P081, P080)
-Neutral-cure RTV (P213)
-Torque wrench (P046)",P081 P080 P213 P004 P079 P059 P082 P078 P075,"E26 done: L3 in and its inputs read
-E30 done: the factory harness out whole
-The engine project's CP53 and CP09: the BP leg through the firewall grommet and its dash ends pinned; its bay ends on their devices (IN03)
-Master disconnect OPEN for all routing and for anything at the starter stud
-Jack stands under the car and wheels chocked before going underneath
-No sparks near the tank; extinguisher within reach
-The car does not start during this row: E12 is the first start","L4-R1 plugs into the panel's L4-R1 receptacle: 21 cavities, keyed apart from L2-F1; the doors' runs come from the panel's tails and end in D1 / D2 at the A-pillar boots, capped [housings L4-R1, D1, D2]
-The tunnel carries the L4 bundle beside C03, C04 and C11; the hinge loop is a flex point [routes RT15, RT18]
-The engine leg is the engine project's: it plugs into L1-E1 (24-29), L1-E2 and L1-E3 (24-31, keyed apart); K9's coil wire L1-E1 5 lands on K9's socket terminal 86 at the bay junction, and the ECU's three power grounds L1-E1 14-16 on the ground post [housings L1-E1, L1-E2, L1-E3, N133, 01-engine HO14]
-W1 connects the fuel pump, the engine leg and key-on, nothing else: every other far end stays capped and labelled [D-647, D-648]
-The fuel pump: O5 feeds K13's 30 on with IGNITION; the ECU's AUX fuel-pump output grounds K13's coil; the key's IG feeds its 86 [logic FUEL_PUMP, relays K13, D-683]
-A7 reads the alternator's L line: engine_running [inputs A7, D-683]
-Every run P-clipped at most every 300 mm and within 75 mm of every connector and grommet; every grommet sealed with neutral-cure RTV [rules harness-support]","L4-R1 and the door runs are clipped, grommeted, capped at every far end but the pump's and plugged into the panel; the BP leg is latched in all three circulars and K9 is in with its 86 wired; with the key in RUN the pump primes on the ECU's command and stops; O5 and O12 / O13 are enabled with their limits; a new revision is saved; everything else stays disabled.",A leg that will not reach: do not stretch or re-splice it - note the shortfall in the app; the cut length was 1.5 times the measured route. The pump does not prime: 12 V at K13 30 with the key in RUN (O5 enabled)? the ECU's AUX output grounding 85 (its client shows the fuel pump state)? the key on 86?,Tick E27 in the app. No value. Note the revision name.
-E28,"Every road circuit in the migration table is connected on the new harness, one at a time and each proven alone, in the table's order: the lamps, the hardwired brake, horn and reverse circuits, the turns, the wipers and the washer, the pop-ups, the illumination, the display's own senders and the wideband - the car becomes road-legal on the new wiring (W2).","the whole car, one device at a time; the laptop stays on DP-DIAG in the glovebox",two to three full days in one stretch - confirm,"Camden's Windows laptop with the PMU client (D-376)
-USB-to-CAN interface cable (P138)
-Multimeter: DC volts, with clip leads (P045)
-Long meter lead (P208)
-Ratchet crimper for sealed butt splices (P171), heat gun (P042)
-Fuse puller",P078 P079 P141 P113 P076 P075 P138,"E27 done: the car ran at E12 on the new wiring
-E21 done: the front leg built and, in this row, routed and plugged in first
-F3 done before MG22: the display proven on the bench
-Enable-at limits and inrush settings entered (E26)
-Master disconnect OPEN each time a splice or terminal is made; closed to test
-Wheels chocked, car on its wheels or on stands. Hands clear of the pop-ups when O1 is enabled","The order is the migration table's seq: least to most consequential [migration, D-023]
-A device that keeps its factory plug gets it cut from the boxed harness with 150 mm of lead and joined with a sealed butt splice, staggered and sleeved; a new part takes its new mating connector [rules device-end, D-537, D-543]
-Each circuit's current is read live in the client and entered in migration.measured_a; it seeds loads.measured_a and the baseline at CK01 [migration measured_a, checks CK01]
-The brake lamps (F43 through the pedal switch), the horn (K17 on F45) and the reverse lamps (F46 through the gearbox switch) have no PMU channel: their fuse is the test [D-679, D-690]
-The illumination bus is the O6 tap: the dash lamps' return through the CU's dimmer stage is W3's; until then their B goes to the ground bar direct and they run at full [D-687, N22]
-The pop-ups: both motors in one session (MG15 / MG16), the window term gone; O1's current threshold is entered at commissioning from CK08's reading [rules pop-up-cycle, checks CK16]
-The display's senders: the fuel level and the road speed direct, the charge line and the brake warning; rpm, water and oil pressure arrive from the ECU's stream [migration MG22, D-683]
-A soft fuse is set only from current measured live; the deliberate trip test is a required step [D-025, D-143]",Every migration row is done and each works on its own; every factory end is labelled MIGRATED with its date; the measured currents and drops are entered; CK16 is logged; a new revision is saved.,"A circuit does not come up: stop there - the fault is in what you just moved. Read that output's status in the client: 3 means a shorted wire - find it, do not raise the limit; 2 means an open load or a dead bulb. A hardwired circuit dead: its fuse first, then the switch.",Tick E28 in the app. The per-circuit currents and voltages go in the migration rows; CK16's log in a note.
-E29,"Every circuit has been worked in one pass - key out, ACC, RUN and engine running - on the new harness alone, the limp-home procedure has been proven once, the configuration is saved as a new revision, and the whole car draws 50 mA or less asleep.","the whole car, in the garage with the door open; the distribution panel for the limp-home test; the cargo bin for the sleep reading","half a day, plus an hour's wait for the sleep reading - confirm","The laptop on DP-DIAG and on the glovebox USB
-Multimeter with a mA range (P045)
-The limp-home kit (P139)
-Wheel chocks",P139 P138,"E28 done: every migration row moved
-Wheels chocked; the car is not driven (the interior is out until E35)
-Garage door open whenever the engine runs; belt and fan clear
-For the limp-home test: engine stopped first, then master disconnect OPEN before the PMU's connector is touched","Key out: the brake lamps (hardwired), the horn (hardwired), the courtesy and interior lamps on their fuses, and the car going back to sleep after 30 s [D-679, D-690, rules sleep]
-ACC: the head unit, the wipers and the washer (A16 >= ACC) [logic ACCESSORY, WIPE_LOW]
-RUN: the pump's prime on the ECU, the lamps, the turns (A16 >= RUN), the reverse lamps (an O12 branch), the defog from the CU's key (W3) [logic, D-538]
-Crank: only with the clutch down - A4 == CRANK_OK [rules crank]
-Engine running: ACCESSORY never shed; the charge warning silent under 14.5 V [rules voltage]
-The limp-home: four jumpers from the kit - the O12 splice, the O13 conductor, K13 30 and K9 86 - with the PMU's 39-way unplugged; the ECU alive on F44 and the key; the brake lamps, horn and reverse work with the PMU dead [recovery RC07, RC09]
-The whole-car sleeping current, one hour after key-off: 50 mA or under [checks CK02]","Every function in the steps works first time in its key state and nothing works in a state where it should not; the engine starts and runs on the limp-home jumpers and everything is restored after; the new revision is saved in the PMU, on the laptop and on the copy for the car; one hour after key-off the clamp meter reads 50 mA or less.","A function fails: it is that circuit's migration row again - status in the client, then the ladder state, then the voltage at the device. Limp-home does not start the engine: the procedure is wrong, and now is when you find out (CK11).",Tick E29 in the app. The sleep reading in mA and the limp-home time in minutes in a note.
-E36,"The hatch and the fuel door each open from their key on the CUR: relays K3 and K4 are in their blocks, fuse F33 is in, both solenoids are on the new harness with a proven ground, and each solenoid's current has been read.","the distribution panel (K3, K4, F33); the hatch latch; behind the driver-side rear quarter trim (the fuel-door solenoid)",2 to 3 h - confirm,"Multimeter with a 10 A range (P045)
-Ratchet crimper for sealed butt splices (P171), heat gun (P042)
-Fuse puller",P003 P141 P078 P079 P165,"E22 done: the rear leg built, with L4-R1 7 and L4-R1 8 run to the two solenoids
-A11 done: the release design, including the hatch latch switch
-The CU and the CUR plugged in (W3) and O10 live
-Master disconnect OPEN while relays, the fuse and the solenoid ends are fitted","K3 (block A) and K4 (block B) are micro relays: 86 and 30 from F33 (10 A, an O10 branch), 85 grounded by the CU's select transistor (DP-DCU 24 / 25), 87 to L4-R1 7 / 8 [relays K3, K4, fuses F33, D-465]
-The CU refuses a release unless the car is stopped and drops the select after 1.5 s; with the key off, the key reading OFF counts as stopped [D-465, D-484]
-The solenoids' current is CK20's reading and may change F33's rating [checks CK20]
-The hatch latch switch is broken (K-016) and replaced with A11's part (P165) [00-CAR K-016, parts P165]","Pressing the hatch key opens the hatch and pressing the fuel-door key opens the fuel door, key at ACC and with the key out; neither opens by itself when the key is turned on; each solenoid's current is known; F33 is still intact after ten releases of each.","A solenoid does not pull: 12 V at its + during the press? If yes, its ground or the solenoid itself; if no, listen for the relay - a click with no voltage is F33 or the 87 wire, no click is the select line or the CU.",Tick E36 in the app. The two solenoid currents in amps go in a note: they are CK20's reading and may change F33.
-E41,"All the audio wiring is in the car and capped: the amplifier's 4 AWG feed and return at the bin box, the pre-amp cable from the head unit to the upmix board (balanced in), the remote and the microphone lead, and the speaker cables from the amplifier dock's plug L4-AMP to eight capped Deutsch receptacles.","the passenger-side cargo bin and the bin box, both sills and the tunnel side under the carpet line, both kick panels, both A-pillar bases, the console, both rear quarters, the driver-side cargo bin, and behind the head unit",one day - confirm,"Hydraulic lug crimper for the 4 AWG (P037)
-Deutsch crimper (P038)
-Heat gun (P042)
-Multimeter (P045)
-Torque wrench (P046)",P167 P168 P231 P234 P235 P237 P123 P130 P124 P129 P125 P036 P188 P066 P080 P081 P075 P002,"E22 done: the rear leg and the rear star stud in
-A17 done: the audio wiring designed
-Carpet, sill trim, kick panels, console and cargo trim still out
-Master disconnect OPEN for the whole row: the amplifier feed starts at the disconnect's output stud in the bin box","The amplifier is fed from the disconnect's output stud through F34, the second fuse of the 2151 block in the bin box, on 4 AWG (C13); its return C14 to the bin box's negative bus, never the body; F34's rating waits on the amplifier's pick [backbone B8, fuses F34, cables C13, C14]
-The amplifier dock carries one HDP20 24-29 plug, L4-AMP: the subs on #12, every other speaker, the head unit's line-level pair with its drain and the remote on #16 [housings L4-AMP]
-The upmix board takes the head unit's pre-amp pair on balanced inputs or an isolation transformer, so the dash-to-rear ground difference never reaches the speakers [luxury D-700]
-Each speaker position ends in a capped DT receptacle: L3-SPF-L, L3-SPF-R, L3-TW-L, L3-TW-R, L3-CTR (2-way), L4-SPR-L, L4-SPR-R (2-way), L4-SUB (4-way) [housings]
-The pre-amp multicore and the microphone lead run along the passenger sill apart from the L4 bundle (RT30); the sub pairs across the cargo floor (RT31); the speaker cables along both sills and the tunnel side (RT32) [routes RT30, RT31, RT32]","In the bin box: F34's position empty, C13 and C14 lugged, booted and labelled; at the dock's place: L4-AMP's plug pinned, its cables coiled and labelled; at the far ends: eight capped receptacles, each pair reading through on its own two cavities and to nothing else; the pre-amp, remote and microphone leads coiled and labelled behind the head unit.",A speaker pair reads to the body or to another pair: a pinched cable under a sill edge - find it before the carpet covers it. The 4 AWG return will not reach the bus: do not land it on a body bolt - re-run it.,Tick E41 in the app. No value.
 E19,"The sleeping current of the whole distribution panel - the PMU asleep, the EMU Black on its constant - in the car on its real feed, is measured and is 50 mA or less.","in the car: the master disconnect in the cargo bin, and the distribution panel","20 min, inside E24 and straight after R6 - confirm","Multimeter with a fused 10 A range and a mA range, with clip leads (P045)
 Fuse puller
 Notepad",P045,"R6 has just been read, inside E24: the meter is across the open master disconnect, the PMU is off, the 5 A guard fuse is still in the Class-T block, no leg is plugged in
@@ -1245,3 +849,399 @@ E47,The pack temperature the Ionic app shows after reconnection is entered.,"car
 The pack's published operating range is -20 to 60 C [00-CAR SP-233]
 The pack is self-heating; packs of this class heat only from a charging source, in the cold - not published for this pack, confirm [00-CAR SP-233]
 The record gives no pass band beyond the operating range [work E47]","One figure in degrees C entered, inside -20 to 60.","Outside -20 to 60 C: do not start or charge; note it in the app. If the app shows Fahrenheit, convert: C = (F - 32) x 5 / 9.",Enter the value in C.
+E6,"The label printer is set up, one test label has survived wrap, shrink and tug, and a printed label exists for every fuse and relay position of the distribution panel.",bench,1.5 h - confirm,"Label printer, Brother PT-D220 (P041)
+Heat gun (P042)
+Scissors",P041 P075 P076 P008,E5 is done,"Every wire is labelled at both ends with printed laminated tape, never tape-and-marker, the moment it is cut; a capped far end reads <cavity> / CAPPED; the spare conductors read SPARE / SPARE with their cavity number [rules label-format]
+The panel labels go beside each position on the blocks' covers and the sockets, from relays.label and fuses.label [rules label-format]
+The distribution panel has 24 fuse positions and 13 relay positions, in two Bussmann RTMR blocks, three single sockets and the big-fuse bank [boxes DIST, D-689]","A TEST / L0-X0 label wrapped on a 16 AWG offcut, under clear shrink, that stays put when tugged; and one printed label for each relay and each fuse position, kept in order on a card.",A label that slides or unwraps after shrinking: wrap it tighter with more overlap and rub it down before the shrink. Tape that is not TZe-FX231 (the flexible one) lifts off round wire: do not use it.,Tick the row.
+E7,"Every resistor and diode that sits at a switch - the ladders' values at the column switches and the clutch switch's baseline - is soldered to 4 in leads, heat-shrunk, measured, labelled with its switch and position, and bagged; the small board's own parts are E50's.",bench,"an evening, about 3 h - confirm","Soldering iron and solder (P044)
+Multimeter on ohms (P045)
+Heat gun (P042)
+Wire strippers and flush cutters (P043)
+Label printer (P041)
+Potting compound (P252)
+Small bags and a marker",P069 P161 P077 P010 P075 P252,"E6 is done: the label printer works
+Eye protection when cutting leads","A switch's series resistor goes onto the distribution panel's small board wherever the switch has its own wire; a part that must stay at the far end is potted into a short sealed pigtail at its switch, so the pigtail is part of the switch [D-610]
+The far-end parts are the 47 kΩ baselines, which let the PMU see a broken wire as a fault, and the ladders at the column switches, whose contacts share one wire [D-368, D-610]
+The key ladder A16: ACC 33 kΩ, IG 15 kΩ, ST 6.8 kΩ, all summed onto L3-COL 1 [ladders A16, devices DV18]
+The light switch ladder A15: PARK 33 kΩ, HEAD 15 kΩ, DIMMER-HI 8.2 kΩ, PASS 3.3 kΩ onto L3-COL 2 [ladders A15, devices DV19]
+The turn stalk A1: LEFT 1.8 kΩ, RIGHT 10 kΩ, OFF 47 kΩ onto L3-COL 3 [ladders A1, devices DV20]
+The wiper stalk A2: HIGH 4.7 kΩ, LOW 10 kΩ, INT 18 kΩ, OFF 47 kΩ, WASH 470 Ω + 1N4148 onto L3-COL 4 [ladders A2, devices DV22]
+The clutch pedal switch A4: 8.2 kΩ on the panel's small board (E50), only the 47 kΩ baseline potted at the switch [N40, devices DV70]
+The wiper park sense A3: 12 kΩ on the panel's small board (E50), the 47 kΩ baseline potted at the wiper motor's park pigtail [grounds G13, devices DV15]
+The brake pedal switch, the horn pad, the door jambs and the reverse switch carry no resistor any more: they are hardwired [D-679, D-686, D-690]
+The hazard and the winks' resistors are on the CUR board, not pigtails [devices DV21, DV24]
+Every part is measured within 1 % of its value; the in-car check allows 2 % in all [D-142]","One labelled bag per switch position in the lists above, each with a resistor (and its diode where named) on two 4 in leads under heat-shrink, each measured within 1 % of its value and the reading written on the bag; the two 47 kΩ baselines bagged for the clutch switch and the wiper park.",A part that reads outside 1 % of its marked value: bin it and make another. A diode that reads open both ways or short both ways: bin it. A value the E24 kit (P069) does not hold: make it from two in series and write both on the bag.,Tick the row. Note any value you could not make in the app.
+E50,"The distribution panel's small board is built and measured: the A8 wake stage, the wake strip's five diodes and their bleed, the A15 / A16 bias resistors, the clutch switch's series resistor, the wiper park's series resistor, the pop-up coils' two diodes and the main-feed TVS, each on a labelled terminal.",bench,"an evening, about 4 h - confirm","Soldering iron and solder (P044)
+Multimeter: ohms, continuity beeper, DC volts (P045)
+Wire strippers 10-22 AWG, flush cutters, needle-nose (P043)
+Heat gun (P042)
+Label printer with flexible-ID tape (P041)
+Paint pen and cavity wax (P082)
+Magnifier (P218)
+The E24 resistor kit (P069)
+A small terminal strip or the drawn board (P244)",P244 P069 P071 P072 P158 P160 P136 P161 P212 P077 P252,"E7 is done: the switches' pigtails are bagged
+The board drawn at Y69 (P244) is in hand, or a perfboard laid out to the same list if the board is not yet made
+Eye protection when clipping leads","The small board is the only electronics the panel carries since the smart switches and the bridges went: no power device on it [D-689]
+The wake strip: five 1N5819 diodes, band (cathode) toward the common rail, one per wake source - the key's ACC and RUN, the A8 stage, O22's latch and the CU's request - and a 10 kΩ bleed from the rail to the ground bar [N38, D-056]
+The A8 wake stage: WS00 · Q0 2N3904  · from base via WS01 from O22 · to collector to both Q1 bases - Awake (O22 on) it pulls the A8 excitation follower's base low, so the excitation is off …; WS01 · R 10k · from O22 · to Q0 base - Q0 base drive; WS02 · R 100k · from Q0 base · to ground - Q0 off when O22 is off (asleep); WS20 · R 100k · from F23 wake supply (+12 V, constant) · to Q12 base - Q1's base pull-up; Q0 pulls this low while awake; WS21 · Q12 2N3904  · from collector F23 +12 V · to emitter to WS22 - Excitation follower: on only while asleep (O22 off); WS22 · R 220k · from Q12 emitter · to A8 line (pin 19, N43) - Excitation: asleep, ~11.3 V through 220k into the ladder; WS23 · R 1M · from F23 wake supply (+12 V, constant) · to U1B IN+ (threshold divider, top) - Threshold divider: IN+ at 0.115 x F23; WS24 · R 130k · from U1B IN+ · to ground - Threshold divider, bottom (1 %); WS25 · U1B LM2903 (P160), the other half  · from IN- = A8 line (pin 19, N43); IN+ = WS23 / WS24 node; V+ = … · to OUT (open collector) → WS26 pull-up and WS27 - Sense comparator: output RISES on any A8 press (hazard or either wink; the horn left A8 …; WS26 · R 47k · from F23 +12 V · to U1B OUT (the comparator's open collector, WS25) - Collector pull-up - the pulse's source resistance; WS27 · C 2.2 µF film (P158) · from U1B OUT (WS25, on WS26's pull-up) · to Q32 base - The edge: a press makes a pulse, a held switch makes nothing more (D-375); WS28 · R 1M · from Q32 base · to ground - Base pull-down: Q3 off between pulses; WS29 · D 1N4148  · from anode ground · to cathode Q32 base - Base clamp, as WS19; WS2A · Q32 2N3904  · from collector F23 +12 V · to emitter to wake strip input 4 (N36) - Output follower: drives the strip's diode into the 10 kΩ drain at ~10 V for the length of …; WS03 · C 100 nF · from U1 V+ (F23) · to ground - Comparator supply decoupling, at the package [wake_stages]
+The bias resistors: 100 kΩ from PMU pin 15 (+5 V) to pin 35 (A15) and 100 kΩ to pin 22 (A16), so a broken ladder wire reads 0, not OFF [N39, D-167]
+The clutch switch's series resistor: 8.2 kΩ in the A4 line between pin 17 and L3-COL 14 [N40, ladders A4]
+The wiper park's series resistor: 12 kΩ in the A3 line between pin 30 and L2-F1 15 [N42, ladders A3]
+The pop-up coils' command: two 1N5819, anode to O2 (pin 39) and to O3 (pin 26), cathodes joined to K1 86 and K2 86 [N09, D-482]
+The main-feed TVS P136 across the PMU's feed stud and the ground bar: 18-20 V standoff, 5 kW class [parts P136]
+Nothing on this board is powered on the bench: first power is E24 [D-541]",Every part of the lists is on the board on its own labelled terminals; each resistor reads within 1 % of its value; each diode reads forward one way only; the TVS reads open both ways on the ohms range; the board's terminals are labelled with the node conductor ids they take.,"A diode in backwards: the band is the cathode, it faces the rail on the wake strip and faces K1 / K2 on the pop-up pair. A value you cannot make from the kit: two in series, both on the label.",Tick the row.
+E51,"The distribution panel's plate carries its two RTMR blocks, three relay sockets, the big-fuse bank, the feed stud and the ground bar, each fixed and labelled, the blocks' covers on and off freely, nothing wired yet.",bench,half a day - confirm,"Drill and bits, the M6 and #10-32 hardware the parts need
+Torque wrench 1/4 in drive (P046)
+Paint pen (P082)
+The labels from E6",P243 P262 P006 P241 P050 P058 P059 P082,"E50 is done: the small board exists
+Y69 done: the plate's layout is drawn - where each block, socket, the bank, the stud and the bar sit, and the cover's outline (the plate P243 is made to it)
+Eye protection for drilling","The panel is one plate with two zones: the front zone (the blocks and sockets) faces the footwell under a removable cover so every relay and fuse comes out by hand; the back zone (the feed stud, the big-fuse bank, the ground bar, the TVS and the small board) sits behind on the same plate [boxes DIST, D-689]
+Block A is a Bussmann RTMR 15305-5-6-4: fuse bus only, 5 micro relays, 10 mini fuses; block B a 15305-4-0-4: no bus, 5 micro relays, 10 mini fuses; each about 105 x 86 mm and 113 mm tall with its deep cover [00-CAR SP-8258, SP-8260]
+The blocks mount on #10-32 threaded inserts (M5 optional); the bussed block's M6 stud takes 80 A; 30 A per output terminal [00-CAR SP-8259]
+Three single sockets (P006) take K11, K13 and K16 [relays K11, K13, K16]
+The big-fuse bank holds F30, F39, F40 and F41 at the feed stud [fuses F30, F39, F40, F41]
+The feed stud takes the 2 AWG feed C03 and the short 2 AWG link C10 to the PMU's stud, both lugged [cables C03, C10]
+The ground bar takes PMU pin 25's 10 AWG (N57), the 4 AWG lead to the chassis ground point (N58) and every dash return [N57, N58, D-677]
+The RTMR blocks sit with their covers on and their cavity plugs in, facing down or sideways, never up [rules water-ingress]","Both blocks, the three sockets, the bank, the stud and the bar are fixed to the plate as Y69 drew them; each block's cover goes on and comes off by hand; every relay and fuse position carries its label from E6; the small board is fixed in the back zone with its terminals reachable.",A block that does not sit flat: check the plate for a burr. A label that will not stay on a cover: clean the cover with alcohol first.,Tick the row. Note the fixings used (not in the record) in the app.
+E52,"Every conductor between the feed stud, the big-fuse bank, the two blocks' fuse inputs and relay terminals, the sockets, the small board and the ground bar is made, terminated and seated: Metri-Pack 280 terminals and seals in every used block cavity, a plug in every empty one.",bench,a weekend - confirm,"Soldering iron and solder (P044)
+Multimeter: ohms, continuity beeper, DC volts (P045)
+Wire strippers 10-22 AWG, flush cutters, needle-nose (P043)
+Heat gun (P042)
+Label printer with flexible-ID tape (P041)
+Paint pen and cavity wax (P082)
+Magnifier (P218)
+Metri-Pack 280 crimp tool and the 12094429 removal tool (P264)
+Hydraulic lug crimper for the 4 AWG and 2 AWG (P037)
+Ratchet crimper for ring terminals (P171)
+Torque wrench (P046)",P263 P264 P262 P003 P006 P241 P190 P191 P015 P016 P017 P018 P012 P013 P014 P009 P010 P011 P008 P019 P079 P077 P075 P261 P070,"E51 is done: everything is fixed to the plate
+D4 passed on the Metri-Pack tool (P264) as on the Deutsch crimper: three practice crimps pulled at 16 and 14 AWG [rules crimp]
+Eye protection for crimping and clipping","Block A's ten fuses are fed by its internal bus from its M6 stud; block B has no bus - every fuse input is its own cavity, fed by its own wire [00-CAR SP-8258, D-689]
+The relay bus is not used: every relay's 86, 85, 30, 87 and 87a is its own wire into its own cavity [00-CAR SP-8258]
+Every cavity takes a Delphi Metri-Pack 280 tangless sealed female terminal with its silicone seal sized to the wire: 12110847 for 16-18 AWG, 12129409 for 14-16, 12110845 for 12-14; a 12010300 plug in every empty cavity or the block is not sealed [00-CAR SP-8261, parts P263]
+Strip the wire to the terminal's window, crimp the wire wings then the seal wings, tug, push in from the rear until it clicks [rules crimp]
+A wire whose cavity is the only thing behind the Class-T: the feed stud to F30 (N03), F39 / F40 (N16) and F41 (N126) are short and 10-12 AWG [N03, N16, N126, D-467]
+The ground bar carries PMU pin 25 on 10 AWG (N57) and the 4 AWG chassis lead (N58) - both lugged, torqued, paint-marked [N57, N58, rules torque]
+The block's conductors, one row each: see the steps; every one is a node_conductors row [node_conductors]","Every row of the lists below is made, both ends labelled, seated and tugged; every empty block cavity plugged; the ground bar's lugs torqued and marked; a meter on the beeper confirms each conductor end to end and nothing else.","A terminal that will not click in: the wrong size for the cavity, or the seal not seated - pull it with the removal tool, never the wire. A conductor that beeps to a neighbour: a strand outside a wing - redo the crimp.",Tick the row.
+E53,"The PMU-24's 39-way lead and the EMU Black's black 39-way and grey 24-way leads are terminated: every pin the tables use lands on its panel conductor through the glands, labelled at both ends, and the three leads are proven pin to conductor.",bench,a weekend - confirm,"Soldering iron and solder (P044)
+Multimeter: ohms, continuity beeper, DC volts (P045)
+Wire strippers 10-22 AWG, flush cutters, needle-nose (P043)
+Heat gun (P042)
+Label printer with flexible-ID tape (P041)
+Paint pen and cavity wax (P082)
+Magnifier (P218)
+Open-barrel ratchet crimper with 1.5 mm and 2.8 mm dies for the PMU's SICMA terminals (P039)
+The ECU's own terminals and the crimper that fits them - confirm with the terminals in hand",P039 P009 P010 P011 P008 P015 P019 P020 P021 P074 P077 P075 P070,"E52 is done: the blocks and the bank are wired
+D3 done: the two spare 39-way housings carry full terminal sets
+D4 passed on the SICMA dies (P039)
+The EMU Black's connectors and terminals in hand (00-CAR SP-2318 to SP-2321): confirm the crimper before the first crimp","The PMU-24 and the EMU Black sit outside the panel, beside it, each on its own short lead through a gland, hard-wired inside; nothing is between the units and the panel but the lead's length [D-674]
+The 39-way is 3 rows of 13, numbered left to right, top to bottom; cavity 1 marked with the paint pen first; LARGE cavities take the 2.8 mm die, small the 1.5 mm [D-045, pins cav_size]
+The 120 Ω CAN1 terminator is soldered across the CAN1 pair 50 mm back from the 39-way, its two joints 20 mm apart under heat-shrink [N56]
+The EMU Black's pins in use: 43 of them, listed in the steps from 01-engine ecu_pins; its black 39-way is custom and its grey 24-way a Sicma FCI 211PC249S8033 [01-engine ecu_pins, 00-CAR SP-2318]
+The ECU's CAN pair joins the panel's CAN2 splice with its terminator switched off in its software [N140, D-682]
+The ECU's three power grounds go to L1-E1 14 / 15 / 16 and the block, its ECU ground to the bar [N132, N133, D-681]
+The leads enter through the panel's glands and are sealed with neutral-cure RTV [rules harness-support]","Every pin of the three leads that a table names is crimped, seated and labelled with its conductor id; every unused cavity is empty and noted; a meter from each pin to its panel conductor beeps and to its neighbours does not.","A SICMA terminal that will not latch: wrong die or a bent lock tang - cut it off and crimp another from the spare housings' sets. An ECU pin whose use you cannot find: it is spare - leave it empty, do not guess.",Tick the row.
+E54,"The box side of the five circulars (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) is pinned - every used cavity a crimped pin on its panel conductor, every spare a sealing plug - and the hard-wired dash bundles and unit tails leave the panel cut to length, labelled, their panel ends landed.",bench,a weekend - confirm,"Soldering iron and solder (P044)
+Multimeter: ohms, continuity beeper, DC volts (P045)
+Wire strippers 10-22 AWG, flush cutters, needle-nose (P043)
+Heat gun (P042)
+Label printer with flexible-ID tape (P041)
+Paint pen and cavity wax (P082)
+Magnifier (P218)
+Deutsch solid-contact 4-indent crimper, sizes 12 / 16 / 20 (P038) - the size-20 die confirmed
+Contact removal tools, size 16 (P031, P032), size 12 (P033), size 20 (P253)",P230 P232 P228 P234 P235 P236 P237 P238 P015 P012 P013 P009 P010 P011 P008 P019 P020 P021 P075 P076 P077,"E53 is done: the leads are terminated
+Y79 done: which cavity number of each HDP20 insert is which contact size is confirmed against TE's drawing - do not pin a circular before it
+G13: the dash tails' cut lengths are derived from the measured routes (C1, M-2)
+Eye protection for crimping","The five circulars are Deutsch HDP20 shell-24 receptacles on the panel's edge: L1-E1 insert 24-29 (4 #12, 19 #16, 6 #20), L1-E2 and L1-E3 insert 24-31 (31 #16, keyed apart), L2-F1 and L4-R1 insert 24-21 (4 #12, 17 #16, keyed apart); box side pins, leg side sockets [housings L1-E1, L1-E2, L1-E3, L2-F1, L4-R1]
+A cavity number is the one moulded into the housing: read it off the part, never from a drawing [rules cavity-numbers]
+Size-12 contacts take 10-14 AWG (25 A), size-16 14-20 AWG (13 A), size-20 16-20 AWG (7.5 A) [series HD12, HD16, HD20]
+A spare cavity gets sealing plugs in both halves, never a capped wire - except the five spare conductors of the front and rear legs, which are the leg side's work (E21, E22) [D-218, D-692]
+The dash bundles L3-COL, L3-DASH and L3-HU are hard-wired at the panel: no plug here, each far end its switch's own plug [housings L3-COL, D-600]
+The unit tails leave the panel hard-wired too: DP-ICU to the DU, DP-DCU and DP-DCU-P to the CU, DP-CUR to the CUR, L3-SD / L3-SP to the seats, D1 / D2 to the doors, DP-DIAG to the glovebox, L3-BLW to the HVAC case, L3-MOD behind the dash; the plug is at the far end only [D-600, D-612]
+The cut length of every tail is 1.5 x its route's measured length; no service loop is added [rules cut-list]
+Every wire is labelled at both ends the moment it is cut [rules label-format]","Every used cavity of the five circulars holds a crimped pin on its conductor and every spare a plug; the dust caps are on; every dash bundle and unit tail leaves the panel labelled, its panel end landed on its conductor or terminal; a meter from each cavity to its panel conductor beeps.","A contact in the wrong cavity: release it with its removal tool, never pull the wire. A number you cannot read on the insert: stop; Y79's drawing says which is which. A tail that comes up short against its route: stop and re-measure.",Tick the row.
+E55,"The distribution panel is proven on the bench, unpowered: every circular cavity and every tail reaches what the tables say and nothing else, every relay and fuse is in, the leads are through their glands, and the whole panel is photographed before it goes in the car.",bench,half a day - confirm,"Multimeter: continuity beeper, ohms (P045)
+Long meter lead (P208)
+Camera
+The E6 label card",P003 P190 P191 P141 P213,"E54 is done
+The panel is NOT powered on the bench: first power is E24 in the car (D-541)","Continuity: each of the 39 PMU cavities reaches every receptacle cavity, relay terminal, fuse or strip position the tables say, and nothing else [pins, node_conductors]
+Isolation: the feed stud to the ground bar reads open (the TVS conducts only above its standoff); each relay coil reads its coil resistance (123 Ω for P003) [parts P003]
+The relays: K1, K2, K3, K4, K5, K6, K7, K8, K11, K12, K13, K16, K17 [relays]
+The fuses, with their ratings: F1 10 A, F2 2 A, F3 5 A, F12 5 A, F19 3 A, F22 3 A, F23 3 A, F43 10 A, F44 5 A, F45 10 A, F13 empty, F15 7.5 A, F16 5 A, F20 5 A, F24 3 A, F33 10 A, F37 5 A, F42 7.5 A, F46 7.5 A, F47 5 A, F30 40 A, F39 20 A, F40 20 A, F41 25 A [fuses]
+Every gland sealed with neutral-cure RTV, never acetic [rules harness-support]","Every continuity line beeps and every isolation line is open; every relay and every fuse is in, each under its label; the glands are sealed; the photographs are in the app.",A short between the feed stud and the bar: pull the TVS and test again - backwards it shorts; then each block's bus. A relay coil reading open: the relay or a coil wire - swap the relay with a spare first.,"Tick the row. Photographs: the front zone with covers off, the back zone, each lead at its gland."
+E9,"The bin box is built beside the battery: the master disconnect with its knob through the lid, the Class-T block, the 2151 dual MRBF block on the disconnect's output stud, F38's holder, the negative bus and the four studs under the lid; the rear ground stud is made on bare metal; the three short battery cables are made, booted and bolted - with the fuses out, the switch OFF and the negative lug still off the battery.",passenger-side cargo bin,a weekend - confirm,"Hydraulic lug crimper, 8 AWG to 1/0, with dies (P037), at the dies that passed at D4
+Heat gun (P042)
+Torque wrench 1/4 in drive (P046) and the 3/8 in drive one (P207) where a figure is above 20 N·m
+Cable cutter or fine hacksaw for 1/0
+Knife for stripping heavy cable
+Drill and bits for the box and the studs
+Grinder or abrasive for the ground stud's bare metal
+Paint pen and cavity wax (P082)",P245 P049 P047 P048 P051 P052 P002 P058 P059 P082 P095 P096 P097 P061 P098 P064 P066 P077 P075 P094,"E8 is done: the Ionic is held down, booted, unconnected
+Y73 done: the bin box is drawn packed round the battery (his words: snug like tetris) and its enclosure picked (P245)
+The torque figures read at D1 are in front of you
+Rings and watch off; both battery terminals booted whenever you are not on them
+Eye protection for grinding and crimping
+The Class-T and MRBF fuses stay OUT all weekend","The bin box holds the master disconnect (its knob through the lid), the Class-T 150 A, the 2151 dual MRBF block with the starter's 250 A and the amplifier's F34, F38 and a negative bus; it joins the battery by two booted leads and leaves on four bolted studs under the lid: the 2 AWG PMU feed (C03), the 1/0 starter feed (C04), the 1/0 cranking return (C11), the chassis bond (C05) [boxes BIN-BOX, D-608, D-609]
+The master disconnect is on the POSITIVE and carries both legs: one switch that genuinely kills the car [backbone B1, D-319]
+The cable between the post and the disconnect (C12) is the one length that can never be protected: keep it inches long [cables C12, backbone B1]
+C01: the disconnect's output stud to the Class-T, 2 AWG, about 1 ft; C12: the + post to the disconnect's input, 1/0, about 1 ft; C05: the - post to the negative bus, the bond stud and the rear ground stud, 1/0, about 3 ft - none measured, confirm [cables C01, C12, C05]
+The MRBF holder bolts straight onto the disconnect's output stud with C01's lug under it; no cable (C02 is 0 ft) [cables C02, D-560]
+Torque: the Class-T block 8.1 N·m, the disconnect 15.8 N·m, the MRBF holder 8.5 N·m - makers' maximums, confirm against the sheet in the box; the 3/8 ground studs never above 26.7 N·m [rules torque]
+Every heavy joint is torqued to its figure and paint-marked; cavity wax over the ground stud [rules torque]","The bin box is built and fixed in the tray beside the battery as Y73 drew it; the rear ground stud is on bare metal, waxed; C12, C01 and C05 made with a lug, heavy-wall shrink and a boot at each end, labelled; C12 and C01 bolted and torqued; C05 bolted at the bus and the stud with its battery end off and insulated; switch OFF, both fuses out; the meter shows continuity through the switch ON and none OFF.","A lug that turns on its cable or shows strands: cut it off and crimp a new one. A hole that does not match its stud: stop, note the sizes, do not drill a lug out. No continuity through the switch when ON: check each nut before suspecting the switch.","Tick the row. Note the three cables' real cut lengths (C12, C01, C05) and the torque at each stud in the app."
+E10,"The starter feed, the cranking return and the PMU feed run from the bin box through the tunnel to the engine bay and the dash; the bay junction is built - the jump post, the ground post, F17 and F18, K9 in its socket and the load-dump clamp - and its short leads made; the front star stud and the engine strap are in; everything still dead, fuses out.","cargo bin, the tunnel, under the car, engine bay and the distribution panel's place",a weekend - confirm,"Hydraulic lug crimper, 8 AWG to 1/0, with dies (P037)
+Ratchet crimper for insulated and heat-shrink terminals (P171)
+Heat gun (P042)
+Torque wrench 1/4 in drive (P046) and the 3/8 in drive one (P207)
+Cable cutter, knife, string for laying routes
+Grinder or abrasive for the star stud
+Drill for the bay junction plate
+Jack stands and wheel chocks
+Paint pen and cavity wax (P082)",P246 P050 P053 P054 P055 P004 P005 P210 P211 P260 P058 P059 P082 P081 P096 P097 P061 P062 P063 P098 P064 P065 P066 P077 P017 P079 P075,"E9 is done: the bin box built, switch OFF, both fuses out, the negative lug off the battery
+Y74 done: the bay junction is drawn with the clamp and the ECU grounds' landing
+The console and tunnel trim are out (S1) and the tunnel was measured for three heavy cables (C1, M-2)
+Car on jack stands, wheels chocked, for the starter and the block
+Engine cold
+Eye protection for grinding and crimping","The bay junction is one plate with a 10 mm lip: a covered positive jump post where the 1/0 starter feed arrives, a ground post beside it bonded to the block, F17 and F18 in a MIDI block, K9 in its weatherproof socket, and the Sterling APD12 clamp across the post and the ground post [boxes BAY-JCT, D-609, D-676]
+C04: the MRBF to the bin box's starter stud to the jump post, 1/0 RED, about 18 ft; C11: the negative bus to the ground post at the bay junction, 1/0 BLACK, about 18 ft; C03: the Class-T to the bin box's PMU stud to the panel's feed stud through the tunnel, 2 AWG RED, about 16 ft - none measured, confirm; the tunnel carries all three beside the L4 bundle [cables C03, C04, C11, routes RT15]
+C15: the jump post to the starter's B+ stud, 1/0, about 4.2 ft; C07: the alternator B+ to F18 to the jump post, 6 AWG, about 4 ft; C08 / C09: F17 to K9 30 and K9 87 to the starter S, 10 AWG [cables C15, C07, C08, C09]
+F17 30 A and F18 100 A are MIDI fuses in the block at the jump post; F18 serves the BP's 65 A alternator and is replaced with the 160 A unit at W2 [fuses F17, F18]
+K9 is a sealed mini ISO relay in a Chief 75340 socket: 30 from F17, 87 to the starter S, 86 from L1-E1 5 (O21), 85 to the block ground [relays K9]
+The clamp P260 carries no main current: two light leads, + to the jump post, - to the ground post; it is the backstop for the day the pack's protection opens while the alternator charges [devices DV72, D-676]
+The engine's power grounds (the ECU's three 16 AWG) land on the ground post too, with the BP leg at E27 [grounds G43, D-681]
+The front star stud is 3/8 stainless on the radiator support with a 10 AWG ring to a bare-metal bolt; the block strap C06 is 2 AWG, 24 in or less [devices DV17, cables C06]
+Every run is P-clipped at most every 300 mm and within 75 mm of every connector and each side of every grommet; grommets sealed with neutral-cure RTV [rules harness-support]","C04, C11 and C03 lie loomed and clipped through the tunnel with every end lugged, shrunk, booted and labelled; the bay junction is built and fixed on the left inner fender as Y74 drew it, C04 on the jump post, C11 on the ground post, C15 to the starter, F18 and C07 to the alternator, K9 in its socket wired, the clamp across the posts; C03 reaches the panel's place and is taped and labelled; the front star stud and C06 are in; a meter shows nothing live and each run continuous.",A cable that comes up short: do not join heavy cable - re-run it from the reel and note the real length. A cable that cannot be clipped clear of the exhaust or a moving part: stop and re-route. No continuity where a run should be continuous: a lug not crimped through - cut and redo.,"Tick the row. Note the real lengths of C03, C04, C11, C15, C06 and C07, the bolts used, and the torques, in the app."
+E11,"The backbone is powered for the first time: the Class-T and MRBF fuses in, the battery connected negative last, the disconnect ON, the jump post and the bin box's studs at the pack's voltage, nothing else connected - and the Ionic app's three readings taken.",the cargo bin and the engine bay,an afternoon - confirm,"Spanners for the studs and the battery clamps
+Torque wrench (P046)
+Multimeter on DC volts (P045)
+Phone with the Ionic app
+Paint pen (P082)",P048 P052 P066 P094,"E10 is done and its meter checks passed
+Disconnect OFF, both big fuses out, the negative lug still off the battery, until the steps say otherwise
+C03's dash end taped and clear of everything (the panel is not in yet, E24)
+Rings and watch off; extinguisher within reach
+The factory harness is out or disconnected from every stud: nothing but the backbone is on the battery (D-647)","With the fuses in and the disconnect ON, the jump post, the bin box's four studs and C03's taped end are live at the pack's voltage; C03 feeds nothing until E24 [backbone B1, B2]
+The pack: charge to 14.6 V at most, cut-off at 8.0 V; a LiFePO4 gives no slow-crank warning [00-CAR SP-231, SP-232]
+The Ionic app pairs over Bluetooth LE from the cargo bin and beyond [D-318]
+The three readings have their own rows: E45 (V), E46 (%), E47 (C) [work E45, E46, E47]","Both fuses in with covers on; the battery connected, negative last, boots on; with the disconnect ON the jump post and C03's end read the pack's voltage and the bin box's studs read 0 V to the body on the negative side; the app paired and its three readings entered.","A spark or a blown fuse when the disconnect goes ON: switch OFF at once, pull the negative lug, find the short before trying again - do not fit the spare fuse to see. The app does not pair: the battery's own button (a long press) wakes its BMS.","Tick the row. Then enter the three readings in their own rows: E45 (V), E46 (%), E47 (C)."
+E12,"The BP starts and runs on the new wiring (the engine's IN06), the alternator charges the Ionic at or under 14.4 V with the clamp in place (CK03, CK30), both cranking voltage drops are entered with every joint at 0.1 V or less (D-539), and the key stops it.",the garage with the door open; the cargo bin and the engine bay; the car stationary,a day - confirm,"Multimeter on DC volts (P045), with min/max hold if it has it
+Long meter lead (P208)
+The Windows laptop on DP-DIAG (the PMU client) and on the glovebox USB (the EMU Black client)
+An assistant on the key
+Wheel chocks
+Extinguisher within reach",P208,"E27 done: the panel, L3, L4 and the BP leg are in; the fuel pump and key-on connected; the ECU alive
+The engine project's IN05 done: the base map loaded and the crank and cam signals seen while cranking
+Garage door open; belt and fan clear of leads, sleeves and tools
+Clutch down for every crank - the crank interlock is the clutch pedal switch (A4)
+Neutral; wheels chocked: the seats are out and it is not driven
+Extinguisher within reach","The fuel pump is the engine computer's: it primes for a few seconds at key-on and runs while the engine turns, through K13; the key kills it [logic FUEL_PUMP, D-683]
+The regulator P259 holds the alternator at 14.4 V or lower; above it the regulator is the wrong part, not the battery; the PMU shows CHARGE HIGH above 14.5 V [checks CK03, rules voltage]
+The clamp P260 is insurance, never exercised on purpose: never open the disconnect or a battery terminal with the engine running [checks CK30]
+Each single joint read while cranking must be 0.1 V or less; the two end-to-end readings fail by themselves only above 1.0 V [D-539]
+The readings have their own rows: E42 (charge V), E43 (+ side drop), E44 (- side drop) [work E42, E43, E44]
+An engine that starts and dies after a few seconds is the ECU's pump logic cutting on low oil pressure: read its codes over the glovebox USB [recovery RC02]","The engine starts and idles; the battery reads 14.4 V or under at 2,000 rpm, lights on and off, with no CHARGE HIGH; each cranking drop is 1.0 V or under end to end with every joint 0.1 V or less; the key stops the engine; the three readings are entered in E42, E43 and E44.",It does not crank: clutch down? disconnect ON? MRBF in? K9 in and its 86 wired (E27)? It cranks but does not charge (the voltage does not rise above the resting figure): stop running it - the excitation on F15 or the alternator; the ECU shows no rpm: the engine project's IN05 again.,"Tick the row. Then enter E42 (V, both readings), E43 (V) and E44 (V) in their own rows."
+E20,"The dash leg L3 is finished: the hard-wired bundles L3-COL, L3-DASH and L3-HU and the unit and seat tails from the panel are cut to their measured routes, pinned into their far-end plugs and receptacles, ended at the column switches, the pedals and the lamps with the potted pigtails from E7, and tested end to end.","bench - a board or floor long enough for the full-scale layout, with the panel on it",a weekend - confirm,"Deutsch solid-contact 4-indent crimper, sizes 12 / 16 / 20 (P038)
+Wire strippers 10-22 AWG, flush cutters (P043)
+Ratchet crimper for heat-shrink butt splices, rings and spades (P171)
+Heat gun (P042)
+Soldering iron and solder (P044)
+Multimeter: continuity beeper, ohms (P045)
+Label printer with flexible-ID tape (P041)
+Contact removal tools, size 16 (P031, P032), size 12 (P033), size 20 (P253)
+Tape measure, and a board or floor long enough to lay the leg full-scale
+Paint pen (P082)",P227 P248 P249 P133 P100 P129 P124 P127 P101 P130 P123 P125 P036 P102 P235 P236 P234 P028 P029 P237 P078 P079 P069 P252 P084 P085 P086 P015 P016 P012 P013 P009 P010 P011 P008 P019 P020 P021 P075 P076 P077,"E55 - the panel passed continuity and isolation
+G13 - the cut lengths are derived from the measured routes (C1, M-2)
+E7 - the switches' potted pigtails are built and bagged
+CK10 read: the ignition switch IG contact holds through START
+CK17 and CK18 read: the light switch and stalk contact tables - the ladders are built to what they found
+V-117 and Y45 done: the DRC receptacles' numbering read against the boards
+Eye protection for crimping and clipping","Cut length is 1.5 x the measured route; the margin is that factor, no extra loop is added [rules cut-list, D-202]
+Every wire is labelled at both ends the moment it is cut, printed tape, the same pair read in opposite order; a capped far end reads <cavity> / CAPPED; a spare reads SPARE / SPARE with its cavity number [rules label-format]
+The leg side of a circular is the PLUG (HDP26, socket contacts); the panel side is the receptacle (HDP24, pin contacts); a branch-end receptacle (DT04 / DTP04) takes PIN contacts and the device's lead takes the DT06 / DTP06 plug [housings, series HD, DT]
+A CAPPED wire is cut, labelled and terminated exactly like a LIVE one [D-218]
+Cavity marks are the ones moulded into the housing: read them off the part. The front and rear plugs' 24-21 inserts are LETTERED A to X (no I, O, Q): a step writes the letter with the record's number in brackets, like R (15), and the label carries the letter [rules cavity-numbers; 00-CAR SP-8265; D-704]
+Size-12 contacts take 10-14 AWG and carry 25 A; size-16 14-20 AWG and 13 A; size-20 16-20 AWG and 7.5 A [series HD12, HD16, HD20]
+Every run ends in the plug its part needs: the device rows name that plug and how the end is made - the factory plug cut from the boxed harness with 150 mm of lead and spliced on, a new mating connector, a ring or spade, or one of our own Deutsch pairs [devices plug, leg_end; D-543]
+The factory harness comes out whole in W1 and is boxed; a device that keeps its factory plug gets it cut from the boxed harness with 150 mm of lead and joined with a sealed butt splice, staggered and sleeved, when that circuit is connected (E27 for the run-and-drive circuits, E28 for the road) [D-537, D-647, rules device-end]
+No plug named here has been seen yet unless its line says seen: it is the 1982 diagram's wire count or a maker's sheet. Your looks at the car (S1, V-115, V-116) come first [devices plug_seen; R11]
+The L3 bundles have no plug at the panel (hard-wired): L3-COL to the column, the pedals and the key; L3-DASH the dash lamps and the glovebox lamp; L3-HU the head unit [housings L3-COL, L3-DASH, L3-HU]
+The unit tails end in their plugs: DP-ICU a DRC16-24SA (size-16 sockets) at the DU, DP-DCU a DRC26-24SA and a DRC26-40SA (size-20 sockets) at the CU, DP-DCU-P a DTP06-2S, DP-CUR a DRC16-24SA on the CUR's pigtail, L3-SD / L3-SP DT04-4P receptacles under the seats, D1 / D2 DT04-8P receptacles at the A-pillar boots, DP-DIAG DT04-4P in the glovebox, L3-BLW DTP04-2P at the HVAC case, L3-MOD DT04-2P behind the dash [housings]
+The routes: RT10 distribution panel → Steering column, the pedals, behind the lower dash: NOT measured - confirm; RT11 distribution panel → Centre stack, across the dash rail: NOT measured - confirm; RT12 distribution panel → Glovebox, across the dash rail, passenger side: NOT measured - confirm; RT13 distribution panel → Binnacle, up behind the cluster aperture: NOT measured - confirm; RT14 distribution panel → HVAC case and pedal box, down the centre: NOT measured - confirm; RT22 distribution panel → Behind the dash, along the dash rail beside the distribution panel: NOT measured - confirm; RT27 distribution panel and the CU → Under the driver's seat, down the tunnel side and under the carpet: NOT measured - confirm; RT28 distribution panel and the CU → Under the passenger's seat, down the tunnel side and under the carpet: NOT measured - confirm; RT19 distribution panel → Each door, at the A-pillar boot, under the dash to the A-pillar, then the door's boot: about 3.8 ft from the model - NOT measured, confirm [routes]
+The column switches keep their factory plugs, cut from the boxed harness; the ignition switch (P086), the brake pedal switch (P085) and the clutch pedal switch are new [devices DV18, DV19, DV20, DV22, DV25, DV70, D-543]","Every L3 conductor is continuous from its panel end to its own far end and to nothing else, isolation is open, each ladder state fitted reads within 2 % of its value, every end is labelled, the receptacles are dust-capped, and the bundles are taped every 150 mm but not wrapped.","A contact in the wrong cavity: release it with the removal tool, never pull the wire. A ladder state off by more than 2 %: measure the pigtail alone, then the joint. A length that comes up short on the layout: stop, re-measure the route, raise a note.",Tick the row.
+E21,"Harness leg L2, the front leg, is cut, labelled, pinned into its HDP20 plug L2-F1, spliced at the nose, ended at every front device, its two spare conductors capped and labelled, and tested.",bench - a board or floor long enough for the full-scale layout,a weekend - confirm,"Deutsch solid-contact 4-indent crimper, sizes 12 / 16 / 20 (P038)
+Wire strippers 10-22 AWG, flush cutters (P043)
+Ratchet crimper for heat-shrink butt splices, rings and spades (P171)
+Heat gun (P042)
+Soldering iron and solder (P044)
+Multimeter: continuity beeper, ohms (P045)
+Label printer with flexible-ID tape (P041)
+Contact removal tools, size 16 (P031, P032), size 12 (P033), size 20 (P253)
+Tape measure, and a board or floor long enough to lay the leg full-scale
+Paint pen (P082)",P229 P234 P235 P237 P238 P129 P124 P130 P123 P125 P036 P078 P079 P069 P252 P015 P013 P012 P014 P009 P010 P008 P075 P076 P077,"E20 - leg L3 is built
+CK08 read (V-114): the pop-up motor matches the 1982 diagram - do NOT pin the pop-up cavities before that reading
+CK09 read: which wiper motor terminal is the park contact
+CK23 read: which headlamp wire is low beam
+CK22: the washer pump runs on 12 V
+G13 - the cut lengths are derived from the measured routes
+Eye protection","Cut length is 1.5 x the measured route; the margin is that factor, no extra loop is added [rules cut-list, D-202]
+Every wire is labelled at both ends the moment it is cut, printed tape, the same pair read in opposite order; a capped far end reads <cavity> / CAPPED; a spare reads SPARE / SPARE with its cavity number [rules label-format]
+The leg side of a circular is the PLUG (HDP26, socket contacts); the panel side is the receptacle (HDP24, pin contacts); a branch-end receptacle (DT04 / DTP04) takes PIN contacts and the device's lead takes the DT06 / DTP06 plug [housings, series HD, DT]
+A CAPPED wire is cut, labelled and terminated exactly like a LIVE one [D-218]
+Cavity marks are the ones moulded into the housing: read them off the part. The front and rear plugs' 24-21 inserts are LETTERED A to X (no I, O, Q): a step writes the letter with the record's number in brackets, like R (15), and the label carries the letter [rules cavity-numbers; 00-CAR SP-8265; D-704]
+Size-12 contacts take 10-14 AWG and carry 25 A; size-16 14-20 AWG and 13 A; size-20 16-20 AWG and 7.5 A [series HD12, HD16, HD20]
+Every run ends in the plug its part needs: the device rows name that plug and how the end is made - the factory plug cut from the boxed harness with 150 mm of lead and spliced on, a new mating connector, a ring or spade, or one of our own Deutsch pairs [devices plug, leg_end; D-543]
+The factory harness comes out whole in W1 and is boxed; a device that keeps its factory plug gets it cut from the boxed harness with 150 mm of lead and joined with a sealed butt splice, staggered and sleeved, when that circuit is connected (E27 for the run-and-drive circuits, E28 for the road) [D-537, D-647, rules device-end]
+No plug named here has been seen yet unless its line says seen: it is the 1982 diagram's wire count or a maker's sheet. Your looks at the car (S1, V-115, V-116) come first [devices plug_seen; R11]
+L2-F1 is an HDP26-24-21SE plug, insert 24-21 (4 #12, 17 #16), keyed apart from L4-R1; which number is which size is Y79's confirmed reading [housings L2-F1]
+The routes: RT06 distribution panel → Nose splice, Cowl grommet, then along the inner wing: about 11.4 ft from the model - NOT measured, confirm; RT07 Nose splice → Each headlight bucket and pop-up motor, across the radiator support: about 3.4 ft from the model - NOT measured, confirm; RT08 Nose splice → Front combo lamps, side markers, horns, radiator support and both inner wings: about 6.1 ft from the model - NOT measured, confirm; RT09 Nose splice → Wiper motor D-02 and washer pump D-01, back along the cowl: NOT measured - confirm; RT29 Nose splice → Front bumper, radar sensor, along the bumper beam: NOT measured - confirm [routes]
+The horns are fed by the horn relay K17 on F45 through L2-F1 7: no PMU output [D-690, cavities L2-F1 7]
+The two spare conductors L2-F1 U (18) and L2-F1 V (19) run with the leg to the nose splice, capped and labelled SPARE at both ends [D-692]
+The wiper park contact's 47 kΩ baseline is potted into the motor's park pigtail (E7's bag A3 BASELINE); the 12 kΩ is on the panel's board [grounds G13, N42]","Every L2 cavity is continuous to its own far end and nothing else, isolation is open, L2-F1 R (15) reads 47 kΩ to the front star ring with the park contact open, the nose splices are sealed, the branch receptacles are dust-capped, the two spares are capped and labelled, and the leg is bundled but not wrapped.","If CK08 did not match the diagram, stop: the pop-up cavities are redrawn first (raise a note). A splice that fails a tug: cut it out and redo it. A short length: stop and re-measure the route.",Tick the row.
+E22,"Harness leg L4, the rear leg, is cut, labelled, pinned into its HDP20 plug L4-R1, ended at every rear device, its three spare conductors capped and labelled, the door plugs D1 / D2 pinned on the harness side (their runs come from the panel's tails, E20), and tested.",bench - a board or floor long enough for the full-scale layout,a weekend - confirm,"Deutsch solid-contact 4-indent crimper, sizes 12 / 16 / 20 (P038)
+Wire strippers 10-22 AWG, flush cutters (P043)
+Ratchet crimper for heat-shrink butt splices, rings and spades (P171)
+Heat gun (P042)
+Soldering iron and solder (P044)
+Multimeter: continuity beeper, ohms (P045)
+Label printer with flexible-ID tape (P041)
+Contact removal tools, size 16 (P031, P032), size 12 (P033), size 20 (P253)
+Tape measure, and a board or floor long enough to lay the leg full-scale
+Paint pen (P082)",P229 P234 P235 P237 P238 P129 P124 P101 P127 P125 P036 P162 P078 P079 P084 P015 P016 P012 P013 P014 P009 P010 P011 P008 P075 P076 P077,"E21 - leg L2 is built
+G13 - the cut lengths are derived from the measured routes
+CK20 read: the hatch and fuel-door solenoid currents
+CK21 read: the defog grid
+E9 - the rear ground stud is in the cargo bin
+Eye protection","Cut length is 1.5 x the measured route; the margin is that factor, no extra loop is added [rules cut-list, D-202]
+Every wire is labelled at both ends the moment it is cut, printed tape, the same pair read in opposite order; a capped far end reads <cavity> / CAPPED; a spare reads SPARE / SPARE with its cavity number [rules label-format]
+The leg side of a circular is the PLUG (HDP26, socket contacts); the panel side is the receptacle (HDP24, pin contacts); a branch-end receptacle (DT04 / DTP04) takes PIN contacts and the device's lead takes the DT06 / DTP06 plug [housings, series HD, DT]
+A CAPPED wire is cut, labelled and terminated exactly like a LIVE one [D-218]
+Cavity marks are the ones moulded into the housing: read them off the part. The front and rear plugs' 24-21 inserts are LETTERED A to X (no I, O, Q): a step writes the letter with the record's number in brackets, like R (15), and the label carries the letter [rules cavity-numbers; 00-CAR SP-8265; D-704]
+Size-12 contacts take 10-14 AWG and carry 25 A; size-16 14-20 AWG and 13 A; size-20 16-20 AWG and 7.5 A [series HD12, HD16, HD20]
+Every run ends in the plug its part needs: the device rows name that plug and how the end is made - the factory plug cut from the boxed harness with 150 mm of lead and spliced on, a new mating connector, a ring or spade, or one of our own Deutsch pairs [devices plug, leg_end; D-543]
+The factory harness comes out whole in W1 and is boxed; a device that keeps its factory plug gets it cut from the boxed harness with 150 mm of lead and joined with a sealed butt splice, staggered and sleeved, when that circuit is connected (E27 for the run-and-drive circuits, E28 for the road) [D-537, D-647, rules device-end]
+No plug named here has been seen yet unless its line says seen: it is the 1982 diagram's wire count or a maker's sheet. Your looks at the car (S1, V-115, V-116) come first [devices plug_seen; R11]
+L4-R1 is an HDP26-24-21SE plug, insert 24-21 (4 #12, 17 #16), keyed apart from L2-F1 [housings L4-R1]
+The routes: RT15 distribution panel → Rear node, cargo bin, Tunnel: about 7.7 ft from the model - NOT measured, confirm; RT16 Rear node → Tail lamps, licence lamps, rear markers, along the quarter, both sides: about 9.1 ft from the model - NOT measured, confirm; RT17 Rear node → Fuel pump and tank sender, under the floor to the tank: NOT measured - confirm; RT18 Rear node → Hatch release, luggage lamp, the radar pass-through, through the hinge loop: about 7.8 ft from the model - NOT measured, confirm; RT21 distribution panel → Transmission speedometer boss, Tunnel, with RT15: NOT measured - confirm; RT23 Rear node → Roof rail, interior lamp, up the C-pillar trim: NOT measured - confirm; RT24 Rear node → Hatch glass, defog grid, through the hatch hinge loop with the tail-lamp conductors: NOT measured - confirm; RT25 Rear node → Fuel-door solenoid, quarter trim, behind the driver-side quarter trim: NOT measured - confirm; RT19 distribution panel → Each door, at the A-pillar boot, under the dash to the A-pillar, then the door's boot: about 3.8 ft from the model - NOT measured, confirm [routes]
+The brake lamps are fed from the pedal switch through L4-R1 6 and the reverse lamps from the gearbox switch through L4-R1 11: no PMU output on either [D-679, D-690]
+The door jamb switches are plain: one wire each, the dome lamp's RY, no resistor, no diode [devices DV41, D-686]
+The three spares L4-R1 16, 17, 18 run with the leg: 16 and 17 capped at the rear node, 18 on through the hinge loop into the hatch [D-692]
+The fuel pump is the Walbro 255 in its in-tank hanger; its two terminals are the hanger's plate [devices DV34]","Every L4 cavity is continuous to its own far end and nothing else, isolation is open, each solenoid's ground is proved, the three spares are capped and labelled, D1 / D2 are pinned on the harness side with sealing plugs in the door halves, and the leg is bundled but not wrapped.",A solenoid with no continuity to the body: do not add a ground wire on your own - raise a note with the reading. A short length: stop and re-measure the route.,Tick the row.
+E24,"The distribution panel, the PMU-24 and the EMU Black are fixed under the dash and grounded; the panel is powered for the first time from the Class-T through the 2 AWG feed, through a 5 A guard; the PMU shows in the laptop client with every output disabled and the EMU Black in its client over the glovebox USB; the panel's sleeping-current readings are taken.",under the dash where Y69 placed the panel; the cargo bin for the fuses and the disconnect; the glovebox for the laptop ports,a day - confirm,"Camden's Windows laptop with ECUMaster's PMU client and EMU Black client (D-376)
+USB-to-CAN interface cable (P138) and the glovebox USB extension (P266)
+An inline ATC fuse holder with a 5 A blade fuse on two short 16 AWG leads with ring terminals (P073): the first-power guard
+A wake jumper: the second holder of the pair (P073) with a 3 A fuse (P141), from the guarded bus to L3-COL 9's panel end
+Multimeter: DC volts, ohms, mA range, clip leads (P045)
+Torque wrench 1/4 in drive (P046)
+Hydraulic lug crimper (P037) for the 4 AWG and 2 AWG lugs
+Paint pen (P082)",P073 P141 P045 P261 P064 P079 P059 P082 P066 P266 P138,"E55 done: the panel proven on the bench
+E22 done: the legs built
+The interior is out (S1) and the panel's place under the dash is bare; Y69's CAD says where it sits
+Master disconnect OPEN before any lug is touched
+Rings and watch off; boots on the battery terminals
+No leg plugged into the panel
+The fire extinguisher within reach of the driver's door","The panel is one plate: the blocks and sockets face the footwell under their cover, the back zone behind; the PMU-24 and the EMU Black sit beside it on their own leads through the glands [boxes DIST, D-674, D-689]
+The PMU is powered, configured and proven here in the car, on its real wiring; never on a bench rig. The order keeps a fault small: the 5 A guard in place of the Class-T fuse, then the panel with every block fuse out, then the client with every output disabled, then the fuses back a group at a time, then the 150 A fuse [D-541]
+The 2 AWG feed C03 lands on the panel's feed stud; the short 2 AWG link C10 goes from the stud to the PMU's own stud, 8 in or less [cables C03, C10]
+The panel's ground bar to the chassis ground point on 4 AWG within 300 mm, bare metal, star washer, torque, wax; PMU pin 25 to the bar on 10 AWG, 6 in or less [N58, N57, D-677]
+The PMU wakes on pin 7: with no leg plugged in, a jumper from the guarded bus to L3-COL 9's panel end feeds the RUN wake input (N34), K13's coil (N71) and the EMU Black's ignition signal (N131) at once [N34, N71, N131]
+The EMU Black's constant comes from F44 and its ignition signal from the key's IG wire, so it boots on the jumper too; its USB-C reaches the glovebox on P266 [D-681, D-691]
+Water enters from below or not at all: the PMU's 39-way and the ECU's two plugs face down or sideways; the blocks' covers on [rules water-ingress]
+The sleeping current: the PMU's own (R6) and the panel's with the ECU on F44 (E19), read here before the dash closes; target 30 mA, accept 50 mA [D-280, LD17]","The panel, the PMU and the ECU do not move when pushed; the PMU showed in the client through the 5 A guard with every output disabled and the ECU in its client; R6's and E19's readings are on the pad and E19's is 50 mA or less; with the 150 A Class-T back in and the disconnect closed both units still answer; nothing is warm, nothing smells.","The 5 A fuse blows: open the disconnect and find the short at the panel with E55's isolation test before another fuse goes in. Never fit the Class-T fuse to find out. The PMU stays dark with the jumper in: 12 V at the PMU stud, then at pin 7 (RC06). The ECU dark: 12 V at F44's output and at G18's branch. E19 over 50 mA: find the branch before going on.",Tick E24 in the app. No value on this row: R6 and E19 open when it is ticked and take the two readings. A note with what the wake rail drew (CK12 ii).
+E25,"The whole PMU configuration from the record is entered in the client and saved as RevA-01, with every output still disabled and no current limit set.","in the car: laptop on the passenger side, plugged into DP-DIAG in the glovebox",3 to 4 h - confirm,"Camden's Windows laptop with ECUMaster's PMU client (D-376)
+USB-to-CAN interface cable (P138)
+The record open on the Mac beside it: rx7.py sql over pins, inputs, ladders, logic, rules, can_messages, can_fields",P138,"E24 done: the PMU answers over DP-DIAG in the car
+V-118 done: CK06, CK13 and CK15 answered at the desk
+F-009 done in this same sitting: what the client can build is known
+The wake jumper from E24 in: with no leg plugged in it is what keeps the PMU awake
+No harness leg plugged in","Every configuration saved to the PMU is named Rev<letter>-<two digits>; the first is RevA-01 [rules config-revision]
+The outputs, from the pins table: O13 BP_ECU; O12 IGNITION; O10 ACCESSORY; O9 WIPE_HIGH; O17 TURN_L; O22 KEEP_ALIVE; O8 WIPE_LOW; O6 TAIL_PARK; O5 FUEL_PUMP; O4 DEFOG; O14 FAN_RLY; O21 START_RLY; O3 HEAD_HIGH; O15 COMFORT; O16 BLOWER; O18 TURN_R; O1 MOTOR_BUS; O2 HEAD_LOW; the spares (O7, O11, O19, O20) are named SPARE and left disabled [pins]
+The inputs: A1 the turn stalk, A2 the wiper stalk, A3 the wiper park, A4 the clutch pedal switch, A7 the alternator's L line (engine_running), A8 the hazard and winks, A15 the light switch, A16 the key; A5 and A6 spare [inputs]
+The ladders' states are entered by name without windows; the windows come from live readings at E26 [D-142, ladders]
+The logic rows, one per output: HEAD_LOW; HEAD_HIGH; TAIL_PARK; TURN_L; TURN_R; MOTOR_BUS; WIPE_LOW; WIPE_HIGH; BLOWER; DEFOG; FUEL_PUMP; IGNITION; ACCESSORY; COMFORT; START_RLY; KEEP_ALIVE; BP_ECU; FAN_RLY [logic]
+The rules the logic refers to: flasher, pop-up-cycle, wiper-park, washer, crank, motor-bus, voltage, retry, sleep, health-band, retry-class, ladder-decode [rules]
+The frames the PMU sends (0x100-0x130) and reads (the ICU's 0x200-0x222, the CU's 0x300-0x400, the gauge's 0x180 ext, the ECU's 0x600-0x607) [can_messages]
+The charge warning: above 14.5 V at the battery CHARGE HIGH and a logged flag, a fault above 15.0 V; nothing cut [rules voltage, D-676]
+The stuck-on warning: for O2, O3, O5, O12 and O13 a function against o.voltage and o.active that annunciates only [checks CK07]","RevA-01 is saved in the PMU and on the laptop; every output is named, has its expression and retry setting, and is disabled; no Max Current limit is entered; the client reports no error on any function.","The client refuses a function as written: use the fallback its check names - CK15 for the division, CK13 for timeouts, CK06 for the keep-alive timer - and say which in a note. An expression the record has that the client cannot hold: a note, never a guess.",Tick E25 in the app. No value. A note for every place the client forced a different form than the record's expression.
+E26,"The dash leg L3 is plugged in - the column switches, the pedals, the key and the dash lamps on their bundles - and every switch position that W1 carries lands in its own decode window; the DU's and the CU's plugs stay blanked (W2, W3); the enable-at limits and inrush settings are entered; still no output is enabled.","the distribution panel, the steering column, the pedal box and the glovebox",half a day - confirm,"Camden's Windows laptop with ECUMaster's PMU client (D-376)
+USB-to-CAN interface cable (P138)
+Multimeter: DC volts, ohms (P045)
+Fuse puller",P138 P141,"E25 done: RevA-01 saved
+E24's wake jumper still in until the key is wired
+R6 and E19 entered: the panel's sleeping current passed
+V-114's column checks done (CK10, CK17, CK18) and the plugs of the column switches seen
+The factory harness out whole (E30) and boxed: the column switches' plugs cut from it with 150 mm of lead (D-537)
+Master disconnect OPEN while a bundle end is joined","L3 has no plug at the panel: its bundles were started at E54 and ended at E20; this row joins the switches and lamps and reads the inputs [housings L3-COL, D-600]
+The key ladder A16 and the light switch A15 are 12 V-type ladders read on conductance against the measured supply; the stalks A1 / A2, the wiper park A3, the clutch switch A4 and the hazard / winks A8 are ground-type ladders with their 47 kΩ baselines [rules ladder-decode, inputs]
+In W1 the CUR is not fitted, so A8 reads only its baseline (IDLE); the hazard and the winks are read at W3 [D-647, housings DP-CUR]
+The wiper park A3 is read at E28 with the wiper motor (L2 is W2) [cavities L2-F1 15]
+A dead switch feed must read as a FAULT: pull F3 with the key at ACC, and F24 with the lights at PARK, and read both [D-410, rules ladder-decode]
+The enable-at limits are pins.enable_a, one per output; inrush pins.inrush_x and inrush_ms [pins]
+The DU's and the CU's plugs stay blanked until their waves; the seats' and doors' receptacles capped [D-643]","Every position of the key, the light switch, the dimmer, pass, the turn stalk, the wiper stalk, wash and the clutch pedal shows its own named state in the client with no overlap and no FAULT; A8 reads IDLE; pulling F3 and F24 each gives a FAULT; the enable-at and inrush settings are entered; a new revision is saved; nothing is enabled.","A reading between two windows, or two positions reading the same: a wiring fault at that switch - a resistor on the wrong contact or a missing ground. Unplug the switch, measure ohms from the bundle's panel end to the column ground in each position, compare with the ladders table.",Tick E26 in the app. No value. The readings live in the configuration; save it as a new revision and note the revision name.
+E27,"The rear leg L4 and the doors' runs are routed, clipped, grommeted and plugged into the panel, every far end capped and labelled; the engine project's BP leg is plugged into L1-E1, L1-E2 and L1-E3; the fuel pump, its relay and key-on are connected and proven; nothing else is connected (W1 is headless, off the road).","the tunnel, the cargo area, the doors' A-pillar boots, the firewall and the engine bay; the distribution panel",a weekend - confirm,"Camden's Windows laptop on DP-DIAG and on the glovebox USB
+Multimeter (P045)
+Jack stands and wheel chocks
+Grommet kit, P-clips, cloth tape (P081, P080)
+Neutral-cure RTV (P213)
+Torque wrench (P046)",P081 P080 P213 P004 P079 P059 P082 P078 P075,"E26 done: L3 in and its inputs read
+E30 done: the factory harness out whole
+The engine project's CP53 and CP09: the BP leg through the firewall grommet and its dash ends pinned; its bay ends on their devices (IN03)
+Master disconnect OPEN for all routing and for anything at the starter stud
+Jack stands under the car and wheels chocked before going underneath
+No sparks near the tank; extinguisher within reach
+The car does not start during this row: E12 is the first start","L4-R1 plugs into the panel's L4-R1 receptacle: 21 cavities, keyed apart from L2-F1; the doors' runs come from the panel's tails and end in D1 / D2 at the A-pillar boots, capped [housings L4-R1, D1, D2]
+The tunnel carries the L4 bundle beside C03, C04 and C11; the hinge loop is a flex point [routes RT15, RT18]
+The engine leg is the engine project's: it plugs into L1-E1 (24-29), L1-E2 and L1-E3 (24-31, keyed apart); K9's coil wire L1-E1 5 lands on K9's socket terminal 86 at the bay junction, and the ECU's three power grounds L1-E1 14-16 on the ground post [housings L1-E1, L1-E2, L1-E3, N133, 01-engine HO14]
+W1 connects the fuel pump, the engine leg and key-on, nothing else: every other far end stays capped and labelled [D-647, D-648]
+The fuel pump: O5 feeds K13's 30 on with IGNITION; the ECU's AUX fuel-pump output grounds K13's coil; the key's IG feeds its 86 [logic FUEL_PUMP, relays K13, D-683]
+A7 reads the alternator's L line: engine_running [inputs A7, D-683]
+Every run P-clipped at most every 300 mm and within 75 mm of every connector and grommet; every grommet sealed with neutral-cure RTV [rules harness-support]","L4-R1 and the door runs are clipped, grommeted, capped at every far end but the pump's and plugged into the panel; the BP leg is latched in all three circulars and K9 is in with its 86 wired; with the key in RUN the pump primes on the ECU's command and stops; O5 and O12 / O13 are enabled with their limits; a new revision is saved; everything else stays disabled.",A leg that will not reach: do not stretch or re-splice it - note the shortfall in the app; the cut length was 1.5 times the measured route. The pump does not prime: 12 V at K13 30 with the key in RUN (O5 enabled)? the ECU's AUX output grounding 85 (its client shows the fuel pump state)? the key on 86?,Tick E27 in the app. No value. Note the revision name.
+E28,"Every road circuit in the migration table is connected on the new harness, one at a time and each proven alone, in the table's order: the lamps, the hardwired brake, horn and reverse circuits, the turns, the wipers and the washer, the pop-ups, the illumination, the display's own senders and the wideband - the car becomes road-legal on the new wiring (W2).","the whole car, one device at a time; the laptop stays on DP-DIAG in the glovebox",two to three full days in one stretch - confirm,"Camden's Windows laptop with the PMU client (D-376)
+USB-to-CAN interface cable (P138)
+Multimeter: DC volts, with clip leads (P045)
+Long meter lead (P208)
+Ratchet crimper for sealed butt splices (P171), heat gun (P042)
+Fuse puller",P078 P079 P141 P113 P076 P075 P138,"E27 done: the car ran at E12 on the new wiring
+E21 done: the front leg built and, in this row, routed and plugged in first
+F3 done before MG22: the display proven on the bench
+Enable-at limits and inrush settings entered (E26)
+Master disconnect OPEN each time a splice or terminal is made; closed to test
+Wheels chocked, car on its wheels or on stands. Hands clear of the pop-ups when O1 is enabled","The order is the migration table's seq: least to most consequential [migration, D-023]
+A device that keeps its factory plug gets it cut from the boxed harness with 150 mm of lead and joined with a sealed butt splice, staggered and sleeved; a new part takes its new mating connector [rules device-end, D-537, D-543]
+Each circuit's current is read live in the client and entered in migration.measured_a; it seeds loads.measured_a and the baseline at CK01 [migration measured_a, checks CK01]
+The brake lamps (F43 through the pedal switch), the horn (K17 on F45) and the reverse lamps (F46 through the gearbox switch) have no PMU channel: their fuse is the test [D-679, D-690]
+The illumination bus is the O6 tap: the dash lamps' return through the CU's dimmer stage is W3's; until then their B goes to the ground bar direct and they run at full [D-687, N22]
+The pop-ups: both motors in one session (MG15 / MG16), the window term gone; O1's current threshold is entered at commissioning from CK08's reading [rules pop-up-cycle, checks CK16]
+The display's senders: the fuel level and the road speed direct, the charge line and the brake warning; rpm, water and oil pressure arrive from the ECU's stream [migration MG22, D-683]
+A soft fuse is set only from current measured live; the deliberate trip test is a required step [D-025, D-143]",Every migration row is done and each works on its own; every factory end is labelled MIGRATED with its date; the measured currents and drops are entered; CK16 is logged; a new revision is saved.,"A circuit does not come up: stop there - the fault is in what you just moved. Read that output's status in the client: 3 means a shorted wire - find it, do not raise the limit; 2 means an open load or a dead bulb. A hardwired circuit dead: its fuse first, then the switch.",Tick E28 in the app. The per-circuit currents and voltages go in the migration rows; CK16's log in a note.
+E29,"Every circuit has been worked in one pass - key out, ACC, RUN and engine running - on the new harness alone, the limp-home procedure has been proven once, the configuration is saved as a new revision, and the whole car draws 50 mA or less asleep.","the whole car, in the garage with the door open; the distribution panel for the limp-home test; the cargo bin for the sleep reading","half a day, plus an hour's wait for the sleep reading - confirm","The laptop on DP-DIAG and on the glovebox USB
+Multimeter with a mA range (P045)
+The limp-home kit (P139)
+Wheel chocks",P139 P138,"E28 done: every migration row moved
+Wheels chocked; the car is not driven (the interior is out until E35)
+Garage door open whenever the engine runs; belt and fan clear
+For the limp-home test: engine stopped first, then master disconnect OPEN before the PMU's connector is touched","Key out: the brake lamps (hardwired), the horn (hardwired), the courtesy and interior lamps on their fuses, and the car going back to sleep after 30 s [D-679, D-690, rules sleep]
+ACC: the head unit, the wipers and the washer (A16 >= ACC) [logic ACCESSORY, WIPE_LOW]
+RUN: the pump's prime on the ECU, the lamps, the turns (A16 >= RUN), the reverse lamps (an O12 branch), the defog from the CU's key (W3) [logic, D-538]
+Crank: only with the clutch down - A4 == CRANK_OK [rules crank]
+Engine running: ACCESSORY never shed; the charge warning silent under 14.5 V [rules voltage]
+The limp-home: four jumpers from the kit - the O12 splice, the O13 conductor, K13 30 and K9 86 - with the PMU's 39-way unplugged; the ECU alive on F44 and the key; the brake lamps, horn and reverse work with the PMU dead [recovery RC07, RC09]
+The whole-car sleeping current, one hour after key-off: 50 mA or under [checks CK02]","Every function in the steps works first time in its key state and nothing works in a state where it should not; the engine starts and runs on the limp-home jumpers and everything is restored after; the new revision is saved in the PMU, on the laptop and on the copy for the car; one hour after key-off the clamp meter reads 50 mA or less.","A function fails: it is that circuit's migration row again - status in the client, then the ladder state, then the voltage at the device. Limp-home does not start the engine: the procedure is wrong, and now is when you find out (CK11).",Tick E29 in the app. The sleep reading in mA and the limp-home time in minutes in a note.
+E36,"The hatch and the fuel door each open from their key on the CUR: relays K3 and K4 are in their blocks, fuse F33 is in, both solenoids are on the new harness with a proven ground, and each solenoid's current has been read.","the distribution panel (K3, K4, F33); the hatch latch; behind the driver-side rear quarter trim (the fuel-door solenoid)",2 to 3 h - confirm,"Multimeter with a 10 A range (P045)
+Ratchet crimper for sealed butt splices (P171), heat gun (P042)
+Fuse puller",P003 P141 P078 P079 P165,"E22 done: the rear leg built, with L4-R1 7 and L4-R1 8 run to the two solenoids
+A11 done: the release design, including the hatch latch switch
+The CU and the CUR plugged in (W3) and O10 live
+Master disconnect OPEN while relays, the fuse and the solenoid ends are fitted","K3 (block A) and K4 (block B) are micro relays: 86 and 30 from F33 (10 A, an O10 branch), 85 grounded by the CU's select transistor (DP-DCU 24 / 25), 87 to L4-R1 7 / 8 [relays K3, K4, fuses F33, D-465]
+The CU refuses a release unless the car is stopped and drops the select after 1.5 s; with the key off, the key reading OFF counts as stopped [D-465, D-484]
+The solenoids' current is CK20's reading and may change F33's rating [checks CK20]
+The hatch latch switch is broken (K-016) and replaced with A11's part (P165) [00-CAR K-016, parts P165]","Pressing the hatch key opens the hatch and pressing the fuel-door key opens the fuel door, key at ACC and with the key out; neither opens by itself when the key is turned on; each solenoid's current is known; F33 is still intact after ten releases of each.","A solenoid does not pull: 12 V at its + during the press? If yes, its ground or the solenoid itself; if no, listen for the relay - a click with no voltage is F33 or the 87 wire, no click is the select line or the CU.",Tick E36 in the app. The two solenoid currents in amps go in a note: they are CK20's reading and may change F33.
+E41,"All the audio wiring is in the car and capped: the amplifier's 4 AWG feed and return at the bin box, the pre-amp cable from the head unit to the upmix board (balanced in), the remote and the microphone lead, and the speaker cables from the amplifier dock's plug L4-AMP to eight capped Deutsch receptacles.","the passenger-side cargo bin and the bin box, both sills and the tunnel side under the carpet line, both kick panels, both A-pillar bases, the console, both rear quarters, the driver-side cargo bin, and behind the head unit",one day - confirm,"Hydraulic lug crimper for the 4 AWG (P037)
+Deutsch crimper (P038)
+Heat gun (P042)
+Multimeter (P045)
+Torque wrench (P046)",P167 P168 P231 P234 P235 P237 P123 P130 P124 P129 P125 P036 P188 P066 P080 P081 P075 P002,"E22 done: the rear leg and the rear star stud in
+A17 done: the audio wiring designed
+Carpet, sill trim, kick panels, console and cargo trim still out
+Master disconnect OPEN for the whole row: the amplifier feed starts at the disconnect's output stud in the bin box","The amplifier is fed from the disconnect's output stud through F34, the second fuse of the 2151 block in the bin box, on 4 AWG (C13); its return C14 to the bin box's negative bus, never the body; F34's rating waits on the amplifier's pick [backbone B8, fuses F34, cables C13, C14]
+The amplifier dock carries one HDP20 24-29 plug, L4-AMP: the subs on #12, every other speaker, the head unit's line-level pair with its drain and the remote on #16 [housings L4-AMP]
+The upmix board takes the head unit's pre-amp pair on balanced inputs or an isolation transformer, so the dash-to-rear ground difference never reaches the speakers [luxury D-700]
+Each speaker position ends in a capped DT receptacle: L3-SPF-L, L3-SPF-R, L3-TW-L, L3-TW-R, L3-CTR (2-way), L4-SPR-L, L4-SPR-R (2-way), L4-SUB (4-way) [housings]
+The pre-amp multicore and the microphone lead run along the passenger sill apart from the L4 bundle (RT30); the sub pairs across the cargo floor (RT31); the speaker cables along both sills and the tunnel side (RT32) [routes RT30, RT31, RT32]","In the bin box: F34's position empty, C13 and C14 lugged, booted and labelled; at the dock's place: L4-AMP's plug pinned, its cables coiled and labelled; at the far ends: eight capped receptacles, each pair reading through on its own two cavities and to nothing else; the pre-amp, remote and microphone leads coiled and labelled behind the head unit.",A speaker pair reads to the body or to another pair: a pinched cable under a sill edge - find it before the carpet covers it. The 4 AWG return will not reach the bus: do not land it on a body bolt - re-run it.,Tick E41 in the app. No value.

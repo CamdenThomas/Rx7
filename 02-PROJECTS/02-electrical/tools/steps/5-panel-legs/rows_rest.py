@@ -8,7 +8,7 @@ LOOP = ['Cut length is 1.5 x the measured route; the margin is that factor, no e
         'Every wire is labelled at both ends the moment it is cut, printed tape, the same pair read in opposite order; a capped far end reads <cavity> / CAPPED; a spare reads SPARE / SPARE with its cavity number [rules label-format]',
         'The leg side of a circular is the PLUG (HDP26, socket contacts); the panel side is the receptacle (HDP24, pin contacts); a branch-end receptacle (DT04 / DTP04) takes PIN contacts and the device\'s lead takes the DT06 / DTP06 plug [housings, series HD, DT]',
         'A CAPPED wire is cut, labelled and terminated exactly like a LIVE one [D-218]',
-        'Cavity numbers are the ones moulded into the housing: read them off the part [rules cavity-numbers]',
+        'Cavity marks are the ones moulded into the housing: read them off the part. The front and rear plugs\' 24-21 inserts are LETTERED A to X (no I, O, Q): a step writes the letter with the record\'s number in brackets, like R (15), and the label carries the letter [rules cavity-numbers; 00-CAR SP-8265; D-704]',
         'Size-12 contacts take 10-14 AWG and carry 25 A; size-16 14-20 AWG and 13 A; size-20 16-20 AWG and 7.5 A [series HD12, HD16, HD20]',
         'Every run ends in the plug its part needs: the device rows name that plug and how the end is made - the factory plug cut from the boxed harness with 150 mm of lead and spliced on, a new mating connector, a ring or spade, or one of our own Deutsch pairs [devices plug, leg_end; D-543]',
         'The factory harness comes out whole in W1 and is boxed; a device that keeps its factory plug gets it cut from the boxed harness with 150 mm of lead and joined with a sealed butt splice, staggered and sleeved, when that circuit is connected (E27 for the run-and-drive circuits, E28 for the road) [D-537, D-647, rules device-end]',
@@ -20,7 +20,7 @@ def plug_lines(h):
     for r in cavs(h):
         if r['state'] == 'PLUG':
             continue
-        out.append('%s %s · #%s socket · %s · %s%s → %s' % (h, r['cav'], r['contact'] or '16', wire(r), r['state'], (' · ' + short(r['circuit'], 60)) if r['circuit'] else '', short(r['lands_on'], 110)))
+        out.append('%s %s · #%s socket · %s · %s%s → %s' % (h, mark(r), r['contact'] or '16', wire(r), r['state'], (' · ' + short(r['circuit'], 60)) if r['circuit'] else '', short(r['lands_on'], 110)))
     return out
 
 
@@ -194,25 +194,25 @@ brief('E21', goal="Harness leg L2, the front leg, is cut, labelled, pinned into 
       know=LOOP + ['L2-F1 is an HDP26-24-21SE plug, insert 24-21 (4 #12, 17 #16), keyed apart from L4-R1; which number is which size is Y79\'s confirmed reading [housings L2-F1]',
                    'The routes: ' + '; '.join(route_lines(['RT06', 'RT07', 'RT08', 'RT09', 'RT29'])) + ' [routes]',
                    'The horns are fed by the horn relay K17 on F45 through L2-F1 7: no PMU output [D-690, cavities L2-F1 7]',
-                   'The two spare conductors L2-F1 18 and 19 run with the leg to the nose splice, capped and labelled SPARE at both ends [D-692]',
+                   'The two spare conductors ' + mk('L2-F1', 18) + ' and ' + mk('L2-F1', 19) + ' run with the leg to the nose splice, capped and labelled SPARE at both ends [D-692]',
                    'The wiper park contact\'s 47 kΩ baseline is potted into the motor\'s park pigtail (E7\'s bag A3 BASELINE); the 12 kΩ is on the panel\'s board [grounds G13, N42]'],
-      done_when='Every L2 cavity is continuous to its own far end and nothing else, isolation is open, L2-F1 15 reads 47 kΩ to the front star ring with the park contact open, the nose splices are sealed, the branch receptacles are dust-capped, the two spares are capped and labelled, and the leg is bundled but not wrapped.',
+      done_when='Every L2 cavity is continuous to its own far end and nothing else, isolation is open, ' + mk('L2-F1', 15) + ' reads 47 kΩ to the front star ring with the park contact open, the nose splices are sealed, the branch receptacles are dust-capped, the two spares are capped and labelled, and the leg is bundled but not wrapped.',
       if_not='If CK08 did not match the diagram, stop: the pop-up cavities are redrawn first (raise a note). A splice that fails a tug: cut it out and redo it. A short length: stop and re-measure the route.',
       record='Tick the row.')
 step('E21', 'Lay the leg out full-scale', ['The panel\'s L2-F1 receptacle at one end and each device along its run:'] + route_lines(['RT06', 'RT07', 'RT08', 'RT09', 'RT29']), 'Every run measured or marked WAIT', 'No measured route, no cut')
 step('E21', 'Cut and label every wire', ['Cut each wire to 1.5 x its run; print and wrap both labels before the next wire is cut:'] + plug_lines('L2-F1'), 'One labelled wire per line, laid along its run')
-step('E21', 'Pin the L2-F1 plug', ['L2-F1 is an %s, insert 24-21 (4 #12, 17 #16): socket contacts at each cavity\'s size, pushed in from the wire side until they click; read the moulded number for every one:' % HOU['L2-F1']['leg_side']] + plug_lines('L2-F1') + ['Then sealing plugs in 20 and 21 (P237), the shell closed, the dust cap (P238) on.'], 'Every contact clicked and tugged; two plugs; the code L2-F1 on the shell', 'The #12 and #16 cavities look alike from the wire side: the contact must match the cavity')
+step('E21', 'Pin the L2-F1 plug', ['L2-F1 is an %s, insert 24-21 (4 #12, 17 #16): socket contacts at each cavity\'s size, pushed in from the wire side until they click; read the moulded number for every one:' % HOU['L2-F1']['leg_side']] + plug_lines('L2-F1') + ['Then sealing plugs in %s and %s (P237), the shell closed, the dust cap (P238) on.' % (mk('L2-F1', 20), mk('L2-F1', 21))], 'Every contact clicked and tugged; two plugs; the code L2-F1 on the shell', 'The #12 and #16 cavities look alike from the wire side: the contact must match the cavity')
 step('E21', 'Make the nose splices', 'Sealed crimp splices (P078) at the nose for the shared feeds: L2-F1 1 (low beam) to two 14 AWG branches; L2-F1 2 (high beam) to two; L2-F1 3 (the pop-ups\' WR) to two 12 AWG branches; L2-F1 7 (the horns) to two; L2-F1 11 (park and markers) to four. Each splice under adhesive shrink, staggered.', 'Each splice tugged and sealed')
 step('E21', 'End the leg at the pop-up motors', [dev_end('DV11'), 'CK08\'s powered test proved the four terminals before this was pinned.'], 'Each motor\'s plug on its lead; YG capped at the motor; the case strap to the front star')
 step('E21', 'End the leg at the headlamps', [dev_end('DV10')], 'Each lamp\'s socket on its lead; B to the front star')
 step('E21', 'End the leg at the wiper motor and the washer pump', [dev_end('DV15', 'The 47 kΩ baseline (E7\'s bag) potted into the park contact\'s pigtail to the motor\'s ground.'), dev_end('DV16')], 'Both ends made; LB capped')
 step('E21', 'End the leg at the front lamps and the horns', [dev_end('DV12'), dev_end('DV13'), dev_end('DV14')], 'Every lamp and horn end made')
 step('E21', 'Fit the branch-end receptacles L2-OAT and L2-RDR', 'L2-OAT (DT04-2P, P130) at the nose ahead of the radiator: cavity 1 the thermistor\'s signal to DP-DCU 10, cavity 2 a plug; L2-RDR (DT04-4P, P129) behind the bumper: 1-3 to DP-DCU 49-51, 4 a plug. Pin contacts, wedgelocks, dust caps (P125, P036).', 'Both receptacles capped')
-step('E21', 'Cap the two spares', 'L2-F1 18 and 19 end at the nose splice\'s bundle, each sealed under adhesive shrink and labelled SPARE / SPARE with its cavity number.', 'Two capped, labelled spares')
+step('E21', 'Cap the two spares', mk('L2-F1', 18) + ' and ' + mk('L2-F1', 19) + ' end at the nose splice\'s bundle, each sealed under adhesive shrink and labelled SPARE / SPARE with its moulded letter.', 'Two capped, labelled spares')
 step('E21', 'Make the ground returns to the front star', ['Every L2 return goes to the front star stud on a ring:'] + gnd_lines('L2'), 'One ring per line, labelled')
 step('E21', 'Test: continuity end to end, every cavity', 'Meter on the beeper from each L2-F1 socket (a spare pin in the probe) to its far end, then to one neighbour.', 'Beeps to its own far end only')
 step('E21', 'Test: isolation', 'Ohms from each cavity to the front star ring: open, except the returns.', 'Open')
-step('E21', 'Test: the park baseline', 'Ohms from L2-F1 15 to the front star ring with the park contact open.', 'About 47 kΩ')
+step('E21', 'Test: the park baseline', 'Ohms from ' + mk('L2-F1', 15) + ' to the front star ring with the park contact open.', 'About 47 kΩ')
 step('E21', 'Tug, bundle, cap', 'A tug on every contact and splice; cloth tape every 150 mm; dust caps on.', 'Bundled, capped')
 step('E21', 'Tick the row')
 
@@ -232,7 +232,7 @@ brief('E22', goal="Harness leg L4, the rear leg, is cut, labelled, pinned into i
       record='Tick the row.')
 step('E22', 'Lay the leg out full-scale', ['The panel\'s L4-R1 receptacle at one end and each device along its run:'] + route_lines(['RT15', 'RT16', 'RT17', 'RT18', 'RT21', 'RT23', 'RT24', 'RT25']), 'Every run measured or marked WAIT', 'No measured route, no cut')
 step('E22', 'Cut and label every wire', ['Cut each wire to 1.5 x its run; both labels on before the next cut:'] + plug_lines('L4-R1'), 'One labelled wire per line')
-step('E22', 'Pin the L4-R1 plug', ['L4-R1 is an %s, insert 24-21: socket contacts at each cavity\'s size, read off the moulding:' % HOU['L4-R1']['leg_side']] + plug_lines('L4-R1') + ['Sealing plugs in 3, 4, 13, 19, 20, 21 (P237); the dust cap (P238) on.'], 'Every contact clicked and tugged; six plugs; the code L4-R1 on the shell')
+step('E22', 'Pin the L4-R1 plug', ['L4-R1 is an %s, insert 24-21: socket contacts at each cavity\'s size, read off the moulding:' % HOU['L4-R1']['leg_side']] + plug_lines('L4-R1') + ['Sealing plugs in %s (P237); the dust cap (P238) on.' % ', '.join(mk('L4-R1', n) for n in (3, 4, 13, 19, 20, 21))], 'Every contact clicked and tugged; six plugs; the code L4-R1 on the shell')
 step('E22', 'Pin the door plugs D1 and D2 on the harness side', ['The door runs come from the panel\'s tails (E20) and end in DT04-8P receptacles at the A-pillar boots; the door halves (DT06-8S, P101) are pinned here with sealing plugs in every cavity and go on the shelf for the door harness (A12):'] + plug_lines('D1') + plug_lines('D2'), 'Both receptacles pinned and capped; both door plugs full of sealing plugs, bagged')
 step('E22', 'End the leg at the tank', [dev_end('DV34'), dev_end('DV36')], 'The pump\'s two leads and the sender\'s two leads made, labelled')
 step('E22', 'End the leg at the rear lamps', [dev_end('DV37'), dev_end('DV38'), dev_end('DV33')], 'Every lamp end made; the grid\'s B on a 12 AWG to the rear star')
@@ -240,7 +240,7 @@ step('E22', 'End the leg at the hatch, the roof and the quarter', [dev_end('DV48
 step('E22', 'Make the jamb switch ends', [dev_end('DV41')], 'One wire per switch, the lamp\'s RY; nothing else')
 step('E22', 'End the tunnel run', [dev_end('DV47')], 'The road-speed sensor\'s three leads made (Y82 decides whether the sensor or the ECU\'s stream serves W2)')
 step('E22', 'Fit the branch-end receptacles L4-RDR and L4-HRD', 'L4-RDR (DT04-4P) at the rear node and L4-HRD (DT04-4P) in the hatch behind the trim: 1-3 the radar pass-through to DP-DCU 52-54, 4 a plug; pin contacts, wedgelocks, dust caps.', 'Both capped')
-step('E22', 'Cap the three spares', 'L4-R1 16 and 17 end at the rear node in the cargo bin, 18 in the hatch after the hinge loop, each sealed and labelled SPARE / SPARE with its number.', 'Three capped, labelled spares')
+step('E22', 'Cap the three spares', mk('L4-R1', 16) + ' and ' + mk('L4-R1', 17) + ' end at the rear node in the cargo bin, ' + mk('L4-R1', 18) + ' in the hatch after the hinge loop, each sealed and labelled SPARE / SPARE with its moulded letter.', 'Three capped, labelled spares')
 step('E22', 'Make the ground returns', ['Every L4 return goes to the rear star stud on a ring, except the roof-rail ground:'] + gnd_lines('L4'), 'One ring per line, labelled')
 step('E22', 'Test: continuity end to end, every cavity', 'Meter on the beeper from each L4-R1 socket to its far end, then to one neighbour.', 'Beeps to its own far end only')
 step('E22', 'Test: isolation', 'Ohms from each cavity to the rear star ring: open, except the returns.', 'Open')
@@ -306,7 +306,7 @@ step('E25', 'Create each ladder\'s states, without windows', ['By name only; the
 step('E25', 'Enter the fault rules', 'From inputs.fault_rule: short below 50, open above 990 on the ground-type ladders; 0 = disconnected and the supply-dead rule on A15 / A16 (rules ladder-decode); A7: the L line dead with engine_running expected is a logged charge fault.', 'Each input has its fault rule')
 step('E25', 'Build the conductance decode for A15 and A16', 'As rules ladder-decode: g = (0.110 x v - 0.050) / (V - v), the boundaries 0.015, 0.055, 0.150 and 0.340 on A15; or the 2-D table, or fixed windows, as V-118\'s CK15 answered.', 'Both decodes built in the form the client takes')
 step('E25', 'Enter the logic, one output at a time', ['From logic, each row\'s expression, inrush window and retry class:'] + ['%s: %s · inrush %s · %s' % (l['id'], short(l['expression'], 200), l['inrush'], l['retry_class']) for l in T('logic')], 'Every expression entered; the client reports no error')
-step('E25', 'Enter the voltage rules and the charge warning', 'rules voltage: warn below 12.0 V; shed COMFORT, ACCESSORY and DEFOG after about 10 s below 11.5 V, never in START, restore above 12.0 V; ACCESSORY never shed while ignition_on and engine_running; CHARGE HIGH above 14.5 V at the battery (logged, nothing cut); fault above 15.0 V.', 'The rules entered')
+step('E25', 'Enter the voltage rules and the charge warning', 'rules voltage: warn below 12.0 V; shed COMFORT, ACCESSORY and DEFOG after about 10 s below 11.5 V, never in START, restore above 12.0 V; ACCESSORY never shed while ignition_on and engine_running; CHARGE HIGH above 14.5 V at the battery for about 2 s, cleared 0.3 V lower (logged, nothing cut); fault above 15.0 V after the same 2 s (Y89).', 'The rules entered')
 step('E25', 'Set each output\'s retry behaviour', 'From rules retry-class: lamp 3 at 5 s then latch and annunciate; motor 5 at 15 s no latch; critical 1 at 2 s then off until the key leaves RUN; guarded 1 then off and flag (O1); none.', 'Each output on its class')
 step('E25', 'Build the four frames the PMU sends on CAN2', 'From can_messages and can_fields: 0x100 at 20 Hz, 0x110 at 10 Hz, 0x120 and 0x130 at 5 Hz, byte by byte as the fields say (0x100/1 the wake source bits, 0x100/2 the global fault with b2 the charge warning, 0x100/6 the input faults).', 'Four frames built in the client\'s CANbus Export')
 step('E25', 'Enter the frames the PMU reads on CAN2', 'The ICU\'s 0x200, 0x210, 0x218, 0x220, 0x221; the CU\'s 0x300, 0x310, 0x320, 0x400; the gauge\'s 0x180 extended; the ECU\'s 0x600-0x607, with the timeouts can_messages gives (CK13\'s answer decides fractions). Telemetry only, except the ECU\'s coolant-fan state for FAN_RLY (fail-on on timeout).', 'Every received frame entered')
