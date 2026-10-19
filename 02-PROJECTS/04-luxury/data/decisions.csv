@@ -512,7 +512,7 @@ His answers, verbatim: PK023 ""yes""; PK043 ""yes"".
 - PK043, LP60: Audison Prima APX 4 100 mm coaxial, pair, USD 249.99 (abt.com; safeandsoundhq.com 237.99). 4 ohm, 40 W / 120 W peak, 91 dB, flange 102 mm, cut-out 93 mm, depth 41 mm. One fitted as the up-firing centre at L3-CTR, one spare. Confirm V-109, V-110, clearance to handbrake and console, DT06-2S plug (electrical D-473); the pod is fabrication with no volume yet.
 
 Consequences: LP53 spec names the side-marker product; its front turn and park bulbs (V-067) stay unchosen, so its status stays est. LP60 is chosen at USD 249.99."
-D-530,,"Front seats: RECARO Ergomed ES with Climate Package, no side airbag (PK035)",2026-10-13,standing,,,,,"**Front seats chosen: RECARO Ergomed ES with the Climate Package (heated and ventilated, power-adjusted), no side airbag, a left and a right (PK035, LP52).**
+D-530,,"Front seats: RECARO Ergomed ES with Climate Package, no side airbag (PK035)",2026-10-13,superseded,,D-699,,,"**Front seats chosen: RECARO Ergomed ES with the Climate Package (heated and ventilated, power-adjusted), no side airbag, a left and a right (PK035, LP52).**
 
 His answer, verbatim: PK035 ""yes"". The pick asked: ""Yes only if about USD 8,000-10,000 for the pair is acceptable"", so the yes accepts that spend.
 
@@ -575,3 +575,21 @@ Either way, the FB's box carries the pre-1983 non-hardened sector shaft (00-CAR 
 - DR01 and BP04 keep the pump, its bracket and its belt on the BP.
 - The pump runs unloaded until luxury plumbs it, or it is removed with the bracket kept if luxury picks electric.
 - The CAD reserves the pump's hoses' path (CD05)."
+D-699,comfort,"The seats: heating and cooling only, from the control unit's knobs, in whichever seats are chosen; no power adjustment; the seat itself an open pick, the Recaro of D-530 one candidate",2026-10-18,standing,D-530,,,,"**The seats' heating and cooling are controlled from the control unit's two seat knobs (electrical D-492, D-597), with heating pads and cooling fans fitted into whichever seats the car gets: new seats modified for them, or the car's own seats re-upholstered with them (the interior plan, D-571). The seats have no power adjustment: they stay low, they are rarely adjusted, and the weight is saved. The seat itself is an open pick again: D-530's Recaro Ergomed ES (whose climate comes with its own switch pack) is no longer the chosen seat but one candidate among seats that can take pads and fans; the add-on pads and fans (LP30, LP31) come off hold.**
+
+How this was ruled: the full-design review of 2026-10-18 (every area read, electrical twice) was put to him one item at a time in chat, each with what changes, why, what it costs and what could go wrong, and he answered each. The item as he was asked it is quoted first, then his answer, verbatim.
+
+The seat question as he was asked it: four paths - (A) the Recaro with its own switches, (B) donor seats with built-in climate, (C) aftermarket seats plus pads and fans on the control unit, (D) the car's own seats re-upholstered with pads and fans on the control unit - with what each does to the wiring; then whether the seats he picks have power adjustment.
+
+His words, in order: ""can you leave it open for now and when we finish the rest of the desisions we will look at all the climate seat options as i didnt love that option anyways"" - ""we will be using my controlls weither we get new seats and modify them for cooling and heating or we modify the seats i have but we will use my controls"" - ""i dont want power adjustment i want to keep them low and shouldnt need to ajust them much want to save the wight too. just heating and cooling""
+
+**In the data.** picks PK035 verdict withdrawn (his words), PK036 unused; parts LP52 (spec: a seat that takes pads and fans; heat and cool on the control unit; no motors), LP30, LP31 (off hold); features FT19, FT20 (designed: pads and fans on the CU's switches), FT22; stages S4; provisions for the seat feeds follow electrical's seat decision of the same day (the motor feeds are gone); work X-010 reopened as the seat search with the new brief. Supersedes D-530."
+D-700,audio,"The upmix board's analog inputs are balanced or transformer-isolated, so the dash-to-rear ground difference cannot reach the speakers",2026-10-18,standing,,,,,"**The home-built upmix board (D-503, LP56) takes the head unit's pre-amp pair on balanced (differential) inputs, or carries an audio isolation transformer footprint per input, decided at the board's design. Either breaks the ground loop between the head unit grounded at the dash and the amplifier grounded at the rear bus.**
+
+How this was ruled: the full-design review of 2026-10-18 (every area read, electrical twice) was put to him one item at a time in chat, each with what changes, why, what it costs and what could go wrong, and he answered each. The item as he was asked it is quoted first, then his answer, verbatim.
+
+The item as he was asked it (item 20): ""Since the upmix box is being built by you anyway, give its analog inputs a differential (balanced) input stage, or at least leave the footprint for a small audio isolation transformer on each input. Either one breaks the loop so the ground difference cannot reach the speakers. A few dollars of parts on a board that does not exist yet.""
+
+His answer: ""accept""
+
+**In the data.** parts LP56 (spec); work X-012's note; electrical A17's note. Amends D-503."
