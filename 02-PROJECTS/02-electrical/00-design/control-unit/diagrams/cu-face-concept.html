@@ -92,6 +92,11 @@ p { margin: 0; max-width: 70ch; }
 .night .face { fill: var(--face-night); }
 .bezel { fill: #050607; }
 .usb-pocket { fill: var(--slot); stroke: var(--rim); stroke-width: 4; }
+.trim { fill: none; stroke: #3a4046; stroke-width: 5; }
+.night .trim { stroke: #15191b; }
+.key-bezel { fill: #0d0f11; stroke: #3a4046; stroke-width: 5; }
+.night .key-bezel { fill: #050607; stroke: #15191b; }
+.grain { pointer-events: none; }
 .night .usb-pocket { fill: var(--slot-night); }
 .usb-port { fill: #000; stroke: var(--tick); stroke-width: 3; }
 .ink { font-family: var(--f-mono); fill: var(--stage-ink); }
@@ -340,6 +345,7 @@ ol.guesses b { font-weight: 600; }
       <li><span class="g">10</span><span><b>The "easy to press" floors.</b> A key at least 4.5 mm tall. A knob at least 12 mm across. A screen at least 15 mm tall so the small numbers stay readable from the seat. These are judgement, not measured; try a 4.5 mm key and a 12 mm knob in hand before trusting them.</span></li>
       <li><span class="g">11</span><span><b>The box behind.</b> 178 wide, 50 tall, fitted from behind (D-604, D-705); its one connector is block 02.23.</span></li>
       <li><span class="g">12</span><span><b>Climate off.</b> A hold is taken as 0.7 s or more. Holding and letting go without turning switches the climate off: the blower and the compressor stop and the screen goes dark. The fan-mode and recirculate keys go dark too, with no soft glow even with the lights on. The seats, both defoggers and the windows keep working. While it is off, turning the knob does nothing, and a click or another hold turns it back on at the last settings. Holding and turning still sets the dash lights; the screen lights only to show the level, then goes dark again. This keeps D-578, which reads "hold its push and turning it". The hold is now hold-and-turn rather than hold, then turn. Recorded once the face is settled.</span></li>
+      <li><span class="g">14</span><span><b>The wrap (D-707).</b> Thin black leather or vinyl, about 0.6 mm, over a printed face made 0.6 mm smaller on every edge so the finished face is still 171 × 22. It pulls round the edges onto the back; the knob holes and the twelve seat-light dots are punched, the screen window is relief-cut and folded in. The four keys sit in one opening with a thin printed bezel, and the USB-C pockets and window slots have small trim rings, because the strips of face between them are too thin to wrap. Leather or vinyl is the luxury parts round's pick (LP20).</span></li>
       <li><span class="g">13</span><span><b>The USB-C pockets.</b> One at each end (D-691, placed by D-705): the driver's is the stereo's pass-through, power and music; the passenger's charges only. Each socket stands upright, so its pocket is narrow and tall, 7.4 × 15 mm, room for a plug's overmould turned on its side, with the socket inside tilted 30° down so the cable hangs. 3 mm of face is left outboard of each, so the tilted plug clears the case. The tilt, the pocket's depth and the module behind it are guesses until a coupler and a charger module are in hand (P267, P268).</span></li>
     </ol>
   </section>
@@ -547,10 +553,17 @@ ol.guesses b { font-weight: 600; }
   function panel(s, g, o) {
     var live = !!o.live, W = g.W * U, H = g.H * U, cy = g.cy * U, i;
     var h = '<rect x="0" y="0" width="' + W + '" height="' + f1(H) + '" rx="' + f1(Math.min(24, H * 0.1)) + '" class="face"/>';
+    /* D-707: the face wrapped in thin black leather or vinyl - a fine grain over it */
+    h += '<defs><filter id="grain-' + (live ? 'a' : 'b') + '" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="3" seed="7" result="n"/>' +
+      '<feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.09 0"/></filter></defs>' +
+      '<rect x="0" y="0" width="' + W + '" height="' + f1(H) + '" rx="' + f1(Math.min(24, H * 0.1)) + '" filter="url(#grain-' + (live ? 'a' : 'b') + ')" class="grain"/>';
     /* the screen, then the keys the same height to its right, then the knob */
     var bx = g.scrX * U, by = cy - g.bezH * U / 2, k = g.scrW * U / 128;
     h += '<rect x="' + f1(bx) + '" y="' + f1(by) + '" width="' + f1(g.bezW * U) + '" height="' + f1(g.bezH * U) + '" rx="6" class="bezel"/>';
     h += '<g transform="translate(' + f1(bx + g.bez * U) + ' ' + f1(by + g.bez * U) + ') scale(' + k.toFixed(4) + ')">' + scr(s, s.view) + '</g>';
+    /* the four keys in one opening, held by a thin printed bezel (D-707: the wrap cannot cover the webs between them) */
+    var kb = 0.5, kbx = (g.keyX - g.keyBlockW / 2 - kb) * U, kby = by - kb * U;
+    h += '<rect x="' + f1(kbx) + '" y="' + f1(kby) + '" width="' + f1((g.keyBlockW + 2 * kb) * U) + '" height="' + f1(g.bezH * U + 2 * kb * U) + '" rx="8" class="key-bezel"/>';
     var KEYS = [['mode', s.on !== false && s.target === 'mode', 'Fan mode'], ['recirc', s.on !== false && s.recirc, 'Recirculate'], ['rear', s.rear, 'Rear-glass defog'], ['mirror', s.mirror, 'Mirror defog']];
     for (i = 0; i < 4; i++) {
       h += pbtn((g.keyX + ((i % 2) - 0.5) * (g.keyW + g.keyGap)) * U, by + (Math.floor(i / 2) * (g.keyH + g.keyGap) + g.keyH / 2) * U, g.keyW * U, g.keyH * U, KEYS[i][0], KEYS[i][1], KEYS[i][0], live, KEYS[i][2], s.on === false && i < 2);
@@ -561,6 +574,10 @@ ol.guesses b { font-weight: 600; }
     h += seat(g, g.seatLx * U, cy, s.seatL, 'sl', live) + seat(g, g.seatRx * U, cy, s.seatR, 'sr', live);
     h += win(g, g.winLx * U, 'd', s, live) + win(g, g.winRx * U, 'p', s, live);
     h += usb(g, g.usbLx * U, 'd') + usb(g, g.usbRx * U, 'p');
+    /* trim rings the wrap stops at (D-707) */
+    [[g.usbLx, g.usbW, g.usbH], [g.usbRx, g.usbW, g.usbH], [g.winLx, g.slotW, g.slotH], [g.winRx, g.slotW, g.slotH]].forEach(function (t) {
+      h += '<rect x="' + f1((t[0] - t[1] / 2 - 0.4) * U) + '" y="' + f1(cy - (t[2] / 2 + 0.4) * U) + '" width="' + f1((t[1] + 0.8) * U) + '" height="' + f1((t[2] + 0.8) * U) + '" rx="' + f1(Math.min(18, t[1] * 3.4)) + '" class="trim"/>';
+    });
 
     if (o.dims) {
       var wy = H + 130;
@@ -580,6 +597,7 @@ ol.guesses b { font-weight: 600; }
       h += chip(7, g.seatLx * U, cyt, g.seatLx * U, (g.cy - g.ledR) * U - 8);
       h += chip(3, (g.scrX + g.bezW / 2) * U, cyt, (g.scrX + g.bezW / 2) * U, by);
       h += chip(4, g.keyX * U, cyt, g.keyX * U, by);
+      h += chip(14, W - 90, H + 162);
       h += chip(6, g.knobX * U, cyt, g.knobX * U, (g.cy - g.ringR) * U);
       h += chip(9, (g.seatRx + g.seatHalf + g.gap / 2) * U, cyt, (g.seatRx + g.seatHalf + g.gap / 2) * U, cy);
     }

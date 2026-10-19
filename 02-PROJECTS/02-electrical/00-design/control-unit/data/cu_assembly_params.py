@@ -83,16 +83,17 @@ _HU = {row[0]: row[1] for row in HEAD_UNIT}
 #   slot     w x h opening                         a paddle, PADDLE_PROUD in front
 #   usb      w x h opening, tilted `tilt` down     a USB-C module (USB_MODULE) behind it, tilted the same
 # Not drawn: the centre knob's 1.2 light ring (17.2 across) and the seat knobs' six 1.4 level lights.
+# The face is wrapped in about 0.6 mm black leather or vinyl (D-707): this is the finished face; the
+# printed one under the wrap is 0.6 smaller on every edge. The USB-C pockets and window slots end in trim rings.
 CONTROLS = [
     # name                   kind      x        z      size
     ("USB-C driver",        "usb",   -78.8,  11.0, {"w": 7.4, "h": 14.0, "tilt": 30.0}),   # the stereo's pass-through (P267)
     ("window switch left",  "slot",  -67.78, 11.0, {"w": 7.0, "h": 18.8}),
     ("seat knob left",      "knob",  -51.55, 11.0, {"d": 14.0}),
     ("screen",              "window", -20.82, 11.0, {"w": 34.4, "h": 17.2}),   # a 128 x 64 display, about 1.5 in
-    ("key fan mode",        "key",     5.0,   6.1, {"w": 8.0, "h": 9.0}),      # the 2 x 2 grid, 0.8 apart
-    ("key recirculate",     "key",    13.8,   6.1, {"w": 8.0, "h": 9.0}),
-    ("key rear defog",      "key",     5.0,  15.9, {"w": 8.0, "h": 9.0}),
-    ("key mirror defog",    "key",    13.8,  15.9, {"w": 8.0, "h": 9.0}),
+    ("key grid",            "key",     9.4,  11.0, {"w": 16.8, "h": 18.8}),    # D-707: the four 8 x 9 caps (fan mode, recirculate /
+                                                                               # rear defog, mirror defog) in one opening with a
+                                                                               # thin printed bezel - the wrap cannot cover the webs
     ("centre knob",         "knob",   30.22, 11.0, {"d": 14.0}),
     ("seat knob right",     "knob",   51.55, 11.0, {"d": 14.0}),
     ("window switch right", "slot",   67.78, 11.0, {"w": 7.0, "h": 18.8}),

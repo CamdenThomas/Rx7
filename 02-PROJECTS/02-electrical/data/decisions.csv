@@ -2897,3 +2897,15 @@ His words (chat, 2026-10-19), asked whether the case could go nearly as short as
 - The low section limits the carrier (Y54): its parts may stand at most 13 mm above the board (the Teensy on low-profile sockets, 10 mm capacitors at most, a right-angle ribbon header); the carrier hangs from the flat top on 3.5 mm bosses with short M3 x 4 inserts; the header alone stands in the hump. Walls, floor and lid are 2 mm.
 - The face board (Y94) is 170 x 19.4 and is held by the three knobs' bushing nuts, since the face has no free corners for standoffs.
 - The mock-up (cu_assembly, CASE_SHAPE hump) draws all of it; the face page cu-face-concept.html opens at 22 mm with the 2 x 2 keys."
+D-707,,"The Control Unit's face wrapped in thin black leather or vinyl: the keys in one bezelled opening, trim rings at the USB-C pockets and window slots, the printed face undersized by the wrap so the finished face stays 171 x 22 (his chat, 2026-10-19)",2026-10-19,standing,,,,,"**The Control Unit's face is wrapped in thin black leather or vinyl. The four keys share one opening with a thin hard bezel in it, the USB-C pockets and the window slots each get a small trim ring the wrap stops at, and the printed face under the wrap is made smaller by the wrap's thickness on every edge, so the finished face is still exactly 171 x 22 (D-705, D-706).**
+
+His words (chat, 2026-10-19), asked ""is it possible to black leather/vynal wrap tha face plate behind the switches?"" and told what it would take: ""yes on vynl/leather"".
+
+**How it is made (the reading taken, CLAUDE.md §3).**
+- Material: about 0.6 mm thick - leather skived to it, or a thin automotive vinyl - on a heat-rated contact adhesive (the dash reaches 70 C, D-270). Leather or vinyl stays open: same face either way; it is a pick at the luxury parts round (LP20).
+- The wrap pulls round the face's edges onto its back; the face is set in 1.7 top and bottom and 3.5 a side, so there is room.
+- The knob holes are punched (the knobs cover them); the screen window is relief-cut and folded into its 3 mm deep opening; the twelve 1.4 mm seat-level light dots are punched, or carry light pipes.
+- The keys' webs (0.2 mm between holes) are too thin to wrap: one 16.8 x 18.8 opening holds the four caps in a printed bezel.
+- The USB-C pockets (7.4 wide) and the window slots (7 wide) end in printed trim rings over the wrap's cut edge.
+
+**In the data.** The face page (cu-face-concept.html) draws the wrap, the key bezel and the trim rings; the mock-up's CONTROLS carry the key grid as one opening; luxury LP20 notes the wrap."
