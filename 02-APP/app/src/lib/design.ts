@@ -132,7 +132,7 @@ export interface LegRun {
   radius_mm: number | null;
   conductors: number | null;
 }
-/** One harness leg's run (version 2): its main path from the dash post outward and its
+/** One harness leg's run (version 2): its main path from the distribution panel outward and its
  *  branches, each starting on the main path or an earlier branch, in the car frame. Since
  *  D-583 it is drawn as it will be built: `runs` the taped trunk, a breakout per part. */
 export interface Leg {
@@ -685,7 +685,7 @@ export function byLeg(s: Scene, hs: Housing[] = housingsOf(s)): { leg: string; l
 }
 
 /** Where a leg's name sits: a little way out along its main run (at most `reach` mm, at
- *  most 40% of it), so legs that leave the same dash post do not stack their names. */
+ *  most 40% of it), so legs that leave the same panel do not stack their names. */
 export function legLabelAt(leg: Leg, reach = 260): Xyz | null {
   const path = leg.path;
   if (path.length < 2) return path[0] ?? null;

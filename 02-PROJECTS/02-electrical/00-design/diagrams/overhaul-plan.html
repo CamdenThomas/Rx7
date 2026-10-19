@@ -125,7 +125,7 @@ a { color: var(--accent); }
   <div class="tablewrap"><table>
     <tr><th>Phase</th><th>What</th><th>State</th></tr>
     <tr><td>Plan</td><td>The rulings, D-596 to D-611: the dash as sealed boxes joined by wire, the bin box, the jump post, the amplifier dock, the legs scanned, 00-design by part</td><td><b>done</b></td></tr>
-    <tr><td>Record</td><td>D-612: every ruling in the tables. The new <span class="mono">boxes</span> table; the plugs and every cavity; the PMU box's inside connections; fuses and relays by box; grounds, cables and routes; parts and work. The engine's LS cavities are on the circulars</td><td><b>done</b></td></tr>
+    <tr><td>Record</td><td>D-612: every ruling in the tables. The new <span class="mono">boxes</span> table; the plugs and every cavity; the distribution panel's inside connections; fuses and relays by box; grounds, cables and routes; parts and work. The engine's LS cavities are on the circulars</td><td><b>done</b></td></tr>
     <tr><td><b>CAD pass</b></td><td>Y69 to Y75, one row per box: boards, enclosures and mock-ups. The existing CAD is marked outdated until its row redraws it</td><td><b>next</b></td></tr>
     <tr><td>Build track</td><td>Y76: the build rows, briefs and steps rewritten to the boxes. Those rows wait on it</td><td>after the CAD</td></tr>
     <tr><td>3D</td><td>Y77: the app's scene to the boxes</td><td>after the CAD</td></tr>
@@ -139,7 +139,7 @@ a { color: var(--accent); }
   <div class="notes">
     <article><h3>Read the record, never this page</h3>
       <p>A box's contents are its rows. Each section below names the queries. For example:</p>
-      <p class="mono">rx7.py sql 02-PROJECTS/02-electrical "select * from housings where box='PMU-BOX'"</p>
+      <p class="mono">rx7.py sql 02-PROJECTS/02-electrical "select * from housings where box='DIST'"</p>
       <p class="mono">rx7.py sql 02-PROJECTS/02-electrical "select * from cavities where housing='L1-E1'"</p>
       <p>The box's own row is in <span class="mono">boxes</span>: where it sits, what it holds, how it joins the harness, and its rulings.</p></article>
     <article><h3>Files go where parts.py says</h3>
@@ -157,10 +157,10 @@ a { color: var(--accent); }
   <p>Drawn from the record by <span class="mono">rx7.py diagrams</span>, so each one shows the plan as the tables hold it now and is redrawn whenever they change (D-613). The CAD's own drawings carry an orange OUTDATED banner until their row redraws them.</p>
   <div class="frame"><img src="boxes-plan.svg" alt="Every box in its zone with the wires and cables between them" style="display:block;width:100%;height:auto"><p><b>The boxes, overview.</b> <a href="boxes-plan.svg">Open on its own</a>.</p></div>
   <ul>
-    <li><a href="../pmu/diagrams/pmu-box-plan.svg">PMU box</a>: its fuses, switches, five circulars, the bundles and every inside connection</li>
+    <li><a href="../distribution-panel/diagrams/dist-plan.svg">Distribution panel</a>: its fuses, switches, five circulars, the bundles and every inside connection</li>
     <li><a href="../display-unit/diagrams/du-plan.svg">Display Unit</a> · <a href="../control-unit/diagrams/cu-plan.svg">Control Unit</a> · <a href="../control-unit/control-unit-remote/diagrams/cur-plan.svg">CUR</a>: each plug cavity by cavity</li>
     <li><a href="../bin-box/diagrams/bin-box-plan.svg">Bin box</a> · <a href="../bay-junction/diagrams/bay-junction-plan.svg">Bay junction</a> · <a href="../amp-dock/diagrams/amp-dock-plan.svg">Amplifier dock</a>: fuses, heavy cables, the dock's plug</li>
-    <li>The harness legs, sheet A (pin ladder) and B (route map) each, in <a href="../harness/diagrams/">harness/diagrams/</a>, now rooted at the PMU box</li>
+    <li>The harness legs, sheet A (pin ladder) and B (route map) each, in <a href="../harness/diagrams/">harness/diagrams/</a>, now rooted at the distribution panel</li>
   </ul>
 </section>
 
@@ -168,29 +168,29 @@ a { color: var(--accent); }
   <h2>The order</h2>
   <div class="tablewrap"><table>
     <tr><th>Row</th><th>Box</th><th>Folder</th><th>Waits on</th><th>Starts with</th></tr>
-    <tr><td class="n">Y69</td><td>PMU box</td><td class="mono">pmu/</td><td>—</td><td>the switch parts and the heat budget, then the board, then the enclosure</td></tr>
+    <tr><td class="n">Y69</td><td>Distribution panel</td><td class="mono">distribution-panel/</td><td>—</td><td>the switch parts and the heat budget, then the board, then the enclosure</td></tr>
     <tr><td class="n">Y70</td><td>Control Unit</td><td class="mono">control-unit/</td><td>—</td><td>Y54, the carrier's DRC 64 edge</td></tr>
     <tr><td class="n">Y71</td><td>CUR</td><td class="mono">control-unit/control-unit-remote/</td><td>—</td><td>the expander and ADC on the CUR board</td></tr>
     <tr><td class="n">Y72</td><td>Display Unit</td><td class="mono">display-unit/</td><td>—</td><td>the gauge and its gland in the mock-up</td></tr>
     <tr><td class="n">Y73</td><td>Bin box</td><td class="mono">bin-box/</td><td>—</td><td>a mock-up around the Ionic S9 and its tray</td></tr>
     <tr><td class="n">Y74</td><td>Bay junction</td><td class="mono">bay-junction/</td><td>—</td><td>the plate: the jump post, the ground post, the MIDI block and K9</td></tr>
     <tr><td class="n">Y75</td><td>Amplifier dock</td><td class="mono">amp-dock/</td><td>luxury X-012, the amplifier's pick</td><td>the upmix connector board</td></tr>
-    <tr><td class="n">Y76</td><td>The build track</td><td>—</td><td>Y69 to Y74</td><td>the PMU box's build rows, in place of E13 to E18</td></tr>
+    <tr><td class="n">Y76</td><td>The build track</td><td>—</td><td>Y69 to Y74</td><td>the distribution panel's build rows (E50 to E55), in place of E13 to E18 (D-697)</td></tr>
     <tr><td class="n">Y77</td><td>The app's 3D</td><td class="mono">tools/export_glb.py</td><td>Y69 to Y72</td><td>the boxes into the scene, the dash post out</td></tr>
     <tr><td class="n">Y78</td><td>Break points</td><td>—</td><td>Y76</td><td>with every wire placed</td></tr>
   </table></div>
 </section>
 
 <section>
-  <h2>PMU box · Y69</h2>
+  <h2>Distribution panel · Y69</h2>
   <div class="boxes">
     <div class="card" style="--c: var(--box-pmu)">
       <h3>Reads</h3>
       <ul>
-        <li><span class="mono">boxes</span> PMU-BOX</li>
-        <li><span class="mono">housings</span> and <span class="mono">cavities</span> where box = PMU-BOX: L1-E1, L1-E2, L1-E3, L2-F1, L4-R1, and the hard-wired L3-COL, L3-DASH, L3-HU</li>
+        <li><span class="mono">boxes</span> DIST</li>
+        <li><span class="mono">housings</span> and <span class="mono">cavities</span> where box = DIST: L1-E1, L1-E2, L1-E3, L2-F1, L4-R1, and the hard-wired L3-COL, L3-DASH, L3-HU</li>
         <li><span class="mono">node_conductors</span>, the box's inside connection list, every row</li>
-        <li><span class="mono">fuses</span> and <span class="mono">relays</span> where box = PMU-BOX</li>
+        <li><span class="mono">fuses</span> and <span class="mono">relays</span> where box = DIST</li>
         <li><span class="mono">pins</span>, <span class="mono">wake_stages</span>, <span class="mono">loads</span>, <span class="mono">logic</span>, <span class="mono">ladders</span></li>
       </ul>
     </div>
@@ -208,7 +208,7 @@ a { color: var(--accent); }
       <ul>
         <li>Each switch does exactly what its relay did. High-side ones (K11 on O22, K14 / K15 on O15) take a PMU output. Low-side ones (K3 / K4 from the CU, K12 from the stalk's WASH contact, K1 / K2 through each wink's NC pole) take a ground. The pop-ups are two switches a side, interlocked, with "up" following the lamps while the wink pole is closed. A switch that fails on must still be stopped by its fuse.</li>
         <li>F24 is fed from F3's output, so a light-side short blows only F24 (D-599).</li>
-        <li>Every dash return lands on the star (D-603). CAN2 runs PMU box → DU → CU, with the 120 Ω at the CU end (N74).</li>
+        <li>Every dash return lands on the star (D-603). CAN2 runs the distribution panel → DU → CU, with the 120 Ω at the CU end (N74).</li>
         <li>L1-E1 1–16 serve today's engine leg. The box sides of L1-E2 / L1-E3 and of L1-E1 17–29 are wired from day one to where the ECU's pigtails will land; the ECU end waits on its pinout (block APP.05).</li>
         <li>The roadside recovery (<span class="mono">recovery</span>, D-322) still works with switches under a lid. Re-check it.</li>
       </ul>

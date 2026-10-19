@@ -27,8 +27,8 @@ If a drawing and a row ever disagree, the row is right.
 |---|---|---|
 | `L1-engine/` | L1-P, L1-S1, L1-S2 | Dash post → firewall grommet → engine-bay junction → RT02–RT05 |
 | `L2-front/` | L2-P, L2-M, L2-S, L2-OAT | Dash post → nose splice → RT07–RT09 |
-| `L3-dash/` | L3-P, L3-M, L3-BLW, L3-S1–S3, L3-CMF, L3-MOD, L3-RDR | Dash post → RT10–RT14 |
-| `L4-rear/` | L4-P, L4-M, L4-S, L4-S2, L4-RDR, D1, D2 | Dash post → rear node / sill node / tunnel → RT15–RT21 |
+| `L3-dash/` | L3-COL, L3-DASH, L3-HU (hard-wired), the tails DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, DP-DIAG, L3-SD, L3-SP, L3-BLW, L3-MOD | Distribution panel → RT10–RT14 |
+| `L4-rear/` | L4-R1, L4-RDR, L4-HRD, D1, D2 | Distribution panel → rear node / the A-pillar boots / tunnel → RT15–RT21 |
 | `Drop/` | DP-ICU-A, DP-ICU-B, DP-DCU, DP-DCU-B, DP-DCU-C, DP-DIAG — the module enclosure walls and the diagnostic port | no route map: these housings sit at the modules (plan P49, 2026-09-26) |
 
 **A · Pin ladder** is for the bench: pinning, crimping and metering. There is one block per
@@ -105,6 +105,6 @@ ignores pin positions, D-276), are in
 
 ## Not yet drawn
 
-The dash node itself (the PMU, fuse blocks, relays, and the drops to the ICU and DCU) and the
+The distribution panel itself (the PMU, the blocks, the relays, and the tails to the DU and the CU) and the
 ground tree are not legs, so neither has a sheet. If one is wanted, option C is the
 candidate.

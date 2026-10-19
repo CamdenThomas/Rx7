@@ -48,13 +48,13 @@ about 150 mm to an inline DRC 24 receptacle that mates the harness's `DP-CUR` pl
 | 2 | 2 | `PNL_SCL` | the CU, DP-DCU 45 |
 | 3 | 3 | `GND` | the CU, DP-DCU 46 - the board's own return |
 | 4 | 4 | `+5V_PNL` | the CU, DP-DCU 47 - the LEDs, and U3 for the 3.3 V |
-| 5 | 5 | `WINK_L_NC` | K2's switch input in the PMU box |
+| 5 | 5 | `WINK_L_NC` | K2's switch input on the distribution panel |
 | 6 | 6 | `WINK_R_NC` | K1's switch input |
 | 7 | 7 | `WINK_REQ` | A8 - wink L NO through 18 k, wink R NO through 33 k |
-| 8 | 8 | `WINK_COM` | the PMU box's ground star - never the board's `GND` |
+| 8 | 8 | `WINK_COM` | the distribution panel's ground bar - never the board's `GND` |
 | 9 | 9 | `HAZ_LADDER` | A8 - the hazard through 4.7 k, 47 k baseline across (D-368) |
 
-The winks and the hazard keep their own lines to the PMU box because they wake the car while the CU sleeps;
+The winks and the hazard keep their own lines to the distribution panel because they wake the car while the CU sleeps;
 everything else rides the I²C bus (D-604).
 
 ## The keys: U2, the PCA9555 (D-604)

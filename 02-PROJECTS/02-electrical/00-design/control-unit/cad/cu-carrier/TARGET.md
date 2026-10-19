@@ -20,7 +20,7 @@ Draw in this order. Each block is finished when it passes ERC on its own.
 
 ## 1 · Power: the block where a mistake is expensive
 
-- `DP-DCU 1` **logic 12 V, constant** (SN24): F22, 3 A inline at the dash node. SS34 → SMBJ33A →
+- `DP-DCU 1` **logic 12 V, constant** (SN24): F22, 3 A in block A of the distribution panel. SS34 → SMBJ33A →
   LMR36015-Q1-class 60 V buck → `+5V` → Teensy VIN. Constant, not accessory: the DCU has to see a
   panel press with the key out (D-355).
 - **Servo rail and comfort supply** (SN27): in on the comfort receptacle (`P153`) from the luxury
@@ -36,7 +36,7 @@ Draw in this order. Each block is finished when it passes ERC on its own.
 ## 2 · CAN
 
 - `DP-DCU 4 / 5` (SN26) → TCAN1042-class transceiver (`P145`), **unterminated**: the bus ends at
-  the PMU and the dash node (D-346). Sends `0x300`, `0x310`, `0x320`, `0x400`.
+  the PMU and the distribution panel (D-346). Sends `0x300`, `0x310`, `0x320`, `0x400`.
 
 ## 3 · Inputs
 
