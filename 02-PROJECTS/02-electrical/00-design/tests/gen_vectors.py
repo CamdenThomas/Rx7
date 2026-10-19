@@ -34,12 +34,15 @@ MSG = {
 # whose encoding names a token missing from its table is an error.
 BITS = {
     ("0x100", "1"): {"acc": "WAKE_ACC", "run": "WAKE_RUN", "door": "WAKE_DOOR",
-                     "horn / hazard / wink": "WAKE_A8", "self-hold o22": "WAKE_SELF",
-                     "brake": "WAKE_BRAKE", "dcu request": "WAKE_DCU", "reserved": None},
+                     "horn / hazard / wink": "WAKE_A8", "hazard / wink": "WAKE_A8", "self-hold o22": "WAKE_SELF",
+                     "brake": "WAKE_BRAKE", "dcu request": "WAKE_DCU", "cu request": "WAKE_DCU",
+                     "reserved": None},
     ("0x100", "2"): {"soft-fuse trip": "FAULT_SOFTFUSE", "undervolt": "FAULT_UNDERVOLT",
-                     "overvolt": "FAULT_OVERVOLT", "overtemp": "FAULT_OVERTEMP"},
+                     "overvolt": "FAULT_OVERVOLT", "overtemp": "FAULT_OVERTEMP",
+                     "engine_running lost with the key in run": "FAULT_ENGINE_LOST"},   # A7, D-683
     ("0x100", "6"): {"a1": "INFAULT_A1", "a2": "INFAULT_A2", "a3": "INFAULT_A3", "a4": "INFAULT_A4",
-                     "a5": "INFAULT_A5", "a6": "INFAULT_A6", "a8": "INFAULT_A8", "a15": "INFAULT_A15"},
+                     "a5": "INFAULT_A5", "a6": "INFAULT_A6", "a8": "INFAULT_A8", "a15": "INFAULT_A15",
+                     "reserved": None},   # b4 / b5: A5 and A6 are spare since D-690 / D-686
     ("0x210", "0"): {"rpm": "SENS_RPM", "water": "SENS_WATER", "oil temp": "SENS_OILTEMP",
                      "oil press": "SENS_OILPRESS", "vss": "SENS_VSS", "fuel": "SENS_FUEL"},
     ("0x210", "1"): {"open": "SFAULT_OPEN", "short": "SFAULT_SHORT", "out of range": "SFAULT_RANGE",

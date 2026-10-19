@@ -95,6 +95,7 @@ typedef enum { CLIM_OFF = 0, CLIM_VENT, CLIM_HEAT, CLIM_DEFROST, CLIM_AC } clima
 #define FAULT_UNDERVOLT    (1u << 1)
 #define FAULT_OVERVOLT     (1u << 2)
 #define FAULT_OVERTEMP     (1u << 3)
+#define FAULT_ENGINE_LOST  (1u << 4)   /* engine_running lost with the key in RUN (A7, D-683) */
 
 /* sensor valid bits, 0x210 byte 0 */
 #define SENS_RPM           (1u << 0)
