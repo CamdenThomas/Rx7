@@ -36,36 +36,32 @@
  *     With the key out, only what follows the lights glows (a parked car with
  *     its park lamps on lights its dash, as the factory did) - confirm.
  *
- * THE CHANNEL MAPS ARE THE FIRMWARE'S, NOT YET THE BOARDS' (confirm against
- * Y20's redrawn panel sheet and Y21's plate sheet). The panel map keeps every
- * channel D-380's board (00-design/control-unit/cad/panel, H-008) gave a light that survives D-492:
- * OUT1 defog, OUT4 the mode key, OUT5 recirculate, OUT6 / OUT8 a window each,
- * OUT24-35 the seat arcs (cool 3, 2, 1, heat 1, 2, 3); the fan and temperature
- * arcs (OUT10-23) are gone, the screen shows those, and their channels take the
- * ring and the seat symbols.
+ * THE FACE'S MAP IS THE RECORD'S: 02-electrical panel_lights (Y98, D-718), the face
+ * board's U2 wired to it (cu_face_board_parts.py, check.py --board cu-face-board):
  *
- *   panel, IS31FL3236A (OUTn = pwm[n-1])      plate, IS31FL3218 (OUTn = pwm[n-1])
- *   OUT1      rear-glass defog symbol         OUT1  wink left face
- *   OUT2      mirror defog symbol             OUT2  wink right face
- *   OUT3      -                               OUT3  hatch release symbol
- *   OUT4      fan-mode symbol                 OUT4  fuel-door release symbol
- *   OUT5      recirculate symbol              OUT5  -  (the mirror's until Y62)
- *   OUT6      window DRV symbol (switch cap)  OUT6  hazard red triangle (D-589)
- *                                             OUT7-12  -
- *                                             OUT13 mirror stick symbol (Y62: the
- *                                                   driver's pin toward the stick)
- *                                             OUT14-18  -
- *   OUT7      -
- *   OUT8      window PASS symbol (switch cap)
- *   OUT9      -
- *   OUT10-13  the centre knob's ring (4 LEDs)
- *   OUT14-16  -
- *   OUT17     driver seat symbol (knob centre, I-005)
- *   OUT18     passenger seat symbol
+ *   face, IS31FL3236A (OUTn = pwm[n-1])          plate (the CUR), IS31FL3218
+ *   OUT1      rear defog key                     OUT1  wink left face
+ *   OUT2      mirror defog key                   OUT2  wink right face
+ *   OUT3      -                                  OUT3  hatch release symbol
+ *   OUT4      fan-mode key                       OUT4  fuel-door release symbol
+ *   OUT5      recirculate key                    OUT6  hazard red triangle (D-589)
+ *   OUT6-9    the rockers: DRV up, DRV down,     OUT13 mirror control symbol
+ *             PASS up, PASS down
+ *   OUT10-13  the centre knob's ring
+ *   OUT14     the driver's USB-C pocket glow
+ *   OUT15     the passenger's USB-C pocket glow
+ *   OUT16     -
+ *   OUT17     the driver seat knob's lit shaft
+ *   OUT18     the passenger seat knob's lit shaft
  *   OUT19-23  -
- *   OUT24-29  driver seat arc: cool 3, cool 2, cool 1, heat 1, heat 2, heat 3
- *   OUT30-35  passenger seat arc, the same order
- *   OUT36     -
+ *   OUT24-29  the driver's level dots: cool 3, 2, 1, heat 1, 2, 3
+ *   OUT30-35  the passenger's, the same order
+ *   OUT36     the screen's backlight, through its P-FET (60 mA is not a channel's)
+ *
+ * D-714 tags 5 and 6: a key's symbol soft with the lamps on, full while its function
+ * is on, lamps or not; the ring, the rockers, the shafts and the glows soft with the
+ * lamps only. Tag 12: with the climate off the fan-mode and recirculate keys and the
+ * screen go dark. D-734: while the die is hot every level is halved.
  */
 
 #ifndef DCU_LIGHTS_H
@@ -99,14 +95,17 @@
 #define LP_MIRROR_DEFOG    1      /* OUT2  */
 #define LP_FAN_MODE        3      /* OUT4  */
 #define LP_RECIRC          4      /* OUT5  */
-#define LP_WIN_DRV         5      /* OUT6  */
-#define LP_WIN_PASS        7      /* OUT8  */
+#define LP_ROCKER0         5      /* OUT6-OUT9: DRV up, DRV down, PASS up, PASS down */
+#define LP_ROCKER_N        4
 #define LP_RING0           9      /* OUT10-OUT13 */
 #define LP_RING_N          4
-#define LP_SEAT_DRV_SYM    16     /* OUT17 */
+#define LP_USB_DRV         13     /* OUT14 */
+#define LP_USB_PASS        14     /* OUT15 */
+#define LP_SEAT_DRV_SYM    16     /* OUT17: the PEL12S's lit shaft */
 #define LP_SEAT_PASS_SYM   17     /* OUT18 */
 #define LP_ARC_DRV0        23     /* OUT24-OUT29: cool 3, 2, 1, heat 1, 2, 3 */
 #define LP_ARC_PASS0       29     /* OUT30-OUT35 */
+#define LP_BACKLIGHT       35     /* OUT36: the screen's backlight switch */
 
 #define LQ_WINK_L          0      /* plate OUT1 */
 #define LQ_WINK_R          1
@@ -151,6 +150,9 @@ typedef struct {
     uint8_t wink_l, wink_r;        /* pressed - 0 until the PMU exports A8 (F-009)   */
     uint8_t hazard;                /* A8 reads HAZARD - 0 until the PMU exports A8   */
     uint8_t dash_pct;              /* the dash-light level, climate memory (D-577)  */
+    uint8_t climate_off;           /* D-714 tag 12: fan-mode and recirculate dark    */
+    uint8_t screen_on;             /* the screen shows a page (screen.h: not SCR_OFF) */
+    uint8_t shed;                  /* D-734: the die is hot - every level halved      */
 } lights_in_t;
 
 typedef struct {
@@ -183,18 +185,28 @@ static inline void lights_step(const lights_in_t *in, lights_out_t *out)
     uint8_t *p = out->panel;
 
     for (int i = 0; i < LP_RING_N; i++) p[LP_RING0 + i] = back;
-    p[LP_WIN_DRV] = back;        p[LP_WIN_PASS] = back;
+    for (int i = 0; i < LP_ROCKER_N; i++) p[LP_ROCKER0 + i] = back;
     p[LP_SEAT_DRV_SYM] = back;   p[LP_SEAT_PASS_SYM] = back;
+    p[LP_USB_DRV] = back;        p[LP_USB_PASS] = back;
 
     p[LP_DEFOG]        = (awake && in->rear_defog)      ? LIGHT_FULL : back;
     p[LP_MIRROR_DEFOG] = (awake && in->mirror_defog)    ? LIGHT_FULL : back;
-    p[LP_RECIRC]       = (awake && in->recirc)          ? LIGHT_FULL : back;
-    p[LP_FAN_MODE]     = (awake && in->fan_mode_active) ? LIGHT_FULL : back;
+    if (in->climate_off) {
+        p[LP_RECIRC] = 0; p[LP_FAN_MODE] = 0;            /* D-714 tag 12 */
+    } else {
+        p[LP_RECIRC]   = (awake && in->recirc)          ? LIGHT_FULL : back;
+        p[LP_FAN_MODE] = (awake && in->fan_mode_active) ? LIGHT_FULL : back;
+    }
 
     if (awake) {
         seat_arc(&p[LP_ARC_DRV0],  in->seat_drv);
         seat_arc(&p[LP_ARC_PASS0], in->seat_pass);
     }
+    /* the screen's backlight: with the lamps on, one level with the dash (D-577); in
+     * daylight at full; dark when the screen shows nothing or the car is asleep */
+    if (awake && in->screen_on) p[LP_BACKLIGHT] = lights_on(in) ? dash_pwm(in->dash_pct) : LIGHT_FULL;
+    if (in->shed)
+        for (int i = 0; i < LED_PANEL_CH; i++) p[i] = (uint8_t)((p[i] + 1) / 2);
 
     uint8_t *q = out->plate;
     q[LQ_HATCH] = back; q[LQ_FUEL_DOOR] = back; q[LQ_MIRROR] = back;

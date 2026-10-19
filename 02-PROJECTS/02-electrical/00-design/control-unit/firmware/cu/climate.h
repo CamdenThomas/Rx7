@@ -6,11 +6,16 @@
  * beside this file, same rule as the ICU — when it changes, both bump).
  *
  * Scope (D-011, D-073, D-081): HVAC door servos + comfort bus switching.
- * The A/C compressor stays on the factory switch (D-012). Vents and heat
- * only; the blower feed is PMU O16 with the factory fan switch in the path.
+ * D-728 (supersedes D-012's factory switch): the CU asks for the A/C over CAN
+ * (0x300 byte 4) whenever the set temperature is below the outside air, the
+ * climate is on and the blower runs - ac_request() - and drives the heater's
+ * water valve as a fourth servo, closed at full cold and with the A/C.
+ * D-714 tag 12: the climate can be switched off from the centre knob (panel.h):
+ * the blower and the A/C request stop, the doors stay; seats, defoggers and
+ * windows keep working. D-734: the Teensy's own die temperature sheds load.
  *
- * Climate memory: restored from SD on wake — the DCU needs NO constant
- * keep-alive. That settles V-056 (see D-191); F13 goes to the radar feed.
+ * Climate memory: restored on wake from the Teensy's flash (Y101: the SD card is
+ * out of reach once the CU is built) - the DCU needs NO constant keep-alive.
  */
 
 #ifndef CLIMATE_H
@@ -24,7 +29,8 @@
  * Hobby servos pulling the existing HVAC door cables. Pulse in
  * microseconds; travel calibrated per door at commissioning, endpoints
  * stored on SD with the climate memory.                               */
-enum servo_ch { SRV_MODE = 0, SRV_BLEND, SRV_RECIRC, SRV_COUNT };
+enum servo_ch { SRV_MODE = 0, SRV_BLEND, SRV_RECIRC, SRV_VALVE, SRV_COUNT };   /* SRV_VALVE: the heater's
+                                                                                * water valve (D-728, Y98) */
 
 typedef struct {
     uint16_t us_min;      /* calibrated endpoint             */
@@ -89,6 +95,9 @@ typedef struct {
                             * from before it is the wrong size and loads the defaults */
     uint8_t  disp_pct;     /* the Display Unit's level, DISP_PCT_MIN..100, from the screen
                             * knob (D-580); was padding, so 0 reads as full (disp_level) */
+    uint8_t  climate_off;  /* D-714 tag 12: the climate switched off from the centre knob -
+                            * kept across a sleep; a click or a hold turns it back on      */
+    uint8_t  spare[3];
     servo_cal_t cal[SRV_COUNT];
     uint32_t crc;
 } climate_mem_t;
@@ -97,10 +106,13 @@ typedef struct {
 typedef struct {
     climate_mem_t mem;
     int8_t   cabin_c;      /* cabin sensor; TEMP_INVALID until read */
+    int8_t   outside_c;    /* SN12; TEMP_INVALID when blank - the A/C request's reference */
     uint8_t  comfort_on[CMF_COUNT];
     uint8_t  key_pos;      /* from 0x100                      */
     uint8_t  pmu_alive;    /* counter watchdog                */
-    uint16_t bus_current_ca;
+    uint8_t  shed;         /* D-734: the die is hot - seats held at level 1, the face dimmed */
+    uint16_t bus_current_ca;   /* 0x310: the comfort loads' current from the PROFETs' sense
+                                * (sense.h; SN13's shunt retired at Y99)                    */
 } dcu_state_t;
 
 /* ------------- the one hard rule (D-073) -------------
@@ -118,6 +130,12 @@ static inline void enforce_seat_interlock(dcu_state_t *s)
     s->comfort_on[CMF_SEAT_COOL_PASS] = (c & 0x0C) != 0;
 }
 
+/* The blower's duty %: the knob's level, nothing while the climate is off (D-714 tag 12). */
+static inline uint8_t blower_out_pct(const climate_mem_t *m)
+{
+    return m->climate_off ? 0 : blower_duty_pct(m->blower);
+}
+
 /* Comfort loads only with the engine running and the PMU alive — the bus
  * is 14 A of mostly resistive heat and the alternator question is real
  * (D-179).                                                             */
@@ -126,8 +144,20 @@ static inline uint8_t comfort_permitted(const dcu_state_t *s)
     return (uint8_t)(s->key_pos == KEY_RUN && s->pmu_alive);
 }
 
+/* The A/C request (D-728, 0x300 byte 4): the set temperature below the outside
+ * air, the climate on, and the blower running - a compressor with no air over
+ * the evaporator ices it. Never with the outside sensor blank. The ECU owns the
+ * clutch and may still refuse (engine D-489). */
+static inline uint8_t ac_request(const dcu_state_t *s)
+{
+    const climate_mem_t *m = &s->mem;
+    if (m->climate_off || m->blower == 0 || s->outside_c == TEMP_INVALID) return 0;
+    return (uint8_t)((int)m->target_c < (int)s->outside_c);
+}
+
 /* Map climate mode to servo targets. Real geometry is calibrated; these
- * are the logical positions.                                           */
+ * are the logical positions. The heater's water valve (D-728): closed at full
+ * cold and whenever the A/C is asked for, else opening with the blend.  */
 static inline void mode_to_servos(dcu_state_t *s)
 {
     climate_mem_t *m = &s->mem;
@@ -143,6 +173,58 @@ static inline void mode_to_servos(dcu_state_t *s)
     span = (uint16_t)(v[SRV_BLEND].us_max - v[SRV_BLEND].us_min);
     v[SRV_BLEND].us_now = (uint16_t)(v[SRV_BLEND].us_min + (uint32_t)span * (uint8_t)(t - 16) / 14u);
     v[SRV_RECIRC].us_now = m->recirc ? v[SRV_RECIRC].us_max : v[SRV_RECIRC].us_min;
+    span = (uint16_t)(v[SRV_VALVE].us_max - v[SRV_VALVE].us_min);
+    if (t <= 16 || ac_request(s)) v[SRV_VALVE].us_now = v[SRV_VALVE].us_min;     /* closed */
+    else v[SRV_VALVE].us_now = (uint16_t)(v[SRV_VALVE].us_min + (uint32_t)span * (uint8_t)(t - 16) / 14u);
+}
+
+/* ------------- the seats' levels as slow duty (D-073, D-492; Y101) -------------
+ * A seat level n of 3 runs its heater or cooler n thirds of each SEAT_PERIOD_MS -
+ * resistive pads, so a slow cycle, far from the BTS7008's switching limits. While
+ * the die is hot (s->shed, D-734) every seat is held at level 1. */
+#define SEAT_PERIOD_MS 3000u
+
+static inline uint8_t seat_level_of(const climate_mem_t *m, uint8_t ch)
+{
+    switch (ch) {
+    case CMF_SEAT_HEAT_DRV:  return (uint8_t)(m->seat_heat & 0x03);
+    case CMF_SEAT_HEAT_PASS: return (uint8_t)((m->seat_heat >> 2) & 0x03);
+    case CMF_SEAT_COOL_DRV:  return (uint8_t)(m->seat_cool & 0x03);
+    case CMF_SEAT_COOL_PASS: return (uint8_t)((m->seat_cool >> 2) & 0x03);
+    default:                 return 0;
+    }
+}
+
+/* What each comfort pin is this instant: off unless permitted and on; a seat its
+ * level's share of the period (the passenger's half a period behind, so the two
+ * pads' inrush never coincide); the mirror heat on while on. */
+static inline void comfort_drive(const dcu_state_t *s, uint32_t now, uint8_t out[CMF_COUNT])
+{
+    uint8_t ok = comfort_permitted(s);
+    for (uint8_t i = 0; i < CMF_COUNT; i++) {
+        out[i] = 0;
+        if (!ok || !s->comfort_on[i]) continue;
+        if (i == CMF_MIRROR_HEAT) { out[i] = 1; continue; }
+        uint8_t lvl = seat_level_of(&s->mem, i);
+        if (s->shed && lvl > 1) lvl = 1;
+        uint32_t phase = (uint32_t)((now + ((i == CMF_SEAT_HEAT_PASS || i == CMF_SEAT_COOL_PASS) ? SEAT_PERIOD_MS / 2 : 0))
+                                    % SEAT_PERIOD_MS);
+        out[i] = (uint8_t)(phase < (uint32_t)lvl * (SEAT_PERIOD_MS / 3u));
+    }
+}
+
+/* ------------- the die's temperature (D-734) -------------
+ * Leaving a 70 C soak with everything on drives the Teensy's die toward its 95 C:
+ * above SHED_ON_C the seats are held at level 1 and the face's lights dimmed, back
+ * below SHED_OFF_C. die_c from the Teensy's tempmon; NaN-safe: an absurd reading
+ * changes nothing. */
+#define SHED_ON_C   85.0f
+#define SHED_OFF_C  80.0f
+static inline void thermal_step(dcu_state_t *s, float die_c)
+{
+    if (!(die_c > -40.0f && die_c < 150.0f)) return;
+    if (die_c >= SHED_ON_C) s->shed = 1;
+    else if (die_c <= SHED_OFF_C) s->shed = 0;
 }
 
 /* Local climate edges. NOT the 0x400 bit map (that is PK_* in can_map.h,
@@ -168,14 +250,19 @@ static inline void apply_keypad(dcu_state_t *s, uint8_t pressed_edges)
     mode_to_servos(s);
 }
 
-/* ------------- climate memory integrity (SD file) -------------
- * Pure logic, so it lives here and gets covered by 00-design/tests/test_dcu.cpp;
- * cu.ino only does the SD I/O around it.                              */
+/* ------------- climate memory integrity (the Teensy's flash, Y101) -------------
+ * Pure logic, so it lives here and gets covered by 00-design/tests/test_cu.cpp;
+ * cu.ino only does the EEPROM-emulation I/O around it.                */
+/* CRC-32 (IEEE, reflected, 0xEDB88320) of every byte before the crc field - Y101: the
+ * shift-and-xor sum it replaces lost a flipped bit once the struct passed 32 bytes. */
 static inline uint32_t mem_crc(const climate_mem_t *m)
 {
-    const uint8_t *p = (const uint8_t *)m; uint32_t c = 0xA5A5A5A5u;
-    for (size_t i = 0; i < sizeof *m - sizeof m->crc; i++) c = (c << 1) ^ (c >> 30) ^ p[i];
-    return c;
+    const uint8_t *p = (const uint8_t *)m; uint32_t c = 0xFFFFFFFFu;
+    for (size_t i = 0; i < sizeof *m - sizeof m->crc; i++) {
+        c ^= p[i];
+        for (int b = 0; b < 8; b++) c = (c >> 1) ^ (0xEDB88320u & (0u - (c & 1u)));
+    }
+    return ~c;
 }
 
 static inline void mem_defaults(climate_mem_t *m)

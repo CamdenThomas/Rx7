@@ -297,26 +297,31 @@ static inline void seat_set(climate_mem_t *m, uint8_t shift, int pos)
     m->seat_cool = (uint8_t)((m->seat_cool & ~mask) | ((pos < 0 ? -pos : 0) << shift));
 }
 
-/* ------------------------- the centre knob (SN20, I-001, D-492) -------------------------
+/* ------------------------- the centre knob (SN20, I-001, D-492, D-714) -------------------------
  * One encoder with a push, turning freely both ways with no end stops; the
  * screen is its only indicator. What it sets:
  *   TEMP  by default - the set temperature, 16-30 °C, one degree a detent;
- *   FAN   after a push - the blower, 0-3, one level a detent;
+ *   FAN   after a click of the push - the blower, 0-3, one level a detent;
  *   MODE  after the fan-mode key - VENT -> HEAT -> DEFROST, one a detent,
  *         wrapping both ways (the knob has no ends, nor does the cycle);
- * and back to TEMP once it has rested KNOB_REST_MS (no detent, no push, no
- * fan-mode press), or at once on a second push in FAN or a second fan-mode
- * press in MODE. A push in MODE goes to FAN and the fan-mode key in FAN goes to
- * MODE: the push always means fan, the key always means mode, a second of the
- * same goes home. Each press restarts the rest, so a push not followed by a
- * turn returns to TEMP after the same KNOB_REST_MS.
- *   DASH  after the push is held KNOB_DASH_HOLD_MS (D-578) - the dash-light
- *         level, DASH_PCT_STEP a detent, DASH_PCT_MIN..100 (climate.h), shown
- *         on the screen; back to TEMP after the same KNOB_REST_MS. The push's
- *         press still means fan, so a hold shows the fan for its first second
- *         and then the level; a push in DASH is a fan push like any other.
- * The screen reads knob_t: mode is what the knob sets now, temp_active that
- * the temperature was turned within SCREEN_REST_MS (screen.h).              */
+ * and back to TEMP once it has rested KNOB_REST_MS, or at once on a second
+ * click in FAN or a second fan-mode press in MODE. A click in MODE goes to FAN
+ * and the fan-mode key in FAN goes to MODE: the push always means fan, the key
+ * always means mode, a second of the same goes home.
+ * The push itself (D-714 tag 12, amending D-578's hold-then-turn):
+ *   a click - pressed and let go within KNOB_OFF_HOLD_MS without a turn - the fan;
+ *   a hold - KNOB_OFF_HOLD_MS or more, let go without a turn - the climate off
+ *         (climate_mem_t.climate_off): the blower and the A/C request stop, the
+ *         screen and the fan-mode and recirculate keys go dark, turning does
+ *         nothing; the seats, defoggers and windows keep working. While off, a
+ *         click or another hold turns it back on at the last settings;
+ *   held and turned - the dash-light level, DASH_PCT_STEP a detent (DASH): the
+ *         screen shows the level, then returns to rest (or dark, off) once the
+ *         knob has rested KNOB_REST_MS; a turn without the push in that time is
+ *         the temperature again.
+ * The click acts on the release, so a hold is never also a fan press. The screen
+ * reads knob_t: mode is what the knob sets now, temp_active that the temperature
+ * was turned within SCREEN_REST_MS (screen.h).                                */
 #define KNOB_REST_MS     3000     /* confirm: I-001 "until you don't adjust for a moment";
                                    * the panel sketch's 3 s */
 #define SCREEN_REST_MS   3000     /* confirm: the screen's return to rest after the knob
@@ -324,9 +329,7 @@ static inline void seat_set(climate_mem_t *m, uint8_t shift, int pos)
 #define TEMP_MIN_C         16     /* D-442's range, mode_to_servos()'s blend span */
 #define TEMP_MAX_C         30
 #define FAN_LEVELS          3     /* blower 0 (off) .. 3, D-442 */
-
-#define KNOB_DASH_HOLD_MS  KEY_HELD_MS   /* D-578: "hold its push for one second" - the 0x400
-                                          * held bit's own second, so the two agree */
+#define KNOB_OFF_HOLD_MS  700     /* D-714 tag 12: "holding ... 0.7 s or more" */
 
 enum { KNOB_TEMP = 0, KNOB_FAN, KNOB_MODE, KNOB_DASH };
 
@@ -334,28 +337,47 @@ typedef struct {
     uint8_t  mode;                /* KNOB_* : what a detent sets now              */
     uint8_t  temp_active;         /* the temperature turned, not yet rested       */
     uint32_t t_last;              /* the last detent or press                     */
-    uint8_t  push_held;           /* the push's held bit last scan (knob_hold)    */
+    uint8_t  push_down;           /* the push's debounced state last scan         */
+    uint8_t  turned;              /* a detent while the push was down             */
+    uint32_t t_down;              /* when the push went down                      */
 } knob_t;
 
-/* The push held KNOB_DASH_HOLD_MS: the knob sets the dash-light level (D-578).
- * held: panel_keys_step's held bits, which the debounced push carries once it
- * has been down KEY_HELD_MS. On the bit's rise only, so a push kept down goes
- * to DASH once and the rest is timed from there. Call before panel_apply. */
-static inline void knob_hold(knob_t *k, uint16_t held, uint32_t now)
+/* The push, each scan before panel_apply. down: the push's debounced state
+ * (panel_keys_step's `down` & PK_CENTRE_PUSH); detents: the centre encoder's,
+ * since the last scan. Sets *click on a click's release. Returns the detents
+ * left for the knob's other modes - none while the push is down. */
+static inline int knob_push(knob_t *k, climate_mem_t *m, uint8_t down, int detents, uint32_t now, uint8_t *click)
 {
-    uint8_t h = (uint8_t)((held & PK_CENTRE_PUSH) != 0);
-    if (h && !k->push_held) { k->mode = KNOB_DASH; k->temp_active = 0; k->t_last = now; }
-    k->push_held = h;
+    *click = 0;
+    if (down && !k->push_down) { k->t_down = now; k->turned = 0; }
+    if (down) {
+        k->push_down = 1;
+        if (detents) {
+            k->turned = 1; k->mode = KNOB_DASH; k->temp_active = 0; k->t_last = now;
+            m->dash_pct = dash_clamp((int)dash_clamp(m->dash_pct) + detents * DASH_PCT_STEP);
+        }
+        return 0;
+    }
+    if (k->push_down) {                                   /* let go */
+        k->push_down = 0;
+        if (k->turned) k->t_last = now;                   /* the level stays shown a while */
+        else if (m->climate_off) { m->climate_off = 0; k->mode = KNOB_TEMP; k->temp_active = 0; k->t_last = now; }
+        else if ((uint32_t)(now - k->t_down) >= KNOB_OFF_HOLD_MS) {
+            m->climate_off = 1; k->mode = KNOB_TEMP; k->temp_active = 0; k->t_last = now;
+        } else *click = 1;
+    }
+    return detents;
 }
 
-/* The knob's mode for this scan. pressed: the debounced key edges (PK_CENTRE_PUSH,
- * PK_FAN_MODE); detents: signed, since the last call. */
-static inline uint8_t knob_step(knob_t *k, uint16_t pressed, int detents, uint32_t now)
+/* The knob's mode for this scan. click: knob_push's; pressed: the debounced key
+ * edges (PK_FAN_MODE); detents: signed, since the last call; off: the climate is off. */
+static inline uint8_t knob_step(knob_t *k, uint8_t click, uint16_t pressed, int detents, uint8_t off, uint32_t now)
 {
     uint32_t idle = (uint32_t)(now - k->t_last);
     if (k->mode != KNOB_TEMP && idle >= KNOB_REST_MS) k->mode = KNOB_TEMP;
     if (idle >= SCREEN_REST_MS) k->temp_active = 0;
-    if (pressed & PK_CENTRE_PUSH) {
+    if (off) return k->mode;                              /* turning and the key do nothing */
+    if (click) {
         k->mode = (uint8_t)(k->mode == KNOB_FAN ? KNOB_TEMP : KNOB_FAN);
         k->temp_active = 0; k->t_last = now;
     }
@@ -364,6 +386,7 @@ static inline uint8_t knob_step(knob_t *k, uint16_t pressed, int detents, uint32
         k->temp_active = 0; k->t_last = now;
     }
     if (detents) {
+        if (k->mode == KNOB_DASH) k->mode = KNOB_TEMP;   /* the level is set only while held */
         k->t_last = now;
         if (k->mode == KNOB_TEMP) k->temp_active = 1;
     }
@@ -379,30 +402,33 @@ static inline uint8_t mode_turn(uint8_t mode, int dir)
     return (uint8_t)(CLIM_VENT + (i + 3) % 3);
 }
 
-/* The panel's knobs and climate keys onto the climate memory. Detents are
- * signed counts since the last call; pressed the debounced key edges. The
- * fan-mode key only selects what the knob sets (D-492) - it no longer steps
- * the mode itself, as D-442's HVAC-mode key did. */
-static inline void panel_apply(dcu_state_t *s, knob_t *k, uint16_t pressed,
+/* The panel's knobs and climate keys onto the climate memory. centre: the detents
+ * knob_push left; click its click; pressed the debounced key edges. The fan-mode
+ * key only selects what the knob sets (D-492); recirculate toggles - neither while
+ * the climate is off. The seats follow their knobs whatever the climate. */
+static inline void panel_apply(dcu_state_t *s, knob_t *k, uint16_t pressed, uint8_t click,
                                int centre, int seat_drv, int seat_pass, uint32_t now)
 {
-    if (pressed & PK_RECIRC) s->mem.recirc ^= 1u;           /* I-001: off (fresh) by default */
-    switch (knob_step(k, pressed, centre, now)) {
-    case KNOB_TEMP: {
-        int t = (int)s->mem.target_c + centre;
-        s->mem.target_c = (uint8_t)(t < TEMP_MIN_C ? TEMP_MIN_C : (t > TEMP_MAX_C ? TEMP_MAX_C : t));
-        break; }
-    case KNOB_FAN: {
-        int b = (int)s->mem.blower + centre;
-        s->mem.blower = (uint8_t)(b < 0 ? 0 : (b > FAN_LEVELS ? FAN_LEVELS : b));
-        break; }
-    case KNOB_MODE:
-        for (; centre > 0; centre--) s->mem.mode = mode_turn(s->mem.mode, +1);
-        for (; centre < 0; centre++) s->mem.mode = mode_turn(s->mem.mode, -1);
-        break;
-    case KNOB_DASH:
-        s->mem.dash_pct = dash_clamp((int)dash_clamp(s->mem.dash_pct) + centre * DASH_PCT_STEP);
-        break;
+    uint8_t off = s->mem.climate_off;
+    if ((pressed & PK_RECIRC) && !off) s->mem.recirc ^= 1u;   /* I-001: off (fresh) by default */
+    uint8_t mode = knob_step(k, click, pressed, centre, off, now);
+    if (!off) {
+        switch (mode) {
+        case KNOB_TEMP: {
+            int t = (int)s->mem.target_c + centre;
+            s->mem.target_c = (uint8_t)(t < TEMP_MIN_C ? TEMP_MIN_C : (t > TEMP_MAX_C ? TEMP_MAX_C : t));
+            break; }
+        case KNOB_FAN: {
+            int b = (int)s->mem.blower + centre;
+            s->mem.blower = (uint8_t)(b < 0 ? 0 : (b > FAN_LEVELS ? FAN_LEVELS : b));
+            break; }
+        case KNOB_MODE:
+            for (; centre > 0; centre--) s->mem.mode = mode_turn(s->mem.mode, +1);
+            for (; centre < 0; centre++) s->mem.mode = mode_turn(s->mem.mode, -1);
+            break;
+        default:
+            break;                                            /* DASH: knob_push sets it */
+        }
     }
     mode_to_servos(s);
     if (seat_drv)  seat_set(&s->mem, 0, seat_pos(&s->mem, 0) + seat_drv);
@@ -577,14 +603,6 @@ static inline int8_t ntc_to_c(uint16_t adc)
     float t = 1.0f / (1.0f / 298.15f + logf(r / NTC_R25) / NTC_BETA) - 273.15f;
     if (t < -40.0f || t > 85.0f) return TEMP_INVALID;
     return (int8_t)(t < 0 ? t - 0.5f : t + 0.5f);
-}
-
-/* SN13: INA180A1 (gain 20) over 5 mOhm = 100 mV per amp, so one millivolt
- * is one 0x310 count (0.01 A). zero: the no-load reading, commissioning. */
-static inline uint16_t comfort_current_ca(uint16_t adc, uint16_t zero)
-{
-    if (adc <= zero) return 0;
-    return (uint16_t)(((uint32_t)(adc - zero) * 3300u) / ADC_FULL);
 }
 
 /* ------------------------- the rear defogger's state (0x120) -------------------------

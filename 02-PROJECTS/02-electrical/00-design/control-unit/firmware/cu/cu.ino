@@ -2,12 +2,21 @@
  * cu.ino — Teensy 4.1 host for the DCU (climate, comfort, panel, windows,
  * mirrors, release select)
  *
- * Mirroring du.ino: this file is ONLY the host — CAN plumbing, pins, SD
+ * Mirroring du.ino: this file is ONLY the host — CAN plumbing, pins, flash
  * persistence, timing. All logic lives in climate.h, panel.h, tca9539.h
- * (the expander and the DRV8962 guard), lights.h (the panel's and the left
- * plate's LED drivers), screen.h (the screen's content) and cur.h (the CUR's expander:
- * its keys, the mirror 4-way and the screen knob, Y80) and is testable off-target
- * (00-design/tests/test_dcu.cpp).
+ * (the expanders and the DRV8962 guard), lights.h (the face's and the CUR's LED
+ * drivers), screen.h (the screen's content), st7789.h (drawing it), sense.h (the
+ * PROFETs' current sense on U15) and cur.h (the CUR's expander: its keys, the
+ * mirror 4-way and the screen knob, Y80), and is testable off-target
+ * (00-design/tests/test_cu.cpp).
+ *
+ * Updating (D-711): the Teensy's own USB rides a shielded cable beside the pigtail to
+ * a capped USB socket in the glovebox. Plug a laptop in there with the key on, open
+ * Teensy Loader (or the Arduino IDE with Teensyduino) and press its program button -
+ * the board's own button is out of reach once the CU is built, so the sketch is
+ * loaded with "teensy_loader_cli --mcu=TEENSY41 -s -v cu.ino.hex" (-s soft-reboots
+ * the running sketch into the bootloader over USB). The climate memory lives in the
+ * Teensy's flash (EEPROM emulation) and survives an update.
  *
  * Library: ACAN_T4 (NOT FlexCAN_T4 — same rule as the ICU).
  * Pins: pins.h, which is dcu_channels.teensy_pin (D-452). All 42 edge pins
@@ -17,7 +26,13 @@
  * BTS3011TE STATUS lines on the second, U13 (Y11, D-577), through tca9539.h.
  */
 
-#define DCU_FW_VERSION "0.9.0-dev"   /* Y80 / D-615: the CUR's PCA9555 at 0x20 polled every scan - the hatch and fuel-door keys, the mirror 4-way, the screen knob's quadrature and push; the analog stick, the seesaw board (0x36) and the matrix's two release cells retired */
+#define DCU_FW_VERSION "0.10.0-dev"  /* Y101 (D-714, D-718, D-719, D-728, D-733, D-734): the face's screen
+                                       * on SPI1, the 28-channel light map and the backlight's switch, the
+                                       * climate off and the hold-and-turn, the heater valve's servo, the A/C
+                                       * request, the seats' levels as slow duty on the BTS7008s and their
+                                       * sense on U15, the releases on U13, the memory in flash, the die's
+                                       * temperature shedding load */
+/* 0.9.0-dev: Y80 / D-615: the CUR's PCA9555 at 0x20 polled every scan - the hatch and fuel-door keys, the mirror 4-way, the screen knob's quadrature and push; the analog stick, the seesaw board (0x36) and the matrix's two release cells retired */
 /* 0.8.0-dev: D-580 / D-581 (F-020): the screen knob on the panel bus (0x36) - the Display Unit's pages and level in 0x400 bytes 4-5, its push b14 */
 /* 0.7.0-dev: D-577 / D-578 (F-019): the dash-light stage on 11 at 200 Hz, the wake request and the STATUS lines on U13, 0x300 byte 6, the level on the centre knob's held push */
 /* 0.6.0-dev: D-492 (F-018): the 4 x 3 matrix, the centre knob's modes, the mirror-defog key, the mirror select, the lights, the screen's content */
@@ -26,7 +41,8 @@
 
 #include <ACAN_T4.h>
 #include <Servo.h>
-#include <SD.h>
+#include <EEPROM.h>
+#include <SPI.h>
 #include <Wire.h>
 #include "climate.h"
 #include "panel.h"
@@ -36,8 +52,11 @@
 #include "screen.h"
 #include "screen_knob.h"
 #include "cur.h"
+#include "sense.h"
+#include "st7789.h"
 
 extern "C" uint32_t set_arm_clock(uint32_t frequency);   /* Teensy 4 core */
+extern float tempmonGetTemp(void);                        /* Teensy 4 core: the die, C */
 
 /* ---- pins: pins.h (dcu_channels.teensy_pin) ---- */
 static_assert(sizeof PIN_SERVO / sizeof PIN_SERVO[0] == SRV_COUNT, "one pin per servo");
@@ -46,9 +65,6 @@ static_assert(sizeof PIN_ROW / sizeof PIN_ROW[0] == PANEL_ROWS && sizeof PIN_COL
               "the matrix is 4 x 3 (D-492)");
 /* The wake request (SN21) is U13 P02: high turns the NPN on, which turns the 12 V
  * PMOS on; confirm against the wake strip's input. */
-
-/* ---- commissioning values (F6) ---- */
-static const uint16_t CURRENT_ZERO = 0;   /* SN13 no-load reading */
 
 Servo         servo[SRV_COUNT];
 tca9539_t     exp_io;               /* U12 */
@@ -66,7 +82,9 @@ mirror_defog_t mdefog;              /* the mirror-defog key (D-492) */
 lights_t      lights;               /* the panel's and the plate's LED drivers */
 lights_in_t   light_in;
 lights_out_t  light_out;
-screen_t      scr;                  /* the screen's content - no driver yet (P201) */
+screen_t      scr;                  /* the screen's content (screen.h)                */
+scr_state_t   scr_st;               /* what the panel shows now (st7789.h)            */
+sense_t       sense;                /* U15: the PROFETs' sense (sense.h)              */
 
 /* ---- encoders: sampled at 1 kHz, detents collected for the loop ---- */
 static enc_t        enc[ENC_COUNT];
@@ -108,7 +126,6 @@ static uint8_t  seen_200 = 0, speed_kph = 0xFF;
 static uint32_t last_activity = 0;
 static uint8_t  defog_on = 0;        /* O4 in 0x120: lights the rear-defog key (D-492) */
 static uint8_t  headlight = HL_OFF;  /* 0x100 byte 3: the backlights follow it (D-458, D-492) */
-static int8_t   outside_c = TEMP_INVALID;   /* SN12, read once a loop: 0x300 and the screen */
 
 static void send_frame(uint32_t id, const void *payload) {
     CANMessage f; f.id = id; f.len = CAN_MSG_LEN;
@@ -119,11 +136,11 @@ static void send_frame(uint32_t id, const void *payload) {
 static void send_climate() {
     dcu_climate_t m = {};
     m.mode       = dcu.mem.mode;
-    m.blower     = blower_duty_pct(dcu.mem.blower);
+    m.blower     = blower_out_pct(&dcu.mem);   /* 0 with the climate off (D-714) */
     m.target_c   = dcu.mem.target_c;
     m.cabin_c    = dcu.cabin_c;
-    m.ac_request = 0;                    /* compressor is factory (D-012) */
-    m.outside_c  = outside_c;            /* SN12, blank when implausible */
+    m.ac_request = ac_request(&dcu);     /* D-728: set below outside, climate on, blower running */
+    m.outside_c  = dcu.outside_c;        /* SN12, blank when implausible */
     m.dash_pct   = dash_clamp(dcu.mem.dash_pct);   /* SN31: what the stage runs at (D-577) */
     m.counter    = tx_counter_300++;
     send_frame(ID_DCU_CLIMATE, &m);
@@ -166,22 +183,35 @@ static void dispatch(const CANMessage &f) {
     }
 }
 
-/* ---- SD climate memory (settles V-056: restore on wake, no keep-alive) ---- */
-static const char *MEM_FILE = "dcu_mem.bin";
+/* ---- the climate memory in the Teensy's flash (Y101: the SD card is out of reach in
+ * the built CU; settles V-056: restored on wake, no keep-alive). EEPROM emulation
+ * wears its flash evenly; one write a key-off. ---- */
+static const int MEM_ADDR = 0;
 
 /* mem_crc / mem_defaults live in climate.h (tested on the desktop). */
 static void mem_load() {
-    File f = SD.open(MEM_FILE, FILE_READ);
-    if (f && f.read((uint8_t *)&dcu.mem, sizeof dcu.mem) == (int)sizeof dcu.mem
-          && dcu.mem.crc == mem_crc(&dcu.mem)) { f.close(); return; }
-    if (f) f.close();
-    mem_defaults(&dcu.mem);              /* missing/corrupt: safe defaults */
+    EEPROM.get(MEM_ADDR, dcu.mem);
+    if (dcu.mem.crc != mem_crc(&dcu.mem)) mem_defaults(&dcu.mem);   /* blank or corrupt: defaults */
 }
 static void mem_save() {
     dcu.mem.crc = mem_crc(&dcu.mem);
-    File f = SD.open(MEM_FILE, FILE_WRITE_BEGIN);
-    if (f) { f.write((const uint8_t *)&dcu.mem, sizeof dcu.mem); f.close(); }
+    EEPROM.put(MEM_ADDR, dcu.mem);
 }
+
+/* ---- the screen on SPI1 (st7789.h's four calls; SN34) ---- */
+static const SPISettings SCR_SPI(SCR_SPI_HZ, MSBFIRST, SPI_MODE0);
+void scr_hal_cmd(uint8_t c) {
+    SPI1.beginTransaction(SCR_SPI); digitalWrite(PIN_SCR_DC, LOW); digitalWrite(PIN_SCR_CS, LOW);
+    SPI1.transfer(c);
+    digitalWrite(PIN_SCR_CS, HIGH); SPI1.endTransaction();
+}
+void scr_hal_data(const uint8_t *d, uint32_t n) {
+    SPI1.beginTransaction(SCR_SPI); digitalWrite(PIN_SCR_DC, HIGH); digitalWrite(PIN_SCR_CS, LOW);
+    SPI1.transfer(d, nullptr, n);
+    digitalWrite(PIN_SCR_CS, HIGH); SPI1.endTransaction();
+}
+void scr_hal_reset(uint8_t asserted) { digitalWrite(PIN_SCR_RST, asserted ? LOW : HIGH); }
+void scr_hal_delay_ms(uint32_t ms)   { delay(ms); }
 
 /* ---- the expander's bus (tca9539.h's four calls) ---- */
 uint8_t exp_hal_write(uint8_t addr, const uint8_t *buf, uint8_t n) {
@@ -222,13 +252,20 @@ static void exp_init_both() {
     if (!exp2_init(&exp_io2))     Serial.println("TCA9539 U13 silent - no wake request, retrying");
 }
 
-/* A STATUS line falling (BTS3011TE: latched over-temperature or a short).
- * Read and reported, not acted on - which seat tripped is not told apart, and
- * the dash stage clears itself with IN low each PWM period (confirm, S-487). */
+/* The dash stage's STATUS falling (BTS3011TE: latched over-temperature or a short):
+ * read and reported - the stage clears itself with IN low each PWM period (confirm,
+ * S-487). The seats' faults come from their sense on U15 (sense.h). */
 static void status_edges(uint16_t was, uint16_t now_in) {
     uint16_t fell = (uint16_t)(was & ~now_in);
-    if (fell & EXP2_SEAT_STATUS) Serial.println("seat switch STATUS low (U13 P00)");
     if (fell & EXP2_DASH_STATUS) Serial.println("dash-light stage STATUS low (U13 P03)");
+}
+static uint8_t fault_was[ADS_COUNT];
+static void sense_faults() {
+    static const char *const NAME[ADS_COUNT] = { "driver seat", "passenger seat", "mirror heat", "windows" };
+    for (int i = 0; i < ADS_COUNT; i++) {
+        if (sense.fault[i] && !fault_was[i]) { Serial.print(NAME[i]); Serial.println(" switch reports a fault (U15)"); }
+        fault_was[i] = sense.fault[i];
+    }
 }
 
 /* Inputs on INT (wired-OR: both are read, which clears both) or every
@@ -254,18 +291,17 @@ static void exp_service(uint32_t now) {
 static void all_outputs_off() {
     for (int i = 0; i < CMF_COUNT; i++) digitalWrite(PIN_COMFORT[i], LOW);
     for (int i = 0; i < 4; i++) digitalWrite(PIN_WIN[i], LOW);
-    digitalWrite(PIN_REL_HATCH, LOW); digitalWrite(PIN_REL_FUEL, LOW);
     exp_write_outputs(&exp_io, 0);      /* DRV8962 asleep, every EN off, STB low */
-    exp2_write_outputs(&exp_io2, 0);    /* the wake request off */
+    exp2_write_outputs(&exp_io2, 0);    /* the wake request, the releases and the seats' DEN off */
     drv.awake = 0;
     analogWrite(PIN_BLOWER, 0);
 }
 
+static uint8_t cmf_out[CMF_COUNT];
 static void apply_outputs(uint32_t now) {
-    uint8_t ok = comfort_permitted(&dcu);
-    for (int i = 0; i < CMF_COUNT; i++)
-        digitalWrite(PIN_COMFORT[i], (ok && dcu.comfort_on[i]) ? HIGH : LOW);
-    analogWrite(PIN_BLOWER, (int)blower_duty_pct(dcu.mem.blower) * 255 / 100);
+    comfort_drive(&dcu, now, cmf_out);                       /* the seats' levels as slow duty */
+    for (int i = 0; i < CMF_COUNT; i++) digitalWrite(PIN_COMFORT[i], cmf_out[i] ? HIGH : LOW);
+    analogWrite(PIN_BLOWER, (int)blower_out_pct(&dcu.mem) * 255 / 100);
     analogWrite(PIN_DASH, dash_pwm(dcu.mem.dash_pct));       /* SN31; re-muxes the pin after a sleep */
 
     int i = servo_seq_step(&servo_seq, dcu.mem.cal, now);   /* one servo at a time (D-379) */
@@ -289,6 +325,8 @@ static void dcu_sleep() {
                                                          * re-initialised on the way back */
     is31_reg(LED_PLATE_ADDR, IS3218_SHUTDOWN, 0x00);
     lights.ok_panel = lights.ok_plate = 0;
+    scr_hal_cmd(0x28); scr_hal_cmd(0x10);                 /* DISPOFF, SLPIN: the screen asleep */
+    scr_st.valid = 0;
     for (int i = 0; i < SRV_COUNT; i++) if (servo[i].attached()) servo[i].detach();
     memset(servo_seq.applied, 0, sizeof servo_seq.applied);   /* re-attach one at a time */
     enc_timer.end();
@@ -304,6 +342,7 @@ static void dcu_sleep() {
     detachInterrupt(digitalPinToInterrupt(PIN_CENTRE_PUSH));
     lights.t_init = millis() - LIGHTS_RETRY_MS;   /* the LED drivers re-initialised on the next loop */
     cur.ok = 0; cur.t_init = millis() - CUR_RETRY_MS;   /* the CUR set up again at once */
+    scr_init();                                          /* the screen woken and drawn afresh */
     for (int r = 0; r < PANEL_ROWS; r++) pinMode(PIN_ROW[r], INPUT);
     enc_timer.begin(enc_isr, 1000);
     attachInterrupt(digitalPinToInterrupt(PIN_EXP_INT), exp_isr, FALLING);
@@ -321,15 +360,15 @@ void setup() {
      * (DRV8962 asleep, CAN transceiver in normal mode) */
     pinMode(PIN_EXP_RESET, OUTPUT); exp_hal_reset(1);
     const int outs[] = { PIN_COMFORT[0], PIN_COMFORT[1], PIN_COMFORT[2], PIN_COMFORT[3], PIN_COMFORT[4],
-                         PIN_WIN[0], PIN_WIN[1], PIN_WIN[2], PIN_WIN[3], PIN_REL_HATCH, PIN_REL_FUEL,
-                         PIN_BLOWER };
+                         PIN_WIN[0], PIN_WIN[1], PIN_WIN[2], PIN_WIN[3], PIN_BLOWER };
     for (int p : outs) { pinMode(p, OUTPUT); digitalWrite(p, LOW); }
     analogWriteFrequency(PIN_BLOWER, 25000);
     analogWriteFrequency(PIN_DASH, DASH_PWM_HZ);   /* QuadTimer1 ch 2 - pin 10's ch 0 keeps 25 kHz */
     analogWrite(PIN_DASH, dash_pwm(DASH_PCT_MAX)); /* full until the memory is read, as in a reset */
     for (int k = 0; k < PANEL_ROWS; k++) pinMode(PIN_ROW[k], INPUT);
     for (int c = 0; c < PANEL_COLS; c++) pinMode(PIN_COL[c], INPUT_PULLUP);
-    /* 17 / 20 / 21 (the old stick lines) are left as inputs: unread since Y80 */
+    pinMode(PIN_SCR_CS, OUTPUT);  digitalWrite(PIN_SCR_CS, HIGH);    /* the screen deselected */
+    pinMode(PIN_SCR_DC, OUTPUT);  pinMode(PIN_SCR_RST, OUTPUT);
     pinMode(PIN_CENTRE_PUSH, INPUT_PULLUP);
     for (int i = 0; i < ENC_COUNT; i++) {
         pinMode(PIN_ENC_A[i], INPUT_PULLUP); pinMode(PIN_ENC_B[i], INPUT_PULLUP);
@@ -337,9 +376,8 @@ void setup() {
     }
     analogReadResolution(12);
 
-    if (!SD.begin(BUILTIN_SDCARD)) Serial.println("SD missing — defaults, no persistence");
     mem_load();
-    dcu.cabin_c = TEMP_INVALID;
+    dcu.cabin_c = dcu.outside_c = TEMP_INVALID;
     mode_to_servos(&dcu);
     enforce_seat_interlock(&dcu);
 
@@ -357,6 +395,9 @@ void setup() {
     if (!lights_init_plate(&lights)) Serial.println("plate LED driver (0x54) silent - retrying");
     cur.t_init = millis();
     if (!cur_init(&cur)) Serial.println("CUR expander (0x20) silent - no releases, mirror control or screen knob, retrying");
+    if (!sense_start(&sense, millis())) Serial.println("ADC U15 (0x48) silent - no current sense, retrying");
+    SPI1.begin();                       /* 26 MOSI1 / 27 SCK1 (SN34) */
+    scr_init();
 
     ACAN_T4_Settings settings(CAN_BITRATE);
     const uint32_t err = ACAN_T4::can2.begin(settings);
@@ -385,24 +426,30 @@ void loop() {
     int sk_d = cur_knob_take(&cur);
     if (sk_d) last_activity = now;
     sknob_step(&sknob, &dcu.mem.disp_pct, down, sk_d, now); /* pages, or the display level after a click */
-    digitalWrite(PIN_REL_HATCH, panel.rel_sel == PK_HATCH     ? HIGH : LOW);
-    digitalWrite(PIN_REL_FUEL,  panel.rel_sel == PK_FUEL_DOOR ? HIGH : LOW);
-    exp2_write_outputs(&exp_io2, panel.wake_req ? EXP2_WAKE : 0);   /* SN21 on U13 P02 (D-577) */
+    /* U13: the wake request (SN21), the release selects (SN23, Y98 - before 0x400 goes, D-370)
+     * and the seat switches' diagnosis lines (sense.h) in one write */
+    uint16_t u13 = (uint16_t)((panel.wake_req ? EXP2_WAKE : 0)
+                              | (panel.rel_sel == PK_HATCH ? EXP2_REL_HATCH : 0)
+                              | (panel.rel_sel == PK_FUEL_DOOR ? EXP2_REL_FUEL : 0)
+                              | sense_select(cmf_out));
+    exp2_write_outputs(&exp_io2, u13);
     panel_keys_t pk;
     if (dcu.pmu_alive && panel_frame_due(&keys_tx, down, held, (int8_t)sknob.count, disp_level(&dcu.mem), now, &pk))
         send_frame(ID_PANEL_KEYS, &pk);
 
-    /* knobs and climate keys: the centre knob's modes, the seat knobs (D-492);
-     * its push held a second sets the dash-light level (D-578) */
-    knob_hold(&knob, held, now);
-    panel_apply(&dcu, &knob, pressed, enc_take(ENC_CENTRE),
-                enc_take(ENC_SEAT_DRV), enc_take(ENC_SEAT_PASS), now);
+    /* knobs and climate keys: the centre knob's modes, the seat knobs (D-492); its
+     * push: a click the fan, a hold the climate off, held and turned the dash level (D-714) */
+    dcu.cabin_c   = ntc_to_c((uint16_t)analogRead(PIN_CABIN_NTC));
+    dcu.outside_c = ntc_to_c((uint16_t)analogRead(PIN_OAT_NTC));
+    uint8_t click;
+    int centre = knob_push(&knob, &dcu.mem, (uint8_t)((down & PK_CENTRE_PUSH) != 0), enc_take(ENC_CENTRE), now, &click);
+    panel_apply(&dcu, &knob, pressed, click, centre, enc_take(ENC_SEAT_DRV), enc_take(ENC_SEAT_PASS), now);
     mirror_defog_step(&mdefog, &dcu, pressed, now);         /* its own key (D-492) */
-    dcu.cabin_c = ntc_to_c((uint16_t)analogRead(PIN_CABIN_NTC));
-    outside_c   = ntc_to_c((uint16_t)analogRead(PIN_OAT_NTC));
+    thermal_step(&dcu, tempmonGetTemp());                   /* D-734 */
 
-    /* the screen's content (no driver yet, P201) and the lights (D-458, D-492) */
-    screen_build(&scr, &knob, &dcu.mem, outside_c);
+    /* the screen (st7789.h draws what screen.h says) and the lights (D-458, D-492, D-714) */
+    screen_build(&scr, &knob, &dcu.mem, dcu.outside_c);
+    if (dcu.pmu_alive) scr_render(&scr_st, &scr);
     light_in.pmu_alive       = dcu.pmu_alive;
     light_in.key_pos         = dcu.key_pos;
     light_in.headlight       = headlight;
@@ -415,9 +462,13 @@ void loop() {
     light_in.wink_l = light_in.wink_r = 0;                  /* the PMU's A8 export, F-009 */
     light_in.hazard = 0;                                    /* likewise (D-589's lit triangle) */
     light_in.dash_pct        = dcu.mem.dash_pct;            /* one level with the lamps (D-577) */
+    light_in.climate_off     = dcu.mem.climate_off;
+    light_in.screen_on       = (uint8_t)(scr.page != SCR_OFF);
+    light_in.shed            = dcu.shed;
     lights_step(&light_in, &light_out);
     lights_write(&lights, &light_out, now);
-    dcu.bus_current_ca = comfort_current_ca((uint16_t)analogRead(PIN_CURRENT), CURRENT_ZERO);
+    if (sense_service(&sense, now)) sense_faults();         /* U15, one input a conversion */
+    dcu.bus_current_ca = sense_bus_ca(&sense);              /* 0x310 (SN13's shunt retired) */
 
     /* windows (D-363) */
     uint8_t body = body_permitted(&dcu), up, dn;
