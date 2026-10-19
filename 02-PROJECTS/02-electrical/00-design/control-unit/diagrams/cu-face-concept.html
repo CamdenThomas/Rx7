@@ -91,6 +91,9 @@ p { margin: 0; max-width: 70ch; }
 .face { fill: var(--face); }
 .night .face { fill: var(--face-night); }
 .bezel { fill: #050607; }
+.usb-pocket { fill: var(--slot); stroke: var(--rim); stroke-width: 4; }
+.night .usb-pocket { fill: var(--slot-night); }
+.usb-port { fill: #000; stroke: var(--tick); stroke-width: 3; }
 .ink { font-family: var(--f-mono); fill: var(--stage-ink); }
 .dim { stroke: var(--stage-ink); stroke-width: 3; fill: none; }
 .hu-nose { fill: var(--hu); }
@@ -205,9 +208,9 @@ ol.guesses b { font-weight: 600; }
 <main id="page" data-green="pure">
 
   <header style="display:flex;flex-direction:column;gap:10px">
-    <div class="eyebrow">1982 RX-7 · Control Unit face · eighth pass, ruled D-602, 15 October 2026</div>
+    <div class="eyebrow">1982 RX-7 · Control Unit face · ninth pass, ruled D-602 and D-705, 19 October 2026</div>
     <h1>Control Unit face, one short row</h1>
-    <p class="lede">The face is now exactly as wide as the stereo's face, 171 mm, and as short as the controls allow: one inch, 25.4 mm, to start. Left to right: driver window, driver seat, the screen, the four keys stacked, the centre knob with its ring, passenger seat, passenger window. Every size follows the face's height, so the slider under the drawing shows how short it can go before something gets too small to press. Ruled as the CU's face (D-602). The boards follow it at the CAD pass (Y70); the box's current plan is cu-plan.svg in this folder.</p>
+    <p class="lede">The face is exactly as wide as the stereo's face, 171 mm, and its case exactly as wide as the stereo's chassis, 178 mm. That width never changes, whatever is added (D-705). One row, one inch tall, 25.4 mm, to start. Left to right: the driver's USB-C, driver window, driver seat, the screen, the four keys stacked, the centre knob with its ring, passenger seat, passenger window, the passenger's USB-C. The controls are smaller than the eighth pass, and the USB-C sockets sit in pockets angled down at the very ends. Every size follows the face's height, so the slider under the drawing shows how short it can go before something gets too small to press. The boards follow it at their redraw (Y54, Y94).</p>
     <p class="lede">An orange tag <span class="g">n</span> marks a choice the drawing made that you did not state. The list at the bottom says what each one chose.</p>
   </header>
 
@@ -316,26 +319,28 @@ ol.guesses b { font-weight: 600; }
   <section aria-labelledby="h-box">
     <h2 id="h-box">What a short face means for the box behind it</h2>
     <p>What the face set up for the boards, and how it was settled. The boards are redrawn to it at the CAD pass (Y70).</p>
-    <p><b>Width.</b> A 171 mm face leaves about 164 mm for the box behind it once the face overlaps its edges. The CU carrier is drawn 180 mm wide and the face board 180 mm, so both get narrower when they are redrawn (Y70). D-542 named exactly this as the cost of matching the stereo's width.</p>
-    <p><b>Height.</b> The box behind the face is about 50 mm tall, because the carrier and its 64-way header stand about 49 mm (D-594). A face 25 mm tall cannot cover it, so it cannot slide in from the front the way the stereo does (D-481). Settled (D-604, (a)): the box stays about 50 mm tall, stepping up behind the dash, and is fitted from behind; the connectors are unchanged. Its comfort feed comes in on its own 2-way plug beside the header (D-612).</p>
+    <p><b>Width.</b> Fixed (D-705): the face is the stereo's 171 mm face and the case is the stereo's 178 mm chassis, the face set in 3.5 mm a side exactly as the stereo's is. Inside the case the carrier can be at most 170 mm wide; it is drawn 180, as is the face board, so both come down at their redraw (Y54, Y94). Anything that does not fit inside 178 mm changes, never the width.</p>
+    <p><b>Height.</b> The box behind the face is about 50 mm tall, because the carrier and its 64-way header stand about 49 mm (D-594). A face 25 mm tall cannot cover it, so it cannot slide in from the front the way the stereo does (D-481). Settled (D-604, (a)): the box stays about 50 mm tall, stepping up behind the dash, and is fitted from behind.</p>
+    <p><b>The connector.</b> The back carries the 149 mm 64-way header, and the comfort power came in on a small 2-way plug beside it, because the header's pins carry 7.5 A each and the comfort feed is 25 A. Inside 178 mm there is no room beside the header any more. Block 02.23 asks which single connector it becomes: the 64-way alone with the comfort power split into three fused feeds over its spare pins, two identical 24-way headers side by side, or a pigtail.</p>
   </section>
 
   <section aria-labelledby="h-guess">
     <h2 id="h-guess">What the drawing guessed</h2>
     <p>Everything below was chosen so the sketch would work. Any of it can change.</p>
     <ol class="guesses" id="guesses">
-      <li><span class="g">1</span><span><b>The width, 171 mm.</b> This is the published width of the DMH-W4660NEX's face (the "nose"), from Pioneer's manual. Its chassis behind the face is 178 mm. Nothing has been measured, so check it when the stereo is in hand. The controls are spread to fill the width, with 3 mm left at each end.</span></li>
+      <li><span class="g">1</span><span><b>The width, 171 mm.</b> This is the published width of the DMH-W4660NEX's face (the "nose"), from Pioneer's manual. Its chassis behind the face is 178 mm. Nothing has been measured, so check it when the stereo is in hand. The case is the chassis's 178 mm. Both are fixed whatever stereo is chosen (D-705). The controls fill the width, with 3 mm left at each end.</span></li>
       <li><span class="g">2</span><span><b>The height.</b> Starts at one inch, 25.4 mm, with 1.6 mm of face above and below the tallest control. The slider runs from 22 to 32 mm and every control is sized from it.</span></li>
       <li><span class="g">3</span><span><b>The screen.</b> Two dots wide for every dot tall, a 128 × 64 display as before. Its window is the height of the key stack less a 0.8 mm bezel: about 41 × 20.6 mm at one inch, roughly a 1.8 inch display. No part has been chosen. A wide 256 × 64 display would fill more of the row, if you want the screen bigger rather than the gaps.</span></li>
-      <li><span class="g">4</span><span><b>The four keys.</b> 11 mm wide, stacked 0.8 mm apart, together exactly the screen's height. At one inch each key is about 5 mm tall. The order from the top is a guess: fan mode, recirculate, rear-glass defog, mirror defog.</span></li>
+      <li><span class="g">4</span><span><b>The four keys.</b> 10 mm wide, stacked 0.8 mm apart, together exactly the screen's height. At one inch each key is about 5 mm tall. The order from the top is a guess: fan mode, recirculate, rear-glass defog, mirror defog.</span></li>
       <li><span class="g">5</span><span><b>The key lights.</b> With the lights on, a key's symbol glows at about 40 % and its edge faintly. While its function is on, the symbol is at full brightness and the edge glows, with the lights on or off. "The lights" is taken as the park and head lamps, the same as the rest of the dash.</span></li>
-      <li><span class="g">6</span><span><b>The "joystick".</b> Read as the centre knob, since it is the control with the light ring. It still turns and pushes, and its ring is 1.4 mm wide, lit only with the lights and only at the soft level of the other symbols; it has no bright state, because the screen shows what the knob is setting. All three knobs are the same size: 17.4 mm across at one inch, up to 19 mm on a taller face. If you meant a real joystick in place of the knob, say so.</span></li>
-      <li><span class="g">7</span><span><b>The seat knobs.</b> The same size as the centre knob, with the six level lights moved into a tight arc just above the knob, 1.6 mm dots, since there is no room for the old arc. They still turn only, off in the middle.</span></li>
-      <li><span class="g">8</span><span><b>The window switches.</b> A sprung paddle in an 8.5 mm wide slot as tall as the face allows. The paddle is 7 × 8 mm with the window symbol on it, pushed up or down and springing back.</span></li>
-      <li><span class="g">9</span><span><b>The spacing.</b> The same gap between every pair of neighbours, 5 mm at one inch: window, seat, screen, keys, knob, seat, window. The screen and keys are wider than the knob, so the middle three sit slightly left of centre.</span></li>
+      <li><span class="g">6</span><span><b>The "joystick".</b> Read as the centre knob, since it is the control with the light ring. It still turns and pushes, and its ring is 1.2 mm wide, lit only with the lights and only at the soft level of the other symbols; it has no bright state, because the screen shows what the knob is setting. All three knobs are the same size, smaller than the last pass: 14 mm across (17.4 before), and no larger on a taller face. If you meant a real joystick in place of the knob, say so.</span></li>
+      <li><span class="g">7</span><span><b>The seat knobs.</b> The same size as the centre knob, with the six level lights in a tight arc just above the knob, 1.4 mm dots, since there is no room for the old arc. They still turn only, off in the middle.</span></li>
+      <li><span class="g">8</span><span><b>The window switches.</b> A sprung paddle in a 7 mm wide slot as tall as the face allows, just inboard of the USB-C pocket. The paddle is 5.6 × 7 mm with the window symbol on it, pushed up or down and springing back.</span></li>
+      <li><span class="g">9</span><span><b>The spacing.</b> The same gap between every pair of neighbours, about 3.8 mm at one inch: USB-C, window, seat, screen, keys, knob, seat, window, USB-C. The screen and keys are wider than the knob, so the middle three sit slightly left of centre.</span></li>
       <li><span class="g">10</span><span><b>The "easy to press" floors.</b> A key at least 4.5 mm tall. A knob at least 12 mm across. A screen at least 15 mm tall so the small numbers stay readable from the seat. These are judgement, not measured; try a 4.5 mm key and a 12 mm knob in hand before trusting them.</span></li>
-      <li><span class="g">11</span><span><b>The box behind.</b> Neither way of covering the 50 mm box is chosen; see the section above. Nothing is redrawn until the face is settled.</span></li>
+      <li><span class="g">11</span><span><b>The box behind.</b> 178 wide, 50 tall, fitted from behind (D-604, D-705); its one connector is block 02.23.</span></li>
       <li><span class="g">12</span><span><b>Climate off.</b> A hold is taken as 0.7 s or more. Holding and letting go without turning switches the climate off: the blower and the compressor stop and the screen goes dark. The fan-mode and recirculate keys go dark too, with no soft glow even with the lights on. The seats, both defoggers and the windows keep working. While it is off, turning the knob does nothing, and a click or another hold turns it back on at the last settings. Holding and turning still sets the dash lights; the screen lights only to show the level, then goes dark again. This keeps D-578, which reads "hold its push and turning it". The hold is now hold-and-turn rather than hold, then turn. Recorded once the face is settled.</span></li>
+      <li><span class="g">13</span><span><b>The USB-C pockets.</b> One at each end (D-691, placed by D-705): the driver's is the stereo's pass-through, power and music; the passenger's charges only. Each socket stands upright, so its pocket is narrow and tall, 7.4 × 15 mm, room for a plug's overmould turned on its side, with the socket inside tilted 30° down so the cable hangs. 3 mm of face is left outboard of each, so the tilted plug clears the case. The tilt, the pocket's depth and the module behind it are guesses until a coupler and a charger module are in hand (P267, P268).</span></li>
     </ol>
   </section>
 </main>
@@ -366,33 +371,38 @@ ol.guesses b { font-weight: 600; }
 
   /* ---------- where everything goes, in mm, from the face's height ---------- */
   function geo(H) {
+    /* D-705: small controls, one row, the USB-C pockets at the ends, the same gap everywhere */
     var g = { H: H, W: FACE_W, edge: 1.6, end: 3 };
     var inner = H - 2 * g.edge;
     g.inner = inner; g.cy = H / 2;
     g.bez = 0.8;
     g.scrH = Math.min(inner - 2 * g.bez, 24); g.scrW = g.scrH * 2;
     g.bezH = g.scrH + 2 * g.bez; g.bezW = g.scrW + 2 * g.bez;
-    g.keyGap = 0.8; g.keyW = 11; g.keyH = (g.bezH - 3 * g.keyGap) / 4;
-    /* one knob size for all three: the largest that leaves room for the centre knob's ring
-       and for the seat knobs' level lights, which hug the knob 0.8 mm off its edge */
-    g.ringW = 1.4; g.ledDot = 0.8;
-    g.knobR = Math.min(inner / 2 - g.ringW - 0.4, inner / 2 - 2 * g.ledDot - 0.8, 9.5);
+    g.keyGap = 0.8; g.keyW = 10; g.keyH = (g.bezH - 3 * g.keyGap) / 4;
+    /* one knob size for all three, 14 across at most: the ring and the seat lights hug it */
+    g.ringW = 1.2; g.ledDot = 0.7;
+    g.knobR = Math.min(inner / 2 - g.ringW - 0.4, inner / 2 - 2 * g.ledDot - 0.8, 7);
     g.seatKR = g.knobR;
     g.ringR = g.knobR + 0.4 + g.ringW;
     g.ledR = g.knobR + 0.8 + g.ledDot;
     g.seatHalf = Math.max(g.seatKR, g.ledR * Math.sin(75 * Math.PI / 180) + g.ledDot);
-    g.slotW = 8.5; g.slotH = Math.min(inner, 26); g.padW = 7; g.padH = Math.min(8, g.slotH * 0.36);
-    /* seven items, the same gap between every pair */
-    g.gap = (FACE_W - 2 * g.end - 2 * g.slotW - 4 * g.seatHalf - g.bezW - g.keyW - 2 * g.ringR) / 6;
+    g.slotW = 7; g.slotH = Math.min(inner, 26); g.padW = 5.6; g.padH = Math.min(7, g.slotH * 0.34);
+    /* a USB-C pocket, the socket standing upright: room for the plug's overmould (about 6.5 x 12.2)
+       going in at 30 degrees down; 3 mm of face outboard of it keeps the plug clear of the case */
+    g.usbW = 7.4; g.usbH = Math.min(inner, 15); g.usbTilt = 30;
+    /* nine items, the same gap between every pair */
+    g.gap = (FACE_W - 2 * g.end - 2 * g.usbW - 2 * g.slotW - 4 * g.seatHalf - g.bezW - g.keyW - 2 * g.ringR) / 8;
     g.inGap = g.gap;
     var x = g.end;
+    g.usbLx = x + g.usbW / 2; x += g.usbW + g.gap;
     g.winLx = x + g.slotW / 2; x += g.slotW + g.gap;
     g.seatLx = x + g.seatHalf; x += 2 * g.seatHalf + g.gap;
     g.scrX = x; x += g.bezW + g.gap;
     g.keyX = x + g.keyW / 2; x += g.keyW + g.gap;
     g.knobX = x + g.ringR; x += 2 * g.ringR + g.gap;
     g.seatRx = x + g.seatHalf; x += 2 * g.seatHalf + g.gap;
-    g.winRx = x + g.slotW / 2;
+    g.winRx = x + g.slotW / 2; x += g.slotW + g.gap;
+    g.usbRx = x + g.usbW / 2;
     return g;
   }
 
@@ -503,6 +513,22 @@ ol.guesses b { font-weight: 600; }
     }
     return o;
   }
+  /* a USB-C socket in a pocket tilted 30 degrees down: seen face-on the socket sits low in the
+     pocket and the plug goes in pointing down; driver's: the stereo's pass-through (a note),
+     passenger's: charge only (a bolt) */
+  function usb(g, x, side) {
+    var cy = g.cy * U, w = g.usbW * U, h = g.usbH * U;
+    var pw = 3.3 * U, ph = 8.9 * Math.cos(g.usbTilt * Math.PI / 180) * U, py = cy + h * 0.1;
+    var o = '<rect x="' + f1(x - w / 2) + '" y="' + f1(cy - h / 2) + '" width="' + f1(w) + '" height="' + f1(h) + '" rx="' + f1(Math.min(18, w * 0.3)) + '" class="usb-pocket"><title>' +
+      (side === 'd' ? 'USB-C, the stereo\u2019s pass-through: power and music' : 'USB-C, charge only') + ', angled down</title></rect>' +
+      '<rect x="' + f1(x - pw / 2) + '" y="' + f1(py - ph / 2) + '" width="' + f1(pw) + '" height="' + f1(ph) + '" rx="' + f1(pw / 2) + '" class="usb-port"/>';
+    var gy = cy - h / 2 - 2.6 * U, k = 0.42;
+    var glyph = side === 'd'
+      ? '<path class="sym" d="M-8 14 a7 6 0 1 0 0.1 0 M-1 14 V-22 L18 -16 V8 M18 8 a7 6 0 1 0 0.1 0"/>'
+      : '<path class="sym" d="M6 -26 L-12 4 H2 L-6 26 L14 -6 H0 Z"/>';
+    if (gy > 1.2 * U) o += '<g class="glow nohit" transform="translate(' + f1(x) + ' ' + f1(gy) + ') scale(' + k + ')">' + glyph + '</g>';
+    return o;
+  }
   function seat(g, cx, cy, st, key, live) {
     var o = '', i, a, lit, cls, R = g.ledR * U, kr = g.seatKR * U;
     for (i = 0; i < 6; i++) {
@@ -533,20 +559,23 @@ ol.guesses b { font-weight: 600; }
     h += knob(g.knobX * U, cy, g.knobR * U, s.angle, 'c', live);
     h += seat(g, g.seatLx * U, cy, s.seatL, 'sl', live) + seat(g, g.seatRx * U, cy, s.seatR, 'sr', live);
     h += win(g, g.winLx * U, 'd', s, live) + win(g, g.winRx * U, 'p', s, live);
+    h += usb(g, g.usbLx * U, 'd') + usb(g, g.usbRx * U, 'p');
 
     if (o.dims) {
       var wy = H + 130;
-      h += '<path d="M0 ' + f1(wy) + ' H' + W + ' M0 ' + f1(wy - 16) + ' V' + f1(wy + 16) + ' M' + W + ' ' + f1(wy - 16) + ' V' + f1(wy + 16) + '" class="dim"/>' + ink(W / 2, wy + 44, FACE_W + ' mm, the stereo face’s width', 28);
+      h += '<path d="M0 ' + f1(wy) + ' H' + W + ' M0 ' + f1(wy - 16) + ' V' + f1(wy + 16) + ' M' + W + ' ' + f1(wy - 16) + ' V' + f1(wy + 16) + '" class="dim"/>' + ink(W / 2, wy + 44, FACE_W + ' mm, the stereo face’s width - fixed (D-705)', 28);
       h += '<path d="M-50 0 V' + f1(H) + ' M-66 0 H-34 M-66 ' + f1(H) + ' H-34" class="dim"/>' + ink(-64, H / 2, f1(g.H) + ' mm', 26, 'middle', ' transform="rotate(-90 ' + f1(-64) + ' ' + f1(H / 2) + ')"');
       var ly = H + 46;
+      h += ink(g.usbLx * U, ly, 'USB-C', 20) + ink(g.usbRx * U, ly, 'USB-C', 20);
       h += ink(g.winLx * U, ly, 'WINDOW', 20) + ink(g.seatLx * U, ly, 'SEAT', 20) + ink((g.scrX + g.bezW / 2) * U, ly, 'SCREEN', 20) +
         ink(g.keyX * U, ly, 'KEYS', 20) + ink(g.knobX * U, ly, 'KNOB', 20) + ink(g.seatRx * U, ly, 'SEAT', 20) + ink(g.winRx * U, ly, 'WINDOW', 20);
       h += ink(0, H + 90, 'DRIVER SIDE (LEFT)', 22, 'start') + ink(W, H + 90, 'PASSENGER SIDE', 22, 'end');
     }
     if (o.markers) {
       var cyt = -150;
-      h += chip(1, W / 2 + 330, H + 162) + chip(2, -64, cyt, -64, -10);
+      h += chip(1, W / 2 + 470, H + 162) + chip(2, -64, cyt, -64, -10);
       h += chip(8, g.winLx * U, cyt, g.winLx * U, (g.cy - g.slotH / 2) * U);
+      h += chip(13, g.usbLx * U, cyt, g.usbLx * U, (g.cy - g.usbH / 2) * U - 40);
       h += chip(7, g.seatLx * U, cyt, g.seatLx * U, (g.cy - g.ledR) * U - 8);
       h += chip(3, (g.scrX + g.bezW / 2) * U, cyt, (g.scrX + g.bezW / 2) * U, by);
       h += chip(4, g.keyX * U, cyt, g.keyX * U, by);
@@ -566,6 +595,7 @@ ol.guesses b { font-weight: 600; }
       ['Centre knob', f1(2 * g.knobR) + ' across', 'ring ' + f1(g.ringW) + ' mm wide, ' + f1(2 * g.ringR) + ' across its outside', 2 * g.knobR < FLOOR.knob],
       ['Seat knob', f1(2 * g.seatKR) + ' across', 'level lights in an arc ' + f1(2 * g.ledR) + ' across', 2 * g.seatKR < FLOOR.knob],
       ['Window switch', f1(g.slotW) + ' × ' + f1(g.slotH) + ' slot', 'paddle ' + f1(g.padW) + ' × ' + f1(g.padH), false],
+      ['USB-C pocket', f1(g.usbW) + ' × ' + f1(g.usbH), 'at each end, the socket upright, tilted ' + g.usbTilt + '° down', false],
       ['Gap between items', f1(g.gap), g.gap < 1.5 ? 'too tight: the row is full' : 'the same between every pair of neighbours', g.gap < 1.5]
     ];
     var t = '<thead><tr><th>Control</th><th>mm</th><th>Notes</th></tr></thead><tbody>';

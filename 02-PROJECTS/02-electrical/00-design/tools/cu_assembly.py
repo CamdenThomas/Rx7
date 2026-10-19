@@ -317,16 +317,7 @@ def derive(P, src):
     D.face_w_typed = P["FACE_W"] is not None
     D.face_w = P["FACE_W"] if D.face_w_typed else D.body_w_need + 2 * BZX
     D.xc = D.face_w / 2.0
-    bzx = BZX
-    if D.face_w_typed and BZX < 0 and D.face_w - 2 * BZX < D.body_w_need - eps:
-        # the face is set in from the body (the body behind the dash, D-604): a typed face does
-        # not cap the body, which grows about the face's centre to what the carrier and the rear
-        # plate's connectors need (the face's overlap is then what is left, not BEZEL_OVERLAP_X)
-        bzx = (D.face_w - D.body_w_need) / 2.0
-        D.notes.append("the body is %s wide behind the %s face - what the carrier and the rear plate "
-                       "need - so the face is set in %s a side, not BEZEL_OVERLAP_X %s"
-                       % (n(D.body_w_need), n(D.face_w), n(-bzx), n(BZX)))
-    D.bx0, D.bx1 = bzx, D.face_w - bzx
+    D.bx0, D.bx1 = BZX, D.face_w - BZX
     # how far inside the face's edge the front frame's opening begins: flush with the body's
     # inside, or FRAME_LAND where the face is set in further than the wall is thick
     land = P["FRAME_LAND"]
@@ -592,6 +583,12 @@ def derive(P, src):
     i = P["PANEL_HOLE_INSET"]
     D.panel_holes = [(D.px0 + i, D.pz0 + i), (D.px1 - i, D.pz0 + i), (D.px0 + i, D.pz1 - i),
                      (D.px1 - i, D.pz1 - i)]
+    if P.get("PANEL_FIX", "standoffs") == "bushings":
+        # a face too full for corner screws (D-705): the board hangs from the knobs' bushing
+        # nuts through the face, as a head unit's front board does - no standoffs, no holes
+        D.panel_holes = []
+        D.notes.append("PANEL_FIX bushings: the panel board is held by the %d knobs' bushing nuts "
+                       "through the face, no corner standoffs" % sum(1 for c in P["CONTROLS"] if c[1] == "knob"))
     D.header, D.ribbon = None, None
     if D.j4:
         hx = P["PANEL_RIBBON_X"] if P["PANEL_RIBBON_X"] is not None else (D.j4[0] + D.j4[1]) / 2.0
@@ -722,8 +719,8 @@ def validate(P, src, U):
         return problems, D, M                          # the rest would only echo this
     M["panel board to the walls, floor and roof"] = min(
         D.px0 - D.ix0, D.ix1 - D.px1, D.pz0 - D.zf, D.z_ceil - D.pz1), G
-    hole = min(min(x, D.face_w - x, z, D.face_h - z) for (x, z) in D.panel_holes) \
-        - P["SCREW_CLEAR"] / 2.0
+    hole = (min(min(x, D.face_w - x, z, D.face_h - z) for (x, z) in D.panel_holes)
+            - P["SCREW_CLEAR"] / 2.0) if D.panel_holes else P["INSERT_SKIN"]
     if hole < P["INSERT_SKIN"] - eps:
         bad("The panel board's screws come %s from the faceplate's edge, less than INSERT_SKIN "
             "%s: the board (%s x %s) is too large for a %s x %s face. Raise BEZEL_OVERLAP_X / "
@@ -747,7 +744,7 @@ def validate(P, src, U):
                     % (D.face_r_from, n(r), n(lx), n(lz),
                        n(math.floor((lx + lz + math.sqrt(2 * lx * lz)) * 100) / 100.0)))
                 break
-    least = 4 * P["PANEL_HOLE_INSET"]
+    least = 4 * P["PANEL_HOLE_INSET"] if D.panel_holes else 0.0
     if D.pz1 - D.pz0 < least - eps:
         bad("FACE_H %s leaves a panel board only %s tall after PANEL_MARGIN %s a side - no room "
             "for its screws: raise FACE_H to at least %s."

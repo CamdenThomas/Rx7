@@ -68,34 +68,35 @@ HEAD_UNIT = [
 ]
 _HU = {row[0]: row[1] for row in HEAD_UNIT}
 
-# The controls on the face: the eighth-pass face D-602 rules (control-unit/diagrams/cu-face-concept.html,
-# its geo(H) at H = 25.4, the one-inch start): 171 wide, one short row - driver window, driver seat,
-# the screen, the four keys stacked, the centre knob with its ring, passenger seat, passenger window,
-# the same 5.03 gap between neighbours and 3 at each end, 1.6 of face above and below the tallest
-# control. Here x is from the face's centre line (the page's x - 85.5) and z is DOWN from the face's
-# top edge; the layout is kept whole as one block, SKETCH_W x SKETCH_H = 171 x 25.4.
+# The controls on the face: the ninth pass (D-705 on D-602; control-unit/diagrams/cu-face-concept.html,
+# its geo(H) at H = 25.4): 171 wide, one row - the driver's USB-C, driver window, driver seat, the
+# screen, the four keys stacked, the centre knob with its ring, passenger seat, passenger window, the
+# passenger's USB-C, its socket upright in a 7.4 x 15 pocket tilted 30 down (his chat, 2026-10-19);
+# small controls (knobs 14, slots 7, keys 10), the same 3.82 gap between neighbours, 3 at the ends
+# (the tilted plug's room clears the case) and 1.6 above and below. Here x is from the face's centre line (the
+# page's x - 85.5) and z is DOWN from the face's top edge; SKETCH_W x SKETCH_H = 171 x 25.4.
 #   kind     what is cut in the faceplate          the placeholder solid
 #   window   w x h opening                         a thin slab behind it (the display)
 #   knob     KNOB_HOLE_D bushing hole              a cylinder d across, KNOB_PROUD in front
 #   key      w x h + KEY_CLEAR a side              a cap w x h, KEY_PROUD in front
 #   slot     w x h opening                         a paddle, PADDLE_PROUD in front
 #   usb      w x h opening, tilted `tilt` down     a USB-C module (USB_MODULE) behind it, tilted the same
-# Not drawn: the centre knob's 1.4 light ring (21 across) and the seat knobs' six 1.6 level lights in
-# an arc over each (the page's tags 6 and 7) - the face's own lighting, the face board's to carry.
-# Not here: D-691's two USB-C pockets, one at each end - the eighth-pass face has no room for them
-# (its ends are the window switches and 3 mm of edge): block 02.22 asks where they go.
+# Not drawn: the centre knob's 1.2 light ring (17.2 across) and the seat knobs' six 1.4 level lights
+# in an arc over each - the face's own lighting, the face board's to carry.
 CONTROLS = [
     # name                   kind      x        z      size                      the page (x from the left edge)
-    ("window switch left",  "slot",  -78.25, 12.7, {"w": 8.5, "h": 22.2}),     # winLx 7.25, slot 8.5 x 22.2, paddle 7 x 8
-    ("seat knob left",      "knob",  -58.22, 12.7, {"d": 17.4}),               # seatLx 27.28, knob 17.4, its lights 20.6 across
-    ("screen",              "window", -21.03, 12.7, {"w": 41.2, "h": 20.6}),    # scrX 43.07 + bezel 0.8: window 41.2 x 20.6
-    ("key fan mode",        "key",    10.9,   4.08, {"w": 11.0, "h": 4.95}),   # keyX 96.4; four keys 4.95 tall, 0.8 apart, the stack 22.2
-    ("key recirculate",     "key",    10.9,   9.83, {"w": 11.0, "h": 4.95}),
-    ("key rear defog",      "key",    10.9,  15.58, {"w": 11.0, "h": 4.95}),
-    ("key mirror defog",    "key",    10.9,  21.33, {"w": 11.0, "h": 4.95}),
-    ("centre knob",         "knob",   31.93, 12.7, {"d": 17.4}),               # knobX 117.43; the ring to 21
-    ("seat knob right",     "knob",   58.22, 12.7, {"d": 17.4}),               # seatRx 143.72
-    ("window switch right", "slot",   78.25, 12.7, {"w": 8.5, "h": 22.2}),     # winRx 163.75
+    ("USB-C driver",        "usb",   -78.8,  12.7, {"w": 7.4, "h": 15.0, "tilt": 30.0}),   # usbLx 6.7, the socket upright (his chat): the stereo's pass-through (P267)
+    ("window switch left",  "slot",  -67.78, 12.7, {"w": 7.0, "h": 22.2}),     # winLx 17.72, paddle 5.6 x 7
+    ("seat knob left",      "knob",  -51.55, 12.7, {"d": 14.0}),               # seatLx 33.95, its lights 17 across
+    ("screen",              "window", -17.42, 12.7, {"w": 41.2, "h": 20.6}),    # scrX 46.68 + bezel 0.8: window 41.2 x 20.6
+    ("key fan mode",        "key",    12.8,   4.08, {"w": 10.0, "h": 4.95}),   # keyX 98.3; four keys 4.95 tall, 0.8 apart, the stack 22.2
+    ("key recirculate",     "key",    12.8,   9.83, {"w": 10.0, "h": 4.95}),
+    ("key rear defog",      "key",    12.8,  15.58, {"w": 10.0, "h": 4.95}),
+    ("key mirror defog",    "key",    12.8,  21.33, {"w": 10.0, "h": 4.95}),
+    ("centre knob",         "knob",   30.22, 12.7, {"d": 14.0}),               # knobX 115.72; the ring to 17.2
+    ("seat knob right",     "knob",   51.55, 12.7, {"d": 14.0}),               # seatRx 137.05
+    ("window switch right", "slot",   67.78, 12.7, {"w": 7.0, "h": 22.2}),     # winRx 153.28
+    ("USB-C passenger",     "usb",    78.8,  12.7, {"w": 7.4, "h": 15.0, "tilt": 30.0}),   # usbRx 164.3, upright: the charger (P268)
 ]
 # The owner's earlier sketch (180 x 60, ideas I-001 to I-006), which the face was drawn from until
 # D-602: kept for the self-test's older sets, which test the rules written against it.
@@ -156,9 +157,10 @@ REAR_EXTRA_INLET = [
      "inside": 31.0, "outside": 16.0, "z_c": 20.0, "gap": 4.0,
      "page": "DTP04-2P flange receptacle: the connectors builder's 22 x 47 x 22 (Y90); TE's drawing not read - confirm"},
 ]
-# The body is hidden behind the dash (D-604), so "wider" costs the face nothing: drawn as block
-# 02.20's recommendation (a) until he answers it.
-REAR_EXTRA = REAR_EXTRA_INLET
+# D-705: the case is the stereo's 178 chassis, always - the inlet does not fit beside the header
+# inside it, and "wider" is foreclosed. Block 02.23 asks which one connector the back carries; until
+# it is answered nothing is drawn beside the header. REAR_EXTRA_INLET is kept for the self-test.
+REAR_EXTRA = []
 
 # Room kept inside for what the rulings put in the unit but no board carries yet (D-597): drawn as a
 # reserved zone above the carrier's rear half - the build says whether it fits. The radar receiver
@@ -173,10 +175,9 @@ TABLE = HEAD_UNIT + [
     ("SKETCH_W", 171.0, "mm", "width of the face the control table was read from: the eighth-pass "
      "face (D-602), the stereo's nose width", ""),
     ("SKETCH_H", 25.4, "mm", "height of that face: one inch, the page's starting height (D-602)", ""),
-    ("FACE_W", 171.0, "mm", "faceplate width: the stereo's nose (D-602). The body behind it is "
-     "wider (the drawn carrier's 188, hidden behind the dash: the window switches 3 from the "
-     "face's ends need the box behind them, so D-602's 'about 164' does not hold) and the face "
-     "is set in from it. None = derived, body width + 2 x BEZEL_OVERLAP_X: "
+    ("FACE_W", None, "mm", "faceplate width. D-705: always the stereo's nose (171) over a case "
+     "always its chassis (178) - derived here as the 178 body + 2 x BEZEL_OVERLAP_X -3.5 = 171; "
+     "the self-test refuses anything else. None = derived, body width + 2 x BEZEL_OVERLAP_X: "
      "181 = the 188 body less the head unit's 3.5 a side, 10 wider than its nose because the "
      "body is 10 wider than its chassis. The sketch says 180, which the 180 mm carrier and the "
      "180 mm panel board cannot go behind (see the width rule)",
@@ -208,9 +209,9 @@ TABLE = HEAD_UNIT + [
      "nose stands in front of its chassis (HEAD_UNIT_NOSE_D), so the two faces are in one plane "
      "when the two bodies' fronts are", "follows the head unit's published size (D-542); "
      "material and make not chosen (luxury LP20)"),
-    ("BEZEL_OVERLAP_X", -8.5, "mm",
-     "how far the faceplate reaches past the body at each side: -8.5 since D-602 - the 171 face "
-     "set in from the 188 body that hides behind the dash (D-604). NEGATIVE = the face is set in "
+    ("BEZEL_OVERLAP_X", (_HU["HEAD_UNIT_NOSE_W"] - _HU["HEAD_UNIT_CHASSIS_W"]) / 2.0, "mm",
+     "how far the faceplate reaches past the body at each side: the stereo's own, (nose - "
+     "chassis) / 2 = -3.5, so the CU is exactly the stereo's width, face and case (D-705). NEGATIVE = the face is set in "
      "from the body, as the head unit's nose is from its chassis: (HEAD_UNIT_NOSE_W - "
      "HEAD_UNIT_CHASSIS_W) / 2 = -3.5, so the dash plastic covers both units' edges the same "
      "way (D-542). Positive = the face stands proud and covers the opening's edge itself",
@@ -224,14 +225,15 @@ TABLE = HEAD_UNIT + [
     ("FACE_R", 2.0, "mm", "faceplate's corner radius, used while HEAD_UNIT_NOSE_R is None; when "
      "that is measured it is used instead. 0 = square", "a guess: the head unit's is not "
      "published"),
-    ("FRAME_LAND", 1.5, "mm", "least width of front frame behind the faceplate's edge, all "
+    ("FRAME_LAND", 1.0, "mm", "least width of front frame behind the faceplate's edge, all "
      "round: what the faceplate's rim rests on. Where the face is set in further than the wall "
      "is thick (3.5 a side against WALL 3) the frame's opening is this much inside the face's "
-     "edge instead of flush with the body's inside", ""),
-    ("USB_MODULE", (16.0, 5.0, 5.0), "mm", "a USB-C receptacle on its carrier between the face and the "
+     "edge instead of flush with the body's inside. 1.0 since D-705: the USB-C pockets sit 1.6 "
+     "from the face's ends", "a judgement: the face's rim on 1 mm of frame"),
+    ("USB_MODULE", (5.0, 5.0, 11.0), "mm", "a USB-C receptacle on its carrier between the face and the "
      "panel board (PANEL_GAP): its width across, its depth back from the face, its height - the "
      "driver's the head unit's pass-through (P267), the passenger's the PD charger's port (P268); "
-     "the charger's own board sits behind the panel board", "no module in hand (D-691)"),
+     "the charger's own board sits behind the panel board", "no module in hand (D-691); upright since his chat of 2026-10-19 (5 wide, 11 tall) - the pocket at the face's end leaves no more: pick a module that narrow"),
     ("USB_CABLE", 20.0, "mm", "room kept in front of a port's opening for the plug's body, along the "
      "tilt", "a USB-C plug's overmould is about 20 long"),
     ("REAR_EXTRA", REAR_EXTRA, "", "what else goes through the rear plate beside the header (table "
@@ -265,17 +267,21 @@ TABLE = HEAD_UNIT + [
 
     # ----------------------------------------------------------------------- the panel board --
     ("PANEL_T", 1.6, "mm", "panel board thickness", ""),
-    ("PANEL_GAP", 8.0, "mm", "faceplate's rear face to the panel board's front face",
-     "set by the encoders and keys bought (the old tray used 7)"),
-    ("PANEL_W", 170.0, "mm", "panel board width: the board the eighth-pass face needs - its corner "
-     "screws on the 171 face, its edges inside the 188 body (D-602: the 180 board is redrawn). The "
+    ("PANEL_GAP", 10.5, "mm", "faceplate's rear face to the panel board's front face: 10 since the "
+     "USB-C sockets stand upright tilted 30 down (5 x 11 module: 5 cos 30 + 11 sin 30 = 9.8, and its seat)",
+     "set by the encoders, keys and USB-C modules bought (the old tray used 7)"),
+    ("PANEL_W", 170.0, "mm", "panel board width: inside the 178 case (D-705), GAP from its walls; "
+     "the 180 board is redrawn (Y94). The "
      "board is centred on the face, and the control block on the board, so its switches meet their "
      "holes. None = a board not drawn yet: the face less PANEL_MARGIN a side",
      "the board is not redrawn yet (cu-face-board is 180 x 84.76)"),
     ("PANEL_H", 23.0, "mm", "panel board height: the window switches' 22.2 slots and the key "
-     "stack's holes under it, its corner screws' standoffs still on the one-inch face. The "
-     "display reaches past it. None = the face less PANEL_MARGIN top and bottom",
-     "the board is not redrawn yet"),
+     "stack under it, on the one-inch face. The display reaches past it. None = the face less "
+     "PANEL_MARGIN top and bottom", "the board is not redrawn yet"),
+    ("PANEL_FIX", "bushings", "", "how the panel board is held to the face: 'standoffs' = four "
+     "corner standoffs (PANEL_HOLE_INSET); 'bushings' = the knobs' bushing nuts through the face, "
+     "as a head unit's front board - the ninth-pass face (D-705) has no 8 mm of free face at its "
+     "corners", "the encoders' bushings and nuts not in hand"),
     ("PANEL_MARGIN", 6.0, "mm", "ONLY while PANEL_W / PANEL_H are None: panel board outline = "
      "the face less this on every side. It cannot be less than the face's overlap + the wall + "
      "GAP, or the board is in the wall", "the drawn board was sized by this under a 192 x 96.76 "
@@ -289,8 +295,8 @@ TABLE = HEAD_UNIT + [
      "no placed board for this face yet"),
 
     # --------------------------------------------------------------------------- the carrier --
-    ("CARRIER_W", 180.0, "mm", "DCU carrier width: the drawn board's, behind the dash where the "
-     "188 body hides (D-604). When this and CARRIER_D are the drawn board's "
+    ("CARRIER_W", 170.0, "mm", "DCU carrier width: the most the 178 case holds with WALL and GAP "
+     "a side (D-705); the drawn board is 180 and comes down at Y54. When this and CARRIER_D are the drawn board's "
      "(board.json) the real board and its STEP are used; any other value builds a plain slab "
      "with the three connectors kept at their spacing and centred on it",
      "the outline as drawn (D-455), and the board stays as drawn (D-542); no part in hand"),
@@ -443,6 +449,8 @@ _ONE = [("DP-DCU-D", 12, True), ("DP-DCU-E", 12, False)]
 # The face before D-602 (the 180 x 60 sketch over the 188 body, the boards 180 wide): every set
 # written before it keeps it, so each still tests its rule.
 _SKETCH = {"SKETCH_W": 180.0, "SKETCH_H": 60.0, "CONTROLS": CONTROLS_SKETCH, "FACE_W": None,
+           "CARRIER_W": 180.0, "PANEL_FIX": "standoffs", "REAR_EXTRA": REAR_EXTRA_INLET,
+           "PANEL_GAP": 8.0, "FRAME_LAND": 1.5, "USB_MODULE": (16.0, 5.0, 5.0),
            "FACE_H": None, "SKETCH_CROP": True, "CONTROLS_ANCHOR": "top",
            "BEZEL_OVERLAP_X": (_HU["HEAD_UNIT_NOSE_W"] - _HU["HEAD_UNIT_CHASSIS_W"]) / 2.0,
            "BEZEL_OVERLAP_Z": 1.5, "CONTROL_EDGE": 2.0, "CONTROL_GAP": 1.0, "PANEL_W": 180.0,
@@ -475,12 +483,14 @@ def _hu(**over):
 _ENV = {"OPENING_W": 190.0, "OPENING_H": 102.0, "DEPTH": 210.0, "BEHIND_H": None}
 SELFTEST = [
     # ---- D-602 / D-604: the eighth-pass face, one short row, over the body stepping up behind the dash
-    ("the defaults: the 171 x 25.4 face set in from the 50-tall body behind the dash, the header and the inlet beside it", {},
+    ("the defaults (D-705): the 171 x 25.4 face on the stereo's 178 case, USB-C at the ends, the board on the knobs' bushings", {},
      "clear"),
     ("FACE_H 22, the page's slider at its lowest: the controls no longer fit", {"FACE_H": 22.0}, "refused"),
     ("the face flush with the body top and bottom: a 50 face, not the ruling, but it builds",
      {"BEZEL_OVERLAP_Z": 0.0}, "clear"),
-    ("the drawn 180 panel board behind the 171 face: its screws are off the face", {"PANEL_W": 180.0, "PANEL_H": 84.76}, "refused"),
+    ("the comfort inlet drawn wider: the case would pass the stereo's 178", {"REAR_EXTRA": REAR_EXTRA_INLET, "FACE_W": 171.0}, "refused"),
+    ("the drawn 180 carrier in the 178 case: it does not go in", {"CARRIER_W": 180.0, "FACE_W": 171.0}, "refused"),
+    ("corner standoffs on the full face: they land on the end controls", {"PANEL_FIX": "standoffs"}, "fails"),
     ("the sketch's USB-C pockets on the short face: no room at the ends",
      {"CONTROLS": CONTROLS + [("USB-C driver", "usb", -66.0, 20.0, {"w": 10.0, "h": 4.0, "tilt": 30.0})]}, "refused"),
     # ---- D-582: single-DIN tall, one rear header - the sketch's face, and what it refuses
