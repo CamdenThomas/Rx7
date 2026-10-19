@@ -550,6 +550,38 @@ branch has two points or more and every branch starts on its leg's path or an ea
 every breakout ends on a part, every run and branch has a radius, every manifest entry is placed
 or in `unplaced`.
 
+**scene.json, version 3** (D-672, Y77, Y90-Y93; the contract M3D4-M3D6 are built against):
+the harness wire by wire. `tools/harness_v3.py` takes version 1's units and boards and replaces
+everything after them - the dash post and its PMU are gone, the boxes stand in their place:
+
+- `parts[]` of `kind: "unit"` with `box` (PMU-BOX, BIN-BOX, BAY-JCT, AMP-DOCK; the units carry
+  CU, DU, CUR) for each box `tools/harness_boxes.py` draws (`boxes/<BOX>.glb`, nodes
+  `case:walls` and `case:lid`), placed by `TOP_BOX` (judgement in its zone and `boxes.where`);
+  its insides as `kind: "module"` children (`ref`: the record row - `fuses F1`, `relays K13`,
+  `boxes PMU-BOX` for what `holds` names), its receptacles as connectors parented to it on its
+  plug wall, and a gland part (`gland`: the bundle's code) for each hard-wired bundle.
+- the engine leg's far ends are the BP's devices (01-engine `bp_devices`, keys `01-engine:DVnn`)
+  at `BP_SPOTS` on the envelope at the fit study's place; the 12A's and the automatic's own
+  (`RETIRED`) are listed in `unplaced`, as is every manifest entry now drawn inside a box.
+- `wires[]`: one per LIVE and CAPPED cavity (and a door's RESERVED), `id` `<housing>-<cav>`,
+  `kind` (`harness`; `splice` - a further branch of a spliced conductor, `<id>-<n>`; `inside` - a
+  box's own wiring, one per node_conductors row, `parent` the box), `circuit`, `housing`, `cav`,
+  `awg`, `colour` (the record's word) and `hex` (its display colour), `state`, `leg`, `path[]`
+  (car frame, or the parent's), `radius_mm` (half `AWG_OD`), `from` / `to` (`part` - a part id
+  or null - and `label`), `lands_on`, `src`, `resolved` (how its far end was read). Its far end
+  is read from `lands_on` by `resolve()`: a drop's tail ends at the PMU box's drops gland; an
+  engine leg's DVnn is the BP's; a factory code (E-03) is the device whose ident or plug names
+  it; K9 or F17 a box's inside; a housing code that housing's plug; else the device whose name
+  its circuit or lands_on uses; else nothing, and it ends at its leg's far point and says so.
+  Each wire follows its leg's trunk from its box and the breakout to its end, at its own place
+  in the bundle (rotation-minimising frames, a sunflower of slots), and starts at its cavity on
+  its plug's rear face (each variant's cavity layout is in connectors/manifest.json).
+- `boxes[]`: `id`, `part`, `name`, `holds`, `joins`, `where`, `items[]`, `ports[]`. `links` is
+  empty: the wires say what joins what. `manifests` adds `boxes`.
+
+`--selftest` holds version 3 too: every box's part and items are in the scene, every wire has
+two points or more, a radius, a frame that is a part and ends that are parts or null.
+
 It reads the record only through `rx7.py export` and writes nothing to it. It is a view of the
 design, never a source of facts: a measurement beats the model (R11).
 

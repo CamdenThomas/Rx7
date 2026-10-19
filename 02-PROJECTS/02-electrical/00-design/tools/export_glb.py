@@ -105,7 +105,7 @@ UNITS = {
     # mock-up's export_boards(); no record row names the CUR yet, so its name is given here
     "cur": {"assembly": "cur-assembly", "row": ("parts", "P198"),
             "name": "Control Unit Remote (CUR)",
-            "children": {"cur-board": {"kinds": ["plate"]}},
+            "children": {"cur-board": {"kinds": ["plate"], "names": ["CUR board"]}},
             "sources": ["tools/cu_assembly.py",
                         "control-unit/control-unit-remote/cad/cur-board/cur-board.kicad_pcb",
                         "control-unit/data/cu-carrier-board.json",
@@ -182,7 +182,8 @@ FAR_END = {
 # as steps; their own READMEs say how each model is made.
 CONNECTORS_BUILDER = os.path.join(HERE, "harness_connectors.py")
 DEVICES_BUILDER = os.path.join(HERE, "harness_devices.py")
-STEPS = ["connectors", "devices"]
+BOXES_BUILDER = os.path.join(HERE, "harness_boxes.py")
+STEPS = ["connectors", "devices", "boxes"]
 UNIT_OF = {"ICU unit": "display-unit", "Control Unit": "control-unit",   # housings.where -> unit
            "CUR": "cur", "On the CUR's pigtail": "cur"}                  # D-615: the CUR's DRC 24 on its pigtail
 
@@ -880,7 +881,9 @@ def read_record():
     want = {("00-CAR", "zones"), ("00-CAR", "parts"), ("02-electrical", "housings"),
             ("02-electrical", "routes"), ("02-electrical", "devices"),
             ("02-electrical", "cavities"), ("02-electrical", "modules"),
-            ("02-electrical", "parts")}
+            ("02-electrical", "parts"), ("02-electrical", "boxes"), ("02-electrical", "fuses"),
+            ("02-electrical", "relays"), ("02-electrical", "node_conductors"),
+            ("01-engine", "bp_devices")}
     out = {}
     for t in data["tables"]:
         key = (t["area"], t["table"])
@@ -1182,7 +1185,10 @@ def assemble(rec, metas, built, out=None):
         "assets": {k: metas[k] for k in ASSETS},
     }
     if out is not None:
-        harness_v2(rec, scene, metas, out)
+        # version 3 (D-672): the boxes in place of the dash post, every conductor drawn; version 2's
+        # harness_v2 stays for a scene read by an older app's tests
+        from harness_v3 import harness_v3
+        harness_v3(rec, scene, metas, out)
     return scene
 
 
@@ -1819,8 +1825,8 @@ def validate_scene(path):
             bad.append("no %r" % k)
     if bad:
         return bad
-    if s["version"] not in (1, 2):
-        bad.append("version is %r, not 1 or 2" % s["version"])
+    if s["version"] not in (1, 2, 3):
+        bad.append("version is %r, not 1, 2 or 3" % s["version"])
     try:
         datetime.datetime.fromisoformat(s["built"])
     except Exception:
@@ -1896,8 +1902,42 @@ def validate_scene(path):
     for m in s["missing"]:
         if m.get("part") not in ids:
             bad.append("missing names %s, no part" % m.get("part"))
-    if s["version"] == 2:
+    if s["version"] in (2, 3):
         bad += _validate_v2(s, base, ids)
+    if s["version"] == 3:
+        bad += _validate_v3(s, ids)
+    return bad
+
+
+def _validate_v3(s, ids):
+    """Version 3 (D-672): the boxes and the wires."""
+    bad = []
+    for k in ("boxes", "wires"):
+        if k not in s:
+            bad.append("version 3 without %r" % k)
+    if bad:
+        return bad
+    for b in s["boxes"]:
+        if b.get("part") not in ids:
+            bad.append("box %s: its part %s is not in the scene" % (b.get("id"), b.get("part")))
+        for i in b.get("items", []):
+            if i not in ids:
+                bad.append("box %s: item %s is not in the scene" % (b.get("id"), i))
+    wids = set()
+    for w in s["wires"]:
+        if w.get("id") in wids:
+            bad.append("wire %s twice" % w.get("id"))
+        wids.add(w.get("id"))
+        if len(w.get("path", [])) < 2:
+            bad.append("wire %s: fewer than two points" % w.get("id"))
+        if w.get("parent") is not None and w["parent"] not in ids:
+            bad.append("wire %s: its frame %s is no part" % (w.get("id"), w["parent"]))
+        for end in ("from", "to"):
+            e = (w.get(end) or {}).get("part")
+            if e is not None and e not in ids:
+                bad.append("wire %s: its %s %s is no part" % (w.get("id"), end, e))
+        if not (isinstance(w.get("radius_mm"), (int, float)) and w["radius_mm"] > 0):
+            bad.append("wire %s: no radius" % w.get("id"))
     return bad
 
 
@@ -1999,16 +2039,27 @@ def selftest(path):
     t = json.loads(json.dumps(s))
     t["parts"][1]["parent"] = "no-such-part"
     cases.append(("a parent that does not exist", t))
-    t = json.loads(json.dumps(s))
-    t["links"][0]["to"]["part"] = "no-such-part"
-    cases.append(("a link end that does not exist", t))
+    if s["links"]:                        # version 3 has no links: its wires say what joins what
+        t = json.loads(json.dumps(s))
+        t["links"][0]["to"]["part"] = "no-such-part"
+        cases.append(("a link end that does not exist", t))
     t = json.loads(json.dumps(s))
     t["parts"][0]["bytes"] += 1
     cases.append(("a glb of other bytes", t))
     t = json.loads(json.dumps(s))
     del t["parts"][0]["place"]["rz"]
     cases.append(("a place of five numbers", t))
-    if s.get("version") == 2:
+    if s.get("version") == 3:
+        t = json.loads(json.dumps(s))
+        t["wires"][0]["path"] = t["wires"][0]["path"][:1]
+        cases.append(("a wire of one point", t))
+        t = json.loads(json.dumps(s))
+        t["wires"][0]["to"] = {"part": "no-such-part", "label": ""}
+        cases.append(("a wire to no part", t))
+        t = json.loads(json.dumps(s))
+        t["boxes"][0]["items"].append("no-such-part")
+        cases.append(("a box item that is not drawn", t))
+    if s.get("version") in (2, 3):
         conn = [i for i, p in enumerate(s["parts"]) if p.get("kind") == "connector"]
         dev = [i for i, p in enumerate(s["parts"]) if p.get("device")]
         t = json.loads(json.dumps(s))
@@ -2169,7 +2220,8 @@ def main(argv):
 
 def run_step(step, out, check=False):
     """One harness builder (connectors, devices) as its own command; returns its exit code."""
-    script = CONNECTORS_BUILDER if step == "connectors" else DEVICES_BUILDER
+    script = {"connectors": CONNECTORS_BUILDER, "devices": DEVICES_BUILDER,
+              "boxes": BOXES_BUILDER}[step]
     if not os.path.exists(script):
         raise Fail("the %s builder is not at %s" % (step, rel(script)))
     dest = os.path.join(out, "connectors") if step == "connectors" else out

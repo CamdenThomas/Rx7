@@ -38,7 +38,9 @@ built on this machine - 3 a usage error or a tool crash.
 import argparse
 import hashlib
 import json
+import math
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -77,6 +79,7 @@ COLOURS = {   # name: rgba, metallic, roughness - display colours, not TE's
     "DT13": ((0.62, 0.63, 0.64, 1.0), 0.0, 0.65),
     "CMC": ((0.08, 0.08, 0.09, 1.0), 0.0, 0.55),
     "DRC": ((0.06, 0.06, 0.07, 1.0), 0.0, 0.5),
+    "HDP": ((0.13, 0.13, 0.14, 1.0), 0.15, 0.45),
     "flange": ((0.36, 0.37, 0.38, 1.0), 0.0, 0.6),
     "wedgelock": ((0.85, 0.45, 0.12, 1.0), 0.0, 0.6),
     "cavities": ((0.03, 0.03, 0.03, 1.0), 0.0, 0.9),
@@ -94,9 +97,47 @@ class Crash(Exception):
 
 
 # ======================================================================== pure (both pythons) ==
+def fname(variant):
+    """The file a variant's glb is written to: its name with anything a URL or a file system
+    would trip on made a dash (a housings variant may be free text, e.g. the CUR's in-line DRC)."""
+    return re.sub(r"[^A-Za-z0-9._-]+", "-", variant).strip("-")[:80]
+
+
+def ring_layout(ways, pitch):
+    """[(x, z)] of an HDP20 insert's cavities, laid in rings `pitch` apart (D-672, a stand-in:
+    TE's arrangement is read at Y79): the fewest rings that hold them, each ring's share in
+    proportion to its room (6k at ring k, one at the centre), numbered from the outer ring in,
+    clockwise from the top as the face is seen."""
+    caps, k = [1], 0
+    while sum(caps) < ways:
+        k += 1
+        caps.append(6 * k)
+    total = float(sum(caps))
+    counts = [int(round(ways * c / total)) for c in caps]
+    while sum(counts) > ways:
+        i = max(range(len(counts)), key=lambda j: counts[j] - ways * caps[j] / total)
+        counts[i] -= 1
+    while sum(counts) < ways:
+        i = min(range(len(counts)), key=lambda j: counts[j] - ways * caps[j] / total)
+        counts[i] += 1
+    out = []
+    for k in range(len(caps) - 1, -1, -1):
+        n = min(counts[k], caps[k])
+        for i in range(n):
+            if k == 0:
+                out.append((0.0, 0.0))
+                continue
+            a = 2.0 * math.pi * i / n
+            out.append((round(k * pitch * math.sin(a), 4), round(k * pitch * math.cos(a), 4)))
+    return out
+
+
 def cavity_layout(row):
     """[(x, z)] of each cavity on the face, centred on it: `rows` rows along x, `pitch_mm` apart
-    in a row (`gap_mm` in the middle where TE's layout widens it), the rows `row_mm` apart in z."""
+    in a row (`gap_mm` in the middle where TE's layout widens it), the rows `row_mm` apart in z;
+    an HDP20's in rings (ring_layout)."""
+    if row.get("family") == "HDP":
+        return ring_layout(int(row["ways"]), float(row["pitch_mm"]))
     ways, rows = int(row["ways"]), int(row["rows"])
     if rows < 1 or ways % rows:
         raise Fail("%s: %d ways do not split into %d rows" % (row["id"], ways, rows))
@@ -154,7 +195,8 @@ def housing_variants():
     out = set()
     for h in rx7_sql("02-electrical", "select leg_side, box_side from housings"):
         out |= {h["leg_side"], h["box_side"]}
-    return sorted(v for v in out if v)
+    # a hard-wired bundle has no connector: it enters its box through a gland (D-612, D-672)
+    return sorted(v for v in out if v and v != "hard-wired")
 
 
 def model_paths(rows, tmp):
@@ -250,13 +292,15 @@ def build_all(out_dir=OUT_DEFAULT, only=None):
         lo, hi = m["bbox"]
         standin = r["id"] not in models
         entry = {
-            "glb": "connectors/%s.glb" % r["id"], "family": r["family"], "half": r["half"],
+            "glb": "connectors/%s.glb" % fname(r["id"]), "family": r["family"], "half": r["half"],
             "ways": r["ways"],
             "size_mm": {"x": round(hi[0] - lo[0], 2), "y": round(hi[1] - lo[1], 2),
                         "z": round(hi[2] - lo[2], 2)},
             "bbox_mm": [lo, hi], "origin": ORIGIN, "confirm": True,
             "source": r["source"] if standin else r["cad"], "standin": standin,
             "cad": r["cad"] or None, "bytes": m["bytes"], "nodes": m["nodes"],
+            # each cavity's (x, z) on the mating face, cavity 1 first: where a wire starts (D-672)
+            "cavities": [[x, z] for x, z in cavity_layout(r)],
             "stamp": stamps[r["id"]]}
         if r["id"] in unused:
             entry["note"] = unused[r["id"]]
@@ -315,11 +359,12 @@ def selftest(out_dir=OUT_DEFAULT):
                          % (v, os.path.getsize(path), e["bytes"]))
         js, _ = G.read_glb(path)
         names = {n.get("name") for n in js["nodes"]}
-        need = {"body"} | ({"flange"} if e["family"] in ("DT13", "DRC") and e["half"] == "receptacle" else set()) | \
+        flanged = bool((rows.get(v) or {}).get("flange_w_mm"))
+        need = {"body"} | ({"flange"} if e["family"] in ("DT13", "DRC", "HDP") and e["half"] == "receptacle" and flanged else set()) | \
             ({"shroud"} if e["half"] == "receptacle" else {"latch"})
         if e["standin"]:
             need |= {"cavities"} | (set() if e["family"] in ("DT13", "CMC", "DRC") and e["half"] == "receptacle"
-                                    else {"wedgelock"})
+                                    and flanged else {"wedgelock"})
         if need - names:
             probs.append("%s: the glb has no node %s" % (v, ", ".join(sorted(need - names))))
         r = rows.get(v)
@@ -351,7 +396,7 @@ def check(out_dir=OUT_DEFAULT):
         models, _ = model_paths(rows, tmp)
         for r in rows:
             e = man.get(r["id"])
-            path = os.path.join(out_dir, "%s.glb" % r["id"])
+            path = os.path.join(out_dir, "%s.glb" % fname(r["id"]))
             if e is None or e.get("stamp") != stamp(r, models.get(r["id"])):
                 stale.append(r["id"])
             elif not os.path.exists(path):
@@ -447,13 +492,50 @@ def _fc_main(job):
     def box(x0, x1, y0, y1, z0, z1):
         return Part.makeBox(x1 - x0, y1 - y0, z1 - z0, V(x0, y0, z0))
 
+    def ring(ro, ri, y0, y1):
+        c = cyl(ro, 0.0, 0.0, y0, y1)
+        return c.cut(cyl(ri, 0.0, 0.0, y0 - 0.1, y1 + 0.1)) if ri > 0 else c
+
+    def hdp(r, cav, rad):
+        """An HDP20 (D-672, a stand-in until Y79): round. The receptacle - its shell in front of
+        the origin, the jam-nut plate at it, the body behind; the plug - its coupling ring (the
+        latch) round the front, the body and its backshell behind. The insert carries the
+        cavities in rings."""
+        W, L, H = r["width_mm"], r["length_mm"], r["height_mm"]
+        nodes = {}
+        if r["half"] == "receptacle":
+            S, so = r["shroud_mm"], r["shroud_w_mm"] / 2.0
+            nodes["shroud"] = [ring(so, so - 2.0, 0.0, S)]
+            fw, fh = r["flange_w_mm"], r["flange_h_mm"]
+            nodes["flange"] = [rrect(fw, fh, 6.0, -4.0, 0.0).cut(cyl(so - 2.0, 0.0, 0.0, -4.1, 0.1))]
+            back = L - S
+            nodes["body"] = [cyl(0.42 * W, 0.0, 0.0, -back, -4.0)]
+            ins = cyl(so - 2.2, 0.0, 0.0, 0.0, 2.0)
+            for (x, z) in cav:
+                ins = ins.cut(cyl(rad + 0.3, x, z, -0.1, 2.1))
+            nodes["wedgelock"] = [ins]
+            nodes["cavities"] = [cyl(rad, x, z, 0.0, 0.6 * S) for (x, z) in cav]
+            return nodes
+        front = 0.45 * L
+        nodes["latch"] = [ring(W / 2.0, W / 2.0 - 2.5, -front, 0.0)]
+        nodes["body"] = [cyl(0.4 * W, 0.0, 0.0, -0.8 * L, -front + 0.5),
+                         cyl(0.3 * W, 0.0, 0.0, -L, -0.8 * L)]
+        ins = cyl(W / 2.0 - 2.6, 0.0, 0.0, -6.0, 0.0)
+        for (x, z) in cav:
+            ins = ins.cut(cyl(rad + 0.2, x, z, -6.1, 0.1))
+        nodes["wedgelock"] = [ins]
+        nodes["cavities"] = [cyl(rad, x, z, -6.0, -0.6) for (x, z) in cav]
+        return nodes
+
     def standin(r):
         """{node: [solids]} for one variant, from its row."""
         W, L, H = r["width_mm"], r["length_mm"], r["height_mm"]
         rad = r["cavity_mm"] / 2.0
         cav = cavity_layout(r)
         nodes = {}
-        if r["family"] in ("DT13", "CMC", "DRC") and r["half"] == "receptacle":
+        if r["family"] == "HDP":
+            return hdp(r, cav, rad)
+        if r["family"] in ("DT13", "CMC", "DRC") and r["half"] == "receptacle" and r["flange_w_mm"]:
             S, sw, sh = r["shroud_mm"], r["shroud_w_mm"], r["shroud_h_mm"]
             fw, fh, hp, hd = r["flange_w_mm"], r["flange_h_mm"], r["hole_pitch_mm"], r["hole_mm"]
             ft = 3.0                                   # the flange's thickness, drawn
@@ -553,10 +635,10 @@ def _fc_main(job):
             return "shroud" if c > f1 else "flange" if c >= f0 else "body"
         return s, assign
 
-    mats = [G.material("body", *col[fam]) for fam in ("DT", "DTP", "DT13", "CMC", "DRC")] + \
+    mats = [G.material("body", *col[fam]) for fam in ("DT", "DTP", "DT13", "CMC", "DRC", "HDP")] + \
         [G.material(n, *col[n]) for n in ("flange", "wedgelock", "cavities")]
     mix = {m["name"]: i for i, m in enumerate(mats)}
-    fam_mat = {"DT": 0, "DTP": 1, "DT13": 2, "CMC": 3, "DRC": 4}
+    fam_mat = {"DT": 0, "DTP": 1, "DT13": 2, "CMC": 3, "DRC": 4, "HDP": 5}
     order = ["body", "latch", "shroud", "flange", "cavities", "wedgelock"]
     meta = {}
     for r in job["rows"]:
@@ -574,7 +656,7 @@ def _fc_main(job):
                 for so in solids:
                     groups.setdefault(node, []).extend(p for _, p in mesh(so, mat, lin, ang))
         nodes = [{"name": n, "prims": groups[n]} for n in order if groups.get(n)]
-        dst = os.path.join(job["out"], "%s.glb" % r["id"])
+        dst = os.path.join(job["out"], "%s.glb" % fname(r["id"]))
         info = G.write_glb(dst, nodes, mats, r["id"], extras={
             "source": "00-CAR connector_dims %s" % r["id"] + (
                 "; model %s" % os.path.basename(path) if path else "; stand-in"),

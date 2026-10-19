@@ -208,3 +208,4 @@ L-0196,2026-10-17,repair,D-649,"Savings (01-engine D-649): the uaEFI 121 for the
 L-0197,2026-10-17,repair,Y87 Y88 Y89,"Y87, Y88 done (EMU Black pins and CAN, the AEM's analog feed); Y89 the PMU's over-voltage guard added"
 L-0198,2026-10-18,clean,D-666,"D-601, D-606, D-617 and D-619 restated for the BP by D-666; 25 spare cavities on L1-E1 to L1-E3 say Spare with their history in src_note; Y66 and K3 re-gated on D-666; Y27's cells no longer say the repository is public"
 L-0199,2026-10-18,plan,D-672 Y90 Y91 Y92 Y93,"The Design page to the whole harness (D-672): Y90-Y93 here, M3D4-M3D6 in 02-APP; the scene and every asset found stale by export_glb.py --check"
+L-0200,2026-10-18,build,D-673 Y77 Y90 Y91 Y92 Y93,"The Design page's version 3 (D-672, D-673): connectors rebuilt with the HDP20 and DRC 64 stand-ins, the BP's devices, harness_boxes.py for the four boxes, harness_v3.py for the scene and every wire; export selftest passes"

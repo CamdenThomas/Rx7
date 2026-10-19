@@ -580,6 +580,22 @@ STANDINS = {
         "params": {"d": (100.0, "4 in"), "depth": (45.0, EST + ": V-109 / V-110 will say"),
                    "magnet_d": (65.0, EST), "cone_depth": (30.0, EST)},
         "make": r_speaker, "origin": "z=0 the baffle, the cone +z"},
+    # ------------------------------------------- the BP's devices (01-engine bp_devices, D-672) --
+    "injector": {
+        "what": "Fuel injector, BP class (01-engine bp_devices DV01)",
+        "params": {"d": (14.0, EST + ": a top-feed EV1 class body"), "h": (60.0, EST),
+                   "mat": ("dark", "")},
+        "make": r_can, "origin": "z=0 the nozzle end, the plug +z"},
+    "coil-pack": {
+        "what": "Coil pack, BP class, two coils for four plugs (01-engine bp_devices DV02)",
+        "params": {"w": (120.0, EST + ": the NB coil pack's block"), "d": (60.0, EST),
+                   "h": (50.0, EST)},
+        "make": r_box, "origin": "z=0 the base, centred"},
+    "isc-valve": {
+        "what": "A valve or solenoid block on the intake (idle speed control, purge, EGR, boost; "
+                "01-engine bp_devices)",
+        "params": {"w": (70.0, EST), "d": (45.0, EST), "h": (40.0, EST), "mat": ("dark", "")},
+        "make": r_box, "origin": "z=0 the mounting face, centred"},
     "radar-receiver": {
         "what": "Radar receiver, concealed (luxury LP44, Escort MAX Ci 360c class, D-502)",
         "params": {"w": (110.0, EST + ": a concealed radar receiver"), "d": (80.0, EST),
@@ -602,6 +618,15 @@ def _count_fuses(rec, where, holder):
                and holder in (f.get("location") or ""))
 
 
+def _bp_qty(rec, did):
+    """How many of a BP device the engine carries (01-engine bp_devices qty); none for one
+    the leg does not wire (no conductors: the EMU Black's own MAP sensor)."""
+    for d in rec["bp_devices"]:
+        if d["id"] == did:
+            return int(float(d.get("qty") or 1)) if int(float(d.get("conductors") or 0)) else 0
+    raise Fail("01-engine bp_devices has no %s" % did)
+
+
 def _qty(rec, pid):
     for p in rec["parts"]:
         if p["id"] == pid:
@@ -611,11 +636,11 @@ def _qty(rec, pid):
 
 ENTRIES = {
     # the common parts
-    "P003": {"model": "relay-micro-iso", "kind": "module", "node": "pmu",
+    "P003": {"model": "relay-micro-iso", "kind": "module", "node": "pmu-box",
              "count": lambda r: _count_relays(r, "Dash node"),
              "node_note": "the dash node (the PMU stands for it in the scene)",
              "also": [("sill-node", lambda r: _count_relays(r, "Sill node"), "K5-K8")]},
-    "P006": {"model": "socket-micro-iso-panel", "kind": "module", "node": "pmu",
+    "P006": {"model": "socket-micro-iso-panel", "kind": "module", "node": "pmu-box",
              "count": lambda r: _count_relays(r, "Dash node"),
              "node_note": "the dash node", "also": [("sill-node",
                                                      lambda r: _count_relays(r, "Sill node"),
@@ -625,16 +650,16 @@ ENTRIES = {
              "node_note": "K9, on the inner fender (L1)"},
     "P005": {"model": "socket-mini-weatherproof", "kind": "module", "node": "leg-l1",
              "count": lambda r: _qty(r, "P005"), "node_note": "K9's socket"},
-    "P001": {"model": "atc-block-4", "kind": "module", "node": "pmu",
+    "P001": {"model": "atc-block-4", "kind": "module", "node": "pmu-box",
              "count": lambda r: _qty(r, "P001"), "node_note": "blocks A and B at the dash node"},
-    "P002": {"model": "inline-atc-sealed", "kind": "module", "node": "pmu",
+    "P002": {"model": "inline-atc-sealed", "kind": "module", "node": "pmu-box",
              "count": lambda r: _count_fuses(r, "Dash node", "inline"),
              "node_note": "the dash node's sealed inline holders",
              "also": [("sill-node", lambda r: _count_fuses(r, "Sill node", "inline"),
                        "the sill's inline holders"),
                       ("leg-l3", lambda r: _count_fuses(r, "Behind the lower dash", "inline"),
                        "F24 in the L3 leg")]},
-    "P189": {"model": "inline-maxi-sealed", "kind": "module", "node": "pmu",
+    "P189": {"model": "inline-maxi-sealed", "kind": "module", "node": "pmu-box",
              "count": lambda r: _count_fuses(r, "Dash node", "MAXI"),
              "node_note": "at the busbar stud and K11"},
     "P053": {"model": "midi-block", "kind": "module", "node": "leg-l1",
@@ -648,7 +673,7 @@ ENTRIES = {
              "node_note": "the cargo bin, beside the master disconnect"},
     "P049": {"model": "disconnect", "kind": "module", "node": "leg-l4",
              "count": lambda r: _qty(r, "P049"), "node_note": "the cargo bin, on the battery +"},
-    "P007": {"model": "busbar-10", "kind": "module", "node": "pmu",
+    "P007": {"model": "busbar-10", "kind": "module", "node": "pmu-box",
              "count": lambda r: _qty(r, "P007"), "node_note": "the dash node's always-hot bar"},
     "00-CAR:P-002": {"model": "battery-ionic-s9", "kind": "module", "node": "leg-l4",
                      "count": 1, "node_note": "the passenger-side cargo bin (D-002, D-449)"},
@@ -670,6 +695,21 @@ ENTRIES = {
     "04-luxury:LP44": {"model": "radar-receiver", "kind": "device", "node": "behind-dash",
                        "count": 0, "node_note": "drawn as its three devices since D-584: the "
                        "receiver DV63 behind the dash, the sensors DV64 (nose) and DV65 (hatch)"},
+    # the BP's devices (01-engine bp_devices, D-629, D-672): the engine leg's far ends now
+    **{"01-engine:%s" % k: {"model": m, "kind": "device", "node": "leg-l1",
+                            "count": (lambda r, k=k: _bp_qty(r, k)),
+                            "node_note": "on the BP's envelope (01-engine bp_devices %s; a "
+                                         "judgement, confirm)" % k}
+       for k, m in (("DV01", "injector"), ("DV02", "coil-pack"), ("DV03", "sender-threaded"),
+                    ("DV04", "sender-threaded"), ("DV05", "switch-small"),
+                    ("DV06", "sender-threaded"), ("DV07", "switch-small"),
+                    ("DV08", "sender-threaded"), ("DV09", "isc-valve"), ("DV10", "isc-valve"),
+                    ("DV11", "sender-threaded"), ("DV12", "sender-threaded"),
+                    ("DV13", "isc-valve"), ("DV14", "sender-threaded"),
+                    ("DV15", "sender-threaded"), ("DV16", "alternator"), ("DV17", "starter"),
+                    ("DV18", "switch-small"), ("DV19", "switch-small"),
+                    ("DV20", "sender-threaded"), ("DV21", "alternator"), ("DV22", "isc-valve"),
+                    ("DV23", "sender-threaded"), ("DV24", "sender-threaded"))},
     # the devices
     "DV01": {"model": "coil-igniter-set", "node": "leg-l1"},
     "DV02": {"model": "starter", "node": "leg-l1"},
@@ -746,8 +786,6 @@ NO_MODEL = {
     "DV09": "a ground strap: a cable, the harness's (routes), not a device",
     "DV17": "the front star node: a stud on the radiator support - the scene's node",
     "DV42": "the rear star node: a stud in the cargo bin - the scene's rear-node",
-    "DV43": "the sill node: the scene's sill-node; its panel is the harness's, drawn with the "
-            "connectors (Y24)",
     "DV23": "the horn pad is the steering wheel's (factory, kept)",
     "DV24": "on the left plate's own board (cur-board.glb, the CUR, D-514)",
     "DV30": "bulbs inside the factory heater, select-lever and switch panels",
@@ -777,7 +815,7 @@ def read_record():
         data = json.load(open(path))
     want = {("02-electrical", "devices"): "devices", ("02-electrical", "relays"): "relays",
             ("02-electrical", "fuses"): "fuses", ("02-electrical", "parts"): "parts",
-            ("00-CAR", "cad"): "cad"}
+            ("00-CAR", "cad"): "cad", ("01-engine", "bp_devices"): "bp_devices"}
     out = {}
     for t in data["tables"]:
         k = want.get((t["area"], t["table"]))
@@ -870,9 +908,12 @@ def manifest_of(rec, models, built):
         m = models[name]
         found = name in FOUND
         info = FOUND[name] if found else STANDINS[name]
+        bp = {d["id"]: d for d in rec["bp_devices"]}
         if key in devs:
             d = devs[key]
             label = "%s - %s" % (d["device"], d["ident"]) if d.get("ident") else d["device"]
+        elif key.startswith("01-engine:") and key[10:] in bp:
+            label = "BP %s - %s" % (key[10:], bp[key[10:]]["device"])
         else:
             label = info["what"]
         ent = {"glb": "%s/%s.glb" % (SUB, name), "name": label,

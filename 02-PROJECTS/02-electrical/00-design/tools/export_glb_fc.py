@@ -146,7 +146,7 @@ def run_unit():
                        extras={"source": os.path.relpath(JOB["cad_dir"], G.ROOT)})
 
     conns = []
-    for c in D.conns:
+    for c in (D.get("conns") or []):           # the CUR has none: its DRC 24 is on a pigtail (D-615)
         if not c.get("fitted", True):
             continue
         conns.append({"code": c.name, "at": [c.X, D.y_plate1, c.Z], "part": c.get("part"),
@@ -162,6 +162,8 @@ def run_unit():
         if D.get("ups"):
             boards["upper"] = [D.ux0, D.ux1, D.uy0, D.uy1, D.uz0, D.uz1]
             boards["upper_x"] = {u.name: u.X for u in D.ups if u.fitted}
+    elif D.get("bxl") is not None:               # the CUR since Y71: its board behind the face
+        boards["plate"] = [D.bxl, D.bxr, D.y_b0, D.y_b1, D.bzb, D.bzt]
     else:
         boards["carrier"] = {"move": [D.dx, D.dy, D.cz0], "turn": 0}
     if not D.get("carrier_real", True):
