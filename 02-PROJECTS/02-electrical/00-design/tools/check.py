@@ -172,11 +172,14 @@ BOARDS = {
     "cu-carrier": dict(sch="control-unit/cad/cu-carrier/cu-carrier.kicad_sch", channels="dcu_channels.csv", teensy="J10",
                 expander="U12", ribbon="J4",
                 # Y99 (D-709, D-719): the pigtail's two plugs inside the case - J1 = DP-DCU-A pin for pin but
-                # its 1-4 (not fitted: the two comfort feeds and returns are J3's, the Mini-Fit Jr), J2 =
-                # DP-DCU-B pin for pin
-                drops=[("DP-DCU-A", "J1", 1, None, ("1", "2", "3", "4")), ("DP-DCU-A", "J3", 1, 4), ("DP-DCU-B", "J2", 1, None)],
+                # its 1-4 (DP-DCU-A 1-4, the comfort feeds, are J3's, the Mini-Fit Jr): since Y100 they carry the
+                # seat lines 5-8 a second time, each a partner on the same net; J2 = DP-DCU-B pin for pin
+                drops=[("DP-DCU-A", "J1", 1, None, {"1": "5", "2": "6", "3": "7", "4": "8"}), ("DP-DCU-A", "J3", 1, 4),
+                       ("DP-DCU-B", "J2", 1, None)],
                 rails=("+12V_LOGIC", "+12V_C1", "+12V_C2"),
-                grounds=("GND", "PGND"), ground_bridge=()),
+                grounds=("GND", "PGND"), ground_bridge=(),
+                # D-682 (node_conductors N74): CAN2's second terminator is inside the CU
+                can_term=("CANH_J", "CANL_J")),
     # The panel board (Y20, D-492): J1 the ribbon; J3 the left plate's header, DP-DCU 36-47 pin for pin (D-582)
     # (the plate's keys and the stick are reached through it, not drawn here).
     # Y99 (D-718): the plate header J3 is gone; the lights are held to panel_lights, the screen's lines to its flex
@@ -631,11 +634,12 @@ def _drops(cfg):
 
 
 def _skipped(cfg, conn):
-    """Pins of a board-edge connector that carry no cavity (Y99: the Micro-Fit's 1-4, the feeds on J3)."""
+    """Pins of a board-edge connector that carry no cavity of their own (Y99: the Micro-Fit's 1-4, the feeds on J3):
+    {pin: None} must be unconnected, {pin: partner} must sit on its partner pin's net (Y100: a seat line on two pins)."""
     for t in cfg["drops"] if not isinstance(cfg["drops"], dict) else ():
         if t[1] == conn and len(t) > 4:
-            return set(t[4])
-    return set()
+            return dict(t[4]) if isinstance(t[4], dict) else {p: None for p in t[4]}
+    return {}
 
 
 def check_drops(rep, nl, cfg, rows, cavities, processor_nets):
@@ -662,10 +666,16 @@ def check_drops(rep, nl, cfg, rows, cavities, processor_nets):
         for num in sorted(nl.pins[conn], key=int):
             net = nl.net(conn, num)
             if num in skip:
-                if net is None:
+                partner = skip[num]
+                if partner is None and net is None:
                     rep.ok("%s pin %s not fitted (its cavity lands on another connector)" % (conn, num))
-                else:
+                elif partner is None:
                     rep.bad(conn, num, "unconnected - not fitted, the cavity is another connector's", bare(net))
+                elif net is not None and net == nl.net(conn, partner):
+                    rep.ok("%s pin %s partners pin %s on %s" % (conn, num, partner, bare(net)))
+                else:
+                    rep.bad(conn, num, "the net of its partner pin %s (%s)" % (partner, bare(nl.net(conn, partner)) or "unconnected"),
+                            bare(net) if net else "unconnected")
                 continue
             cav = str(int(num) + lo - 1)
             if count is not None and int(num) > count:
@@ -1118,6 +1128,31 @@ def check_lights(rep, nl, cfg):
             rep.ok("%s %s (%s) reaches %s" % (drv, out, row["lights"], ", ".join(sorted(ends))))
         else:
             rep.bad(drv, out, "an LED cathode for %s" % row["lights"], "%s reaches none" % bare(net))
+
+
+def check_can_term(rep, nl, cfg):
+    """A CAN bus end (D-682): the resistors between H and L, directly or split through one centre node, sum to
+    120 ohm (118-122)."""
+    h, l = [next((n for n in nl.nets if bare(n) == want), want) for want in cfg["can_term"]]
+    def rs(net):
+        return [(r, n) for r, n, _p in nl.nets.get(net, []) if prefix(r) == "R" and len(nl.pins.get(r, {})) == 2]
+    best = None
+    for r1, n1 in rs(h):
+        o1 = [x for x in nl.pins[r1] if x != n1][0]
+        mid = nl.net(r1, o1)
+        if mid == l:
+            best = ohms(nl.comps[r1]["value"])
+            break
+        for r2, n2 in rs(l):
+            o2 = [x for x in nl.pins[r2] if x != n2][0]
+            if nl.net(r2, o2) == mid and r2 != r1:
+                a, b = ohms(nl.comps[r1]["value"]), ohms(nl.comps[r2]["value"])
+                if a is not None and b is not None:
+                    best = a + b
+    if best is not None and 118 <= best <= 122:
+        rep.ok("%s / %s terminated, %.1f ohm" % (h, l, best))
+    else:
+        rep.bad("-", "%s / %s" % (h, l), "a 120 ohm terminator across the bus (D-682)", "%s" % ("%.1f ohm" % best if best else "none"))
 
 
 def check_passthrough(rep, nl, cfg):
@@ -1658,6 +1693,8 @@ def main(argv=None):
                 check_lights(rep, nl, cfg)
             if cfg.get("passthrough"):
                 check_passthrough(rep, nl, cfg)
+            if cfg.get("can_term"):
+                check_can_term(rep, nl, cfg)
             if cfg.get("relay"):
                 check_relay(rep, nl, cfg, cavities, ribbon)
             if cfg.get("plate_board"):

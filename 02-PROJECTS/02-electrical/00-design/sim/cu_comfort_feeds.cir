@@ -1,0 +1,102 @@
+* cu_comfort_feeds.cir - the Control Unit's two 10 A comfort feeds (dcu_channels SN27, SN16, SN17; D-719, D-733;
+* work row Y100): feed 1 (F48) straight to the driver's BTS7008-2EPA and the mirror heat's BTT6050, clamped by D12
+* SMBJ33A with C46 68 uF + C47 4.7 uF; feed 2 (F49) to the passenger's BTS7008 and through D3 B560C to +12V_CMF (the
+* servo buck as a constant-power load and the mirror driver), clamped by D13 with C48 / C49 and D4 behind D3. Each feed
+* reaches the CU from K16 87 through its 10 A fuse and about 3 m of 16 AWG (0.04 ohm with the fuse and the contacts).
+*
+* Pass: (1) with the PMU main feed's P136 holding a load dump at 32 V for 400 ms (input_clamp.cir's figure), each feed
+* at the CU stays at or under the BTS7008-2EPA's 35 V suppressed load dump (00-CAR SP-8277) and the SMBJ33A's current
+* stays under 11.3 A (its 600 W point); (2) a seat switching its 5 A heater on, with the other loads already running,
+* dips its feed by less than 1 V and +12V_CMF stays above 9 V (the servo buck's and the mirror driver's lowest useful
+* input) - the BTS7008's own 6 V undervoltage is far below. The deck refuses itself if the dump did not arrive.
+* The dash lamps' stage (SN31) is not here: the lamps are LEDs (luxury D-397), no cold-filament inrush.
+.include models/active.lib
+
+VSRC src 0 PWL(0 13.8 1 13.8)
+VP p src PULSE(0 0 10m 1m 1m 400m 1)
+* K16's 87, then the two fuses and their runs
+RH1 p f1 0.04
+RH2 p f2 0.04
+* feed 1: the clamp and the bulk, the driver's seat 5 A (2.76 ohm at 13.8 V) and the mirror heat 3 A (4.6 ohm)
+DTVS1 0 f1 DSMBJ33A
+C46 f1 0 68u
+C47 f1 0 4.7u
+RMH f1 0 4.6
+SSEAT1 f1 seat1 ctl 0 SWSEAT
+RSEAT1 seat1 0 2.76
+* feed 2: the clamp and the bulk, the passenger's seat idle, D3 into +12V_CMF: the servo buck (13 W stalled at 90 %,
+* a constant-power load) and the mirror drive (1 A, 13.8 ohm), D4 and C8-C10 there
+DTVS2 0 f2 DSMBJ33A
+C48 f2 0 68u
+C49 f2 0 4.7u
+SSEAT2 f2 seat2 ctl2 0 SWSEAT
+RSEAT2 seat2 0 2.76
+D3 f2 cmf DB560C
+DTVS4 0 cmf DSMBJ33A
+C8 cmf 0 68u
+C9 cmf 0 9.4u
+BSRV cmf 0 I = 14.4 / max(v(cmf), 1)
+RMIR cmf 0 13.8
+* the seat switches' commands: driver's on at 600 ms, passenger's held off
+VCTL ctl 0 PWL(0 0 600m 0 600.01m 5)
+VCTL2 ctl2 0 0
+.model SWSEAT SW(Ron=0.016 Roff=1e7 Vt=2.5 Vh=0.1)
+
+.options savecurrents
+.tran 0.05m 0.75
+
+.control
+set fail = 0
+set deck = cu_comfort_feeds
+* --- the suppressed load dump: P136 at 32 V for 400 ms ---
+alter @vp[pulse] = [ 0 18.2 10m 1m 1m 400m 1 ]
+run
+meas tran v1max MAX v(f1) FROM=0 TO=0.5
+meas tran v2max MAX v(f2) FROM=0 TO=0.5
+meas tran i1max MAX @dtvs1[id] FROM=0 TO=0.5
+meas tran i2max MAX @dtvs2[id] FROM=0 TO=0.5
+echo INFO $deck dump feed1_max=$&v1max feed2_max=$&v2max tvs1_a=$&i1max tvs2_a=$&i2max
+if v1max < 25
+  echo FAIL $deck dump pulse_not_applied feed1_max=$&v1max
+  set fail = 1
+end
+if v1max > 35
+  echo FAIL $deck dump feed1_over_BTS7008_35V=$&v1max
+  set fail = 1
+end
+if v2max > 35
+  echo FAIL $deck dump feed2_over_BTS7008_35V=$&v2max
+  set fail = 1
+end
+if i1max > 11.3
+  echo FAIL $deck dump tvs1_current=$&i1max
+  set fail = 1
+end
+if i2max > 11.3
+  echo FAIL $deck dump tvs2_current=$&i2max
+  set fail = 1
+end
+* --- a seat on, the rest running, at a low 12.0 V (the engine off) ---
+alter @vp[pulse] = [ 0 0 10m 1m 1m 400m 1 ]
+alter @vsrc[pwl] = [ 0 12.0 1 12.0 ]
+run
+meas tran v1pre AVG v(f1) FROM=0.5 TO=0.59
+meas tran v1min MIN v(f1) FROM=0.6 TO=0.75
+meas tran vcmin MIN v(cmf) FROM=0 TO=0.75
+let dip = v1pre - v1min
+echo INFO $deck seat-on feed1_before=$&v1pre feed1_min=$&v1min dip=$&dip cmf_min=$&vcmin
+if dip > 1
+  echo FAIL $deck seat-on feed1_dip=$&dip
+  set fail = 1
+end
+if vcmin < 9
+  echo FAIL $deck seat-on cmf_min=$&vcmin
+  set fail = 1
+end
+if $fail = 1
+  quit 1
+end
+echo PASS $deck
+quit 0
+.endc
+.end

@@ -24,6 +24,7 @@ corner, `FAIL deck corner measure=value` for each limit it breaks, and `PASS dec
 
 | Deck | Proves | Sweeps | Record rows |
 | --- | --- | --- | --- |
+| `cu_comfort_feeds.cir` | The Control Unit's two 10 A comfort feeds (Y100, D-733): with the PMU feed's P136 holding a load dump at 32 V, each feed at the CU stays at or under the BTS7008-2EPA's 35 V suppressed load dump and the SMBJ33As stay off; a seat's 5 A heater switching on dips its feed under 1 V and +12V_CMF stays above 9 V | the dump; the seat step at 12.0 V | `dcu_channels` SN16, SN17, SN27; `fuses` F48, F49 |
 | `wake_a8.cir` | The A8 wake stage (the hazard and the winks; the only wake stage since the door stage was deleted, D-686), for its smallest press (WINK_R, 33 k) and its largest (HAZARD, 4.7 k): the comparator keeps ≥ 0.1 V of margin both ways, a press makes one pulse of ≥ 0.6 × the rail into the strip for ≥ 0.3 s above 4 V, releasing makes nothing, the clamp holds Q3's base above −2 V, and a press does nothing while the PMU is awake | F23 9 / 12 / 16 V · −30 / 25 / 85 °C · the unpowered PMU pin 200 k / 1 M / open to ground | `wake_stages` WS00–WS03, WS20–WS2A, `ladders` A8 |
 
 What the first runs found, and changed in the record: the 1N5819 base clamp leaked the pulse
