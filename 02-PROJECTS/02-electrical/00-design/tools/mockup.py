@@ -69,6 +69,8 @@ def main():
         files = K.write_model(cad, res["insides"], res["case"])
         try:
             drawn = K.build_insides(U.P, res["D"], src, standin=True)
+            if hasattr(K, "turned"):
+                drawn = K.turned(res["D"], drawn)
             files += K.write_views(U.P, views_dir, drawn, res["case"], res["D"])
             views = "front / back / side / top, the boards as stand-in blocks"
         except Exception as e:                      # the drawings are a convenience, never a gate

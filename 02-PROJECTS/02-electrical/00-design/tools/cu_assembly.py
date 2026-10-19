@@ -186,6 +186,10 @@ def check_types(P, U):
     um = P.get("USB_MODULE")
     if not (isinstance(um, (tuple, list)) and len(um) == 3 and all(num(v) and v > 0 for v in um)):
         bad.append("USB_MODULE must be (width, depth, height) in mm.")
+    if P.get("CASE_SHAPE", "plain") not in ("plain", "hump"):
+        bad.append("CASE_SHAPE is %r: it must be 'plain' (the floor flat, any step up behind the face) or "
+                   "'hump' (flat on one side, the connector in a short raised section at the back)."
+                   % (P.get("CASE_SHAPE"),))
     if P["CONTROLS_ANCHOR"] not in ANCHORS:
         bad.append("CONTROLS_ANCHOR is %r: it must be one of %s."
                    % (P["CONTROLS_ANCHOR"], ", ".join(repr(a) for a in ANCHORS)))
@@ -490,6 +494,8 @@ def derive(P, src):
     D.ctrl_bottom = spare - D.ctrl_top
     for c in D.controls:
         c.Z = D.face_h - D.ctrl_top - c.z
+        if P.get("CASE_SHAPE", "plain") == "hump" and D.stepped:
+            c.Z = D.face_h - c.Z          # pre-flipped: the whole unit is turned over at the end
     D.block = [D.xc - P["SKETCH_W"] / 2.0, D.xc + P["SKETCH_W"] / 2.0,
                D.ctrl_bottom, D.face_h - D.ctrl_top]
 
@@ -499,7 +505,21 @@ def derive(P, src):
     D.y_panel0 = D.y_face + P["PANEL_GAP"]
     D.y_panel1 = D.y_panel0 + P["PANEL_T"]
     D.y_pko = D.y_panel1 + P["PANEL_BACK_H"]
-    if D.stepped:
+    D.hump = P.get("CASE_SHAPE", "plain") == "hump" and D.stepped
+    if D.hump:
+        # CASE_SHAPE hump (his chat, 2026-10-19): the low front section runs back over the carrier
+        # and only the connector stands in a short raised section at the back. The front roof ends
+        # on a beam behind the panel board's room; from there a stepped lid covers the front
+        # section, rises in a wall just ahead of the header's body and roofs the hump, so the
+        # carrier drops in before it. Built in this frame (the flat side down) and turned over
+        # at the end, so in the car the flat side is the top, snug under the stereo.
+        hangs = False
+        D.z_under = D.z_ceil
+        D.y_beam = max(D.y_pko, D.y_frame)
+        D.cy0 = max(D.y_pko + P["CARRIER_FRONT_GAP"], D.y_beam + WL + G)
+        inward = max(c.inward for c in D.conns)
+        D.y_step = D.cy0 + DP - inward - G - WL
+    elif D.stepped:
         # the front section is FRONT_L long; where the beam under the step wall hangs below the
         # front roof it starts a wall's length further forward, to join the roof by a face
         D.y_step = D.y_face + P["FRONT_L"]
@@ -828,7 +848,17 @@ def validate(P, src, U):
         bad("FRONT_L %s is shorter than the front frame and a wall (FRAME_D %s + WALL %s): raise "
             "FRONT_L to at least %s." % (n(P["FRONT_L"]), n(P["FRAME_D"]), n(WL),
                                          n(P["FRAME_D"] + WL)))
-    if D.cy0 < D.y_riser + G - eps:
+    if D.hump:
+        low = D.cz1 + P["CARRIER_TOP_H"] + P["TOP_GAP"]
+        if low > D.z_ceil + eps:
+            bad("CASE_SHAPE hump: the carrier's parts (CARRIER_TOP_H %s over the board, TOP_GAP %s) reach "
+                "%s, above the low section's lid at %s: raise FACE_H (or BEZEL_OVERLAP_Z) by %s, or lower "
+                "CARRIER_TOP_H, BOSS_H, FLOOR or LID." % (n(P["CARRIER_TOP_H"]), n(P["TOP_GAP"]), n(low),
+                                                          n(D.z_ceil), n(low - D.z_ceil)))
+        if D.y_step < D.y_beam + WL - eps:
+            bad("CASE_SHAPE hump: the header's body comes so far forward that the hump's wall (Y %s) "
+                "is ahead of the front roof's end (Y %s): lengthen CARRIER_D." % (n(D.y_step), n(D.y_beam)))
+    elif D.cy0 < D.y_riser + G - eps:
         most = D.cy0 - G - WL - D.y_face
         bad("FRONT_L %s puts the step wall over the carrier: the wall's rear face is at Y %s, the "
             "carrier's front edge at Y %s, and the carrier drops in from above behind that wall "
@@ -1121,7 +1151,7 @@ def build_insides(P, D, src, standin=False):
             w, h = c.size["w"], c.size["h"]
             ln = D.y_face / math.cos(math.radians(c.tilt)) + 2 * oc
             cut = L.box(c.X - w / 2.0, c.X + w / 2.0, -oc, -oc + ln, c.Z - h / 2.0, c.Z + h / 2.0)
-            cut.rotate(V(c.X, 0.0, c.Z), V(1, 0, 0), c.tilt)
+            cut.rotate(V(c.X, 0.0, c.Z), V(1, 0, 0), -c.tilt if D.get("hump") else c.tilt)
             holes.append(cut)
         elif c.hole[0] == "circ":
             holes.append(L.cyl_y(c.hole[1] / 2.0, c.X, c.Z, -oc, D.y_face + oc))
@@ -1150,10 +1180,10 @@ def build_insides(P, D, src, standin=False):
             t = math.radians(c.tilt)
             y_in = D.y_face / math.cos(t) + (mh / 2.0) * math.tan(t) + 0.3     # its corners clear the face's back
             shape = L.box(c.X - mw / 2.0, c.X + mw / 2.0, y_in, y_in + md, c.Z - mh / 2.0, c.Z + mh / 2.0)
-            shape.rotate(V(c.X, 0.0, c.Z), V(1, 0, 0), c.tilt)
+            shape.rotate(V(c.X, 0.0, c.Z), V(1, 0, 0), -c.tilt if D.get("hump") else c.tilt)
             room = L.box(c.X - s["w"] / 2.0 - 2.0, c.X + s["w"] / 2.0 + 2.0, -P["USB_CABLE"], 0.0,
                          c.Z - s["h"] / 2.0 - 2.0, c.Z + s["h"] / 2.0 + 2.0)
-            room.rotate(V(c.X, 0.0, c.Z), V(1, 0, 0), c.tilt)
+            room.rotate(V(c.X, 0.0, c.Z), V(1, 0, 0), -c.tilt if D.get("hump") else c.tilt)
             out.append(_item("keep-out: the plug in " + c.name, room, "keepout"))
         else:
             shape = L.box(c.X - c.behind[1] / 2.0, c.X + c.behind[1] / 2.0, D.y_face,
@@ -1272,9 +1302,15 @@ def build_case(P, D):
     if D.y_step > D.y_frame + P["EPS"]:
         blocks.append(L.box(bx0, bx1, D.y_frame, D.y_step, zb, z_ft))
     shell = L.fuse(blocks)
-    inner = [L.box(ix0, ix1, D.y_frame - oc, D.y_riser + oc, zf, D.z_under),
-             L.box(ix0, ix1, D.y_riser, D.y_end + oc, zf, z_rim + oc)]
-    if D.y_beam < D.y_step:
+    if D.hump:
+        # open over the low section behind the beam (the stepped lid closes it) and over the hump
+        inner = [L.box(ix0, ix1, D.y_frame - oc, D.y_beam + oc, zf, z_ceil),
+                 L.box(ix0, ix1, D.y_beam, D.y_step + oc, zf, z_ft + oc),
+                 L.box(ix0, ix1, D.y_step, D.y_end + oc, zf, z_rim + oc)]
+    else:
+        inner = [L.box(ix0, ix1, D.y_frame - oc, D.y_riser + oc, zf, D.z_under),
+                 L.box(ix0, ix1, D.y_riser, D.y_end + oc, zf, z_rim + oc)]
+    if D.y_beam < D.y_step and not D.hump:
         inner.append(L.box(ix0, ix1, D.y_frame - oc, D.y_beam, zf, z_ceil))
     shell = L.cut(shell, inner)
     adds, bores = [], []
@@ -1310,11 +1346,16 @@ def build_case(P, D):
     channel = L.box(ix0 - sd, ix1 + sd, D.y_plate0 - sc / 2.0, D.y_plate1 + sc / 2.0,
                     zf - P["FLOOR_GROOVE"], z_rim + oc)
     body = L.cut(L.fuse([shell] + adds), [channel] + bores)
-    fb += [("step wall" if D.stepped else "the beam under the lid's front edge",
-            [ix0, ix1, D.y_beam, D.y_riser, D.z_under, z_rim],
-            "FRONT_L, RIM_H" if D.stepped else "RIM_H, PANEL_BACK_H"),
-           ("front section's roof", [ix0, ix1, D.y_frame, D.y_step, z_ceil, z_ft],
-            "FACE_H, LID, BEZEL_OVERLAP_Z"),
+    if D.hump:
+        fb += [("front section's roof", [ix0, ix1, D.y_frame, D.y_beam, z_ceil, z_ft],
+                "FACE_H, LID, BEZEL_OVERLAP_Z")]
+    else:
+        fb += [("step wall" if D.stepped else "the beam under the lid's front edge",
+                [ix0, ix1, D.y_beam, D.y_riser, D.z_under, z_rim],
+                "FRONT_L, RIM_H" if D.stepped else "RIM_H, PANEL_BACK_H"),
+               ("front section's roof", [ix0, ix1, D.y_frame, D.y_step, z_ceil, z_ft],
+                "FACE_H, LID, BEZEL_OVERLAP_Z")]
+    fb += [
            ("floor", [bx0, bx1, D.y_frame, D.y_end, zb, zf], "BOSS_H, FLOOR"),
            ("left wall", [bx0, ix0, D.y_frame, D.y_end, zb, max(z_rim, z_ft)],
             "FACE_W, WALL, GAP"),
@@ -1358,6 +1399,15 @@ def build_case(P, D):
                  for (x, y) in D.lugs])
     feats["lid"].append(("lid", [bx0, bx1, D.y_step, D.y_end, z_rim, D.z_lid],
                          "TOP_GAP, ROW_PITCH"))
+    if D.hump:
+        # the stepped lid: over the low section from the beam, then the wall up to the hump's roof
+        low = L.box(ix0, ix1, D.y_beam, D.y_step + WL, z_ceil, z_ft)
+        riser = L.box(ix0, ix1, D.y_step, D.y_step + WL, z_ceil, z_rim)
+        lid = L.fuse([lid, low, riser])
+        feats["lid"].append(("the lid over the low section", [ix0, ix1, D.y_beam, D.y_step + WL, z_ceil, z_ft],
+                             "FACE_H, LID, CARRIER_TOP_H"))
+        feats["lid"].append(("the hump's front wall", [ix0, ix1, D.y_step, D.y_step + WL, z_ceil, z_rim],
+                             "CARRIER_D, the header's depth"))
 
     # ---- front frame: a ring behind the faceplate, four standoffs to the panel board
     ring = L.box(bx0, bx1, D.y_face, D.y_frame, zb, z_ft).cut(      # its opening: the body's
@@ -1597,6 +1647,17 @@ def numbers(P, D):
     return tidy(out)
 
 
+def turned(D, insides):
+    """CASE_SHAPE hump: the insides turned over about the face's middle - the flat side up, the hump
+    hanging below. Every other case shape: as they are."""
+    if not D.get("hump"):
+        return insides
+    base, axis = V(0.0, 0.0, D.face_h / 2.0), V(0.0, 0.0, 1.0)
+    for it in insides:
+        it["shape"] = it["shape"].mirror(base, axis)
+    return insides
+
+
 def run(P, src, U):
     """Validate, build, check. Never raises for a parameter set that merely does not fit."""
     res = {"rc": 1, "problems": [], "checks": [], "numbers": None, "notes": list(src["notes"]),
@@ -1609,6 +1670,12 @@ def run(P, src, U):
     insides = build_insides(P, D, src)
     case, feats = build_case(P, D)
     res["checks"] = check(P, D, M, insides, case, feats)
+    if D.hump:
+        insides = turned(D, insides)
+        case = {k: v.mirror(V(0.0, 0.0, D.face_h / 2.0), V(0.0, 0.0, 1.0)) for k, v in case.items()}
+        D.notes.append("CASE_SHAPE hump: drawn turned over - the flat side is the top (%s above the face's top), "
+                       "the low section %s tall, the hump at the back %s tall hanging %s below the low section"
+                       % (n(-P["BEZEL_OVERLAP_Z"]), n(D.front_h), n(D.rear_h), n(D.rise)))
     res["numbers"] = numbers(P, D)
     res["notes"] = D.notes
     res["insides"], res["case"] = insides, case
@@ -1866,6 +1933,9 @@ def print_report(P, U, res, files, views_note, gone):
               (" + ROW_PITCH %s" % n(P["ROW_PITCH"])) if D.ups else "",
               "DT13" if P.get("REAR_HEADER") is None else P["REAR_HEADER"]["name"], n(D.dt_top),
               n(P["TOP_GAP"]), n(P["LID"]),
+              ("%s in the hump at the back (its last %s mm), %s for the low section in front of it, "
+               "the top flat" % (n(D.rear_h), n(D.y_end - D.y_step), n(D.front_h)))
+              if D.get("hump") else
               ("%s at the rear, %s for the first %s mm" % (n(D.rear_h), n(D.front_h),
                                                            n(P["FRONT_L"])))
               if D.stepped else n(D.rear_h), n(D.face_h), how))

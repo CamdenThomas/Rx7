@@ -210,7 +210,7 @@ ol.guesses b { font-weight: 600; }
   <header style="display:flex;flex-direction:column;gap:10px">
     <div class="eyebrow">1982 RX-7 · Control Unit face · ninth pass, ruled D-602 and D-705, 19 October 2026</div>
     <h1>Control Unit face, one short row</h1>
-    <p class="lede">The face is exactly as wide as the stereo's face, 171 mm, and its case exactly as wide as the stereo's chassis, 178 mm. That width never changes, whatever is added (D-705). One row, one inch tall, 25.4 mm, to start. Left to right: the driver's USB-C, driver window, driver seat, the screen, the four keys stacked, the centre knob with its ring, passenger seat, passenger window, the passenger's USB-C. The controls are smaller than the eighth pass, and the USB-C sockets sit in pockets angled down at the very ends. Every size follows the face's height, so the slider under the drawing shows how short it can go before something gets too small to press. The boards follow it at their redraw (Y54, Y94).</p>
+    <p class="lede">The face is exactly as wide as the stereo's face, 171 mm, and its case exactly as wide as the stereo's chassis, 178 mm. That width never changes, whatever is added (D-705). One row, 22 mm tall, the best-aligned look (his pick). Left to right: the driver's USB-C, driver window, driver seat, the screen, the four keys in a 2 × 2 grid, the centre knob with its ring, passenger seat, passenger window, the passenger's USB-C. The controls are smaller than the eighth pass, and the USB-C sockets sit in pockets angled down at the very ends. Every size follows the face's height, so the slider under the drawing shows how short it can go before something gets too small to press. The boards follow it at their redraw (Y54, Y94).</p>
     <p class="lede">An orange tag <span class="g">n</span> marks a choice the drawing made that you did not state. The list at the bottom says what each one chose.</p>
   </header>
 
@@ -226,8 +226,8 @@ ol.guesses b { font-weight: 600; }
       <div class="grp" role="group" aria-label="Face height">
         <label for="hgt">Face height</label>
         <div class="row">
-          <input type="range" id="hgt" min="22" max="32" step="0.2" value="25.4">
-          <span class="val" id="v-hgt">25.4 mm</span>
+          <input type="range" id="hgt" min="22" max="32" step="0.2" value="22">
+          <span class="val" id="v-hgt">22.0 mm</span>
           <button class="c" id="b-inch" data-act="inch">1 inch</button>
         </div>
       </div>
@@ -320,7 +320,7 @@ ol.guesses b { font-weight: 600; }
     <h2 id="h-box">What a short face means for the box behind it</h2>
     <p>What the face set up for the boards, and how it was settled. The boards are redrawn to it at the CAD pass (Y70).</p>
     <p><b>Width.</b> Fixed (D-705): the face is the stereo's 171 mm face and the case is the stereo's 178 mm chassis, the face set in 3.5 mm a side exactly as the stereo's is. Inside the case the carrier can be at most 170 mm wide; it is drawn 180, as is the face board, so both come down at their redraw (Y54, Y94). Anything that does not fit inside 178 mm changes, never the width.</p>
-    <p><b>Height.</b> The box behind the face is about 50 mm tall, because the carrier and its 64-way header stand about 49 mm (D-594). A face 25 mm tall cannot cover it, so it cannot slide in from the front the way the stereo does (D-481). Settled (D-604, (a)): the box stays about 50 mm tall, stepping up behind the dash, and is fitted from behind.</p>
+    <p><b>Height.</b> The top is flat, so it sits snug under the stereo. The box is 25.4 mm tall from the face back over the carrier, with the face set in 1.7 mm top and bottom as the stereo's face is in its chassis. Only the last 33.5 mm, where the 64-way header stands 38 mm tall, hangs down to 45.7 mm: nothing is below it in the dash (your words). It is fitted from behind (D-604). It needs the carrier's low-profile parts: the Teensy on low sockets, the tallest part 13 mm (Y54).</p>
     <p><b>The connector.</b> The back carries the 149 mm 64-way header, and the comfort power came in on a small 2-way plug beside it, because the header's pins carry 7.5 A each and the comfort feed is 25 A. Inside 178 mm there is no room beside the header any more. Block 02.23 asks which single connector it becomes: the 64-way alone with the comfort power split into three fused feeds over its spare pins, two identical 24-way headers side by side, or a pigtail.</p>
   </section>
 
@@ -329,9 +329,9 @@ ol.guesses b { font-weight: 600; }
     <p>Everything below was chosen so the sketch would work. Any of it can change.</p>
     <ol class="guesses" id="guesses">
       <li><span class="g">1</span><span><b>The width, 171 mm.</b> This is the published width of the DMH-W4660NEX's face (the "nose"), from Pioneer's manual. Its chassis behind the face is 178 mm. Nothing has been measured, so check it when the stereo is in hand. The case is the chassis's 178 mm. Both are fixed whatever stereo is chosen (D-705). The controls fill the width, with 3 mm left at each end.</span></li>
-      <li><span class="g">2</span><span><b>The height.</b> Starts at one inch, 25.4 mm, with 1.6 mm of face above and below the tallest control. The slider runs from 22 to 32 mm and every control is sized from it.</span></li>
+      <li><span class="g">2</span><span><b>The height.</b> 22 mm, your pick, with 1.6 mm of face above and below the tallest control. The slider runs from 22 to 32 mm and every control is sized from it.</span></li>
       <li><span class="g">3</span><span><b>The screen.</b> Two dots wide for every dot tall, a 128 × 64 display as before. Its window is the height of the key stack less a 0.8 mm bezel: about 41 × 20.6 mm at one inch, roughly a 1.8 inch display. No part has been chosen. A wide 256 × 64 display would fill more of the row, if you want the screen bigger rather than the gaps.</span></li>
-      <li><span class="g">4</span><span><b>The four keys.</b> 10 mm wide, stacked 0.8 mm apart, together exactly the screen's height. At one inch each key is about 5 mm tall. The order from the top is a guess: fan mode, recirculate, rear-glass defog, mirror defog.</span></li>
+      <li><span class="g">4</span><span><b>The four keys.</b> A 2 × 2 grid (your ask), each 8 mm wide, 0.8 mm apart, the grid exactly the screen's height: at 22 mm each key is 9 mm tall. Which key goes where is a guess: fan mode and recirculate on top, rear-glass defog and mirror defog below.</span></li>
       <li><span class="g">5</span><span><b>The key lights.</b> With the lights on, a key's symbol glows at about 40 % and its edge faintly. While its function is on, the symbol is at full brightness and the edge glows, with the lights on or off. "The lights" is taken as the park and head lamps, the same as the rest of the dash.</span></li>
       <li><span class="g">6</span><span><b>The "joystick".</b> Read as the centre knob, since it is the control with the light ring. It still turns and pushes, and its ring is 1.2 mm wide, lit only with the lights and only at the soft level of the other symbols; it has no bright state, because the screen shows what the knob is setting. All three knobs are the same size, smaller than the last pass: 14 mm across (17.4 before), and no larger on a taller face. If you meant a real joystick in place of the knob, say so.</span></li>
       <li><span class="g">7</span><span><b>The seat knobs.</b> The same size as the centre knob, with the six level lights in a tight arc just above the knob, 1.4 mm dots, since there is no room for the old arc. They still turn only, off in the middle.</span></li>
@@ -356,7 +356,7 @@ ol.guesses b { font-weight: 600; }
   var SEQ = [-3, -2, -1, 1, 2, 3];
   var ARC = [-75, -55, -35, 35, 55, 75];
   var S = {
-    H: 25.4, on: true,
+    H: 22, on: true,
     temp: 72, fan: 3, mode: 0, dash: 70, recirc: false, rear: false, mirror: false, outside: 88,
     target: 'temp', view: 'rest', angle: 0,
     seatL: { pos: 0, angle: 0 }, seatR: { pos: 0, angle: 0 },
@@ -378,7 +378,8 @@ ol.guesses b { font-weight: 600; }
     g.bez = 0.8;
     g.scrH = Math.min(inner - 2 * g.bez, 24); g.scrW = g.scrH * 2;
     g.bezH = g.scrH + 2 * g.bez; g.bezW = g.scrW + 2 * g.bez;
-    g.keyGap = 0.8; g.keyW = 10; g.keyH = (g.bezH - 3 * g.keyGap) / 4;
+    /* the four keys in a 2 x 2 grid (his chat, 2026-10-19), the grid as tall as the screen's bezel */
+    g.keyGap = 0.8; g.keyW = 8; g.keyBlockW = 2 * g.keyW + g.keyGap; g.keyH = (g.bezH - g.keyGap) / 2;
     /* one knob size for all three, 14 across at most: the ring and the seat lights hug it */
     g.ringW = 1.2; g.ledDot = 0.7;
     g.knobR = Math.min(inner / 2 - g.ringW - 0.4, inner / 2 - 2 * g.ledDot - 0.8, 7);
@@ -389,16 +390,16 @@ ol.guesses b { font-weight: 600; }
     g.slotW = 7; g.slotH = Math.min(inner, 26); g.padW = 5.6; g.padH = Math.min(7, g.slotH * 0.34);
     /* a USB-C pocket, the socket standing upright: room for the plug's overmould (about 6.5 x 12.2)
        going in at 30 degrees down; 3 mm of face outboard of it keeps the plug clear of the case */
-    g.usbW = 7.4; g.usbH = Math.min(inner, 15); g.usbTilt = 30;
+    g.usbW = 7.4; g.usbH = Math.min(inner, 14); g.usbTilt = 30;
     /* nine items, the same gap between every pair */
-    g.gap = (FACE_W - 2 * g.end - 2 * g.usbW - 2 * g.slotW - 4 * g.seatHalf - g.bezW - g.keyW - 2 * g.ringR) / 8;
+    g.gap = (FACE_W - 2 * g.end - 2 * g.usbW - 2 * g.slotW - 4 * g.seatHalf - g.bezW - g.keyBlockW - 2 * g.ringR) / 8;
     g.inGap = g.gap;
     var x = g.end;
     g.usbLx = x + g.usbW / 2; x += g.usbW + g.gap;
     g.winLx = x + g.slotW / 2; x += g.slotW + g.gap;
     g.seatLx = x + g.seatHalf; x += 2 * g.seatHalf + g.gap;
     g.scrX = x; x += g.bezW + g.gap;
-    g.keyX = x + g.keyW / 2; x += g.keyW + g.gap;
+    g.keyX = x + g.keyBlockW / 2; x += g.keyBlockW + g.gap;
     g.knobX = x + g.ringR; x += 2 * g.ringR + g.gap;
     g.seatRx = x + g.seatHalf; x += 2 * g.seatHalf + g.gap;
     g.winRx = x + g.slotW / 2; x += g.slotW + g.gap;
@@ -552,7 +553,7 @@ ol.guesses b { font-weight: 600; }
     h += '<g transform="translate(' + f1(bx + g.bez * U) + ' ' + f1(by + g.bez * U) + ') scale(' + k.toFixed(4) + ')">' + scr(s, s.view) + '</g>';
     var KEYS = [['mode', s.on !== false && s.target === 'mode', 'Fan mode'], ['recirc', s.on !== false && s.recirc, 'Recirculate'], ['rear', s.rear, 'Rear-glass defog'], ['mirror', s.mirror, 'Mirror defog']];
     for (i = 0; i < 4; i++) {
-      h += pbtn(g.keyX * U, by + (i * (g.keyH + g.keyGap) + g.keyH / 2) * U, g.keyW * U, g.keyH * U, KEYS[i][0], KEYS[i][1], KEYS[i][0], live, KEYS[i][2], s.on === false && i < 2);
+      h += pbtn((g.keyX + ((i % 2) - 0.5) * (g.keyW + g.keyGap)) * U, by + (Math.floor(i / 2) * (g.keyH + g.keyGap) + g.keyH / 2) * U, g.keyW * U, g.keyH * U, KEYS[i][0], KEYS[i][1], KEYS[i][0], live, KEYS[i][2], s.on === false && i < 2);
     }
     var rr = (g.ringR - g.ringW / 2) * U;
     h += '<circle cx="' + f1(g.knobX * U) + '" cy="' + f1(cy) + '" r="' + f1(rr) + '" class="ring" style="stroke-width:' + f1(g.ringW * U) + '"/>';
@@ -591,7 +592,7 @@ ol.guesses b { font-weight: 600; }
     var rows = [
       ['Face', FACE_W + ' × ' + f1(g.H), 'the stereo face’s width; height from the slider', false],
       ['Screen window', f1(g.scrW) + ' × ' + f1(g.scrH), 'about a ' + f1(Math.sqrt(g.scrW * g.scrW + g.scrH * g.scrH) / 25.4) + ' inch, 128 × 64 dot display', g.scrH < FLOOR.screen],
-      ['Each key', f1(g.keyW) + ' × ' + f1(g.keyH), 'four stacked, ' + f1(g.keyGap) + ' mm apart', g.keyH < FLOOR.key],
+      ['Each key', f1(g.keyW) + ' × ' + f1(g.keyH), 'four in a 2 × 2 grid, ' + f1(g.keyGap) + ' mm apart', g.keyH < FLOOR.key],
       ['Centre knob', f1(2 * g.knobR) + ' across', 'ring ' + f1(g.ringW) + ' mm wide, ' + f1(2 * g.ringR) + ' across its outside', 2 * g.knobR < FLOOR.knob],
       ['Seat knob', f1(2 * g.seatKR) + ' across', 'level lights in an arc ' + f1(2 * g.ledR) + ' across', 2 * g.seatKR < FLOOR.knob],
       ['Window switch', f1(g.slotW) + ' × ' + f1(g.slotH) + ' slot', 'paddle ' + f1(g.padW) + ' × ' + f1(g.padH), false],
