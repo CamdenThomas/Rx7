@@ -68,6 +68,117 @@ M32.02,M32,2,Look at the boot and the pin,"Wipe the boot; look for splits, a mis
 M32.03,M32,3,Rock the wheel and feel the arm,Helper rocks the steering wheel a few centimetres each way while you hold the pin housing with one hand and the centre link with the other,"The link moves with the wheel and the arm pivots smoothly; any knock, free play before the link moves, or a stiff, notchy pivot is the fault",Keep fingers clear of the link's joints
 M32.04,M32,4,Photograph the arm,"One photo of the arm and boot, one close on the pin housing, with the torch; copy them to the computer and name them in your answer",Two photos,
 M32.05,M32,5,Answer in the app,"Pick the one that fits: sound, play or knock, torn boot or rust, already replaced; put the photo names and anything else you saw in the words",The row done; a play or torn answer makes a parts row in W1,
+BR31.01,BR31,1,"Ask for the hoist, leveler and transmission jack together","A 2-ton folding hoist with an engine leveler, and a transmission jack that reaches up under the car; ask whether they fit under a car on stands",,
+BR31.02,BR31,2,Book the second day,The day of CP21 to CP01; keep the first day (CP11 to CP20) free of it,,
+CP54.01,CP54,1,Read the list,The ten lines above in this brief; the full table is fb_items in the app,,
+CP54.02,CP54,2,Label the four places,"JUNK, SELL (the 12A, the automatic and the Weber go on pallets or blocks), COMES BACK (radiator, propeller shaft), STAYS-AND-CHECK (anything you take off by accident that the list says stays)",,
+CP54.03,CP54,3,Flag what stays,"A strip of tape marked STAYS on each check part you can see: the engine mount rubbers and crossmember, the exhaust hangers and heat protectors, the accelerator cable, the coolant tank and the radiator shroud",,Do not unbolt a flagged part for access without putting it back
+CP55.01,CP55,1,Under the car,"Exhaust manifold nuts and the flange joints, the hanger bolts, the propeller shaft's rear flange bolts, the converter cover, the starter bolts, the bellhousing bolts, the mount nuts",Oil running into each thread,"Keep it off the brake discs, hoses and rubber bushings"
+CP55.02,CP55,2,In the bay,"The mount nuts either side, the radiator and fan bolts, the hood hinge bolts",,
+CP55.03,CP55,3,A second coat in the morning,Before the first bolt,,
+CP11.01,CP11,1,Photograph the bay,"From above, each side, and each cluster of connectors",,
+CP11.02,CP11,2,Label each connector,"Tape flag on both halves: what it is, e.g. 'WATER TEMP'",,
+CP11.03,CP11,3,Label each hose,Tape flag: from - to,,
+CP12.01,CP12,1,Negative first,Then positive,,
+CP12.02,CP12,2,Lift it out,"Store it charged, off the floor",,
+CP13.01,CP13,1,Drain it,Plug at the pan's bottom,,
+CP13.02,CP13,2,Plug back in,Snug,,
+CP14.01,CP14,1,Lower hose off,At the radiator,,
+CP14.02,CP14,2,Let it drain,Open the radiator cap to speed it,,
+CP14.03,CP14,3,Dispose of it properly,,,Poisonous to pets
+CP15.01,CP15,1,Loosen the pan,"Bolts at one end first, so it drains from one corner",,
+CP15.02,CP15,2,Drain,Then refit the pan loosely with a few bolts,,
+CP16.01,CP16,1,Mark the hinges,Outline each hinge on the hood,,
+CP16.02,CP16,2,Stay off,,,
+CP16.03,CP16,3,"Bolts out, lift off",Helper holds the other side,,The hood swings when the last bolt comes out
+CP17.01,CP17,1,Air cleaner off,,,
+CP17.02,CP17,2,Cables off,"Throttle, choke, hot start: note where each clamps",,
+CP17.03,CP17,3,Fuel hoses off and plugged,"A bolt in each hose, a cap on each pipe",,"Fuel drips: rags, no flame, ventilate"
+CP18.01,CP18,1,Unplug each labelled connector,"Press the latch; pull the connector, never the wires",,
+CP18.02,CP18,2,Undo the engine earth strap,The strap from the engine to the body,,
+CP18.03,CP18,3,Tuck the harness aside,Tie it back to the firewall,,
+CP19.01,CP19,1,Cooler pipes off at the radiator,Catch the fluid; cap the openings,,
+CP19.02,CP19,2,Fan and drive off,Four nuts at the pump pulley,,
+CP19.03,CP19,3,Shroud and radiator out,Lift straight up,,Fins bend easily: hold it by the tanks
+CP20.01,CP20,1,Booster vacuum hose off,At the intake manifold,,
+CP20.02,CP20,2,Heater hoses off,At the engine; cap the open necks,,
+CP20.03,CP20,3,Compressor unbolted,If fitted: unbolt it from its bracket and tie it to the inner fender,,Never open the A/C lines: the refrigerant is under pressure
+CP21.01,CP21,1,Lift at the front jacking point,Stands under the front lift points,,
+CP21.02,CP21,2,Lift at the rear,Stands under the rear points,,
+CP21.03,CP21,3,Shake test,Push the car hard sideways,It does not move,Never work under a car held only by a jack
+CP22.01,CP22,1,Soak the nuts,Penetrating oil an hour before,,
+CP22.02,CP22,2,Support the converter,On a jack,,
+CP22.03,CP22,3,Unbolt at the manifold,,,
+CP22.04,CP22,4,Hangers off,Lower it out,,
+CP23.01,CP23,1,Mark the flanges,One mark across both,,
+CP23.02,CP23,2,Rear flange bolts out,Four,,
+CP23.03,CP23,3,Slide the shaft back and out,,,
+CP23.04,CP23,4,Plug the tail,Bag and band over the extension,,
+CP24.01,CP24,1,Speedometer cable,Unscrew at the gearbox,,
+CP24.02,CP24,2,Select rod,Off the select lever,,
+CP24.03,CP24,3,Inhibitor switch coupler,Unplug,,
+CP24.04,CP24,4,Vacuum tube,Off the diaphragm,,
+CP24.05,CP24,5,Cooler pipes,Off the gearbox; cap them,,
+CP25.01,CP25,1,Wires off,The battery cable and the solenoid wire,,
+CP25.02,CP25,2,Bolts out,,,
+CP25.03,CP25,3,Lift it out,,,
+CP26.01,CP26,1,Converter bolts out,"Through the lower cover, turning the engine by its front bolt to reach each",,
+CP26.02,CP26,2,Support both units,Jack under the 12A's pan with a wood block; the transmission jack under the gearbox,,
+CP26.03,CP26,3,Bellhousing bolts and support nuts out,,,
+CP26.04,CP26,4,Slide back and lower,"Back until the input clears, then down",,Keep the converter pushed onto the gearbox: it falls off the front
+CP01.01,CP01,1,Hook the hoist,"Chain to both hanger brackets, the leveler between",,"Every cable, hose and earth off first: check twice"
+CP01.02,CP01,2,Mount nuts off,Left and right,,
+CP01.03,CP01,3,Lift and tilt out,"Up a little, forward, then up and out over the radiator support",,Feet clear; a helper guides it
+CP01.04,CP01,4,Set it down,On wood blocks,,
+CP28.01,CP28,1,Photograph each unit,"The 12A and the automatic whole, the Weber kit, the exhaust, the radiator: front, back and any plate or number, for a listing",,
+CP28.02,CP28,2,Put each in its bin,"SELL: the 12A, the automatic, the Weber kit. JUNK: the exhaust, the carburettor and air cleaner, the old fuel parts. COMES BACK: the radiator (CP48) and the propeller shaft (CP39)",,
+CP28.03,CP28,3,Bag the small parts,"Mount bolts, brackets, clamps and hardware into labelled zip bags with the unit they came from",,
+CP28.04,CP28,4,List the sale items,"RX7Club classifieds, eBay and local listings; SL01 has the prices",,Do not take the 12A or the automatic apart to sell them: a whole core sells for more than its parts and is what the buyer expects
+CP56.01,CP56,1,Fluids,"The used oil, the ATF and the coolant, each in its sealed container, to the collection point",,Never mix them; coolant is poisonous to pets
+CP56.02,CP56,2,The metal,The exhaust and the converters to a scrap yard or a muffler shop; ask what they pay for the converters,,
+CP56.03,CP56,3,The rest,"Rubber, plastic and filters to the ordinary waste, bagged",,
+M30.01,M30,1,From above,As M20: tape across the strut towers,,
+M30.02,M30,2,Each side,"Through the wheel arch area, a tape on the crossmember",,
+M02.01,M02,1,Pad spacing,Centre of the left pad's bolt to the right pad's,,
+M02.02,M02,2,Height,Straightedge across the fenders; down to each pad's top,,
+M02.03,M02,3,Photograph it,Photo with the tape in frame and its numbers readable; copy the photos to the computer (Downloads or 00-CAR/photos) and give their file names in your answer's words,,
+M31.01,M31,1,Width and height,Of the tunnel's opening where it meets the firewall,,
+M31.02,M31,2,Photograph it,Photo with the tape in frame and its numbers readable; copy the photos to the computer (Downloads or 00-CAR/photos) and give their file names in your answer's words,,
+J4.01,J4,1,Pick three stations,"At the firewall (bell), about 400 mm back, and at the lever's position from BD41",,
+J4.02,J4,2,Width at each,Across the tunnel's base from underneath,,
+J4.03,J4,3,Height at each,From the floor's level up into the tunnel's roof,,
+J4.04,J4,4,Photograph each,Photo with the tape in frame and its numbers readable; copy the photos to the computer (Downloads or 00-CAR/photos) and give their file names in your answer's words,,
+CP02.01,CP02,1,Emissions and vacuum plumbing,"Everything in the first list in this brief: the vacuum lines and their manifold, the solenoid valves, the air-injection hoses and pipes, the purge valve, the labels; pull each from its clip",A clear firewall and inner fenders,Leave the brake booster's own vacuum line and the EVAP canister and hoses: they are flagged STAYS
+CP02.02,CP02,2,The old ignition,"Coils, igniters, wires, distributor parts: unplug, unbolt their brackets",,Never cut the harness; label the plug before it comes off
+CP02.03,CP02,3,"Switches, senders and relays","The second and third lists: unplug and unbolt each, bag with its system's name",,
+CP02.04,CP02,4,Walk the bay with the list,Anything else fb_items rules out that you can see; leave every STAYS tag in place,,Unsure: leave it on and say so in the answer
+CP32.01,CP32,1,Cover the electrics,Bags over the harness ends and the brake booster,,
+CP32.02,CP32,2,Degrease and rinse the bay,Low pressure,,
+CP32.03,CP32,3,Degrease the underside where the 12A and the automatic were,"The tunnel, the floor under the engine and the crossmember: the oil and ATF film off, then dry","Bare metal, no wet oil",Do not pressure-wash into the open tunnel at the firewall or onto the harness ends
+CP33.01,CP33,1,Wire-brush each spot,,,
+CP33.02,CP33,2,"Rust converter, then primer",Per the can,,
+SU01.01,SU01,1,Penetrating oil the day before,"Every bolt on the list: lower arm pivots, tension rod ends, stabilizer brackets and links, the strut's top nuts, the idler arm's bracket",Bolts that move,
+SU01.02,SU01,2,Stabilizer bar and tension rod brackets off,The link bolts' stacks noted as they come off; the bracket bolts; the bar and the tension rods down together,The bar and rods on the floor,The bar is heavy and springs when the last link lets go
+SU01.03,SU01,3,Lower arm bushings,"The lower arm off its pivot and the ball joint separated; the old bushing pressed out toward the front, the new one in from the front",A new bushing in each arm,The ball joint is the arm: do not split it
+SU01.04,SU01,4,Tension rod cushions,"The old cushions and retainers off each rod; the new ones on, flat face to the bracket",Four new cushions,
+SU01.05,SU01,5,Stabilizer bushings,"The mount bushings on the bar, split forward; the link bushings in their stacks",The bar on its new rubber,
+SU01.06,SU01,6,Strut mounts,"The strut's top nuts, the old mount off, rubber grease on the thrust bearing's faces, the new mount on",A new mount each side,A spring compressor if the spring must come off; stock springs under compression can kill
+SU01.07,SU01,7,Idler arm,"Its bushings packed with grease and pressed, or the whole arm if M32 said so; the bracket bolts 44-55 N·m; the centre link nut 25-35 N·m with a new split pin","The arm pivoting at 20-60 N at 135 mm, no play",
+SU01.08,SU01,8,Hang it all and torque at ride height,"Brackets first, then the bar and rods; a jack under each arm to ride height; every pivot bolt to its figure",Every bolt marked as torqued,A bolt torqued with the arm hanging is a torn bushing in a year
+SU01.09,SU01,9,Answer in the app,"Tick; what went in, what did not, and why",The row done,
+CP46.01,CP46,1,Pump the fuel out,Into approved cans,,Fuel vapour explodes: no spark
+CP46.02,CP46,2,Rear on stands,,,
+CP46.03,CP46,3,Hoses off,"Main, return, evaporation",,
+CP46.04,CP46,4,"Bands off, lower it",A jack under it,,
+CP46.05,CP46,5,Measure its depth,"Under the sender opening, top to bottom",,
+CP57.01,CP57,1,Unclip the pipes,"Along the floor: the main (feed) and the return, tank end first",,Fuel left in the lines runs out: a pan under each end
+CP57.02,CP57,2,Open the unions,"Line wrench on the nut, back-up wrench on the fitting; if a nut will not turn, cut the pipe with the tubing cutter between the clips",,
+CP57.03,CP57,3,"Pump, filter and regulator off","Follow the feed pipe to each; unbolt and unplug, noting what each plug is for",,
+CP57.04,CP57,4,Cap what is left,A bolt or cap in each open fitting at the bay end,,
+CP58.01,CP58,1,Close the openings,"Tape or cap the heater hose necks at the firewall, the open fuel fittings, the tunnel's mouth where the automatic was",,Leave the brake master cylinder's cap and any vent as they are
+CP58.02,CP58,2,Car onto its wheels,Lower it off the stands one end at a time; chock the wheels; parking brake on if it holds,,The front is much lighter without the engine
+CP58.03,CP58,3,Cover it,A cover or tarp over the bay and the car; the hood stays off and flat indoors,,
+CP58.04,CP58,4,Write where each stored part is,"The hood, the radiator, the propeller shaft, the battery, the bagged hardware - in the answer",,
 VL1.01,VL1,1,Open RV1's review,"In the app, TODO, row RV1: its result and the findings it raised",,
 VL1.02,VL1,2,Check the six criteria,Read the note's list (1) to (5) and (8); each should be shown met in RV1's result,,
 VL1.03,VL1,3,Tick it,Done when every criterion holds,,
@@ -268,90 +379,6 @@ DB01.02,DB01,2,"Fan thermo-switch out, port plugged",On the coolant outlet; a pl
 DB01.03,DB01,3,Cruise bracket off,"On the intake, where the cruise cable mounted",,
 DB01.04,DB01,4,PRC solenoid off,Its vacuum line from the regulator now goes straight to the intake manifold's vacuum port,,
 DB01.05,DB01,5,Power-steering belt off,Loosen the pump's adjuster and slip the belt off; the pump stays bolted on,,A pump with no fluid must not spin
-BR31.01,BR31,1,Book it,For the weekend after CP11-CP26,,
-CP11.01,CP11,1,Photograph the bay,"From above, each side, and each cluster of connectors",,
-CP11.02,CP11,2,Label each connector,"Tape flag on both halves: what it is, e.g. 'WATER TEMP'",,
-CP11.03,CP11,3,Label each hose,Tape flag: from - to,,
-CP12.01,CP12,1,Negative first,Then positive,,
-CP12.02,CP12,2,Lift it out,"Store it charged, off the floor",,
-CP13.01,CP13,1,Drain it,Plug at the pan's bottom,,
-CP13.02,CP13,2,Plug back in,Snug,,
-CP14.01,CP14,1,Lower hose off,At the radiator,,
-CP14.02,CP14,2,Let it drain,Open the radiator cap to speed it,,
-CP14.03,CP14,3,Dispose of it properly,,,Poisonous to pets
-CP15.01,CP15,1,Loosen the pan,"Bolts at one end first, so it drains from one corner",,
-CP15.02,CP15,2,Drain,Then refit the pan loosely with a few bolts,,
-CP16.01,CP16,1,Mark the hinges,Outline each hinge on the hood,,
-CP16.02,CP16,2,Stay off,,,
-CP16.03,CP16,3,"Bolts out, lift off",Helper holds the other side,,The hood swings when the last bolt comes out
-CP17.01,CP17,1,Air cleaner off,,,
-CP17.02,CP17,2,Cables off,"Throttle, choke, hot start: note where each clamps",,
-CP17.03,CP17,3,Fuel hoses off and plugged,"A bolt in each hose, a cap on each pipe",,"Fuel drips: rags, no flame, ventilate"
-CP18.01,CP18,1,Unplug each labelled connector,"Press the latch; pull the connector, never the wires",,
-CP18.02,CP18,2,Undo the engine earth strap,The strap from the engine to the body,,
-CP18.03,CP18,3,Tuck the harness aside,Tie it back to the firewall,,
-CP19.01,CP19,1,Cooler pipes off at the radiator,Catch the fluid; cap the openings,,
-CP19.02,CP19,2,Fan and drive off,Four nuts at the pump pulley,,
-CP19.03,CP19,3,Shroud and radiator out,Lift straight up,,Fins bend easily: hold it by the tanks
-CP20.01,CP20,1,Booster vacuum hose off,At the intake manifold,,
-CP20.02,CP20,2,Heater hoses off,At the engine; cap the open necks,,
-CP20.03,CP20,3,Compressor unbolted,If fitted: unbolt it from its bracket and tie it to the inner fender,,Never open the A/C lines: the refrigerant is under pressure
-CP21.01,CP21,1,Lift at the front jacking point,Stands under the front lift points,,
-CP21.02,CP21,2,Lift at the rear,Stands under the rear points,,
-CP21.03,CP21,3,Shake test,Push the car hard sideways,It does not move,Never work under a car held only by a jack
-CP22.01,CP22,1,Soak the nuts,Penetrating oil an hour before,,
-CP22.02,CP22,2,Support the converter,On a jack,,
-CP22.03,CP22,3,Unbolt at the manifold,,,
-CP22.04,CP22,4,Hangers off,Lower it out,,
-CP23.01,CP23,1,Mark the flanges,One mark across both,,
-CP23.02,CP23,2,Rear flange bolts out,Four,,
-CP23.03,CP23,3,Slide the shaft back and out,,,
-CP23.04,CP23,4,Plug the tail,Bag and band over the extension,,
-CP24.01,CP24,1,Speedometer cable,Unscrew at the gearbox,,
-CP24.02,CP24,2,Select rod,Off the select lever,,
-CP24.03,CP24,3,Inhibitor switch coupler,Unplug,,
-CP24.04,CP24,4,Vacuum tube,Off the diaphragm,,
-CP24.05,CP24,5,Cooler pipes,Off the gearbox; cap them,,
-CP25.01,CP25,1,Wires off,The battery cable and the solenoid wire,,
-CP25.02,CP25,2,Bolts out,,,
-CP25.03,CP25,3,Lift it out,,,
-CP26.01,CP26,1,Converter bolts out,"Through the lower cover, turning the engine by its front bolt to reach each",,
-CP26.02,CP26,2,Support both units,Jack under the 12A's pan with a wood block; the transmission jack under the gearbox,,
-CP26.03,CP26,3,Bellhousing bolts and support nuts out,,,
-CP26.04,CP26,4,Slide back and lower,"Back until the input clears, then down",,Keep the converter pushed onto the gearbox: it falls off the front
-CP01.01,CP01,1,Hook the hoist,"Chain to both hanger brackets, the leveler between",,"Every cable, hose and earth off first: check twice"
-CP01.02,CP01,2,Mount nuts off,Left and right,,
-CP01.03,CP01,3,Lift and tilt out,"Up a little, forward, then up and out over the radiator support",,Feet clear; a helper guides it
-CP01.04,CP01,4,Set it down,On wood blocks,,
-CP28.01,CP28,1,Photograph each item,For a listing,,
-CP28.02,CP28,2,Box and label,Small parts bagged,,
-CP28.03,CP28,3,List or store,"RX7Club, local listings",,
-M30.01,M30,1,From above,As M20: tape across the strut towers,,
-M30.02,M30,2,Each side,"Through the wheel arch area, a tape on the crossmember",,
-M02.01,M02,1,Pad spacing,Centre of the left pad's bolt to the right pad's,,
-M02.02,M02,2,Height,Straightedge across the fenders; down to each pad's top,,
-M02.03,M02,3,Photograph it,Photo with the tape in frame and its numbers readable; copy the photos to the computer (Downloads or 00-CAR/photos) and give their file names in your answer's words,,
-M31.01,M31,1,Width and height,Of the tunnel's opening where it meets the firewall,,
-M31.02,M31,2,Photograph it,Photo with the tape in frame and its numbers readable; copy the photos to the computer (Downloads or 00-CAR/photos) and give their file names in your answer's words,,
-J4.01,J4,1,Pick three stations,"At the firewall (bell), about 400 mm back, and at the lever's position from BD41",,
-J4.02,J4,2,Width at each,Across the tunnel's base from underneath,,
-J4.03,J4,3,Height at each,From the floor's level up into the tunnel's roof,,
-J4.04,J4,4,Photograph each,Photo with the tape in frame and its numbers readable; copy the photos to the computer (Downloads or 00-CAR/photos) and give their file names in your answer's words,,
-CP02.01,CP02,1,Use Claude's list,fb_items rows with fate out on the body - the app lists them,,
-CP02.02,CP02,2,Unbolt each,Bag and label,,
-CP32.01,CP32,1,Cover the electrics,Bags over the harness ends and the brake booster,,
-CP32.02,CP32,2,Degrease and rinse,Low pressure,,
-CP33.01,CP33,1,Wire-brush each spot,,,
-CP33.02,CP33,2,"Rust converter, then primer",Per the can,,
-SU01.01,SU01,1,Penetrating oil the day before,"Every bolt on the list: lower arm pivots, tension rod ends, stabilizer brackets and links, the strut's top nuts, the idler arm's bracket",Bolts that move,
-SU01.02,SU01,2,Stabilizer bar and tension rod brackets off,The link bolts' stacks noted as they come off; the bracket bolts; the bar and the tension rods down together,The bar and rods on the floor,The bar is heavy and springs when the last link lets go
-SU01.03,SU01,3,Lower arm bushings,"The lower arm off its pivot and the ball joint separated; the old bushing pressed out toward the front, the new one in from the front",A new bushing in each arm,The ball joint is the arm: do not split it
-SU01.04,SU01,4,Tension rod cushions,"The old cushions and retainers off each rod; the new ones on, flat face to the bracket",Four new cushions,
-SU01.05,SU01,5,Stabilizer bushings,"The mount bushings on the bar, split forward; the link bushings in their stacks",The bar on its new rubber,
-SU01.06,SU01,6,Strut mounts,"The strut's top nuts, the old mount off, rubber grease on the thrust bearing's faces, the new mount on",A new mount each side,A spring compressor if the spring must come off; stock springs under compression can kill
-SU01.07,SU01,7,Idler arm,"Its bushings packed with grease and pressed, or the whole arm if M32 said so; the bracket bolts 44-55 N·m; the centre link nut 25-35 N·m with a new split pin","The arm pivoting at 20-60 N at 135 mm, no play",
-SU01.08,SU01,8,Hang it all and torque at ride height,"Brackets first, then the bar and rods; a jack under each arm to ride height; every pivot bolt to its figure",Every bolt marked as torqued,A bolt torqued with the arm hanging is a torn bushing in a year
-SU01.09,SU01,9,Answer in the app,"Tick; what went in, what did not, and why",The row done,
 CP34.01,CP34,1,Print the template,"From CD09's result, at 100 % scale - check its scale bar with a ruler",,
 CP34.02,CP34,2,Tape it in place,Its reference line at the distance from the firewall CD09 gives,,
 CP34.03,CP34,3,Trace it,Marker round the outline,,
@@ -376,18 +403,13 @@ CP42.03,CP42,3,Check the push,Pedal floored: the rod moves at least about 19.6 m
 CP05.01,CP05,1,Fit at the master,Snug,,
 CP05.02,CP05,2,Route it,"DR02's path, clips every 300 mm",,
 CP05.03,CP05,3,Cap the end,,,
-CP46.01,CP46,1,Pump the fuel out,Into approved cans,,Fuel vapour explodes: no spark
-CP46.02,CP46,2,Rear on stands,,,
-CP46.03,CP46,3,Hoses off,"Main, return, evaporation",,
-CP46.04,CP46,4,"Bands off, lower it",A jack under it,,
-CP46.05,CP46,5,Measure its depth,"Under the sender opening, top to bottom",,
 CP43.01,CP43,1,Cut the hanger to depth,The sock 10-15 mm above the floor,,
 CP43.02,CP43,2,Open the tank top if needed,Hand tools or a hole saw only,,Never a grinder or a torch on a fuel tank
 CP43.03,CP43,3,Seal it in,"Gasket, bolts even",,
 CP47.01,CP47,1,Lift it into place,A jack under it,,
 CP47.02,CP47,2,Bands on,,,
 CP47.03,CP47,3,Filler and vent hoses on,,,
-CP44.01,CP44,1,Old steel pipes out,,,
+CP44.01,CP44,1,Check the old steel pipes are out,Taken out at CP57,,
 CP44.02,CP44,2,Lay the new lines,DR02's path,,
 CP44.03,CP44,3,Clip them,"Every 300 mm, cushioned clamps",,
 CP44.04,CP44,4,Join at the tank,Quick-connects onto the hanger's outlets,,

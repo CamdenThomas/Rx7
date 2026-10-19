@@ -18,7 +18,7 @@ FI016,bp,PT016,Distributor rotor,out,The 12A's ignition; the BP's coil pack and 
 FI017,bp,PT017,Spark plug wires,out,The 12A's ignition; the BP's coil pack and the ECU replace it
 FI018,bp,PT018,Coil wires,out,The 12A's ignition; the BP's coil pack and the ECU replace it
 FI019,bp,PT019,Spark plugs,out,The 12A's ignition; the BP's coil pack and the ECU replace it
-FI020,radiator,PT020,Radiator,out,"The new radiator and hoses (BP07, CO01, CO04)"
+FI020,radiator,PT020,Radiator,keep,"Reused, flushed and pressure-tested, with hose adapters to the BP's necks (D-641, CO01, CP48); leaves the car at CP19 and comes back at CP49"
 FI021,radiator,PT021,Water pump,out,"The 12A's pump, fan and thermostat; the BP has its own"
 FI022,radiator,PT022,Thermostat,out,"The 12A's pump, fan and thermostat; the BP has its own"
 FI023,radiator,PT023,Water temperature gauge sender,out,"The 12A's pump, fan and thermostat; the BP has its own"
@@ -282,10 +282,10 @@ FI280,trans,PT418,Shift counter lever,out,Leaves with the automatic
 FI281,trans,PT419,Shift adjusting lever,out,Leaves with the automatic
 FI282,trans,PT420,Shift linkage rod,out,Leaves with the automatic
 FI283,trans,PT421,Shift linkage bushings,out,Leaves with the automatic
-FI284,trans,PT422,Propeller shaft,out,"A new shaft made to length (BP09, DSF01)"
-FI285,trans,PT423,Propeller shaft universal joint set,out,"A new shaft made to length (BP09, DSF01)"
-FI286,trans,PT424,Propeller shaft front yoke (universal joint yoke),out,"A new shaft made to length (BP09, DSF01)"
-FI287,trans,PT425,Propeller shaft yoke,out,"A new shaft made to length (BP09, DSF01)"
+FI284,trans,PT422,Propeller shaft,modify,"The whole shaft goes to a shop to be shortened or lengthened with the Miata slip yoke (D-641, DSF01, CP39); it leaves at CP23 and comes back at CP40"
+FI285,trans,PT423,Propeller shaft universal joint set,modify,"The whole shaft goes to a shop to be shortened or lengthened with the Miata slip yoke (D-641, DSF01, CP39); it leaves at CP23 and comes back at CP40"
+FI286,trans,PT424,Propeller shaft front yoke (universal joint yoke),modify,"The whole shaft goes to a shop to be shortened or lengthened with the Miata slip yoke (D-641, DSF01, CP39); it leaves at CP23 and comes back at CP40"
+FI287,trans,PT425,Propeller shaft yoke,modify,"The whole shaft goes to a shop to be shortened or lengthened with the Miata slip yoke (D-641, DSF01, CP39); it leaves at CP23 and comes back at CP40"
 FI288,,PT426,Rear axle casing,keep,The FB axle stays at the BP stage (D-630); the 8.8 is the turbo stage's
 FI289,,PT427,Rear axle oil level (filler) plug,keep,The FB axle stays at the BP stage (D-630); the 8.8 is the turbo stage's
 FI290,,PT428,Rear axle magnetic drain plug,keep,The FB axle stays at the BP stage (D-630); the 8.8 is the turbo stage's

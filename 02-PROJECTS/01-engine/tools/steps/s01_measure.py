@@ -1,11 +1,11 @@
-"""Stage 01 - the car measured as it stands, the 12A still in (D-639): one reading per row (D-659).
+"""Stage 01 - the car measured as it stands, the 12A still in because the removal (stage 1A) waits for the readings that need it (D-671): one reading per row (D-659).
 
 Was M01's remaining questions and M03's fifteen items. Every reading goes to 00-CAR specs as measured and
-replaces an estimate in the CAD (CD01, CD06); the 12A stays in, so nothing here needs the car apart.
+replaces an estimate in the CAD (CD01, CD06); nothing here needs the car apart.
 """
 from common import B, PHOTO, TAPE, close, row, stage
 
-S = stage("01", "Measure the car as it stands - the 12A stays in")
+S = stage("01", "Measure the car as it stands - before the 12A comes out")
 
 CAD_WHY = "CD01 puts it in the FB's model; the clearance proof (CD06) and the verification limit (VL1) wait on the bay readings"
 SKIP_CAD = ("The CAD keeps 03-cad's factory-body figure with a 15 mm margin (D-652). The proof still runs, but every "
