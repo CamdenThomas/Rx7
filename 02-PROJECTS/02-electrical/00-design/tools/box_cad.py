@@ -373,13 +373,15 @@ def placed(shape, dx, dy, dz, rz=0.0):
     return s
 
 
-def standin_hdp_receptacle(cx, y_wall, zc, wall_t, flange=50.0, r=22.0, depth=28.0):
-    """An HDP24 24-shell receptacle in a wall at y_wall (its plug side +y): the flange outside,
-    the shell through, the rear 28 mm inside (the connectors' manifest sizes it 44 x 46 x 44)."""
+def standin_hdp_receptacle(cx, y_wall, zc, wall_t, flange=50.8, r=21.4, depth=39.3, flange_t=2.54):
+    """An HDP24 24-shell threaded receptacle in a wall at y_wall (its plug side +y): the round
+    flange on the wall's outside, the threaded body through a D hole and on behind the wall, the
+    jam nut on the inside (TE HDP24-24-XXP/SX, 00-CAR SP-8270)."""
     Part = _fc()
-    fl = Part.makeBox(flange, 3.0, flange, L.V(cx - flange / 2.0, y_wall + wall_t, zc - flange / 2.0))
-    shell = Part.makeCylinder(r, depth + wall_t + 3.0, L.V(cx, y_wall - depth, zc), L.V(0, 1, 0))
-    return fl.fuse(shell)
+    fl = Part.makeCylinder(flange / 2.0, flange_t, L.V(cx, y_wall + wall_t, zc), L.V(0, 1, 0))
+    body = Part.makeCylinder(r, depth + wall_t, L.V(cx, y_wall + wall_t - depth - wall_t, zc), L.V(0, 1, 0))
+    nut = Part.makeCylinder(r + 5.0, 5.0, L.V(cx, y_wall - 5.0, zc), L.V(0, 1, 0))
+    return fl.fuse(body).fuse(nut)
 
 
 def standin_gland(cx, cy, z0, r=11.0, h=18.0, axis="z"):

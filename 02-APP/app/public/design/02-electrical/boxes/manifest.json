@@ -395,21 +395,21 @@
     "name": "L1-E1 - HDP24-24-29PE receptacle (its plug HDP26-24-29SE)",
     "glb": "boxes/parts/DIST-L1-E1.glb",
     "place": [
-     -173.0,
-     119.0,
-     13.0
+     -172.6,
+     113.12,
+     11.6
     ],
     "size_mm": [
-     50.0,
-     34.0,
-     50.0
+     52.8,
+     44.84,
+     52.8
     ],
-    "top": 63.0,
-    "what": "an HDP24 24-shell flange receptacle in the plug wall",
-    "source": "the connectors' manifest (44 x 46 x 44); TE's drawing (Y79) not read - confirm",
+    "top": 64.4,
+    "what": "an HDP24 24-shell threaded (jam-nut) receptacle through a D hole in the plug wall, its 50.8 flange outside",
+    "source": "TE's drawing HDP24-24-XXP/SX (00-CAR SP-8270); the hole's size and the panel thickness are in TE's 0425-021-0000, not read - confirm",
     "why": "boxes.joins: plug L1-E1",
     "on": "wall",
-    "bytes": 6540
+    "bytes": 14176
    },
    {
     "id": "L1-E2",
@@ -417,21 +417,21 @@
     "name": "L1-E2 - HDP24-24-31PE receptacle (its plug HDP26-24-31SE)",
     "glb": "boxes/parts/DIST-L1-E2.glb",
     "place": [
-     -119.0,
-     119.0,
-     13.0
+     -114.6,
+     113.12,
+     11.6
     ],
     "size_mm": [
-     50.0,
-     34.0,
-     50.0
+     52.8,
+     44.84,
+     52.8
     ],
-    "top": 63.0,
-    "what": "an HDP24 24-shell flange receptacle in the plug wall",
-    "source": "the connectors' manifest (44 x 46 x 44); TE's drawing (Y79) not read - confirm",
+    "top": 64.4,
+    "what": "an HDP24 24-shell threaded (jam-nut) receptacle through a D hole in the plug wall, its 50.8 flange outside",
+    "source": "TE's drawing HDP24-24-XXP/SX (00-CAR SP-8270); the hole's size and the panel thickness are in TE's 0425-021-0000, not read - confirm",
     "why": "boxes.joins: plug L1-E2",
     "on": "wall",
-    "bytes": 6540
+    "bytes": 14176
    },
    {
     "id": "L1-E3",
@@ -439,21 +439,21 @@
     "name": "L1-E3 - HDP24-24-31PE receptacle (its plug HDP26-24-31SE)",
     "glb": "boxes/parts/DIST-L1-E3.glb",
     "place": [
-     -65.0,
-     119.0,
-     13.0
+     -56.6,
+     113.12,
+     11.6
     ],
     "size_mm": [
-     50.0,
-     34.0,
-     50.0
+     52.8,
+     44.84,
+     52.8
     ],
-    "top": 63.0,
-    "what": "an HDP24 24-shell flange receptacle in the plug wall",
-    "source": "the connectors' manifest (44 x 46 x 44); TE's drawing (Y79) not read - confirm",
+    "top": 64.4,
+    "what": "an HDP24 24-shell threaded (jam-nut) receptacle through a D hole in the plug wall, its 50.8 flange outside",
+    "source": "TE's drawing HDP24-24-XXP/SX (00-CAR SP-8270); the hole's size and the panel thickness are in TE's 0425-021-0000, not read - confirm",
     "why": "boxes.joins: plug L1-E3",
     "on": "wall",
-    "bytes": 6540
+    "bytes": 14176
    },
    {
     "id": "L2-F1",
@@ -461,21 +461,21 @@
     "name": "L2-F1 - HDP24-24-21PE receptacle (its plug HDP26-24-21SE)",
     "glb": "boxes/parts/DIST-L2-F1.glb",
     "place": [
-     -11.0,
-     119.0,
-     13.0
+     1.4,
+     113.12,
+     11.6
     ],
     "size_mm": [
-     50.0,
-     34.0,
-     50.0
+     52.8,
+     44.84,
+     52.8
     ],
-    "top": 63.0,
-    "what": "an HDP24 24-shell flange receptacle in the plug wall",
-    "source": "the connectors' manifest (44 x 46 x 44); TE's drawing (Y79) not read - confirm",
+    "top": 64.4,
+    "what": "an HDP24 24-shell threaded (jam-nut) receptacle through a D hole in the plug wall, its 50.8 flange outside",
+    "source": "TE's drawing HDP24-24-XXP/SX (00-CAR SP-8270); the hole's size and the panel thickness are in TE's 0425-021-0000, not read - confirm",
     "why": "boxes.joins: plug L2-F1",
     "on": "wall",
-    "bytes": 6540
+    "bytes": 14176
    },
    {
     "id": "L4-R1",
@@ -483,21 +483,21 @@
     "name": "L4-R1 - HDP24-24-21PE receptacle (its plug HDP26-24-21SE)",
     "glb": "boxes/parts/DIST-L4-R1.glb",
     "place": [
-     43.0,
-     119.0,
-     13.0
+     59.4,
+     113.12,
+     11.6
     ],
     "size_mm": [
-     50.0,
-     34.0,
-     50.0
+     52.8,
+     44.84,
+     52.8
     ],
-    "top": 63.0,
-    "what": "an HDP24 24-shell flange receptacle in the plug wall",
-    "source": "the connectors' manifest (44 x 46 x 44); TE's drawing (Y79) not read - confirm",
+    "top": 64.4,
+    "what": "an HDP24 24-shell threaded (jam-nut) receptacle through a D hole in the plug wall, its 50.8 flange outside",
+    "source": "TE's drawing HDP24-24-XXP/SX (00-CAR SP-8270); the hole's size and the panel thickness are in TE's 0425-021-0000, not read - confirm",
     "why": "boxes.joins: plug L4-R1",
     "on": "wall",
-    "bytes": 6540
+    "bytes": 14176
    },
    {
     "id": "L3-COL-GLAND",
@@ -505,7 +505,7 @@
     "name": "L3-COL gland - the L3-COL bundle (hard-wired, a plug only at its far end)",
     "glb": "boxes/parts/DIST-L3-COL-GLAND.glb",
     "place": [
-     87.0,
+     103.8,
      138.5,
      14.0
     ],
@@ -527,7 +527,7 @@
     "name": "L3-DASH gland - the L3-DASH bundle (hard-wired, a plug only at its far end)",
     "glb": "boxes/parts/DIST-L3-DASH-GLAND.glb",
     "place": [
-     117.0,
+     133.8,
      138.5,
      14.0
     ],
@@ -549,7 +549,7 @@
     "name": "L3-HU gland - the L3-HU bundle (hard-wired, a plug only at its far end)",
     "glb": "boxes/parts/DIST-L3-HU-GLAND.glb",
     "place": [
-     147.0,
+     163.8,
      138.5,
      14.0
     ],
@@ -571,7 +571,7 @@
     "name": "DIST-DROPS gland - the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, D2, DP-DIAG, L3-BLW, L3-MOD (boxes.joins)",
     "glb": "boxes/parts/DIST-DIST-DROPS-GLAND.glb",
     "place": [
-     177.0,
+     193.8,
      138.5,
      14.0
     ],
@@ -594,7 +594,7 @@
     "glb": "boxes/parts/DIST-PMU-LEAD-GLAND.glb",
     "place": [
      198.0,
-     83.0,
+     71.7,
      14.0
     ],
     "size_mm": [
@@ -616,7 +616,7 @@
     "glb": "boxes/parts/DIST-ECU-LEAD-GLAND.glb",
     "place": [
      -198.0,
-     83.0,
+     71.7,
      14.0
     ],
     "size_mm": [
@@ -686,7 +686,7 @@
     "carries": "",
     "glb": "connectors/HDP24-24-29PE.glb",
     "place": [
-     -173.0,
+     -172.6,
      145.0,
      38.0
     ],
@@ -701,7 +701,7 @@
     "carries": "",
     "glb": "connectors/HDP24-24-31PE.glb",
     "place": [
-     -119.0,
+     -114.6,
      145.0,
      38.0
     ],
@@ -716,7 +716,7 @@
     "carries": "",
     "glb": "connectors/HDP24-24-31PE.glb",
     "place": [
-     -65.0,
+     -56.6,
      145.0,
      38.0
     ],
@@ -731,7 +731,7 @@
     "carries": "",
     "glb": "connectors/HDP24-24-21PE.glb",
     "place": [
-     -11.0,
+     1.4,
      145.0,
      38.0
     ],
@@ -746,7 +746,7 @@
     "carries": "",
     "glb": "connectors/HDP24-24-21PE.glb",
     "place": [
-     43.0,
+     59.4,
      145.0,
      38.0
     ],
@@ -761,7 +761,7 @@
     "carries": "the L3-COL bundle (hard-wired, a plug only at its far end)",
     "glb": "boxes/parts/gland.glb",
     "place": [
-     87.0,
+     103.8,
      145.0,
      25.0
     ],
@@ -776,7 +776,7 @@
     "carries": "the L3-DASH bundle (hard-wired, a plug only at its far end)",
     "glb": "boxes/parts/gland.glb",
     "place": [
-     117.0,
+     133.8,
      145.0,
      25.0
     ],
@@ -791,7 +791,7 @@
     "carries": "the L3-HU bundle (hard-wired, a plug only at its far end)",
     "glb": "boxes/parts/gland.glb",
     "place": [
-     147.0,
+     163.8,
      145.0,
      25.0
     ],
@@ -806,7 +806,7 @@
     "carries": "the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, D2, DP-DIAG, L3-BLW, L3-MOD (boxes.joins)",
     "glb": "boxes/parts/gland.glb",
     "place": [
-     177.0,
+     193.8,
      145.0,
      25.0
     ],
@@ -822,7 +822,7 @@
     "glb": "boxes/parts/gland.glb",
     "place": [
      198.0,
-     83.0,
+     71.7,
      25.0
     ],
     "face": "+x"
@@ -837,7 +837,7 @@
     "glb": "boxes/parts/gland.glb",
     "place": [
      -198.0,
-     83.0,
+     71.7,
      25.0
     ],
     "face": "-x"
@@ -884,18 +884,18 @@
   "drawn": {
    "script": "panel",
    "step": "02-PROJECTS/02-electrical/00-design/distribution-panel/cad/panel.step",
-   "built": "2026-10-19T00:36:37-06:00"
+   "built": "2026-10-19T08:25:27-06:00"
   },
   "notes": [
    "the PMU's STEP is 115.9 x 183.7 x 40.0 mm with its connector; the app's scene draws it from pmu.glb at its own place",
-   "tail PMU -> L1-E1: 416 mm straight, cut 540 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
-   "tail ECU -> L1-E1: 118 mm straight, cut 160 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
-   "tail PMU -> L1-E2: 364 mm straight, cut 480 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
-   "tail ECU -> L1-E2: 152 mm straight, cut 200 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
-   "tail PMU -> L1-E3: 312 mm straight, cut 410 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
-   "tail ECU -> L1-E3: 195 mm straight, cut 260 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
-   "tail PMU -> L2-F1: 262 mm straight, cut 340 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
-   "tail PMU -> L4-R1: 214 mm straight, cut 280 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car"
+   "tail PMU -> L1-E1: 413 mm straight, cut 540 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
+   "tail ECU -> L1-E1: 109 mm straight, cut 150 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
+   "tail PMU -> L1-E2: 357 mm straight, cut 470 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
+   "tail ECU -> L1-E2: 148 mm straight, cut 200 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
+   "tail PMU -> L1-E3: 301 mm straight, cut 400 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
+   "tail ECU -> L1-E3: 197 mm straight, cut 260 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
+   "tail PMU -> L2-F1: 246 mm straight, cut 320 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car",
+   "tail PMU -> L4-R1: 194 mm straight, cut 260 mm (x TAIL_SLACK, rounded up) - K5's figure, confirm in the car"
   ],
   "source": "panel (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
  },
@@ -1651,7 +1651,7 @@
   "source": "harness_boxes.py: a mock-up from 02-electrical boxes, fuses, relays and housings - the layout a judgement, every size an estimate or a vendor's (confirm until the box's CAD pass)"
  },
  "_meta": {
-  "built": "2026-10-19T08:20:42-06:00",
+  "built": "2026-10-19T08:25:29-06:00",
   "work": "Y69 Y73 Y74 Y75 - drawn boxes from their CAD pass (box_cad.py), the rest at mock-up level (D-672)",
   "drawn": [
    "DIST",

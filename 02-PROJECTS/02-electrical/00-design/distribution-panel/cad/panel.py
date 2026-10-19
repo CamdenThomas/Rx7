@@ -140,9 +140,9 @@ def main():
     zc = T + P["HDP_ZC"]
     x = -hx + M + P["HDP_FLANGE"] / 2.0
     for h in recs:
-        shape = B.standin_hdp_receptacle(x, y_wall, zc, P["WALL_T"], P["HDP_FLANGE"], P["HDP_R"], P["HDP_DEPTH"])
+        shape = B.standin_hdp_receptacle(x, y_wall, zc, P["WALL_T"], P["HDP_FLANGE"], P["HDP_R"], P["HDP_DEPTH"], P["HDP_FLANGE_T"])
         box.add(h["code"], "%s - %s receptacle (its plug %s)" % (h["code"], h["box_side"], h["leg_side"]), shape, "grey",
-                what="an HDP24 24-shell flange receptacle in the plug wall", source="the connectors' manifest (44 x 46 x 44); TE's drawing (Y79) not read - confirm",
+                what="an HDP24 24-shell threaded (jam-nut) receptacle through a D hole in the plug wall, its 50.8 flange outside", source="TE's drawing HDP24-24-XXP/SX (00-CAR SP-8270); the hole's size and the panel thickness are in TE's 0425-021-0000, not read - confirm",
                 why="boxes.joins: plug %s" % h["code"], ref="housings %s" % h["code"], on="wall", kind="port")
         box.port(h["code"], "receptacle", [x, hy, zc], "+y", housing=h["code"], variant=h["box_side"], plug=h["leg_side"],
                  glb="connectors/%s.glb" % h["box_side"])
