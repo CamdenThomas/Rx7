@@ -233,7 +233,7 @@ can_fields,encoding,text,no,,
 can_fields,note,text,no,,
 can_messages,id,key,yes,,
 can_messages,name,str,no,,
-can_messages,sender,enum(DCU|ICU|PANEL|PMU|WBO),no,modules.id,
+can_messages,sender,enum(DCU|ECU|ICU|PANEL|PMU|WBO),no,modules.id,"ECU added 2026-10-18 (D-682, D-683): the EMU Black publishes its stream on CAN2"
 can_messages,rate_hz,str,no,,
 can_messages,timeout_ms,int,no,,
 can_messages,on_timeout,str,no,,
@@ -369,5 +369,5 @@ waves,money,text,no,,the estimate when it was ruled
 waves,after,text,no,,what has to be true before it starts
 work,wave,str,no,waves,"which wave it belongs to (D-643, D-644)"
 parts,wave,str,no,waves,"which wave it belongs to (D-643, D-644)"
-work,later,date,no,,"the day he put it off with Later in the app; blank when it is not put off - Bring back clears it (D-659; every project since 2026-10-18)"
+work,later,date,no,,the day he put it off with Later in the app; blank when it is not put off - Bring back clears it (D-659; every project since 2026-10-18)
 work,seq,int,no,,"the working order Claude planned - the TODO reads in it; a reading order, never a gate (D-659; every project since 2026-10-18)"

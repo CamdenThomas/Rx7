@@ -5,7 +5,7 @@ C03,Class-T -> the bin box's PMU-feed stud -> the distribution panel's feed stud
 C04,MRBF -> the bin box's starter stud -> the jump post at the bay junction (forward under the car),1/0,18,RED,"confirm — hand estimate, not measured"
 C05,Battery - post -> the bin box's - lead -> its negative bus -> the chassis bond stud -> rear ground stud,1/0,3,BLK,"confirm — hand estimate, not measured. The only home for this conductor: the heavy battery and bond cables live here and are bought from here (P062 / P097); grounds holds the zone returns (A9, 2026-09-21)"
 C06,Engine block → chassis strap,2,2,BLK,"confirm — hand estimate, not measured. The only home for this conductor: the heavy battery and bond cables live here and are bought from here (P062 / P097); grounds holds the zone returns (A9, 2026-09-21)"
-C07,Alternator B+ -> F18 (bay junction) -> the jump post,6,4,RED,"confirm — hand estimate, not measured. Swap-time work (D-468): replaced by a 2 AWG-or-larger cable on a 200-250 A fuse for the 160 A alternator; F18 / C07 serve the 12A until then"
+C07,Alternator B+ -> F18 (bay junction) -> the jump post,6,4,RED,"confirm — hand estimate, not measured. The BP's 65 A alternator for W1 (engine AC02); swap-time work at W2 (D-468, D-701): replaced by a 2 AWG-or-larger cable on a 200-250 A fuse for the 160 A alternator"
 C08,"Jump post -> F17 -> K9 30, inside the bay junction",10,4,RED,"confirm — hand estimate, not measured"
 C09,K9 87 (bay junction) -> starter S terminal,10,3,RED,"confirm — hand estimate, not measured"
 C10,"The distribution panel's feed stud -> PMU stud, inside the box",2,0.7,RED,"confirm — hand estimate, not measured. Inside the distribution panel, lugs both ends, ≤ 8 in (D-241, D-596)"
