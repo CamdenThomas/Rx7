@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "cu-pocket-board")(type "KiCad")(uri "${KIPRJMOD}/cu-pocket-board.pretty")(options "")(descr "The USB4120 placeholder, drawn for this board"))
+)

@@ -121,13 +121,15 @@ EXPECT = {
         "SN24": ["+5V"],
         "SN25": [], "SN27": [],
         "SN26": [("CAN_RXD", "U3.RXD"), ("CAN_TXD", "U3.TXD")],
-        "SN11": ["CABIN_ADC"], "SN12": ["OAT_ADC"], "SN13": [("CUR_ADC", "U4.OUT")],
-        "SN14": [("BLOWER_T", "J5.Pin_1")],
-        "SN15": [("SRV_MODE_T", "J6.Pin_1"), ("SRV_BLEND_T", "J7.Pin_1"), ("SRV_RECIRC_T", "J8.Pin_1")],
-        "SN16": [("SH_DRV_IN", "U5.IN"), ("SH_PASS_IN", "U6.IN"), ("SC_DRV_IN", "U7.IN"),
-                 ("SC_PASS_IN", "U8.IN"), ("MH_IN_T", "U9.IN")],
+        "SN11": ["CABIN_ADC"], "SN12": ["OAT_ADC"], "SN13": [],
+        "SN14": [("BLOWER_T", "J2#7")],
+        # Y99 (D-728): the fourth servo, the heater valve, on 17; every signal to its DP-DCU-B cavity on J2
+        "SN15": [("SRV_MODE_T", "J2#1"), ("SRV_BLEND_T", "J2#2"), ("SRV_RECIRC_T", "J2#3"), ("SRV_VALVE_T", "J2#4")],
+        # Y99 (D-719): the seats on two BTS7008-2EPA, IN0 heat and IN1 cool of each
+        "SN16": [("SH_DRV_IN", "U18.IN0"), ("SH_PASS_IN", "U19.IN0"), ("SC_DRV_IN", "U18.IN1"),
+                 ("SC_PASS_IN", "U19.IN1"), ("MH_IN_T", "U9.IN")],
         "SN17": [("I2C_SDA", "U12.SDA"), ("I2C_SCL", "U12.SCL"), ("EXP_INT", "U12.INT"), ("EXP_RESET", "U12.RESET")],
-        "SN18": [("JOY_X", "J4.17"), ("JOY_Y", "J4.18"), ("JOY_PRESS", "J4.19")],
+        "SN18": [],
         # D-492: ROW4 on ribbon 12 (Teensy 35, was the temperature encoder B); the centre knob's
         # A / B on 9 / 10 (Teensy 40 / 41) and its push on 11 (Teensy 34).
         "SN19": [("ROW1", "J4.3"), ("ROW2", "J4.4"), ("ROW3", "J4.5"), ("ROW4", "J4.12"),
@@ -138,10 +140,11 @@ EXPECT = {
         "SN21": [],                                    # D-577: on U13 P02 now (EXPECT_EXPANDER)
         "SN31": [("DASH_PWM", "U17.IN")],              # D-577 (Y49): Teensy 11 into the dash stage through R73
         "SN22": [("WIN_IN0", "U10.IN0"), ("WIN_IN1", "U10.IN1"), ("WIN_IN2", "U10.IN2"), ("WIN_IN3", "U10.IN3")],
-        "SN23": [("REL_HATCH_T", "Q1.G"), ("REL_FUEL_T", "Q2.G")],
-        # Y11 provisions: the A/C clutch stage is driven from expander U12 P17 only; the pressure
-        # transducer (U15, over I2C) and the radar alert (U13 P01) have no Teensy pin of their own.
-        "SN28": [], "SN29": [], "SN30": [],
+        "SN23": [],                                    # Y98: on U13 P04 / P05 (EXPECT_EXPANDER)
+        "SN28": [], "SN29": [], "SN30": [],            # retired at Y99 (D-489, D-731)
+        # Y98 / Y99 (D-718): the face's screen on SPI1, its four lines and its reset on the ribbon
+        "SN34": [("SCR_SCK_T", "J4#20"), ("SCR_MOSI_T", "J4#19"), ("SCR_CS_T", "J4#18"), ("SCR_DC_T", "J4#17"),
+                 ("SCR_RST_T", "J4#25")],
     },
 }
 # Expander ports the record names, in the order it names them (SN17 "P00-P05 IN1/EN1-IN3/EN3" ...).
@@ -149,13 +152,15 @@ EXPECT_EXPANDER = {
     "cu-carrier": {
         "SN24": [("PG_5V", "U1.PG")],
         "SN26": [("CAN_STB", "U3.STB")],
-        "SN16": [("MH_DEN", "U9.DEN")],
+        # Y99: the seat switches' DEN and DSEL on U13, the mirror heat's DEN on U12 (a cell may name both)
+        "SN16": [("SEAT_DEN_DRV", "U18.DEN"), ("SEAT_DEN_PASS", "U19.DEN"), ("SEAT_DSEL_DRV", "U18.DSEL"),
+                 ("SEAT_DSEL_PASS", "U19.DSEL"), ("MH_DEN", "U9.DEN")],
         "SN17": [("MIR_IN1", "U11.IN1"), ("MIR_EN1", "U11.EN1"), ("MIR_IN2", "U11.IN2"), ("MIR_EN2", "U11.EN2"),
                  ("MIR_IN3", "U11.IN3"), ("MIR_EN3", "U11.EN3"), ("MIR_EN4", "U11.EN4"),
                  ("MIR_nSLEEP", "U11.nSLEEP"), ("MIR_nFAULT", "U11.nFAULT")],
         "SN22": [("WIN_DEN", "U10.DEN"), ("WIN_DSEL0", "U10.DSEL0"), ("WIN_DSEL1", "U10.DSEL1")],
-        "SN28": [("AC_CLUTCH_CMD", "U14.IN")],
         "SN21": [("WAKE_T", "Q4.B")],                  # on the second expander, U13, as the cell names it
+        "SN23": [("REL_HATCH_T", "Q1.G"), ("REL_FUEL_T", "Q2.G")],
     },
 }
 
@@ -166,20 +171,25 @@ BOARDS = {
                 grounds=(), ground_bridge=()),
     "cu-carrier": dict(sch="control-unit/cad/cu-carrier/cu-carrier.kicad_sch", channels="dcu_channels.csv", teensy="J10",
                 expander="U12", ribbon="J4",
-                # D-582: the carrier's three DT13s carry the one plug's cavities until Y54 draws its
-                # header - J1 pins 1-6 = DP-DCU 9-14, J9 1-11 = 15-25, J2 1-8 = 1-8
-                drops=[("DP-DCU", "J1", 9, 6), ("DP-DCU", "J9", 15, 11), ("DP-DCU", "J2", 1, 8)],
-                rails=("+12V_LOGIC", "+12V_CMF"),
-                grounds=("GND", "PGND"), ground_bridge=("U4",)),
+                # Y99 (D-709, D-719): the pigtail's two plugs inside the case - J1 = DP-DCU-A pin for pin but
+                # its 1-4 (not fitted: the two comfort feeds and returns are J3's, the Mini-Fit Jr), J2 =
+                # DP-DCU-B pin for pin
+                drops=[("DP-DCU-A", "J1", 1, None, ("1", "2", "3", "4")), ("DP-DCU-A", "J3", 1, 4), ("DP-DCU-B", "J2", 1, None)],
+                rails=("+12V_LOGIC", "+12V_C1", "+12V_C2"),
+                grounds=("GND", "PGND"), ground_bridge=()),
     # The panel board (Y20, D-492): J1 the ribbon; J3 the left plate's header, DP-DCU 36-47 pin for pin (D-582)
     # (the plate's keys and the stick are reached through it, not drawn here).
-    "cu-face-board": dict(sch="control-unit/cad/cu-face-board/cu-face-board.kicad_sch", ribbon="J1", matrix=True, plate=("DP-DCU", "J3", 36)),
+    # Y99 (D-718): the plate header J3 is gone; the lights are held to panel_lights, the screen's lines to its flex
+    "cu-face-board": dict(sch="control-unit/cad/cu-face-board/cu-face-board.kicad_sch", ribbon="J1", matrix=True,
+                          lights=("U2", "panel_lights.csv")),
     # The upper connector board (Y15) was retired by D-582: its conductors are DP-DCU 26-47.
     # The left plate (Y21, D-492): J1 its cable header, DP-DCU-E pin for pin; the keys a DP-DCU-E
     # cavity names, on their rows and columns through their diodes; the stick on panel_ribbon 1, 17-20.
     # Its winks (Y22, D-499, D-504): J2 the wink lead, held to the L3-S1 cavities whose lands_on name it.
     # The CUR board (Y71, D-615): J1 the pigtail's pads, DP-CUR pin for pin - 1-4 the CU's I2C link, 5-9 the winks'
     # and the hazard's lines (check_winks, held to the DP-CUR cavities whose lands_on name J1's pins).
+    # The USB-C pocket board (Y99, D-719): the pocket's socket J1 straight through to the cable's J2, pin for pin.
+    "cu-pocket-board": dict(sch="control-unit/cad/cu-pocket-board/cu-pocket-board.kicad_sch", passthrough=("J1", "J2")),
     "cur-board": dict(sch="control-unit/control-unit-remote/cad/cur-board/cur-board.kicad_sch", cur_link=("DP-CUR", "J1"),
                        winks=("DP-CUR", "J1")),
 }
@@ -420,6 +430,22 @@ def record_pin_words(text):
     return out
 
 
+def record_xports(text, default):
+    """(expander, port) pairs a cell names, in order: a port is on the expander last named before it
+    ("U13 P00 / P01 ... U12 P14"), the board's own expander until one is (Y99)."""
+    out, cur = [], default
+    t = _COMMENT.sub(" ", text or "")
+    for m in re.finditer(r"\b(U\d+)\b|\bP(\d{2})(?:\s*-\s*P(\d{2}))?\b", t):
+        if m.group(1):
+            cur = m.group(1)
+            continue
+        lo, hi = int(m.group(2)), int(m.group(3)) if m.group(3) else int(m.group(2))
+        for n in range(lo, hi + 1):
+            if n % 10 <= 7:
+                out.append((cur, "P%02d" % n))
+    return out
+
+
 def record_ports(text):
     """The expander ports a cell names (P00-P05 expands), in order."""
     out = []
@@ -523,7 +549,7 @@ def check_processor(rep, nl, cfg, rows):
     for row in rows:
         cid = row["id"]
         pins = record_pins(row.get("teensy_pin", ""))
-        ports = record_ports(row.get("teensy_pin", "")) if exp else []
+        ports = record_xports(row.get("teensy_pin", ""), exp) if exp else []
         # a cell that names a second expander (Y11, D-577: "U13 P02") is read on that one
         m_exp = re.search(r"\b(U\d+) P\d{2}\b", _COMMENT.sub(" ", row.get("teensy_pin", "")))
         exp_row = m_exp.group(1) if (exp and m_exp and m_exp.group(1) in nl.pins) else exp
@@ -554,7 +580,10 @@ def check_processor(rep, nl, cfg, rows):
                 rep.bad(cid, "teensy_pin", "%d expander ports in check.py's EXPECT_EXPANDER" % len(want_x),
                         "%d in the record (%s)" % (len(ports), ", ".join(ports)))
             else:
-                for port, (net, far) in zip(ports, want_x):
+                for (exp_row, port), (net, far) in zip(ports, want_x):
+                    if exp_row not in nl.pins:
+                        rep.bad(exp_row, port, "an expander %s on the sheet" % exp_row, "none")
+                        continue
                     pnum = None
                     for num, (name, _t) in nl.pins.get(exp_row, {}).items():
                         if name == port:
@@ -601,6 +630,14 @@ def _drops(cfg):
     return [(t[0], t[1], int(t[2]), t[3] if len(t) > 3 else None) for t in d]
 
 
+def _skipped(cfg, conn):
+    """Pins of a board-edge connector that carry no cavity (Y99: the Micro-Fit's 1-4, the feeds on J3)."""
+    for t in cfg["drops"] if not isinstance(cfg["drops"], dict) else ():
+        if t[1] == conn and len(t) > 4:
+            return set(t[4])
+    return set()
+
+
 def check_drops(rep, nl, cfg, rows, cavities, processor_nets):
     """Board-edge connectors against at_the_drop and the cavities table."""
     stop = {cfg["teensy"], cfg.get("expander")} - {None}
@@ -621,8 +658,15 @@ def check_drops(rep, nl, cfg, rows, cavities, processor_nets):
             rep.bad(conn, "-", "connector %s for %s" % (conn, housing), "no such part on the sheet")
             continue
         states = {c["cav"]: c["state"] for c in cavities if c["housing"] == housing}
+        skip = _skipped(cfg, conn)
         for num in sorted(nl.pins[conn], key=int):
             net = nl.net(conn, num)
+            if num in skip:
+                if net is None:
+                    rep.ok("%s pin %s not fitted (its cavity lands on another connector)" % (conn, num))
+                else:
+                    rep.bad(conn, num, "unconnected - not fitted, the cavity is another connector's", bare(net))
+                continue
             cav = str(int(num) + lo - 1)
             if count is not None and int(num) > count:
                 state = None if net is not None else "PLUG"
@@ -661,7 +705,8 @@ def check_drops(rep, nl, cfg, rows, cavities, processor_nets):
             for row in claimants:
                 if net is None:
                     continue
-                if row.get("kind") == "power" or not processor_nets.get(row["id"]):
+                if row.get("kind") == "power" or not processor_nets.get(row["id"]) or bare(net).startswith("+") or bare(net) in ("GND", "PGND"):
+                    # a rail or a ground the channel's cavity carries (Y99: the servo rail, +5V_PNL): no front end
                     rep.ok("%s %s wired for %s (%s, no front end to walk)" % (conn, pin, row["id"], row.get("kind")))
                     continue
                 targets = processor_nets[row["id"]]
@@ -808,7 +853,8 @@ def key_contacts(nl, ref):
     """{pin on the diode side: (key name, pin on the column side)} for one matrix switch: a plain
     key's two pins either way round, or a window switch's poles (D-492) - COM_n to its diode and
     whichever of UP_n / DN_n is wired to the column, the key named '<value> up' or '<value> down'."""
-    pins = nl.pins.get(ref, {})
+    # a lit key (Y99, D-718: SW_Push_LED) - its stem LED's pins are not contacts
+    pins = {n: v for n, v in nl.pins.get(ref, {}).items() if v[0] not in ("K", "A", "LED+", "LED-")}
     base = _key(key_name(nl, ref))
     if len(pins) == 2:
         a, b = list(pins)
@@ -992,6 +1038,16 @@ def check_panel(rep, nl, cfg, ribbon, cavities=()):
                         rep.ok("%s %s: thumbstick %s" % (hdr, sig, "/".join(sorted(names & set(pins)))))
                     else:
                         rep.bad(hdr, pin, "thumbstick %s on %s" % ("/".join(pins), sig), ", ".join(sorted(names)) or "nothing")
+        elif side.startswith("the screen's"):
+            # Y99 (SN34): each SPI line and the reset straight to the panel flex's pin of that name (S-655 p.7)
+            word = {"D/C": "RS", "chip select": "CS", "SDA": "SDA", "SCL": "SCL", "reset": "RESET"}
+            m2 = re.match(r"the screen's (D/C|chip select|SDA|SCL|reset)", side)
+            want = word.get(m2.group(1)) if m2 else None
+            hits = [r for r, n, pn in parts_on(nl, net, "J") if pn == want and r != hdr]
+            if want and hits:
+                rep.ok("%s %s: the screen's %s (%s)" % (hdr, sig, want, hits[0]))
+            elif want:
+                rep.bad(hdr, pin, "the screen flex's %s on %s" % (want, sig), ", ".join("%s.%s" % (r, pn) for r, n, pn in parts_on(nl, net)) or "nothing")
         elif "column" in side:
             keys = sorted(k for k, (r, c, _ref) in found.items() if c == sig)
             rep.ok("%s %s: keys %s" % (hdr, sig, ", ".join(keys) or "none on this board"))
@@ -1012,13 +1068,74 @@ def check_panel(rep, nl, cfg, ribbon, cavities=()):
             rep.bad(ref, knum[0], "K on a ROW net", knet or "unconnected")
         sws = parts_on(nl, anet, "SW") if anet else []
         cols = []
-        if len(sws) == 1:
-            kc = key_contacts(nl, sws[0][0]).get(sws[0][1])
-            cols = [bare(nl.net(sws[0][0], kc[1]) or "")] if kc else []
-        if len(sws) != 1 or not cols or not re.match(r"COL\d$", cols[0]):
+        # one key on the diode, or (Y99, D-718) a rocker end's two switches in parallel: one name, one column
+        if sws and len({key_name(nl, r) for r, _n, _p in sws}) == 1:
+            for r, n, _p in sws:
+                kc = key_contacts(nl, r).get(n)
+                cols.append(bare(nl.net(r, kc[1]) or "") if kc else "")
+            cols = sorted(set(cols))
+        if not sws or len(cols) != 1 or not re.match(r"COL\d$", cols[0]):
             rep.bad(ref, anum[0], "A to one key whose other pin is a COL net", bare(anet) if anet else "unconnected")
         else:
             rep.ok("%s K on %s, A to %s.%s -> %s" % (ref, knet, sws[0][0], sws[0][2], cols[0]))
+
+
+def check_lights(rep, nl, cfg):
+    """panel_lights (Y98, D-718): each of the driver's OUTn - a row with an LED reaches one LED cathode (or, OUT36, the
+    backlight switch's gate through two-pin parts); a row with none is not wired."""
+    drv, table = cfg["lights"]
+    rows = read_csv(table)
+    if drv not in nl.pins:
+        rep.bad(drv, "-", "the light driver %s" % drv, "no such part on the sheet")
+        return
+    by_name = {name: num for num, (name, _t) in nl.pins[drv].items()}
+    for row in rows:
+        out = row["id"]
+        num = by_name.get(out)
+        if num is None:
+            rep.bad(drv, out, "a pin named %s" % out, "none")
+            continue
+        net = nl.net(drv, num)
+        lit = bool(row.get("led", "").strip())
+        if not lit:
+            if net is not None:
+                rep.bad(drv, out, "unconnected (panel_lights %s lights nothing)" % out, bare(net))
+            else:
+                rep.ok("%s %s unused, as panel_lights" % (drv, out))
+            continue
+        if net is None:
+            rep.bad(drv, out, "wired to what panel_lights %s lights (%s)" % (out, row["lights"]), "unconnected")
+            continue
+        seen = reach(nl, net, {drv}, False)
+        ends = []
+        for n2 in seen:
+            for r, pnum, pn in nl.nets.get(n2, []):
+                if r != drv and pn in ("K", "LED-", "G"):
+                    ends.append("%s.%s" % (r, pn))
+                elif r != drv and pnum == "2" and prefix(r) == "J":
+                    ends.append("%s.%s" % (r, pn))       # a pocket glow lead: the far LED's cathode
+        if ends:
+            rep.ok("%s %s (%s) reaches %s" % (drv, out, row["lights"], ", ".join(sorted(ends))))
+        else:
+            rep.bad(drv, out, "an LED cathode for %s" % row["lights"], "%s reaches none" % bare(net))
+
+
+def check_passthrough(rep, nl, cfg):
+    """The pocket board (Y99, D-719): every pin of the front socket on the same net as the back socket's pin of that
+    number - CC1 to CC1, CC2 to CC2 - and the two CC lines never joined, so the far end negotiates as if plugged in."""
+    a, b = cfg["passthrough"]
+    for conn in (a, b):
+        if conn not in nl.pins:
+            rep.bad(conn, "-", "the socket %s" % conn, "no such part on the sheet")
+            return
+    for num in sorted(nl.pins[a]):
+        na, nb = nl.net(a, num), nl.net(b, num)
+        if na != nb:
+            rep.bad(b, num, "%s, as %s pin %s" % (bare(na) if na else "unconnected", a, num), bare(nb) if nb else "unconnected")
+        else:
+            rep.ok("%s %s = %s %s (%s)" % (a, num, b, num, bare(na) if na else "unconnected"))
+    if nl.net(a, "A5") is not None and nl.net(a, "A5") == nl.net(a, "B5"):
+        rep.bad(a, "A5/B5", "CC1 and CC2 apart", "joined")
 
 
 def check_plate_board(rep, nl, cfg, cavities, ribbon):
@@ -1370,8 +1487,8 @@ def check_conventions(rep, nl, cfg):
     grounds = cfg.get("grounds", ())
     for ref, pins in nl.pins.items():
         nets = {nl.net_of.get((ref, n)) for n in pins} - {None}
-        if rails and set(rails) <= nets:
-            rep.bad(ref, "-", "pins on at most one of %s" % "/".join(rails), "both")
+        if rails and len(set(rails) & nets) > 1 and not prefix(ref) == "J":   # a connector may bring both in (Y99: J3)
+            rep.bad(ref, "-", "pins on at most one of %s" % "/".join(rails), "/".join(sorted(set(rails) & nets)))
         if grounds and set(grounds) <= nets and ref not in cfg.get("ground_bridge", ()):
             rep.bad(ref, "-", "pins on at most one of %s" % "/".join(grounds), "both")
     for ref, c in nl.comps.items():
@@ -1385,7 +1502,7 @@ def check_conventions(rep, nl, cfg):
         if a == "GND" and k == "+3V3":
             rep.ok("%s BAT54S A on GND, K on +3V3" % ref)
     if rails:
-        rep.ok("no part on both %s and %s" % rails)
+        rep.ok("no part on two of %s" % ", ".join(rails))
 
 
 def load_pin_tables():
@@ -1537,6 +1654,10 @@ def main(argv=None):
                 check_panel(rep, nl, cfg, ribbon, cavities)
             if cfg.get("plate"):
                 check_plate(rep, nl, cfg, cavities, ribbon)
+            if cfg.get("lights"):
+                check_lights(rep, nl, cfg)
+            if cfg.get("passthrough"):
+                check_passthrough(rep, nl, cfg)
             if cfg.get("relay"):
                 check_relay(rep, nl, cfg, cavities, ribbon)
             if cfg.get("plate_board"):

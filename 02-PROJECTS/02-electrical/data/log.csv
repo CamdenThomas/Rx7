@@ -229,3 +229,4 @@ L-0217,2026-10-19,plan,Y141 Y142 Y95 A20,"D-731: PMU-24 and EMU Black mounted on
 L-0218,2026-10-19,plan,Y96,CU plan 1 of 10 (Y96) done: the record and the app brought to the CU's rulings
 L-0219,2026-10-19,plan,Y97,CU plan 2 of 10 (Y97) done: parts locked to the makers' files that could be reached
 L-0220,2026-10-19,plan,Y98,"CU plan 3 of 10 (Y98): the interfaces as tables - the pigtail's two DRC 24s, the inside pin maps, F48 / F49, the Teensy re-map, the face ribbon, the panel_lights table, the A/C request"
+L-0221,2026-10-19,plan,Y99 D-733,"CU plan 4 of 10 (Y99): the carrier, face board and pocket board schematics drawn from part lists, ERC 0, check.py clean on every board (D-733)"

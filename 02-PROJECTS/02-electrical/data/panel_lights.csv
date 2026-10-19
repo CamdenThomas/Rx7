@@ -14,7 +14,7 @@ OUT12,"centre knob ring, bottom","APT1608SGC 0603, one",P192,"round the centre k
 OUT13,"centre knob ring, left","APT1608SGC 0603, one",P192,"round the centre knob, at 9 o'clock",as OUT10,
 OUT14,driver USB-C pocket glow,"APT1608SGC 0603, one, on the pocket board",P279,inside the driver's USB-C pocket,backlight with the lights on,reaches the pocket board on its lead from the face board (Y99)
 OUT15,passenger USB-C pocket glow,"APT1608SGC 0603, one, on the pocket board",P279,inside the passenger's USB-C pocket,backlight with the lights on,as OUT14
-OUT16,"screen backlight, second string","the IPS panel's backlight, if it needs two channels",P201,the screen,with OUT36,fitted only if the backlight's current is over one channel's 38 mA (confirm at Y100 against the panel's sheet); otherwise spare
+OUT16,nothing (spare),,,,unused,"the backlight needs a switch, not a second channel (OUT36, Y99)"
 OUT17,driver seat knob shaft,the PEL12S's own green LED,P270,the driver seat knob's clear symbol and ring (D-713),backlight with the lights on (I-005),
 OUT18,passenger seat knob shaft,the PEL12S's own green LED,P270,the passenger seat knob,backlight with the lights on (I-005),
 OUT19,-,,,,unused,spare
@@ -34,4 +34,4 @@ OUT32,"passenger seat level, cool 1",as OUT24,P192,"the passenger's arc, next to
 OUT33,"passenger seat level, heat 1",as OUT24,P192,"the passenger's arc, next to OFF",as OUT27,
 OUT34,"passenger seat level, heat 2",as OUT24,P192,the passenger's arc,as OUT27,
 OUT35,"passenger seat level, heat 3",as OUT24,P192,"the passenger's arc, heat end",as OUT27,
-OUT36,screen backlight,the IPS panel's backlight LED(s),P201,the screen,"the dash-light level whenever the screen is on (D-577: one level for the lamps, the face and the display)","the panel's backlight anode to +5V_PNL through the driver's sink, its forward voltage and current confirmed at Y100"
+OUT36,screen backlight,"the panel's three backlight LEDs, through a P-FET and 47 Ω from +5V_PNL (45 mA is six channels' worth: the channel drives the FET's gate, not the LEDs)",P201,the screen,"the dash-light level whenever the screen is on (D-577: one level for the lamps, the face and the display)","OUT36 sinks the gate of a small P-FET whose source is +5V_PNL; the channel's PWM is the backlight's (Y99, SP-8276)"
