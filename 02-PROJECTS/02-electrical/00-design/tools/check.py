@@ -132,11 +132,11 @@ EXPECT = {
         "SN18": [],
         # D-492: ROW4 on ribbon 12 (Teensy 35, was the temperature encoder B); the centre knob's
         # A / B on 9 / 10 (Teensy 40 / 41) and its push on 11 (Teensy 34).
-        "SN19": [("ROW1", "J4.3"), ("ROW2", "J4.4"), ("ROW3", "J4.5"), ("ROW4", "J4.12"),
-                 ("COL1", "J4.6"), ("COL2", "J4.7"), ("COL3", "J4.8")],
-        "SN20": [("ENC_CENTRE_A", "J4.9"), ("ENC_CENTRE_B", "J4.10"), ("ENC_CENTRE_PUSH", "J4.11"),
-                 ("ENC_SEAT_DRV_A", "J4.13"), ("ENC_SEAT_DRV_B", "J4.14"), ("ENC_SEAT_PASS_A", "J4.15"),
-                 ("ENC_SEAT_PASS_B", "J4.16")],
+        "SN19": [("ROW1", "J4#3"), ("ROW2", "J4#4"), ("ROW3", "J4#5"), ("ROW4", "J4#12"),
+                 ("COL1", "J4#6"), ("COL2", "J4#7"), ("COL3", "J4#8")],
+        "SN20": [("ENC_CENTRE_A", "J4#9"), ("ENC_CENTRE_B", "J4#10"), ("ENC_CENTRE_PUSH", "J4#11"),
+                 ("ENC_SEAT_DRV_A", "J4#13"), ("ENC_SEAT_DRV_B", "J4#14"), ("ENC_SEAT_PASS_A", "J4#15"),
+                 ("ENC_SEAT_PASS_B", "J4#16")],
         "SN21": [],                                    # D-577: on U13 P02 now (EXPECT_EXPANDER)
         "SN31": [("DASH_PWM", "U17.IN")],              # D-577 (Y49): Teensy 11 into the dash stage through R73
         "SN22": [("WIN_IN0", "U10.IN0"), ("WIN_IN1", "U10.IN1"), ("WIN_IN2", "U10.IN2"), ("WIN_IN3", "U10.IN3")],
@@ -757,6 +757,8 @@ def check_ribbon(rep, nl, cfg, ribbon):
         else:
             rep.ok("%s %s = %s" % (hdr, pin, want))
     for num in nl.pins.get(hdr, {}):
+        if num == "MP":                                 # an FFC connector's mounting tabs (Y102, block 02.31)
+            continue
         if num not in {r["pin"] for r in ribbon} and nl.net(hdr, num) is not None:
             rep.bad(hdr, num, "no conductor (panel_ribbon has no pin %s)" % num, bare(nl.net(hdr, num)))
 

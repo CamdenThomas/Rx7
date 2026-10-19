@@ -38,9 +38,10 @@ PARTS = {
                  nets={"1": "GLOW_K", "2": "GLOW_A"},
                  note="Kingbright APT1608SGC 568 nm, lighting the pocket from inside (panel_lights OUT14 the driver's, OUT15 "
                       "the passenger's)", dnp=False, ds="", group="3 Glow"),
-    "J3": dict(sym="Conn_01x02_MountingPin", value="glow lead from the face board",
-               fp="Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal",
-               nets={"1": "GLOW_A", "2": "GLOW_K", "MP": None},
-               note="from the face board's J3 (driver) or J4 (passenger): 1 +5V_PNL, 2 the IS31FL3236A channel's sink",
+    "J3": dict(sym="Conn_01x02", value="glow lead from the face board",
+               fp="Connector_PinHeader_1.27mm:PinHeader_1x02_P1.27mm_Vertical_SMD_Pin1Left",
+               nets={"1": "GLOW_A", "2": "GLOW_K"},
+               note="two SMD pads (the 1.27 mm SMD header's land pattern, no header fitted): a thin twisted pair soldered here, ending in the JST SH plug of the face board's J3 (driver) or J4 "
+                    "(passenger): 1 +5V_PNL, 2 the IS31FL3236A channel's sink (Y102: no room for a connector on this board)",
                dnp=False, ds="", group="3 Glow"),
 }

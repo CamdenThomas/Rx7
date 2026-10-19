@@ -73,7 +73,7 @@ def symbols():
     for n in ("GND", "+3V3", "D", "LED", "R", "C", "IS31FL3236A"):
         syms[n] = old[n]
     syms["PWR_FLAG"] = lib_symbol(KS + "power.kicad_sym", "PWR_FLAG")
-    syms["Conn_02x13_Odd_Even"] = lib_symbol(KS + "Connector_Generic.kicad_sym", "Conn_02x13_Odd_Even")
+    syms["Conn_01x26_MountingPin"] = lib_symbol(KS + "Connector_Generic_MountingPin.kicad_sym", "Conn_01x26_MountingPin")
     syms["Conn_01x02_MountingPin"] = lib_symbol(KS + "Connector_Generic_MountingPin.kicad_sym", "Conn_01x02_MountingPin")
     syms["SW_Push_LED"] = lib_symbol(KS + "Switch.kicad_sym", "SW_Push_LED")
     syms["Q_PMOS_GSD"] = G.lib_from_file(CARRIER_SYM)["Q_PMOS_GSD"]
@@ -117,18 +117,18 @@ def _pad(name, num, x, y, size, drill, shape="circle"):
             % (num, shape, fmt(x), fmt(y), fmt(size), fmt(size), fmt(drill), uid("%s.%s.%s.%s" % (name, num, x, y))))
 
 
-def _footprint(name, descr, body, pads, extra=()):
+def _footprint(name, descr, body, pads, extra=(), crtyd=None):
     w, h = body
+    cw, ch = crtyd if crtyd else (w + 1.0, h + 1.0)
     lines = [
         '(footprint "%s"\n\t(version 20260206)\n\t(generator "rx7-y99")\n\t(layer "F.Cu")\n\t(descr "%s")\n\t(tags "placeholder confirm")' % (name, descr),
-        '\t(property "Reference" "REF**" (at 0 -%s 0) (layer "F.SilkS") (uuid "%s") (effects (font (size 0.8 0.8) (thickness 0.12))))' % (fmt(h / 2 + 1.2), uid(name + "r")),
+        '\t(property "Reference" "REF**" (at 0 -%s 0) (layer "F.Fab") (uuid "%s") (effects (font (size 0.8 0.8) (thickness 0.12))))' % (fmt(h / 2 + 1.2), uid(name + "r")),
         '\t(property "Value" "%s" (at 0 %s 0) (layer "F.Fab") (uuid "%s") (effects (font (size 0.8 0.8) (thickness 0.12))))' % (name, fmt(h / 2 + 1.2), uid(name + "v")),
         '\t(property "Datasheet" "" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "%s") (effects (font (size 1 1) (thickness 0.15))))' % uid(name + "d"),
         '\t(property "Description" "PLACEHOLDER - confirm" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "%s") (effects (font (size 1 1) (thickness 0.15))))' % uid(name + "ds"),
         '\t(attr through_hole)',
         '\t(fp_rect (start -%s -%s) (end %s %s) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab") (uuid "%s"))' % (fmt(w / 2), fmt(h / 2), fmt(w / 2), fmt(h / 2), uid(name + "fab")),
-        '\t(fp_rect (start -%s -%s) (end %s %s) (stroke (width 0.12) (type solid)) (fill no) (layer "F.SilkS") (uuid "%s"))' % (fmt(w / 2 + 0.1), fmt(h / 2 + 0.1), fmt(w / 2 + 0.1), fmt(h / 2 + 0.1), uid(name + "silk")),
-        '\t(fp_rect (start -%s -%s) (end %s %s) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "%s"))' % (fmt(w / 2 + 0.5), fmt(h / 2 + 0.5), fmt(w / 2 + 0.5), fmt(h / 2 + 0.5), uid(name + "cy")),
+        '\t(fp_rect (start -%s -%s) (end %s %s) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "%s"))' % (fmt(cw / 2), fmt(ch / 2), fmt(cw / 2), fmt(ch / 2), uid(name + "cy")),
     ]
     lines += list(extra) + pads + [")\n"]
     return "\n".join(lines)
@@ -147,14 +147,15 @@ def key_fp():
 
 def pel12s_fp():
     n = "RotaryEncoder_Bourns_PEL12S-4xxxG_Placeholder"
-    pads = [_pad(n, "1", 7.25, -2.5, 1.8, 1.1), _pad(n, "2", 7.25, 0, 1.8, 1.1), _pad(n, "3", 7.25, 2.5, 1.8, 1.1),
-            _pad(n, "4", -7.25, -2.5, 1.8, 1.1), _pad(n, "5", -7.25, 2.5, 1.8, 1.1),
-            ('\t(pad "" np_thru_hole oval (at 0 -5.6) (size 2.6 2.0) (drill oval 2.6 2.0) (layers "*.Cu" "*.Mask") (uuid "%s"))' % uid(n + "mh1")),
-            ('\t(pad "" np_thru_hole oval (at 0 5.6) (size 2.6 2.0) (drill oval 2.6 2.0) (layers "*.Cu" "*.Mask") (uuid "%s"))' % uid(n + "mh2"))]
+    pads = [_pad(n, "1", -2.5, 7.5, 1.8, 1.1), _pad(n, "2", 0, 7.5, 1.8, 1.1), _pad(n, "3", 2.5, 7.5, 1.8, 1.1),
+            _pad(n, "4", -2.5, -7.0, 1.8, 1.1), _pad(n, "5", 2.5, -7.0, 1.8, 1.1),
+            ('\t(pad "" np_thru_hole oval (at -6.6 0) (size 1.8 2.6) (drill oval 1.8 2.6) (layers "*.Cu" "*.Mask") (uuid "%s"))' % uid(n + "mh1")),
+            ('\t(pad "" np_thru_hole oval (at 6.6 0) (size 1.8 2.6) (drill oval 1.8 2.6) (layers "*.Cu" "*.Mask") (uuid "%s"))' % uid(n + "mh2"))]
     return _footprint(n, "PLACEHOLDER - confirm. Bourns PEL12S-4xxxG (P270, 00-CAR SP-8271 / S-656): 13.2 x 12.4 body, the "
-                      "insulated lit shaft on the origin with its M9 x 0.75 bushing; five 1.1 holes - 1 A, 2 C, 3 B on 2.5 at one "
-                      "side, 4 the LED's +, 5 its - on 5.0 at the other - and the two body tabs' slots, placed from KiCad's PEL12D "
-                      "geometry and the PEL12S sheet's 5.0 / 7.0 / 7.5 figures, not its land pattern. No 3D model", (13.2, 12.4), pads)
+                      "insulated lit shaft on the origin with its M9 x 0.75 bushing; five 1.1 holes - 1 A, 2 C, 3 B on 2.5 below "
+                      "the shaft, 4 the LED's +, 5 its - above it - and the two body tabs' slots at the sides: the pattern of the "
+                      "PEC11R's KiCad footprint (the same 12 mm Bourns body, rear-facing pins), not the PEL12S's land pattern, "
+                      "which was not read. No 3D model", (13.2, 12.4), pads, crtyd=(15.4, 17.2))
 
 
 def main():

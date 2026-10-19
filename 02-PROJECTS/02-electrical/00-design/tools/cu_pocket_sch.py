@@ -42,7 +42,7 @@ GROUPS = [
 def symbols():
     s = {"GND": lib_symbol(KS + "power.kicad_sym", "GND"), "PWR_FLAG": lib_symbol(KS + "power.kicad_sym", "PWR_FLAG"),
          "USB_C_Receptacle_USB2.0_16P": lib_symbol(KS + "Connector.kicad_sym", "USB_C_Receptacle_USB2.0_16P"),
-         "Conn_01x02_MountingPin": lib_symbol(KS + "Connector_Generic_MountingPin.kicad_sym", "Conn_01x02_MountingPin"),
+         "Conn_01x02": lib_symbol(KS + "Connector_Generic.kicad_sym", "Conn_01x02"),
          "C": lib_symbol(KS + "Device.kicad_sym", "C"), "LED": lib_symbol(KS + "Device.kicad_sym", "LED"),
          "D_TVS_Uni": G.lib_from_file(os.path.join(CU, "cad", "cu-carrier", "cu-carrier.kicad_sym"))["D_TVS_Uni"]}
     s["TPD2E2U06"] = custom("TPD2E2U06", "U", "TI TPD2E2U06 two-channel ESD clamp, SC-70 (DCK): 1 IO1, 2 IO2, 3 GND (00-CAR S-657)",

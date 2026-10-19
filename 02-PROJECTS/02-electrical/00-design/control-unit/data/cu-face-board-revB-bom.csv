@@ -1,0 +1,44 @@
+refs,qty,value,footprint,mpn,supplier,supplier_pn,record_part,status
+"C3,C5",2,100nF,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,Digi-Key,,P192,confirm
+C1,1,10uF 16V X7R,Capacitor_SMD:C_0805_2012Metric,CL21B106KOQNNNE,Digi-Key,,P192,confirm
+"C2,C4,C6",3,1uF,Capacitor_SMD:C_0603_1608Metric,CL10A105KB8NNNC,Digi-Key,,P192,confirm
+"D1,D2,D3,D4,D5,D6,D7,D8",8,1N4148W,Diode_SMD:D_SOD-123,1N4148W-7-F,Digi-Key,,P155,confirm
+J2,1,"ER-TFT1.47A1-1 flex, 8-pin 0.5 mm ZIF",Connector_FFC-FPC:Hirose_FH12-8S-0.5SH_1x08-1MP_P0.50mm_Horizontal,FH12-8S-0.5SH(55),Digi-Key,,P201,confirm
+J3,1,driver USB-C pocket glow lead,Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,SM02B-SRSS-TB(LF)(SN),Digi-Key,,P192,confirm
+J1,1,face ribbon 26-way 0.5 mm FFC - Hirose FH12-26S-0.5SH,Connector_FFC-FPC:Hirose_FH12-26S-0.5SH_1x26-1MP_P0.50mm_Horizontal,FH12-26S-0.5SH(55),Digi-Key,,P157,confirm
+J4,1,passenger USB-C pocket glow lead,Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,SM02B-SRSS-TB(LF)(SN),Digi-Key,,P192,confirm
+LED7,1,APT1608SGC - driver cool 1 (OUT26),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED6,1,APT1608SGC - driver cool 2 (OUT25),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED5,1,APT1608SGC - driver cool 3 (OUT24),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED8,1,APT1608SGC - driver heat 1 (OUT27),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED9,1,APT1608SGC - driver heat 2 (OUT28),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED10,1,APT1608SGC - driver heat 3 (OUT29),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED13,1,APT1608SGC - passenger cool 1 (OUT32),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED12,1,APT1608SGC - passenger cool 2 (OUT31),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED11,1,APT1608SGC - passenger cool 3 (OUT30),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED14,1,APT1608SGC - passenger heat 1 (OUT33),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED15,1,APT1608SGC - passenger heat 2 (OUT34),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED16,1,APT1608SGC - passenger heat 3 (OUT35),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED3,1,APT1608SGC - ring lower left (OUT12),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED2,1,APT1608SGC - ring lower right (OUT11),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED4,1,APT1608SGC - ring upper left (OUT13),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED1,1,APT1608SGC - ring upper right (OUT10),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+Q1,1,SQ2361ES,Package_TO_SOT_SMD:SOT-23,SQ2361ES-T1_GE3,Digi-Key,,P201,confirm
+R7,1,0R,Resistor_SMD:R_0603_1608Metric,RC0603FR-070RL,Digi-Key,,P192,confirm
+R2,1,100k,Resistor_SMD:R_0603_1608Metric,RC0603FR-07100KL,Digi-Key,,P192,confirm
+"R5,R6",2,10k,Resistor_SMD:R_0603_1608Metric,RC0603FR-0710KL,Digi-Key,,P192,confirm
+R1,1,10k 1%,Resistor_SMD:R_0603_1608Metric,RC0603FR-0710KL,Digi-Key,,P192,confirm
+R3,1,4.7k,Resistor_SMD:R_0603_1608Metric,RC0603FR-074K7L,Digi-Key,,P192,confirm
+R4,1,47R 1206,Resistor_SMD:R_1206_3216Metric,RC1206FR-0747RL,Digi-Key,,P192,confirm
+SW13,1,encoder - centre,cu-face-board:RotaryEncoder_Bourns_Vertical_PEC11R-4xxxF-Sxxxx,PEC11R-4225F-S0024,Digi-Key,,P271,confirm
+SW14,1,encoder - driver seat,cu-face-board:RotaryEncoder_Bourns_PEL12S-4xxxG_Placeholder,PEL12S-4225G-N2024,Digi-Key,,P270,confirm
+SW15,1,encoder - passenger seat,cu-face-board:RotaryEncoder_Bourns_PEL12S-4xxxG_Placeholder,PEL12S-4225G-N2024,Digi-Key,,P270,confirm
+SW2,1,key - fan mode,cu-face-board:SW_APEM_TLL62_LED_Placeholder,TLL62BGV,Digi-Key,,P272,confirm
+SW4,1,key - mirror defog,cu-face-board:SW_APEM_TLL62_LED_Placeholder,TLL62BGV,Digi-Key,,P272,confirm
+SW1,1,key - rear defog,cu-face-board:SW_APEM_TLL62_LED_Placeholder,TLL62BGV,Digi-Key,,P272,confirm
+SW3,1,key - recirculate,cu-face-board:SW_APEM_TLL62_LED_Placeholder,TLL62BGV,Digi-Key,,P272,confirm
+"SW7,SW8",2,key - window DRV down,cu-face-board:SW_APEM_TLL62_LED_Placeholder,TLL62BGV,Digi-Key,,P272,confirm
+"SW5,SW6",2,key - window DRV up,cu-face-board:SW_APEM_TLL62_LED_Placeholder,TLL62BGV,Digi-Key,,P272,confirm
+"SW11,SW12",2,key - window PASS down,cu-face-board:SW_APEM_TLL62_LED_Placeholder,TLL62BGV,Digi-Key,,P272,confirm
+"SW9,SW10",2,key - window PASS up,cu-face-board:SW_APEM_TLL62_LED_Placeholder,TLL62BGV,Digi-Key,,P272,confirm
+U2,1,IS31FL3236A-TQLS4,Package_QFP:TQFP-48-1EP_7x7mm_P0.5mm_EP4.11x4.11mm,IS31FL3236A-TQLS4-TR,Digi-Key,,P192,confirm

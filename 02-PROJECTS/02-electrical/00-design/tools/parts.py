@@ -45,6 +45,7 @@ BOARDS = {
     "du-hdmi-bridge": "du",      # the BT817 board's RGB to the panel's HDMI (P119)
     "cu-carrier": "cu",          # the Control Unit's carrier (the Teensy, comfort and window stages)
     "cu-face-board": "cu",       # the board behind the CU's face: keys, knobs, screen, lights
+    "cu-pocket-board": "cu",     # a USB-C pocket's board, built twice (Y99, D-719)
     "cur-board": "cur",          # the CUR's board: winks, hazard, releases, mirror stick, screen knob
 }
 # FreeCAD mock-ups of a whole unit: its insides and its case

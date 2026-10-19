@@ -17,6 +17,7 @@ import subprocess
 import sys
 import zipfile
 
+REV = os.environ.get("FAB_REV", "A")   # Y102: the CU plan's boards are revision B; bench revision A's zips stay beside them
 CLI = os.environ.get("KICAD_CLI") or shutil.which("kicad-cli") or "/opt/homebrew/bin/kicad-cli"
 LAYERS = "F.Cu,B.Cu,F.Mask,B.Mask,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,Edge.Cuts"
 FILES = ["-B_Cu.gbl", "-B_Mask.gbs", "-B_Paste.gbp", "-B_Silkscreen.gbo", "-Edge_Cuts.gm1", "-F_Cu.gtl",
@@ -39,7 +40,7 @@ def main():
                  "--generate-map", "--map-format", "gerberx2", "-o", fab + "/", pcb]):
         r = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
         assert r.returncode == 0, (cmd, r.stderr[-400:])
-    z = os.path.join(fab, name + "-revA-gerbers.zip")
+    z = os.path.join(fab, name + "-rev%s-gerbers.zip" % REV)
     with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as out:
         for suffix in files:
             p = os.path.join(fab, name + suffix)

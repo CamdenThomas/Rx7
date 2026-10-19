@@ -8,10 +8,10 @@ OUT6,"driver window rocker, up paddle",the stem LED of one of the two TLL62BGV u
 OUT7,"driver window rocker, down paddle",the stem LED of one of the two TLL62BGV under the down end,P272,"the driver's window slot, lower half",backlight with the lights on,as OUT6
 OUT8,"passenger window rocker, up paddle",the stem LED of one of the two TLL62BGV under the up end,P272,"the passenger's window slot, upper half",backlight with the lights on,as OUT6
 OUT9,"passenger window rocker, down paddle",the stem LED of one of the two TLL62BGV under the down end,P272,"the passenger's window slot, lower half",backlight with the lights on,as OUT6
-OUT10,"centre knob ring, top","APT1608SGC 0603, one",P192,"round the centre knob, at 12 o'clock",backlight with the lights on; lights its clear index line (D-713),the four ring LEDs as D-380's OUT10-13
-OUT11,"centre knob ring, right","APT1608SGC 0603, one",P192,"round the centre knob, at 3 o'clock",as OUT10,
-OUT12,"centre knob ring, bottom","APT1608SGC 0603, one",P192,"round the centre knob, at 6 o'clock",as OUT10,
-OUT13,"centre knob ring, left","APT1608SGC 0603, one",P192,"round the centre knob, at 9 o'clock",as OUT10,
+OUT10,"centre knob ring, upper right","APT1608SGC 0603, one",P192,"round the centre knob, at half past one (the diagonal, 9.5 from the shaft)",backlight with the lights on; lights its clear index line (D-713),the four ring LEDs on the diagonals since Y102: the encoder's pins stand above and below its shaft and its tabs at its sides; a printed light ring carries the light to the 1.2 mm ring (D-713)
+OUT11,"centre knob ring, lower right","APT1608SGC 0603, one",P192,"round the centre knob, at half past four",as OUT10,
+OUT12,"centre knob ring, lower left","APT1608SGC 0603, one",P192,"round the centre knob, at half past seven",as OUT10,
+OUT13,"centre knob ring, upper left","APT1608SGC 0603, one",P192,"round the centre knob, at half past ten",as OUT10,
 OUT14,driver USB-C pocket glow,"APT1608SGC 0603, one, on the pocket board",P279,inside the driver's USB-C pocket,backlight with the lights on,reaches the pocket board on its lead from the face board (Y99)
 OUT15,passenger USB-C pocket glow,"APT1608SGC 0603, one, on the pocket board",P279,inside the passenger's USB-C pocket,backlight with the lights on,as OUT14
 OUT16,nothing (spare),,,,unused,"the backlight needs a switch, not a second channel (OUT36, Y99)"

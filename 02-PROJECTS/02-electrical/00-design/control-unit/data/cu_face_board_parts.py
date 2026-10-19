@@ -37,9 +37,10 @@ RIBBON = {"1": "+3V3", "2": "GND", "3": "ROW1", "4": "ROW2", "5": "ROW3", "6": "
           "14": "ENC_SEAT_DRV_B", "15": "ENC_SEAT_PASS_A", "16": "ENC_SEAT_PASS_B", "17": "SCR_DC", "18": "SCR_CS",
           "19": "SCR_MOSI", "20": "SCR_SCK", "21": "GND", "22": "PNL_SDA", "23": "GND", "24": "PNL_SCL", "25": "SCR_RST",
           "26": "+5V_PNL"}
-add("J1", "Conn_02x13_Odd_Even", "face ribbon 2x13 IDC, keyed", "Connector_IDC:IDC-Header_2x13_P2.54mm_Vertical", RIBBON,
-    "the 26-way ribbon to the carrier's J4 (panel_ribbon); a low-profile or right-angle header if the 13 mm the case gives "
-    "behind the face asks it - Y102", "1 Ribbon")
+RIBBON["MP"] = "GND"
+add("J1", "Conn_01x26_MountingPin", "face ribbon 26-way 0.5 mm FFC - Hirose FH12-26S-0.5SH", "%s" % "Connector_FFC-FPC:Hirose_FH12-26S-0.5SH_1x26-1MP_P0.50mm_Horizontal", RIBBON,
+    "the 26-way flat-flex to the carrier's J4 (panel_ribbon, pin for pin): a 2.54 IDC header (40 long, through-hole) "
+    "cannot stand behind the 19.4 board's controls - block 02.31 (Y102)", "1 Ribbon")
 
 # ---- the keys and the window rockers: twelve APEM TLL62BGV (P272, D-718), each a 6 x 6 tact with a green LED in its stem.
 # (ref, the key's name as panel_ribbon writes it, diode, row, column, its LED's channel or None)
@@ -92,10 +93,11 @@ add("C2", "C", "1uF", FP_C, {"1": "+5V_PNL", "2": "GND"}, "at U2 VCC", "4 Lights
 add("C3", "C", "100nF", FP_C, {"1": "+5V_PNL", "2": "GND"}, "at U2 VCC", "4 Lights")
 add("R1", "R", "10k 1%", FP_R, {"1": "LED_REXT", "2": "GND"}, "R_EXT: 7.6 mA a channel", "4 Lights")
 add("R2", "R", "100k", FP_R, {"1": "+5V_PNL", "2": "LED_SDB"}, "SDB held high: on and blank until written", "4 Lights")
-RING = [("LED1", 10, "top"), ("LED2", 11, "right"), ("LED3", 12, "bottom"), ("LED4", 13, "left")]
+RING = [("LED1", 10, "upper right"), ("LED2", 11, "lower right"), ("LED3", 12, "lower left"), ("LED4", 13, "upper left")]
 for ref, ch, where in RING:
     add(ref, "LED", "APT1608SGC - ring %s (OUT%d)" % (where, ch), FP_LED, {"1": "LED_OUT%d" % ch, "2": "+5V_PNL"},
-        "Kingbright APT1608SGC 568 nm (D-718) round the centre knob, %s; lights its clear index line" % where, "4 Lights")
+        "Kingbright APT1608SGC 568 nm (D-718) round the centre knob, %s on the diagonal (Y102: the encoder's pins above "
+        "and below, its tabs at the sides); a printed ring carries the light to the knob's 1.2 mm ring" % where, "4 Lights")
 DOTS = ["cool 3", "cool 2", "cool 1", "heat 1", "heat 2", "heat 3"]
 for i in range(12):
     seat = "driver" if i < 6 else "passenger"

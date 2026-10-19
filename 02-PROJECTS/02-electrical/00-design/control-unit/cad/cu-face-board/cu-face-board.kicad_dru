@@ -1,0 +1,8 @@
+(version 1)
+# Y102: the ring's and the level dots' 0603 lights stand inside the encoders' courtyards, beside the
+# bodies (their courtyards take in the mounting tabs) - placed clear of every pad and hole, the light
+# carried to the face by printed pipes (cu_face_board_pcb.py).
+(rule "the knobs' lights beside the encoders"
+  (constraint courtyard_clearance (min 0mm))
+  (severity ignore)
+  (condition "A.Reference == 'LED*' && (B.Reference == 'SW13' || B.Reference == 'SW14' || B.Reference == 'SW15')"))

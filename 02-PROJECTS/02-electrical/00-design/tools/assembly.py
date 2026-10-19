@@ -104,9 +104,10 @@ def main():
         with tempfile.TemporaryDirectory() as tmp:
             copy = os.path.join(tmp, name + ".kicad_pcb")
             pcbnew.SaveBoard(copy, board)
-            plot(copy, parts.diagram_file(board_name, "-revA-assembly-top.svg"), "F.Fab,Edge.Cuts", False)
-            plot(copy, parts.diagram_file(board_name, "-revA-assembly-bottom.svg"), "B.Fab,Edge.Cuts", True)
-        print("%s: %d parts on the front, %d on the back -> diagrams/%s-revA-assembly-{top,bottom}.svg"
+            rev = os.environ.get("FAB_REV", "A")      # Y102: the CU plan's boards are revision B
+            plot(copy, parts.diagram_file(board_name, "-rev%s-assembly-top.svg" % rev), "F.Fab,Edge.Cuts", False)
+            plot(copy, parts.diagram_file(board_name, "-rev%s-assembly-bottom.svg" % rev), "B.Fab,Edge.Cuts", True)
+        print("%s: %d parts on the front, %d on the back -> diagrams/%s-rev<FAB_REV>-assembly-{top,bottom}.svg"
               % (name, count["top"], count["bottom"], name))
 
 

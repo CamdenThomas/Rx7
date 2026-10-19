@@ -1,0 +1,79 @@
+refs,qty,value,footprint,mpn,supplier,supplier_pn,record_part,status
+"C16,C17,C18,C19,C20,C21,C22,C23,C24,C34,C50,C51,C52,C53",14,100n,Capacitor_SMD:C_0805_2012Metric,-,,,P186 (folded),confirm
+C38,1,100n  U13 VCC,Capacitor_SMD:C_0805_2012Metric,-,,,P186 (folded),confirm
+C39,1,100n  U15 VDD,Capacitor_SMD:C_0805_2012Metric,-,,,P186 (folded),confirm
+C35,1,100n  at pin 25 (VCC),Capacitor_SMD:C_0805_2012Metric,-,,,P186 (folded),confirm
+"C25,C27,C30,C58,C59",5,100n 100V,Capacitor_SMD:C_0805_2012Metric,C0805C104K1RACTU,Digi-Key,,P170,confirm
+"C4,C11",2,100n 16V,Capacitor_SMD:C_0805_2012Metric,CL21B104KBCNNNC,Digi-Key,,P170,confirm
+"C54,C55,C56,C57",4,10n 100V,Capacitor_SMD:C_0805_2012Metric,C0805C103K1RACTU,Digi-Key,,P170,confirm
+C36,1,10n 100V  VM-PGND1 (TI 6-1),Capacitor_SMD:C_0805_2012Metric,C0805C103K1RACTU,Digi-Key,,P170,confirm
+C37,1,10n 100V  VM-PGND3 (TI 6-1),Capacitor_SMD:C_0805_2012Metric,C0805C103K1RACTU,Digi-Key,,P170,confirm
+C28,1,1u,Capacitor_SMD:C_0805_2012Metric,CL21B105KAFNNNE,Digi-Key,,P170,confirm
+C5,1,1u 16V,Capacitor_SMD:C_0805_2012Metric,CL21B105KAFNNNE,Digi-Key,,P170,confirm
+C26,1,1u 25V  confirm,Capacitor_SMD:C_0805_2012Metric,CL21B105KAFNNNE,Digi-Key,,P170,confirm
+C6,1,20p C0G,Capacitor_SMD:C_0805_2012Metric,CL21C200JBANNNC,Digi-Key,,P170,confirm
+C3,1,220n 100V,Capacitor_SMD:C_0805_2012Metric,C0805C224K1RACTU,Digi-Key,,P170,confirm
+C7,1,22u 16V X7R,Capacitor_SMD:C_1206_3216Metric,CL31A226KOHNNNE,Digi-Key,,P170,confirm
+C12,1,4.7n  confirm,Capacitor_SMD:C_0805_2012Metric,CL21B472KBANNNC,Digi-Key,,P170,confirm
+C61,1,4.7n 50V C0G,Capacitor_SMD:C_0805_2012Metric,CL21C472JBANNNC,Digi-Key,,P170,confirm
+"C2,C9,C10,C47,C49",5,4.7u 100V X7R,Capacitor_SMD:C_1210_3225Metric,CGA6M3X7S2A475K200AB,Digi-Key,,P170,confirm
+"C31,C32,C33",3,470u 16V,Capacitor_SMD:CP_Elec_8x10,EEE-FK1C471P,Digi-Key,,P170,confirm
+C13,1,47p  confirm,Capacitor_SMD:C_0805_2012Metric,CL21C470JBANNNC,Digi-Key,,P170,confirm
+"C14,C15",2,47u 10V X7R,Capacitor_SMD:C_1210_3225Metric,GRM32ER71A476KE15L,Digi-Key,,P170,confirm
+"C1,C8,C29,C46,C48",5,68u 63V,Capacitor_SMD:CP_Elec_8x10,EEE-FK1J680UP,Digi-Key,,P170,confirm
+D3,1,B560C 60V 5A - confirm,Diode_SMD:D_SMC,B560C-13-F,Digi-Key,,P170,confirm
+D5,1,B560C 60V 5A catch,Diode_SMD:D_SMC,B560C-13-F,Digi-Key,,P170,confirm
+"D6,D14,D15,D16,D17",5,BAT54S,Package_TO_SOT_SMD:SOT-23,BAT54SLT1G,Digi-Key,,P170,confirm
+D1,1,SL310A,Diode_SMD:D_SMA,SL310A-TP,Digi-Key,,P147,confirm
+"D7,D8",2,SMAJ40A  confirm,Diode_SMD:D_SMA,SMAJ40A,Digi-Key,,P170,confirm
+"D2,D4,D12,D13",4,SMBJ33A,Diode_SMD:D_SMB,SMBJ33A,Digi-Key,,P147,confirm
+F1,1,PTC 0.5A hold 1206 - confirm,Fuse:Fuse_1206_3216Metric,1206L050YR,Digi-Key,,P170,confirm
+J1,1,DP-DCU-A  Micro-Fit 43045-2400,Connector_Molex:Molex_Micro-Fit_3.0_43045-2400_2x12_P3.00mm_Horizontal,0430452400,Digi-Key,,P276,confirm
+J2,1,DP-DCU-B  Micro-Fit 43045-2400,Connector_Molex:Molex_Micro-Fit_3.0_43045-2400_2x12_P3.00mm_Horizontal,0430452400,Digi-Key,,P276,confirm
+J10,1,Teensy 4.1 low-profile socket kit (P277),cu-carrier:Teensy41_Socket,Protosupplies Teensy 4.1 low-profile kit,Digi-Key,,P277,confirm
+J5,1,charger lead,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,B2B-XH-A(LF)(SN),Digi-Key,,P268,confirm
+J3,1,comfort feeds  Mini-Fit Jr 5569-04A1,Connector_Molex:Molex_Mini-Fit_Jr_5569-04A1_2x02_P4.20mm_Horizontal,0039301040,Digi-Key,,P276,confirm
+J4,1,face ribbon 26-way 0.5 mm FFC - Hirose FH12-26S-0.5SH,Connector_FFC-FPC:Hirose_FH12-26S-0.5SH_1x26-1MP_P0.50mm_Horizontal,FH12-26S-0.5SH(55),Digi-Key,,P157,confirm
+L1,1,2.2u XAL4020-222,Inductor_SMD:L_Coilcraft_XAL4020-XXX,XAL4020-222MEC,Digi-Key / Coilcraft,,P170,confirm
+L2,1,6.8u  Isat >= 7 A - confirm,Inductor_SMD:L_Coilcraft_XAL7030-682,XAL7030-682MEC,Digi-Key,,P170,confirm
+Q4,1,MMBT5551,Package_TO_SOT_SMD:SOT-23,MMBT5551LT1G,Digi-Key,,P170,confirm
+Q3,1,SQ2361ES,Package_TO_SOT_SMD:SOT-23,SQ2361ES-T1_GE3,Digi-Key,,P170,confirm
+"Q1,Q2",2,SQ2364EES,Package_TO_SOT_SMD:SOT-23,SQ2364EES-T1_GE3,Digi-Key,,P149,confirm
+"R9,R10",2,0R  fitted in place of the choke,Resistor_SMD:R_0805_2012Metric,RC0805FR-070RL,Digi-Key,,P170,confirm
+"R100,R101",2,0R  remove with U20 fitted,Resistor_SMD:R_0805_2012Metric,RC0805FR-070RL,Digi-Key,,P170,confirm
+"R24,R33",2,1.2k,Resistor_SMD:R_0805_2012Metric,-,,,P185 (folded),confirm
+"R86,R87",2,1.2k 1%,Resistor_SMD:R_0805_2012Metric,RC0805FR-071K2L,Digi-Key,,P170,confirm
+"R37,R55,R56,R57",4,1.5k  confirm vs stall (W-332),Resistor_SMD:R_0805_2012Metric,RC0805FR-071K5L,Digi-Key,,P170,confirm
+R73,1,100  dash IN series (SN31),Resistor_SMD:R_0805_2012Metric,RC0805FR-07100RL,Digi-Key,,P170,confirm
+"R38,R40,R46,R71,R72,R96,R98,R99",8,100R,Resistor_SMD:R_0805_2012Metric,RC0805FR-07100RL,Digi-Key,,P149 (R71/R72: P193),confirm
+"R3,R45",2,100k,Resistor_SMD:R_0805_2012Metric,RC0805FR-07100KL,Digi-Key,,P170,confirm
+R35,1,100k  asleep at reset,Resistor_SMD:R_0805_2012Metric,RC0805FR-07100KL,Digi-Key,,P170,confirm
+R1,1,100k 1%,Resistor_SMD:R_0805_2012Metric,RC0805FR-07100KL,Digi-Key,,P170,confirm
+"R8,R12,R14,R36,R39,R41,R42,R44,R53",9,10k,Resistor_SMD:R_0805_2012Metric,-,,,P187 (later),confirm
+R74,1,10k  dash IN pull-up: full at reset (SN31),Resistor_SMD:R_0805_2012Metric,-,,,P187 (later),confirm
+R75,1,10k  dash STATUS pull-up (BTS3011TE p.40),Resistor_SMD:R_0805_2012Metric,-,,,P187 (later),confirm
+R54,1,10k  held in reset until the firmware lets go,Resistor_SMD:R_0805_2012Metric,-,,,P187 (later),confirm
+"R17,R18,R19,R20,R22",5,10k  off at reset,Resistor_SMD:R_0805_2012Metric,-,,,P187 (later),confirm
+R47,1,10k  off through a reset,Resistor_SMD:R_0805_2012Metric,-,,,P187 (later),confirm
+"R6,R11,R13",3,10k 1%,Resistor_SMD:R_0805_2012Metric,RC0805FR-0710KL,Digi-Key,,P170 (R39/R41: P149),confirm
+R7,1,16.9k  confirm,Resistor_SMD:R_0805_2012Metric,RC0805FR-0716K9L,Digi-Key,,P170,confirm
+R43,1,18k,Resistor_SMD:R_0805_2012Metric,RC0805FR-0718KL,Digi-Key,,P170,confirm
+"R102,R103",2,2.2k,Resistor_SMD:R_0805_2012Metric,RC0805FR-072K2L,Digi-Key,,P170,confirm
+R2,1,24.9k 1%,Resistor_SMD:R_0805_2012Metric,RC0805FR-0724K9L,Digi-Key,,P170,confirm
+R4,1,243k 1%  ~400 kHz,Resistor_SMD:R_0805_2012Metric,RC0805FR-07243KL,Digi-Key,,P170,confirm
+"R48,R49,R50,R97",4,330R,Resistor_SMD:R_0805_2012Metric,RC0805FR-07330RL,Digi-Key,,P170,confirm
+"R92,R93,R94,R95",4,33R,Resistor_SMD:R_0805_2012Metric,RC0805FR-0733RL,Digi-Key,,P170,confirm
+"R21,R23,R26,R27,R28,R29,R30,R31,R32,R51,R52,R78,R79,R80,R81,R82,R83,R84,R85,R88,R89,R90,R91",23,4.7k,Resistor_SMD:R_0805_2012Metric,-,,,P185 (folded),confirm
+"R25,R34,R76,R77",4,47R  PROFET ground,Resistor_SMD:R_0805_2012Metric,RC0805FR-0747RL,Digi-Key,,P170,confirm
+R5,1,52.3k 1%,Resistor_SMD:R_0805_2012Metric,RC0805FR-0752K3L,Digi-Key,,P170,confirm
+"R104,R105",2,60.4R 1%,Resistor_SMD:R_0805_2012Metric,RC0805FR-0760R4L,Digi-Key,,P170,confirm
+U15,1,ADS1115-Q1,Package_SO:MSOP-10_3x3mm_P0.5mm,-,,,P186 (folded),confirm
+U17,1,BTS3011TE,Package_TO_SOT_SMD:TO-252-5_TabPin6,BTS3011TEATMA1,Digi-Key,,P149,confirm
+"U18,U19",2,BTS7008-2EPA,cu-carrier:Infineon_PG-TSDSO-14-22,BTS70082EPAXUMA1,Digi-Key,,P278,confirm
+U9,1,BTT6050-1ERA,cu-carrier:Infineon_PG-TSDSO-14-22,BTT60501ERAXUMA1,Digi-Key,,P149,confirm
+U10,1,BTT6200-4ESA,cu-carrier:Infineon_PG-TSDSO-24-21,BTT62004ESAXUMA1,Digi-Key,,P149,confirm
+U11,1,DRV8962-Q1,Package_SO:HTSSOP-44-1EP_6.1x14mm_P0.635mm_EP5.2x14mm_Mask4.31x8.26mm,DRV8962QDDWRQ1,Digi-Key,,P149,confirm
+U1,1,LMR36015FSCQ-Q1,Package_DFN_QFN:Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm,LMR36015FSCQRNXRQ1,Digi-Key,,P146,confirm
+"U12,U13",2,TCA9539-Q1,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,TCA9539QPWRQ1,Digi-Key,,P149,confirm
+U3,1,TCAN1042HVDRQ1,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,TCAN1042HVDRQ1,Digi-Key,,P145,confirm
+U2,1,TPS54560B-Q1,Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm,TPS54560BQDDARQ1,Digi-Key,,P146,confirm
