@@ -5,7 +5,8 @@
  * Mirroring du.ino: this file is ONLY the host — CAN plumbing, pins, SD
  * persistence, timing. All logic lives in climate.h, panel.h, tca9539.h
  * (the expander and the DRV8962 guard), lights.h (the panel's and the left
- * plate's LED drivers) and screen.h (the screen's content) and is testable off-target
+ * plate's LED drivers), screen.h (the screen's content) and cur.h (the CUR's expander:
+ * its keys, the mirror 4-way and the screen knob, Y80) and is testable off-target
  * (00-design/tests/test_dcu.cpp).
  *
  * Library: ACAN_T4 (NOT FlexCAN_T4 — same rule as the ICU).
@@ -16,7 +17,8 @@
  * BTS3011TE STATUS lines on the second, U13 (Y11, D-577), through tca9539.h.
  */
 
-#define DCU_FW_VERSION "0.8.0-dev"   /* D-580 / D-581 (F-020): the screen knob on the panel bus (0x36) - the Display Unit's pages and level in 0x400 bytes 4-5, its push b14 */
+#define DCU_FW_VERSION "0.9.0-dev"   /* Y80 / D-615: the CUR's PCA9555 at 0x20 polled every scan - the hatch and fuel-door keys, the mirror 4-way, the screen knob's quadrature and push; the analog stick, the seesaw board (0x36) and the matrix's two release cells retired */
+/* 0.8.0-dev: D-580 / D-581 (F-020): the screen knob on the panel bus (0x36) - the Display Unit's pages and level in 0x400 bytes 4-5, its push b14 */
 /* 0.7.0-dev: D-577 / D-578 (F-019): the dash-light stage on 11 at 200 Hz, the wake request and the STATUS lines on U13, 0x300 byte 6, the level on the centre knob's held push */
 /* 0.6.0-dev: D-492 (F-018): the 4 x 3 matrix, the centre knob's modes, the mirror-defog key, the mirror select, the lights, the screen's content */
 /* 0.5.0-dev: D-465: a release only with the car stopped (0x200 road speed 0, fresh), the select dropped 1.5 s after it is raised */
@@ -33,6 +35,7 @@
 #include "lights.h"
 #include "screen.h"
 #include "screen_knob.h"
+#include "cur.h"
 
 extern "C" uint32_t set_arm_clock(uint32_t frequency);   /* Teensy 4 core */
 
@@ -45,7 +48,6 @@ static_assert(sizeof PIN_ROW / sizeof PIN_ROW[0] == PANEL_ROWS && sizeof PIN_COL
  * PMOS on; confirm against the wake strip's input. */
 
 /* ---- commissioning values (F6) ---- */
-static stick_cal_t stick;           /* stick_defaults() until commissioned */
 static const uint16_t CURRENT_ZERO = 0;   /* SN13 no-load reading */
 
 Servo         servo[SRV_COUNT];
@@ -93,7 +95,6 @@ static uint16_t scan_matrix() {
             if (digitalRead(PIN_COL[c]) == LOW) raw |= matrix_bit((uint8_t)r, (uint8_t)c);
     }
     for (int k = 0; k < PANEL_ROWS; k++) pinMode(PIN_ROW[k], INPUT);
-    if (digitalRead(PIN_JOY_PRESS) == LOW)   raw |= PK_MIRROR_PRESS;
     if (digitalRead(PIN_CENTRE_PUSH) == LOW) raw |= PK_CENTRE_PUSH;
     return raw;
 }
@@ -206,48 +207,9 @@ uint8_t lights_hal_write(uint8_t addr, const uint8_t *buf, uint8_t n) {
     return Wire.endTransmission() == 0;
 }
 
-/* ---- the screen knob (SN32, D-580): its seesaw board polled on the same Wire. One step a
- * pass, never waiting: ask for the detents, read them and ask for the push, read the push. ---- */
-static uint8_t  sk_ok = 0, sk_phase = 0, sk_push = 0;
-static int      sk_detents = 0;
-static uint32_t sk_t_init = 0;
-
-static uint8_t sk_write(const uint8_t *b, uint8_t n) {
-    Wire.beginTransmission(SKNOB_ADDR);
-    Wire.write(b, n);
-    return Wire.endTransmission() == 0;
-}
-static uint8_t sk_read4(uint8_t *b) {
-    if (Wire.requestFrom((uint8_t)SKNOB_ADDR, (uint8_t)4) != 4) return 0;
-    for (int i = 0; i < 4; i++) b[i] = (uint8_t)Wire.read();
-    return 1;
-}
-static void sknob_setup() {
-    uint8_t f[6];
-    sk_ok = 1; sk_phase = 0;
-    for (int i = 0; i < 3; i++) { sknob_pin_frame(f, SKNOB_SETUP_REGS[i]); sk_ok &= sk_write(f, 6); }
-}
-static void sknob_service(uint32_t now) {
-    if (!sk_ok) {
-        sk_push = 0;
-        if (now - sk_t_init >= SKNOB_RETRY_MS) { sk_t_init = now; sknob_setup(); }
-        return;
-    }
-    uint8_t b[4];
-    static const uint8_t ASK_DELTA[2] = { SS_ENCODER_BASE, SS_ENCODER_DELTA };
-    static const uint8_t ASK_PUSH[2]  = { SS_GPIO_BASE, SS_GPIO_BULK };
-    switch (sk_phase) {
-    case 0:  sk_ok = sk_write(ASK_DELTA, 2); sk_phase = 1; break;
-    case 1:  sk_ok = sk_read4(b);
-             if (sk_ok) { sk_detents += sknob_delta(b); sk_ok = sk_write(ASK_PUSH, 2); }
-             sk_phase = 2; break;
-    default: sk_ok = sk_read4(b);
-             if (sk_ok) sk_push = sknob_push(b);
-             sk_phase = 0; break;
-    }
-    if (!sk_ok) { sk_push = 0; sk_t_init = now; Serial.println("screen knob (0x36) silent - retrying"); }
-}
-static int sknob_take() { int d = sk_detents; sk_detents = 0; return d; }
+/* ---- the CUR's expander (Y80, D-615): the hatch and fuel-door keys, the mirror 4-way and
+ * the screen knob, polled every scan on the same Wire through cur.h ---- */
+cur_t cur;
 
 static volatile uint8_t exp_int = 0;                     /* INT: an input changed */
 static void exp_isr() { exp_int = 1; }
@@ -341,7 +303,7 @@ static void dcu_sleep() {
     for (int c = 0; c < PANEL_COLS; c++) detachInterrupt(digitalPinToInterrupt(PIN_COL[c]));
     detachInterrupt(digitalPinToInterrupt(PIN_CENTRE_PUSH));
     lights.t_init = millis() - LIGHTS_RETRY_MS;   /* the LED drivers re-initialised on the next loop */
-    sk_ok = 0; sk_t_init = millis() - SKNOB_RETRY_MS;   /* the screen knob set up again at once */
+    cur.ok = 0; cur.t_init = millis() - CUR_RETRY_MS;   /* the CUR set up again at once */
     for (int r = 0; r < PANEL_ROWS; r++) pinMode(PIN_ROW[r], INPUT);
     enc_timer.begin(enc_isr, 1000);
     attachInterrupt(digitalPinToInterrupt(PIN_EXP_INT), exp_isr, FALLING);
@@ -367,14 +329,13 @@ void setup() {
     analogWrite(PIN_DASH, dash_pwm(DASH_PCT_MAX)); /* full until the memory is read, as in a reset */
     for (int k = 0; k < PANEL_ROWS; k++) pinMode(PIN_ROW[k], INPUT);
     for (int c = 0; c < PANEL_COLS; c++) pinMode(PIN_COL[c], INPUT_PULLUP);
-    pinMode(PIN_JOY_PRESS, INPUT_PULLUP);
+    /* 17 / 20 / 21 (the old stick lines) are left as inputs: unread since Y80 */
     pinMode(PIN_CENTRE_PUSH, INPUT_PULLUP);
     for (int i = 0; i < ENC_COUNT; i++) {
         pinMode(PIN_ENC_A[i], INPUT_PULLUP); pinMode(PIN_ENC_B[i], INPUT_PULLUP);
         enc[i].ab = (uint8_t)((digitalRead(PIN_ENC_A[i]) << 1) | digitalRead(PIN_ENC_B[i]));
     }
     analogReadResolution(12);
-    stick_defaults(&stick);
 
     if (!SD.begin(BUILTIN_SDCARD)) Serial.println("SD missing — defaults, no persistence");
     mem_load();
@@ -394,9 +355,8 @@ void setup() {
     lights.t_init = millis();
     if (!lights_init_panel(&lights)) Serial.println("panel LED driver (0x3C) silent - retrying");
     if (!lights_init_plate(&lights)) Serial.println("plate LED driver (0x54) silent - retrying");
-    sk_t_init = millis();
-    sknob_setup();
-    if (!sk_ok) Serial.println("screen knob (0x36) silent - retrying");
+    cur.t_init = millis();
+    if (!cur_init(&cur)) Serial.println("CUR expander (0x20) silent - no releases, mirror control or screen knob, retrying");
 
     ACAN_T4_Settings settings(CAN_BITRATE);
     const uint32_t err = ACAN_T4::can2.begin(settings);
@@ -418,11 +378,11 @@ void loop() {
      * unless the PMU is up and says the key is OFF (D-484: a key-off release). */
     panel.stopped = car_stopped(seen_200, now - last_rx_200, speed_kph, dcu.pmu_alive, dcu.key_pos);
     uint16_t down, held;
-    sknob_service(now);                                     /* the screen knob's push and detents (D-580) */
-    uint16_t raw = (uint16_t)(scan_matrix() | (sk_push ? PK_SCREEN_PUSH : 0));
+    cur_service(&cur, now);                                 /* the CUR's keys, 4-way and knob (Y80) */
+    uint16_t raw = (uint16_t)(scan_matrix() | cur_keys(&cur));
     uint16_t pressed = panel_keys_step(&panel, raw, dcu.pmu_alive, now, &down, &held);
     if (pressed) last_activity = now;
-    int sk_d = sknob_take();
+    int sk_d = cur_knob_take(&cur);
     if (sk_d) last_activity = now;
     sknob_step(&sknob, &dcu.mem.disp_pct, down, sk_d, now); /* pages, or the display level after a click */
     digitalWrite(PIN_REL_HATCH, panel.rel_sel == PK_HATCH     ? HIGH : LOW);
@@ -468,7 +428,7 @@ void loop() {
 
     /* mirrors (D-359, D-360): the DRV8962 on the expander, one head at a time */
     uint8_t axis; int8_t dir; mirror_out_t mo;
-    stick_read(&stick, (uint16_t)analogRead(PIN_JOY_X), (uint16_t)analogRead(PIN_JOY_Y), &axis, &dir);
+    cur_mirror(&cur, &axis, &dir);
     exp_service(now);
     uint8_t nfault = exp_io.ok && !(exp_io.in & EXP_MIR_NFAULT);
     if (drv_guard_step(&drv, nfault, body, axis == AXIS_NONE, now) == DRV_CLEAR) {

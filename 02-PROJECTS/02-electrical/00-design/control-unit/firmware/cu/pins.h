@@ -40,11 +40,13 @@ static const int PIN_EXP_RESET   = 13;               /* SN17, TCA9539 RESET, act
 static const int PIN_CABIN_NTC   = 14;               /* SN11, A0 */
 static const int PIN_OAT_NTC     = 15;               /* SN12, A1 */
 static const int PIN_CURRENT     = 16;               /* SN13, A2 */
-static const int PIN_JOY_PRESS   = 17;               /* SN18, ribbon 19 */
+static const int PIN_JOY_PRESS   = 17;               /* SN18 as D-452 wired it, ribbon 19 - unread since
+                                                      * Y80: the mirror control is the CUR's 4-way on its
+                                                      * PCA9555 (D-615, cur.h); the line stays, spare */
 static const int PIN_I2C_SDA     = 18;               /* Wire, to the TCA9539 (D-452) */
 static const int PIN_I2C_SCL     = 19;
-static const int PIN_JOY_X       = 20;               /* SN18, A6, ribbon 17 */
-static const int PIN_JOY_Y       = 21;               /* SN18, A7, ribbon 18 */
+static const int PIN_JOY_X       = 20;               /* SN18, A6, ribbon 17 - unread since Y80, as 17 */
+static const int PIN_JOY_Y       = 21;               /* SN18, A7, ribbon 18 - unread since Y80, as 17 */
 static const int PIN_WIN[4]      = { 22, 23, 24, 25 }; /* SN22 BTT6200 IN0-3: DRV up, DRV down, PASS up,
                                                         * PASS down -> DP-DCU 15-18 */
 static const int PIN_REL_HATCH   = 26;               /* SN23, K3 85 via DP-DCU 24 */

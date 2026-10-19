@@ -11,7 +11,7 @@
 #   test_vectors.cpp - can_map.h against the record's CAN tables (Y8; compiling is the test)
 # then the sheets against the record (tools/check.py) and every sketch against its target.
 # Run after ANY change to cluster_core.h, stats.h, can_map.h,
-# bt817.h, climate.h, panel.h, pins.h, tca9539.h, vehicle_model.h or channels.h.
+# bt817.h, climate.h, panel.h, pins.h, tca9539.h, cur.h, screen_knob.h, vehicle_model.h or channels.h.
 #
 # Needs g++, once - Fedora: sudo dnf install gcc-c++ · Mac: xcode-select --install
 # Exit 0 = every suite passed. The binaries are not versioned (.gitignore).

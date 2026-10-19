@@ -8,9 +8,9 @@
  *
  * Owns (R6), from 02-PROJECTS/02-electrical/data:
  *   panel_ribbon     the 4 x 3 key matrix, the centre encoder and its push, the
- *                    two seat encoders, the stick (D-492, was D-380's 3 x 3 and
+ *                    two seat encoders, the CUR's 4-way (D-492, D-615, was D-380's 3 x 3 and
  *                    four encoders)
- *   dcu_channels     SN17 mirrors · SN18 stick · SN19 keys · SN20 encoders ·
+ *   dcu_channels     SN17 mirrors · SN18 the mirror 4-way (cur.h) · SN19 keys · SN20 encoders ·
  *                    SN21 wake · SN22 windows · SN23 release select · SN16 mirror
  *                    heat (its own key, D-492) · SN11 / SN12 NTCs · SN13 comfort
  *                    current · SN15 servo sequencing
@@ -62,15 +62,18 @@
 #define PK_RELEASE     (PK_HATCH | PK_FUEL_DOOR)
 
 /* ------------------------- key matrix (SN19) -------------------------
- * ROW1 rear defog · hatch · fuel door / ROW2 fan mode · recirc · DRV up /
+ * ROW1 rear defog · (hatch) · (fuel door) / ROW2 fan mode · recirc · DRV up /
  * ROW3 DRV down · PASS up · PASS down / ROW4 mirror defog · spare · spare
- * (D-492, panel_ribbon 3-5 and 12). The hatch and fuel-door keys are on the
- * left plate, through DP-DCU. ROWs 1-3 are the 0x400 bits b0-b8 row-major
- * as F-016 had them; ROW4 is b10-b12, after the stick press (can_map.h). */
+ * (D-492, panel_ribbon 3-5 and 12). The hatch and fuel-door keys are the
+ * CUR's since D-615, read through its expander (cur.h) into the same
+ * PK_HATCH and PK_FUEL_DOOR bits: their matrix cells are empty, and a
+ * contact there is ignored (Y80). ROWs 1-3 are the 0x400 bits b0-b8
+ * row-major as F-016 had them; ROW4 is b10-b12, after the mirror press
+ * (can_map.h). */
 #define PANEL_ROWS 4
 #define PANEL_COLS 3
 static const uint16_t PANEL_KEY[PANEL_ROWS][PANEL_COLS] = {
-    { PK_DEFOG,        PK_HATCH,       PK_FUEL_DOOR   },
+    { PK_DEFOG,        0,              0              },   /* the CUR's keys (D-615) */
     { PK_FAN_MODE,     PK_RECIRC,      PK_WIN_DRV_UP  },
     { PK_WIN_DRV_DN,   PK_WIN_PASS_UP, PK_WIN_PASS_DN },
     { PK_MIRROR_DEFOG, PK_SPARE_R4C2,  PK_SPARE_R4C3  },
@@ -129,7 +132,7 @@ static inline uint8_t car_stopped(uint8_t seen_200, uint32_t age_200_ms, uint8_t
     return (uint8_t)(pmu_alive && key_pos == KEY_OFF);
 }
 
-/* Debounce one scan. raw: PK_* bits read this scan (matrix + thumbstick
+/* Debounce one scan. raw: PK_* bits read this scan (matrix + the CUR's keys, cur_keys
  * press). Returns the keys newly down. */
 static inline uint16_t keys_debounce(panel_t *p, uint16_t raw)
 {
@@ -474,7 +477,6 @@ enum { AXIS_NONE = 0, AXIS_X, AXIS_Y };
 #define MIRROR_SIGN_X       1                /* confirm on the bench */
 #define MIRROR_SIGN_Y       1
 
-typedef struct { uint16_t cx, cy, dead; } stick_cal_t;   /* commissioning, 12-bit ADC */
 typedef struct { uint8_t common, left, right, clutch; } mirror_out_t;
 typedef struct {
     uint8_t  side;                            /* MIRROR_LEFT unless a push chose the right */
@@ -484,26 +486,17 @@ typedef struct {
     uint32_t t_side;                          /* the right chosen, or last moved while right */
 } mirror_t;
 
-/* The select (I-002, D-492, replacing luxury D-359's toggle): the stick moves the
+/* The select (I-002, D-492, replacing luxury D-359's toggle): the control moves the
  * LEFT mirror; a push makes it move the RIGHT until MIRROR_RIGHT_REST_MS pass
- * with the stick at rest, or a second push; then the left again. Nothing on the
- * plate shows which (I-006), so it always falls back to the left by itself. */
+ * with it at rest, or a second push; then the left again. Nothing on the
+ * plate shows which (I-006), so it always falls back to the left by itself.
+ * The control is the CUR's 4-way switch with push (D-615), read into axis /
+ * dir by cur_mirror() in cur.h; the 2-axis stick and its calibration went
+ * with it (Y80). */
 #define MIRROR_RIGHT_REST_MS  3000           /* D-492: "three seconds" */
 
-static inline void stick_defaults(stick_cal_t *c) { c->cx = 2048; c->cy = 2048; c->dead = 400; }
-
-/* The larger deflection past the dead band wins; the other axis is ignored. */
-static inline void stick_read(const stick_cal_t *c, uint16_t x, uint16_t y, uint8_t *axis, int8_t *dir)
-{
-    int dx = (int)x - (int)c->cx, dy = (int)y - (int)c->cy;
-    int ax = dx < 0 ? -dx : dx, ay = dy < 0 ? -dy : dy;
-    if (ax <= (int)c->dead && ay <= (int)c->dead) { *axis = AXIS_NONE; *dir = 0; return; }
-    if (ax >= ay) { *axis = AXIS_X; *dir = (int8_t)(dx > 0 ? MIRROR_SIGN_X : -MIRROR_SIGN_X); }
-    else          { *axis = AXIS_Y; *dir = (int8_t)(dy > 0 ? MIRROR_SIGN_Y : -MIRROR_SIGN_Y); }
-}
-
-/* The side for this scan. "Movement" is the stick out of its dead band, whether
- * or not the mirror may move (a held stick is someone adjusting). Returns 1 when
+/* The side for this scan. "Movement" is the 4-way out of its centre, whether
+ * or not the mirror may move (a held direction is someone adjusting). Returns 1 when
  * the side changed. */
 static inline uint8_t mirror_select_step(mirror_t *m, uint16_t pressed, uint8_t axis, uint32_t now)
 {

@@ -2,9 +2,9 @@
  * screen_knob.h — the screen knob: the Display Unit's pages and brightness (F-020)
  *
  * D-580 moved the Display Unit's page button onto a knob the DCU reads, and D-581
- * put that knob on the CUR. It is a detented encoder with a push on an I2C
- * encoder board (Adafruit 4991, a seesaw chip at 0x36) on the panel's I2C bus:
- * the board counts the detents itself, so a slow poll loses none. What it does:
+ * put that knob on the CUR. It is a detented 9 mm encoder with a push on the CUR
+ * board (ENC1, D-615), read through the CUR's PCA9555 every scan (cur.h, Y80),
+ * which counts the detents. What it does:
  *   PAGES    by default - a detent steps the Display Unit's page, clockwise to
  *            the next; sent as a rolling count (0x400 byte 4), so the Display
  *            Unit steps by the difference and a lost frame loses no step;
@@ -20,9 +20,9 @@
  * Pure, so 00-design/tests/test_dcu.cpp holds it; cu.ino moves the bytes.
  *
  * Owns (R6), from 02-PROJECTS/02-electrical/data:
- *   dcu_channels  SN32 (the knob, its board, its behaviour)
+ *   dcu_channels  SN32 (the knob and its behaviour; cur.h reads it)
  *   can_fields    0x400/1 b6, 0x400/3 b6, 0x400/4 (the count), 0x400/5 (the level)
- *   parts         P219 (the encoder board)
+ *   parts         P219 (the encoder)
  * Rulings: D-580, D-581, D-494 (pairing, its trigger amended).
  */
 
@@ -33,52 +33,12 @@
 #include "can_map.h"
 #include "panel.h"      /* KEY_HELD_MS, and climate.h's display level */
 
-/* ------------- the seesaw board (Adafruit 4991, its seesaw register map) ------------- */
-#define SKNOB_ADDR          0x36   /* the board's default; apart from the panel's LED driver
-                                    * (0x3C) and the plate's (0x54) - confirm against the
-                                    * screen (P201) when it is picked */
-#define SS_STATUS_BASE      0x00
-#define SS_STATUS_HW_ID     0x01
-#define SS_GPIO_BASE        0x01
-#define SS_GPIO_DIRCLR_BULK 0x03
-#define SS_GPIO_BULK        0x04
-#define SS_GPIO_BULK_SET    0x05
-#define SS_GPIO_PULLENSET   0x0B
-#define SS_ENCODER_BASE     0x11
-#define SS_ENCODER_DELTA    0x40   /* int32, big-endian; reading it clears it */
-#define SKNOB_PUSH_PIN      24     /* the board's push, to ground with the pull-up on */
-#define SKNOB_SIGN          (-1)   /* confirm on the bench: the board counts anticlockwise up,
-                                    * as Adafruit's own example negates it */
-/* A register is asked for on one pass of cu.ino's loop and read on the next, 5 ms on: the
- * seesaw needs time between the two (confirm against the board's own timing). */
-#define SKNOB_RETRY_MS      1000   /* a silent board is set up again this often */
+/* ------------- the knob itself -------------
+ * ENC1 on the CUR board (P219, D-615): its A / B and its push are three ports of the CUR's
+ * PCA9555, read every scan by cur.h, which counts the detents (enc_step, as the panel's
+ * knobs are counted) and raises PK_SCREEN_PUSH. The Adafruit seesaw board D-581 put there
+ * (0x36) went with D-615. */
 #define SKNOB_REST_MS       3000   /* D-580: back to pages after 3 s at rest */
-
-/* The three writes that make the push an input with its pull-up: register pair, then
- * the pin mask big-endian. frame: 6 bytes. */
-static inline void sknob_pin_frame(uint8_t *frame, uint8_t reg)
-{
-    uint32_t mask = (uint32_t)1u << SKNOB_PUSH_PIN;
-    frame[0] = SS_GPIO_BASE; frame[1] = reg;
-    frame[2] = (uint8_t)(mask >> 24); frame[3] = (uint8_t)(mask >> 16);
-    frame[4] = (uint8_t)(mask >> 8);  frame[5] = (uint8_t)mask;
-}
-static const uint8_t SKNOB_SETUP_REGS[3] = { SS_GPIO_DIRCLR_BULK, SS_GPIO_PULLENSET, SS_GPIO_BULK_SET };
-
-/* ENCODER_DELTA's four bytes: the detents since the last read, clockwise positive. */
-static inline int sknob_delta(const uint8_t *b)
-{
-    int32_t raw = (int32_t)(((uint32_t)b[0] << 24) | ((uint32_t)b[1] << 16) | ((uint32_t)b[2] << 8) | b[3]);
-    if (raw > 1000 || raw < -1000) return 0;          /* a garbled read, not a spin */
-    return (int)raw * SKNOB_SIGN;
-}
-
-/* GPIO_BULK's four bytes: the push is down when its pin reads low. */
-static inline uint8_t sknob_push(const uint8_t *b)
-{
-    uint32_t v = ((uint32_t)b[0] << 24) | ((uint32_t)b[1] << 16) | ((uint32_t)b[2] << 8) | b[3];
-    return (uint8_t)!((v >> SKNOB_PUSH_PIN) & 1u);
-}
 
 /* ------------- what the knob sets ------------- */
 enum { SKNOB_PAGES = 0, SKNOB_BRIGHT };
