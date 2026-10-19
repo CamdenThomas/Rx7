@@ -2909,3 +2909,13 @@ His words (chat, 2026-10-19), asked ""is it possible to black leather/vynal wrap
 - The USB-C pockets (7.4 wide) and the window slots (7 wide) end in printed trim rings over the wrap's cut edge.
 
 **In the data.** The face page (cu-face-concept.html) draws the wrap, the key bezel and the trim rings; the mock-up's CONTROLS carry the key grid as one opening; luxury LP20 notes the wrap."
+D-708,,"The Control Unit's controls picked one by one: a picks table in electrical, a parts row per control (P270-P273), round 1 proposed with one green across the face (his chat, 2026-10-19)",2026-10-19,standing,,,,,"**The Control Unit's controls get a parts round of their own: the electrical project now holds a `picks` table (the luxury project's columns), and each kind of control has its own parts row - P270 the seat knobs, P271 the centre knob, P272 the four keys, P273 the window switches - beside P201 the screen and P192 the face's LEDs. Round 1 proposes a primary and a runner-up for each (PK045-PK056); his yes or no in the app rules each.**
+
+His words (chat, 2026-10-19): ""lets perfect and pick each switch so cad can represent resl switches well. note which have a green led back light some are knobs and some are buttons, everything needs to be properly backlight, and we need real window switches to work around. please go swtich be swtich and find a real fit to mach all needs for each switch to be a real connected electrical part""
+
+**Readings (CLAUDE.md §3).**
+- Declaring the table and splitting P155 is the small path (a fact with no table: declare it). P155 keeps the matrix diodes; its bench-cart lines change only when the picks are accepted.
+- ""Properly backlit"" is read as one green across the face: the lit switches found (APEM's keys, Bourns' PEL12S) are the 2.0 V yellow-green, about 570 nm, so the board's LEDs are picked to match. A bluer 525 nm green would change every lit part.
+- No green OLED fits the 22 mm face (the 128 x 64 green panels found stand 27 mm tall), so the screen's primary is a colour IPS panel drawn green, its runner-up a white OLED behind a green window.
+- The window switch's primary is a rocker paddle over two of the key switches, as a car's own window switch works; a true lever (NKK G28) is the runner-up, because NKK's lit toggles are never momentary.
+- The CAD (the mock-up's control sizes, the face board's footprints, Y94) follows the accepted picks."
