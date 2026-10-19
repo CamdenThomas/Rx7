@@ -1,4 +1,7 @@
-"""The climate control unit's mock-up (D-479, D-480, Y14; its case made like the head unit, D-542,
+"""unit_case_lib.py (was cu_assembly.py until Y103): the Control Unit's rev 0.07 mock-up library, kept because the
+CUR's mock-up (cur_assembly.py) builds its case with its helpers; the CU itself is drawn by cu_assembly.py since Y103.
+
+The climate control unit's mock-up (D-479, D-480, Y14; its case made like the head unit, D-542,
 Y40): layout, fit rules, solids, checks, output.
 
 Run by `make_unit.py` through FreeCAD's headless interpreter, never on its own. Holds NO dimension:

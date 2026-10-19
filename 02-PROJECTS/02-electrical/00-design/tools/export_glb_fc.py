@@ -62,7 +62,19 @@ UNIT_COLOURS = [
     ("connector", (0.16, 0.16, 0.17, 1.0), 0.0, 0.6),     # Deutsch bodies
     ("hardware", (0.72, 0.66, 0.45, 1.0), 0.6, 0.4),      # standoffs, bosses
     ("other", (0.55, 0.55, 0.58, 1.0), 0.0, 0.6),
+    ("wrap", (0.05, 0.05, 0.05, 1.0), 0.0, 0.85),         # the vinyl over a face (D-707)
+    ("stitch", (0.10, 0.55, 0.22, 1.0), 0.0, 0.9),        # its green stitching (D-727)
+    ("metal", (0.70, 0.71, 0.73, 1.0), 0.8, 0.35),        # screws, nuts, sockets' shells, shafts
+    ("brass", (0.78, 0.62, 0.30, 1.0), 0.8, 0.35),        # heat-set inserts
+    ("light", (0.85, 0.95, 0.88, 0.55), 0.0, 0.1),        # clear printed light pipes and rings
+    ("cable", (0.04, 0.04, 0.04, 1.0), 0.0, 0.8),         # sleeved harness, the USB lead
+    ("nylon", (0.90, 0.89, 0.84, 1.0), 0.0, 0.6),         # Molex plugs
 ]
+# A mock-up's own `colour` on an inside solid (cu_assembly.py), to a material above
+COLOUR_OF = {"knob": "face", "cap": "face", "bezel": "face", "rocker": "face", "trim": "face", "boot": "face",
+             "light": "light", "metal": "metal", "brass": "brass", "cable": "cable", "drc": "connector",
+             "plug": "nylon", "encoder": "metal", "switch": "control", "usb": "metal", "screen": "glass",
+             "flex": "hardware", "teensy": "board", "board": "board"}
 
 
 def unit_colour(name):
@@ -132,13 +144,15 @@ def run_unit():
     for name in sorted(case):
         nn = "case:" + name
         nodes.append({"name": nn, "prims": mesh_faces(case[name], lin, ang,
-                                                      default=mat_ix["case"])})
+                                                      default=mat_ix.get({"wrap": "wrap", "stitching": "stitch",
+                                                                          "face": "face"}.get(name, "case"))})})
         case_names.append(nn)
     for it in keep:
         label = it["name"].replace(": ", " ")
         nn = "inside:" + label
         nodes.append({"name": nn, "prims": mesh_faces(it["shape"], lin, ang,
-                                                      default=mat_ix[unit_colour(label)])})
+                                                      default=mat_ix[COLOUR_OF.get(it.get("colour"))
+                                                                     or unit_colour(label)])})
         inside_names.append(nn)
         if "placeholder" in label or label.startswith("control"):
             placeholders.append(label)

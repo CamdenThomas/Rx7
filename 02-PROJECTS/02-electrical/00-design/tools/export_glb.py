@@ -86,18 +86,17 @@ BOARDS = {
     "du-carrier": ("display-unit/cad/du-carrier/du-carrier.kicad_pcb", "parts", "P103"),
 }
 # What a board's glb leaves out, and why: the record has moved past the board as drawn.
-BOARD_HIDE = {
-    "cu-carrier": {"refs": ("J1", "J2", "J9"),
-                    "why": "D-582: the three DT13s give way to the Control Unit's one CMC 48 "
-                           "header, which the unit's mock-up draws; the board is redrawn at Y54"},
-}
+BOARD_HIDE = {}
 # Each unit: its mock-up, the record row that names it, and which of the mock-up's inside solids
 # a child board's glb stands for (those are left out of the unit's glb, so nothing is drawn twice).
 UNITS = {
     "control-unit": {"assembly": "cu-assembly", "row": ("modules", "DCU"),
                      "housing": "P152",
-                     "children": {"cu-carrier": {"kinds": ["carrier"]},
-                                  "cu-face-board": {"names": ["panel board", "panel ribbon header"]}}},
+                     "children": {"cu-carrier": {"names": ["carrier"]},
+                                  "cu-face-board": {"names": ["face board"]}},
+                     "sources": ["control-unit/cad/cu-carrier/cu-carrier.kicad_pcb",
+                                 "control-unit/cad/cu-face-board/cu-face-board.kicad_pcb",
+                                 "control-unit/cad/cu-pocket-board/cu-pocket-board.kicad_pcb"]},
     "display-unit": {"assembly": "du-assembly", "row": ("modules", "ICU"),
                      "housing": "P111",
                      "children": {"du-carrier": {"kinds": ["carrier"]}}},
@@ -106,7 +105,7 @@ UNITS = {
     "cur": {"assembly": "cur-assembly", "row": ("parts", "P198"),
             "name": "Control Unit Remote (CUR)",
             "children": {"cur-board": {"kinds": ["plate"], "names": ["CUR board"]}},
-            "sources": ["tools/cu_assembly.py",
+            "sources": ["tools/unit_case_lib.py",
                         "control-unit/control-unit-remote/cad/cur-board/cur-board.kicad_pcb",
                         "control-unit/data/cu-carrier-board.json",
                         "control-unit/data/cu-carrier-probe.json"]},

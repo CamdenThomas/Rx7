@@ -40,7 +40,7 @@ import parts
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, _HERE)
-_spec = importlib.util.spec_from_file_location("cu_unit_lib", os.path.join(_HERE, "cu_assembly.py"))
+_spec = importlib.util.spec_from_file_location("cu_unit_lib", os.path.join(_HERE, "unit_case_lib.py"))
 CU = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(CU)
 import cur_board_sch as G  # noqa: E402  (the face's geometry: plain Python, no pcbnew at import)
