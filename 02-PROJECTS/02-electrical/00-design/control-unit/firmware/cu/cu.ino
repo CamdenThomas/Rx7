@@ -125,6 +125,8 @@ static uint32_t last_rx_200 = 0;     /* the ICU's 0x200: road speed, for the rel
 static uint8_t  seen_200 = 0, speed_kph = 0xFF;
 static uint32_t last_activity = 0;
 static uint8_t  defog_on = 0;        /* O4 in 0x120: lights the rear-defog key (D-492) */
+static uint8_t  turn_state = 0;      /* 0x100's turn: TURN_HAZARD flashes the CUR's triangle (D-721 tag 7) */
+static uint32_t t_hazard = 0;        /* when it began - the triangle's flash runs from it (lights.h HAZ_HALF_MS) */
 static uint8_t  headlight = HL_OFF;  /* 0x100 byte 3: the backlights follow it (D-458, D-492) */
 
 static void send_frame(uint32_t id, const void *payload) {
@@ -165,6 +167,8 @@ static void dispatch(const CANMessage &f) {
         rx_counter_100 = m.counter;
         dcu.key_pos = m.key_pos;
         headlight = m.headlight;
+        if (m.turn == TURN_HAZARD && turn_state != TURN_HAZARD) t_hazard = millis();
+        turn_state = m.turn;
         last_rx_100 = millis();
         break; }
     case ID_ICU_SENSORS: {               /* road speed: a release only with the car stopped (D-465) */
@@ -460,7 +464,13 @@ void loop() {
     light_in.seat_drv        = seat_pos(&dcu.mem, 0);
     light_in.seat_pass       = seat_pos(&dcu.mem, 2);
     light_in.wink_l = light_in.wink_r = 0;                  /* the PMU's A8 export, F-009 */
-    light_in.hazard = 0;                                    /* likewise (D-589's lit triangle) */
+    light_in.hazard          = (uint8_t)(turn_state == TURN_HAZARD);   /* D-589's triangle, rules flasher */
+    light_in.hazard_ms       = now - t_hazard;
+    light_in.key_hatch       = (uint8_t)((down & PK_HATCH) != 0);       /* the CUR's keys full while down (D-721 tag 8) */
+    light_in.key_fuel        = (uint8_t)((down & PK_FUEL_DOOR) != 0);
+    { uint8_t ax; int8_t dr; cur_mirror(&cur, &ax, &dr);
+      light_in.mirror_active = (uint8_t)(dr != 0 || (down & PK_MIRROR_PRESS) != 0); }
+    light_in.knob_active     = (uint8_t)(sknob.t_last && (now - sknob.t_last) < KNOB_LIT_MS);
     light_in.dash_pct        = dcu.mem.dash_pct;            /* one level with the lamps (D-577) */
     light_in.climate_off     = dcu.mem.climate_off;
     light_in.screen_on       = (uint8_t)(scr.page != SCR_OFF);

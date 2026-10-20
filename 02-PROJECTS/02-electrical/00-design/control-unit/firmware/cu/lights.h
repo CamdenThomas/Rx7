@@ -12,7 +12,7 @@
  *
  * Owns (R6), from 02-PROJECTS/02-electrical/data:
  *   parts            P192 (the panel's driver and its ~24 LEDs), P199 (the plate's
- *                    driver and its five symbol LEDs)
+ *                    driver; the CUR's channels are cur_io's, D-753)
  *   panel_ribbon     22 / 24 the I2C pair, 26 +5V_PNL the LED anodes
  *   can_fields       0x100 byte 3 (headlight state), 0x120 O4 (the rear defogger)
  *   dcu_channels     SN31 the dash-light stage's PWM (dash_pwm, D-577)
@@ -28,10 +28,12 @@
  *     fan-mode key while the centre knob sets the mode;
  *   - the seat level arcs show the level at any time: n LEDs of the heat (red)
  *     or cool (blue) side for level n, nothing at OFF;
- *   - the plate's five symbols follow the lights; the wink faces go to full
- *     while pressed once the PMU exports A8's state (F-009) - until then the
- *     host passes 0 and they follow the lights only (D-492). The hazard's
- *     red triangle (D-586, D-589) does the same: full while A8 reads HAZARD.
+ *   - the CUR's symbols (cur_io U1, D-721 tags 7-8, D-753) follow the lights;
+ *     the release keys, the mirror control and the screen knob go to full while
+ *     in use; the wink faces go to full while pressed once the PMU exports A8's
+ *     state (F-009) - until then the host passes 0. The hazard's red triangle
+ *     (D-586, D-589) is dull by day and soft with the lights on, and flashes full
+ *     with the flasher while 0x100 reads TURN_HAZARD.
  *   - "at any time" means the car awake: the PMU alive and the key not OFF.
  *     With the key out, only what follows the lights glows (a parked car with
  *     its park lamps on lights its dash, as the factory did) - confirm.
@@ -113,10 +115,14 @@
 #define LQ_FUEL_DOOR       3
 #define LQ_MIRROR          12     /* plate OUT13 since Y62 (was OUT5): U1's pin on the stick's side */
 #define LQ_HAZARD          5      /* plate OUT6: the hazard's red triangle (D-589, Y62) */
-#define LQ_USED            13     /* OUT1..OUT13 are written; OUT5 and OUT7-12 stay 0 */
+#define LQ_KNOB            13     /* plate OUT14: the screen knob's symbol (cur_io U1 OUT14, D-753) */
+#define LQ_USED            14     /* OUT1..OUT14 are written; OUT5 and OUT7-12 stay 0 (cur_io's spares) */
 
 /* ------------------------- levels (PWM, 0-255) ------------------------- */
 #define LIGHT_FULL         255    /* a function on, a seat level; confirm on the faceplate */
+#define LIGHT_DULL          12    /* the hazard's triangle by day, the lights off (D-721 tag 7) - confirm on the face */
+#define HAZ_HALF_MS        333    /* the triangle's flash: rules flasher, 1.5 Hz at 50 %, from 0x100's TURN_HAZARD */
+#define KNOB_LIT_MS       3000    /* the screen knob's symbol full this long after its last turn or push (D-580's 3 s) */
 #define LIGHT_BACK          40    /* the backlight with the dash at full; confirm against
                                    * the dash lamps on the faceplate (D-458, D-462). It
                                    * dims with the dash-light level (D-577): light_back() */
@@ -148,7 +154,11 @@ typedef struct {
     uint8_t fan_mode_active;       /* the centre knob sets the mode (KNOB_MODE)      */
     int8_t  seat_drv, seat_pass;   /* -3 .. +3, seat_pos() (panel.h)                 */
     uint8_t wink_l, wink_r;        /* pressed - 0 until the PMU exports A8 (F-009)   */
-    uint8_t hazard;                /* A8 reads HAZARD - 0 until the PMU exports A8   */
+    uint8_t hazard;                /* 0x100's turn reads TURN_HAZARD (rules flasher) */
+    uint32_t hazard_ms;            /* how long it has: the triangle flashes from there */
+    uint8_t key_hatch, key_fuel;   /* the CUR's release keys down (0x400's down bits) */
+    uint8_t mirror_active;         /* the mirror control pushed or moved (cur_mirror)  */
+    uint8_t knob_active;           /* the screen knob turned or pushed in KNOB_LIT_MS */
     uint8_t dash_pct;              /* the dash-light level, climate memory (D-577)  */
     uint8_t climate_off;           /* D-714 tag 12: fan-mode and recirculate dark    */
     uint8_t screen_on;             /* the screen shows a page (screen.h: not SCR_OFF) */
@@ -208,11 +218,18 @@ static inline void lights_step(const lights_in_t *in, lights_out_t *out)
     if (in->shed)
         for (int i = 0; i < LED_PANEL_CH; i++) p[i] = (uint8_t)((p[i] + 1) / 2);
 
+    /* the CUR (cur_io U1, D-721 tags 7-8, D-753): every symbol soft with the lights on; a key, the mirror control
+     * and the screen knob full while in use; the hazard's triangle dull by day, soft at night, and while the
+     * hazards run it flashes full with the flasher's 1.5 Hz from the moment 0x100 reads TURN_HAZARD */
     uint8_t *q = out->plate;
-    q[LQ_HATCH] = back; q[LQ_FUEL_DOOR] = back; q[LQ_MIRROR] = back;
+    q[LQ_HATCH]     = (awake && in->key_hatch)     ? LIGHT_FULL : back;
+    q[LQ_FUEL_DOOR] = (awake && in->key_fuel)      ? LIGHT_FULL : back;
+    q[LQ_MIRROR]    = (awake && in->mirror_active) ? LIGHT_FULL : back;
+    q[LQ_KNOB]      = (awake && in->knob_active)   ? LIGHT_FULL : back;
     q[LQ_WINK_L] = in->wink_l ? LIGHT_FULL : back;
     q[LQ_WINK_R] = in->wink_r ? LIGHT_FULL : back;
-    q[LQ_HAZARD] = in->hazard ? LIGHT_FULL : back;
+    uint8_t tri = lights_on(in) ? back : (awake ? LIGHT_DULL : 0);
+    q[LQ_HAZARD] = (in->pmu_alive && in->hazard && ((in->hazard_ms / HAZ_HALF_MS) % 2u) == 0) ? LIGHT_FULL : tri;
 }
 
 /* ------------------------- the register writes ------------------------- */

@@ -3438,3 +3438,12 @@ How: `00-design/tools/cur_verify.py` (re-runnable; exit 0 held, 2 waits on a blo
 - **A8.** The board's 18 k, 33 k, 4.7 k and 47 k are the ladders table's A8 states.
 - **Heat.** Every part is rated to the 70 C dash soak. The TL2230 and the TLL62 are rated exactly 70 C, as D-722 accepted. U1 dissipates about 94 mW.
 - **Not held.** K1 and K2's coils (P003, Song Chuan 871: 123 ohm) close through each wink's NC pole (relays c85 = DP-CUR 5 / 6). That is 98 mA at 12 V, 117 mA at 14.4 V and up to 130 mA with the coil 10 % low, against the TL2230's 100 mA (00-CAR SP-8284). Y110 says a fix that costs money is a block: **block 02.37**, applied by Y148. The recommendation is a transistor switch for each coil in the Fuse & Relay Box, so the wink carries only a signal."
+D-756,,"The CUR's lights in the CU firmware: the hazard's triangle dull by day, soft at night, flashing at 1.5 Hz from 0x100's TURN_HAZARD; keys, mirror control and knob full in use; the pins held to cur_io by the vectors (Y111)",2026-10-20,standing,,,,,"**The CUR's lights in the CU firmware, to D-721's tags 7 and 8 and cur_io (Y111).**
+
+Every CUR symbol glows softly with the lights on. The rest, each small and set in lights.h, cu.ino and their tests:
+- **The hazard's red triangle.** It is dull by day: LIGHT_DULL, 12 of 255, whenever the car is awake with the lights off - confirm on the face. It is soft with the lights on. While the hazards run it flashes full at the flasher rule's 1.5 Hz and 50 %, timed from the moment the PMU's 0x100 reads TURN_HAZARD. 0x100 already carries the state at 20 Hz, so the triangle does not wait for F-009's A8 export, and it starts within one frame of the lamps. The CU's clock and the PMU's do not drift apart in a minute.
+- **The release keys, the mirror control and the screen knob are full while in use.** A key is full while it is down. The mirror symbol is full while the control is pushed or moved. The knob's symbol (U1 OUT14, new at D-753) is full for 3 s after its last turn or push, D-580's 3 s.
+- **The winks' faces still wait on F-009's A8 export to show a press.**
+- **The firmware's CUR pin and light names are held to the record.** gen_vectors.py writes cur_io's U2 pins and U1 channels into can_vectors.h, and test_vectors.cpp static_asserts every CUR_* in cur.h and LQ_* in lights.h against them.
+
+The encoder's steps per click move to Y147 with block 02.36, since the part is not settled. test_cu passed 492 and failed 0; test_vectors held; cu compiles for the Teensy 4.1 with no warnings."

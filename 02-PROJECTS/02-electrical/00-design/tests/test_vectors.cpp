@@ -9,7 +9,17 @@
 #include <cstdio>
 #include "../display-unit/firmware/du/can_map.h"
 #include "../display-unit/firmware/du/warn_bands.h"
+#include "../control-unit/firmware/cu/cur.h"
+#include "../control-unit/firmware/cu/lights.h"
 #include "can_vectors.h"
+
+/* the CUR's pins and lights are cur_io's (D-753): port 0 bit n is pin 4 + n, port 1 bit n pin 13 + n */
+#define CUR_PIN_BIT(pin) ((uint16_t)((pin) <= 11 ? (1u << ((pin) - 4)) : (1u << (8 + (pin) - 13))))
+#define SAME_CUR(m) static_assert(m == CUR_PIN_BIT(V_##m##_PIN), #m " is not on cur_io's pin")
+SAME_CUR(CUR_MIR_RIGHT); SAME_CUR(CUR_KNOB_B); SAME_CUR(CUR_KNOB_PUSH); SAME_CUR(CUR_MIR_PUSH); SAME_CUR(CUR_KEY_HATCH);
+SAME_CUR(CUR_KEY_FUEL); SAME_CUR(CUR_MIR_LEFT); SAME_CUR(CUR_MIR_DOWN); SAME_CUR(CUR_MIR_UP); SAME_CUR(CUR_KNOB_A);
+#define SAME_LQ(m) static_assert(m == V_##m, #m " is not on cur_io's channel")
+SAME_LQ(LQ_WINK_L); SAME_LQ(LQ_WINK_R); SAME_LQ(LQ_HATCH); SAME_LQ(LQ_FUEL_DOOR); SAME_LQ(LQ_HAZARD); SAME_LQ(LQ_MIRROR); SAME_LQ(LQ_KNOB);
 
 #define SAME_ID(S)  static_assert(ID_##S == V_ID_##S, "frame id " #S " disagrees with the record")
 #define SAME_TMO(S) static_assert(TMO_##S == V_TMO_##S, "timeout " #S " disagrees with the record")

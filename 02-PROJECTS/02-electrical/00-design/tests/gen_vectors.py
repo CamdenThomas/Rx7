@@ -133,6 +133,16 @@ def main() -> int:
                 lines.append(f"#define V_DU_WARN_OIL_PRESS_MIN_CBAR_{tag} {cbar}")
         elif k.startswith("du_warn_"):
             errors.append(f"params {k}: a DU band the firmware does not know - add it to warn_bands.h and gen_vectors.py")
+    # the CUR's chips (cur_io, D-753): each U2 input's pin and each U1 light's channel, held against cur.h / lights.h
+    lines.append("")
+    for r in read("cur_io.csv"):
+        fw = (r.get("firmware") or "").strip()
+        if not fw:
+            continue
+        if r["chip"] == "U2":
+            lines.append(f"#define V_{fw}_PIN {int(r['pin'])}")
+        else:
+            lines.append(f"#define V_{fw} {int(r['id'].split('OUT')[1]) - 1}")
     lines += ["", "#endif", ""]
     if errors:
         for e in errors:

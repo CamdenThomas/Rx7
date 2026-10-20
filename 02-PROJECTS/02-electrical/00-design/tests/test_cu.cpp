@@ -1174,8 +1174,9 @@ int main() {
         lights_step(&in, &o);
         bool dark = true;
         for (int i = 0; i < LED_PANEL_CH; i++) if (o.panel[i]) dark = false;
-        for (int i = 0; i < LED_PLATE_CH; i++) if (o.plate[i]) dark = false;
-        CHECK(dark, "lights off, nothing on, seats OFF: every LED dark");
+        for (int i = 0; i < LED_PLATE_CH; i++) if (o.plate[i] && i != LQ_HAZARD) dark = false;
+        CHECK(dark && o.plate[LQ_HAZARD] == LIGHT_DULL,
+              "lights off, nothing on, seats OFF: every LED dark but the hazard's triangle, dull by day (D-721 tag 7)");
 
         in.headlight = HL_PARK; lights_step(&in, &o);
         bool ring = true;
@@ -1190,17 +1191,29 @@ int main() {
         CHECK(o.panel[LP_DEFOG] == LIGHT_BACK && o.panel[LP_MIRROR_DEFOG] == LIGHT_BACK && o.panel[LP_RECIRC] == LIGHT_BACK
               && o.panel[LP_FAN_MODE] == LIGHT_BACK, "the four key symbols dimmed when their function is off");
         bool plate = true;
-        const int QS[] = { LQ_WINK_L, LQ_WINK_R, LQ_HATCH, LQ_FUEL_DOOR, LQ_MIRROR, LQ_HAZARD };
+        const int QS[] = { LQ_WINK_L, LQ_WINK_R, LQ_HATCH, LQ_FUEL_DOOR, LQ_MIRROR, LQ_HAZARD, LQ_KNOB };
         for (int q : QS) if (o.plate[q] != LIGHT_BACK) plate = false;
         for (int i = 0; i < LQ_USED; i++) {
             bool named = false;
             for (int q : QS) if (q == i) named = true;
             if (!named && o.plate[i]) plate = false;
         }
-        CHECK(plate, "the plate's six symbols follow the lights, its unused outputs dark (Y62: OUT6 hazard, OUT13 mirror)");
-        in.hazard = 1; lights_step(&in, &o);
-        CHECK(o.plate[LQ_HAZARD] == LIGHT_FULL && o.plate[LQ_MIRROR] == LIGHT_BACK, "the hazard's triangle full while A8 reads HAZARD (D-589)");
-        in.hazard = 0; lights_step(&in, &o);
+        CHECK(plate, "the CUR's seven symbols follow the lights, its spare outputs dark (cur_io: OUT6 hazard, OUT13 mirror, OUT14 knob)");
+        CHECK(LQ_KNOB == 13 && LQ_USED == 14, "the screen knob's symbol on U1 OUT14 (cur_io, D-753)");
+        in.key_hatch = 1; lights_step(&in, &o);
+        CHECK(o.plate[LQ_HATCH] == LIGHT_FULL && o.plate[LQ_FUEL_DOOR] == LIGHT_BACK, "a release key full while down (D-721 tag 8)");
+        in.key_hatch = 0; in.mirror_active = 1; in.knob_active = 1; lights_step(&in, &o);
+        CHECK(o.plate[LQ_MIRROR] == LIGHT_FULL && o.plate[LQ_KNOB] == LIGHT_FULL, "the mirror control and the screen knob full while in use");
+        in.mirror_active = 0; in.knob_active = 0;
+        in.hazard = 1; in.hazard_ms = 0; lights_step(&in, &o);
+        CHECK(o.plate[LQ_HAZARD] == LIGHT_FULL && o.plate[LQ_MIRROR] == LIGHT_BACK, "the hazards on: the triangle starts full with the flasher (D-589)");
+        in.hazard_ms = HAZ_HALF_MS + 10; lights_step(&in, &o);
+        CHECK(o.plate[LQ_HAZARD] == LIGHT_BACK, "its off half at night: soft, as the other symbols");
+        in.hazard_ms = 2 * HAZ_HALF_MS + 10; lights_step(&in, &o);
+        CHECK(o.plate[LQ_HAZARD] == LIGHT_FULL, "and full again: 1.5 Hz at 50 % (rules flasher)");
+        in.headlight = HL_OFF; in.hazard_ms = HAZ_HALF_MS + 10; lights_step(&in, &o);
+        CHECK(o.plate[LQ_HAZARD] == LIGHT_DULL, "its off half by day: dull (D-721 tag 7)");
+        in.headlight = HL_PARK; in.hazard = 0; lights_step(&in, &o);
         in.headlight = HL_HEAD; lights_step(&in, &o);
         CHECK(o.panel[LP_RING0] == LIGHT_BACK && o.plate[LQ_MIRROR] == LIGHT_BACK, "head lamps: the same");
         in.pmu_alive = 0; lights_step(&in, &o);
@@ -1250,6 +1263,8 @@ int main() {
             in.rear_defog = (seed >> 14) & 1; in.mirror_defog = (seed >> 15) & 1; in.recirc = (seed >> 16) & 1;
             in.fan_mode_active = (seed >> 17) & 1; in.seat_drv = (int8_t)((seed >> 18) % 7) - 3;
             in.seat_pass = (int8_t)((seed >> 21) % 7) - 3; in.wink_l = (seed >> 24) & 1; in.wink_r = (seed >> 25) & 1; in.hazard = (seed >> 26) & 1;
+            in.hazard_ms = seed % 5000; in.key_hatch = (seed >> 27) & 1; in.key_fuel = (seed >> 28) & 1;
+            in.mirror_active = (seed >> 29) & 1; in.knob_active = (seed >> 30) & 1;
             lights_step(&in, &o);
             for (int c = 0; c < LED_PANEL_CH; c++) {
                 if (!used[c] && o.panel[c]) ok = false;
@@ -1257,7 +1272,7 @@ int main() {
             }
             for (int c = 0; c < LED_PLATE_CH; c++)
                 if (o.plate[c] && c != LQ_WINK_L && c != LQ_WINK_R && c != LQ_HATCH && c != LQ_FUEL_DOOR
-                    && c != LQ_MIRROR && c != LQ_HAZARD) ok = false;
+                    && c != LQ_MIRROR && c != LQ_HAZARD && c != LQ_KNOB) ok = false;
             for (int side = 0; side < 2; side++) {               /* heat and cool never lit together */
                 const uint8_t *a = &o.panel[side ? LP_ARC_PASS0 : LP_ARC_DRV0];
                 if ((a[0] | a[1] | a[2]) && (a[3] | a[4] | a[5])) ok = false;

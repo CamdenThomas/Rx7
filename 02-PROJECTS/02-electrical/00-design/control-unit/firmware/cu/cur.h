@@ -25,8 +25,9 @@
  *   housings       DP-CUR 1-4, the I2C link (D-604)
  *   parts          P156 (the 4-way), P199 (the two keys), P219 (the encoder), P250 (the
  *                  expander and its regulator)
- * Pin map: cur_board_sch.py EXPANDER, the PCA9555PW's pins: port 0 bit n is pin 4 + n,
- * port 1 bit n is pin 13 + n.
+ *   cur_io         U2's rows: each input's pin (D-753) - tests/gen_vectors.py writes them
+ *                  into can_vectors.h and test_vectors.cpp holds every CUR_* below to them
+ * Pin map: the PCA9555PW's pins, port 0 bit n is pin 4 + n, port 1 bit n is pin 13 + n.
  * Rulings: D-604 (the link), D-615 (the board), D-492 (the mirror select), D-580 (the knob).
  */
 
@@ -42,7 +43,7 @@
 #define CUR_P0(bit)         ((uint16_t)(1u << (bit)))
 #define CUR_P1(bit)         ((uint16_t)(1u << (8 + (bit))))
 
-/* cur_board_sch.py EXPANDER: PCA9555PW pin -> net. Every switch is to GND. */
+/* cur_io U2 (D-753): PCA9555PW pin -> net. Every switch is to GND. */
 #define CUR_MIR_RIGHT       CUR_P0(0)   /* pin 4  - SW6, the 4-way's right          */
 #define CUR_KNOB_B          CUR_P0(1)   /* pin 5  - ENC1 B                          */
 #define CUR_KNOB_PUSH       CUR_P0(2)   /* pin 6  - ENC1's push (PK_SCREEN_PUSH)    */
