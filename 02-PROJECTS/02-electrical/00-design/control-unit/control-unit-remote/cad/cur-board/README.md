@@ -26,9 +26,9 @@ Front (toward the driver, F.Cu):
 | `SW5` | the hazard, E-Switch TL2230EEF140, DPDT latching (P226, D-722; SP-8284) | the top row's 23.8 x 7.9 red-triangle cap |
 | `SW3` / `SW4` | the winks, E-Switch TL2230OAF140, DPDT momentary, one pole used (P204, D-499, D-754, D-758) | 11.1 x 7.9 caps |
 | `SW2` / `SW1` | the fuel-door and hatch keys, APEM TLL62AW, lit 6 x 6 tacts, white LED behind an emerald window (P199, D-752; SP-8273) | 11.1 x 7.9 caps |
-| `LED1`, `LED2` | the wink arrows, Kingbright APT1608LZGCK true green (P274, D-752) | inside their caps, 4.6 from the switch |
+| `LED1`, `LED2` | the wink faces, Kingbright APT1608LZGCK true green (P274, D-752) | inside their caps, 4.6 from the switch |
 | `LED6` | the hazard's red triangle, APT1608SURCK (P274) | inside the wide cap |
-| `LED5`, `LED7` | the mirror and the screen-knob symbols, APT1608LZGCK, in the 1.6 gap beside the knob column | light pipes up to the well and the knob's rim |
+| `LED5`, `LED7` | the mirror and the screen-knob symbols, APT1608LZGCK, in the 1.6 gap beside the knob column | light pipes up under each knob's rim (D-762) |
 | `J1` | the pigtail's nine 1.1 mm plated holes, between the wink row and the key row | the wires soldered from the back |
 
 Back (B.Cu): `U1` IS31FL3218 (the lights, 0x54) with `C1`, `C2`, `R1`, `R2`; `U2` PCA9555PW (the inputs, 0x20) with
@@ -69,7 +69,7 @@ sleeps; everything else rides the I2C bus (D-604).
 U2's inputs close to `GND` against its own 100 k pull-ups; address 0x20, VDD 3.3 V from `U3` so they read the CU's
 3.3 V bus; no INT wire - the CU polls it every 5 ms (Y80). The pins: IO0_0 mirror right, IO0_1 knob B, IO0_2 knob
 push, IO0_3 mirror push, IO0_4 hatch, IO0_5 fuel door, IO0_6 mirror left, IO1_2 mirror down, IO1_6 mirror up, IO1_7
-knob A; the rest spare. U1's channels: OUT1 / OUT2 the wink arrows, OUT3 / OUT4 the keys' own white LEDs, OUT6 the
+knob A; the rest spare. U1's channels: OUT1 / OUT2 the wink faces, OUT3 / OUT4 the keys' own white LEDs, OUT6 the
 hazard's triangle, OUT13 the mirror symbol, OUT14 the knob's symbol; R_EXT 10 k = 7.6 mA a channel; SDB held high by
 `R2`. The firmware's names for each are held to the table by `tests/test_vectors.cpp`.
 

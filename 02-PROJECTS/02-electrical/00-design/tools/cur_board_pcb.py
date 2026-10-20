@@ -39,10 +39,10 @@ def placement():
         ("SW4", k2, wy, 0, "F"),                         # wink right
         ("SW2", k1, ry, 0, "F"),                         # fuel door, below wink left
         ("SW1", k2, ry, 0, "F"),                         # hatch, below wink right
-        ("LED1", k1 + d, wy, 90, "F"),                   # wink left arrow, inside its cap
-        ("LED2", k2 + d, wy, 90, "F"),                   # wink right arrow
+        ("LED1", k1 + d, wy, 90, "F"),                   # wink left face, inside its cap
+        ("LED2", k2 + d, wy, 90, "F"),                   # wink right face
         ("LED6", hx + G.HAZ_LED_DX, hy, 90, "F"),        # the hazard's red triangle
-        ("LED5", GAP_X, sy, 90, "F"),                    # the mirror symbol: up a light pipe into the well
+        ("LED5", GAP_X, sy, 90, "F"),                    # the mirror symbol: up a light pipe under its knob (D-762)
         ("LED7", GAP_X, ky, 90, "F"),                    # the knob's symbol: up a light pipe under the clear knob's rim
         ("J1", J1_X, J1_Y, 0, "F"),                      # the pigtail's pads, the wires soldered from the back
     ]

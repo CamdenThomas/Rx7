@@ -82,7 +82,7 @@ HAZ = (_x0 + HAZ_W / 2 - BOARD_IN, _r0 - BOARD_IN)   # (26.707, 4.467)
 WINK_Y, KEY_Y = _r1 - BOARD_IN, _r2 - BOARD_IN   # 14.0, 23.533
 WELL_R = KNOB_D / 2
 CORNER_R = 1.0
-CAP_LED_DX = 4.6                                 # a wink's arrow LED inside its cap, clear of the TL2230's 7.0 body (Y112)
+CAP_LED_DX = 4.6                                 # a wink's face LED inside its cap, clear of the TL2230's 7.0 body (Y112)
 HAZ_LED_DX = 6.5                                 # the hazard's LED, inside its wide cap
 J1_AT = (12.8, 18.3)                             # the pigtail's pad 1, on the row between the winks and the keys
 J1_PITCH = 2.54
@@ -385,7 +385,7 @@ GROUPS = [
         "Each closes its expander line to GND. The keys' white LEDs on U1 OUT3 / OUT4. The screen knob's encoder is",
         "the ALPS EC09E1524417 (D-759), on its shaft through the face."]),
     ("4 Lights", "U1 IS31FL3218 at 0x54 - the CUR's lights (cur_io U1)", [
-        "Anodes on +5V_PNL, 7.6 mA a channel: the wink arrows OUT1 / 2, the hazard OUT6, the mirror OUT13, the knob OUT14."]),
+        "Anodes on +5V_PNL, 7.6 mA a channel: the wink faces OUT1 / 2, the hazard OUT6, the mirror OUT13, the knob OUT14."]),
     ("5 Expander", "U2 PCA9555PW at 0x20 on its own 3.3 V (cur_io U2)", [
         "VDD 3.3 V from U3 so its inputs read the CU's 3.3 V bus; INT open - the CU polls it."]),
 ]

@@ -46,6 +46,7 @@ _spec = importlib.util.spec_from_file_location("cu_unit_lib", os.path.join(_HERE
 CU = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(CU)
 import cur_board_sch as G  # noqa: E402  (the face's geometry: plain Python, no pcbnew at import)
+import cur_symbols as Y  # noqa: E402  (the symbols, D-762)
 
 NS, n, num = CU.NS, CU.n, CU.num
 NAME = "cur-assembly"
@@ -314,13 +315,13 @@ def derive(P, src):
         if to in by_ref:
             D.pipes.append(NS(led=led.ref, to=to, d=P["PIPE_D"], pts=[(led.c[0], yl, led.c[1]), (led.c[0], D.y_flange1 + P["PIPE_TOP_GAP"], led.c[1])],
                               end="the back of %s's cap" % to))
-        elif to == D.stick.ref:            # up beside the well, then under the mirror symbol in its floor
+        elif to == D.stick.ref:            # up, then out of the well's floor under the knob's clear back, beside its stem (D-762)
             sx, sz = D.stick.c
-            D.mirror_sym = (sx + P["STICK_KNOB_D"] / 2 + 1.2, sz)
-            mx, mz = D.mirror_sym
-            D.pipes.append(NS(led=led.ref, to=to, d=P["PIPE_D"], pts=[(led.c[0], yl, led.c[1]), (led.c[0], D.y_face + 3.0, led.c[1]),
-                                                       (mx, D.y_face + 0.8, mz), (mx, P["WELL_DEPTH"] + 0.05, mz)],
-                              end="the mirror symbol in the well's floor"))
+            r = P["STICK_SHAFT_D"] / 2 + P["WELL_HOLE_CLEAR"] + P["STICK_PIPE_WALL"] + P["STICK_PIPE_D"] / 2 + 0.1
+            D.stick_pipe_r = r
+            D.pipes.append(NS(led=led.ref, to=to, d=P["STICK_PIPE_D"], pts=[(led.c[0], yl, led.c[1]), (led.c[0], D.y_face + 3.0, led.c[1]),
+                                                       (sx + r, D.y_face + 0.8, sz), (sx + r, P["WELL_DEPTH"], sz)],
+                              end="the mirror knob's clear back, in the well's floor"))
         elif to == D.knob.ref:             # up, then in under the knob's rim to its clear back, outside the shaft's hole
             r = (P["ENC_SHAFT_D"] / 2 + P["KNOB_HOLE_CLEAR"] + D.knob.d / 2) / 2
             D.knob_pipe_r = r
@@ -463,6 +464,13 @@ def validate(P, src, U):
     if D.shaft_tip < D.knob_front + 1.0 - eps:
         bad.append("KNOB_PROUD %s with ENC_SHAFT_CUT %s: the shaft's tip comes to the knob's face - raise KNOB_PROUD or cut "
                    "the shaft shorter." % (n(P["KNOB_PROUD"]), n(P["ENC_SHAFT_CUT"])))
+    dish_r = (P["STICK_KNOB_D"] - 2.0) / 2
+    bb = Y.face2d("mirror", P["STICK_SYMBOL"]).BoundBox
+    if math.hypot(bb.XLength / 2, bb.YLength / 2) > dish_r - 0.2 + eps:
+        bad.append("STICK_SYMBOL %s: the mirror, %s x %s, does not fit its knob's %s dish - lower it." % (
+            n(P["STICK_SYMBOL"]), n(bb.XLength), n(bb.YLength), n(2 * dish_r)))
+    if D.get("stick_pipe_r") is not None and D.stick_pipe_r + P["STICK_PIPE_D"] / 2 + 0.1 > P["STICK_KNOB_D"] / 2 + eps:
+        bad.append("STICK_PIPE_D %s: the mirror light's pipe shows past its knob's rim - lower it or raise STICK_KNOB_D." % n(P["STICK_PIPE_D"]))
     if P["STICK_KNOB_D"] >= D.stick.well_d - 1.0:
         bad.append("STICK_KNOB_D %s does not move in its %s well: lower it." % (n(P["STICK_KNOB_D"]), n(D.stick.well_d)))
     # the back
@@ -531,33 +539,9 @@ def _tube(pts, r):
 
 
 def symbol(kind, cx, cz, s, y0, y1):
-    """A control's symbol as a solid window from y0 to y1, centred at (cx, cz), about s across (D-713: left clear and lit)."""
-    h = s / 2.0
-    if kind in ("arrow left", "arrow right"):
-        k = -1 if kind == "arrow left" else 1
-        head = _prism([(cx + k * h, cz), (cx + k * 0.1 * s, cz + 0.36 * s), (cx + k * 0.1 * s, cz - 0.36 * s)], y0, y1)
-        return head.fuse(_box(min(cx - k * h, cx + k * 0.12 * s), max(cx - k * h, cx + k * 0.12 * s), y0, y1, cz - 0.1 * s, cz + 0.1 * s))
-    if kind == "triangle":
-        a = 1.15 * h
-        outer = _prism([(cx, cz + h), (cx - a, cz - 0.8 * h), (cx + a, cz - 0.8 * h)], y0, y1)
-        inner = _prism([(cx, cz + 0.45 * h), (cx - 0.5 * a, cz - 0.5 * h), (cx + 0.5 * a, cz - 0.5 * h)], y0 - 1, y1 + 1)
-        return outer.cut(inner)
-    if kind == "hatch":                    # the car's tail with its hatch lifted
-        body = _prism([(cx - h, cz - 0.55 * h), (cx + h, cz - 0.55 * h), (cx + 0.75 * h, cz + 0.1 * h), (cx - 0.75 * h, cz + 0.1 * h)], y0, y1)
-        body = body.cut(_prism([(cx - 0.7 * h, cz - 0.35 * h), (cx + 0.7 * h, cz - 0.35 * h), (cx + 0.5 * h, cz - 0.05 * h),
-                                (cx - 0.5 * h, cz - 0.05 * h)], y0 - 1, y1 + 1))
-        lid = _prism([(cx - 0.75 * h, cz + 0.25 * h), (cx + 0.6 * h, cz + 0.85 * h), (cx + 0.7 * h, cz + 0.7 * h), (cx - 0.6 * h, cz + 0.12 * h)], y0, y1)
-        return body.fuse(lid)
-    if kind == "fuel":                     # the pump and its hose
-        pump = _box(cx - 0.75 * h, cx + 0.2 * h, y0, y1, cz - h, cz + 0.8 * h).cut(_box(cx - 0.55 * h, cx, y0 - 1, y1 + 1, cz + 0.15 * h, cz + 0.6 * h))
-        hose = _box(cx + 0.45 * h, cx + 0.62 * h, y0, y1, cz - 0.55 * h, cz + 0.45 * h).fuse(_box(cx + 0.2 * h, cx + 0.62 * h, y0, y1, cz + 0.3 * h, cz + 0.45 * h))
-        return pump.fuse(hose)
-    if kind == "bulb":                     # drawn round so it reads at any angle (D-721)
-        return _ring_xz(cx, cz + 0.2 * h, 0.35 * h, 0.62 * h, y0, y1).fuse(_box(cx - 0.25 * h, cx + 0.25 * h, y0, y1, cz - 0.85 * h, cz - 0.35 * h))
-    if kind == "mirror":                   # the door mirror's head on its arm
-        head = _ring_xz(cx, cz, 0.45 * h, 0.75 * h, y0, y1)
-        return head.fuse(_box(cx - 0.12 * h, cx + 0.12 * h, y0, y1, cz - h, cz - 0.6 * h))
-    return _cyl_y(cx, cz, s / 2, y0, y1)
+    """A control's symbol as a solid window from y0 to y1, centred at (cx, cz), s its size (D-713: left clear and lit;
+    drawn in cur_symbols, D-762)."""
+    return Y.solid(kind, cx, cz, s, y0, y1)
 
 
 def _item(name, shape, kind="part", colour="part", **kw):
@@ -601,7 +585,7 @@ def build_insides(P, D, src, standin=False):
             for (gx, gz) in D.guides:
                 cap = cap.fuse(_cyl_y(gx, gz, P["HAZ_PIN_D"], D.y_flange1, D.y_b0 - (D.y_b0 - D.y_flange1) + P["HAZ_PIN_IN"] + 6.0))
         kind_s = P["SYMBOLS"].get(c.ref, "")
-        size = P["SYMBOL"] if c.kind != "hazard" else 5.5
+        size = P["SYMBOL"] if c.kind != "hazard" else P["HAZ_SYMBOL"]
         sym = symbol(kind_s, x, z, size, -P["CAP_PROUD"] - 0.02, -P["CAP_PROUD"] + P["SYMBOL_DEPTH"])
         cap = cap.cut(sym).removeSplitter()
         add("%s cap (printed clear, painted; %s)" % (c.ref, c.value), cap, "part", "cap", moves=True)
@@ -626,13 +610,14 @@ def build_insides(P, D, src, standin=False):
     stem = _cyl_y(sx, sz, P["STICK_SHAFT_D"], P["WELL_DEPTH"] - 0.6, D.stick_top + P["CAP_SOCKET"]).cut(sock)
     kn = _cyl_y(sx, sz, P["STICK_KNOB_D"], -P["STICK_KNOB_PROUD"], P["WELL_DEPTH"] - 0.6)
     kn = kn.cut(_cyl_y(sx, sz, P["STICK_KNOB_D"] - 2.0, -P["STICK_KNOB_PROUD"] - 0.1, -P["STICK_KNOB_PROUD"] + 0.5))   # dished
-    add("mirror control's knob (printed, D-713)", kn.fuse(stem).removeSplitter(), "part", "knob", moves=True)
+    dish = -P["STICK_KNOB_PROUD"] + 0.5
+    msym = symbol("mirror", sx, sz, P["STICK_SYMBOL"], dish - 0.02, dish + P["SYMBOL_DEPTH"])
+    add("mirror control's knob (printed clear, painted but its back, D-713; the mirror on its top, D-762)",
+        kn.cut(msym).fuse(stem).removeSplitter(), "part", "knob", moves=True)
+    add("mirror control's knob's symbol (the door mirror, horizontal, lit, D-762)", msym, "part", "symbol", moves=True)
     wr = D.stick.well_d / 2
     ring = _ring_xz(sx, sz, wr, wr + P["TRIM_W"], -P["TRIM_PROUD"], 0.0).fuse(_ring_xz(sx, sz, wr, wr + P["TRIM_SLEEVE"], 0.0, P["WRAP_T"]))
     add("mirror well's trim ring (printed)", ring, "part", "trim")
-    mx, mz = D.mirror_sym
-    add("mirror symbol in the well's floor (clear, lit)", symbol("mirror", mx, mz, 2.6, P["WELL_DEPTH"] - 0.02, P["WELL_DEPTH"] + 0.4),
-        "part", "symbol")
     # the screen knob: as the CU's (D-713) - printed clear, painted, fluted, the bulb left clear; a D bore on the shaft
     kx, kz = D.knob.c
     r = D.knob.d / 2
@@ -750,8 +735,7 @@ def build_case(P, D):
     kx, kz = D.knob.c
     shaft_hole = _cyl_y(kx, kz, P["ENC_SHAFT_D"] + 2 * P["KNOB_HOLE_CLEAR"], -oc, D.y_face + oc)
     pipe_holes = [_tube(p.pts, p.d / 2 + 0.1) for p in D.pipes]
-    mx, mz = D.mirror_sym
-    face = face.cut(well).cut(stem_hole).cut(shaft_hole).cut(symbol("mirror", mx, mz, 2.6, P["WELL_DEPTH"] - 0.1, P["WELL_DEPTH"] + 0.45))
+    face = face.cut(well).cut(stem_hole).cut(shaft_hole)
     for h in holes + pipe_holes:
         face = face.cut(h)
     b, i = D.body, D.inner
@@ -890,7 +874,7 @@ def run(P, src, U):
 # ------------------------------------------------------------------------------------ outputs --
 def clear_outputs(outdir):
     gone = []
-    for name in OUTPUTS + tuple("%s-view-%s.svg" % (NAME, v) for v in VIEWS) + ("%s-front_shell.step" % NAME, "%s-rear_cover.step" % NAME):
+    for name in OUTPUTS + tuple("%s-view-%s.svg" % (NAME, v) for v in VIEWS) + ("%s-front_shell.step" % NAME, "%s-rear_cover.step" % NAME, "cur-symbols.svg"):
         path = os.path.join(outdir, name)
         if os.path.exists(path):
             os.remove(path)
@@ -1009,6 +993,11 @@ def write_views(P, outdir, insides, case, D):
         with open(path, "w") as f:
             f.write("\n".join(svg) + "\n")
         files.append(path)
+    path = os.path.join(outdir, "cur-symbols.svg")         # the symbols' etch artwork, 1:1 (D-762)
+    Y.artwork(path, [(P["SYMBOLS"]["SW3"], P["SYMBOL"]), (P["SYMBOLS"]["SW4"], P["SYMBOL"]), (P["SYMBOLS"]["SW5"], P["HAZ_SYMBOL"]),
+                     (P["SYMBOLS"]["SW1"], P["SYMBOL"]), (P["SYMBOLS"]["SW2"], P["SYMBOL"]),
+                     (P["SYMBOLS"]["SW6"], P["STICK_SYMBOL"]), (P["SYMBOLS"]["ENC1"], 0.5 * P["KNOB_D"])])
+    files.append(path)
     return files
 
 

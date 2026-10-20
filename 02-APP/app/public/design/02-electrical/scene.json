@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-20T14:10:20-06:00",
+ "built": "2026-10-20T14:26:05-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -339,7 +339,7 @@
    "name": "Control Unit Remote (CUR)",
    "kind": "unit",
    "glb": "cur.glb",
-   "bytes": 753936,
+   "bytes": 1288592,
    "parent": null,
    "place": {
     "x": -137.657,
@@ -388,24 +388,24 @@
      "inside:SW2 cap's symbol (fuel, lit)",
      "inside:SW2 trim ring (printed)",
      "inside:SW3 cap (printed clear, painted; wink - left (P204))",
-     "inside:SW3 cap's symbol (arrow left, lit)",
+     "inside:SW3 cap's symbol (wink left, lit)",
      "inside:SW3 trim ring (printed)",
      "inside:SW4 cap (printed clear, painted; wink - right (P204))",
-     "inside:SW4 cap's symbol (arrow right, lit)",
+     "inside:SW4 cap's symbol (wink right, lit)",
      "inside:SW4 trim ring (printed)",
      "inside:SW5 cap (printed clear, painted; hazard - latching (P226))",
-     "inside:SW5 cap's symbol (triangle, lit)",
+     "inside:SW5 cap's symbol (hazard, lit)",
      "inside:SW5 trim ring (printed)",
      "inside:hazard guide sleeve at X 19.71 (printed, glued on the board)",
      "inside:hazard guide sleeve at X 37.71 (printed, glued on the board)",
-     "inside:mirror control's knob (printed, D-713)",
+     "inside:mirror control's knob (printed clear, painted but its back, D-713; the mirror on its top, D-762)",
+     "inside:mirror control's knob's symbol (the door mirror, horizontal, lit, D-762)",
      "inside:mirror well's trim ring (printed)",
-     "inside:mirror symbol in the well's floor (clear, lit)",
      "inside:screen knob 10 x 5.5 (printed clear, painted, D-713, D-761; ALPS EC09E's shaft cut, D-759)",
      "inside:screen knob's bulb symbol (lit, D-721)",
      "inside:light pipe LED1 to the back of SW3's cap",
      "inside:light pipe LED2 to the back of SW4's cap",
-     "inside:light pipe LED5 to the mirror symbol in the well's floor",
+     "inside:light pipe LED5 to the mirror knob's clear back, in the well's floor",
      "inside:light pipe LED6 to the back of SW5's cap",
      "inside:light pipe LED7 to the knob's clear back, under its rim",
      "inside:M2 screw, the left wall into the cover's lip",
@@ -13346,7 +13346,7 @@
   "cur": {
    "problems": [],
    "notes": [],
-   "bytes": 753936,
+   "bytes": 1288592,
    "bbox": [
     [
      -8.6,
@@ -13359,8 +13359,8 @@
      32.0
     ]
    ],
-   "vertices": 24616,
-   "triangles": 24528,
+   "vertices": 49483,
+   "triangles": 47967,
    "face": [
     43.11333333333333,
     32.0
@@ -13379,24 +13379,24 @@
      "inside:SW2 cap's symbol (fuel, lit)",
      "inside:SW2 trim ring (printed)",
      "inside:SW3 cap (printed clear, painted; wink - left (P204))",
-     "inside:SW3 cap's symbol (arrow left, lit)",
+     "inside:SW3 cap's symbol (wink left, lit)",
      "inside:SW3 trim ring (printed)",
      "inside:SW4 cap (printed clear, painted; wink - right (P204))",
-     "inside:SW4 cap's symbol (arrow right, lit)",
+     "inside:SW4 cap's symbol (wink right, lit)",
      "inside:SW4 trim ring (printed)",
      "inside:SW5 cap (printed clear, painted; hazard - latching (P226))",
-     "inside:SW5 cap's symbol (triangle, lit)",
+     "inside:SW5 cap's symbol (hazard, lit)",
      "inside:SW5 trim ring (printed)",
      "inside:hazard guide sleeve at X 19.71 (printed, glued on the board)",
      "inside:hazard guide sleeve at X 37.71 (printed, glued on the board)",
-     "inside:mirror control's knob (printed, D-713)",
+     "inside:mirror control's knob (printed clear, painted but its back, D-713; the mirror on its top, D-762)",
+     "inside:mirror control's knob's symbol (the door mirror, horizontal, lit, D-762)",
      "inside:mirror well's trim ring (printed)",
-     "inside:mirror symbol in the well's floor (clear, lit)",
      "inside:screen knob 10 x 5.5 (printed clear, painted, D-713, D-761; ALPS EC09E's shaft cut, D-759)",
      "inside:screen knob's bulb symbol (lit, D-721)",
      "inside:light pipe LED1 to the back of SW3's cap",
      "inside:light pipe LED2 to the back of SW4's cap",
-     "inside:light pipe LED5 to the mirror symbol in the well's floor",
+     "inside:light pipe LED5 to the mirror knob's clear back, in the well's floor",
      "inside:light pipe LED6 to the back of SW5's cap",
      "inside:light pipe LED7 to the knob's clear back, under its rim",
      "inside:M2 screw, the left wall into the cover's lip",
@@ -13443,7 +13443,7 @@
    "kind": "unit",
    "glb": "cur.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/cad/cur-assembly (02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/data/cur_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cur_assembly.py)",
-   "stamp": "20b1381b8e443084"
+   "stamp": "c6dc457c829890b6"
   },
   "pmu": {
    "problems": [],
@@ -99840,7 +99840,7 @@
    "id": "CUR",
    "part": "cur",
    "name": "Control Unit Remote (CUR)",
-   "holds": "the CUR board (rev 2.00, fab B: D-615, D-722, D-759): the hazard (E-Switch TL2230EEF140, latching), both winks (TL2230OAF140), the hatch and fuel-door keys (APEM TLL62, white LED behind emerald caps, D-751), the 4-way mirror control (ALPS SKRHABE010), the 9.5 mm screen-knob encoder (ALPS EC09E1524417, D-759); an IS31FL3218 for the lights (five 525 nm green, one red, D-751) and a PCA9555 on its own 3.3 V regulator so the keys, the mirror control and the knob ride the I2C bus (D-604); the face wrapped in the CU's vinyl with its green stitching, two knobs made as the CU's (D-721, D-727)",
+   "holds": "the CUR board (rev 2.00, fab B: D-615, D-722, D-759): the hazard (E-Switch TL2230EEF140, latching), both winks (TL2230OAF140), the hatch and fuel-door keys (APEM TLL62, white LED behind emerald caps, D-751), the 4-way mirror control (ALPS SKRHABE010), the 9.5 mm screen-knob encoder (ALPS EC09E1524417, D-759); an IS31FL3218 for the lights (five 525 nm green, one red, D-751) and a PCA9555 on its own 3.3 V regulator so the keys, the mirror control and the knob ride the I2C bus (D-604); the face wrapped in the CU's plain vinyl (D-721, D-761), the knobs printed as the CU's - the screen knob 10 x 5.5 on its cut shaft (D-761)",
    "joins": "a sealed nine-wire pigtail through its rear cover's grommet to an inline Deutsch DT 12 key A, DP-CUR (D-721): four wires to the CU, five to the distribution panel; held from behind on a bracket to the dash frame, no fixing seen from the cabin (D-721)",
    "where": "right of the steering wheel, high beside the DU (D-586), in a cut-out in the rebuilt dash with nothing showing but its face (D-721)",
    "items": [
@@ -99994,5 +99994,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "6df64d32fa42684b"
+ "record_stamp": "cd7ff74c06cd8a9f"
 }

@@ -3,7 +3,7 @@ refs,qty,value,footprint,mpn,supplier,supplier_pn,record_part,status
 "C2,C3",2,100nF,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,Digi-Key,,P199,chosen
 C6,1,10uF 16V X7R,Capacitor_SMD:C_0805_2012Metric,CL21B106KOQNNNE,Digi-Key,,P199,chosen
 ENC1,1,screen knob - encoder with push (P219),cur-board:RotaryEncoder_Alps_EC09E-Switch_Vertical,EC09E1524417,Mouser,,P219,chosen
-"LED1,LED2,LED5,LED7",4,APT1608LZGCK - wink left arrow,LED_SMD:LED_0603_1608Metric,APT1608LZGCK,Digi-Key,,P274,chosen
+"LED1,LED2,LED5,LED7",4,APT1608LZGCK - wink left face,LED_SMD:LED_0603_1608Metric,APT1608LZGCK,Digi-Key,,P274,chosen
 LED6,1,APT1608SURCK - hazard red triangle,LED_SMD:LED_0603_1608Metric,APT1608SURCK,Digi-Key,,P274,chosen
 R1,1,10k,Resistor_SMD:R_0603_1608Metric,RC0603FR-0710KL,Digi-Key,,P199,chosen
 R2,1,100k,Resistor_SMD:R_0603_1608Metric,RC0603FR-07100KL,Digi-Key,,P199,chosen

@@ -114,7 +114,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608LZGCK - wink left arrow"
+		(property "Value" "APT1608LZGCK - wink left face"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "becc6db7-03ef-45c3-ab5a-7f8a58584113")
@@ -322,7 +322,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608LZGCK - wink right arrow"
+		(property "Value" "APT1608LZGCK - wink right face"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "b5b1f1a1-1ba8-4be2-88c4-aa4dcdb38191")
@@ -1060,7 +1060,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608LZGCK - mirror symbol, in the control's well"
+		(property "Value" "APT1608LZGCK - mirror symbol, on the control's knob"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "dc0a4851-b6fb-4bc4-9b49-5d269753df5d")

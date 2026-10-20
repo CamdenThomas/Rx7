@@ -3513,3 +3513,19 @@ His words (chat, 2026-10-20), reviewing the CUR in the app:
 This amends D-721's ""12.7 knobs"" tag for the screen knob and D-760's stitching. The mirror control's 7.1 mm knob in its well is unchanged.
 
 **The colours in the app.** The model's reference dash, a see-through sheet drawn round the cut-out, was drawn in the app over the whole unit and washed every colour out. It now stays in the FreeCAD file only. The scene also drew the CUR's DT 12 away from the pigtail's end, under an old ""DP-DCU-E"" label. The CUR model now reports its pigtail's end to the scene as the CU's does (export_glb.py), so the DT04-12P hangs where the pigtail ends."
+D-762,,"The CUR's symbols redrawn clean and obvious: wink faces again, each winking its own eye; the door mirror horizontal on the joystick's knob; the hatch lifted on the car; the hazard, the pump and the bulb outlined (Y113)",2026-10-20,standing,,,,,"**The CUR's symbols are redrawn as one set.** Each is a clean line of one width with round ends and joints, made to read at a glance and to etch cleanly. The set is drawn once, in `tools/cur_symbols.py`, and used for both the 3D model and the 1:1 etch artwork (`control-unit-remote/diagrams/cur-symbols.svg`).
+
+His words (chat, 2026-10-20), reviewing the CUR in the app:
+
+> ""can we change back from the arrows to a wink face with the respective eye winking, also can the side mirror sybmol be horizontal gain and on the joustick if not on the joystick at least on the top and horisontal, the trunk pop symbol is also quite crude, all the sybmobs on every button should be sleak and well designed and very obvios""
+
+- **The winks.** They are faces again, as D-602 drew them: a round face with one open eye, a smile, and the other eye shut. The left key winks the left eye and the right key the right eye, as the driver sees them. The arrows the model had drawn since Y113 were drift from D-602. Each face is 4.6 mm, true green (D-752).
+- **The hazard.** The ISO double triangle, outlined, 5.5 mm, red.
+- **The hatch release.** The car in profile, nose left, in one low outline with both wheels, its glass hatch lifted on the roof's hinge and an arrow up beside it. It is 4.6 mm, about 7.5 mm long on its 11.1 mm cap.
+- **The fuel door.** The ISO pump with its window and base, and the hose to the nozzle hung on its side. It is 4.6 mm.
+- **The mirror.** It moves onto the joystick itself. It is the door mirror seen from behind, horizontal, wider than it is tall, on its arm from the door. It is 3.6 mm across, cut into the knob's dished top.
+  - The knob is printed clear and painted except its back. LED5's pipe, now 1.0 mm, ends in the well's floor beside the stem, hidden under the knob's rim, and lights the symbol through the knob as the screen knob is lit.
+  - The window in the well's floor is gone. This amends D-760's well.
+- **The screen knob.** The bulb is outlined: its glass, neck, one band and tip. It is 5 mm on the 10 mm knob (D-761).
+
+The model holds two new fit rules: the mirror must fit its knob's dish, and its pipe must stay under the knob. The self-test now has 19 sets. The LED values for LED1, LED2 and LED5 in cur_io, on the sheet and on the board follow these names. Taste, and nothing bought or cut: the caps are prints whose paint is etched (R11: a trial print confirms the stroke and the 0.4 mm depth)."

@@ -1,6 +1,6 @@
 id,chip,pin,net,serves,ref,part,firmware,follows,note
-U1 OUT1,U1,,LED_WINK_L,wink left arrow,LED1,P274,LQ_WINK_L,"the dash level (soft) with the lights on, dark by day; full while the wink is held (D-721 tag 8)","green 0603, true green (D-752)"
-U1 OUT2,U1,,LED_WINK_R,wink right arrow,LED2,P274,LQ_WINK_R,"the dash level (soft) with the lights on, dark by day; full while the wink is held (D-721 tag 8)","green 0603, true green (D-752)"
+U1 OUT1,U1,,LED_WINK_L,wink left face,LED1,P274,LQ_WINK_L,"the dash level (soft) with the lights on, dark by day; full while the wink is held (D-721 tag 8)","green 0603, true green (D-752)"
+U1 OUT2,U1,,LED_WINK_R,wink right face,LED2,P274,LQ_WINK_R,"the dash level (soft) with the lights on, dark by day; full while the wink is held (D-721 tag 8)","green 0603, true green (D-752)"
 U1 OUT3,U1,,LED_HATCH,hatch release key's own LED,SW1,P199,LQ_HATCH,"the dash level (soft) with the lights on, dark by day; full while pressed (D-721 tag 8)","the TLL62AW's white LED behind the cap's emerald window (D-722, D-752); was a board LED before D-722"
 U1 OUT4,U1,,LED_FUEL,fuel-door release key's own LED,SW2,P199,LQ_FUEL_DOOR,"the dash level (soft) with the lights on, dark by day; full while pressed (D-721 tag 8)",as OUT3
 U1 OUT5,U1,,,-,,,,,spare; lights.h writes 0; OUT5 was the mirror's before Y62
@@ -11,7 +11,7 @@ U1 OUT9,U1,,,-,,,,,spare; lights.h writes 0
 U1 OUT10,U1,,,-,,,,,spare; lights.h writes 0
 U1 OUT11,U1,,,-,,,,,spare; lights.h writes 0
 U1 OUT12,U1,,,-,,,,,spare; lights.h writes 0
-U1 OUT13,U1,,LED_MIRROR,"mirror symbol, in the control's well",LED5,P274,LQ_MIRROR,"the dash level (soft) with the lights on, dark by day; full while the control is pushed or moved (D-721 tag 8, read as for a key)","green 0603; OUT13 since Y62, U1's pin on the mirror control's side"
+U1 OUT13,U1,,LED_MIRROR,"mirror symbol, on the control's knob",LED5,P274,LQ_MIRROR,"the dash level (soft) with the lights on, dark by day; full while the control is pushed or moved (D-721 tag 8, read as for a key)","green 0603; OUT13 since Y62, U1's pin on the mirror control's side · its pipe ends under the knob's clear back (D-762)"
 U1 OUT14,U1,,LED_KNOB,"screen knob's bulb symbol, lit through the clear knob from beside its shaft",LED7,P274,LQ_KNOB,"the dash level (soft) with the lights on, dark by day; full while the knob is turned or pushed (D-721 tag 8, read as for a key)","green 0603 (D-713, D-721); new at Y108 - OUT14 beside OUT13 on the knob's side; the sheet and lights.h take it at Y109 / Y111"
 U1 OUT15,U1,,,-,,,,,spare; lights.h writes 0
 U1 OUT16,U1,,,-,,,,,spare; lights.h writes 0

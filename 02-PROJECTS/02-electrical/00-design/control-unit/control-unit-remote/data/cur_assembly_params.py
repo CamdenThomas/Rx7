@@ -44,7 +44,7 @@ BACK_HEIGHTS = {
 }
 FRONT_HEIGHTS = {"LED": 0.8}         # APT1608, 0603 (SP-8287)
 # the symbol on each control's face: its shape, drawn on the cap or the knob, lit through it (D-713, D-721 tags 7-8)
-SYMBOLS = {"SW3": "arrow left", "SW4": "arrow right", "SW5": "triangle", "SW1": "hatch", "SW2": "fuel", "ENC1": "bulb",
+SYMBOLS = {"SW3": "wink left", "SW4": "wink right", "SW5": "hazard", "SW1": "hatch", "SW2": "fuel", "ENC1": "bulb",
            "SW6": "mirror"}
 # which board LED lights which control's symbol (the record's cur_io U1 rows); the keys' lights are in their TLL62s
 LIGHTS = {"LED1": "SW3", "LED2": "SW4", "LED6": "SW5", "LED5": "SW6", "LED7": "ENC1"}
@@ -78,7 +78,9 @@ TABLE = [
     ("CAP_STEM_H", 3.4, "mm", "that stem's height", "a trial print"),
     ("KEY_STEM", 4.8, "mm", "a TLL62 key cap's stem, square, over the 2.9 x 4.04 stem with its LED (SP-8273)", "a trial print"),
     ("SYMBOL_DEPTH", 0.4, "mm", "a symbol's clear window in a cap's or knob's painted face", "a trial print"),
-    ("SYMBOL", 4.0, "mm", "a symbol's size on a key cap", "taste"),
+    ("SYMBOL", 4.6, "mm", "a symbol's size on a wink's or key's cap (cur_symbols, D-762)", "taste"),
+    ("HAZ_SYMBOL", 5.5, "mm", "the hazard's double triangle on its wide cap", "taste"),
+    ("STICK_SYMBOL", 3.6, "mm", "the door mirror on the mirror control's dished top, horizontal (D-762)", "taste"),
     ("HAZ_GUIDE_DX", 9.0, "mm", "the hazard cap's two guide pins from its middle (D-721: so it presses evenly) - a "
      "keyboard's stabilisers: each pin slides in a printed sleeve glued on the board", "a trial print"),
     ("HAZ_PIN_D", 1.4, "mm", "a guide pin", "a trial print"),
@@ -97,6 +99,8 @@ TABLE = [
     ("STICK_SHAFT_D", 3.0, "mm", "the knob's stem down to the SKRH's", "a trial print"),
     ("WELL_DEPTH", 1.5, "mm", "the well's pocket in the face, from the vinyl's front", "the face's (D-602)"),
     ("WELL_HOLE_CLEAR", 0.6, "mm", "the stem's hole in the well's floor, per side: room to tilt it four ways", "the SKRH's travel"),
+    ("STICK_PIPE_D", 1.0, "mm", "the mirror light's pipe, ending in the well's floor under its knob's clear back (D-762)", "a trial print"),
+    ("STICK_PIPE_WALL", 0.25, "mm", "the face between the stem's hole and the mirror light's pipe hole in the well's floor", "a trial print"),
     # ------------------------------------------------------------- the screen knob (EC09E) --
     ("ENC_BUSHING_D", 7.0, "mm", "the EC09E's bushing (SP-8293)", ""),
     ("ENC_BUSHING_TOP", 11.5, "mm", "the bushing's end above the board (SP-8293)", ""),
@@ -197,6 +201,8 @@ SELFTEST = [
     ("PIGTAIL_D 8: the cable thicker than its grommet's hole", {"PIGTAIL_D": 8.0}, "refused"),
     ("BACK_ROOM 2: the joints into the cover", {"BACK_ROOM": 2.0}, "refused"),
     ("CAP_FLANGE 1.0: two caps' flanges meet", {"CAP_FLANGE": 1.0}, "refused"),
+    ("STICK_SYMBOL 5: the mirror wider than its knob's dish", {"STICK_SYMBOL": 5.0}, "refused"),
+    ("STICK_PIPE_D 1.6: the mirror's light pipe shows past its knob", {"STICK_PIPE_D": 1.6}, "refused"),
     ("an opening it slides into", {"ENVELOPE": {"OPENING_W": 42.5, "OPENING_H": 31.5, "DEPTH": 60.0}}, "clear"),
     ("an opening too small", {"ENVELOPE": {"OPENING_W": 38.0, "OPENING_H": 28.0, "DEPTH": 60.0}}, "refused"),
     ("a nonsense value", {"WALL": -3.0}, "refused"),
