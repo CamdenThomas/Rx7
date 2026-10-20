@@ -888,19 +888,24 @@ public:
     static float rowY(int k) { return TOP + k * ((BOT + 8 - 23.0f - TOP) / 5.0f); }   /* the last bar's foot at BOT + 8 */
     /* the grid's boxes: 153 x 40, 13 apart across and 11 down, the lower row's foot just under the band's last line */
     static constexpr float BOX_W = 180.0f, BOX_H = 52.0f, BOX_GX = 14.0f, BOX_GY = 12.0f;
+    /* the high-beam mark's corner (it is 39 x 27): his word (2026-10-20), between the G meter and the grid, level with
+       the grid's middle and as far from the meter's rim as from the boxes (34 px each way) */
+    static const int HB_X = 381, HB_Y = 397;
     static float boxX(int k) { return (k % 2) ? CX + BOX_GX / 2 : CX - BOX_GX / 2 - BOX_W; }
     static float boxY(int k) { return (BOT + 8.0f) - 2 * BOX_H - BOX_GY + (k / 2) * (BOX_H + BOX_GY); }
 
     void layout() {
         tach.cx = CX; tach.place(520.0f, 36.7f, 29.3f, 20.0f);
         gm.cx = LX; gm.cy = (TOP + BOT) / 2.0f - 4.0f; gm.r = 126;
-        rpmLine.place(CX, TOP, TextLine::CENTRE);
-        speed.place(CX, TOP + 145, TextLine::CENTRE);
-        mph.place(CX, TOP + 172, TextLine::CENTRE);
+        /* his word (2026-10-20): one gap from the tach's figures to the rpm, the rpm to the speed, and MPH to the boxes
+           (32 px each, MPH kept under its figure) - measured off the glyphs: the 4 ends on 72, the boxes start on 354 */
+        rpmLine.place(CX, TOP - 16, TextLine::CENTRE);
+        speed.place(CX, TOP + 151, TextLine::CENTRE);
+        mph.place(CX, TOP + 178, TextLine::CENTRE);
         /* the 2 x 2 grid of boxed figures under the speed (his word): GEAR | AFR over ODO | TRIP */
         TextLine *cell[4] = { &gearLine, &afrLine, &odo, &trip };
         for (int k = 0; k < 4; k++) cell[k]->place((int)(boxX(k) + BOX_W / 2), (int)(boxY(k) + BOX_H / 2 + 9.5f), TextLine::CENTRE);
-        brake.place(CX - 150, TOP, TextLine::RIGHT);
+        brake.place(CX - 150, TOP - 16, TextLine::RIGHT);       /* on the rpm's line */
         heading.place(LX + 12, TOP, TextLine::RIGHT);
         pitch.place(LX + 58, TOP, TextLine::LEFT);
         gLine.place(LX, BOT, TextLine::CENTRE);
@@ -1022,8 +1027,8 @@ public:
             arrowPts(p, 48, 52, 1); gfx.poly(fb, p, 7, s.turnL ? INK_G : INK_OFF);
             arrowPts(p, SCR_W - 48, 52, -1); gfx.poly(fb, p, 7, s.turnR ? INK_G : INK_OFF);
             /* the high-beam mark: the lamp's lens (two curves) and three level beams before it */
-            float hx = CX + 150, hy = TOP - 22;
-            fb.fillRect((int)hx - 4, (int)hy - 4, 40, 36, 0);
+            float hx = HB_X, hy = HB_Y;
+            fb.fillRect((int)hx - 4, (int)hy - 4, 48, 36, 0);
             uint8_t hi = s.highBeam ? INK_G : INK_OFF;
             float px = hx + 26.7f, py = hy + 2.7f;
             for (int i = 1; i <= 12; i++) {                  /* q(-14.7, 12) to (0, 24) and q(21.3, -12) back */

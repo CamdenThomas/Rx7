@@ -81,11 +81,22 @@ static void checkf(bool ok, const char *fmt, ...) {
 struct Box {
     int x0, y0, x1, y1;
     const char *name;
+    bool round = false;       /* a disc inscribed in the box (the G meter): only its circle counts */
     bool valid() const { return x1 > x0 && y1 > y0; }
 };
 
+/* a disc against a rectangle: the rectangle's nearest point to the centre, inside the radius */
+static bool discHits(const Box &d, const Box &r) {
+    float cx = (d.x0 + d.x1) / 2.0f, cy = (d.y0 + d.y1) / 2.0f, rad = (d.x1 - d.x0) / 2.0f;
+    float nx = cx < r.x0 ? r.x0 : cx > r.x1 ? r.x1 : cx, ny = cy < r.y0 ? r.y0 : cy > r.y1 ? r.y1 : cy;
+    return (nx - cx) * (nx - cx) + (ny - cy) * (ny - cy) < rad * rad;
+}
+
 static bool overlap(const Box &a, const Box &b) {
-    return a.x0 < b.x1 && b.x0 < a.x1 && a.y0 < b.y1 && b.y0 < a.y1;
+    if (!(a.x0 < b.x1 && b.x0 < a.x1 && a.y0 < b.y1 && b.y0 < a.y1)) return false;
+    if (a.round) return discHits(a, b);
+    if (b.round) return discHits(b, a);
+    return true;
 }
 
 /* Bounding box of the digits that ACTUALLY DRAW. A blanked slot in a
@@ -396,8 +407,8 @@ static void collectBoxes(std::vector<Box> &v) {
         v.push_back({ (int)cl.gauges[k].bx, (int)cl.gauges[k].by, (int)(cl.gauges[k].bx + cl.gauges[k].bw),
                       (int)(cl.gauges[k].by + cl.gauges[k].bh), "gauge bar" });
     }
-    v.push_back({ (int)(cl.gm.cx - cl.gm.r), (int)(cl.gm.cy - cl.gm.r), (int)(cl.gm.cx + cl.gm.r), (int)(cl.gm.cy + cl.gm.r), "G meter" });
-    v.push_back({ Cluster::CX + 148, Cluster::TOP - 24, Cluster::CX + 188, Cluster::TOP + 6, "high-beam mark" });
+    v.push_back({ (int)(cl.gm.cx - cl.gm.r), (int)(cl.gm.cy - cl.gm.r), (int)(cl.gm.cx + cl.gm.r), (int)(cl.gm.cy + cl.gm.r), "G meter", true });
+    v.push_back({ Cluster::HB_X - 1, Cluster::HB_Y - 1, Cluster::HB_X + 40, Cluster::HB_Y + 28, "high-beam mark" });
     /* the tach's figures */
     for (int k = 0; k <= 16; k += 2) {
         float tx, ty; cl.tach.at(k / 16.0f, cl.tach.R - cl.tach.hw - 28, tx, ty);
