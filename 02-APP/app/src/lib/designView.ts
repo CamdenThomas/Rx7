@@ -429,7 +429,9 @@ export class DesignView {
         const atFrom = !!w.from.part && fam!.has(w.from.part);
         const atTo = !!w.to.part && fam!.has(w.to.part);
         if ((!atFrom && !atTo) || w.parent || !inv) continue;
-        if (atTo && !atFrom) pts = pts.reverse();
+        // the stub starts at the end of the path that lies at this part - a path need not run from -> to
+        const here = new THREE.Vector3().setFromMatrixPosition(worldMatrix(this.s, (atFrom ? w.from.part : w.to.part)!));
+        if (pts[pts.length - 1].distanceTo(here) < pts[0].distanceTo(here)) pts = pts.reverse();
         pts = clip(pts, STUB);
         m = inv;
       }

@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-19T21:43:09-06:00",
+ "built": "2026-10-19T21:48:59-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -17,7 +17,7 @@
    "name": "Control Unit (CU)",
    "kind": "unit",
    "glb": "control-unit.glb",
-   "bytes": 4149896,
+   "bytes": 4281656,
    "parent": null,
    "place": {
     "x": -85.5,
@@ -31,7 +31,7 @@
    "confirm": true,
    "place_note": "inside 00-CAR zones dash: the centre stack's opening (modules DCU), the face's centre there",
    "size_mm": {
-    "x": 217.6,
+    "x": 294.3,
     "y": 466.7,
     "z": 125.4
    },
@@ -160,10 +160,10 @@
      "inside:pigtail trunk (sleeved, about 45 conductors)",
      "inside:pigtail leg A",
      "inside:pigtail leg B",
-     "inside:Teensy USB lead (shielded, D-711) to the glovebox hub, a USB-A plug",
-     "inside:Teensy USB lead (shielded's plug",
-     "inside:stereo's USB-C cable (P267) to its rear port, a USB-C plug",
-     "inside:stereo's USB-C cable (P267) to its rear port's plug",
+     "inside:stereo's USB-C cable (P267) up to its rear port",
+     "inside:stereo's USB-C cable's plug (in the stereo's rear port)",
+     "inside:Teensy USB lead (shielded, D-711) on toward the glovebox hub",
+     "inside:Teensy USB lead's plug, USB-A at the hub (D-725)",
      "inside:side bracket left (D-712, bent aluminium)",
      "inside:side screw M5 x 8 (D-712)",
      "inside:side screw M5 x 8 (D-712)",
@@ -13062,7 +13062,7 @@
     "seat knob left: bushing 4.9 proud of the face, its nut in a 2.5 counterbore; shaft cut by 7.6 to end 1.7 inside the knob's front (block 02.33)",
     "centre knob: bushing 0.4 proud of the face, its nut in a 2.5 counterbore; shaft cut by 8.1 to end 1.7 inside the knob's front (block 02.33)"
    ],
-   "bytes": 4149896,
+   "bytes": 4281656,
    "bbox": [
     [
      -23.3,
@@ -13070,13 +13070,13 @@
      -1.7
     ],
     [
-     194.3,
+     271.0,
      454.7,
      123.7
     ]
    ],
-   "vertices": 145113,
-   "triangles": 200946,
+   "vertices": 148905,
+   "triangles": 207750,
    "face": [
     171.0,
     22.0
@@ -13178,10 +13178,10 @@
      "inside:pigtail trunk (sleeved, about 45 conductors)",
      "inside:pigtail leg A",
      "inside:pigtail leg B",
-     "inside:Teensy USB lead (shielded, D-711) to the glovebox hub, a USB-A plug",
-     "inside:Teensy USB lead (shielded's plug",
-     "inside:stereo's USB-C cable (P267) to its rear port, a USB-C plug",
-     "inside:stereo's USB-C cable (P267) to its rear port's plug",
+     "inside:stereo's USB-C cable (P267) up to its rear port",
+     "inside:stereo's USB-C cable's plug (in the stereo's rear port)",
+     "inside:Teensy USB lead (shielded, D-711) on toward the glovebox hub",
+     "inside:Teensy USB lead's plug, USB-A at the hub (D-725)",
      "inside:side bracket left (D-712, bent aluminium)",
      "inside:side screw M5 x 8 (D-712)",
      "inside:side screw M5 x 8 (D-712)",
@@ -13239,7 +13239,7 @@
    "kind": "unit",
    "glb": "control-unit.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/cad/cu-assembly (02-PROJECTS/02-electrical/00-design/control-unit/data/cu_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cu_assembly.py)",
-   "stamp": "0ef2615b19344328"
+   "stamp": "44de84eeabc7b165"
   },
   "display-unit": {
    "problems": [],
@@ -99511,7 +99511,7 @@
    "id": "CU",
    "part": "control-unit",
    "name": "Control Unit (CU)",
-   "holds": "the CU carrier (DCU in the tables) on its low-profile Teensy, the two seats' BTS7008-2EPA high-side switches, the mirror driver and the comfort feeds (D-719); the face board behind the 171 x 22 vinyl face (D-705-D-707, D-714, D-718); two tilted USB-C pocket boards and the passenger port's SW3518-class charger (D-719); the CAN2 far-end terminator",
+   "holds": "the CU carrier (DCU in the tables) on its low-profile Teensy, the two seats' BTS7008-2EPA high-side switches, the mirror driver and the comfort feeds (D-719); the face board behind the 171 x 22 plain vinyl face (D-705-D-707, D-714, D-718, D-741), its ends carrying the pockets' protection, glow and soldered leads (D-738, D-740); two socket-only USB-C strips tilted behind the pockets (D-738); the passenger port's SW3518-class charger standing at the rear (D-719, D-740); the CAN2 far-end terminator",
    "joins": "a sealed pigtail through a grommet to two inline DRC 24 receptacles keyed A and B (DRC14-24PA / -PB), mated by DRC16-24SA / -SB plugs on the harness; inside, two Micro-Fit 3.0 24-pin headers pin for pin and a Mini-Fit Jr 4-pin for the two 10 A comfort feeds (D-709, D-719); a shielded USB lead to the service hub under the FRB's hatch (D-711, D-725, D-727)",
    "where": "the centre stack directly under the stereo, its flat top snug to the stereo's chassis, hung with the stereo on one pair of side brackets (D-705, D-709, D-712), fitted from behind",
    "items": [
@@ -99696,5 +99696,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "11ae8febae4c309c"
+ "record_stamp": "a9ee4b908c8c7972"
 }

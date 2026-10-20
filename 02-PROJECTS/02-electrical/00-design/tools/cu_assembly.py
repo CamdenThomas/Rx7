@@ -658,18 +658,26 @@ def outside(P, D, src):
         else:
             out.append(_item("DRC14-24P%s receptacle (a block: TE's model not here)" % leg,
                              box(b.x - 28.6, b.y, b.z - 16.5, b.x + 28.6, b.y + 44.3, b.z + 16.5), "part", "drc"))
-    # the leads that ride in the trunk's sleeve branch out at its end, each to its plug: the Teensy's USB lead to the
-    # glovebox hub (D-711, D-725) and the stereo's USB-C cable (D-740)
-    for nm, dx, plug in (("Teensy USB lead (shielded, D-711) to the glovebox hub, a USB-A plug", 10.0, (12.0, 4.5, 20.0)),
-                         ("stereo's USB-C cable (P267) to its rear port, a USB-C plug", -20.0, (8.4, 2.6, 18.0))):
-        r = (P["USB_LEAD_D"] if "Teensy" in nm else P["UNDER_CABLE_D"]) / 2.0
-        a, b = V(xb, yt - 5.0, zb), V(xb + dx, yt + 60.0, zb + 6.0)
-        out.append(_item(nm, tube([a, V(xb + dx * 0.3, yt + 10.0, zb + 3.0), b], r), "cable", "cable"))
-        w, t, L = plug
-        out.append(_item(nm.split(",")[0] + "'s plug", fuse([box(b.x - w / 2 - 1.5, b.y, b.z - t / 2 - 1.5, b.x + w / 2 + 1.5,
-                                                                 b.y + 16.0, b.z + t / 2 + 1.5),
-                                                             box(b.x - w / 2, b.y + 16.0, b.z - t / 2, b.x + w / 2, b.y + 16.0 + L - 10.0,
-                                                                 b.z + t / 2)]), "part", "usb"))
+    # the two leads that ride in the trunk's sleeve break out just past the boot (D-711, D-740): the stereo's USB-C
+    # cable up to the stereo's rear port, its plug pointing forward into it; the Teensy's USB lead toward the glovebox
+    # on the passenger's side (the hub, D-725), a USB-A plug at its end - both clear of the legs and the receptacles
+    ye = y0 + P["BOOT_L"] + 6.0                                  # just past the boot's end
+    hu_back = P["HEAD_UNIT_CHASSIS_D"]
+    rs = P["UNDER_CABLE_D"] / 2.0
+    zs = D.z1 + 35.0                                             # the stereo's rear port's height - confirm (LP55)
+    pts = [V(xb - 3.0, ye - 8.0, zb - 2.5), V(xb - 3.0, ye + 6.0, zb), V(xb - 10.0, ye + 10.0, D.z1 + 8.0),
+           V(xb - 10.0, hu_back + 40.0, zs), V(xb - 10.0, hu_back + 22.0, zs)]
+    out.append(_item("stereo's USB-C cable (P267) up to its rear port", tube(pts, rs), "cable", "cable"))
+    out.append(_item("stereo's USB-C cable's plug (in the stereo's rear port)",
+                     fuse([box(xb - 16.0, hu_back + 6.0, zs - 3.4, xb - 4.0, hu_back + 22.0, zs + 3.4),
+                           box(xb - 14.2, hu_back, zs - 1.3, xb - 5.8, hu_back + 6.0, zs + 1.3)]), "part", "usb"))
+    rt = P["USB_LEAD_D"] / 2.0
+    xg = P["FACE_W"] + 70.0                                      # toward the glovebox - the lead runs on along L3
+    pts = [V(xb + 3.0, ye - 8.0, zb + 2.5), V(xb + 3.0, ye + 6.0, zb), V(xb + 30.0, ye + 14.0, zb), V(xg, ye + 24.0, zb)]
+    out.append(_item("Teensy USB lead (shielded, D-711) on toward the glovebox hub", tube(pts, rt), "cable", "cable"))
+    out.append(_item("Teensy USB lead's plug, USB-A at the hub (D-725)",
+                     fuse([box(xg, ye + 24.0 - 7.5, zb - 5.0, xg + 18.0, ye + 24.0 + 7.5, zb + 5.0),
+                           box(xg + 18.0, ye + 24.0 - 6.0, zb - 2.25, xg + 30.0, ye + 24.0 + 6.0, zb + 2.25)]), "part", "usb"))
     return out
 
 
@@ -812,12 +820,26 @@ def check(P, D, insides, case):
                 continue
             if v > TOL:
                 hits.append("%s into %s: %s mm3" % (cab["name"], b["name"], n(v)))
+    # outside the case: the USB plugs against the receptacles and every lead and leg (they hang in the same space)
+    outs = [it for it in insides if it["colour"] in ("usb", "drc") and it["name"].startswith(("stereo", "Teensy", "DRC14"))]
+    for i, a in enumerate(outs):
+        for b in outs[i + 1:] + [it for it in insides if it["kind"] == "cable" and it["name"].startswith(("pigtail", "stereo", "Teensy"))]:
+            if a is b or not a["shape"].BoundBox.intersect(b["shape"].BoundBox):
+                continue
+            if b["name"].split(" ")[0] == a["name"].split(" ")[0] and b["kind"] == "cable":
+                continue                                    # a plug on its own lead
+            try:
+                v = a["shape"].common(b["shape"]).Volume
+            except Exception:  # noqa: BLE001
+                continue
+            if v > TOL:
+                hits.append("%s into %s: %s mm3" % (a["name"], b["name"], n(v)))
     solids = [it for it in insides if it["kind"] in ("board", "part", "printed") and it["colour"] not in ("metal", "brass")]
     for i, a in enumerate(solids):
         for b in solids[i + 1:]:
             if a["shape"].BoundBox.intersect(b["shape"].BoundBox):
                 # the encoders, switches and screen stand ON the face board, the plugs ON the carrier: touches are meant
-                if {a["kind"], b["kind"]} == {"board", "part"} or {a["colour"], b["colour"]} & {"drc", "boot"}:
+                if {a["kind"], b["kind"]} == {"board", "part"} or {a["colour"], b["colour"]} & {"boot"}:
                     continue
                 try:
                     v = a["shape"].common(b["shape"]).Volume
@@ -963,7 +985,7 @@ def write_views(P, outdir, drawn, case, D):
             "top": "from above, the lid off", "face": "the face from the cabin, twice full size"}
     FACE_KINDS = ("knob", "cap", "bezel", "rocker", "trim", "light")
     # the pigtail beyond the boot is drawn by the harness's own drawings: here only the unit and its boot
-    LONG = ("pigtail trunk", "pigtail leg", "DRC14-24P", "Teensy USB lead", "stereo's USB-C cable")
+    LONG = ("pigtail trunk", "pigtail leg", "DRC14-24P", "Teensy USB lead", "stereo's USB-C cable")   # and their plugs
     drawn = [it for it in drawn if not it["name"].startswith(LONG)]
     files = []
     for view in VIEWS:
