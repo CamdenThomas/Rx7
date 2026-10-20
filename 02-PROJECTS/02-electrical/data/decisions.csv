@@ -3216,3 +3216,19 @@ His words (chat, 2026-10-19), when asked which way to go given that a right-angl
 - P283 changes from right-angle 43045-1200 to vertical 43045-1212 headers, with the same 43025-1200 plugs and 43030 terminals at the same price. The pin maps stay pin for pin with the DT 12s B and C.
 - The carrier's outline is 95 x 74, with a 9 mm notch at the bottom right for the lid's corner column. Its headers sit at (88, 22) and (88, 50) from its bottom-left (du_assembly_params; laid out at Y121).
 - The Teensy's shielded USB lead leaves through the same hood beside the plugs (D-742)."
+D-744,ICU,"The DU carrier drops the stages no cavity reaches (water, oil pressure, the tach); the kit's 12 V on a latching 2-way Micro-Fit; a box header and ribbon to the ME817EV",2026-10-19,standing,,,,D-696,"**The DU carrier (sheet rev 1.00, Y118) drops the three input stages that no cavity can reach any more: IC01 water temperature, IC02 oil pressure and IC04 the tach (its LM393 and its 2.5 mm high-voltage spacing go too). Teensy pins 2, 14 and 15 are spare. The kit's switched 12 V leaves on a latching 2-way Micro-Fit 3.0 (43045-0212), not a pin header. The host header becomes a 2 x 8 box header for a 16-way ribbon to the ME817EV's CN8.**
+
+Decided without asking (CLAUDE.md §3, small). None of this changes the car's wiring or what he does at the bench. The removed parts were never fitted. The 2-way Micro-Fit is about a dollar, within P283's set.
+
+**Why.**
+- D-724 left no DT 12 cavity for water temperature, oil pressure or the tach: the ECU sends all three on CAN (D-604, D-683, D-696). D-696's ""stays a footprint"" assumed the DRC 24's cavities were still there. Without a pin to land on, the footprints are copper nothing can reach, on a board that has to shrink to 95 x 74 (Y116).
+- Bringing one back means giving it a spare cavity (ten are free), redrawing these rows, and a new board revision. So nothing is foreclosed.
+- IC07, oil temperature, keeps its footprint: DP-ICU-C 9 is its reserved plug.
+- 2.5 A for the scaler and its backlight driver should not run through a friction-fit pin header in a car. The pigtail's own Micro-Fit family latches.
+- With the boards lying side by side (D-724), the ME817EV is reached by a ribbon, not stacked on a socket.
+
+**What follows.**
+- icu_channels IC01, IC02 and IC04 now read ""none"" in teensy_pin.
+- check.py's DU map no longer expects them.
+- The firmware drops their reads (Y120).
+- P283 now covers the 2-way header and its plug."

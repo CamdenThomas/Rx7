@@ -96,8 +96,8 @@ TEENSY_PAD_OF = {v: k for k, v in TEENSY_PADS.items() if v not in ("GND", "3V3")
 # --------------------------------------------------------------------------------------------
 EXPECT = {
     "du-carrier": {
-        "IC01": ["IC01_ADC"], "IC02": ["IC02_ADC"], "IC03": ["IC03_ADC"],
-        "IC04": [("IC04_CAP", "U4#1")],                 # LM393 comparator 1 output
+        "IC01": [], "IC02": [], "IC03": ["IC03_ADC"],   # D-744: IC01 / IC02 / IC04 left the carrier (no cavity reaches them)
+        "IC04": [],
         "IC05": ["IC05_ADC"], "IC06": ["IC06_DIG"], "IC07": ["IC07_ADC"],
         "IC08": [("IC08_CAP", "U5#4")],                 # 74LVC1G17 Y
         "IC09": ["IC09_DIG"], "IC10": ["IC10_DIG"], "IC11": ["IC11_DIG"],
@@ -165,9 +165,10 @@ EXPECT_EXPANDER = {
 }
 
 BOARDS = {
-    # D-587: the one DRC13-24PA, J1 pin n = DP-ICU cavity n (was DP-ICU-A on J1, DP-ICU-B on J3)
+    # Y118 (D-724, D-743): the pigtail's two plugs inside on vertical Micro-Fits, J1 = DP-ICU-B and J3 = DP-ICU-C,
+    # pin n = cavity n (the one DRC13-24PA of D-587 is gone)
     "du-carrier": dict(sch="display-unit/cad/du-carrier/du-carrier.kicad_sch", channels="icu_channels.csv", teensy="J5",
-                drops={"DP-ICU": "J1"}, rails=("+12V_LOGIC", "+12V_BL"),
+                drops={"DP-ICU-B": "J1", "DP-ICU-C": "J3"}, rails=("+12V_LOGIC", "+12V_BL"),
                 grounds=(), ground_bridge=()),
     "cu-carrier": dict(sch="control-unit/cad/cu-carrier/cu-carrier.kicad_sch", channels="dcu_channels.csv", teensy="J10",
                 expander="U12", ribbon="J4",

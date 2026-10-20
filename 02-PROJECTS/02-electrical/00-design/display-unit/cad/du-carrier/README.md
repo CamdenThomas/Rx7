@@ -1,6 +1,13 @@
 # ICU carrier — the KiCad project
 
-> **Being redrawn to the DU plan (Y114-Y122, D-724, D-725; 01-engine D-723), 2026-10-19.** Ruled since: the carrier lies flat behind the display beside the BT817 board and the HDMI bridge for the thinnest box (D-698's upright carrier and its floor connector superseded); the DU's one DRC 24 (DP-ICU) gives way to a sealed pigtail to two DT 12s keyed B and C (housings DP-ICU-B / DP-ICU-C), landing inside on two Micro-Fit 3.0 right-angle headers (D-725); the AEM wideband gauge, its fuse F20 and its gland leave (the EMU Black reads the sensor, 01-engine D-723); updates come through the 4-port hub behind the glovebox socket (D-725); the bezel is vinyl over print with nothing showing but the face (D-721's rule). The sheet is redrawn at Y118 and the board at Y121; until then what follows is rev 0.07.
+> **Sheet rev 1.00 (Y118, 2026-10-19) - the DU plan's carrier; the board is still rev 0.07 until Y121 lays it out flat to 95 x 74 (Y116).** The sheet is now drawn by `../../../tools/du_carrier_sch.py` from `../../data/du_carrier_parts.py`: edit the list, never the sheet. What changed from rev 0.07 (D-724, D-743, D-744):
+>
+> - **J1 = DP-ICU-B and J3 = DP-ICU-C**, two vertical Micro-Fit 3.0 43045-1212 headers, pin n = cavity n. The pigtail's plugs mate from behind through the rear lid's hood. J1: 1 logic +12 V, 2 the backlight's +12 V, 3 ground, 4 / 5 CAN2, 6 illumination. J3: 1 fuel, 2 brake, 3 charge, 4 road speed, 5 the phase-2 spare (unread), 6-8 the tell-tales, 9 oil temperature's footprint. The DRC13-24PA is gone.
+> - **The water, oil-pressure and tach stages are gone** (IC01, IC02, IC04: no cavity reaches them; D-744). With them go the LM393 and TACH_HV's 2.5 mm spacing; Teensy 2, 14 and 15 are spare.
+> - **J2**, the kit's switched 12 V, is a 2-way Micro-Fit (43045-0212). **J4**, to the ME817EV's CN8, is a 2 x 8 box header for a 16-way ribbon. **J6** (new) gives the HDMI bridge its 5 V on a JST XH 2-way.
+> - SW1, the old page button's socket, is not fitted (D-580); its pull-up and debounce stay as the spare input IC22. The Teensy's own micro-B carries updates to the hub (IC25, D-725). The AEM gauge never touched this board.
+>
+> ERC 0 / 0; `check.py --board du-carrier` 94 checks, 0 mismatches. What follows is rev 0.07's history.
 
 *Rev 2026-10-14 (sheet and board rev 0.07 - Y63, the one DRC connector, D-587 / D-590; rev 0.06 was Y44's fix pass, D-549; 0.05 Y44's one value, 0.04 Y42, 0.03 2026-10-09) · owns: what this KiCad project is for, what it
 may claim, and how to start. The board's design is `../../../../data/icu_channels.csv` — that is the
