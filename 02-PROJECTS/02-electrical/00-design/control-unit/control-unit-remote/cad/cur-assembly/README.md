@@ -1,8 +1,8 @@
 # cur-assembly - the Control Unit Remote (CUR), mocked up
 
-*Rev 2026-10-15 (Y71: D-597, D-602, D-604, D-615) · owns: what this folder is, what it may claim, and how to
+*Rev 2026-10-20 (Y71: D-597, D-602, D-604, D-615; Y106: what D-721, D-722, D-727 and D-751 change, drawn at Y113) · owns: what this folder is, what it may claim, and how to
 rebuild it. Read `00-design/README.md` first: it is the fence. The design is the record's (box `CUR`,
-housing `DP-CUR`, devices `DV21` / `DV24` / `DV62`, parts P156, P198-P200, P204, P219, P226, P249, P250);
+housing `DP-CUR`, devices `DV21` / `DV24` / `DV62`, parts P156, P198-P200, P204, P219, P226, P249, P250, P274);
 this is a drawing of it.*
 
 ## What it is
@@ -23,6 +23,12 @@ The CUR whole: the board (`../cur-board`, rev 1.00) behind the face D-602 rules,
 - **The rear cover** plugs into the shell on a 3 mm lip, its four corner posts pressing the board onto the
   ledge; two M2 screws through the side walls into the lip hold it. The pigtail leaves through a grommet in
   its centre (D-615), and two ears screw to a bracket behind the dash.
+
+**Ruled since, not yet drawn here (Y113):** nothing shows from the cabin but the face (D-721) - the ears and the
+side screws go, the cover held from behind on a printed bracket to the dash frame, the dash cut-out drawn; the
+face wrapped in the CU's vinyl 0.6 mm under, with trim rings and the green stitching (D-721, D-727); the two
+knobs printed clear and painted as the CU's, their symbols turning with them (D-713, D-721); the pigtail to a
+Deutsch DT 12 key A, `DP-CUR` (D-721); the chosen switches and the emerald lights (D-722, D-751).
 
 The box is **41.91 x 30.8 mm behind a 43.11 x 32 face, 19.6 mm deep (30.7 with the knob)**, 7.7 cm3 of ASA,
 fitted from the front through an opening its own size.

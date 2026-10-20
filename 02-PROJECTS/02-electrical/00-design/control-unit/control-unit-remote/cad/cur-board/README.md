@@ -1,9 +1,9 @@
 # CUR board — the KiCad project
 
-*Rev 2026-10-15 (sheet and board rev 1.00 - Y71: D-597, D-602, D-604, D-615) · owns: what this KiCad project
+*Rev 2026-10-20 (sheet and board rev 1.00 - Y71: D-597, D-602, D-604, D-615; the record brought to D-721, D-722, D-751 at Y106 - the board follows at Y109 / Y112) · owns: what this KiCad project
 is for and what it may claim. The CUR's design is the record: the cavities of `DP-CUR` 1-9
 (`../../../../../data/cavities.csv`), devices `DV21`, `DV24` and `DV62`, parts P156, P198, P199, P200, P204,
-P219, P226, P249 and P250, and the box `CUR` (`boxes.csv`). Read `00-design/README.md` first: it is the fence.*
+P219, P226, P249, P250 and P274, and the box `CUR` (`boxes.csv`). Read `00-design/README.md` first: it is the fence.*
 
 ## What it is
 
@@ -18,12 +18,12 @@ Front (toward the driver, F.Cu):
 
 | Ref | What | Under |
 |---|---|---|
-| `SW5` | the hazard, a 5.8 mm self-locking push switch (P226) | the top row's 23.8 x 7.9 red-triangle cap |
-| `SW3` / `SW4` | the winks, subminiature SPDT momentaries, Omron D2FS class (P204, D-499) | 11.1 x 7.9 caps |
-| `SW2` / `SW1` | the fuel-door and hatch keys, TL3342-class 4.2 x 3.2 tactiles | 11.1 x 7.9 caps |
-| `SW6` | the mirror control, an ALPS SKRH-class 4-direction switch with push (P156, D-615) | a 7.1 mm knob in the face's 12.7 mm well |
-| `ENC1` | the screen knob, a 9 mm encoder with push, M7 bushing (P219, D-615) | the 12.7 mm knob; its bushing through the face, a nut in front |
-| `LED1`-`LED6` | 0603: wink L / R faces, hatch, fuel door, the mirror symbol (in the well), the hazard's triangle | their caps |
+| `SW5` | the hazard, E-Switch TL2230EEF140, DPDT latching (P226, D-722) | the top row's 23.8 x 7.9 red-triangle cap |
+| `SW3` / `SW4` | the winks, E-Switch TL2230OAF140, DPDT momentary (P204, D-499, D-722) | 11.1 x 7.9 caps |
+| `SW2` / `SW1` | the fuel-door and hatch keys, APEM TLL62 6 x 6 lit tactiles, white LED behind an emerald window (P199, D-722, D-751) | 11.1 x 7.9 caps |
+| `SW6` | the mirror control, ALPS SKRHABE010, 4-direction with push (P156, D-615, D-722) | a 7.1 mm knob in the face's 12.7 mm well |
+| `ENC1` | the screen knob, Bourns PEC09-2220F-S0012, 9 mm with push, 24 detents (P219, D-615, D-722) | the 12.7 mm knob; its bushing through the face, a nut in front |
+| `LED1`-`LED6` | 0603: the wink arrows, the mirror symbol, the screen knob's symbol, a spare - Kingbright true green, about 525 nm (D-751) - and the hazard's red triangle (APT1608SURCK); the keys' lights are in the TLL62s (P274, D-722) | their caps |
 
 Back (B.Cu): `U1` IS31FL3218 (the lights, 0x54) with `C1`, `C2`, `R1`, `R2`; `U2` PCA9555PW (the keys, 0x20)
 with `C3`; `U3` AP2112K-3.3 (the expander's 3.3 V) with `C4`, `C5`; the winks' `R3` 18 k / `R4` 33 k, the
@@ -33,21 +33,20 @@ hazard's `R5` 4.7 k / `R6` 47 k; `J1`, the pigtail's nine solder pads.
 
 That the sheet carries exactly what the record says, cavity by cavity (`check.py`), that the board is the
 sheet (DRC with schematic parity), and that every switch is on its cap's centre on the ruled face. It may
-not claim any part: every switch, the encoder and the 4-way are **classes with placeholder footprints**
-(`cur-board.pretty`), drawn from a typical part of the class and marked `confirm` - each is redrawn from
-the drawing of the part bought (R11). Nothing right of the wheel is measured.
+not claim any part yet: the parts are chosen (D-722, D-751) but the sheet and the board still carry Y71's
+**placeholder footprints** (`cur-board.pretty`), each to be redrawn from its maker's drawing (Y107, Y109, Y112; R11). Nothing right of the wheel is measured.
 
 ## The pins: J1, the pigtail (D-615)
 
 Nine 20 AWG conductors soldered into J1's plated holes from the back, out through the rear cover's grommet,
-about 150 mm to an inline DRC 24 receptacle that mates the harness's `DP-CUR` plug. Pad n = DP-CUR n.
+about 150 mm to an inline Deutsch DT 12 key A - a DT04-12P receptacle mating the harness's DT06-12S, `DP-CUR` (D-721); 10-12 sealing plugs. Pad n = DP-CUR n.
 
 | J1 | DP-CUR | Net | Far end |
 |---|---|---|---|
-| 1 | 1 | `PNL_SDA` | the CU, DP-DCU 44 |
-| 2 | 2 | `PNL_SCL` | the CU, DP-DCU 45 |
-| 3 | 3 | `GND` | the CU, DP-DCU 46 - the board's own return |
-| 4 | 4 | `+5V_PNL` | the CU, DP-DCU 47 - the LEDs, and U3 for the 3.3 V |
+| 1 | 1 | `PNL_SDA` | the CU, DP-DCU-B 15 |
+| 2 | 2 | `PNL_SCL` | the CU, DP-DCU-B 16 |
+| 3 | 3 | `GND` | the CU, DP-DCU-B 17 - the board's own return |
+| 4 | 4 | `+5V_PNL` | the CU, DP-DCU-B 18 - the LEDs, and U3 for the 3.3 V |
 | 5 | 5 | `WINK_L_NC` | K2's switch input on the distribution panel |
 | 6 | 6 | `WINK_R_NC` | K1's switch input |
 | 7 | 7 | `WINK_REQ` | A8 - wink L NO through 18 k, wink R NO through 33 k |
@@ -80,8 +79,9 @@ bulb symbol, lit while it turns, needs a hollow-shaft encoder or a light pipe: n
 
 ## Confirm
 
-- Every part is a class (P156, P199, P204, P219, P226): footprints and heights from the part bought.
-- The pigtail's length and conductor, the grommet, the inline DRC 24's part number (P200, P249).
+- The placeholder footprints, to the makers' drawings of the chosen parts (P156, P199, P204, P219, P226, P274; Y107).
+- The pigtail's length, the grommet, the DT 12 pair's part numbers (P200, P249).
+- The true-green LED's and the white TLL62's part numbers (D-751), at the cart.
 - U1's QFN footprint against Lumissil's package drawing; U2, U3 against NXP's and Diodes' (no vendor pin
   table for them in `data/pin_tables.csv` yet - check.py notes it).
 

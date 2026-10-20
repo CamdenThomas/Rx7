@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-20T10:22:03-06:00",
+ "built": "2026-10-20T10:54:14-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -17,7 +17,7 @@
    "name": "Control Unit (CU)",
    "kind": "unit",
    "glb": "control-unit.glb",
-   "bytes": 4377796,
+   "bytes": 4400728,
    "parent": null,
    "place": {
     "x": -85.5,
@@ -81,18 +81,18 @@
      "inside:seat knob left encoder's nut and washer",
      "inside:seat knob right encoder (PEL12S-4225G, its shaft cut by 7.6)",
      "inside:seat knob right encoder's nut and washer",
-     "inside:key switch 1 (TLL62BGV)",
-     "inside:key switch 2 (TLL62BGV)",
-     "inside:key switch 3 (TLL62BGV)",
-     "inside:key switch 4 (TLL62BGV)",
-     "inside:window switch left TLL62BGV, up left",
-     "inside:window switch left TLL62BGV, down left",
-     "inside:window switch left TLL62BGV, up right",
-     "inside:window switch left TLL62BGV, down right",
-     "inside:window switch right TLL62BGV, up left",
-     "inside:window switch right TLL62BGV, down left",
-     "inside:window switch right TLL62BGV, up right",
-     "inside:window switch right TLL62BGV, down right",
+     "inside:key switch 1 (TLL62)",
+     "inside:key switch 2 (TLL62)",
+     "inside:key switch 3 (TLL62)",
+     "inside:key switch 4 (TLL62)",
+     "inside:window switch left TLL62, up left",
+     "inside:window switch left TLL62, down left",
+     "inside:window switch left TLL62, up right",
+     "inside:window switch left TLL62, down right",
+     "inside:window switch right TLL62, up left",
+     "inside:window switch right TLL62, down left",
+     "inside:window switch right TLL62, up right",
+     "inside:window switch right TLL62, down right",
      "inside:screen (ER-TFT1.47A1-1)",
      "inside:screen's flex",
      "inside:driver pocket strip (cu-pocket-board, D-738)",
@@ -339,7 +339,7 @@
    "name": "Control Unit Remote (CUR)",
    "kind": "unit",
    "glb": "cur.glb",
-   "bytes": 278368,
+   "bytes": 301372,
    "parent": null,
    "place": {
     "x": -137.657,
@@ -7579,13 +7579,13 @@
   {
    "id": "DP-CUR:receptacle",
    "kind": "connector",
-   "name": "DP-CUR receptacle · inline DRC 24 receptacle, pin contacts, on the CUR's pigtail - part number confirm (P249)",
-   "family": "inline DRC 24 receptacle, pin contacts, on the CUR's pigtail - part number confirm (P249)",
+   "name": "DP-CUR receptacle · DT04-12P",
+   "family": "DT04-12P",
    "half": "receptacle",
    "housing": "DP-CUR",
    "leg": "Drop",
-   "glb": "connectors/inline-DRC-24-receptacle-pin-contacts-on-the-CUR-s-pigtail---part-number-confirm.glb",
-   "bytes": 157320,
+   "glb": "connectors/DT04-12P.glb",
+   "bytes": 89512,
    "parent": "cur",
    "place": {
     "x": 21.557,
@@ -7599,9 +7599,9 @@
    "confirm": true,
    "place_note": "the unit's rear face (on its pigtail)",
    "size_mm": {
-    "x": 56.0,
-    "y": 44.25,
-    "z": 32.0
+    "x": 41.0,
+    "y": 46.0,
+    "z": 23.0
    },
    "origin": "mating face centre; mate along +Y; wires along -Y",
    "mate": "DP-CUR:plug",
@@ -7689,106 +7689,22 @@
      "awg": "",
      "colour": "",
      "state": "PLUG"
-    },
-    {
-     "cav": 13,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 14,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 15,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 16,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 17,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 18,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 19,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 20,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 21,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 22,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 23,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 24,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
     }
    ],
    "connectors": [],
    "children": [],
-   "source": "02-electrical housings DP-CUR; connectors/manifest.json inline DRC 24 receptacle, pin contacts, on the CUR's pigtail - part number confirm (P249) (stand-in)"
+   "source": "02-electrical housings DP-CUR; connectors/manifest.json DT04-12P (stand-in)"
   },
   {
    "id": "DP-CUR:plug",
    "kind": "connector",
-   "name": "DP-CUR plug · DRC16-24SA",
-   "family": "DRC16-24SA",
+   "name": "DP-CUR plug · DT06-12S",
+   "family": "DT06-12S",
    "half": "plug",
    "housing": "DP-CUR",
    "leg": "Drop",
-   "glb": "connectors/DRC16-24SA.glb",
-   "bytes": 221364,
+   "glb": "connectors/DT06-12S.glb",
+   "bytes": 119824,
    "parent": "cur",
    "place": {
     "x": 21.557,
@@ -7802,9 +7718,9 @@
    "confirm": true,
    "place_note": "mated at the unit's rear face",
    "size_mm": {
-    "x": 53.34,
-    "y": 40.64,
-    "z": 29.16
+    "x": 41.0,
+    "y": 31.0,
+    "z": 19.0
    },
    "origin": "mating face centre; mate along +Y; wires along -Y",
    "mate": "DP-CUR:receptacle",
@@ -7892,95 +7808,11 @@
      "awg": "",
      "colour": "",
      "state": "PLUG"
-    },
-    {
-     "cav": 13,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 14,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 15,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 16,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 17,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 18,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 19,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 20,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 21,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 22,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 23,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    },
-    {
-     "cav": 24,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
     }
    ],
    "connectors": [],
    "children": [],
-   "source": "02-electrical housings DP-CUR; connectors/manifest.json DRC16-24SA (stand-in)"
+   "source": "02-electrical housings DP-CUR; connectors/manifest.json DT06-12S (stand-in)"
   },
   {
    "id": "emu-black",
@@ -13058,7 +12890,7 @@
     "TQFP-48-1EP_7x7mm_P0.5mm_EP4.11x4.11mm.step"
    ],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "f924616caf07f73a"
+   "stamp": "15d8a58b3c33f905"
   },
   "cur-board": {
    "id": "cur-board",
@@ -13148,7 +12980,7 @@
     "seat knob left: bushing 4.9 proud of the face, its nut in a 2.5 counterbore; shaft cut by 7.6 to end 1.7 inside the knob's front (block 02.33)",
     "centre knob: bushing 0.4 proud of the face, its nut in a 2.5 counterbore; shaft cut by 8.1 to end 1.7 inside the knob's front (block 02.33)"
    ],
-   "bytes": 4377796,
+   "bytes": 4400728,
    "bbox": [
     [
      -23.3,
@@ -13185,18 +13017,18 @@
      "inside:seat knob left encoder's nut and washer",
      "inside:seat knob right encoder (PEL12S-4225G, its shaft cut by 7.6)",
      "inside:seat knob right encoder's nut and washer",
-     "inside:key switch 1 (TLL62BGV)",
-     "inside:key switch 2 (TLL62BGV)",
-     "inside:key switch 3 (TLL62BGV)",
-     "inside:key switch 4 (TLL62BGV)",
-     "inside:window switch left TLL62BGV, up left",
-     "inside:window switch left TLL62BGV, down left",
-     "inside:window switch left TLL62BGV, up right",
-     "inside:window switch left TLL62BGV, down right",
-     "inside:window switch right TLL62BGV, up left",
-     "inside:window switch right TLL62BGV, down left",
-     "inside:window switch right TLL62BGV, up right",
-     "inside:window switch right TLL62BGV, down right",
+     "inside:key switch 1 (TLL62)",
+     "inside:key switch 2 (TLL62)",
+     "inside:key switch 3 (TLL62)",
+     "inside:key switch 4 (TLL62)",
+     "inside:window switch left TLL62, up left",
+     "inside:window switch left TLL62, down left",
+     "inside:window switch left TLL62, up right",
+     "inside:window switch left TLL62, down right",
+     "inside:window switch right TLL62, up left",
+     "inside:window switch right TLL62, down left",
+     "inside:window switch right TLL62, up right",
+     "inside:window switch right TLL62, down right",
      "inside:screen (ER-TFT1.47A1-1)",
      "inside:screen's flex",
      "inside:driver pocket strip (cu-pocket-board, D-738)",
@@ -13329,7 +13161,7 @@
    "kind": "unit",
    "glb": "control-unit.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/cad/cu-assembly (02-PROJECTS/02-electrical/00-design/control-unit/data/cu_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cu_assembly.py)",
-   "stamp": "64caf80fd6df6c19"
+   "stamp": "436a0a09d197358d"
   },
   "display-unit": {
    "problems": [],
@@ -13512,7 +13344,7 @@
   "cur": {
    "problems": [],
    "notes": [],
-   "bytes": 278368,
+   "bytes": 301372,
    "bbox": [
     [
      -5.4,
@@ -16616,22 +16448,32 @@
       },
       {
        "x": -116.1,
-       "y": -801.2,
+       "y": -806.5,
        "z": 690.0
       },
       {
        "x": -116.1,
-       "y": -802.0,
+       "y": -808.9,
        "z": 690.3
       },
       {
        "x": -116.1,
-       "y": -802.3,
-       "z": 691.0
+       "y": -810.6,
+       "z": 691.3
       },
       {
        "x": -116.1,
-       "y": -802.3,
+       "y": -811.6,
+       "z": 693.0
+      },
+      {
+       "x": -116.1,
+       "y": -811.9,
+       "z": 695.4
+      },
+      {
+       "x": -116.1,
+       "y": -811.9,
        "z": 758.2
       }
      ],
@@ -41138,7 +40980,7 @@
    "awg": "16",
    "colour": "GRY",
    "state": "LIVE",
-   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 1; one of the four I2C wires from the CU's DP-DCU-B 15 (D-604)",
+   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 1; one of the four I2C wires from the CU's DP-DCU-B 15 (D-604)",
    "src": "SN17 (the I2C bus)",
    "hex": "#8a8f96",
    "radius_mm": 1.0,
@@ -41271,29 +41113,44 @@
      "z": 685.4
     },
     {
-     "x": -114.0,
-     "y": -805.4,
-     "z": 686.9
+     "x": -113.9,
+     "y": -806.8,
+     "z": 685.7
     },
     {
      "x": -113.9,
-     "y": -806.9,
-     "z": 690.3
+     "y": -810.3,
+     "z": 686.5
+    },
+    {
+     "x": -113.9,
+     "y": -813.3,
+     "z": 688.6
+    },
+    {
+     "x": -114.0,
+     "y": -815.1,
+     "z": 691.8
+    },
+    {
+     "x": -114.1,
+     "y": -815.5,
+     "z": 695.1
     },
     {
      "x": -115.5,
-     "y": -802.3,
+     "y": -811.9,
      "z": 758.2
     },
     {
-     "x": -95.7,
-     "y": -804.3,
-     "z": 765.9
+     "x": -105.0,
+     "y": -813.9,
+     "z": 762.8
     },
     {
-     "x": -95.7,
+     "x": -105.0,
      "y": -849.9,
-     "z": 765.9
+     "z": 762.8
     }
    ]
   },
@@ -41305,7 +41162,7 @@
    "awg": "16",
    "colour": "GRY",
    "state": "LIVE",
-   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 2; from the CU's DP-DCU-B 16 (D-604)",
+   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 2; from the CU's DP-DCU-B 16 (D-604)",
    "src": "SN17 (the I2C bus)",
    "hex": "#8a8f96",
    "radius_mm": 1.0,
@@ -41433,34 +41290,44 @@
      "z": 686.1
     },
     {
-     "x": -115.4,
-     "y": -801.9,
-     "z": 686.1
+     "x": -115.2,
+     "y": -806.8,
+     "z": 686.5
     },
     {
      "x": -115.3,
-     "y": -804.8,
-     "z": 687.5
+     "y": -810.0,
+     "z": 687.2
     },
     {
-     "x": -115.2,
-     "y": -806.0,
-     "z": 690.4
+     "x": -115.3,
+     "y": -812.8,
+     "z": 689.1
+    },
+    {
+     "x": -115.3,
+     "y": -814.4,
+     "z": 692.0
+    },
+    {
+     "x": -115.4,
+     "y": -814.7,
+     "z": 695.2
     },
     {
      "x": -116.8,
-     "y": -801.5,
+     "y": -811.1,
      "z": 758.2
     },
     {
-     "x": -101.2,
-     "y": -804.3,
-     "z": 765.9
+     "x": -109.4,
+     "y": -813.9,
+     "z": 762.8
     },
     {
-     "x": -101.2,
+     "x": -109.4,
      "y": -849.9,
-     "z": 765.9
+     "z": 762.8
     }
    ]
   },
@@ -41472,7 +41339,7 @@
    "awg": "16",
    "colour": "BLK",
    "state": "LIVE",
-   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 3; from the CU's DP-DCU-B 17 (D-604)",
+   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 3; from the CU's DP-DCU-B 17 (D-604)",
    "src": "SN17 (the I2C bus)",
    "hex": "#1c1c1c",
    "radius_mm": 1.0,
@@ -41600,34 +41467,44 @@
      "z": 684.0
     },
     {
-     "x": -114.8,
-     "y": -802.2,
-     "z": 683.9
-    },
-    {
-     "x": -114.7,
-     "y": -806.3,
-     "z": 686.0
+     "x": -114.4,
+     "y": -806.9,
+     "z": 684.4
     },
     {
      "x": -114.5,
-     "y": -808.2,
-     "z": 690.1
+     "y": -810.7,
+     "z": 685.2
+    },
+    {
+     "x": -114.5,
+     "y": -814.3,
+     "z": 687.6
+    },
+    {
+     "x": -114.6,
+     "y": -816.4,
+     "z": 691.3
+    },
+    {
+     "x": -114.6,
+     "y": -816.8,
+     "z": 695.0
     },
     {
      "x": -116.1,
-     "y": -803.6,
+     "y": -813.3,
      "z": 758.2
     },
     {
-     "x": -106.7,
-     "y": -804.3,
-     "z": 765.9
+     "x": -113.9,
+     "y": -813.9,
+     "z": 762.8
     },
     {
-     "x": -106.7,
+     "x": -113.9,
      "y": -849.9,
-     "z": 765.9
+     "z": 762.8
     }
    ]
   },
@@ -41639,7 +41516,7 @@
    "awg": "16",
    "colour": "PNK",
    "state": "LIVE",
-   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 4; from the CU's DP-DCU-B 18 (D-604)",
+   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 4; from the CU's DP-DCU-B 18 (D-604)",
    "src": "SN17 (the I2C bus)",
    "hex": "#e07aa8",
    "radius_mm": 1.0,
@@ -41767,34 +41644,44 @@
      "z": 686.7
     },
     {
-     "x": -113.5,
-     "y": -801.8,
-     "z": 686.3
+     "x": -113.4,
+     "y": -806.8,
+     "z": 687.0
     },
     {
      "x": -113.5,
-     "y": -804.5,
+     "y": -809.8,
      "z": 687.7
     },
     {
-     "x": -113.4,
-     "y": -805.6,
-     "z": 690.5
+     "x": -113.5,
+     "y": -812.5,
+     "z": 689.4
+    },
+    {
+     "x": -113.5,
+     "y": -813.9,
+     "z": 692.2
+    },
+    {
+     "x": -113.6,
+     "y": -814.2,
+     "z": 695.2
     },
     {
      "x": -115.0,
-     "y": -801.1,
+     "y": -810.7,
      "z": 758.2
     },
     {
-     "x": -125.6,
-     "y": -804.3,
-     "z": 765.9
+     "x": -118.3,
+     "y": -813.9,
+     "z": 762.8
     },
     {
-     "x": -125.6,
+     "x": -118.3,
      "y": -849.9,
-     "z": 765.9
+     "z": 762.8
     }
    ]
   },
@@ -41806,7 +41693,7 @@
    "awg": "16",
    "colour": "BLU",
    "state": "LIVE",
-   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 5; Wink L switch NC terminal on J1 pin 5, the wire's far end K2's switch input in the distribution panel (D-604); wink L switch common on J1 pin 8",
+   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 5; Wink L switch NC terminal on J1 pin 5, the wire's far end K2's switch input in the distribution panel (D-604); wink L switch common on J1 pin 8",
    "src": "K2 85",
    "hex": "#1e63c8",
    "radius_mm": 1.0,
@@ -41944,34 +41831,44 @@
      "z": 685.0
     },
     {
-     "x": -116.6,
-     "y": -802.0,
-     "z": 685.2
+     "x": -116.3,
+     "y": -806.9,
+     "z": 685.6
     },
     {
      "x": -116.4,
-     "y": -805.4,
-     "z": 686.9
+     "y": -810.3,
+     "z": 686.3
     },
     {
-     "x": -116.3,
-     "y": -806.9,
-     "z": 690.3
+     "x": -116.4,
+     "y": -813.5,
+     "z": 688.4
+    },
+    {
+     "x": -116.4,
+     "y": -815.3,
+     "z": 691.7
+    },
+    {
+     "x": -116.5,
+     "y": -815.7,
+     "z": 695.1
     },
     {
      "x": -117.9,
-     "y": -802.4,
+     "y": -812.1,
      "z": 758.2
     },
     {
-     "x": -131.0,
-     "y": -804.3,
-     "z": 765.9
+     "x": -122.8,
+     "y": -813.9,
+     "z": 762.8
     },
     {
-     "x": -131.0,
+     "x": -122.8,
      "y": -849.9,
-     "z": 765.9
+     "z": 762.8
     }
    ]
   },
@@ -41983,7 +41880,7 @@
    "awg": "16",
    "colour": "BLU",
    "state": "LIVE",
-   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 6; Wink R switch NC terminal on J1 pin 6, the wire's far end K1's switch input in the distribution panel (D-604); wink R switch common on J1 pin 8",
+   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 6; Wink R switch NC terminal on J1 pin 6, the wire's far end K1's switch input in the distribution panel (D-604); wink R switch common on J1 pin 8",
    "src": "K1 85",
    "hex": "#1e63c8",
    "radius_mm": 1.0,
@@ -42111,34 +42008,44 @@
      "z": 684.3
     },
     {
-     "x": -113.2,
-     "y": -802.2,
-     "z": 683.9
-    },
-    {
-     "x": -113.0,
-     "y": -806.3,
-     "z": 686.0
+     "x": -112.8,
+     "y": -806.9,
+     "z": 684.5
     },
     {
      "x": -112.9,
-     "y": -808.1,
-     "z": 690.1
+     "y": -810.7,
+     "z": 685.4
     },
     {
-     "x": -114.5,
-     "y": -803.5,
+     "x": -112.9,
+     "y": -814.2,
+     "z": 687.7
+    },
+    {
+     "x": -112.9,
+     "y": -816.2,
+     "z": 691.4
+    },
+    {
+     "x": -113.0,
+     "y": -816.6,
+     "z": 695.0
+    },
+    {
+     "x": -114.4,
+     "y": -813.1,
      "z": 758.2
     },
     {
-     "x": -136.5,
-     "y": -804.3,
-     "z": 765.9
+     "x": -127.2,
+     "y": -813.9,
+     "z": 762.8
     },
     {
-     "x": -136.5,
+     "x": -127.2,
      "y": -849.9,
-     "z": 765.9
+     "z": 762.8
     }
    ]
   },
@@ -42150,7 +42057,7 @@
    "awg": "16",
    "colour": "GRY",
    "state": "LIVE",
-   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 7; the wink resistors on the CUR board reach it on J1 pin 7: wink L NO through 18 kΩ, wink R NO through 33 kΩ (D-499); the wire's far end is A8 in the distribution panel",
+   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 7; the wink resistors on the CUR board reach it on J1 pin 7: wink L NO through 18 kΩ, wink R NO through 33 kΩ (D-499); the wire's far end is A8 in the distribution panel",
    "src": "A8",
    "hex": "#8a8f96",
    "radius_mm": 1.0,
@@ -42289,33 +42196,43 @@
     },
     {
      "x": -114.9,
-     "y": -801.7,
-     "z": 687.4
+     "y": -806.7,
+     "z": 687.9
     },
     {
-     "x": -114.9,
-     "y": -803.8,
+     "x": -115.0,
+     "y": -809.5,
      "z": 688.5
     },
     {
-     "x": -114.9,
-     "y": -804.7,
-     "z": 690.6
+     "x": -115.0,
+     "y": -811.8,
+     "z": 690.1
     },
     {
-     "x": -116.4,
-     "y": -800.1,
+     "x": -115.1,
+     "y": -813.0,
+     "z": 692.5
+    },
+    {
+     "x": -115.1,
+     "y": -813.3,
+     "z": 695.3
+    },
+    {
+     "x": -116.6,
+     "y": -809.7,
      "z": 758.2
     },
     {
-     "x": -95.7,
-     "y": -804.3,
-     "z": 760.8
+     "x": -105.0,
+     "y": -813.9,
+     "z": 753.6
     },
     {
-     "x": -95.7,
+     "x": -105.0,
      "y": -849.9,
-     "z": 760.8
+     "z": 753.6
     }
    ]
   },
@@ -42327,7 +42244,7 @@
    "awg": "16",
    "colour": "BLK",
    "state": "LIVE",
-   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 8; wink L switch common on J1 pin 8; wink R switch common on J1 pin 8; the hazard's return too - the wire's far end is the distribution panel's ground star (D-603), never the board's GND",
+   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 8; wink L switch common on J1 pin 8; wink R switch common on J1 pin 8; the hazard's return too - the wire's far end is the distribution panel's ground star (D-603), never the board's GND",
    "src": "GND",
    "hex": "#1c1c1c",
    "radius_mm": 1.0,
@@ -42455,34 +42372,44 @@
      "z": 683.3
     },
     {
-     "x": -116.1,
-     "y": -802.3,
-     "z": 683.4
-    },
-    {
-     "x": -116.0,
-     "y": -806.7,
-     "z": 685.5
+     "x": -115.7,
+     "y": -807.0,
+     "z": 683.7
     },
     {
      "x": -115.8,
-     "y": -808.8,
-     "z": 690.0
+     "y": -810.9,
+     "z": 684.6
     },
     {
-     "x": -117.4,
-     "y": -804.2,
+     "x": -115.8,
+     "y": -814.8,
+     "z": 687.1
+    },
+    {
+     "x": -115.8,
+     "y": -817.0,
+     "z": 691.1
+    },
+    {
+     "x": -115.9,
+     "y": -817.5,
+     "z": 695.0
+    },
+    {
+     "x": -117.3,
+     "y": -813.9,
      "z": 758.2
     },
     {
-     "x": -101.2,
-     "y": -804.3,
-     "z": 760.8
+     "x": -109.4,
+     "y": -813.9,
+     "z": 753.6
     },
     {
-     "x": -101.2,
+     "x": -109.4,
      "y": -849.9,
-     "z": 760.8
+     "z": 753.6
     }
    ]
   },
@@ -42494,7 +42421,7 @@
    "awg": "16",
    "colour": "GRY",
    "state": "LIVE",
-   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 9; the hazard on J1 pin 9: through 4.7 kΩ to the latching button, the 47 kΩ baseline beside it to the winks' commons (D-368, D-589); the wire's far end is A8 in the distribution panel",
+   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 9; the hazard on J1 pin 9: through 4.7 kΩ to the latching button, the 47 kΩ baseline beside it to the winks' commons (D-368, D-589); the wire's far end is A8 in the distribution panel",
    "src": "A8",
    "hex": "#8a8f96",
    "radius_mm": 1.0,
@@ -42622,34 +42549,44 @@
      "z": 686.2
     },
     {
+     "x": -112.0,
+     "y": -806.8,
+     "z": 686.4
+    },
+    {
+     "x": -112.1,
+     "y": -810.0,
+     "z": 687.2
+    },
+    {
+     "x": -112.1,
+     "y": -812.8,
+     "z": 689.1
+    },
+    {
      "x": -112.2,
-     "y": -801.9,
-     "z": 685.7
+     "y": -814.4,
+     "z": 692.0
     },
     {
-     "x": -112.1,
-     "y": -804.9,
-     "z": 687.3
+     "x": -112.3,
+     "y": -814.7,
+     "z": 695.2
     },
     {
-     "x": -112.1,
-     "y": -806.2,
-     "z": 690.4
-    },
-    {
-     "x": -113.6,
-     "y": -801.6,
+     "x": -113.7,
+     "y": -811.2,
      "z": 758.2
     },
     {
-     "x": -106.7,
-     "y": -804.3,
-     "z": 760.8
+     "x": -113.9,
+     "y": -813.9,
+     "z": 753.6
     },
     {
-     "x": -106.7,
+     "x": -113.9,
      "y": -849.9,
-     "z": 760.8
+     "z": 753.6
     }
    ]
   },
@@ -99675,9 +99612,9 @@
    "id": "CUR",
    "part": "cur",
    "name": "Control Unit Remote (CUR)",
-   "holds": "the CUR board (the CUR board, rev 1.00, D-615): the hazard, both winks, the hatch and fuel-door keys, the 4-way mirror control, the 9 mm screen-knob encoder; an IS31FL3218 for the lights and a PCA9555 on its own 3.3 V regulator so the keys, the mirror control and the knob ride the I2C bus (D-604)",
-   "joins": "a sealed nine-wire pigtail through its rear cover's grommet to an inline DRC 24, DP-CUR (D-597, D-615): four wires to the CU, five to the distribution panel",
-   "where": "right of the steering wheel, high beside the DU (D-586)",
+   "holds": "the CUR board (rev 1.00, D-615, D-722): the hazard (E-Switch TL2230EEF140, latching), both winks (TL2230OAF140), the hatch and fuel-door keys (APEM TLL62, white LED behind emerald caps, D-751), the 4-way mirror control (ALPS SKRHABE010), the 9 mm screen-knob encoder (Bourns PEC09-2220F-S0012); an IS31FL3218 for the lights (five 525 nm green, one red, D-751) and a PCA9555 on its own 3.3 V regulator so the keys, the mirror control and the knob ride the I2C bus (D-604); the face wrapped in the CU's vinyl with its green stitching, two knobs made as the CU's (D-721, D-727)",
+   "joins": "a sealed nine-wire pigtail through its rear cover's grommet to an inline Deutsch DT 12 key A, DP-CUR (D-721): four wires to the CU, five to the distribution panel; held from behind on a bracket to the dash frame, no fixing seen from the cabin (D-721)",
+   "where": "right of the steering wheel, high beside the DU (D-586), in a cut-out in the rebuilt dash with nothing showing but its face (D-721)",
    "items": [
     "cur-board"
    ],
@@ -99829,5 +99766,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "cac73184140622e8"
+ "record_stamp": "c4ba21436abda620"
 }
