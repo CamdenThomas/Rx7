@@ -3579,3 +3579,20 @@ Told in the report after Y126 (2026-10-20): ""the USB lines now pass through the
   - Whether each device behind a port takes power from its VBUS (the Teensys' VIN / VUSB pads) is plan 5's check.
   - So is the hub's 85 C limit against the dash top's sun (Y128).
 - **Small (CLAUDE.md §3):** about $5 of parts on a board not yet made, in place of a $10-15 bought board. Undone by editing the sheet. Nothing ordered."
+D-767,,"The Fuse & Relay Box mounts first and the dash goes over it: the face plate up at the passenger dash top, every fuse and relay easy to swap on a clean plastic face, labels on the face or the cover's back, the plug and studs on the inboard face, as small as its parts allow, no measurement waited for (Y129)",2026-10-20,standing,,,,,"**The Fuse & Relay Box mounts first, and the rebuilt dash goes over it as over the dash's other electronics.** Its face plate points up at the top of the passenger dash. Every fuse and relay is easy to reach and swap there, on a clean plastic face, not a bare circuit board. The dash has an opening that shows the face plate. The labels are on the face plate where they fit, otherwise on the back of the cover over that opening. The plug and the two power studs are on the face nearest the car's centre. The box is as small as its parts allow, and it is designed now without measurements.
+
+His words (chat, 2026-10-20):
+
+> ""please go without measurements for now a lot of the dash will be custom, we will measure later, but for now please make the fuse/relays all very easly accessible and aideally on a clean plasic surface not a circat board. I invision this box mounts first and the whole dash over the top just like the rest of the dash electrnics. the dash will have an opening to display the face plate of the fuse relay box that has all the fuses and relays easy to swap and. ideally labeled on the face plate but if there is not space then on the back of the cover. the box should be as condenses as possible to allow for most convinient placing later, how small can a box like this be, the connector and posative and negative will connect to the face closest to the center of the car with the face plate pointed up at the top of the dashboard on the passenger side.""
+
+**What follows.**
+
+- **No measurement gate.** His dash-top measurement Y149 is put off (""we will measure later""). Plan 6 (Y129) sizes the box from the parts alone, as small as they allow, and the dash is built round it later.
+- **The face (reading taken, CLAUDE.md §3):** ""a clean plastic surface, not a circuit board"" is read as follows.
+  - The board stays: it is the only way to carry 26 fuses, 13 relays and their wiring this small.
+  - It sits under a printed face plate, so only the fuses and the relays show, through fitted openings.
+  - The fuse tops come flush with the plate; the relays stand up out of it, as in a factory fuse box.
+  - The face carries each position's code and rating (F43 10, K13), moulded into a strip beside each row. The full legend - position, rating, label, function, generated from the record (D-727) - goes on the back of the cover.
+- **The cover** over the dash's opening is now the dash's, not a hatch on the box. D-727's touch latch, hinge tabs, vinyl and stitching move with it, and the box itself has no hatch. This amends D-727 on the hatch.
+- **The connector side:** the DRBM-3A flange, with the DRB plug and the M8 / M10 studs (D-765), is on the box's inboard face, toward the car's centre line. The face plate is on top.
+- **The size (Y129):** the flange's footprint (181 x 99, its screws on 162 x 79.5; 00-CAR SP-8327 to SP-8330) sets the inboard face. The 13 relays in two rows of 7 and 6 set the length (about 168 mm). Under the board, the receptacle (75 tall, 58 deep inside) sets the height. The result is about 178 x 100 x 110 mm, with the relays standing about 24 mm proud of the face plate. Plan 6 records the envelope; plan 8 draws it."
