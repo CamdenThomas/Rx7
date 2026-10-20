@@ -677,10 +677,11 @@ ENTRIES = {
              "node_note": "dropped by D-612: the feed stud and the ground bar are the distribution panel's (D-689)"},
     "00-CAR:P-002": {"model": "battery-ionic-s9", "kind": "module", "node": "leg-l4",
                      "count": 1, "node_note": "the passenger-side cargo bin (D-002, D-449)"},
-    "P142": {"model": "teensy41", "kind": "module", "node": "du-carrier", "count": 1,
+    # the DU's two sit in the display unit itself until Y121 lays its flat carrier out and the carrier's glb returns
+    "P142": {"model": "teensy41", "kind": "module", "node": "display-unit", "count": 1,
              "node_note": "one on each carrier, socketed: du-carrier and cu-carrier (D-259)",
              "also": [("cu-carrier", 1, "the DCU's")]},
-    "P116": {"model": "xiao-esp32c3", "kind": "module", "node": "du-carrier", "count": 1,
+    "P116": {"model": "xiao-esp32c3", "kind": "module", "node": "display-unit", "count": 1,
              "node_note": "the ICU's radio co-processor on its header (D-267)"},
     "P117": {"model": "bt817-me817ev", "kind": "module", "node": "display-unit", "count": 1,
              "node_note": "inside the display unit, where its placeholder block is"},

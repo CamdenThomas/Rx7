@@ -99,7 +99,9 @@ UNITS = {
                                  "control-unit/cad/cu-pocket-board/cu-pocket-board.kicad_pcb"]},
     "display-unit": {"assembly": "du-assembly", "row": ("modules", "ICU"),
                      "housing": "P111",
-                     "children": {"du-carrier": {"kinds": ["carrier"]}}},
+                     # the carrier's own glb is rev 0.07's (the old upright board) until Y121 lays the flat one out: the
+                     # unit's model draws its Y116 outline meanwhile, made from nothing but the mock-up's own files
+                     "children": {}, "sources": []},
     # the left plate made a unit (D-514, Y25): the plate board is its child, placed from the
     # mock-up's export_boards(); no record row names the CUR yet, so its name is given here
     "cur": {"assembly": "cur-assembly", "row": ("parts", "P198"),
@@ -1201,6 +1203,8 @@ def assemble(rec, metas, built, out=None):
     missing.append({"part": "pmu", "what": "the dash post's receptacles",
                     "why": "no model of the post; its links start on the PMU's connector face"})
     for bid in BOARDS:
+        if bid not in parts:                    # a board no unit draws (the DU's carrier until Y121)
+            continue
         bm = metas[bid]
         if bm.get("hidden"):
             missing.append({"part": bid, "what": "its %s" % ", ".join(bm["hidden"]["refs"]),

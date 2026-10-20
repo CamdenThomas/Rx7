@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-19T22:03:14-06:00",
+ "built": "2026-10-19T22:48:16-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -17,7 +17,7 @@
    "name": "Control Unit (CU)",
    "kind": "unit",
    "glb": "control-unit.glb",
-   "bytes": 4369536,
+   "bytes": 4370268,
    "parent": null,
    "place": {
     "x": -85.5,
@@ -180,12 +180,12 @@
    "name": "Display Unit (DU)",
    "kind": "unit",
    "glb": "display-unit.glb",
-   "bytes": 492288,
+   "bytes": 1516804,
    "parent": null,
    "place": {
-    "x": -523.3,
+    "x": -527.35,
     "y": -1047.0,
-    "z": 710.2,
+    "z": 709.7,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -194,43 +194,136 @@
    "confirm": true,
    "place_note": "inside 00-CAR zones dash: the binnacle aperture ahead of the driver (modules ICU), the face's centre there",
    "size_mm": {
-    "x": 317.0,
-    "y": 123.81,
-    "z": 142.0
+    "x": 401.1,
+    "y": 232.6,
+    "z": 188.2
    },
    "origin": "the mock-up's frame: the face's front, bottom-left corner seen from the cabin; x across the face, y back into the dash (= the car's forward), z up",
    "connectors": [
     {
-     "code": "DP-ICU",
+     "code": "DP-ICU-B",
      "at": {
-      "x": 244.0,
-      "y": 69.32,
-      "z": 5.0
+      "x": 289.76,
+      "y": 211.05,
+      "z": -31.21
      },
      "face": "rear",
-     "note": "DRC13-24PA, the rear plate's outer face at the cut-out's centre (lower row)"
+     "note": "DT04-12PB, its mating face at the end of its pigtail leg"
+    },
+    {
+     "code": "DP-ICU-C",
+     "at": {
+      "x": 320.34,
+      "y": 223.87,
+      "z": -80.74
+     },
+     "face": "rear",
+     "note": "DT04-12PC, its mating face at the end of its pigtail leg"
     }
    ],
-   "children": [
-    "du-carrier"
-   ],
+   "children": [],
    "source": "02-PROJECTS/02-electrical/00-design/display-unit/cad/du-assembly (02-PROJECTS/02-electrical/00-design/display-unit/data/du_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/du_assembly.py)",
    "nodes": {
     "case": [
      "case:body",
-     "case:front_frame",
+     "case:face",
+     "case:hood",
      "case:lid",
-     "case:rear_plate"
+     "case:wrap"
     ],
     "inside": [
-     "inside:bezel plate (P121)",
-     "inside:display module (P118, placeholder)",
-     "inside:BT817 board (P117, placeholder)",
-     "inside:BT817 parts and CN8 (placeholder)",
-     "inside:HDMI bridge (P119, placeholder)",
-     "inside:scaler (P118, placeholder)",
-     "inside:AEM gauge (DV44, placeholder)",
-     "inside:gland gauge sensor lead (placeholder)"
+     "inside:HannStar HSD123KPW2-D10 glass (00-CAR SP-8279)",
+     "inside:the panel's frame and backlight",
+     "inside:the panel's 50-pin LVDS connector",
+     "inside:ME817EV (P117)",
+     "inside:ME817EV BT817 (QFN-64)",
+     "inside:ME817EV CN1 RGB 50-pin FFC",
+     "inside:ME817EV LVDS 40-pin FFC",
+     "inside:ME817EV CN7 2 x 8 header",
+     "inside:ME817EV CN8 2 x 8 host header",
+     "inside:ME817EV USB-C 1",
+     "inside:ME817EV USB-C 2",
+     "inside:ME817EV flash (SOIC-16)",
+     "inside:ME817EV audio amp",
+     "inside:ME817EV DIP switch",
+     "inside:ME817EV buck inductor",
+     "inside:ME817EV CTP 10-pin x 3",
+     "inside:ME817EV TS CTP 10-pin",
+     "inside:ME817EV standoff M3 x 3",
+     "inside:ME817EV screw M3",
+     "inside:ME817EV standoff M3 x 3",
+     "inside:ME817EV screw M3",
+     "inside:ME817EV standoff M3 x 3",
+     "inside:ME817EV screw M3",
+     "inside:ME817EV standoff M3 x 3",
+     "inside:ME817EV screw M3",
+     "inside:HDMI bridge (P119)",
+     "inside:HDMI bridge HDMI type-A receptacle (Molex 2086581001)",
+     "inside:HDMI bridge FH12-50S (the RGB FFC from CN1)",
+     "inside:HDMI bridge TFP410 (HTQFP-64)",
+     "inside:HDMI bridge AP2112K-3.3",
+     "inside:HDMI bridge standoff M3 x 3",
+     "inside:HDMI bridge screw M3",
+     "inside:HDMI bridge standoff M3 x 3",
+     "inside:HDMI bridge screw M3",
+     "inside:HDMI bridge standoff M3 x 3",
+     "inside:HDMI bridge screw M3",
+     "inside:HDMI bridge standoff M3 x 3",
+     "inside:HDMI bridge screw M3",
+     "inside:scaler (P118)",
+     "inside:scaler HDMI type-A receptacle",
+     "inside:scaler USB-A",
+     "inside:scaler micro-SD slot",
+     "inside:scaler DC jack 5.5 / 2.1",
+     "inside:scaler scaler (QFP-128) and its heatsink",
+     "inside:scaler LVDS out 2 x 15 header",
+     "inside:scaler backlight 6-pin",
+     "inside:scaler keypad 7-pin",
+     "inside:scaler standoff M3 x 3",
+     "inside:scaler screw M3",
+     "inside:scaler standoff M3 x 3",
+     "inside:scaler screw M3",
+     "inside:scaler standoff M3 x 3",
+     "inside:scaler screw M3",
+     "inside:scaler standoff M3 x 3",
+     "inside:scaler screw M3",
+     "inside:LVDS converter (P118)",
+     "inside:LVDS converter 50-pin LVDS FFC to the panel",
+     "inside:LVDS converter 2 x 15 from the scaler",
+     "inside:LVDS converter standoff M3 x 3",
+     "inside:LVDS converter screw M3",
+     "inside:LVDS converter standoff M3 x 3",
+     "inside:LVDS converter screw M3",
+     "inside:DU carrier (P103), its Y116 outline 95 x 74",
+     "inside:carrier standoff M3",
+     "inside:carrier standoff M3",
+     "inside:carrier standoff M3",
+     "inside:carrier standoff M3",
+     "inside:Teensy 4.1 on its low-profile kit (P277 class)",
+     "inside:XIAO ESP32-C3 on its socket (P116)",
+     "inside:LMR36015 buck and its inductor",
+     "inside:68 uF 63 V input capacitor",
+     "inside:TCAN1042 CAN transceiver",
+     "inside:LSM6DSOX IMU board (Adafruit 4517)",
+     "inside:host header to the ME817EV's CN8 (2 x 8 box header)",
+     "inside:Micro-Fit 43045-1212 vertical header (DP-ICU-B inside)",
+     "inside:Micro-Fit 43025-1200 plug, the pigtail's leg B",
+     "inside:Micro-Fit 43045-1212 vertical header (DP-ICU-C inside)",
+     "inside:Micro-Fit 43025-1200 plug, the pigtail's leg C",
+     "inside:RGB 50-way 0.5 mm FFC, ME817EV CN1 to the bridge (P119)",
+     "inside:HDMI male-to-male coupler, bridge to scaler (confirm one for the 12 mm gap)",
+     "inside:LVDS 50-way FFC, the converter to the panel (in the standoffs' gap, through the tray's slot)",
+     "inside:scaler 12 V feed wire",
+     "inside:scaler 12 V feed wire",
+     "inside:host ribbon, 16-way 1.27 mm, the carrier to the ME817EV's CN8",
+     "inside:the Teensy's USB lead inside the case (micro-B to USB-C, D-742)",
+     "inside:XIAO ESP32-C3 FPC antenna on the lid's inside",
+     "inside:antenna coax (U.FL)",
+     "inside:DU pigtail trunk (sleeved 14 conductors and the USB lead)",
+     "inside:DU pigtail leg B",
+     "inside:DU pigtail leg C",
+     "inside:Teensy USB lead on toward the glovebox hub",
+     "inside:Teensy USB lead's plug, USB-C at the hub (D-742)"
     ]
    },
    "box": "DU"
@@ -240,7 +333,7 @@
    "name": "Control Unit Remote (CUR)",
    "kind": "unit",
    "glb": "cur.glb",
-   "bytes": 270112,
+   "bytes": 270840,
    "parent": null,
    "place": {
     "x": -137.657,
@@ -372,41 +465,6 @@
    "connectors": [],
    "children": [],
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/cad/cu-face-board/cu-face-board.kicad_pcb",
-   "nodes": {
-    "board": [
-     "pcb:board"
-    ],
-    "parts": [
-     "pcb:parts"
-    ]
-   }
-  },
-  {
-   "id": "du-carrier",
-   "name": "ICU carrier PCB H-001",
-   "kind": "pcb",
-   "glb": "du-carrier.glb",
-   "bytes": 8874396,
-   "parent": "display-unit",
-   "place": {
-    "x": 399.0,
-    "y": 97.809,
-    "z": -40.618,
-    "rx": 90,
-    "ry": 0.0,
-    "rz": 180
-   },
-   "place_from": "mock-up report",
-   "confirm": false,
-   "size_mm": {
-    "x": 112.25,
-    "y": 92.0,
-    "z": 57.05
-   },
-   "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "connectors": [],
-   "children": [],
-   "source": "02-PROJECTS/02-electrical/00-design/display-unit/cad/du-carrier/du-carrier.kicad_pcb",
    "nodes": {
     "board": [
      "pcb:board"
@@ -7013,16 +7071,16 @@
    "bytes": 89512,
    "parent": "display-unit",
    "place": {
-    "x": 244.0,
-    "y": 69.324,
-    "z": 5.0,
-    "rx": 0.0,
+    "x": 289.764,
+    "y": 211.047,
+    "z": -31.207,
+    "rx": -82.97,
     "ry": 0.0,
-    "rz": 0.0
+    "rz": -1.29
    },
    "place_from": "mock-up report",
    "confirm": true,
-   "place_note": "the unit's rear face (on its pigtail)",
+   "place_note": "the unit's rear face (DT04-12PB, its mating face at the end of its pigtail leg)",
    "size_mm": {
     "x": 41.0,
     "y": 46.0,
@@ -7132,12 +7190,12 @@
    "bytes": 119824,
    "parent": "display-unit",
    "place": {
-    "x": 244.0,
-    "y": 69.324,
-    "z": 5.0,
-    "rx": 0.0,
+    "x": 289.764,
+    "y": 211.047,
+    "z": -31.207,
+    "rx": -82.97,
     "ry": 0.0,
-    "rz": -180.0
+    "rz": 178.71000000000004
    },
    "place_from": "mock-up report",
    "confirm": true,
@@ -7251,16 +7309,16 @@
    "bytes": 89512,
    "parent": "display-unit",
    "place": {
-    "x": 314.0,
-    "y": 69.324,
-    "z": 5.0,
-    "rx": 0.0,
+    "x": 320.343,
+    "y": 223.87,
+    "z": -80.743,
+    "rx": -84.35,
     "ry": 0.0,
-    "rz": 0.0
+    "rz": 4.82
    },
    "place_from": "mock-up report",
    "confirm": true,
-   "place_note": "the unit's rear face (on its pigtail)",
+   "place_note": "the unit's rear face (DT04-12PC, its mating face at the end of its pigtail leg)",
    "size_mm": {
     "x": 41.0,
     "y": 46.0,
@@ -7370,12 +7428,12 @@
    "bytes": 119824,
    "parent": "display-unit",
    "place": {
-    "x": 314.0,
-    "y": 69.324,
-    "z": 5.0,
-    "rx": 0.0,
+    "x": 320.343,
+    "y": 223.87,
+    "z": -80.743,
+    "rx": -84.35,
     "ry": 0.0,
-    "rz": -180.0
+    "rz": -175.18
    },
    "place_from": "mock-up report",
    "confirm": true,
@@ -12845,11 +12903,6 @@
  "links": [],
  "missing": [
   {
-   "part": "display-unit",
-   "what": "display module (P118, placeholder), BT817 board (P117, placeholder), BT817 parts and CN8 (placeholder), HDMI bridge (P119, placeholder), scaler (P118, placeholder), AEM gauge (DV44, placeholder), gland gauge sensor lead (placeholder)",
-   "why": "placeholder blocks in the mock-up: no model of these parts is in the tree"
-  },
-  {
    "part": "cu-carrier",
    "what": "3D models of J1, J2, J3, U1, U11",
    "why": "kicad-cli found no file for them on this machine (HTSSOP-44-1EP_6.1x14mm_P0.635mm_EP5.2x14mm_Mask4.31x8.26mm.step, Molex_Micro-Fit_3.0_43045-2400_2x12_P3.00mm_Horizontal.step, Molex_Mini-Fit_Jr_5569-04A1_2x02_P4.20mm_Horizontal.step, Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm.step); the boards show their pads"
@@ -12858,16 +12911,12 @@
    "part": "cu-face-board",
    "what": "3D models of U2",
    "why": "kicad-cli found no file for them on this machine (TQFP-48-1EP_7x7mm_P0.5mm_EP4.11x4.11mm.step); the boards show their pads"
-  },
-  {
-   "part": "du-carrier",
-   "what": "3D models of U1",
-   "why": "kicad-cli found no file for them on this machine (Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm.step); the boards show their pads"
   }
  ],
  "notes": [
   "control-unit: seat knob left: bushing 4.9 proud of the face, its nut in a 2.5 counterbore; shaft cut by 7.6 to end 1.7 inside the knob's front (block 02.33)",
   "control-unit: centre knob: bushing 0.4 proud of the face, its nut in a 2.5 counterbore; shaft cut by 8.1 to end 1.7 inside the knob's front (block 02.33)",
+  "display-unit: the box 319.1 x 137 x 42.6 (the face 325.1 x 143), the boards' layer 24.6 to 40.6 behind the face",
   "Every glb is in mm with z up, in the part's own frame; place it at `place` (three.js Euler XYZ, degrees) under its parent, the car's frame for a top-level part (D-418).",
   "No place here is measured: every unit, the PMU, the left plate and every far end is a judgement inside its 00-CAR zone box, confirm until the dash is measured (C4, V-102, V-113).",
   "The boards show every part they draw, DNP ones too - the worst case the mock-ups' fit checks use.",
@@ -12925,7 +12974,7 @@
     "Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm.step"
    ],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "920694f117d23945"
+   "stamp": "c27f7e46aac4242b"
   },
   "cu-face-board": {
    "id": "cu-face-board",
@@ -12968,7 +13017,7 @@
     "TQFP-48-1EP_7x7mm_P0.5mm_EP4.11x4.11mm.step"
    ],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "85b177d92eba40b3"
+   "stamp": "38a1a9e8c2bc910c"
   },
   "cur-board": {
    "id": "cur-board",
@@ -13011,7 +13060,7 @@
     33.12,
     -18.3
    ],
-   "stamp": "4b43d89bf951e01d"
+   "stamp": "12fb29f5c5343653"
   },
   "du-carrier": {
    "id": "du-carrier",
@@ -13054,7 +13103,7 @@
     "Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm.step"
    ],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "aa34dd4d7b4f80f2"
+   "stamp": "09618e7cf0198a10"
   },
   "control-unit": {
    "problems": [],
@@ -13062,7 +13111,7 @@
     "seat knob left: bushing 4.9 proud of the face, its nut in a 2.5 counterbore; shaft cut by 7.6 to end 1.7 inside the knob's front (block 02.33)",
     "centre knob: bushing 0.4 proud of the face, its nut in a 2.5 counterbore; shaft cut by 8.1 to end 1.7 inside the knob's front (block 02.33)"
    ],
-   "bytes": 4369536,
+   "bytes": 4370268,
    "bbox": [
     [
      -23.3,
@@ -13243,94 +13292,186 @@
    "kind": "unit",
    "glb": "control-unit.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/cad/cu-assembly (02-PROJECTS/02-electrical/00-design/control-unit/data/cu_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cu_assembly.py)",
-   "stamp": "153ac4a23644a055"
+   "stamp": "33aec07daf454ce6"
   },
   "display-unit": {
    "problems": [],
-   "notes": [],
-   "bytes": 492288,
+   "notes": [
+    "the box 319.1 x 137 x 42.6 (the face 325.1 x 143), the boards' layer 24.6 to 40.6 behind the face"
+   ],
+   "bytes": 1516804,
    "bbox": [
     [
+     -9.0,
      0.0,
-     0.0,
-     0.0
+     -45.199
     ],
     [
-     317.0,
-     123.809,
-     142.0
+     392.1,
+     232.6,
+     143.0
     ]
    ],
-   "vertices": 16220,
-   "triangles": 16056,
+   "vertices": 49148,
+   "triangles": 63332,
    "face": [
-    317.0,
-    142.0
+    325.1,
+    143.0
    ],
    "nodes": {
     "case": [
      "case:body",
-     "case:front_frame",
+     "case:face",
+     "case:hood",
      "case:lid",
-     "case:rear_plate"
+     "case:wrap"
     ],
     "inside": [
-     "inside:bezel plate (P121)",
-     "inside:display module (P118, placeholder)",
-     "inside:BT817 board (P117, placeholder)",
-     "inside:BT817 parts and CN8 (placeholder)",
-     "inside:HDMI bridge (P119, placeholder)",
-     "inside:scaler (P118, placeholder)",
-     "inside:AEM gauge (DV44, placeholder)",
-     "inside:gland gauge sensor lead (placeholder)"
+     "inside:HannStar HSD123KPW2-D10 glass (00-CAR SP-8279)",
+     "inside:the panel's frame and backlight",
+     "inside:the panel's 50-pin LVDS connector",
+     "inside:ME817EV (P117)",
+     "inside:ME817EV BT817 (QFN-64)",
+     "inside:ME817EV CN1 RGB 50-pin FFC",
+     "inside:ME817EV LVDS 40-pin FFC",
+     "inside:ME817EV CN7 2 x 8 header",
+     "inside:ME817EV CN8 2 x 8 host header",
+     "inside:ME817EV USB-C 1",
+     "inside:ME817EV USB-C 2",
+     "inside:ME817EV flash (SOIC-16)",
+     "inside:ME817EV audio amp",
+     "inside:ME817EV DIP switch",
+     "inside:ME817EV buck inductor",
+     "inside:ME817EV CTP 10-pin x 3",
+     "inside:ME817EV TS CTP 10-pin",
+     "inside:ME817EV standoff M3 x 3",
+     "inside:ME817EV screw M3",
+     "inside:ME817EV standoff M3 x 3",
+     "inside:ME817EV screw M3",
+     "inside:ME817EV standoff M3 x 3",
+     "inside:ME817EV screw M3",
+     "inside:ME817EV standoff M3 x 3",
+     "inside:ME817EV screw M3",
+     "inside:HDMI bridge (P119)",
+     "inside:HDMI bridge HDMI type-A receptacle (Molex 2086581001)",
+     "inside:HDMI bridge FH12-50S (the RGB FFC from CN1)",
+     "inside:HDMI bridge TFP410 (HTQFP-64)",
+     "inside:HDMI bridge AP2112K-3.3",
+     "inside:HDMI bridge standoff M3 x 3",
+     "inside:HDMI bridge screw M3",
+     "inside:HDMI bridge standoff M3 x 3",
+     "inside:HDMI bridge screw M3",
+     "inside:HDMI bridge standoff M3 x 3",
+     "inside:HDMI bridge screw M3",
+     "inside:HDMI bridge standoff M3 x 3",
+     "inside:HDMI bridge screw M3",
+     "inside:scaler (P118)",
+     "inside:scaler HDMI type-A receptacle",
+     "inside:scaler USB-A",
+     "inside:scaler micro-SD slot",
+     "inside:scaler DC jack 5.5 / 2.1",
+     "inside:scaler scaler (QFP-128) and its heatsink",
+     "inside:scaler LVDS out 2 x 15 header",
+     "inside:scaler backlight 6-pin",
+     "inside:scaler keypad 7-pin",
+     "inside:scaler standoff M3 x 3",
+     "inside:scaler screw M3",
+     "inside:scaler standoff M3 x 3",
+     "inside:scaler screw M3",
+     "inside:scaler standoff M3 x 3",
+     "inside:scaler screw M3",
+     "inside:scaler standoff M3 x 3",
+     "inside:scaler screw M3",
+     "inside:LVDS converter (P118)",
+     "inside:LVDS converter 50-pin LVDS FFC to the panel",
+     "inside:LVDS converter 2 x 15 from the scaler",
+     "inside:LVDS converter standoff M3 x 3",
+     "inside:LVDS converter screw M3",
+     "inside:LVDS converter standoff M3 x 3",
+     "inside:LVDS converter screw M3",
+     "inside:DU carrier (P103), its Y116 outline 95 x 74",
+     "inside:carrier standoff M3",
+     "inside:carrier standoff M3",
+     "inside:carrier standoff M3",
+     "inside:carrier standoff M3",
+     "inside:Teensy 4.1 on its low-profile kit (P277 class)",
+     "inside:XIAO ESP32-C3 on its socket (P116)",
+     "inside:LMR36015 buck and its inductor",
+     "inside:68 uF 63 V input capacitor",
+     "inside:TCAN1042 CAN transceiver",
+     "inside:LSM6DSOX IMU board (Adafruit 4517)",
+     "inside:host header to the ME817EV's CN8 (2 x 8 box header)",
+     "inside:Micro-Fit 43045-1212 vertical header (DP-ICU-B inside)",
+     "inside:Micro-Fit 43025-1200 plug, the pigtail's leg B",
+     "inside:Micro-Fit 43045-1212 vertical header (DP-ICU-C inside)",
+     "inside:Micro-Fit 43025-1200 plug, the pigtail's leg C",
+     "inside:RGB 50-way 0.5 mm FFC, ME817EV CN1 to the bridge (P119)",
+     "inside:HDMI male-to-male coupler, bridge to scaler (confirm one for the 12 mm gap)",
+     "inside:LVDS 50-way FFC, the converter to the panel (in the standoffs' gap, through the tray's slot)",
+     "inside:scaler 12 V feed wire",
+     "inside:scaler 12 V feed wire",
+     "inside:host ribbon, 16-way 1.27 mm, the carrier to the ME817EV's CN8",
+     "inside:the Teensy's USB lead inside the case (micro-B to USB-C, D-742)",
+     "inside:XIAO ESP32-C3 FPC antenna on the lid's inside",
+     "inside:antenna coax (U.FL)",
+     "inside:DU pigtail trunk (sleeved 14 conductors and the USB lead)",
+     "inside:DU pigtail leg B",
+     "inside:DU pigtail leg C",
+     "inside:Teensy USB lead on toward the glovebox hub",
+     "inside:Teensy USB lead's plug, USB-C at the hub (D-742)"
     ]
    },
-   "left_to_children": 169,
+   "left_to_children": 0,
    "connectors": [
     {
-     "code": "DP-ICU",
+     "code": "DP-ICU-B",
      "at": [
-      244.0,
-      69.324,
-      5.0
+      289.7643089078342,
+      211.04660171548332,
+      -31.207283363641977
      ],
-     "part": "DRC13-24PA",
-     "tip_y": 69.324,
-     "rx": 0.0,
-     "rz": 0.0,
-     "note": "DRC13-24PA, the rear plate's outer face at the cut-out's centre (lower row)"
+     "part": "DT04-12PB",
+     "tip_y": 211.04660171548332,
+     "rx": -82.97,
+     "rz": -1.29,
+     "note": "DT04-12PB, its mating face at the end of its pigtail leg"
+    },
+    {
+     "code": "DP-ICU-C",
+     "at": [
+      320.34319676519306,
+      223.8697215196054,
+      -80.7434215404584
+     ],
+     "part": "DT04-12PC",
+     "tip_y": 223.8697215196054,
+     "rx": -84.35,
+     "rz": 4.82,
+     "note": "DT04-12PC, its mating face at the end of its pigtail leg"
     }
    ],
    "boards": {
     "carrier": {
      "move": [
-      399.0,
-      97.809,
-      -40.618
+      221.5,
+      24.6,
+      8.5
      ],
-     "turn": 180,
-     "tilt": 90
+     "turn": 0,
+     "tilt": -90
     }
    },
-   "placeholders": [
-    "display module (P118, placeholder)",
-    "BT817 board (P117, placeholder)",
-    "BT817 parts and CN8 (placeholder)",
-    "HDMI bridge (P119, placeholder)",
-    "scaler (P118, placeholder)",
-    "AEM gauge (DV44, placeholder)",
-    "gland gauge sensor lead (placeholder)"
-   ],
+   "placeholders": [],
    "id": "display-unit",
    "kind": "unit",
    "glb": "display-unit.glb",
    "source": "02-PROJECTS/02-electrical/00-design/display-unit/cad/du-assembly (02-PROJECTS/02-electrical/00-design/display-unit/data/du_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/du_assembly.py)",
-   "stamp": "d2751b4ce5ae19e7"
+   "stamp": "92a7f45f3181c9a2"
   },
   "cur": {
    "problems": [],
    "notes": [],
-   "bytes": 270112,
+   "bytes": 270840,
    "bbox": [
     [
      -5.4,
@@ -13411,7 +13552,7 @@
    "kind": "unit",
    "glb": "cur.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/cad/cur-assembly (02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/data/cur_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cur_assembly.py)",
-   "stamp": "0b215c900fa5bd37"
+   "stamp": "8915b0011bc4d0bd"
   },
   "pmu": {
    "problems": [],
@@ -13465,7 +13606,7 @@
    "kind": "module",
    "glb": "pmu.glb",
    "source": "02-PROJECTS/02-electrical/00-design/distribution-panel/vendor/PMU CAD info/PMU-24.STEP",
-   "stamp": "350733a3a59031dd"
+   "stamp": "53bcfc0ec2d1447b"
   }
  },
  "legs": [
@@ -16017,12 +16158,12 @@
      "z": 690.0
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -800.0,
      "z": 690.0
     },
     {
-     "x": -279.3,
+     "x": -236.7,
      "y": -800.0,
      "z": 690.0
     },
@@ -16462,39 +16603,39 @@
      "housing": "DP-ICU-C",
      "path": [
       {
-       "x": -209.3,
+       "x": -210.3,
        "y": -800.0,
        "z": 690.0
       },
       {
-       "x": -209.3,
-       "y": -927.3,
-       "z": 690.0
+       "x": -210.3,
+       "y": -800.0,
+       "z": 599.0
       },
       {
-       "x": -209.3,
-       "y": -932.3,
-       "z": 690.7
+       "x": -210.3,
+       "y": -800.5,
+       "z": 595.2
       },
       {
-       "x": -209.3,
-       "y": -935.8,
-       "z": 692.8
+       "x": -210.3,
+       "y": -802.2,
+       "z": 592.5
       },
       {
-       "x": -209.3,
-       "y": -938.0,
-       "z": 696.4
+       "x": -210.3,
+       "y": -804.9,
+       "z": 590.8
       },
       {
-       "x": -209.3,
-       "y": -938.7,
-       "z": 701.3
+       "x": -210.3,
+       "y": -808.7,
+       "z": 590.3
       },
       {
-       "x": -209.3,
-       "y": -938.7,
-       "z": 715.2
+       "x": -210.3,
+       "y": -819.3,
+       "z": 590.3
       }
      ],
      "radius_mm": 3.4,
@@ -16506,39 +16647,39 @@
      "housing": "DP-ICU-B",
      "path": [
       {
-       "x": -279.3,
+       "x": -236.7,
        "y": -800.0,
        "z": 690.0
       },
       {
-       "x": -279.3,
-       "y": -927.3,
-       "z": 690.0
+       "x": -236.7,
+       "y": -800.0,
+       "z": 653.8
       },
       {
-       "x": -279.3,
-       "y": -932.3,
-       "z": 690.7
+       "x": -236.7,
+       "y": -800.9,
+       "z": 647.7
       },
       {
-       "x": -279.3,
-       "y": -935.8,
-       "z": 692.8
+       "x": -236.7,
+       "y": -803.5,
+       "z": 643.3
       },
       {
-       "x": -279.3,
-       "y": -938.0,
-       "z": 696.4
+       "x": -236.7,
+       "y": -807.9,
+       "z": 640.7
       },
       {
-       "x": -279.3,
-       "y": -938.7,
-       "z": 701.3
+       "x": -236.7,
+       "y": -814.0,
+       "z": 639.8
       },
       {
-       "x": -279.3,
-       "y": -938.7,
-       "z": 715.2
+       "x": -236.7,
+       "y": -831.2,
+       "z": 639.8
       }
      ],
      "radius_mm": 3.0,
@@ -17486,7 +17627,7 @@
        "z": 690.0
       },
       {
-       "x": -209.3,
+       "x": -210.3,
        "y": -800.0,
        "z": 690.0
       }
@@ -17497,12 +17638,12 @@
     {
      "path": [
       {
-       "x": -209.3,
+       "x": -210.3,
        "y": -800.0,
        "z": 690.0
       },
       {
-       "x": -279.3,
+       "x": -236.7,
        "y": -800.0,
        "z": 690.0
       }
@@ -17513,7 +17654,7 @@
     {
      "path": [
       {
-       "x": -279.3,
+       "x": -236.7,
        "y": -800.0,
        "z": 690.0
       },
@@ -36414,12 +36555,12 @@
      "z": 686.2
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -799.0,
      "z": 686.2
     },
     {
-     "x": -279.3,
+     "x": -236.7,
      "y": -799.0,
      "z": 686.2
     },
@@ -36645,12 +36786,12 @@
      "z": 687.3
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -796.7,
      "z": 687.3
     },
     {
-     "x": -279.3,
+     "x": -236.7,
      "y": -796.7,
      "z": 687.3
     },
@@ -65331,12 +65472,12 @@
      "z": 695.1
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -802.4,
      "z": 695.1
     },
     {
-     "x": -279.3,
+     "x": -236.7,
      "y": -802.4,
      "z": 695.1
     },
@@ -65528,12 +65669,12 @@
      "z": 687.2
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -795.7,
      "z": 687.2
     },
     {
-     "x": -279.3,
+     "x": -236.7,
      "y": -795.7,
      "z": 687.2
     },
@@ -65740,12 +65881,12 @@
      "z": 687.9
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -794.4,
      "z": 687.9
     },
     {
-     "x": -279.3,
+     "x": -236.7,
      "y": -794.4,
      "z": 687.9
     },
@@ -65942,12 +66083,12 @@
      "z": 685.9
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -795.3,
      "z": 685.9
     },
     {
-     "x": -279.3,
+     "x": -236.7,
      "y": -795.3,
      "z": 685.9
     },
@@ -66154,12 +66295,12 @@
      "z": 688.8
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -806.6,
      "z": 688.8
     },
     {
-     "x": -279.3,
+     "x": -236.7,
      "y": -806.6,
      "z": 688.8
     },
@@ -66351,12 +66492,12 @@
      "z": 689.8
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -804.5,
      "z": 689.8
     },
     {
-     "x": -279.3,
+     "x": -236.7,
      "y": -804.5,
      "z": 689.8
     },
@@ -66822,12 +66963,12 @@
      "z": 696.1
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -800.6,
      "z": 696.1
     },
     {
-     "x": -279.3,
+     "x": -236.7,
      "y": -800.6,
      "z": 696.1
     },
@@ -67024,12 +67165,12 @@
      "z": 693.3
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -801.8,
      "z": 693.3
     },
     {
-     "x": -279.3,
+     "x": -236.7,
      "y": -801.8,
      "z": 693.3
     },
@@ -67226,12 +67367,12 @@
      "z": 688.4
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -796.1,
      "z": 688.4
     },
     {
-     "x": -279.3,
+     "x": -236.7,
      "y": -796.1,
      "z": 688.4
     },
@@ -67428,12 +67569,12 @@
      "z": 686.9
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -793.5,
      "z": 686.9
     },
     {
-     "x": -279.3,
+     "x": -236.7,
      "y": -793.5,
      "z": 686.9
     },
@@ -67610,12 +67751,12 @@
      "z": 686.9
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -793.5,
      "z": 686.9
     },
     {
-     "x": -279.3,
+     "x": -236.7,
      "y": -793.5,
      "z": 686.9
     },
@@ -67797,12 +67938,12 @@
      "z": 686.2
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -796.8,
      "z": 686.2
     },
     {
-     "x": -279.3,
+     "x": -236.7,
      "y": -796.8,
      "z": 686.2
     },
@@ -68321,12 +68462,12 @@
      "z": 694.1
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -804.9,
      "z": 694.1
     },
     {
-     "x": -279.3,
+     "x": -236.7,
      "y": -804.9,
      "z": 694.1
     },
@@ -81278,54 +81419,54 @@
      "z": 691.0
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -807.8,
      "z": 691.0
     },
     {
-     "x": -273.8,
-     "y": -805.5,
-     "z": 691.0
-    },
-    {
-     "x": -278.7,
-     "y": -927.3,
-     "z": 690.0
-    },
-    {
-     "x": -278.7,
-     "y": -932.3,
+     "x": -237.4,
+     "y": -807.8,
      "z": 690.7
     },
     {
-     "x": -278.7,
-     "y": -935.9,
-     "z": 692.8
+     "x": -237.1,
+     "y": -803.5,
+     "z": 654.1
     },
     {
-     "x": -278.7,
-     "y": -938.0,
-     "z": 696.4
+     "x": -237.0,
+     "y": -803.4,
+     "z": 648.6
     },
     {
-     "x": -278.7,
-     "y": -938.7,
-     "z": 701.3
+     "x": -236.9,
+     "y": -805.0,
+     "z": 644.8
     },
     {
-     "x": -278.7,
-     "y": -938.7,
-     "z": 715.2
+     "x": -236.8,
+     "y": -808.4,
+     "z": 642.1
     },
     {
-     "x": -268.2,
-     "y": -940.7,
-     "z": 719.8
+     "x": -236.7,
+     "y": -814.1,
+     "z": 640.5
     },
     {
-     "x": -268.2,
-     "y": -976.7,
-     "z": 719.8
+     "x": -236.7,
+     "y": -831.2,
+     "z": 640.4
+    },
+    {
+     "x": -225.6,
+     "y": -826.9,
+     "z": 642.6
+    },
+    {
+     "x": -226.4,
+     "y": -831.3,
+     "z": 678.3
     }
    ]
   },
@@ -81475,54 +81616,54 @@
      "z": 691.7
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -806.5,
      "z": 691.7
     },
     {
-     "x": -274.7,
-     "y": -804.6,
-     "z": 691.7
+     "x": -237.9,
+     "y": -806.5,
+     "z": 691.2
     },
     {
-     "x": -280.0,
-     "y": -927.3,
-     "z": 690.7
+     "x": -237.8,
+     "y": -802.1,
+     "z": 654.0
     },
     {
-     "x": -280.0,
-     "y": -932.1,
-     "z": 691.4
+     "x": -237.7,
+     "y": -802.2,
+     "z": 648.2
     },
     {
-     "x": -280.0,
-     "y": -935.3,
-     "z": 693.3
+     "x": -237.6,
+     "y": -804.1,
+     "z": 643.9
     },
     {
-     "x": -280.0,
-     "y": -937.3,
-     "z": 696.6
+     "x": -237.5,
+     "y": -807.9,
+     "z": 640.8
     },
     {
-     "x": -280.0,
-     "y": -938.0,
-     "z": 701.4
+     "x": -237.4,
+     "y": -814.0,
+     "z": 639.2
     },
     {
-     "x": -280.0,
-     "y": -938.0,
-     "z": 715.2
+     "x": -237.4,
+     "y": -831.2,
+     "z": 639.1
     },
     {
-     "x": -272.6,
-     "y": -940.7,
-     "z": 719.8
+     "x": -230.1,
+     "y": -826.9,
+     "z": 642.5
     },
     {
-     "x": -272.6,
-     "y": -976.7,
-     "z": 719.8
+     "x": -230.9,
+     "y": -831.3,
+     "z": 678.2
     }
    ]
   },
@@ -81667,54 +81808,54 @@
      "z": 689.7
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -807.4,
      "z": 689.7
     },
     {
-     "x": -274.1,
-     "y": -805.2,
-     "z": 689.7
+     "x": -236.5,
+     "y": -807.4,
+     "z": 689.8
     },
     {
-     "x": -279.3,
-     "y": -927.4,
-     "z": 688.7
+     "x": -235.8,
+     "y": -803.0,
+     "z": 654.0
     },
     {
-     "x": -279.3,
-     "y": -932.7,
-     "z": 689.5
+     "x": -235.7,
+     "y": -803.0,
+     "z": 648.4
     },
     {
-     "x": -279.3,
-     "y": -936.8,
-     "z": 691.9
+     "x": -235.6,
+     "y": -804.7,
+     "z": 644.5
     },
     {
-     "x": -279.3,
-     "y": -939.2,
-     "z": 695.9
+     "x": -235.5,
+     "y": -808.2,
+     "z": 641.6
     },
     {
-     "x": -279.3,
-     "y": -940.0,
-     "z": 701.2
+     "x": -235.4,
+     "y": -814.0,
+     "z": 640.1
     },
     {
-     "x": -279.3,
-     "y": -940.0,
-     "z": 715.2
+     "x": -235.4,
+     "y": -831.2,
+     "z": 639.9
     },
     {
-     "x": -277.1,
-     "y": -940.7,
-     "z": 719.8
+     "x": -234.5,
+     "y": -826.9,
+     "z": 642.4
     },
     {
-     "x": -277.1,
-     "y": -976.7,
-     "z": 719.8
+     "x": -235.3,
+     "y": -831.3,
+     "z": 678.1
     }
    ]
   },
@@ -81864,54 +82005,54 @@
      "z": 692.2
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -808.2,
      "z": 692.2
     },
     {
-     "x": -273.5,
-     "y": -805.8,
-     "z": 692.2
+     "x": -238.3,
+     "y": -808.2,
+     "z": 691.5
     },
     {
-     "x": -278.3,
-     "y": -927.3,
-     "z": 691.1
+     "x": -238.3,
+     "y": -803.8,
+     "z": 654.1
     },
     {
-     "x": -278.3,
-     "y": -931.9,
-     "z": 691.8
+     "x": -238.2,
+     "y": -803.8,
+     "z": 648.7
     },
     {
-     "x": -278.3,
-     "y": -935.0,
-     "z": 693.7
+     "x": -238.1,
+     "y": -805.2,
+     "z": 645.0
     },
     {
-     "x": -278.3,
-     "y": -936.9,
-     "z": 696.8
+     "x": -238.0,
+     "y": -808.5,
+     "z": 642.4
     },
     {
-     "x": -278.3,
-     "y": -937.5,
-     "z": 701.4
+     "x": -237.9,
+     "y": -814.1,
+     "z": 640.9
     },
     {
-     "x": -278.3,
-     "y": -937.5,
-     "z": 715.2
+     "x": -237.9,
+     "y": -831.2,
+     "z": 640.7
     },
     {
-     "x": -281.5,
-     "y": -940.7,
-     "z": 719.8
+     "x": -239.0,
+     "y": -826.9,
+     "z": 642.3
     },
     {
-     "x": -281.5,
-     "y": -976.7,
-     "z": 719.8
+     "x": -239.8,
+     "y": -831.3,
+     "z": 678.0
     }
    ]
   },
@@ -82061,54 +82202,54 @@
      "z": 690.7
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -805.6,
      "z": 690.7
     },
     {
-     "x": -275.4,
-     "y": -803.9,
-     "z": 690.7
-    },
-    {
-     "x": -281.0,
-     "y": -927.3,
-     "z": 689.8
-    },
-    {
-     "x": -281.0,
-     "y": -932.4,
+     "x": -237.2,
+     "y": -805.6,
      "z": 690.5
     },
     {
-     "x": -281.0,
-     "y": -936.0,
-     "z": 692.7
+     "x": -236.8,
+     "y": -801.2,
+     "z": 653.9
     },
     {
-     "x": -281.0,
-     "y": -938.2,
-     "z": 696.3
+     "x": -236.7,
+     "y": -801.3,
+     "z": 647.8
     },
     {
-     "x": -281.0,
-     "y": -938.9,
-     "z": 701.3
+     "x": -236.6,
+     "y": -803.4,
+     "z": 643.2
     },
     {
-     "x": -281.0,
-     "y": -938.9,
-     "z": 715.2
+     "x": -236.5,
+     "y": -807.6,
+     "z": 639.9
     },
     {
-     "x": -286.0,
-     "y": -940.7,
-     "z": 719.8
+     "x": -236.4,
+     "y": -813.9,
+     "z": 638.2
     },
     {
-     "x": -286.0,
-     "y": -976.7,
-     "z": 719.8
+     "x": -236.4,
+     "y": -831.2,
+     "z": 638.1
+    },
+    {
+     "x": -243.4,
+     "y": -826.9,
+     "z": 642.2
+    },
+    {
+     "x": -244.2,
+     "y": -831.3,
+     "z": 677.9
     }
    ]
   },
@@ -82253,54 +82394,54 @@
      "z": 689.9
     },
     {
-     "x": -209.3,
+     "x": -210.3,
      "y": -808.9,
      "z": 689.9
     },
     {
-     "x": -273.0,
-     "y": -806.3,
-     "z": 689.9
+     "x": -236.7,
+     "y": -808.9,
+     "z": 690.0
     },
     {
-     "x": -277.8,
-     "y": -927.4,
-     "z": 688.9
+     "x": -236.1,
+     "y": -804.5,
+     "z": 654.1
     },
     {
-     "x": -277.8,
-     "y": -932.7,
-     "z": 689.6
+     "x": -236.0,
+     "y": -804.4,
+     "z": 648.9
     },
     {
-     "x": -277.8,
-     "y": -936.6,
-     "z": 692.0
+     "x": -235.9,
+     "y": -805.7,
+     "z": 645.5
     },
     {
-     "x": -277.7,
-     "y": -939.0,
-     "z": 696.0
+     "x": -235.8,
+     "y": -808.7,
+     "z": 643.0
     },
     {
-     "x": -277.7,
-     "y": -939.8,
-     "z": 701.3
+     "x": -235.7,
+     "y": -814.2,
+     "z": 641.6
     },
     {
-     "x": -277.7,
-     "y": -939.8,
-     "z": 715.2
+     "x": -235.7,
+     "y": -831.2,
+     "z": 641.4
     },
     {
-     "x": -290.4,
-     "y": -940.7,
-     "z": 719.8
+     "x": -247.9,
+     "y": -826.9,
+     "z": 642.1
     },
     {
-     "x": -290.4,
-     "y": -976.7,
-     "z": 719.8
+     "x": -248.7,
+     "y": -831.3,
+     "z": 677.8
     }
    ]
   },
@@ -82450,49 +82591,49 @@
      "z": 694.3
     },
     {
-     "x": -213.2,
-     "y": -796.1,
-     "z": 694.3
+     "x": -213.3,
+     "y": -794.4,
+     "z": 693.0
     },
     {
-     "x": -208.7,
-     "y": -927.3,
-     "z": 690.0
+     "x": -210.3,
+     "y": -800.6,
+     "z": 599.0
     },
     {
-     "x": -208.7,
-     "y": -932.3,
-     "z": 690.7
+     "x": -210.3,
+     "y": -801.1,
+     "z": 595.4
     },
     {
-     "x": -208.7,
-     "y": -935.9,
-     "z": 692.8
+     "x": -210.3,
+     "y": -802.6,
+     "z": 592.9
     },
     {
-     "x": -208.7,
-     "y": -938.0,
-     "z": 696.4
+     "x": -210.3,
+     "y": -805.1,
+     "z": 591.4
     },
     {
-     "x": -208.7,
-     "y": -938.7,
-     "z": 701.3
+     "x": -210.3,
+     "y": -808.7,
+     "z": 590.9
     },
     {
-     "x": -208.7,
-     "y": -938.7,
-     "z": 715.2
+     "x": -210.3,
+     "y": -819.3,
+     "z": 590.9
     },
     {
-     "x": -198.2,
-     "y": -940.7,
-     "z": 719.8
+     "x": -199.0,
+     "y": -814.9,
+     "z": 591.8
     },
     {
-     "x": -198.2,
-     "y": -976.7,
-     "z": 719.8
+     "x": -196.0,
+     "y": -818.4,
+     "z": 627.5
     }
    ]
   },
@@ -82632,49 +82773,49 @@
      "z": 695.0
     },
     {
-     "x": -214.2,
-     "y": -795.1,
-     "z": 695.0
+     "x": -213.8,
+     "y": -793.1,
+     "z": 693.5
     },
     {
-     "x": -210.0,
-     "y": -927.3,
-     "z": 690.8
+     "x": -211.0,
+     "y": -799.2,
+     "z": 598.9
     },
     {
-     "x": -210.0,
-     "y": -932.0,
-     "z": 691.4
+     "x": -211.0,
+     "y": -799.8,
+     "z": 594.9
     },
     {
-     "x": -210.0,
-     "y": -935.3,
-     "z": 693.4
+     "x": -211.0,
+     "y": -801.6,
+     "z": 591.9
     },
     {
-     "x": -210.0,
-     "y": -937.3,
-     "z": 696.6
+     "x": -211.0,
+     "y": -804.6,
+     "z": 590.1
     },
     {
-     "x": -210.0,
-     "y": -937.9,
-     "z": 701.4
+     "x": -211.0,
+     "y": -808.6,
+     "z": 589.5
     },
     {
-     "x": -210.0,
-     "y": -937.9,
-     "z": 715.2
+     "x": -211.0,
+     "y": -819.3,
+     "z": 589.5
     },
     {
-     "x": -202.6,
-     "y": -940.7,
-     "z": 719.8
+     "x": -203.5,
+     "y": -814.9,
+     "z": 592.2
     },
     {
-     "x": -202.6,
-     "y": -976.7,
-     "z": 719.8
+     "x": -200.4,
+     "y": -818.4,
+     "z": 627.9
     }
    ]
   },
@@ -82824,49 +82965,49 @@
      "z": 692.9
     },
     {
-     "x": -213.6,
-     "y": -795.7,
-     "z": 692.9
+     "x": -212.4,
+     "y": -794.0,
+     "z": 692.1
     },
     {
-     "x": -209.3,
-     "y": -927.4,
-     "z": 688.7
+     "x": -208.9,
+     "y": -800.1,
+     "z": 599.0
     },
     {
-     "x": -209.3,
-     "y": -932.7,
-     "z": 689.4
+     "x": -208.9,
+     "y": -800.7,
+     "z": 595.2
     },
     {
-     "x": -209.3,
-     "y": -936.8,
-     "z": 691.9
+     "x": -208.9,
+     "y": -802.3,
+     "z": 592.5
     },
     {
-     "x": -209.3,
-     "y": -939.2,
-     "z": 695.9
+     "x": -208.9,
+     "y": -804.9,
+     "z": 590.9
     },
     {
-     "x": -209.3,
-     "y": -940.0,
-     "z": 701.2
+     "x": -208.9,
+     "y": -808.7,
+     "z": 590.4
     },
     {
-     "x": -209.3,
-     "y": -940.0,
-     "z": 715.2
+     "x": -208.9,
+     "y": -819.3,
+     "z": 590.4
     },
     {
-     "x": -207.1,
-     "y": -940.7,
-     "z": 719.8
+     "x": -207.9,
+     "y": -814.9,
+     "z": 592.5
     },
     {
-     "x": -207.1,
-     "y": -976.7,
-     "z": 719.8
+     "x": -204.9,
+     "y": -818.5,
+     "z": 628.2
     }
    ]
   },
@@ -83016,49 +83157,49 @@
      "z": 695.5
     },
     {
-     "x": -213.0,
-     "y": -796.3,
-     "z": 695.5
-    },
-    {
-     "x": -208.2,
-     "y": -927.3,
-     "z": 691.2
-    },
-    {
-     "x": -208.3,
-     "y": -931.9,
-     "z": 691.8
-    },
-    {
-     "x": -208.3,
-     "y": -935.0,
-     "z": 693.7
-    },
-    {
-     "x": -208.3,
-     "y": -936.8,
-     "z": 696.8
-    },
-    {
-     "x": -208.3,
-     "y": -937.5,
-     "z": 701.4
-    },
-    {
-     "x": -208.3,
-     "y": -937.5,
-     "z": 715.2
+     "x": -214.2,
+     "y": -794.8,
+     "z": 693.9
     },
     {
      "x": -211.5,
-     "y": -940.7,
-     "z": 719.8
+     "y": -801.0,
+     "z": 599.0
     },
     {
      "x": -211.5,
-     "y": -976.7,
-     "z": 719.8
+     "y": -801.5,
+     "z": 595.5
+    },
+    {
+     "x": -211.5,
+     "y": -802.9,
+     "z": 593.1
+    },
+    {
+     "x": -211.5,
+     "y": -805.2,
+     "z": 591.7
+    },
+    {
+     "x": -211.5,
+     "y": -808.8,
+     "z": 591.2
+    },
+    {
+     "x": -211.5,
+     "y": -819.3,
+     "z": 591.2
+    },
+    {
+     "x": -212.3,
+     "y": -815.0,
+     "z": 592.9
+    },
+    {
+     "x": -209.3,
+     "y": -818.5,
+     "z": 628.6
     }
    ]
   },
@@ -83198,49 +83339,49 @@
      "z": 694.0
     },
     {
-     "x": -214.9,
-     "y": -794.4,
-     "z": 694.0
+     "x": -213.1,
+     "y": -792.1,
+     "z": 692.8
     },
     {
-     "x": -211.1,
-     "y": -927.3,
-     "z": 689.8
+     "x": -210.0,
+     "y": -798.2,
+     "z": 598.8
     },
     {
-     "x": -211.1,
-     "y": -932.4,
-     "z": 690.5
+     "x": -210.0,
+     "y": -798.9,
+     "z": 594.6
     },
     {
-     "x": -211.1,
-     "y": -936.0,
-     "z": 692.7
+     "x": -210.0,
+     "y": -800.9,
+     "z": 591.2
     },
     {
-     "x": -211.1,
-     "y": -938.2,
-     "z": 696.3
+     "x": -210.0,
+     "y": -804.3,
+     "z": 589.2
     },
     {
-     "x": -211.1,
-     "y": -938.9,
-     "z": 701.3
+     "x": -210.0,
+     "y": -808.6,
+     "z": 588.5
     },
     {
-     "x": -211.1,
-     "y": -938.9,
-     "z": 715.2
+     "x": -210.0,
+     "y": -819.3,
+     "z": 588.5
     },
     {
-     "x": -216.0,
-     "y": -940.7,
-     "z": 719.8
+     "x": -216.8,
+     "y": -815.0,
+     "z": 593.3
     },
     {
-     "x": -216.0,
-     "y": -976.7,
-     "z": 719.8
+     "x": -213.7,
+     "y": -818.5,
+     "z": 629.0
     }
    ]
   },
@@ -83390,49 +83531,49 @@
      "z": 693.2
     },
     {
-     "x": -212.5,
-     "y": -796.8,
-     "z": 693.2
+     "x": -212.6,
+     "y": -795.5,
+     "z": 692.3
     },
     {
-     "x": -207.7,
-     "y": -927.4,
-     "z": 688.8
+     "x": -209.2,
+     "y": -801.7,
+     "z": 599.1
     },
     {
-     "x": -207.7,
-     "y": -932.7,
-     "z": 689.6
+     "x": -209.2,
+     "y": -802.1,
+     "z": 595.7
     },
     {
-     "x": -207.7,
-     "y": -936.7,
-     "z": 692.0
+     "x": -209.2,
+     "y": -803.4,
+     "z": 593.6
     },
     {
-     "x": -207.7,
-     "y": -939.1,
-     "z": 696.0
+     "x": -209.2,
+     "y": -805.4,
+     "z": 592.4
     },
     {
-     "x": -207.7,
-     "y": -939.8,
-     "z": 701.3
+     "x": -209.2,
+     "y": -808.8,
+     "z": 592.0
     },
     {
-     "x": -207.7,
-     "y": -939.8,
-     "z": 715.2
+     "x": -209.2,
+     "y": -819.3,
+     "z": 592.0
     },
     {
-     "x": -220.4,
-     "y": -940.7,
-     "z": 719.8
+     "x": -221.2,
+     "y": -815.1,
+     "z": 593.6
     },
     {
-     "x": -220.4,
-     "y": -976.7,
-     "z": 719.8
+     "x": -218.2,
+     "y": -818.6,
+     "z": 629.3
     }
    ]
   },
@@ -83577,49 +83718,49 @@
      "z": 696.4
     },
     {
-     "x": -214.0,
-     "y": -795.3,
-     "z": 696.4
+     "x": -214.8,
+     "y": -793.3,
+     "z": 694.5
     },
     {
-     "x": -209.7,
-     "y": -927.2,
-     "z": 692.1
+     "x": -212.4,
+     "y": -799.4,
+     "z": 598.9
     },
     {
-     "x": -209.7,
-     "y": -931.6,
-     "z": 692.7
+     "x": -212.4,
+     "y": -800.0,
+     "z": 595.0
     },
     {
-     "x": -209.7,
-     "y": -934.3,
-     "z": 694.3
+     "x": -212.4,
+     "y": -801.8,
+     "z": 592.1
     },
     {
-     "x": -209.7,
-     "y": -936.0,
-     "z": 697.1
+     "x": -212.4,
+     "y": -804.7,
+     "z": 590.3
     },
     {
-     "x": -209.7,
-     "y": -936.6,
-     "z": 701.5
+     "x": -212.4,
+     "y": -808.6,
+     "z": 589.7
     },
     {
-     "x": -209.7,
-     "y": -936.6,
-     "z": 715.2
+     "x": -212.4,
+     "y": -819.3,
+     "z": 589.7
     },
     {
-     "x": -198.2,
-     "y": -940.7,
-     "z": 710.6
+     "x": -199.0,
+     "y": -823.9,
+     "z": 590.9
     },
     {
-     "x": -198.2,
-     "y": -976.7,
-     "z": 710.6
+     "x": -196.0,
+     "y": -827.5,
+     "z": 626.6
     }
    ]
   },
@@ -83759,49 +83900,49 @@
      "z": 692.2
     },
     {
-     "x": -214.4,
-     "y": -794.9,
-     "z": 692.2
+     "x": -211.9,
+     "y": -792.8,
+     "z": 691.6
     },
     {
-     "x": -210.5,
-     "y": -927.5,
-     "z": 688.0
+     "x": -208.2,
+     "y": -798.9,
+     "z": 598.9
     },
     {
-     "x": -210.5,
-     "y": -933.0,
-     "z": 688.8
+     "x": -208.2,
+     "y": -799.5,
+     "z": 594.8
     },
     {
-     "x": -210.5,
-     "y": -937.2,
-     "z": 691.4
+     "x": -208.2,
+     "y": -801.4,
+     "z": 591.7
     },
     {
-     "x": -210.5,
-     "y": -939.9,
-     "z": 695.7
+     "x": -208.2,
+     "y": -804.5,
+     "z": 589.8
     },
     {
-     "x": -210.5,
-     "y": -940.7,
-     "z": 701.2
+     "x": -208.2,
+     "y": -808.6,
+     "z": 589.2
     },
     {
-     "x": -210.5,
-     "y": -940.7,
-     "z": 715.2
+     "x": -208.2,
+     "y": -819.3,
+     "z": 589.2
     },
     {
-     "x": -202.6,
-     "y": -940.7,
-     "z": 710.6
+     "x": -203.5,
+     "y": -824.0,
+     "z": 591.3
     },
     {
-     "x": -202.6,
-     "y": -976.7,
-     "z": 710.6
+     "x": -200.4,
+     "y": -827.5,
+     "z": 627.0
     }
    ]
   },
@@ -99481,9 +99622,7 @@
    "holds": "the 12.3-inch display, the BT817 board, the HDMI bridge and the DU carrier (ICU in the tables, D-496) lying flat beside one another behind it (D-724), the radio; no gauge (01-engine D-723)",
    "joins": "DP-ICU-B and DP-ICU-C, two DT 12s keyed B and C on a sealed pigtail (D-724); the shielded USB lead to the glovebox hub beside it (D-725); no gland",
    "where": "the binnacle aperture",
-   "items": [
-    "du-carrier"
-   ],
+   "items": [],
    "ports": [
     "DP-ICU-B",
     "DP-ICU-C"
@@ -99623,7 +99762,7 @@
   },
   {
    "device": "P116",
-   "why": "inside du-carrier: that part's glb draws it"
+   "why": "inside display-unit: that part's glb draws it"
   },
   {
    "device": "P117",
@@ -99631,7 +99770,7 @@
   },
   {
    "device": "P142",
-   "why": "inside du-carrier: that part's glb draws it"
+   "why": "inside display-unit: that part's glb draws it"
   },
   {
    "device": "P142",
@@ -99647,5 +99786,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "f5643faba3a875ea"
+ "record_stamp": "5a73bf3b5a316d45"
 }

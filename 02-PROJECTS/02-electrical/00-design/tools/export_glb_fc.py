@@ -75,13 +75,23 @@ UNIT_COLOURS = [
     ("wire", (0.75, 0.15, 0.12, 1.0), 0.0, 0.5),          # loose single wires
     ("ffc", (0.85, 0.62, 0.25, 1.0), 0.0, 0.4),           # a flat-flex's polyimide
     ("charger", (0.07, 0.30, 0.17, 1.0), 0.0, 0.55),      # a bought module's board
+    ("chip", (0.05, 0.05, 0.06, 1.0), 0.0, 0.45),         # an IC's moulded body, an inductor
+    ("blacknylon", (0.07, 0.07, 0.08, 1.0), 0.0, 0.65),   # Micro-Fit 3.0 housings, box headers, FFC sockets
+    ("ribbon", (0.58, 0.59, 0.62, 1.0), 0.0, 0.7),        # a grey IDC ribbon
+    ("panel", (0.55, 0.56, 0.58, 1.0), 0.7, 0.45),        # a display's sheet-steel back
+    ("screen", (0.01, 0.012, 0.018, 1.0), 0.0, 0.06),     # a display's glass, off: near black and glossy
 ]
 # A mock-up's own `colour` on an inside solid (cu_assembly.py), to a material above
 COLOUR_OF = {"knob": "face", "cap": "face", "bezel": "face", "rocker": "face", "trim": "face", "boot": "printed",
              "bracket": "bracket", "ghost": "ghost", "wire": "wire", "ffc": "ffc", "charger": "charger",
              "light": "light", "metal": "metal", "brass": "brass", "cable": "cable", "drc": "connector",
              "plug": "nylon", "encoder": "metal", "switch": "control", "usb": "metal", "screen": "glass",
-             "flex": "hardware", "teensy": "board", "board": "board"}
+             "flex": "hardware", "teensy": "board", "board": "board",
+             # the DU's (du_assembly.py)
+             "glass": "screen", "chip": "chip", "ffcconn": "blacknylon", "header": "blacknylon", "nylon": "blacknylon",
+             "usbc": "metal", "usba": "metal", "hdmi": "metal", "jack": "chip", "heatsink": "chip", "bt817": "board",
+             "scaler": "board", "cap": "metal", "ribbon": "ribbon", "antenna": "ffc", "dt": "connector",
+             "panel": "panel"}
 
 
 def unit_colour(name):
@@ -153,7 +163,7 @@ def run_unit():
         nodes.append({"name": nn, "prims": mesh_faces(case[name], lin, ang,
                                                       default=mat_ix.get({"wrap": "wrap", "stitching": "stitch",
                                                                           "face": "printed", "body": "printed",
-                                                                          "lid": "printed"}.get(name, "case")))})
+                                                                          "lid": "printed", "hood": "printed"}.get(name, "case")))})
         case_names.append(nn)
     for it in keep:
         label = it["name"].replace(": ", " ")

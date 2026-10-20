@@ -669,7 +669,7 @@
   "glb": "devices/teensy41.glb",
   "name": "PJRC Teensy 4.1 (the ICU and DCU carriers' socketed board, P142)",
   "kind": "module",
-  "node": "du-carrier",
+  "node": "display-unit",
   "count": 1,
   "size_mm": {
    "x": 66.56,
@@ -696,7 +696,7 @@
   "glb": "devices/xiao-esp32c3.glb",
   "name": "Seeed XIAO-format module (the ICU's radio co-processor, P116 - XIAO ESP32C3 class); the generic XIAO outline, the C3's antenna socket not drawn",
   "kind": "module",
-  "node": "du-carrier",
+  "node": "display-unit",
   "count": 1,
   "size_mm": {
    "x": 17.8,
@@ -3774,7 +3774,7 @@
  },
  "_meta": {
   "version": 1,
-  "built": "2026-10-19T21:34:25-06:00",
+  "built": "2026-10-19T22:47:52-06:00",
   "work": "Y28",
   "ruling": "D-515",
   "frame": "every glb in mm, z up, in the part's own frame (00-design README §13); each entry's origin says where its zero is",
@@ -3814,7 +3814,7 @@
     ],
     "triangles": 856,
     "standin": true,
-    "stamp": "72146b0f4bf78f60"
+    "stamp": "e351094f4ef8e9be"
    },
    "alternator": {
     "bytes": 26684,
@@ -3832,7 +3832,7 @@
     ],
     "triangles": 996,
     "standin": true,
-    "stamp": "7046f0b8126d7a22"
+    "stamp": "f5615fb8b11fe283"
    },
    "amplifier": {
     "bytes": 12268,
@@ -3850,7 +3850,7 @@
     ],
     "triangles": 108,
     "standin": true,
-    "stamp": "f8dcd18d00ced4a0"
+    "stamp": "e8ec639199dcd62b"
    },
    "atc-block-4": {
     "bytes": 1107512,
@@ -3868,7 +3868,7 @@
     ],
     "triangles": 53342,
     "standin": false,
-    "stamp": "ee6389e1e6816a38"
+    "stamp": "6b4d916e95ecd90c"
    },
    "battery-ionic-s9": {
     "bytes": 25048,
@@ -3886,7 +3886,7 @@
     ],
     "triangles": 1148,
     "standin": true,
-    "stamp": "ce5529f956e4ac33"
+    "stamp": "0fe5dc306dd28970"
    },
    "blower-motor": {
     "bytes": 40052,
@@ -3904,7 +3904,7 @@
     ],
     "triangles": 1572,
     "standin": true,
-    "stamp": "6150a27e6b198964"
+    "stamp": "91d6e69c52063027"
    },
    "bt817-me817ev": {
     "bytes": 10372,
@@ -3922,7 +3922,7 @@
     ],
     "triangles": 84,
     "standin": true,
-    "stamp": "d37e2b77043e25c9"
+    "stamp": "1909b825404c3aec"
    },
    "busbar-10": {
     "bytes": 79228,
@@ -3940,7 +3940,7 @@
     ],
     "triangles": 3000,
     "standin": true,
-    "stamp": "2b398fd118dc3c44"
+    "stamp": "7e11d3d62afc64d3"
    },
    "class-t-block": {
     "bytes": 17196,
@@ -3958,7 +3958,7 @@
     ],
     "triangles": 520,
     "standin": true,
-    "stamp": "350a162c25f37911"
+    "stamp": "9ccc58ae6d816d02"
    },
    "coil-igniter-set": {
     "bytes": 3712,
@@ -3976,7 +3976,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "9ec4a0b65f35e616"
+    "stamp": "fc32aef228356c27"
    },
    "coil-pack": {
     "bytes": 3700,
@@ -3994,7 +3994,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "9ab8088a978353f1"
+    "stamp": "b0c204bbc99142af"
    },
    "combination-switch": {
     "bytes": 3716,
@@ -4012,7 +4012,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "5151392c45c3172c"
+    "stamp": "a4248b32d33adc59"
    },
    "comfort-block-st6": {
     "bytes": 17556,
@@ -4030,7 +4030,7 @@
     ],
     "triangles": 344,
     "standin": true,
-    "stamp": "97945936b9d8676c"
+    "stamp": "1b76c2e8244001a4"
    },
    "disconnect": {
     "bytes": 10836,
@@ -4048,7 +4048,7 @@
     ],
     "triangles": 304,
     "standin": true,
-    "stamp": "bcd1b69038f5d4ec"
+    "stamp": "46cb99dd33b61039"
    },
    "display-12p3": {
     "bytes": 3607700,
@@ -4066,7 +4066,7 @@
     ],
     "triangles": 148547,
     "standin": false,
-    "stamp": "6bd71148df28d2e7"
+    "stamp": "11efdec62f3036c3"
    },
    "fuel-pump": {
     "bytes": 16800,
@@ -4084,7 +4084,7 @@
     ],
     "triangles": 580,
     "standin": true,
-    "stamp": "aacbfd79d0e5a061"
+    "stamp": "35a6eeb9240d6647"
    },
    "fuel-sender": {
     "bytes": 12000,
@@ -4102,7 +4102,7 @@
     ],
     "triangles": 356,
     "standin": true,
-    "stamp": "b5743b5ab7bb9bc0"
+    "stamp": "4c896ea40b9d5950"
    },
    "head-unit-2din": {
     "bytes": 3712,
@@ -4120,7 +4120,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "206d63395883aa52"
+    "stamp": "f161a4d45e8454df"
    },
    "headlight-7in": {
     "bytes": 27052,
@@ -4138,7 +4138,7 @@
     ],
     "triangles": 1044,
     "standin": true,
-    "stamp": "28ed7c31cb38b399"
+    "stamp": "dd70fa2e3d186552"
    },
    "horn": {
     "bytes": 12688,
@@ -4156,7 +4156,7 @@
     ],
     "triangles": 388,
     "standin": true,
-    "stamp": "c10bdfde2823ce9d"
+    "stamp": "b7ba580b195126e3"
    },
    "ignition-switch": {
     "bytes": 8828,
@@ -4174,7 +4174,7 @@
     ],
     "triangles": 248,
     "standin": true,
-    "stamp": "cd5abaaed6e22675"
+    "stamp": "f65600f761dbc990"
    },
    "injector": {
     "bytes": 8808,
@@ -4192,7 +4192,7 @@
     ],
     "triangles": 248,
     "standin": true,
-    "stamp": "8bfde49c9570827b"
+    "stamp": "1bb8acdba77c782f"
    },
    "inline-atc-sealed": {
     "bytes": 17224,
@@ -4210,7 +4210,7 @@
     ],
     "triangles": 520,
     "standin": true,
-    "stamp": "64a98a369c7e6a2c"
+    "stamp": "d999944554e8678f"
    },
    "inline-maxi-sealed": {
     "bytes": 17172,
@@ -4228,7 +4228,7 @@
     ],
     "triangles": 520,
     "standin": true,
-    "stamp": "03570190096f6739"
+    "stamp": "815873a9dabfcadd"
    },
    "isc-valve": {
     "bytes": 3700,
@@ -4246,7 +4246,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "8d6bd07c88420584"
+    "stamp": "01eff937e708a334"
    },
    "lamp-front-combo": {
     "bytes": 4780,
@@ -4264,7 +4264,7 @@
     ],
     "triangles": 24,
     "standin": true,
-    "stamp": "9e304342f67faf2e"
+    "stamp": "fdb9aaba8eb9399f"
    },
    "lamp-rear-combo": {
     "bytes": 4784,
@@ -4282,7 +4282,7 @@
     ],
     "triangles": 24,
     "standin": true,
-    "stamp": "3019687a2cf43856"
+    "stamp": "a45ae4cc7097f319"
    },
    "lamp-small": {
     "bytes": 4768,
@@ -4300,7 +4300,7 @@
     ],
     "triangles": 24,
     "standin": true,
-    "stamp": "985a44990a23d98e"
+    "stamp": "6a1d730e3c42e391"
    },
    "midi-block": {
     "bytes": 17188,
@@ -4318,7 +4318,7 @@
     ],
     "triangles": 520,
     "standin": true,
-    "stamp": "9ae2353301759c8e"
+    "stamp": "ecee35d9dbf8f6d9"
    },
    "motor-gear": {
     "bytes": 11120,
@@ -4336,7 +4336,7 @@
     ],
     "triangles": 316,
     "standin": true,
-    "stamp": "2a01add1e0c69884"
+    "stamp": "91543cb58ee812e2"
    },
    "mrbf-holder": {
     "bytes": 17196,
@@ -4354,7 +4354,7 @@
     ],
     "triangles": 520,
     "standin": true,
-    "stamp": "ce210503b024fdf1"
+    "stamp": "0659a797f2d03683"
    },
    "pololu-g2-24v21": {
     "bytes": 434052,
@@ -4372,7 +4372,7 @@
     ],
     "triangles": 18764,
     "standin": false,
-    "stamp": "345da9988d1abbe3"
+    "stamp": "9944eb1d55c67432"
    },
    "radar-receiver": {
     "bytes": 3708,
@@ -4390,7 +4390,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "c511b8d8115449a7"
+    "stamp": "9acd99696eea7cb0"
    },
    "radar-sensor": {
     "bytes": 3704,
@@ -4408,7 +4408,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "ee442b0c01f35462"
+    "stamp": "59b61f748417ab0c"
    },
    "relay-micro-iso": {
     "bytes": 9416,
@@ -4426,7 +4426,7 @@
     ],
     "triangles": 72,
     "standin": true,
-    "stamp": "7ab4784f003ddc40"
+    "stamp": "27b9445ac711485a"
    },
    "relay-mini-iso-sealed": {
     "bytes": 9260,
@@ -4444,7 +4444,7 @@
     ],
     "triangles": 72,
     "standin": true,
-    "stamp": "1ddc352b9435c73d"
+    "stamp": "02b32037ad57e319"
    },
    "seat-module": {
     "bytes": 3704,
@@ -4462,7 +4462,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "78ee7cdcc3c33326"
+    "stamp": "3e334040a40be3e7"
    },
    "sender-threaded": {
     "bytes": 10152,
@@ -4480,7 +4480,7 @@
     ],
     "triangles": 268,
     "standin": true,
-    "stamp": "b74b8b4dedac4915"
+    "stamp": "35380b50d10630d7"
    },
    "servo-fs5115m": {
     "bytes": 17332,
@@ -4498,7 +4498,7 @@
     ],
     "triangles": 520,
     "standin": true,
-    "stamp": "c361d7a8571a6815"
+    "stamp": "a0660ad81cbc5486"
    },
    "socket-micro-iso-panel": {
     "bytes": 6956,
@@ -4516,7 +4516,7 @@
     ],
     "triangles": 48,
     "standin": true,
-    "stamp": "93164fe6bdd00a34"
+    "stamp": "d98493c0ac3518c8"
    },
    "socket-mini-weatherproof": {
     "bytes": 6952,
@@ -4534,7 +4534,7 @@
     ],
     "triangles": 48,
     "standin": true,
-    "stamp": "312deb345466418c"
+    "stamp": "dfd0673dca685fab"
    },
    "solenoid": {
     "bytes": 14992,
@@ -4552,7 +4552,7 @@
     ],
     "triangles": 496,
     "standin": true,
-    "stamp": "9ecfd2e5513cf7c5"
+    "stamp": "0d984a8eeb39f51e"
    },
    "speaker-100": {
     "bytes": 36344,
@@ -4570,7 +4570,7 @@
     ],
     "triangles": 1672,
     "standin": true,
-    "stamp": "7c548fae1148b911"
+    "stamp": "5aefa37121c2dde7"
    },
    "speaker-165": {
     "bytes": 45344,
@@ -4588,7 +4588,7 @@
     ],
     "triangles": 2158,
     "standin": true,
-    "stamp": "b58323245f5aa09f"
+    "stamp": "7fcf37514f720da5"
    },
    "starter": {
     "bytes": 12168,
@@ -4606,7 +4606,7 @@
     ],
     "triangles": 364,
     "standin": true,
-    "stamp": "14726bcc344aa01f"
+    "stamp": "8c9661c1b2bcb284"
    },
    "subwoofer-box": {
     "bytes": 47660,
@@ -4624,7 +4624,7 @@
     ],
     "triangles": 2414,
     "standin": true,
-    "stamp": "f05e89a7e5408b7d"
+    "stamp": "cdefc07b00866e75"
    },
    "switch-small": {
     "bytes": 3704,
@@ -4642,7 +4642,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "859f37c778e37b3e"
+    "stamp": "ca1f574e84d6f04b"
    },
    "teensy41": {
     "bytes": 2223804,
@@ -4660,7 +4660,7 @@
     ],
     "triangles": 96614,
     "standin": false,
-    "stamp": "680e3167a9560fc7"
+    "stamp": "131da2054ea3e8cd"
    },
    "upmix-box": {
     "bytes": 3700,
@@ -4678,7 +4678,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "0f3f6a634355ef69"
+    "stamp": "fcbab7f464c103f3"
    },
    "usb-c-module": {
     "bytes": 8820,
@@ -4696,7 +4696,7 @@
     ],
     "triangles": 248,
     "standin": true,
-    "stamp": "e28441727c67f818"
+    "stamp": "f66c9a65639f0e44"
    },
    "washer-pump": {
     "bytes": 8816,
@@ -4714,7 +4714,7 @@
     ],
     "triangles": 248,
     "standin": true,
-    "stamp": "e98bf7eea85b17b8"
+    "stamp": "524d26c35ef0053d"
    },
    "xiao-esp32c3": {
     "bytes": 162420,
@@ -4732,7 +4732,7 @@
     ],
     "triangles": 6940,
     "standin": false,
-    "stamp": "b452bf2f993d94b8"
+    "stamp": "e501e9f5f4a1f8ec"
    }
   }
  }
