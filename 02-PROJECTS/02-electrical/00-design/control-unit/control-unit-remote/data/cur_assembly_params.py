@@ -58,7 +58,7 @@ TABLE = [
      "must leave room in the face's 1.6 gap", "a trial print"),
     ("TRIM_PROUD", 0.4, "mm", "a trim ring's lip in front of the vinyl", "a trial print"),
     ("TRIM_SLEEVE", 0.3, "mm", "the trim ring's sleeve through the vinyl, outside the opening", "a trial print"),
-    ("STITCH", True, "", "D-727's green stitching on the face's vinyl (D-741 took it off the CU's face only)", "his look at the model"),
+    ("STITCH", False, "", "D-727's green stitching on the face's vinyl: none - just the vinyl, as the CU's (D-741, D-761)", ""),
     ("STITCH_IN", 1.0, "mm", "the stitching's line in from the face's edge - D-727's 2 mm would cross the trim rings, "
      "the openings 2.5 in from the edge", "a printed trial"),
     ("STITCH_L", 2.5, "mm", "a stitch's length", "the sewing's"),
@@ -104,12 +104,16 @@ TABLE = [
     ("ENC_SHAFT_TOP", 24.5, "mm", "the shaft's tip above the board (SP-8293)", ""),
     ("ENC_FLAT", 4.5, "mm", "the shaft across its flat (SP-8293)", ""),
     ("ENC_FLAT_L", 10.0, "mm", "the flat's length from the tip (SP-8293)", ""),
-    ("KNOB_D", 12.7, "mm", "the screen knob (the face's d, D-602)", "the face's"),
-    ("KNOB_PROUD", 9.0, "mm", "how far the screen knob stands in front of the face", "taste"),
+    ("KNOB_D", 10.0, "mm", "the screen knob, smaller than the face's 12.7 column (D-761): the 6 mm D-shaft's printed bore and 1.6 walls "
+     "put the floor near 9", "a trial print"),
+    ("KNOB_PROUD", 5.5, "mm", "the screen knob's height, its back KNOB_FLOAT off the face (D-761): the shaft's grip and a 1 mm front wall "
+     "put the floor near 5", "a trial print"),
     ("KNOB_FLOAT", 0.5, "mm", "the knob's back to the vinyl", "a trial print"),
-    ("KNOB_GRIP", 5.0, "mm", "least of the shaft inside the knob", "a trial print"),
+    ("KNOB_GRIP", 4.0, "mm", "least of the shaft's flat inside the knob", "a trial print"),
+    ("ENC_SHAFT_CUT", 22.3, "mm", "the EC09E's shaft cut to this above the board, 1 mm inside the knob's front (as the CU's, D-739; tools/models_gen.py draws it so)", "the cut on the bench"),
+    ("KNOB_PIPE_D", 1.2, "mm", "the knob's light pipe, under its rim between the shaft's hole and its edge", "a trial print"),
     ("KNOB_HOLE_CLEAR", 0.3, "mm", "the face's hole round the shaft, per side", "the print's"),
-    ("KNOB_FLUTES", 18, "", "grip flutes round the knob (made as the CU's, D-713)", "taste"),
+    ("KNOB_FLUTES", 14, "", "grip flutes round the knob (made as the CU's, D-713)", "taste"),
     # ------------------------------------------------------------------------ the light --
     ("PIPE_D", 1.5, "mm", "a light pipe, printed clear, from a board LED to its symbol", "a trial print"),
     ("PIPE_GAP", 0.3, "mm", "a pipe's foot above its LED", "a trial print"),
@@ -180,14 +184,15 @@ CONFIRM["ENVELOPE"] = "not measured (nothing right of the wheel is)"
 # the outcome it must have - "clear", "fails" (built, a check fails) or "refused" (a fit rule says no, in words).
 SELFTEST = [
     ("the defaults: the D-602 face, the makers' switches (Y112), the hidden mounting (D-721)", {}, "clear"),
-    ("no stitching (as the CU's face, D-741)", {"STITCH": False}, "clear"),
+    ("with D-727's stitching after all", {"STITCH": True}, "clear"),
     ("a deeper back room", {"BACK_ROOM": 10.0}, "clear"),
     ("CAP_NECK 0: no room for a cap's stem", {"CAP_NECK": 0.0}, "refused"),
     ("WALL 2.0: the walls reach the board", {"WALL": 2.0}, "refused"),
     ("TRIM_W 0.9: two keys' trim rings meet in the 1.6 gap", {"TRIM_W": 0.9}, "refused"),
     ("LEDGE_MIN 30: no free stretch of the board's edge that long", {"LEDGE_MIN": 30.0}, "refused"),
-    ("STITCH_IN 2.0: the stitching runs under the trim rings", {"STITCH_IN": 2.0}, "refused"),
+    ("STITCH_IN 2.0: the stitching runs under the trim rings", {"STITCH": True, "STITCH_IN": 2.0}, "refused"),
     ("KNOB_PROUD 3: the knob shorter than its grip on the shaft", {"KNOB_PROUD": 3.0}, "refused"),
+    ("KNOB_D 8: no wall round the shaft's bore", {"KNOB_D": 8.0}, "refused"),
     ("GROMMET_FLANGE_D 40: wider than the cover", {"GROMMET_FLANGE_D": 40.0}, "refused"),
     ("PIGTAIL_D 8: the cable thicker than its grommet's hole", {"PIGTAIL_D": 8.0}, "refused"),
     ("BACK_ROOM 2: the joints into the cover", {"BACK_ROOM": 2.0}, "refused"),

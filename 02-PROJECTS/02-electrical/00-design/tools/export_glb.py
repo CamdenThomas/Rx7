@@ -1110,10 +1110,10 @@ def assemble(rec, metas, built, out=None):
     if parts["cur-board"]["parent"] is None:     # the CUR is its housing now (D-514)
         missing.append({"part": "cur-board", "what": "housing model",
                         "why": "no plate housing is drawn yet; the board stands for the plate"})
-    if lm.get("j1"):
-        parts["cur-board"]["connectors"] = [{"code": "DP-DCU-E", "at": {
+    if lm.get("j1") and parts["cur-board"]["parent"] is None:   # only a bare board needs its J1 named; the CUR's DP-CUR
+        parts["cur-board"]["connectors"] = [{"code": "DP-CUR", "at": {             # hangs on its pigtail (D-721, Y113)
             "x": lm["j1"][0], "y": lm["j1"][1], "z": 0.0}, "face": "rear",
-            "note": "J1, the cable to DP-DCU-E (D-492), at its footprint's origin"}]
+            "note": "J1, the pigtail's pads, at its footprint's origin"}]
 
     # ---- the PMU
     pm = metas["pmu"]

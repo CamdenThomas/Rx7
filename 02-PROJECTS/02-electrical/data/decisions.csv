@@ -3497,3 +3497,19 @@ D-760,,"The CUR's 3D model as built: the board 17.3 behind the face, the knob on
 The model checks clean: no interference with the case, none among the caps, knobs, pipes, rings and sleeves and the board's own parts, and every LED reaches its symbol. The self-test's 16 parameter sets all come out as expected.
 
 Found on the way and fixed: the app's colour table gave the key ""cap"" twice, the CU's key caps (face) and the DU's capacitor (metal), and the last won. The CU's key caps showed metal grey in the app from the DU's export on. The DU's capacitor is now ""electrolytic""."
+D-761,,"The CUR's face plain vinyl, no stitching; its screen knob 10 x 5.5 mm (the floor near 9 x 5), the EC09E's shaft cut inside it; the app's CUR drawn without the reference dash (Y113)",2026-10-20,standing,,,,,"**The CUR's face is plain vinyl with no stitching, as the CU's (D-741). Its screen knob is made as small as it can sensibly be: 10 mm across and 5.5 mm tall, standing 6 mm off the face. The EC09E's shaft is cut to end inside it. The reference dash is kept out of the app's view.**
+
+His words (chat, 2026-10-20), reviewing the CUR in the app:
+
+> ""first i can not view the textrues/colors of anything on the CUR in the app, remove the stitching on the CUR face plate just the vynl. Can we make the 3d printed plastic knob that goes onto the dimmer smaller? it is way larger then needed both in how much it sticks out and how wide it is, how small can the plastic knob part be?""
+
+**How small the knob can be.** The EC09E's shaft is 6 mm with a 4.5 mm flat (00-CAR SP-8293).
+- **Width.** A printed D-bore needs about 1.5 mm of wall to hold on the flat, which puts the floor near 9 mm. 10 mm keeps the grip flutes and the bulb symbol readable.
+- **Height.** The knob must hold about 4 mm of the flat plus a 1 mm front wall, which puts the floor near 5 mm. It is 5.5 mm, its back 0.5 mm off the vinyl.
+- **The shaft.** It is cut from 24.5 to 22.3 mm above the board, ending 1 mm inside the knob's front, as the CU's shafts are (D-739).
+- **The light.** The knob's symbol is still lit, by a 1.2 mm pipe from LED7 between the shaft's hole and the knob's rim. The trim ring at the shaft's hole goes, since the knob covers the vinyl's cut edge.
+- **The face.** It keeps its 12.7 mm column (D-602, D-721's tags); the knob stands in it with about 1.3 mm of vinyl round it.
+
+This amends D-721's ""12.7 knobs"" tag for the screen knob and D-760's stitching. The mirror control's 7.1 mm knob in its well is unchanged.
+
+**The colours in the app.** The model's reference dash, a see-through sheet drawn round the cut-out, was drawn in the app over the whole unit and washed every colour out. It now stays in the FreeCAD file only. The scene also drew the CUR's DT 12 away from the pigtail's end, under an old ""DP-DCU-E"" label. The CUR model now reports its pigtail's end to the scene as the CU's does (export_glb.py), so the DT04-12P hangs where the pigtail ends."

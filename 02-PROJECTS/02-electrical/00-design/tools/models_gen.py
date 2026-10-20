@@ -16,7 +16,7 @@ STEP without colour, so each solid's colour is written into the file afterwards 
   apem-tll62-led     APEM TLL62 lit 6 x 6 tact, the white-LED A spec: the CUR's release keys (P199, D-752)
   eswitch-tl2230     E-Switch TL2230 DPDT pushbutton in its colours: the CUR's winks and hazard (P204, P226)
   alps-skrhabe010    ALPS SKRHABE010 4-way with push in its colours: the CUR's mirror control (P156)
-  alps-ec09e1524417  ALPS EC09E1524417 9 mm vertical encoder with push: the CUR's screen knob (P219, D-759)
+  alps-ec09e1524417  ALPS EC09E1524417 9 mm vertical encoder with push, its shaft cut to EC09E_CUT: the CUR's screen knob (P219, D-759, D-761)
 Owns no fact of the record.
 """
 import os
@@ -215,6 +215,9 @@ def skrh():
     return [(base, NYLON), (cover, STEEL), (stem, NYLON), (Part.makeCompound(metal), TIN)]
 
 
+EC09E_CUT = 22.3    # cur_assembly_params ENC_SHAFT_CUT: the CUR's shaft cut 1 mm inside its 10 x 5.5 knob (D-739, D-761)
+
+
 def ec09e():
     """ALPS EC09E1524417 (00-CAR SP-8293, Drawing No.2): the black resin body 9.5 round to 3.0, the steel frame 10.5 across
     to 4.5 (its four tabs down through the board), the 7 mm bushing to 11.5, the 6 mm shaft to 24.5 with its 4.5 flat over
@@ -225,7 +228,8 @@ def ec09e():
         frame = frame.cut(box(cx * 5.25 - 1.6, cy * 5.25 - 1.6, 2.9, cx * 5.25 + 1.6, cy * 5.25 + 1.6, 4.6)
                           .rotate(V(cx * 5.25, cy * 5.25, 0), V(0, 0, 1), 45))
     bushing = Part.makeCylinder(3.5, 7.0, V(0, 0, 4.5))
-    shaft = Part.makeCylinder(3.0, 13.0, V(0, 0, 11.5)).cut(box(-3.1, 1.5, 14.5, 3.1, 3.1, 24.6))
+    top = EC09E_CUT                                              # the shaft as cut for the CUR's knob, not the catalogue's 24.5
+    shaft = Part.makeCylinder(3.0, top - 11.5, V(0, 0, 11.5)).cut(box(-3.1, 1.5, 14.5, 3.1, 3.1, top + 0.1))
     tabs = [box(x - 0.5, y - 0.3, -2.5, x + 0.5, y + 0.3, 3.0) if abs(x) < 1 else box(x - 0.3, y - 0.5, -2.5, x + 0.3, y + 0.5, 3.0)
             for x, y in ((-0.85, 5.1), (5.1, 0.85), (0.85, -5.1), (-5.1, -0.85))]
     pins = [box(x - 0.3, y - 0.15, -3.5, x + 0.3, y + 0.15, 0.5)

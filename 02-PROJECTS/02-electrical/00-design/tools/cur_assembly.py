@@ -296,9 +296,11 @@ def derive(P, src):
         c.y_top = D.y_b0 - c.sw_h                                  # its switch's top
     # the knobs
     kx, kz = D.knob.c
+    D.knob.column = D.knob.d                                     # the face's 12.7 column (D-602)
+    D.knob.d = P["KNOB_D"]                                       # the knob in it (D-761)
     D.knob_back = -P["KNOB_FLOAT"]
     D.knob_front = -(P["KNOB_FLOAT"] + P["KNOB_PROUD"])
-    D.shaft_tip = D.y_b0 - P["ENC_SHAFT_TOP"]
+    D.shaft_tip = D.y_b0 - P["ENC_SHAFT_CUT"]                 # the shaft as cut (D-739, D-761)
     D.bush_tip = D.y_b0 - P["ENC_BUSHING_TOP"]
     D.stick_top = D.y_b0 - P["STICK_SW_H"]
     # the light: each pipe from its LED to its control's symbol
@@ -310,18 +312,19 @@ def derive(P, src):
             continue
         yl = D.y_b0 - led.h - P["PIPE_GAP"]
         if to in by_ref:
-            D.pipes.append(NS(led=led.ref, to=to, pts=[(led.c[0], yl, led.c[1]), (led.c[0], D.y_flange1 + P["PIPE_TOP_GAP"], led.c[1])],
+            D.pipes.append(NS(led=led.ref, to=to, d=P["PIPE_D"], pts=[(led.c[0], yl, led.c[1]), (led.c[0], D.y_flange1 + P["PIPE_TOP_GAP"], led.c[1])],
                               end="the back of %s's cap" % to))
         elif to == D.stick.ref:            # up beside the well, then under the mirror symbol in its floor
             sx, sz = D.stick.c
             D.mirror_sym = (sx + P["STICK_KNOB_D"] / 2 + 1.2, sz)
             mx, mz = D.mirror_sym
-            D.pipes.append(NS(led=led.ref, to=to, pts=[(led.c[0], yl, led.c[1]), (led.c[0], D.y_face + 3.0, led.c[1]),
+            D.pipes.append(NS(led=led.ref, to=to, d=P["PIPE_D"], pts=[(led.c[0], yl, led.c[1]), (led.c[0], D.y_face + 3.0, led.c[1]),
                                                        (mx, D.y_face + 0.8, mz), (mx, P["WELL_DEPTH"] + 0.05, mz)],
                               end="the mirror symbol in the well's floor"))
-        elif to == D.knob.ref:             # up, then in under the knob's rim to its clear back
-            r = D.knob.d / 2 - 1.3
-            D.pipes.append(NS(led=led.ref, to=to, pts=[(led.c[0], yl, led.c[1]), (led.c[0], D.y_face + 3.0, led.c[1]),
+        elif to == D.knob.ref:             # up, then in under the knob's rim to its clear back, outside the shaft's hole
+            r = (P["ENC_SHAFT_D"] / 2 + P["KNOB_HOLE_CLEAR"] + D.knob.d / 2) / 2
+            D.knob_pipe_r = r
+            D.pipes.append(NS(led=led.ref, to=to, d=P["KNOB_PIPE_D"], pts=[(led.c[0], yl, led.c[1]), (led.c[0], D.y_face + 3.0, led.c[1]),
                                                        (kx + r, D.y_face + 0.8, kz), (kx + r, 0.0, kz)],
                               end="the knob's clear back, under its rim"))
     lit = {p.led for p in D.pipes}
@@ -340,6 +343,22 @@ def derive(P, src):
                 D.lip_out[3] - P["COVER_LIP_T"])
     D.bosses = [(D.face_w / 2.0 + s * P["BOSS_DX"], D.face_h / 2.0) for s in (-1, 1)]
     D.ledges = ledge_runs(P, D)
+    gx, gz = D.grommet
+    R_ = P["PIGTAIL_BEND_R"]
+    y1 = D.y_out + P["BOSS_H"] + P["BRACKET_T"] + 4.0
+    a = V(gx, D.y_c - P["GROMMET_FLANGE_T"], gz)
+    b = V(gx, y1, gz)
+    c = V(gx, y1 + R_, gz - R_)
+    run = P["PIGTAIL_L"] - (b.sub(a).Length + c.sub(b).Length)
+    e = V(gx, y1 + R_, gz - R_ - max(run, 10.0))
+    D.pig = [a, b, c, e]
+    rec = src.get("dt12")
+    D.dt_len = rec.BoundBox.ZLength if rec is not None else 45.0
+    face = e.add(V(0, 0, -D.dt_len))
+    # the scene draws DP-CUR's DT04-12P and its plug at the pigtail's end (export_glb.py, as the CU's pigtail plugs): its
+    # mating face, the leg's axis straight down (+Y onto -Z)
+    D.conns = [NS(name="DP-CUR", X=face.x, Y=face.y, Z=face.z, tip_y=face.y, part="DT04-12PA", row="pigtail",
+                  rx=-90.0, rz=0.0, fitted=True)]
     D.cut = (D.body[0] - P["DASH_CLEAR"], D.body[1] + P["DASH_CLEAR"], D.body[2] - P["DASH_CLEAR"], D.body[3] + P["DASH_CLEAR"])
     D.dash = (D.y_face, D.y_face + P["DASH_T"])
     return D
@@ -429,11 +448,21 @@ def validate(P, src, U):
     # the knobs
     if D.bush_tip < D.y_face + 0.3 - eps:
         bad.append("the EC09E's bushing reaches the face's back: the board is too near (CAP_NECK, the switches' heights).")
+    if (P["KNOB_D"] - P["ENC_SHAFT_D"]) / 2 < 1.5 - eps:
+        bad.append("KNOB_D %s leaves %s of wall round the 6 mm shaft's bore: 1.5 at least - raise KNOB_D." % (
+            n(P["KNOB_D"]), n((P["KNOB_D"] - P["ENC_SHAFT_D"]) / 2)))
+    if P["ENC_SHAFT_CUT"] > P["ENC_SHAFT_TOP"] + eps:
+        bad.append("ENC_SHAFT_CUT %s is longer than the shaft (%s): lower it." % (n(P["ENC_SHAFT_CUT"]), n(P["ENC_SHAFT_TOP"])))
+    r_in = P["ENC_SHAFT_D"] / 2 + P["KNOB_HOLE_CLEAR"]
+    if D.get("knob_pipe_r") is not None and (D.knob_pipe_r - P["KNOB_PIPE_D"] / 2 < r_in + 0.2 - eps or
+                                             D.knob_pipe_r + P["KNOB_PIPE_D"] / 2 > D.knob.d / 2 - 0.1 + eps):
+        bad.append("KNOB_PIPE_D %s does not fit between the shaft's hole and the knob's rim: lower it or raise KNOB_D." % n(P["KNOB_PIPE_D"]))
     grip = D.knob_back - D.shaft_tip
     if grip < P["KNOB_GRIP"] - eps:
         bad.append("the screen knob grips only %s of its shaft (KNOB_GRIP %s): the board is too deep - lower CAP_NECK." % (n(grip), n(P["KNOB_GRIP"])))
     if D.shaft_tip < D.knob_front + 1.0 - eps:
-        bad.append("KNOB_PROUD %s: the shaft's tip comes through the knob's face - raise KNOB_PROUD." % n(P["KNOB_PROUD"]))
+        bad.append("KNOB_PROUD %s with ENC_SHAFT_CUT %s: the shaft's tip comes to the knob's face - raise KNOB_PROUD or cut "
+                   "the shaft shorter." % (n(P["KNOB_PROUD"]), n(P["ENC_SHAFT_CUT"])))
     if P["STICK_KNOB_D"] >= D.stick.well_d - 1.0:
         bad.append("STICK_KNOB_D %s does not move in its %s well: lower it." % (n(P["STICK_KNOB_D"]), n(D.stick.well_d)))
     # the back
@@ -610,20 +639,19 @@ def build_insides(P, D, src, standin=False):
     k = _cyl_y(kx, kz, D.knob.d, D.knob_front, D.knob_back)
     for i in range(P["KNOB_FLUTES"]):
         a = 2 * math.pi * i / max(P["KNOB_FLUTES"], 1)
-        k = k.cut(_cyl_y(kx + r * math.cos(a), kz + r * math.sin(a), 0.7, D.knob_front + 1.0, D.knob_back + 0.1))
+        k = k.cut(_cyl_y(kx + r * math.cos(a), kz + r * math.sin(a), 0.6, D.knob_front + 1.0, D.knob_back + 0.1))
     bore = _cyl_y(kx, kz, P["ENC_SHAFT_D"] + 0.1, D.shaft_tip - 0.2, D.knob_back + 0.1).cut(
         _box(kx - 4, kx + 4, D.shaft_tip - 0.3, D.knob_back + 0.2, kz + P["ENC_FLAT"] - P["ENC_SHAFT_D"] / 2 + 0.05, kz + 4))
     k = k.cut(bore)
-    bulb = symbol("bulb", kx, kz, 6.0, D.knob_front - 0.02, D.knob_front + P["SYMBOL_DEPTH"])
+    bulb = symbol("bulb", kx, kz, 0.5 * D.knob.d, D.knob_front - 0.02, D.knob_front + P["SYMBOL_DEPTH"])
     k = k.cut(bulb).removeSplitter()
-    add("screen knob (printed clear, painted, D-713; ALPS EC09E's shaft, D-759)", k, "part", "knob", moves=True)
+    add("screen knob %s x %s (printed clear, painted, D-713, D-761; ALPS EC09E's shaft cut, D-759)" % (n(D.knob.d), n(P["KNOB_PROUD"])),
+        k, "part", "knob", moves=True)
     add("screen knob's bulb symbol (lit, D-721)", bulb, "part", "symbol", moves=True)
-    ring = _ring_xz(kx, kz, P["ENC_SHAFT_D"] / 2 + P["KNOB_HOLE_CLEAR"], P["ENC_SHAFT_D"] / 2 + P["KNOB_HOLE_CLEAR"] + P["TRIM_W"],
-                    -P["TRIM_PROUD"], 0.0)
-    add("screen knob's shaft trim ring (printed, under the knob)", ring, "part", "trim")
+    # no trim ring at the shaft's hole: the knob covers the vinyl's cut edge, and its light pipe stands there
     # the light pipes, printed clear, each from its LED to its symbol
     for p in D.pipes:
-        add("light pipe %s to %s" % (p.led, p.end), _tube(p.pts, P["PIPE_D"] / 2), "part", "light")
+        add("light pipe %s to %s" % (p.led, p.end), _tube(p.pts, p.d / 2), "part", "light")
     # the room behind for the pigtail's joints and the leads
     if D.j1 and D.j1.box:
         x0, x1, z0, z1 = D.X(D.j1.box[0]), D.X(D.j1.box[1]), D.Z(D.j1.box[3]), D.Z(D.j1.box[2])
@@ -654,16 +682,9 @@ def outside(P, D, src):
     gr = gr.fuse(_cyl_y(gx, gz, P["GROMMET_FLANGE_D"], D.y_out, D.y_out + P["GROMMET_FLANGE_T"]))
     out.append(_item("grommet (rubber)", gr.cut(_cyl_y(gx, gz, P["PIGTAIL_D"], D.y_c - 5, D.y_out + 5)).removeSplitter(), "part", "boot"))
     # the pigtail: straight out through the bracket, then down behind the dash; its length to the receptacle
-    R = P["PIGTAIL_BEND_R"]
-    y1 = D.y_out + P["BOSS_H"] + P["BRACKET_T"] + 4.0
-    a = V(gx, D.y_c - P["GROMMET_FLANGE_T"], gz)
-    b = V(gx, y1, gz)
-    c = V(gx, y1 + R, gz - R)
-    run = P["PIGTAIL_L"] - (b.sub(a).Length + c.sub(b).Length)
-    d = V(gx, y1 + R, gz - R - max(run, 10.0))
-    out.append(_item("pigtail (P200, nine 20 AWG, about %s mm)" % n(P["PIGTAIL_L"]), _tube([(a.x, a.y, a.z), (b.x, b.y, b.z),
-                                                                                           (c.x, c.y, c.z), (d.x, d.y, d.z)],
-                                                                                          P["PIGTAIL_D"] / 2.0), "part", "cable"))
+    a, b, c, d = D.pig
+    out.append(_item("pigtail (P200, nine 20 AWG, about %s mm)" % n(P["PIGTAIL_L"]),
+                     _tube([(q.x, q.y, q.z) for q in D.pig], P["PIGTAIL_D"] / 2.0), "part", "cable"))
     rec = src.get("dt12")
     if rec is not None:
         r = rec.copy()
@@ -710,7 +731,7 @@ def outside(P, D, src):
         _box(D.cut[0], D.cut[1], D.dash[0] - 1, D.dash[1] + 1, D.cut[2], D.cut[3]))
     for x in fx:
         skin = skin.cut(_cyl_y(x, zc, 1.6, D.dash[0] + 0.5, D.dash[1] + 1))
-    out.append(_item("the dash's skin round the cut-out (a reference)", skin, "part", "ghost", ghost=True))
+    out.append(_item("the dash's skin round the cut-out (a reference)", skin, "part", "ghost", ghost=True, scene=True))
     return out
 
 
@@ -728,7 +749,7 @@ def build_case(P, D):
     stem_hole = _cyl_y(sx, sz, P["STICK_SHAFT_D"] + 2 * P["WELL_HOLE_CLEAR"], -oc, D.y_face + oc)
     kx, kz = D.knob.c
     shaft_hole = _cyl_y(kx, kz, P["ENC_SHAFT_D"] + 2 * P["KNOB_HOLE_CLEAR"], -oc, D.y_face + oc)
-    pipe_holes = [_tube(p.pts, P["PIPE_D"] / 2 + 0.1) for p in D.pipes]
+    pipe_holes = [_tube(p.pts, p.d / 2 + 0.1) for p in D.pipes]
     mx, mz = D.mirror_sym
     face = face.cut(well).cut(stem_hole).cut(shaft_hole).cut(symbol("mirror", mx, mz, 2.6, P["WELL_DEPTH"] - 0.1, P["WELL_DEPTH"] + 0.45))
     for h in holes + pipe_holes:
@@ -894,7 +915,7 @@ def write_model(outdir, insides, case):
         s.exportStep(q)
         files.append(q)
     for it in insides:
-        if it["kind"] == "keepout" or it.get("ghost"):
+        if it["kind"] == "keepout":
             continue
         o = doc.addObject("Part::Feature", CU._safe(it["name"])[:60])
         o.Label = it["name"]
