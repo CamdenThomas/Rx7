@@ -14,7 +14,7 @@ What it parses, from the head of each `expression` cell:
 ranked by the number of resistors in series (`bias only` = 0). `not STATE` reads "not reading
 STATE alone or as part of a combined state" (A3 not PARKED is false at BRAKE+PARKED, as the
 wiper-park rule releases the latch there); `!=` is exact. A term a rule defines in-line
-(`hazard` = A8 == HAZARD || A8 == HAZ+HORN) is expanded. A leading `On when` is skipped, and a
+(`hazard` = A8 == HAZARD) is expanded. A leading `On when` is skipped, and a
 bare `DISABLED` is an output held off. The parse stops at the first separator it cannot read
 past (; — " - " ( . ,) and the rest of the cell is PROSE: emitted as a comment, listed here,
 and carried in the header so the suites print it as hand-tested - never dropped. A row whose
@@ -245,7 +245,7 @@ def parse_retry(cell, cls):
     """(count, every_ms, latch) - latch 0 none, 1 latch and annunciate, 2 off until the key
     leaves RUN; None when unreadable; 'hand' for the conditional class (two policies)."""
     c = clean(cell)
-    if cls == "conditional":
+    if cls in ("conditional", "guarded"):     # guarded: "1 retry, then off and flag" - no interval; D-186's timeout governs
         return "hand"
     if c in ("", "—", "-"):
         return (0, 0, 0)

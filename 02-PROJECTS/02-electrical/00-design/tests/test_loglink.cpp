@@ -379,13 +379,13 @@ int main()
             pmu_power_t p = { (uint16_t)(k & 1 ? 14000 : 13000), 250, 1, { 0, 0 }, 0 };
             a.on_frame(ID_PMU_POWER, false, (const uint8_t *)&p, 8, t + 100 * k);
         }
-        uint8_t wb[8] = { 0x27, 0x10, 0, 0, 0, 0, 0x80, 0x00 };   /* 10000 = 1.0000 λ, big-endian, valid */
-        a.on_frame(0x180, true, wb, 8, t + 10);
-        wb[0] = 0x28; wb[1] = 0xA0;                                /* 10400 */
-        a.on_frame(0x180, true, wb, 8, t + 20);
-        wb[0] = 0xFF; wb[7] = 0x40;                                /* not valid: not in the mean */
-        a.on_frame(0x180, true, wb, 8, t + 30);
-        a.on_frame(0x180, false, wb, 8, t + 30);                   /* a standard 0x180 is not the wideband */
+        uint8_t s3[8] = { 0, 0, 128, 0, 0, 0, 0, 0 };             /* 0x603/2: 128 x 0.0078125 = 1.0000 lambda */
+        a.on_frame(ID_ECU_STREAM3, false, s3, 8, t + 10);
+        s3[2] = 133;                                               /* 1.0390625 -> 10391 */
+        a.on_frame(ID_ECU_STREAM3, false, s3, 8, t + 20);
+        a.on_frame(ID_ECU_STREAM3, true, s3, 8, t + 30);           /* an extended 0x603 is not the ECU's */
+        uint8_t s4[8] = { 0, 0, 0x08, 0x02, ECU_ERR_WBO, 0, 0, 0 }; /* 0x604/4-5: the wideband flagged */
+        a.on_frame(ID_ECU_STREAM4, false, s4, 8, t + 40);
         pmu_outputs_t o = { { 0, 0 }, { 1, 2, 3 }, 3, CH_ON, 0 };
         a.on_frame(ID_PMU_OUTPUTS, false, (const uint8_t *)&o, 8, t + 100);
         o.trip_index = 5; o.trip_status = CH_TRIPPED;
@@ -406,7 +406,7 @@ int main()
         CHECK(r.rpm == 1950 && r.rpm_peak == 2900, "RPM: the 1 s mean beside the 20 Hz peak (LC18, LC19)");
         CHECK(r.water_c == 99 && r.oil_cbar == 409 && r.speed_kph == 60, "the latest water temp, the mean oil pressure and speed");
         CHECK(r.batt_mv == 13500 && r.total_ca == 250 && r.charging == 1, "0x110: means and the latest flag");
-        CHECK(r.lambda == 10200 && r.wb_flags == 0x80, "lambda: big-endian AEMnet, mean of the valid frames only");
+        CHECK(r.lambda == 10195 && r.wb_flags == 1, "LC16 / LC17: lambda from the ECU's 0x603/2 (the mean), ERR_WBO from 0x604 (Y117)");
         CHECK(r.trip_index == 5 && r.trip_status == CH_TRIPPED, "LC14: the last non-ok trip in the second, not the last frame's");
         CHECK(r.outputs[0] == 1 && r.outputs[2] == 3, "LC13 the outputs as the frame");
         CHECK(r.keys_down == (PK_DEFOG | PK_FUEL_DOOR) && r.keys_held == PK_FUEL_DOOR, "LC48, LC49: OR of the second");
@@ -422,8 +422,8 @@ int main()
         CHECK(r.water_c == 99 && r.outputs[0] == 0, "a state is held while its message is within max(timeout, 1 s) - 0x200 at 950 ms - and 0x120 at 1400 ms is not");
         CHECK(r.radar[0] == 3, "the radar is on change: its state is held");
         a.finish(t + 3500, 55557, 40, 2, &r);
-        CHECK(r.water_c == TEMP_INVALID && r.outputs[0] == 0 && r.trip_status == 0 && r.ch_ca[4] == 0 && r.wb_flags == 0,
-              "past its timeout a message's fields blank - never a held value (D-153)");
+        CHECK(r.water_c == TEMP_INVALID && r.outputs[0] == 0 && r.trip_status == 0 && r.ch_ca[4] == 0 && r.wb_flags == 2,
+              "past its timeout a message's fields blank - never a held value (D-153); LC17 says 0x603 is lost");
         rd.alert_level = 5; a.on_frame(ID_DCU_RADAR, false, (const uint8_t *)&rd, 8, t + 3600);
         rd.alert_level = 1; a.on_frame(ID_DCU_RADAR, false, (const uint8_t *)&rd, 8, t + 3700);
         a.finish(t + 4500, 0, 0, 0, &r);

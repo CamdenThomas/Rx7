@@ -95,6 +95,7 @@ struct VehicleState {
     int oilTempC = 0;
     int fuelPct = 0;
     int voltsX10 = 0;
+    int afrX10 = 0;           /* the wideband, AFR in tenths - the ECU's lambda x 14.65 (engine D-723, Y120) */
     int latGx100 = 0;         /* +right, hundredths of g, +-100 full scale */
     int lonGx100 = 0;         /* +accel, -brake                            */
     int headingDeg = 0;       /* 0-359, 0 = north                          */
@@ -107,6 +108,7 @@ struct VehicleState {
     SensorStatus sOilT  = SENSOR_OK;
     SensorStatus sFuel  = SENSOR_OK;
     SensorStatus sVolts = SENSOR_OK;
+    SensorStatus sAfr   = SENSOR_OK;   /* RANGE when the ECU flags the sensor, STALE when 0x603 stops */
     SensorStatus sImu   = SENSOR_OK;
 
     bool wOil = false, wTemp = false, wBatt = false;
@@ -678,10 +680,10 @@ static const char *CH_NAME[PMU_CHANNELS] = {
 /* ================= the cluster ================= */
 class Cluster {
 public:
-    SegBar        rpmBar, water, oilP, oilT, fuel, volts;
+    SegBar        rpmBar, water, oilP, oilT, fuel, volts, afr;
     DigitField<4> rpmNum;
     DigitField<3> speedNum;
-    DigitField<3> waterNum, oilPNum, oilTNum, fuelNum, voltsNum;
+    DigitField<3> waterNum, oilPNum, oilTNum, fuelNum, voltsNum, afrNum;
     WarnIcon      wOil, wTemp, wBatt, wBrake, wFuel;
     GMeter        gmeter;
     Compass       compass;
@@ -704,7 +706,8 @@ public:
     static const int BAR_ICON_X = 858;                 /* icon left edge   */
     static const int BAR_VAL_CX = 932;                 /* value centre     */
     static const int BAR_UNIT_CX = 984;                /* unit centre      */
-    static const int BAR_X = 1012, BAR_Y = 120, BAR_STEP = 56;
+    static const int BAR_X = 1012, BAR_Y = 120, BAR_STEP = 48;   /* six rows since Y120: the wideband's joined them */
+    static const int BAR_ROWS = 6;
     static const int BAR_N = 14,  BAR_SW = 15, BAR_SH = 26, BAR_GAP = 0;
 
     static const int VAL_W = 14, VAL_H = 22, VAL_GAP = 4, VAL_T = 4;
@@ -784,6 +787,7 @@ public:
         row(oilT,  oilTNum,  2, -1);      /* 203  F   */
         row(fuel,  fuelNum,  3, -1);      /*  72  %   */
         row(volts, voltsNum, 4,  1);      /* 14.2 V   */
+        row(afr,   afrNum,   5,  1);      /* 14.7 AFR - where the AEM gauge's figure was (engine D-723) */
 
         /* HDG:  042  NE  */
         compass.place(LCOL_CX - 59, CMP_TOP, 20, CMP_H, 5, 5,
@@ -841,10 +845,11 @@ public:
         /* Gauge column. Icon left edge, unit centred - both on the row axis. */
         const Icon *gi[5] = { &ICON_TEMP, &ICON_OIL, &ICON_OIL,
                               &ICON_FUEL, &ICON_BATT };
-        const char *unit[5] = { "F", "PSI", "F", "%", "V" };
-        for (int i = 0; i < 5; i++) {
+        const char *unit[BAR_ROWS] = { "F", "PSI", "F", "%", "V", "AFR" };
+        for (int i = 0; i < BAR_ROWS; i++) {
             int cy = BAR_Y + i*BAR_STEP + BAR_SH/2;
-            drawIcon(fb, *gi[i], BAR_ICON_X, cy - 16, 2, C_MID, C_BLACK);
+            if (i < 5) drawIcon(fb, *gi[i], BAR_ICON_X, cy - 16, 2, C_MID, C_BLACK);
+            else drawTextCentred(fb, "O2", BAR_ICON_X + 16, cy - 7, 2, C_MID);   /* the wideband has no icon */
             drawTextCentred(fb, unit[i], BAR_UNIT_CX, cy - 7, 2, C_MID);
         }
 
@@ -858,7 +863,7 @@ public:
         rpmBar.drawTrough(fb);
         water.drawTrough(fb); oilP.drawTrough(fb);
         oilT.drawTrough(fb);  fuel.drawTrough(fb);
-        volts.drawTrough(fb);
+        volts.drawTrough(fb); afr.drawTrough(fb);
     }
 
     /* Called every frame. Only changed pixels are touched. */
@@ -878,6 +883,12 @@ public:
         if (vLit < 0) vLit = 0;
         volts.draw(fb, vLit, s.sVolts);
 
+        /* the AFR bar spans 10.0 - 20.0, rich to lean */
+        int aLit = ((s.afrX10 - 100) * BAR_N) / 100;
+        if (aLit < 0) aLit = 0;
+        if (aLit > BAR_N) aLit = BAR_N;
+        afr.draw(fb, aLit, s.sAfr);
+
         /* Sensors are read in metric; the display converts. Keeping the raw
          * units in VehicleState means the CAN map and the logs stay metric
          * and only the readout is imperial. */
@@ -890,6 +901,7 @@ public:
         oilTNum .draw(fb, oilTF,       C_GREEN, s.sOilT);
         fuelNum .draw(fb, s.fuelPct,   C_GREEN, s.sFuel);
         voltsNum.draw(fb, s.voltsX10,  C_GREEN, s.sVolts);
+        afrNum  .draw(fb, s.afrX10 > 999 ? 999 : s.afrX10, C_GREEN, s.sAfr);
 
         gmeter.draw(fb, s.latGx100, s.lonGx100, s.sImu);
         compass.draw(fb, s.headingDeg, s.sImu);
@@ -915,12 +927,12 @@ public:
      * told to start again. Lives here, not in the host - it was drifting out
      * of date every time a widget was added. */
     void invalidate() {
-        SegBar *bars[6] = { &rpmBar, &water, &oilP, &oilT, &fuel, &volts };
-        for (int i = 0; i < 6; i++) bars[i]->prevLit = -1;
+        SegBar *bars[7] = { &rpmBar, &water, &oilP, &oilT, &fuel, &volts, &afr };
+        for (int i = 0; i < 7; i++) bars[i]->prevLit = -1;
 
-        DigitField<3> *f3[6] = { &speedNum, &waterNum, &oilPNum,
-                                 &oilTNum, &fuelNum, &voltsNum };
-        for (int k = 0; k < 6; k++) {
+        DigitField<3> *f3[7] = { &speedNum, &waterNum, &oilPNum,
+                                 &oilTNum, &fuelNum, &voltsNum, &afrNum };
+        for (int k = 0; k < 7; k++) {
             for (int i = 0; i < 3; i++) f3[k]->d[i].prevMask = 0xFF;
             f3[k]->prevDpX = -1; f3[k]->prevShown = -1;
         }

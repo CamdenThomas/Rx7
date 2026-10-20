@@ -42,6 +42,16 @@
 #define ID_DCU_COMFORT     0x310   /*  2 Hz */
 #define ID_DCU_RADAR       0x320   /* on change */
 #define ID_PANEL_KEYS      0x400   /* on change + 2 Hz, sent by the DCU */
+/* The EMU Black's standard stream (engine D-650, D-666): base 0x600, little-endian, its rate the ECU's setting.
+ * ECUMaster's layout, read from its manual (00-CAR S-626 p.10-11) - not ours, and not proven on the bus (TU08). */
+#define ID_ECU_STREAM0     0x600   /* rpm, throttle, intake air, MAP              */
+#define ID_ECU_STREAM1     0x601   /* analog inputs 1-4                           */
+#define ID_ECU_STREAM2     0x602   /* speed, baro, oil temp / pressure, coolant   */
+#define ID_ECU_STREAM3     0x603   /* ignition, dwell, lambda, EGT                */
+#define ID_ECU_STREAM4     0x604   /* gear, ECU temp, battery, error flags        */
+#define ID_ECU_STREAM5     0x605
+#define ID_ECU_STREAM6     0x606
+#define ID_ECU_STREAM7     0x607
 
 /* ---------------- timeouts, milliseconds ----------------
  * On timeout a receiver BLANKS the field. It never holds the last value.
@@ -56,6 +66,14 @@
 #define TMO_ICU_BODY      3000   /* the PMU logs a received-channel fault */
 #define TMO_PANEL_KEYS    1000   /* on timeout every key reads released */
 #define TMO_ICU_BATT      3000   /* 0x220 and 0x221 */
+#define TMO_ECU_STREAM0    500   /* the EMU Black's stream, every frame (can_messages 0x600-0x607) */
+#define TMO_ECU_STREAM1    500
+#define TMO_ECU_STREAM2    500
+#define TMO_ECU_STREAM3    500
+#define TMO_ECU_STREAM4    500
+#define TMO_ECU_STREAM5    500
+#define TMO_ECU_STREAM6    500
+#define TMO_ECU_STREAM7    500
 
 /* ---------------- enums ---------------- */
 
@@ -70,10 +88,10 @@ typedef enum { CLIM_OFF = 0, CLIM_VENT, CLIM_HEAT, CLIM_DEFROST, CLIM_AC } clima
  * the strip cannot tell horn from hazard from a wink, they share input 4 */
 #define WAKE_ACC           (1u << 0)   /* strip input 1 */
 #define WAKE_RUN           (1u << 1)   /* strip input 2 */
-#define WAKE_DOOR          (1u << 2)   /* strip input 3 */
+/* b2 reserved: strip input 3 was the door stage (D-686) */
 #define WAKE_A8            (1u << 3)   /* strip input 4: horn / hazard / wink */
 #define WAKE_SELF          (1u << 4)   /* strip input 5: the PMU's own O22 hold */
-#define WAKE_BRAKE         (1u << 5)   /* strip input 6: the brake plunger (D-278) */
+/* b5 reserved: strip input 6 was the brake plunger (D-679) */
 #define WAKE_DCU           (1u << 6)   /* strip input 7: the DCU's request (D-350) */
 #define WAKE_HAZARD        WAKE_A8     /* older names for the same input */
 #define WAKE_HORN          WAKE_A8
@@ -85,8 +103,7 @@ typedef enum { CLIM_OFF = 0, CLIM_VENT, CLIM_HEAT, CLIM_DEFROST, CLIM_AC } clima
 #define INFAULT_A2         (1u << 1)
 #define INFAULT_A3         (1u << 2)
 #define INFAULT_A4         (1u << 3)
-#define INFAULT_A5         (1u << 4)
-#define INFAULT_A6         (1u << 5)
+/* b4 / b5 reserved: A5 and A6 are spare (D-690, D-686) */
 #define INFAULT_A8         (1u << 6)
 #define INFAULT_A15        (1u << 7)
 
@@ -108,7 +125,7 @@ typedef enum { CLIM_OFF = 0, CLIM_VENT, CLIM_HEAT, CLIM_DEFROST, CLIM_AC } clima
 /* CAN health, 0x210 byte 2. b2 was 'keypad': the panel has no CAN node (D-355) */
 #define CANH_PMU           (1u << 0)
 #define CANH_DCU           (1u << 1)
-#define CANH_AFR           (1u << 3)
+#define CANH_ECU           (1u << 3)   /* the EMU Black's stream 0x600-0x604 fresh - lambda comes in it (engine D-723) */
 
 /* tell-tales and warnings, 0x210 byte 3 (can_fields 0x210/3, Y10): what the ICU reads off
  * the wires - the charge lamp (IC05), the brake warning (IC06), the lamp tell-tales */
@@ -327,5 +344,67 @@ static inline uint8_t can_counter_advanced(uint8_t prev, uint8_t now)
 /* Sentinel for "no valid reading". Receivers must blank the field, not
  * display this value. */
 #define TEMP_INVALID     ((int8_t)-128)
+
+/* ---------------- the EMU Black's stream, as the DU reads it (Y120) ----------------
+ * can_fields 0x600/0-1 ... 0x604/4-5 (Y117): the display's rpm, water, oil pressure, oil temperature and road speed
+ * since D-604 / D-683 / D-696, and the wideband's lambda since the AEM gauge left (engine D-723). Pure: the receive
+ * path (F14) hands each frame to ecu_on_frame(); the tests hold the scaling. */
+#define ECU_ERR_WBO        (1u << 3)   /* 0x604/4-5 Error flags bit 3: the wideband sensor failed (SP-6071) */
+#define AFR_STOICH_X100    1465        /* AFR = lambda x 14.65, gasoline (can_fields 0x603/2) */
+
+typedef struct {
+    uint16_t rpm;            /* 0x600/0-1                      */
+    int16_t  water_c;        /* 0x602/6-7, C                   */
+    uint8_t  oil_temp_c;     /* 0x602/3, C                     */
+    uint8_t  oil_bar16;      /* 0x602/4, 0.0625 bar            */
+    uint16_t speed_kph;      /* 0x602/0-1                      */
+    uint8_t  lambda_raw;     /* 0x603/2, 0.0078125 lambda      */
+    uint16_t batt_raw;       /* 0x604/2-3, 0.027 V             */
+    uint16_t err;            /* 0x604/4-5                      */
+    uint32_t seen_ms[5];     /* streams 0-4, when last seen    */
+    uint8_t  ever;           /* bit n: stream n seen since boot */
+} ecu_t;
+
+static inline uint16_t ecu_u16(const uint8_t *d) { return (uint16_t)(d[0] | (d[1] << 8)); }
+
+/* Take one frame; returns 1 when it was the ECU's. */
+static inline int ecu_on_frame(ecu_t *e, uint32_t id, const uint8_t *d, uint8_t len, uint32_t now_ms)
+{
+    if (id < ID_ECU_STREAM0 || id > ID_ECU_STREAM4 || len < 8) return 0;
+    int n = (int)(id - ID_ECU_STREAM0);
+    switch (n) {
+    case 0: e->rpm = ecu_u16(d); break;
+    case 2: e->speed_kph = ecu_u16(d); e->oil_temp_c = d[3]; e->oil_bar16 = d[4]; e->water_c = (int16_t)ecu_u16(d + 6); break;
+    case 3: e->lambda_raw = d[2]; break;
+    case 4: e->batt_raw = ecu_u16(d + 2); e->err = ecu_u16(d + 4); break;
+    default: break;
+    }
+    e->seen_ms[n] = now_ms;
+    e->ever |= (uint8_t)(1u << n);
+    return 1;
+}
+
+/* Stream n fresh: seen since boot and within its timeout. */
+static inline int ecu_fresh(const ecu_t *e, int n, uint32_t now_ms)
+{
+    return ((e->ever >> n) & 1u) && (uint32_t)(now_ms - e->seen_ms[n]) <= TMO_ECU_STREAM0;
+}
+
+/* AFR in tenths from the raw lambda byte: raw x 0.0078125 x 14.65, rounded. */
+static inline int ecu_afr_x10(uint8_t raw) { return (int)(((uint32_t)raw * AFR_STOICH_X100 + 640u) / 1280u); }
+
+/* Lambda in 0.0001 for the log's LC16: raw x 78.125, rounded. */
+static inline uint16_t ecu_lambda_e4(uint8_t raw) { return (uint16_t)(((uint32_t)raw * 625u + 4u) / 8u); }
+
+/* Oil pressure in 0.01 bar (the display's unit) from 0.0625 bar steps. */
+static inline int ecu_oil_cbar(uint8_t bar16) { return (int)(((uint32_t)bar16 * 25u + 2u) / 4u); }
+
+/* The wideband's state for the display: 0 good, 1 the ECU flags the sensor (ERR_WBO), 2 the stream lost. */
+static inline int ecu_lambda_state(const ecu_t *e, uint32_t now_ms)
+{
+    if (!ecu_fresh(e, 3, now_ms)) return 2;
+    if (ecu_fresh(e, 4, now_ms) && (e->err & ECU_ERR_WBO)) return 1;
+    return 0;
+}
 
 #endif /* CAN_MAP_H */

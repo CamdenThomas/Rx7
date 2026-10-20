@@ -27,6 +27,9 @@ MSG = {
     "0x200": "ICU_SENSORS", "0x210": "ICU_HEALTH", "0x218": "ICU_BODY", "0x220": "ICU_BATT",
     "0x221": "ICU_CELLS", "0x222": "ICU_BATT_EXT", "0x300": "DCU_CLIMATE", "0x310": "DCU_COMFORT",
     "0x320": "DCU_RADAR", "0x400": "PANEL_KEYS",
+    # the EMU Black's stream (engine D-650): the DU reads 0x600-0x604 (Y117, Y120)
+    "0x600": "ECU_STREAM0", "0x601": "ECU_STREAM1", "0x602": "ECU_STREAM2", "0x603": "ECU_STREAM3",
+    "0x604": "ECU_STREAM4", "0x605": "ECU_STREAM5", "0x606": "ECU_STREAM6", "0x607": "ECU_STREAM7",
 }
 
 # (message, byte) -> {record token (lower-cased, as can_fields writes it): firmware macro}.
@@ -47,7 +50,7 @@ BITS = {
                      "oil press": "SENS_OILPRESS", "vss": "SENS_VSS", "fuel": "SENS_FUEL"},
     ("0x210", "1"): {"open": "SFAULT_OPEN", "short": "SFAULT_SHORT", "out of range": "SFAULT_RANGE",
                      "implausible": "SFAULT_IMPLAUSIBLE"},
-    ("0x210", "2"): {"pmu seen": "CANH_PMU", "dcu seen": "CANH_DCU", "reserved": None, "afr seen": "CANH_AFR"},
+    ("0x210", "2"): {"pmu seen": "CANH_PMU", "dcu seen": "CANH_DCU", "reserved": None, "ecu seen": "CANH_ECU"},
     ("0x210", "3"): {"charge lamp": "TT_CHARGE", "brake warning": "TT_BRAKE", "turn l": "TT_TURN_L",
                      "turn r": "TT_TURN_R", "high beam": "TT_HIGH_BEAM", "reserved": None},
     ("0x220", "6"): {"advertisement fresh": "BATT_ADV_FRESH", "gatt connected": "BATT_GATT_CONN",

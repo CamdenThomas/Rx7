@@ -31,7 +31,7 @@ id,msg,bytes,field,encoding,note
 0x200/7,0x200,7,counter,,
 0x210/0,0x210,0,Sensor valid,bitfield: b0 RPM · b1 water · b2 oil temp · b3 oil press · b4 VSS · b5 fuel,in can_map.h as SENS_FUEL since F-012
 0x210/1,0x210,1,Sensor fault type,bitfield: b0 open · b1 short · b2 out of range · b3 implausible,
-0x210/2,0x210,2,CAN health,"b0 PMU seen · b1 DCU seen · b2 reserved (was panel seen - the panel has no CAN node, D-355) · b3 AFR seen",CANH_* in can_map.h since F-012; b2 reserved
+0x210/2,0x210,2,CAN health,"b0 PMU seen · b1 DCU seen · b2 reserved (was panel seen - the panel has no CAN node, D-355) · b3 ECU seen (its stream 0x600-0x604, which carries lambda since the AEM's 0x180 left - engine D-723)",CANH_* in can_map.h since F-012; b2 reserved
 0x210/7,0x210,7,counter,,
 0x218/0–1,0x218,0–1,Fuel level,"uint16, 0.1 % — three-point lookup calibrated in the car",the measured curve is in electrical D-249
 0x218/2,0x218,2,Fuel sensor valid,0 fault · 1 valid,

@@ -90,8 +90,8 @@ typedef struct __attribute__((packed)) {
     uint8_t  trip_index;     /* LC14 0x120/5 · 0x120/6                        */
     uint8_t  trip_status;
     uint16_t ch_ca[22];      /* LC15 0x130, O1-O22, 0.01 A, last seen         */
-    uint16_t lambda;         /* LC16 0x180 ext/0-1, 0.0001 λ, 1 s mean        */
-    uint8_t  wb_flags;       /* LC17 0x180 ext/6                              */
+    uint16_t lambda;         /* LC16 0x603/2, 0.0001 λ, 1 s mean (Y117)       */
+    uint8_t  wb_flags;       /* LC17 b0 the ECU's ERR_WBO, b1 0x603 lost      */
     uint16_t rpm;            /* LC18 0x200/0-1, 1 s mean                      */
     uint16_t rpm_peak;       /* LC19 the highest 20 Hz sample in the second   */
     int8_t   water_c;        /* LC20 0x200/2                                  */
@@ -144,8 +144,8 @@ static const uint8_t LOG_CH_BYTES[LOG_CHANNELS] = {
 #define LOG_FULL_DLC(f) ((f) >> 4)
 typedef struct __attribute__((packed)) {
     uint32_t ms;            /* ICU uptime                                        */
-    uint16_t id;            /* the id's low 16 bits: every id on this bus fits,
-                               0x180 ext is 0x00000180 (can_messages)             */
+    uint16_t id;            /* the id's low 16 bits: every id on this bus fits
+                               (all 11-bit since the AEM's 0x180 ext left, Y117)   */
     uint8_t  flags;         /* LOG_FULL_*, b4-7 the DLC                          */
     uint8_t  data[8];       /* as received; an IMU sample is int16 lat, lon, vert, 0 */
 } log_full_t;
@@ -273,7 +273,7 @@ static inline uint32_t log_parse_seq(const char *name)
  * ====================================================================== */
 class LogThinAccum {
 public:
-    enum { M100, M110, M120, M130, M180, M200, M210, M218, M220, M221, M222, M300, M310, M320, M400, MCOUNT };
+    enum { M100, M110, M120, M130, M603, M200, M210, M218, M220, M221, M222, M300, M310, M320, M400, M604, MCOUNT };
 
     LogThinAccum() { reset_all(); }
 
@@ -281,6 +281,7 @@ public:
         memset(&held, 0, sizeof held);
         for (int i = 0; i < MCOUNT; i++) seen_ms[i] = 0, ever[i] = false;
         held.water_c = held.oil_temp_c = held.cabin_c = held.outside_c = TEMP_INVALID;
+        wbo_err = 0;
         clear_second();
     }
 
@@ -288,8 +289,10 @@ public:
     void on_frame(uint32_t id, bool ext, const uint8_t *d, uint8_t len, uint32_t now_ms) {
         if (len < 8) return;
         int m = -1;
-        if (ext) { if (id == 0x180) m = M180; }
-        else switch (id) {
+        if (ext) return;
+        switch (id) {
+            case ID_ECU_STREAM3: m = M603; break;
+            case ID_ECU_STREAM4: m = M604; break;
             case ID_PMU_STATE:   m = M100; break;
             case ID_PMU_POWER:   m = M110; break;
             case ID_PMU_OUTPUTS: m = M120; break;
@@ -317,11 +320,8 @@ public:
             if (nonok) trip_nonok = true;
             break; }
         case M130: if (d[0] < 22) held.ch_ca[d[0]] = u16(d + 1); break;
-        case M180:
-            held.wb_flags = d[6];
-            /* AEMnet is big-endian; valid = byte 6 bit 7 set and byte 7 bit 6 clear */
-            if ((d[6] & 0x80) && !(d[7] & 0x40)) { sum_lambda += (uint32_t)((d[0] << 8) | d[1]); n180++; }
-            break;
+        case M603: sum_lambda += ecu_lambda_e4(d[2]); n603++; break;            /* LC16 (Y117) */
+        case M604: wbo_err = (ecu_u16(d + 4) & ECU_ERR_WBO) ? 1 : 0; break;  /* LC17 b0 */
         case M200: {
             uint16_t r = u16(d);
             sum_rpm += r; if (r > rpm_peak) rpm_peak = r;
@@ -356,9 +356,9 @@ public:
     /* Close the second: fill out and start the next one. */
     void finish(uint32_t now_ms, uint32_t odo_x10, uint8_t illum_pct, uint8_t page, log_thin_t *out) {
         static const uint16_t TMO[MCOUNT] = {
-            TMO_PMU_STATE, TMO_PMU_POWER, TMO_PMU_OUTPUTS, TMO_PMU_OUTPUTS, 500, TMO_ICU_SENSORS,
+            TMO_PMU_STATE, TMO_PMU_POWER, TMO_PMU_OUTPUTS, TMO_PMU_OUTPUTS, TMO_ECU_STREAM3, TMO_ICU_SENSORS,
             1000, TMO_ICU_BODY, TMO_ICU_BATT, TMO_ICU_BATT, TMO_ICU_BATT, TMO_DCU_CLIMATE,
-            TMO_DCU_COMFORT, 0, TMO_PANEL_KEYS };
+            TMO_DCU_COMFORT, 0, TMO_PANEL_KEYS, TMO_ECU_STREAM4 };
         bool live[MCOUNT];
         for (int m = 0; m < MCOUNT; m++) {
             uint32_t t = TMO[m] > 1000 ? TMO[m] : 1000;
@@ -372,8 +372,8 @@ public:
         if (!live[M110]) r.charging = 0;
         if (!live[M120]) { memset(r.outputs, 0, 3); r.trip_index = 0; r.trip_status = 0; }
         if (!live[M130]) memset(r.ch_ca, 0, sizeof r.ch_ca);
-        r.lambda = n180 ? (uint16_t)(sum_lambda / n180) : 0;
-        if (!live[M180]) r.wb_flags = 0;
+        r.lambda = n603 ? (uint16_t)(sum_lambda / n603) : 0;
+        r.wb_flags = (uint8_t)((live[M604] && wbo_err ? 1u : 0u) | (live[M603] ? 0u : 2u));
         r.rpm = n200 ? (uint16_t)(sum_rpm / n200) : 0;
         r.rpm_peak = rpm_peak;
         r.oil_cbar = n200 ? (uint16_t)(sum_oil / n200) : 0;
@@ -402,10 +402,11 @@ private:
     uint32_t seen_ms[MCOUNT];
     bool     ever[MCOUNT];
     uint32_t sum_batt, sum_total, sum_lambda, sum_rpm, sum_oil, sum_speed, sum_fuel, sum_comfort;
-    uint16_t n110, n180, n200, n218, n310, n_imu;
+    uint16_t n110, n603, n200, n218, n310, n_imu;
     uint16_t rpm_peak;
     bool     trip_nonok, radar_this_s;
     uint8_t  radar_best[3];
+    uint8_t  wbo_err;                   /* 0x604's ERR_WBO, held (LC17 b0) */
     uint16_t keys_down, keys_held;
     int32_t  sum_acc[3];
     int16_t  peak_lat, peak_acc, peak_brk;
@@ -414,7 +415,7 @@ private:
 
     void clear_second() {
         sum_batt = sum_total = sum_lambda = sum_rpm = sum_oil = sum_speed = sum_fuel = sum_comfort = 0;
-        n110 = n180 = n200 = n218 = n310 = n_imu = 0;
+        n110 = n603 = n200 = n218 = n310 = n_imu = 0;
         rpm_peak = 0; trip_nonok = false;
         /* the radar is on change: the state held now is in the next second too */
         radar_this_s = ever[M320]; memcpy(radar_best, held.radar, 3);

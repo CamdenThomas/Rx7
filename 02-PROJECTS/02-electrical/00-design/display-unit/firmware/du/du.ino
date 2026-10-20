@@ -28,10 +28,11 @@
 /* Bump on every change that alters behaviour; log it in bringup_log and tag the
  * commit. Printed over serial at boot. ICU_FW_NUM is the same version for the link's
  * INFO record (LL03): major*10000 + minor*100 + patch. */
-#define ICU_FW_VERSION "0.8.0-dev"   /* D-580 (F-020): the screen knob over 0x400 - pages by its count, its level in the backlight, pairing on a 3 s hold; pin 25 not read */
+#define ICU_FW_VERSION "0.9.0-dev"   /* Y120 (D-744, D-745; engine D-723): the EMU Black's stream read (rpm, water, oil, speed, lambda as AFR), the kit's backlight on BL_PWM / BL_ON with a thermal step, the AEM's 0x180 gone */
+/* 0.8.0-dev: D-580 (F-020): the screen knob over 0x400 - pages by its count, its level in the backlight, pairing on a 3 s hold; pin 25 not read */
 /* 0.7.0-dev: D-577 (F-019): the backlight follows the dash - IC14 on A7, the level from 0x300 byte 6 */
 /* 0.6.0-dev: the log link: the card's three logs, Serial2 at 921600, the file side of log_link (BT3) */
-#define ICU_FW_NUM     800
+#define ICU_FW_NUM     900
 
 #include <SD.h>
 #include "cluster_core.h"
@@ -45,6 +46,9 @@
 #include "screen_knob_rx.h"
 
 static const int PIN_IC14 = 21;  /* icu_channels IC14: A7, the O20 reference through its divider */
+static const int PIN_BL_PWM = 2;  /* icu_channels IC26: the kit's backlight dimming (J7 1, D-745) */
+static const int PIN_BL_ON  = 14; /* icu_channels IC26: the kit's backlight enable (J7 2) */
+static const int PIN_BL_EN  = 36; /* icu_channels IC13: the kit's 12 V through Q1 */
 
 EXTMEM Framebuffer fb;          /* 614 KB — PSRAM only */
 Cluster      cluster;
@@ -155,12 +159,34 @@ dim_t        g_dim = {};         /* the backlight (dimming.h, D-577) */
 /* Every 0x300 the ICU receives comes here once CAN is wired (F14): the dash level. */
 void on_dcu_climate(const dcu_climate_t &m) { dim_on_frame(&g_dim, m.dash_pct); }
 
-/* IC14 read and the backlight written, only on a change. */
+/* IC14 and the die read, the kit's backlight written (IC26, D-745), only on a change. The BT817's own
+ * REG_PWM_DUTY is left at full: it drives the ME817EV's native-panel output, which nothing uses here. */
 static void dim_service() {
-    static uint8_t sent = DIM_PWM_FULL;
+    static int sent = -1;
     dim_on_ic14(&g_dim, (uint16_t)analogRead(PIN_IC14));
-    uint8_t duty = dim_duty(&g_dim);
-    if (display.ok && duty != sent) { display.wr8(REG_PWM_DUTY, duty); sent = duty; }
+    dim_on_die(&g_dim, (int)tempmonGetTemp());
+    uint8_t pwm = dim_bl_pwm(&g_dim);
+    if (pwm != sent) { analogWrite(PIN_BL_PWM, pwm); sent = pwm; }
+}
+
+/* Every frame of the EMU Black's stream comes here once CAN is wired (F14): the engine's figures and the
+ * wideband (engine D-723), each with its status - a lost stream draws dashes, never a held number (D-153). */
+ecu_t g_ecu = {};
+void on_ecu_frame(uint32_t id, const uint8_t *d, uint8_t len, uint32_t now) {
+    if (!ecu_on_frame(&g_ecu, id, d, len, now)) return;
+    log_can_frame(id, false, d, len, now);
+}
+static void ecu_service(uint32_t now) {
+    if (!g_ecu.ever) return;                       /* until a frame arrives the sweep below stands in */
+    SensorStatus s0 = ecu_fresh(&g_ecu, 0, now) ? SENSOR_OK : SENSOR_STALE;
+    SensorStatus s2 = ecu_fresh(&g_ecu, 2, now) ? SENSOR_OK : SENSOR_STALE;
+    state.rpm = g_ecu.rpm;                          state.sRpm = s0;
+    state.waterC = g_ecu.water_c;                   state.sWater = s2;
+    state.oilTempC = g_ecu.oil_temp_c;              state.sOilT = s2;
+    state.oilPressCbar = ecu_oil_cbar(g_ecu.oil_bar16); state.sOilP = s2;
+    state.afrX10 = ecu_afr_x10(g_ecu.lambda_raw);
+    int ls = ecu_lambda_state(&g_ecu, now);
+    state.sAfr = ls == 0 ? SENSOR_OK : ls == 1 ? SENSOR_RANGE : SENSOR_STALE;
 }
 
 static uint8_t s2_tx[4096];   /* a whole credit window of DATA queues without blocking */
@@ -272,6 +298,10 @@ void setup() {
         Serial.println("BT817: no answer on SPI — running headless");
 
     analogReadResolution(12);               /* IC14 (dimming.h's thresholds are 12-bit) */
+    pinMode(PIN_BL_EN, OUTPUT); digitalWrite(PIN_BL_EN, HIGH);     /* the kit's 12 V on (IC13) */
+    pinMode(PIN_BL_ON, OUTPUT); digitalWrite(PIN_BL_ON, HIGH);     /* its backlight enabled (IC26) */
+    analogWriteFrequency(PIN_BL_PWM, 20000);                      /* above hearing - the kit's ADJ input, CK32 */
+    analogWrite(PIN_BL_PWM, dim_bl_pwm(&g_dim));
 
     /* the radio link (D-493: 921600) and the card */
     Serial2.addMemoryForWrite(s2_tx, sizeof s2_tx);
@@ -306,6 +336,7 @@ void setup() {
     state.rpm = 900;  state.speed = 0;   state.waterC = 88;
     state.oilPressCbar = 450;            state.oilTempC = 95;
     state.fuelPct = 72;                  state.voltsX10 = 142;
+    state.afrX10 = 147;
 }
 
 void loop() {
@@ -362,13 +393,18 @@ void loop() {
     if (now - tFrame < 33) return;
     tFrame = now;
 
-    /* --- until CAN and sensors are wired, sweep for timing --- */
-    static int rpm = 900, dir = 1;
-    rpm += dir * 130;
-    if (rpm > 8400) dir = -1;
-    if (rpm < 800)  dir = 1;
-    state.rpm = rpm;
-    state.speed = rpm / 62;
+    /* --- the ECU's figures once its stream arrives; until CAN is wired (F14), a sweep for timing --- */
+    if (g_ecu.ever) {
+        ecu_service(now);
+    } else {
+        static int rpm = 900, dir = 1;
+        rpm += dir * 130;
+        if (rpm > 8400) dir = -1;
+        if (rpm < 800)  dir = 1;
+        state.rpm = rpm;
+        state.speed = rpm / 62;
+        state.afrX10 = 120 + (rpm % 300) / 10;
+    }
 
     fb.clearDirty();
     uint32_t t0 = micros();

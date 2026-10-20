@@ -61,7 +61,7 @@ static void txState() {
     m.wake_source = (car.key >= K_ACC ? WAKE_ACC : 0)
                   | (car.key >= K_RUN ? WAKE_RUN : 0)
                   | (car.turn == T_HAZARD ? WAKE_HAZARD : 0)
-                  | (car.door ? WAKE_DOOR : 0)
+                  /* the door no longer wakes the PMU: its stage left the strip (D-686) */
                   | (car.horn ? WAKE_HORN : 0)
                   | (car.awake ? WAKE_SELF : 0);      /* the O22 hold (rules sleep) */
     uint8_t fault = 0;

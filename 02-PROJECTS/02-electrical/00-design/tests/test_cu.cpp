@@ -876,7 +876,7 @@ int main() {
      * themselves are the PMU's: test_suite section 14 holds the simulator to them. */
     {
         struct { const char *term; uint16_t keys; } dcuTerm[] = {
-            { "window_req",    PK_WIN_DRV_UP | PK_WIN_DRV_DN | PK_WIN_PASS_UP | PK_WIN_PASS_DN },
+            /* window_req left the record's logic with D-680: the windows are the CU's own relays now */
             { "panel_defog",   PK_DEFOG },
             { "release_pulse", PK_HATCH | PK_FUEL_DOOR },
         };
