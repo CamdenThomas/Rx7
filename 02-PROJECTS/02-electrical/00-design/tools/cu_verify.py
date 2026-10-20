@@ -2,7 +2,7 @@
 """cu_verify.py - the Control Unit's electronics verified on paper (work row Y100, CU plan step 5; D-733).
 
 Owns (R6) nothing in the record: every figure below is a part's maker's (00-CAR specs / sources, cited per row) or
-the record's (02-electrical loads LD18, panel_lights, panel_ribbon, cavities), and the circuit is the part lists the
+the record's (02-electrical loads LD18, panel_lights, panel_ribbon, cavities, cur_io), and the circuit is the part lists the
 sheets are drawn from (control-unit/data/cu_*_parts.py). It checks, and prints a line per check:
   (a) each rail's worst load against its converter or fuse, with margin;
   (b) each loaded connector pin's worst current against its maker's derating at the circuit count;
@@ -34,7 +34,11 @@ FACE_LIT_ALL = 28          # panel_lights: 28 lit channels
 FACE_LIT_REAL = 22         # a seat's dots are heat or cool, never both (D-073): 3 of its 6 at most
 BACKLIGHT_MA = (5.0 - 3.0) / 47.0 * 1000   # the screen's LEDs through R4 47 R (SP-8276: 3.0 V typical)
 U2_MA = 9                  # the face's driver's own supply
-CUR_MA = 6 * LED_MA + 5    # the CUR board: six LEDs (P274), its driver and expander
+import csv as _csv
+import os as _os
+with open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "data", "cur_io.csv"), newline="", encoding="utf-8") as _f:
+    CUR_LIT = sum(1 for r in _csv.DictReader(_f) if r["chip"] == "U1" and r["net"])
+CUR_MA = CUR_LIT * LED_MA + 6   # the CUR board: its lit channels (cur_io, D-753), its driver and expander (cur_verify.py)
 PNL_ALL = FACE_LIT_ALL * LED_MA + BACKLIGHT_MA + U2_MA + CUR_MA
 PNL_REAL = FACE_LIT_REAL * LED_MA + BACKLIGHT_MA + U2_MA + CUR_MA
 PTC_HOLD_70C = 0.5 * 0.70  # F1 1206L050 class: 0.5 A hold at 23 C, about 70 % at 70 C (Littelfuse's derating curve, confirm)
@@ -124,7 +128,7 @@ for name, tmax in (("the IPS panel", 70), ("the PEL12S", 70), ("the TLL62", 70))
 
 # ------------------------------------------------------------------ (e) the buses
 R_PULL = 1 / (1 / 4700.0 + 1 / 2200.0)          # R51 / R52 4.7 k on the carrier's bus, R102 / R103 2.2 k on the link
-C_BUS = 60e-12 + 1.0 * 80e-12 + 4 * 10e-12       # the carrier, a metre of twisted link (80 pF/m), four parts' pins
+C_BUS = 60e-12 + 1.3 * 80e-12 + 4 * 10e-12 + 2 * 3e-12   # the carrier, the link with both pigtails (1.3 m at 80 pF/m), four parts' pins, the CUR's ESD clamp (Y110)
 T_RISE = 0.8473 * R_PULL * C_BUS
 line(T_RISE <= 1e-6, "(e) I2C rise time at 100 kHz (1000 ns)", "%.0f ns with %.0f ohm and %.0f pF" % (T_RISE * 1e9, R_PULL, C_BUS * 1e12))
 I_SINK = 3.3 / R_PULL
