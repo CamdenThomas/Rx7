@@ -30,7 +30,7 @@ housings keep box FRB meanwhile, and the app still draws them from it.
 | Y128 | the electronics on paper, the dash top's heat included |
 | Y129 | the packaging: the board's outline under the dash top's curve, the hatch, the DRB's room |
 | Y130 | the board laid out, DRC 0 with parity, the fab package |
-| Y131 | the realistic 3D model, the hatch, the legend, the PMU-24 and EMU Black on their bracket |
+| Y131 | the realistic 3D model, the hatch, the legend; the PMU-24 and the EMU Black each on its own mount (D-731) |
 
 ## What is still the old panel's
 
