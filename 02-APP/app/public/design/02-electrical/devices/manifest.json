@@ -3146,7 +3146,7 @@
  },
  "DV44": {
   "glb": "devices/aem-gauge-52.glb",
-  "name": "Wideband AFR gauge (controller) - inside the DU (D-596) - AEM 30-0300 X-Series (part number read by Camden, B2, 2026-10-09), relocated out of sight",
+  "name": "Wideband AFR gauge - in the car today, leaves it (01-engine D-723) - AEM 30-0300 X-Series (part number read by Camden, B2, 2026-10-09), relocated out of sight",
   "kind": "device",
   "node": "leg-l3",
   "count": 1,
@@ -3774,7 +3774,7 @@
  },
  "_meta": {
   "version": 1,
-  "built": "2026-10-19T20:13:45-06:00",
+  "built": "2026-10-19T21:34:25-06:00",
   "work": "Y28",
   "ruling": "D-515",
   "frame": "every glb in mm, z up, in the part's own frame (00-design README §13); each entry's origin says where its zero is",

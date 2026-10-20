@@ -157,10 +157,24 @@ TABLE = HEAD_UNIT + [
     ("SIDE_BOSS_D", 10.0, "mm", "the side insert's boss inside the wall", ""),
     ("SIDE_INSERTS", [(32.0, 11.0), (96.0, 11.0)], "mm", "the two M5 inserts each side: (back from the face, up from the face's bottom) - the shared brackets' holes (D-712)", "the stereo's side holes are not published"),
     ("BOOT_HOLE_D", 18.0, "mm", "the rear wall's hole for the pigtail's boot", ""),
+    ("BOOT_X", 97.5, "mm", "the boot's centre from the face's left: between plug A's and plug B's (Y143: the charger stands "
+     "at the rear right, so the two pocket leads never cross)", ""),
     ("BOOT_L", 22.0, "mm", "the printed boot's length behind the case (D-719)", ""),
-    ("REAR_ROOM", 22.0, "mm", "the carrier's back edge to the rear wall: the mated plugs (about 10) and the wires' bend", ""),
+    ("REAR_ROOM", 29.0, "mm", "the carrier's back edge to the rear wall: the mated plugs (10), the bundles' band to the boot (6) "
+     "and the PD charger standing against the wall (12) - D-740 put the charger's lead inside, Y143", ""),
+    ("CHARGER", (49.0, 12.0, 18.0), "mm", "the PD charger module (P268) standing against the rear wall at the left: along x, "
+     "back to front, up", "the module bought (an SW3518-class listing: about 49 x 18 x 12)"),
+    ("UNDER_CABLE_D", 3.0, "mm", "a lead run under the carrier (the driver's USB-C cable, the passenger's six wires): it "
+     "must pass the 3.5 between the floor and the carrier", "the cable bought (P267: a thin USB 2.0 C cable)"),
+    ("FFC_W", 14.0, "mm", "the 26-way 0.5 mm FFC's width (D-737)", ""),
+    ("BUNDLE_D", {"A": 8.0, "B": 7.0, "F": 5.0}, "mm", "inside the case: the pigtail's bundles from plug A, plug B and "
+     "the feeds' plug to the boot", "the bundles as made"),
+    ("BRACKET_T", 1.6, "mm", "a side bracket's aluminium (D-712), bent", "the stock bought"),
+    ("BRACKET_TAB", 18.0, "mm", "the bracket's front tab, bent outward to the dash frame", "the dash frame's place (Y104)"),
+    ("HEAD_UNIT_SHOW", True, "", "draw the stereo above the CU as a reference ghost (not a part of the CU)", ""),
     # ------------------------------------------------------------------------- the pigtail --
-    ("TRUNK_D", 12.0, "mm", "the pigtail's sleeved trunk (about 45 TXL conductors, D-719)", "the bundle as made"),
+    ("TRUNK_D", 14.0, "mm", "the pigtail's sleeved trunk: about 45 TXL conductors (D-719), the Teensy's USB lead (D-711: "
+     "through the pigtail's grommet) and the stereo's USB-C cable (D-740) in one sleeve", "the bundle as made"),
     ("TRUNK_L", 200.0, "mm", "the trunk behind the boot (housings DP-DCU-A)", "the mock-up at the dash (Y104)"),
     ("LEG_D", 9.0, "mm", "each leg", ""),
     ("LEG_A_L", 50.0, "mm", "leg A to its DRC14-24PA (housings DP-DCU-A)", "Y104"),

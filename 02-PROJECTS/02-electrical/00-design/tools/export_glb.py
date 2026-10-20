@@ -415,9 +415,13 @@ def glb_bbox(path):
     return lo, hi
 
 
-def material(name, rgba, metallic=0.0, roughness=0.6):
-    return {"name": name, "rgba": [round(float(c), 4) for c in rgba],
-            "metallic": metallic, "roughness": roughness}
+def material(name, rgba, metallic=0.0, roughness=0.6, tex=None):
+    """tex: {"name": a textures.py texture, "mm": its tile's size} - a surface (the vinyl's grain, brushed metal,
+    print lines) mapped along each face's own axis (Y103)."""
+    m = {"name": name, "rgba": [round(float(c), 4) for c in rgba], "metallic": metallic, "roughness": roughness}
+    if tex:
+        m["tex"] = dict(tex)
+    return m
 
 
 def write_glb(path, nodes, materials, root_name, extras=None):
@@ -467,8 +471,26 @@ def write_glb(path, nodes, materials, root_name, extras=None):
         na = len(accs) - 1
         accs.append({"bufferView": put(ix.tobytes(), 34963),
                      "componentType": U32 if wide else U16, "count": len(ix), "type": "SCALAR"})
-        prims.append({"attributes": {"POSITION": pa, "NORMAL": na}, "indices": len(accs) - 1,
-                      "material": mat, "mode": 4})
+        ia = len(accs) - 1
+        attrs = {"POSITION": pa, "NORMAL": na}
+        tex = materials[mat].get("tex") if mat < len(materials) else None
+        if tex:                                    # UVs along each vertex's dominant axis, one tile every tex["mm"]
+            mm = float(tex.get("mm", 10.0))
+            uv = array.array("f")
+            for i in range(n):
+                ax, ay, az = abs(nrm[3 * i]), abs(nrm[3 * i + 1]), abs(nrm[3 * i + 2])
+                x, y, z = pos[3 * i], pos[3 * i + 1], pos[3 * i + 2]
+                if az >= ax and az >= ay:
+                    uv.extend((x / mm, y / mm))
+                elif ay >= ax:
+                    uv.extend((x / mm, z / mm))
+                else:
+                    uv.extend((y / mm, z / mm))
+            if sys.byteorder != "little":
+                uv.byteswap()
+            accs.append({"bufferView": put(uv.tobytes(), 34962), "componentType": F32, "count": n, "type": "VEC2"})
+            attrs["TEXCOORD_0"] = len(accs) - 1
+        prims.append({"attributes": attrs, "indices": ia, "material": mat, "mode": 4})
         nverts += n
         ntris += len(ix) // 3
 
@@ -511,6 +533,36 @@ def write_glb(path, nodes, materials, root_name, extras=None):
         "bufferViews": views,
         "buffers": [{"byteLength": len(blob)}],
     }
+    texmats = [(i, m) for i, m in enumerate(materials) if m.get("tex")]
+    if texmats:                                    # the textures, drawn by textures.py and embedded as PNGs
+        import textures
+        js["images"], js["textures"], js["samplers"] = [], [], [{"magFilter": 9729, "minFilter": 9987,
+                                                                 "wrapS": 10497, "wrapT": 10497}]
+        seen = {}
+        for i, m in texmats:
+            name = m["tex"]["name"]
+            if name not in seen:
+                nmap, cmap = textures.get(name)
+                ids = []
+                for data in (nmap, cmap):
+                    if data is None:
+                        ids.append(None)
+                        continue
+                    js["images"].append({"mimeType": "image/png"})
+                    while len(blob) % 4:
+                        blob.append(0)
+                    views.append({"buffer": 0, "byteOffset": len(blob), "byteLength": len(data)})
+                    blob.extend(data)
+                    js["images"][-1]["bufferView"] = len(views) - 1
+                    js["textures"].append({"sampler": 0, "source": len(js["images"]) - 1})
+                    ids.append(len(js["textures"]) - 1)
+                seen[name] = ids
+            nidx, cidx = seen[name]
+            g = js["materials"][i]
+            g["normalTexture"] = {"index": nidx, "scale": float(m["tex"].get("strength", 1.0))}
+            if cidx is not None:
+                g["pbrMetallicRoughness"]["baseColorTexture"] = {"index": cidx}
+        js["buffers"] = [{"byteLength": len(blob)}]
     if any(m["rgba"][3] < 1 for m in materials):
         for g, m in zip(js["materials"], materials):
             if m["rgba"][3] < 1:

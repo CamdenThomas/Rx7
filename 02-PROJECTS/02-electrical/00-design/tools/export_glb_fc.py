@@ -62,16 +62,23 @@ UNIT_COLOURS = [
     ("connector", (0.16, 0.16, 0.17, 1.0), 0.0, 0.6),     # Deutsch bodies
     ("hardware", (0.72, 0.66, 0.45, 1.0), 0.6, 0.4),      # standoffs, bosses
     ("other", (0.55, 0.55, 0.58, 1.0), 0.0, 0.6),
-    ("wrap", (0.05, 0.05, 0.05, 1.0), 0.0, 0.85),         # the vinyl over a face (D-707)
+    ("wrap", (0.05, 0.05, 0.05, 1.0), 0.0, 0.7, {"name": "leather", "mm": 6.0}),   # the vinyl over a face (D-707)
     ("stitch", (0.10, 0.55, 0.22, 1.0), 0.0, 0.9),        # its green stitching (D-727)
     ("metal", (0.70, 0.71, 0.73, 1.0), 0.8, 0.35),        # screws, nuts, sockets' shells, shafts
     ("brass", (0.78, 0.62, 0.30, 1.0), 0.8, 0.35),        # heat-set inserts
     ("light", (0.85, 0.95, 0.88, 0.55), 0.0, 0.1),        # clear printed light pipes and rings
-    ("cable", (0.04, 0.04, 0.04, 1.0), 0.0, 0.8),         # sleeved harness, the USB lead
+    ("cable", (0.04, 0.04, 0.04, 1.0), 0.0, 0.8, {"name": "braid", "mm": 4.0}),   # sleeved harness, the USB lead
     ("nylon", (0.90, 0.89, 0.84, 1.0), 0.0, 0.6),         # Molex plugs
+    ("printed", (0.10, 0.10, 0.11, 1.0), 0.0, 0.75, {"name": "layers", "mm": 2.0}),   # the case's ASA, 0.2 mm layers
+    ("bracket", (0.78, 0.79, 0.80, 1.0), 0.9, 0.35, {"name": "brushed", "mm": 25.0}),  # bent aluminium (D-712)
+    ("ghost", (0.55, 0.60, 0.68, 0.18), 0.0, 0.5),        # a reference part, not this unit's
+    ("wire", (0.75, 0.15, 0.12, 1.0), 0.0, 0.5),          # loose single wires
+    ("ffc", (0.85, 0.62, 0.25, 1.0), 0.0, 0.4),           # a flat-flex's polyimide
+    ("charger", (0.07, 0.30, 0.17, 1.0), 0.0, 0.55),      # a bought module's board
 ]
 # A mock-up's own `colour` on an inside solid (cu_assembly.py), to a material above
-COLOUR_OF = {"knob": "face", "cap": "face", "bezel": "face", "rocker": "face", "trim": "face", "boot": "face",
+COLOUR_OF = {"knob": "face", "cap": "face", "bezel": "face", "rocker": "face", "trim": "face", "boot": "printed",
+             "bracket": "bracket", "ghost": "ghost", "wire": "wire", "ffc": "ffc", "charger": "charger",
              "light": "light", "metal": "metal", "brass": "brass", "cable": "cable", "drc": "connector",
              "plug": "nylon", "encoder": "metal", "switch": "control", "usb": "metal", "screen": "glass",
              "flex": "hardware", "teensy": "board", "board": "board"}
@@ -137,7 +144,7 @@ def run_unit():
             continue
         keep.append(it)
 
-    mats = [G.material(n, rgba, m, r) for (n, rgba, m, r) in UNIT_COLOURS]
+    mats = [G.material(*row) for row in UNIT_COLOURS]
     mat_ix = {m["name"]: i for i, m in enumerate(mats)}
     nodes, case_names, inside_names, placeholders = [], [], [], []
     lin, ang = JOB["linear"], JOB["angular"]
@@ -145,7 +152,8 @@ def run_unit():
         nn = "case:" + name
         nodes.append({"name": nn, "prims": mesh_faces(case[name], lin, ang,
                                                       default=mat_ix.get({"wrap": "wrap", "stitching": "stitch",
-                                                                          "face": "face"}.get(name, "case")))})
+                                                                          "face": "printed", "body": "printed",
+                                                                          "lid": "printed"}.get(name, "case")))})
         case_names.append(nn)
     for it in keep:
         label = it["name"].replace(": ", " ")

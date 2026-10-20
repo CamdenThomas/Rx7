@@ -90,6 +90,49 @@ def placed(shape, rows):
     return s
 
 
+def tube(pts, r):
+    """A lead along a polyline: a cylinder per leg and a ball at each bend, as one compound."""
+    pts = [p if isinstance(p, FreeCAD.Vector) else V(*p) for p in pts]
+    segs = []
+    for a, b in zip(pts, pts[1:]):
+        d = b.sub(a)
+        if d.Length > 1e-6:
+            segs.append(Part.makeCylinder(r, d.Length, a, d))
+    segs += [Part.makeSphere(r, p) for p in pts[1:-1]]
+    return Part.makeCompound(segs)
+
+
+def ribbon(pts, w, t=0.3):
+    """A flat cable along a polyline: a w x t strip per leg, its width along X."""
+    segs = []
+    pts = [V(*p) for p in pts]
+    for a, b in zip(pts, pts[1:]):
+        d = b.sub(a)
+        if d.Length < 1e-6:
+            continue
+        s = Part.makeBox(w, d.Length, t, V(-w / 2.0, 0, -t / 2.0))
+        s.Placement = FreeCAD.Placement(a, FreeCAD.Rotation(V(0, 1, 0), d))
+        segs.append(s)
+    return Part.makeCompound(segs)
+
+
+def fp_at(pcb, ref):
+    """(x, y, rotation, 'F' or 'B') of a footprint in a .kicad_pcb, read from its text; None when it is not there."""
+    try:
+        txt = open(pcb, encoding="utf-8").read()
+    except OSError:
+        return None
+    k = txt.find('(property "Reference" "%s"' % ref)
+    if k < 0:
+        return None
+    start = txt.rfind("(footprint ", 0, k)
+    block = txt[start:k]
+    side = "B" if '(layer "B.Cu")' in block[:400] else "F"
+    import re
+    m = re.search(r"\(at ([-\d.]+) ([-\d.]+)(?: ([-\d.]+))?\)", block)
+    return float(m.group(1)), float(m.group(2)), float(m.group(3) or 0), side
+
+
 # ------------------------------------------------------------------------------------------- the sources --
 def load_source(cad_dir, P):
     """The boards' STEPs and TE's receptacles, read once."""
@@ -142,13 +185,13 @@ def derive(P):
     D.lid_z0 = D.z1 - P["LID"]
     # the pigtail's two receptacles, for the app's scene (export_glb_fc.py): each one's mating face centre at its
     # leg's end, 44.2 (TE's model) past it, mating along +Y (outside() draws them so)
-    xb, zb, yt = P["FACE_W"] - 40.0, D.c_zt + 6.0, D.y_back + P["TRUNK_L"]
+    D.boot_x, D.boot_z = P["BOOT_X"], D.c_zt + 6.0
+    xb, zb, yt = D.boot_x, D.boot_z, D.y_back + P["TRUNK_L"]
     D.conns = [NS(name="DP-DCU-%s" % k, X=xb + dx, Y=yt + L + 44.2, Z=zb, part="DRC14-24P%s" % k, fitted=True,
                   row="pigtail") for k, dx, L in (("A", -14.0, P["LEG_A_L"]), ("B", 14.0, P["LEG_B_L"]))]
-    # the lid's four screws: the back pair in the rear corners, the front pair between the face board and the
-    # carrier, clear of the pockets' sockets behind the face
-    yf = (D.fb_y1 + D.c_y0) / 2.0
-    D.lid_pts = [(x, y) for x in (D.x0 + P["WALL"] + 3.5, D.x1 - P["WALL"] - 3.5) for y in (yf, D.y_rear_in - 4.0)]
+    # the lid: its front edge rests on a ledge behind the face's top, its back held by two screws in the rear corners
+    # (Y143: the front pair that stood between the face board and the carrier met the pockets' leads and parts)
+    D.lid_pts = [(x, D.y_rear_in - 4.0) for x in (D.x0 + P["WALL"] + 3.5, D.x1 - P["WALL"] - 3.5)]
     # the pockets (block 02.32 (a)): the USB4120 (8.94 x 3.16 mouth, 6.5 tall, SP-8274) upright on its strip, tipped
     # POCKET_TILT; its mouth's centre set back as little as lets its top edge stay behind the face's front and the
     # strip's top edge behind the face's back
@@ -280,20 +323,199 @@ def build_insides(P, D, src, standin=False):
                      "part", "flex"))
     # ---- the pockets' sockets: block 02.32, option (a) - the USB4120 on a 12 x 7 strip, square to the 30-degree pocket
     for name in ("USB-C driver", "USB-C passenger"):
-        c = D.ctrl[name]
-        mouth = V(c.X, D.pocket_y, c.Z)
-        sock = Part.makeBox(3.16, 6.5, 8.94, V(-1.58, 0, -4.47)).cut(Part.makeBox(2.56, 4.0, 8.34, V(-1.28, -0.1, -4.17)))
-        sock = sock.fuse(Part.makeBox(0.7, 3.9, 6.6, V(-0.35, 0.0, -3.3)))          # the tongue
-        strip = Part.makeBox(P["POCKET_STRIP_W"], P["POCKET_T"], P["POCKET_STRIP_L"],
-                             V(-P["POCKET_STRIP_W"] / 2.0, 6.5, -P["POCKET_STRIP_L"] / 2.0))
-        s = sock.fuse(strip)
-        s.rotate(V(0, 0, 0), V(1, 0, 0), P["POCKET_TILT"])
-        s.translate(mouth)
-        out.append(_item("%s pocket socket (USB4120 on its strip, block 02.32)" % name, s, "part", "usb"))
+        side = "driver" if name.endswith("driver") else "passenger"
+        for nm, sh, kind, col in pocket_parts(P, D, src, side, standin):
+            out.append(_item(nm, sh, kind, col))
     out += printed_insides(P, D)
     out += fixings(P, D)
     if not standin:
+        out += wiring(P, D, src)
         out += outside(P, D, src)
+        out += brackets(P, D)
+        out += references(P, D)
+    else:                                   # the drawings: the same, the vendor models as blocks (projectEx)
+        out += wiring(P, D, {})
+        out += outside(P, D, {})
+        out += brackets(P, D)
+    return out
+
+
+def strip_frame(P, D, side):
+    """The strip's place: a function from its KiCad STEP's coordinates (x along its 12, y across its 7 - negative -,
+    z up through its 1.0) to the unit's, with the socket's mouth on the pocket's axis and the strip tipped
+    POCKET_TILT (D-738)."""
+    c = D.ctrl["USB-C %s" % side]
+    t = math.radians(P["POCKET_TILT"])
+    ct, st = math.cos(t), math.sin(t)
+    L, Wd = P["POCKET_STRIP_L"], P["POCKET_STRIP_W"]
+
+    def to_unit(xs, ys, zs):
+        xl, yl, zl = ys + Wd / 2.0, 6.5 + P["POCKET_T"] - zs, xs - L / 2.0      # local: across, depth, along
+        return V(c.X + xl, D.pocket_y + yl * ct - zl * st, c.Z + yl * st + zl * ct)
+    return to_unit
+
+
+def pocket_parts(P, D, src, side, standin=False):
+    """One pocket: the strip from its own STEP (or a slab), the USB4120 drawn from GCT's figures (SP-8274: 8.94 x 3.16
+    mouth, 6.5 tall, a tongue), the six wires from the strip's back pads to the face board's J3 / J4 (D-738)."""
+    to = strip_frame(P, D, side)
+    L, Wd, T = P["POCKET_STRIP_L"], P["POCKET_STRIP_W"], P["POCKET_T"]
+    rows = None
+    o = to(0, 0, 0)
+    ex, ey, ez = to(1, 0, 0).sub(o), to(0, 1, 0).sub(o), to(0, 0, 1).sub(o)
+    rows = [[ex.x, ey.x, ez.x, o.x], [ex.y, ey.y, ez.y, o.y], [ex.z, ey.z, ez.z, o.z]]
+    slab = box(0, -Wd, 0, L, 0, T)
+    step = None if standin else src.get("steps", {}).get("cu-pocket-board")
+    strip = placed(step if step is not None else slab, rows)
+    out = [("%s pocket strip (cu-pocket-board, D-738)" % side, strip, "board", "board")]
+    # the socket, in the strip's STEP frame: its long side along x, its 3.16 across y, standing 6.5 off the front
+    xs0, ys0 = L / 2.0, -Wd / 2.0
+    sock = box(xs0 - 4.47, ys0 - 1.58, T, xs0 + 4.47, ys0 + 1.58, T + 6.5).cut(
+        box(xs0 - 4.17, ys0 - 1.28, T + 2.5, xs0 + 4.17, ys0 + 1.28, T + 6.6))
+    sock = sock.fuse(box(xs0 - 3.3, ys0 - 0.35, T + 2.0, xs0 + 3.3, ys0 + 0.35, T + 6.1))      # the tongue
+    for sx in (-3.75, 3.75):                                                                    # the shell's tabs
+        for sy in (-2.75, 2.75):
+            sock = sock.fuse(box(xs0 + sx - 0.5, ys0 + sy - 0.3, -0.8, xs0 + sx + 0.5, ys0 + sy + 0.3, T))
+    out.append(("%s pocket socket (GCT USB4120, SP-8274)" % side, placed(sock, rows), "part", "usb"))
+    # its six wires: strip pad (the back, its footprint mirrored) to the face board's pad of the same number
+    pcb = parts.board_file("cu-face-board", "kicad_pcb")
+    at = fp_at(pcb, "J3" if side == "driver" else "J4")
+    pads = [(-5.1, -1.6), (-5.1, 0.0), (-5.1, 1.6), (5.1, -1.6), (5.1, 0.0), (5.1, 1.6)]
+    wires = []
+    for i, (px, py) in enumerate(pads):
+        kx, ky = L / 2.0 - px, Wd / 2.0 + py                 # on the back: KiCad mirrors the footprint's x
+        a = to(kx, -ky, -0.05)
+        if at:
+            bx, by = at[0], at[1] - 3.175 + 1.27 * i
+            b = V(D.fb_x0 + bx, D.fb_y0 - 0.1, D.fb_z1 - by)
+        else:
+            b = V(a.x, D.fb_y0 - 0.1, a.z)
+        mid = V((a.x + b.x) / 2.0, max(a.y, b.y - 1.0), (a.z + b.z) / 2.0)
+        wires.append(tube([a, V(a.x, a.y + 0.6, a.z), mid, b], 0.32))
+    out.append(("%s pocket's six wires to the face board (28 AWG, D-738)" % side, Part.makeCompound(wires), "cable", "wire"))
+    return out
+
+
+def plug_places(P, D):
+    """The pigtail's mated plugs behind the carrier: {key: (x centre, width)} from the headers' pin 1 and span."""
+    out = {}
+    for key, xk, span, w in (("A", 67.0, 33.0, 41.2), ("B", 112.0, 33.0, 41.2), ("F", 141.0, 4.2, 9.6)):
+        out[key] = (D.c_x0 + P["CARRIER_W"] - (xk - span / 2.0), w)
+    return out
+
+
+def wiring(P, D, src):
+    """Every lead inside the case (Y103, D-737, D-740): the pigtail's three bundles from their plugs to the boot, the
+    face ribbon, the charger's feed and its lead to the passenger's pocket end, the driver's cable from its pocket end
+    to the boot - the two leads under the carrier, in the 3.5 between it and the floor."""
+    out = []
+    xb, zb = D.boot_x, D.boot_z
+    band = D.c_y1 + 12.0
+    for key, (xc, _w) in plug_places(P, D).items():
+        r = P["BUNDLE_D"][key] / 2.0
+        dx = {"A": 2.5, "B": -2.5, "F": 0.0}[key]
+        pts = [V(xc, D.c_y1 + 9.0, D.c_zt + 4.5), V(xc, band, zb), V(xb + dx, band, zb), V(xb + dx, D.y_rear_in - 0.5, zb)]
+        out.append(_item("pigtail bundle %s inside the case" % {"A": "A", "B": "B", "F": "of the feeds"}[key], tube(pts, r),
+                         "cable", "cable"))
+    # the Teensy's shielded USB lead from its micro-B at the Teensy's back end, over the carrier's right, behind the
+    # plugs and into the boot (D-711)
+    tx = D.c_x0 + P["CARRIER_W"] - 18.9
+    ru_t = P["USB_LEAD_D"] / 2.0
+    pts = [V(tx, D.c_y0 + 79.5, D.c_zt + 9.8), V(tx, D.c_y1 + 2.0, D.lid_z0 - ru_t - 0.4),
+           V(tx, band + 1.5, D.lid_z0 - ru_t - 0.4), V(xb + 4.0, band + 1.5, D.lid_z0 - ru_t - 0.4),
+           V(xb + 3.0, D.y_rear_in - 0.5, zb + 2.5)]
+    out.append(_item("the Teensy's USB lead inside the case (D-711)", tube(pts, ru_t), "cable", "cable"))
+    # the face ribbon: the face board's J1 (on its back) to the carrier's J4 at its front edge (D-737)
+    fj = fp_at(parts.board_file("cu-face-board", "kicad_pcb"), "J1")
+    cj = fp_at(parts.board_file("cu-carrier", "kicad_pcb"), "J4")
+    if fj and cj:
+        xf, zf = D.fb_x0 + fj[0], D.fb_z1 - fj[1]
+        xcj, ycj = D.c_x0 + P["CARRIER_W"] - cj[0], D.c_y0 + cj[1]
+        # from the mouth of the face board's FH12 (its 2.0 body on the back) to the mouth of the carrier's, at the
+        # front of its 4.3 body
+        pts = [(xf, D.fb_y1 + 2.3, zf), (xf, D.fb_y1 + 4.0, zf), ((xf + xcj) / 2.0, D.c_y0 - 2.0, D.c_zt + 2.6),
+               (xcj, ycj - 5.2, D.c_zt + 1.0)]
+        out.append(_item("face ribbon, 26-way 0.5 mm FFC (D-737)", ribbon(pts, P["FFC_W"]), "cable", "ffc"))
+    # the PD charger standing against the rear wall at the left (P268, D-740)
+    cw, cd, ch = P["CHARGER"]
+    x0c, y1c, z0c = D.x1 - P["WALL"] - 7.6 - cw, D.y_rear_in - 0.3, D.z0 + P["FLOOR"]   # inboard of the right corner column
+    y0c = y1c - cd
+    pcb_ = box(x0c, y1c - 1.6, z0c, x0c + cw, y1c, z0c + ch)
+    comps = box(x0c + 2, y0c + 1.0, z0c + 2, x0c + cw - 10, y1c - 1.6, z0c + ch - 2)
+    usb = box(x0c + cw - 9.0, y0c, z0c + ch / 2 - 1.6, x0c + cw, y1c - 1.6, z0c + ch / 2 + 1.6)
+    out.append(_item("PD charger module (P268, SW3518 class), standing", fuse([pcb_, comps, usb]), "part", "charger"))
+    # its feed from the carrier's J5 (the charger's 2-pin lead)
+    j5 = fp_at(parts.board_file("cu-carrier", "kicad_pcb"), "J5")
+    if j5:
+        x5, y5 = D.c_x0 + P["CARRIER_W"] - j5[0], D.c_y0 + j5[1]
+        for k, dzw in enumerate((-0.8, 0.8)):
+            yw = D.c_y1 + 14.5 + k * 1.6
+            out.append(_item("charger feed wire", tube([V(x5 + dzw, y5 + 3.6, D.c_zt + 3.0), V(x5 + dzw, D.c_y1 + 4.0, D.c_zt + 3.0),
+                                                       V(x5 + dzw, yw, 17.0 + dzw), V(x0c + 4.0, yw, 17.0 + dzw),
+                                                       V(x0c + 4.0, y0c - 1.0, z0c + 12.0 + dzw), V(x0c + 4.0, y0c, z0c + 12.0 + dzw)], 0.7),
+                             "cable", "wire"))
+    ru = P["UNDER_CABLE_D"] / 2.0
+    zu = D.z0 + P["FLOOR"] + ru + 0.1
+    gap_y = (D.fb_y1 + D.c_y0) / 2.0
+    # the passenger's lead: the charger's output end, down behind the carrier, under it, along the front gap to J6
+    j6 = fp_at(parts.board_file("cu-face-board", "kicad_pcb"), "J6")
+    x6 = D.fb_x0 + (j6[0] if j6 else P["PANEL_W"] - 3.2)
+    xr = D.c_x0 + P["CARRIER_W"] - 13.0                     # inboard of the carrier's right bosses
+    pts = [V(x0c + cw - 2.0, y0c - 0.2, z0c + ch / 2), V(x0c + cw - 2.0, y0c - 3.0, zu), V(xr, D.c_y1 - 2.0, zu),
+           V(xr, D.c_y0 + 6.0, zu), V(x6, gap_y, zu), V(x6, gap_y, D.fb_z1 - 9.7), V(x6, D.fb_y1 + 0.2, D.fb_z1 - 9.7)]
+    out.append(_item("passenger pocket lead, soldered: the charger to the face board's J6 (D-740)", tube(pts, ru), "cable", "cable"))
+    # the driver's cable: J5 on the face board's back, down, under the carrier to the boot, out with the trunk
+    j5f = fp_at(parts.board_file("cu-face-board", "kicad_pcb"), "J5")
+    x5f = D.fb_x0 + (j5f[0] if j5f else 3.2)
+    pts = [V(x5f, D.fb_y1 + 0.2, D.fb_z1 - 9.7), V(x5f, gap_y, D.fb_z1 - 9.7), V(x5f + 2.0, gap_y, zu),
+           V(xb - 12.0, D.c_y1 - 8.0, zu), V(xb - 12.0, D.c_y1 + 11.5, zu), V(xb - 4.0, band + 3.5, zb - 2.5),
+           V(xb - 3.0, D.y_rear_in - 0.5, zb - 2.5)]
+    out.append(_item("driver pocket cable to the stereo (P267), soldered at the face board's J5 (D-740)", tube(pts, ru), "cable", "cable"))
+    return out
+
+
+def references(P, D):
+    """Not the CU: the stereo above it, as a ghost, so the stack reads (D-705, D-712)."""
+    if not P.get("HEAD_UNIT_SHOW"):
+        return []
+    h = P["HEAD_UNIT_CHASSIS_H"]
+    chassis = box(D.x0, 0.0, D.z1, D.x1, P["HEAD_UNIT_CHASSIS_D"], D.z1 + h)
+    nose = box((P["FACE_W"] - P["HEAD_UNIT_NOSE_W"]) / 2.0, -P["HEAD_UNIT_NOSE_D"], D.z1 + 1.5,
+               (P["FACE_W"] + P["HEAD_UNIT_NOSE_W"]) / 2.0, 0.0, D.z1 + 1.5 + P["HEAD_UNIT_NOSE_H"])
+    return [_item("the stereo above (reference: Pioneer's published 178 x 100 x 87 chassis, not part of the CU)",
+                  chassis.fuse(nose), "reference", "ghost")]
+
+
+def brackets(P, D):
+    """The shared side brackets (D-712): bent aluminium along each side wall, the CU's two M5 inserts below and the
+    stereo's side screws above (its pattern not published: drawn at the head unit's frame, confirm), a front tab bent
+    outward to the dash frame."""
+    out = []
+    T, tab = P["BRACKET_T"], P["BRACKET_TAB"]
+    top = D.z1 + P["HEAD_UNIT_CHASSIS_H"] - 10.0
+    y0, y1 = D.FT + 4.0, 112.0
+    for side in (-1, 1):
+        xw = D.x0 - 0.2 if side < 0 else D.x1 + 0.2
+        xa, xb_ = (xw - T, xw) if side < 0 else (xw, xw + T)
+        plate = box(xa, y0, D.z0 + 2.0, xb_, y1, top)
+        plate = plate.cut(box(xa - 1, y0 + 30.0, D.z1 + 18.0, xb_ + 1, y1 - 12.0, top - 18.0))       # lightened
+        for (y, z) in P["SIDE_INSERTS"]:
+            plate = plate.cut(cyl_x(y, D.z0 + z, 2.75, xa - 1, xb_ + 1))
+        for y in (P["SIDE_INSERTS"][0][0], P["SIDE_INSERTS"][1][0]):        # the stereo's, on the same pitch - confirm
+            for z in (D.z1 + 12.0, D.z1 + P["HEAD_UNIT_CHASSIS_H"] - 22.0):
+                plate = plate.cut(cyl_x(y, z, 2.75, xa - 1, xb_ + 1))
+        ta, tb = (xa - tab, xa) if side < 0 else (xb_, xb_ + tab)
+        tabp = box(ta, y0, D.z0 + 2.0, tb, y0 + T, top)
+        for z in (D.z0 + 12.0, top - 12.0):
+            tabp = tabp.cut(Part.makeCylinder(2.75, T + 2, V((ta + tb) / 2.0 + side * 3.0, y0 - 1, z), V(0, 1, 0)))
+        out.append(_item("side bracket %s (D-712, bent aluminium)" % ("left" if side < 0 else "right"),
+                         plate.fuse(tabp), "part", "bracket"))
+        for (y, z) in P["SIDE_INSERTS"]:
+            xs0 = xa - 3.2 if side < 0 else xb_
+            outer = xw + side * T                                    # the bracket's outer face
+            shank = Part.makeCylinder(2.5, 8.0 + T, V(outer, y, D.z0 + z), V(-side, 0, 0))
+            head = Part.makeCylinder(4.2, 3.2, V(outer + side * 3.2, y, D.z0 + z), V(-side, 0, 0))
+            out.append(_item("side screw M5 x 8 (D-712)", fuse([shank, head]), "part", "metal"))
     return out
 
 
@@ -409,8 +631,7 @@ def fixings(P, D):
 def outside(P, D, src):
     """The boot, the pigtail's trunk and legs, TE's receptacles at their ends, the Teensy's USB lead."""
     out = []
-    xb = P["FACE_W"] - 40.0                       # the boot behind the plugs (the carrier's J1 / J2 / J3 side)
-    zb = D.c_zt + 6.0
+    xb, zb = D.boot_x, D.boot_z                   # the boot behind the plugs, between plug A's and plug B's
     y0 = D.y_back
     hole_r = P["BOOT_HOLE_D"] / 2.0
     boot = fuse([cyl_y(xb, zb, hole_r + 1.0, D.y_rear_in - 1.5, D.y_rear_in),            # its lip inside the wall
@@ -436,10 +657,18 @@ def outside(P, D, src):
         else:
             out.append(_item("DRC14-24P%s receptacle (a block: TE's model not here)" % leg,
                              box(b.x - 28.6, b.y, b.z - 16.5, b.x + 28.6, b.y + 44.3, b.z + 16.5), "part", "drc"))
-    # the Teensy's USB lead out beside the trunk (D-711)
-    xu = D.c_x0 + P["CARRIER_W"] - 18.2
-    out.append(_item("Teensy USB lead (shielded, D-711)", cyl_y(xu, D.c_zt + 9.8, P["USB_LEAD_D"] / 2.0, D.c_y1 - 2.0, D.y_back + 150.0),
-                     "cable", "cable"))
+    # the leads that ride in the trunk's sleeve branch out at its end, each to its plug: the Teensy's USB lead to the
+    # glovebox hub (D-711, D-725) and the stereo's USB-C cable (D-740)
+    for nm, dx, plug in (("Teensy USB lead (shielded, D-711) to the glovebox hub, a USB-A plug", 10.0, (12.0, 4.5, 20.0)),
+                         ("stereo's USB-C cable (P267) to its rear port, a USB-C plug", -20.0, (8.4, 2.6, 18.0))):
+        r = (P["USB_LEAD_D"] if "Teensy" in nm else P["UNDER_CABLE_D"]) / 2.0
+        a, b = V(xb, yt - 5.0, zb), V(xb + dx, yt + 60.0, zb + 6.0)
+        out.append(_item(nm, tube([a, V(xb + dx * 0.3, yt + 10.0, zb + 3.0), b], r), "cable", "cable"))
+        w, t, L = plug
+        out.append(_item(nm.split(",")[0] + "'s plug", fuse([box(b.x - w / 2 - 1.5, b.y, b.z - t / 2 - 1.5, b.x + w / 2 + 1.5,
+                                                                 b.y + 16.0, b.z + t / 2 + 1.5),
+                                                             box(b.x - w / 2, b.y + 16.0, b.z - t / 2, b.x + w / 2, b.y + 16.0 + L - 10.0,
+                                                                 b.z + t / 2)]), "part", "usb"))
     return out
 
 
@@ -458,10 +687,8 @@ def build_case(P, D):
     outer = box(D.x0, FT, D.z0, D.x1, D.y_back, D.lid_z0)
     inner = box(D.x0 + P["WALL"], FT - 0.1, D.z0 + P["FLOOR"], D.x1 - P["WALL"], D.y_rear_in, D.lid_z0 + 0.1)
     body = outer.cut(inner)
-    xb, zb = P["FACE_W"] - 40.0, D.c_zt + 6.0
+    xb, zb = D.boot_x, D.boot_z                         # the one hole: the pigtail's boot (D-711: the USB lead in it)
     body = body.cut(cyl_y(xb, zb, P["BOOT_HOLE_D"] / 2.0, D.y_rear_in - 0.1, D.y_back + 0.1))
-    xu = D.c_x0 + P["CARRIER_W"] - 18.2
-    body = body.cut(cyl_y(xu, D.c_zt + 9.8, P["USB_LEAD_D"] / 2.0 + 0.5, D.y_rear_in - 0.1, D.y_back + 0.1))
     bosses = []
     for (xk, yk) in ((4.0, 4.0), (166.0, 4.0), (4.0, 76.0), (166.0, 76.0)):
         x, y = D.c_x0 + P["CARRIER_W"] - xk, D.c_y0 + yk
@@ -520,6 +747,8 @@ def build_case(P, D):
         face = face.cut(c)
         wrap = wrap.cut(c)
     zf = D.z0 + P["FLOOR"]
+    # the lid's ledge behind the face's top (Y143): the lid's front edge rests on it, clear of the screen's glass
+    face = face.fuse(box(12.0, FT - 0.1, D.lid_z0 - 0.9, W - 12.0, FT + 4.0, D.lid_z0))
     for x in (40.0, W - 40.0):                                 # the lugs on the floor, their inserts upright
         lug = box(x - 4.0, FT, zf, x + 4.0, FT + 6.0, zf + 4.0).cut(cyl_z(x, FT + 3.0, P["INSERT_D"] / 2.0, zf - 0.1, zf + 4.1))
         face = face.fuse(lug)
@@ -549,8 +778,9 @@ def check(P, D, insides, case):
     volume over TOL is an interference (the fixings and the printed parts that stand in the face's holes are meant to
     touch the face's edges: they are held to the wrap and the body only)."""
     hits = []
+    OUTSIDE = ("pigtail trunk", "pigtail leg", "Teensy USB lead", "stereo's USB-C cable")
     for it in insides:
-        if it["kind"] in ("cable",):
+        if it["kind"] == "reference" or (it["kind"] == "cable" and it["name"].startswith(OUTSIDE)):
             continue
         for cname, cs in case.items():
             if cname == "stitching":
@@ -567,6 +797,18 @@ def check(P, D, insides, case):
                 continue
             if v > TOL:
                 hits.append("%s into the %s: %s mm3" % (it["name"], cname, n(v)))
+    # the leads inside are held to the boards (the carrier's underside and its pins, the face board) - they are meant
+    # to touch their own plugs and pads
+    for cab in [it for it in insides if it["kind"] == "cable" and not it["name"].startswith(OUTSIDE)]:
+        for b in [it for it in insides if it["kind"] == "board"]:
+            if not cab["shape"].BoundBox.intersect(b["shape"].BoundBox):
+                continue
+            try:
+                v = cab["shape"].common(b["shape"]).Volume
+            except Exception:  # noqa: BLE001
+                continue
+            if v > TOL:
+                hits.append("%s into %s: %s mm3" % (cab["name"], b["name"], n(v)))
     solids = [it for it in insides if it["kind"] in ("board", "part", "printed") and it["colour"] not in ("metal", "brass")]
     for i, a in enumerate(solids):
         for b in solids[i + 1:]:
@@ -684,8 +926,83 @@ def write_model(outdir, insides, case):
     return files
 
 
+def _paths(shape, flip, deflection=0.05):
+    out = []
+    if shape is None or shape.isNull():
+        return out
+    for e in shape.Edges:
+        try:
+            pts = e.discretize(Deflection=deflection) if not isinstance(e.Curve, Part.Line) else \
+                [e.valueAt(e.FirstParameter), e.valueAt(e.LastParameter)]
+        except Exception:  # noqa: BLE001
+            continue
+        if len(pts) > 1:
+            out.append("M" + " L".join("%.2f %.2f" % (p.x, flip - p.y) for p in pts))
+    return out
+
+
+VIEWS = ("front", "back", "side", "top", "face")
+
+
 def write_views(P, outdir, drawn, case, D):
-    return []                     # the renders come from the app's model (export_glb.py), not hidden-line drawings
+    """The CU's line drawings by hidden-line projection (TechDraw.projectEx), one SVG each into the part's diagrams/:
+    front (from the cabin), back (as it is plugged), side (from the right), top (the lid off: the insides from above)
+    and face (the face and what stands in it, at twice the scale). Visible edges black, hidden grey dashes; the
+    boards drawn as their outlines (their STEPs make the projection too slow), the vendor models as blocks."""
+    import TechDraw
+    M = FreeCAD.Matrix
+    looks = {"front": M(1, 0, 0, 0, 0, 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1),
+             "back": M(-1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1),
+             "side": M(0, 1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1),
+             "top": M(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1),
+             "face": M(1, 0, 0, 0, 0, 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1)}
+    said = {"front": "from the cabin", "back": "from behind, as it is plugged", "side": "from the right, the face to the left",
+            "top": "from above, the lid off", "face": "the face from the cabin, twice full size"}
+    FACE_KINDS = ("knob", "cap", "bezel", "rocker", "trim", "light")
+    # the pigtail beyond the boot is drawn by the harness's own drawings: here only the unit and its boot
+    LONG = ("pigtail trunk", "pigtail leg", "DRC14-24P", "Teensy USB lead", "stereo's USB-C cable")
+    drawn = [it for it in drawn if not it["name"].startswith(LONG)]
+    files = []
+    for view in VIEWS:
+        if view == "face":
+            shapes = [case["face"], case["wrap"], case["stitching"]] + [it["shape"] for it in drawn if it["colour"] in FACE_KINDS]
+        elif view == "top":
+            shapes = [case["body"]] + [it["shape"] for it in drawn if it["kind"] != "reference"]
+        else:
+            shapes = list(case.values()) + [it["shape"] for it in drawn if it["kind"] != "reference"]
+        a = Part.makeCompound(shapes)
+        a.transformShape(looks[view])
+        try:
+            pa = TechDraw.projectEx(a, V(0, 0, 1))
+        except Exception as e:  # noqa: BLE001
+            files.append("(%s view failed: %s)" % (view, e))
+            continue
+        bb = a.BoundBox
+        k = 2.0 if view == "face" else 1.0
+        m = 8.0
+        flip = bb.YMax + bb.YMin
+        w, h = (bb.XLength + 2 * m), (bb.YLength + 4 * m)
+        svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="%.1fmm" height="%.1fmm" viewBox="%.2f %.2f %.2f %.2f">'
+               % (w * k, h * k, bb.XMin - m, bb.YMin - m, w, h),
+               "<title>Control Unit - %s</title>" % view,
+               '<rect x="%.2f" y="%.2f" width="%.2f" height="%.2f" fill="white"/>' % (bb.XMin - m, bb.YMin - m, w, h),
+               '<g fill="none" stroke="#9a9a9a" stroke-width="0.12" stroke-dasharray="0.6 0.6">']
+        svg += ['<path d="%s"/>' % d for i in (5, 8) for d in _paths(pa[i], flip)]
+        svg += ["</g>", '<g fill="none" stroke="black" stroke-width="0.22" stroke-linecap="round">']
+        svg += ['<path d="%s"/>' % d for i in (0, 3) for d in _paths(pa[i], flip)]
+        svg.append("</g>")
+        lines = ["Control Unit (D-709): %s - %s, %.1f x %.1f mm" % (view, said[view], bb.XLength, bb.YLength),
+                 "Y103 / Y143, drawn by tools/cu_assembly.py from cu_assembly_params.py; the makers' figures, not the parts in "
+                 "hand (R11) - confirm"]
+        for i, line in enumerate(lines):
+            svg.append('<text x="%.2f" y="%.2f" font-family="sans-serif" font-size="%.2f">%s</text>'
+                       % (bb.XMin, bb.YMax + (1.4 + 0.8 * i) * m, 2.6 / k, line))
+        svg.append("</svg>")
+        path = os.path.join(outdir, "cu-assembly-view-%s.svg" % view)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write("\n".join(svg) + "\n")
+        files.append(path)
+    return files
 
 
 def report_json(path, P, U, res, files, views):

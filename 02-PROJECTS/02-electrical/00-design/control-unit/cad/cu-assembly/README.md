@@ -14,12 +14,15 @@ with green stitching along the long edges, and everything inside it, each a **se
 | --- | --- |
 | the case | `body` (floor, sides, rear wall, the carrier's four bosses, the lid's four columns, the side M5 inserts' bosses), `lid`, `face` (the printed face 0.6 under the wrap, its holes, the nut counterbores, the encoders' spacers, the two lugs on the floor), `wrap`, `stitching` |
 | the boards | the carrier and the face board from their own STEPs (KiCad, Y102), placed as the boards are laid out |
-| bought parts | the Teensy 4.1 on its low-profile kit, the three encoders (their shafts cut, block 02.33) with nuts, twelve TLL62BGV switches, the 1.47 in screen and its flex, the two USB4120 sockets on their strips (block 02.32 (a)), the three mated plugs (Micro-Fit 43025 x 2, Mini-Fit 5557), every screw and heat-set insert |
+| bought parts | the Teensy 4.1 on its low-profile kit, the three encoders (their shafts cut, D-739) with nuts, twelve TLL62BGV switches, the 1.47 in screen and its flex, the two USB4120 sockets on their strips (the strips from their own STEP, D-738), the three mated plugs (Micro-Fit 43025 x 2, Mini-Fit 5557), the PD charger module standing at the rear right (P268), every screw and heat-set insert |
+| leads inside | the pigtail's three bundles from their plugs to the boot, the face ribbon (26-way FFC, D-737), each strip's six wires to the face board, the charger's feed from J5, the passenger's soldered lead (charger to J6) along the carrier's right edge under it, the driver's soldered USB-C cable (J5 to the boot) under the carrier, the Teensy's USB lead into the boot (D-711, D-740) |
 | printed parts | three knobs (flutes, the bore over the bushing, the D bore, the symbol and ring), four key caps on stems and their bezel, two rockers with pivot pins, four trim rings, the centre knob's light ring and its four legs, twelve level-dot light pipes, the pigtail's boot |
-| outside | the pigtail's trunk and two legs ending in TE's own DRC14-24PA and DRC14-24PB models (03-cad's library), the Teensy's USB lead (D-711) |
+| outside | the pigtail's trunk (one sleeve: the 45 conductors, the Teensy's lead, the stereo's cable) and its two legs ending in TE's own DRC14-24PA and DRC14-24PB models (03-cad's library); the USB lead's and the stereo cable's branches with their plugs; the shared side brackets (D-712) with their M5 screws; the stereo above as a ghost, for reference only |
 
 Each STEP is one part: `cu-assembly-body.step`, `-lid`, `-face`, `-wrap` are what the printer and the trimmer take;
-`cu-assembly.step` and `cu-assembly.FCStd` hold everything, one named solid each.
+`cu-assembly.step` and `cu-assembly.FCStd` hold everything, one named solid each; `parts/` has every part on its own
+(109 STEPs); `cu-assembly-exploded.step` the exploded view. The line drawings are `../../diagrams/cu-assembly-view-*.svg`
+(front, back, side, top with the lid off, and the face at twice full size).
 
 ## Rebuild
 
@@ -45,7 +48,12 @@ short for its nut. The report is `control-unit/data/cu-assembly-report.json`.
 - **The encoders' nuts** sit in 2.5 deep counterbores under the knobs, and the face carries a printed spacer behind
   each hole down to the encoder's mounting surface, so the nut clamps the face to the encoder.
 - **The dot light pipes** at 55 degrees pass the encoder bodies' edges: each pipe carries a flat where it does.
-- **The lid's front screws** stand between the face board and the carrier, clear of the pocket sockets.
+- **The lid** rests at the front on a ledge behind the face's top and is held by two screws in the rear corners (the
+  front pair met the pockets' leads, Y143).
+- **The charger** (P268) stands at the rear right and the boot sits between plugs A and B, so the two pocket leads
+  never cross: the driver's runs under the carrier to the boot, the passenger's along the carrier's right edge. The
+  Teensy's USB lead leaves through the boot (D-711), no hole of its own. The case is 134.7 deep (29 behind the carrier).
+- **The pocket strips** carry their socket alone (D-738); their leads are soldered at the face board's ends (D-740).
 
 ## Confirm (R11)
 
