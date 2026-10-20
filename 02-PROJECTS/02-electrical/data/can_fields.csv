@@ -77,11 +77,6 @@ id,msg,bytes,field,encoding,note
 0x400/2,0x400,2,"Held ≥ 1 s, first eight","bitfield, same bits as byte 0",
 0x400/3,0x400,3,"Held ≥ 1 s, the rest","bitfield, same bits as byte 1",
 0x400/7,0x400,7,counter,,
-0x180 ext/0–1,0x180 ext,0–1,Lambda,"uint16, 0.0001 λ per bit, big-endian — 0 to 6.5535",AFR = λ × 14.65 (gasoline); confirmed D-266
-0x180 ext/2–3,0x180 ext,2–3,Oxygen,"int16, 0.001 % per bit, big-endian — −32.768 to 32.767 %",confirmed D-266
-0x180 ext/4,0x180 ext,4,System voltage,"uint8, 0.1 V per bit — 0 to 25.5 V",the gauge's own supply reading; confirmed D-266
-0x180 ext/5,0x180 ext,5,reserved (AEM),,
-0x180 ext/6–7,0x180 ext,6–7,Flags (AEM),byte 6: bit 1 LSU4.9 detected · bit 5 free-air cal in use · bit 7 lambda data valid; byte 7: bit 6 sensor fault; other bits reserved,"no rolling counter — AEM's frame, not ours; render dashes unless valid = 1 and fault = 0 (D-153); confirmed D-266"
 0x210/3,0x210,3,Tell-tales and warnings,bitfield: b0 charge lamp (IC05) · b1 brake warning (IC06) · b2 turn L (IC09) · b3 turn R (IC10) · b4 high beam (IC11) · b5-7 reserved,Y10 2026-10-09: IC05 / IC06 claimed a 0x210 flag that had no field; can_map.h follows (Y8)
 0x210/4–6,0x210,4–6,reserved,,
 0x400/4,0x400,4,Screen knob detents,"int8, a rolling count of the screen knob's detents while it is on pages, clockwise up, wrapping","D-580: the Display Unit steps its page by the difference from the last frame, so a lost frame loses no step; turns while the knob is on brightness do not count here"
@@ -95,6 +90,7 @@ id,msg,bytes,field,encoding,note
 0x602/3,0x602,3,Oil temperature,"uint8, °C, 0-160 (SP-6011)",The display's oil temperature at the turbo stage (IC07 a footprint)
 0x602/4,0x602,4,Oil pressure,"uint8, 0.0625 bar per bit, 0-12 bar (SP-6011)",The display's oil pressure since D-683 (IC02 a footprint); the PMU reads none of it
 0x602/6-7,0x602,6-7,Coolant temperature,"int16, °C, -40 to 250 (SP-5744)",The display's water temperature since D-604 (IC01 a footprint)
-0x603/2,0x603,2,Lambda,"uint8, 0.0078125 per bit, 0-2 (SP-6012)",
+0x603/2,0x603,2,Lambda,"uint8, 0.0078125 per bit, 0-2 (SP-6012)",The DU's wideband value since the AEM gauge left (01-engine D-723): AFR = lambda x 14.65 where the gauge's figure was; dashes while 0x604/4-5 bit 3 (ERR_WBO) is set or 0x603 is lost past its timeout
 0x604/2-3,0x604,2-3,Battery voltage (the ECU's reading),"uint16, 0.027 V per bit (SP-5851)",Logged beside the PMU's own; the PMU's is the one the charge warning uses (D-676)
 0x606/4-7,0x606,4-7,Output flags 1-4,four 8-bit bitfields (SP-5910 to SP-5913); the fuel pump and coolant fan states among them - the bits per DOC-198.013-014,"FAN_RLY follows the coolant-fan bit, fail-on when the frame is lost (logic FAN_RLY, D-251)"
+0x604/4-5,0x604,4-5,Error flags,"16-bit bitfield (SP-6068): bit 0 ERR_CLT, 1 ERR_IAT, 2 ERR_MAP, 3 ERR_WBO the wideband sensor failed, 4 / 5 ERR_EGT1 / 2, 6 ERR_ALARM, 7 KNOCKING, 9 ERR_DBW (SP-6071)",The DU blanks lambda while bit 3 is set. The frame's place (ID+4) is inferred by the manual's page (SP-6068): confirm on the bus at TU08

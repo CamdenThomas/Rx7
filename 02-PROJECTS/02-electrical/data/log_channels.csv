@@ -14,8 +14,8 @@ LC12,Alternator charging,0x110/4,1,as the frame,
 LC13,Outputs on / off,0x120/2–4,3,24 bits as the frame,
 LC14,Trip state,0x120/5 · 0x120/6,2,"channel index, status","the last non-ok trip seen in the second, else the last frame's"
 LC15,Per-channel current O1-O22,0x130/1–2 by 0x130/0,44,"uint16 × 22, 0.01 A","the last value seen for each channel; the frame cycles the 22 channels at 5 Hz, so each is at most 4.4 s old. The soft-fuse setpoints are not logged - they are configuration"
-LC16,Lambda,0x180 ext/0–1,2,"uint16, 0.0001 λ, 1 s mean of the 100 Hz frames",the full log keeps every frame
-LC17,Wideband flags,0x180 ext/6–7,1,byte 6 as the frame,
+LC16,Lambda,0x603/2,2,"uint16, 0.0001 lambda, 1 s mean of the ECU's 0.0078 steps",the full log keeps every frame; the record's width kept at 2 so the app's decoder is unchanged
+LC17,Wideband status,0x604/4-5 · 0x603,1,"bit 0 the ECU's ERR_WBO (0x604/4-5 bit 3), bit 1 0x603 lost past its timeout",was the AEM's byte 6 until the gauge left (01-engine D-723)
 LC18,RPM,0x200/0–1,2,"uint16, 1 s mean",
 LC19,RPM peak,0x200/0–1,2,"uint16, the highest 20 Hz sample in the second",so a touch of the redline is never averaged away
 LC20,Water temp,0x200/2,1,"int8, °C",
