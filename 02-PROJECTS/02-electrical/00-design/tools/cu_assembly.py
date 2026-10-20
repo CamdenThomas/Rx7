@@ -36,7 +36,7 @@ LIB = os.path.join(ROOT, "02-PROJECTS", "03-cad", "model", "library", "electrica
 DRC = {"A": os.path.join(LIB, "deutsch-drc14-24pa-te", "c-drc14-24pa-f-3d.stp"),
        "B": os.path.join(LIB, "deutsch-drc14-24pb-te", "c-drc14-24pb-f-3d.stp")}
 OUTPUTS = ("cu-assembly.FCStd", "cu-assembly.step", "cu-assembly-body.step", "cu-assembly-lid.step",
-           "cu-assembly-face.step", "cu-assembly-wrap.step")
+           "cu-assembly-face.step", "cu-assembly-wrap.step", "cu-assembly-exploded.step")
 CASE_PARTS = ("body", "lid", "face", "wrap")
 TOL = 0.5          # mm3: a common volume this small is a touch, not an interference
 
@@ -140,6 +140,11 @@ def derive(P):
     for name, kind, x, z, size in P["CONTROLS"]:
         D.ctrl[name] = NS(kind=kind, X=P["FACE_W"] / 2.0 + x, Z=P["FACE_H"] - z, size=size)
     D.lid_z0 = D.z1 - P["LID"]
+    # the pigtail's two receptacles, for the app's scene (export_glb_fc.py): each one's mating face centre at its
+    # leg's end, 44.2 (TE's model) past it, mating along +Y (outside() draws them so)
+    xb, zb, yt = P["FACE_W"] - 40.0, D.c_zt + 6.0, D.y_back + P["TRUNK_L"]
+    D.conns = [NS(name="DP-DCU-%s" % k, X=xb + dx, Y=yt + L + 44.2, Z=zb, part="DRC14-24P%s" % k, fitted=True,
+                  row="pigtail") for k, dx, L in (("A", -14.0, P["LEG_A_L"]), ("B", 14.0, P["LEG_B_L"]))]
     # the lid's four screws: the back pair in the rear corners, the front pair between the face board and the
     # carrier, clear of the pockets' sockets behind the face
     yf = (D.fb_y1 + D.c_y0) / 2.0
@@ -427,7 +432,7 @@ def outside(P, D, src):
             bb = r.BoundBox
             r.translate(V(-bb.Center.x, -bb.YMin, -bb.Center.z))          # its cable end to the leg's end, along the leg
             r.translate(b)
-            out.append(_item("DRC14-24P%s receptacle (TE's model), DP-DCU-%s" % (leg, leg), r, "part", "drc"))
+            out.append(_item("DRC14-24P%s receptacle (TE's model), DP-DCU-%s" % (leg, leg), r, "part", "drc", scene=True))
         else:
             out.append(_item("DRC14-24P%s receptacle (a block: TE's model not here)" % leg,
                              box(b.x - 28.6, b.y, b.z - 16.5, b.x + 28.6, b.y + 44.3, b.z + 16.5), "part", "drc"))
@@ -638,6 +643,30 @@ def write_model(outdir, insides, case):
         q = os.path.join(outdir, "cu-assembly-%s.step" % name)
         case[name].exportStep(q)
         files.append(q)
+    # the exploded view: the lid up, the face and what stands in it forward, the boards and their parts apart
+    ex = []
+    for name, sh in case.items():
+        ex.append(sh.translated({"lid": V(0, 0, 40), "face": V(0, -45, 0), "wrap": V(0, -70, 0),
+                                 "stitching": V(0, -70, 0)}.get(name, V(0, 0, 0))))
+    for it in insides:
+        c, nm = it["colour"], it["name"]
+        if c in ("knob", "cap", "rocker", "trim", "bezel"):
+            d = V(0, -100, 0)
+        elif c == "light":
+            d = V(0, -25, 0)
+        elif nm.startswith(("face board", "screen")) or c in ("encoder", "switch", "usb", "flex"):
+            d = V(0, -15, 0)
+        elif "nut" in nm:
+            d = V(0, -85, 0)
+        elif nm.startswith("lid "):
+            d = V(0, 0, 55)
+        elif nm.startswith(("carrier", "Teensy")) or c == "plug":
+            d = V(0, 0, 20 if nm.startswith("carrier") else 32)
+        else:
+            d = V(0, 0, 0)
+        ex.append(it["shape"].translated(d))
+    Part.makeCompound(ex).exportStep(os.path.join(outdir, "cu-assembly-exploded.step"))
+    files.append(os.path.join(outdir, "cu-assembly-exploded.step"))
     # every part on its own: parts/<name>.step, one solid each, in the unit's frame (a part's file opens where it sits)
     pd = os.path.join(outdir, "parts")
     os.makedirs(pd, exist_ok=True)

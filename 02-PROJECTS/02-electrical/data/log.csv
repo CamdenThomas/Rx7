@@ -232,3 +232,4 @@ L-0220,2026-10-19,plan,Y98,"CU plan 3 of 10 (Y98): the interfaces as tables - th
 L-0221,2026-10-19,plan,Y99 D-733,"CU plan 4 of 10 (Y99): the carrier, face board and pocket board schematics drawn from part lists, ERC 0, check.py clean on every board (D-733)"
 L-0222,2026-10-19,plan,Y100 D-734,"CU plan 5 of 10 (Y100): the electronics verified on paper - rails, pins, heat, dump, buses; the seat lines paired, CAN2's terminator added (D-734)"
 L-0223,2026-10-19,plan,Y101 D-735,"CU plan 6 of 10 (Y101): the firmware to the verified design, 491 host tests green, compiled for the Teensy 4.1 (D-735)"
+L-0224,2026-10-19,plan,Y102 Y103 Y143,"CU plan 7 and 8 of 10 (Y102, Y103): the three boards laid out and routed, DRC 0 with parity; the CU drawn in 3D as 89 separate parts round the boards' STEPs to TE's DRC14 receptacles, every solid clear; blocks 02.32 (pocket boards) and 02.33 (shafts) raised, Y143 waits on 02.32"

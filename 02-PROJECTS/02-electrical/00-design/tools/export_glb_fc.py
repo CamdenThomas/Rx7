@@ -129,7 +129,7 @@ def run_unit():
         upper_refs = {u.ref for u in D.get("ups", []) if u.fitted}
     keep, gone = [], []
     for it in insides:
-        if it["kind"] == "keepout":
+        if it["kind"] == "keepout" or it.get("scene"):      # the scene draws it itself (a pigtail's receptacle)
             continue
         if it["kind"] in kinds or it["name"] in names or \
                 (it.get("dt13") and it.get("ref") in upper_refs):
@@ -145,7 +145,7 @@ def run_unit():
         nn = "case:" + name
         nodes.append({"name": nn, "prims": mesh_faces(case[name], lin, ang,
                                                       default=mat_ix.get({"wrap": "wrap", "stitching": "stitch",
-                                                                          "face": "face"}.get(name, "case"))})})
+                                                                          "face": "face"}.get(name, "case")))})
         case_names.append(nn)
     for it in keep:
         label = it["name"].replace(": ", " ")
@@ -163,10 +163,10 @@ def run_unit():
     for c in (D.get("conns") or []):           # the CUR has none: its DRC 24 is on a pigtail (D-615)
         if not c.get("fitted", True):
             continue
-        conns.append({"code": c.name, "at": [c.X, D.y_plate1, c.Z], "part": c.get("part"),
-                      "tip_y": D.get("y_tip"),
-                      "note": "%s, the rear plate's outer face at the cut-out's centre (%s row)"
-                              % (c.part, c.get("row", "lower"))})
+        conns.append({"code": c.name, "at": [c.X, c.get("Y", D.get("y_plate1")), c.Z], "part": c.get("part"),
+                      "tip_y": c.get("Y", D.get("y_tip")),
+                      "note": ("%s, its mating face at the end of its pigtail leg" % c.part) if c.get("row") == "pigtail"
+                      else "%s, the rear plate's outer face at the cut-out's centre (%s row)" % (c.part, c.get("row", "lower"))})
     boards = {}
     if hasattr(K, "export_boards"):               # a mock-up that says where its boards go (the CUR)
         boards = K.export_boards(D)
