@@ -260,3 +260,4 @@ L-0248,2026-10-20,plan,Y125 02.38 D-727,"FRB plan 2 of 9 (Y125): the FRB's parts
 L-0249,2026-10-20,plan,Y126 Y142 D-764 02.38,"FRB plan 3 of 9 (Y126): the FRB's interfaces as tables - D-764's boundary, the DRB 102-way DP-FRB pinned by contact size, the board's inside connections, every fuse and relay on the board, K9 / F17 in"
 L-0250,2026-10-20,apply,D-765 02.38,"Block 02.38 ruled (b): the FRB's feed and ground bolt to a DRBM-3A flange, DP-FRB 43 / 60 spare"
 L-0251,2026-10-20,apply,D-765,Block 02.38 answer (b) was already ruled by D-765; leftover inbox row deleted
+L-0252,2026-10-20,apply,Y126 D-765,"D-765 finished in the data: the DRBM-3A flange and its studs read in, the feed, the PMU's onward feed and the ground as cables, C08 gone, C09 from the FRB"

@@ -50,20 +50,20 @@ CABLE_ENDS = {
     "C12": (("BIN-BOX", "BATTERY"), ("BIN-BOX", "DISCONNECT"), []),
     "C01": (("BIN-BOX", "DISCONNECT"), ("BIN-BOX", "Class-T"), []),
     "C03": (("BIN-BOX", "STUD-C03"), ("FRB", "FEED-STUD"),
-            [(450, -2300, 230), (150, -2050, 230), (150, -1150, 230), (-300, -1000, 300)]),
+            [(450, -2300, 230), (150, -2050, 230), (150, -1150, 230), (300, -950, 600)]),   # up to the FRB (D-765)
     "C04": (("BIN-BOX", "STUD-C04"), ("BAY-JCT", "JUMP-POST"),
             [(450, -2300, 185), (-450, -2000, 160), (-450, 0, 200)]),
     "C05": (("BIN-BOX", "STUD-C05"), ("part", "rear-node"), []),
     "C06": (("at", (-110.0, -150.0, 300.0)), ("at", (-300.0, -300.0, 250.0)), []),
     "C07": (("dev", "01-engine:DV16"), ("BAY-JCT", "F18"), []),
-    "C08": (("BAY-JCT", "JUMP-POST"), ("BAY-JCT", "K9"), []),
-    "C09": (("BAY-JCT", "K9"), ("dev", "01-engine:DV17"), []),
+    "C09": (("FRB", "BOARD"), ("dev", "01-engine:DV17"), []),     # K9 in the FRB (D-731); C08 went with it
     "C10": (("FRB", "FEED-STUD"), ("part", "pmu"), []),
     "C11": (("BIN-BOX", "NEG-BUS"), ("BAY-JCT", "GND-POST"),
             [(430, -2300, 170), (-470, -2000, 145), (-470, 0, 185)]),
     "C13": (("BIN-BOX", "F34"), ("AMP-DOCK", "AMP"), []),
     "C14": (("AMP-DOCK", "AMP"), ("BIN-BOX", "NEG-BUS"), []),
     "C15": (("BAY-JCT", "JUMP-POST"), ("dev", "01-engine:DV17"), []),
+    "C16": (("FRB", "GND-BAR"), ("at", (480.0, -720.0, 640.0)), []),   # the FRB's ground stud to the chassis (D-765)
 }
 
 # The BP's devices on its envelope: the engine frame (01-engine swap_scene.py: the bellhousing

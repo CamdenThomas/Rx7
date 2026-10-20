@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-20T16:05:23-06:00",
+ "built": "2026-10-20T16:18:18-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -88104,21 +88104,21 @@
    "id": "N172",
    "kind": "inside",
    "parent": "frb",
-   "circuit": "DP-FRB 60 - the FRB's ground -> The ground star on the board: every relay coil's 85 and the window pairs' 87a, the wake bleed, the TVS, DP-DIAG 4, the hub's ground, and the returns in on DP-FRB 83-90 and 98-100",
+   "circuit": "The FRB's ground post on the DRBM-3A flange (D-765) -> The ground star on the board: every relay coil's 85 and the window pairs' 87a, the wake bleed, the TVS, DP-DIAG 4, the hub's ground, and the returns in on DP-FRB 83-90 and 98-100",
    "housing": "",
    "cav": 0,
    "awg": "board",
    "colour": "",
    "state": "LIVE",
    "lands_on": "The ground star on the board: every relay coil's 85 and the window pairs' 87a, the wake bleed, the TVS, DP-DIAG 4, the hub's ground, and the returns in on DP-FRB 83-90 and 98-100",
-   "src": "DP-FRB 60 - the FRB's ground",
+   "src": "The FRB's ground post on the DRBM-3A flange (D-765)",
    "hex": "#9aa4ad",
    "radius_mm": 1.0,
    "leg": "",
    "resolved": "node_conductors N172",
    "from": {
     "part": "frb-gnd-bar",
-    "label": "DP-FRB 60 - the FRB's ground"
+    "label": "The FRB's ground post on the DRBM-3A flange (D-765)"
    },
    "to": {
     "part": "frb-gnd-bar",
@@ -94022,7 +94022,7 @@
    "id": "C03",
    "kind": "cable",
    "parent": null,
-   "circuit": "Class-T -> the bin box's PMU-feed stud -> the distribution panel's feed stud (through the tunnel)",
+   "circuit": "Class-T -> the bin box's PMU-feed stud -> the FRB's feed stud, the DRBM-3A's M8 positive post (through the tunnel, up behind the passenger dash, D-765)",
    "housing": "",
    "cav": 0,
    "awg": "2",
@@ -94033,14 +94033,14 @@
    "hex": "#c62828",
    "radius_mm": 4.5,
    "leg": "",
-   "resolved": "the cable's run (cables C03); its length 16 ft is the record's, confirm",
+   "resolved": "the cable's run (cables C03); its length 18 ft is the record's, confirm",
    "from": {
     "part": "bin-box-stud-c03",
     "label": "Class-T"
    },
    "to": {
     "part": "frb-feed-stud",
-    "label": "the distribution panel's feed stud (through the tunnel)"
+    "label": "the FRB's feed stud, the DRBM-3A's M8 positive post (through the tunnel, up behind the passenger dash, D-765)"
    },
    "path": [
     {
@@ -94175,128 +94175,128 @@
     },
     {
      "x": 150.0,
-     "y": -1030.0,
+     "y": -980.0,
      "z": 230.0
     },
     {
-     "x": 148.1,
-     "y": -1016.9,
+     "x": 151.9,
+     "y": -966.9,
      "z": 230.0
     },
     {
-     "x": 142.5,
-     "y": -1007.5,
+     "x": 157.5,
+     "y": -957.5,
      "z": 230.0
     },
     {
-     "x": 133.1,
-     "y": -1001.9,
+     "x": 166.9,
+     "y": -951.9,
      "z": 230.0
     },
     {
-     "x": 120.0,
-     "y": -1000.0,
+     "x": 180.0,
+     "y": -950.0,
      "z": 230.0
     },
     {
-     "x": -270.0,
-     "y": -1000.0,
+     "x": 270.0,
+     "y": -950.0,
      "z": 230.0
     },
     {
-     "x": -283.1,
-     "y": -1000.0,
+     "x": 283.1,
+     "y": -950.0,
      "z": 231.9
     },
     {
-     "x": -292.5,
-     "y": -1000.0,
+     "x": 292.5,
+     "y": -950.0,
      "z": 237.5
     },
     {
-     "x": -298.1,
-     "y": -1000.0,
+     "x": 298.1,
+     "y": -950.0,
      "z": 246.9
     },
     {
-     "x": -300.0,
-     "y": -1000.0,
+     "x": 300.0,
+     "y": -950.0,
      "z": 260.0
     },
     {
-     "x": -300.0,
-     "y": -1000.0,
-     "z": 270.0
+     "x": 300.0,
+     "y": -950.0,
+     "z": 570.0
     },
     {
-     "x": -300.0,
-     "y": -998.1,
-     "z": 283.1
+     "x": 300.0,
+     "y": -948.1,
+     "z": 583.1
     },
     {
-     "x": -300.0,
-     "y": -992.5,
-     "z": 292.5
+     "x": 300.0,
+     "y": -942.5,
+     "z": 592.5
     },
     {
-     "x": -300.0,
-     "y": -983.1,
-     "z": 298.1
+     "x": 300.0,
+     "y": -933.1,
+     "z": 598.1
     },
     {
-     "x": -300.0,
-     "y": -970.0,
-     "z": 300.0
+     "x": 300.0,
+     "y": -920.0,
+     "z": 600.0
     },
     {
-     "x": -300.0,
-     "y": -830.0,
-     "z": 300.0
+     "x": 300.0,
+     "y": -826.1,
+     "z": 600.0
     },
     {
-     "x": -298.1,
-     "y": -816.9,
-     "z": 300.0
+     "x": 298.4,
+     "y": -814.7,
+     "z": 600.0
     },
     {
-     "x": -292.5,
-     "y": -807.5,
-     "z": 300.0
+     "x": 293.5,
+     "y": -806.5,
+     "z": 600.0
     },
     {
-     "x": -283.1,
-     "y": -801.9,
-     "z": 300.0
+     "x": 285.3,
+     "y": -801.6,
+     "z": 600.0
     },
     {
-     "x": -270.0,
+     "x": 273.9,
      "y": -800.0,
-     "z": 300.0
+     "z": 600.0
     },
     {
-     "x": 212.0,
+     "x": 268.1,
      "y": -800.0,
-     "z": 300.0
+     "z": 600.0
     },
     {
-     "x": 225.1,
+     "x": 256.7,
      "y": -800.0,
-     "z": 301.9
+     "z": 601.6
     },
     {
-     "x": 234.5,
+     "x": 248.5,
      "y": -800.0,
-     "z": 307.5
+     "z": 606.5
     },
     {
-     "x": 240.1,
+     "x": 243.6,
      "y": -800.0,
-     "z": 316.9
+     "z": 614.7
     },
     {
      "x": 242.0,
      "y": -800.0,
-     "z": 330.0
+     "z": 626.1
     },
     {
      "x": 242.0,
@@ -94854,97 +94854,10 @@
    ]
   },
   {
-   "id": "C08",
-   "kind": "cable",
-   "parent": "bay-jct",
-   "circuit": "Jump post -> F17 -> K9 30, inside the bay junction",
-   "housing": "",
-   "cav": 0,
-   "awg": "10",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "",
-   "src": "02-electrical cables C08",
-   "hex": "#c62828",
-   "radius_mm": 1.8,
-   "leg": "",
-   "resolved": "the cable's run (cables C08); its length 4 ft is the record's, confirm",
-   "from": {
-    "part": "bay-jct-jump-post",
-    "label": "Jump post"
-   },
-   "to": {
-    "part": "bay-jct-k9",
-    "label": "K9 30, inside the bay junction"
-   },
-   "path": [
-    {
-     "x": -68.1,
-     "y": 0.0,
-     "z": 58.4
-    },
-    {
-     "x": -68.1,
-     "y": 0.0,
-     "z": 73.6
-    },
-    {
-     "x": -67.3,
-     "y": 0.0,
-     "z": 79.0
-    },
-    {
-     "x": -65.0,
-     "y": 0.0,
-     "z": 82.9
-    },
-    {
-     "x": -61.1,
-     "y": 0.0,
-     "z": 85.2
-    },
-    {
-     "x": -55.7,
-     "y": 0.0,
-     "z": 86.0
-    },
-    {
-     "x": 174.1,
-     "y": 0.0,
-     "z": 86.0
-    },
-    {
-     "x": 177.0,
-     "y": 0.0,
-     "z": 85.6
-    },
-    {
-     "x": 179.1,
-     "y": 0.0,
-     "z": 84.3
-    },
-    {
-     "x": 180.4,
-     "y": 0.0,
-     "z": 82.2
-    },
-    {
-     "x": 180.8,
-     "y": 0.0,
-     "z": 79.2
-    },
-    {
-     "x": 180.8,
-     "y": 0.0,
-     "z": 71.0
-    }
-   ]
-  },
-  {
    "id": "C09",
    "kind": "cable",
    "parent": null,
-   "circuit": "K9 87 (bay junction) -> starter S terminal",
+   "circuit": "K9 87 in the FRB (DP-FRB 48, a size-8 contact) -> the starter's S terminal (D-731)",
    "housing": "",
    "cav": 0,
    "awg": "10",
@@ -94955,68 +94868,68 @@
    "hex": "#c62828",
    "radius_mm": 1.8,
    "leg": "",
-   "resolved": "the cable's run (cables C09); its length 3 ft is the record's, confirm",
+   "resolved": "the cable's run (cables C09); its length 12 ft is the record's, confirm",
    "from": {
-    "part": "bay-jct-k9",
-    "label": "K9 87 (bay junction)"
+    "part": "frb-board",
+    "label": "K9 87 in the FRB (DP-FRB 48, a size-8 contact)"
    },
    "to": {
     "part": "dev-01-engine-dv17",
-    "label": "starter S terminal"
+    "label": "the starter's S terminal (D-731)"
    },
    "path": [
     {
-     "x": -289.2,
-     "y": -260.0,
-     "z": 401.0
+     "x": 267.0,
+     "y": -743.0,
+     "z": 810.7
     },
     {
-     "x": -289.2,
-     "y": -260.0,
-     "z": 373.3
+     "x": 267.0,
+     "y": -743.0,
+     "z": 380.6
     },
     {
-     "x": -289.2,
-     "y": -261.4,
-     "z": 363.4
+     "x": 267.0,
+     "y": -741.1,
+     "z": 367.5
     },
     {
-     "x": -289.2,
-     "y": -265.7,
-     "z": 356.3
+     "x": 267.0,
+     "y": -735.5,
+     "z": 358.1
     },
     {
-     "x": -289.2,
-     "y": -272.8,
-     "z": 352.0
+     "x": 267.0,
+     "y": -726.1,
+     "z": 352.5
     },
     {
-     "x": -289.2,
-     "y": -282.7,
+     "x": 267.0,
+     "y": -713.0,
      "z": 350.6
     },
     {
-     "x": -289.2,
-     "y": -515.0,
+     "x": 267.0,
+     "y": -575.0,
      "z": 350.6
     },
     {
-     "x": -287.3,
-     "y": -528.1,
+     "x": 265.1,
+     "y": -561.9,
      "z": 350.6
     },
     {
-     "x": -281.7,
-     "y": -537.5,
+     "x": 259.5,
+     "y": -552.5,
      "z": 350.6
     },
     {
-     "x": -272.3,
-     "y": -543.1,
+     "x": 250.1,
+     "y": -546.9,
      "z": 350.6
     },
     {
-     "x": -259.2,
+     "x": 237.0,
      "y": -545.0,
      "z": 350.6
     },
@@ -95031,7 +94944,7 @@
    "id": "C10",
    "kind": "cable",
    "parent": null,
-   "circuit": "The distribution panel's feed stud -> PMU stud, inside the box",
+   "circuit": "The FRB's feed post (the DRBM-3A's M8 stud) -> the PMU-24's stud behind the glovebox (D-731, D-765)",
    "housing": "",
    "cav": 0,
    "awg": "2",
@@ -95042,14 +94955,14 @@
    "hex": "#c62828",
    "radius_mm": 4.5,
    "leg": "",
-   "resolved": "the cable's run (cables C10); its length 0.7 ft is the record's, confirm",
+   "resolved": "the cable's run (cables C10); its length 2 ft is the record's, confirm",
    "from": {
     "part": "frb-feed-stud",
-    "label": "The distribution panel's feed stud"
+    "label": "The FRB's feed post (the DRBM-3A's M8 stud)"
    },
    "to": {
     "part": "pmu",
-    "label": "PMU stud, inside the box"
+    "label": "the PMU-24's stud behind the glovebox (D-731, D-765)"
    },
    "path": [
     {
@@ -95656,6 +95569,93 @@
      "z": 350.6
     }
    ]
+  },
+  {
+   "id": "C16",
+   "kind": "cable",
+   "parent": null,
+   "circuit": "The FRB's ground stud (the DRBM-3A's M10 post) -> the chassis ground point beside it, where the body bond is best (D-603, D-677, D-765)",
+   "housing": "",
+   "cav": 0,
+   "awg": "4",
+   "colour": "BLK",
+   "state": "LIVE",
+   "lands_on": "",
+   "src": "02-electrical cables C16",
+   "hex": "#1c1c1c",
+   "radius_mm": 3.75,
+   "leg": "",
+   "resolved": "the cable's run (cables C16); its length 1.5 ft is the record's, confirm",
+   "from": {
+    "part": "frb-gnd-bar",
+    "label": "The FRB's ground stud (the DRBM-3A's M10 post)"
+   },
+   "to": {
+    "part": null,
+    "label": "the chassis ground point beside it, where the body bond is best (D-603, D-677, D-765)"
+   },
+   "path": [
+    {
+     "x": 517.0,
+     "y": -800.0,
+     "z": 832.6
+    },
+    {
+     "x": 517.0,
+     "y": -800.0,
+     "z": 670.0
+    },
+    {
+     "x": 517.0,
+     "y": -798.1,
+     "z": 656.9
+    },
+    {
+     "x": 517.0,
+     "y": -792.5,
+     "z": 647.5
+    },
+    {
+     "x": 517.0,
+     "y": -783.1,
+     "z": 641.9
+    },
+    {
+     "x": 517.0,
+     "y": -770.0,
+     "z": 640.0
+    },
+    {
+     "x": 517.0,
+     "y": -736.6,
+     "z": 640.0
+    },
+    {
+     "x": 516.0,
+     "y": -729.4,
+     "z": 640.0
+    },
+    {
+     "x": 512.8,
+     "y": -724.2,
+     "z": 640.0
+    },
+    {
+     "x": 507.6,
+     "y": -721.0,
+     "z": 640.0
+    },
+    {
+     "x": 500.4,
+     "y": -720.0,
+     "z": 640.0
+    },
+    {
+     "x": 480.0,
+     "y": -720.0,
+     "z": 640.0
+    }
+   ]
   }
  ],
  "boxes": [
@@ -95968,5 +95968,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "808515a9126beb03"
+ "record_stamp": "e07b1d686f8fa4f3"
 }
