@@ -112,8 +112,8 @@
 <rect x="720.0" y="603.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="618.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="634.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 5; Wink L switch NC terminal on J1</text>
-<text x="730.0" y="650.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pin 5, the wire's far end K2's switch input in the distribution panel (D-604); wink L switch common on</text>
-<text x="730.0" y="666.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">J1 pin 8</text>
+<text x="730.0" y="650.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pin 5, the wire's far end the control line of K2's coil transistor in the Fuse &amp; Relay Box - a signal, the</text>
+<text x="730.0" y="666.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">coil's current no longer through the switch (D-604, D-758); wink L switch common on J1 pin 8</text>
 <line x1="30" y1="676.0" x2="390" y2="676.0" stroke="#d0d7de"/>
 <circle cx="50" cy="714.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="718.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
@@ -125,8 +125,8 @@
 <rect x="720.0" y="679.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="694.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="710.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 6; Wink R switch NC terminal on J1</text>
-<text x="730.0" y="726.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pin 6, the wire's far end K1's switch input in the distribution panel (D-604); wink R switch common</text>
-<text x="730.0" y="742.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">on J1 pin 8</text>
+<text x="730.0" y="726.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pin 6, the wire's far end the control line of K1's coil transistor in the Fuse &amp; Relay Box - a signal, the</text>
+<text x="730.0" y="742.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">coil's current no longer through the switch (D-604, D-758); wink R switch common on J1 pin 8</text>
 <line x1="30" y1="752.0" x2="390" y2="752.0" stroke="#d0d7de"/>
 <circle cx="50" cy="790.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="794.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>

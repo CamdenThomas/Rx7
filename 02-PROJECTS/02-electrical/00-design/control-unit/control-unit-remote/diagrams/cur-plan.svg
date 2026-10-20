@@ -11,9 +11,9 @@
 <text x="670.0" y="136.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the DT 12, the hidden fixing, the chosen parts, the emerald lights; the board and the model follow at</text>
 <text x="670.0" y="154.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Y107-Y113. Every part a maker's number until bought (R11); the space right of the wheel is unmeasured</text>
 <text x="30.0" y="182.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">WHAT IT HOLDS</text>
-<text x="30.0" y="200.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the CUR board (rev 1.00, D-615, D-722): the hazard (E-Switch TL2230EEF140, latching), both winks (TL2230OAF140), the hatch and fuel-door keys (APEM TLL62, white LED behind emerald caps, D-751), the 4-way mirror</text>
-<text x="30.0" y="218.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">control (ALPS SKRHABE010), the 9 mm screen-knob encoder (Bourns PEC09-2220F-S0012); an IS31FL3218 for the lights (five 525 nm green, one red, D-751) and a PCA9555 on its own 3.3 V regulator so the keys, the</text>
-<text x="30.0" y="236.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">mirror control and the knob ride the I2C bus (D-604); the face wrapped in the CU's vinyl with its green stitching, two knobs made as the CU's (D-721, D-727)</text>
+<text x="30.0" y="200.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the CUR board (rev 2.00, fab B: D-615, D-722, D-759): the hazard (E-Switch TL2230EEF140, latching), both winks (TL2230OAF140), the hatch and fuel-door keys (APEM TLL62, white LED behind emerald caps, D-751), the</text>
+<text x="30.0" y="218.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">4-way mirror control (ALPS SKRHABE010), the 9.5 mm screen-knob encoder (ALPS EC09E1524417, D-759); an IS31FL3218 for the lights (five 525 nm green, one red, D-751) and a PCA9555 on its own 3.3 V regulator so</text>
+<text x="30.0" y="236.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the keys, the mirror control and the knob ride the I2C bus (D-604); the face wrapped in the CU's vinyl with its green stitching, two knobs made as the CU's (D-721, D-727)</text>
 <text x="30.0" y="264.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">HOW IT JOINS THE HARNESS</text>
 <text x="30.0" y="282.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">a sealed nine-wire pigtail through its rear cover's grommet to an inline Deutsch DT 12 key A, DP-CUR (D-721): four wires to the CU, five to the distribution panel; held from behind on a bracket to the dash frame, no fixing</text>
 <text x="30.0" y="300.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">seen from the cabin (D-721)</text>
@@ -87,8 +87,8 @@
 <rect x="720.0" y="677.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="692.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="708.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 5; Wink L switch NC terminal on J1</text>
-<text x="730.0" y="724.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pin 5, the wire's far end K2's switch input in the distribution panel (D-604); wink L switch common on</text>
-<text x="730.0" y="740.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">J1 pin 8</text>
+<text x="730.0" y="724.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pin 5, the wire's far end the control line of K2's coil transistor in the Fuse &amp; Relay Box - a signal, the</text>
+<text x="730.0" y="740.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">coil's current no longer through the switch (D-604, D-758); wink L switch common on J1 pin 8</text>
 <line x1="30" y1="750.0" x2="390" y2="750.0" stroke="#d0d7de"/>
 <circle cx="50" cy="788.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="792.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
@@ -100,8 +100,8 @@
 <rect x="720.0" y="753.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="768.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="784.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 6; Wink R switch NC terminal on J1</text>
-<text x="730.0" y="800.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pin 6, the wire's far end K1's switch input in the distribution panel (D-604); wink R switch common</text>
-<text x="730.0" y="816.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">on J1 pin 8</text>
+<text x="730.0" y="800.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pin 6, the wire's far end the control line of K1's coil transistor in the Fuse &amp; Relay Box - a signal, the</text>
+<text x="730.0" y="816.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">coil's current no longer through the switch (D-604, D-758); wink R switch common on J1 pin 8</text>
 <line x1="30" y1="826.0" x2="390" y2="826.0" stroke="#d0d7de"/>
 <circle cx="50" cy="864.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="868.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
