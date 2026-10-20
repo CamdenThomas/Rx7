@@ -399,3 +399,13 @@ panel_lights,part,str,no,parts.id,the parts row the LED comes with
 panel_lights,where,text,no,,where on the face it shows
 panel_lights,follows,text,no,,when it glows and how bright (lights.h's rules)
 panel_lights,note,text,no,,
+cur_io,id,key,yes,,"the chip and its pin or channel: U1 OUTn, U2 IO0_n / IO1_n"
+cur_io,chip,enum(U1|U2),yes,,"U1 the IS31FL3218 LED driver, U2 the PCA9555 I/O expander"
+cur_io,pin,int,no,,"the package pin on U2's TSSOP-24 (00-CAR SP-8291); U1 is named by its channel, its QFN pin is the symbol's"
+cur_io,net,str,no,,the sheet's net
+cur_io,serves,str,yes,,"what it lights or reads, in the face's words; - for a spare"
+cur_io,ref,str,no,,"the board part on it (LED1, SW1, ENC1 ...)"
+cur_io,part,str,no,parts.id,the parts row the LED or switch comes with
+cur_io,firmware,str,no,,"the macro that names it: cur.h CUR_*, lights.h LQ_*"
+cur_io,follows,text,no,,"a light's level and when (D-721's tags 7-8, lights.h's rules); an input's pull and what it closes to"
+cur_io,note,text,no,,

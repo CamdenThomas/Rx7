@@ -1,0 +1,35 @@
+id,chip,pin,net,serves,ref,part,firmware,follows,note
+U1 OUT1,U1,,LED_WINK_L,wink left arrow,LED1,P274,LQ_WINK_L,"the dash level (soft) with the lights on, dark by day; full while the wink is held (D-721 tag 8)","green 0603, true green (D-752)"
+U1 OUT2,U1,,LED_WINK_R,wink right arrow,LED2,P274,LQ_WINK_R,"the dash level (soft) with the lights on, dark by day; full while the wink is held (D-721 tag 8)","green 0603, true green (D-752)"
+U1 OUT3,U1,,LED_HATCH,hatch release key's own LED,SW1,P199,LQ_HATCH,"the dash level (soft) with the lights on, dark by day; full while pressed (D-721 tag 8)","the TLL62AW's white LED behind the cap's emerald window (D-722, D-752); was a board LED before D-722"
+U1 OUT4,U1,,LED_FUEL,fuel-door release key's own LED,SW2,P199,LQ_FUEL_DOOR,"the dash level (soft) with the lights on, dark by day; full while pressed (D-721 tag 8)",as OUT3
+U1 OUT5,U1,,,-,,,,,spare; lights.h writes 0; OUT5 was the mirror's before Y62
+U1 OUT6,U1,,LED_HAZARD,hazard red triangle,LED6,P274,LQ_HAZARD,"dull red by day, soft red with the lights on; while latched it flashes bright red in step with the PMU's flasher (D-589, D-721 tag 7)",APT1608SURCK red
+U1 OUT7,U1,,,-,,,,,spare; lights.h writes 0
+U1 OUT8,U1,,,-,,,,,spare; lights.h writes 0
+U1 OUT9,U1,,,-,,,,,spare; lights.h writes 0
+U1 OUT10,U1,,,-,,,,,spare; lights.h writes 0
+U1 OUT11,U1,,,-,,,,,spare; lights.h writes 0
+U1 OUT12,U1,,,-,,,,,spare; lights.h writes 0
+U1 OUT13,U1,,LED_MIRROR,"mirror symbol, in the control's well",LED5,P274,LQ_MIRROR,"the dash level (soft) with the lights on, dark by day; full while the control is pushed or moved (D-721 tag 8, read as for a key)","green 0603; OUT13 since Y62, U1's pin on the mirror control's side"
+U1 OUT14,U1,,LED_KNOB,"screen knob's bulb symbol, lit through the clear knob from beside its shaft",LED7,P274,LQ_KNOB,"the dash level (soft) with the lights on, dark by day; full while the knob is turned or pushed (D-721 tag 8, read as for a key)","green 0603 (D-713, D-721); new at Y108 - OUT14 beside OUT13 on the knob's side; the sheet and lights.h take it at Y109 / Y111"
+U1 OUT15,U1,,,-,,,,,spare; lights.h writes 0
+U1 OUT16,U1,,,-,,,,,spare; lights.h writes 0
+U1 OUT17,U1,,,-,,,,,spare; lights.h writes 0
+U1 OUT18,U1,,,-,,,,,spare; lights.h writes 0
+U2 IO0_0,U2,4,MIR_RIGHT,mirror control right,SW6,P156,CUR_MIR_RIGHT,the PCA9555's own 100 k pull-up to +3V3; the switch closes it to the board's GND,the SKRH's directions lie on its diagonals: which of its A-D is this one is set where Y112 places it turned 45 degrees
+U2 IO0_1,U2,5,KNOB_B,screen knob B,ENC1,P219,CUR_KNOB_B,the PCA9555's own 100 k pull-up to +3V3; the switch closes it to the board's GND,"the encoder waits on block 02.36 (Y147); A, B, C and the push are any encoder's"
+U2 IO0_2,U2,6,KNOB_PUSH,screen knob push,ENC1,P219,CUR_KNOB_PUSH,the PCA9555's own 100 k pull-up to +3V3; the switch closes it to the board's GND,"the encoder waits on block 02.36 (Y147); A, B, C and the push are any encoder's"
+U2 IO0_3,U2,7,MIR_PUSH,mirror control centre push (the select),SW6,P156,CUR_MIR_PUSH,the PCA9555's own 100 k pull-up to +3V3; the switch closes it to the board's GND,the SKRH's directions lie on its diagonals: which of its A-D is this one is set where Y112 places it turned 45 degrees
+U2 IO0_4,U2,8,KEY_HATCH,hatch release key,SW1,P199,CUR_KEY_HATCH,the PCA9555's own 100 k pull-up to +3V3; the switch closes it to the board's GND,
+U2 IO0_5,U2,9,KEY_FUEL,fuel-door release key,SW2,P199,CUR_KEY_FUEL,the PCA9555's own 100 k pull-up to +3V3; the switch closes it to the board's GND,
+U2 IO0_6,U2,10,MIR_LEFT,mirror control left,SW6,P156,CUR_MIR_LEFT,the PCA9555's own 100 k pull-up to +3V3; the switch closes it to the board's GND,the SKRH's directions lie on its diagonals: which of its A-D is this one is set where Y112 places it turned 45 degrees
+U2 IO0_7,U2,11,,-,,,,its own pull-up; read and ignored,"spare - the winks' and the hazard's second poles are not read: their commons are the distribution panel's (DP-CUR 8), not this board's GND (D-604)"
+U2 IO1_0,U2,13,,-,,,,its own pull-up; read and ignored,spare
+U2 IO1_1,U2,14,,-,,,,its own pull-up; read and ignored,spare
+U2 IO1_2,U2,15,MIR_DOWN,mirror control down,SW6,P156,CUR_MIR_DOWN,the PCA9555's own 100 k pull-up to +3V3; the switch closes it to the board's GND,the SKRH's directions lie on its diagonals: which of its A-D is this one is set where Y112 places it turned 45 degrees
+U2 IO1_3,U2,16,,-,,,,its own pull-up; read and ignored,spare
+U2 IO1_4,U2,17,,-,,,,its own pull-up; read and ignored,spare
+U2 IO1_5,U2,18,,-,,,,its own pull-up; read and ignored,spare
+U2 IO1_6,U2,19,MIR_UP,mirror control up,SW6,P156,CUR_MIR_UP,the PCA9555's own 100 k pull-up to +3V3; the switch closes it to the board's GND,the SKRH's directions lie on its diagonals: which of its A-D is this one is set where Y112 places it turned 45 degrees
+U2 IO1_7,U2,20,KNOB_A,screen knob A,ENC1,P219,CUR_KNOB_A,the PCA9555's own 100 k pull-up to +3V3; the switch closes it to the board's GND,"the encoder waits on block 02.36 (Y147); A, B, C and the push are any encoder's"

@@ -3399,3 +3399,14 @@ D-751's intent stands: one emerald across the dash, with the keys' white LEDs be
   
   The footprints do not change.
 - A white LED's Vf (about 3 V) and the green's (about 2.9 V at the drivers' 7.6 mA) leave headroom on +5V_PNL. Each unit's paper check confirms it: the CUR at Y110, the CU at Y105."
+D-753,,"The CUR board's two chips in one table, cur_io: the screen knob's symbol on U1 OUT14, the keys' own LEDs on OUT3 / OUT4, the second poles not read (Y108)",2026-10-20,standing,,,,,"**The CUR board's two chips get one table, cur_io: a row for every channel of U1 (the IS31FL3218 at 0x54) and every I/O of U2 (the PCA9555 at 0x20). The sheet (cur_board_sch.py), cur.h and lights.h are drawn from it.**
+
+Until now the CUR's maps lived in three places in code: the sheet's CHANNELS and EXPANDER, cur.h's CUR_* and lights.h's LQ_*. Y108 asks for the CUR's interfaces as tables, as panel_lights is for the CU's face (R2). The table carries 34 rows: what each pin serves, the board part on it, the parts row, the firmware's name, and for a light its level and when (D-721's tags 7-8).
+
+Settled in it, each small (rows to edit, no money):
+- **The screen knob's symbol takes U1 OUT14 (LED7, a true-green 0603).** It sits beside OUT13 (the mirror symbol) on the knob's side. It glows softly with the lights on and full while the knob is turned or pushed, read as tag 8 has it for a key. P274's fifth green is a loose spare, not fitted.
+- **The release keys' lights are the keys' own LEDs on OUT3 and OUT4.** These are the white TLL62AW's (D-722, D-752), no longer board LEDs.
+- **The winks' and the hazard's second poles are not read.** Both poles' commons are the distribution panel's ground on DP-CUR 8, not this board's GND, so the expander cannot see them. The PMU already knows both from A8 (D-604).
+- **The expander's pin map stands as the sheet has it.** Y112 may move any input to the pin nearest its switch by editing these rows; the sheet and cur.h follow. The mirror control's four directions are matched to the SKRH's A-D where the board turns it 45 degrees, because its directions lie on its diagonals (00-CAR SP-8285).
+
+The CU's link cavities DP-DCU-B 15-18 had the CUR left of the wheel (D-521). They now say right of the wheel, to DP-CUR's DT 12 (D-586, D-721)."
