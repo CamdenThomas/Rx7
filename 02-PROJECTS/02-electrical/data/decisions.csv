@@ -3030,7 +3030,7 @@ His answers (chat, 2026-10-19), asked here after the CUR's scan:
 - The vinyl, its 0.6 mm undersize and the trim rings follow D-707 / D-717 on the CUR's face.
 - The knobs follow D-713: printed clear, painted black, the symbol left clear and lit - the screen knob's from an LED beside its shaft. The symbols turn with the knobs on both units (the CU's seat symbol tilts at most 45 degrees at level 3); the screen knob's bulb is drawn round so it reads at any angle.
 - The ten tags stand as the page draws them: the layout with the knobs on the wheel side, 32 mm tall, one 1.6 gap and 2.5 edges, the key sizes and order, 12.7 knobs, the mirror control's select, the hazard's red triangle's three levels and flash, the soft and full levels, the screen knob's pages / brightness / pairing."
-D-722,,"Parts round 2 for the CUR accepted: E-Switch TL2230 winks and hazard, APEM TLL62BGV release keys, ALPS SKRHABE010 mirror control, Bourns PEC09-2220F-S0012 screen knob, Kingbright green and red lights",2026-10-19,standing,,,,,"**Parts round 2 for the CUR accepted: the winks are two E-Switch TL2230OAF140 and the hazard an E-Switch TL2230EEF140 (one DPDT subminiature pushbutton family, momentary and latching); the hatch and fuel-door keys APEM TLL62BGV (the CU's lit key); the mirror control ALPS SKRHABE010; the screen knob Bourns PEC09-2220F-S0012; the lights Kingbright APT1608SGC green (five) and APT1608SURCK red (the hazard).**
+D-722,,"Parts round 2 for the CUR accepted: E-Switch TL2230 winks and hazard, APEM TLL62BGV release keys, ALPS SKRHABE010 mirror control, Bourns PEC09-2220F-S0012 screen knob, Kingbright green and red lights",2026-10-19,superseded,,D-757,,,"**Parts round 2 for the CUR accepted: the winks are two E-Switch TL2230OAF140 and the hazard an E-Switch TL2230EEF140 (one DPDT subminiature pushbutton family, momentary and latching); the hatch and fuel-door keys APEM TLL62BGV (the CU's lit key); the mirror control ALPS SKRHABE010; the screen knob Bourns PEC09-2220F-S0012; the lights Kingbright APT1608SGC green (five) and APT1608SURCK red (the hazard).**
 
 His answers (chat, 2026-10-19), asked each here: PK057 / PK059 ""Yes, TL2230 for all three (Recommended)""; PK061 ""Yes, APEM TLL62BGV (Recommended)""; PK063 ""Yes, SKRHABE010 (Recommended)""; PK065 ""Yes, PEC09 (Recommended)""; PK067 ""Yes, Kingbright (Recommended)"". The runners-up are unused.
 
@@ -3447,3 +3447,17 @@ Every CUR symbol glows softly with the lights on. The rest, each small and set i
 - **The firmware's CUR pin and light names are held to the record.** gen_vectors.py writes cur_io's U2 pins and U1 channels into can_vectors.h, and test_vectors.cpp static_asserts every CUR_* in cur.h and LQ_* in lights.h against them.
 
 The encoder's steps per click move to Y147 with block 02.36, since the part is not settled. test_cu passed 492 and failed 0; test_vectors held; cu compiles for the Teensy 4.1 with no warnings."
+D-757,,"CUR screen knob: Bourns PEC11R-4220F-S0024, the CU's encoder, not the side-exit PEC09",2026-10-20,standing,D-722,,02.36,,"**The CUR screen knob uses the Bourns PEC11R-4220F-S0024, the CU centre knob encoder in a 20 mm shaft. It replaces the PEC09 of D-722.**
+
+His answer to block 02.36, option picked in full:
+""(a) Bourns PEC11R-4220F-S0024, the CU's own centre-knob encoder in a 20 mm shaft: straight out of the board, 24 clicks a turn, push, a 6 mm flatted shaft with its M7 nut hidden under the knob. It turns and clicks exactly like the CU's knob. About $3. Its 11 mm body fits behind the 12.7 mm knob above the mirror control. Forecloses nothing."" He typed no further words.
+
+Why: the PEC09 is side-exit only (00-CAR SP-8286) and cannot stand through the CUR face. Supersedes D-722 for the screen knob only; its other picks stand.
+
+Consequences: P219 becomes the PEC11R-4220F-S0024; Y112 lays out its footprint (11 mm body behind the 12.7 mm knob); Y111 takes cur.h steps per click from the CU knob. Part number and price are confirmed at the cart."
+D-758,,"Pop-up relay coils switched by transistors in the Fuse & Relay Box, not through the wink switches",2026-10-20,standing,,,02.37,,"**The pop-up relays' coil current is taken off the CUR wink switches by a small transistor switch per relay coil in the Fuse & Relay Box.**
+
+His answer to block 02.37, option picked in full:
+""(a) A small transistor switch for each relay coil in the Fuse & Relay Box: the wink switch then carries only a signal, microamps. About $1 of parts on the box's small board, drawn in its plan (Y126 / Y127). Forecloses nothing."" He typed no further words.
+
+Why: the coil draws 98-130 mA through the TL2230 contact rated 100 mA (D-755). Consequences: Y126 / Y127 gain two coil transistors (K1, K2) on the FRB board, switched by the wink contacts as signals; the winks' second poles are not needed on the CUR board (Y112); the TL2230 (P204) stays."
