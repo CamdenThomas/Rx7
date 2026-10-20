@@ -3300,3 +3300,10 @@ Decided without asking (CLAUDE.md §3, small): neither board has been bought, no
 - The DU mock-up places both boards' own STEPs (du_assembly step_rows).
 - The app's DU carries the carrier's glb again (export_boards: a half turn about z and -90 about x).
 - The 3D models this machine's KiCad lacks are drawn by tools/models_gen.py into 03-cad's library, with their colours. That covers the Micro-Fit headers, the buck's VQFN, the TFP410's TQFP and D-746's low-profile sockets."
+D-748,,Block 02.34: look at the car for what is on the hatch besides the defog grid,2026-10-20,standing,,,02.34,,"**Block 02.34 answered (a): he will look at the car. Nothing in the hatch rows is changed until the look is in; the hinge loop stays as drawn meanwhile.**
+
+His answer, option (a) in full: ""Look at the car: with the hatch open, say what is on the hatch and what is on the body for the release solenoid and the luggage lamp; the record is corrected to match, no cost, one look."" He typed no words.
+
+Reasoning: D-736 quotes him that the only electronics on the hatch is the defog grid; the record draws the release solenoid (L4-R1 7), luggage lamp (L4-R1 15) and a spare (L4-R1 18) in the hinge loop. Only the car can settle it (R11).
+
+Consequences: new work row V-119 for him (a choice, with a brief and steps) carries the look; the correction to cavities, routes and the hatch steps of E22 / E27 follows its answer, in the plan playbook. E22 / E27 keep the hatch rows as drawn until then."
