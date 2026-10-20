@@ -1,28 +1,6 @@
 (version 1)
-
-# TACH_HV (icu_channels IC04: the trailing coil's inductive kick) keeps 2.5 mm from everything
-# on the board (PCB-AND-3D-GUIDE step 3). The one place that cannot hold is inside the connector
-# itself: since D-587 / D-592 the tach is J1 pin 6 of the DRC13-24PA, whose rows are 3.81 mm apart, so
-# its pad sits 1.0 mm from pin 12's above it (a sealing plug, no contact - D-592 keeps every live pin
-# 2.5 mm away). That spacing is the connector's, rated by TE, not the board's: this rule lets the
-# connector's own through-hole pads keep their pitch and nothing else - vias and tracks on the
-# tach net still keep 2.5 mm (J1 is the only through-hole part on a TACH_HV net).
-(rule "connector pin pitch on the tach net"
-  (condition "A.Pad_Type == 'Through-hole' && B.Pad_Type == 'Through-hole' && (A.NetClass == 'TACH_HV' || B.NetClass == 'TACH_HV')")
-  (constraint clearance (min 1.0mm)))
-
-# R29 and R30 are the tach's two series resistors (IC04, 2 x 100 k 1/2 W 1210): the high voltage
-# is dropped across them, so each one's own two pads necessarily sit closer than 2.5 mm (a 1210's
-# pads are 1.8 mm apart). That gap is the part's rating, not the board's: this rule relaxes only
-# pad-to-pad inside each of those two footprints; their copper keeps 2.5 mm from everything else.
-(rule "tach resistors' own pads"
-  (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('R29') && B.memberOfFootprint('R29')) || (A.memberOfFootprint('R30') && B.memberOfFootprint('R30')))")
-  (constraint clearance (min 1.5mm)))
-
-
-# J5's GND pins (Teensy pins 1, 34, 47) sit in narrow strips of the front pour between the socket
-# rows and the tracks that run along them, so pin 34 gets one thermal spoke on F.Cu. They are
-# through-hole pads that land in the bottom pour with all four spokes; one spoke on top is enough.
-(rule "J5 GND pins top spoke"
-  (condition "A.memberOfFootprint('J5') && A.NetName == 'GND'")
-  (constraint min_resolved_spokes 1))
+# Y121 (du_carrier_pcb.py): the 0.5 mm-pitch buck (U1, VQFN-14) keeps the maker's own pad spacing; only pad to pad
+# inside the part. (Rev 0.07's TACH_HV rule went with the tach stage, D-744.)
+(rule "the buck's own pins"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U1') && B.memberOfFootprint('U1')")
+  (constraint clearance (min 0.15mm)))

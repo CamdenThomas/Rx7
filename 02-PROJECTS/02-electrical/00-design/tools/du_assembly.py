@@ -263,7 +263,7 @@ def carrier(P, D):
     W, H = P["CARRIER_W"], P["CARRIER_H"]
     nw = P["CARRIER_NOTCH"]
     slab = blk(to, 0, 0, W, H, -P["BOARD_T"], 0).cut(blk(to, W - nw, -1.0, W + 1.0, nw, -P["BOARD_T"] - 1.0, 1.0))
-    corners = [(4.0, 4.0), (W - nw - 4.0, 4.0), (4.0, H - 4.0), (W - 4.0, H - 4.0)]
+    corners = list(P["CARRIER_HOLES"])
     for (hx, hz) in corners:
         c = to(hx, hz)
         slab = slab.cut(cyl_y(c.x, c.z, 1.6, D.yb0 - 0.1, D.yb1 + 0.1))

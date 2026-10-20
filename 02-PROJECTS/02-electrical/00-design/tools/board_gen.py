@@ -88,7 +88,13 @@ def tht_boxes(fp):
 
 
 # ------------------------------------------------------------------ the board
-def outline(board, w, h, r):
+def in_notch(cfg, x, y, edge=0.0):
+    """True inside the bottom-right notch (cfg "notch", its side in mm; KiCad's y runs down), or within edge of it."""
+    n = cfg.get("notch", 0.0)
+    return n > 0 and x > cfg["w"] - n - edge and y > cfg["h"] - n - edge
+
+
+def outline(board, w, h, r, notch=0.0):
     def seg(a, b):
         s = pcbnew.PCB_SHAPE(board); s.SetShape(pcbnew.SHAPE_T_SEGMENT)
         s.SetStart(V(*a)); s.SetEnd(V(*b)); s.SetLayer(pcbnew.Edge_Cuts); s.SetWidth(MM(0.05)); board.Add(s)
@@ -101,11 +107,16 @@ def outline(board, w, h, r):
     if r <= 0:
         seg((0, 0), (w, 0)); seg((w, 0), (w, h)); seg((w, h), (0, h)); seg((0, h), (0, 0))
         return
+    if notch > 0:                                   # the bottom-right corner cut square (the DU carrier, Y116)
+        seg((r, 0), (w - r, 0)); seg((w, r), (w, h - notch)); seg((w, h - notch), (w - notch, h - notch))
+        seg((w - notch, h - notch), (w - notch, h)); seg((w - notch, h), (r, h)); seg((0, h - r), (0, r))
+        arc((w - r, r), 270); arc((r, h - r), 90); arc((r, r), 180)
+        return
     seg((r, 0), (w - r, 0)); seg((w, r), (w, h - r)); seg((w - r, h), (r, h)); seg((0, h - r), (0, r))
     arc((w - r, r), 270); arc((w - r, h - r), 0); arc((r, h - r), 90); arc((r, r), 180)
 
 
-def zone(board, net, layer, w, h, inset=0.3, rule=False, solid=False):
+def zone(board, net, layer, w, h, inset=0.3, rule=False, solid=False, notch=0.0):
     z = pcbnew.ZONE(board)
     if rule:
         z.SetIsRuleArea(True); z.SetDoNotAllowTracks(True); z.SetDoNotAllowVias(True)
@@ -113,7 +124,11 @@ def zone(board, net, layer, w, h, inset=0.3, rule=False, solid=False):
     else:
         z.SetNet(net); z.SetLayer(layer)
     o = z.Outline(); o.NewOutline()
-    for x, y in ((inset, inset), (w - inset, inset), (w - inset, h - inset), (inset, h - inset)):
+    pts = ((inset, inset), (w - inset, inset), (w - inset, h - inset), (inset, h - inset))
+    if notch > 0:
+        pts = ((inset, inset), (w - inset, inset), (w - inset, h - notch - inset), (w - notch - inset, h - notch - inset),
+               (w - notch - inset, h - inset), (inset, h - inset))
+    for x, y in pts:
         o.Append(MM(x), MM(y))
     if not rule:
         z.SetLocalClearance(MM(0.3)); z.SetMinThickness(MM(0.25))
@@ -145,7 +160,10 @@ def auto_place(board, cfg, placed_fps, todo, pin_net, net_pads, step=0.5, gap=0.
         side_boxes[s].append(fp_box(fp))
         holes += tht_boxes(fp)
     has_tht = lambda fp: any(p.HasHole() for p in fp.Pads())
-    for (x0, y0, x1, y1, s) in cfg.get("keepouts", []):
+    ko = list(cfg.get("keepouts", []))
+    if cfg.get("notch", 0.0) > 0:
+        ko.append((w - cfg["notch"] - edge, h - cfg["notch"] - edge, w + 1.0, h + 1.0, "FB"))
+    for (x0, y0, x1, y1, s) in ko:
         for ss in (("F", "B") if s == "FB" else (s,)):
             side_boxes[ss].append((x0, y0, x1, y1))
     for (x, y, d) in cfg.get("holes", []):
@@ -249,6 +267,9 @@ def freeroute(board, cfg, passes="10", timeout=1500):
     w, h = cfg["w"], cfg["h"]
     band = []
     rects = [(0, 0, w, 0.6), (0, h - 0.6, w, h), (0, 0, 0.6, h), (w - 0.6, 0, w, h)]
+    n = cfg.get("notch", 0.0)
+    if n > 0:
+        rects.append((w - n - 0.6, h - n - 0.6, w, h))
     for fp in board.GetFootprints():                    # the router reads neither the edge nor an NPTH as an edge
         for p in fp.Pads():
             if p.GetAttribute() == pcbnew.PAD_ATTRIB_NPTH:
@@ -432,7 +453,7 @@ def resume(cfg, passes="20"):
     stitch(board, cfg, gnd)
     layers = [pcbnew.F_Cu, pcbnew.B_Cu] + ([pcbnew.In1_Cu, pcbnew.In2_Cu] if cfg.get("layers", 4) == 4 and not cfg.get("planes") else [])
     for layer in layers:
-        zone(board, gnd, layer, cfg["w"], cfg["h"], solid=True)
+        zone(board, gnd, layer, cfg["w"], cfg["h"], solid=True, notch=cfg.get("notch", 0.0))
     pcbnew.SaveBoard(out, board)
     return out, left
 
@@ -535,7 +556,7 @@ def stitch(board, cfg, gnd, pitch=4.0, via_d=0.6, drill=0.3, clr=0.4):
     while y < h - 1.0:
         x = pitch / 2
         while x < w - 1.0:
-            if min(x, y, w - x, h - y) >= 1.0 and all(dist(o, x, y) > need for o in obst):
+            if min(x, y, w - x, h - y) >= 1.0 and not in_notch(cfg, x, y, 1.0) and all(dist(o, x, y) > need for o in obst):
                 v = pcbnew.PCB_VIA(board); v.SetPosition(V(x, y)); v.SetDrill(MM(drill)); v.SetWidth(MM(via_d))
                 v.SetNet(gnd); board.Add(v); obst.append(("c", x, y, via_d / 2)); n += 1
             x += pitch
@@ -630,7 +651,7 @@ def build(cfg):
         fp.SetReference("H%d" % (len([1 for f in board.GetFootprints() if f.GetReference().startswith("H")]) + 1))
         fp.SetBoardOnly(True); board.Add(fp); fp.SetPosition(V(x, y))
         fp.Reference().SetLayer(pcbnew.F_Fab)             # a hole's name on the silk would sit on the board's edge
-    outline(board, cfg["w"], cfg["h"], cfg.get("corner", 1.0))
+    outline(board, cfg["w"], cfg["h"], cfg.get("corner", 1.0), cfg.get("notch", 0.0))
     for (t, x, y, side, size) in cfg.get("texts", []):
         text(board, t, x, y, side, size)
     if failed_place:
@@ -639,7 +660,7 @@ def build(cfg):
         pcbnew.SaveBoard(out, board)
         return out, None, {}, board
     for nm, layer in cfg.get("planes", {}).items():
-        zone(board, netobj[nm], LAYER_OF[layer], cfg["w"], cfg["h"])
+        zone(board, netobj[nm], LAYER_OF[layer], cfg["w"], cfg["h"], notch=cfg.get("notch", 0.0))
     if cfg.get("necks"):
         necks(board)
     if cfg.get("fanout"):
@@ -654,7 +675,7 @@ def build(cfg):
         if cfg.get("layers", 4) == 4 and not cfg.get("planes"):
             layers += [pcbnew.In1_Cu, pcbnew.In2_Cu]       # every layer's free copper a ground
         for layer in layers:
-            zone(board, gnd, layer, cfg["w"], cfg["h"], solid=True)
+            zone(board, gnd, layer, cfg["w"], cfg["h"], solid=True, notch=cfg.get("notch", 0.0))
     pcbnew.SaveBoard(out, board)
     return out, left, {}, board
 
@@ -792,7 +813,7 @@ def grid_route(board, cfg, net, a, b, width, clr=0.2, via_d=0.5, via_drill=0.25,
     for j in range(ny):
         for i in range(nx):
             x, y = x0 + i * pitch, y0 + j * pitch
-            if min(x, y, cfg["w"] - x, cfg["h"] - y) < edge:
+            if min(x, y, cfg["w"] - x, cfg["h"] - y) < edge or in_notch(cfg, x, y, edge):
                 for bl in blocked:
                     bl[j * nx + i] = 1
                 viablk[j * nx + i] = 1

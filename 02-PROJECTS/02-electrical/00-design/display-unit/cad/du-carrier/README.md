@@ -12,7 +12,15 @@
 >   - J7, the kit's backlight dimming and enable from Teensy 2 / 14 (IC26), because the BT817's own PWM reaches no panel in this chain.
 >   - 33 R on the SPI lines that now leave on a ribbon.
 >
-> ERC 0 / 0; `check.py --board du-carrier` 98 checks, 0 mismatches (106 parts). What follows is rev 0.07's history.
+> - **Board rev 1.00 (Y121)**, laid out by `../../../tools/du_carrier_pcb.py` (board_gen, freerouting, then its grid router):
+>   - 95 x 74, 2 layers, its bottom-right corner notched 9 mm square for the lid's column.
+>   - Four M3 standoffs at du_assembly_params' CARRIER_HOLES (the top-left one moved down the left edge, clear of the Teensy).
+>   - J1 / J3 under the hood at the right edge, the Teensy along the top with its USB end at the left, then the XIAO, the box header, the IMU and J2 / J6 / J7, as the mock-up draws them.
+>   - The kit's 12 V runs at 1.2 mm. Each of its layer changes is two 0.8 / 0.4 vias, or one 0.55-0.6 mm drill where no partner fitted (D-549's rule).
+>   - The back faces the tray across 3 mm: only passives, SOTs and SMA / SMB underneath.
+>   - DRC 0 violations, 0 unconnected, 0 parity. `fab/du-carrier-revB-gerbers.zip`, `../../data/du-carrier-revB-bom.csv` (`tools/du_bom.py`).
+>
+> ERC 0 / 0; `check.py --board du-carrier` 98 checks, 0 mismatches (105 parts; U2, rev 0.07's footprintless VN5E alternative, dropped). What follows is rev 0.07's history.
 
 *Rev 2026-10-14 (sheet and board rev 0.07 - Y63, the one DRC connector, D-587 / D-590; rev 0.06 was Y44's fix pass, D-549; 0.05 Y44's one value, 0.04 Y42, 0.03 2026-10-09) · owns: what this KiCad project is for, what it
 may claim, and how to start. The board's design is `../../../../data/icu_channels.csv` — that is the

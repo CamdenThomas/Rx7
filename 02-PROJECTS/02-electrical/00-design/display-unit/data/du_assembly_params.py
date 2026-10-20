@@ -68,6 +68,9 @@ TABLE = [
     ("CARRIER_Z", 2.0, "mm", "its bottom edge in the display's frame", ""),
     ("CARRIER_PARTS_H", 10.6, "mm", "its tallest part: the Teensy 4.1 on the low-profile kit (P277's class)", ""),
     ("CARRIER_NOTCH", 9.0, "mm", "the carrier's bottom-right corner notched for the lid's corner column", ""),
+    ("CARRIER_HOLES", ((4.0, 4.0), (82.0, 4.0), (4.0, 45.5), (91.0, 70.0)), "mm", "its four M3 standoffs (from its "
+     "bottom-left): the top-left one down the left edge, between the Teensy and the box header (Y121: in the corner it "
+     "sat under the Teensy's socket)", "Y121"),
     ("HEADERS", ((88.0, 22.0), (88.0, 50.0)), "mm", "the two vertical Micro-Fit 43045-1212 headers' centres on the carrier "
      "(from its bottom-left): B (power and the bus) lower, C (the signals) upper, the six columns running up", "Y121"),
     ("HEADER_H", 9.4, "mm", "a vertical header's body over the board", "Molex's drawing"),

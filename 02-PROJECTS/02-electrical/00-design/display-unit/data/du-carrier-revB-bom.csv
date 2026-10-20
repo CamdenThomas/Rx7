@@ -1,0 +1,59 @@
+refs,qty,value,footprint,mpn,supplier,supplier_pn,record_part,status
+"C3,C4,C7,C8,C9,C10,C11,C12,C13,C14,C15,C16,C17,C18",14,100n,Capacitor_SMD:C_0805_2012Metric,CL21B104KBCNNNC,Digi-Key,,P169,confirm
+C24,1,100n 16V,Capacitor_SMD:C_0805_2012Metric,CL21B104KBCNNNC,Digi-Key,,P169,confirm
+C19,1,10u,Capacitor_SMD:C_0805_2012Metric,CL21B106KOQNNNE,Digi-Key,,P169,confirm
+C25,1,1u 16V,Capacitor_SMD:C_0805_2012Metric,CL21B105KAFNNNE,Digi-Key,,P159,confirm
+C26,1,20p C0G,Capacitor_SMD:C_0805_2012Metric,CL21C200JBANNNC,Digi-Key,,P159,confirm
+"C21,C22",2,220n 100V,Capacitor_SMD:C_0805_2012Metric,C0805C224K1RACTU,Digi-Key,,P159,confirm
+C23,1,22u 10V X7R,Capacitor_SMD:C_1206_3216Metric,CL31A226KOHNNNE,Digi-Key,,P159,confirm
+C2,1,22u 16V,Capacitor_SMD:C_1206_3216Metric,CL31A226KOHNNNE,Digi-Key,,P169,confirm
+C20,1,4.7u 100V X7R,Capacitor_SMD:C_1210_3225Metric,CGA6M3X7S2A475K200AB,Digi-Key,,P159,confirm
+C1,1,68u 63V,Capacitor_SMD:CP_Elec_8x10,EEE-FK1J680UP,Digi-Key,,P106,confirm
+"D3,D4,D5,D6,D7,D8,D9,D10,D22",9,BAT54S,Package_TO_SOT_SMD:SOT-23,BAT54SLT1G,Digi-Key,,P107,confirm
+"D27,D28",2,MM3Z15VT1G,Diode_SMD:D_SOD-323,MM3Z15VT1G,Digi-Key,,P107,confirm
+D23,1,SL310A,Diode_SMD:D_SMA,SL310A-TP,Digi-Key,,P106,confirm
+"D24,D26",2,SMBJ33A,Diode_SMD:D_SMB,SMBJ33A,Digi-Key,,P106,confirm
+F1,1,4 A,Fuse:Fuse_1206_3216Metric,0466004.NR,Digi-Key,,P107,confirm
+J6,1,5 V to the HDMI bridge's J3 - JST XH B2B-XH-A,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,B2B-XH-A(LF)(SN),Digi-Key,,P103,confirm
+J1,1,DP-ICU-B inside - Micro-Fit 3.0 43045-1212 vertical,Connector_Molex:Molex_Micro-Fit_3.0_43045-1212_2x06_P3.00mm_Vertical,0430451212,Digi-Key,,P283,confirm
+J3,1,DP-ICU-C inside - Micro-Fit 3.0 43045-1212 vertical,Connector_Molex:Molex_Micro-Fit_3.0_43045-1212_2x06_P3.00mm_Vertical,0430451212,Digi-Key,,P283,confirm
+J5,1,Teensy 4.1 socket - 2 x 24 female headers (D-259),du-carrier:Teensy41_Socket,no part here: the module and its sockets below,Digi-Key,,P142,confirm
+J2,1,the kit's 12 V - Micro-Fit 3.0 43045-0212 vertical,Connector_Molex:Molex_Micro-Fit_3.0_43045-0212_2x01_P3.00mm_Vertical,0430450212,Digi-Key,,P283,confirm
+J4,1,"to the ME817EV's CN8 - 2x8 box header, a 16-way ribbon (JP1 2-3 on the ME817EV: 5 V from here)",Connector_IDC:IDC-Header_2x08_P2.54mm_Vertical,302-S161,Digi-Key,,P176,confirm
+J7,1,"to the kit's backlight driver - ADJ, EN, GND (JST XH B3B-XH-A)",Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,B3B-XH-A(LF)(SN),Digi-Key,,P103,confirm
+JP2,1,J3  FITTED,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,PRPC040SAAN-RC (cut to 2),Digi-Key,,P169,confirm
+JP3,1,J7  NOT FITTED,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,PRPC040SAAN-RC (cut to 2),Digi-Key,,P169,confirm
+JP8A1,1,J8A  open collector,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,PRPC040SAAN-RC (cut to 2),Digi-Key,,P169,confirm
+JP8B1,1,J8B  push-pull,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,PRPC040SAAN-RC (cut to 2),Digi-Key,,P169,confirm
+L2,1,2.2u XAL4020-222,Inductor_SMD:L_Coilcraft_XAL4020-XXX,XAL4020-222MEC,Digi-Key / Coilcraft,,P159,confirm
+Q3,1,"DMG3415U class P-FET, SOT-23 - confirm",Package_TO_SOT_SMD:SOT-23,DMG3415U-7,Digi-Key,,P169,confirm
+Q4,1,MMBT3904,Package_TO_SOT_SMD:SOT-23,MMBT3904LT1G,Digi-Key,,P169,confirm
+Q2,1,MMBT5551,Package_TO_SOT_SMD:SOT-23,MMBT5551LT1G,Digi-Key,,P107,confirm
+Q1,1,"SQD50P06 class, >= 60 V",Package_TO_SOT_SMD:TO-252-2,SQD50P06-15L_GE3,Digi-Key,,P107,confirm
+Q5,1,"SQD50P06 class, >= 60 V - reverse protection",Package_TO_SOT_SMD:TO-252-2,SQD50P06-15L_GE3,Digi-Key,,P107,confirm
+"R44,R45",2,0R,Resistor_SMD:R_0805_2012Metric,RC0805JR-070RL,Digi-Key,,P169,confirm
+"R49,R50",2,100R,Resistor_SMD:R_0805_2012Metric,RC0805FR-07100RL,Digi-Key,,P103,confirm
+R11,1,100R 1W,Resistor_SMD:R_2512_6332Metric,RC2512FK-07100RL,Digi-Key,,P107,confirm
+"R4,R43",2,100k,Resistor_SMD:R_0805_2012Metric,RC0805FR-07100KL,Digi-Key,,P107,confirm
+R41,1,100k 1%,Resistor_SMD:R_0805_2012Metric,RC0805FR-07100KL,Digi-Key,,P107,confirm
+"R1,R3,R5,R13,R15,R17,R20,R22,R24,R26,R28,R36,R38,R46,R47,R48",16,10k,Resistor_SMD:R_0805_2012Metric,RC0805FR-0710KL,Digi-Key,,P107,confirm
+"R12,R19",2,15k,Resistor_SMD:R_0805_2012Metric,RC0805FR-0715KL,Digi-Key,,P107,confirm
+R16,1,1k,Resistor_SMD:R_0805_2012Metric,RC0805FR-071KL,Digi-Key,,P107,confirm
+R18,1,1k - 2.2k 1%  ?,Resistor_SMD:R_0805_2012Metric,RC0805FR-071KL,Digi-Key,,P103,confirm
+"R21,R23,R25",3,22k,Resistor_SMD:R_0805_2012Metric,RC0805FR-0722KL,Digi-Key,,P107,confirm
+R42,1,24.9k 1%,Resistor_SMD:R_0805_2012Metric,RC0805FR-0724K9L,Digi-Key,,P159,confirm
+"R51,R52,R53",3,33R,Resistor_SMD:R_0805_2012Metric,RC0805FR-0733RL,Digi-Key,,P103,confirm
+"R2,R35,R37,R39,R40",5,4.7k,Resistor_SMD:R_0805_2012Metric,RC0805FR-074K7L,Digi-Key,,P107,confirm
+"R14,R27",2,47k,Resistor_SMD:R_0805_2012Metric,RC0805FR-0747KL,Digi-Key,,P107,confirm
+U5,1,74LVC1G17,Package_TO_SOT_SMD:SOT-23-5,SN74LVC1G17DBVR,Digi-Key,,P169,confirm
+U7,1,"Adafruit 4517 LSM6DSOX+LIS3MDL (LSM6DSO class, P109 - confirm the board bought)",du-carrier:IMU_Adafruit_4517_Socket,no part here: the module and its sockets below,Digi-Key,,P109,confirm
+U1,1,LMR36015FSCQ-Q1,Package_DFN_QFN:Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm,LMR36015FSCQRNXRQ1,Digi-Key,,P105,confirm
+U3,1,TCAN1042HVDRQ1,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,TCAN1042HVDRQ1,Digi-Key,,P104,confirm
+U8,1,"XIAO ESP32C3 2x7 socket (Seeed, S-490)",du-carrier:XIAO_ESP32C3_Socket_2x07,no part here: the module and its sockets below,Digi-Key,,P116,confirm
+J5 (module),1,Teensy 4.1,,Teensy 4.1 with pins,Digi-Key,,P142,confirm
+J5 (sockets),2,"1x24 female headers, the low-profile kit's",,PPPC241LFBN-RC,Digi-Key,,P110,confirm
+U8 (module),1,XIAO ESP32C3,,113991054,Digi-Key,,P116,confirm
+U8 (sockets),2,1x7 female headers,,PPPC071LFBN-RC,Digi-Key,,P176,confirm
+U7 (module),1,Adafruit 4517 LSM6DSOX+LIS3MDL,,4517,Digi-Key,,P109,confirm
+U7 (sockets),1,1x6 + 1x5 female headers,,PPPC061LFBN-RC + PPPC051LFBN-RC,Digi-Key,,P176,confirm
+"JP2, JP8A1 | JP8B1",2,"jumper shunts (JP2 fitted; one of J8A / J8B as the sensor needs, never both)",,QPC02SXGN-RC,Digi-Key,,P169,confirm
