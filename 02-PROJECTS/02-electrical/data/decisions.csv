@@ -3380,3 +3380,22 @@ His words (chat, 2026-10-20):
 - params: redline_rpm re-sourced; du_warn_oil_press_* replace du_warn_oil_press_cbar.
 - The DU firmware's oil-pressure warning and its green.
 - A bench reading to match the DU's green to the LEDs."
+D-752,,"D-751's part numbers from the makers' sheets: the true green is Kingbright APT1608LZGCK (the CGCK is a 570 nm lime), the white-LED key APEM TLL62AW",2026-10-20,standing,,,,D-751,"**D-751's two part numbers, read from the makers' sheets: the true green is Kingbright APT1608LZGCK, and the white-LED key is APEM TLL62AW.**
+
+D-751 left both part numbers to be confirmed against the makers' sheets. They were read at Y107 (00-CAR S-666, S-667, S-649):
+- **The green.** Kingbright's APT1608CGCK, the part D-751 named, is AlGaInP at 570 nm dominant. That is the same lime as the APT1608SGC it was meant to replace (00-CAR SP-8288). Kingbright's true green in the same 0603 body is the **APT1608LZGCK**: InGaN, 525 nm dominant, a 130-degree lens, Vf 2.65 V typical at 2 mA, 25 mA maximum (SP-8287). The thin APTD1608 versions have a 60-degree lens, which suits a light pipe less well.
+- **The white keys.** APEM builds the TLL62 with a white LED only in its LED specification A. The order code is **TLL62AW**: 160 gf, A, white, then the packing letter, to be confirmed at the cart. The green parts first chosen were B-spec (TLL62BGV). The switch, its pins and the LED's pins are the same.
+
+D-751's intent stands: one emerald across the dash, with the keys' white LEDs behind emerald windows.
+
+**What follows.**
+- The CUR now (Y107): P274's five greens and P199's two keys.
+- The CU, at its final review (Y105), not in this run (his one-unit-at-a-time rule):
+  - P192 and panel_lights' green cells
+  - P272 and P273's keys
+  - cu_face_board_parts.py and cu_bom.py's names
+  - the face board's sheet and board values
+  - the face board's BOM
+  
+  The footprints do not change.
+- A white LED's Vf (about 3 V) and the green's (about 2.9 V at the drivers' 7.6 mA) leave headroom on +5V_PNL. Each unit's paper check confirms it: the CUR at Y110, the CU at Y105."
