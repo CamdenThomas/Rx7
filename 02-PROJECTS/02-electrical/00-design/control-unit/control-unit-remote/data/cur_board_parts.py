@@ -6,7 +6,7 @@ The ONE place the CUR board's circuit lives: tools/cur_board_sch.py draws the sh
   cavities   DP-CUR 1-9 - J1, the pigtail's pads, pad n = cavity n (D-604, D-721)
 and the parts rounds of D-722 / D-752: P204 / P226 the E-Switch TL2230s, P199 the APEM TLL62AW keys and the
 IS31FL3218, P156 the ALPS SKRHABE010, P250 the PCA9555PW and AP2112K-3.3, P274 the Kingbright 0603s, P219 the screen
-knob's encoder (block 02.36 - drawn as option (a), the PEC11R, until it is answered: Y147). The makers' figures are
+knob's encoder (D-757: the Bourns PEC11R-4220F-S0024, the CU's centre-knob encoder). The makers' figures are
 00-CAR's SP-8284 to SP-8292 and SP-8273 / S-649.
 
 Each row: ref -> symbol (cur-board.kicad_sym), value, footprint, {pin number: net, None = no connection}, note,
@@ -77,7 +77,7 @@ for side, ref, rref, ohms in (("L", "SW3", "R3", "18k"), ("R", "SW4", "R4", "33k
     add(ref, "SW_Push_DPDT", "wink - %s (P204)" % name, FP_WINK,
         {"1": "WINK_%s_NC" % side, "2": "WINK_COM", "3": "WINK_%s_NO" % side, "4": None, "5": None, "6": None},
         "E-Switch TL2230OAF140 under the wink's 11.1 x 7.9 lit cap (00-CAR SP-8284): pins 1 NC, 2 common, 3 NO; the "
-        "second pole (4-6) open; 100 mA 30 V DC - the K%d coil current on the NC pole is Y110's" % (2 if side == "L" else 1),
+        "second pole (4-6) open; 100 mA 30 V DC - the NC pole switches K%d's coil transistor in the Fuse & Relay Box, a signal (D-758)" % (2 if side == "L" else 1),
         "2 Winks and hazard", ds=DS_TL2230)
     add(rref, "R", ohms, FP_R, {"1": "WINK_%s_NO" % side, "2": "WINK_REQ"},
         "the wink %s ladder resistor (DV24, DP-CUR 7, D-499) - 1 %%" % name, "2 Winks and hazard")
@@ -114,7 +114,7 @@ add("SW6", "SW_SKRH", "mirror control - 4 way + push (P156)", FP_STICK,
     "3 Keys and controls", ds=DS_SKRH)
 add("ENC1", "ENCODER_PUSH", "screen knob - encoder with push (P219)", FP_ENC,
     {"1": _io("KNOB_A"), "2": "GND", "3": _io("KNOB_B"), "S1": _io("KNOB_PUSH"), "S2": "GND"},
-    "block 02.36: drawn as option (a), the CU's Bourns PEC11R-4220F-S0024 (00-CAR SP-8272); Y147 sets the part. "
+    "Bourns PEC11R-4220F-S0024, the CU's centre-knob encoder in a 20 mm shaft (D-757; 00-CAR SP-8272): 24 clicks, 4 steps each. "
     "1 A, 2 C, 3 B, S1 / S2 the push", "3 Keys and controls", ds=DS_PEC11R)
 
 # ---- the lights: U1 IS31FL3218 at 0x54 (cur_io U1), anodes on +5V_PNL, R_EXT 10 k = 7.6 mA a channel

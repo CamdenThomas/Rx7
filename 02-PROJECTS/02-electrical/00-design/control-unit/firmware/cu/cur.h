@@ -14,8 +14,8 @@
  *
  * Read every scan (cu.ino's loop, about 5 ms): the knob's quadrature is counted here, so
  * the poll has to see every edge - at ENC_STEPS_PER_DETENT 4, 200 scans a second keep up
- * with about ten detents a second (confirm on the bench, and the steps per detent against
- * ENC1's datasheet). A silent expander (the pigtail unplugged, its regulator down) reads
+ * with about ten detents a second: ENC1 is the CU's own PEC11R-4220F-S0024 (D-757), 24 pulses
+ * and 24 detents a turn, so four steps a detent, as the centre knob (confirm on the bench). A silent expander (the pigtail unplugged, its regulator down) reads
  * as nothing pressed and is set up again every CUR_RETRY_MS. The winks and the hazard are
  * not here: their lines run to the PMU box on the pigtail (D-615).
  *

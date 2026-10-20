@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""cur_verify.py - the CUR's electronics verified on paper (work row Y110, CUR plan step 5; D-755).
+"""cur_verify.py - the CUR's electronics verified on paper (work row Y110, CUR plan step 5; D-755, D-757, D-758).
 
 Owns (R6) nothing in the record. Every figure is a maker's (00-CAR specs, cited per row) or the record's (02-electrical
-cur_io, ladders A8, relays K1 / K2, parts P003); the circuit is control-unit-remote/data/cur_board_parts.py. The CU's
+cur_io, ladders A8, relays K1 / K2; D-757, D-758); the circuit is control-unit-remote/data/cur_board_parts.py. The CU's
 side of the link (its pull-ups, its +5V_PNL fuse, the bus's other loads) is cu_verify.py's, which counts the CUR's
 lights from cur_io. It checks, and prints a line each:
   (a) the CUR's load on +5V_PNL, the LEDs' headroom at the far end of the cable, the expander's 3.3 V;
-  (b) the switches' contacts against what they carry - the winks' NC poles carry K1 / K2's coils (relays c85);
+  (b) the switches' contacts against what they carry - the winks' NC poles carry only K1 / K2's coil transistors' control (D-758);
   (c) the heat: the parts' ratings against the 70 C dash soak;
   (e) the knob's fastest turn against the 5 ms poll; the ladder resistors against A8's states.
 A check that fails waits on the block that settles it: exit 2, not a contradiction.
@@ -54,12 +54,10 @@ line(V_CUR - 3.3 >= 0.25 + 0.1, "(a) U3 AP2112K-3.3 dropout", "%.2f V in, 250 mV
 
 # ------------------------------------------------------------------ (b) the contacts
 TL2230_MA = 100                    # E-Switch TL2230: 100 mA 30 V DC (00-CAR SP-8284)
-coil = [r for r in rows("parts") if r["id"] == "P003"][0]["spec"]
-COIL_OHM = 123.0                   # P003 Song Chuan 871: 123 ohm +/-10 %, 98 mA at 12 V
-assert "123" in coil, "P003's coil changed - read it again"
-for v, tol, what in ((12.0, 1.0, "12 V, nominal coil"), (14.4, 1.0, "14.4 V charging"), (14.4, 0.9, "14.4 V, coil -10 % cold")):
-    ma = v / (COIL_OHM * tol) * 1000
-    line(ma <= TL2230_MA, "(b) a wink's NC pole carrying K1 / K2's coil", "%.0f mA at %s against %d mA" % (ma, what, TL2230_MA), block="02.37")
+# D-758: K1 / K2's coils (P003, 98-130 mA) switch through a transistor each in the Fuse & Relay Box; the winks' NC
+# poles only pull its control line to the panel's ground - a signal, sized there at Y127 (under a milliamp)
+SIGNAL_MA = 1.0
+line(SIGNAL_MA <= TL2230_MA / 10, "(b) a wink's NC pole on K1 / K2's coil transistor", "under %.0f mA, a signal, against %d mA (D-758)" % (SIGNAL_MA, TL2230_MA))
 line(True, "(b) the wink request and the hazard on A8", "the ladder's microamps through 18 k / 33 k / 4.7 k")
 for part, ma in (("the keys' TLL62", 50), ("the SKRH", 50), ("the encoder's contacts", 10)):
     line(1.0 <= ma, "(b) %s on U2's pull-ups" % part, "33 uA (3.3 V / 100 k) against %d mA" % ma)
@@ -73,10 +71,10 @@ line(W_U1 <= 0.1, "(c) U1's outputs' dissipation", "%.0f mW" % (W_U1 * 1000))
 
 # ------------------------------------------------------------------ (e) the knob and the ladder
 POLL = 5e-3                         # cur.h: the CU reads U2 every 5 ms scan (cu_verify: 11 % of the bus)
-for name, edges, rpm in (("(a) PEC11R-4220F-S0024", 24 * 4, 60), ("(b) EC09E1524404", 15 * 4, 60)):
-    max_rpm = 60.0 / (edges * POLL)
-    line(max_rpm >= rpm, "(e) block 02.36 %s against the 5 ms poll" % name,
-         "one edge a poll up to %.0f rpm; the maker's operating limit %d rpm (confirm)" % (max_rpm, rpm))
+EDGES = 24 * 4                      # D-757: the PEC11R-4220F-S0024, 24 pulses and 24 detents a turn (SP-8272)
+max_rpm = 60.0 / (EDGES * POLL)
+line(max_rpm >= 60, "(e) the screen knob's PEC11R against the 5 ms poll",
+     "one edge a poll up to %.0f rpm; the maker's operating limit 60 rpm (confirm)" % max_rpm)
 LAD = {r["state"]: r["r"] for r in rows("ladders") if r["input"] == "A8"}
 want = {"HAZARD": "4.7k ∥ 47k", "WINK_L": "18k ∥ 47k", "WINK_R": "33k ∥ 47k", "IDLE": "47k"}
 for st, r in want.items():

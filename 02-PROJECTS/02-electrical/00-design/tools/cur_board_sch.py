@@ -15,7 +15,7 @@ control on the steering-wheel side, then the hazard across the top and the winks
 
 The footprints are drawn here from the makers' drawings (00-CAR SP-8273, SP-8284, SP-8285): the TL2230 (winks and
 hazard), the TLL62 (keys), the SKRH (mirror control); each carries its cap or well on F.Fab (dashed), which the
-mock-up reads. The screen knob's is the CU's PEC11R footprint until block 02.36 is answered (Y147).
+mock-up reads. The screen knob's is the CU's PEC11R footprint (D-757).
 
 Run with KiCad's own Python (pcbnew), from anywhere:
     <kicad python> cur_board_sch.py sch      writes the symbols, the sheet, the footprints, the lib tables
@@ -91,7 +91,7 @@ WINK_BODY = (7.0, 7.0)       # P204 / P226: E-Switch TL2230, 7.0 square, 7.0 tal
 HAZ_BODY = WINK_BODY
 KEY_BODY = (6.1, 6.1)        # P199: APEM TLL62AW, 6.1 square, 7.0 tall with its stem (SP-8273)
 STICK_BODY = (7.35, 7.5)     # P156: ALPS SKRHABE010, 7.35 x 7.5 x 1.8, its stem's top 5.0 up (SP-8285)
-ENC_BODY = (12.4, 13.4)      # P219: the PEC11R's body while block 02.36 is open (SP-8272) - confirm
+ENC_BODY = (12.4, 13.4)      # P219: Bourns PEC11R-4220F-S0024 (D-757, SP-8272) - its body with the lugs, confirm
 
 
 # ============================================================================================
@@ -356,7 +356,7 @@ GROUPS = [
         "its 47 k baseline. Their commons are DP-CUR 8, never this board's GND; the second poles are open (D-753)."]),
     ("3 Keys and controls", "The keys, the mirror control and the screen knob - read by U2 (cur_io)", [
         "Each closes its expander line to GND. The keys' white LEDs on U1 OUT3 / OUT4. The screen knob's encoder is",
-        "block 02.36's (drawn as its option (a), the PEC11R)."]),
+        "the CU's own PEC11R-4220F-S0024 (D-757)."]),
     ("4 Lights", "U1 IS31FL3218 at 0x54 - the CUR's lights (cur_io U1)", [
         "Anodes on +5V_PNL, 7.6 mA a channel: the wink arrows OUT1 / 2, the hazard OUT6, the mirror OUT13, the knob OUT14."]),
     ("5 Expander", "U2 PCA9555PW at 0x20 on its own 3.3 V (cur_io U2)", [
@@ -391,7 +391,7 @@ def gen_sch():
     sh = S.Sheet(NAME, ROOT_UUID, "A2", "CUR board - the Control Unit Remote's controls and lights (Y109)", REV, DATE, [
         "Drawn by tools/cur_board_sch.py from control-unit-remote/data/cur_board_parts.py - edit the list, never this sheet.",
         "The record wins: DP-CUR 1-9 (J1), cur_io (U1, U2), DV21 / DV24 / DV62; check.py --board cur-board.",
-        "The makers' parts: D-722, D-752 (00-CAR SP-8273, SP-8284 to SP-8292); the screen knob's encoder waits on block 02.36.",
+        "The makers' parts: D-722, D-752 (00-CAR SP-8273, SP-8284 to SP-8292); the screen knob the PEC11R-4220F-S0024 (D-757).",
         "Rev %s: Y71's placeholders replaced by the makers' parts (Y109)." % REV],
         syms, ("GND", "+3V3"), NAME)
     sh.layout(parts, GROUPS, ("GND", "+5V_PNL"))           # +3V3 is U3's output

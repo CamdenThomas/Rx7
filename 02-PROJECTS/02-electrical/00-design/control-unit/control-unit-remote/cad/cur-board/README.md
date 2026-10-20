@@ -36,8 +36,8 @@ I2C pair and +5V_PNL and `C6` 10 uF on +5V_PNL (Y109).
 That the sheet carries exactly what the record says, cavity by cavity (`check.py`), that the board is the
 sheet (DRC with schematic parity), and that every switch is on its cap's centre on the ruled face. It may
 claim the parts on the sheet (rev 2.00, Y109): the TL2230s, TLL62AWs and SKRH on footprints drawn from their makers'
-drawings (00-CAR SP-8273, SP-8284, SP-8285). The screen knob's encoder waits on block 02.36 (drawn as its option (a),
-the PEC11R; Y147), and `cur-board.kicad_pcb` is still Y71's until Y112 lays the board out again. Nothing right of the wheel is measured.
+drawings (00-CAR SP-8273, SP-8284, SP-8285). The screen knob is the CU's PEC11R-4220F-S0024
+(D-757), and `cur-board.kicad_pcb` is still Y71's until Y112 lays the board out again. Nothing right of the wheel is measured.
 
 ## The pins: J1, the pigtail (D-615)
 

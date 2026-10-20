@@ -249,3 +249,4 @@ L-0237,2026-10-20,plan,D-754 Y109,"CUR plan 4 of 8: the CUR board's schematic to
 L-0238,2026-10-20,plan,D-755 02.37 Y110 Y148,"CUR plan 5 of 8: the CUR's electronics on paper - all held but the winks' coil current, block 02.37 (Y110)"
 L-0239,2026-10-20,plan,D-756 Y111,CUR plan 6 of 8: the CUR's lights and pins in the CU firmware (Y111)
 L-0240,2026-10-20,apply,D-757 D-758,"Blocks 02.36 and 02.37 applied: CUR screen knob to the PEC11R (D-757), pop-up coils by transistors in the FRB (D-758)"
+L-0241,2026-10-20,apply,D-757 D-758 Y147 Y148,"Blocks 02.36 / 02.37 carried through: the PEC11R on the CUR, the coil transistors in the FRB plan (Y147, Y148)"
