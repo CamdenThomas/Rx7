@@ -39,6 +39,7 @@ int main()
     st.rpm = 900;  st.speed = 100;  st.waterC = 88;
     st.oilPressCbar = 450;         st.oilTempC = 95;
     st.fuelPct = 72;               st.voltsX10 = 142;
+    st.afrX10 = 147;               /* the wideband at stoichiometric (Y120, engine D-723) */
 
     static const uint16_t demoLimit[PMU_CHANNELS] = {
       2500,1500,1500,1600, 500,800,800,1500, 1500,1200,1000,800,

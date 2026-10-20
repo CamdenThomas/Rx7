@@ -228,6 +228,12 @@ def build_insides(P, D, src, standin=False):
     lv = box(dx0 + P["LVDS_X"] - 15.0, D.yg0 + P["DISP_T_MAX"] - 0.1, dz0 + 4.0, dx0 + P["LVDS_X"] + 15.0,
              D.yg0 + P["DISP_T_MAX"], dz0 + 9.0)
     out.append(_item("HannStar HSD123KPW2-D10 glass (00-CAR SP-8279)", glass, "part", "glass"))
+    # the picture on the active area (Y122): the firmware's drive page (tools/du_screen.py), a skin on the glass's front
+    ax0 = dx0 + (W - P["ACTIVE_W"]) / 2.0
+    az0 = dz0 + (H - P["ACTIVE_H"]) / 2.0 + P["ACTIVE_DZ"]
+    out.append(_item("the screen's picture - the drive page as the firmware draws it", box(ax0, D.yg0 - 0.05, az0, ax0 + P["ACTIVE_W"],
+                                                                                         D.yg0 - 0.01, az0 + P["ACTIVE_H"]),
+                     "part", "picture"))
     out.append(_item("the panel's frame and backlight", fuse([frame, bump]).cut(lv), "part", "panel"))
     out.append(_item("the panel's 50-pin LVDS connector", lv, "part", "ffcconn"))
     # ---- the four boards and the carrier on their standoffs

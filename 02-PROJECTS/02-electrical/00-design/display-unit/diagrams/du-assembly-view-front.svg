@@ -544,6 +544,10 @@
 <path d="M8.50 6.50 L316.60 6.50"/>
 <path d="M8.50 136.50 L316.60 136.50"/>
 <path d="M8.50 6.50 L316.60 6.50"/>
+<path d="M16.53 124.01 L16.53 14.49"/>
+<path d="M308.57 124.01 L308.57 14.49"/>
+<path d="M16.53 124.01 L308.57 124.01"/>
+<path d="M16.53 14.49 L308.57 14.49"/>
 <path d="M8.50 136.50 L8.50 6.50"/>
 <path d="M8.50 136.50 L8.50 6.50"/>
 <path d="M8.50 136.50 L316.60 136.50"/>
@@ -1476,6 +1480,10 @@
 <path d="M326.50 130.50 L326.50 74.50"/>
 <path d="M326.50 68.50 L326.50 66.50"/>
 <path d="M325.10 66.50 L326.50 66.50"/>
+<path d="M16.53 124.01 L16.53 14.49"/>
+<path d="M308.57 124.01 L308.57 14.49"/>
+<path d="M16.53 124.01 L308.57 124.01"/>
+<path d="M16.53 14.49 L308.57 14.49"/>
 </g>
 <text x="-9.00" y="154.20" font-family="sans-serif" font-size="2.60">Display Unit (D-724): front - from the cabin, 343.1 x 143.0 mm</text>
 <text x="-9.00" y="160.60" font-family="sans-serif" font-size="2.60">Y116 / Y122, drawn by tools/du_assembly.py from du_assembly_params.py; the makers' figures, not the parts in hand (R11) - confirm</text>

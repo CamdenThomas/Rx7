@@ -5,11 +5,13 @@ downloaded: each is a small tiling PNG made from a fixed seed, so a rebuild writ
     brushed   brushed aluminium (the side brackets, D-712): fine streaks along u
     layers    a printed part's layer lines (ASA, 0.2 mm layers): ridges along v
     braid     the pigtail's sleeve: a two-over-two diagonal weave
+    du-drive  the DU's screen, the firmware's drive page as tools/du_screen.py renders it (an image, not drawn here)
 
 Used by export_glb.write_glb through a material's "tex": {"normal": name, "color": name or None, "mm": tile size}.
 Owns no fact of the record.
 """
 import math
+import os
 import random
 import struct
 import zlib
@@ -90,7 +92,15 @@ def braid(n=64):
     return png(n, n, _normals(h, n, 1.2)), None
 
 
-MAKERS = {"leather": leather, "brushed": brushed, "layers": layers, "braid": braid}
+def du_drive():
+    """The DU's screen: the firmware's own drive page (tools/du_screen.py writes it), fitted to the glass's active area,
+    lit - no normal map."""
+    p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "display-unit", "diagrams",
+                     "du-screen-drive.png")
+    return None, open(p, "rb").read()
+
+
+MAKERS = {"leather": leather, "brushed": brushed, "layers": layers, "braid": braid, "du-drive": du_drive}
 _cache = {}
 
 

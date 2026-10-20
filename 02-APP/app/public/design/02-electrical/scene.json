@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-20T07:33:49-06:00",
+ "built": "2026-10-20T07:48:45-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -17,7 +17,7 @@
    "name": "Control Unit (CU)",
    "kind": "unit",
    "glb": "control-unit.glb",
-   "bytes": 4371004,
+   "bytes": 4377796,
    "parent": null,
    "place": {
     "x": -85.5,
@@ -180,7 +180,7 @@
    "name": "Display Unit (DU)",
    "kind": "unit",
    "glb": "display-unit.glb",
-   "bytes": 4205340,
+   "bytes": 4213752,
    "parent": null,
    "place": {
     "x": -527.35,
@@ -235,6 +235,7 @@
     ],
     "inside": [
      "inside:HannStar HSD123KPW2-D10 glass (00-CAR SP-8279)",
+     "inside:the screen's picture - the drive page as the firmware draws it",
      "inside:the panel's frame and backlight",
      "inside:the panel's 50-pin LVDS connector",
      "inside:ME817EV (P117)",
@@ -338,7 +339,7 @@
    "name": "Control Unit Remote (CUR)",
    "kind": "unit",
    "glb": "cur.glb",
-   "bytes": 271576,
+   "bytes": 278368,
    "parent": null,
    "place": {
     "x": -137.657,
@@ -13014,7 +13015,7 @@
     "Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm.step"
    ],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "38b16c97191dd1ca"
+   "stamp": "0c3b62d887081510"
   },
   "cu-face-board": {
    "id": "cu-face-board",
@@ -13057,7 +13058,7 @@
     "TQFP-48-1EP_7x7mm_P0.5mm_EP4.11x4.11mm.step"
    ],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "a60604a2fb6b15c0"
+   "stamp": "f924616caf07f73a"
   },
   "cur-board": {
    "id": "cur-board",
@@ -13100,7 +13101,7 @@
     33.12,
     -18.3
    ],
-   "stamp": "2f2a185db1b6c7b9"
+   "stamp": "d275aeff47b61dd5"
   },
   "du-carrier": {
    "id": "du-carrier",
@@ -13139,7 +13140,7 @@
    "missing_models": [],
    "missing_files": [],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "282118316ad931a7"
+   "stamp": "6c3bd23fb991fcd6"
   },
   "control-unit": {
    "problems": [],
@@ -13147,7 +13148,7 @@
     "seat knob left: bushing 4.9 proud of the face, its nut in a 2.5 counterbore; shaft cut by 7.6 to end 1.7 inside the knob's front (block 02.33)",
     "centre knob: bushing 0.4 proud of the face, its nut in a 2.5 counterbore; shaft cut by 8.1 to end 1.7 inside the knob's front (block 02.33)"
    ],
-   "bytes": 4371004,
+   "bytes": 4377796,
    "bbox": [
     [
      -23.3,
@@ -13328,14 +13329,14 @@
    "kind": "unit",
    "glb": "control-unit.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/cad/cu-assembly (02-PROJECTS/02-electrical/00-design/control-unit/data/cu_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cu_assembly.py)",
-   "stamp": "2b553648188fc9d4"
+   "stamp": "64caf80fd6df6c19"
   },
   "display-unit": {
    "problems": [],
    "notes": [
     "the box 319.1 x 137 x 42.6 (the face 325.1 x 143), the boards' layer 24.6 to 40.6 behind the face"
    ],
-   "bytes": 4205340,
+   "bytes": 4213752,
    "bbox": [
     [
      -9.0,
@@ -13348,8 +13349,8 @@
      143.0
     ]
    ],
-   "vertices": 155594,
-   "triangles": 224310,
+   "vertices": 155618,
+   "triangles": 224322,
    "face": [
     325.1,
     143.0
@@ -13364,6 +13365,7 @@
     ],
     "inside": [
      "inside:HannStar HSD123KPW2-D10 glass (00-CAR SP-8279)",
+     "inside:the screen's picture - the drive page as the firmware draws it",
      "inside:the panel's frame and backlight",
      "inside:the panel's 50-pin LVDS connector",
      "inside:ME817EV (P117)",
@@ -13505,12 +13507,12 @@
    "kind": "unit",
    "glb": "display-unit.glb",
    "source": "02-PROJECTS/02-electrical/00-design/display-unit/cad/du-assembly (02-PROJECTS/02-electrical/00-design/display-unit/data/du_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/du_assembly.py)",
-   "stamp": "1c64b6789d98e43a"
+   "stamp": "532a8ce4f4d485e2"
   },
   "cur": {
    "problems": [],
    "notes": [],
-   "bytes": 271576,
+   "bytes": 278368,
    "bbox": [
     [
      -5.4,
@@ -13591,7 +13593,7 @@
    "kind": "unit",
    "glb": "cur.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/cad/cur-assembly (02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/data/cur_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cur_assembly.py)",
-   "stamp": "3580425868f89b44"
+   "stamp": "5b1f39c6009afeab"
   },
   "pmu": {
    "problems": [],
@@ -13645,7 +13647,7 @@
    "kind": "module",
    "glb": "pmu.glb",
    "source": "02-PROJECTS/02-electrical/00-design/distribution-panel/vendor/PMU CAD info/PMU-24.STEP",
-   "stamp": "4383c2342b144706"
+   "stamp": "908d293b0f40d8fe"
   }
  },
  "legs": [
@@ -99827,5 +99829,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "9ff8af9a7f1774bc"
+ "record_stamp": "4e9b8e46b7b9e56c"
 }

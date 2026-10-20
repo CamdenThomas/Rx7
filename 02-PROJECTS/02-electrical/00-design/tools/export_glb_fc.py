@@ -85,6 +85,7 @@ UNIT_COLOURS = [
     ("ribbon", (0.58, 0.59, 0.62, 1.0), 0.0, 0.7),        # a grey IDC ribbon
     ("panel", (0.55, 0.56, 0.58, 1.0), 0.7, 0.45),        # a display's sheet-steel back
     ("screen", (0.01, 0.012, 0.018, 1.0), 0.0, 0.06),     # a display's glass, off: near black and glossy
+    ("picture", (1.0, 1.0, 1.0, 1.0), 0.0, 0.08, {"name": "du-drive", "fit": "bbox", "emissive": 0.85}),  # the DU's page, lit
 ]
 # A mock-up's own `colour` on an inside solid (cu_assembly.py), to a material above
 COLOUR_OF = {"knob": "face", "cap": "face", "bezel": "face", "rocker": "face", "trim": "face", "boot": "printed",
@@ -96,7 +97,7 @@ COLOUR_OF = {"knob": "face", "cap": "face", "bezel": "face", "rocker": "face", "
              "glass": "screen", "chip": "chip", "ffcconn": "blacknylon", "header": "blacknylon", "nylon": "blacknylon",
              "usbc": "metal", "usba": "metal", "hdmi": "metal", "jack": "chip", "heatsink": "chip", "bt817": "board",
              "scaler": "board", "cap": "metal", "ribbon": "ribbon", "antenna": "ffc", "dt": "connector",
-             "panel": "panel", "wire_black": "wire_black", "wire_white": "wire_white",
+             "panel": "panel", "picture": "picture", "wire_black": "wire_black", "wire_white": "wire_white",
              "wire_yellow": "wire_yellow", "wire_green": "wire_green", "wire_grey": "wire_grey"}
 
 
