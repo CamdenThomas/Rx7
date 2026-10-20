@@ -3155,3 +3155,31 @@ His order (chat, 2026-10-19): the CU perfected ""verified and modeled in full"",
 - **Updating over the glovebox USB** (D-711) is written into cu.ino's header: Teensy Loader, or teensy_loader_cli with -s to soft-reboot the running sketch, since the board's button is out of reach.
 
 **Verified**: tests/test_cu.cpp 491 checks, 0 failed - the pin map, U13's ports and their reset behaviour, the valve and A/C, the seats' duty and the shed, the sense conversions and faults, the knob's click / hold / hold-and-turn and 100k random scans of it, the light map, and the screen rendered into a mock 320 x 172 frame; arduino-cli compiles the sketch for teensy:avr:teensy41."
+D-736,,"The hatch parts at the glass's defog tabs, factory style; no 8-way hatch break",2026-10-19,standing,,,02.21,,"**No sealed 8-way break at the hatch (option b); the hatch is parted at the glass, factory style: the defog grid's wire ends in a shielded female push-on at each top corner of the glass and plugs onto the male tab fixed to the glass, no connector housing. Taking the glass off is unplugging those.**
+
+Block 02.21 offered (a) a sealed 8-way Deutsch pair at the hinge loop's start, (b) no break. His words, verbatim: ""the only electronics on the hatch at all is the defog grid, we should follow factory and plug into the defog grid right at the top corners with no connector at all just a sheiled female pin on the wire and the unsheiled male pins on the glass. like a one pin connecor no plastic case just in wire sheilding the prong is just har attached to the glass. then you just unplg the glass to remove it""
+
+Reading (the one that keeps most options open and costs nothing): this rules out (a) and adds the factory glass-tab break in its place. The 8-way pair is not bought. His statement that the glass carries only the defog grid disagrees with the block's premise that the release solenoid (L4-R1 7), luggage lamp (L4-R1 15) and the spare (L4-R1 18) go up the hinge loop; R11 applies, so those three are not changed in the data here: a new block asks him to confirm where each sits. Tab shape, size and the grid's two feeds (one tab each top corner) are for the car to confirm, not guessed.
+
+Consequences: Y78 (gated on 02.21) is open for the plan run with no hatch Deutsch pair; no DT04-8P / DT06-8S kit is added to parts."
+D-737,,The face board's ribbon is a 26-way 0.5 mm flat-flex,2026-10-19,standing,,,02.31,,"**The face board's ribbon to the carrier is a 26-way 0.5 mm flat-flex (FFC), Hirose FH12-26S-0.5SH on both boards, about 100 mm of 26-way FFC cable (option a). The IDC header and ribbon of P157 are not used.**
+
+Block 02.31, his answer: option (a), ""A 26-way 0.5 mm FFC: Hirose FH12-26S-0.5SH on both boards and a 26-way FFC cable about 100 mm long - about the same price as the IDC parts; the IDC header and ribbon in P157 are not used. Forecloses nothing: the same 26 lines, pin for pin."" No words typed.
+
+Reasoning: the IDC header does not fit the face board's free length; the FFC carries the same 26 lines in the same order (panel_ribbon unchanged) at 0.27 A on +5V_PNL. Amends D-458's ribbon connector; the line map stays D-380 / D-458.
+
+Consequences: P157's spec is rewritten to the FFC parts (confirm part numbers and price); the carrier and face layouts (Y102) are drawn with the FFC."
+D-738,,The USB-C pocket boards are socket-only strips; protection and cable socket move to the face board,2026-10-19,standing,,,02.32,,"**The USB-C pocket boards become 12 x 7 strips carrying only the vertical USB4120 socket, joined by six short wires to the face board's end, which takes the protection (TVS, ESD), the glow light and a USB4105 socket for the cable on its back (option a).**
+
+Block 02.32, his answer: option (a), ""Keep D-719's vertical USB4120: a 12 x 7 strip behind each pocket carrying only the socket, joined by six short wires to the face board's end, which takes the protection (TVS, ESD), the glow light and a USB4105 socket for the cable on its back. No new part; the pocket boards become strips and the face board grows a few parts at each end."" No words typed.
+
+Reasoning: D-719's 20 mm pocket board leans 30 degrees and spans about 19 mm in the 10.5 mm between the face and the face board (D-706); only a socket-only strip fits, 12.0 mm behind the face's front. Amends D-719's pocket boards; its charger and feeds stand.
+
+Consequences: the pocket boards' layout and 3D place (Y102 / Y103) are redrawn as strips; the face board gains the protection parts, glow light and cable socket at each end."
+D-739,,The encoder shafts are cut to length under the 12 mm knobs,2026-10-19,standing,,,02.33,,"**The three encoder shafts are cut to length before fitting so the 12 mm knobs cover them: the seat knobs' PEL12S by 7.6 mm, the centre knob's PEC11R by 8.1 mm (option a).**
+
+Block 02.33, his answer: option (a), ""Cut each shaft to length before fitting: the seat knobs' PEL12S by 7.6 mm, the centre knob's PEC11R by 8.1, with a fine saw, the cut end smoothed - costs nothing; a cut encoder is spent if it is cut wrong (about $6 each)."" No words typed.
+
+Reasoning: the shafts are 25 mm (SP-8271, SP-8272) and end about 6 mm past a knob standing 12 mm proud (D-714); shorter-shaft versions lose the bushing that carries the face nut. The cut end stays the exit of the seat knobs' LED light. Knob height stays D-714's 12 mm.
+
+Consequences: the knobs' print and the encoders' fitting (Y103, the build) go on with the cut figures; the model is drawn so."
