@@ -1,17 +1,7 @@
 (version 1)
-
-# COMFORT and PGND keep 0.5 mm from everything (the seat returns, the shunt path, up to 18 A).
-# Three packages cannot hold that between their own pins: the BTS3011TE's TO-252-5 legs sit
-# 1.14 mm apart (0.34 mm gap) and the INA180's SOT-23-5 pins 0.95 mm apart (0.35 mm gap), and on
-# each of them a comfort net (OUT, GND/source, IN+/IN-) neighbours a logic pin. That spacing is
-# the package's, rated by its maker, not the board's: this rule relaxes only pad-to-pad inside
-# U4-U8. Their tracks, vias and the pours still keep 0.5 mm.
-(rule "comfort packages' own pins"
-  (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('U4') && B.memberOfFootprint('U4')) || (A.memberOfFootprint('U5') && B.memberOfFootprint('U5')) || (A.memberOfFootprint('U6') && B.memberOfFootprint('U6')) || (A.memberOfFootprint('U7') && B.memberOfFootprint('U7')) || (A.memberOfFootprint('U8') && B.memberOfFootprint('U8')))")
-  (constraint clearance (min 0.2mm)))
-
-# U15 (ADS1115-Q1, Y11) is a 0.5 mm pitch VSSOP-10: KiCad's MSOP-10 lands leave 0.15 mm between its
-# own pins, the package's spacing as TI draws it. Pad-to-pad inside U15 only; its tracks keep 0.2.
-(rule "fine-pitch ADC's own pins"
-  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U15') && B.memberOfFootprint('U15')")
+# Y102 (cu_carrier_pcb.py): the fine-pitch packages' own pins. KiCad's lands for the 0.5 mm-pitch ADS1115 (U15),
+# the 0.65 mm PROFETs (U9, U10, U18, U19) and the 0.5 mm FFC (J4) leave less than a power class's clearance
+# between their own pins - the makers' spacing, not the board's; only pad to pad inside each part.
+(rule "fine-pitch parts' own pins"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('U15') && B.memberOfFootprint('U15')) || (A.memberOfFootprint('U18') && B.memberOfFootprint('U18')) || (A.memberOfFootprint('U19') && B.memberOfFootprint('U19')) || (A.memberOfFootprint('U9') && B.memberOfFootprint('U9')) || (A.memberOfFootprint('U10') && B.memberOfFootprint('U10')) || (A.memberOfFootprint('J4') && B.memberOfFootprint('J4')))")
   (constraint clearance (min 0.15mm)))

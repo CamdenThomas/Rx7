@@ -299,30 +299,236 @@ def freeroute(board, cfg, passes="10", timeout=1500):
     return board.GetConnectivity().GetUnconnectedCount(False)
 
 
-def stitch(board, cfg, gnd, pitch=4.0, via_d=0.6, drill=0.3, clr=0.4):
-    w, h = cfg["w"], cfg["h"]
+def obstacles(board, cfg, net, pads_too=True):
+    """Every piece of copper not on `net` (its vias all), as circles, segments and pad boxes in mm."""
     obst = []
     for t in board.GetTracks():
         if t.GetClass() == "PCB_VIA":
             p = t.GetPosition(); obst.append(("c", TOMM(p.x), TOMM(p.y), TOMM(t.GetWidth(pcbnew.F_Cu)) / 2))
-        elif t.GetNetCode() != gnd.GetNetCode():
+        elif t.GetNetCode() != net.GetNetCode():
             a, b = t.GetStart(), t.GetEnd(); obst.append(("s", TOMM(a.x), TOMM(a.y), TOMM(b.x), TOMM(b.y), TOMM(t.GetWidth()) / 2))
     for fp in board.GetFootprints():
         for pad in fp.Pads():
-            bb = pad.GetBoundingBox()
-            obst.append(("r", TOMM(bb.GetLeft()), TOMM(bb.GetTop()), TOMM(bb.GetRight()), TOMM(bb.GetBottom())))
+            if pads_too or pad.GetNetCode() != net.GetNetCode():
+                bb = pad.GetBoundingBox()
+                obst.append(("r", TOMM(bb.GetLeft()), TOMM(bb.GetTop()), TOMM(bb.GetRight()), TOMM(bb.GetBottom())))
     for (x, y, d) in cfg.get("holes", []):
         obst.append(("c", x, y, d / 2 + 0.3))
+    return obst
 
-    def dist(o, x, y):
-        if o[0] == "c":
-            return math.hypot(x - o[1], y - o[2]) - o[3]
-        if o[0] == "r":
-            dx = max(o[1] - x, 0, x - o[3]); dy = max(o[2] - y, 0, y - o[4]); return math.hypot(dx, dy)
-        _, x1, y1, x2, y2, r = o
-        vx, vy = x2 - x1, y2 - y1; L = vx * vx + vy * vy
-        t = 0 if L == 0 else max(0, min(1, ((x - x1) * vx + (y - y1) * vy) / L))
-        return math.hypot(x - (x1 + t * vx), y - (y1 + t * vy)) - r
+
+def dist(o, x, y):
+    if o[0] == "c":
+        return math.hypot(x - o[1], y - o[2]) - o[3]
+    if o[0] == "r":
+        dx = max(o[1] - x, 0, x - o[3]); dy = max(o[2] - y, 0, y - o[4]); return math.hypot(dx, dy)
+    _, x1, y1, x2, y2, r = o
+    vx, vy = x2 - x1, y2 - y1; L = vx * vx + vy * vy
+    t = 0 if L == 0 else max(0, min(1, ((x - x1) * vx + (y - y1) * vy) / L))
+    return math.hypot(x - (x1 + t * vx), y - (y1 + t * vy)) - r
+
+
+def necks(board, width=0.25, reach=1.4):
+    """Before routing: a fine-pitch part's neighbouring pads on one net (a PROFET's three OUT pins, a bridge's two
+    supply pins) joined pad centre to pad centre by a narrow track, so the router's wide track may land on any one of
+    them - freerouting never necks a track down to a pad narrower than its class. Only pads in one row, only when no
+    pad of another net lies between."""
+    n = 0
+    for fp in board.GetFootprints():
+        pads = [p for p in fp.Pads() if p.GetAttribute() == pcbnew.PAD_ATTRIB_SMD and p.GetNetCode() > 0]
+        for i, a in enumerate(pads):
+            for b in pads[i + 1:]:
+                if a.GetNetCode() != b.GetNetCode() or a.GetLayer() != b.GetLayer():
+                    continue
+                pa, pb = a.GetPosition(), b.GetPosition()
+                d = TOMM(math.hypot(pa.x - pb.x, pa.y - pb.y))
+                if d > reach or (abs(pa.x - pb.x) > MM(0.01) and abs(pa.y - pb.y) > MM(0.01)):
+                    continue
+                seg = ("s", TOMM(pa.x), TOMM(pa.y), TOMM(pb.x), TOMM(pb.y), width / 2 + 0.1)
+                if any(p.GetNetCode() != a.GetNetCode() and dist(seg, TOMM(p.GetPosition().x), TOMM(p.GetPosition().y)) <= 0
+                       for p in fp.Pads()):
+                    continue
+                w = min(width, 0.8 * min(TOMM(a.GetSize(pcbnew.F_Cu).x), TOMM(a.GetSize(pcbnew.F_Cu).y)))
+                t = pcbnew.PCB_TRACK(board); t.SetStart(pa); t.SetEnd(pb); t.SetWidth(MM(w))
+                t.SetLayer(a.GetLayer()); t.SetNet(a.GetNet()); board.Add(t); n += 1
+    return n
+
+
+cfg_clear = {}
+STUBS = []                  # the fan-out stubs' tips, to take up the ones the router left unused
+
+
+def prune_stubs(board):
+    """A fan-out stub the router never reached is a dangling track: take it up."""
+    tips = set(STUBS)
+    ends = {}
+    for t in board.GetTracks():
+        for q in ((t.GetStart(), t.GetEnd()) if t.GetClass() == "PCB_TRACK" else (t.GetPosition(),)):
+            k = (round(TOMM(q.x), 3), round(TOMM(q.y), 3))
+            ends[k] = ends.get(k, 0) + 1
+    gone = 0
+    for t in [t for t in board.GetTracks() if t.GetClass() == "PCB_TRACK"]:
+        e = (round(TOMM(t.GetEnd().x), 3), round(TOMM(t.GetEnd().y), 3))
+        if e in tips and ends.get(e, 0) == 1:
+            board.RemoveNative(t); gone += 1
+    return gone
+
+
+def prune_dangling(board, drc_json, types=("track_dangling", "via_dangling", "clearance")):
+    """Take up what the last DRC flagged so a resumed router can route it again: a dangling track (net and length
+    match, an end or its middle at the place reported), and in a clearance fault the via, or else the track, of the
+    pair (never a pad or a pour)."""
+    import re
+    rep = json.load(open(drc_json, encoding="utf-8"))
+    gone = 0
+    for v in rep.get("violations", []):
+        if v.get("type") not in types:
+            continue
+        items = v["items"] if v["type"] == "track_dangling" else \
+            ([i for i in v["items"] if i["description"].startswith("Via")] or
+             [i for i in v["items"] if i["description"].startswith("Track")])[:1]
+        for it in items:
+            px, py = it["pos"]["x"], it["pos"]["y"]
+            m = re.match(r"(Track|Via) \[(.+?)\]", it["description"])
+            if not m:
+                continue
+            L = re.search(r"length ([0-9.]+) mm", it["description"])
+            for t in board.GetTracks():
+                if t.GetNetname() != m.group(2):
+                    continue
+                if m.group(1) == "Via":
+                    if t.GetClass() == "PCB_VIA" and math.hypot(TOMM(t.GetPosition().x) - px, TOMM(t.GetPosition().y) - py) < 0.05:
+                        board.RemoveNative(t); gone += 1
+                        break
+                    continue
+                if t.GetClass() != "PCB_TRACK":
+                    continue
+                a, b = t.GetStart(), t.GetEnd()
+                same = not L or abs(TOMM(t.GetLength()) - float(L.group(1))) <= 0.01
+                pts = [(TOMM(a.x), TOMM(a.y)), (TOMM(b.x), TOMM(b.y))] + ([(TOMM(a.x + b.x) / 2, TOMM(a.y + b.y) / 2)] if same else [])
+                if any(math.hypot(x - px, y - py) < 0.05 for x, y in pts):
+                    board.RemoveNative(t); gone += 1
+                    break
+    return gone
+
+
+def resume(cfg, passes="20"):
+    """Route on from the last run's board (cfg['work']): its pours and loose stitching taken up, freerouting run over
+    the wiring already there, then stitched and poured as build() does. Nothing new is added before the router."""
+    out = os.path.join(cfg["work"], cfg["name"] + ".kicad_pcb")
+    board = pcbnew.LoadBoard(out)
+    for z in list(board.Zones()):
+        if not z.GetIsRuleArea():
+            board.RemoveNative(z)
+    ends = set()
+    for t in board.GetTracks():
+        if t.GetClass() == "PCB_TRACK":
+            ends.add((t.GetStart().x, t.GetStart().y)); ends.add((t.GetEnd().x, t.GetEnd().y))
+    gnd = board.FindNet("GND")
+    for v in [t for t in board.GetTracks() if t.GetClass() == "PCB_VIA"]:
+        if v.GetNetCode() == gnd.GetNetCode() and (v.GetPosition().x, v.GetPosition().y) not in ends:
+            board.RemoveNative(v)
+    left = freeroute(board, cfg, passes, cfg.get("timeout", 1500))
+    stitch(board, cfg, gnd)
+    layers = [pcbnew.F_Cu, pcbnew.B_Cu] + ([pcbnew.In1_Cu, pcbnew.In2_Cu] if cfg.get("layers", 4) == 4 and not cfg.get("planes") else [])
+    for layer in layers:
+        zone(board, gnd, layer, cfg["w"], cfg["h"], solid=True)
+    pcbnew.SaveBoard(out, board)
+    return out, left
+
+
+def fanout(board, wide, extra=1.0):
+    """Before (or between) routing passes: a pad narrower than its net's track (a 0.5 mm-pitch connector's ground, a
+    driver's supply pin) gets a stub as wide as the pad, straight out from its part's centre to `extra` past the pad's
+    end, so the router's wide track can land on the stub's tip clear of the neighbouring pads. `wide` is {net name:
+    track width}. Returns how many stubs were added."""
+    n = 0
+    for fp in board.GetFootprints():
+        c = fp.GetPosition()
+        for pad in fp.Pads():
+            w = wide.get(pad.GetNetname())
+            if w is None or pad.GetAttribute() != pcbnew.PAD_ATTRIB_SMD:
+                continue
+            sz = pad.GetSize(pcbnew.F_Cu)
+            bb = pad.GetBoundingBox()
+            pw, ph = TOMM(bb.GetWidth()), TOMM(bb.GetHeight())
+            short = min(pw, ph)
+            if short >= w:
+                continue
+            q = pad.GetPosition()
+            if pw < ph:                                   # the pad's long side upright: out along y
+                d = (0, 1 if q.y > c.y else -1); half = ph / 2
+            else:
+                d = (1 if q.x > c.x else -1, 0); half = pw / 2
+            sw = max(0.15, min(short, 0.3))
+            x0, y0 = TOMM(q.x), TOMM(q.y)
+            # clear of every other net's copper by the clearance, and its tip by the wide track's half and the
+            # clearance; a longer stub where a short one's tip is crowded
+            obst = [o for o in obstacles(board, cfg_clear, pad.GetNet(), pads_too=False)]
+            for L in (half + extra, half + 2 * extra, half + 3 * extra):
+                x1, y1 = x0 + d[0] * L, y0 + d[1] * L
+                steps = max(2, int(L / 0.1))
+                if not (any(dist(o, x0 + (x1 - x0) * k / steps, y0 + (y1 - y0) * k / steps) < sw / 2 + 0.2
+                            for k in range(1, steps + 1) for o in obst) or any(dist(o, x1, y1) < w / 2 + 0.2 for o in obst)):
+                    break
+            else:
+                continue
+            t = pcbnew.PCB_TRACK(board); t.SetStart(q); t.SetEnd(V(x1, y1))
+            t.SetWidth(MM(sw)); t.SetLayer(pad.GetLayer()); t.SetNet(pad.GetNet())
+            board.Add(t); n += 1
+            STUBS.append((round(x1, 3), round(y1, 3)))
+    return n
+
+
+def rescue(cfg, out, rep, via_d=0.45, drill=0.25, clr=0.2, tw=0.2):
+    """After the pours: a ground pad the pour could not reach (a fine-pitch connector's, a pad boxed in by tracks)
+    gets its own via a short track away, down to the ground pours under it. Returns how many were added."""
+    want = set()
+    for u in rep.get("unconnected_items", []):
+        for it in u.get("items", []):
+            dsc = it.get("description", "")
+            if dsc.startswith("Pad ") and "GND]" in dsc:
+                want.add((dsc.split(" of ")[1].split(" ")[0], dsc.split(" ")[1]))
+    if not want:
+        return 0
+    b = pcbnew.LoadBoard(out)
+    n = 0
+    for fp in b.GetFootprints():
+        for pad in fp.Pads():
+            if (fp.GetReference(), pad.GetNumber()) not in want:
+                continue
+            net = pad.GetNet()
+            obst = obstacles(b, cfg, net, pads_too=False)
+            q = pad.GetPosition(); x0, y0 = TOMM(q.x), TOMM(q.y)
+            done = False
+            for r in (0.9, 1.2, 1.5, 1.9, 2.4, 3.0):
+                for k in range(24):
+                    a = 2 * math.pi * k / 24
+                    x, y = x0 + r * math.cos(a), y0 + r * math.sin(a)
+                    if min(x, y, cfg["w"] - x, cfg["h"] - y) < 1.0:
+                        continue
+                    if any(dist(o, x, y) < via_d / 2 + clr for o in obst):
+                        continue
+                    steps = max(2, int(r / 0.1))
+                    if any(dist(o, x0 + (x - x0) * s / steps, y0 + (y - y0) * s / steps) < tw / 2 + clr
+                           for s in range(steps + 1) for o in obst):
+                        continue
+                    v = pcbnew.PCB_VIA(b); v.SetPosition(V(x, y)); v.SetDrill(MM(drill)); v.SetWidth(MM(via_d))
+                    v.SetNet(net); b.Add(v)
+                    t = pcbnew.PCB_TRACK(b); t.SetStart(q); t.SetEnd(V(x, y)); t.SetWidth(MM(tw))
+                    t.SetLayer(pad.GetLayer() if pad.GetAttribute() == pcbnew.PAD_ATTRIB_SMD else pcbnew.F_Cu)
+                    t.SetNet(net); b.Add(t)
+                    n += 1; done = True
+                    break
+                if done:
+                    break
+    pcbnew.SaveBoard(out, b)
+    return n
+
+
+def stitch(board, cfg, gnd, pitch=4.0, via_d=0.6, drill=0.3, clr=0.4):
+    w, h = cfg["w"], cfg["h"]
+    obst = obstacles(board, cfg, gnd)
     need = via_d / 2 + clr
     n = 0
     y = pitch / 2
@@ -423,6 +629,7 @@ def build(cfg):
         fp = pcbnew.FootprintLoad(KICAD_FPS + "MountingHole.pretty", "MountingHole_%.1fmm" % d if d != 3.2 else "MountingHole_3.2mm_M3")
         fp.SetReference("H%d" % (len([1 for f in board.GetFootprints() if f.GetReference().startswith("H")]) + 1))
         fp.SetBoardOnly(True); board.Add(fp); fp.SetPosition(V(x, y))
+        fp.Reference().SetLayer(pcbnew.F_Fab)             # a hole's name on the silk would sit on the board's edge
     outline(board, cfg["w"], cfg["h"], cfg.get("corner", 1.0))
     for (t, x, y, side, size) in cfg.get("texts", []):
         text(board, t, x, y, side, size)
@@ -433,7 +640,13 @@ def build(cfg):
         return out, None, {}, board
     for nm, layer in cfg.get("planes", {}).items():
         zone(board, netobj[nm], LAYER_OF[layer], cfg["w"], cfg["h"])
+    if cfg.get("necks"):
+        necks(board)
+    if cfg.get("fanout"):
+        cfg["fanned"] = fanout(board, cfg["fanout"])
     left = freeroute(board, cfg, cfg.get("passes", "10"), cfg.get("timeout", 1500))
+    if STUBS:
+        cfg["pruned"] = prune_stubs(board)
     gnd = netobj.get("GND") or netobj.get("/GND")
     if gnd is not None:
         stitch(board, cfg, gnd)
@@ -461,6 +674,8 @@ def drc(cfg, out):
                     if it.get("description", "").startswith("Via") and "GND" in it.get("description", ""):
                         p = it["pos"]; dead.add((round(p["x"], 3), round(p["y"], 3)))
         if not dead:
+            if cfg.get("rescue") and rescue(cfg, out, rep):
+                continue
             break
         b2 = pcbnew.LoadBoard(out)
         for t in list(b2.GetTracks()):
@@ -478,3 +693,277 @@ def summary(rep):
         kinds[v.get("type")] = kinds.get(v.get("type"), 0) + 1
     return {"violations": sum(kinds.values()), "by_type": kinds,
             "unconnected": len(rep.get("unconnected_items", [])), "parity": len(rep.get("schematic_parity", []))}
+
+
+# ------------------------------------------------------------------ the last few connections
+GRID_LAST = {}             # the last grid_route's grid, for a look when one fails
+
+
+def grid_route(board, cfg, net, a, b, width, clr=0.2, via_d=0.5, via_drill=0.25, pitch=0.1, margin=8.0, clear=None):
+    """A* on a `pitch` grid over every copper layer, from a = (x, y, [layers]) to b = (x, y, [layers]) for `net`:
+    every other net's copper (tracks on their layer, pads on theirs, vias and holes on all) kept `clr` plus the
+    track's half off, the edge 0.5 off; a via where every layer is clear for it. Returns the tracks and vias added
+    (as a count), or 0 when no way exists. For the few connections freerouting leaves (cu_carrier_pcb.py --finish)."""
+    import heapq
+    layers = [pcbnew.F_Cu, pcbnew.In1_Cu, pcbnew.In2_Cu, pcbnew.B_Cu][:board.GetCopperLayerCount()]
+    if board.GetCopperLayerCount() == 2:
+        layers = [pcbnew.F_Cu, pcbnew.B_Cu]
+    x0 = max(0.0, min(a[0], b[0]) - margin); x1 = min(cfg["w"], max(a[0], b[0]) + margin)
+    y0 = max(0.0, min(a[1], b[1]) - margin); y1 = min(cfg["h"], max(a[1], b[1]) + margin)
+    nx, ny = int((x1 - x0) / pitch) + 1, int((y1 - y0) / pitch) + 1
+    L = len(layers)
+    blocked = [bytearray(nx * ny) for _ in layers]
+    viablk = bytearray(nx * ny)
+    tr = width / 2 + clr
+    vr = via_d / 2 + clr
+
+    def mark(li, kind, geo, pad_r, via_r):
+        # geo in mm; pad_r = a track's keep-off, via_r a via's (the wider); li None = every layer
+        reach = max(pad_r, via_r)
+        if kind == "s":
+            ax, ay, bx, by, r = geo
+            gx0, gx1 = min(ax, bx) - r - reach, max(ax, bx) + r + reach
+            gy0, gy1 = min(ay, by) - r - reach, max(ay, by) + r + reach
+        elif kind == "c":
+            cx, cy, r = geo
+            gx0, gx1, gy0, gy1 = cx - r - reach, cx + r + reach, cy - r - reach, cy + r + reach
+        else:
+            rx0, ry0, rx1, ry1 = geo
+            gx0, gx1, gy0, gy1 = rx0 - reach, rx1 + reach, ry0 - reach, ry1 + reach
+        i0, i1 = max(0, int((gx0 - x0) / pitch)), min(nx - 1, int((gx1 - x0) / pitch) + 1)
+        j0, j1 = max(0, int((gy0 - y0) / pitch)), min(ny - 1, int((gy1 - y0) / pitch) + 1)
+        if i0 > i1 or j0 > j1:
+            return
+        for j in range(j0, j1 + 1):
+            y = y0 + j * pitch
+            for i in range(i0, i1 + 1):
+                x = x0 + i * pitch
+                if kind == "s":
+                    d = dist(("s",) + geo, x, y)
+                elif kind == "c":
+                    d = math.hypot(x - geo[0], y - geo[1]) - geo[2]
+                else:
+                    dx = max(geo[0] - x, 0, x - geo[2]); dy = max(geo[1] - y, 0, y - geo[3]); d = math.hypot(dx, dy)
+                if d < pad_r:
+                    k = j * nx + i
+                    if li is None:
+                        for bl in blocked:
+                            bl[k] = 1
+                    elif li >= 0:
+                        blocked[li][k] = 1
+                    if d < via_r:
+                        viablk[k] = 1
+                elif d < via_r:
+                    viablk[j * nx + i] = 1
+    code = net.GetNetCode()
+    clear = clear or {}
+
+    def keep(other):                                   # the wider of the two classes' clearances, as KiCad holds it
+        c = max(clr, clear.get(other, cfg.get("default_clearance", 0.15)) + 0.01)
+        return width / 2 + c, via_d / 2 + c
+    for t in board.GetTracks():
+        if t.GetNetCode() == code:
+            if t.GetClass() == "PCB_VIA":                 # its own net's vias: only the hole-to-hole rule
+                p = t.GetPosition()
+                mark(-1, "c", (TOMM(p.x), TOMM(p.y), TOMM(t.GetDrillValue()) / 2), 0.0, via_drill / 2 + 0.27)
+            continue
+        if t.GetClass() == "PCB_VIA":
+            p = t.GetPosition()
+            mark(None, "c", (TOMM(p.x), TOMM(p.y), TOMM(t.GetWidth(pcbnew.F_Cu)) / 2), *keep(t.GetNetname()))
+        else:
+            s_, e_ = t.GetStart(), t.GetEnd()
+            li = layers.index(t.GetLayer()) if t.GetLayer() in layers else -1
+            mark(li, "s", (TOMM(s_.x), TOMM(s_.y), TOMM(e_.x), TOMM(e_.y), TOMM(t.GetWidth()) / 2), *keep(t.GetNetname()))
+    for fp in board.GetFootprints():
+        for p in fp.Pads():
+            if p.GetNetCode() == code and p.GetNetCode() != 0:
+                continue
+            bb = p.GetBoundingBox()
+            g = (TOMM(bb.GetLeft()), TOMM(bb.GetTop()), TOMM(bb.GetRight()), TOMM(bb.GetBottom()))
+            if p.GetAttribute() in (pcbnew.PAD_ATTRIB_PTH, pcbnew.PAD_ATTRIB_NPTH):
+                mark(None, "r", g, *keep(p.GetNetname()))
+            else:
+                for li, lay in enumerate(layers):
+                    if p.IsOnLayer(lay):
+                        mark(li, "r", g, *keep(p.GetNetname()))
+    for (hx, hy, hd) in cfg.get("holes", []):
+        mark(None, "c", (hx, hy, hd / 2 + 0.3), tr, vr)
+    edge = 0.5 + width / 2
+    for j in range(ny):
+        for i in range(nx):
+            x, y = x0 + i * pitch, y0 + j * pitch
+            if min(x, y, cfg["w"] - x, cfg["h"] - y) < edge:
+                for bl in blocked:
+                    bl[j * nx + i] = 1
+                viablk[j * nx + i] = 1
+
+    GRID_LAST.update(blocked=blocked, viablk=viablk, nx=nx, ny=ny, x0=x0, y0=y0, pitch=pitch)
+
+    def cell(x, y):
+        return min(nx - 1, max(0, int(round((x - x0) / pitch)))), min(ny - 1, max(0, int(round((y - y0) / pitch))))
+    sa, sb = cell(a[0], a[1]), cell(b[0], b[1])
+    la = [layers.index(l) for l in a[2] if l in layers]
+    lb = {layers.index(l) for l in b[2] if l in layers}
+    # an end may sit in a neighbour's keep-off (a fine-pitch pin): free only the cells on its own copper - inside
+    # its pad (a[3], the pad's box less the track's half) or on the end point itself
+    for end_, (ci, cj), ls in ((a, sa, la), (b, sb, list(lb))):
+        box_ = end_[3] if len(end_) > 3 and end_[3] else (end_[0], end_[1], end_[0], end_[1])
+        bx0, by0, bx1, by1 = box_[0] + width / 2, box_[1] + width / 2, box_[2] - width / 2, box_[3] - width / 2
+        if bx0 > bx1:
+            bx0 = bx1 = (box_[0] + box_[2]) / 2
+        if by0 > by1:
+            by0 = by1 = (box_[1] + box_[3]) / 2
+        for j in range(max(0, int((by0 - y0) / pitch) - 1), min(ny, int((by1 - y0) / pitch) + 2)):
+            for i in range(max(0, int((bx0 - x0) / pitch) - 1), min(nx, int((bx1 - x0) / pitch) + 2)):
+                x, y = x0 + i * pitch, y0 + j * pitch
+                if (bx0 - 0.5 * pitch <= x <= bx1 + 0.5 * pitch and by0 - 0.5 * pitch <= y <= by1 + 0.5 * pitch) or (i, j) == (ci, cj):
+                    for li in ls:
+                        blocked[li][j * nx + i] = 0
+    moves = [(1, 0, 1.0), (-1, 0, 1.0), (0, 1, 1.0), (0, -1, 1.0),
+             (1, 1, 1.414), (1, -1, 1.414), (-1, 1, 1.414), (-1, -1, 1.414)]
+    via_cost = 15.0
+    start = [(sa[0], sa[1], li) for li in la]
+    openq, came, g = [], {}, {}
+    for s_ in start:
+        g[s_] = 0.0
+        heapq.heappush(openq, (math.hypot(sa[0] - sb[0], sa[1] - sb[1]), s_))
+    goal = None
+    seen = set()
+    while openq:
+        _, cur = heapq.heappop(openq)
+        if cur in seen:
+            continue
+        seen.add(cur)
+        i, j, li = cur
+        if (i, j) == sb and li in lb:
+            goal = cur
+            break
+        for di, dj, c in moves:
+            ni, nj = i + di, j + dj
+            if not (0 <= ni < nx and 0 <= nj < ny) or blocked[li][nj * nx + ni]:
+                continue
+            nxt = (ni, nj, li)
+            ng = g[cur] + c + (0.3 if li != 0 else 0.0)
+            if ng < g.get(nxt, 1e18):
+                g[nxt] = ng; came[nxt] = cur
+                heapq.heappush(openq, (ng + math.hypot(ni - sb[0], nj - sb[1]), nxt))
+        if not viablk[j * nx + i]:
+            for lj in range(L):
+                if lj != li and not blocked[lj][j * nx + i]:
+                    nxt = (i, j, lj)
+                    ng = g[cur] + via_cost
+                    if ng < g.get(nxt, 1e18):
+                        g[nxt] = ng; came[nxt] = cur
+                        heapq.heappush(openq, (ng + math.hypot(i - sb[0], j - sb[1]), nxt))
+    if goal is None:
+        return 0
+    path = [goal]
+    while path[-1] in came:
+        path.append(came[path[-1]])
+    path.reverse()
+    # straight runs to tracks, layer changes to vias; the ends pulled to the exact points
+    pts = [(x0 + i * pitch, y0 + j * pitch, li) for (i, j, li) in path]
+    pts[0] = (a[0], a[1], pts[0][2]); pts[-1] = (b[0], b[1], pts[-1][2])
+    n = 0
+    k = 0
+    while k < len(pts) - 1:
+        if pts[k + 1][2] != pts[k][2]:
+            v = pcbnew.PCB_VIA(board); v.SetPosition(V(pts[k][0], pts[k][1])); v.SetDrill(MM(via_drill))
+            v.SetWidth(MM(via_d)); v.SetNet(net); board.Add(v); n += 1
+            k += 1
+            continue
+        m = k + 1
+        dx, dy = pts[m][0] - pts[k][0], pts[m][1] - pts[k][1]
+        while m + 1 < len(pts) and pts[m + 1][2] == pts[k][2] and \
+                abs((pts[m + 1][0] - pts[m][0]) - dx) < 1e-6 and abs((pts[m + 1][1] - pts[m][1]) - dy) < 1e-6:
+            m += 1
+        t = pcbnew.PCB_TRACK(board); t.SetStart(V(pts[k][0], pts[k][1])); t.SetEnd(V(pts[m][0], pts[m][1]))
+        t.SetWidth(MM(width)); t.SetLayer(layers[pts[k][2]]); t.SetNet(net); board.Add(t); n += 1
+        k = m
+    return n
+
+
+def finish(cfg, out, rep, wide, clear=None):
+    """Each connection the DRC still calls unconnected (and that is not a pour's), routed by grid_route at its net's
+    width - or narrower, to land on the narrowest pad at either end. Returns (routed, failed names)."""
+    import re
+    board = pcbnew.LoadBoard(out)
+    prune_dangling(board, os.path.join(cfg["work"], cfg["name"] + "-drc.json"))
+    allcu = [pcbnew.F_Cu, pcbnew.In1_Cu, pcbnew.In2_Cu, pcbnew.B_Cu]
+
+    def end(it, other):
+        d = it["description"]
+        m = re.match(r"(?:PTH |SMD )?[Pp]ad (\S+) \[(.+?)\] of (\S+)", d)
+        if m:
+            fp = board.FindFootprintByReference(m.group(3))
+            for p in fp.Pads():
+                if p.GetNumber() == m.group(1):
+                    q = p.GetPosition()
+                    bb = p.GetBoundingBox()
+                    smd = p.GetAttribute() == pcbnew.PAD_ATTRIB_SMD
+                    return (TOMM(q.x), TOMM(q.y), [p.GetLayer()] if smd else allcu,
+                            (TOMM(bb.GetLeft()), TOMM(bb.GetTop()), TOMM(bb.GetRight()), TOMM(bb.GetBottom()))), \
+                        (min(TOMM(bb.GetWidth()), TOMM(bb.GetHeight())) if smd else None), p.GetNet()
+        m = re.match(r"Track \[(.+?)\] on .*, length ([0-9.]+) mm", d)
+        if m:
+            px, py = it["pos"]["x"], it["pos"]["y"]
+            best = None
+            for t in board.GetTracks():
+                if t.GetClass() != "PCB_TRACK" or t.GetNetname() != m.group(1):
+                    continue
+                a, b = t.GetStart(), t.GetEnd()
+                same = abs(TOMM(t.GetLength()) - float(m.group(2))) <= 0.01
+                pts = [(TOMM(a.x), TOMM(a.y)), (TOMM(b.x), TOMM(b.y))] + ([(TOMM(a.x + b.x) / 2, TOMM(a.y + b.y) / 2)] if same else [])
+                if any(math.hypot(x - px, y - py) < 0.05 for x, y in pts):
+                    q = min(pts[:2], key=lambda e: math.hypot(e[0] - other[0], e[1] - other[1]))
+                    best = ((q[0], q[1], [t.GetLayer()]), TOMM(t.GetWidth()), t.GetNet())
+                    break
+            return best or (None, None, None)
+        m = re.match(r"Via \[(.+?)\]", d)
+        if m:
+            for t in board.GetTracks():
+                if t.GetClass() == "PCB_VIA" and t.GetNetname() == m.group(1) and \
+                        math.hypot(TOMM(t.GetPosition().x) - it["pos"]["x"], TOMM(t.GetPosition().y) - it["pos"]["y"]) < 0.05:
+                    return (it["pos"]["x"], it["pos"]["y"], allcu), None, t.GetNet()
+        return None, None, None
+
+    done, failed = 0, []
+    for u in rep.get("unconnected_items", []):
+        its = u.get("items", [])
+        if len(its) != 2 or any(i["description"].startswith("Zone") for i in its):
+            continue
+        pa, pb = (its[0]["pos"]["x"], its[0]["pos"]["y"]), (its[1]["pos"]["x"], its[1]["pos"]["y"])
+        a, wa, net = end(its[0], pb)
+        b, wb, _ = end(its[1], pa)
+        if a is None or b is None:
+            failed.append(its[0]["description"][:50]); continue
+        w = wide.get(net.GetNetname(), 0.2)
+        for lim in (wa, wb):
+            if lim:
+                w = min(w, max(0.15, lim))
+        c = (clear or {}).get(net.GetNetname(), cfg.get("default_clearance", 0.15)) + 0.01
+        ok = any(grid_route(board, cfg, net, a, b, w, clr=c, via_d=0.45, pitch=pt, clear=clear) for pt in (0.1, 0.05))
+        if not ok:
+            # walled in: take up the other nets' tracks within 1.2 of either end (never a via or a pad), route this
+            # one, and leave the taken-up nets to the next round - or put them back when even that fails
+            took = []
+            for t in [t for t in board.GetTracks() if t.GetClass() == "PCB_TRACK" and t.GetNetCode() != net.GetNetCode()]:
+                s_, e_ = t.GetStart(), t.GetEnd()
+                seg = ("s", TOMM(s_.x), TOMM(s_.y), TOMM(e_.x), TOMM(e_.y), TOMM(t.GetWidth()) / 2)
+                # only a pad's own layer, only what hugs it: the track that walls it in
+                if any(len(p_[2]) == 1 and t.GetLayer() == p_[2][0] and dist(seg, p_[0], p_[1]) < 1.4 for p_ in (a, b)):
+                    took.append((s_, e_, t.GetWidth(), t.GetLayer(), t.GetNet()))
+                    board.RemoveNative(t)
+            ok = took and any(grid_route(board, cfg, net, a, b, w, clr=c, via_d=0.45, pitch=pt, clear=clear) for pt in (0.1, 0.05))
+            if not ok:
+                for (s_, e_, wd, ly, nt) in took:
+                    t = pcbnew.PCB_TRACK(board); t.SetStart(s_); t.SetEnd(e_); t.SetWidth(wd); t.SetLayer(ly); t.SetNet(nt)
+                    board.Add(t)
+        if ok:
+            done += 1
+        else:
+            failed.append("%s %s" % (net.GetNetname(), its[0]["description"][:40]))
+    for z in list(board.Zones()):                     # the pours refilled by the DRC that follows
+        z.UnFill() if hasattr(z, "UnFill") else None
+    pcbnew.SaveBoard(out, board)
+    return done, failed
