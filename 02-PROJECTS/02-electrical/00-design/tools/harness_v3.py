@@ -29,9 +29,9 @@ import export_glb as G
 # Each box's floor centre in the car's frame and its turn about z (degrees): judgement inside its
 # 00-CAR zone and boxes.where, one line each (D-603, D-608, D-609). confirm (R11).
 TOP_BOX = {
-    "FRB": ((420.0, -790.0, 800.0), 0.0,
-            "the top of the passenger dash under its flush hatch, sealed below it (boxes FRB "
-            "where, D-727 - the space unmeasured until his row)"),
+    "FRB": ((420.0, -790.0, 760.0), 90.0,
+            "the top of the passenger dash, mounted first with the dash over it, its face up and its "
+            "plug face inboard (boxes FRB where, D-767 - nothing measured)"),
     "BIN-BOX": ((560.0, -2560.0, 430.0), 0.0,
                 "the passenger-side cargo bin round the battery (boxes BIN-BOX, D-608)"),
     "AMP-DOCK": ((190.0, -2560.0, 430.0), 0.0,
@@ -56,7 +56,7 @@ CABLE_ENDS = {
     "C05": (("BIN-BOX", "STUD-C05"), ("part", "rear-node"), []),
     "C06": (("at", (-110.0, -150.0, 300.0)), ("at", (-300.0, -300.0, 250.0)), []),
     "C07": (("dev", "01-engine:DV16"), ("BAY-JCT", "F18"), []),
-    "C09": (("FRB", "BOARD"), ("dev", "01-engine:DV17"), []),     # K9 in the FRB (D-731); C08 went with it
+    "C09": (("FRB", "DRB-PLUG"), ("dev", "01-engine:DV17"), []),  # K9 in the FRB, out on DP-FRB 48 (D-731); C08 went with it
     "C10": (("FRB", "FEED-STUD"), ("part", "pmu"), []),
     "C11": (("BIN-BOX", "NEG-BUS"), ("BAY-JCT", "GND-POST"),
             [(430, -2300, 170), (-470, -2000, 145), (-470, 0, 185)]),
@@ -427,11 +427,12 @@ def harness_v3(rec, scene, metas, out):
         pmu_note = "on its own bracket beside the panel, where the panel's drawing puts it (panel.py, confirm)"
         pmu_from = "the distribution panel's drawing (panel-manifest.json beside)"
     else:
-        pmu_place = G._place(bxyz[0] - bW / 2.0 - 25.0 + lo[0], bxyz[1] + (lo[1] + hi[1]) / 2.0, bxyz[2] - lo[2], rz=180.0)
-        pmu_note = "against the panel's outboard wall, its plug toward the gland (a judgement)"
+        gb = G._in_zone(rec, "dash", (0.75, 0.6, 0.35))          # behind the glovebox, near the FRB (D-727, D-731)
+        pmu_place = G._place(gb[0] - (lo[0] + hi[0]) / 2.0, gb[1] - (lo[1] + hi[1]) / 2.0, gb[2] - lo[2], rz=0.0)
+        pmu_note = "behind the glovebox on its own mount, near the FRB (D-731) - a judgement until the harness is drawn"
         pmu_from = "provisional"
     parts["pmu"] = {
-        "id": "pmu", "name": "ECUMaster PMU-24 DL - beside the distribution panel (D-674)", "kind": "module",
+        "id": "pmu", "name": "ECUMaster PMU-24 DL - behind the glovebox (D-731)", "kind": "module",
         "glb": "pmu.glb", "bytes": metas["pmu"]["bytes"], "parent": None,
         "place": pmu_place, "place_from": pmu_from, "confirm": True, "place_note": pmu_note,
         "size_mm": G._size(metas["pmu"]), "origin": "the vendor STEP's own origin (ECUMaster's frame)",
@@ -443,11 +444,12 @@ def harness_v3(rec, scene, metas, out):
         ecu_note = "on its own bracket beside the panel at the engine receptacles' end, where the panel's drawing puts it (panel.py, confirm)"
         ecu_from = "the distribution panel's drawing (panel-manifest.json beside)"
     else:
-        ecu_place = G._place(bxyz[0] - bW / 2.0 + 80.0, bxyz[1] - bD / 2.0 - 25.0 - 74.0, bxyz[2], rz=90.0)
-        ecu_note = "behind the panel, its plugs toward the gland (a judgement)"
+        ge = G._in_zone(rec, "dash", (0.75, 0.6, 0.35))
+        ecu_place = G._place(ge[0] - 120.0, ge[1], ge[2], rz=90.0)
+        ecu_note = "behind the glovebox on its own mount beside the PMU-24 (D-731) - a judgement until the harness is drawn"
         ecu_from = "provisional"
     parts["emu-black"] = {
-        "id": "emu-black", "name": "ECUMaster EMU Black (01-engine EC01) - beside the distribution panel (D-674)",
+        "id": "emu-black", "name": "ECUMaster EMU Black (01-engine EC01) - behind the glovebox (D-731)",
         "kind": "module", "glb": eg, "bytes": os.path.getsize(os.path.join(out, eg)), "parent": None,
         "place": ecu_place, "place_from": ecu_from, "confirm": True, "place_note": ecu_note,
         "size_mm": {"x": 91, "y": 150, "z": 32}, "origin": "the case's base centre; its plugs at +x",
@@ -696,6 +698,8 @@ def harness_v3(rec, scene, metas, out):
                  "parent": None, "kind": "harness"}
             if h.get("box") and h.get("box_side") == "hard-wired":
                 gid = "frb-%s" % G._slug(code)
+                if gid not in parts:                # the old panel's glands: none on the FRB (D-764, D-767)
+                    continue
                 n = len([c for c in cav_by[code] if (c.get("state") or "") in WIRED])
                 a, f = gland_pt(gid, cav - 1, n)
                 start = [f, a]
@@ -707,14 +711,16 @@ def harness_v3(rec, scene, metas, out):
             else:
                 # a far housing: its conductor starts at the box that feeds it
                 lg = leg_of(h)
-                root = drops_gland if lg in ("L3", "L4") and code in parts[drops_gland]["connectors"][0]["note"] \
-                    else None
+                root = drops_gland if drops_gland in parts and lg in ("L3", "L4") and \
+                    code in parts[drops_gland]["connectors"][0]["note"] else None
                 a, f = plug_cav(code, cav)
                 w["from"] = {"part": "%s:plug" % code, "label": "%s cavity %d" % (code, cav)}
                 raw.append((w, None, lg, "%s:plug" % code, [a, f], root))
                 continue
             lg = leg_of(h) if h.get("leg") != "Drop" else "L3"
             if h.get("leg") == "Drop":
+                if drops_gland not in parts:        # the FRB has no drops' gland (D-764): drawn with the harness
+                    continue
                 # a drop: from its unit's plug to the distribution panel's gland
                 w["to"] = {"part": drops_gland, "label": "the FRB (hard-wired until the harness is drawn whole, boxes FRB joins)"}
                 w["resolved"] = "a drop's tail (boxes FRB joins)"
@@ -984,8 +990,9 @@ def harness_v3(rec, scene, metas, out):
         return None, None
 
     for nc in rec[("02-electrical", "node_conductors")]:
-        if (nc.get("box") or "") != "FRB":          # a run set aside for the harness (D-727, D-764)
-            continue
+        # the FRB's inside connections are its board's copper (Y127, Y130) - drawn by the board, not as loose wires;
+        # the rest are runs set aside for the harness (D-727, D-764)
+        continue
         a, pa = inside_point("FRB", nc.get("src") or "")
         b, pb = inside_point("FRB", nc.get("dst") or "")
         if a is None or b is None:
@@ -1004,6 +1011,8 @@ def harness_v3(rec, scene, metas, out):
 
     # ---- the PMU's and the ECU's leads into the box (D-674): each pin its own conductor
     def lead(unit_pt, gid, rows, prefix, label):
+        if gid not in parts:                        # no leads into the FRB: the modules stand apart (D-731)
+            return
         g = world(gid, (0.0, 0.0, 0.0))
         n = len(rows)
         for k, r in enumerate(rows):

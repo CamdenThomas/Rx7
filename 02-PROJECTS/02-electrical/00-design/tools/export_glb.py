@@ -2158,6 +2158,7 @@ def selftest(path):
         t = json.loads(json.dumps(s))
         lg = next(x for x in t["legs"] if x["branches"])
         lg["branches"][0]["path"][0]["x"] += 50
+        lg["branches"][0]["path"][0]["z"] += 50       # off any leg's line, whichever way it runs
         cases.append(("a branch that starts off the path", t))
         t = json.loads(json.dumps(s))
         key = t["parts"][dev[0]]["device"]

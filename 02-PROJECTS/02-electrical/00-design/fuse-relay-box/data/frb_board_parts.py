@@ -114,7 +114,7 @@ add("D1", "D_TVS_Uni", "5.0SMDJ20A", "Diode_SMD:D_SMC", {"1": "FEED", "2": "GND"
 
 # ---- the fuses (fuses, box FRB): every holder takes its fuse from the record; the net either side is this board's
 FUSES = {   # fuse: (in, out, holder)
-    "F30": ("FEED", "BUS_AH", "maxi"), "F17": ("FEED", "K9_30", "maxi"),
+    "F30": ("FEED", "BUS_AH", "maxi"), "F17": ("FEED", "K9_30", "ato"),       # F17 in a 3557-2, UL 30 A (Y130)
     "F39": ("FEED", "WIN_D", "ato"), "F40": ("FEED", "WIN_P", "ato"), "F41": ("FEED", "K16_30", "ato"),
     "F1": ("BUS_AH", "K11_30", "mini"), "F2": ("BUS_AH", "SVC_12V", "mini"), "F3": ("BUS_AH", "KEY_SUP", "mini"),
     "F24": ("KEY_SUP", "LIGHT_COM", "mini"), "F12": ("BUS_AH", "INT_LAMP", "mini"), "F13": ("BUS_AH", "MOD_FEED", "mini"),
@@ -236,13 +236,10 @@ add("U2", "R-78E", "R-78E5.0-0.5", "Converter_DCDC:Converter_DCDC_RECOM_R-78E-0.
     "8 Service point")
 add("C3", "C", "10uF 50V", FP_C1206, {"1": "SVC_REG", "2": "GND"}, "U2's input", "8 Service point")
 add("C4", "C", "22uF 10V", FP_C1206, {"1": "HUB_5V", "2": "GND"}, "U2's output", "8 Service point")
-add("J7", "USB_C_Receptacle_USB2.0_16P", "the service socket - USB-C", "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
-    {"VBUS": "UP_VBUS", "GND": "GND", "CC1": "UP_CC1", "CC2": "UP_CC2", "D+": "UP_DP", "D-": "UP_DM", "SBU1": None,
-     "SBU2": None, "SHIELD": "GND"},
-    "the one service socket under the hatch (D-725, D-727): the laptop's cable plugs in here; GCT USB4105, the CU's "
-    "part - in place of P266's extension socket, the board being under the hatch (D-766)", "8 Service point")
-add("R17", "R", "5.1k", FP_R, {"1": "UP_CC1", "2": "GND"}, "the upstream port's CC1 pull-down: a device", "8 Service point")
-add("R18", "R", "5.1k", FP_R, {"1": "UP_CC2", "2": "GND"}, "the upstream port's CC2 pull-down", "8 Service point")
+add("J7", "Conn_01x04", "the service socket's lead - 1 VBUS, 2 D-, 3 D+, 4 GND", "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+    {"1": "UP_VBUS", "2": "UP_DM", "3": "UP_DP", "4": "GND"},
+    "the laptop's USB-C socket, panel-mounted in the face plate with its own 5.1 k CC pull-downs (P300), on a short "
+    "4-wire lead to this header (D-766, D-767: the socket faces up through the face)", "8 Service point")
 add("U3", "USBLC6-2SC6", "USBLC6-2SC6", "Package_TO_SOT_SMD:SOT-23-6",
     {"1": "UP_DP", "6": "UP_DP", "3": "UP_DM", "4": "UP_DM", "2": "GND", "5": "UP_VBUS"},
     "the service socket's ESD clamp", "8 Service point")

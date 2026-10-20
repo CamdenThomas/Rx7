@@ -58,6 +58,10 @@ COLOURS = {
     "green": ((0.15, 0.65, 0.25, 1.0), 0.0, 0.5), "tan": ((0.80, 0.70, 0.45, 1.0), 0.0, 0.6),
     "grey": ((0.55, 0.56, 0.58, 1.0), 0.0, 0.6), "white": ((0.90, 0.90, 0.88, 1.0), 0.0, 0.5),
     "violet": ((0.55, 0.30, 0.75, 1.0), 0.0, 0.5),
+    # the FRB's face and its fuses' colour code (Littelfuse, 00-CAR S-689)
+    "face": ((0.022, 0.022, 0.025, 1.0), 0.0, 0.7), "relay": ((0.012, 0.012, 0.014, 1.0), 0.0, 0.5),   # linear: black plastic
+    "pink": ((0.95, 0.55, 0.70, 0.92), 0.0, 0.35), "brown": ((0.45, 0.28, 0.15, 0.92), 0.0, 0.35),
+    "yellow": ((0.95, 0.85, 0.15, 0.92), 0.0, 0.35), "natural": ((0.92, 0.90, 0.84, 0.92), 0.0, 0.35),
 }
 LINEAR = 0.6          # tessellation deflection, mm
 CONTACT = 0.05        # an overlap thinner than this is two faces touching

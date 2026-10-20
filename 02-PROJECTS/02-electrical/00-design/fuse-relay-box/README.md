@@ -17,7 +17,7 @@ Its printed face plate points up through an opening in the dash, under the dash'
   for the USB-to-CAN adapter.
 - **The plug** is on the inboard face: one Deutsch DRB 102-way in a DRBM-3A flange, whose two studs take the 2 AWG
   feed and the ground (D-765). The FRB comes out by unplugging the plug and undoing those two lugs.
-- **The size:** the box is 177 x 99 x 111 mm, with the relays 24 mm proud of the face (Y129, `data/frb_box_params.py`).
+- **The size:** the box is 177 x 106 x 111 mm, with the relays 24 mm proud of the face (Y129, `data/frb_box_params.py`).
   It is designed without measurements; the dash is made round it.
 - **What is not in it:** the PMU-24 and the EMU Black sit near it on their own mounts (D-731).
 
