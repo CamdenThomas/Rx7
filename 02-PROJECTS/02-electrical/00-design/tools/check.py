@@ -198,6 +198,8 @@ BOARDS = {
     "cu-pocket-board": dict(sch="control-unit/cad/cu-pocket-board/cu-pocket-board.kicad_sch", strip=("J1", "J2")),
     "cur-board": dict(sch="control-unit/control-unit-remote/cad/cur-board/cur-board.kicad_sch", cur_link=("DP-CUR", "J1"),
                        winks=("DP-CUR", "J1"), cur_io="cur_io.csv"),
+    # The Fuse & Relay Box's board (Y127, D-764): its plug DP-FRB on J1-J3 by contact size, its fuses and relays
+    "frb-board": dict(sch="fuse-relay-box/cad/frb-board/frb-board.kicad_sch", frb="DP-FRB"),
 }
 
 # Symbol pin names and datasheet pin names that mean the same pin.
@@ -1402,6 +1404,77 @@ def check_cur_io(rep, nl, cfg):
             rep.ok("%s %s = %s%s" % (chip, row["id"], want, (" -> " + ref) if ref else ""))
 
 
+def check_frb(rep, nl, cfg, cavities):
+    """The Fuse & Relay Box's board (Y127, D-764): its plug, its fuses and its relays held to the record.
+    Every DP-FRB cavity: a plugged spare's pad is unconnected; a live or reserved one's pad (on J1 / J2 / J3 by its
+    contact size, pad n = cavity n) is on the net its src names - a fuse's output (pin 2), a relay's terminal (K1 / K2's
+    85 through D-758's switch: the pad drives a P-channel MOSFET's gate whose drain is the relay's 86), GND for a
+    return, and a PMU output or a control line on a net that goes somewhere. Every fuse and relay with box FRB is on
+    the sheet, a fuse's value naming its rating."""
+    by_size = {"16": "J1", "12": "J2", "8": "J3"}
+    fuses = {r["id"]: r for r in read_csv("fuses.csv") if r.get("box") == "FRB"}
+    relays = {r["id"]: r for r in read_csv("relays.csv") if r.get("box") == "FRB"}
+    housing = cfg["frb"]
+    for fid, r in fuses.items():
+        if fid not in nl.comps:
+            rep.bad(fid, "-", "the fuse on the sheet", "missing")
+        elif (r.get("rating") or "").strip() and r["rating"].strip() not in nl.comps[fid].get("value", ""):
+            rep.bad(fid, "-", "its value naming %s" % r["rating"].strip(), nl.comps[fid].get("value", ""))
+        else:
+            rep.ok("%s on the sheet" % fid)
+    for kid in relays:
+        if kid in nl.comps:
+            rep.ok("%s on the sheet" % kid)
+        else:
+            rep.bad(kid, "-", "the relay on the sheet", "missing")
+    for c in cavities:
+        if c["housing"] != housing:
+            continue
+        cav, state = int(c["cav"]), c["state"]
+        if state in ("LIVE", "RESERVED", "PLUG") and (c.get("contact") or "") == "4":
+            if state != "PLUG":
+                rep.bad(housing, cav, "a size-4 cavity plugged (D-765: the feed and ground on the studs)", state)
+            continue
+        pad = by_size.get(c.get("contact") or "")
+        if pad is None or pad not in nl.pins or str(cav) not in nl.pins[pad]:
+            rep.bad(housing, cav, "a pad %s %d" % (pad, cav), "none")
+            continue
+        got = nl.net(pad, str(cav))
+        if state == "PLUG":
+            if got is None:
+                rep.ok("%s %d plugged, its pad empty" % (housing, cav))
+            else:
+                rep.bad(housing, cav, "unconnected (plugged)", bare(got))
+            continue
+        if got is None:
+            rep.bad(housing, cav, "a net", "unconnected")
+            continue
+        on = {(r_, n_) for r_, n_, _nm in nl.nets.get(got, [])}
+        src = (c.get("src") or "").strip()
+        m_f = re.match(r"^(F\d+)$", src)
+        m_k = re.match(r"^(K\d+) (30|85|86|87a?)$", src)
+        if src == "GND":
+            ok = bare(got) == "GND"
+            want = "GND"
+        elif m_f:
+            ok, want = (m_f.group(1), "2") in on, "%s's output" % m_f.group(1)
+        elif m_k and m_k.group(1) in ("K1", "K2") and m_k.group(2) == "85":
+            k = m_k.group(1)
+            coil = nl.net(k, "86")
+            gates = [r_ for r_, _n in on if r_.startswith("R")]
+            ok = any((q, "1") in {(a, b) for a, b, _ in nl.nets.get(nl.net(r_, "1" if nl.net(r_, "2") == got else "2"), [])}
+                     and nl.net(q, "3") == coil for r_ in gates for q in nl.comps if q.startswith("Q"))
+            want = "%s's coil switch (D-758)" % k
+        elif m_k:
+            ok, want = (m_k.group(1), m_k.group(2)) in on, "%s terminal %s" % m_k.groups()
+        else:
+            ok, want = len(on) >= 2, "a net that goes somewhere (%s)" % src
+        if ok:
+            rep.ok("%s %d = %s" % (housing, cav, want))
+        else:
+            rep.bad(housing, cav, want, "%s (%s)" % (bare(got), ", ".join(sorted("%s.%s" % x for x in on))[:120]))
+
+
 def check_cur_link(rep, nl, cfg, cavities):
     """The CUR board (Y71, D-604, D-615). Its I2C link: every cavity of the housing whose lands_on names a pin of
     the pigtail's pads and whose circuit starts with a net ('PNL_SDA - ...', 'GND - ...') is on that net there, each
@@ -1817,6 +1890,8 @@ def main(argv=None):
                 check_winks(rep, nl, cfg, cavities)
             if cfg.get("cur_io"):
                 check_cur_io(rep, nl, cfg)
+            if cfg.get("frb"):
+                check_frb(rep, nl, cfg, cavities)
             check_conventions(rep, nl, cfg)
             check_pin_tables(rep, nl, tables)
             n = len(rep.mismatches)

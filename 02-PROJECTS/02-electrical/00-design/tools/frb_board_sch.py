@@ -1,0 +1,239 @@
+#!/usr/bin/env python3
+"""frb_board_sch.py - the Fuse & Relay Box's board: its sheet, its own symbols and footprints, its project (Y127).
+
+    <kicad python> 00-design/tools/frb_board_sch.py sch     the sheet, the symbols, the footprints, the tables
+    <kicad python> 00-design/tools/frb_board_sch.py pro     the project file (the CUR board's rules, one net class)
+
+Owns no fact. The circuit is fuse-relay-box/data/frb_board_parts.py, which reads the record (DP-FRB, fuses, relays,
+wake_stages); this draws it with tools/sheet_gen.py. The footprints drawn here come from the makers' drawings read into
+00-CAR: Durakool's DZ82AB-5-PCB layout (SP-8319) with Song Chuan's 871 bottom view (S-499), Keystone's 3557-2 (SP-8324),
+and the DRB receptacle's leads (pad n = DP-FRB n). Keystone's 3568 and 3555-2, the USB-C socket, the R-78E and the
+packages are KiCad's own library footprints.
+"""
+import json
+import os
+import sys
+import uuid as uuidlib
+
+TOOLS = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, TOOLS)
+import parts as layout  # noqa: E402
+from cur_board_sch import lib_symbol, fmt, _fp, _tht, _crtyd, by_number  # noqa: E402
+
+NAME = "frb-board"
+HERE = layout.cad_dir(NAME)
+KICAD_SYMS = "/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/"
+CARRIER_SYM = layout.board_file("cu-carrier", "kicad_sym")
+ROOT_UUID = "2f6b9c1e-8a47-4d3b-b5e2-7c0d9a14e6f3"     # fixed so re-runs keep the footprint links
+REV = "1.00"
+DATE = "2026-10-20"
+
+
+def uid(seed):
+    return str(uuidlib.uuid5(uuidlib.NAMESPACE_URL, "rx7/%s/%s" % (NAME, seed)))
+
+
+# ============================================================================================
+# Symbols
+# ============================================================================================
+def custom(name, ref, desc, half_w, half_h, pins):
+    import cu_face_board_sch as F
+    return F.custom(name, ref, desc, half_w, half_h, pins)
+
+
+def _column(pins, x, angle, top=None, pitch=2.54):
+    """pins [(name, number)] down one side from `top`."""
+    top = (len(pins) - 1) * pitch / 2 if top is None else top
+    return [(x, top - i * pitch, angle, nm, num) for i, (nm, num) in enumerate(pins)]
+
+
+def drb_leads(size, cavs):
+    """The DRB receptacle's leads of one contact size: a pin per cavity, numbered by it, in two columns."""
+    half = (len(cavs) + 1) // 2
+    left = [("%d" % c, "%d" % c) for c in cavs[:half]]
+    right = [("%d" % c, "%d" % c) for c in cavs[half:]]
+    h = max(len(left), len(right)) * 2.54 / 2 + 1.27
+    pins = _column(left, -7.62, 0) + _column(right, 7.62, 180, top=(len(left) - 1) * 2.54 / 2)
+    return custom("DRB_LEADS_%s" % size, "J", "The DRB 102-way receptacle's size-%s leads, pin n = DP-FRB n (D-764)" % size,
+                  5.08, h, pins)
+
+
+def symbols(parts):
+    out = {}
+    for n in ("GND", "PWR_FLAG"):
+        out[n] = lib_symbol(KICAD_SYMS + "power.kicad_sym", n)
+    for n in ("R", "C", "D", "D_Schottky", "Fuse", "Polyfuse", "Crystal_GND24"):
+        out[n] = lib_symbol(KICAD_SYMS + "Device.kicad_sym", n)
+    out["USBLC6-2SC6"] = lib_symbol(KICAD_SYMS + "Power_Protection.kicad_sym", "USBLC6-2SC6")
+    out["USB_C_Receptacle_USB2.0_16P"] = lib_symbol(KICAD_SYMS + "Connector.kicad_sym", "USB_C_Receptacle_USB2.0_16P")
+    for n in ("Conn_01x01", "Conn_01x04"):
+        out[n] = lib_symbol(KICAD_SYMS + "Connector_Generic.kicad_sym", n)
+    import sheet_gen as S
+    car = S.lib_from_file(CARRIER_SYM)
+    for n in ("D_TVS_Uni", "Q_PMOS_GSD", "MMBT3904"):
+        out[n] = car[n]
+    for ref in ("J1", "J2", "J3"):
+        p = parts[ref]
+        size = p["sym"].split("_")[-1]
+        out[p["sym"]] = drb_leads(size, sorted(int(k) for k in p["nets"]))
+    out["RELAY_MICRO_ISO"] = custom(
+        "RELAY_MICRO_ISO", "K", "ISO micro 280 relay in its socket (Song Chuan 871-1C in a Durakool DZ82AB-5-PCB): 86 the "
+        "coil's +, 85 its -, 30 the common, 87 NO, 87a NC", 5.08, 5.08,
+        [(-7.62, 2.54, 0, "86", "86"), (-7.62, -2.54, 0, "85", "85"), (7.62, 2.54, 180, "87", "87"),
+         (7.62, 0, 180, "87a", "87a"), (7.62, -2.54, 180, "30", "30")])
+    out["LM2903_DUAL"] = custom(
+        "LM2903_DUAL", "U", "LM2903 dual comparator, one body: 1 OUTA, 2 IN-A, 3 IN+A, 4 GND, 5 IN+B, 6 IN-B, 7 OUTB, 8 V+",
+        5.08, 6.35, _column([("OUTA", "1"), ("IN-A", "2"), ("IN+A", "3"), ("GND", "4")], -7.62, 0)
+        + _column([("V+", "8"), ("OUTB", "7"), ("IN-B", "6"), ("IN+B", "5")], 7.62, 180))
+    out["R-78E"] = custom("R-78E", "U", "RECOM R-78E switching regulator, SIP3: 1 +Vin, 2 GND, 3 +Vout", 5.08, 2.54,
+                          [(-7.62, 1.27, 0, "VIN", "1"), (-7.62, -1.27, 0, "GND", "2"), (7.62, 0, 180, "VOUT", "3")])
+    fe = [("OVCB2", "1"), ("PWRB2", "2"), ("VDC", "3"), ("PWRB3", "4"), ("OVCB3", "5"), ("VSS", "6"), ("OVCB4", "7"),
+          ("PWRB4", "8"), ("VDC", "9"), ("VSS", "10"), ("XOUT", "11"), ("XIN", "12"), ("VD33", "13"), ("DM4", "14"),
+          ("DP4", "15"), ("VSS", "16"), ("DM3", "17"), ("DP3", "18"), ("VD33", "19"), ("DM2", "20"), ("DP2", "21"),
+          ("VSS", "22"), ("DM1", "23"), ("DP1", "24")]
+    fe2 = [("VS_A", "25"), ("VREGC", "26"), ("VD33", "27"), ("REXT", "28"), ("VDC", "29"), ("DMU", "30"), ("DPU", "31"),
+           ("VD33", "32"), ("VSS", "33"), ("XRSTJ", "34"), ("VBUSM", "35"), ("BUS_B", "36"), ("DIS_REG", "37"),
+           ("VD5_IN", "38"), ("VREG33", "39"), ("TEST", "40"), ("VD33", "41"), ("DRV", "42"), ("LED1", "43"),
+           ("LED2", "44"), ("LED3", "45"), ("LED4", "46"), ("PWRB1", "47"), ("OVCB1", "48")]
+    out["FE1.1_LQFP48"] = custom("FE1.1_LQFP48", "U", "Terminus FE1.1 USB 2.0 4-port hub, LQFP-48 (00-CAR S-686, rev 22 p.5, p.8-9)",
+                                 10.16, 31.75, _column(fe, -12.7, 0) + _column(fe2, 12.7, 180))
+    return out
+
+
+# ============================================================================================
+# Footprints drawn here
+# ============================================================================================
+def relay_socket_fp():
+    """Durakool DZ82AB-5-PCB (00-CAR SP-8319, fig. 2): five 2.34 holes - 30, then 87 8.00 on, then 87a 6.00 on with 85
+    and 86 4.50 either side of it. Which side is 85 is the relay's own (S-499's bottom view: 86 / 87a / 85 across, 87 6
+    below 87a, 30 8 below that), seen from the board's top: 85 above, 86 below. The body 21.04 x 15.71 (centred on the
+    pins - confirm against the socket)."""
+    n = "RelaySocket_Durakool_DZ82AB-5-PCB"
+    x0 = -7.0
+    pads = [_tht(n, "30", x0, 0, 3.6, 2.4, rect=True), _tht(n, "87", x0 + 8.0, 0, 3.6, 2.4),
+            _tht(n, "87a", x0 + 14.0, 0, 3.4, 2.4), _tht(n, "85", x0 + 14.0, -4.5, 3.4, 2.4),
+            _tht(n, "86", x0 + 14.0, 4.5, 3.4, 2.4)]
+    return _fp(n, "frb_board_sch.py", "Durakool DZ82AB-5-PCB socket for ISO micro 280 relays (00-CAR SP-8318, SP-8319; S-499)",
+               "relay socket micro ISO 280", "through_hole", (21.04, 15.71), pads="\n".join(pads),
+               extra=_crtyd(n, -10.77, -8.1, 10.77, 8.1), note="the relay's terminals from Song Chuan's 871 bottom view")
+
+
+def ato_fp():
+    """Keystone 3557-2 (00-CAR SP-8324): two clips' legs, 4 holes 1.60 on 13.5 x 3.4, the body 19.8 x 6.8, 7.4 tall."""
+    n = "Fuseholder_Blade_ATO_Keystone_3557-2"
+    pads = [_tht(n, "1", -6.75, -1.7, 2.6, 1.6, rect=True), _tht(n, "1", -6.75, 1.7, 2.6, 1.6),
+            _tht(n, "2", 6.75, -1.7, 2.6, 1.6), _tht(n, "2", 6.75, 1.7, 2.6, 1.6)]
+    return _fp(n, "frb_board_sch.py", "Keystone 3557-2 2-in-1 standard / low-profile mini blade fuse holder, UL 30 A (00-CAR SP-8324)",
+               "fuse holder ATO blade", "through_hole", (19.8, 6.8), pads="\n".join(pads),
+               extra=_crtyd(n, -10.15, -3.65, 10.15, 3.65))
+
+
+LEADS = {"16": (8, 4.0, 3.0, 1.8), "12": (4, 5.08, 4.0, 2.4), "8": (2, 7.0, 5.5, 3.3)}   # columns, pitch, pad, drill
+
+
+def leads_fp(size, cavs):
+    """The DRB receptacle's leads of one size, soldered into plated holes in a block: pad n = DP-FRB n. The drill takes
+    the size's largest wire (16: 14 AWG, 12: 12 AWG, 8: 8 AWG) - plan 5 sets the copper, plan 7 the block's place."""
+    n = "DRB_Leads_Size%s" % size
+    cols, pitch, pad, drill = LEADS[size]
+    rows = (len(cavs) + cols - 1) // cols
+    w, h = (cols - 1) * pitch, (rows - 1) * pitch
+    pads = []
+    for i, c in enumerate(cavs):
+        x, y = -w / 2 + (i % cols) * pitch, -h / 2 + (i // cols) * pitch
+        pads.append(_tht(n, str(c), x, y, pad, drill, rect=(i == 0)))
+    m = pad / 2 + 0.5
+    return _fp(n, "frb_board_sch.py", "The DRB 102-way receptacle's size-%s leads (P286), pad n = DP-FRB n (D-764)" % size,
+               "DRB leads", "through_hole", (w + pad, h + pad), pads="\n".join(pads),
+               extra=_crtyd(n, -w / 2 - m, -h / 2 - m, w / 2 + m, h / 2 + m))
+
+
+# ============================================================================================
+GROUPS = [
+    ("1 Plug", "The plug - DP-FRB's leads, the feed and ground studs (D-764, D-765)", [
+        "J1-J3 the DRB 102-way's leads by contact size, pad n = DP-FRB n; J4 / J5 the DRBM-3A's M8 feed and M10 ground",
+        "studs' leads; D1 the load-dump backstop across the feed."]),
+    ("2 Feed", "On the feed - the big fuses (MAXI 3555-2, ATO 3557-2)", [
+        "F30 the always-hot bus, F17 the start relay, F39 / F40 the windows, F41 the comfort relay."]),
+    ("3 Always-hot bus", "On the always-hot bus - the mini fuses (Keystone 3568)", [
+        "One fuse to one circuit; F24 after F3; F13 held empty this build."]),
+    ("4 PMU-fed and comfort", "On the PMU's outputs and the comfort relay", [
+        "O12 feeds F15 / F16 / F42 / F46, O10 F33 / F47, O1 F37; K16's 87 F48 / F49."]),
+    ("5 Relays", "The relays - Song Chuan 871 in Durakool DZ82 sockets; K1 / K2's coil switches (D-758)", [
+        "The lamps-up command O2 / O3 through D2 / D3; Q1 / Q2 on while the CUR's wink NC lines hold their gates low."]),
+    ("6 Wake strip and A8", "The wake strip and the A8 wake stage (wake_stages, D-056, D-686)", [
+        "Five inputs ORed onto the PMU's +12V SW; the A8 stage excites the ladder asleep and pulses the strip on a press."]),
+    ("7 Ladders", "The ladders' parts from the old small board (N39, N40)", ["The A15 / A16 biases, the clutch's 8.2 k."]),
+    ("8 Service point", "The service point under the hatch - DP-DIAG, the USB-C socket, the FE1.1 hub (D-725, D-764)", [
+        "The laptop on J7; the hub's ports 1-3 out on DP-FRB 71-82 to the EMU Black, the CU and the DU; DP-DIAG on CAN1."]),
+]
+
+
+def load_parts():
+    import importlib.util
+    path = os.path.join(layout.data_dir("frb"), "frb_board_parts.py")
+    spec = importlib.util.spec_from_file_location("frb_board_parts", path)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def write(path, text):
+    full = os.path.join(HERE, path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "w", encoding="utf-8") as f:
+        f.write(text)
+
+
+def gen_sch():
+    import sheet_gen as S
+    m = load_parts()
+    parts = m.PARTS
+    syms = symbols(parts)
+    by_number(syms, parts)
+    write(NAME + ".kicad_sym", S.sym_lib_text(syms))
+    write(NAME + ".pretty/RelaySocket_Durakool_DZ82AB-5-PCB.kicad_mod", relay_socket_fp())
+    write(NAME + ".pretty/Fuseholder_Blade_ATO_Keystone_3557-2.kicad_mod", ato_fp())
+    for ref in ("J1", "J2", "J3"):
+        size = parts[ref]["sym"].split("_")[-1]
+        write(NAME + ".pretty/DRB_Leads_Size%s.kicad_mod" % size, leads_fp(size, sorted(int(k) for k in parts[ref]["nets"])))
+    sh = S.Sheet(NAME, ROOT_UUID, "A1", "FRB board - fuses, relays, wake strip, service hub (Y127)",
+                 REV, DATE, [
+                     "Drawn by tools/frb_board_sch.py from fuse-relay-box/data/frb_board_parts.py - edit the list, never this sheet.",
+                     "The record wins: DP-FRB 1-102 (J1-J3), fuses and relays with box FRB, wake_stages; check.py --board frb-board.",
+                     "The makers' parts: P286, P290-P292 (00-CAR SP-8307 to SP-8330), the FE1.1 (S-686, D-766), D-758's coil switches.",
+                     "Rev %s: the first sheet (D-727, D-764, D-765)." % REV],
+                 syms, ("GND",), NAME)
+    sh.layout(parts, GROUPS, FLAGS)
+    write(NAME + ".kicad_sch", sh.text_out())
+    write("sym-lib-table", '(sym_lib_table\n\t(version 7)\n\t(lib (name "%s")(type "KiCad")(uri "${KIPRJMOD}/%s.kicad_sym")(options "")(descr "Every symbol this schematic uses, kept with the project"))\n)\n' % (NAME, NAME))
+    write("fp-lib-table", '(fp_lib_table\n\t(version 7)\n\t(lib (name "%s")(type "KiCad")(uri "${KIPRJMOD}/%s.pretty")(options "")(descr "Footprints drawn for the FRB from the makers drawings, and the DRB leads"))\n)\n' % (NAME, NAME))
+    print("wrote %s.kicad_sch: %d parts" % (NAME, len(parts)))
+
+
+FLAGS = ("GND",)
+
+
+def gen_pro():
+    """The CUR board's project file, its rules kept, renamed, one net class."""
+    pro = json.load(open(layout.board_file("cur-board", "kicad_pro"), encoding="utf-8"))
+    pro["meta"]["filename"] = NAME + ".kicad_pro"
+    pro["schematic"]["top_level_sheets"] = [{"filename": NAME + ".kicad_sch", "name": NAME, "uuid": ROOT_UUID}]
+    pro["schematic"]["used_designators"] = ""
+    pro["sheets"] = [[ROOT_UUID, NAME]]
+    pro["board"]["design_settings"]["drc_exclusions"] = []
+    os.makedirs(HERE, exist_ok=True)
+    with open(os.path.join(HERE, NAME + ".kicad_pro"), "w", encoding="utf-8") as f:
+        json.dump(pro, f, indent=2)
+        f.write("\n")
+
+
+if __name__ == "__main__":
+    what = sys.argv[1] if len(sys.argv) > 1 else "sch"
+    if what == "sch":
+        gen_sch()
+    elif what == "pro":
+        gen_pro()
+    else:
+        print(__doc__)
+        sys.exit(3)

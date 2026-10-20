@@ -33,6 +33,7 @@ PARTS = {
     "cu": "control-unit",
     "cur": os.path.join("control-unit", "control-unit-remote"),
     "pmu": "fuse-relay-box",        # the Fuse & Relay Box (D-727; the distribution panel, D-689; the PMU box before)
+    "frb": "fuse-relay-box",        # the same folder by the box's own name (D-764)
     "bin": "bin-box",               # the battery bin's box (D-608)
     "bay": "bay-junction",          # the engine bay's jump post and power junction (D-609)
     "amp": "amp-dock",              # the amplifier and upmix dock (D-609)
@@ -47,6 +48,7 @@ BOARDS = {
     "cu-face-board": "cu",       # the board behind the CU's face: keys, knobs, screen, lights
     "cu-pocket-board": "cu",     # a USB-C pocket's board, built twice (Y99, D-719)
     "cur-board": "cur",          # the CUR's board: winks, hazard, releases, mirror stick, screen knob
+    "frb-board": "frb",          # the Fuse & Relay Box's board: every fuse and relay, the wake strip, the service hub (Y127)
 }
 # FreeCAD mock-ups of a whole unit: its insides and its case
 ASSEMBLIES = {"du-assembly": "du", "cu-assembly": "cu", "cur-assembly": "cur"}

@@ -3565,3 +3565,17 @@ Reasoning: no DRB contact takes 2 AWG (SP-8309, SP-8310); the posts carry the fu
 Refines D-727 and D-764 on the feed's form only (D-727's 2 AWG feed stands).
 
 Consequences in the data: the two size-4 contacts DP-FRB 43 and DP-FRB 60 are spare, plugged. The feed cable and ground lug rows, the flange part and its fuse are for FRB plan 3 (Y126) to finish."
+D-766,,"The FRB's service hub and socket on its own board: a Terminus FE1.1 and a USB-C socket under the hatch, in place of the bought hub board P285 and the extension socket P266 (Y127)",2026-10-20,standing,,,,,"**The service point's hub and its socket are built on the FRB's own board.** The hub is a Terminus FE1.1 (FE1.1-AQFP48AT, the -40 to 85 C part) and the socket a GCT USB4105 USB-C under the hatch. This replaces the bought 4-port hub board P285 and the panel-mount extension socket P266.
+
+Told in the report after Y126 (2026-10-20): ""the USB lines now pass through the plug as wires, so the cleanest board puts the hub chip itself (FE1.1 class) on the FRB board, replacing the bought hub board P285. That's cheaper and reversible, and I plan to do it unless you'd rather keep the bought board."" His answer, the next message: ""i solved the block please continue"".
+
+- **Why:** D-764 sends the hub's three downstream ports out through the DRB as wires. A bought board's USB-C ports would need cables plugged inside a sealed box, and the hatch is already over the FRB's board, so the laptop's socket can be on the board itself.
+- **The hub, from Terminus's sheet (00-CAR S-686):**
+  - It runs from its own 5 V on its built-in regulators: a RECOM R-78E5.0-0.5 on F2 feeds it and the ports' VBUS.
+  - Ganged power, global over-current, no port LEDs, port 4 unused.
+  - A 12 MHz crystal and REXT 2.7 k.
+  - A USBLC6-2SC6 clamp on the socket and on each port, each port's VBUS through a 0.5 A resettable fuse.
+- **What is left to check:**
+  - Whether each device behind a port takes power from its VBUS (the Teensys' VIN / VUSB pads) is plan 5's check.
+  - So is the hub's 85 C limit against the dash top's sun (Y128).
+- **Small (CLAUDE.md §3):** about $5 of parts on a board not yet made, in place of a $10-15 bought board. Undone by editing the sheet. Nothing ordered."

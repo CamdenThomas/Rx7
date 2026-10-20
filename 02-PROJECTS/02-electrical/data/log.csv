@@ -261,3 +261,4 @@ L-0249,2026-10-20,plan,Y126 Y142 D-764 02.38,"FRB plan 3 of 9 (Y126): the FRB's 
 L-0250,2026-10-20,apply,D-765 02.38,"Block 02.38 ruled (b): the FRB's feed and ground bolt to a DRBM-3A flange, DP-FRB 43 / 60 spare"
 L-0251,2026-10-20,apply,D-765,Block 02.38 answer (b) was already ruled by D-765; leftover inbox row deleted
 L-0252,2026-10-20,apply,Y126 D-765,"D-765 finished in the data: the DRBM-3A flange and its studs read in, the feed, the PMU's onward feed and the ground as cables, C08 gone, C09 from the FRB"
+L-0253,2026-10-20,plan,Y127 D-766,"FRB plan 4 of 9 (Y127): the FRB board's schematic - 106 parts, ERC 0, check.py taught the FRB (147 checks, 0 mismatches); the hub and the service socket on the board (D-766)"
