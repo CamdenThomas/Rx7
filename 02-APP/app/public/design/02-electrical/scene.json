@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-20T07:48:45-06:00",
+ "built": "2026-10-20T09:40:21-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -180,7 +180,7 @@
    "name": "Display Unit (DU)",
    "kind": "unit",
    "glb": "display-unit.glb",
-   "bytes": 4213752,
+   "bytes": 4236308,
    "parent": null,
    "place": {
     "x": -527.35,
@@ -13336,7 +13336,7 @@
    "notes": [
     "the box 319.1 x 137 x 42.6 (the face 325.1 x 143), the boards' layer 24.6 to 40.6 behind the face"
    ],
-   "bytes": 4213752,
+   "bytes": 4236308,
    "bbox": [
     [
      -9.0,
@@ -99829,5 +99829,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "4e9b8e46b7b9e56c"
+ "record_stamp": "cac73184140622e8"
 }
