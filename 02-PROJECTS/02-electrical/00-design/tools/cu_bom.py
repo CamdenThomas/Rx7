@@ -54,7 +54,7 @@ MPN = {
     "six wires to the face board's end": ("no part: six pads; six 28 AWG wires to the face board (P279)", "P279"),
 }
 REV = {"cu-carrier": "B", "cu-face-board": "C", "cu-pocket-board": "C"}      # the boards' current fab revisions
-PREFIX_PART = {"key - ": ("TLL62BGV", "P272"), "APT1608SGC": ("APT1608SGC", "P192"),
+PREFIX_PART = {"key - ": ("APEM TLL62 white-LED version - confirm (D-751)", "P272"), "APT1608CGCK": ("APT1608CGCK", "P192"),
                "driver USB-C pocket glow lead": ("SM02B-SRSS-TB(LF)(SN)", "P192"),
                "passenger USB-C pocket glow lead": ("SM02B-SRSS-TB(LF)(SN)", "P192")}
 BOARD_PART = {"cu-carrier": "P170", "cu-face-board": "P192", "cu-pocket-board": "P279"}

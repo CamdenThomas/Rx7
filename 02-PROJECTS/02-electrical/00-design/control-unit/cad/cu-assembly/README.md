@@ -14,7 +14,7 @@ plain (no stitching, D-741), and everything inside it, each a **separate solid**
 | --- | --- |
 | the case | `body` (floor, sides, rear wall, the carrier's four bosses, the lid's two rear columns, the side M5 inserts' bosses), `lid`, `face` (the printed face 0.6 under the wrap, its holes, the nut counterbores, the encoders' spacers, the two lugs on the floor), `wrap` (no stitching on the CU, D-741) |
 | the boards | the carrier and the face board from their own STEPs (KiCad, Y102), placed as the boards are laid out |
-| bought parts | the Teensy 4.1 on its low-profile kit, the three encoders (their shafts cut, D-739) with nuts, twelve TLL62BGV switches, the 1.47 in screen and its flex, the two USB4120 sockets on their strips (the strips from their own STEP, D-738), the three mated plugs (Micro-Fit 43025 x 2, Mini-Fit 5557), the PD charger module standing at the rear right (P268), every screw and heat-set insert |
+| bought parts | the Teensy 4.1 on its low-profile kit, the three encoders (their shafts cut, D-739) with nuts, twelve TLL62 switches (their white-LED version behind emerald windows, D-751), the 1.47 in screen and its flex, the two USB4120 sockets on their strips (the strips from their own STEP, D-738), the three mated plugs (Micro-Fit 43025 x 2, Mini-Fit 5557), the PD charger module standing at the rear right (P268), every screw and heat-set insert |
 | leads inside | the pigtail's three bundles from their plugs to the boot, the face ribbon (26-way FFC, D-737), each strip's six wires to the face board, the charger's feed from J5, the passenger's soldered lead (charger to J6) along the carrier's right edge under it, the driver's soldered USB-C cable (J5 to the boot) under the carrier, the Teensy's USB lead into the boot (D-711, D-740) |
 | printed parts | three knobs (flutes, the bore over the bushing, the D bore, the symbol and ring), four key caps on stems and their bezel, two rockers with pivot pins, four trim rings, the centre knob's light ring and its four legs, twelve level-dot light pipes, the pigtail's boot |
 | outside | the pigtail's trunk (one sleeve: the 45 conductors, the Teensy's lead, the stereo's cable) and its two legs ending in TE's own DRC14-24PA and DRC14-24PB models (03-cad's library); the USB lead's and the stereo cable's branches with their plugs; the shared side brackets (D-712) with their M5 screws; the stereo above as a ghost, for reference only |
@@ -58,6 +58,6 @@ short for its nut. The report is `control-unit/data/cu-assembly-report.json`.
 ## Confirm (R11)
 
 Every bought part is drawn from its maker's figures, not from the part in hand: the encoders' bodies and mounting
-heights, the nuts (`NUT_CB_D_*`), the TLL62BGV's stem, the plugs' bodies, the screen's flex. The case's walls,
+heights, the nuts (`NUT_CB_D_*`), the TLL62's stem, the plugs' bodies, the screen's flex. The case's walls,
 bosses and the printed parts' fits are a trial print's. The side M5 inserts are on the stereo's published frame
 until the stereo is measured (`SIDE_INSERTS`). The pigtail's lengths wait on the dash mock-up (Y104).

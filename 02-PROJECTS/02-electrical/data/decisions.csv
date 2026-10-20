@@ -3352,3 +3352,31 @@ A gauge with no data shows dashes, never a colour or a number (D-153). The batte
 - params gains the bands;
 - can_fields gains 0x604/0, the gear;
 - the drive page, the BT817's bitmap and palette, the tests, the simulator's render and the 3D model's screen."
+D-751,ICU,"One emerald across the dash: the CU's and CUR's green LEDs to a true 525 nm green, the keys to white LEDs behind emerald caps; the BP's redline 7000; oil pressure judged against the BP's minimum at the rpm",2026-10-20,standing,,,,D-750,"**One green across the dash, the DU's emerald.**
+- The CU's and the CUR's green 0603 LEDs (the knob ring, the seat dots, the pocket glows, the winks and the symbols) change from Kingbright APT1608SGC (568 nm, a lime) to Kingbright's true green in the same 0603 package: APT1608CGCK class, about 525 nm. The part number is to be confirmed against Kingbright's sheet at the cart.
+- The twelve APEM TLL62 key and rocker switches change from their green-LED version (TLL62BGV, 570 nm) to their white-LED version, behind an emerald tint in the printed caps' light windows. The white-LED part number is to be confirmed at the cart.
+- The DU's green is set to read as those LEDs do. Side by side on the bench is the proof.
+
+**The BP's figures, not the 12A's.** The redline stays 7000 rpm, the BP's: the 1.8 Miata engines' tach redline, held by the EMU Black's limiter (01-engine RK17). The tach fades from 6000 and is red at 7000.
+
+**Oil pressure is judged against what the BP makes at the rpm.** The low limit follows the BP's factory hot minimum (00-CAR SP-1885): 1.0 bar at 1000 rpm, rising in a straight line to 2.95 bar at 3000 rpm and beyond. The gauge is yellow at that limit, orange at 85 % of it and red at 70 %, with the engine running only. This replaces D-750's fixed 1.5 / 1.2 / 1.0 bar band, which would have warned at a normal hot idle.
+
+His words (chat, 2026-10-20):
+- ""also is the redline set for the 12a or the BP, 12a is gone. also attemot to match the lighting none of this green with the CU led green"".
+- Asked how the green should match: ""Both in emerald"".
+- Asked the BP's redline: ""7000, fade from 6000 (Recommended)"".
+- Asked about the oil pressure: ""Follow the rpm (Recommended)"".
+- Asked about the keys' built-in lime LEDs: ""White-LED keys, tinted caps (Recommended)"".
+
+**Why.**
+- The CU's lights were 568-570 nm, a yellow-green. Matching the DU to them would have put its base colour beside its first warning step, so he chose emerald for both.
+- The keys' LEDs sit inside the switches and cannot be swapped. A white LED behind an emerald window takes the same green.
+- The 7000 rpm and the 1.0 bar came from the 12A (D-300, D-328). 7000 is right for the BP too; a fixed oil band is not.
+
+**What follows.**
+- 02-electrical parts P192, P272 and P274; panel_lights' LED cells.
+- The CU face board's part list, its sheet and its board's values. The footprints stay: same 0603, same switch body.
+- The cu BOMs, the CU assembly's names.
+- params: redline_rpm re-sourced; du_warn_oil_press_* replace du_warn_oil_press_cbar.
+- The DU firmware's oil-pressure warning and its green.
+- A bench reading to match the DU's green to the LEDs."

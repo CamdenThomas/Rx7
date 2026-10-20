@@ -95,7 +95,7 @@ CONTROLS = [
 # The printed parts and the bought ones the boards do not carry a model of: (name, what, size, source, confirm)
 PRINTED = [
     ("knob", "the three knobs: clear resin painted black, the symbol and a ring left clear (D-713)", (14.0, 12.0), "D-714 tag 10 (14 across)", "height a trial print's"),
-    ("key cap", "the four key caps, 8 x 9, on stems reaching the TLL62BGV's stems", (8.0, 9.0), "D-707, D-714 tag 4", "the stem's fit on APEM's drawing"),
+    ("key cap", "the four key caps, 8 x 9, on stems reaching the TLL62's stems", (8.0, 9.0), "D-707, D-714 tag 4", "the stem's fit on APEM's drawing"),
     ("rocker", "the two window rockers: a 5.6 x 7 paddle on a pivot, its foot over the two switches of each end", (5.6, 7.0), "D-714 tag 8, D-718", "the pivot and travel a trial print's"),
 ]
 

@@ -114,7 +114,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - passenger pocket glow (OUT15)"
+		(property "Value" "APT1608CGCK - passenger pocket glow (OUT15)"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "73afdb5a-c5b9-4078-bef8-9f9d626ab6b1")
@@ -309,7 +309,7 @@
 		(layer "F.Cu")
 		(uuid "06ed4ddb-b073-451c-b4d8-7dcf38ccffd3")
 		(at 156.53 5 90)
-		(descr "PLACEHOLDER - confirm. APEM TLL62BGV illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
+		(descr "PLACEHOLDER - confirm. APEM TLL62 (white-LED version, D-751) illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
 		(tags "placeholder confirm")
 		(property "Reference" "SW10"
 			(at 0 -4.25 90)
@@ -454,7 +454,7 @@
 		(layer "F.Cu")
 		(uuid "073b1f75-39d4-4442-98b1-020a9700b6b2")
 		(at 149.43 5 90)
-		(descr "PLACEHOLDER - confirm. APEM TLL62BGV illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
+		(descr "PLACEHOLDER - confirm. APEM TLL62 (white-LED version, D-751) illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
 		(tags "placeholder confirm")
 		(property "Reference" "SW9"
 			(at 0 -4.25 90)
@@ -599,7 +599,7 @@
 		(layer "F.Cu")
 		(uuid "0b97a27d-2352-4425-a09d-9288fa8edd0d")
 		(at 156.53 14.4 90)
-		(descr "PLACEHOLDER - confirm. APEM TLL62BGV illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
+		(descr "PLACEHOLDER - confirm. APEM TLL62 (white-LED version, D-751) illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
 		(tags "placeholder confirm")
 		(property "Reference" "SW12"
 			(at 0 -4.25 90)
@@ -1055,7 +1055,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - passenger cool 2 (OUT31)"
+		(property "Value" "APT1608CGCK - passenger cool 2 (OUT31)"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "5a2c6251-f061-422e-8d8c-1b2fa00a3def")
@@ -1263,7 +1263,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - driver pocket glow (OUT14)"
+		(property "Value" "APT1608CGCK - driver pocket glow (OUT14)"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "57e11c07-5aaa-468e-ad2a-9f83c45349ac")
@@ -1608,7 +1608,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - driver cool 3 (OUT24)"
+		(property "Value" "APT1608CGCK - driver cool 3 (OUT24)"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "6595da3c-879a-445c-9778-3424b4e3870a")
@@ -1816,7 +1816,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - ring lower right (OUT11)"
+		(property "Value" "APT1608CGCK - ring lower right (OUT11)"
 			(at 0 1.43 135)
 			(layer "F.Fab")
 			(uuid "fb933ded-fae8-4b19-b89e-7615d081e613")
@@ -2025,7 +2025,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - passenger heat 1 (OUT33)"
+		(property "Value" "APT1608CGCK - passenger heat 1 (OUT33)"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "1f5d37b6-9912-48a9-bdef-959ce890add2")
@@ -2220,7 +2220,7 @@
 		(layer "F.Cu")
 		(uuid "54481d98-f2d4-441e-8fd5-d21bac36b69b")
 		(at 13.47 14.4 90)
-		(descr "PLACEHOLDER - confirm. APEM TLL62BGV illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
+		(descr "PLACEHOLDER - confirm. APEM TLL62 (white-LED version, D-751) illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
 		(tags "placeholder confirm")
 		(property "Reference" "SW7"
 			(at 0 -4.25 90)
@@ -2515,7 +2515,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - driver cool 2 (OUT25)"
+		(property "Value" "APT1608CGCK - driver cool 2 (OUT25)"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "e663fdff-7f4f-4d97-a20c-a840face5206")
@@ -2723,7 +2723,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - ring upper right (OUT10)"
+		(property "Value" "APT1608CGCK - ring upper right (OUT10)"
 			(at 0 1.43 45)
 			(layer "F.Fab")
 			(uuid "8434acdf-fba6-4317-a983-788f45b0c6ed")
@@ -3069,7 +3069,7 @@
 		(layer "F.Cu")
 		(uuid "6d6d2e85-d202-4a4e-a005-011a9986ec11")
 		(at 149.43 14.4 90)
-		(descr "PLACEHOLDER - confirm. APEM TLL62BGV illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
+		(descr "PLACEHOLDER - confirm. APEM TLL62 (white-LED version, D-751) illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
 		(tags "placeholder confirm")
 		(property "Reference" "SW11"
 			(at 0 -4.25 90)
@@ -3227,7 +3227,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - driver heat 2 (OUT28)"
+		(property "Value" "APT1608CGCK - driver heat 2 (OUT28)"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "04cc56a5-7abf-4756-bc47-4e094b756635")
@@ -3435,7 +3435,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - driver heat 3 (OUT29)"
+		(property "Value" "APT1608CGCK - driver heat 3 (OUT29)"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "1f7ba146-5c74-442c-a0a7-1daa0856ad8b")
@@ -3630,7 +3630,7 @@
 		(layer "F.Cu")
 		(uuid "80efdd0d-8eb4-4496-9fc5-c61ddfbd10e5")
 		(at 20.57 5 90)
-		(descr "PLACEHOLDER - confirm. APEM TLL62BGV illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
+		(descr "PLACEHOLDER - confirm. APEM TLL62 (white-LED version, D-751) illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
 		(tags "placeholder confirm")
 		(property "Reference" "SW6"
 			(at 0 -4.25 90)
@@ -3775,7 +3775,7 @@
 		(layer "F.Cu")
 		(uuid "83e34dc2-048d-4a57-9000-1ba4db669393")
 		(at 90.2 5)
-		(descr "PLACEHOLDER - confirm. APEM TLL62BGV illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
+		(descr "PLACEHOLDER - confirm. APEM TLL62 (white-LED version, D-751) illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
 		(tags "placeholder confirm")
 		(property "Reference" "SW2"
 			(at 0 -4.25 0)
@@ -4505,7 +4505,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - ring lower left (OUT12)"
+		(property "Value" "APT1608CGCK - ring lower left (OUT12)"
 			(at 0 1.43 45)
 			(layer "F.Fab")
 			(uuid "c03403bc-b80a-481f-93d9-6f0ef2abb67f")
@@ -4714,7 +4714,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - passenger heat 3 (OUT35)"
+		(property "Value" "APT1608CGCK - passenger heat 3 (OUT35)"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "8cb93566-e8cd-400c-b7b4-6a1df7843295")
@@ -4922,7 +4922,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - passenger cool 1 (OUT32)"
+		(property "Value" "APT1608CGCK - passenger cool 1 (OUT32)"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "29a40dea-1522-4b6b-8829-704b8272eeaf")
@@ -5130,7 +5130,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - driver heat 1 (OUT27)"
+		(property "Value" "APT1608CGCK - driver heat 1 (OUT27)"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "1e3bbb81-930e-47c2-b182-840db58f19d2")
@@ -5338,7 +5338,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - passenger heat 2 (OUT34)"
+		(property "Value" "APT1608CGCK - passenger heat 2 (OUT34)"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "456d4793-6577-42d1-9ac2-88f4467b68a9")
@@ -5533,7 +5533,7 @@
 		(layer "F.Cu")
 		(uuid "a9773719-7aad-46a8-8bbe-fe929c83aa75")
 		(at 13.47 5 90)
-		(descr "PLACEHOLDER - confirm. APEM TLL62BGV illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
+		(descr "PLACEHOLDER - confirm. APEM TLL62 (white-LED version, D-751) illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
 		(tags "placeholder confirm")
 		(property "Reference" "SW5"
 			(at 0 -4.25 90)
@@ -5678,7 +5678,7 @@
 		(layer "F.Cu")
 		(uuid "b879987c-848b-42b5-a69b-39b833c33014")
 		(at 98.6 5)
-		(descr "PLACEHOLDER - confirm. APEM TLL62BGV illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
+		(descr "PLACEHOLDER - confirm. APEM TLL62 (white-LED version, D-751) illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
 		(tags "placeholder confirm")
 		(property "Reference" "SW3"
 			(at 0 -4.25 0)
@@ -5823,7 +5823,7 @@
 		(layer "F.Cu")
 		(uuid "bdbd1767-df28-4e72-b2a5-9ebecf359531")
 		(at 98.6 14.4)
-		(descr "PLACEHOLDER - confirm. APEM TLL62BGV illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
+		(descr "PLACEHOLDER - confirm. APEM TLL62 (white-LED version, D-751) illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
 		(tags "placeholder confirm")
 		(property "Reference" "SW4"
 			(at 0 -4.25 0)
@@ -5981,7 +5981,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - passenger cool 3 (OUT30)"
+		(property "Value" "APT1608CGCK - passenger cool 3 (OUT30)"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "ba680d24-bcbc-4262-b9f7-7dbaa66560d3")
@@ -6176,7 +6176,7 @@
 		(layer "F.Cu")
 		(uuid "ecd8122f-0757-4d42-9ccb-d6aa39c88c55")
 		(at 90.2 14.4)
-		(descr "PLACEHOLDER - confirm. APEM TLL62BGV illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
+		(descr "PLACEHOLDER - confirm. APEM TLL62 (white-LED version, D-751) illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
 		(tags "placeholder confirm")
 		(property "Reference" "SW1"
 			(at 0 -4.25 0)
@@ -6334,7 +6334,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - ring upper left (OUT13)"
+		(property "Value" "APT1608CGCK - ring upper left (OUT13)"
 			(at 0 1.43 135)
 			(layer "F.Fab")
 			(uuid "6433f16d-db9b-480a-af53-0037fdc4e8ab")
@@ -6543,7 +6543,7 @@
 				)
 			)
 		)
-		(property "Value" "APT1608SGC - driver cool 1 (OUT26)"
+		(property "Value" "APT1608CGCK - driver cool 1 (OUT26)"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "baa8e833-85fe-4eb4-b91c-73f44189902a")
@@ -6738,7 +6738,7 @@
 		(layer "F.Cu")
 		(uuid "fce71c7d-3b1a-46da-90bf-70ded4e805d2")
 		(at 20.57 14.4 90)
-		(descr "PLACEHOLDER - confirm. APEM TLL62BGV illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
+		(descr "PLACEHOLDER - confirm. APEM TLL62 (white-LED version, D-751) illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
 		(tags "placeholder confirm")
 		(property "Reference" "SW8"
 			(at 0 -4.25 90)

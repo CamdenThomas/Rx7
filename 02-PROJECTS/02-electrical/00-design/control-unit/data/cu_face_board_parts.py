@@ -95,14 +95,14 @@ add("R1", "R", "10k 1%", FP_R, {"1": "LED_REXT", "2": "GND"}, "R_EXT: 7.6 mA a c
 add("R2", "R", "100k", FP_R, {"1": "+5V_PNL", "2": "LED_SDB"}, "SDB held high: on and blank until written", "4 Lights")
 RING = [("LED1", 10, "upper right"), ("LED2", 11, "lower right"), ("LED3", 12, "lower left"), ("LED4", 13, "upper left")]
 for ref, ch, where in RING:
-    add(ref, "LED", "APT1608SGC - ring %s (OUT%d)" % (where, ch), FP_LED, {"1": "LED_OUT%d" % ch, "2": "+5V_PNL"},
+    add(ref, "LED", "APT1608CGCK - ring %s (OUT%d)" % (where, ch), FP_LED, {"1": "LED_OUT%d" % ch, "2": "+5V_PNL"},
         "Kingbright APT1608SGC 568 nm (D-718) round the centre knob, %s on the diagonal (Y102: the encoder's pins above "
         "and below, its tabs at the sides); a printed ring carries the light to the knob's 1.2 mm ring" % where, "4 Lights")
 DOTS = ["cool 3", "cool 2", "cool 1", "heat 1", "heat 2", "heat 3"]
 for i in range(12):
     seat = "driver" if i < 6 else "passenger"
     ch = 24 + i
-    add("LED%d" % (5 + i), "LED", "APT1608SGC - %s %s (OUT%d)" % (seat, DOTS[i % 6], ch), FP_LED,
+    add("LED%d" % (5 + i), "LED", "APT1608CGCK - %s %s (OUT%d)" % (seat, DOTS[i % 6], ch), FP_LED,
         {"1": "LED_OUT%d" % ch, "2": "+5V_PNL"},
         "under the %s seat knob's 1.4 mm level dot, %s (panel_lights OUT%d)" % (seat, DOTS[i % 6], ch), "4 Lights")
 # ---- the USB-C pockets' ends (D-738, D-740): each pocket's socket is alone on a strip in front of the board; its six
@@ -130,7 +130,7 @@ for side, s_, n, ch, strip, lead, u, d, c, led in (
         "VBUS clamp: 24 V stand-off over a 20 V PD contract, 38.9 V clamping under the socket's 48 V (D-738) - confirm the part",
         "6 Pockets")
     add(c, "C", "100nF 50V", FP_C, {"1": n + "_VBUS", "2": "GND"}, "VBUS at the pocket's pads", "6 Pockets")
-    add(led, "LED", "APT1608SGC - %s pocket glow (OUT%d)" % (side, ch), FP_LED, {"1": "LED_OUT%d" % ch, "2": "+5V_PNL"},
+    add(led, "LED", "APT1608CGCK - %s pocket glow (OUT%d)" % (side, ch), FP_LED, {"1": "LED_OUT%d" % ch, "2": "+5V_PNL"},
         "on the board's front under the %s pocket's mouth, lighting the pocket through its clear trim ring (panel_lights "
         "OUT%d, D-738)" % (side, ch), "4 Lights")
 

@@ -118,8 +118,8 @@ HOT = 70.0 + RISE + 0.5 * 20.0
 print("     (c) leaving a 70 C soak with everything on, before the cabin cools: the Teensy's die toward %.0f C (95 C) - "
       "the firmware sheds load above 85 C (Y101)" % HOT)
 # the parts rated 70 C on the face (the IPS panel -20..70 operating, SP-8276; the PEL12S -10..70, SP-8271; the
-# TLL62BGV -25..70, SP-8273) see the cabin through the face: held to the cabin, not the case's air
-for name, tmax in (("the IPS panel", 70), ("the PEL12S", 70), ("the TLL62BGV", 70)):
+# TLL62 -25..70, SP-8273) see the cabin through the face: held to the cabin, not the case's air
+for name, tmax in (("the IPS panel", 70), ("the PEL12S", 70), ("the TLL62", 70)):
     line(70 <= tmax, "(c) %s at the 70 C soak" % name, "its rating %d C - the soak is its limit, unpowered" % tmax)
 
 # ------------------------------------------------------------------ (e) the buses

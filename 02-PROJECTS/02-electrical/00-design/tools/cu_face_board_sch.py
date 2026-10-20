@@ -33,8 +33,8 @@ FLAGS = ("GND", "+3V3", "+5V_PNL")
 GROUPS = [
     ("1 Ribbon", "J1 - the ribbon to the carrier's J4 (panel_ribbon)", [
         "26-way, keyed. 3-8 and 12 the matrix, 9-16 the knobs, 17-20 and 25 the screen, 22 / 24 the lights' I2C, 26 +5V_PNL."]),
-    ("2 Keys and rockers", "The keys and the window rockers - twelve APEM TLL62BGV (D-718)", [
-        "Eight contacts on the matrix, each through a 1N4148W: K on the row, A to the key. A rocker end is two TLL62BGV in",
+    ("2 Keys and rockers", "The keys and the window rockers - twelve APEM TLL62, their white-LED version behind emerald windows (D-718, D-751)", [
+        "Eight contacts on the matrix, each through a 1N4148W: K on the row, A to the key. A rocker end is two TLL62 in",
         "parallel on one cell; one of the two lights (OUT6-OUT9). The keys' own LEDs on OUT1, 2, 4, 5."]),
     ("3 Knobs", "The knobs - PEC11R centre with push, two PEL12S lit seat knobs (D-713, D-718)", [
         "Commons on GND; the seat knobs' shaft LEDs on OUT17 / OUT18."]),
@@ -146,7 +146,7 @@ def key_fp():
     pads = [_pad(n, "1", -3.25, -2.25, 1.6, 1.0), _pad(n, "1", 3.25, -2.25, 1.6, 1.0),
             _pad(n, "2", -3.25, 2.25, 1.6, 1.0), _pad(n, "2", 3.25, 2.25, 1.6, 1.0),
             _pad(n, "3", -1.27, 0, 1.3, 0.8), _pad(n, "4", 1.27, 0, 1.3, 0.8)]
-    return _footprint(n, "PLACEHOLDER - confirm. APEM TLL62BGV illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, "
+    return _footprint(n, "PLACEHOLDER - confirm. APEM TLL62 (white-LED version, D-751) illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, "
                       "7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the "
                       "centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. "
                       "Origin = the stem's axis. No 3D model", (6.1, 6.1), pads)

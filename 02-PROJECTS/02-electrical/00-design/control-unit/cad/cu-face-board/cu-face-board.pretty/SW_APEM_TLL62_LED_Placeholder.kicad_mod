@@ -2,7 +2,7 @@
 	(version 20260206)
 	(generator "rx7-y99")
 	(layer "F.Cu")
-	(descr "PLACEHOLDER - confirm. APEM TLL62BGV illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
+	(descr "PLACEHOLDER - confirm. APEM TLL62 (white-LED version, D-751) illuminated 6 x 6 tact (P272, 00-CAR SP-8273): body 6.1 square, 7.0 tall with the stem; switch pins on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the stem LED's leads at the centre on 2.54 (3 K, 4 A) - the LED's lead places and the pins' drill not read off APEM's drawing. Origin = the stem's axis. No 3D model")
 	(tags "placeholder confirm")
 	(property "Reference" "REF**" (at 0 -4.25 0) (layer "F.Fab") (uuid "5ff5671b-54d3-5ef3-8e9b-6036500b5259") (effects (font (size 0.8 0.8) (thickness 0.12))))
 	(property "Value" "SW_APEM_TLL62_LED_Placeholder" (at 0 4.25 0) (layer "F.Fab") (uuid "7da30af2-c499-5668-9802-9c9e41f3e982") (effects (font (size 0.8 0.8) (thickness 0.12))))

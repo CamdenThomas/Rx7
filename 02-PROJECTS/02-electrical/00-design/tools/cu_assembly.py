@@ -318,7 +318,7 @@ def build_insides(P, D, src, standin=False):
     sh, stand = (placed(slab, rows), True) if standin else _board(src, "cu-face-board", rows, slab)
     out.append(_item("face board" + (" (slab)" if stand else ""), sh, "board", "board"))
     # the parts its STEP has no model of: the encoders (12.4 x 13.2 bodies; the PEL12S's mounting surface 7.0 up, the
-    # PEC11R's 7.5 - confirm) with their bushings and shafts, the twelve TLL62BGV (6.1 square, 4.8 body, 7.0 stem)
+    # PEC11R's 7.5 - confirm) with their bushings and shafts, the twelve TLL62 (6.1 square, 4.8 body, 7.0 stem)
     for name, (enc, mh, bush_r, bush_l, shaft) in sorted(D.enc.items()):
         c = D.ctrl[name]
         body = box(c.X - 6.6, c.mount, c.Z - 6.2, c.X + 6.6, D.fb_y0, c.Z + 6.2)
@@ -333,7 +333,7 @@ def build_insides(P, D, src, standin=False):
     keys = D.ctrl["key grid"]
     for i, (dx, dz) in enumerate(((-4.2, 4.7), (4.2, 4.7), (-4.2, -4.7), (4.2, -4.7))):
         x, z = keys.X + dx, keys.Z + dz
-        out.append(_item("key switch %d (TLL62BGV)" % (i + 1), fuse([box(x - 3.05, D.fb_y0 - 4.8, z - 3.05, x + 3.05, D.fb_y0, z + 3.05),
+        out.append(_item("key switch %d (TLL62)" % (i + 1), fuse([box(x - 3.05, D.fb_y0 - 4.8, z - 3.05, x + 3.05, D.fb_y0, z + 3.05),
                                                                     cyl_y(x, z, 1.7, D.fb_y0 - 7.0, D.fb_y0 - 4.8)]), "part", "switch"))
     for side in ("window switch left", "window switch right"):
         c = D.ctrl[side]
@@ -341,7 +341,7 @@ def build_insides(P, D, src, standin=False):
         for dx in (-3.55, 3.55):
             for dz in (4.7, -4.7):
                 x, z = c.X + off + dx, c.Z + dz
-                out.append(_item("%s TLL62BGV, %s %s" % (side, "up" if dz > 0 else "down", "right" if dx > 0 else "left"),
+                out.append(_item("%s TLL62, %s %s" % (side, "up" if dz > 0 else "down", "right" if dx > 0 else "left"),
                                  fuse([box(x - 3.05, D.fb_y0 - 4.8, z - 3.05, x + 3.05, D.fb_y0, z + 3.05),
                                        cyl_y(x, z, 1.7, D.fb_y0 - 7.0, D.fb_y0 - 4.8)]), "part", "switch"))
     # the screen (ER-TFT1.47A1-1, 00-CAR SP-8276): its glass against the face's back in the window, its flex folded to J2
@@ -574,7 +574,7 @@ def printed_insides(P, D):
             k = k.cut(box(c.X - 2.0, -P["KNOB_PROUD"] - 0.1, c.Z - 2.2, c.X + 1.8, -P["KNOB_PROUD"] + 0.5, c.Z - 1.6))
             k = k.cut(box(c.X - 2.0, -P["KNOB_PROUD"] - 0.1, c.Z - 2.2, c.X - 1.4, -P["KNOB_PROUD"] + 0.5, c.Z + 2.6))
         out.append(_item("%s knob (printed, D-713)" % name, k, "printed", "knob"))
-    # the key grid: the bezel in the one opening, four caps on stems to the TLL62BGVs' stems (Y 7.0 in front of the board)
+    # the key grid: the bezel in the one opening, four caps on stems to the TLL62s' stems (Y 7.0 in front of the board)
     keys = D.ctrl["key grid"]
     w, h = keys.size["w"], keys.size["h"]
     bz = box(keys.X - w / 2, 0.0, keys.Z - h / 2, keys.X + w / 2, FT, keys.Z + h / 2)
