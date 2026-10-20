@@ -3232,3 +3232,41 @@ Decided without asking (CLAUDE.md §3, small). None of this changes the car's wi
 - check.py's DU map no longer expects them.
 - The firmware drops their reads (Y120).
 - P283 now covers the 2-way header and its plug."
+D-745,ICU,"The Display Unit's electronics verified on paper: hidden vents and a thermal dimming step for the thin box, the display's level reaches the kit's backlight on its own line, a P-FET for the backlight's diode, the SPI damped for its ribbon (Y119)",2026-10-19,standing,,,,D-720,"**The Display Unit's electronics are verified on paper (Y119, tools/du_verify.py) and every margin holds, after five fixes:**
+- **Hidden vents (D-720's second fix).** Fifteen 2.5 x 50 slots in the case's top wall and fifteen in its bottom wall, behind the tray, hidden in the binnacle's surround.
+- **Thermal dimming in the firmware.** The backlight steps to 60 % above 60 C inside (Y120).
+- **The display's level reaches the panel.** A new line, IC26 (J7, Teensy 2 PWM and 14 enable), runs to the kit's backlight driver.
+- **D25 becomes a P-FET.** The backlight's reverse-protection diode is replaced by a P-FET (Q5).
+- **33 R source resistors on the BT817's SPI**, now that it runs over a ribbon.
+
+The XIAO's antenna also moves from the lid over the Teensy to the case's right wall.
+
+Decided without asking (CLAUDE.md §3 small, and D-720 for the heat): no money beyond cents, nothing built, no ruling crossed.
+
+**The numbers (du_verify.py).**
+- **+5V:** 841 mA running and 1021 mA at the radio's scan peak, against the LMR36015's 1.5 A (56 %, 68 %).
+- **Logic 12 V:** 0.41 A.
+- **The kit's 12 V:** 2.5 A (IC13's basis) against F1 4 A derated to 3.2 A at 70 C, and against F16 5 A.
+- **Pins:** at most 2.9 A on DP-ICU-B 3 / J1 3, the ground both feeds return on (DT 16 13 A; Micro-Fit 4.5 A, 65 %).
+- **Heat:** 31 W inside at the kit's worst draw. In a 50 C dash the inside air reaches 75 C sealed, 68 C with the vents, and 63 C with the vents and the dimming. The consumer boards (the scaler, the converter, the ME817EV, the bridge) are rated 70 C; the panel, the XIAO and the Teensy 85 C.
+- **Antenna:** 11 mm from the LVDS converter's edge, edge-on to the boards and the panel's back. On the lid it had sat 1 mm over the Teensy.
+- **CAN2:** the DU's stub (its tail and pigtail) is 0.69 m against 1.67 m. Four nodes; not terminated in the DU (D-346).
+- **SPI:** 20 MHz, a 2 ns round trip on the 150 mm ribbon against a 50 ns bit.
+
+**Why each fix.**
+- **The vents.** Sealed, the box runs 75 C at a 50 C dash: past the consumer boards' 70 C. More copper cannot help, because the heat is the kit's and the panel's, not the carrier's.
+- **IC26.** D-577 and D-580 meant the display to dim with the dash and the screen knob. But the firmware writes the BT817's REG_PWM_DUTY, which drives only the ME817EV's own LCD backlight output, and chain ii (D-269: RGB to HDMI to the kit's scaler) does not use it. The panel would have stayed at full. The kit's backlight driver takes its dimming and enable from its 6-pin header, so the carrier drives those. The same line carries the firmware's thermal step.
+- **Q5.** D25, an SL310A at 2.5 A, drops about 0.6 V: 1.5 W in an SMA, about 110 K over its air. Q5, a P-FET with its drain to the feed, source to the load and gate to ground through 10 k, clamped by a 15 V zener, dissipates 0.13 W and still blocks a reversed feed.
+- **The 33 R.** With the boards side by side (D-724), the host SPI leaves the carrier on a 16-way ribbon instead of a stacked socket. The resistors damp its 2 ns edges.
+
+**Confirm (R11).**
+- The kit's draw and the levels of its dimming input: CK32, on the bench before the board is ordered.
+- The ME817EV's 0.35 A.
+- F1's derating at 70 C.
+- The consumer boards' 70 C ratings.
+
+**What follows.**
+- icu_channels gains IC26.
+- Sheet rev 1.00 gains Q5, R48, D28, R49, R50, J7 and R51-R53 (106 parts; ERC 0; check.py 98 checks, 0 mismatches).
+- du_assembly gains the vents, the antenna on the right wall, and the J2 / J6 / J7 headers with their leads.
+- Y120's firmware drives BL_PWM and BL_ON from the level, and steps the backlight down on the die temperature (tempmon)."

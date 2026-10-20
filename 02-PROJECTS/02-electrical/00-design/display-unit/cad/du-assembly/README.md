@@ -49,8 +49,13 @@ plugs, a nonsense wall. The report is `display-unit/data/du-assembly-report.json
   is what Y121 lays out to.
 - **The plugs** are vertical under a hood (D-743). A right-angle header's wires need about 20 mm beside the
   board to turn, which would have made the box about 359 wide or about 162 tall.
-- **The radio**: the XIAO's FPC antenna sits on the lid's inside above the carrier, the boards' depth clear of
-  the display's metal back. Y119 checks it against the walls.
+- **The radio**: the XIAO's FPC antenna stands on the case's right wall inside, edge-on to the boards, 11 mm
+  from the LVDS converter (Y119, D-745; on the lid it sat 1 mm over the Teensy).
+- **The heat** (Y119, D-745): 31 W inside at the kit's worst draw takes the sealed box to 75 C in a 50 C dash.
+  Fifteen hidden slots in the top wall and fifteen in the bottom wall, behind the tray, make a chimney (68 C).
+  The firmware's thermal dimming holds it at 63 C.
+- **The carrier's small headers**: J2 (the kit's 12 V), J6 (the bridge's 5 V) and J7 (the kit's dimming), with
+  their leads under the lid.
 
 ## Confirm (R11)
 

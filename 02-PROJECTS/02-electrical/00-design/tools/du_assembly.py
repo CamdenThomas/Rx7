@@ -204,7 +204,8 @@ PARTS = {
                 ("CTP 10-pin x 3", 80.0, 93.0, 126.0, 97.5, 2.0, "ffcconn"), ("TS CTP 10-pin", 148.0, 93.0, 158.0, 97.5, 2.0, "ffcconn")],
     "HDMI bridge": [("HDMI type-A receptacle (Molex 2086581001)", 15.5, 52.0, 30.5, 63.0, 6.1, "hdmi"),
                     ("FH12-50S (the RGB FFC from CN1)", -0.5, 16.0, 5.0, 46.0, 2.3, "ffcconn"),
-                    ("TFP410 (HTQFP-64)", 17.0, 22.0, 29.0, 34.0, 1.2, "chip"), ("AP2112K-3.3", 35.0, 10.0, 38.0, 13.0, 1.1, "chip")],
+                    ("TFP410 (HTQFP-64)", 17.0, 22.0, 29.0, 34.0, 1.2, "chip"), ("AP2112K-3.3", 35.0, 10.0, 38.0, 13.0, 1.1, "chip"),
+                    ("J3 5 V in (JST XH 2-way)", 36.0, 45.0, 43.5, 50.75, 7.0, "header")],
     "scaler": [("HDMI type-A receptacle", 15.5, -1.0, 30.5, 10.5, 6.1, "hdmi"), ("USB-A", 40.0, -1.0, 54.5, 13.0, 6.6, "usba"),
                ("micro-SD slot", 60.0, 2.0, 74.0, 17.0, 2.0, "switch"), ("DC jack 5.5 / 2.1", 96.0, 2.0, 107.5, 16.0, 11.0, "jack"),
                ("scaler (QFP-128) and its heatsink", 42.0, 22.0, 56.0, 36.0, 7.0, "heatsink"),
@@ -278,6 +279,10 @@ def carrier(P, D):
     out.append(_item("TCAN1042 CAN transceiver", blk(to, 40.0, 8.0, 45.0, 14.0, 0.0, 1.75), "part", "chip"))
     out.append(_item("LSM6DSOX IMU board (Adafruit 4517)", blk(to, 48.0, 30.0, 73.4, 47.8, 0.0, 4.0), "part", "board"))
     out.append(_item("host header to the ME817EV's CN8 (2 x 8 box header)", blk(to, 6.0, 30.0, 31.4, 39.0, 0.0, 9.0), "part", "header"))
+    for (ref, x0, z0, w, h, ht) in P["CARRIER_PLUGS"]:
+        what = {"J2": "the kit's 12 V, Micro-Fit 43045-0212", "J6": "the bridge's 5 V, JST XH 2-way",
+                "J7": "the kit's dimming and enable, JST XH 3-way"}[ref]
+        out.append(_item("%s %s" % (ref, what), blk(to, x0, z0, x0 + w, z0 + h, 0.0, ht), "part", "header"))
     for i, (hx, hz) in enumerate(P["HEADERS"]):
         key = "BC"[i]
         hdr = blk(to, hx - 5.1, hz - 10.95, hx + 5.1, hz + 10.95, 0.0, P["HEADER_H"])
@@ -323,12 +328,30 @@ def leads(P, D):
                                         flat_ribbon([V(lv.x, gap, D.dz0 + 7.0), V(lv.x, lv.y, D.dz0 + 7.0)], 27.0)]),
                      "cable", "ffc"))
     # the scaler's 12 V feed (switched on the carrier, D-268) to its DC jack, and the host ribbon to CN8
+    pl = {r[0]: r for r in P["CARRIER_PLUGS"]}
+
+    def plug_top(ref):
+        r = pl[ref]
+        return car(r[1] + r[3] / 2.0, r[2] + r[4] / 2.0, r[5])
+    run = D.yl0 - 2.5                                           # the leads' level, under the lid
     j = at("scaler", 101.75, 9.0, 5.5)
-    s0 = car(60.0, 72.0, 2.0)
-    for dxw in (-1.0, 1.0):
-        out.append(_item("scaler 12 V feed wire", tube([V(s0.x + dxw, s0.y, s0.z), V(s0.x + dxw, D.yb1 + 9.0, s0.z),
-                                                        V(j.x + dxw, D.yb1 + 9.0, j.z - 10.0), V(j.x + dxw, j.y + 5.5, j.z - 7.0)], 0.6),
-                         "cable", "wire"))
+    s0 = plug_top("J2")
+    for dxw, col in ((-1.0, "wire"), (1.0, "wire_black")):
+        out.append(_item("the kit's 12 V lead (J2 to the scaler's DC jack)", tube(
+            [V(s0.x + dxw, s0.y, s0.z), V(s0.x + dxw, run, s0.z), V(j.x + dxw, run, s0.z), V(j.x + dxw, run, j.z - 7.0),
+             V(j.x + dxw, j.y + 5.5, j.z - 7.0)], 0.6), "cable", col))
+    b5 = at("HDMI bridge", 39.75, 47.9, 7.0)
+    s6 = plug_top("J6")
+    for dxw, col in ((-0.6, "wire"), (0.6, "wire_black")):
+        out.append(_item("the bridge's 5 V lead (J6 to its J3)", tube(
+            [V(s6.x + dxw, s6.y, s6.z), V(s6.x + dxw, run - 1.5, s6.z), V(b5.x + dxw, run - 1.5, s6.z),
+             V(b5.x + dxw, run - 1.5, b5.z), V(b5.x + dxw, b5.y, b5.z)], 0.45), "cable", col))
+    bl = at("scaler", 94.0, 42.5, 6.0)
+    s7 = plug_top("J7")
+    for k, (dxw, col) in enumerate(((-1.2, "wire_white"), (0.0, "wire_white"), (1.2, "wire_black"))):
+        out.append(_item("the kit's dimming lead (J7 to its backlight header)", tube(
+            [V(s7.x + dxw, s7.y, s7.z), V(s7.x + dxw, run - 3.0, s7.z), V(s7.x + dxw, run - 3.0, bl.z - 3.0),
+             V(bl.x + dxw, run - 3.0, bl.z - 3.0), V(bl.x + dxw, bl.y, bl.z)], 0.4), "cable", col))
     h0 = car(18.7, 34.5, 9.5)
     h1 = at("ME817EV", 105.75, 50.65, 9.0)
     out.append(_item("host ribbon, 16-way 1.27 mm, the carrier to the ME817EV's CN8",
@@ -342,11 +365,14 @@ def leads(P, D):
                            V(hx0 + 5.5, D.y_back + 4.0, hz1 - 7.0)], P["USB_LEAD_D"] / 2.0), "cable", "cable"))
     # the antenna on the lid's inside above the carrier, its coax to the XIAO's U.FL
     aw, ah = P["ANTENNA"]
-    ax, az = car(55.0, 60.0).x, car(55.0, 60.0).z
-    out.append(_item("XIAO ESP32-C3 FPC antenna on the lid's inside", box(ax - aw / 2, D.yl0 - 0.2, az - ah / 2, ax + aw / 2, D.yl0,
-                                                                         az + ah / 2), "part", "antenna"))
+    xw = D.x1 - P["WALL"]                                       # the right wall's inside
+    az = D.dz0 + P["ANTENNA_Z"]
+    ay = (D.yt1 + D.yl0) / 2.0
+    out.append(_item("XIAO ESP32-C3 FPC antenna on the right wall's inside", box(xw - 0.2, ay - ah / 2, az - aw / 2, xw, ay + ah / 2,
+                                                                               az + aw / 2), "part", "antenna"))
     xc = car(72.0, 72.0, 7.0)
-    out.append(_item("antenna coax (U.FL)", tube([xc, V(xc.x, D.yl0 - 1.5, xc.z), V(ax + aw / 2, D.yl0 - 1.5, az)], 0.55), "cable", "cable"))
+    out.append(_item("antenna coax (U.FL)", tube([xc, V(xc.x, D.yl0 - 1.5, xc.z), V(xw - 1.5, D.yl0 - 1.5, xc.z + 8.0),
+                                                  V(xw - 1.5, ay, az - aw / 2 - 1.0)], 0.55), "cable", "cable"))
     return out
 
 
@@ -405,6 +431,18 @@ def build_case(P, D):
         if w > 40 and h > 40:
             tray = tray.cut(box(D.dx0 + x0 + 14, D.yt0 - 0.1, D.dz0 + z0 + 14, D.dx0 + x0 + w - 14, D.yt1 + 0.1, D.dz0 + z0 + h - 14))
     body = body.fuse(tray)
+    # the hidden vents (D-720, Y119): three rows of five slots in the top wall and the bottom, behind the tray
+    nv, vw, vl = P["VENTS"]
+    rows = 3
+    cols_n = nv // rows
+    gap = (D.CW - 2 * P["WALL"] - 2 * 10.0 - cols_n * vl) / max(cols_n - 1, 1)
+    for r in range(rows):
+        y0 = D.yt1 + 2.0 + r * (vw + 3.0)
+        for c in range(cols_n):
+            x0 = D.x0 + P["WALL"] + 10.0 + c * (vl + gap)
+            for zw in (D.z0, D.z1 - P["WALL"]):
+                body = body.cut(box(x0, y0, zw - 0.1, x0 + vl, y0 + vw, zw + P["WALL"] + 0.1))
+    feats["vents"] = (nv, vw, vl)
     # locating ribs round the display on the tray's front
     for (a0, b0, a1, b1) in ((D.dx0 - 1.6, D.dz0 + 20, D.dx0 - P["DISP_CLR"], D.dz0 + P["DISP_H"] - 20),
                              (D.dx0 + P["DISP_W"] + P["DISP_CLR"], D.dz0 + 20, D.dx0 + P["DISP_W"] + 1.6, D.dz0 + P["DISP_H"] - 20)):

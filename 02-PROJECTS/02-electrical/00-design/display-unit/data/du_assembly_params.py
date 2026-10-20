@@ -94,8 +94,16 @@ TABLE = [
     ("INSERT_D", 4.0, "mm", "an M3 heat-set insert's bore (P179)", ""),
     ("INSERT_L", 5.7, "mm", "its length", ""),
     # ------------------------------------------------------------------------------- the radio --
-    ("ANTENNA", (24.0, 14.0), "mm", "the XIAO ESP32-C3's FPC antenna, stuck to the rear lid's inside above the carrier, "
-     "clear of the display's metal back by the boards' depth", "the antenna bought"),
+    ("ANTENNA", (24.0, 14.0), "mm", "the XIAO ESP32-C3's FPC antenna, stuck to the case's right wall inside above the "
+     "carrier, edge-on to the boards and the panel's back (Y119: over the Teensy it sat 1 mm from metal)", "the antenna bought"),
+    ("ANTENNA_Z", 104.0, "mm", "its centre up the right wall, in the display's frame", ""),
+    # ------------------------------------------------------------------------------- the vents --
+    ("VENTS", (15, 2.5, 50.0), "mm", "slots in the case's top wall and the same in its bottom wall, a chimney through the "
+     "boards' compartment behind the tray (D-720): count (three rows of five), width, length - hidden in the binnacle's "
+     "surround, nothing shows (Y119)", "a trial print"),
+    ("CARRIER_PLUGS", (("J2", 54.0, 18.0, 6.6, 9.6, 9.4), ("J6", 66.0, 20.0, 7.5, 5.75, 7.0), ("J7", 34.0, 42.0, 10.0, 5.75, 7.0)),
+     "mm", "the carrier's three small headers (Y118, Y119): ref, x0, z0 from its bottom-left, across, up, height - J2 the "
+     "kit's 12 V (2-way Micro-Fit), J6 the bridge's 5 V and J7 the kit's dimming (JST XH)", "Y121"),
 ]
 
 P = {name: value for (name, value, unit, what, confirm) in TABLE}

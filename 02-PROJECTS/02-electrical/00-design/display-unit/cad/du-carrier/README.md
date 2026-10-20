@@ -7,7 +7,12 @@
 > - **J2**, the kit's switched 12 V, is a 2-way Micro-Fit (43045-0212). **J4**, to the ME817EV's CN8, is a 2 x 8 box header for a 16-way ribbon. **J6** (new) gives the HDMI bridge its 5 V on a JST XH 2-way.
 > - SW1, the old page button's socket, is not fitted (D-580); its pull-up and debounce stay as the spare input IC22. The Teensy's own micro-B carries updates to the hub (IC25, D-725). The AEM gauge never touched this board.
 >
-> ERC 0 / 0; `check.py --board du-carrier` 94 checks, 0 mismatches. What follows is rev 0.07's history.
+> - **Y119's paper verification (D-745, `tools/du_verify.py`) added:**
+>   - Q5, a P-FET, in place of D25, which would have dropped 1.5 W at 2.5 A.
+>   - J7, the kit's backlight dimming and enable from Teensy 2 / 14 (IC26), because the BT817's own PWM reaches no panel in this chain.
+>   - 33 R on the SPI lines that now leave on a ribbon.
+>
+> ERC 0 / 0; `check.py --board du-carrier` 98 checks, 0 mismatches (106 parts). What follows is rev 0.07's history.
 
 *Rev 2026-10-14 (sheet and board rev 0.07 - Y63, the one DRC connector, D-587 / D-590; rev 0.06 was Y44's fix pass, D-549; 0.05 Y44's one value, 0.04 Y42, 0.03 2026-10-09) · owns: what this KiCad project is for, what it
 may claim, and how to start. The board's design is `../../../../data/icu_channels.csv` — that is the

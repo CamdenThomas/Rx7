@@ -106,10 +106,11 @@ EXPECT = {
         "IC14": ["IC14_ADC"],
         "IC15": [],
         "IC16": [("CAN_TXD", "U3.TXD"), ("CAN_RXD", "U3.RXD"), ("CAN_STB", "U3.STB")],
-        "IC21": [("SPI_CS", "J4.QSPI_CS"), ("SPI_MOSI", "J4.QSPI_IO0"), ("SPI_MISO", "J4.QSPI_IO1"),
+        "IC21": [("SPI_CS", "J4.QSPI_CS"), ("SPI_MOSI", "J4.QSPI_IO0"), ("SPI_MISO", "J4.QSPI_IO1"),   # through 33 R since D-745
                  ("SPI_SCK", "J4.QSPI_SCK"), ("BT817_PD", "J4.PD"), ("BT817_INT", "J4.INT"),
                  ("BT_IO2", "J4.QSPI_IO2"), ("BT_IO3", "J4.QSPI_IO3")],
         "IC22": ["PAGE_BTN"],
+        "IC26": [("BL_PWM", "J7#1"), ("BL_ON", "J7#2")],      # Y119 (D-745): the kit's backlight dimming and enable
         "IC23": [("I2C_SDA", "U7.SDA"), ("I2C_SCL", "U7.SCL"), ("IMU_INT", "U7.INT1")],
         # The record's "RX 7" is the Teensy's receive pin, fed by the radio's TX: the sheet
         # names a UART net by its driver, so pin 7 is RADIO_TX and must land on the XIAO's TX.

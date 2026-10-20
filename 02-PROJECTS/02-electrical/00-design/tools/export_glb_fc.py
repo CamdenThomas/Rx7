@@ -73,6 +73,8 @@ UNIT_COLOURS = [
     ("bracket", (0.78, 0.79, 0.80, 1.0), 0.9, 0.35, {"name": "brushed", "mm": 25.0}),  # bent aluminium (D-712)
     ("ghost", (0.55, 0.60, 0.68, 0.18), 0.0, 0.5),        # a reference part, not this unit's
     ("wire", (0.75, 0.15, 0.12, 1.0), 0.0, 0.5),          # loose single wires
+    ("wire_black", (0.06, 0.06, 0.06, 1.0), 0.0, 0.5),    # a lead's return
+    ("wire_white", (0.85, 0.85, 0.82, 1.0), 0.0, 0.5),    # a lead's signal
     ("ffc", (0.85, 0.62, 0.25, 1.0), 0.0, 0.4),           # a flat-flex's polyimide
     ("charger", (0.07, 0.30, 0.17, 1.0), 0.0, 0.55),      # a bought module's board
     ("chip", (0.05, 0.05, 0.06, 1.0), 0.0, 0.45),         # an IC's moulded body, an inductor
@@ -91,7 +93,7 @@ COLOUR_OF = {"knob": "face", "cap": "face", "bezel": "face", "rocker": "face", "
              "glass": "screen", "chip": "chip", "ffcconn": "blacknylon", "header": "blacknylon", "nylon": "blacknylon",
              "usbc": "metal", "usba": "metal", "hdmi": "metal", "jack": "chip", "heatsink": "chip", "bt817": "board",
              "scaler": "board", "cap": "metal", "ribbon": "ribbon", "antenna": "ffc", "dt": "connector",
-             "panel": "panel"}
+             "panel": "panel", "wire_black": "wire_black", "wire_white": "wire_white"}
 
 
 def unit_colour(name):
