@@ -1,0 +1,3 @@
+refs,qty,value,footprint,mpn,supplier,supplier_pn,record_part,status
+J1,1,USB-C front - GCT USB4120-03-C,cu-pocket-board:USB_C_Receptacle_GCT_USB4120_Vertical_Placeholder,USB4120-03-C,Digi-Key,,P279,confirm
+J2,1,six wires to the face board's end,cu-pocket-board:WirePads_2x3_Strip_Back,no part: six pads; six 28 AWG wires to the face board (P279),Digi-Key,,P279,confirm

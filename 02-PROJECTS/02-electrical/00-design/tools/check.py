@@ -184,7 +184,7 @@ BOARDS = {
     # (the plate's keys and the stick are reached through it, not drawn here).
     # Y99 (D-718): the plate header J3 is gone; the lights are held to panel_lights, the screen's lines to its flex
     "cu-face-board": dict(sch="control-unit/cad/cu-face-board/cu-face-board.kicad_sch", ribbon="J1", matrix=True,
-                          lights=("U2", "panel_lights.csv")),
+                          lights=("U2", "panel_lights.csv"), pockets=True),
     # The upper connector board (Y15) was retired by D-582: its conductors are DP-DCU 26-47.
     # The left plate (Y21, D-492): J1 its cable header, DP-DCU-E pin for pin; the keys a DP-DCU-E
     # cavity names, on their rows and columns through their diodes; the stick on panel_ribbon 1, 17-20.
@@ -192,7 +192,8 @@ BOARDS = {
     # The CUR board (Y71, D-615): J1 the pigtail's pads, DP-CUR pin for pin - 1-4 the CU's I2C link, 5-9 the winks'
     # and the hazard's lines (check_winks, held to the DP-CUR cavities whose lands_on name J1's pins).
     # The USB-C pocket board (Y99, D-719): the pocket's socket J1 straight through to the cable's J2, pin for pin.
-    "cu-pocket-board": dict(sch="control-unit/cad/cu-pocket-board/cu-pocket-board.kicad_sch", passthrough=("J1", "J2")),
+    # Y143 (D-738): the strip carries the socket alone, its six lines on six wire pads
+    "cu-pocket-board": dict(sch="control-unit/cad/cu-pocket-board/cu-pocket-board.kicad_sch", strip=("J1", "J2")),
     "cur-board": dict(sch="control-unit/control-unit-remote/cad/cur-board/cur-board.kicad_sch", cur_link=("DP-CUR", "J1"),
                        winks=("DP-CUR", "J1")),
 }
@@ -1071,6 +1072,9 @@ def check_panel(rep, nl, cfg, ribbon, cavities=()):
     for ref in nl.comps:
         if prefix(ref) != "D" or len(nl.pins.get(ref, {})) != 2:
             continue
+        if not any(re.match(r"ROW\d$", bare(nl.net(ref, n) or "")) or re.match(r"COL\d$", bare(nl.net(ref, n) or ""))
+                   for n in nl.pins[ref]) and any(bare(nl.net(ref, n) or "") == "GND" for n in nl.pins[ref]):
+            continue                    # a clamp to ground (the pockets' TVS, D-738), not a matrix diode
         knum = [n for n, (pn, _t) in nl.pins[ref].items() if pn == "K"]
         anum = [n for n, (pn, _t) in nl.pins[ref].items() if pn == "A"]
         if not knum or not anum:
@@ -1175,6 +1179,67 @@ def check_passthrough(rep, nl, cfg):
         rep.bad(a, "A5/B5", "CC1 and CC2 apart", "joined")
 
 
+# The pocket strip's six wire pads (D-738): pad -> the socket's pins of that line, and the two CC lines apart
+STRIP_LINES = {"1": ("VBUS", ("A4", "A9", "B4", "B9")), "2": ("GND", ("A1", "A12", "B1", "B12", "SH")),
+               "3": ("CC1", ("A5",)), "4": ("CC2", ("B5",)), "5": ("D+", ("A6", "B6")), "6": ("D-", ("A7", "B7"))}
+
+
+def check_strip(rep, nl, cfg):
+    """The USB-C pocket strip (Y143, D-738): the socket alone, each of its lines on the wire pad of that line, CC1 and
+    CC2 apart, D+ and D- each joining their two rows - the face board's J3 / J4 take the six wires pin for pin."""
+    sock, pads = cfg["strip"]
+    for conn in (sock, pads):
+        if conn not in nl.pins:
+            rep.bad(conn, "-", "the strip's %s" % conn, "no such part on the sheet")
+            return
+    for pad, (line, pins) in sorted(STRIP_LINES.items()):
+        want = nl.net(pads, pad)
+        for pin in pins:
+            got = nl.net(sock, pin)
+            if not want or got != want:
+                rep.bad(sock, pin, "%s, on %s pad %s" % (line, pads, pad), bare(got) if got else "unconnected")
+            else:
+                rep.ok("%s %s on %s %s (%s)" % (sock, pin, pads, pad, line))
+    if nl.net(sock, "A5") and nl.net(sock, "A5") == nl.net(sock, "B5"):
+        rep.bad(sock, "A5/B5", "CC1 and CC2 apart on the strip", "joined")
+
+
+# The face board's pocket ends (D-738, D-740): (strip pads, lead pads, ESD clamp, TVS, cap, glow LED, light channel,
+# the lead's pins for (VBUS, GND, CC1, CC2, D+, D-) - a CC pin may repeat when the lead has one CC wire)
+POCKET_ENDS = [("J3", "J5", "U3", "D9", "C7", "LED17", "LED_OUT14", ("1", "2", "3", "3", "4", "5")),
+               ("J4", "J6", "U4", "D10", "C8", "LED18", "LED_OUT15", ("1", "2", "3", "4", "5", "6"))]
+
+
+def check_pockets(rep, nl, cfg):
+    """Each pocket's end of the face board (Y143, D-738, D-740): the strip's six wires (VBUS, GND, CC1, CC2, D+, D-)
+    on the soldered lead's pins, pin for pin; D+ / D- on the ESD clamp's IO1 / IO2, its GND on ground; VBUS on the TVS
+    and the cap to ground; the glow LED on its light channel."""
+    for strip, lead, u, tvs, cap, led, ch, lead_pins in POCKET_ENDS:
+        for r in (strip, lead, u, tvs, cap, led):
+            if r not in nl.pins:
+                rep.bad(r, "-", "the pocket end's %s" % r, "no such part on the sheet")
+                return
+        for k, lp in enumerate(lead_pins):
+            a, b = nl.net(strip, str(k + 1)), nl.net(lead, lp)
+            if not a or a != b:
+                rep.bad(lead, lp, "%s pin %d's net" % (strip, k + 1), bare(b) if b else "unconnected")
+            else:
+                rep.ok("%s %d = %s %s (%s)" % (strip, k + 1, lead, lp, bare(a)))
+        checks = [(u, "1", nl.net(strip, "5")), (u, "2", nl.net(strip, "6")), (u, "3", nl.net(strip, "2")),
+                  (tvs, "1", nl.net(strip, "1")), (tvs, "2", nl.net(strip, "2")),
+                  (cap, "1", nl.net(strip, "1")), (cap, "2", nl.net(strip, "2"))]
+        for r, pin, want in checks:
+            got = nl.net(r, pin)
+            if not want or got != want:
+                rep.bad(r, pin, bare(want) if want else "?", bare(got) if got else "unconnected")
+            else:
+                rep.ok("%s %s on %s" % (r, pin, bare(got)))
+        if bare(nl.net(led, "1") or "") != ch:
+            rep.bad(led, "1", ch, bare(nl.net(led, "1") or "unconnected"))
+        else:
+            rep.ok("%s on %s" % (led, ch))
+
+
 def check_plate_board(rep, nl, cfg, cavities, ribbon):
     """The left plate itself (Y21, D-492). Its cable header: DP-DCU-E cavity n on pin n, on the net the
     cavity's src_note panel_ribbon line names, each on a net of its own. Its keys: every key a DP-DCU-E
@@ -1249,6 +1314,9 @@ def check_plate_board(rep, nl, cfg, cavities, ribbon):
     for ref in nl.comps:
         if prefix(ref) != "D" or len(nl.pins.get(ref, {})) != 2:
             continue
+        if not any(re.match(r"ROW\d$", bare(nl.net(ref, n) or "")) or re.match(r"COL\d$", bare(nl.net(ref, n) or ""))
+                   for n in nl.pins[ref]) and any(bare(nl.net(ref, n) or "") == "GND" for n in nl.pins[ref]):
+            continue                    # a clamp to ground (the pockets' TVS, D-738), not a matrix diode
         knum = [n for n, (pn, _t) in nl.pins[ref].items() if pn == "K"]
         anum = [n for n, (pn, _t) in nl.pins[ref].items() if pn == "A"]
         if not knum or not anum:
@@ -1695,6 +1763,10 @@ def main(argv=None):
                 check_lights(rep, nl, cfg)
             if cfg.get("passthrough"):
                 check_passthrough(rep, nl, cfg)
+            if cfg.get("strip"):
+                check_strip(rep, nl, cfg)
+            if cfg.get("pockets"):
+                check_pockets(rep, nl, cfg)
             if cfg.get("can_term"):
                 check_can_term(rep, nl, cfg)
             if cfg.get("relay"):

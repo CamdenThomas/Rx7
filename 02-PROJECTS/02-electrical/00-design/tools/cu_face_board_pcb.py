@@ -38,6 +38,10 @@ def controls():
     return {name: (x + OFF_X, z - OFF_Y) for name, _kind, x, z, _size in m.CONTROLS}
 
 
+POCKET_X = 6.2            # a USB-C pocket's axis on the board (the face's -78.8 / +78.8, cu_assembly_params CONTROLS)
+POCKET_GLOW_Y = 15.5      # below the strip's shadow on the board (its lower edge about 13.6) and inside the pocket (to 16.7)
+
+
 def placement():
     c = controls()
     wl, sl, scr, keys, ck, sr, wr = (c["window switch left"], c["seat knob left"], c["screen"], c["key grid"],
@@ -63,8 +67,12 @@ def placement():
         ("LED3", ck[0] - 6.72, ck[1] + 6.72, 45, "F"), ("LED4", ck[0] - 6.72, ck[1] - 6.72, 135, "F"),
         # the screen's flex, folded back under the panel's right end (SP-8276: 21 beyond the glass)
         ("J2", scr[0] + 15.3, scr[1], 90, "F"),
-        # the pocket glows' leads, at the ends where the pocket boards stand in front of the board
-        ("J3", 6.0, cy, 90, "F"), ("J4", W - 6.0, cy, 270, "F"),
+        # the pockets' ends (D-738, D-740): the strip's six wires on a column of pads at the very end of the front,
+        # beside the strip (which stands in front of the board, 2 mm off it); the soldered lead's pads behind; the glow
+        # LED on the front under the pocket's mouth, below the strip
+        ("J3", 1.45, cy, 0, "F"), ("J4", W - 1.45, cy, 0, "F"),
+        ("J5", 3.2, cy, 0, "B"), ("J6", W - 3.2, cy, 0, "B"),
+        ("LED17", POCKET_X, POCKET_GLOW_Y, 0, "F"), ("LED18", W - POCKET_X, POCKET_GLOW_Y, 0, "F"),
     ]
     for base, (sx, sy) in ((5, sl), (11, sr)):      # the level dots: cool 3, 2, 1, heat 1, 2, 3 (OUT24-35)
         for i, a in enumerate((-75, -55, -38, 38, 55, 75)):    # the concept's 35 eased to 38: clear of the LED pins
@@ -98,8 +106,8 @@ def cfg():
     return dict(name="cu-face-board", cad=CAD, work=os.path.join(SCRATCH, "cu-face-board"), w=W, h=H, corner=1.0, layers=4,
                 planes={}, fixed=placement(), auto_side={}, auto_default="B",
                 default_target=(W / 2, H / 2), holes=[], keepouts=[],
-                texts=[("CU face rev 1.00", 64.0, 17.6, "B", 0.8)],
-                title="CU face board - the controls, lights and screen behind the face (Y102)", rev="1.00", date="2026-10-19",
+                texts=[("CU face rev 1.10", 64.0, 17.6, "B", 0.8)],
+                title="CU face board - the controls, lights and screen behind the face (Y102, Y143)", rev="1.10", date="2026-10-19",
                 comments=["170 x 19.4 behind the 171 x 22 face, held by the encoders' nuts (D-705, D-706)",
                           "Drawn by tools/cu_face_board_pcb.py from the sheet; placeholders confirm (R11)"],
                 passes="12", timeout=1800)

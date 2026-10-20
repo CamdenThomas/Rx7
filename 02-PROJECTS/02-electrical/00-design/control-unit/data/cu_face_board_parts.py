@@ -105,10 +105,34 @@ for i in range(12):
     add("LED%d" % (5 + i), "LED", "APT1608SGC - %s %s (OUT%d)" % (seat, DOTS[i % 6], ch), FP_LED,
         {"1": "LED_OUT%d" % ch, "2": "+5V_PNL"},
         "under the %s seat knob's 1.4 mm level dot, %s (panel_lights OUT%d)" % (seat, DOTS[i % 6], ch), "4 Lights")
-for ref, side, ch in (("J3", "driver", 14), ("J4", "passenger", 15)):
-    add(ref, "Conn_01x02_MountingPin", "%s USB-C pocket glow lead" % side,
-        "Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal", {"1": "+5V_PNL", "2": "LED_OUT%d" % ch, "MP": None},
-        "to the %s pocket board's glow LED (OUT%d, panel_lights): two wires, its anode and the channel's sink" % (side, ch), "4 Lights")
+# ---- the USB-C pockets' ends (D-738, D-740): each pocket's socket is alone on a strip in front of the board; its six
+# wires land on J3 / J4 at the board's end, the protection is here, and the lead is soldered on J5 / J6 behind
+FP_WIRE6 = "cu-face-board:WirePads_1x06_P1.27_SMD"
+for side, s_, n, ch, strip, lead, u, d, c, led in (
+        ("driver", "D", "USBD", 14, "J3", "J5", "U3", "D9", "C7", "LED17"),
+        ("passenger", "P", "USBP", 15, "J4", "J6", "U4", "D10", "C8", "LED18")):
+    cc1, cc2 = ("%s_CC" % n, "%s_CC" % n) if s_ == "D" else ("%s_CC1" % n, "%s_CC2" % n)
+    add(strip, "Conn_01x06", "%s pocket strip - six wires" % side, FP_WIRE6,
+        {"1": n + "_VBUS", "2": "GND", "3": cc1, "4": cc2, "5": n + "_DP", "6": n + "_DN"},
+        "the %s pocket's socket-only strip (P279, D-738): six 28 AWG wires from its back pads - 1 VBUS, 2 GND, 3 CC1, "
+        "4 CC2, 5 D+, 6 D-%s" % (side, "; CC1 and CC2 joined here onto the lead's one CC wire, as a passive extension "
+                                 "does (a 5 A e-marked phone cable may not start - CK31)" if s_ == "D" else ""), "6 Pockets")
+    lead_nets = ({"1": n + "_VBUS", "2": "GND", "3": n + "_CC", "4": n + "_DP", "5": n + "_DN", "6": "GND"} if s_ == "D" else
+                 {"1": n + "_VBUS", "2": "GND", "3": n + "_CC1", "4": n + "_CC2", "5": n + "_DP", "6": n + "_DN"})
+    add(lead, "Conn_01x06", "%s pocket lead - soldered" % side, FP_WIRE6, lead_nets,
+        ("the driver's USB-C cable to the stereo's rear port (P267), cut and soldered (D-740): 1 VBUS, 2 GND, 3 CC, "
+         "4 D+, 5 D- (the pair twisted to within 10 mm), 6 the shield and drain" if s_ == "D" else
+         "the passenger's lead to the PD charger module's output (P268), soldered (D-740): 1 VBUS, 2 GND, 3 CC1, 4 CC2, "
+         "5 D+, 6 D- (the module reads D+ / D- for its legacy modes)"), "6 Pockets")
+    add(u, "TPD2E2U06", "TPD2E2U06DCKR", "Package_TO_SOT_SMD:SOT-323_SC-70", {"1": n + "_DP", "2": n + "_DN", "3": "GND"},
+        "the %s pocket's data pair clamp (TI, 00-CAR S-657), next to the strip's pads (D-738)" % side, "6 Pockets")
+    add(d, "D_TVS_Uni", "SMAJ24A", "Diode_SMD:D_SMA", {"1": n + "_VBUS", "2": "GND"},
+        "VBUS clamp: 24 V stand-off over a 20 V PD contract, 38.9 V clamping under the socket's 48 V (D-738) - confirm the part",
+        "6 Pockets")
+    add(c, "C", "100nF 50V", FP_C, {"1": n + "_VBUS", "2": "GND"}, "VBUS at the pocket's pads", "6 Pockets")
+    add(led, "LED", "APT1608SGC - %s pocket glow (OUT%d)" % (side, ch), FP_LED, {"1": "LED_OUT%d" % ch, "2": "+5V_PNL"},
+        "on the board's front under the %s pocket's mouth, lighting the pocket through its clear trim ring (panel_lights "
+        "OUT%d, D-738)" % (side, ch), "4 Lights")
 
 # ---- the screen: EastRising ER-TFT1.47A1-1 on its 8-contact flex (P201, SP-8276)
 add("J2", "ER-TFT1.47_FPC", "ER-TFT1.47A1-1 flex, 8-pin 0.5 mm ZIF",

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""cu_bom.py - the CU's three revision B fab BOMs (work row Y102): control-unit/data/<board>-revB-bom.csv.
+"""cu_bom.py - the CU's three fab BOMs (Y102, Y143): control-unit/data/<board>-rev<REV>-bom.csv, the carrier at B, the
+face board and the pocket strip at C.
 
 Owns no fact. Each board's fitted parts come from its part list (control-unit/data/cu_*_parts.py - what its sheet is
 drawn from), grouped by value and footprint. A group's maker part number is, in order: the revision A BOM's for the
@@ -45,7 +46,14 @@ MPN = {
     "B560C 60V 5A catch": ("B560C-13-F", "P170"), "SMAJ40A  confirm": ("SMAJ40A", "P170"),
     "PTC 0.5A hold 1206 - confirm": ("1206L050YR", "P170"), "6.8u  Isat >= 7 A - confirm": ("XAL7030-682MEC", "P170"),
     "glow lead from the face board": ("no part on this board: two 28 AWG wires to a JST SH plug, SHR-02V-S-B with SSH-003T-P0.2 contacts - confirm", "P279"),
+    # the pockets' wire pads (D-738, D-740): copper on the board, no part; what is soldered to them is its own row
+    "driver pocket strip - six wires": ("no part: six pads; six 28 AWG wires, about 15 mm, from the strip (P279)", "P279"),
+    "passenger pocket strip - six wires": ("no part: six pads; six 28 AWG wires, about 15 mm, from the strip (P279)", "P279"),
+    "driver pocket lead - soldered": ("no part: six pads; the stereo's USB-C cable soldered on (P267)", "P267"),
+    "passenger pocket lead - soldered": ("no part: six pads; the PD charger's lead soldered on (P268)", "P268"),
+    "six wires to the face board's end": ("no part: six pads; six 28 AWG wires to the face board (P279)", "P279"),
 }
+REV = {"cu-carrier": "B", "cu-face-board": "C", "cu-pocket-board": "C"}      # the boards' current fab revisions
 PREFIX_PART = {"key - ": ("TLL62BGV", "P272"), "APT1608SGC": ("APT1608SGC", "P192"),
                "driver USB-C pocket glow lead": ("SM02B-SRSS-TB(LF)(SN)", "P192"),
                "passenger USB-C pocket glow lead": ("SM02B-SRSS-TB(LF)(SN)", "P192")}
@@ -126,7 +134,7 @@ def bom(board, parts):
             unnamed.append(mpn)
         rows.append({"refs": ",".join(refs), "qty": len(refs), "value": value, "footprint": fp, "mpn": mpn,
                      "supplier": supplier, "supplier_pn": "", "record_part": part, "status": status})
-    out = os.path.join(DATA, board + "-revB-bom.csv")
+    out = os.path.join(DATA, "%s-rev%s-bom.csv" % (board, REV[board]))
     with open(out, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()), lineterminator="\n")
         w.writeheader()

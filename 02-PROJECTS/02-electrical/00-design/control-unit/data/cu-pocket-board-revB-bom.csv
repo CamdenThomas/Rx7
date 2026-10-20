@@ -1,8 +1,0 @@
-refs,qty,value,footprint,mpn,supplier,supplier_pn,record_part,status
-C1,1,100nF 50V,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,Digi-Key,,P279,confirm
-D1,1,SMAJ24A,Diode_SMD:D_SMA,SMAJ24A,Digi-Key,,P279,confirm
-J2,1,USB-C back - GCT USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,USB4105-GF-A,Digi-Key,,P279,confirm
-J1,1,USB-C front - GCT USB4120-03-C,cu-pocket-board:USB_C_Receptacle_GCT_USB4120_Vertical_Placeholder,USB4120-03-C,Digi-Key,,P279,confirm
-J3,1,glow lead from the face board,Connector_PinHeader_1.27mm:PinHeader_1x02_P1.27mm_Vertical_SMD_Pin1Left,"no part on this board: two 28 AWG wires to a JST SH plug, SHR-02V-S-B with SSH-003T-P0.2 contacts - confirm",Digi-Key,,P279,confirm
-LED1,1,APT1608SGC - pocket glow,LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
-U1,1,TPD2E2U06DCKR,Package_TO_SOT_SMD:SOT-323_SC-70,TPD2E2U06DCKR,Digi-Key,,P279,confirm

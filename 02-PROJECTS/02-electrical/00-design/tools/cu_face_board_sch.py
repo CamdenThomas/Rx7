@@ -39,9 +39,12 @@ GROUPS = [
     ("3 Knobs", "The knobs - PEC11R centre with push, two PEL12S lit seat knobs (D-713, D-718)", [
         "Commons on GND; the seat knobs' shaft LEDs on OUT17 / OUT18."]),
     ("4 Lights", "U2 IS31FL3236A at 0x3C - the face's lights (panel_lights)", [
-        "28 lit channels at 7.6 mA, anodes on +5V_PNL: the ring OUT10-13, the level dots OUT24-35, the pocket glows OUT14 / 15 on J3 / J4."]),
+        "28 lit channels at 7.6 mA, anodes on +5V_PNL: the ring OUT10-13, the level dots OUT24-35, the pocket glows OUT14 / 15 (LED17 / 18)."]),
     ("5 Screen", "The screen - ER-TFT1.47A1-1 on its 8-contact flex (00-CAR SP-8276)", [
         "VDD 3.3 V; SPI from the ribbon; the backlight (60 mA max) through Q1 and R4 from +5V_PNL, switched by OUT36."]),
+    ("6 Pockets", "The USB-C pockets' ends - the strips' wires in, the protection, the leads soldered out (D-738, D-740)", [
+        "J3 / J4 the six wires from each socket-only strip; J5 the driver's cable to the stereo, J6 the passenger's lead to",
+        "the PD charger. D+ / D- on a TPD2E2U06, VBUS on an SMAJ24A; the driver's CC1 / CC2 joined onto the cable's CC."]),
 ]
 
 
@@ -77,6 +80,10 @@ def symbols():
     syms["Conn_01x02_MountingPin"] = lib_symbol(KS + "Connector_Generic_MountingPin.kicad_sym", "Conn_01x02_MountingPin")
     syms["SW_Push_LED"] = lib_symbol(KS + "Switch.kicad_sym", "SW_Push_LED")
     syms["Q_PMOS_GSD"] = G.lib_from_file(CARRIER_SYM)["Q_PMOS_GSD"]
+    syms["D_TVS_Uni"] = G.lib_from_file(CARRIER_SYM)["D_TVS_Uni"]
+    syms["Conn_01x06"] = lib_symbol(KS + "Connector_Generic.kicad_sym", "Conn_01x06")
+    syms["TPD2E2U06"] = custom("TPD2E2U06", "U", "TI TPD2E2U06 two-channel ESD clamp, SC-70 (DCK): 1 IO1, 2 IO2, 3 GND (00-CAR S-657)",
+                               5.08, 2.54, [(-7.62, 1.27, 0, "IO1", "1"), (-7.62, -1.27, 0, "IO2", "2"), (7.62, 0, 180, "GND", "3")])
     syms["ENCODER_PUSH"] = custom(
         "ENCODER_PUSH", "SW", "Quadrature encoder with push, pads as the PEC11R footprint: 1 A, 2 C (common), 3 B, S1 / S2 the push",
         5.08, 5.08, [(-7.62, 2.54, 0, "A", "1"), (-7.62, 0, 0, "C", "2"), (-7.62, -2.54, 0, "B", "3"),
@@ -158,6 +165,24 @@ def pel12s_fp():
                       "which was not read. No 3D model", (13.2, 12.4), pads, crtyd=(15.4, 17.2))
 
 
+def wire_pads_fp():
+    """Six SMD pads on 1.27 for wires soldered straight to the board (D-738, D-740): 0.8 x 1.8, a row along y."""
+    n = "WirePads_1x06_P1.27_SMD"
+    pads = ['\t(pad "%d" smd roundrect (at 0 %s) (size 1.8 0.8) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.25) (uuid "%s"))'
+            % (i + 1, fmt(-3.175 + 1.27 * i), uid("%s.%d" % (n, i))) for i in range(6)]
+    lines = [
+        '(footprint "%s"\n\t(version 20260206)\n\t(generator "rx7-y143")\n\t(layer "F.Cu")' % n,
+        '\t(descr "Six SMD pads, 0.8 x 1.8 on 1.27, for 28 AWG wires soldered on (the USB-C pockets, D-738 / D-740). Pin 1 at -y")',
+        '\t(tags "wire pads solder")',
+        '\t(property "Reference" "REF**" (at -1.8 -4.4 0) (layer "F.Fab") (uuid "%s") (effects (font (size 0.6 0.6) (thickness 0.1))))' % uid(n + "r"),
+        '\t(property "Value" "%s" (at 0 4.6 0) (layer "F.Fab") (uuid "%s") (effects (font (size 0.6 0.6) (thickness 0.1))))' % (n, uid(n + "v")),
+        '\t(attr smd)',
+        '\t(fp_rect (start -1.15 -4.0) (end 1.15 4.0) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "%s"))' % uid(n + "cy"),
+        '\t(fp_circle (center -1.4 -3.175) (end -1.25 -3.175) (stroke (width 0.1) (type solid)) (fill yes) (layer "F.Fab") (uuid "%s"))' % uid(n + "p1"),
+    ] + pads + [")\n"]
+    return "\n".join(lines)
+
+
 def main():
     spec = importlib.util.spec_from_file_location("cu_face_board_parts", PARTS)
     m = importlib.util.module_from_spec(spec)
@@ -167,7 +192,8 @@ def main():
     by_number(syms, parts)
     with open(os.path.join(CAD, NAME + ".kicad_sym"), "w", encoding="utf-8") as f:
         f.write(G.sym_lib_text(syms))
-    for fname, text in (("SW_APEM_TLL62_LED_Placeholder", key_fp()), ("RotaryEncoder_Bourns_PEL12S-4xxxG_Placeholder", pel12s_fp())):
+    for fname, text in (("SW_APEM_TLL62_LED_Placeholder", key_fp()), ("RotaryEncoder_Bourns_PEL12S-4xxxG_Placeholder", pel12s_fp()),
+                        ("WirePads_1x06_P1.27_SMD", wire_pads_fp())):
         with open(os.path.join(CAD, NAME + ".pretty", fname + ".kicad_mod"), "w", encoding="utf-8") as f:
             f.write(text)
     sh = G.Sheet(NAME, ROOT_UUID, "A1", "CU face board - the keys, knobs, lights and screen behind the face (Y99)", REV, DATE, [

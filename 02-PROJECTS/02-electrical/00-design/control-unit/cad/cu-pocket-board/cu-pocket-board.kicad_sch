@@ -5,172 +5,17 @@
 	(uuid "3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07")
 	(paper "A4")
 	(title_block
-		(title "CU USB-C pocket board - one design, built twice (Y99)")
+		(title "CU USB-C pocket strip - one design, built twice (Y143)")
 		(date "2026-10-19")
-		(rev "1.00")
+		(rev "2.00")
 		(company "RX-7 FB electrical build")
 		(comment 1 "Drawn by tools/cu_pocket_sch.py from control-unit/data/cu_pocket_board_parts.py - edit the list, never this sheet.")
-		(comment 2 "D-719: a GCT USB4120 in the pocket, tilted 30 degrees; a USB4105 behind for the cable. P279.")
-		(comment 3 "Pass-through: the stereo (driver) or the charger (passenger) negotiates as if plugged in itself.")
+		(comment 2 "D-738: the GCT USB4120 alone on a 12 x 7 strip, tilted 30 degrees; six wires to the face board's end. P279.")
+		(comment 3 "D-740: the protection, the glow and the soldered lead are on the face board (J3 / J4, J5 / J6 there).")
 		(comment 4 "R11: the USB4120's land pattern is a placeholder - confirm on GCT's recommended layout.")
 	)
 	(lib_symbols
-		(symbol "cu-pocket-board:C"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0.254)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "C"
-			(at 0.635 2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C"
-			(at 0.635 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 0.9652 -3.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "cap capacitor"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "C_0_1"
-			(polyline
-				(pts
-					(xy -2.032 0.762) (xy 2.032 0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.032 -0.762) (xy 2.032 -0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "C_1_1"
-			(pin passive line
-				(at 0 3.81 270)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -3.81 90)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
-		(symbol "cu-pocket-board:Conn_01x02"
+		(symbol "cu-pocket-board:Conn_01x06"
 		(pin_names
 			(offset 1.016)
 			(hide yes)
@@ -181,7 +26,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at 0 2.54 0)
+			(at 0 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -190,8 +35,8 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02"
-			(at 0 -5.08 0)
+		(property "Value" "Conn_01x06"
+			(at 0 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -222,7 +67,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -255,16 +100,38 @@
 				)
 			)
 		)
-		(symbol "Conn_01x02_1_1"
+		(symbol "Conn_01x06_1_1"
 			(rectangle
-				(start -1.27 1.27)
-				(end 1.27 -3.81)
+				(start -1.27 6.35)
+				(end 1.27 -8.89)
 				(stroke
 					(width 0.254)
 					(type default)
 				)
 				(fill
 					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(rectangle
@@ -289,8 +156,30 @@
 					(type none)
 				)
 			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -7.493)
+				(end 0 -7.747)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(pin passive line
-				(at -5.08 0 0)
+				(at -5.08 5.08 0)
 				(length 3.81)
 				(name "Pin_1"
 					(effects
@@ -308,7 +197,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -2.54 0)
+				(at -5.08 2.54 0)
 				(length 3.81)
 				(name "Pin_2"
 					(effects
@@ -325,10 +214,81 @@
 					)
 				)
 			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -7.62 0)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
 		(embedded_fonts no)
 	)
-		(symbol "cu-pocket-board:D_TVS_Uni" (pin_numbers (hide yes)) (pin_names (offset 1.016) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "D" (at 0 2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "D_TVS_Uni" (at 0 -2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Unidirectional transient-voltage-suppression diode: pin 1 the cathode (the banded end), pin 2 the anode" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "diode TVS thyrector" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "D_TVS_Uni_0_1" (polyline (pts (xy -1.27 1.27) (xy -1.27 -1.27) (xy 1.27 0) (xy -1.27 1.27)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 1.778 1.27) (xy 1.27 1.27) (xy 1.27 -1.27) (xy 0.762 -1.27)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -1.27 0) (xy 1.27 0)) (stroke (width 0) (type default)) (fill (type none)))) (symbol "D_TVS_Uni_1_1" (pin passive line (at -3.81 0 0) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at 3.81 0 180) (length 2.54) (name "K" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
 		(symbol "cu-pocket-board:GND"
 		(power global)
 		(pin_numbers
@@ -434,207 +394,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
-		(symbol "cu-pocket-board:LED"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 1.016)
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "D"
-			(at 0 2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 0 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "LED diode"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "LED_0_1"
-			(polyline
-				(pts
-					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.27 0) (xy 1.27 0)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.27 -1.27) (xy -1.27 1.27)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "LED_1_1"
-			(pin passive line
-				(at -3.81 0 0)
-				(length 2.54)
-				(name "K"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 3.81 0 180)
-				(length 2.54)
-				(name "A"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -760,23 +519,6 @@
 		)
 		(embedded_fonts no)
 	)
-		(symbol "cu-pocket-board:TPD2E2U06"
-			(pin_names (offset 1.016))
-			(exclude_from_sim no) (in_bom yes) (on_board yes)
-			(property "Reference" "U" (at 0 3.81 0) (effects (font (size 1.27 1.27))))
-			(property "Value" "TPD2E2U06" (at 0 -3.81 0) (effects (font (size 1.27 1.27))))
-			(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-			(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-			(property "Description" "TI TPD2E2U06 two-channel ESD clamp, SC-70 (DCK): 1 IO1, 2 IO2, 3 GND (00-CAR S-657)" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-			(symbol "TPD2E2U06_0_1"
-				(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
-			)
-			(symbol "TPD2E2U06_1_1"
-				(pin passive line (at -7.62 1.27 0) (length 2.54) (name "IO1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
-				(pin passive line (at -7.62 -1.27 0) (length 2.54) (name "IO2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
-				(pin passive line (at 7.62 0 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
-			)
-		)
 		(symbol "cu-pocket-board:USB_C_Receptacle_USB2.0_16P"
 		(pin_names
 			(offset 1.016)
@@ -1491,17 +1233,16 @@
 		(embedded_fonts no)
 	)
 	)
-	(text "THE POCKET'S SOCKET AND THE CABLE'S SOCKET - EVERY LINE STRAIGHT THROUGH" (exclude_from_sim no) (at 25.4 30.48 0) (effects (font (size 2.2 2.2) (bold yes)) (justify left top)) (uuid "a3d23c2f-32f0-5dab-883b-d099eefb306d"))
-	(text "VBUS, GND, CC1 to CC1, CC2 to CC2, D+ and D- (both rows); SBU not carried. The far end - the stereo or the charger -" (exclude_from_sim no) (at 25.4 34.48 0) (effects (font (size 1.4 1.4)) (justify left top)) (uuid "180e4f75-c876-51c6-b447-44fae26f3ce9"))
-	(text "sees the plug as if it were its own (D-719)." (exclude_from_sim no) (at 25.4 37.08 0) (effects (font (size 1.4 1.4)) (justify left top)) (uuid "1d8f8c88-f03b-55fa-917c-e5012665b21a"))
-	(symbol (lib_id "cu-pocket-board:USB_C_Receptacle_USB2.0_16P") (at 38.1 68.58 0) (unit 1) (body_style 1)
+	(text "THE POCKET'S SOCKET ALONE (D-738)" (exclude_from_sim no) (at 25.4 30.48 0) (effects (font (size 2.2 2.2) (bold yes)) (justify left top)) (uuid "2bc742b3-8b8a-57a5-9f98-97eaa50ead00"))
+	(text "VBUS, GND, CC1, CC2, D+ and D- (both rows met here); SBU not carried." (exclude_from_sim no) (at 25.4 34.48 0) (effects (font (size 1.4 1.4)) (justify left top)) (uuid "ae3b5e38-c335-5dd7-bf4d-b060d9474214"))
+	(symbol (lib_id "cu-pocket-board:USB_C_Receptacle_USB2.0_16P") (at 38.1 66.04 0) (unit 1) (body_style 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
 		(uuid "20c7e8cb-c959-5fd5-9a51-e2386173b6c6")
-		(property "Reference" "J1" (at 38.1 51.34 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "USB-C front - GCT USB4120-03-C" (at 38.1 94.04 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "cu-pocket-board:USB_C_Receptacle_GCT_USB4120_Vertical_Placeholder" (at 38.1 68.58 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "https://gct.co/files/drawings/usb4120.pdf" (at 38.1 68.58 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Note" "the pocket's socket: USB 2.0 Type-C, vertical, 6.5 tall (00-CAR SP-8274); 5 A on VBUS, 48 V; the land pattern a PLACEHOLDER from the drawing's figures - confirm on GCT's recommended layout (board 1.00 thick)" (at 38.1 68.58 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Reference" "J1" (at 38.1 48.8 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "USB-C front - GCT USB4120-03-C" (at 38.1 91.5 0) (effects (font (size 1.1 1.1))))
+		(property "Footprint" "cu-pocket-board:USB_C_Receptacle_GCT_USB4120_Vertical_Placeholder" (at 38.1 66.04 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Datasheet" "https://gct.co/files/drawings/usb4120.pdf" (at 38.1 66.04 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Note" "the pocket's socket: USB 2.0 Type-C, vertical, 6.5 tall (00-CAR SP-8274); 5 A on VBUS, 48 V; the land pattern a PLACEHOLDER from the drawing's figures - confirm on GCT's recommended layout (board 1.00 thick)" (at 38.1 66.04 0) (effects (font (size 1.1 1.1)) (hide yes)))
 		(pin "A1" (uuid "f52be911-8a1d-5677-864d-021e17b9fc4f"))
 		(pin "A4" (uuid "bb87b86b-189d-5bcf-97ce-3f63dcc14a78"))
 		(pin "A5" (uuid "e8d864c5-9f18-53ce-816b-b986b3d7854c"))
@@ -1521,269 +1262,117 @@
 		(pin "SH" (uuid "d8cb82e5-6cb1-56a5-bd6c-acda3a6cef99"))
 		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "J1") (unit 1))))
 	)
-	(wire (pts (xy 38.1 91.44) (xy 38.1 93.98)) (stroke (width 0) (type default)) (uuid "a5b892fe-d80e-5700-9084-2c72eeee6018"))
-	(symbol (lib_id "cu-pocket-board:GND") (at 38.1 93.98 0) (unit 1) (body_style 1)
+	(wire (pts (xy 38.1 88.9) (xy 38.1 91.44)) (stroke (width 0) (type default)) (uuid "b23159d3-6bf5-585b-ab8c-5ba34640d45e"))
+	(symbol (lib_id "cu-pocket-board:GND") (at 38.1 91.44 0) (unit 1) (body_style 1)
 		(exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no)
 		(uuid "1e228738-6ff6-5479-a26d-f214d08897c8")
-		(property "Reference" "#PWR001" (at 38.1 93.98 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Value" "GND" (at 38.1 98.48 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "" (at 38.1 93.98 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "" (at 38.1 93.98 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Reference" "#PWR001" (at 38.1 91.44 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Value" "GND" (at 38.1 95.94 0) (effects (font (size 1.1 1.1))))
+		(property "Footprint" "" (at 38.1 91.44 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Datasheet" "" (at 38.1 91.44 0) (effects (font (size 1.1 1.1)) (hide yes)))
 		(pin "1" (uuid "0900e8a6-46cf-5008-b3b7-1f8d9e4f53b6"))
 		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "#PWR001") (unit 1))))
 	)
-	(wire (pts (xy 53.34 53.34) (xy 55.88 53.34)) (stroke (width 0) (type default)) (uuid "0db3e217-e0e2-5e72-8803-a0e120ae1e2a"))
-	(label "VBUS" (at 55.88 53.34 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "705ffdab-a003-5e86-b2b5-6260e6d0ee0e"))
-	(wire (pts (xy 53.34 58.42) (xy 55.88 58.42)) (stroke (width 0) (type default)) (uuid "d06de187-33ac-57ea-86ed-7d90168fdb6b"))
-	(label "CC1" (at 55.88 58.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "45b277ce-7925-538b-bd5b-c6af47f648b1"))
+	(wire (pts (xy 53.34 50.8) (xy 55.88 50.8)) (stroke (width 0) (type default)) (uuid "0669afa1-a71d-5f9e-801d-19d8e98fd992"))
+	(label "VBUS" (at 55.88 50.8 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "78d2ada9-cf01-5299-bd8e-f07171460fe5"))
+	(wire (pts (xy 53.34 55.88) (xy 55.88 55.88)) (stroke (width 0) (type default)) (uuid "25d45957-dfab-5d20-853f-9b5d705b9761"))
+	(label "CC1" (at 55.88 55.88 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3c7fc183-3a7e-505f-a77b-9b14b418b78c"))
+	(wire (pts (xy 53.34 68.58) (xy 55.88 68.58)) (stroke (width 0) (type default)) (uuid "919c5811-128f-5980-bc64-e132af014cdd"))
+	(label "DP" (at 55.88 68.58 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e6871905-3173-5b03-88e9-a48ca1ad7fef"))
+	(wire (pts (xy 53.34 63.5) (xy 55.88 63.5)) (stroke (width 0) (type default)) (uuid "d8a41659-cb88-53a4-9815-e6c0314a498f"))
+	(label "DN" (at 55.88 63.5 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9fee6ce5-95ed-525f-993a-e752cf135e04"))
+	(no_connect (at 53.34 78.74) (uuid "431b22e9-1dd5-5e3e-8433-7fbe647e8776"))
+	(wire (pts (xy 53.34 58.42) (xy 55.88 58.42)) (stroke (width 0) (type default)) (uuid "66b4bade-2382-54b5-bced-c68a369163d2"))
+	(label "CC2" (at 55.88 58.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2e3c99be-0ee9-5921-9a85-54814d451f5d"))
 	(wire (pts (xy 53.34 71.12) (xy 55.88 71.12)) (stroke (width 0) (type default)) (uuid "e5f10ffd-94cb-5a1b-8de0-d728c91d3f4c"))
 	(label "DP" (at 55.88 71.12 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "620bb753-d3cd-55d8-ad3e-59de57f643be"))
-	(wire (pts (xy 53.34 66.04) (xy 55.88 66.04)) (stroke (width 0) (type default)) (uuid "ff7c1bba-892e-5167-a5ad-00505b9247b8"))
-	(label "DN" (at 55.88 66.04 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5251a283-2242-5404-985a-e7cc439b2d2d"))
-	(no_connect (at 53.34 81.28) (uuid "431b22e9-1dd5-5e3e-8433-7fbe647e8776"))
-	(wire (pts (xy 53.34 60.96) (xy 55.88 60.96)) (stroke (width 0) (type default)) (uuid "0d388f08-f216-56e3-a1b9-c9671b1cceaf"))
-	(label "CC2" (at 55.88 60.96 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "63563d46-42e8-56be-81b5-da47a4a6a5b9"))
-	(wire (pts (xy 53.34 73.66) (xy 55.88 73.66)) (stroke (width 0) (type default)) (uuid "3fb75d29-2384-505e-b9f3-0942be83fffe"))
-	(label "DP" (at 55.88 73.66 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2ea04ef2-d263-5f21-83e8-4218cf8e0ef9"))
-	(wire (pts (xy 53.34 68.58) (xy 55.88 68.58)) (stroke (width 0) (type default)) (uuid "aba290b9-c38f-570b-818c-5cc72f925c24"))
-	(label "DN" (at 55.88 68.58 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8d94166b-b1c3-52d0-af83-73e70871f18a"))
-	(no_connect (at 53.34 83.82) (uuid "3ae86916-8387-50c5-ab02-f79cba2922de"))
-	(wire (pts (xy 30.48 91.44) (xy 30.48 93.98)) (stroke (width 0) (type default)) (uuid "a5c9b9b7-aa4b-5879-98fa-93c525c182bb"))
-	(symbol (lib_id "cu-pocket-board:GND") (at 30.48 93.98 0) (unit 1) (body_style 1)
+	(wire (pts (xy 53.34 66.04) (xy 55.88 66.04)) (stroke (width 0) (type default)) (uuid "771fbef5-91b6-59b3-a639-0fc65b88ef5b"))
+	(label "DN" (at 55.88 66.04 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "bf166926-810a-5317-a5b1-42e118e56fa4"))
+	(no_connect (at 53.34 81.28) (uuid "3ae86916-8387-50c5-ab02-f79cba2922de"))
+	(wire (pts (xy 30.48 88.9) (xy 30.48 91.44)) (stroke (width 0) (type default)) (uuid "1fcb8aa6-86b1-5251-88a1-feae91d2f83b"))
+	(symbol (lib_id "cu-pocket-board:GND") (at 30.48 91.44 0) (unit 1) (body_style 1)
 		(exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no)
 		(uuid "9bbf6e73-8853-5cb1-b0b5-bef6dc622982")
-		(property "Reference" "#PWR002" (at 30.48 93.98 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Value" "GND" (at 30.48 98.48 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "" (at 30.48 93.98 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "" (at 30.48 93.98 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Reference" "#PWR002" (at 30.48 91.44 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Value" "GND" (at 30.48 95.94 0) (effects (font (size 1.1 1.1))))
+		(property "Footprint" "" (at 30.48 91.44 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Datasheet" "" (at 30.48 91.44 0) (effects (font (size 1.1 1.1)) (hide yes)))
 		(pin "1" (uuid "c8d0ef50-320d-5574-9e13-121eb10d1131"))
 		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "#PWR002") (unit 1))))
 	)
-	(symbol (lib_id "cu-pocket-board:USB_C_Receptacle_USB2.0_16P") (at 76.2 68.58 0) (unit 1) (body_style 1)
+	(text "SIX WIRES TO THE FACE BOARD'S END" (exclude_from_sim no) (at 110.55 30.48 0) (effects (font (size 2.2 2.2) (bold yes)) (justify left top)) (uuid "ce7c4828-eebc-5a21-a49d-75ad627c5e85"))
+	(text "Pin for pin to J3 / J4 there, where the protection, the glow and the lead are (D-738, D-740)." (exclude_from_sim no) (at 110.55 34.48 0) (effects (font (size 1.4 1.4)) (justify left top)) (uuid "a8105770-5c92-5c40-87fb-6a16cfde2e0d"))
+	(symbol (lib_id "cu-pocket-board:Conn_01x06") (at 142.24 55.88 0) (unit 1) (body_style 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
 		(uuid "e19e1dca-a2a1-54d8-98da-73122197b6cf")
-		(property "Reference" "J2" (at 76.2 51.34 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "USB-C back - GCT USB4105-GF-A" (at 76.2 94.04 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal" (at 76.2 68.58 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "https://gct.co/files/drawings/usb4105.pdf" (at 76.2 68.58 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Note" "the cable's socket: the driver's board to the stereo's rear USB-C (P267), the passenger's to the charger module (P268) - a short C-to-C lead either way; KiCad's footprint and model from GCT's drawing" (at 76.2 68.58 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(pin "A1" (uuid "a892ec95-d21e-5568-89bd-dee14aa9d465"))
-		(pin "A4" (uuid "0a86fbee-d2f0-5790-8f1e-852a1864cf55"))
-		(pin "A5" (uuid "802e3206-6fde-533f-adb0-fccb47468c6d"))
-		(pin "A6" (uuid "f841f913-9c5e-5168-a6d5-f67747d5db35"))
-		(pin "A7" (uuid "ec6542c8-6982-5b64-a48b-bc0c7ce9e723"))
-		(pin "A8" (uuid "1d87d21c-b660-5e21-9d81-54b05b264a2f"))
-		(pin "A9" (uuid "bb493dfd-efae-5ab5-a8da-5ca7d271f7b9"))
-		(pin "A12" (uuid "ef82fa03-7785-52ee-88be-a02c702b0303"))
-		(pin "B1" (uuid "00b70b70-3df9-5de6-b27d-7bcbee38c53d"))
-		(pin "B4" (uuid "0199cfac-c09c-5323-a2c9-73ffc8a0b013"))
-		(pin "B5" (uuid "661191f9-dcc6-51df-963c-c90a895536f4"))
-		(pin "B6" (uuid "99b8d469-568e-5338-8e0f-aaede4875313"))
-		(pin "B7" (uuid "73e27e42-f2d5-52e7-b634-534798c70407"))
-		(pin "B8" (uuid "e85ae8d9-7010-53b8-b4ed-f2d5bc9bfe90"))
-		(pin "B9" (uuid "1b98186a-2e49-5a9f-8831-2a6f8ce9fef1"))
-		(pin "B12" (uuid "bdd6953b-e429-5ccf-9e37-9398b4b1fd7a"))
-		(pin "SH" (uuid "ba9ee972-9b33-57f2-8bb8-f53808b9ad9a"))
+		(property "Reference" "J2" (at 142.24 48.8 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "six wires to the face board's end" (at 142.24 66.1 0) (effects (font (size 1.1 1.1))))
+		(property "Footprint" "cu-pocket-board:WirePads_2x3_Strip_Back" (at 142.24 55.88 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Datasheet" "" (at 142.24 55.88 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Note" "six SMD pads on the strip's back, three each side of the socket's tabs: 28 AWG wires, about 15 mm, to the face board's J3 (driver) or J4 (passenger), pin for pin (D-738)" (at 142.24 55.88 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(pin "1" (uuid "065ba1f3-488e-5a5b-b5be-c5ebdf27f2b5"))
+		(pin "2" (uuid "35acfeed-7d81-57df-b299-4ad07f34aee5"))
+		(pin "3" (uuid "7cc1b5c0-4c9b-5fdc-b9f7-273042618644"))
+		(pin "4" (uuid "789ae774-9bae-5a27-8379-8c8332404020"))
+		(pin "5" (uuid "0352d579-75fe-5125-be5f-b2d980f9fc48"))
+		(pin "6" (uuid "86c83d22-06aa-51e5-9066-cf82a7d6863d"))
 		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "J2") (unit 1))))
 	)
-	(wire (pts (xy 76.2 91.44) (xy 76.2 93.98)) (stroke (width 0) (type default)) (uuid "aef1a821-d758-5c8a-86b3-6662903b56db"))
-	(symbol (lib_id "cu-pocket-board:GND") (at 76.2 93.98 0) (unit 1) (body_style 1)
+	(wire (pts (xy 137.16 50.8) (xy 134.62 50.8)) (stroke (width 0) (type default)) (uuid "fefb138f-cb9c-5d28-85f6-63caaacd8ab8"))
+	(label "VBUS" (at 134.62 50.8 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "0e5821e1-6301-5739-930b-1ea8d4cd823f"))
+	(wire (pts (xy 137.16 53.34) (xy 134.62 53.34)) (stroke (width 0) (type default)) (uuid "a1340e16-dbe4-5190-9677-691ff5c0d64c"))
+	(symbol (lib_id "cu-pocket-board:GND") (at 134.62 53.34 270) (unit 1) (body_style 1)
 		(exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no)
 		(uuid "db696efb-e26f-5c37-b076-4da1993e9e32")
-		(property "Reference" "#PWR003" (at 76.2 93.98 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Value" "GND" (at 76.2 98.48 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "" (at 76.2 93.98 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "" (at 76.2 93.98 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Reference" "#PWR003" (at 134.62 53.34 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Value" "GND" (at 128.62 53.94 0) (effects (font (size 1.1 1.1))))
+		(property "Footprint" "" (at 134.62 53.34 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Datasheet" "" (at 134.62 53.34 0) (effects (font (size 1.1 1.1)) (hide yes)))
 		(pin "1" (uuid "28e4f480-f708-5027-ba2e-395a1363ecce"))
 		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "#PWR003") (unit 1))))
 	)
-	(wire (pts (xy 91.44 53.34) (xy 93.98 53.34)) (stroke (width 0) (type default)) (uuid "f670eff4-f67d-50a9-b130-2c5f8ba9d413"))
-	(label "VBUS" (at 93.98 53.34 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fdb8f8c6-5fa9-5f24-aae0-047c96f2a493"))
-	(wire (pts (xy 91.44 58.42) (xy 93.98 58.42)) (stroke (width 0) (type default)) (uuid "8c97644e-210e-5e2e-a83e-31646592c516"))
-	(label "CC1" (at 93.98 58.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8ac77736-12d4-54eb-85fc-77c3de68be25"))
-	(wire (pts (xy 91.44 71.12) (xy 93.98 71.12)) (stroke (width 0) (type default)) (uuid "f04958b6-a7f8-59cb-adf8-243cb2914a39"))
-	(label "DP" (at 93.98 71.12 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "70567992-216b-58e3-ac06-6283db301c92"))
-	(wire (pts (xy 91.44 66.04) (xy 93.98 66.04)) (stroke (width 0) (type default)) (uuid "4857a89f-3d8c-5325-b13d-6768d1708cd0"))
-	(label "DN" (at 93.98 66.04 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1eba94f9-edbe-5251-8b47-d8ea3d836ffd"))
-	(no_connect (at 91.44 81.28) (uuid "0d54c2bc-73e5-5bd7-a0fc-b24dab9e987e"))
-	(wire (pts (xy 91.44 60.96) (xy 93.98 60.96)) (stroke (width 0) (type default)) (uuid "70de4930-f04e-5477-9b16-9e10ee0aff73"))
-	(label "CC2" (at 93.98 60.96 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0331c0ae-6aa7-5c38-a63f-d5b571360c92"))
-	(wire (pts (xy 91.44 73.66) (xy 93.98 73.66)) (stroke (width 0) (type default)) (uuid "c8d7ca39-8623-5557-af00-daf22eed52c7"))
-	(label "DP" (at 93.98 73.66 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b28d9c13-c244-50da-871d-57aa3f3d8db3"))
-	(wire (pts (xy 91.44 68.58) (xy 93.98 68.58)) (stroke (width 0) (type default)) (uuid "e30dbff3-0d9b-52f2-a949-89945f6a1e72"))
-	(label "DN" (at 93.98 68.58 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b918a8b7-8a26-5bab-a35a-e92c0db52864"))
-	(no_connect (at 91.44 83.82) (uuid "9bdd2df1-0b04-54e7-aab3-2f77c0369999"))
-	(wire (pts (xy 68.58 91.44) (xy 68.58 93.98)) (stroke (width 0) (type default)) (uuid "fdba63cb-5f1e-547a-aedd-88a77447d7b3"))
-	(symbol (lib_id "cu-pocket-board:GND") (at 68.58 93.98 0) (unit 1) (body_style 1)
-		(exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no)
-		(uuid "93404d10-68ca-5a6e-8c54-40e0a01673d3")
-		(property "Reference" "#PWR004" (at 68.58 93.98 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Value" "GND" (at 68.58 98.48 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "" (at 68.58 93.98 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "" (at 68.58 93.98 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(pin "1" (uuid "c16f813e-c4b5-5530-8c50-67f1359bd87e"))
-		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "#PWR004") (unit 1))))
-	)
-	(text "AT THE POCKET" (exclude_from_sim no) (at 174.9 30.48 0) (effects (font (size 2.2 2.2) (bold yes)) (justify left top)) (uuid "4d01f7c1-3707-5faf-84c5-47367d11bf9a"))
-	(text "The data pair on a TPD2E2U06; VBUS on a 24 V TVS." (exclude_from_sim no) (at 174.9 34.48 0) (effects (font (size 1.4 1.4)) (justify left top)) (uuid "e2823a3f-2ec1-5b07-9e07-a021c32115ef"))
-	(symbol (lib_id "cu-pocket-board:C") (at 185.42 58.42 0) (unit 1) (body_style 1)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
-		(uuid "5c743907-5e72-5428-ba5b-efaa63d033f7")
-		(property "Reference" "C1" (at 185.42 52.61 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "100nF 50V" (at 185.42 64.83 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 185.42 58.42 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "" (at 185.42 58.42 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Note" "at the pocket" (at 185.42 58.42 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(pin "1" (uuid "03ce937e-314f-51a8-9749-ff8b87ae3b87"))
-		(pin "2" (uuid "c0b9fd74-3404-530f-973f-49842af4226f"))
-		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "C1") (unit 1))))
-	)
-	(wire (pts (xy 185.42 54.61) (xy 185.42 52.07)) (stroke (width 0) (type default)) (uuid "957f69fe-a3e4-536c-9168-bc7c56f003d1"))
-	(label "VBUS" (at 185.42 52.07 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f9b495cc-a4a9-561e-ab64-161d76c69042"))
-	(wire (pts (xy 185.42 62.23) (xy 185.42 64.77)) (stroke (width 0) (type default)) (uuid "117452fc-8b0d-5caa-87f8-7b206daa8c6f"))
-	(symbol (lib_id "cu-pocket-board:GND") (at 185.42 64.77 0) (unit 1) (body_style 1)
-		(exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no)
-		(uuid "2c242a83-e4af-5a90-a6c0-f0f69fcfcbe1")
-		(property "Reference" "#PWR005" (at 185.42 64.77 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Value" "GND" (at 185.42 69.27 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "" (at 185.42 64.77 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "" (at 185.42 64.77 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(pin "1" (uuid "d10862a6-ee49-5f9e-9671-14c14508ad57"))
-		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "#PWR005") (unit 1))))
-	)
-	(symbol (lib_id "cu-pocket-board:D_TVS_Uni") (at 210.82 50.8 0) (unit 1) (body_style 1)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
-		(uuid "6e15078a-e25b-51f1-a3e8-c5988fbb5ee4")
-		(property "Reference" "D1" (at 210.82 48.8 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "SMAJ24A" (at 210.82 53.4 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "Diode_SMD:D_SMA" (at 210.82 50.8 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "" (at 210.82 50.8 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Note" "VBUS clamp: 24 V stand-off over a 20 V PD contract, 38.9 V clamping under the sockets' 48 V - confirm the part" (at 210.82 50.8 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(pin "2" (uuid "0a005f1f-55bd-55a3-a811-0ecc047e37bc"))
-		(pin "1" (uuid "8dd6a231-fa30-57c4-ac83-672178276780"))
-		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "D1") (unit 1))))
-	)
-	(wire (pts (xy 207.01 50.8) (xy 204.47 50.8)) (stroke (width 0) (type default)) (uuid "45eff562-8e6d-5454-8208-17ca9a28e0b7"))
-	(symbol (lib_id "cu-pocket-board:GND") (at 204.47 50.8 270) (unit 1) (body_style 1)
-		(exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no)
-		(uuid "6dc68b50-9bce-509c-8421-057fc952e8a7")
-		(property "Reference" "#PWR006" (at 204.47 50.8 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Value" "GND" (at 198.47 51.4 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "" (at 204.47 50.8 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "" (at 204.47 50.8 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(pin "1" (uuid "97cb43b8-e618-5b0a-96e5-315918b728da"))
-		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "#PWR006") (unit 1))))
-	)
-	(wire (pts (xy 214.63 50.8) (xy 217.17 50.8)) (stroke (width 0) (type default)) (uuid "7f8ab0e1-d812-58a1-88f3-9114d73f0e88"))
-	(label "VBUS" (at 217.17 50.8 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "83b885b0-146a-522e-9bb7-c79b3169f855"))
-	(symbol (lib_id "cu-pocket-board:TPD2E2U06") (at 243.84 53.34 0) (unit 1) (body_style 1)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
-		(uuid "8f64d462-e16e-53b4-88e9-22718c8119dc")
-		(property "Reference" "U1" (at 243.84 48.8 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "TPD2E2U06DCKR" (at 243.84 58.48 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70" (at 243.84 53.34 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf" (at 243.84 53.34 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Note" "the data pair's ESD clamp at the pocket (TI, 00-CAR S-657: 1 IO1, 2 IO2, 3 GND); no VBUS pin, so a 20 V PD contract cannot reach it" (at 243.84 53.34 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(pin "1" (uuid "426969c7-a881-549f-b8a3-adda81d2c987"))
-		(pin "2" (uuid "0867a171-28f9-5403-9b02-834ca3a6ddfd"))
-		(pin "3" (uuid "5b6b6de6-287f-517b-a4c8-cdc8540ad855"))
-		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "U1") (unit 1))))
-	)
-	(wire (pts (xy 236.22 52.07) (xy 233.68 52.07)) (stroke (width 0) (type default)) (uuid "8b5ffd70-9e12-5927-84ae-d199d7850579"))
-	(label "DP" (at 233.68 52.07 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f2e0a9c6-cae5-5216-b53d-b6dfc12f7f10"))
-	(wire (pts (xy 236.22 54.61) (xy 233.68 54.61)) (stroke (width 0) (type default)) (uuid "a26d1d39-8db3-5d81-b077-e620e98644b8"))
-	(label "DN" (at 233.68 54.61 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "3bfb08e9-5e57-5a73-bb84-fe6d1b7b91d7"))
-	(wire (pts (xy 251.46 53.34) (xy 254 53.34)) (stroke (width 0) (type default)) (uuid "2df58469-5fcb-512f-bb2e-21195418f0a8"))
-	(symbol (lib_id "cu-pocket-board:GND") (at 254 53.34 90) (unit 1) (body_style 1)
-		(exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no)
-		(uuid "cd05acc8-d818-546e-88be-a2109b2ae695")
-		(property "Reference" "#PWR007" (at 254 53.34 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Value" "GND" (at 260 53.94 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "" (at 254 53.34 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "" (at 254 53.34 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(pin "1" (uuid "e0883357-85fe-5c33-b47a-8e1cabac9f7d"))
-		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "#PWR007") (unit 1))))
-	)
-	(text "THE POCKET'S GLOW (PANEL_LIGHTS OUT14 / OUT15)" (exclude_from_sim no) (at 25.4 114.94 0) (effects (font (size 2.2 2.2) (bold yes)) (justify left top)) (uuid "aab939a1-c029-5193-9855-fa6678252fa2"))
-	(text "Fed from the face board: its anode on +5V_PNL, its cathode the driver's sink." (exclude_from_sim no) (at 25.4 118.94 0) (effects (font (size 1.4 1.4)) (justify left top)) (uuid "3d7ff0e5-3505-5774-aabb-f73a5d9e2628"))
-	(symbol (lib_id "cu-pocket-board:Conn_01x02") (at 55.88 137.16 0) (unit 1) (body_style 1)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
-		(uuid "40e7d036-ba05-593d-8312-aec395295c21")
-		(property "Reference" "J3" (at 55.88 135.16 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "glow lead from the face board" (at 55.88 142.3 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_1x02_P1.27mm_Vertical_SMD_Pin1Left" (at 55.88 137.16 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "" (at 55.88 137.16 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Note" "two SMD pads (the 1.27 mm SMD header's land pattern, no header fitted): a thin twisted pair soldered here, ending in the JST SH plug of the face board's J3 (driver) or J4 (passenger): 1 +5V_PNL, 2 the IS31FL3236A channel's sink (Y102: no room for a connector on this board)" (at 55.88 137.16 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(pin "1" (uuid "a6ba170f-4b78-5f36-8791-9b03711e8c87"))
-		(pin "2" (uuid "ff1dc4be-17ef-5f2d-9f89-38ea237dd6f6"))
-		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "J3") (unit 1))))
-	)
-	(wire (pts (xy 50.8 137.16) (xy 48.26 137.16)) (stroke (width 0) (type default)) (uuid "0d5bab7e-a57e-5a3c-9de0-d6d9e91cf68a"))
-	(label "GLOW_A" (at 48.26 137.16 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "6299d78e-05e3-534d-b71c-705fe9065e31"))
-	(wire (pts (xy 50.8 139.7) (xy 48.26 139.7)) (stroke (width 0) (type default)) (uuid "fd626807-c7ae-525c-aff4-6e3f2eaa6a2e"))
-	(label "GLOW_K" (at 48.26 139.7 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "da3c43ed-8c34-581a-9613-9e0f946df4eb"))
-	(symbol (lib_id "cu-pocket-board:LED") (at 81.28 137.16 0) (unit 1) (body_style 1)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
-		(uuid "012c833f-2ea6-5e49-90b4-0e491527454e")
-		(property "Reference" "LED1" (at 81.28 135.16 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "APT1608SGC - pocket glow" (at 81.28 139.76 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric" (at 81.28 137.16 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "" (at 81.28 137.16 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Note" "Kingbright APT1608SGC 568 nm, lighting the pocket from inside (panel_lights OUT14 the driver's, OUT15 the passenger's)" (at 81.28 137.16 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(pin "1" (uuid "8cd04979-00e4-51f5-bcb8-94446f965a09"))
-		(pin "2" (uuid "a909a066-7c83-5990-be4a-54e4015869d4"))
-		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "LED1") (unit 1))))
-	)
-	(wire (pts (xy 77.47 137.16) (xy 74.93 137.16)) (stroke (width 0) (type default)) (uuid "1e82eac1-62ff-5c74-98cc-f031487f456b"))
-	(label "GLOW_K" (at 74.93 137.16 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "592b5426-e0c4-5390-bd31-3fab1c1da156"))
-	(wire (pts (xy 85.09 137.16) (xy 87.63 137.16)) (stroke (width 0) (type default)) (uuid "a2da712b-6be0-591a-9f93-6851f30bc641"))
-	(label "GLOW_A" (at 87.63 137.16 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "393695eb-99a8-5d4b-a0fd-05687d2ab278"))
-	(text "POWER FLAGS - THE NETS THAT ENTER THE BOARD THROUGH A CONNECTOR" (exclude_from_sim no) (at 25.4 159.1 0) (effects (font (size 2.2 2.2) (bold yes)) (justify left top)) (uuid "8d650f5f-7558-5a89-b9d4-28e437a8d009"))
-	(wire (pts (xy 25.4 165.1) (xy 25.4 170.18)) (stroke (width 0) (type default)) (uuid "7adc0de7-6c08-51db-84d1-e2950f4eec6b"))
-	(symbol (lib_id "cu-pocket-board:PWR_FLAG") (at 25.4 165.1 0) (unit 1) (body_style 1)
+	(wire (pts (xy 137.16 55.88) (xy 134.62 55.88)) (stroke (width 0) (type default)) (uuid "67efd95f-5549-5585-924d-2b9c4a1d25f9"))
+	(label "CC1" (at 134.62 55.88 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "fff45d81-6ff7-597f-83cc-f2f73b85f29d"))
+	(wire (pts (xy 137.16 58.42) (xy 134.62 58.42)) (stroke (width 0) (type default)) (uuid "59716311-4189-52c1-9e4d-3759a5cd8df4"))
+	(label "CC2" (at 134.62 58.42 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e0ee64c4-f3c8-5e09-8f73-0f71ae829cd4"))
+	(wire (pts (xy 137.16 60.96) (xy 134.62 60.96)) (stroke (width 0) (type default)) (uuid "8deb1e9f-b2d0-559c-97ff-019aca66cd90"))
+	(label "DP" (at 134.62 60.96 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "ceacdb18-a249-5db4-952c-44821c823dcc"))
+	(wire (pts (xy 137.16 63.5) (xy 134.62 63.5)) (stroke (width 0) (type default)) (uuid "8206c819-4267-59e1-8a91-af2a1cd98237"))
+	(label "DN" (at 134.62 63.5 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f91ccb60-388c-5087-871c-1a17dc11aad9"))
+	(text "POWER FLAGS - THE NETS THAT ENTER THE BOARD THROUGH A CONNECTOR" (exclude_from_sim no) (at 25.4 110.84 0) (effects (font (size 2.2 2.2) (bold yes)) (justify left top)) (uuid "0665314f-638f-5801-99a1-1157baf6f37c"))
+	(wire (pts (xy 25.4 116.84) (xy 25.4 121.92)) (stroke (width 0) (type default)) (uuid "fdc745fa-1c62-5e16-81fd-57416085780c"))
+	(symbol (lib_id "cu-pocket-board:PWR_FLAG") (at 25.4 116.84 0) (unit 1) (body_style 1)
 		(exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no)
 		(uuid "c72f1d6c-19f6-51bd-9dc6-3a29d5d53719")
-		(property "Reference" "#FLG01" (at 25.4 165.1 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Value" "PWR_FLAG" (at 25.4 160.6 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "" (at 25.4 165.1 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "" (at 25.4 165.1 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Reference" "#FLG01" (at 25.4 116.84 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 25.4 112.34 0) (effects (font (size 1.1 1.1))))
+		(property "Footprint" "" (at 25.4 116.84 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Datasheet" "" (at 25.4 116.84 0) (effects (font (size 1.1 1.1)) (hide yes)))
 		(pin "1" (uuid "f1f54f94-d4d6-5f68-a854-8f97b8e9a1c0"))
 		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "#FLG01") (unit 1))))
 	)
-	(symbol (lib_id "cu-pocket-board:GND") (at 25.4 170.18 0) (unit 1) (body_style 1)
+	(symbol (lib_id "cu-pocket-board:GND") (at 25.4 121.92 0) (unit 1) (body_style 1)
 		(exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no)
-		(uuid "2a233b34-37a6-538f-b87a-5f9f512c951a")
-		(property "Reference" "#PWR008" (at 25.4 170.18 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Value" "GND" (at 25.4 174.68 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "" (at 25.4 170.18 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "" (at 25.4 170.18 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(pin "1" (uuid "bee2071d-2fb9-5d76-9b35-13bc31972edc"))
-		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "#PWR008") (unit 1))))
+		(uuid "93404d10-68ca-5a6e-8c54-40e0a01673d3")
+		(property "Reference" "#PWR004" (at 25.4 121.92 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Value" "GND" (at 25.4 126.42 0) (effects (font (size 1.1 1.1))))
+		(property "Footprint" "" (at 25.4 121.92 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Datasheet" "" (at 25.4 121.92 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(pin "1" (uuid "c16f813e-c4b5-5530-8c50-67f1359bd87e"))
+		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "#PWR004") (unit 1))))
 	)
-	(wire (pts (xy 45.72 165.1) (xy 45.72 170.18)) (stroke (width 0) (type default)) (uuid "72c8982f-1330-5e67-8f29-8fe71d5d3ca6"))
-	(symbol (lib_id "cu-pocket-board:PWR_FLAG") (at 45.72 165.1 0) (unit 1) (body_style 1)
+	(wire (pts (xy 45.72 116.84) (xy 45.72 121.92)) (stroke (width 0) (type default)) (uuid "29caeee7-c154-5da6-acea-1d578f433d44"))
+	(symbol (lib_id "cu-pocket-board:PWR_FLAG") (at 45.72 116.84 0) (unit 1) (body_style 1)
 		(exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no)
 		(uuid "7ba44f78-c8be-55cd-b3e3-52b0ff5cde24")
-		(property "Reference" "#FLG02" (at 45.72 165.1 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Value" "PWR_FLAG" (at 45.72 160.6 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "" (at 45.72 165.1 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "" (at 45.72 165.1 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Reference" "#FLG02" (at 45.72 116.84 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 45.72 112.34 0) (effects (font (size 1.1 1.1))))
+		(property "Footprint" "" (at 45.72 116.84 0) (effects (font (size 1.1 1.1)) (hide yes)))
+		(property "Datasheet" "" (at 45.72 116.84 0) (effects (font (size 1.1 1.1)) (hide yes)))
 		(pin "1" (uuid "8905b66c-81db-5987-a073-954e4eea9ae2"))
 		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "#FLG02") (unit 1))))
 	)
-	(label "VBUS" (at 45.72 170.18 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e3d051a1-7542-5046-82c0-0fb9b1877ea2"))
-	(wire (pts (xy 66.04 165.1) (xy 66.04 170.18)) (stroke (width 0) (type default)) (uuid "35512337-6258-58ec-933e-30337a03756d"))
-	(symbol (lib_id "cu-pocket-board:PWR_FLAG") (at 66.04 165.1 0) (unit 1) (body_style 1)
-		(exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no)
-		(uuid "409b60b2-0801-5c23-9a5c-74fbe82143d2")
-		(property "Reference" "#FLG03" (at 66.04 165.1 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Value" "PWR_FLAG" (at 66.04 160.6 0) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "" (at 66.04 165.1 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(property "Datasheet" "" (at 66.04 165.1 0) (effects (font (size 1.1 1.1)) (hide yes)))
-		(pin "1" (uuid "e760d608-4b79-5b61-8460-6785afcaf61c"))
-		(instances (project "cu-pocket-board" (path "/3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07" (reference "#FLG03") (unit 1))))
-	)
-	(label "GLOW_A" (at 66.04 170.18 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "0bdc122a-12ae-5883-9fd2-d393ae325f40"))
+	(label "VBUS" (at 45.72 121.92 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "2560ab57-db65-5dfb-8d65-095b052d5b01"))
 	(sheet_instances
 		(path "/"
 			(page "1")

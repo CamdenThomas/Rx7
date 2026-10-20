@@ -18,7 +18,6 @@ TOOLS = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, TOOLS)
 import sheet_gen as G  # noqa: E402
 from cur_board_sch import lib_symbol, fmt, uid  # noqa: E402
-from cu_face_board_sch import custom, _pad  # noqa: E402
 
 DESIGN = os.path.dirname(TOOLS)
 CU = os.path.join(DESIGN, "control-unit")
@@ -27,27 +26,39 @@ PARTS = os.path.join(CU, "data", "cu_pocket_board_parts.py")
 KS = "/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/"
 NAME = "cu-pocket-board"
 ROOT_UUID = "3b7f0c9e-1d2a-4f6b-9e8c-5a4d3c2b1a07"
-REV, DATE = "1.00", "2026-10-19"
+REV, DATE = "2.00", "2026-10-19"
 POWER = ("GND",)
-FLAGS = ("GND", "VBUS", "GLOW_A")
+FLAGS = ("GND", "VBUS")
 GROUPS = [
-    ("1 Sockets", "The pocket's socket and the cable's socket - every line straight through", [
-        "VBUS, GND, CC1 to CC1, CC2 to CC2, D+ and D- (both rows); SBU not carried. The far end - the stereo or the charger -",
-        "sees the plug as if it were its own (D-719)."]),
-    ("2 Protection", "At the pocket", ["The data pair on a TPD2E2U06; VBUS on a 24 V TVS."]),
-    ("3 Glow", "The pocket's glow (panel_lights OUT14 / OUT15)", ["Fed from the face board: its anode on +5V_PNL, its cathode the driver's sink."]),
+    ("1 Socket", "The pocket's socket alone (D-738)", [
+        "VBUS, GND, CC1, CC2, D+ and D- (both rows met here); SBU not carried."]),
+    ("2 Wires", "Six wires to the face board's end", ["Pin for pin to J3 / J4 there, where the protection, the glow and the lead are (D-738, D-740)."]),
 ]
 
 
 def symbols():
-    s = {"GND": lib_symbol(KS + "power.kicad_sym", "GND"), "PWR_FLAG": lib_symbol(KS + "power.kicad_sym", "PWR_FLAG"),
-         "USB_C_Receptacle_USB2.0_16P": lib_symbol(KS + "Connector.kicad_sym", "USB_C_Receptacle_USB2.0_16P"),
-         "Conn_01x02": lib_symbol(KS + "Connector_Generic.kicad_sym", "Conn_01x02"),
-         "C": lib_symbol(KS + "Device.kicad_sym", "C"), "LED": lib_symbol(KS + "Device.kicad_sym", "LED"),
-         "D_TVS_Uni": G.lib_from_file(os.path.join(CU, "cad", "cu-carrier", "cu-carrier.kicad_sym"))["D_TVS_Uni"]}
-    s["TPD2E2U06"] = custom("TPD2E2U06", "U", "TI TPD2E2U06 two-channel ESD clamp, SC-70 (DCK): 1 IO1, 2 IO2, 3 GND (00-CAR S-657)",
-                            5.08, 2.54, [(-7.62, 1.27, 0, "IO1", "1"), (-7.62, -1.27, 0, "IO2", "2"), (7.62, 0, 180, "GND", "3")])
-    return s
+    return {"GND": lib_symbol(KS + "power.kicad_sym", "GND"), "PWR_FLAG": lib_symbol(KS + "power.kicad_sym", "PWR_FLAG"),
+            "USB_C_Receptacle_USB2.0_16P": lib_symbol(KS + "Connector.kicad_sym", "USB_C_Receptacle_USB2.0_16P"),
+            "Conn_01x06": lib_symbol(KS + "Connector_Generic.kicad_sym", "Conn_01x06")}
+
+
+def strip_pads_fp():
+    """Six SMD pads, 0.9 x 1.2, three each side of the USB4120's tabs at x +-5.1 (pads 1-3 at -x, 4-6 at +x), for the
+    six wires to the face board; placed on the strip's back. Origin = the socket's axis."""
+    n = "WirePads_2x3_Strip_Back"
+    pos = [(-5.1, -1.6), (-5.1, 0.0), (-5.1, 1.6), (5.1, -1.6), (5.1, 0.0), (5.1, 1.6)]
+    pads = ['\t(pad "%d" smd roundrect (at %s %s) (size 0.9 1.2) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.25) (uuid "%s"))'
+            % (i + 1, fmt(x), fmt(y), uid("%s.%d" % (n, i))) for i, (x, y) in enumerate(pos)]
+    return "\n".join([
+        '(footprint "%s"\n\t(version 20260206)\n\t(generator "rx7-y143")\n\t(layer "F.Cu")' % n,
+        '\t(descr "Six wire pads for the pocket strip (D-738): 1 VBUS, 2 GND, 3 CC1 at -x; 4 CC2, 5 D+, 6 D- at +x. Placed on the back")',
+        '\t(tags "wire pads")',
+        '\t(property "Reference" "REF**" (at 0 -3.0 0) (layer "F.Fab") (uuid "%s") (effects (font (size 0.5 0.5) (thickness 0.08))))' % uid(n + "r"),
+        '\t(property "Value" "%s" (at 0 3.0 0) (layer "F.Fab") (uuid "%s") (effects (font (size 0.5 0.5) (thickness 0.08))))' % (n, uid(n + "v")),
+        '\t(attr smd)',
+        '\t(fp_rect (start -5.75 -2.4) (end -4.45 2.4) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "%s"))' % uid(n + "cy"),
+        '\t(fp_rect (start 4.45 -2.4) (end 5.75 2.4) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "%s"))' % uid(n + "cy2"),
+    ] + pads + [")\n"])
 
 
 def usb4120_fp():
@@ -112,14 +123,15 @@ def main():
     syms = symbols()
     write(NAME + ".kicad_sym", G.sym_lib_text(syms))
     write(NAME + ".pretty/USB_C_Receptacle_GCT_USB4120_Vertical_Placeholder.kicad_mod", usb4120_fp())
+    write(NAME + ".pretty/WirePads_2x3_Strip_Back.kicad_mod", strip_pads_fp())
     write("sym-lib-table", '(sym_lib_table\n\t(version 7)\n\t(lib (name "%s")(type "KiCad")(uri "${KIPRJMOD}/%s.kicad_sym")(options "")(descr "Every symbol this schematic uses, kept with the project"))\n)\n' % (NAME, NAME))
     write("fp-lib-table", '(fp_lib_table\n\t(version 7)\n\t(lib (name "%s")(type "KiCad")(uri "${KIPRJMOD}/%s.pretty")(options "")(descr "The USB4120 placeholder, drawn for this board"))\n)\n' % (NAME, NAME))
     if not os.path.exists(os.path.join(CAD, NAME + ".kicad_pro")):
         gen_pro()
-    sh = G.Sheet(NAME, ROOT_UUID, "A4", "CU USB-C pocket board - one design, built twice (Y99)", REV, DATE, [
+    sh = G.Sheet(NAME, ROOT_UUID, "A4", "CU USB-C pocket strip - one design, built twice (Y143)", REV, DATE, [
         "Drawn by tools/cu_pocket_sch.py from control-unit/data/cu_pocket_board_parts.py - edit the list, never this sheet.",
-        "D-719: a GCT USB4120 in the pocket, tilted 30 degrees; a USB4105 behind for the cable. P279.",
-        "Pass-through: the stereo (driver) or the charger (passenger) negotiates as if plugged in itself.",
+        "D-738: the GCT USB4120 alone on a 12 x 7 strip, tilted 30 degrees; six wires to the face board's end. P279.",
+        "D-740: the protection, the glow and the soldered lead are on the face board (J3 / J4, J5 / J6 there).",
         "R11: the USB4120's land pattern is a placeholder - confirm on GCT's recommended layout."],
         syms, POWER, "cu-pocket-board")
     sh.layout(parts, GROUPS, FLAGS)

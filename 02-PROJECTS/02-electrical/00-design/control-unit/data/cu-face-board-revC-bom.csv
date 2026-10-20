@@ -1,24 +1,30 @@
 refs,qty,value,footprint,mpn,supplier,supplier_pn,record_part,status
 "C3,C5",2,100nF,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,Digi-Key,,P192,confirm
+"C7,C8",2,100nF 50V,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,Digi-Key,,P192,confirm
 C1,1,10uF 16V X7R,Capacitor_SMD:C_0805_2012Metric,CL21B106KOQNNNE,Digi-Key,,P192,confirm
 "C2,C4,C6",3,1uF,Capacitor_SMD:C_0603_1608Metric,CL10A105KB8NNNC,Digi-Key,,P192,confirm
 "D1,D2,D3,D4,D5,D6,D7,D8",8,1N4148W,Diode_SMD:D_SOD-123,1N4148W-7-F,Digi-Key,,P155,confirm
+"D9,D10",2,SMAJ24A,Diode_SMD:D_SMA,SMAJ24A,Digi-Key,,P279,confirm
 J2,1,"ER-TFT1.47A1-1 flex, 8-pin 0.5 mm ZIF",Connector_FFC-FPC:Hirose_FH12-8S-0.5SH_1x08-1MP_P0.50mm_Horizontal,FH12-8S-0.5SH(55),Digi-Key,,P201,confirm
-J3,1,driver USB-C pocket glow lead,Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,SM02B-SRSS-TB(LF)(SN),Digi-Key,,P192,confirm
+J5,1,driver pocket lead - soldered,cu-face-board:WirePads_1x06_P1.27_SMD,no part: six pads; the stereo's USB-C cable soldered on (P267),Digi-Key,,P267,confirm
+J3,1,driver pocket strip - six wires,cu-face-board:WirePads_1x06_P1.27_SMD,"no part: six pads; six 28 AWG wires, about 15 mm, from the strip (P279)",Digi-Key,,P279,confirm
 J1,1,face ribbon 26-way 0.5 mm FFC - Hirose FH12-26S-0.5SH,Connector_FFC-FPC:Hirose_FH12-26S-0.5SH_1x26-1MP_P0.50mm_Horizontal,FH12-26S-0.5SH(55),Digi-Key,,P157,confirm
-J4,1,passenger USB-C pocket glow lead,Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,SM02B-SRSS-TB(LF)(SN),Digi-Key,,P192,confirm
+J6,1,passenger pocket lead - soldered,cu-face-board:WirePads_1x06_P1.27_SMD,no part: six pads; the PD charger's lead soldered on (P268),Digi-Key,,P268,confirm
+J4,1,passenger pocket strip - six wires,cu-face-board:WirePads_1x06_P1.27_SMD,"no part: six pads; six 28 AWG wires, about 15 mm, from the strip (P279)",Digi-Key,,P279,confirm
 LED7,1,APT1608SGC - driver cool 1 (OUT26),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
 LED6,1,APT1608SGC - driver cool 2 (OUT25),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
 LED5,1,APT1608SGC - driver cool 3 (OUT24),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
 LED8,1,APT1608SGC - driver heat 1 (OUT27),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
 LED9,1,APT1608SGC - driver heat 2 (OUT28),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
 LED10,1,APT1608SGC - driver heat 3 (OUT29),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED17,1,APT1608SGC - driver pocket glow (OUT14),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
 LED13,1,APT1608SGC - passenger cool 1 (OUT32),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
 LED12,1,APT1608SGC - passenger cool 2 (OUT31),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
 LED11,1,APT1608SGC - passenger cool 3 (OUT30),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
 LED14,1,APT1608SGC - passenger heat 1 (OUT33),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
 LED15,1,APT1608SGC - passenger heat 2 (OUT34),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
 LED16,1,APT1608SGC - passenger heat 3 (OUT35),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
+LED18,1,APT1608SGC - passenger pocket glow (OUT15),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
 LED3,1,APT1608SGC - ring lower left (OUT12),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
 LED2,1,APT1608SGC - ring lower right (OUT11),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
 LED4,1,APT1608SGC - ring upper left (OUT13),LED_SMD:LED_0603_1608Metric,APT1608SGC,Digi-Key,,P192,confirm
@@ -42,3 +48,4 @@ SW3,1,key - recirculate,cu-face-board:SW_APEM_TLL62_LED_Placeholder,TLL62BGV,Dig
 "SW11,SW12",2,key - window PASS down,cu-face-board:SW_APEM_TLL62_LED_Placeholder,TLL62BGV,Digi-Key,,P272,confirm
 "SW9,SW10",2,key - window PASS up,cu-face-board:SW_APEM_TLL62_LED_Placeholder,TLL62BGV,Digi-Key,,P272,confirm
 U2,1,IS31FL3236A-TQLS4,Package_QFP:TQFP-48-1EP_7x7mm_P0.5mm_EP4.11x4.11mm,IS31FL3236A-TQLS4-TR,Digi-Key,,P192,confirm
+"U3,U4",2,TPD2E2U06DCKR,Package_TO_SOT_SMD:SOT-323_SC-70,TPD2E2U06DCKR,Digi-Key,,P279,confirm

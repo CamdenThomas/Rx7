@@ -5,17 +5,17 @@
       "Application": "Pcbnew",
       "Version": "10.0.6"
     },
-    "CreationDate": "2026-10-19T17:20:41-06:00"
+    "CreationDate": "2026-10-19T21:23:16-06:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "cu-pocket-board",
       "GUID": "63752d70-6f63-46b6-9574-2d626f617264",
-      "Revision": "1.00"
+      "Revision": "2.00"
     },
     "Size": {
       "X": 12.05,
-      "Y": 20.05
+      "Y": 7.05
     },
     "LayerNumber": 2,
     "BoardThickness": 1.0,
