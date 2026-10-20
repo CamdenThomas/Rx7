@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="805" viewBox="0 0 1310 805" font-family="Noto Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="655" viewBox="0 0 1310 655" font-family="Noto Sans, sans-serif">
 <title>Bay junction - plan sheet</title>
 <rect width="100%" height="100%" fill="#fff"/>
 <text x="30.0" y="40.0" font-size="20" text-anchor="start" font-weight="700" fill="#1f2328">BAY JUNCTION · PLAN SHEET</text>
@@ -19,59 +19,38 @@
 <text x="128.0" y="303.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rating</text>
 <text x="218.0" y="303.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Feeds</text>
 <text x="858.0" y="303.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Fed from</text>
-<line x1="30" y1="339.0" x2="1180" y2="339.0" stroke="#d0d7de"/>
-<text x="38.0" y="327.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F17</text>
-<text x="128.0" y="327.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">30 A</text>
-<text x="218.0" y="327.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Start relay K9 contact 30 (10 AWG)</text>
-<text x="858.0" y="327.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Starter B+ stud</text>
-<line x1="30" y1="400.0" x2="1180" y2="400.0" stroke="#d0d7de"/>
-<text x="38.0" y="354.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F18</text>
-<text x="128.0" y="354.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">100 A</text>
-<text x="218.0" y="354.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Alternator B+ cable (6 AWG). Swap-time work (D-468): the 160 A alternator (engine D-457) gets a new 2</text>
-<text x="218.0" y="371.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">AWG-or-larger cable and a 200-250 A fuse in place of this 100 A and C07, in the bay that is rebuilt anyway - nothing</text>
-<text x="218.0" y="388.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bought now changes</text>
-<text x="858.0" y="354.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Starter B+ stud ← alternator</text>
-<text x="30.0" y="424.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">SWITCHES AND RELAYS IN THE BOX</text>
-<rect x="30.0" y="436.0" width="1150.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-<text x="38.0" y="453.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Id</text>
-<text x="98.0" y="453.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">What it does</text>
-<text x="458.0" y="453.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Kind</text>
-<text x="788.0" y="453.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Control</text>
-<text x="988.0" y="453.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Contact</text>
-<line x1="30" y1="523.0" x2="1180" y2="523.0" stroke="#d0d7de"/>
-<text x="38.0" y="477.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">K9</text>
-<text x="98.0" y="477.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Start relay</text>
-<text x="458.0" y="477.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Sealed mini ISO SPDT, integral diode, weatherproof</text>
-<text x="458.0" y="494.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">socket</text>
-<text x="788.0" y="477.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L1-E1 5 (O21) / block ground</text>
-<text x="988.0" y="477.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F17 (starter B+ stud, 10 AWG) →</text>
-<text x="988.0" y="494.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">starter solenoid S terminal (10</text>
-<text x="988.0" y="511.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">AWG)</text>
-<text x="30.0" y="547.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ITS HEAVY CABLES</text>
-<rect x="30.0" y="559.0" width="1250.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-<text x="38.0" y="576.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Cable</text>
-<text x="108.0" y="576.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Run</text>
-<text x="868.0" y="576.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">AWG</text>
-<text x="938.0" y="576.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
-<line x1="30" y1="612.0" x2="1280" y2="612.0" stroke="#d0d7de"/>
-<text x="38.0" y="600.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04</text>
-<text x="108.0" y="600.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF -&gt; the bin box's starter stud -&gt; the jump post at the bay junction (forward under the car)</text>
-<text x="868.0" y="600.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="600.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured</text>
-<line x1="30" y1="690.0" x2="1280" y2="690.0" stroke="#d0d7de"/>
-<text x="38.0" y="627.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07</text>
-<text x="108.0" y="627.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Alternator B+ -&gt; F18 (bay junction) -&gt; the jump post</text>
-<text x="868.0" y="627.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">6</text>
-<text x="938.0" y="627.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The BP's 65 A</text>
-<text x="938.0" y="644.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">alternator for W1 (engine AC02); swap-time work at W2</text>
-<text x="938.0" y="661.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-468, D-701): replaced by a 2 AWG-or-larger cable on a</text>
-<text x="938.0" y="678.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">200-250 A fuse for the 160 A alternator</text>
-<line x1="30" y1="751.0" x2="1280" y2="751.0" stroke="#d0d7de"/>
-<text x="38.0" y="705.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C15</text>
-<text x="108.0" y="705.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Jump post (bay junction) -&gt; starter B+ stud, a short lead (D-609); at the swap only this lead changes</text>
-<text x="868.0" y="705.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="705.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm - not measured; the jump post's place is the CAD</text>
-<text x="938.0" y="722.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pass's (Y74) · D-675: 2.74 ft along the Design page's route to</text>
-<text x="938.0" y="739.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the BP's starter, x1.5 - confirm</text>
-<text x="30.0" y="775.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
+<line x1="30" y1="373.0" x2="1180" y2="373.0" stroke="#d0d7de"/>
+<text x="38.0" y="327.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F18</text>
+<text x="128.0" y="327.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">100 A</text>
+<text x="218.0" y="327.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Alternator B+ cable (6 AWG). Swap-time work (D-468): the 160 A alternator (engine D-457) gets a new 2</text>
+<text x="218.0" y="344.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">AWG-or-larger cable and a 200-250 A fuse in place of this 100 A and C07, in the bay that is rebuilt anyway - nothing</text>
+<text x="218.0" y="361.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bought now changes</text>
+<text x="858.0" y="327.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Starter B+ stud ← alternator</text>
+<text x="30.0" y="397.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ITS HEAVY CABLES</text>
+<rect x="30.0" y="409.0" width="1250.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="38.0" y="426.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Cable</text>
+<text x="108.0" y="426.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Run</text>
+<text x="868.0" y="426.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">AWG</text>
+<text x="938.0" y="426.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
+<line x1="30" y1="462.0" x2="1280" y2="462.0" stroke="#d0d7de"/>
+<text x="38.0" y="450.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04</text>
+<text x="108.0" y="450.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF -&gt; the bin box's starter stud -&gt; the jump post at the bay junction (forward under the car)</text>
+<text x="868.0" y="450.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="450.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured</text>
+<line x1="30" y1="540.0" x2="1280" y2="540.0" stroke="#d0d7de"/>
+<text x="38.0" y="477.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07</text>
+<text x="108.0" y="477.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Alternator B+ -&gt; F18 (bay junction) -&gt; the jump post</text>
+<text x="868.0" y="477.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">6</text>
+<text x="938.0" y="477.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The BP's 65 A</text>
+<text x="938.0" y="494.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">alternator for W1 (engine AC02); swap-time work at W2</text>
+<text x="938.0" y="511.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-468, D-701): replaced by a 2 AWG-or-larger cable on a</text>
+<text x="938.0" y="528.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">200-250 A fuse for the 160 A alternator</text>
+<line x1="30" y1="601.0" x2="1280" y2="601.0" stroke="#d0d7de"/>
+<text x="38.0" y="555.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C15</text>
+<text x="108.0" y="555.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Jump post (bay junction) -&gt; starter B+ stud, a short lead (D-609); at the swap only this lead changes</text>
+<text x="868.0" y="555.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="555.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm - not measured; the jump post's place is the CAD</text>
+<text x="938.0" y="572.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pass's (Y74) · D-675: 2.74 ft along the Design page's route to</text>
+<text x="938.0" y="589.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the BP's starter, x1.5 - confirm</text>
+<text x="30.0" y="625.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
 </svg>

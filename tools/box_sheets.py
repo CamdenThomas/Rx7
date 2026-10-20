@@ -148,8 +148,8 @@ def box_sheet(box):
         y += 16
         for h in housings:
             y = D.housing_block(s, h, by_h.get(h["code"], []), ends, route_of, used, y)
-    if box["id"] == "FRB":
-        nc = table("node_conductors")
+    nc = [n for n in table("node_conductors") if (n.get("box") or "") == box["id"]]
+    if nc:
         y = grid(s, 30, y, [("Id", 60), ("From", 430), ("To", 470), ("AWG", 70), ("Colour", 80), ("Note", 140)],
                  [(n["id"], n["src"], n["dst"], n["awg"], n["colour"], shorten(n.get("note") or "", 124, 11))
                   for n in nc], title=f"Inside the box: every connection ({len(nc)}, node_conductors)")

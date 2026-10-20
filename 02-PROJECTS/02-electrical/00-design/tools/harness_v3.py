@@ -681,6 +681,8 @@ def harness_v3(rec, scene, metas, out):
     raw = []          # (wire dict, start points [cav face, rear], leg, target part or None, end pts)
     for h in housings:
         code = h["code"]
+        if h.get("box") and h.get("box_side") != "hard-wired" and "%s:plug" % code not in parts:
+            continue                  # a box's plug its drawing does not carry yet - the FRB's DRB until Y131 (D-764)
         for cv in cav_by.get(code, []):
             st = (cv.get("state") or "").strip()
             door = h.get("class") == "Door" and st == "RESERVED"
@@ -982,6 +984,8 @@ def harness_v3(rec, scene, metas, out):
         return None, None
 
     for nc in rec[("02-electrical", "node_conductors")]:
+        if (nc.get("box") or "") != "FRB":          # a run set aside for the harness (D-727, D-764)
+            continue
         a, pa = inside_point("FRB", nc.get("src") or "")
         b, pb = inside_point("FRB", nc.get("dst") or "")
         if a is None or b is None:

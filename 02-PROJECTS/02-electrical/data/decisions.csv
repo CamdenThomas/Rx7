@@ -3538,3 +3538,21 @@ His words (chat, 2026-10-20), on D-762's symbols in the app:
 - **The car.** One low outline, nose left. The bonnet and screen are raised so the bonnet stands clear of the front wheel arch by about a stroke's width, and the wheels sit lower in their arches. The glass hatch is lifted on its roof hinge. There is no arrow.
 - **The size** stays 4.6 mm on the 11.1 x 7.9 cap, now about 6.4 mm long.
 - **The mirror's light**, answered in chat: LED5 (green, U1 OUT13) lights it. Its 1.0 mm pipe ends in the well's floor under the joystick knob's clear back and lights the symbol through the knob (D-762)."
+D-764,,"What the Fuse & Relay Box carries on its DRB: its feed and ground, every fuse and relay terminal that leaves, the PMU outputs that feed them, the coil controls, the dash's ground star, the old small board's jobs, DP-DIAG's CAN1 and the hub's three USB ports; K9 and F17 in it; PMU-to-load circuits and CAN2 not through it (Y126)",2026-10-20,standing,,,,,"**What the Fuse & Relay Box carries on its one plug, now that the PMU-24 and the EMU Black stand apart from it (D-727, D-731).** D-727 left this to the FRB's design steps: where the old panel's small board, its ground bar and the main TVS go. This is that ruling. It is plan 3's (Y126), and the DRB 102-way's cavities in `cavities` (housing DP-FRB) are its detail.
+
+- **In the FRB, on the DRB:**
+  - its feed and its ground, on the two size-4 contacts (the feed's form waits on block 02.38);
+  - every terminal of its fuses and relays that leaves the box;
+  - the PMU outputs that feed its fuses or relays: O1, O5, O8, O10, O12, and the coil commands O2, O3, O15, O21, O22;
+  - every control line into a relay coil: the CU's window, select and wake lines, the CUR's wink lines through D-758's transistors, the stalk's WASH contact, the horn pad, the ignition switch's IG and ACC, and the EMU Black's fuel-pump output;
+  - the dash's ground star - the doors', the units' and the blower's returns, and the EMU Black's logic ground - with one size-4 ground to the chassis point;
+  - the old small board's jobs, on the FRB's own board: the wake strip with its bleed and the A8 wake stage, the A15 / A16 bias from the PMU's +5 V, the clutch switch's 8.2 k, and the pop-up commands' two diodes; the lines they sit on pass through it;
+  - DP-DIAG's CAN1 pair, since DP-DIAG is under the hatch;
+  - the service hub's three downstream USB ports (the EMU Black, the CU, the DU), each as D+ / D- twisted, VBUS and GND. Plan 5 checks the pairs through two contacts.
+- **In the FRB, inside only:** the load-dump TVS (P136) across its own feed - the alternator-side clamp at the jump post is the one sized for a load dump (D-731); the hub and the USB-to-CAN adapter; F2 to DP-DIAG.
+- **Not through the FRB:** every PMU output that goes straight to a load (lamps, wipers, the coil packs, the illumination, the fan relay, the injectors); the PMU's and the EMU Black's own grounds and feeds; the CAN2 bus; the sense lines to the DU. They run from those modules' own connectors in the harness, drawn when the harness is drawn whole (D-727, D-730).
+- **K9 and F17** (D-731) are in the FRB: F17 is fed from the FRB's feed inside (no B+ run from the starter), and K9's 87 leaves on a size-8 contact to the starter's S terminal on 10 AWG.
+- **The DRB's fill:** 2 size 4 (feed, ground); 1 of 4 size 8 (K9's S); 14 of 16 size 12 (the 12 / 14 AWG paths - the window motors' legs, the fuel pump, the horns, the comfort feeds and returns, O5 / O10 / O12 in, the blower's return); 76 of 80 size 16. Spares: 3 at size 8, 2 at size 12, 4 at size 16. The 128-way has no size 4 or 8, so it is not an option while K9's 10 AWG and the feed ride the plug.
+- **The cavity numbers** follow TE's drawing (00-CAR S-675). Sizes 12 are the outer columns 1-8 and 95-102, size 8 are 48 / 49 / 54 / 55 round the centre, size 4 are 43 and 60, and size 16 the rest. The count matches 16 / 4 / 2 / 80. The face is confirm against TE's model before pinning (R11).
+
+Small (CLAUDE.md §3), delegated by D-727: undone by editing rows; nothing bought, cut or wired yet; the money and safety calls stay with block 02.38 and plan 5. The harness's own breaks and splices are the harness's (D-727)."

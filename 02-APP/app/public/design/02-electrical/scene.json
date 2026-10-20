@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-20T15:25:19-06:00",
+ "built": "2026-10-20T16:05:23-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -12849,7 +12849,7 @@
     "Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm.step"
    ],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "cbefb05d1ac187d3"
+   "stamp": "73f9cdec47688563"
   },
   "cu-face-board": {
    "id": "cu-face-board",
@@ -12892,7 +12892,7 @@
     "TQFP-48-1EP_7x7mm_P0.5mm_EP4.11x4.11mm.step"
    ],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "5dd5b95b39ceef05"
+   "stamp": "e560e7e9a84abfec"
   },
   "cur-board": {
    "id": "cur-board",
@@ -12935,7 +12935,7 @@
     16.6,
     -18.95
    ],
-   "stamp": "af7ce8c1cdef9f59"
+   "stamp": "1b02a33ebf01172d"
   },
   "du-carrier": {
    "id": "du-carrier",
@@ -12974,7 +12974,7 @@
    "missing_models": [],
    "missing_files": [],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "c0a0516827aff836"
+   "stamp": "58fc4c2460edbe72"
   },
   "control-unit": {
    "problems": [],
@@ -13163,7 +13163,7 @@
    "kind": "unit",
    "glb": "control-unit.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/cad/cu-assembly (02-PROJECTS/02-electrical/00-design/control-unit/data/cu_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cu_assembly.py)",
-   "stamp": "344240b1ebe9dfe4"
+   "stamp": "e14699937050950c"
   },
   "display-unit": {
    "problems": [],
@@ -13341,7 +13341,7 @@
    "kind": "unit",
    "glb": "display-unit.glb",
    "source": "02-PROJECTS/02-electrical/00-design/display-unit/cad/du-assembly (02-PROJECTS/02-electrical/00-design/display-unit/data/du_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/du_assembly.py)",
-   "stamp": "d76b07d2fb1d46da"
+   "stamp": "255e42ebb740acb7"
   },
   "cur": {
    "problems": [],
@@ -13443,7 +13443,7 @@
    "kind": "unit",
    "glb": "cur.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/cad/cur-assembly (02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/data/cur_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cur_assembly.py)",
-   "stamp": "76100843198dea09"
+   "stamp": "145e44c35bf86a62"
   },
   "pmu": {
    "problems": [],
@@ -13497,7 +13497,7 @@
    "kind": "module",
    "glb": "pmu.glb",
    "source": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/vendor/PMU CAD info/PMU-24.STEP",
-   "stamp": "2681cf32cd60b547"
+   "stamp": "be04419f91681b0f"
   }
  },
  "legs": [
@@ -86139,1739 +86139,165 @@
    ]
   },
   {
-   "id": "N01",
+   "id": "N146",
    "kind": "inside",
    "parent": "frb",
-   "circuit": "The distribution panel's feed stud (2 AWG C03 from the bin box's Class-T) -> The big-fuse bank's input and the PMU stud (C10)",
+   "circuit": "F30 (40 A) out -> The board's always-hot bus: F1, F2, F3, F12, F19, F22, F23, F43, F44, F45, and F13's held jumper (no fuse this build)",
    "housing": "",
    "cav": 0,
-   "awg": "2",
-   "colour": "RED",
+   "awg": "board",
+   "colour": "",
    "state": "LIVE",
-   "lands_on": "The big-fuse bank's input and the PMU stud (C10)",
-   "src": "The distribution panel's feed stud (2 AWG C03 from the bin box's Class-T)",
-   "hex": "#c62828",
-   "radius_mm": 4.3,
-   "leg": "",
-   "resolved": "node_conductors N01",
-   "from": {
-    "part": "frb-feed-stud",
-    "label": "The distribution panel's feed stud (2 AWG C03 from the bin box's Class-T)"
-   },
-   "to": {
-    "part": "frb-pmu-lead",
-    "label": "The big-fuse bank's input and the PMU stud (C10)"
-   },
-   "path": [
-    {
-     "x": -178.0,
-     "y": -10.0,
-     "z": 50.0
-    },
-    {
-     "x": -178.0,
-     "y": -10.0,
-     "z": 56.0
-    },
-    {
-     "x": -178.0,
-     "y": -10.0,
-     "z": 57.9
-    },
-    {
-     "x": -178.0,
-     "y": -10.0,
-     "z": 58.5
-    },
-    {
-     "x": -178.0,
-     "y": -10.0,
-     "z": 57.9
-    },
-    {
-     "x": -178.0,
-     "y": -10.0,
-     "z": 56.0
-    },
-    {
-     "x": -178.0,
-     "y": -10.0,
-     "z": 47.0
-    },
-    {
-     "x": -178.0,
-     "y": -9.6,
-     "z": 44.4
-    },
-    {
-     "x": -178.0,
-     "y": -8.5,
-     "z": 42.5
-    },
-    {
-     "x": -178.0,
-     "y": -6.6,
-     "z": 41.4
-    },
-    {
-     "x": -178.0,
-     "y": -4.0,
-     "z": 41.0
-    },
-    {
-     "x": -178.0,
-     "y": 65.7,
-     "z": 41.0
-    },
-    {
-     "x": -177.6,
-     "y": 68.3,
-     "z": 41.0
-    },
-    {
-     "x": -176.5,
-     "y": 70.2,
-     "z": 41.0
-    },
-    {
-     "x": -174.6,
-     "y": 71.3,
-     "z": 41.0
-    },
-    {
-     "x": -172.0,
-     "y": 71.7,
-     "z": 41.0
-    },
-    {
-     "x": 217.0,
-     "y": 71.7,
-     "z": 41.0
-    },
-    {
-     "x": 219.6,
-     "y": 71.7,
-     "z": 40.6
-    },
-    {
-     "x": 221.5,
-     "y": 71.7,
-     "z": 39.5
-    },
-    {
-     "x": 222.6,
-     "y": 71.7,
-     "z": 37.6
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 35.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    }
-   ]
-  },
-  {
-   "id": "N06",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "K11 terminal 86 -> PMU pin 8 (O22) — tapped at the wake-strip input 5",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "PMU pin 8 (O22) — tapped at the wake-strip input 5",
-   "src": "K11 terminal 86",
-   "hex": "#c62828",
+   "lands_on": "The board's always-hot bus: F1, F2, F3, F12, F19, F22, F23, F43, F44, F45, and F13's held jumper (no fuse this build)",
+   "src": "F30 (40 A) out",
+   "hex": "#9aa4ad",
    "radius_mm": 1.0,
    "leg": "",
-   "resolved": "node_conductors N06",
+   "resolved": "node_conductors N146",
    "from": {
-    "part": "frb-k11",
-    "label": "K11 terminal 86"
-   },
-   "to": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 8 (O22) — tapped at the wake-strip input 5"
-   },
-   "path": [
-    {
-     "x": 46.3,
-     "y": -115.8,
-     "z": 60.2
-    },
-    {
-     "x": 46.3,
-     "y": -115.8,
-     "z": 80.2
-    },
-    {
-     "x": 46.3,
-     "y": -115.8,
-     "z": 82.5
-    },
-    {
-     "x": 46.3,
-     "y": -115.8,
-     "z": 83.2
-    },
-    {
-     "x": 46.3,
-     "y": -115.8,
-     "z": 82.5
-    },
-    {
-     "x": 46.3,
-     "y": -115.8,
-     "z": 80.2
-    },
-    {
-     "x": 46.3,
-     "y": -115.8,
-     "z": 62.0
-    },
-    {
-     "x": 46.3,
-     "y": -115.4,
-     "z": 59.4
-    },
-    {
-     "x": 46.3,
-     "y": -114.2,
-     "z": 57.5
-    },
-    {
-     "x": 46.3,
-     "y": -112.4,
-     "z": 56.4
-    },
-    {
-     "x": 46.3,
-     "y": -109.8,
-     "z": 56.0
-    },
-    {
-     "x": 46.3,
-     "y": 65.7,
-     "z": 56.0
-    },
-    {
-     "x": 46.7,
-     "y": 68.3,
-     "z": 56.0
-    },
-    {
-     "x": 47.8,
-     "y": 70.2,
-     "z": 56.0
-    },
-    {
-     "x": 49.7,
-     "y": 71.3,
-     "z": 56.0
-    },
-    {
-     "x": 52.3,
-     "y": 71.7,
-     "z": 56.0
-    },
-    {
-     "x": 217.0,
-     "y": 71.7,
-     "z": 56.0
-    },
-    {
-     "x": 219.6,
-     "y": 71.7,
-     "z": 55.6
-    },
-    {
-     "x": 221.5,
-     "y": 71.7,
-     "z": 54.5
-    },
-    {
-     "x": 222.6,
-     "y": 71.7,
-     "z": 52.6
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 50.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    }
-   ]
-  },
-  {
-   "id": "N07",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "K11 terminal 85 -> The ground bar",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "BLK",
-   "state": "LIVE",
-   "lands_on": "The ground bar",
-   "src": "K11 terminal 85",
-   "hex": "#1c1c1c",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N07",
-   "from": {
-    "part": "frb-k11",
-    "label": "K11 terminal 85"
-   },
-   "to": {
-    "part": "frb-gnd-bar",
-    "label": "The ground bar"
-   },
-   "path": [
-    {
-     "x": 46.3,
-     "y": -115.8,
-     "z": 60.2
-    },
-    {
-     "x": 46.3,
-     "y": -115.8,
-     "z": 64.6
-    },
-    {
-     "x": 46.3,
-     "y": -115.8,
-     "z": 66.0
-    },
-    {
-     "x": 46.3,
-     "y": -115.8,
-     "z": 64.6
-    },
-    {
-     "x": 46.3,
-     "y": -115.8,
-     "z": 54.0
-    },
-    {
-     "x": 46.3,
-     "y": -115.4,
-     "z": 51.4
-    },
-    {
-     "x": 46.3,
-     "y": -114.2,
-     "z": 49.5
-    },
-    {
-     "x": 46.3,
-     "y": -112.4,
-     "z": 48.4
-    },
-    {
-     "x": 46.3,
-     "y": -109.8,
-     "z": 48.0
-    },
-    {
-     "x": 46.3,
-     "y": -16.0,
-     "z": 48.0
-    },
-    {
-     "x": 46.7,
-     "y": -13.4,
-     "z": 48.0
-    },
-    {
-     "x": 47.8,
-     "y": -11.5,
-     "z": 48.0
-    },
-    {
-     "x": 49.7,
-     "y": -10.4,
-     "z": 48.0
-    },
-    {
-     "x": 52.3,
-     "y": -10.0,
-     "z": 48.0
-    },
-    {
-     "x": 93.4,
-     "y": -10.0,
-     "z": 48.0
-    },
-    {
-     "x": 95.0,
-     "y": -10.0,
-     "z": 47.8
-    },
-    {
-     "x": 96.1,
-     "y": -10.0,
-     "z": 47.1
-    },
-    {
-     "x": 96.8,
-     "y": -10.0,
-     "z": 46.0
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 44.4
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 40.0
-    }
-   ]
-  },
-  {
-   "id": "N08",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 38 (O1) -> Splice - block B F37 (then K1 30 and K2 30), and the one WR feed N105 to L2-F1 3 (D-487, D-460)",
-   "housing": "",
-   "cav": 0,
-   "awg": "12",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "Splice - block B F37 (then K1 30 and K2 30), and the one WR feed N105 to L2-F1 3 (D-487, D-460)",
-   "src": "PMU pin 38 (O1)",
-   "hex": "#c62828",
-   "radius_mm": 1.45,
-   "leg": "",
-   "resolved": "node_conductors N08",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 38 (O1)"
-   },
-   "to": {
-    "part": "frb-l2-f1",
-    "label": "Splice - block B F37 (then K1 30 and K2 30), and the one WR feed N105 to L2-F1 3 (D-487, D-460)"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 35.0
-    },
-    {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 37.6
-    },
-    {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 39.5
-    },
-    {
-     "x": 223.0,
-     "y": 75.1,
-     "z": 40.6
-    },
-    {
-     "x": 223.0,
-     "y": 77.7,
-     "z": 41.0
-    },
-    {
-     "x": 223.0,
-     "y": 93.1,
-     "z": 41.0
-    },
-    {
-     "x": 222.6,
-     "y": 95.7,
-     "z": 41.0
-    },
-    {
-     "x": 221.5,
-     "y": 97.6,
-     "z": 41.0
-    },
-    {
-     "x": 219.6,
-     "y": 98.7,
-     "z": 41.0
-    },
-    {
-     "x": 217.0,
-     "y": 99.1,
-     "z": 41.0
-    },
-    {
-     "x": 7.4,
-     "y": 99.1,
-     "z": 41.0
-    },
-    {
-     "x": 4.8,
-     "y": 99.1,
-     "z": 40.6
-    },
-    {
-     "x": 2.9,
-     "y": 99.1,
-     "z": 39.5
-    },
-    {
-     "x": 1.8,
-     "y": 99.1,
-     "z": 37.6
-    },
-    {
-     "x": 1.4,
-     "y": 99.1,
-     "z": 35.0
-    },
-    {
-     "x": 1.4,
-     "y": 99.1,
-     "z": 11.6
-    }
-   ]
-  },
-  {
-   "id": "N09",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 39 (O2) tap and PMU pin 26 (O3) tap, each through a 1N5819 (anode to the output) on the small board -> K1 terminal 86 and K2 terminal 86 (block A)",
-   "housing": "",
-   "cav": 0,
-   "awg": "14",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "K1 terminal 86 and K2 terminal 86 (block A)",
-   "src": "PMU pin 39 (O2) tap and PMU pin 26 (O3) tap, each through a 1N5819 (anode to the output) on the small board",
-   "hex": "#c62828",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N09",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 39 (O2) tap and PMU pin 26 (O3) tap, each through a 1N5819 (anode to the output) on the small board"
+    "part": "frb-f30",
+    "label": "F30 (40 A) out"
    },
    "to": {
     "part": "frb-block-a",
-    "label": "K1 terminal 86 and K2 terminal 86 (block A)"
+    "label": "The board's always-hot bus: F1, F2, F3, F12, F19, F22, F23, F43, F44, F45, and F13's held jumper (no fuse this build)"
    },
    "path": [
     {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 38.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.3,
-     "z": 40.6
-    },
-    {
-     "x": 223.0,
-     "y": 70.2,
-     "z": 42.5
-    },
-    {
-     "x": 223.0,
-     "y": 68.3,
-     "z": 43.6
-    },
-    {
-     "x": 223.0,
-     "y": 65.7,
-     "z": 44.0
-    },
-    {
-     "x": 223.0,
-     "y": -84.0,
-     "z": 44.0
-    },
-    {
-     "x": 222.6,
-     "y": -86.6,
-     "z": 44.0
-    },
-    {
-     "x": 221.5,
-     "y": -88.5,
-     "z": 44.0
-    },
-    {
-     "x": 219.6,
-     "y": -89.6,
-     "z": 44.0
-    },
-    {
-     "x": 217.0,
-     "y": -90.0,
-     "z": 44.0
-    },
-    {
-     "x": -139.3,
-     "y": -90.0,
-     "z": 44.0
-    },
-    {
-     "x": -141.9,
-     "y": -90.0,
-     "z": 44.4
-    },
-    {
-     "x": -143.8,
-     "y": -90.0,
-     "z": 45.5
-    },
-    {
-     "x": -144.9,
-     "y": -90.0,
-     "z": 47.4
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 50.0
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 123.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 126.0
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 126.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 126.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 123.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 115.8
-    }
-   ]
-  },
-  {
-   "id": "N12",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "K1 terminal 87 -> L2-F1 13 → the LH motor E-03 terminal R (up) (D-487)",
-   "housing": "",
-   "cav": 0,
-   "awg": "14",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "L2-F1 13 → the LH motor E-03 terminal R (up) (D-487)",
-   "src": "K1 terminal 87",
-   "hex": "#c62828",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N12",
-   "from": {
-    "part": "frb-block-a",
-    "label": "K1 terminal 87"
-   },
-   "to": {
-    "part": "frb-l2-f1",
-    "label": "L2-F1 13 → the LH motor E-03 terminal R (up) (D-487)"
-   },
-   "path": [
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 132.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 135.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 135.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 135.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 132.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 59.0
-    },
-    {
-     "x": -145.3,
-     "y": -89.6,
-     "z": 56.4
-    },
-    {
-     "x": -145.3,
-     "y": -88.5,
-     "z": 54.5
-    },
-    {
-     "x": -145.3,
-     "y": -86.6,
-     "z": 53.4
-    },
-    {
-     "x": -145.3,
-     "y": -84.0,
-     "z": 53.0
-    },
-    {
-     "x": -145.3,
-     "y": 93.1,
-     "z": 53.0
-    },
-    {
-     "x": -144.9,
-     "y": 95.7,
-     "z": 53.0
-    },
-    {
-     "x": -143.8,
-     "y": 97.6,
-     "z": 53.0
-    },
-    {
-     "x": -141.9,
-     "y": 98.7,
-     "z": 53.0
-    },
-    {
-     "x": -139.3,
-     "y": 99.1,
-     "z": 53.0
-    },
-    {
-     "x": -4.6,
-     "y": 99.1,
-     "z": 53.0
-    },
-    {
-     "x": -2.0,
-     "y": 99.1,
-     "z": 52.6
-    },
-    {
-     "x": -0.1,
-     "y": 99.1,
-     "z": 51.5
-    },
-    {
-     "x": 1.0,
-     "y": 99.1,
-     "z": 49.6
-    },
-    {
-     "x": 1.4,
-     "y": 99.1,
-     "z": 47.0
-    },
-    {
-     "x": 1.4,
-     "y": 99.1,
-     "z": 11.6
-    }
-   ]
-  },
-  {
-   "id": "N13",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "K2 terminal 87 -> L2-F1 14 → the RH motor E-04 terminal R (up) (D-487)",
-   "housing": "",
-   "cav": 0,
-   "awg": "14",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "L2-F1 14 → the RH motor E-04 terminal R (up) (D-487)",
-   "src": "K2 terminal 87",
-   "hex": "#c62828",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N13",
-   "from": {
-    "part": "frb-block-a",
-    "label": "K2 terminal 87"
-   },
-   "to": {
-    "part": "frb-l2-f1",
-    "label": "L2-F1 14 → the RH motor E-04 terminal R (up) (D-487)"
-   },
-   "path": [
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 135.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 138.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 138.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 138.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 135.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 62.0
-    },
-    {
-     "x": -145.3,
-     "y": -89.6,
-     "z": 59.4
-    },
-    {
-     "x": -145.3,
-     "y": -88.5,
-     "z": 57.5
-    },
-    {
-     "x": -145.3,
-     "y": -86.6,
-     "z": 56.4
-    },
-    {
-     "x": -145.3,
-     "y": -84.0,
-     "z": 56.0
-    },
-    {
-     "x": -145.3,
-     "y": 93.1,
-     "z": 56.0
-    },
-    {
-     "x": -144.9,
-     "y": 95.7,
-     "z": 56.0
-    },
-    {
-     "x": -143.8,
-     "y": 97.6,
-     "z": 56.0
-    },
-    {
-     "x": -141.9,
-     "y": 98.7,
-     "z": 56.0
-    },
-    {
-     "x": -139.3,
-     "y": 99.1,
-     "z": 56.0
-    },
-    {
-     "x": -4.6,
-     "y": 99.1,
-     "z": 56.0
-    },
-    {
-     "x": -2.0,
-     "y": 99.1,
-     "z": 55.6
-    },
-    {
-     "x": -0.1,
-     "y": 99.1,
-     "z": 54.5
-    },
-    {
-     "x": 1.0,
-     "y": 99.1,
-     "z": 52.6
-    },
-    {
-     "x": 1.4,
-     "y": 99.1,
-     "z": 50.0
-    },
-    {
-     "x": 1.4,
-     "y": 99.1,
-     "z": 11.6
-    }
-   ]
-  },
-  {
-   "id": "N14",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "K1 terminal 87a -> L2-F1 4 → the LH motor E-03 terminal RY (down) (D-487)",
-   "housing": "",
-   "cav": 0,
-   "awg": "14",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "L2-F1 4 → the LH motor E-03 terminal RY (down) (D-487)",
-   "src": "K1 terminal 87a",
-   "hex": "#c62828",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N14",
-   "from": {
-    "part": "frb-block-a",
-    "label": "K1 terminal 87a"
-   },
-   "to": {
-    "part": "frb-l2-f1",
-    "label": "L2-F1 4 → the LH motor E-03 terminal RY (down) (D-487)"
-   },
-   "path": [
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 120.2
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 121.5
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 120.2
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 44.0
-    },
-    {
-     "x": -145.3,
-     "y": -89.6,
-     "z": 41.4
-    },
-    {
-     "x": -145.3,
-     "y": -88.5,
-     "z": 39.5
-    },
-    {
-     "x": -145.3,
-     "y": -86.6,
-     "z": 38.4
-    },
-    {
-     "x": -145.3,
-     "y": -84.0,
-     "z": 38.0
-    },
-    {
-     "x": -145.3,
-     "y": 93.1,
-     "z": 38.0
-    },
-    {
-     "x": -144.9,
-     "y": 95.7,
-     "z": 38.0
-    },
-    {
-     "x": -143.8,
-     "y": 97.6,
-     "z": 38.0
-    },
-    {
-     "x": -141.9,
-     "y": 98.7,
-     "z": 38.0
-    },
-    {
-     "x": -139.3,
-     "y": 99.1,
-     "z": 38.0
-    },
-    {
-     "x": -4.6,
-     "y": 99.1,
-     "z": 38.0
-    },
-    {
-     "x": -2.0,
-     "y": 99.1,
-     "z": 37.6
-    },
-    {
-     "x": -0.1,
-     "y": 99.1,
-     "z": 36.5
-    },
-    {
-     "x": 1.0,
-     "y": 99.1,
-     "z": 34.6
-    },
-    {
-     "x": 1.4,
-     "y": 99.1,
-     "z": 32.0
-    },
-    {
-     "x": 1.4,
-     "y": 99.1,
-     "z": 11.6
-    }
-   ]
-  },
-  {
-   "id": "N15",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "K2 terminal 87a -> L2-F1 17 → the RH motor E-04 terminal RY (down) (D-487)",
-   "housing": "",
-   "cav": 0,
-   "awg": "14",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "L2-F1 17 → the RH motor E-04 terminal RY (down) (D-487)",
-   "src": "K2 terminal 87a",
-   "hex": "#c62828",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N15",
-   "from": {
-    "part": "frb-block-a",
-    "label": "K2 terminal 87a"
-   },
-   "to": {
-    "part": "frb-l2-f1",
-    "label": "L2-F1 17 → the RH motor E-04 terminal RY (down) (D-487)"
-   },
-   "path": [
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 121.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 123.7
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 124.3
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 123.7
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 121.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 47.0
-    },
-    {
-     "x": -145.3,
-     "y": -89.6,
-     "z": 44.4
-    },
-    {
-     "x": -145.3,
-     "y": -88.5,
-     "z": 42.5
-    },
-    {
-     "x": -145.3,
-     "y": -86.6,
-     "z": 41.4
-    },
-    {
-     "x": -145.3,
-     "y": -84.0,
-     "z": 41.0
-    },
-    {
-     "x": -145.3,
-     "y": 93.1,
-     "z": 41.0
-    },
-    {
-     "x": -144.9,
-     "y": 95.7,
-     "z": 41.0
-    },
-    {
-     "x": -143.8,
-     "y": 97.6,
-     "z": 41.0
-    },
-    {
-     "x": -141.9,
-     "y": 98.7,
-     "z": 41.0
-    },
-    {
-     "x": -139.3,
-     "y": 99.1,
-     "z": 41.0
-    },
-    {
-     "x": -4.6,
-     "y": 99.1,
-     "z": 41.0
-    },
-    {
-     "x": -2.0,
-     "y": 99.1,
-     "z": 40.6
-    },
-    {
-     "x": -0.1,
-     "y": 99.1,
-     "z": 39.5
-    },
-    {
-     "x": 1.0,
-     "y": 99.1,
-     "z": 37.6
-    },
-    {
-     "x": 1.4,
-     "y": 99.1,
-     "z": 35.0
-    },
-    {
-     "x": 1.4,
-     "y": 99.1,
-     "z": 11.6
-    }
-   ]
-  },
-  {
-   "id": "N16",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "The feed stud - F39 (20 A, driver) and F40 (20 A, passenger) in the big-fuse bank -> The window relay pairs in block B: K5 87 and K6 87 on F39, K7 87 and K8 87 on F40",
-   "housing": "",
-   "cav": 0,
-   "awg": "12",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "The window relay pairs in block B: K5 87 and K6 87 on F39, K7 87 and K8 87 on F40",
-   "src": "The feed stud - F39 (20 A, driver) and F40 (20 A, passenger) in the big-fuse bank",
-   "hex": "#c62828",
-   "radius_mm": 1.45,
-   "leg": "",
-   "resolved": "node_conductors N16",
-   "from": {
-    "part": "frb-f39",
-    "label": "The feed stud - F39 (20 A, driver) and F40 (20 A, passenger) in the big-fuse bank"
-   },
-   "to": {
-    "part": "frb-block-b",
-    "label": "The window relay pairs in block B: K5 87 and K6 87 on F39, K7 87 and K8 87 on F40"
-   },
-   "path": [
-    {
-     "x": -82.0,
+     "x": -130.0,
      "y": -10.0,
      "z": 35.0
     },
     {
-     "x": -82.0,
+     "x": -130.0,
      "y": -10.0,
-     "z": 43.0
-    },
-    {
-     "x": -82.0,
-     "y": -10.4,
-     "z": 45.6
-    },
-    {
-     "x": -82.0,
-     "y": -11.5,
-     "z": 47.5
-    },
-    {
-     "x": -82.0,
-     "y": -13.4,
-     "z": 48.6
-    },
-    {
-     "x": -82.0,
-     "y": -16.0,
-     "z": 49.0
-    },
-    {
-     "x": -82.0,
-     "y": -84.0,
-     "z": 49.0
-    },
-    {
-     "x": -81.6,
-     "y": -86.6,
-     "z": 49.0
-    },
-    {
-     "x": -80.5,
-     "y": -88.5,
-     "z": 49.0
-    },
-    {
-     "x": -78.6,
-     "y": -89.6,
-     "z": 49.0
-    },
-    {
-     "x": -76.0,
-     "y": -90.0,
-     "z": 49.0
-    },
-    {
-     "x": -35.9,
-     "y": -90.0,
-     "z": 49.0
-    },
-    {
-     "x": -33.3,
-     "y": -90.0,
-     "z": 49.4
-    },
-    {
-     "x": -31.4,
-     "y": -90.0,
-     "z": 50.5
-    },
-    {
-     "x": -30.3,
-     "y": -90.0,
-     "z": 52.4
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
      "z": 55.0
     },
     {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 123.8
+     "x": -130.0,
+     "y": -10.4,
+     "z": 57.6
     },
     {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 126.0
+     "x": -130.0,
+     "y": -11.5,
+     "z": 59.5
     },
     {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 126.8
+     "x": -130.0,
+     "y": -13.4,
+     "z": 60.6
     },
     {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 126.1
+     "x": -130.0,
+     "y": -16.0,
+     "z": 61.0
     },
     {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 123.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 115.8
-    }
-   ]
-  },
-  {
-   "id": "N18",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 2 (O12) -> Receptacle L1-E1 1",
-   "housing": "",
-   "cav": 0,
-   "awg": "12",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "Receptacle L1-E1 1",
-   "src": "PMU pin 2 (O12)",
-   "hex": "#c62828",
-   "radius_mm": 1.45,
-   "leg": "",
-   "resolved": "node_conductors N18",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 2 (O12)"
-   },
-   "to": {
-    "part": "L1-E1:receptacle",
-    "label": "Receptacle L1-E1 1"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 44.0
-    },
-    {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 46.6
-    },
-    {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 48.5
-    },
-    {
-     "x": 223.0,
-     "y": 75.1,
-     "z": 49.6
-    },
-    {
-     "x": 223.0,
-     "y": 77.7,
-     "z": 50.0
-    },
-    {
-     "x": 223.0,
-     "y": 109.0,
-     "z": 50.0
-    },
-    {
-     "x": 222.6,
-     "y": 111.6,
-     "z": 50.0
-    },
-    {
-     "x": 221.5,
-     "y": 113.5,
-     "z": 50.0
-    },
-    {
-     "x": 219.6,
-     "y": 114.6,
-     "z": 50.0
-    },
-    {
-     "x": 217.0,
-     "y": 115.0,
-     "z": 50.0
-    },
-    {
-     "x": -166.6,
-     "y": 115.0,
-     "z": 50.0
-    },
-    {
-     "x": -169.2,
-     "y": 115.0,
-     "z": 50.4
-    },
-    {
-     "x": -171.1,
-     "y": 115.0,
-     "z": 51.5
-    },
-    {
-     "x": -172.2,
-     "y": 115.0,
-     "z": 53.4
-    },
-    {
-     "x": -172.6,
-     "y": 115.0,
-     "z": 56.0
-    },
-    {
-     "x": -172.6,
-     "y": 115.0,
-     "z": 65.8
-    },
-    {
-     "x": -172.6,
-     "y": 115.0,
-     "z": 68.0
-    },
-    {
-     "x": -172.6,
-     "y": 115.0,
-     "z": 68.8
-    },
-    {
-     "x": -172.6,
-     "y": 115.0,
-     "z": 68.0
-    },
-    {
-     "x": -172.6,
-     "y": 115.0,
-     "z": 65.8
-    },
-    {
-     "x": -172.6,
-     "y": 115.0,
-     "z": 51.8
-    }
-   ]
-  },
-  {
-   "id": "N19",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 2 (O12) tap -> F15 inline (7.5 A) → receptacle L1-E1 6",
-   "housing": "",
-   "cav": 0,
-   "awg": "14 / 16",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "F15 inline (7.5 A) → receptacle L1-E1 6",
-   "src": "PMU pin 2 (O12) tap",
-   "hex": "#c62828",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N19",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 2 (O12) tap"
-   },
-   "to": {
-    "part": "L1-E1:receptacle",
-    "label": "F15 inline (7.5 A) → receptacle L1-E1 6"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 47.0
-    },
-    {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 49.6
-    },
-    {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 51.5
-    },
-    {
-     "x": 223.0,
-     "y": 75.1,
-     "z": 52.6
-    },
-    {
-     "x": 223.0,
-     "y": 77.7,
-     "z": 53.0
-    },
-    {
-     "x": 223.0,
-     "y": 109.0,
-     "z": 53.0
-    },
-    {
-     "x": 222.6,
-     "y": 111.6,
-     "z": 53.0
-    },
-    {
-     "x": 221.5,
-     "y": 113.5,
-     "z": 53.0
-    },
-    {
-     "x": 219.6,
-     "y": 114.6,
-     "z": 53.0
-    },
-    {
-     "x": 217.0,
-     "y": 115.0,
-     "z": 53.0
-    },
-    {
-     "x": -155.8,
-     "y": 115.0,
-     "z": 53.0
-    },
-    {
-     "x": -158.4,
-     "y": 115.0,
-     "z": 52.6
-    },
-    {
-     "x": -160.3,
-     "y": 115.0,
-     "z": 51.5
-    },
-    {
-     "x": -161.4,
-     "y": 115.0,
-     "z": 49.6
-    },
-    {
-     "x": -161.8,
-     "y": 115.0,
-     "z": 47.0
-    },
-    {
-     "x": -161.8,
-     "y": 115.0,
-     "z": 29.4
-    }
-   ]
-  },
-  {
-   "id": "N20",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 2 (O12) tap -> F16 inline (5 A) → receptacle DP-ICU-B 2",
-   "housing": "",
-   "cav": 0,
-   "awg": "14 / 16",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "F16 inline (5 A) → receptacle DP-ICU-B 2",
-   "src": "PMU pin 2 (O12) tap",
-   "hex": "#c62828",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N20",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 2 (O12) tap"
-   },
-   "to": {
-    "part": "frb-block-b",
-    "label": "F16 inline (5 A) → receptacle DP-ICU-B 2"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 50.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.3,
-     "z": 52.6
-    },
-    {
-     "x": 223.0,
-     "y": 70.2,
-     "z": 54.5
-    },
-    {
-     "x": 223.0,
-     "y": 68.3,
-     "z": 55.6
-    },
-    {
-     "x": 223.0,
-     "y": 65.7,
-     "z": 56.0
-    },
-    {
-     "x": 223.0,
+     "x": -130.0,
      "y": -84.0,
-     "z": 56.0
+     "z": 61.0
     },
     {
-     "x": 222.6,
+     "x": -130.4,
      "y": -86.6,
-     "z": 56.0
+     "z": 61.0
     },
     {
-     "x": 221.5,
+     "x": -131.5,
      "y": -88.5,
-     "z": 56.0
+     "z": 61.0
     },
     {
-     "x": 219.6,
+     "x": -133.4,
      "y": -89.6,
-     "z": 56.0
+     "z": 61.0
     },
     {
-     "x": 217.0,
+     "x": -136.0,
      "y": -90.0,
-     "z": 56.0
+     "z": 61.0
     },
     {
-     "x": -23.9,
+     "x": -139.3,
      "y": -90.0,
-     "z": 56.0
+     "z": 61.0
     },
     {
-     "x": -26.5,
+     "x": -141.9,
      "y": -90.0,
-     "z": 56.4
+     "z": 61.4
     },
     {
-     "x": -28.4,
+     "x": -143.8,
      "y": -90.0,
-     "z": 57.5
+     "z": 62.5
     },
     {
-     "x": -29.5,
+     "x": -144.9,
      "y": -90.0,
-     "z": 59.4
+     "z": 64.4
     },
     {
-     "x": -29.9,
+     "x": -145.3,
      "y": -90.0,
-     "z": 62.0
+     "z": 67.0
     },
     {
-     "x": -29.9,
+     "x": -145.3,
      "y": -90.0,
      "z": 135.8
     },
     {
-     "x": -29.9,
+     "x": -145.3,
      "y": -90.0,
      "z": 138.1
     },
     {
-     "x": -29.9,
+     "x": -145.3,
      "y": -90.0,
      "z": 138.8
     },
     {
-     "x": -29.9,
+     "x": -145.3,
      "y": -90.0,
      "z": 138.1
     },
     {
-     "x": -29.9,
+     "x": -145.3,
      "y": -90.0,
      "z": 135.8
     },
     {
-     "x": -29.9,
+     "x": -145.3,
      "y": -90.0,
      "z": 115.8
     }
    ]
   },
   {
-   "id": "N21",
+   "id": "N147",
    "kind": "inside",
    "parent": "frb",
-   "circuit": "The always-hot bus → F12 inline (5 A), the holder's own lead -> F12 inline (5 A) → receptacle L4-R1 12",
+   "circuit": "F1 (10 A) out -> K11 terminal 30; K11 terminal 87 → DP-FRB 39, the head unit's memory; K11 86 from O22 (DP-FRB 15), its 85 to the ground star",
    "housing": "",
    "cav": 0,
-   "awg": "14 / 16",
-   "colour": "RED",
+   "awg": "board",
+   "colour": "",
    "state": "LIVE",
-   "lands_on": "F12 inline (5 A) → receptacle L4-R1 12",
-   "src": "The always-hot bus → F12 inline (5 A), the holder's own lead",
-   "hex": "#c62828",
-   "radius_mm": 1.2,
+   "lands_on": "K11 terminal 30; K11 terminal 87 → DP-FRB 39, the head unit's memory; K11 86 from O22 (DP-FRB 15), its 85 to the ground star",
+   "src": "F1 (10 A) out",
+   "hex": "#9aa4ad",
+   "radius_mm": 1.0,
    "leg": "",
-   "resolved": "node_conductors N21",
+   "resolved": "node_conductors N147",
    "from": {
     "part": "frb-block-a",
-    "label": "The always-hot bus → F12 inline (5 A), the holder's own lead"
+    "label": "F1 (10 A) out"
    },
    "to": {
-    "part": "L4-R1:receptacle",
-    "label": "F12 inline (5 A) → receptacle L4-R1 12"
+    "part": "frb-k11",
+    "label": "K11 terminal 30; K11 terminal 87 → DP-FRB 39, the head unit's memory; K11 86 from O22 (DP-FRB 15), its 85 to the ground star"
    },
    "path": [
     {
@@ -87897,830 +86323,108 @@
     {
      "x": -145.3,
      "y": -90.0,
-     "z": 57.7
+     "z": 74.2
     },
     {
      "x": -145.3,
-     "y": -89.6,
-     "z": 55.1
+     "y": -90.4,
+     "z": 71.6
     },
     {
      "x": -145.3,
-     "y": -88.5,
-     "z": 53.2
+     "y": -91.5,
+     "z": 69.7
     },
     {
      "x": -145.3,
-     "y": -86.6,
-     "z": 52.1
+     "y": -93.4,
+     "z": 68.6
     },
     {
      "x": -145.3,
-     "y": -84.0,
-     "z": 51.7
+     "y": -96.0,
+     "z": 68.2
     },
     {
      "x": -145.3,
-     "y": 109.0,
-     "z": 51.7
+     "y": -109.8,
+     "z": 68.2
     },
     {
      "x": -144.9,
-     "y": 111.6,
-     "z": 51.7
+     "y": -112.4,
+     "z": 68.2
     },
     {
      "x": -143.8,
-     "y": 113.5,
-     "z": 51.7
+     "y": -114.2,
+     "z": 68.2
     },
     {
      "x": -141.9,
-     "y": 114.6,
-     "z": 51.7
+     "y": -115.4,
+     "z": 68.2
     },
     {
      "x": -139.3,
-     "y": 115.0,
-     "z": 51.7
+     "y": -115.8,
+     "z": 68.2
     },
     {
-     "x": 63.0,
-     "y": 115.0,
-     "z": 51.7
+     "x": 42.7,
+     "y": -115.8,
+     "z": 68.2
     },
     {
-     "x": 64.6,
-     "y": 115.0,
-     "z": 51.5
+     "x": 44.3,
+     "y": -115.8,
+     "z": 68.0
     },
     {
-     "x": 65.7,
-     "y": 115.0,
-     "z": 50.8
+     "x": 45.4,
+     "y": -115.8,
+     "z": 67.3
     },
     {
-     "x": 66.4,
-     "y": 115.0,
-     "z": 49.7
+     "x": 46.1,
+     "y": -115.8,
+     "z": 66.2
     },
     {
-     "x": 66.6,
-     "y": 115.0,
-     "z": 48.1
+     "x": 46.3,
+     "y": -115.8,
+     "z": 64.6
     },
     {
-     "x": 66.6,
-     "y": 115.0,
-     "z": 43.7
+     "x": 46.3,
+     "y": -115.8,
+     "z": 60.2
     }
    ]
   },
   {
-   "id": "N22",
+   "id": "N148",
    "kind": "inside",
    "parent": "frb",
-   "circuit": "PMU pin 11 (O6) tap, 16 AWG -> Receptacles L3-DASH 1 and DP-ICU-B 6 - the illumination bus: the dash lamps' feed (dimmed through the CU's stage SN31, D-577), the head unit's illumination wire and the DU's lights-on reference",
+   "circuit": "F2 (2 A) out -> DP-DIAG 3 under the hatch, and the service hub board P285's supply",
    "housing": "",
    "cav": 0,
-   "awg": "16",
-   "colour": "RED",
+   "awg": "board",
+   "colour": "",
    "state": "LIVE",
-   "lands_on": "Receptacles L3-DASH 1 and DP-ICU-B 6 - the illumination bus: the dash lamps' feed (dimmed through the CU's stage SN31, D-577), the head unit's illumination wire and the DU's lights-on reference",
-   "src": "PMU pin 11 (O6) tap, 16 AWG",
-   "hex": "#c62828",
+   "lands_on": "DP-DIAG 3 under the hatch, and the service hub board P285's supply",
+   "src": "F2 (2 A) out",
+   "hex": "#9aa4ad",
    "radius_mm": 1.0,
    "leg": "",
-   "resolved": "node_conductors N22",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 11 (O6) tap, 16 AWG"
-   },
-   "to": {
-    "part": "frb-l3-dash",
-    "label": "Receptacles L3-DASH 1 and DP-ICU-B 6 - the illumination bus: the dash lamps' feed (dimmed through the CU's stage SN31, D-577), the head unit's illumination wire and the DU's lights-on reference"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 35.0
-    },
-    {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 37.6
-    },
-    {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 39.5
-    },
-    {
-     "x": 223.0,
-     "y": 75.1,
-     "z": 40.6
-    },
-    {
-     "x": 223.0,
-     "y": 77.7,
-     "z": 41.0
-    },
-    {
-     "x": 223.0,
-     "y": 125.0,
-     "z": 41.0
-    },
-    {
-     "x": 222.6,
-     "y": 127.6,
-     "z": 41.0
-    },
-    {
-     "x": 221.5,
-     "y": 129.5,
-     "z": 41.0
-    },
-    {
-     "x": 219.6,
-     "y": 130.6,
-     "z": 41.0
-    },
-    {
-     "x": 217.0,
-     "y": 131.0,
-     "z": 41.0
-    },
-    {
-     "x": 139.8,
-     "y": 131.0,
-     "z": 41.0
-    },
-    {
-     "x": 137.2,
-     "y": 131.0,
-     "z": 40.6
-    },
-    {
-     "x": 135.3,
-     "y": 131.0,
-     "z": 39.5
-    },
-    {
-     "x": 134.2,
-     "y": 131.0,
-     "z": 37.6
-    },
-    {
-     "x": 133.8,
-     "y": 131.0,
-     "z": 35.0
-    },
-    {
-     "x": 133.8,
-     "y": 131.0,
-     "z": 25.0
-    }
-   ]
-  },
-  {
-   "id": "N23",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 4 (O10) -> Receptacle L3-HU 1",
-   "housing": "",
-   "cav": 0,
-   "awg": "14",
-   "colour": "ORN",
-   "state": "LIVE",
-   "lands_on": "Receptacle L3-HU 1",
-   "src": "PMU pin 4 (O10)",
-   "hex": "#ef6c00",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N23",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 4 (O10)"
-   },
-   "to": {
-    "part": "frb-l3-hu",
-    "label": "Receptacle L3-HU 1"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 38.0
-    },
-    {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 40.6
-    },
-    {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 42.5
-    },
-    {
-     "x": 223.0,
-     "y": 75.1,
-     "z": 43.6
-    },
-    {
-     "x": 223.0,
-     "y": 77.7,
-     "z": 44.0
-    },
-    {
-     "x": 223.0,
-     "y": 125.0,
-     "z": 44.0
-    },
-    {
-     "x": 222.6,
-     "y": 127.6,
-     "z": 44.0
-    },
-    {
-     "x": 221.5,
-     "y": 129.5,
-     "z": 44.0
-    },
-    {
-     "x": 219.6,
-     "y": 130.6,
-     "z": 44.0
-    },
-    {
-     "x": 217.0,
-     "y": 131.0,
-     "z": 44.0
-    },
-    {
-     "x": 169.8,
-     "y": 131.0,
-     "z": 44.0
-    },
-    {
-     "x": 167.2,
-     "y": 131.0,
-     "z": 43.6
-    },
-    {
-     "x": 165.3,
-     "y": 131.0,
-     "z": 42.5
-    },
-    {
-     "x": 164.2,
-     "y": 131.0,
-     "z": 40.6
-    },
-    {
-     "x": 163.8,
-     "y": 131.0,
-     "z": 38.0
-    },
-    {
-     "x": 163.8,
-     "y": 131.0,
-     "z": 25.0
-    }
-   ]
-  },
-  {
-   "id": "N24",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 4 (O10) tap -> K12 terminal 86; receptacle DP-ICU-B 1 (live); receptacle DP-DCU-B 19 (the CU's USB-C charger, N139); the hatch and fuel-door release branches through F33 (N85). The road-speed sensor supply to L4-R1 14 is its own row, N73",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "K12 terminal 86; receptacle DP-ICU-B 1 (live); receptacle DP-DCU-B 19 (the CU's USB-C charger, N139); the hatch and fuel-door release branches through F33 (N85). The road-speed sensor supply to L4-R1 14 is its own row, N73",
-   "src": "PMU pin 4 (O10) tap",
-   "hex": "#c62828",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N24",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 4 (O10) tap"
-   },
-   "to": {
-    "part": "frb-l4-r1",
-    "label": "K12 terminal 86; receptacle DP-ICU-B 1 (live); receptacle DP-DCU-B 19 (the CU's USB-C charger, N139); the hatch and fuel-door release branches through F33 (N85). The road-speed sensor supply to L4-R1 14 is its own row, N73"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 41.0
-    },
-    {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 43.6
-    },
-    {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 45.5
-    },
-    {
-     "x": 223.0,
-     "y": 75.1,
-     "z": 46.6
-    },
-    {
-     "x": 223.0,
-     "y": 77.7,
-     "z": 47.0
-    },
-    {
-     "x": 223.0,
-     "y": 93.1,
-     "z": 47.0
-    },
-    {
-     "x": 222.6,
-     "y": 95.7,
-     "z": 47.0
-    },
-    {
-     "x": 221.5,
-     "y": 97.6,
-     "z": 47.0
-    },
-    {
-     "x": 219.6,
-     "y": 98.7,
-     "z": 47.0
-    },
-    {
-     "x": 217.0,
-     "y": 99.1,
-     "z": 47.0
-    },
-    {
-     "x": 65.4,
-     "y": 99.1,
-     "z": 47.0
-    },
-    {
-     "x": 62.8,
-     "y": 99.1,
-     "z": 46.6
-    },
-    {
-     "x": 60.9,
-     "y": 99.1,
-     "z": 45.5
-    },
-    {
-     "x": 59.8,
-     "y": 99.1,
-     "z": 43.6
-    },
-    {
-     "x": 59.4,
-     "y": 99.1,
-     "z": 41.0
-    },
-    {
-     "x": 59.4,
-     "y": 99.1,
-     "z": 11.6
-    }
-   ]
-  },
-  {
-   "id": "N25",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "K12 terminal 85 -> Receptacle L3-COL 12",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "BLU",
-   "state": "LIVE",
-   "lands_on": "Receptacle L3-COL 12",
-   "src": "K12 terminal 85",
-   "hex": "#1e63c8",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N25",
+   "resolved": "node_conductors N148",
    "from": {
     "part": "frb-block-a",
-    "label": "K12 terminal 85"
+    "label": "F2 (2 A) out"
    },
    "to": {
-    "part": "frb-l3-col",
-    "label": "Receptacle L3-COL 12"
-   },
-   "path": [
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 129.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 132.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 132.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 132.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 129.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 56.0
-    },
-    {
-     "x": -145.3,
-     "y": -89.6,
-     "z": 53.4
-    },
-    {
-     "x": -145.3,
-     "y": -88.5,
-     "z": 51.5
-    },
-    {
-     "x": -145.3,
-     "y": -86.6,
-     "z": 50.4
-    },
-    {
-     "x": -145.3,
-     "y": -84.0,
-     "z": 50.0
-    },
-    {
-     "x": -145.3,
-     "y": 125.0,
-     "z": 50.0
-    },
-    {
-     "x": -144.9,
-     "y": 127.6,
-     "z": 50.0
-    },
-    {
-     "x": -143.8,
-     "y": 129.5,
-     "z": 50.0
-    },
-    {
-     "x": -141.9,
-     "y": 130.6,
-     "z": 50.0
-    },
-    {
-     "x": -139.3,
-     "y": 131.0,
-     "z": 50.0
-    },
-    {
-     "x": 97.8,
-     "y": 131.0,
-     "z": 50.0
-    },
-    {
-     "x": 100.4,
-     "y": 131.0,
-     "z": 49.6
-    },
-    {
-     "x": 102.3,
-     "y": 131.0,
-     "z": 48.5
-    },
-    {
-     "x": 103.4,
-     "y": 131.0,
-     "z": 46.6
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 44.0
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 25.0
-    }
-   ]
-  },
-  {
-   "id": "N26",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 9 (O8) -> Receptacle L2-F1 5 and K12 terminal 30",
-   "housing": "",
-   "cav": 0,
-   "awg": "14",
-   "colour": "ORN",
-   "state": "LIVE",
-   "lands_on": "Receptacle L2-F1 5 and K12 terminal 30",
-   "src": "PMU pin 9 (O8)",
-   "hex": "#ef6c00",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N26",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 9 (O8)"
-   },
-   "to": {
-    "part": "L2-F1:receptacle",
-    "label": "Receptacle L2-F1 5 and K12 terminal 30"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 47.0
-    },
-    {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 49.6
-    },
-    {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 51.5
-    },
-    {
-     "x": 223.0,
-     "y": 75.1,
-     "z": 52.6
-    },
-    {
-     "x": 223.0,
-     "y": 77.7,
-     "z": 53.0
-    },
-    {
-     "x": 223.0,
-     "y": 109.0,
-     "z": 53.0
-    },
-    {
-     "x": 222.6,
-     "y": 111.6,
-     "z": 53.0
-    },
-    {
-     "x": 221.5,
-     "y": 113.5,
-     "z": 53.0
-    },
-    {
-     "x": 219.6,
-     "y": 114.6,
-     "z": 53.0
-    },
-    {
-     "x": 217.0,
-     "y": 115.0,
-     "z": 53.0
-    },
-    {
-     "x": 15.5,
-     "y": 115.0,
-     "z": 53.0
-    },
-    {
-     "x": 12.9,
-     "y": 115.0,
-     "z": 52.6
-    },
-    {
-     "x": 11.0,
-     "y": 115.0,
-     "z": 51.5
-    },
-    {
-     "x": 9.9,
-     "y": 115.0,
-     "z": 49.6
-    },
-    {
-     "x": 9.5,
-     "y": 115.0,
-     "z": 47.0
-    },
-    {
-     "x": 9.5,
-     "y": 115.0,
-     "z": 26.8
-    }
-   ]
-  },
-  {
-   "id": "N27",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "K12 terminal 87 -> Receptacle L2-F1 8",
-   "housing": "",
-   "cav": 0,
-   "awg": "14",
-   "colour": "ORN",
-   "state": "LIVE",
-   "lands_on": "Receptacle L2-F1 8",
-   "src": "K12 terminal 87",
-   "hex": "#ef6c00",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N27",
-   "from": {
-    "part": "frb-block-a",
-    "label": "K12 terminal 87"
-   },
-   "to": {
-    "part": "L2-F1:receptacle",
-    "label": "Receptacle L2-F1 8"
-   },
-   "path": [
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 135.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 138.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 138.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 138.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 135.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 65.7
-    },
-    {
-     "x": -145.3,
-     "y": -89.6,
-     "z": 63.1
-    },
-    {
-     "x": -145.3,
-     "y": -88.5,
-     "z": 61.2
-    },
-    {
-     "x": -145.3,
-     "y": -86.6,
-     "z": 60.1
-    },
-    {
-     "x": -145.3,
-     "y": -84.0,
-     "z": 59.7
-    },
-    {
-     "x": -145.3,
-     "y": 109.0,
-     "z": 59.7
-    },
-    {
-     "x": -144.9,
-     "y": 111.6,
-     "z": 59.7
-    },
-    {
-     "x": -143.8,
-     "y": 113.5,
-     "z": 59.7
-    },
-    {
-     "x": -141.9,
-     "y": 114.6,
-     "z": 59.7
-    },
-    {
-     "x": -139.3,
-     "y": 115.0,
-     "z": 59.7
-    },
-    {
-     "x": -17.7,
-     "y": 115.0,
-     "z": 59.7
-    },
-    {
-     "x": -15.1,
-     "y": 115.0,
-     "z": 59.4
-    },
-    {
-     "x": -13.2,
-     "y": 115.0,
-     "z": 58.2
-    },
-    {
-     "x": -12.1,
-     "y": 115.0,
-     "z": 56.4
-    },
-    {
-     "x": -11.7,
-     "y": 115.0,
-     "z": 53.7
-    },
-    {
-     "x": -11.7,
-     "y": 115.0,
-     "z": 33.7
-    }
-   ]
-  },
-  {
-   "id": "N29",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Block A, F3 out -> Receptacle L3-COL 10, and the branch to F24 in block B (N122) and to the EMU Black's ignition signal (N131)",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "PNK",
-   "state": "LIVE",
-   "lands_on": "Receptacle L3-COL 10, and the branch to F24 in block B (N122) and to the EMU Black's ignition signal (N131)",
-   "src": "Block A, F3 out",
-   "hex": "#e07aa8",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N29",
-   "from": {
-    "part": "frb-block-a",
-    "label": "Block A, F3 out"
-   },
-   "to": {
-    "part": "frb-l3-col",
-    "label": "Receptacle L3-COL 10, and the branch to F24 in block B (N122) and to the EMU Black's ignition signal (N131)"
+    "part": "frb-board",
+    "label": "DP-DIAG 3 under the hatch, and the service hub board P285's supply"
    },
    "path": [
     {
@@ -88777,2709 +86481,56 @@
      "x": -145.3,
      "y": -84.0,
      "z": 41.0
-    },
-    {
-     "x": -145.3,
-     "y": 125.0,
-     "z": 41.0
-    },
-    {
-     "x": -144.9,
-     "y": 127.6,
-     "z": 41.0
-    },
-    {
-     "x": -143.8,
-     "y": 129.5,
-     "z": 41.0
-    },
-    {
-     "x": -141.9,
-     "y": 130.6,
-     "z": 41.0
-    },
-    {
-     "x": -139.3,
-     "y": 131.0,
-     "z": 41.0
-    },
-    {
-     "x": 97.8,
-     "y": 131.0,
-     "z": 41.0
-    },
-    {
-     "x": 100.4,
-     "y": 131.0,
-     "z": 40.6
-    },
-    {
-     "x": 102.3,
-     "y": 131.0,
-     "z": 39.5
-    },
-    {
-     "x": 103.4,
-     "y": 131.0,
-     "z": 37.6
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 35.0
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 25.0
-    }
-   ]
-  },
-  {
-   "id": "N30",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Block A, F19 out -> Receptacles L3-DASH 2 and L4-R1 15",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "Receptacles L3-DASH 2 and L4-R1 15",
-   "src": "Block A, F19 out",
-   "hex": "#c62828",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N30",
-   "from": {
-    "part": "frb-block-a",
-    "label": "Block A, F19 out"
-   },
-   "to": {
-    "part": "frb-l3-dash",
-    "label": "Receptacles L3-DASH 2 and L4-R1 15"
-   },
-   "path": [
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 123.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 126.0
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 126.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 126.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 123.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 50.0
-    },
-    {
-     "x": -145.3,
-     "y": -89.6,
-     "z": 47.4
-    },
-    {
-     "x": -145.3,
-     "y": -88.5,
-     "z": 45.5
-    },
-    {
-     "x": -145.3,
-     "y": -86.6,
-     "z": 44.4
-    },
-    {
-     "x": -145.3,
-     "y": -84.0,
-     "z": 44.0
-    },
-    {
-     "x": -145.3,
-     "y": 125.0,
-     "z": 44.0
-    },
-    {
-     "x": -144.9,
-     "y": 127.6,
-     "z": 44.0
-    },
-    {
-     "x": -143.8,
-     "y": 129.5,
-     "z": 44.0
-    },
-    {
-     "x": -141.9,
-     "y": 130.6,
-     "z": 44.0
-    },
-    {
-     "x": -139.3,
-     "y": 131.0,
-     "z": 44.0
-    },
-    {
-     "x": 127.8,
-     "y": 131.0,
-     "z": 44.0
-    },
-    {
-     "x": 130.4,
-     "y": 131.0,
-     "z": 43.6
-    },
-    {
-     "x": 132.3,
-     "y": 131.0,
-     "z": 42.5
-    },
-    {
-     "x": 133.4,
-     "y": 131.0,
-     "z": 40.6
-    },
-    {
-     "x": 133.8,
-     "y": 131.0,
-     "z": 38.0
-    },
-    {
-     "x": 133.8,
-     "y": 131.0,
-     "z": 25.0
-    }
-   ]
-  },
-  {
-   "id": "N31",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Block A, F1 (10 A) out - K11 terminal 30; K11 terminal 87 - receptacle L3-HU 2 -> K11 30, then L3-HU 2",
-   "housing": "",
-   "cav": 0,
-   "awg": "14",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "K11 30, then L3-HU 2",
-   "src": "Block A, F1 (10 A) out - K11 terminal 30; K11 terminal 87 - receptacle L3-HU 2",
-   "hex": "#c62828",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N31",
-   "from": {
-    "part": "frb-l3-hu",
-    "label": "Block A, F1 (10 A) out - K11 terminal 30; K11 terminal 87 - receptacle L3-HU 2"
-   },
-   "to": {
-    "part": "frb-l3-hu",
-    "label": "K11 30, then L3-HU 2"
-   },
-   "path": [
-    {
-     "x": 163.8,
-     "y": 131.0,
-     "z": 25.0
-    },
-    {
-     "x": 163.8,
-     "y": 131.0,
-     "z": 41.0
-    },
-    {
-     "x": 163.8,
-     "y": 131.0,
-     "z": 43.2
-    },
-    {
-     "x": 163.8,
-     "y": 131.0,
-     "z": 44.0
-    },
-    {
-     "x": 163.8,
-     "y": 131.0,
-     "z": 43.2
-    },
-    {
-     "x": 163.8,
-     "y": 131.0,
-     "z": 41.0
-    },
-    {
-     "x": 163.8,
-     "y": 131.0,
-     "z": 25.0
-    }
-   ]
-  },
-  {
-   "id": "N33",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Receptacle L3-COL 8 -> Wake strip input 1 (ACC)",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "BLU",
-   "state": "LIVE",
-   "lands_on": "Wake strip input 1 (ACC)",
-   "src": "Receptacle L3-COL 8",
-   "hex": "#1e63c8",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N33",
-   "from": {
-    "part": "frb-l3-col",
-    "label": "Receptacle L3-COL 8"
-   },
-   "to": {
-    "part": "frb-board",
-    "label": "Wake strip input 1 (ACC)"
-   },
-   "path": [
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 25.0
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 47.0
-    },
-    {
-     "x": 103.8,
-     "y": 130.6,
-     "z": 49.6
-    },
-    {
-     "x": 103.8,
-     "y": 129.5,
-     "z": 51.5
-    },
-    {
-     "x": 103.8,
-     "y": 127.6,
-     "z": 52.6
-    },
-    {
-     "x": 103.8,
-     "y": 125.0,
-     "z": 53.0
-    },
-    {
-     "x": 103.8,
-     "y": 53.0,
-     "z": 53.0
-    },
-    {
-     "x": 103.4,
-     "y": 50.4,
-     "z": 53.0
-    },
-    {
-     "x": 102.3,
-     "y": 48.5,
-     "z": 53.0
-    },
-    {
-     "x": 100.4,
-     "y": 47.4,
-     "z": 53.0
-    },
-    {
-     "x": 97.8,
-     "y": 47.0,
-     "z": 53.0
-    },
-    {
-     "x": -147.0,
-     "y": 47.0,
-     "z": 53.0
-    },
-    {
-     "x": -149.6,
-     "y": 47.0,
-     "z": 52.6
-    },
-    {
-     "x": -151.5,
-     "y": 47.0,
-     "z": 51.5
-    },
-    {
-     "x": -152.6,
-     "y": 47.0,
-     "z": 49.6
-    },
-    {
-     "x": -153.0,
-     "y": 47.0,
-     "z": 47.0
-    },
-    {
-     "x": -153.0,
-     "y": 47.0,
-     "z": 12.6
-    }
-   ]
-  },
-  {
-   "id": "N34",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Receptacle L3-COL 9 -> Wake strip input 2 (RUN)",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "BLU",
-   "state": "LIVE",
-   "lands_on": "Wake strip input 2 (RUN)",
-   "src": "Receptacle L3-COL 9",
-   "hex": "#1e63c8",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N34",
-   "from": {
-    "part": "frb-l3-col",
-    "label": "Receptacle L3-COL 9"
-   },
-   "to": {
-    "part": "frb-board",
-    "label": "Wake strip input 2 (RUN)"
-   },
-   "path": [
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 25.0
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 50.0
-    },
-    {
-     "x": 103.8,
-     "y": 130.6,
-     "z": 52.6
-    },
-    {
-     "x": 103.8,
-     "y": 129.5,
-     "z": 54.5
-    },
-    {
-     "x": 103.8,
-     "y": 127.6,
-     "z": 55.6
-    },
-    {
-     "x": 103.8,
-     "y": 125.0,
-     "z": 56.0
-    },
-    {
-     "x": 103.8,
-     "y": 53.0,
-     "z": 56.0
-    },
-    {
-     "x": 103.4,
-     "y": 50.4,
-     "z": 56.0
-    },
-    {
-     "x": 102.3,
-     "y": 48.5,
-     "z": 56.0
-    },
-    {
-     "x": 100.4,
-     "y": 47.4,
-     "z": 56.0
-    },
-    {
-     "x": 97.8,
-     "y": 47.0,
-     "z": 56.0
-    },
-    {
-     "x": -147.0,
-     "y": 47.0,
-     "z": 56.0
-    },
-    {
-     "x": -149.6,
-     "y": 47.0,
-     "z": 55.6
-    },
-    {
-     "x": -151.5,
-     "y": 47.0,
-     "z": 54.5
-    },
-    {
-     "x": -152.6,
-     "y": 47.0,
-     "z": 52.6
-    },
-    {
-     "x": -153.0,
-     "y": 47.0,
-     "z": 50.0
-    },
-    {
-     "x": -153.0,
-     "y": 47.0,
-     "z": 12.6
-    }
-   ]
-  },
-  {
-   "id": "N36",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Wake stage 2 collector (A8 horn/hazard/wink) -> Wake strip input 4",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "BLU",
-   "state": "LIVE",
-   "lands_on": "Wake strip input 4",
-   "src": "Wake stage 2 collector (A8 horn/hazard/wink)",
-   "hex": "#1e63c8",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N36",
-   "from": {
-    "part": "frb-board",
-    "label": "Wake stage 2 collector (A8 horn/hazard/wink)"
-   },
-   "to": {
-    "part": "frb-board",
-    "label": "Wake strip input 4"
-   },
-   "path": [
-    {
-     "x": -153.0,
-     "y": 47.0,
-     "z": 12.6
-    },
-    {
-     "x": -153.0,
-     "y": 47.0,
-     "z": 35.0
-    },
-    {
-     "x": -153.0,
-     "y": 47.0,
-     "z": 37.2
-    },
-    {
-     "x": -153.0,
-     "y": 47.0,
-     "z": 38.0
-    },
-    {
-     "x": -153.0,
-     "y": 47.0,
-     "z": 37.2
-    },
-    {
-     "x": -153.0,
-     "y": 47.0,
-     "z": 35.0
-    },
-    {
-     "x": -153.0,
-     "y": 47.0,
-     "z": 12.6
-    }
-   ]
-  },
-  {
-   "id": "N37",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 8 (O22) -> Wake strip input 5",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "Wake strip input 5",
-   "src": "PMU pin 8 (O22)",
-   "hex": "#c62828",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N37",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 8 (O22)"
-   },
-   "to": {
-    "part": "frb-board",
-    "label": "Wake strip input 5"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 38.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.3,
-     "z": 40.6
-    },
-    {
-     "x": 223.0,
-     "y": 70.2,
-     "z": 42.5
-    },
-    {
-     "x": 223.0,
-     "y": 68.3,
-     "z": 43.6
-    },
-    {
-     "x": 223.0,
-     "y": 65.7,
-     "z": 44.0
-    },
-    {
-     "x": 223.0,
-     "y": 53.0,
-     "z": 44.0
-    },
-    {
-     "x": 222.6,
-     "y": 50.4,
-     "z": 44.0
-    },
-    {
-     "x": 221.5,
-     "y": 48.5,
-     "z": 44.0
-    },
-    {
-     "x": 219.6,
-     "y": 47.4,
-     "z": 44.0
-    },
-    {
-     "x": 217.0,
-     "y": 47.0,
-     "z": 44.0
-    },
-    {
-     "x": -147.0,
-     "y": 47.0,
-     "z": 44.0
-    },
-    {
-     "x": -149.6,
-     "y": 47.0,
-     "z": 43.6
-    },
-    {
-     "x": -151.5,
-     "y": 47.0,
-     "z": 42.5
-    },
-    {
-     "x": -152.6,
-     "y": 47.0,
-     "z": 40.6
-    },
-    {
-     "x": -153.0,
-     "y": 47.0,
-     "z": 38.0
-    },
-    {
-     "x": -153.0,
-     "y": 47.0,
-     "z": 12.6
-    }
-   ]
-  },
-  {
-   "id": "N38",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Wake strip common rail (after the five 1N5819: ACC, RUN, the A8 stage, O22, the CU request) -> PMU pin 7 (+12V SW)",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "BLU",
-   "state": "LIVE",
-   "lands_on": "PMU pin 7 (+12V SW)",
-   "src": "Wake strip common rail (after the five 1N5819: ACC, RUN, the A8 stage, O22, the CU request)",
-   "hex": "#1e63c8",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N38",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "Wake strip common rail (after the five 1N5819: ACC, RUN, the A8 stage, O22, the CU request)"
-   },
-   "to": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 7 (+12V SW)"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 41.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 43.2
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 44.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 43.2
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 41.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    }
-   ]
-  },
-  {
-   "id": "N39",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 15 (+5 V) -> 100 kOhm to PMU pin 35 (A15) and 100 kOhm to PMU pin 22 (A16), on the small board",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "PNK",
-   "state": "LIVE",
-   "lands_on": "100 kOhm to PMU pin 35 (A15) and 100 kOhm to PMU pin 22 (A16), on the small board",
-   "src": "PMU pin 15 (+5 V)",
-   "hex": "#e07aa8",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N39",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 15 (+5 V)"
-   },
-   "to": {
-    "part": "frb-pmu-lead",
-    "label": "100 kOhm to PMU pin 35 (A15) and 100 kOhm to PMU pin 22 (A16), on the small board"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 44.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 46.2
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 47.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 46.2
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 44.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    }
-   ]
-  },
-  {
-   "id": "N40",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 17 (A4) -> Receptacle L3-COL 14 - the clutch pedal switch (the crank interlock, 01-engine BP10), its 8.2 kOhm on the small board and a 47 kOhm baseline potted at the switch",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "GRY",
-   "state": "LIVE",
-   "lands_on": "Receptacle L3-COL 14 - the clutch pedal switch (the crank interlock, 01-engine BP10), its 8.2 kOhm on the small board and a 47 kOhm baseline potted at the switch",
-   "src": "PMU pin 17 (A4)",
-   "hex": "#8a8f96",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N40",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 17 (A4)"
-   },
-   "to": {
-    "part": "frb-l3-col",
-    "label": "Receptacle L3-COL 14 - the clutch pedal switch (the crank interlock, 01-engine BP10), its 8.2 kOhm on the small board and a 47 kOhm baseline potted at the switch"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 47.0
-    },
-    {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 49.6
-    },
-    {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 51.5
-    },
-    {
-     "x": 223.0,
-     "y": 75.1,
-     "z": 52.6
-    },
-    {
-     "x": 223.0,
-     "y": 77.7,
-     "z": 53.0
-    },
-    {
-     "x": 223.0,
-     "y": 125.0,
-     "z": 53.0
-    },
-    {
-     "x": 222.6,
-     "y": 127.6,
-     "z": 53.0
-    },
-    {
-     "x": 221.5,
-     "y": 129.5,
-     "z": 53.0
-    },
-    {
-     "x": 219.6,
-     "y": 130.6,
-     "z": 53.0
-    },
-    {
-     "x": 217.0,
-     "y": 131.0,
-     "z": 53.0
-    },
-    {
-     "x": 109.8,
-     "y": 131.0,
-     "z": 53.0
-    },
-    {
-     "x": 107.2,
-     "y": 131.0,
-     "z": 52.6
-    },
-    {
-     "x": 105.3,
-     "y": 131.0,
-     "z": 51.5
-    },
-    {
-     "x": 104.2,
-     "y": 131.0,
-     "z": 49.6
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 47.0
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 25.0
-    }
-   ]
-  },
-  {
-   "id": "N42",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 30 (A3) -> Receptacles L2-F1 15 and L2-F1 16 (splice; L2-F1 16 is capped at the branch for a future motor's park return, D-317)",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "GRY",
-   "state": "LIVE",
-   "lands_on": "Receptacles L2-F1 15 and L2-F1 16 (splice; L2-F1 16 is capped at the branch for a future motor's park return, D-317)",
-   "src": "PMU pin 30 (A3)",
-   "hex": "#8a8f96",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N42",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 30 (A3)"
-   },
-   "to": {
-    "part": "L2-F1:receptacle",
-    "label": "Receptacles L2-F1 15 and L2-F1 16 (splice; L2-F1 16 is capped at the branch for a future motor's park return, D-317)"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 32.1
-    },
-    {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 34.7
-    },
-    {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 36.5
-    },
-    {
-     "x": 223.0,
-     "y": 75.0,
-     "z": 37.6
-    },
-    {
-     "x": 223.0,
-     "y": 77.5,
-     "z": 38.0
-    },
-    {
-     "x": 223.0,
-     "y": 109.0,
-     "z": 38.0
-    },
-    {
-     "x": 222.6,
-     "y": 111.6,
-     "z": 38.0
-    },
-    {
-     "x": 221.5,
-     "y": 113.5,
-     "z": 38.0
-    },
-    {
-     "x": 219.6,
-     "y": 114.6,
-     "z": 38.0
-    },
-    {
-     "x": 217.0,
-     "y": 115.0,
-     "z": 38.0
-    },
-    {
-     "x": 1.1,
-     "y": 115.0,
-     "z": 38.0
-    },
-    {
-     "x": -0.5,
-     "y": 115.0,
-     "z": 37.8
-    },
-    {
-     "x": -1.7,
-     "y": 115.0,
-     "z": 37.1
-    },
-    {
-     "x": -2.4,
-     "y": 115.0,
-     "z": 35.9
-    },
-    {
-     "x": -2.6,
-     "y": 115.0,
-     "z": 34.3
-    },
-    {
-     "x": -2.6,
-     "y": 115.0,
-     "z": 29.7
-    }
-   ]
-  },
-  {
-   "id": "N43",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 19 (A8) -> Receptacles DP-CUR 9 (the hazard) and DP-CUR 7 (the wink request), joined on A8 on the small board; the A8 wake stage",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "GRY",
-   "state": "LIVE",
-   "lands_on": "Receptacles DP-CUR 9 (the hazard) and DP-CUR 7 (the wink request), joined on A8 on the small board; the A8 wake stage",
-   "src": "PMU pin 19 (A8)",
-   "hex": "#8a8f96",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N43",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 19 (A8)"
-   },
-   "to": {
-    "part": "frb-board",
-    "label": "Receptacles DP-CUR 9 (the hazard) and DP-CUR 7 (the wink request), joined on A8 on the small board; the A8 wake stage"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 35.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.3,
-     "z": 37.6
-    },
-    {
-     "x": 223.0,
-     "y": 70.2,
-     "z": 39.5
-    },
-    {
-     "x": 223.0,
-     "y": 68.3,
-     "z": 40.6
-    },
-    {
-     "x": 223.0,
-     "y": 65.7,
-     "z": 41.0
-    },
-    {
-     "x": 223.0,
-     "y": 53.0,
-     "z": 41.0
-    },
-    {
-     "x": 222.6,
-     "y": 50.4,
-     "z": 41.0
-    },
-    {
-     "x": 221.5,
-     "y": 48.5,
-     "z": 41.0
-    },
-    {
-     "x": 219.6,
-     "y": 47.4,
-     "z": 41.0
-    },
-    {
-     "x": 217.0,
-     "y": 47.0,
-     "z": 41.0
-    },
-    {
-     "x": -147.0,
-     "y": 47.0,
-     "z": 41.0
-    },
-    {
-     "x": -149.6,
-     "y": 47.0,
-     "z": 40.6
-    },
-    {
-     "x": -151.5,
-     "y": 47.0,
-     "z": 39.5
-    },
-    {
-     "x": -152.6,
-     "y": 47.0,
-     "z": 37.6
-    },
-    {
-     "x": -153.0,
-     "y": 47.0,
-     "z": 35.0
-    },
-    {
-     "x": -153.0,
-     "y": 47.0,
-     "z": 12.6
-    }
-   ]
-  },
-  {
-   "id": "N69",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 12 (O5) -> K13 terminal 30",
-   "housing": "",
-   "cav": 0,
-   "awg": "12",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "K13 terminal 30",
-   "src": "PMU pin 12 (O5)",
-   "hex": "#c62828",
-   "radius_mm": 1.45,
-   "leg": "",
-   "resolved": "node_conductors N69",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 12 (O5)"
-   },
-   "to": {
-    "part": "frb-k13",
-    "label": "K13 terminal 30"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 50.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.3,
-     "z": 52.6
-    },
-    {
-     "x": 223.0,
-     "y": 70.2,
-     "z": 54.5
-    },
-    {
-     "x": 223.0,
-     "y": 68.3,
-     "z": 55.6
-    },
-    {
-     "x": 223.0,
-     "y": 65.7,
-     "z": 56.0
-    },
-    {
-     "x": 223.0,
-     "y": -109.8,
-     "z": 56.0
-    },
-    {
-     "x": 222.6,
-     "y": -112.4,
-     "z": 56.0
-    },
-    {
-     "x": 221.5,
-     "y": -114.2,
-     "z": 56.0
-    },
-    {
-     "x": 219.6,
-     "y": -115.4,
-     "z": 56.0
-    },
-    {
-     "x": 217.0,
-     "y": -115.8,
-     "z": 56.0
-    },
-    {
-     "x": 85.3,
-     "y": -115.8,
-     "z": 56.0
-    },
-    {
-     "x": 82.7,
-     "y": -115.8,
-     "z": 56.4
-    },
-    {
-     "x": 80.8,
-     "y": -115.8,
-     "z": 57.5
-    },
-    {
-     "x": 79.7,
-     "y": -115.8,
-     "z": 59.4
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 62.0
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 80.2
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 82.5
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 83.2
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 82.5
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 80.2
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 60.2
-    }
-   ]
-  },
-  {
-   "id": "N70",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "K13 terminal 87 -> Receptacle L4-R1 2",
-   "housing": "",
-   "cav": 0,
-   "awg": "12",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "Receptacle L4-R1 2",
-   "src": "K13 terminal 87",
-   "hex": "#c62828",
-   "radius_mm": 1.45,
-   "leg": "",
-   "resolved": "node_conductors N70",
-   "from": {
-    "part": "frb-k13",
-    "label": "K13 terminal 87"
-   },
-   "to": {
-    "part": "L4-R1:receptacle",
-    "label": "Receptacle L4-R1 2"
-   },
-   "path": [
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 60.2
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 64.6
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 66.0
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 64.6
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 62.1
-    },
-    {
-     "x": 79.3,
-     "y": -115.4,
-     "z": 60.0
-    },
-    {
-     "x": 79.3,
-     "y": -114.5,
-     "z": 58.4
-    },
-    {
-     "x": 79.3,
-     "y": -113.0,
-     "z": 57.5
-    },
-    {
-     "x": 79.3,
-     "y": -110.8,
-     "z": 57.2
-    },
-    {
-     "x": 79.3,
-     "y": 109.7,
-     "z": 57.2
-    },
-    {
-     "x": 79.0,
-     "y": 112.0,
-     "z": 57.2
-    },
-    {
-     "x": 78.0,
-     "y": 113.7,
-     "z": 57.2
-    },
-    {
-     "x": 76.3,
-     "y": 114.7,
-     "z": 57.2
-    },
-    {
-     "x": 74.0,
-     "y": 115.0,
-     "z": 57.2
-    },
-    {
-     "x": 71.1,
-     "y": 115.0,
-     "z": 57.2
-    },
-    {
-     "x": 69.5,
-     "y": 115.0,
-     "z": 56.9
-    },
-    {
-     "x": 68.4,
-     "y": 115.0,
-     "z": 56.3
-    },
-    {
-     "x": 67.7,
-     "y": 115.0,
-     "z": 55.1
-    },
-    {
-     "x": 67.5,
-     "y": 115.0,
-     "z": 53.6
-    },
-    {
-     "x": 67.5,
-     "y": 115.0,
-     "z": 49.2
-    }
-   ]
-  },
-  {
-   "id": "N51",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 6 (O17) -> Receptacles L2-F1 9, L4-R1 9, DP-ICU-C 6 (tap)",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "Receptacles L2-F1 9, L4-R1 9, DP-ICU-C 6 (tap)",
-   "src": "PMU pin 6 (O17)",
-   "hex": "#c62828",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N51",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 6 (O17)"
-   },
-   "to": {
-    "part": "L2-F1:receptacle",
-    "label": "Receptacles L2-F1 9, L4-R1 9, DP-ICU-C 6 (tap)"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 38.0
-    },
-    {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 40.6
-    },
-    {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 42.5
-    },
-    {
-     "x": 223.0,
-     "y": 75.1,
-     "z": 43.6
-    },
-    {
-     "x": 223.0,
-     "y": 77.7,
-     "z": 44.0
-    },
-    {
-     "x": 223.0,
-     "y": 109.0,
-     "z": 44.0
-    },
-    {
-     "x": 222.6,
-     "y": 111.6,
-     "z": 44.0
-    },
-    {
-     "x": 221.5,
-     "y": 113.5,
-     "z": 44.0
-    },
-    {
-     "x": 219.6,
-     "y": 114.6,
-     "z": 44.0
-    },
-    {
-     "x": 217.0,
-     "y": 115.0,
-     "z": 44.0
-    },
-    {
-     "x": -6.2,
-     "y": 115.0,
-     "z": 44.0
-    },
-    {
-     "x": -8.6,
-     "y": 115.0,
-     "z": 44.3
-    },
-    {
-     "x": -10.3,
-     "y": 115.0,
-     "z": 45.4
-    },
-    {
-     "x": -11.4,
-     "y": 115.0,
-     "z": 47.1
-    },
-    {
-     "x": -11.7,
-     "y": 115.0,
-     "z": 49.5
-    },
-    {
-     "x": -11.7,
-     "y": 115.0,
-     "z": 50.7
-    },
-    {
-     "x": -11.7,
-     "y": 115.0,
-     "z": 52.8
-    },
-    {
-     "x": -11.7,
-     "y": 115.0,
-     "z": 53.5
-    },
-    {
-     "x": -11.7,
-     "y": 115.0,
-     "z": 52.8
-    },
-    {
-     "x": -11.7,
-     "y": 115.0,
-     "z": 50.7
-    },
-    {
-     "x": -11.7,
-     "y": 115.0,
-     "z": 42.3
-    }
-   ]
-  },
-  {
-   "id": "N52",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 33 (O18) -> Receptacles L2-F1 10, L4-R1 10, DP-ICU-C 7 (tap)",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "Receptacles L2-F1 10, L4-R1 10, DP-ICU-C 7 (tap)",
-   "src": "PMU pin 33 (O18)",
-   "hex": "#c62828",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N52",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 33 (O18)"
-   },
-   "to": {
-    "part": "L2-F1:receptacle",
-    "label": "Receptacles L2-F1 10, L4-R1 10, DP-ICU-C 7 (tap)"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 41.0
-    },
-    {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 43.6
-    },
-    {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 45.5
-    },
-    {
-     "x": 223.0,
-     "y": 75.1,
-     "z": 46.6
-    },
-    {
-     "x": 223.0,
-     "y": 77.7,
-     "z": 47.0
-    },
-    {
-     "x": 223.0,
-     "y": 109.0,
-     "z": 47.0
-    },
-    {
-     "x": 222.6,
-     "y": 111.6,
-     "z": 47.0
-    },
-    {
-     "x": 221.5,
-     "y": 113.5,
-     "z": 47.0
-    },
-    {
-     "x": 219.6,
-     "y": 114.6,
-     "z": 47.0
-    },
-    {
-     "x": 217.0,
-     "y": 115.0,
-     "z": 47.0
-    },
-    {
-     "x": -0.7,
-     "y": 115.0,
-     "z": 47.0
-    },
-    {
-     "x": -3.3,
-     "y": 115.0,
-     "z": 47.4
-    },
-    {
-     "x": -5.2,
-     "y": 115.0,
-     "z": 48.5
-    },
-    {
-     "x": -6.3,
-     "y": 115.0,
-     "z": 50.4
-    },
-    {
-     "x": -6.7,
-     "y": 115.0,
-     "z": 53.0
-    },
-    {
-     "x": -6.7,
-     "y": 115.0,
-     "z": 60.2
-    },
-    {
-     "x": -6.7,
-     "y": 115.0,
-     "z": 62.4
-    },
-    {
-     "x": -6.7,
-     "y": 115.0,
-     "z": 63.2
-    },
-    {
-     "x": -6.7,
-     "y": 115.0,
-     "z": 62.4
-    },
-    {
-     "x": -6.7,
-     "y": 115.0,
-     "z": 60.2
-    },
-    {
-     "x": -6.7,
-     "y": 115.0,
-     "z": 49.2
-    }
-   ]
-  },
-  {
-   "id": "N53",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 26 (O3) -> Receptacle L2-F1 2 (12 AWG) + 16 AWG tap → DP-ICU-C 8",
-   "housing": "",
-   "cav": 0,
-   "awg": "12 / 16",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "Receptacle L2-F1 2 (12 AWG) + 16 AWG tap → DP-ICU-C 8",
-   "src": "PMU pin 26 (O3)",
-   "hex": "#c62828",
-   "radius_mm": 1.45,
-   "leg": "",
-   "resolved": "node_conductors N53",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 26 (O3)"
-   },
-   "to": {
-    "part": "L2-F1:receptacle",
-    "label": "Receptacle L2-F1 2 (12 AWG) + 16 AWG tap → DP-ICU-C 8"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 44.0
-    },
-    {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 46.6
-    },
-    {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 48.5
-    },
-    {
-     "x": 223.0,
-     "y": 75.1,
-     "z": 49.6
-    },
-    {
-     "x": 223.0,
-     "y": 77.7,
-     "z": 50.0
-    },
-    {
-     "x": 223.0,
-     "y": 109.0,
-     "z": 50.0
-    },
-    {
-     "x": 222.6,
-     "y": 111.6,
-     "z": 50.0
-    },
-    {
-     "x": 221.5,
-     "y": 113.5,
-     "z": 50.0
-    },
-    {
-     "x": 219.6,
-     "y": 114.6,
-     "z": 50.0
-    },
-    {
-     "x": 217.0,
-     "y": 115.0,
-     "z": 50.0
-    },
-    {
-     "x": 15.5,
-     "y": 115.0,
-     "z": 50.0
-    },
-    {
-     "x": 12.9,
-     "y": 115.0,
-     "z": 50.4
-    },
-    {
-     "x": 11.0,
-     "y": 115.0,
-     "z": 51.5
-    },
-    {
-     "x": 9.9,
-     "y": 115.0,
-     "z": 53.4
-    },
-    {
-     "x": 9.5,
-     "y": 115.0,
-     "z": 56.0
-    },
-    {
-     "x": 9.5,
-     "y": 115.0,
-     "z": 63.2
-    },
-    {
-     "x": 9.5,
-     "y": 115.0,
-     "z": 65.4
-    },
-    {
-     "x": 9.5,
-     "y": 115.0,
-     "z": 66.2
-    },
-    {
-     "x": 9.5,
-     "y": 115.0,
-     "z": 65.4
-    },
-    {
-     "x": 9.5,
-     "y": 115.0,
-     "z": 63.2
-    },
-    {
-     "x": 9.5,
-     "y": 115.0,
-     "z": 49.2
-    }
-   ]
-  },
-  {
-   "id": "N54",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 11 (O6) -> Receptacles L2-F1 11 and L4-R1 5",
-   "housing": "",
-   "cav": 0,
-   "awg": "14",
-   "colour": "ORN",
-   "state": "LIVE",
-   "lands_on": "Receptacles L2-F1 11 and L4-R1 5",
-   "src": "PMU pin 11 (O6)",
-   "hex": "#ef6c00",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N54",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 11 (O6)"
-   },
-   "to": {
-    "part": "L2-F1:receptacle",
-    "label": "Receptacles L2-F1 11 and L4-R1 5"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 47.0
-    },
-    {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 49.6
-    },
-    {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 51.5
-    },
-    {
-     "x": 223.0,
-     "y": 75.1,
-     "z": 52.6
-    },
-    {
-     "x": 223.0,
-     "y": 77.7,
-     "z": 53.0
-    },
-    {
-     "x": 223.0,
-     "y": 109.0,
-     "z": 53.0
-    },
-    {
-     "x": 222.6,
-     "y": 111.6,
-     "z": 53.0
-    },
-    {
-     "x": 221.5,
-     "y": 113.5,
-     "z": 53.0
-    },
-    {
-     "x": 219.6,
-     "y": 114.6,
-     "z": 53.0
-    },
-    {
-     "x": 217.0,
-     "y": 115.0,
-     "z": 53.0
-    },
-    {
-     "x": 7.4,
-     "y": 115.0,
-     "z": 53.0
-    },
-    {
-     "x": 4.8,
-     "y": 115.0,
-     "z": 53.4
-    },
-    {
-     "x": 2.9,
-     "y": 115.0,
-     "z": 54.5
-    },
-    {
-     "x": 1.8,
-     "y": 115.0,
-     "z": 56.4
-    },
-    {
-     "x": 1.4,
-     "y": 115.0,
-     "z": 59.0
-    },
-    {
-     "x": 1.4,
-     "y": 115.0,
-     "z": 64.2
-    },
-    {
-     "x": 1.4,
-     "y": 115.0,
-     "z": 66.5
-    },
-    {
-     "x": 1.4,
-     "y": 115.0,
-     "z": 67.2
-    },
-    {
-     "x": 1.4,
-     "y": 115.0,
-     "z": 66.5
-    },
-    {
-     "x": 1.4,
-     "y": 115.0,
-     "z": 64.2
-    },
-    {
-     "x": 1.4,
-     "y": 115.0,
-     "z": 47.2
-    }
-   ]
-  },
-  {
-   "id": "N57",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 25 (GND) -> GND bus",
-   "housing": "",
-   "cav": 0,
-   "awg": "10",
-   "colour": "BLK",
-   "state": "LIVE",
-   "lands_on": "GND bus",
-   "src": "PMU pin 25 (GND)",
-   "hex": "#1c1c1c",
-   "radius_mm": 1.75,
-   "leg": "",
-   "resolved": "node_conductors N57",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 25 (GND)"
-   },
-   "to": {
-    "part": "frb-gnd-bar",
-    "label": "GND bus"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 35.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.3,
-     "z": 37.6
-    },
-    {
-     "x": 223.0,
-     "y": 70.2,
-     "z": 39.5
-    },
-    {
-     "x": 223.0,
-     "y": 68.3,
-     "z": 40.6
-    },
-    {
-     "x": 223.0,
-     "y": 65.7,
-     "z": 41.0
-    },
-    {
-     "x": 223.0,
-     "y": -4.0,
-     "z": 41.0
-    },
-    {
-     "x": 222.6,
-     "y": -6.6,
-     "z": 41.0
-    },
-    {
-     "x": 221.5,
-     "y": -8.5,
-     "z": 41.0
-    },
-    {
-     "x": 219.6,
-     "y": -9.6,
-     "z": 41.0
-    },
-    {
-     "x": 217.0,
-     "y": -10.0,
-     "z": 41.0
-    },
-    {
-     "x": 101.5,
-     "y": -10.0,
-     "z": 41.0
-    },
-    {
-     "x": 99.5,
-     "y": -10.0,
-     "z": 41.3
-    },
-    {
-     "x": 98.1,
-     "y": -10.0,
-     "z": 42.1
-    },
-    {
-     "x": 97.3,
-     "y": -10.0,
-     "z": 43.5
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 45.5
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 46.5
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 48.2
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 48.8
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 48.2
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 46.5
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 40.0
-    }
-   ]
-  },
-  {
-   "id": "N58",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "The ground bar - the chassis ground point outside the panel -> The chassis ground point, placed where the body bond is best, within 300 mm (D-603, D-677)",
-   "housing": "",
-   "cav": 0,
-   "awg": "4",
-   "colour": "BLK",
-   "state": "LIVE",
-   "lands_on": "The chassis ground point, placed where the body bond is best, within 300 mm (D-603, D-677)",
-   "src": "The ground bar - the chassis ground point outside the panel",
-   "hex": "#1c1c1c",
-   "radius_mm": 3.5,
-   "leg": "",
-   "resolved": "node_conductors N58",
-   "from": {
-    "part": "frb-gnd-bar",
-    "label": "The ground bar - the chassis ground point outside the panel"
-   },
-   "to": {
-    "part": "frb-gnd-bar",
-    "label": "The chassis ground point, placed where the body bond is best, within 300 mm (D-603, D-677)"
-   },
-   "path": [
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 40.0
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 48.0
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 50.2
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 51.0
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 50.2
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 48.0
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 40.0
-    }
-   ]
-  },
-  {
-   "id": "N71",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Branch off L3-COL 9 (ignition switch IG) -> K13 terminal 86",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "BLU",
-   "state": "LIVE",
-   "lands_on": "K13 terminal 86",
-   "src": "Branch off L3-COL 9 (ignition switch IG)",
-   "hex": "#1e63c8",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N71",
-   "from": {
-    "part": "frb-l3-col",
-    "label": "Branch off L3-COL 9 (ignition switch IG)"
-   },
-   "to": {
-    "part": "frb-k13",
-    "label": "K13 terminal 86"
-   },
-   "path": [
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 25.0
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 35.0
-    },
-    {
-     "x": 103.8,
-     "y": 130.6,
-     "z": 37.6
-    },
-    {
-     "x": 103.8,
-     "y": 129.5,
-     "z": 39.5
-    },
-    {
-     "x": 103.8,
-     "y": 127.6,
-     "z": 40.6
-    },
-    {
-     "x": 103.8,
-     "y": 125.0,
-     "z": 41.0
-    },
-    {
-     "x": 103.8,
-     "y": -109.8,
-     "z": 41.0
-    },
-    {
-     "x": 103.4,
-     "y": -112.4,
-     "z": 41.0
-    },
-    {
-     "x": 102.3,
-     "y": -114.2,
-     "z": 41.0
-    },
-    {
-     "x": 100.4,
-     "y": -115.4,
-     "z": 41.0
-    },
-    {
-     "x": 97.8,
-     "y": -115.8,
-     "z": 41.0
-    },
-    {
-     "x": 85.3,
-     "y": -115.8,
-     "z": 41.0
-    },
-    {
-     "x": 82.7,
-     "y": -115.8,
-     "z": 41.4
-    },
-    {
-     "x": 80.8,
-     "y": -115.8,
-     "z": 42.5
-    },
-    {
-     "x": 79.7,
-     "y": -115.8,
-     "z": 44.4
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 47.0
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 66.2
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 68.1
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 68.7
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 68.1
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 66.2
-    },
-    {
-     "x": 79.3,
-     "y": -115.8,
-     "z": 60.2
-    }
-   ]
-  },
-  {
-   "id": "N73",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 4 (O10) tap -> Receptacle L4-R1 14",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "Receptacle L4-R1 14",
-   "src": "PMU pin 4 (O10) tap",
-   "hex": "#c62828",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N73",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 4 (O10) tap"
-   },
-   "to": {
-    "part": "L4-R1:receptacle",
-    "label": "Receptacle L4-R1 14"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 41.0
-    },
-    {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 43.6
-    },
-    {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 45.5
-    },
-    {
-     "x": 223.0,
-     "y": 75.1,
-     "z": 46.6
-    },
-    {
-     "x": 223.0,
-     "y": 77.7,
-     "z": 47.0
-    },
-    {
-     "x": 223.0,
-     "y": 109.0,
-     "z": 47.0
-    },
-    {
-     "x": 222.6,
-     "y": 111.6,
-     "z": 47.0
-    },
-    {
-     "x": 221.5,
-     "y": 113.5,
-     "z": 47.0
-    },
-    {
-     "x": 219.6,
-     "y": 114.6,
-     "z": 47.0
-    },
-    {
-     "x": 217.0,
-     "y": 115.0,
-     "z": 47.0
-    },
-    {
-     "x": 69.4,
-     "y": 115.0,
-     "z": 47.0
-    },
-    {
-     "x": 66.8,
-     "y": 115.0,
-     "z": 46.6
-    },
-    {
-     "x": 64.9,
-     "y": 115.0,
-     "z": 45.5
-    },
-    {
-     "x": 63.8,
-     "y": 115.0,
-     "z": 43.6
-    },
-    {
-     "x": 63.4,
-     "y": 115.0,
-     "z": 41.0
-    },
-    {
-     "x": 63.4,
-     "y": 115.0,
-     "z": 29.7
-    }
-   ]
-  },
-  {
-   "id": "N79",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Block B, F13 out (no fuse this build; fed always-hot by a jumper from block A) -> Receptacles L3-MOD 1 and L2-F1 12 (both capped)",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "Receptacles L3-MOD 1 and L2-F1 12 (both capped)",
-   "src": "Block B, F13 out (no fuse this build; fed always-hot by a jumper from block A)",
-   "hex": "#c62828",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N79",
-   "from": {
-    "part": "frb-block-b",
-    "label": "Block B, F13 out (no fuse this build; fed always-hot by a jumper from block A)"
-   },
-   "to": {
-    "part": "frb-l2-f1",
-    "label": "Receptacles L3-MOD 1 and L2-F1 12 (both capped)"
-   },
-   "path": [
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 123.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 126.0
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 126.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 126.1
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 123.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 50.0
-    },
-    {
-     "x": -29.9,
-     "y": -89.6,
-     "z": 47.4
-    },
-    {
-     "x": -29.9,
-     "y": -88.5,
-     "z": 45.5
-    },
-    {
-     "x": -29.9,
-     "y": -86.6,
-     "z": 44.4
-    },
-    {
-     "x": -29.9,
-     "y": -84.0,
-     "z": 44.0
-    },
-    {
-     "x": -29.9,
-     "y": 93.1,
-     "z": 44.0
-    },
-    {
-     "x": -29.5,
-     "y": 95.7,
-     "z": 44.0
-    },
-    {
-     "x": -28.4,
-     "y": 97.6,
-     "z": 44.0
-    },
-    {
-     "x": -26.5,
-     "y": 98.7,
-     "z": 44.0
-    },
-    {
-     "x": -23.9,
-     "y": 99.1,
-     "z": 44.0
-    },
-    {
-     "x": -4.6,
-     "y": 99.1,
-     "z": 44.0
-    },
-    {
-     "x": -2.0,
-     "y": 99.1,
-     "z": 43.6
-    },
-    {
-     "x": -0.1,
-     "y": 99.1,
-     "z": 42.5
-    },
-    {
-     "x": 1.0,
-     "y": 99.1,
-     "z": 40.6
-    },
-    {
-     "x": 1.4,
-     "y": 99.1,
-     "z": 38.0
-    },
-    {
-     "x": 1.4,
-     "y": 99.1,
-     "z": 11.6
-    }
-   ]
-  },
-  {
-   "id": "N85",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 4 (O10) tap - block B, F33 (10 A) -> F33 out - K3 and K4 terminals 30 and 86",
-   "housing": "",
-   "cav": 0,
-   "awg": "14 / 16",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "F33 out - K3 and K4 terminals 30 and 86",
-   "src": "PMU pin 4 (O10) tap - block B, F33 (10 A)",
-   "hex": "#c62828",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N85",
-   "from": {
-    "part": "frb-block-b",
-    "label": "PMU pin 4 (O10) tap - block B, F33 (10 A)"
-   },
-   "to": {
-    "part": "frb-block-b",
-    "label": "F33 out - K3 and K4 terminals 30 and 86"
-   },
-   "path": [
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 121.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 123.7
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 124.3
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 123.7
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 121.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 115.8
-    }
-   ]
-  },
-  {
-   "id": "N87",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Block A, F23 (3 A) out -> The A8 wake stage's excitation rail on the small board (WS20)",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "PNK",
-   "state": "LIVE",
-   "lands_on": "The A8 wake stage's excitation rail on the small board (WS20)",
-   "src": "Block A, F23 (3 A) out",
-   "hex": "#e07aa8",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N87",
-   "from": {
-    "part": "frb-block-a",
-    "label": "Block A, F23 (3 A) out"
-   },
-   "to": {
-    "part": "frb-board",
-    "label": "The A8 wake stage's excitation rail on the small board (WS20)"
-   },
-   "path": [
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 126.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 129.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 129.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 129.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 126.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 53.0
-    },
-    {
-     "x": -145.3,
-     "y": -89.6,
-     "z": 50.4
-    },
-    {
-     "x": -145.3,
-     "y": -88.5,
-     "z": 48.5
-    },
-    {
-     "x": -145.3,
-     "y": -86.6,
-     "z": 47.4
-    },
-    {
-     "x": -145.3,
-     "y": -84.0,
-     "z": 47.0
     },
     {
      "x": -145.3,
      "y": 43.5,
-     "z": 47.0
+     "z": 41.0
     },
     {
      "x": -145.5,
      "y": 45.1,
-     "z": 47.0
+     "z": 41.0
     },
     {
      "x": -146.2,
      "y": 46.1,
-     "z": 47.0
+     "z": 41.0
     },
     {
      "x": -147.2,
      "y": 46.8,
-     "z": 47.0
+     "z": 41.0
     },
     {
      "x": -148.8,
      "y": 47.0,
-     "z": 47.0
+     "z": 41.0
     },
     {
      "x": -149.5,
      "y": 47.0,
-     "z": 47.0
+     "z": 41.0
     },
     {
      "x": -151.1,
      "y": 47.0,
-     "z": 46.8
+     "z": 40.8
     },
     {
      "x": -152.1,
      "y": 47.0,
-     "z": 46.1
+     "z": 40.1
     },
     {
      "x": -152.8,
      "y": 47.0,
-     "z": 45.1
+     "z": 39.1
     },
     {
      "x": -153.0,
      "y": 47.0,
-     "z": 43.5
+     "z": 37.5
     },
     {
      "x": -153.0,
@@ -91489,28 +86540,28 @@
    ]
   },
   {
-   "id": "N88",
+   "id": "N149",
    "kind": "inside",
    "parent": "frb",
-   "circuit": "K3 terminal 87 -> Receptacle L4-R1 7",
+   "circuit": "F3 (5 A) out -> DP-FRB 40, the key supply; and F24 (3 A), its output DP-FRB 41, the light switch's common",
    "housing": "",
    "cav": 0,
-   "awg": "14",
-   "colour": "ORN",
+   "awg": "board",
+   "colour": "",
    "state": "LIVE",
-   "lands_on": "Receptacle L4-R1 7",
-   "src": "K3 terminal 87",
-   "hex": "#ef6c00",
-   "radius_mm": 1.2,
+   "lands_on": "DP-FRB 40, the key supply; and F24 (3 A), its output DP-FRB 41, the light switch's common",
+   "src": "F3 (5 A) out",
+   "hex": "#9aa4ad",
+   "radius_mm": 1.0,
    "leg": "",
-   "resolved": "node_conductors N88",
+   "resolved": "node_conductors N149",
    "from": {
     "part": "frb-block-a",
-    "label": "K3 terminal 87"
+    "label": "F3 (5 A) out"
    },
    "to": {
-    "part": "L4-R1:receptacle",
-    "label": "Receptacle L4-R1 7"
+    "part": "frb-block-b",
+    "label": "DP-FRB 40, the key supply; and F24 (3 A), its output DP-FRB 41, the light switch's common"
    },
    "path": [
     {
@@ -91521,494 +86572,282 @@
     {
      "x": -145.3,
      "y": -90.0,
-     "z": 129.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 132.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 132.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 132.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 129.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 56.0
-    },
-    {
-     "x": -145.3,
-     "y": -89.6,
-     "z": 53.4
-    },
-    {
-     "x": -145.3,
-     "y": -88.5,
-     "z": 51.5
-    },
-    {
-     "x": -145.3,
-     "y": -86.6,
-     "z": 50.4
-    },
-    {
-     "x": -145.3,
-     "y": -84.0,
-     "z": 50.0
-    },
-    {
-     "x": -145.3,
-     "y": 109.0,
-     "z": 50.0
+     "z": 123.8
     },
     {
      "x": -144.9,
-     "y": 111.6,
-     "z": 50.0
+     "y": -90.0,
+     "z": 126.4
     },
     {
      "x": -143.8,
-     "y": 113.5,
-     "z": 50.0
+     "y": -90.0,
+     "z": 128.3
     },
     {
      "x": -141.9,
-     "y": 114.6,
-     "z": 50.0
+     "y": -90.0,
+     "z": 129.4
     },
     {
      "x": -139.3,
-     "y": 115.0,
-     "z": 50.0
+     "y": -90.0,
+     "z": 129.8
     },
     {
-     "x": 45.3,
-     "y": 115.0,
-     "z": 50.0
+     "x": -35.9,
+     "y": -90.0,
+     "z": 129.8
     },
     {
-     "x": 47.9,
-     "y": 115.0,
-     "z": 49.6
+     "x": -33.3,
+     "y": -90.0,
+     "z": 129.4
     },
     {
-     "x": 49.8,
-     "y": 115.0,
-     "z": 48.5
+     "x": -31.4,
+     "y": -90.0,
+     "z": 128.3
     },
     {
-     "x": 50.9,
-     "y": 115.0,
-     "z": 46.6
+     "x": -30.3,
+     "y": -90.0,
+     "z": 126.4
     },
     {
-     "x": 51.3,
-     "y": 115.0,
-     "z": 44.0
+     "x": -29.9,
+     "y": -90.0,
+     "z": 123.8
     },
     {
-     "x": 51.3,
-     "y": 115.0,
-     "z": 26.8
+     "x": -29.9,
+     "y": -90.0,
+     "z": 115.8
     }
    ]
   },
   {
-   "id": "N89",
+   "id": "N152",
    "kind": "inside",
    "parent": "frb",
-   "circuit": "K4 terminal 87 -> Receptacle L4-R1 8",
+   "circuit": "F23 (3 A) out -> The A8 wake stage's excitation rail on the board (wake_stages WS20)",
    "housing": "",
    "cav": 0,
-   "awg": "14",
-   "colour": "ORN",
+   "awg": "board",
+   "colour": "",
    "state": "LIVE",
-   "lands_on": "Receptacle L4-R1 8",
-   "src": "K4 terminal 87",
-   "hex": "#ef6c00",
-   "radius_mm": 1.2,
+   "lands_on": "The A8 wake stage's excitation rail on the board (wake_stages WS20)",
+   "src": "F23 (3 A) out",
+   "hex": "#9aa4ad",
+   "radius_mm": 1.0,
    "leg": "",
-   "resolved": "node_conductors N89",
+   "resolved": "node_conductors N152",
    "from": {
-    "part": "frb-block-b",
-    "label": "K4 terminal 87"
+    "part": "frb-block-a",
+    "label": "F23 (3 A) out"
    },
    "to": {
-    "part": "L4-R1:receptacle",
-    "label": "Receptacle L4-R1 8"
+    "part": "frb-board",
+    "label": "The A8 wake stage's excitation rail on the board (wake_stages WS20)"
    },
    "path": [
     {
-     "x": -29.9,
+     "x": -145.3,
      "y": -90.0,
      "z": 115.8
     },
     {
-     "x": -29.9,
+     "x": -145.3,
      "y": -90.0,
      "z": 132.8
     },
     {
-     "x": -29.9,
+     "x": -145.3,
      "y": -90.0,
      "z": 135.1
     },
     {
-     "x": -29.9,
+     "x": -145.3,
      "y": -90.0,
      "z": 135.8
     },
     {
-     "x": -29.9,
+     "x": -145.3,
      "y": -90.0,
      "z": 135.1
     },
     {
-     "x": -29.9,
+     "x": -145.3,
      "y": -90.0,
      "z": 132.8
     },
     {
-     "x": -29.9,
+     "x": -145.3,
      "y": -90.0,
-     "z": 62.7
+     "z": 59.0
     },
     {
-     "x": -29.9,
+     "x": -145.3,
      "y": -89.6,
-     "z": 60.1
-    },
-    {
-     "x": -29.9,
-     "y": -88.5,
-     "z": 58.2
-    },
-    {
-     "x": -29.9,
-     "y": -86.6,
-     "z": 57.1
-    },
-    {
-     "x": -29.9,
-     "y": -84.0,
-     "z": 56.7
-    },
-    {
-     "x": -29.9,
-     "y": 109.0,
-     "z": 56.7
-    },
-    {
-     "x": -29.5,
-     "y": 111.6,
-     "z": 56.7
-    },
-    {
-     "x": -28.4,
-     "y": 113.5,
-     "z": 56.7
-    },
-    {
-     "x": -26.5,
-     "y": 114.6,
-     "z": 56.7
-    },
-    {
-     "x": -23.9,
-     "y": 115.0,
-     "z": 56.7
-    },
-    {
-     "x": 40.3,
-     "y": 115.0,
-     "z": 56.7
-    },
-    {
-     "x": 42.9,
-     "y": 115.0,
      "z": 56.4
     },
     {
-     "x": 44.8,
-     "y": 115.0,
-     "z": 55.2
+     "x": -145.3,
+     "y": -88.5,
+     "z": 54.5
     },
     {
-     "x": 45.9,
-     "y": 115.0,
+     "x": -145.3,
+     "y": -86.6,
      "z": 53.4
     },
     {
-     "x": 46.3,
-     "y": 115.0,
-     "z": 50.7
+     "x": -145.3,
+     "y": -84.0,
+     "z": 53.0
     },
     {
-     "x": 46.3,
-     "y": 115.0,
-     "z": 33.7
+     "x": -145.3,
+     "y": 43.5,
+     "z": 53.0
+    },
+    {
+     "x": -145.5,
+     "y": 45.1,
+     "z": 53.0
+    },
+    {
+     "x": -146.2,
+     "y": 46.1,
+     "z": 53.0
+    },
+    {
+     "x": -147.2,
+     "y": 46.8,
+     "z": 53.0
+    },
+    {
+     "x": -148.8,
+     "y": 47.0,
+     "z": 53.0
+    },
+    {
+     "x": -149.5,
+     "y": 47.0,
+     "z": 53.0
+    },
+    {
+     "x": -151.1,
+     "y": 47.0,
+     "z": 52.8
+    },
+    {
+     "x": -152.1,
+     "y": 47.0,
+     "z": 52.1
+    },
+    {
+     "x": -152.8,
+     "y": 47.0,
+     "z": 51.1
+    },
+    {
+     "x": -153.0,
+     "y": 47.0,
+     "z": 49.5
+    },
+    {
+     "x": -153.0,
+     "y": 47.0,
+     "z": 12.6
     }
    ]
   },
   {
-   "id": "N96",
+   "id": "N153",
    "kind": "inside",
    "parent": "frb",
-   "circuit": "PMU pin 29 (A1) -> Receptacle L3-COL 3",
+   "circuit": "F45 (10 A) out -> K17 terminals 30 and 86; K17 87 → DP-FRB 95, the horns; K17 85 ← DP-FRB 31, the horn pad",
    "housing": "",
    "cav": 0,
-   "awg": "16",
-   "colour": "GRY",
+   "awg": "board",
+   "colour": "",
    "state": "LIVE",
-   "lands_on": "Receptacle L3-COL 3",
-   "src": "PMU pin 29 (A1)",
-   "hex": "#8a8f96",
+   "lands_on": "K17 terminals 30 and 86; K17 87 → DP-FRB 95, the horns; K17 85 ← DP-FRB 31, the horn pad",
+   "src": "F45 (10 A) out",
+   "hex": "#9aa4ad",
    "radius_mm": 1.0,
    "leg": "",
-   "resolved": "node_conductors N96",
+   "resolved": "node_conductors N153",
    "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 29 (A1)"
+    "part": "frb-block-a",
+    "label": "F45 (10 A) out"
    },
    "to": {
-    "part": "frb-l3-col",
-    "label": "Receptacle L3-COL 3"
+    "part": "frb-block-a",
+    "label": "K17 terminals 30 and 86; K17 87 → DP-FRB 95, the horns; K17 85 ← DP-FRB 31, the horn pad"
    },
    "path": [
     {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
+     "x": -145.3,
+     "y": -90.0,
+     "z": 115.8
     },
     {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 47.0
+     "x": -145.3,
+     "y": -90.0,
+     "z": 135.8
     },
     {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 49.6
+     "x": -145.3,
+     "y": -90.0,
+     "z": 138.1
     },
     {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 51.5
+     "x": -145.3,
+     "y": -90.0,
+     "z": 138.8
     },
     {
-     "x": 223.0,
-     "y": 75.1,
-     "z": 52.6
+     "x": -145.3,
+     "y": -90.0,
+     "z": 138.1
     },
     {
-     "x": 223.0,
-     "y": 77.7,
-     "z": 53.0
+     "x": -145.3,
+     "y": -90.0,
+     "z": 135.8
     },
     {
-     "x": 223.0,
-     "y": 125.0,
-     "z": 53.0
-    },
-    {
-     "x": 222.6,
-     "y": 127.6,
-     "z": 53.0
-    },
-    {
-     "x": 221.5,
-     "y": 129.5,
-     "z": 53.0
-    },
-    {
-     "x": 219.6,
-     "y": 130.6,
-     "z": 53.0
-    },
-    {
-     "x": 217.0,
-     "y": 131.0,
-     "z": 53.0
-    },
-    {
-     "x": 109.8,
-     "y": 131.0,
-     "z": 53.0
-    },
-    {
-     "x": 107.2,
-     "y": 131.0,
-     "z": 52.6
-    },
-    {
-     "x": 105.3,
-     "y": 131.0,
-     "z": 51.5
-    },
-    {
-     "x": 104.2,
-     "y": 131.0,
-     "z": 49.6
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 47.0
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 25.0
+     "x": -145.3,
+     "y": -90.0,
+     "z": 115.8
     }
    ]
   },
   {
-   "id": "N97",
+   "id": "N154",
    "kind": "inside",
    "parent": "frb",
-   "circuit": "PMU pin 16 (A2) -> Receptacle L3-COL 4",
+   "circuit": "DP-FRB 1 - O12 in -> F15 (7.5 A) → DP-FRB 45 (alternator excitation); F16 (5 A) → DP-FRB 46 (display backlight); F42 (7.5 A, none fitted until the A/C) → DP-FRB 51; F46 (7.5 A) → DP-FRB 56 (reverse switch feed)",
    "housing": "",
    "cav": 0,
-   "awg": "16",
-   "colour": "GRY",
+   "awg": "board",
+   "colour": "",
    "state": "LIVE",
-   "lands_on": "Receptacle L3-COL 4",
-   "src": "PMU pin 16 (A2)",
-   "hex": "#8a8f96",
+   "lands_on": "F15 (7.5 A) → DP-FRB 45 (alternator excitation); F16 (5 A) → DP-FRB 46 (display backlight); F42 (7.5 A, none fitted until the A/C) → DP-FRB 51; F46 (7.5 A) → DP-FRB 56 (reverse switch feed)",
+   "src": "DP-FRB 1 - O12 in",
+   "hex": "#9aa4ad",
    "radius_mm": 1.0,
    "leg": "",
-   "resolved": "node_conductors N97",
+   "resolved": "node_conductors N154",
    "from": {
     "part": "frb-pmu-lead",
-    "label": "PMU pin 16 (A2)"
+    "label": "DP-FRB 1 - O12 in"
    },
    "to": {
-    "part": "frb-l3-col",
-    "label": "Receptacle L3-COL 4"
-   },
-   "path": [
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 25.0
-    },
-    {
-     "x": 223.0,
-     "y": 71.7,
-     "z": 50.0
-    },
-    {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 52.6
-    },
-    {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 54.5
-    },
-    {
-     "x": 223.0,
-     "y": 75.1,
-     "z": 55.6
-    },
-    {
-     "x": 223.0,
-     "y": 77.7,
-     "z": 56.0
-    },
-    {
-     "x": 223.0,
-     "y": 125.0,
-     "z": 56.0
-    },
-    {
-     "x": 222.6,
-     "y": 127.6,
-     "z": 56.0
-    },
-    {
-     "x": 221.5,
-     "y": 129.5,
-     "z": 56.0
-    },
-    {
-     "x": 219.6,
-     "y": 130.6,
-     "z": 56.0
-    },
-    {
-     "x": 217.0,
-     "y": 131.0,
-     "z": 56.0
-    },
-    {
-     "x": 109.8,
-     "y": 131.0,
-     "z": 56.0
-    },
-    {
-     "x": 107.2,
-     "y": 131.0,
-     "z": 55.6
-    },
-    {
-     "x": 105.3,
-     "y": 131.0,
-     "z": 54.5
-    },
-    {
-     "x": 104.2,
-     "y": 131.0,
-     "z": 52.6
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 50.0
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 25.0
-    }
-   ]
-  },
-  {
-   "id": "N98",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "PMU pin 35 (A15) -> Receptacle L3-COL 2",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "GRY",
-   "state": "LIVE",
-   "lands_on": "Receptacle L3-COL 2",
-   "src": "PMU pin 35 (A15)",
-   "hex": "#8a8f96",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N98",
-   "from": {
-    "part": "frb-pmu-lead",
-    "label": "PMU pin 35 (A15)"
-   },
-   "to": {
-    "part": "frb-l3-col",
-    "label": "Receptacle L3-COL 2"
+    "part": "frb-block-b",
+    "label": "F15 (7.5 A) → DP-FRB 45 (alternator excitation); F16 (5 A) → DP-FRB 46 (display backlight); F42 (7.5 A, none fitted until the A/C) → DP-FRB 51; F46 (7.5 A) → DP-FRB 56 (reverse switch feed)"
    },
    "path": [
     {
@@ -92023,104 +86862,119 @@
     },
     {
      "x": 223.0,
-     "y": 72.1,
+     "y": 71.3,
      "z": 34.7
     },
     {
      "x": 223.0,
-     "y": 73.2,
+     "y": 70.2,
      "z": 36.5
     },
     {
      "x": 223.0,
-     "y": 75.0,
+     "y": 68.4,
      "z": 37.6
     },
     {
      "x": 223.0,
-     "y": 77.5,
+     "y": 65.9,
      "z": 38.0
     },
     {
      "x": 223.0,
-     "y": 125.0,
+     "y": -84.0,
      "z": 38.0
     },
     {
      "x": 222.6,
-     "y": 127.6,
+     "y": -86.6,
      "z": 38.0
     },
     {
      "x": 221.5,
-     "y": 129.5,
+     "y": -88.5,
      "z": 38.0
     },
     {
      "x": 219.6,
-     "y": 130.6,
+     "y": -89.6,
      "z": 38.0
     },
     {
      "x": 217.0,
-     "y": 131.0,
+     "y": -90.0,
      "z": 38.0
     },
     {
-     "x": 109.6,
-     "y": 131.0,
+     "x": -23.9,
+     "y": -90.0,
      "z": 38.0
     },
     {
-     "x": 107.1,
-     "y": 131.0,
-     "z": 37.6
+     "x": -26.5,
+     "y": -90.0,
+     "z": 38.4
     },
     {
-     "x": 105.3,
-     "y": 131.0,
-     "z": 36.5
+     "x": -28.4,
+     "y": -90.0,
+     "z": 39.5
     },
     {
-     "x": 104.2,
-     "y": 131.0,
-     "z": 34.7
+     "x": -29.5,
+     "y": -90.0,
+     "z": 41.4
     },
     {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 32.1
+     "x": -29.9,
+     "y": -90.0,
+     "z": 44.0
     },
     {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 25.0
+     "x": -29.9,
+     "y": -90.0,
+     "z": 120.2
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 121.5
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 120.2
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 115.8
     }
    ]
   },
   {
-   "id": "N99",
+   "id": "N155",
    "kind": "inside",
    "parent": "frb",
-   "circuit": "PMU pin 22 (A16) -> Receptacle L3-COL 1",
+   "circuit": "DP-FRB 2 - O10 in -> F33 (10 A) - K3 and K4 terminals 30 and 86; F47 (5 A) → DP-FRB 57, the CU's USB charger; K12 terminal 86",
    "housing": "",
    "cav": 0,
-   "awg": "16",
-   "colour": "GRY",
+   "awg": "board",
+   "colour": "",
    "state": "LIVE",
-   "lands_on": "Receptacle L3-COL 1",
-   "src": "PMU pin 22 (A16)",
-   "hex": "#8a8f96",
+   "lands_on": "F33 (10 A) - K3 and K4 terminals 30 and 86; F47 (5 A) → DP-FRB 57, the CU's USB charger; K12 terminal 86",
+   "src": "DP-FRB 2 - O10 in",
+   "hex": "#9aa4ad",
    "radius_mm": 1.0,
    "leg": "",
-   "resolved": "node_conductors N99",
+   "resolved": "node_conductors N155",
    "from": {
     "part": "frb-pmu-lead",
-    "label": "PMU pin 22 (A16)"
+    "label": "DP-FRB 2 - O10 in"
    },
    "to": {
-    "part": "frb-l3-col",
-    "label": "Receptacle L3-COL 1"
+    "part": "frb-block-b",
+    "label": "F33 (10 A) - K3 and K4 terminals 30 and 86; F47 (5 A) → DP-FRB 57, the CU's USB charger; K12 terminal 86"
    },
    "path": [
     {
@@ -92135,191 +86989,129 @@
     },
     {
      "x": 223.0,
-     "y": 72.1,
+     "y": 71.3,
      "z": 37.6
     },
     {
      "x": 223.0,
-     "y": 73.2,
+     "y": 70.2,
      "z": 39.5
     },
     {
      "x": 223.0,
-     "y": 75.1,
+     "y": 68.3,
      "z": 40.6
     },
     {
      "x": 223.0,
-     "y": 77.7,
+     "y": 65.7,
      "z": 41.0
     },
     {
      "x": 223.0,
-     "y": 125.0,
+     "y": -84.0,
      "z": 41.0
     },
     {
      "x": 222.6,
-     "y": 127.6,
+     "y": -86.6,
      "z": 41.0
     },
     {
      "x": 221.5,
-     "y": 129.5,
+     "y": -88.5,
      "z": 41.0
     },
     {
      "x": 219.6,
-     "y": 130.6,
+     "y": -89.6,
      "z": 41.0
     },
     {
      "x": 217.0,
-     "y": 131.0,
+     "y": -90.0,
      "z": 41.0
     },
     {
-     "x": 109.8,
-     "y": 131.0,
+     "x": -23.9,
+     "y": -90.0,
      "z": 41.0
     },
     {
-     "x": 107.2,
-     "y": 131.0,
-     "z": 40.6
+     "x": -26.5,
+     "y": -90.0,
+     "z": 41.4
     },
     {
-     "x": 105.3,
-     "y": 131.0,
-     "z": 39.5
+     "x": -28.4,
+     "y": -90.0,
+     "z": 42.5
     },
     {
-     "x": 104.2,
-     "y": 131.0,
-     "z": 37.6
+     "x": -29.5,
+     "y": -90.0,
+     "z": 44.4
     },
     {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 35.0
+     "x": -29.9,
+     "y": -90.0,
+     "z": 47.0
     },
     {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 25.0
+     "x": -29.9,
+     "y": -90.0,
+     "z": 121.8
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 123.7
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 124.3
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 123.7
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 121.8
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 115.8
     }
    ]
   },
   {
-   "id": "N104",
+   "id": "N156",
    "kind": "inside",
    "parent": "frb",
-   "circuit": "Receptacle L3-COL 13 (the parking-brake switch, the line IC06 observes) -> Receptacle L3-HU 3 - the head unit's parking-brake input, a tap of L3-COL 13",
+   "circuit": "DP-FRB 101 - O1 in -> F37 (5 A) - K1 terminal 30 and K2 terminal 30",
    "housing": "",
    "cav": 0,
-   "awg": "16",
-   "colour": "GRY",
+   "awg": "board",
+   "colour": "",
    "state": "LIVE",
-   "lands_on": "Receptacle L3-HU 3 - the head unit's parking-brake input, a tap of L3-COL 13",
-   "src": "Receptacle L3-COL 13 (the parking-brake switch, the line IC06 observes)",
-   "hex": "#8a8f96",
+   "lands_on": "F37 (5 A) - K1 terminal 30 and K2 terminal 30",
+   "src": "DP-FRB 101 - O1 in",
+   "hex": "#9aa4ad",
    "radius_mm": 1.0,
    "leg": "",
-   "resolved": "node_conductors N104",
-   "from": {
-    "part": "frb-l3-col",
-    "label": "Receptacle L3-COL 13 (the parking-brake switch, the line IC06 observes)"
-   },
-   "to": {
-    "part": "frb-l3-hu",
-    "label": "Receptacle L3-HU 3 - the head unit's parking-brake input, a tap of L3-COL 13"
-   },
-   "path": [
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 25.0
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 50.0
-    },
-    {
-     "x": 104.2,
-     "y": 131.0,
-     "z": 52.6
-    },
-    {
-     "x": 105.3,
-     "y": 131.0,
-     "z": 54.5
-    },
-    {
-     "x": 107.2,
-     "y": 131.0,
-     "z": 55.6
-    },
-    {
-     "x": 109.8,
-     "y": 131.0,
-     "z": 56.0
-    },
-    {
-     "x": 157.8,
-     "y": 131.0,
-     "z": 56.0
-    },
-    {
-     "x": 160.4,
-     "y": 131.0,
-     "z": 55.6
-    },
-    {
-     "x": 162.3,
-     "y": 131.0,
-     "z": 54.5
-    },
-    {
-     "x": 163.4,
-     "y": 131.0,
-     "z": 52.6
-    },
-    {
-     "x": 163.8,
-     "y": 131.0,
-     "z": 50.0
-    },
-    {
-     "x": 163.8,
-     "y": 131.0,
-     "z": 25.0
-    }
-   ]
-  },
-  {
-   "id": "N105",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "O1 splice (N08) -> Receptacle L2-F1 3 - the splice at the nose - both motors' WR, E-03 and E-04 (D-487)",
-   "housing": "",
-   "cav": 0,
-   "awg": "12",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "Receptacle L2-F1 3 - the splice at the nose - both motors' WR, E-03 and E-04 (D-487)",
-   "src": "O1 splice (N08)",
-   "hex": "#c62828",
-   "radius_mm": 1.45,
-   "leg": "",
-   "resolved": "node_conductors N105",
+   "resolved": "node_conductors N156",
    "from": {
     "part": "frb-pmu-lead",
-    "label": "O1 splice (N08)"
+    "label": "DP-FRB 101 - O1 in"
    },
    "to": {
-    "part": "L2-F1:receptacle",
-    "label": "Receptacle L2-F1 3 - the splice at the nose - both motors' WR, E-03 and E-04 (D-487)"
+    "part": "frb-block-b",
+    "label": "F37 (5 A) - K1 terminal 30 and K2 terminal 30"
    },
    "path": [
     {
@@ -92330,123 +87122,270 @@
     {
      "x": 223.0,
      "y": 71.7,
-     "z": 32.1
-    },
-    {
-     "x": 223.0,
-     "y": 72.1,
-     "z": 34.7
-    },
-    {
-     "x": 223.0,
-     "y": 73.2,
-     "z": 36.5
-    },
-    {
-     "x": 223.0,
-     "y": 75.0,
-     "z": 37.6
-    },
-    {
-     "x": 223.0,
-     "y": 77.5,
      "z": 38.0
     },
     {
      "x": 223.0,
-     "y": 109.0,
-     "z": 38.0
+     "y": 71.3,
+     "z": 40.6
+    },
+    {
+     "x": 223.0,
+     "y": 70.2,
+     "z": 42.5
+    },
+    {
+     "x": 223.0,
+     "y": 68.3,
+     "z": 43.6
+    },
+    {
+     "x": 223.0,
+     "y": 65.7,
+     "z": 44.0
+    },
+    {
+     "x": 223.0,
+     "y": -84.0,
+     "z": 44.0
     },
     {
      "x": 222.6,
-     "y": 111.6,
-     "z": 38.0
+     "y": -86.6,
+     "z": 44.0
     },
     {
      "x": 221.5,
-     "y": 113.5,
-     "z": 38.0
+     "y": -88.5,
+     "z": 44.0
     },
     {
      "x": 219.6,
-     "y": 114.6,
-     "z": 38.0
+     "y": -89.6,
+     "z": 44.0
     },
     {
      "x": 217.0,
-     "y": 115.0,
-     "z": 38.0
+     "y": -90.0,
+     "z": 44.0
     },
     {
-     "x": 20.0,
-     "y": 115.0,
-     "z": 38.0
+     "x": -23.9,
+     "y": -90.0,
+     "z": 44.0
     },
     {
-     "x": 17.6,
-     "y": 115.0,
-     "z": 38.3
+     "x": -26.5,
+     "y": -90.0,
+     "z": 44.4
     },
     {
-     "x": 15.9,
-     "y": 115.0,
-     "z": 39.4
+     "x": -28.4,
+     "y": -90.0,
+     "z": 45.5
     },
     {
-     "x": 14.9,
-     "y": 115.0,
-     "z": 41.1
+     "x": -29.5,
+     "y": -90.0,
+     "z": 47.4
     },
     {
-     "x": 14.5,
-     "y": 115.0,
-     "z": 43.5
+     "x": -29.9,
+     "y": -90.0,
+     "z": 50.0
     },
     {
-     "x": 14.5,
-     "y": 115.0,
-     "z": 46.7
+     "x": -29.9,
+     "y": -90.0,
+     "z": 123.8
     },
     {
-     "x": 14.5,
-     "y": 115.0,
-     "z": 48.0
+     "x": -29.9,
+     "y": -90.0,
+     "z": 126.0
     },
     {
-     "x": 14.5,
-     "y": 115.0,
-     "z": 46.7
+     "x": -29.9,
+     "y": -90.0,
+     "z": 126.8
     },
     {
-     "x": 14.5,
-     "y": 115.0,
-     "z": 42.3
+     "x": -29.9,
+     "y": -90.0,
+     "z": 126.1
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 123.8
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 115.8
     }
    ]
   },
   {
-   "id": "N110",
+   "id": "N157",
    "kind": "inside",
    "parent": "frb",
-   "circuit": "PMU pin 27 (O15) tap -> K16 terminal 86 - the comfort relay's enable",
+   "circuit": "DP-FRB 10 (O2) and DP-FRB 11 (O3), each through a 1N5819 (anode to the output) -> K1 terminal 86 and K2 terminal 86",
    "housing": "",
    "cav": 0,
-   "awg": "14",
-   "colour": "RED",
+   "awg": "board",
+   "colour": "",
    "state": "LIVE",
-   "lands_on": "K16 terminal 86 - the comfort relay's enable",
-   "src": "PMU pin 27 (O15) tap",
-   "hex": "#c62828",
-   "radius_mm": 1.2,
+   "lands_on": "K1 terminal 86 and K2 terminal 86",
+   "src": "DP-FRB 10 (O2) and DP-FRB 11 (O3), each through a 1N5819 (anode to the output)",
+   "hex": "#9aa4ad",
+   "radius_mm": 1.0,
    "leg": "",
-   "resolved": "node_conductors N110",
+   "resolved": "node_conductors N157",
    "from": {
     "part": "frb-pmu-lead",
-    "label": "PMU pin 27 (O15) tap"
+    "label": "DP-FRB 10 (O2) and DP-FRB 11 (O3), each through a 1N5819 (anode to the output)"
    },
    "to": {
-    "part": "frb-k16",
-    "label": "K16 terminal 86 - the comfort relay's enable"
+    "part": "frb-block-a",
+    "label": "K1 terminal 86 and K2 terminal 86"
+   },
+   "path": [
+    {
+     "x": 223.0,
+     "y": 71.7,
+     "z": 25.0
+    },
+    {
+     "x": 223.0,
+     "y": 71.7,
+     "z": 41.0
+    },
+    {
+     "x": 223.0,
+     "y": 71.3,
+     "z": 43.6
+    },
+    {
+     "x": 223.0,
+     "y": 70.2,
+     "z": 45.5
+    },
+    {
+     "x": 223.0,
+     "y": 68.3,
+     "z": 46.6
+    },
+    {
+     "x": 223.0,
+     "y": 65.7,
+     "z": 47.0
+    },
+    {
+     "x": 223.0,
+     "y": -84.0,
+     "z": 47.0
+    },
+    {
+     "x": 222.6,
+     "y": -86.6,
+     "z": 47.0
+    },
+    {
+     "x": 221.5,
+     "y": -88.5,
+     "z": 47.0
+    },
+    {
+     "x": 219.6,
+     "y": -89.6,
+     "z": 47.0
+    },
+    {
+     "x": 217.0,
+     "y": -90.0,
+     "z": 47.0
+    },
+    {
+     "x": -139.3,
+     "y": -90.0,
+     "z": 47.0
+    },
+    {
+     "x": -141.9,
+     "y": -90.0,
+     "z": 47.4
+    },
+    {
+     "x": -143.8,
+     "y": -90.0,
+     "z": 48.5
+    },
+    {
+     "x": -144.9,
+     "y": -90.0,
+     "z": 50.4
+    },
+    {
+     "x": -145.3,
+     "y": -90.0,
+     "z": 53.0
+    },
+    {
+     "x": -145.3,
+     "y": -90.0,
+     "z": 126.8
+    },
+    {
+     "x": -145.3,
+     "y": -90.0,
+     "z": 129.1
+    },
+    {
+     "x": -145.3,
+     "y": -90.0,
+     "z": 129.8
+    },
+    {
+     "x": -145.3,
+     "y": -90.0,
+     "z": 129.1
+    },
+    {
+     "x": -145.3,
+     "y": -90.0,
+     "z": 126.8
+    },
+    {
+     "x": -145.3,
+     "y": -90.0,
+     "z": 115.8
+    }
+   ]
+  },
+  {
+   "id": "N159",
+   "kind": "inside",
+   "parent": "frb",
+   "circuit": "DP-FRB 3 - O5 in -> K13 terminal 30; K13 87 → DP-FRB 4, the fuel pump; K13 86 from the IG in (DP-FRB 16); K13 85 ← DP-FRB 18, the EMU Black's fuel-pump output",
+   "housing": "",
+   "cav": 0,
+   "awg": "board",
+   "colour": "",
+   "state": "LIVE",
+   "lands_on": "K13 terminal 30; K13 87 → DP-FRB 4, the fuel pump; K13 86 from the IG in (DP-FRB 16); K13 85 ← DP-FRB 18, the EMU Black's fuel-pump output",
+   "src": "DP-FRB 3 - O5 in",
+   "hex": "#9aa4ad",
+   "radius_mm": 1.0,
+   "leg": "",
+   "resolved": "node_conductors N159",
+   "from": {
+    "part": "frb-pmu-lead",
+    "label": "DP-FRB 3 - O5 in"
+   },
+   "to": {
+    "part": "frb-k13",
+    "label": "K13 terminal 30; K13 87 → DP-FRB 4, the fuel pump; K13 86 from the IG in (DP-FRB 16); K13 85 ← DP-FRB 18, the EMU Black's fuel-pump output"
    },
    "path": [
     {
@@ -92505,54 +87444,380 @@
      "z": 53.0
     },
     {
-     "x": 118.3,
+     "x": 85.3,
      "y": -115.8,
      "z": 53.0
     },
     {
-     "x": 115.7,
+     "x": 82.7,
      "y": -115.8,
      "z": 53.4
     },
     {
-     "x": 113.8,
+     "x": 80.8,
      "y": -115.8,
      "z": 54.5
     },
     {
-     "x": 112.7,
+     "x": 79.7,
      "y": -115.8,
      "z": 56.4
     },
     {
-     "x": 112.3,
+     "x": 79.3,
      "y": -115.8,
      "z": 59.0
     },
     {
-     "x": 112.3,
+     "x": 79.3,
      "y": -115.8,
      "z": 77.2
     },
     {
-     "x": 112.3,
+     "x": 79.3,
      "y": -115.8,
      "z": 79.5
     },
     {
-     "x": 112.3,
+     "x": 79.3,
      "y": -115.8,
      "z": 80.2
     },
     {
-     "x": 112.3,
+     "x": 79.3,
      "y": -115.8,
      "z": 79.5
     },
     {
-     "x": 112.3,
+     "x": 79.3,
      "y": -115.8,
      "z": 77.2
+    },
+    {
+     "x": 79.3,
+     "y": -115.8,
+     "z": 60.2
+    }
+   ]
+  },
+  {
+   "id": "N160",
+   "kind": "inside",
+   "parent": "frb",
+   "circuit": "F39 (20 A) out and F40 (20 A) out -> K5 87 and K6 87 (F39); K7 87 and K8 87 (F40)",
+   "housing": "",
+   "cav": 0,
+   "awg": "board",
+   "colour": "",
+   "state": "LIVE",
+   "lands_on": "K5 87 and K6 87 (F39); K7 87 and K8 87 (F40)",
+   "src": "F39 (20 A) out and F40 (20 A) out",
+   "hex": "#9aa4ad",
+   "radius_mm": 1.0,
+   "leg": "",
+   "resolved": "node_conductors N160",
+   "from": {
+    "part": "frb-f39",
+    "label": "F39 (20 A) out and F40 (20 A) out"
+   },
+   "to": {
+    "part": "frb-block-b",
+    "label": "K5 87 and K6 87 (F39); K7 87 and K8 87 (F40)"
+   },
+   "path": [
+    {
+     "x": -82.0,
+     "y": -10.0,
+     "z": 35.0
+    },
+    {
+     "x": -82.0,
+     "y": -10.0,
+     "z": 55.0
+    },
+    {
+     "x": -82.0,
+     "y": -10.4,
+     "z": 57.6
+    },
+    {
+     "x": -82.0,
+     "y": -11.5,
+     "z": 59.5
+    },
+    {
+     "x": -82.0,
+     "y": -13.4,
+     "z": 60.6
+    },
+    {
+     "x": -82.0,
+     "y": -16.0,
+     "z": 61.0
+    },
+    {
+     "x": -82.0,
+     "y": -84.0,
+     "z": 61.0
+    },
+    {
+     "x": -81.6,
+     "y": -86.6,
+     "z": 61.0
+    },
+    {
+     "x": -80.5,
+     "y": -88.5,
+     "z": 61.0
+    },
+    {
+     "x": -78.6,
+     "y": -89.6,
+     "z": 61.0
+    },
+    {
+     "x": -76.0,
+     "y": -90.0,
+     "z": 61.0
+    },
+    {
+     "x": -35.9,
+     "y": -90.0,
+     "z": 61.0
+    },
+    {
+     "x": -33.3,
+     "y": -90.0,
+     "z": 61.4
+    },
+    {
+     "x": -31.4,
+     "y": -90.0,
+     "z": 62.5
+    },
+    {
+     "x": -30.3,
+     "y": -90.0,
+     "z": 64.4
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 67.0
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 135.8
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 138.1
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 138.8
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 138.1
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 135.8
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 115.8
+    }
+   ]
+  },
+  {
+   "id": "N161",
+   "kind": "inside",
+   "parent": "frb",
+   "circuit": "K5 30, K6 30, K7 30, K8 30 -> DP-FRB 5, 6, 7, 8 - the window motors' legs (D1 1 / 2, D2 1 / 2); K5-K8 85 and 87a to the ground star; their 86 ← DP-FRB 25-28, the CU's commands",
+   "housing": "",
+   "cav": 0,
+   "awg": "board",
+   "colour": "",
+   "state": "LIVE",
+   "lands_on": "DP-FRB 5, 6, 7, 8 - the window motors' legs (D1 1 / 2, D2 1 / 2); K5-K8 85 and 87a to the ground star; their 86 ← DP-FRB 25-28, the CU's commands",
+   "src": "K5 30, K6 30, K7 30, K8 30",
+   "hex": "#9aa4ad",
+   "radius_mm": 1.0,
+   "leg": "",
+   "resolved": "node_conductors N161",
+   "from": {
+    "part": "frb-block-b",
+    "label": "K5 30, K6 30, K7 30, K8 30"
+   },
+   "to": {
+    "part": "frb-block-b",
+    "label": "DP-FRB 5, 6, 7, 8 - the window motors' legs (D1 1 / 2, D2 1 / 2); K5-K8 85 and 87a to the ground star; their 86 ← DP-FRB 25-28, the CU's commands"
+   },
+   "path": [
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 115.8
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 120.2
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 121.5
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 120.2
+    },
+    {
+     "x": -29.9,
+     "y": -90.0,
+     "z": 115.8
+    }
+   ]
+  },
+  {
+   "id": "N162",
+   "kind": "inside",
+   "parent": "frb",
+   "circuit": "F41 (25 A) out -> K16 terminal 30; K16 87 to F48 (10 A) and F49 (10 A), their outputs DP-FRB 96 and 97; K16 86 ← O15 (DP-FRB 13), its 85 to the ground star",
+   "housing": "",
+   "cav": 0,
+   "awg": "board",
+   "colour": "",
+   "state": "LIVE",
+   "lands_on": "K16 terminal 30; K16 87 to F48 (10 A) and F49 (10 A), their outputs DP-FRB 96 and 97; K16 86 ← O15 (DP-FRB 13), its 85 to the ground star",
+   "src": "F41 (25 A) out",
+   "hex": "#9aa4ad",
+   "radius_mm": 1.0,
+   "leg": "",
+   "resolved": "node_conductors N162",
+   "from": {
+    "part": "frb-f41",
+    "label": "F41 (25 A) out"
+   },
+   "to": {
+    "part": "frb-k16",
+    "label": "K16 terminal 30; K16 87 to F48 (10 A) and F49 (10 A), their outputs DP-FRB 96 and 97; K16 86 ← O15 (DP-FRB 13), its 85 to the ground star"
+   },
+   "path": [
+    {
+     "x": 14.0,
+     "y": -10.0,
+     "z": 35.0
+    },
+    {
+     "x": 14.0,
+     "y": -10.0,
+     "z": 41.0
+    },
+    {
+     "x": 14.0,
+     "y": -10.3,
+     "z": 43.2
+    },
+    {
+     "x": 14.0,
+     "y": -11.2,
+     "z": 44.8
+    },
+    {
+     "x": 14.0,
+     "y": -12.8,
+     "z": 45.7
+    },
+    {
+     "x": 14.0,
+     "y": -14.9,
+     "z": 46.0
+    },
+    {
+     "x": 14.0,
+     "y": -109.8,
+     "z": 46.0
+    },
+    {
+     "x": 14.4,
+     "y": -112.4,
+     "z": 46.0
+    },
+    {
+     "x": 15.5,
+     "y": -114.2,
+     "z": 46.0
+    },
+    {
+     "x": 17.4,
+     "y": -115.4,
+     "z": 46.0
+    },
+    {
+     "x": 20.0,
+     "y": -115.8,
+     "z": 46.0
+    },
+    {
+     "x": 106.3,
+     "y": -115.8,
+     "z": 46.0
+    },
+    {
+     "x": 108.9,
+     "y": -115.8,
+     "z": 46.4
+    },
+    {
+     "x": 110.8,
+     "y": -115.8,
+     "z": 47.5
+    },
+    {
+     "x": 111.9,
+     "y": -115.8,
+     "z": 49.4
+    },
+    {
+     "x": 112.3,
+     "y": -115.8,
+     "z": 52.0
+    },
+    {
+     "x": 112.3,
+     "y": -115.8,
+     "z": 66.2
+    },
+    {
+     "x": 112.3,
+     "y": -115.8,
+     "z": 68.1
+    },
+    {
+     "x": 112.3,
+     "y": -115.8,
+     "z": 68.7
+    },
+    {
+     "x": 112.3,
+     "y": -115.8,
+     "z": 68.1
+    },
+    {
+     "x": 112.3,
+     "y": -115.8,
+     "z": 66.2
     },
     {
      "x": 112.3,
@@ -92562,171 +87827,109 @@
    ]
   },
   {
-   "id": "N121",
+   "id": "N164",
    "kind": "inside",
    "parent": "frb",
-   "circuit": "K5, K6, K7, K8 terminals 85 and 87a -> The ground bar",
+   "circuit": "DP-FRB 12 - O8 in -> K12 terminal 30; K12 87 → DP-FRB 65, the washer pump; K12 85 ← DP-FRB 30, the stalk's WASH",
    "housing": "",
    "cav": 0,
-   "awg": "14",
-   "colour": "BLK",
+   "awg": "board",
+   "colour": "",
    "state": "LIVE",
-   "lands_on": "The ground bar",
-   "src": "K5, K6, K7, K8 terminals 85 and 87a",
-   "hex": "#1c1c1c",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N121",
-   "from": {
-    "part": "frb-block-b",
-    "label": "K5, K6, K7, K8 terminals 85 and 87a"
-   },
-   "to": {
-    "part": "frb-gnd-bar",
-    "label": "The ground bar"
-   },
-   "path": [
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 123.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 126.0
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 126.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 126.1
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 123.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 60.0
-    },
-    {
-     "x": -29.9,
-     "y": -89.6,
-     "z": 57.4
-    },
-    {
-     "x": -29.9,
-     "y": -88.5,
-     "z": 55.5
-    },
-    {
-     "x": -29.9,
-     "y": -86.6,
-     "z": 54.4
-    },
-    {
-     "x": -29.9,
-     "y": -84.0,
-     "z": 54.0
-    },
-    {
-     "x": -29.9,
-     "y": -16.0,
-     "z": 54.0
-    },
-    {
-     "x": -29.5,
-     "y": -13.4,
-     "z": 54.0
-    },
-    {
-     "x": -28.4,
-     "y": -11.5,
-     "z": 54.0
-    },
-    {
-     "x": -26.5,
-     "y": -10.4,
-     "z": 54.0
-    },
-    {
-     "x": -23.9,
-     "y": -10.0,
-     "z": 54.0
-    },
-    {
-     "x": 91.0,
-     "y": -10.0,
-     "z": 54.0
-    },
-    {
-     "x": 93.6,
-     "y": -10.0,
-     "z": 53.6
-    },
-    {
-     "x": 95.5,
-     "y": -10.0,
-     "z": 52.5
-    },
-    {
-     "x": 96.6,
-     "y": -10.0,
-     "z": 50.6
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 48.0
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 40.0
-    }
-   ]
-  },
-  {
-   "id": "N122",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Block A, F3 out - block B, F24 (3 A) -> F24 out - receptacle L3-COL 11 - the light switch common",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "F24 out - receptacle L3-COL 11 - the light switch common",
-   "src": "Block A, F3 out - block B, F24 (3 A)",
-   "hex": "#c62828",
+   "lands_on": "K12 terminal 30; K12 87 → DP-FRB 65, the washer pump; K12 85 ← DP-FRB 30, the stalk's WASH",
+   "src": "DP-FRB 12 - O8 in",
+   "hex": "#9aa4ad",
    "radius_mm": 1.0,
    "leg": "",
-   "resolved": "node_conductors N122",
+   "resolved": "node_conductors N164",
    "from": {
-    "part": "frb-block-a",
-    "label": "Block A, F3 out - block B, F24 (3 A)"
+    "part": "frb-pmu-lead",
+    "label": "DP-FRB 12 - O8 in"
    },
    "to": {
-    "part": "frb-l3-col",
-    "label": "F24 out - receptacle L3-COL 11 - the light switch common"
+    "part": "frb-block-a",
+    "label": "K12 terminal 30; K12 87 → DP-FRB 65, the washer pump; K12 85 ← DP-FRB 30, the stalk's WASH"
    },
    "path": [
+    {
+     "x": 223.0,
+     "y": 71.7,
+     "z": 25.0
+    },
+    {
+     "x": 223.0,
+     "y": 71.7,
+     "z": 41.0
+    },
+    {
+     "x": 223.0,
+     "y": 71.3,
+     "z": 43.6
+    },
+    {
+     "x": 223.0,
+     "y": 70.2,
+     "z": 45.5
+    },
+    {
+     "x": 223.0,
+     "y": 68.3,
+     "z": 46.6
+    },
+    {
+     "x": 223.0,
+     "y": 65.7,
+     "z": 47.0
+    },
+    {
+     "x": 223.0,
+     "y": -84.0,
+     "z": 47.0
+    },
+    {
+     "x": 222.6,
+     "y": -86.6,
+     "z": 47.0
+    },
+    {
+     "x": 221.5,
+     "y": -88.5,
+     "z": 47.0
+    },
+    {
+     "x": 219.6,
+     "y": -89.6,
+     "z": 47.0
+    },
+    {
+     "x": 217.0,
+     "y": -90.0,
+     "z": 47.0
+    },
+    {
+     "x": -139.3,
+     "y": -90.0,
+     "z": 47.0
+    },
+    {
+     "x": -141.9,
+     "y": -90.0,
+     "z": 47.4
+    },
+    {
+     "x": -143.8,
+     "y": -90.0,
+     "z": 48.5
+    },
+    {
+     "x": -144.9,
+     "y": -90.0,
+     "z": 50.4
+    },
     {
      "x": -145.3,
      "y": -90.0,
-     "z": 115.8
+     "z": 53.0
     },
     {
      "x": -145.3,
@@ -92756,108 +87959,170 @@
     {
      "x": -145.3,
      "y": -90.0,
-     "z": 53.0
-    },
-    {
-     "x": -145.3,
-     "y": -89.6,
-     "z": 50.4
-    },
-    {
-     "x": -145.3,
-     "y": -88.5,
-     "z": 48.5
-    },
-    {
-     "x": -145.3,
-     "y": -86.6,
-     "z": 47.4
-    },
-    {
-     "x": -145.3,
-     "y": -84.0,
-     "z": 47.0
-    },
-    {
-     "x": -145.3,
-     "y": 125.0,
-     "z": 47.0
-    },
-    {
-     "x": -144.9,
-     "y": 127.6,
-     "z": 47.0
-    },
-    {
-     "x": -143.8,
-     "y": 129.5,
-     "z": 47.0
-    },
-    {
-     "x": -141.9,
-     "y": 130.6,
-     "z": 47.0
-    },
-    {
-     "x": -139.3,
-     "y": 131.0,
-     "z": 47.0
-    },
-    {
-     "x": 97.8,
-     "y": 131.0,
-     "z": 47.0
-    },
-    {
-     "x": 100.4,
-     "y": 131.0,
-     "z": 46.6
-    },
-    {
-     "x": 102.3,
-     "y": 131.0,
-     "z": 45.5
-    },
-    {
-     "x": 103.4,
-     "y": 131.0,
-     "z": 43.6
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 41.0
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 25.0
+     "z": 115.8
     }
    ]
   },
   {
-   "id": "N123",
+   "id": "N165",
    "kind": "inside",
    "parent": "frb",
-   "circuit": "GND bus - the distribution panel's ground star -> Receptacles D1 8 · D2 8 - the doors' grounds; DP-CUR 8 - the winks' commons",
+   "circuit": "The wake strip's inputs: DP-FRB 17 (ACC), DP-FRB 16 (IG), the A8 wake stage's collector, DP-FRB 15 (O22) and DP-FRB 29 (the CU's request), each through a 1N5819 -> The common rail → DP-FRB 38, the PMU's +12V SW; a 10 k bleed from the rail to the ground star",
    "housing": "",
    "cav": 0,
-   "awg": "16",
-   "colour": "BLK",
+   "awg": "board",
+   "colour": "",
    "state": "LIVE",
-   "lands_on": "Receptacles D1 8 · D2 8 - the doors' grounds; DP-CUR 8 - the winks' commons",
-   "src": "GND bus - the distribution panel's ground star",
-   "hex": "#1c1c1c",
+   "lands_on": "The common rail → DP-FRB 38, the PMU's +12V SW; a 10 k bleed from the rail to the ground star",
+   "src": "The wake strip's inputs: DP-FRB 17 (ACC), DP-FRB 16 (IG), the A8 wake stage's collector, DP-FRB 15 (O22) and DP-FRB 29 (the CU's request), each through a 1N5819",
+   "hex": "#9aa4ad",
    "radius_mm": 1.0,
    "leg": "",
-   "resolved": "node_conductors N123",
+   "resolved": "node_conductors N165",
    "from": {
-    "part": "frb-gnd-bar",
-    "label": "GND bus - the distribution panel's ground star"
+    "part": "frb-pmu-lead",
+    "label": "The wake strip's inputs: DP-FRB 17 (ACC), DP-FRB 16 (IG), the A8 wake stage's collector, DP-FRB 15 (O22) and DP-FRB 29 (the CU's request), each through a 1N5819"
    },
    "to": {
     "part": "frb-gnd-bar",
-    "label": "Receptacles D1 8 · D2 8 - the doors' grounds; DP-CUR 8 - the winks' commons"
+    "label": "The common rail → DP-FRB 38, the PMU's +12V SW; a 10 k bleed from the rail to the ground star"
+   },
+   "path": [
+    {
+     "x": 223.0,
+     "y": 71.7,
+     "z": 25.0
+    },
+    {
+     "x": 223.0,
+     "y": 71.7,
+     "z": 44.0
+    },
+    {
+     "x": 223.0,
+     "y": 71.3,
+     "z": 46.6
+    },
+    {
+     "x": 223.0,
+     "y": 70.2,
+     "z": 48.5
+    },
+    {
+     "x": 223.0,
+     "y": 68.3,
+     "z": 49.6
+    },
+    {
+     "x": 223.0,
+     "y": 65.7,
+     "z": 50.0
+    },
+    {
+     "x": 223.0,
+     "y": -4.0,
+     "z": 50.0
+    },
+    {
+     "x": 222.6,
+     "y": -6.6,
+     "z": 50.0
+    },
+    {
+     "x": 221.5,
+     "y": -8.5,
+     "z": 50.0
+    },
+    {
+     "x": 219.6,
+     "y": -9.6,
+     "z": 50.0
+    },
+    {
+     "x": 217.0,
+     "y": -10.0,
+     "z": 50.0
+    },
+    {
+     "x": 101.5,
+     "y": -10.0,
+     "z": 50.0
+    },
+    {
+     "x": 99.5,
+     "y": -10.0,
+     "z": 50.3
+    },
+    {
+     "x": 98.1,
+     "y": -10.0,
+     "z": 51.1
+    },
+    {
+     "x": 97.3,
+     "y": -10.0,
+     "z": 52.5
+    },
+    {
+     "x": 97.0,
+     "y": -10.0,
+     "z": 54.5
+    },
+    {
+     "x": 97.0,
+     "y": -10.0,
+     "z": 55.5
+    },
+    {
+     "x": 97.0,
+     "y": -10.0,
+     "z": 57.2
+    },
+    {
+     "x": 97.0,
+     "y": -10.0,
+     "z": 57.8
+    },
+    {
+     "x": 97.0,
+     "y": -10.0,
+     "z": 57.2
+    },
+    {
+     "x": 97.0,
+     "y": -10.0,
+     "z": 55.5
+    },
+    {
+     "x": 97.0,
+     "y": -10.0,
+     "z": 40.0
+    }
+   ]
+  },
+  {
+   "id": "N172",
+   "kind": "inside",
+   "parent": "frb",
+   "circuit": "DP-FRB 60 - the FRB's ground -> The ground star on the board: every relay coil's 85 and the window pairs' 87a, the wake bleed, the TVS, DP-DIAG 4, the hub's ground, and the returns in on DP-FRB 83-90 and 98-100",
+   "housing": "",
+   "cav": 0,
+   "awg": "board",
+   "colour": "",
+   "state": "LIVE",
+   "lands_on": "The ground star on the board: every relay coil's 85 and the window pairs' 87a, the wake bleed, the TVS, DP-DIAG 4, the hub's ground, and the returns in on DP-FRB 83-90 and 98-100",
+   "src": "DP-FRB 60 - the FRB's ground",
+   "hex": "#9aa4ad",
+   "radius_mm": 1.0,
+   "leg": "",
+   "resolved": "node_conductors N172",
+   "from": {
+    "part": "frb-gnd-bar",
+    "label": "DP-FRB 60 - the FRB's ground"
+   },
+   "to": {
+    "part": "frb-gnd-bar",
+    "label": "The ground star on the board: every relay coil's 85 and the window pairs' 87a, the wake bleed, the TVS, DP-DIAG 4, the hub's ground, and the returns in on DP-FRB 83-90 and 98-100"
    },
    "path": [
     {
@@ -92894,1283 +88159,6 @@
      "x": 97.0,
      "y": -10.0,
      "z": 40.0
-    }
-   ]
-  },
-  {
-   "id": "N126",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "The feed stud - F41 (25 A, big-fuse bank) -> K16 terminal 30",
-   "housing": "",
-   "cav": 0,
-   "awg": "12",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "K16 terminal 30",
-   "src": "The feed stud - F41 (25 A, big-fuse bank)",
-   "hex": "#c62828",
-   "radius_mm": 1.45,
-   "leg": "",
-   "resolved": "node_conductors N126",
-   "from": {
-    "part": "frb-f41",
-    "label": "The feed stud - F41 (25 A, big-fuse bank)"
-   },
-   "to": {
-    "part": "frb-k16",
-    "label": "K16 terminal 30"
-   },
-   "path": [
-    {
-     "x": 14.0,
-     "y": -10.0,
-     "z": 35.0
-    },
-    {
-     "x": 14.0,
-     "y": -10.0,
-     "z": 39.4
-    },
-    {
-     "x": 14.0,
-     "y": -10.2,
-     "z": 41.0
-    },
-    {
-     "x": 14.0,
-     "y": -10.9,
-     "z": 42.1
-    },
-    {
-     "x": 14.0,
-     "y": -12.0,
-     "z": 42.8
-    },
-    {
-     "x": 14.0,
-     "y": -13.6,
-     "z": 43.0
-    },
-    {
-     "x": 14.0,
-     "y": -109.8,
-     "z": 43.0
-    },
-    {
-     "x": 14.4,
-     "y": -112.4,
-     "z": 43.0
-    },
-    {
-     "x": 15.5,
-     "y": -114.2,
-     "z": 43.0
-    },
-    {
-     "x": 17.4,
-     "y": -115.4,
-     "z": 43.0
-    },
-    {
-     "x": 20.0,
-     "y": -115.8,
-     "z": 43.0
-    },
-    {
-     "x": 106.3,
-     "y": -115.8,
-     "z": 43.0
-    },
-    {
-     "x": 108.9,
-     "y": -115.8,
-     "z": 43.4
-    },
-    {
-     "x": 110.8,
-     "y": -115.8,
-     "z": 44.5
-    },
-    {
-     "x": 111.9,
-     "y": -115.8,
-     "z": 46.4
-    },
-    {
-     "x": 112.3,
-     "y": -115.8,
-     "z": 49.0
-    },
-    {
-     "x": 112.3,
-     "y": -115.8,
-     "z": 64.6
-    },
-    {
-     "x": 112.3,
-     "y": -115.8,
-     "z": 66.0
-    },
-    {
-     "x": 112.3,
-     "y": -115.8,
-     "z": 64.6
-    },
-    {
-     "x": 112.3,
-     "y": -115.8,
-     "z": 60.2
-    }
-   ]
-  },
-  {
-   "id": "N127",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Block B, F42 (7.5 A, fed from the O12 splice; no fuse fitted until the luxury stage's A/C) -> Receptacle L1-E1 4 - the A/C clutch relay's contact feed",
-   "housing": "",
-   "cav": 0,
-   "awg": "14",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "Receptacle L1-E1 4 - the A/C clutch relay's contact feed",
-   "src": "Block B, F42 (7.5 A, fed from the O12 splice; no fuse fitted until the luxury stage's A/C)",
-   "hex": "#c62828",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N127",
-   "from": {
-    "part": "frb-block-b",
-    "label": "Block B, F42 (7.5 A, fed from the O12 splice; no fuse fitted until the luxury stage's A/C)"
-   },
-   "to": {
-    "part": "L1-E1:receptacle",
-    "label": "Receptacle L1-E1 4 - the A/C clutch relay's contact feed"
-   },
-   "path": [
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 121.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 123.7
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 124.3
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 123.7
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 121.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 58.1
-    },
-    {
-     "x": -29.9,
-     "y": -89.6,
-     "z": 55.4
-    },
-    {
-     "x": -29.9,
-     "y": -88.5,
-     "z": 53.6
-    },
-    {
-     "x": -29.9,
-     "y": -86.6,
-     "z": 52.4
-    },
-    {
-     "x": -29.9,
-     "y": -84.0,
-     "z": 52.1
-    },
-    {
-     "x": -29.9,
-     "y": 109.0,
-     "z": 52.1
-    },
-    {
-     "x": -30.3,
-     "y": 111.6,
-     "z": 52.1
-    },
-    {
-     "x": -31.4,
-     "y": 113.5,
-     "z": 52.1
-    },
-    {
-     "x": -33.3,
-     "y": 114.6,
-     "z": 52.1
-    },
-    {
-     "x": -35.9,
-     "y": 115.0,
-     "z": 52.1
-    },
-    {
-     "x": -154.2,
-     "y": 115.0,
-     "z": 52.1
-    },
-    {
-     "x": -156.4,
-     "y": 115.0,
-     "z": 51.8
-    },
-    {
-     "x": -157.9,
-     "y": 115.0,
-     "z": 50.8
-    },
-    {
-     "x": -158.8,
-     "y": 115.0,
-     "z": 49.3
-    },
-    {
-     "x": -159.1,
-     "y": 115.0,
-     "z": 47.1
-    },
-    {
-     "x": -159.1,
-     "y": 115.0,
-     "z": 41.1
-    }
-   ]
-  },
-  {
-   "id": "N128",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Block A, F43 (10 A) out -> Receptacle L3-COL 5 - the brake pedal switch F-11, one terminal",
-   "housing": "",
-   "cav": 0,
-   "awg": "14",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "Receptacle L3-COL 5 - the brake pedal switch F-11, one terminal",
-   "src": "Block A, F43 (10 A) out",
-   "hex": "#c62828",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N128",
-   "from": {
-    "part": "frb-block-a",
-    "label": "Block A, F43 (10 A) out"
-   },
-   "to": {
-    "part": "frb-l3-col",
-    "label": "Receptacle L3-COL 5 - the brake pedal switch F-11, one terminal"
-   },
-   "path": [
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 123.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 126.0
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 126.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 126.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 123.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 50.0
-    },
-    {
-     "x": -145.3,
-     "y": -89.6,
-     "z": 47.4
-    },
-    {
-     "x": -145.3,
-     "y": -88.5,
-     "z": 45.5
-    },
-    {
-     "x": -145.3,
-     "y": -86.6,
-     "z": 44.4
-    },
-    {
-     "x": -145.3,
-     "y": -84.0,
-     "z": 44.0
-    },
-    {
-     "x": -145.3,
-     "y": 125.0,
-     "z": 44.0
-    },
-    {
-     "x": -144.9,
-     "y": 127.6,
-     "z": 44.0
-    },
-    {
-     "x": -143.8,
-     "y": 129.5,
-     "z": 44.0
-    },
-    {
-     "x": -141.9,
-     "y": 130.6,
-     "z": 44.0
-    },
-    {
-     "x": -139.3,
-     "y": 131.0,
-     "z": 44.0
-    },
-    {
-     "x": 97.8,
-     "y": 131.0,
-     "z": 44.0
-    },
-    {
-     "x": 100.4,
-     "y": 131.0,
-     "z": 43.6
-    },
-    {
-     "x": 102.3,
-     "y": 131.0,
-     "z": 42.5
-    },
-    {
-     "x": 103.4,
-     "y": 131.0,
-     "z": 40.6
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 38.0
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 25.0
-    }
-   ]
-  },
-  {
-   "id": "N129",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Receptacle L3-COL 6 - the brake pedal switch's other terminal, back to the panel -> Splice in the panel - receptacle L4-R1 6, the stop lamps",
-   "housing": "",
-   "cav": 0,
-   "awg": "14",
-   "colour": "ORN",
-   "state": "LIVE",
-   "lands_on": "Splice in the panel - receptacle L4-R1 6, the stop lamps",
-   "src": "Receptacle L3-COL 6 - the brake pedal switch's other terminal, back to the panel",
-   "hex": "#ef6c00",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N129",
-   "from": {
-    "part": "frb-l3-col",
-    "label": "Receptacle L3-COL 6 - the brake pedal switch's other terminal, back to the panel"
-   },
-   "to": {
-    "part": "L4-R1:receptacle",
-    "label": "Splice in the panel - receptacle L4-R1 6, the stop lamps"
-   },
-   "path": [
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 25.0
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 41.0
-    },
-    {
-     "x": 103.8,
-     "y": 130.6,
-     "z": 43.6
-    },
-    {
-     "x": 103.8,
-     "y": 129.5,
-     "z": 45.5
-    },
-    {
-     "x": 103.8,
-     "y": 127.6,
-     "z": 46.6
-    },
-    {
-     "x": 103.8,
-     "y": 125.0,
-     "z": 47.0
-    },
-    {
-     "x": 103.8,
-     "y": 121.0,
-     "z": 47.0
-    },
-    {
-     "x": 103.4,
-     "y": 118.4,
-     "z": 47.0
-    },
-    {
-     "x": 102.3,
-     "y": 116.5,
-     "z": 47.0
-    },
-    {
-     "x": 100.4,
-     "y": 115.4,
-     "z": 47.0
-    },
-    {
-     "x": 97.8,
-     "y": 115.0,
-     "z": 47.0
-    },
-    {
-     "x": 65.4,
-     "y": 115.0,
-     "z": 47.0
-    },
-    {
-     "x": 62.8,
-     "y": 115.0,
-     "z": 46.6
-    },
-    {
-     "x": 60.9,
-     "y": 115.0,
-     "z": 45.5
-    },
-    {
-     "x": 59.8,
-     "y": 115.0,
-     "z": 43.6
-    },
-    {
-     "x": 59.4,
-     "y": 115.0,
-     "z": 41.0
-    },
-    {
-     "x": 59.4,
-     "y": 115.0,
-     "z": 24.2
-    }
-   ]
-  },
-  {
-   "id": "N132",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "The EMU Black's ECU ground, black 39 pin 28 (B28) -> The ground bar",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "BLK",
-   "state": "LIVE",
-   "lands_on": "The ground bar",
-   "src": "The EMU Black's ECU ground, black 39 pin 28 (B28)",
-   "hex": "#1c1c1c",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N132",
-   "from": {
-    "part": "frb-gnd-bar",
-    "label": "The EMU Black's ECU ground, black 39 pin 28 (B28)"
-   },
-   "to": {
-    "part": "frb-gnd-bar",
-    "label": "The ground bar"
-   },
-   "path": [
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 40.0
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 60.0
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 62.2
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 63.0
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 62.2
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 60.0
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 40.0
-    }
-   ]
-  },
-  {
-   "id": "N133",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "The EMU Black's power grounds, black 39 pin 27 (B27) and grey 24 pins 17 and 24 (G17, G24), three conductors on its leads -> Receptacles L1-E1 14, 15, 16 - three 16 AWG to the bay junction's ground post, bonded to the engine block",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "BLK",
-   "state": "LIVE",
-   "lands_on": "Receptacles L1-E1 14, 15, 16 - three 16 AWG to the bay junction's ground post, bonded to the engine block",
-   "src": "The EMU Black's power grounds, black 39 pin 27 (B27) and grey 24 pins 17 and 24 (G17, G24), three conductors on its leads",
-   "hex": "#1c1c1c",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N133",
-   "from": {
-    "part": "frb-gnd-bar",
-    "label": "The EMU Black's power grounds, black 39 pin 27 (B27) and grey 24 pins 17 and 24 (G17, G24), three conductors on its leads"
-   },
-   "to": {
-    "part": "L1-E1:receptacle",
-    "label": "Receptacles L1-E1 14, 15, 16 - three 16 AWG to the bay junction's ground post, bonded to the engine block"
-   },
-   "path": [
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 40.0
-    },
-    {
-     "x": 97.0,
-     "y": -10.0,
-     "z": 44.4
-    },
-    {
-     "x": 97.0,
-     "y": -9.8,
-     "z": 46.0
-    },
-    {
-     "x": 97.0,
-     "y": -9.1,
-     "z": 47.1
-    },
-    {
-     "x": 97.0,
-     "y": -8.0,
-     "z": 47.8
-    },
-    {
-     "x": 97.0,
-     "y": -6.4,
-     "z": 48.0
-    },
-    {
-     "x": 97.0,
-     "y": 109.0,
-     "z": 48.0
-    },
-    {
-     "x": 96.6,
-     "y": 111.6,
-     "z": 48.0
-    },
-    {
-     "x": 95.5,
-     "y": 113.5,
-     "z": 48.0
-    },
-    {
-     "x": 93.6,
-     "y": 114.6,
-     "z": 48.0
-    },
-    {
-     "x": 91.0,
-     "y": 115.0,
-     "z": 48.0
-    },
-    {
-     "x": -173.9,
-     "y": 115.0,
-     "z": 48.0
-    },
-    {
-     "x": -175.9,
-     "y": 115.0,
-     "z": 48.3
-    },
-    {
-     "x": -177.4,
-     "y": 115.0,
-     "z": 49.2
-    },
-    {
-     "x": -178.3,
-     "y": 115.0,
-     "z": 50.6
-    },
-    {
-     "x": -178.6,
-     "y": 115.0,
-     "z": 52.7
-    },
-    {
-     "x": -178.6,
-     "y": 115.0,
-     "z": 54.8
-    },
-    {
-     "x": -178.6,
-     "y": 115.0,
-     "z": 56.2
-    },
-    {
-     "x": -178.6,
-     "y": 115.0,
-     "z": 54.8
-    },
-    {
-     "x": -178.6,
-     "y": 115.0,
-     "z": 50.4
-    }
-   ]
-  },
-  {
-   "id": "N134",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Block A, F45 (10 A) out -> K17 terminal 30 and K17 terminal 86 (block A)",
-   "housing": "",
-   "cav": 0,
-   "awg": "14",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "K17 terminal 30 and K17 terminal 86 (block A)",
-   "src": "Block A, F45 (10 A) out",
-   "hex": "#c62828",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N134",
-   "from": {
-    "part": "frb-block-a",
-    "label": "Block A, F45 (10 A) out"
-   },
-   "to": {
-    "part": "frb-block-a",
-    "label": "K17 terminal 30 and K17 terminal 86 (block A)"
-   },
-   "path": [
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 121.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 123.7
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 124.3
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 123.7
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 121.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 115.8
-    }
-   ]
-  },
-  {
-   "id": "N135",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "K17 terminal 85 -> Receptacle L3-COL 7 - the steering-wheel horn pad, which grounds it through the column",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "BLU",
-   "state": "LIVE",
-   "lands_on": "Receptacle L3-COL 7 - the steering-wheel horn pad, which grounds it through the column",
-   "src": "K17 terminal 85",
-   "hex": "#1e63c8",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N135",
-   "from": {
-    "part": "frb-block-a",
-    "label": "K17 terminal 85"
-   },
-   "to": {
-    "part": "frb-l3-col",
-    "label": "Receptacle L3-COL 7 - the steering-wheel horn pad, which grounds it through the column"
-   },
-   "path": [
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 123.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 126.0
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 126.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 126.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 123.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 50.0
-    },
-    {
-     "x": -145.3,
-     "y": -89.6,
-     "z": 47.4
-    },
-    {
-     "x": -145.3,
-     "y": -88.5,
-     "z": 45.5
-    },
-    {
-     "x": -145.3,
-     "y": -86.6,
-     "z": 44.4
-    },
-    {
-     "x": -145.3,
-     "y": -84.0,
-     "z": 44.0
-    },
-    {
-     "x": -145.3,
-     "y": 125.0,
-     "z": 44.0
-    },
-    {
-     "x": -144.9,
-     "y": 127.6,
-     "z": 44.0
-    },
-    {
-     "x": -143.8,
-     "y": 129.5,
-     "z": 44.0
-    },
-    {
-     "x": -141.9,
-     "y": 130.6,
-     "z": 44.0
-    },
-    {
-     "x": -139.3,
-     "y": 131.0,
-     "z": 44.0
-    },
-    {
-     "x": 97.8,
-     "y": 131.0,
-     "z": 44.0
-    },
-    {
-     "x": 100.4,
-     "y": 131.0,
-     "z": 43.6
-    },
-    {
-     "x": 102.3,
-     "y": 131.0,
-     "z": 42.5
-    },
-    {
-     "x": 103.4,
-     "y": 131.0,
-     "z": 40.6
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 38.0
-    },
-    {
-     "x": 103.8,
-     "y": 131.0,
-     "z": 25.0
-    }
-   ]
-  },
-  {
-   "id": "N136",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "K17 terminal 87 -> Receptacle L2-F1 7 - both horns",
-   "housing": "",
-   "cav": 0,
-   "awg": "14",
-   "colour": "ORN",
-   "state": "LIVE",
-   "lands_on": "Receptacle L2-F1 7 - both horns",
-   "src": "K17 terminal 87",
-   "hex": "#ef6c00",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N136",
-   "from": {
-    "part": "frb-block-a",
-    "label": "K17 terminal 87"
-   },
-   "to": {
-    "part": "L2-F1:receptacle",
-    "label": "Receptacle L2-F1 7 - both horns"
-   },
-   "path": [
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 126.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 129.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 129.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 129.1
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 126.8
-    },
-    {
-     "x": -145.3,
-     "y": -90.0,
-     "z": 53.0
-    },
-    {
-     "x": -145.3,
-     "y": -89.6,
-     "z": 50.4
-    },
-    {
-     "x": -145.3,
-     "y": -88.5,
-     "z": 48.5
-    },
-    {
-     "x": -145.3,
-     "y": -86.6,
-     "z": 47.4
-    },
-    {
-     "x": -145.3,
-     "y": -84.0,
-     "z": 47.0
-    },
-    {
-     "x": -145.3,
-     "y": 109.0,
-     "z": 47.0
-    },
-    {
-     "x": -144.9,
-     "y": 111.6,
-     "z": 47.0
-    },
-    {
-     "x": -143.8,
-     "y": 113.5,
-     "z": 47.0
-    },
-    {
-     "x": -141.9,
-     "y": 114.6,
-     "z": 47.0
-    },
-    {
-     "x": -139.3,
-     "y": 115.0,
-     "z": 47.0
-    },
-    {
-     "x": -12.7,
-     "y": 115.0,
-     "z": 47.0
-    },
-    {
-     "x": -10.1,
-     "y": 115.0,
-     "z": 46.6
-    },
-    {
-     "x": -8.2,
-     "y": 115.0,
-     "z": 45.5
-    },
-    {
-     "x": -7.1,
-     "y": 115.0,
-     "z": 43.6
-    },
-    {
-     "x": -6.7,
-     "y": 115.0,
-     "z": 41.0
-    },
-    {
-     "x": -6.7,
-     "y": 115.0,
-     "z": 26.8
-    }
-   ]
-  },
-  {
-   "id": "N137",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Block B, F46 (7.5 A, fed from the O12 splice) out -> Receptacle L1-E1 10 - the Miata 5-speed's reverse switch, one terminal",
-   "housing": "",
-   "cav": 0,
-   "awg": "14 / 16",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "Receptacle L1-E1 10 - the Miata 5-speed's reverse switch, one terminal",
-   "src": "Block B, F46 (7.5 A, fed from the O12 splice) out",
-   "hex": "#c62828",
-   "radius_mm": 1.2,
-   "leg": "",
-   "resolved": "node_conductors N137",
-   "from": {
-    "part": "frb-block-b",
-    "label": "Block B, F46 (7.5 A, fed from the O12 splice) out"
-   },
-   "to": {
-    "part": "L1-E1:receptacle",
-    "label": "Receptacle L1-E1 10 - the Miata 5-speed's reverse switch, one terminal"
-   },
-   "path": [
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 115.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 129.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 132.1
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 132.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 132.1
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 129.8
-    },
-    {
-     "x": -29.9,
-     "y": -90.0,
-     "z": 56.0
-    },
-    {
-     "x": -29.9,
-     "y": -89.6,
-     "z": 53.4
-    },
-    {
-     "x": -29.9,
-     "y": -88.5,
-     "z": 51.5
-    },
-    {
-     "x": -29.9,
-     "y": -86.6,
-     "z": 50.4
-    },
-    {
-     "x": -29.9,
-     "y": -84.0,
-     "z": 50.0
-    },
-    {
-     "x": -29.9,
-     "y": 109.0,
-     "z": 50.0
-    },
-    {
-     "x": -30.3,
-     "y": 111.6,
-     "z": 50.0
-    },
-    {
-     "x": -31.4,
-     "y": 113.5,
-     "z": 50.0
-    },
-    {
-     "x": -33.3,
-     "y": 114.6,
-     "z": 50.0
-    },
-    {
-     "x": -35.9,
-     "y": 115.0,
-     "z": 50.0
-    },
-    {
-     "x": -177.4,
-     "y": 115.0,
-     "z": 50.0
-    },
-    {
-     "x": -180.0,
-     "y": 115.0,
-     "z": 49.6
-    },
-    {
-     "x": -181.9,
-     "y": 115.0,
-     "z": 48.5
-    },
-    {
-     "x": -183.0,
-     "y": 115.0,
-     "z": 46.6
-    },
-    {
-     "x": -183.4,
-     "y": 115.0,
-     "z": 44.0
-    },
-    {
-     "x": -183.4,
-     "y": 115.0,
-     "z": 29.4
-    }
-   ]
-  },
-  {
-   "id": "N138",
-   "kind": "inside",
-   "parent": "frb",
-   "circuit": "Receptacle L1-E1 17 - the reverse switch's other terminal, back to the panel -> Receptacle L4-R1 11 - the reverse lamps",
-   "housing": "",
-   "cav": 0,
-   "awg": "16",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "Receptacle L4-R1 11 - the reverse lamps",
-   "src": "Receptacle L1-E1 17 - the reverse switch's other terminal, back to the panel",
-   "hex": "#c62828",
-   "radius_mm": 1.0,
-   "leg": "",
-   "resolved": "node_conductors N138",
-   "from": {
-    "part": "L1-E1:receptacle",
-    "label": "Receptacle L1-E1 17 - the reverse switch's other terminal, back to the panel"
-   },
-   "to": {
-    "part": "L4-R1:receptacle",
-    "label": "Receptacle L4-R1 11 - the reverse lamps"
-   },
-   "path": [
-    {
-     "x": -163.5,
-     "y": 115.0,
-     "z": 39.6
-    },
-    {
-     "x": -163.5,
-     "y": 115.0,
-     "z": 56.6
-    },
-    {
-     "x": -163.2,
-     "y": 115.0,
-     "z": 59.2
-    },
-    {
-     "x": -162.0,
-     "y": 115.0,
-     "z": 61.1
-    },
-    {
-     "x": -160.2,
-     "y": 115.0,
-     "z": 62.2
-    },
-    {
-     "x": -157.5,
-     "y": 115.0,
-     "z": 62.6
-    },
-    {
-     "x": 56.0,
-     "y": 115.0,
-     "z": 62.6
-    },
-    {
-     "x": 57.5,
-     "y": 115.0,
-     "z": 62.8
-    },
-    {
-     "x": 58.5,
-     "y": 115.0,
-     "z": 63.5
-    },
-    {
-     "x": 59.2,
-     "y": 115.0,
-     "z": 64.5
-    },
-    {
-     "x": 59.4,
-     "y": 115.0,
-     "z": 66.0
-    },
-    {
-     "x": 59.4,
-     "y": 115.0,
-     "z": 66.8
-    },
-    {
-     "x": 59.4,
-     "y": 115.0,
-     "z": 68.1
-    },
-    {
-     "x": 59.4,
-     "y": 115.0,
-     "z": 66.8
-    },
-    {
-     "x": 59.4,
-     "y": 115.0,
-     "z": 47.2
     }
    ]
   },
@@ -101677,7 +95665,7 @@
    "name": "Fuse & Relay Box (FRB)",
    "holds": "The low-profile fuse / relay board we design (D-727; plan Y124-Y131): every fuse and relay that may need replacing, plug-in and in reach from the hatch - mini fuses in PCB-mount holders and the sealed ISO micro 280 relays in PCB-mount sockets (D-678); the fuses and relays rows with box FRB until plan 3 (Y126) re-places them on the board, where the bay junction's K9 and F17 join them (Y142, D-731). Under the hatch also the service point (D-725 as amended by D-727): the one USB-C socket (P266) to its 4-port hub board, the USB-to-CAN adapter (P138) and DP-DIAG; the fuse and relay legend on the hatch's underside, generated from fuses and relays. Where the small wake board's circuits, the ground bar's job and the main-feed TVS (P136) go - into the FRB or onto the PMU side - plan 3 records (D-727). D-689's two RTMR blocks, three single sockets and plate are superseded (D-727)",
    "joins": "One connector (D-727): a Deutsch DRB flange receptacle on the box's back carrying the 2 AWG main feed on a size-4 or size-8 contact, the ground on its own, every fused output and every relay terminal that leaves, sized 12 / 16 / 20 by current; its cavity count (48, 60, 102 or 128) from plan 3's circuit count (Y126). The FRB comes out by unplugging that one plug. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are no longer in or beside it: behind the glovebox, on their own mounts (D-727, D-730)",
-   "where": "the top of the passenger dash, under a flush access hatch like an airbag panel with a fine seam: a push-push touch latch at the hatch's rear edge pops it up on a spring, and it lifts from hinge tabs at the windscreen edge; the box sealed below it and well seated in the dash top's structure (D-727). The space is unmeasured until his measurement row (Y124's); the dash top is the luxury project's rebuild (D-727). The sun on the dash top is the FRB's heat case (D-720, D-727)",
+   "where": "the top of the passenger dash, under a flush access hatch like an airbag panel with a fine seam: a push-push touch latch at the hatch's rear edge pops it up on a spring, and it lifts from hinge tabs at the windscreen edge; the box sealed below it and well seated in the dash top's structure (D-727). The space is unmeasured until his measurement row (Y149); the dash top is the luxury project's rebuild (D-727). The sun on the dash top is the FRB's heat case (D-720, D-727)",
    "items": [
     "frb-block-a",
     "frb-block-b",
@@ -101980,5 +95968,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "9a45530addad2d1f"
+ "record_stamp": "808515a9126beb03"
 }

@@ -1203,15 +1203,16 @@ class _Electrical:
     def series_of(self, housing, cavity=None):
         """The contact a conductor is crimped in, as a `series` row id. A housing's own `series`
         column says it (DT, DTP, DRC16, DRC20, HW for a bundle hard-wired at a box, HD for a
-        mixed-contact Deutsch circular); in an HD housing the cavity's `contact` (12, 16, 20)
-        picks HD12 / HD16 / HD20 (D-600, D-606, D-612). A housing that says nothing is DTP where
-        its leg_side or box_side names a DTP part, else DT, as before."""
+        mixed-contact Deutsch circular, DRB for the Fuse & Relay Box's Deutsch DRB); in an HD or
+        a DRB housing the cavity's `contact` picks HD12 / HD16 / HD20 or DRB4 / DRB8 / DRB12 /
+        DRB16 (D-600, D-606, D-612, D-764). A housing that says nothing is DTP where its leg_side
+        or box_side names a DTP part, else DT, as before."""
         h = self.housings.get(housing, {})
         s = (h.get("series") or "").strip()
-        if s == "HD":
+        if s in ("HD", "DRB"):
             c = self.cavs.get(cavity) if cavity else None
             size = ((c or {}).get("contact") or "16").strip()
-            return "HD" + size
+            return s + size
         if s:
             return s
         return "DTP" if "DTP" in ((h.get("leg_side") or "") + " " + (h.get("box_side") or "")) else "DT"

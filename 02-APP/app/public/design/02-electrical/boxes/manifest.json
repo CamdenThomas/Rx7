@@ -35,7 +35,7 @@
   "name": "Fuse & Relay Box (FRB)",
   "holds": "The low-profile fuse / relay board we design (D-727; plan Y124-Y131): every fuse and relay that may need replacing, plug-in and in reach from the hatch - mini fuses in PCB-mount holders and the sealed ISO micro 280 relays in PCB-mount sockets (D-678); the fuses and relays rows with box FRB until plan 3 (Y126) re-places them on the board, where the bay junction's K9 and F17 join them (Y142, D-731). Under the hatch also the service point (D-725 as amended by D-727): the one USB-C socket (P266) to its 4-port hub board, the USB-to-CAN adapter (P138) and DP-DIAG; the fuse and relay legend on the hatch's underside, generated from fuses and relays. Where the small wake board's circuits, the ground bar's job and the main-feed TVS (P136) go - into the FRB or onto the PMU side - plan 3 records (D-727). D-689's two RTMR blocks, three single sockets and plate are superseded (D-727)",
   "joins": "One connector (D-727): a Deutsch DRB flange receptacle on the box's back carrying the 2 AWG main feed on a size-4 or size-8 contact, the ground on its own, every fused output and every relay terminal that leaves, sized 12 / 16 / 20 by current; its cavity count (48, 60, 102 or 128) from plan 3's circuit count (Y126). The FRB comes out by unplugging that one plug. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are no longer in or beside it: behind the glovebox, on their own mounts (D-727, D-730)",
-  "where": "the top of the passenger dash, under a flush access hatch like an airbag panel with a fine seam: a push-push touch latch at the hatch's rear edge pops it up on a spring, and it lifts from hinge tabs at the windscreen edge; the box sealed below it and well seated in the dash top's structure (D-727). The space is unmeasured until his measurement row (Y124's); the dash top is the luxury project's rebuild (D-727). The sun on the dash top is the FRB's heat case (D-720, D-727)",
+  "where": "the top of the passenger dash, under a flush access hatch like an airbag panel with a fine seam: a push-push touch latch at the hatch's rear edge pops it up on a spring, and it lifts from hinge tabs at the windscreen edge; the box sealed below it and well seated in the dash top's structure (D-727). The space is unmeasured until his measurement row (Y149); the dash top is the luxury project's rebuild (D-727). The sun on the dash top is the FRB's heat case (D-720, D-727)",
   "items": [
    {
     "id": "BLOCK-A",
@@ -1651,7 +1651,7 @@
   "source": "harness_boxes.py: a mock-up from 02-electrical boxes, fuses, relays and housings - the layout a judgement, every size an estimate or a vendor's (confirm until the box's CAD pass)"
  },
  "_meta": {
-  "built": "2026-10-20T15:25:18-06:00",
+  "built": "2026-10-20T16:05:22-06:00",
   "work": "Y69 Y73 Y74 Y75 - drawn boxes from their CAD pass (box_cad.py), the rest at mock-up level (D-672)",
   "drawn": [
    "FRB",
