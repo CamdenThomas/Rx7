@@ -3556,3 +3556,12 @@ D-764,,"What the Fuse & Relay Box carries on its DRB: its feed and ground, every
 - **The cavity numbers** follow TE's drawing (00-CAR S-675). Sizes 12 are the outer columns 1-8 and 95-102, size 8 are 48 / 49 / 54 / 55 round the centre, size 4 are 43 and 60, and size 16 the rest. The count matches 16 / 4 / 2 / 80. The face is confirm against TE's model before pinning (R11).
 
 Small (CLAUDE.md §3), delegated by D-727: undone by editing rows; nothing bought, cut or wired yet; the money and safety calls stay with block 02.38 and plan 5. The harness's own breaks and splices are the harness's (D-727)."
+D-765,,"FRB main feed and ground bolt to a DRBM-3A flange's posts, not the plug",2026-10-20,standing,,,02.38,,"**The FRB's 2 AWG main feed and its ground bolt to the two 125 A posts of a Deutsch DRBM-3A flange beside the DRB plug; they do not go through the plug.**
+
+Block 02.38, option (b), picked by Camden on the desktop app 2026-10-20 with no words added: ""(b) Bolt the 2 AWG feed and the ground to the two 125 A posts of a DRBM-3A flange beside the plug - full feed current, about $20 more for the flange; the FRB then comes out by unplugging and unbolting two lugs, not one plug"".
+
+Reasoning: no DRB contact takes 2 AWG (SP-8309, SP-8310); the posts carry the full feed current, so the FRB is not capped at 100 A. The recommendation (a) held only while plan 5 found the loads in use at once below about 80 A; he chose the uncapped feed.
+
+Refines D-727 and D-764 on the feed's form only (D-727's 2 AWG feed stands).
+
+Consequences in the data: the two size-4 contacts DP-FRB 43 and DP-FRB 60 are spare, plugged. The feed cable and ground lug rows, the flange part and its fuse are for FRB plan 3 (Y126) to finish."
