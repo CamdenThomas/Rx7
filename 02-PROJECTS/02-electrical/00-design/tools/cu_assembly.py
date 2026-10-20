@@ -186,9 +186,9 @@ def derive(P):
     # the pigtail's two receptacles, for the app's scene (export_glb_fc.py): each one's mating face centre at its
     # leg's end, 44.2 (TE's model) past it, mating along +Y (outside() draws them so)
     D.boot_x, D.boot_z = P["BOOT_X"], D.c_zt + 6.0
-    xb, zb, yt = D.boot_x, D.boot_z, D.y_back + P["TRUNK_L"]
-    D.conns = [NS(name="DP-DCU-%s" % k, X=xb + dx, Y=yt + L + 44.2, Z=zb, part="DRC14-24P%s" % k, fitted=True,
-                  row="pigtail") for k, dx, L in (("A", -P["LEG_DX"], P["LEG_A_L"]), ("B", P["LEG_DX"], P["LEG_B_L"]))]
+    D.legs = pigtail_legs(P, D)
+    D.conns = [NS(name="DP-DCU-%s" % k, X=g["face"].x, Y=g["face"].y, Z=g["face"].z, rx=g["rx"], rz=g["rz"],
+                  part="DRC14-24P%s" % k, fitted=True, row="pigtail") for k, g in D.legs.items()]
     # the lid: its front edge rests on a ledge behind the face's top, its back held by two screws in the rear corners
     # (Y143: the front pair that stood between the face board and the carrier met the pockets' leads and parts)
     D.lid_pts = [(x, D.y_rear_in - 4.0) for x in (D.x0 + P["WALL"] + 3.5, D.x1 - P["WALL"] - 3.5)]
@@ -210,6 +210,35 @@ def derive(P):
         D.ctrl[name].tip = -P["KNOB_PROUD"] + P["SHAFT_TIP"]
         D.ctrl[name].cut = sl - (mount - D.ctrl[name].tip)          # what comes off the shaft
     return D
+
+
+def pigtail_legs(P, D):
+    """The pigtail's two legs (D-709, D-719): out of the trunk's end, each turns to face where the harness comes from
+    (HARNESS_FROM), A to one side and B to the other, so the harness plug's wires leave its back straight toward the
+    panel and never through a connector. {key: {"path", "end" (the receptacle's cable end), "face" (its mating face),
+    "d" (its axis), "rx", "rz" (that axis as the scene's Euler angles: +Y onto d)}}."""
+    xb, zb = D.boot_x, D.boot_z
+    T = V(xb, D.y_back + P["TRUNK_L"], zb)
+    h = V(*P["HARNESS_FROM"])
+    out = {}
+    for key, side, L in (("A", -1, P["LEG_A_L"]), ("B", 1, P["LEG_B_L"])):
+        d0 = h.sub(T)
+        d0.normalize()
+        u = d0.cross(V(0, 0, 1))
+        if u.Length < 1e-6:
+            u = V(1, 0, 0)
+        u.normalize()
+        start = T.add(V(0, 12.0, 0))
+        knee = start.add(u * (side * P["LEG_DX"]))
+        d = h.sub(knee)
+        d.normalize()
+        end = knee.add(d * L)
+        face = end.add(d * 44.2)
+        rz = math.degrees(math.asin(max(-1.0, min(1.0, -d.x))))
+        rx = math.degrees(math.atan2(d.z, d.y))
+        out[key] = {"path": [V(xb, T.y - 4.0, zb), start, knee, knee.add(d * 8.0), end], "end": end, "face": face, "d": d,
+                    "rx": round(rx, 2), "rz": round(rz, 2)}
+    return out
 
 
 def validate(P, src, U=None):
@@ -641,23 +670,23 @@ def outside(P, D, src):
     out.append(_item("pigtail boot (printed, D-719)", boot, "printed", "boot"))
     yt = y0 + P["TRUNK_L"]
     out.append(_item("pigtail trunk (sleeved, about 45 conductors)", cyl_y(xb, zb, P["TRUNK_D"] / 2.0, y0 - P["WALL"], yt), "cable", "cable"))
-    for leg, dx, L in (("A", -P["LEG_DX"], P["LEG_A_L"]), ("B", P["LEG_DX"], P["LEG_B_L"])):
-        b = V(xb + dx, yt + L, zb)
-        # out of the trunk's end, across to its own line, then straight on to its receptacle - so each leg stays
-        # clear of the other's receptacle
-        pts = [V(xb, yt - 2.0, zb), V(xb + dx * 0.25, yt + 12.0, zb), V(xb + dx, yt + min(32.0, L - 8.0), zb), b]
-        out.append(_item("pigtail leg %s" % leg, tube(pts, P["LEG_D"] / 2.0), "cable", "cable"))
+    for leg, g in D.legs.items():
+        b, d = g["end"], g["d"]
+        out.append(_item("pigtail leg %s" % leg, tube(g["path"], P["LEG_D"] / 2.0), "cable", "cable"))
+        # the receptacle along its leg's axis, its cable end at the leg's end, its mating face toward the harness
         rec = src.get("drc", {}).get(leg)
         if rec is not None:
             r = rec.copy()
             r.rotate(V(0, 0, 0), V(1, 0, 0), -90)        # TE's model lies along its Z, its mating face at Z = 0
             bb = r.BoundBox
-            r.translate(V(-bb.Center.x, -bb.YMin, -bb.Center.z))          # its cable end to the leg's end, along the leg
-            r.translate(b)
-            out.append(_item("DRC14-24P%s receptacle (TE's model), DP-DCU-%s" % (leg, leg), r, "part", "drc", scene=True))
+            r.translate(V(-bb.Center.x, -bb.YMin, -bb.Center.z))
+            name = "DRC14-24P%s receptacle (TE's model), DP-DCU-%s" % (leg, leg)
         else:
-            out.append(_item("DRC14-24P%s receptacle (a block: TE's model not here)" % leg,
-                             box(b.x - 28.6, b.y, b.z - 16.5, b.x + 28.6, b.y + 44.3, b.z + 16.5), "part", "drc"))
+            r = box(-28.6, 0, -16.5, 28.6, 44.3, 16.5)
+            name = "DRC14-24P%s receptacle (a block: TE's model not here)" % leg
+        r = r.copy()
+        r.transformShape(FreeCAD.Placement(b, FreeCAD.Rotation(V(0, 1, 0), d)).toMatrix(), True)
+        out.append(_item(name, r, "part", "drc", scene=rec is not None))
     # the two leads that ride in the trunk's sleeve break out just past the boot (D-711, D-740): the stereo's USB-C
     # cable up to the stereo's rear port, its plug pointing forward into it; the Teensy's USB lead toward the glovebox
     # on the passenger's side (the hub, D-725), a USB-A plug at its end - both clear of the legs and the receptacles
@@ -675,9 +704,9 @@ def outside(P, D, src):
     xg = P["FACE_W"] + 70.0                                      # toward the glovebox - the lead runs on along L3
     pts = [V(xb + 3.0, ye - 8.0, zb + 2.5), V(xb + 3.0, ye + 6.0, zb), V(xb + 30.0, ye + 14.0, zb), V(xg, ye + 24.0, zb)]
     out.append(_item("Teensy USB lead (shielded, D-711) on toward the glovebox hub", tube(pts, rt), "cable", "cable"))
-    out.append(_item("Teensy USB lead's plug, USB-A at the hub (D-725)",
-                     fuse([box(xg, ye + 24.0 - 7.5, zb - 5.0, xg + 18.0, ye + 24.0 + 7.5, zb + 5.0),
-                           box(xg + 18.0, ye + 24.0 - 6.0, zb - 2.25, xg + 30.0, ye + 24.0 + 6.0, zb + 2.25)]), "part", "usb"))
+    out.append(_item("Teensy USB lead's plug, USB-C at the hub (D-742)",
+                     fuse([box(xg, ye + 24.0 - 6.0, zb - 3.4, xg + 16.0, ye + 24.0 + 6.0, zb + 3.4),
+                           box(xg + 16.0, ye + 24.0 - 4.2, zb - 1.3, xg + 22.6, ye + 24.0 + 4.2, zb + 1.3)]), "part", "usb"))
     return out
 
 

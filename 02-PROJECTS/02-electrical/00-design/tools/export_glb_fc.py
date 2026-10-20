@@ -172,7 +172,7 @@ def run_unit():
         if not c.get("fitted", True):
             continue
         conns.append({"code": c.name, "at": [c.X, c.get("Y", D.get("y_plate1")), c.Z], "part": c.get("part"),
-                      "tip_y": c.get("Y", D.get("y_tip")),
+                      "tip_y": c.get("Y", D.get("y_tip")), "rx": c.get("rx", 0.0), "rz": c.get("rz", 0.0),
                       "note": ("%s, its mating face at the end of its pigtail leg" % c.part) if c.get("row") == "pigtail"
                       else "%s, the rear plate's outer face at the cut-out's centre (%s row)" % (c.part, c.get("row", "lower"))})
     boards = {}

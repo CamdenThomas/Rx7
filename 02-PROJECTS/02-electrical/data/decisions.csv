@@ -3199,3 +3199,10 @@ His words (chat, 2026-10-19, reviewing the CU's 3D model in the app): ""no green
 Reasoning: his taste, on seeing the face drawn; a 22 mm face with a row of stitches 2 mm in from each long edge reads busy. Nothing is bought or cut differently but the thread for this face (none).
 
 Amends D-727 for the CU's face only (the ""every face"" of its title, for the CU). Consequences: the CU's 3D model draws no stitching (cu_assembly_params STITCH False), its face drawing likewise; Y103's note records it; the other units' faces are theirs to rule when each is perfected (one unit at a time)."
+D-742,,The service leads are USB-C at the hub - no USB-A in the service point,2026-10-19,standing,,,,,"**The service leads are USB-C at the hub: the glovebox hub's downstream ports are USB-C, and the CU's update lead ends in a USB-C plug there (its Teensy end stays the Teensy 4.1's own micro-B). No USB-A anywhere in the service point.**
+
+His words (chat, 2026-10-19, reviewing the CU's 3D model): ""the usbs shoudll be tyoe c also not the A"".
+
+Reasoning: his taste and one connector type throughout - the pockets, the glovebox socket (P266) and now the hub's ports are all USB-C. The Teensy 4.1's own port is a fixed micro-B, so the lead is micro-B to USB-C (shielded). A 4-port hub board with USB-C downstream ports is the FE1.1s class with C receptacles (or a USB-C hub module) - picked at the parts round.
+
+Amends D-725 (its hub's port type, not its plan) and the CU's lead in P280. Consequences: P280 and P285 rewritten; the CU's 3D model draws a USB-C plug at the hub end; the DU's lead (P284) follows when the DU is perfected (noted in its plan, Y115)."

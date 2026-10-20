@@ -393,7 +393,7 @@ def harness_v3(rec, scene, metas, out):
             if c is not None:
                 y = c.get("tip_y") if c.get("tip_y") is not None else c["at"][1]
                 x = c["at"][0] + (95.0 if code == "DP-DCU-P" else 0.0)
-                pl = G._place(x, y, c["at"][2])
+                pl = G._place(x, y, c["at"][2], rx=c.get("rx", 0.0), rz=c.get("rz", 0.0))
             elif not conns or any(h2["code"] in conns for h2 in housings if h2.get("box") == bid):
                 # no connector on the mock-up: an in-line housing on the unit's pigtail, about
                 # 150 mm behind it (housings.where, D-615) - a judgement

@@ -178,6 +178,9 @@ TABLE = HEAD_UNIT + [
      "through the pigtail's grommet) and the stereo's USB-C cable (D-740) in one sleeve", "the bundle as made"),
     ("TRUNK_L", 200.0, "mm", "the trunk behind the boot (housings DP-DCU-A)", "the mock-up at the dash (Y104)"),
     ("LEG_D", 9.0, "mm", "each leg", ""),
+    ("HARNESS_FROM", (-140.7, 242.0, -235.8), "mm", "where the harness's tail to the CU's plugs comes from, in the CU's frame: "
+     "the distribution panel's drops gland as the app's scene places the two (export_glb) - each leg turns its receptacle to "
+     "face it, so the harness plug's wires leave straight toward it", "the dash (Y104)"),
     ("LEG_DX", 34.0, "mm", "each leg's end off the trunk's line, left (A) and right (B): the two 57-wide receptacles side by side "
      "with their legs clear of each other (Y103: leg B ran through receptacle A)", "the dash (Y104)"),
     ("LEG_A_L", 50.0, "mm", "leg A to its DRC14-24PA (housings DP-DCU-A)", "Y104"),

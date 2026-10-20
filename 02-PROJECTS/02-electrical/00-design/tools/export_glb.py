@@ -1384,7 +1384,7 @@ def harness_v2(rec, scene, metas, out):
                 (re.match(r"(DT13-\d+PA)", c.get("note", "")) or [None, None])[1]
             pv = (h or {}).get("leg_side") or _plug_of(rv)
             y = c.get("tip_y") if c.get("tip_y") is not None else c["at"][1]
-            pl = _place(c["at"][0], y, c["at"][2])
+            pl = _place(c["at"][0], y, c["at"][2], rx=c.get("rx", 0.0), rz=c.get("rz", 0.0))   # a pigtail's leg turns it
             cavs = _cavity_rows(cav_by.get(code, []))
             note = ("the mock-up's cut-out at the receptacle's tip (%s's rear face)" % uid +
                     ("" if h else "; no housings row yet - no cavities (block 01.41)"))
