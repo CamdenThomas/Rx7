@@ -1,6 +1,6 @@
 """cur_symbols.py - the CUR's symbols, drawn once (Y113; D-713, D-721, D-762): the shapes left clear in each painted cap
 and knob and lit from behind - the winks' faces each winking its own eye, the hazard's double triangle, the hatch lifted
-on the car, the fuel pump, the door mirror (on the joystick's knob, horizontal), the screen knob's bulb. Each is drawn as
+on the car (D-763), the fuel pump, the door mirror (on the joystick's knob, horizontal), the screen knob's bulb. Each is drawn as
 smooth strokes of one width with round joints and ends, so it reads at a glance and etches clean.
 
 FreeCAD's Part only (run inside freecadcmd): cur_assembly.py extrudes them into the caps; `artwork()` writes
@@ -104,17 +104,15 @@ def hazard(k, w):
 
 
 def hatch(k, w):
-    """The car in profile, nose left - one low outline, the screen raked to the roof - its glass hatch lifted on its
-    hinge at the roof's end, an arrow up beside it."""
-    nose = [(-1.2, -0.3), (-1.52, -0.3), (-1.6, -0.14), (-1.5, -0.02), (-0.62, 0.1), (-0.18, 0.44), (0.16, 0.46)]
-    tail = [(0.92, -0.3), (1.0, -0.3), (1.0, 0.0), (0.82, 0.1)]
-    lines = [_poly_stroke(nose, w, k), _poly_stroke(tail, w, k), _poly_stroke([(-0.6, -0.3), (0.32, -0.3)], w, k),
-             _stroke([_arc((-1.2, -0.3), (-0.9, 0.0), (-0.6, -0.3), k)], w),
-             _stroke([_arc((0.32, -0.3), (0.62, 0.0), (0.92, -0.3), k)], w),
-             _poly_stroke([(0.16, 0.46), (0.98, 0.92)], w, k),                                   # the hatch, lifted
-             _poly_stroke([(1.34, -0.02), (1.34, 0.6)], w, k),                                   # the arrow up
-             _fill([(1.14, 0.56), (1.54, 0.56), (1.34, 0.9)], k)]
-    wheels = [_dot((-0.9, -0.3), 0.14, k), _dot((0.62, -0.3), 0.14, k)]
+    """The car in profile, nose left - one low outline, room between the bonnet and the wheels, the screen raked to the
+    roof - its glass hatch lifted on its hinge at the roof's end (D-763: no arrow; the open hatch says it)."""
+    nose = [(-1.2, -0.42), (-1.56, -0.42), (-1.6, -0.04), (-1.48, 0.07), (-0.62, 0.2), (-0.18, 0.56), (0.16, 0.58)]
+    tail = [(0.9, -0.42), (1.0, -0.42), (1.0, 0.12), (0.82, 0.22)]
+    lines = [_poly_stroke(nose, w, k), _poly_stroke(tail, w, k), _poly_stroke([(-0.6, -0.42), (0.3, -0.42)], w, k),
+             _stroke([_arc((-1.2, -0.42), (-0.9, -0.12), (-0.6, -0.42), k)], w),
+             _stroke([_arc((0.3, -0.42), (0.6, -0.12), (0.9, -0.42), k)], w),
+             _poly_stroke([(0.16, 0.58), (0.86, 0.98)], w, k)]                                   # the hatch, lifted
+    wheels = [_dot((-0.9, -0.42), 0.13, k), _dot((0.6, -0.42), 0.13, k)]
     return _union(lines + wheels)
 
 

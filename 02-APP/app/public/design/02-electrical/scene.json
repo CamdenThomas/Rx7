@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-20T14:26:05-06:00",
+ "built": "2026-10-20T14:35:50-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -339,7 +339,7 @@
    "name": "Control Unit Remote (CUR)",
    "kind": "unit",
    "glb": "cur.glb",
-   "bytes": 1288592,
+   "bytes": 1275976,
    "parent": null,
    "place": {
     "x": -137.657,
@@ -13346,7 +13346,7 @@
   "cur": {
    "problems": [],
    "notes": [],
-   "bytes": 1288592,
+   "bytes": 1275976,
    "bbox": [
     [
      -8.6,
@@ -13359,8 +13359,8 @@
      32.0
     ]
    ],
-   "vertices": 49483,
-   "triangles": 47967,
+   "vertices": 48889,
+   "triangles": 47449,
    "face": [
     43.11333333333333,
     32.0
@@ -13443,7 +13443,7 @@
    "kind": "unit",
    "glb": "cur.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/cad/cur-assembly (02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/data/cur_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cur_assembly.py)",
-   "stamp": "c6dc457c829890b6"
+   "stamp": "09f836124ea6da6e"
   },
   "pmu": {
    "problems": [],
