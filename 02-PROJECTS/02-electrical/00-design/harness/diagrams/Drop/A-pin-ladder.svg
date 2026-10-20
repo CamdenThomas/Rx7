@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="5035" viewBox="0 0 1310 5035" font-family="Noto Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="4715" viewBox="0 0 1310 4715" font-family="Noto Sans, sans-serif">
 <title>Drop - pin ladder</title>
 <rect width="100%" height="100%" fill="#fff"/>
 <text x="30.0" y="40.0" font-size="20" text-anchor="start" font-weight="700" fill="#1f2328">DROP · A · PIN LADDER</text>
@@ -45,8 +45,8 @@
 <text x="406.0" y="253.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DIAG-4  ·  16 AWG BLK</text>
 <rect x="720.0" y="249.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="267.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Laptop port</text>
-<rect x="30.0" y="316.0" width="360.0" height="1174.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="338.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">DP-CUR  ·  DRC16-24SA  ·  On the CUR's pigtail, about 150 mm behind the CUR</text>
+<rect x="30.0" y="316.0" width="360.0" height="766.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="42.0" y="338.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">DP-CUR · DT06-12S · On the CUR's pigtail about 150 mm behind the CUR, behind the dash right of …</text>
 <line x1="30" y1="350.0" x2="390" y2="350.0" stroke="#d0d7de"/>
 <circle cx="50" cy="382.5" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="386.5" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
@@ -58,7 +58,7 @@
 <path d="M390.0,382.5 L720.0,382.5" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="372.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-1  ·  16 AWG GRY</text>
 <rect x="720.0" y="353.0" width="560.0" height="59.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="370.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
+<text x="730.0" y="370.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="386.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 1; one of the four I2C wires from</text>
 <text x="730.0" y="402.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the CU's DP-DCU-B 15 (D-604)</text>
 <line x1="30" y1="415.0" x2="390" y2="415.0" stroke="#d0d7de"/>
@@ -71,7 +71,7 @@
 <path d="M390.0,445.0 L720.0,445.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="435.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-2  ·  16 AWG GRY</text>
 <rect x="720.0" y="418.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="433.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
+<text x="730.0" y="433.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="449.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 2; from the CU's DP-DCU-B 16</text>
 <text x="730.0" y="465.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-604)</text>
 <line x1="30" y1="475.0" x2="390" y2="475.0" stroke="#d0d7de"/>
@@ -84,7 +84,7 @@
 <path d="M390.0,505.0 L720.0,505.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="495.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-3  ·  16 AWG BLK</text>
 <rect x="720.0" y="478.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="493.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
+<text x="730.0" y="493.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="509.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 3; from the CU's DP-DCU-B 17</text>
 <text x="730.0" y="525.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-604)</text>
 <line x1="30" y1="535.0" x2="390" y2="535.0" stroke="#d0d7de"/>
@@ -98,7 +98,7 @@
 <path d="M390.0,567.5 L720.0,567.5" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="557.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-4  ·  16 AWG PNK</text>
 <rect x="720.0" y="538.0" width="560.0" height="59.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="555.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
+<text x="730.0" y="555.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="571.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 4; from the CU's DP-DCU-B 18</text>
 <text x="730.0" y="587.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-604)</text>
 <line x1="30" y1="600.0" x2="390" y2="600.0" stroke="#d0d7de"/>
@@ -110,7 +110,7 @@
 <path d="M390.0,638.0 L720.0,638.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="628.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-5  ·  16 AWG BLU  ·  RT10</text>
 <rect x="720.0" y="603.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="618.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
+<text x="730.0" y="618.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="634.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 5; Wink L switch NC terminal on J1</text>
 <text x="730.0" y="650.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pin 5, the wire's far end K2's switch input in the distribution panel (D-604); wink L switch common on</text>
 <text x="730.0" y="666.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">J1 pin 8</text>
@@ -123,7 +123,7 @@
 <path d="M390.0,714.0 L720.0,714.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="704.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-6  ·  16 AWG BLU  ·  RT10</text>
 <rect x="720.0" y="679.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="694.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
+<text x="730.0" y="694.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="710.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 6; Wink R switch NC terminal on J1</text>
 <text x="730.0" y="726.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pin 6, the wire's far end K1's switch input in the distribution panel (D-604); wink R switch common</text>
 <text x="730.0" y="742.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">on J1 pin 8</text>
@@ -136,7 +136,7 @@
 <path d="M390.0,790.0 L720.0,790.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="780.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-7  ·  16 AWG GRY  ·  RT10</text>
 <rect x="720.0" y="755.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="770.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
+<text x="730.0" y="770.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="786.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 7; the wink resistors on the CUR</text>
 <text x="730.0" y="802.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">board reach it on J1 pin 7: wink L NO through 18 kΩ, wink R NO through 33 kΩ (D-499); the wire's far</text>
 <text x="730.0" y="818.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end is A8 in the distribution panel</text>
@@ -150,7 +150,7 @@
 <path d="M390.0,866.0 L720.0,866.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="856.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-8  ·  16 AWG BLK  ·  RT10</text>
 <rect x="720.0" y="831.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="846.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
+<text x="730.0" y="846.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="862.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 8; wink L switch common on J1 pin</text>
 <text x="730.0" y="878.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">8; wink R switch common on J1 pin 8; the hazard's return too - the wire's far end is the distribution</text>
 <text x="730.0" y="894.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">panel's ground star (D-603), never the board's GND</text>
@@ -163,7 +163,7 @@
 <path d="M390.0,942.0 L720.0,942.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="932.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-9  ·  16 AWG GRY  ·  RT10</text>
 <rect x="720.0" y="907.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="922.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DRC 24 about 150 mm from the box, a 20 AWG</text>
+<text x="730.0" y="922.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="938.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 9; the hazard on J1 pin 9: through</text>
 <text x="730.0" y="954.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4.7 kΩ to the latching button, the 47 kΩ baseline beside it to the winks' commons (D-368, D-589); the</text>
 <text x="730.0" y="970.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wire's far end is A8 in the distribution panel</text>
@@ -182,810 +182,757 @@
 <text x="50.0" y="1069.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">12</text>
 <text x="70.0" y="1069.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
 <text x="406.0" y="1069.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<line x1="30" y1="1082.0" x2="390" y2="1082.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1099.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1103.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">13</text>
-<text x="70.0" y="1103.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="406.0" y="1103.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<line x1="30" y1="1116.0" x2="390" y2="1116.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1133.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1137.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">14</text>
-<text x="70.0" y="1137.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="406.0" y="1137.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<line x1="30" y1="1150.0" x2="390" y2="1150.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1167.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1171.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">15</text>
-<text x="70.0" y="1171.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="406.0" y="1171.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<line x1="30" y1="1184.0" x2="390" y2="1184.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1201.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1205.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">16</text>
-<text x="70.0" y="1205.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="406.0" y="1205.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<line x1="30" y1="1218.0" x2="390" y2="1218.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1235.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1239.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">17</text>
-<text x="70.0" y="1239.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="406.0" y="1239.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<line x1="30" y1="1252.0" x2="390" y2="1252.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1269.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1273.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">18</text>
-<text x="70.0" y="1273.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="406.0" y="1273.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<line x1="30" y1="1286.0" x2="390" y2="1286.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1303.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1307.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">19</text>
-<text x="70.0" y="1307.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="406.0" y="1307.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<line x1="30" y1="1320.0" x2="390" y2="1320.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1337.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1341.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">20</text>
-<text x="70.0" y="1341.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="406.0" y="1341.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<line x1="30" y1="1354.0" x2="390" y2="1354.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1371.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1375.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">21</text>
-<text x="70.0" y="1375.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="406.0" y="1375.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<line x1="30" y1="1388.0" x2="390" y2="1388.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1405.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1409.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">22</text>
-<text x="70.0" y="1409.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="406.0" y="1409.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<line x1="30" y1="1422.0" x2="390" y2="1422.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1439.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1443.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">23</text>
-<text x="70.0" y="1443.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="406.0" y="1443.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<line x1="30" y1="1456.0" x2="390" y2="1456.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1473.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1477.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">24</text>
-<text x="70.0" y="1477.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="406.0" y="1477.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<rect x="30.0" y="1526.0" width="360.0" height="930.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="1548.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">DP-DCU-A · DRC16-24SA · On the CU's pigtail behind the CU: one sleeved trunk about 200 mm from …</text>
-<line x1="30" y1="1560.0" x2="390" y2="1560.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1584.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1588.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
-<text x="70.0" y="1579.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Comfort feed 1 - the driver's seat and the</text>
-<text x="70.0" y="1596.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">mirror heat (D-719)</text>
-<text x="380.0" y="1588.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F48</text>
-<path d="M390.0,1584.0 L720.0,1584.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,1584.0 L720.0,1584.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1574.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-1  ·  16 AWG RED</text>
-<rect x="720.0" y="1563.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1588.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug A; inside on the carrier's Mini-Fit Jr pin 1</text>
-<line x1="30" y1="1608.0" x2="390" y2="1608.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1625.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1629.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">2</text>
-<text x="70.0" y="1629.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Comfort return 1</text>
-<text x="380.0" y="1629.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
-<path d="M390.0,1625.0 L720.0,1625.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,1625.0 L720.0,1625.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1615.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-2  ·  16 AWG BLK</text>
-<rect x="720.0" y="1611.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1629.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail, plug A; inside on the Mini-Fit Jr pin 2; to the FRB's ground</text>
-<line x1="30" y1="1642.0" x2="390" y2="1642.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1666.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1670.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">3</text>
-<text x="70.0" y="1661.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Comfort feed 2 - the passenger's seat and</text>
-<text x="70.0" y="1678.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the servo rail (D-719)</text>
-<text x="380.0" y="1670.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F49</text>
-<path d="M390.0,1666.0 L720.0,1666.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,1666.0 L720.0,1666.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1656.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-3  ·  16 AWG RED</text>
-<rect x="720.0" y="1645.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1670.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug A; inside on the carrier's Mini-Fit Jr pin 3</text>
+<rect x="30.0" y="1118.0" width="360.0" height="930.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="42.0" y="1140.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">DP-DCU-A · DRC16-24SA · On the CU's pigtail behind the CU: one sleeved trunk about 200 mm from …</text>
+<line x1="30" y1="1152.0" x2="390" y2="1152.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1176.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1180.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
+<text x="70.0" y="1171.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Comfort feed 1 - the driver's seat and the</text>
+<text x="70.0" y="1188.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">mirror heat (D-719)</text>
+<text x="380.0" y="1180.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F48</text>
+<path d="M390.0,1176.0 L720.0,1176.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1176.0 L720.0,1176.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1166.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-1  ·  16 AWG RED</text>
+<rect x="720.0" y="1155.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1180.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug A; inside on the carrier's Mini-Fit Jr pin 1</text>
+<line x1="30" y1="1200.0" x2="390" y2="1200.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1217.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1221.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">2</text>
+<text x="70.0" y="1221.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Comfort return 1</text>
+<text x="380.0" y="1221.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
+<path d="M390.0,1217.0 L720.0,1217.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1217.0 L720.0,1217.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1207.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-2  ·  16 AWG BLK</text>
+<rect x="720.0" y="1203.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1221.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail, plug A; inside on the Mini-Fit Jr pin 2; to the FRB's ground</text>
+<line x1="30" y1="1234.0" x2="390" y2="1234.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1258.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1262.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">3</text>
+<text x="70.0" y="1253.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Comfort feed 2 - the passenger's seat and</text>
+<text x="70.0" y="1270.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the servo rail (D-719)</text>
+<text x="380.0" y="1262.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F49</text>
+<path d="M390.0,1258.0 L720.0,1258.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1258.0 L720.0,1258.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1248.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-3  ·  16 AWG RED</text>
+<rect x="720.0" y="1237.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1262.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug A; inside on the carrier's Mini-Fit Jr pin 3</text>
+<line x1="30" y1="1282.0" x2="390" y2="1282.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1299.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1303.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">4</text>
+<text x="70.0" y="1303.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Comfort return 2</text>
+<text x="380.0" y="1303.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
+<path d="M390.0,1299.0 L720.0,1299.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1299.0 L720.0,1299.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1289.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-4  ·  16 AWG BLK</text>
+<rect x="720.0" y="1285.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1303.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail, plug A; inside on the Mini-Fit Jr pin 4; to the FRB's ground</text>
+<line x1="30" y1="1316.0" x2="390" y2="1316.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1333.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1337.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
+<text x="70.0" y="1337.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Driver seat heat + (SN16, D-597)</text>
+<text x="380.0" y="1337.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN16</text>
+<path d="M390.0,1333.0 L720.0,1333.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1333.0 L720.0,1333.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1323.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-5  ·  16 AWG RED  ·  RT27</text>
+<rect x="720.0" y="1319.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1337.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-SD 1</text>
+<line x1="30" y1="1350.0" x2="390" y2="1350.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1367.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1371.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
+<text x="70.0" y="1371.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Driver seat cool + (SN16)</text>
+<text x="380.0" y="1371.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN16</text>
+<path d="M390.0,1367.0 L720.0,1367.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1367.0 L720.0,1367.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1357.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-6  ·  16 AWG RED  ·  RT27</text>
+<rect x="720.0" y="1353.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1371.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-SD 2</text>
+<line x1="30" y1="1384.0" x2="390" y2="1384.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1401.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1405.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
+<text x="70.0" y="1405.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Passenger seat heat + (SN16)</text>
+<text x="380.0" y="1405.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN16</text>
+<path d="M390.0,1401.0 L720.0,1401.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1401.0 L720.0,1401.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1391.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-7  ·  16 AWG RED  ·  RT28</text>
+<rect x="720.0" y="1387.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1405.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-SP 1</text>
+<line x1="30" y1="1418.0" x2="390" y2="1418.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1435.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1439.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
+<text x="70.0" y="1439.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Passenger seat cool + (SN16)</text>
+<text x="380.0" y="1439.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN16</text>
+<path d="M390.0,1435.0 L720.0,1435.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1435.0 L720.0,1435.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1425.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-8  ·  16 AWG RED  ·  RT28</text>
+<rect x="720.0" y="1421.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1439.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-SP 2</text>
+<line x1="30" y1="1452.0" x2="390" y2="1452.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1469.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1473.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
+<text x="70.0" y="1473.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Mirror heat feed (DCU high-side)</text>
+<text x="380.0" y="1473.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN16</text>
+<path d="M390.0,1469.0 L720.0,1469.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1469.0 L720.0,1469.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1459.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-9  ·  20 AWG RED  ·  RT19</text>
+<rect x="720.0" y="1455.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1473.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D1 7 · D2 7 - the mirrors' heat (D-610)</text>
+<line x1="30" y1="1486.0" x2="390" y2="1486.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1503.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1507.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">10</text>
+<text x="70.0" y="1507.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Mirror motor common (both mirrors)</text>
+<text x="380.0" y="1507.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17</text>
+<path d="M390.0,1503.0 L720.0,1503.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1503.0 L720.0,1503.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1493.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-10  ·  20 AWG GRY</text>
+<rect x="720.0" y="1489.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1507.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the doors' mirror pins, D1 / D2 (D-610)</text>
+<line x1="30" y1="1520.0" x2="390" y2="1520.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1537.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1541.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">11</text>
+<text x="70.0" y="1541.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Mirror LEFT motor</text>
+<text x="380.0" y="1541.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17</text>
+<path d="M390.0,1537.0 L720.0,1537.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1537.0 L720.0,1537.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1527.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-11  ·  20 AWG GRY</text>
+<rect x="720.0" y="1523.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1541.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the doors' mirror pins, D1 / D2 (D-610)</text>
+<line x1="30" y1="1554.0" x2="390" y2="1554.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1571.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1575.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">12</text>
+<text x="70.0" y="1575.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Mirror RIGHT motor</text>
+<text x="380.0" y="1575.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17</text>
+<path d="M390.0,1571.0 L720.0,1571.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1571.0 L720.0,1571.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1561.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-12  ·  20 AWG GRY</text>
+<rect x="720.0" y="1557.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1575.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the doors' mirror pins, D1 / D2 (D-610)</text>
+<line x1="30" y1="1588.0" x2="390" y2="1588.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1605.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1609.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">13</text>
+<text x="70.0" y="1609.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Mirror clutch coils (both mirrors)</text>
+<text x="380.0" y="1609.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17</text>
+<path d="M390.0,1605.0 L720.0,1605.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1605.0 L720.0,1605.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1595.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-13  ·  20 AWG GRY</text>
+<rect x="720.0" y="1591.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1609.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the doors' mirror pins, D1 / D2 (D-610)</text>
+<line x1="30" y1="1622.0" x2="390" y2="1622.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1639.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1643.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">14</text>
+<text x="70.0" y="1643.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Window DRV up command</text>
+<text x="380.0" y="1643.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN22</text>
+<path d="M390.0,1639.0 L720.0,1639.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1639.0 L720.0,1639.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1629.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-14  ·  20 AWG BLU  ·  RT11</text>
+<rect x="720.0" y="1625.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1643.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">K5 86 - the driver window UP relay's coil, in the FRB</text>
+<line x1="30" y1="1656.0" x2="390" y2="1656.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1673.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1677.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">15</text>
+<text x="70.0" y="1677.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Window DRV down command</text>
+<text x="380.0" y="1677.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN22</text>
+<path d="M390.0,1673.0 L720.0,1673.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1673.0 L720.0,1673.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1663.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-15  ·  20 AWG BLU  ·  RT11</text>
+<rect x="720.0" y="1659.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1677.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">K6 86 - the driver window DOWN relay's coil, in the FRB</text>
 <line x1="30" y1="1690.0" x2="390" y2="1690.0" stroke="#d0d7de"/>
 <circle cx="50" cy="1707.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1711.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">4</text>
-<text x="70.0" y="1711.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Comfort return 2</text>
-<text x="380.0" y="1711.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
+<text x="50.0" y="1711.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">16</text>
+<text x="70.0" y="1711.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Window PASS up command</text>
+<text x="380.0" y="1711.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN22</text>
 <path d="M390.0,1707.0 L720.0,1707.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,1707.0 L720.0,1707.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1697.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-4  ·  16 AWG BLK</text>
+<path d="M390.0,1707.0 L720.0,1707.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1697.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-16  ·  20 AWG BLU  ·  RT11</text>
 <rect x="720.0" y="1693.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1711.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail, plug A; inside on the Mini-Fit Jr pin 4; to the FRB's ground</text>
+<text x="730.0" y="1711.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">K7 86 - the passenger window UP relay's coil, in the FRB</text>
 <line x1="30" y1="1724.0" x2="390" y2="1724.0" stroke="#d0d7de"/>
 <circle cx="50" cy="1741.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1745.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
-<text x="70.0" y="1745.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Driver seat heat + (SN16, D-597)</text>
-<text x="380.0" y="1745.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN16</text>
+<text x="50.0" y="1745.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">17</text>
+<text x="70.0" y="1745.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Window PASS down command</text>
+<text x="380.0" y="1745.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN22</text>
 <path d="M390.0,1741.0 L720.0,1741.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,1741.0 L720.0,1741.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1731.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-5  ·  16 AWG RED  ·  RT27</text>
+<path d="M390.0,1741.0 L720.0,1741.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1731.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-17  ·  20 AWG BLU  ·  RT11</text>
 <rect x="720.0" y="1727.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1745.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-SD 1</text>
+<text x="730.0" y="1745.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">K8 86 - the passenger window DOWN relay's coil, in the FRB</text>
 <line x1="30" y1="1758.0" x2="390" y2="1758.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1775.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1779.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
-<text x="70.0" y="1779.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Driver seat cool + (SN16)</text>
-<text x="380.0" y="1779.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN16</text>
-<path d="M390.0,1775.0 L720.0,1775.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,1775.0 L720.0,1775.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1765.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-6  ·  16 AWG RED  ·  RT27</text>
-<rect x="720.0" y="1761.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1779.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-SD 2</text>
-<line x1="30" y1="1792.0" x2="390" y2="1792.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1809.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1813.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
-<text x="70.0" y="1813.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Passenger seat heat + (SN16)</text>
-<text x="380.0" y="1813.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN16</text>
-<path d="M390.0,1809.0 L720.0,1809.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,1809.0 L720.0,1809.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1799.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-7  ·  16 AWG RED  ·  RT28</text>
-<rect x="720.0" y="1795.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1813.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-SP 1</text>
-<line x1="30" y1="1826.0" x2="390" y2="1826.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1843.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1847.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
-<text x="70.0" y="1847.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Passenger seat cool + (SN16)</text>
-<text x="380.0" y="1847.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN16</text>
-<path d="M390.0,1843.0 L720.0,1843.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,1843.0 L720.0,1843.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1833.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-8  ·  16 AWG RED  ·  RT28</text>
-<rect x="720.0" y="1829.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1847.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-SP 2</text>
-<line x1="30" y1="1860.0" x2="390" y2="1860.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1877.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1881.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
-<text x="70.0" y="1881.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Mirror heat feed (DCU high-side)</text>
-<text x="380.0" y="1881.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN16</text>
-<path d="M390.0,1877.0 L720.0,1877.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,1877.0 L720.0,1877.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1867.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-9  ·  20 AWG RED  ·  RT19</text>
-<rect x="720.0" y="1863.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1881.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D1 7 · D2 7 - the mirrors' heat (D-610)</text>
-<line x1="30" y1="1894.0" x2="390" y2="1894.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1911.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1915.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">10</text>
-<text x="70.0" y="1915.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Mirror motor common (both mirrors)</text>
-<text x="380.0" y="1915.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17</text>
-<path d="M390.0,1911.0 L720.0,1911.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,1911.0 L720.0,1911.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1901.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-10  ·  20 AWG GRY</text>
-<rect x="720.0" y="1897.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1915.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the doors' mirror pins, D1 / D2 (D-610)</text>
-<line x1="30" y1="1928.0" x2="390" y2="1928.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1945.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1949.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">11</text>
-<text x="70.0" y="1949.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Mirror LEFT motor</text>
-<text x="380.0" y="1949.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17</text>
-<path d="M390.0,1945.0 L720.0,1945.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,1945.0 L720.0,1945.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1935.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-11  ·  20 AWG GRY</text>
-<rect x="720.0" y="1931.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1949.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the doors' mirror pins, D1 / D2 (D-610)</text>
-<line x1="30" y1="1962.0" x2="390" y2="1962.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1979.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1983.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">12</text>
-<text x="70.0" y="1983.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Mirror RIGHT motor</text>
-<text x="380.0" y="1983.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17</text>
-<path d="M390.0,1979.0 L720.0,1979.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,1979.0 L720.0,1979.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1969.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-12  ·  20 AWG GRY</text>
-<rect x="720.0" y="1965.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1983.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the doors' mirror pins, D1 / D2 (D-610)</text>
-<line x1="30" y1="1996.0" x2="390" y2="1996.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2013.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2017.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">13</text>
-<text x="70.0" y="2017.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Mirror clutch coils (both mirrors)</text>
-<text x="380.0" y="2017.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17</text>
-<path d="M390.0,2013.0 L720.0,2013.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2013.0 L720.0,2013.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2003.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-13  ·  20 AWG GRY</text>
-<rect x="720.0" y="1999.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2017.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the doors' mirror pins, D1 / D2 (D-610)</text>
-<line x1="30" y1="2030.0" x2="390" y2="2030.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2047.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2051.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">14</text>
-<text x="70.0" y="2051.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Window DRV up command</text>
-<text x="380.0" y="2051.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN22</text>
-<path d="M390.0,2047.0 L720.0,2047.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2047.0 L720.0,2047.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2037.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-14  ·  20 AWG BLU  ·  RT11</text>
-<rect x="720.0" y="2033.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2051.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">K5 86 - the driver window UP relay's coil, in the FRB</text>
-<line x1="30" y1="2064.0" x2="390" y2="2064.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2081.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2085.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">15</text>
-<text x="70.0" y="2085.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Window DRV down command</text>
-<text x="380.0" y="2085.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN22</text>
-<path d="M390.0,2081.0 L720.0,2081.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2081.0 L720.0,2081.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2071.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-15  ·  20 AWG BLU  ·  RT11</text>
-<rect x="720.0" y="2067.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2085.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">K6 86 - the driver window DOWN relay's coil, in the FRB</text>
-<line x1="30" y1="2098.0" x2="390" y2="2098.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2115.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2119.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">16</text>
-<text x="70.0" y="2119.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Window PASS up command</text>
-<text x="380.0" y="2119.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN22</text>
-<path d="M390.0,2115.0 L720.0,2115.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2115.0 L720.0,2115.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2105.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-16  ·  20 AWG BLU  ·  RT11</text>
-<rect x="720.0" y="2101.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2119.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">K7 86 - the passenger window UP relay's coil, in the FRB</text>
-<line x1="30" y1="2132.0" x2="390" y2="2132.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2149.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2153.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">17</text>
-<text x="70.0" y="2153.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Window PASS down command</text>
-<text x="380.0" y="2153.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN22</text>
-<path d="M390.0,2149.0 L720.0,2149.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2149.0 L720.0,2149.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2139.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-17  ·  20 AWG BLU  ·  RT11</text>
-<rect x="720.0" y="2135.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2153.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">K8 86 - the passenger window DOWN relay's coil, in the FRB</text>
-<line x1="30" y1="2166.0" x2="390" y2="2166.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2196.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2200.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">18</text>
-<text x="70.0" y="2200.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 +12 V constant - DCU logic</text>
-<text x="380.0" y="2200.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F22</text>
-<path d="M390.0,2196.0 L720.0,2196.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2196.0 L720.0,2196.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2186.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-18  ·  20 AWG RED</text>
-<rect x="720.0" y="2169.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2184.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the distribution panel along RT11.</text>
-<text x="730.0" y="2200.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">CONSTANT, not switched: the DCU has to be alive with the key out to see a panel press and pull the</text>
-<text x="730.0" y="2216.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wake line (D-350). It was an O10 tap until then</text>
-<line x1="30" y1="2226.0" x2="390" y2="2226.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2243.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2247.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">19</text>
-<text x="70.0" y="2247.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Ground</text>
-<text x="380.0" y="2247.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
-<path d="M390.0,2243.0 L720.0,2243.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2243.0 L720.0,2243.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2233.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-19  ·  20 AWG BLK</text>
-<rect x="720.0" y="2229.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2247.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the distribution panel along RT11.</text>
-<line x1="30" y1="2260.0" x2="390" y2="2260.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2277.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2281.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">20</text>
-<text x="70.0" y="2281.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 CAN2 H</text>
-<text x="380.0" y="2281.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">CAN2H</text>
-<path d="M390.0,2277.0 L720.0,2277.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2277.0 L720.0,2277.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2267.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-20  ·  20 tw AWG YEL</text>
-<rect x="720.0" y="2263.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2281.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the distribution panel along RT11.</text>
-<line x1="30" y1="2294.0" x2="390" y2="2294.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2311.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2315.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">21</text>
-<text x="70.0" y="2315.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 CAN2 L</text>
-<text x="380.0" y="2315.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">CAN2L</text>
-<path d="M390.0,2311.0 L720.0,2311.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2311.0 L720.0,2311.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2301.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-21  ·  20 tw AWG GRN</text>
-<rect x="720.0" y="2297.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2315.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the distribution panel along RT11.</text>
-<line x1="30" y1="2328.0" x2="390" y2="2328.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2358.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2362.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">22</text>
-<text x="70.0" y="2362.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 DCU wake request</text>
-<text x="380.0" y="2362.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">WAKE 7</text>
-<path d="M390.0,2358.0 L720.0,2358.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2358.0 L720.0,2358.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2348.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-22  ·  20 AWG BLU</text>
-<rect x="720.0" y="2331.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2346.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the distribution panel along RT11.</text>
-<text x="730.0" y="2362.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The DCU pulls this to wake the PMU when a panel key is pressed with the car asleep; The seventh</text>
-<text x="730.0" y="2378.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">diode-OR input on the wake strip (D-350). This was the housing's last spare cavity</text>
-<line x1="30" y1="2388.0" x2="390" y2="2388.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2405.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2409.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">23</text>
-<text x="70.0" y="2409.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="2409.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<circle cx="50" cy="1788.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1792.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">18</text>
+<text x="70.0" y="1792.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 +12 V constant - DCU logic</text>
+<text x="380.0" y="1792.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F22</text>
+<path d="M390.0,1788.0 L720.0,1788.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1788.0 L720.0,1788.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1778.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-18  ·  20 AWG RED</text>
+<rect x="720.0" y="1761.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1776.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the distribution panel along RT11.</text>
+<text x="730.0" y="1792.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">CONSTANT, not switched: the DCU has to be alive with the key out to see a panel press and pull the</text>
+<text x="730.0" y="1808.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wake line (D-350). It was an O10 tap until then</text>
+<line x1="30" y1="1818.0" x2="390" y2="1818.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1835.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1839.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">19</text>
+<text x="70.0" y="1839.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Ground</text>
+<text x="380.0" y="1839.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
+<path d="M390.0,1835.0 L720.0,1835.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1835.0 L720.0,1835.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1825.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-19  ·  20 AWG BLK</text>
+<rect x="720.0" y="1821.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1839.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the distribution panel along RT11.</text>
+<line x1="30" y1="1852.0" x2="390" y2="1852.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1869.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1873.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">20</text>
+<text x="70.0" y="1873.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 CAN2 H</text>
+<text x="380.0" y="1873.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">CAN2H</text>
+<path d="M390.0,1869.0 L720.0,1869.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1869.0 L720.0,1869.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1859.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-20  ·  20 tw AWG YEL</text>
+<rect x="720.0" y="1855.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1873.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the distribution panel along RT11.</text>
+<line x1="30" y1="1886.0" x2="390" y2="1886.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1903.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1907.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">21</text>
+<text x="70.0" y="1907.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 CAN2 L</text>
+<text x="380.0" y="1907.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">CAN2L</text>
+<path d="M390.0,1903.0 L720.0,1903.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1903.0 L720.0,1903.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1893.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-21  ·  20 tw AWG GRN</text>
+<rect x="720.0" y="1889.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1907.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the distribution panel along RT11.</text>
+<line x1="30" y1="1920.0" x2="390" y2="1920.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1950.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1954.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">22</text>
+<text x="70.0" y="1954.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 DCU wake request</text>
+<text x="380.0" y="1954.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">WAKE 7</text>
+<path d="M390.0,1950.0 L720.0,1950.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1950.0 L720.0,1950.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1940.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-22  ·  20 AWG BLU</text>
+<rect x="720.0" y="1923.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1938.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the distribution panel along RT11.</text>
+<text x="730.0" y="1954.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The DCU pulls this to wake the PMU when a panel key is pressed with the car asleep; The seventh</text>
+<text x="730.0" y="1970.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">diode-OR input on the wake strip (D-350). This was the housing's last spare cavity</text>
+<line x1="30" y1="1980.0" x2="390" y2="1980.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1997.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2001.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">23</text>
+<text x="70.0" y="2001.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
+<text x="406.0" y="2001.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<line x1="30" y1="2014.0" x2="390" y2="2014.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2031.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2035.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">24</text>
+<text x="70.0" y="2035.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
+<text x="406.0" y="2035.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<rect x="30.0" y="2084.0" width="360.0" height="1226.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="42.0" y="2106.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">DP-DCU-B · DRC16-24SB · On the CU's pigtail behind the CU, the longer leg (about 120 mm from the …</text>
+<line x1="30" y1="2118.0" x2="390" y2="2118.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2148.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2152.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
+<text x="70.0" y="2152.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Servo signal - mode door</text>
+<text x="380.0" y="2152.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN15</text>
+<path d="M390.0,2148.0 L720.0,2148.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2148.0 L720.0,2148.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2138.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-1  ·  20 AWG BLU  ·  RT14</text>
+<rect x="720.0" y="2121.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2136.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The mode</text>
+<text x="730.0" y="2152.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">door servo's signal (DV59): joined at the HVAC case to the signal wire of that servo's JR lead (P172).</text>
+<text x="730.0" y="2168.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The far end stays capped until the luxury package fits the load</text>
+<line x1="30" y1="2178.0" x2="390" y2="2178.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2208.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2212.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">2</text>
+<text x="70.0" y="2212.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Servo signal - blend door</text>
+<text x="380.0" y="2212.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN15</text>
+<path d="M390.0,2208.0 L720.0,2208.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2208.0 L720.0,2208.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2198.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-2  ·  20 AWG BLU  ·  RT14</text>
+<rect x="720.0" y="2181.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2196.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The blend</text>
+<text x="730.0" y="2212.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">door servo's signal (DV59): joined at the HVAC case to the signal wire of that servo's JR lead (P172).</text>
+<text x="730.0" y="2228.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The far end stays capped until the luxury package fits the load</text>
+<line x1="30" y1="2238.0" x2="390" y2="2238.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2268.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2272.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">3</text>
+<text x="70.0" y="2272.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Servo signal - recirculate door</text>
+<text x="380.0" y="2272.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN15</text>
+<path d="M390.0,2268.0 L720.0,2268.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2268.0 L720.0,2268.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2258.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-3  ·  20 AWG BLU  ·  RT14</text>
+<rect x="720.0" y="2241.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2256.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The recirculate</text>
+<text x="730.0" y="2272.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">door servo's signal (DV59): joined at the HVAC case to the signal wire of that servo's JR lead (P172).</text>
+<text x="730.0" y="2288.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The far end stays capped until the luxury package fits the load</text>
+<line x1="30" y1="2298.0" x2="390" y2="2298.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2322.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2326.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">4</text>
+<text x="70.0" y="2317.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Servo signal - the heater water valve</text>
+<text x="70.0" y="2334.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(D-728)</text>
+<text x="380.0" y="2326.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN15</text>
+<path d="M390.0,2322.0 L720.0,2322.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2322.0 L720.0,2322.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2312.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-4  ·  20 AWG BLU</text>
+<rect x="720.0" y="2301.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2318.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug B; to the valve's servo at the heater case (its linkage the HVAC hole's,</text>
+<text x="730.0" y="2334.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Y132)</text>
+<line x1="30" y1="2346.0" x2="390" y2="2346.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2384.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2388.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
+<text x="70.0" y="2379.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Servo +5 V rail - the four servos (the three</text>
+<text x="70.0" y="2396.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">doors and the heater valve, D-728)</text>
+<text x="380.0" y="2388.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN15</text>
+<path d="M390.0,2384.0 L720.0,2384.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2384.0 L720.0,2384.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2374.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-5  ·  20 AWG PNK  ·  RT14</text>
+<rect x="720.0" y="2349.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2364.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug B; in its HVAC breakout down RT14. +5 V to the four servos - the</text>
+<text x="730.0" y="2380.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">three doors (DV59) and the heater valve (D-728): one conductor to the HVAC case, split there to the</text>
+<text x="730.0" y="2396.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">four JR leads (P172, P281). The firmware moves one servo at a time (F-017), so the conductor carries</text>
+<text x="730.0" y="2412.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">one servo's stall current, 1-2.5 A. The far end stays capped until the luxury package fits the load</text>
 <line x1="30" y1="2422.0" x2="390" y2="2422.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2439.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2443.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">24</text>
-<text x="70.0" y="2443.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="2443.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<rect x="30.0" y="2492.0" width="360.0" height="1226.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="2514.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">DP-DCU-B · DRC16-24SB · On the CU's pigtail behind the CU, the longer leg (about 120 mm from the …</text>
-<line x1="30" y1="2526.0" x2="390" y2="2526.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2556.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2560.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
-<text x="70.0" y="2560.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Servo signal - mode door</text>
-<text x="380.0" y="2560.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN15</text>
-<path d="M390.0,2556.0 L720.0,2556.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2556.0 L720.0,2556.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2546.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-1  ·  20 AWG BLU  ·  RT14</text>
-<rect x="720.0" y="2529.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2544.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The mode</text>
-<text x="730.0" y="2560.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">door servo's signal (DV59): joined at the HVAC case to the signal wire of that servo's JR lead (P172).</text>
-<text x="730.0" y="2576.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The far end stays capped until the luxury package fits the load</text>
+<circle cx="50" cy="2452.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2456.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
+<text x="70.0" y="2456.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Servo ground - the four servos</text>
+<text x="380.0" y="2456.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN15</text>
+<path d="M390.0,2452.0 L720.0,2452.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2452.0 L720.0,2452.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2442.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-6  ·  20 AWG BLK  ·  RT14</text>
+<rect x="720.0" y="2425.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2440.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug B; in its HVAC breakout down RT14. Ground of the four servos</text>
+<text x="730.0" y="2456.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(DV59, D-728): one conductor to the HVAC case, split there to the four JR leads (P172, P281). The far</text>
+<text x="730.0" y="2472.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end stays capped until the luxury package fits the load</text>
+<line x1="30" y1="2482.0" x2="390" y2="2482.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2512.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2516.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
+<text x="70.0" y="2516.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Blower duty (PWM)</text>
+<text x="380.0" y="2516.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN14</text>
+<path d="M390.0,2512.0 L720.0,2512.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2512.0 L720.0,2512.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2502.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-7  ·  20 AWG BLU  ·  RT14</text>
+<rect x="720.0" y="2485.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2500.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The blower</text>
+<text x="730.0" y="2516.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">final stage's PWM input (DV55) at the HVAC case, 25 kHz logic level. The far end stays capped until</text>
+<text x="730.0" y="2532.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the luxury package fits the load</text>
+<line x1="30" y1="2542.0" x2="390" y2="2542.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2564.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2568.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
+<text x="70.0" y="2568.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Blower duty ground</text>
+<text x="380.0" y="2568.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN14</text>
+<path d="M390.0,2564.0 L720.0,2564.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2564.0 L720.0,2564.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2554.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-8  ·  20 AWG BLK  ·  RT14</text>
+<rect x="720.0" y="2545.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2560.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The blower</text>
+<text x="730.0" y="2576.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">final stage's signal ground (DV55). The far end stays capped until the luxury package fits the load</text>
 <line x1="30" y1="2586.0" x2="390" y2="2586.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2616.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2620.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">2</text>
-<text x="70.0" y="2620.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Servo signal - blend door</text>
-<text x="380.0" y="2620.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN15</text>
-<path d="M390.0,2616.0 L720.0,2616.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2616.0 L720.0,2616.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2606.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-2  ·  20 AWG BLU  ·  RT14</text>
-<rect x="720.0" y="2589.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2604.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The blend</text>
-<text x="730.0" y="2620.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">door servo's signal (DV59): joined at the HVAC case to the signal wire of that servo's JR lead (P172).</text>
-<text x="730.0" y="2636.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The far end stays capped until the luxury package fits the load</text>
-<line x1="30" y1="2646.0" x2="390" y2="2646.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2676.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2680.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">3</text>
-<text x="70.0" y="2680.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Servo signal - recirculate door</text>
-<text x="380.0" y="2680.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN15</text>
-<path d="M390.0,2676.0 L720.0,2676.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2676.0 L720.0,2676.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2666.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-3  ·  20 AWG BLU  ·  RT14</text>
-<rect x="720.0" y="2649.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2664.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The recirculate</text>
-<text x="730.0" y="2680.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">door servo's signal (DV59): joined at the HVAC case to the signal wire of that servo's JR lead (P172).</text>
-<text x="730.0" y="2696.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The far end stays capped until the luxury package fits the load</text>
-<line x1="30" y1="2706.0" x2="390" y2="2706.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2730.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2734.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">4</text>
-<text x="70.0" y="2725.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Servo signal - the heater water valve</text>
-<text x="70.0" y="2742.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(D-728)</text>
-<text x="380.0" y="2734.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN15</text>
-<path d="M390.0,2730.0 L720.0,2730.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2730.0 L720.0,2730.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2720.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-4  ·  20 AWG BLU</text>
-<rect x="720.0" y="2709.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2726.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug B; to the valve's servo at the heater case (its linkage the HVAC hole's,</text>
-<text x="730.0" y="2742.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Y132)</text>
-<line x1="30" y1="2754.0" x2="390" y2="2754.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2792.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2796.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
-<text x="70.0" y="2787.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Servo +5 V rail - the four servos (the three</text>
-<text x="70.0" y="2804.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">doors and the heater valve, D-728)</text>
-<text x="380.0" y="2796.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN15</text>
-<path d="M390.0,2792.0 L720.0,2792.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2792.0 L720.0,2792.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2782.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-5  ·  20 AWG PNK  ·  RT14</text>
-<rect x="720.0" y="2757.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2772.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug B; in its HVAC breakout down RT14. +5 V to the four servos - the</text>
-<text x="730.0" y="2788.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">three doors (DV59) and the heater valve (D-728): one conductor to the HVAC case, split there to the</text>
-<text x="730.0" y="2804.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">four JR leads (P172, P281). The firmware moves one servo at a time (F-017), so the conductor carries</text>
-<text x="730.0" y="2820.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">one servo's stall current, 1-2.5 A. The far end stays capped until the luxury package fits the load</text>
-<line x1="30" y1="2830.0" x2="390" y2="2830.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2860.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2864.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
-<text x="70.0" y="2864.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Servo ground - the four servos</text>
-<text x="380.0" y="2864.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN15</text>
-<path d="M390.0,2860.0 L720.0,2860.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2860.0 L720.0,2860.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2850.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-6  ·  20 AWG BLK  ·  RT14</text>
-<rect x="720.0" y="2833.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2848.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug B; in its HVAC breakout down RT14. Ground of the four servos</text>
-<text x="730.0" y="2864.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(DV59, D-728): one conductor to the HVAC case, split there to the four JR leads (P172, P281). The far</text>
-<text x="730.0" y="2880.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end stays capped until the luxury package fits the load</text>
-<line x1="30" y1="2890.0" x2="390" y2="2890.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2920.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2924.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
-<text x="70.0" y="2924.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Blower duty (PWM)</text>
-<text x="380.0" y="2924.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN14</text>
-<path d="M390.0,2920.0 L720.0,2920.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2920.0 L720.0,2920.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2910.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-7  ·  20 AWG BLU  ·  RT14</text>
-<rect x="720.0" y="2893.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2908.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The blower</text>
-<text x="730.0" y="2924.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">final stage's PWM input (DV55) at the HVAC case, 25 kHz logic level. The far end stays capped until</text>
-<text x="730.0" y="2940.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the luxury package fits the load</text>
-<line x1="30" y1="2950.0" x2="390" y2="2950.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2972.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2976.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
-<text x="70.0" y="2976.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Blower duty ground</text>
-<text x="380.0" y="2976.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN14</text>
-<path d="M390.0,2972.0 L720.0,2972.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2972.0 L720.0,2972.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2962.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-8  ·  20 AWG BLK  ·  RT14</text>
-<rect x="720.0" y="2953.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2968.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The blower</text>
-<text x="730.0" y="2984.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">final stage's signal ground (DV55). The far end stays capped until the luxury package fits the load</text>
-<line x1="30" y1="2994.0" x2="390" y2="2994.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3016.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3020.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
-<text x="70.0" y="3020.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Cabin temperature sensor</text>
-<text x="380.0" y="3020.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN11</text>
-<path d="M390.0,3016.0 L720.0,3016.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3016.0 L720.0,3016.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3006.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-9  ·  20 AWG GRY</text>
-<rect x="720.0" y="2997.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3012.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The cabin</text>
-<text x="730.0" y="3028.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">temperature sensor, a 10 kΩ NTC (P154) at a shaded dash location - where is confirm.</text>
-<line x1="30" y1="3038.0" x2="390" y2="3038.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3060.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3064.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">10</text>
-<text x="70.0" y="3064.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Cabin temperature sensor - return</text>
-<text x="380.0" y="3064.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN11</text>
-<path d="M390.0,3060.0 L720.0,3060.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3060.0 L720.0,3060.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3050.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-10  ·  20 AWG BLK</text>
-<rect x="720.0" y="3041.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3056.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The cabin</text>
-<text x="730.0" y="3072.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">temperature sensor's return, its own conductor so the servo current never shares it.</text>
-<line x1="30" y1="3082.0" x2="390" y2="3082.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3120.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3124.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">11</text>
-<text x="70.0" y="3124.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Dash-light return (dimmed, low side)</text>
-<text x="380.0" y="3124.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN31</text>
-<path d="M390.0,3120.0 L720.0,3120.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3120.0 L720.0,3120.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3110.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-11  ·  20 AWG BLU</text>
-<rect x="720.0" y="3085.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3100.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The dash</text>
-<text x="730.0" y="3116.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">lamps' grounds (DV30: E-07 select lever, E-10 switch panel; E-06 heater panel while it stays) joined in</text>
-<text x="730.0" y="3132.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">one splice behind the centre stack; Their current returns through the Control Unit's switch to PGND,</text>
-<text x="730.0" y="3148.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">which dims them (D-567, D-577). BLU, not BLK: a switched return.</text>
-<line x1="30" y1="3158.0" x2="390" y2="3158.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3182.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3186.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">12</text>
-<text x="70.0" y="3177.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Outside-air temperature, from the</text>
-<text x="70.0" y="3194.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">nose direct</text>
-<text x="380.0" y="3186.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">L2-OAT 1</text>
-<path d="M390.0,3182.0 L720.0,3182.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3182.0 L720.0,3182.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3172.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-12  ·  20 AWG GRY</text>
-<rect x="720.0" y="3161.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3186.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The outside-air thermistor at the nose, L2-OAT 1 (D-274), its run direct to the CU (D-612)</text>
-<line x1="30" y1="3206.0" x2="390" y2="3206.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3223.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3227.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">13</text>
-<text x="70.0" y="3227.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Hatch release select - K3 coil return</text>
-<text x="380.0" y="3227.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K3 85</text>
-<path d="M390.0,3223.0 L720.0,3223.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3223.0 L720.0,3223.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3213.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-13  ·  20 AWG BLU</text>
-<rect x="720.0" y="3209.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3227.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the distribution panel: K3's smart switch input (D-597)</text>
-<line x1="30" y1="3240.0" x2="390" y2="3240.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3257.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3261.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">14</text>
-<text x="70.0" y="3261.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Fuel-door release select - K4 coil return</text>
-<text x="380.0" y="3261.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K4 85</text>
-<path d="M390.0,3257.0 L720.0,3257.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3257.0 L720.0,3257.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3247.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-14  ·  20 AWG BLU</text>
-<rect x="720.0" y="3243.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3261.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the distribution panel: K4's smart switch input (D-597)</text>
-<line x1="30" y1="3274.0" x2="390" y2="3274.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3298.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3302.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">15</text>
-<text x="70.0" y="3293.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 PNL_SDA - I2C to the CUR</text>
-<text x="70.0" y="3310.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">board's LED driver</text>
-<text x="380.0" y="3302.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17 (the I2C bus)</text>
-<path d="M390.0,3298.0 L720.0,3298.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3298.0 L720.0,3298.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3288.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-15  ·  20 AWG GRY</text>
-<rect x="720.0" y="3277.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3294.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug B; in its CUR breakout: the cable along the dash to DP-CUR at the</text>
-<text x="730.0" y="3310.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">CUR, left of the wheel (D-521); twisted with DP-DCU-B 17 (D-693)</text>
-<line x1="30" y1="3322.0" x2="390" y2="3322.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3344.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3348.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">16</text>
-<text x="70.0" y="3348.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 PNL_SCL</text>
-<text x="380.0" y="3348.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17 (the I2C bus)</text>
-<path d="M390.0,3344.0 L720.0,3344.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3344.0 L720.0,3344.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3334.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-16  ·  20 AWG GRY</text>
-<rect x="720.0" y="3325.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3340.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its CUR breakout: the cable along the dash to</text>
-<text x="730.0" y="3356.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-CUR at the CUR, left of the wheel (D-521).</text>
-<line x1="30" y1="3366.0" x2="390" y2="3366.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3396.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3400.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">17</text>
-<text x="70.0" y="3391.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 GND - the CUR board's lights</text>
-<text x="70.0" y="3408.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">and logic return</text>
-<text x="380.0" y="3400.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17 (the I2C bus)</text>
-<path d="M390.0,3396.0 L720.0,3396.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3396.0 L720.0,3396.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3386.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-17  ·  20 AWG BLK</text>
-<rect x="720.0" y="3369.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3384.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its CUR breakout: the cable along the dash to</text>
-<text x="730.0" y="3400.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-CUR at the CUR, left of the wheel (D-521). The second ground, as D-458 keeps the lights' current</text>
-<text x="730.0" y="3416.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">off the stick's and the matrix's returns</text>
-<line x1="30" y1="3426.0" x2="390" y2="3426.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3456.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3460.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">18</text>
-<text x="70.0" y="3451.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 +5V_PNL - the CUR board's LED</text>
-<text x="70.0" y="3468.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">supply</text>
-<text x="380.0" y="3460.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17 (the I2C bus)</text>
-<path d="M390.0,3456.0 L720.0,3456.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3456.0 L720.0,3456.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3446.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-18  ·  20 AWG PNK</text>
-<rect x="720.0" y="3429.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3444.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug B; in its CUR breakout: the cable along the dash to DP-CUR at the</text>
-<text x="730.0" y="3460.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">CUR, left of the wheel (D-521). The CUR board's six LEDs (P274) and its 3.3 V regulator for the</text>
-<text x="730.0" y="3476.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">expander</text>
-<line x1="30" y1="3486.0" x2="390" y2="3486.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3510.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3514.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">19</text>
-<text x="70.0" y="3505.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 The CU's passenger-side USB-C charger,</text>
-<text x="70.0" y="3522.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">feed (SN33, D-691)</text>
-<text x="380.0" y="3514.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F47</text>
-<path d="M390.0,3510.0 L720.0,3510.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3510.0 L720.0,3510.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3500.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-19  ·  16 AWG RED  ·  RT11</text>
-<rect x="720.0" y="3489.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3514.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The 12 V-to-USB-C PD charger module behind the CU's face (DV29), inside the CU</text>
-<line x1="30" y1="3534.0" x2="390" y2="3534.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2608.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2612.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
+<text x="70.0" y="2612.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Cabin temperature sensor</text>
+<text x="380.0" y="2612.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN11</text>
+<path d="M390.0,2608.0 L720.0,2608.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2608.0 L720.0,2608.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2598.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-9  ·  20 AWG GRY</text>
+<rect x="720.0" y="2589.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2604.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The cabin</text>
+<text x="730.0" y="2620.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">temperature sensor, a 10 kΩ NTC (P154) at a shaded dash location - where is confirm.</text>
+<line x1="30" y1="2630.0" x2="390" y2="2630.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2652.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2656.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">10</text>
+<text x="70.0" y="2656.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Cabin temperature sensor - return</text>
+<text x="380.0" y="2656.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN11</text>
+<path d="M390.0,2652.0 L720.0,2652.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2652.0 L720.0,2652.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2642.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-10  ·  20 AWG BLK</text>
+<rect x="720.0" y="2633.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2648.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The cabin</text>
+<text x="730.0" y="2664.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">temperature sensor's return, its own conductor so the servo current never shares it.</text>
+<line x1="30" y1="2674.0" x2="390" y2="2674.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2712.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2716.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">11</text>
+<text x="70.0" y="2716.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Dash-light return (dimmed, low side)</text>
+<text x="380.0" y="2716.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN31</text>
+<path d="M390.0,2712.0 L720.0,2712.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2712.0 L720.0,2712.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2702.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-11  ·  20 AWG BLU</text>
+<rect x="720.0" y="2677.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2692.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The dash</text>
+<text x="730.0" y="2708.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">lamps' grounds (DV30: E-07 select lever, E-10 switch panel; E-06 heater panel while it stays) joined in</text>
+<text x="730.0" y="2724.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">one splice behind the centre stack; Their current returns through the Control Unit's switch to PGND,</text>
+<text x="730.0" y="2740.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">which dims them (D-567, D-577). BLU, not BLK: a switched return.</text>
+<line x1="30" y1="2750.0" x2="390" y2="2750.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2774.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2778.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">12</text>
+<text x="70.0" y="2769.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Outside-air temperature, from the</text>
+<text x="70.0" y="2786.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">nose direct</text>
+<text x="380.0" y="2778.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">L2-OAT 1</text>
+<path d="M390.0,2774.0 L720.0,2774.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2774.0 L720.0,2774.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2764.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-12  ·  20 AWG GRY</text>
+<rect x="720.0" y="2753.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2778.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The outside-air thermistor at the nose, L2-OAT 1 (D-274), its run direct to the CU (D-612)</text>
+<line x1="30" y1="2798.0" x2="390" y2="2798.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2815.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2819.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">13</text>
+<text x="70.0" y="2819.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Hatch release select - K3 coil return</text>
+<text x="380.0" y="2819.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K3 85</text>
+<path d="M390.0,2815.0 L720.0,2815.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2815.0 L720.0,2815.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2805.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-13  ·  20 AWG BLU</text>
+<rect x="720.0" y="2801.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2819.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the distribution panel: K3's smart switch input (D-597)</text>
+<line x1="30" y1="2832.0" x2="390" y2="2832.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2849.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2853.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">14</text>
+<text x="70.0" y="2853.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Fuel-door release select - K4 coil return</text>
+<text x="380.0" y="2853.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K4 85</text>
+<path d="M390.0,2849.0 L720.0,2849.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2849.0 L720.0,2849.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2839.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-14  ·  20 AWG BLU</text>
+<rect x="720.0" y="2835.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2853.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the distribution panel: K4's smart switch input (D-597)</text>
+<line x1="30" y1="2866.0" x2="390" y2="2866.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2890.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2894.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">15</text>
+<text x="70.0" y="2885.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 PNL_SDA - I2C to the CUR</text>
+<text x="70.0" y="2902.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">board's LED driver</text>
+<text x="380.0" y="2894.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17 (the I2C bus)</text>
+<path d="M390.0,2890.0 L720.0,2890.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2890.0 L720.0,2890.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2880.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-15  ·  20 AWG GRY</text>
+<rect x="720.0" y="2869.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2886.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug B; in its CUR breakout: the cable along the dash to DP-CUR's DT 12</text>
+<text x="730.0" y="2902.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">at the CUR, right of the wheel (D-586, D-721); twisted with DP-DCU-B 17 (D-693)</text>
+<line x1="30" y1="2914.0" x2="390" y2="2914.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2936.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2940.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">16</text>
+<text x="70.0" y="2940.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 PNL_SCL</text>
+<text x="380.0" y="2940.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17 (the I2C bus)</text>
+<path d="M390.0,2936.0 L720.0,2936.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2936.0 L720.0,2936.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2926.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-16  ·  20 AWG GRY</text>
+<rect x="720.0" y="2917.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2932.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug B; in its CUR breakout: the cable along the dash to DP-CUR's DT 12</text>
+<text x="730.0" y="2948.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">at the CUR, right of the wheel (D-586, D-721).</text>
+<line x1="30" y1="2958.0" x2="390" y2="2958.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2988.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2992.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">17</text>
+<text x="70.0" y="2983.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 GND - the CUR board's lights</text>
+<text x="70.0" y="3000.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">and logic return</text>
+<text x="380.0" y="2992.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17 (the I2C bus)</text>
+<path d="M390.0,2988.0 L720.0,2988.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2988.0 L720.0,2988.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2978.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-17  ·  20 AWG BLK</text>
+<rect x="720.0" y="2961.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2976.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug B; in its CUR breakout: the cable along the dash to DP-CUR's DT 12</text>
+<text x="730.0" y="2992.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">at the CUR, right of the wheel (D-586, D-721). The second ground, as D-458 keeps the lights' current</text>
+<text x="730.0" y="3008.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">off the stick's and the matrix's returns</text>
+<line x1="30" y1="3018.0" x2="390" y2="3018.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3048.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3052.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">18</text>
+<text x="70.0" y="3043.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 +5V_PNL - the CUR board's LED</text>
+<text x="70.0" y="3060.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">supply</text>
+<text x="380.0" y="3052.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17 (the I2C bus)</text>
+<path d="M390.0,3048.0 L720.0,3048.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,3048.0 L720.0,3048.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="3038.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-18  ·  20 AWG PNK</text>
+<rect x="720.0" y="3021.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="3036.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug B; in its CUR breakout: the cable along the dash to DP-CUR's DT 12</text>
+<text x="730.0" y="3052.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">at the CUR, right of the wheel (D-586, D-721). The CUR board's six LEDs (P274) and its 3.3 V regulator</text>
+<text x="730.0" y="3068.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">for the expander</text>
+<line x1="30" y1="3078.0" x2="390" y2="3078.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3102.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3106.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">19</text>
+<text x="70.0" y="3097.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 The CU's passenger-side USB-C charger,</text>
+<text x="70.0" y="3114.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">feed (SN33, D-691)</text>
+<text x="380.0" y="3106.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F47</text>
+<path d="M390.0,3102.0 L720.0,3102.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,3102.0 L720.0,3102.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="3092.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-19  ·  16 AWG RED  ·  RT11</text>
+<rect x="720.0" y="3081.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="3106.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The 12 V-to-USB-C PD charger module behind the CU's face (DV29), inside the CU</text>
+<line x1="30" y1="3126.0" x2="390" y2="3126.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3150.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3154.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">20</text>
+<text x="70.0" y="3145.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 The CU's passenger-side USB-C charger,</text>
+<text x="70.0" y="3162.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">return (SN33, D-691)</text>
+<text x="380.0" y="3154.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
+<path d="M390.0,3150.0 L720.0,3150.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,3150.0 L720.0,3150.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="3140.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-20  ·  16 AWG BLK  ·  RT11</text>
+<rect x="720.0" y="3129.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="3154.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The charger module's ground, inside the CU</text>
+<line x1="30" y1="3174.0" x2="390" y2="3174.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3191.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3195.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">21</text>
+<text x="70.0" y="3195.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
+<text x="406.0" y="3195.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<line x1="30" y1="3208.0" x2="390" y2="3208.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3225.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3229.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">22</text>
+<text x="70.0" y="3229.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
+<text x="406.0" y="3229.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<line x1="30" y1="3242.0" x2="390" y2="3242.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3259.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3263.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">23</text>
+<text x="70.0" y="3263.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
+<text x="406.0" y="3263.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<line x1="30" y1="3276.0" x2="390" y2="3276.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3293.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3297.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">24</text>
+<text x="70.0" y="3297.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
+<text x="406.0" y="3297.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<rect x="30.0" y="3346.0" width="360.0" height="566.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="42.0" y="3368.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">DP-ICU-B · DT06-12SB · On the DU's pigtail behind the DU: a sleeved trunk from the case's boot, …</text>
+<line x1="30" y1="3380.0" x2="390" y2="3380.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3402.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3406.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
+<text x="70.0" y="3406.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 +12 V switched — ICU logic</text>
+<text x="380.0" y="3406.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O10</text>
+<path d="M390.0,3402.0 L720.0,3402.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,3402.0 L720.0,3402.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="3392.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-B-1  ·  16 AWG RED</text>
+<rect x="720.0" y="3383.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="3398.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 1 (43045-1212 vertical,</text>
+<text x="730.0" y="3414.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-743), its pigtail conductor 20 AWG for the 43030 terminal - the carrier's logic feed (IC12)</text>
+<line x1="30" y1="3424.0" x2="390" y2="3424.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3454.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3458.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">2</text>
+<text x="70.0" y="3449.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 +12 V ignition — the display's backlight</text>
+<text x="70.0" y="3466.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(F16)</text>
+<text x="380.0" y="3458.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F16</text>
+<path d="M390.0,3454.0 L720.0,3454.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,3454.0 L720.0,3454.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="3444.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-B-2  ·  16 AWG RED</text>
+<rect x="720.0" y="3427.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="3442.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 2 (43045-1212 vertical,</text>
+<text x="730.0" y="3458.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-743), its pigtail conductor 20 AWG for the 43030 terminal - the display's backlight feed through the</text>
+<text x="730.0" y="3474.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">carrier (IC13, D-268)</text>
+<line x1="30" y1="3484.0" x2="390" y2="3484.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3506.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3510.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">3</text>
+<text x="70.0" y="3510.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Ground</text>
+<text x="380.0" y="3510.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
+<path d="M390.0,3506.0 L720.0,3506.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,3506.0 L720.0,3506.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="3496.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-B-3  ·  16 AWG BLK</text>
+<rect x="720.0" y="3487.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="3502.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 3 (43045-1212 vertical,</text>
+<text x="730.0" y="3518.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-743), its pigtail conductor 20 AWG for the 43030 terminal - the carrier's ground (IC15)</text>
+<line x1="30" y1="3528.0" x2="390" y2="3528.0" stroke="#d0d7de"/>
 <circle cx="50" cy="3558.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3562.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">20</text>
-<text x="70.0" y="3553.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 The CU's passenger-side USB-C charger,</text>
-<text x="70.0" y="3570.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">return (SN33, D-691)</text>
-<text x="380.0" y="3562.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
+<text x="50.0" y="3562.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">4</text>
+<text x="70.0" y="3562.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 CAN2 H</text>
+<text x="380.0" y="3562.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">CAN2H</text>
 <path d="M390.0,3558.0 L720.0,3558.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3558.0 L720.0,3558.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3548.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-20  ·  16 AWG BLK  ·  RT11</text>
-<rect x="720.0" y="3537.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3562.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The charger module's ground, inside the CU</text>
-<line x1="30" y1="3582.0" x2="390" y2="3582.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3599.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3603.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">21</text>
-<text x="70.0" y="3603.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="3603.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<line x1="30" y1="3616.0" x2="390" y2="3616.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3633.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3637.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">22</text>
-<text x="70.0" y="3637.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="3637.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<line x1="30" y1="3650.0" x2="390" y2="3650.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3667.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3671.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">23</text>
-<text x="70.0" y="3671.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="3671.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<line x1="30" y1="3684.0" x2="390" y2="3684.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3701.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3705.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">24</text>
-<text x="70.0" y="3705.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="3705.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<rect x="30.0" y="3754.0" width="360.0" height="522.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="3776.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">DP-ICU-B · DT06-12SB · On the DU's pigtail behind the DU: a sleeved trunk from the case's boot, …</text>
-<line x1="30" y1="3788.0" x2="390" y2="3788.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3810.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3814.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
-<text x="70.0" y="3814.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 +12 V switched — ICU logic</text>
-<text x="380.0" y="3814.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O10</text>
-<path d="M390.0,3810.0 L720.0,3810.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3810.0 L720.0,3810.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3800.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-B-1  ·  16 AWG RED</text>
-<rect x="720.0" y="3791.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3806.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 1 (Y117) - the ICU tail — the</text>
-<text x="730.0" y="3822.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DRC16-24SA plug from the distribution panel into the ICU's DRC13-24PA (D-270)</text>
-<line x1="30" y1="3832.0" x2="390" y2="3832.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3856.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3860.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">2</text>
-<text x="70.0" y="3851.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 +12 V ignition — the display's backlight</text>
-<text x="70.0" y="3868.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(F16)</text>
-<text x="380.0" y="3860.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F16</text>
-<path d="M390.0,3856.0 L720.0,3856.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3856.0 L720.0,3856.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3846.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-B-2  ·  16 AWG RED</text>
-<rect x="720.0" y="3835.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3852.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 2 (Y117) - the ICU tail</text>
-<text x="730.0" y="3868.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-270, D-587) — the display's backlight feed through the carrier (D-268)</text>
-<line x1="30" y1="3880.0" x2="390" y2="3880.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3902.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3906.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">3</text>
-<text x="70.0" y="3906.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Ground</text>
-<text x="380.0" y="3906.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
-<path d="M390.0,3902.0 L720.0,3902.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3902.0 L720.0,3902.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3892.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-B-3  ·  16 AWG BLK</text>
-<rect x="720.0" y="3883.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3898.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 3 (Y117) - the ICU tail</text>
-<text x="730.0" y="3914.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-270, D-587)</text>
-<line x1="30" y1="3924.0" x2="390" y2="3924.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3946.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3950.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">4</text>
-<text x="70.0" y="3950.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 CAN2 H</text>
-<text x="380.0" y="3950.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">CAN2H</text>
-<path d="M390.0,3946.0 L720.0,3946.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3946.0 L720.0,3946.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3936.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-B-4  ·  16 tw AWG YEL</text>
-<rect x="720.0" y="3927.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3942.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 4 (Y117) - the ICU tail</text>
-<text x="730.0" y="3958.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-270, D-587)</text>
-<line x1="30" y1="3968.0" x2="390" y2="3968.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3990.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3994.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
-<text x="70.0" y="3994.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 CAN2 L</text>
-<text x="380.0" y="3994.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">CAN2L</text>
-<path d="M390.0,3990.0 L720.0,3990.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3990.0 L720.0,3990.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3980.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-B-5  ·  16 tw AWG GRN</text>
-<rect x="720.0" y="3971.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3986.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 5 (Y117) - the ICU tail</text>
-<text x="730.0" y="4002.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-270, D-587)</text>
-<line x1="30" y1="4012.0" x2="390" y2="4012.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4042.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4046.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
-<text x="70.0" y="4046.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Illumination — the ICU's dimming reference</text>
-<text x="380.0" y="4046.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O6</text>
-<path d="M390.0,4042.0 L720.0,4042.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,4042.0 L720.0,4042.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="4032.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-B-6  ·  16 AWG RED</text>
-<rect x="720.0" y="4015.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="4030.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 6 (Y117) - the ICU tail</text>
-<text x="730.0" y="4046.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-270, D-587) - the illumination bus, a tap of O6 TAIL_PARK since D-687: plain on/off with PARK /</text>
-<text x="730.0" y="4062.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">HEAD, the DU's lights-on reference</text>
-<line x1="30" y1="4072.0" x2="390" y2="4072.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4089.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4093.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
-<text x="70.0" y="4093.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="4093.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="4093.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare (D-724: ten spare of the two plugs' 24)</text>
-<line x1="30" y1="4106.0" x2="390" y2="4106.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4123.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4127.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
-<text x="70.0" y="4127.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="4127.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="4127.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare (D-724: ten spare of the two plugs' 24)</text>
-<line x1="30" y1="4140.0" x2="390" y2="4140.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4157.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4161.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
-<text x="70.0" y="4161.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="4161.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="4161.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare (D-724: ten spare of the two plugs' 24)</text>
-<line x1="30" y1="4174.0" x2="390" y2="4174.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4191.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4195.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">10</text>
-<text x="70.0" y="4195.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="4195.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="4195.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare (D-724: ten spare of the two plugs' 24)</text>
-<line x1="30" y1="4208.0" x2="390" y2="4208.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4225.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4229.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">11</text>
-<text x="70.0" y="4229.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="4229.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="4229.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare (D-724: ten spare of the two plugs' 24)</text>
-<line x1="30" y1="4242.0" x2="390" y2="4242.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4259.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4263.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">12</text>
-<text x="70.0" y="4263.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="4263.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="4263.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare (D-724: ten spare of the two plugs' 24)</text>
-<rect x="30.0" y="4312.0" width="360.0" height="627.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="4334.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">DP-ICU-C · DT06-12SC · On the DU's pigtail behind the DU: a sleeved trunk from the case's boot, …</text>
-<line x1="30" y1="4346.0" x2="390" y2="4346.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4368.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4372.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
-<text x="70.0" y="4372.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Fuel level sender</text>
-<text x="380.0" y="4372.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">the fuel level sender (rear), direct</text>
-<path d="M390.0,4368.0 L720.0,4368.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,4368.0 L720.0,4368.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="4358.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-1  ·  16 AWG GRY  ·  RT17</text>
-<rect x="720.0" y="4349.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="4364.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 1 (Y117) - the ICU tail</text>
-<text x="730.0" y="4380.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-270, D-587) — the ICU excites and reads the sender; the display draws it</text>
-<line x1="30" y1="4390.0" x2="390" y2="4390.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4414.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4418.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">2</text>
-<text x="70.0" y="4409.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Brake warning — fluid level +</text>
-<text x="70.0" y="4426.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">parking brake</text>
-<text x="380.0" y="4418.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">L1-E1 9 + L3-COL 13</text>
-<path d="M390.0,4414.0 L720.0,4414.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,4414.0 L720.0,4414.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="4404.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-2  ·  16 AWG GRY</text>
-<rect x="720.0" y="4393.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="4410.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 2 (Y117) - the ICU tail</text>
-<text x="730.0" y="4426.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-270, D-587) — read by the ICU; the display draws one BRAKE tell-tale for both switches</text>
-<line x1="30" y1="4438.0" x2="390" y2="4438.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4468.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4472.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">3</text>
-<text x="70.0" y="4472.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Charge-lamp line (alternator L)</text>
-<text x="380.0" y="4472.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">L1-E1 7</text>
-<path d="M390.0,4468.0 L720.0,4468.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,4468.0 L720.0,4468.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="4458.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-3  ·  16 AWG GRY  ·  RT03</text>
-<rect x="720.0" y="4441.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="4456.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 3 (Y117) - the ICU tail</text>
-<text x="730.0" y="4472.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-270, D-587) - read by the ICU (IC05); the display draws the CHARGE tell-tale; the PMU reads the</text>
-<text x="730.0" y="4488.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">same line on A7 as engine_running</text>
-<line x1="30" y1="4498.0" x2="390" y2="4498.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4547.5" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4551.5" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">4</text>
-<text x="70.0" y="4517.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Road</text>
-<text x="70.0" y="4534.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">speed —</text>
-<text x="70.0" y="4551.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">pulse</text>
-<text x="70.0" y="4568.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">generator</text>
-<text x="70.0" y="4585.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">signal</text>
-<text x="380.0" y="4551.5" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">the road-speed pulse generator (rear), direct</text>
-<path d="M390.0,4547.5 L720.0,4547.5" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,4547.5 L720.0,4547.5" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="4537.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-4  ·  16 AWG GRY  ·  RT21</text>
-<rect x="720.0" y="4501.0" width="560.0" height="93.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="4543.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 4 (Y117) - the ICU tail</text>
-<text x="730.0" y="4559.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-270, D-587) — channel IC08; pulses per mile is a config value (D-272)</text>
-<line x1="30" y1="4597.0" x2="390" y2="4597.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4627.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4631.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
-<text x="70.0" y="4631.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Phase-2 sensor signal spare</text>
-<text x="380.0" y="4631.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">L1-E1 11</text>
-<path d="M390.0,4627.0 L720.0,4627.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,4627.0 L720.0,4627.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="4617.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-5  ·  16 AWG GRY  ·  capped at the far end</text>
-<rect x="720.0" y="4600.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="4615.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 5 (Y117) - The ICU's spare</text>
-<text x="730.0" y="4631.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">input (DRC13 pin 15) — nothing reads it until the swap brings a sensor; wired to L1-E1 11 in the</text>
-<text x="730.0" y="4647.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">distribution panel (D-271)</text>
-<line x1="30" y1="4657.0" x2="390" y2="4657.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4679.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4683.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
-<text x="70.0" y="4683.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Turn LEFT tell-tale sense</text>
-<text x="380.0" y="4683.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O17</text>
-<path d="M390.0,4679.0 L720.0,4679.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,4679.0 L720.0,4679.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="4669.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-6  ·  16 AWG RED</text>
-<rect x="720.0" y="4660.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="4675.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 6 (Y117) - the ICU tail</text>
-<text x="730.0" y="4691.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-270, D-587) — the tell-tale follows the real lamps (D-258); the display draws it</text>
-<line x1="30" y1="4701.0" x2="390" y2="4701.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4723.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4727.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
-<text x="70.0" y="4727.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Turn RIGHT tell-tale sense</text>
-<text x="380.0" y="4727.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O18</text>
-<path d="M390.0,4723.0 L720.0,4723.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,4723.0 L720.0,4723.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="4713.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-7  ·  16 AWG RED</text>
-<rect x="720.0" y="4704.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="4719.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 7 (Y117) - the ICU tail</text>
-<text x="730.0" y="4735.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-270, D-587) — the display draws it</text>
-<line x1="30" y1="4745.0" x2="390" y2="4745.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4767.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4771.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
-<text x="70.0" y="4771.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 High-beam tell-tale sense</text>
-<text x="380.0" y="4771.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O3</text>
-<path d="M390.0,4767.0 L720.0,4767.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,4767.0 L720.0,4767.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="4757.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-8  ·  16 AWG RED</text>
-<rect x="720.0" y="4748.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="4763.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 8 (Y117) - the ICU tail</text>
-<text x="730.0" y="4779.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-270, D-587) — the display draws it</text>
-<line x1="30" y1="4789.0" x2="390" y2="4789.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4813.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4817.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
-<text x="70.0" y="4808.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Oil temperature (turbo stage option,</text>
-<text x="70.0" y="4825.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">01-engine DV15)</text>
-<text x="380.0" y="4817.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">L1-E1 24</text>
-<text x="406.0" y="4817.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="4809.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - the DU's oil-temperature input IC07 lands here if the swap's leg brings a</text>
-<text x="730.0" y="4825.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">sender (D-264); oil temperature arrives from the ECU on CAN today</text>
-<line x1="30" y1="4837.0" x2="390" y2="4837.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4854.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4858.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">10</text>
-<text x="70.0" y="4858.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="4858.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="4858.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - D-724's radar alert input, spare since the radar left (D-731)</text>
-<line x1="30" y1="4871.0" x2="390" y2="4871.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4888.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4892.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">11</text>
-<text x="70.0" y="4892.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="4892.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="4892.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare (D-724: ten spare of the two plugs' 24)</text>
-<line x1="30" y1="4905.0" x2="390" y2="4905.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4922.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4926.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">12</text>
-<text x="70.0" y="4926.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
-<text x="406.0" y="4926.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="4926.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare (D-724: ten spare of the two plugs' 24)</text>
-<path d="M30.0,4985.0 L66.0,4985.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M30.0,4985.0 L66.0,4985.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="76.0" y="4989.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<path d="M123.6,4985.0 L159.6,4985.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M123.6,4985.0 L159.6,4985.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="169.6" y="4989.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
-<path d="M217.3,4985.0 L253.3,4985.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M217.3,4985.0 L253.3,4985.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="263.3" y="4989.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLU</text>
-<path d="M310.9,4985.0 L346.9,4985.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M310.9,4985.0 L346.9,4985.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="356.9" y="4989.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
-<path d="M403.5,4985.0 L439.5,4985.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M403.5,4985.0 L439.5,4985.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
-<text x="449.5" y="4989.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRN</text>
-<path d="M499.2,4985.0 L535.2,4985.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M499.2,4985.0 L535.2,4985.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
-<text x="545.2" y="4989.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">YEL</text>
-<path d="M589.7,4985.0 L625.7,4985.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M589.7,4985.0 L625.7,4985.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
-<text x="635.7" y="4989.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PNK</text>
-<text x="30.0" y="5015.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped at the far end. A box on a wire is a resistor potted into the switch's pigtail (D-610); #12 / #16 / #20 is a circular's contact size. Generated by rx7.py diagrams - do not edit.</text>
+<path d="M390.0,3558.0 L720.0,3558.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="3548.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-B-4  ·  16 tw AWG YEL</text>
+<rect x="720.0" y="3531.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="3546.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 4 (43045-1212 vertical,</text>
+<text x="730.0" y="3562.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-743), its pigtail conductor 20 AWG for the 43030 terminal - CAN2 H to the transceiver (IC16), the</text>
+<text x="730.0" y="3578.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pigtail's pair twisted to the Micro-Fit</text>
+<line x1="30" y1="3588.0" x2="390" y2="3588.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3618.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3622.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
+<text x="70.0" y="3622.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 CAN2 L</text>
+<text x="380.0" y="3622.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">CAN2L</text>
+<path d="M390.0,3618.0 L720.0,3618.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,3618.0 L720.0,3618.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="3608.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-B-5  ·  16 tw AWG GRN</text>
+<rect x="720.0" y="3591.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="3606.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 5 (43045-1212 vertical,</text>
+<text x="730.0" y="3622.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-743), its pigtail conductor 20 AWG for the 43030 terminal - CAN2 L to the transceiver (IC16), the</text>
+<text x="730.0" y="3638.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pigtail's pair twisted to the Micro-Fit</text>
+<line x1="30" y1="3648.0" x2="390" y2="3648.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3678.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3682.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
+<text x="70.0" y="3682.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Illumination — the ICU's dimming reference</text>
+<text x="380.0" y="3682.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O6</text>
+<path d="M390.0,3678.0 L720.0,3678.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,3678.0 L720.0,3678.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="3668.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-B-6  ·  16 AWG RED</text>
+<rect x="720.0" y="3651.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="3666.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 6 (43045-1212 vertical,</text>
+<text x="730.0" y="3682.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-743), its pigtail conductor 20 AWG for the 43030 terminal - the illumination bus, a tap of O6</text>
+<text x="730.0" y="3698.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">TAIL_PARK since D-687: plain on/off with PARK / HEAD, the DU's lights-on reference (IC14)</text>
+<line x1="30" y1="3708.0" x2="390" y2="3708.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3725.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3729.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
+<text x="70.0" y="3729.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
+<text x="406.0" y="3729.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="3729.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare (D-724: ten spare of the two plugs' 24)</text>
+<line x1="30" y1="3742.0" x2="390" y2="3742.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3759.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3763.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
+<text x="70.0" y="3763.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
+<text x="406.0" y="3763.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="3763.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare (D-724: ten spare of the two plugs' 24)</text>
+<line x1="30" y1="3776.0" x2="390" y2="3776.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3793.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3797.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
+<text x="70.0" y="3797.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
+<text x="406.0" y="3797.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="3797.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare (D-724: ten spare of the two plugs' 24)</text>
+<line x1="30" y1="3810.0" x2="390" y2="3810.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3827.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3831.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">10</text>
+<text x="70.0" y="3831.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
+<text x="406.0" y="3831.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="3831.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare (D-724: ten spare of the two plugs' 24)</text>
+<line x1="30" y1="3844.0" x2="390" y2="3844.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3861.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3865.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">11</text>
+<text x="70.0" y="3865.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
+<text x="406.0" y="3865.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="3865.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare (D-724: ten spare of the two plugs' 24)</text>
+<line x1="30" y1="3878.0" x2="390" y2="3878.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3895.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3899.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">12</text>
+<text x="70.0" y="3899.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
+<text x="406.0" y="3899.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="3899.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare (D-724: ten spare of the two plugs' 24)</text>
+<rect x="30.0" y="3948.0" width="360.0" height="671.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="42.0" y="3970.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">DP-ICU-C · DT06-12SC · On the DU's pigtail behind the DU: a sleeved trunk from the case's boot, …</text>
+<line x1="30" y1="3982.0" x2="390" y2="3982.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4012.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4016.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
+<text x="70.0" y="4016.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Fuel level sender</text>
+<text x="380.0" y="4016.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">the fuel level sender (rear), direct</text>
+<path d="M390.0,4012.0 L720.0,4012.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,4012.0 L720.0,4012.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="4002.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-1  ·  16 AWG GRY  ·  RT17</text>
+<rect x="720.0" y="3985.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="4000.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 1 (43045-1212 vertical,</text>
+<text x="730.0" y="4016.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-743), its pigtail conductor 20 AWG for the 43030 terminal - the fuel sender, excited and read by the</text>
+<text x="730.0" y="4032.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">carrier (IC03); the display draws it</text>
+<line x1="30" y1="4042.0" x2="390" y2="4042.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4072.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4076.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">2</text>
+<text x="70.0" y="4067.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Brake warning — fluid level +</text>
+<text x="70.0" y="4084.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">parking brake</text>
+<text x="380.0" y="4076.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">L1-E1 9 + L3-COL 13</text>
+<path d="M390.0,4072.0 L720.0,4072.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,4072.0 L720.0,4072.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="4062.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-2  ·  16 AWG GRY</text>
+<rect x="720.0" y="4045.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="4060.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 2 (43045-1212 vertical,</text>
+<text x="730.0" y="4076.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-743), its pigtail conductor 20 AWG for the 43030 terminal - read by the carrier (IC06); the display</text>
+<text x="730.0" y="4092.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">draws one BRAKE tell-tale for both switches</text>
+<line x1="30" y1="4102.0" x2="390" y2="4102.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4132.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4136.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">3</text>
+<text x="70.0" y="4136.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Charge-lamp line (alternator L)</text>
+<text x="380.0" y="4136.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">L1-E1 7</text>
+<path d="M390.0,4132.0 L720.0,4132.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,4132.0 L720.0,4132.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="4122.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-3  ·  16 AWG GRY  ·  RT03</text>
+<rect x="720.0" y="4105.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="4120.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 3 (43045-1212 vertical,</text>
+<text x="730.0" y="4136.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-743), its pigtail conductor 20 AWG for the 43030 terminal - read by the carrier (IC05); the display</text>
+<text x="730.0" y="4152.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">draws the CHARGE tell-tale; the PMU reads the same line on A7 as engine_running</text>
+<line x1="30" y1="4162.0" x2="390" y2="4162.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4211.5" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4215.5" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">4</text>
+<text x="70.0" y="4181.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Road</text>
+<text x="70.0" y="4198.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">speed —</text>
+<text x="70.0" y="4215.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">pulse</text>
+<text x="70.0" y="4232.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">generator</text>
+<text x="70.0" y="4249.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">signal</text>
+<text x="380.0" y="4215.5" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">the road-speed pulse generator (rear), direct</text>
+<path d="M390.0,4211.5 L720.0,4211.5" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,4211.5 L720.0,4211.5" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="4201.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-4  ·  16 AWG GRY  ·  RT21</text>
+<rect x="720.0" y="4165.0" width="560.0" height="93.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="4199.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 4 (43045-1212 vertical,</text>
+<text x="730.0" y="4215.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-743), its pigtail conductor 20 AWG for the 43030 terminal - road speed, input capture (IC08); pulses</text>
+<text x="730.0" y="4231.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">per mile is a config value (D-272)</text>
+<line x1="30" y1="4261.0" x2="390" y2="4261.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4291.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4295.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
+<text x="70.0" y="4295.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Phase-2 sensor signal spare</text>
+<text x="380.0" y="4295.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">L1-E1 11</text>
+<path d="M390.0,4291.0 L720.0,4291.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,4291.0 L720.0,4291.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="4281.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-5  ·  16 AWG GRY  ·  capped at the far end</text>
+<rect x="720.0" y="4264.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="4279.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 5 (43045-1212 vertical,</text>
+<text x="730.0" y="4295.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-743), its pigtail conductor 20 AWG for the 43030 terminal - the carrier's spare input (IC17): nothing</text>
+<text x="730.0" y="4311.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">reads it until the swap brings a sensor; wired to L1-E1 11 in the distribution panel (D-271)</text>
+<line x1="30" y1="4321.0" x2="390" y2="4321.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4351.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4355.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
+<text x="70.0" y="4355.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Turn LEFT tell-tale sense</text>
+<text x="380.0" y="4355.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O17</text>
+<path d="M390.0,4351.0 L720.0,4351.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,4351.0 L720.0,4351.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="4341.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-6  ·  16 AWG RED</text>
+<rect x="720.0" y="4324.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="4339.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 6 (43045-1212 vertical,</text>
+<text x="730.0" y="4355.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-743), its pigtail conductor 20 AWG for the 43030 terminal - the tell-tale follows the real lamps</text>
+<text x="730.0" y="4371.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(IC09, D-258); the display draws it</text>
+<line x1="30" y1="4381.0" x2="390" y2="4381.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4403.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4407.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
+<text x="70.0" y="4407.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Turn RIGHT tell-tale sense</text>
+<text x="380.0" y="4407.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O18</text>
+<path d="M390.0,4403.0 L720.0,4403.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,4403.0 L720.0,4403.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="4393.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-7  ·  16 AWG RED</text>
+<rect x="720.0" y="4384.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="4399.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 7 (43045-1212 vertical,</text>
+<text x="730.0" y="4415.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-743), its pigtail conductor 20 AWG for the 43030 terminal - IC10; the display draws it</text>
+<line x1="30" y1="4425.0" x2="390" y2="4425.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4447.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4451.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
+<text x="70.0" y="4451.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 High-beam tell-tale sense</text>
+<text x="380.0" y="4451.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O3</text>
+<path d="M390.0,4447.0 L720.0,4447.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,4447.0 L720.0,4447.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="4437.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-8  ·  16 AWG RED</text>
+<rect x="720.0" y="4428.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="4443.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 8 (43045-1212 vertical,</text>
+<text x="730.0" y="4459.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-743), its pigtail conductor 20 AWG for the 43030 terminal - IC11; the display draws it</text>
+<line x1="30" y1="4469.0" x2="390" y2="4469.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4493.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4497.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
+<text x="70.0" y="4488.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Oil temperature (turbo stage option,</text>
+<text x="70.0" y="4505.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">01-engine DV15)</text>
+<text x="380.0" y="4497.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">L1-E1 24</text>
+<text x="406.0" y="4497.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="4489.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - the DU's oil-temperature input IC07 lands here if the swap's leg brings a</text>
+<text x="730.0" y="4505.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">sender (D-264); oil temperature arrives from the ECU on CAN today</text>
+<line x1="30" y1="4517.0" x2="390" y2="4517.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4534.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4538.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">10</text>
+<text x="70.0" y="4538.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
+<text x="406.0" y="4538.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="4538.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - D-724's radar alert input, spare since the radar left (D-731)</text>
+<line x1="30" y1="4551.0" x2="390" y2="4551.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4568.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4572.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">11</text>
+<text x="70.0" y="4572.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
+<text x="406.0" y="4572.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="4572.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare (D-724: ten spare of the two plugs' 24)</text>
+<line x1="30" y1="4585.0" x2="390" y2="4585.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4602.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4606.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">12</text>
+<text x="70.0" y="4606.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
+<text x="406.0" y="4606.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="4606.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - spare (D-724: ten spare of the two plugs' 24)</text>
+<path d="M30.0,4665.0 L66.0,4665.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M30.0,4665.0 L66.0,4665.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="76.0" y="4669.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<path d="M123.6,4665.0 L159.6,4665.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M123.6,4665.0 L159.6,4665.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="169.6" y="4669.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
+<path d="M217.3,4665.0 L253.3,4665.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M217.3,4665.0 L253.3,4665.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="263.3" y="4669.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLU</text>
+<path d="M310.9,4665.0 L346.9,4665.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M310.9,4665.0 L346.9,4665.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="356.9" y="4669.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
+<path d="M403.5,4665.0 L439.5,4665.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M403.5,4665.0 L439.5,4665.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
+<text x="449.5" y="4669.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRN</text>
+<path d="M499.2,4665.0 L535.2,4665.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M499.2,4665.0 L535.2,4665.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
+<text x="545.2" y="4669.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">YEL</text>
+<path d="M589.7,4665.0 L625.7,4665.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M589.7,4665.0 L625.7,4665.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
+<text x="635.7" y="4669.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PNK</text>
+<text x="30.0" y="4695.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped at the far end. A box on a wire is a resistor potted into the switch's pigtail (D-610); #12 / #16 / #20 is a circular's contact size. Generated by rx7.py diagrams - do not edit.</text>
 </svg>
