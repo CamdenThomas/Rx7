@@ -197,7 +197,7 @@ BOARDS = {
     # Y143 (D-738): the strip carries the socket alone, its six lines on six wire pads
     "cu-pocket-board": dict(sch="control-unit/cad/cu-pocket-board/cu-pocket-board.kicad_sch", strip=("J1", "J2")),
     "cur-board": dict(sch="control-unit/control-unit-remote/cad/cur-board/cur-board.kicad_sch", cur_link=("DP-CUR", "J1"),
-                       winks=("DP-CUR", "J1")),
+                       winks=("DP-CUR", "J1"), cur_io="cur_io.csv"),
 }
 
 # Symbol pin names and datasheet pin names that mean the same pin.
@@ -1369,6 +1369,39 @@ def check_plate_board(rep, nl, cfg, cavities, ribbon):
 _NET_TOKEN = re.compile(r"^\s*([+\w]+)\s+-\s")
 
 
+def check_cur_io(rep, nl, cfg):
+    """cur_io (Y108, D-753): the CUR board's two chips pin for pin. A U1 row (OUTn) or a U2 row (its TSSOP pin) with a net
+    has that net on that pin and, where it names a board part, that part on the net; a spare row's pin is unconnected."""
+    for row in read_csv(cfg["cur_io"]):
+        chip = row["chip"]
+        if chip not in nl.pins:
+            rep.bad(chip, "-", "the chip of cur_io %s" % row["id"], "no such part on the sheet")
+            continue
+        if chip == "U1":
+            hits = [num for num, (pn, _t) in nl.pins[chip].items() if pn == row["id"].split()[1]]
+            num = hits[0] if len(hits) == 1 else None
+        else:
+            num = row["pin"] if row["pin"] in nl.pins[chip] else None
+        if num is None:
+            rep.bad(chip, row["id"], "the pin cur_io names", "none")
+            continue
+        got, want = nl.net(chip, num), row["net"].strip()
+        if not want:
+            if got is None:
+                rep.ok("%s %s spare, as cur_io" % (chip, row["id"]))
+            else:
+                rep.bad(chip, row["id"], "unconnected (cur_io: spare)", bare(got))
+            continue
+        if got is None or bare(got) != want:
+            rep.bad(chip, row["id"], want, bare(got) or "unconnected")
+            continue
+        ref = row["ref"].strip()
+        if ref and ref not in {r for r, _n, _p in nl.nets.get(got, [])}:
+            rep.bad(chip, row["id"], "%s on %s" % (ref, want), "not on it")
+        else:
+            rep.ok("%s %s = %s%s" % (chip, row["id"], want, (" -> " + ref) if ref else ""))
+
+
 def check_cur_link(rep, nl, cfg, cavities):
     """The CUR board (Y71, D-604, D-615). Its I2C link: every cavity of the housing whose lands_on names a pin of
     the pigtail's pads and whose circuit starts with a net ('PNL_SDA - ...', 'GND - ...') is on that net there, each
@@ -1407,7 +1440,9 @@ def check_cur_link(rep, nl, cfg, cavities):
         val = nl.comps[ref]["value"].lower()
         if "wink" in val or "hazard" in val:
             continue
-        nets = {nl.net(ref, k) for k in nl.pins[ref]} - {None}
+        names = {pn for pn, _t in nl.pins[ref].values()}
+        led = {"K", "A"} <= names and len(names) > 2       # a lit key (SW_Push_LED): its LED's K / A are not contacts (Y109)
+        nets = {nl.net(ref, k) for k, (pn, _t) in nl.pins[ref].items() if not (led and pn in ("K", "A"))} - {None}
         gnd = {x for x in nets if bare(x) == "GND"}
         lines = nets - gnd
         if not gnd or not lines:
@@ -1574,8 +1609,9 @@ def check_hazard(rep, nl, hdr, where, hnet, frag, sw, pin_net):
         if other[0] == com and val == base:
             good_base = ref
         elif val == series:
-            sws = [r for r, _k, _p in parts_on(nl, other[0], "SW") if len(nl.pins[r]) == 2 and
-                   {nl.net(r, k) for k in nl.pins[r]} == {other[0], com}]
+            sws = [r for r, _k, _p in parts_on(nl, other[0], "SW")
+                   if len([k for k in nl.pins[r] if nl.net(r, k)]) == 2 and      # a DPDT with its second pole open counts (Y109)
+                   {nl.net(r, k) for k in nl.pins[r]} - {None} == {other[0], com}]
             if len(sws) == 1 and len(nl.nets.get(other[0], [])) == 2:
                 good_series = (ref, sws[0])
     if good_series is None:
@@ -1779,6 +1815,8 @@ def main(argv=None):
                 check_cur_link(rep, nl, cfg, cavities)
             if cfg.get("winks"):
                 check_winks(rep, nl, cfg, cavities)
+            if cfg.get("cur_io"):
+                check_cur_io(rep, nl, cfg)
             check_conventions(rep, nl, cfg)
             check_pin_tables(rep, nl, tables)
             n = len(rep.mismatches)

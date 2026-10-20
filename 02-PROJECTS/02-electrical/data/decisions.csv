@@ -3410,3 +3410,21 @@ Settled in it, each small (rows to edit, no money):
 - **The expander's pin map stands as the sheet has it.** Y112 may move any input to the pin nearest its switch by editing these rows; the sheet and cur.h follow. The mirror control's four directions are matched to the SKRH's A-D where the board turns it 45 degrees, because its directions lie on its diagonals (00-CAR SP-8285).
 
 The CU's link cavities DP-DCU-B 15-18 had the CUR left of the wheel (D-521). They now say right of the wheel, to DP-CUR's DT 12 (D-586, D-721)."
+D-754,,"The CUR board's schematic rev 2.00 to the chosen parts: one pole per wink, the SKRH turned 45 degrees with A up, TLL62AW keys on APEM's drawing, the link clamped at the pads; check.py follows the parts (Y109)",2026-10-20,standing,,,,,"**The CUR board's schematic, rev 2.00, drawn to the chosen parts from the record: its circuit is the parts list control-unit-remote/data/cur_board_parts.py, which reads cur_io and DP-CUR directly. Y71's six placeholders are replaced by the makers' parts on footprints drawn from their drawings.**
+
+The choices made in drawing it, each small (rows and drawings, nothing bought or cut that the parts rounds had not already chosen):
+- **The winks use one pole of each TL2230.** Pin 1 NC goes to K1 / K2's input, pin 2 is the common on DP-CUR 8, pin 3 NO goes through 18 k / 33 k to A8. The second pole (4-6) is left open, as D-753 has it.
+- **The hazard uses pole A's NO of the latching TL2230EEF140** through 4.7 k, with the 47 k baseline.
+- **The mirror control's four directions are matched to the SKRH's diagonals.** The part sits turned 45 degrees clockwise seen from the front (KiCad -45), so A is up, B right, C left and D down. That is the sense of ALPS's drawing (00-CAR SP-8285), to be confirmed on the bench by pressing each way.
+- **The release keys are TLL62AW.** The footprint takes APEM's drawing: switch pins on 6.5 x 4.5, and the LED's leads on the centre line 5.0 apart (00-CAR SP-8273, S-649). Which lead is the cathode (its red mark) is confirmed on the part.
+- **The link is protected at the pads.** Two TPD2E2U06 clamp the I2C pair and +5V_PNL at J1, the CU's own part, because the bus runs about a metre of harness. A 10 uF on +5V_PNL holds up the lights' PWM current at the end of 20 AWG.
+- **The screen knob is drawn as block 02.36's option (a), the PEC11R footprint,** until he answers. Y147 sets the part.
+
+**check.py follows the parts (the standing answer: when a check is wrong, fix the check and say so here).**
+- check_cur_link no longer counts a lit key's own LED pins (K, A) as switch contacts.
+- check_hazard accepts a switch with spare contacts open: two pins connected, not two pins in all.
+- A new check_cur_io holds both chips to cur_io pin for pin: a lit or read pin carries its row's net and part, and a spare pin is open.
+
+The board checks 62 / 0 mismatches and ERC 0. Every other board is unchanged (cu-carrier, cu-face-board, cu-pocket-board, du-carrier: 0 mismatches).
+
+Found while drawing it, for the CU (one unit at a time, so noted on Y105): the CU face board's TLL62 placeholder footprint puts the LED's leads beside the stem on 2.54 (±1.27, 0). APEM's drawing puts them on the centre line 5.0 apart (0, ±2.5). The face board's twelve keys need the same footprint before it is ordered."

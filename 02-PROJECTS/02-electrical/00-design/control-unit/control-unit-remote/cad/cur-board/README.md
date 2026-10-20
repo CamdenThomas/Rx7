@@ -1,6 +1,6 @@
 # CUR board — the KiCad project
 
-*Rev 2026-10-20 (sheet and board rev 1.00 - Y71: D-597, D-602, D-604, D-615; the record brought to D-721, D-722, D-751 at Y106 - the board follows at Y109 / Y112) · owns: what this KiCad project
+*Rev 2026-10-20 (sheet rev 2.00 at Y109 - D-721, D-722, D-752, D-753; board rev 1.00 until Y112) · owns: what this KiCad project
 is for and what it may claim. The CUR's design is the record: the cavities of `DP-CUR` 1-9
 (`../../../../../data/cavities.csv`), devices `DV21`, `DV24` and `DV62`, parts P156, P198, P199, P200, P204,
 P219, P226, P249, P250 and P274, and the box `CUR` (`boxes.csv`). Read `00-design/README.md` first: it is the fence.*
@@ -11,8 +11,9 @@ The Control Unit Remote's board (D-586, D-597): the controls right of the steeri
 D-602 rules - 43.11 x 32.0 mm, the screen knob over the mirror control on the wheel side, the hazard across
 the top row, the two winks, then the fuel-door and hatch keys, one 1.6 mm gap everywhere. The board is that
 face's control area, **38.11 x 27.0 mm**, its top-left corner at the face's (2.5, 2.5), so every switch sits
-on its cap's centre. It is drawn whole by `00-design/tools/cur_board_sch.py` (the sheet, the footprints) and
-`cur_board_pcb.py` (placement, freerouting, the pour): edit those, never the files here.
+on its cap's centre. Its circuit is `../../data/cur_board_parts.py`, which reads the record's `cur_io` and DP-CUR rows;
+`00-design/tools/cur_board_sch.py` draws the sheet and the footprints from it and `cur_board_pcb.py` the board:
+edit those, never the files here.
 
 Front (toward the driver, F.Cu):
 
@@ -23,18 +24,20 @@ Front (toward the driver, F.Cu):
 | `SW2` / `SW1` | the fuel-door and hatch keys, APEM TLL62 6 x 6 lit tactiles, white LED behind an emerald window (P199, D-722, D-751) | 11.1 x 7.9 caps |
 | `SW6` | the mirror control, ALPS SKRHABE010, 4-direction with push (P156, D-615, D-722) | a 7.1 mm knob in the face's 12.7 mm well |
 | `ENC1` | the screen knob, Bourns PEC09-2220F-S0012, 9 mm with push, 24 detents (P219, D-615, D-722) | the 12.7 mm knob; its bushing through the face, a nut in front |
-| `LED1`-`LED6` | 0603: the wink arrows, the mirror symbol, the screen knob's symbol, a spare - Kingbright true green, about 525 nm (D-751) - and the hazard's red triangle (APT1608SURCK); the keys' lights are in the TLL62s (P274, D-722) | their caps |
+| `LED1`, `LED2`, `LED5`-`LED7` | 0603: the wink arrows, the mirror symbol, the screen knob's symbol, a spare - Kingbright true green, about 525 nm (D-751) - and the hazard's red triangle (APT1608SURCK); the keys' lights are in the TLL62s (P274, D-722) | their caps |
 
 Back (B.Cu): `U1` IS31FL3218 (the lights, 0x54) with `C1`, `C2`, `R1`, `R2`; `U2` PCA9555PW (the keys, 0x20)
 with `C3`; `U3` AP2112K-3.3 (the expander's 3.3 V) with `C4`, `C5`; the winks' `R3` 18 k / `R4` 33 k, the
-hazard's `R5` 4.7 k / `R6` 47 k; `J1`, the pigtail's nine solder pads.
+hazard's `R5` 4.7 k / `R6` 47 k; `J1`, the pigtail's nine solder pads, with `U4` / `U5` (TPD2E2U06) clamping the
+I2C pair and +5V_PNL and `C6` 10 uF on +5V_PNL (Y109).
 
 ## What it may claim
 
 That the sheet carries exactly what the record says, cavity by cavity (`check.py`), that the board is the
 sheet (DRC with schematic parity), and that every switch is on its cap's centre on the ruled face. It may
-not claim any part yet: the parts are chosen (D-722, D-751) but the sheet and the board still carry Y71's
-**placeholder footprints** (`cur-board.pretty`), each to be redrawn from its maker's drawing (Y107, Y109, Y112; R11). Nothing right of the wheel is measured.
+claim the parts on the sheet (rev 2.00, Y109): the TL2230s, TLL62AWs and SKRH on footprints drawn from their makers'
+drawings (00-CAR SP-8273, SP-8284, SP-8285). The screen knob's encoder waits on block 02.36 (drawn as its option (a),
+the PEC11R; Y147), and `cur-board.kicad_pcb` is still Y71's until Y112 lays the board out again. Nothing right of the wheel is measured.
 
 ## The pins: J1, the pigtail (D-615)
 
@@ -56,7 +59,7 @@ about 150 mm to an inline Deutsch DT 12 key A - a DT04-12P receptacle mating the
 The winks and the hazard keep their own lines to the distribution panel because they wake the car while the CU sleeps;
 everything else rides the I²C bus (D-604).
 
-## The keys: U2, the PCA9555 (D-604)
+## The keys: U2, the PCA9555 (D-604; the map is `cur_io`'s)
 
 Every input closes to `GND`; the PCA9555's own 100 k pull-ups hold it high. Address 0x20 (A0-A2 low), VDD 3.3 V
 from `U3` so its inputs read the CU's 3.3 V bus (the pull-ups are on the CU carrier). There is no INT wire -
@@ -73,9 +76,9 @@ the link is four wires - so the CU polls it (row Y80).
 
 ## The lights: U1 and the channel map
 
-The CU firmware's map (`control-unit/firmware/cu/lights.h`), unchanged: OUT1 wink L, OUT2 wink R, OUT3 hatch,
-OUT4 fuel door, OUT6 hazard, OUT13 mirror; R_EXT 10 k = 7.6 mA a channel; SDB held high by `R2`. The knob's
-bulb symbol, lit while it turns, needs a hollow-shaft encoder or a light pipe: not drawn - confirm with the part.
+The record's `cur_io` (D-753): OUT1 / OUT2 the wink arrows, OUT3 / OUT4 the hatch and fuel-door keys' own white LEDs,
+OUT6 the hazard's red triangle, OUT13 the mirror symbol, OUT14 the screen knob's symbol (LED7, lit from beside its
+shaft through the clear knob); R_EXT 10 k = 7.6 mA a channel; SDB held high by `R2`.
 
 ## Confirm
 
