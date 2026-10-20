@@ -37,7 +37,7 @@ DRC = {"A": os.path.join(LIB, "deutsch-drc14-24pa-te", "c-drc14-24pa-f-3d.stp"),
        "B": os.path.join(LIB, "deutsch-drc14-24pb-te", "c-drc14-24pb-f-3d.stp")}
 OUTPUTS = ("cu-assembly.FCStd", "cu-assembly.step", "cu-assembly-body.step", "cu-assembly-lid.step",
            "cu-assembly-face.step", "cu-assembly-wrap.step", "cu-assembly-exploded.step")
-CASE_PARTS = ("body", "lid", "face", "wrap")
+CASE_PARTS = ("body", "lid", "face", "wrap")             # the stitching, when there is any, is in cu-assembly.step
 TOL = 0.5          # mm3: a common volume this small is a touch, not an interference
 
 
@@ -188,7 +188,7 @@ def derive(P):
     D.boot_x, D.boot_z = P["BOOT_X"], D.c_zt + 6.0
     xb, zb, yt = D.boot_x, D.boot_z, D.y_back + P["TRUNK_L"]
     D.conns = [NS(name="DP-DCU-%s" % k, X=xb + dx, Y=yt + L + 44.2, Z=zb, part="DRC14-24P%s" % k, fitted=True,
-                  row="pigtail") for k, dx, L in (("A", -14.0, P["LEG_A_L"]), ("B", 14.0, P["LEG_B_L"]))]
+                  row="pigtail") for k, dx, L in (("A", -P["LEG_DX"], P["LEG_A_L"]), ("B", P["LEG_DX"], P["LEG_B_L"]))]
     # the lid: its front edge rests on a ledge behind the face's top, its back held by two screws in the rear corners
     # (Y143: the front pair that stood between the face board and the carrier met the pockets' leads and parts)
     D.lid_pts = [(x, D.y_rear_in - 4.0) for x in (D.x0 + P["WALL"] + 3.5, D.x1 - P["WALL"] - 3.5)]
@@ -641,11 +641,12 @@ def outside(P, D, src):
     out.append(_item("pigtail boot (printed, D-719)", boot, "printed", "boot"))
     yt = y0 + P["TRUNK_L"]
     out.append(_item("pigtail trunk (sleeved, about 45 conductors)", cyl_y(xb, zb, P["TRUNK_D"] / 2.0, y0 - P["WALL"], yt), "cable", "cable"))
-    for leg, dx, L in (("A", -14.0, P["LEG_A_L"]), ("B", 14.0, P["LEG_B_L"])):
-        a = V(xb, yt, zb)
+    for leg, dx, L in (("A", -P["LEG_DX"], P["LEG_A_L"]), ("B", P["LEG_DX"], P["LEG_B_L"])):
         b = V(xb + dx, yt + L, zb)
-        d = b.sub(a)
-        out.append(_item("pigtail leg %s" % leg, Part.makeCylinder(P["LEG_D"] / 2.0, d.Length, a, d), "cable", "cable"))
+        # out of the trunk's end, across to its own line, then straight on to its receptacle - so each leg stays
+        # clear of the other's receptacle
+        pts = [V(xb, yt - 2.0, zb), V(xb + dx * 0.25, yt + 12.0, zb), V(xb + dx, yt + min(32.0, L - 8.0), zb), b]
+        out.append(_item("pigtail leg %s" % leg, tube(pts, P["LEG_D"] / 2.0), "cable", "cable"))
         rec = src.get("drc", {}).get(leg)
         if rec is not None:
             r = rec.copy()
@@ -758,14 +759,16 @@ def build_case(P, D):
         face = face.fuse(cyl_y(c.X, c.Z, P["ENC_BOSS_D"] / 2.0, FT - 0.1, c.mount).cut(cyl_y(c.X, c.Z, hr, FT - 0.2, c.mount + 0.1)))
     # the stitching (D-727): green stitches along both long edges, STITCH_IN in, raised 0.2 on the wrap
     stitches = []
-    nst = int((W - 2 * P["STITCH_IN"]) / P["STITCH_PITCH"])
-    for zline in (P["STITCH_IN"], H - P["STITCH_IN"]):
-        for i in range(nst):
-            x = P["STITCH_IN"] + i * P["STITCH_PITCH"] + 0.5
-            stitches.append(box(x, -0.15, zline - 0.25, x + P["STITCH_L"], 0.05, zline + 0.25))
-    stitch = fuse(stitches)
+    if P.get("STITCH", True):                                 # none on the CU's face (D-741)
+        nst = int((W - 2 * P["STITCH_IN"]) / P["STITCH_PITCH"])
+        for zline in (P["STITCH_IN"], H - P["STITCH_IN"]):
+            for i in range(nst):
+                x = P["STITCH_IN"] + i * P["STITCH_PITCH"] + 0.5
+                stitches.append(box(x, -0.15, zline - 0.25, x + P["STITCH_L"], 0.05, zline + 0.25))
     feats["stitches"] = len(stitches)
-    case = {"body": body, "lid": lid, "face": face, "wrap": wrap, "stitching": stitch}
+    case = {"body": body, "lid": lid, "face": face, "wrap": wrap}
+    if stitches:
+        case["stitching"] = fuse(stitches)
     return case, feats
 
 
@@ -965,7 +968,7 @@ def write_views(P, outdir, drawn, case, D):
     files = []
     for view in VIEWS:
         if view == "face":
-            shapes = [case["face"], case["wrap"], case["stitching"]] + [it["shape"] for it in drawn if it["colour"] in FACE_KINDS]
+            shapes = [case[k] for k in ("face", "wrap", "stitching") if k in case] + [it["shape"] for it in drawn if it["colour"] in FACE_KINDS]
         elif view == "top":
             shapes = [case["body"]] + [it["shape"] for it in drawn if it["kind"] != "reference"]
         else:

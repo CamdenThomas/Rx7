@@ -3192,3 +3192,10 @@ On his condition: the stereo's CarPlay / Android Auto audio is digital data on U
 Reasoning: D-738 put a USB4105 socket for each lead on the face board's back; the 3D model (Y103) found no room for a plug's body - the socket mates along the board's plane, where the case wall is 2 mm off, the floor and lid 1 mm, and a plug is thicker than the socket stands off the board.
 
 Amends D-738 (its cable socket only; the strips, the six wires and the protection at the face board's ends stand) and D-719's socket-to-socket leads. Consequences: P267 becomes a USB-C cable cut and soldered at the CU end (length to the stereo's rear port, confirm at the dash, Y104); P268's output is soldered to the face board's end, not plugged; the face board's ends carry, for each pocket, six pads to the strip and the lead's pads (VBUS, GND, CC, D+, D-, shield); the driver's lead leaves through the pigtail's boot beside the trunk; Y143 lays the strips and the face board's ends out so; the 3D model draws both leads."
+D-741,,The Control Unit's face is plain vinyl - no stitching on it,2026-10-19,standing,,,,,"**The Control Unit's face is plain black vinyl: no stitching on it. D-727's green stitching stays where D-727 put it elsewhere (the dash and the other faces) until he rules on them in their own turn.**
+
+His words (chat, 2026-10-19, reviewing the CU's 3D model in the app): ""no green stitching on this panel jusst the vynl. looks great for the most part.""
+
+Reasoning: his taste, on seeing the face drawn; a 22 mm face with a row of stitches 2 mm in from each long edge reads busy. Nothing is bought or cut differently but the thread for this face (none).
+
+Amends D-727 for the CU's face only (the ""every face"" of its title, for the CU). Consequences: the CU's 3D model draws no stitching (cu_assembly_params STITCH False), its face drawing likewise; Y103's note records it; the other units' faces are theirs to rule when each is perfected (one unit at a time)."

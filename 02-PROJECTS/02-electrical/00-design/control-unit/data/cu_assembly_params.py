@@ -106,7 +106,8 @@ TABLE = HEAD_UNIT + [
     ("FACE_PRINT_T", 3.0, "mm", "the printed face's thickness under the wrap", "a trial print"),
     ("WRAP_T", 0.6, "mm", "the vinyl wrap's thickness (D-707)", "the vinyl bought (LP20)"),
     ("FACE_R", 2.0, "mm", "the face's corner radius", "the stereo's nose radius is not published"),
-    ("STITCH_IN", 2.0, "mm", "the stitching's line in from the face's long edges (D-727)", ""),
+    ("STITCH", False, "", "stitching on the face's vinyl: none on the CU's (D-741 amends D-727)", ""),
+    ("STITCH_IN", 2.0, "mm", "the stitching's line in from the face's long edges (D-727), when STITCH", ""),
     ("STITCH_L", 2.5, "mm", "a stitch's length", "the sewing's"),
     ("STITCH_PITCH", 3.5, "mm", "stitch to stitch", "the sewing's"),
     ("SEAT_HOLE_D", 9.4, "mm", "a seat knob's hole: the PEL12S's M9 x 0.75 bushing (00-CAR SP-8271) and 0.2 a side", ""),
@@ -177,6 +178,8 @@ TABLE = HEAD_UNIT + [
      "through the pigtail's grommet) and the stereo's USB-C cable (D-740) in one sleeve", "the bundle as made"),
     ("TRUNK_L", 200.0, "mm", "the trunk behind the boot (housings DP-DCU-A)", "the mock-up at the dash (Y104)"),
     ("LEG_D", 9.0, "mm", "each leg", ""),
+    ("LEG_DX", 34.0, "mm", "each leg's end off the trunk's line, left (A) and right (B): the two 57-wide receptacles side by side "
+     "with their legs clear of each other (Y103: leg B ran through receptacle A)", "the dash (Y104)"),
     ("LEG_A_L", 50.0, "mm", "leg A to its DRC14-24PA (housings DP-DCU-A)", "Y104"),
     ("LEG_B_L", 120.0, "mm", "leg B to its DRC14-24PB", "Y104"),
     ("USB_LEAD_D", 4.5, "mm", "the Teensy's shielded USB lead (D-711)", "the lead bought"),

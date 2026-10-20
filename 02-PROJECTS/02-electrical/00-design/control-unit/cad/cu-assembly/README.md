@@ -8,11 +8,11 @@ Read `../../../README.md` first: it is the fence.*
 ## What it is
 
 The Control Unit as built: the flat 178 x 25.4 case under the stereo (D-709), its 171 x 22 face wrapped in vinyl
-with green stitching along the long edges, and everything inside it, each a **separate solid** with its own name:
+plain (no stitching, D-741), and everything inside it, each a **separate solid** with its own name:
 
 | Group | The solids |
 | --- | --- |
-| the case | `body` (floor, sides, rear wall, the carrier's four bosses, the lid's four columns, the side M5 inserts' bosses), `lid`, `face` (the printed face 0.6 under the wrap, its holes, the nut counterbores, the encoders' spacers, the two lugs on the floor), `wrap`, `stitching` |
+| the case | `body` (floor, sides, rear wall, the carrier's four bosses, the lid's two rear columns, the side M5 inserts' bosses), `lid`, `face` (the printed face 0.6 under the wrap, its holes, the nut counterbores, the encoders' spacers, the two lugs on the floor), `wrap` (no stitching on the CU, D-741) |
 | the boards | the carrier and the face board from their own STEPs (KiCad, Y102), placed as the boards are laid out |
 | bought parts | the Teensy 4.1 on its low-profile kit, the three encoders (their shafts cut, D-739) with nuts, twelve TLL62BGV switches, the 1.47 in screen and its flex, the two USB4120 sockets on their strips (the strips from their own STEP, D-738), the three mated plugs (Micro-Fit 43025 x 2, Mini-Fit 5557), the PD charger module standing at the rear right (P268), every screw and heat-set insert |
 | leads inside | the pigtail's three bundles from their plugs to the boot, the face ribbon (26-way FFC, D-737), each strip's six wires to the face board, the charger's feed from J5, the passenger's soldered lead (charger to J6) along the carrier's right edge under it, the driver's soldered USB-C cable (J5 to the boot) under the carrier, the Teensy's USB lead into the boot (D-711, D-740) |
