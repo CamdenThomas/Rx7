@@ -361,6 +361,7 @@ typedef struct {
     uint8_t  lambda_raw;     /* 0x603/2, 0.0078125 lambda      */
     uint16_t batt_raw;       /* 0x604/2-3, 0.027 V             */
     uint16_t err;            /* 0x604/4-5                      */
+    uint8_t  gear;           /* 0x604/0, 0 neutral (D-750)     */
     uint32_t seen_ms[5];     /* streams 0-4, when last seen    */
     uint8_t  ever;           /* bit n: stream n seen since boot */
 } ecu_t;
@@ -376,7 +377,7 @@ static inline int ecu_on_frame(ecu_t *e, uint32_t id, const uint8_t *d, uint8_t 
     case 0: e->rpm = ecu_u16(d); break;
     case 2: e->speed_kph = ecu_u16(d); e->oil_temp_c = d[3]; e->oil_bar16 = d[4]; e->water_c = (int16_t)ecu_u16(d + 6); break;
     case 3: e->lambda_raw = d[2]; break;
-    case 4: e->batt_raw = ecu_u16(d + 2); e->err = ecu_u16(d + 4); break;
+    case 4: e->gear = d[0]; e->batt_raw = ecu_u16(d + 2); e->err = ecu_u16(d + 4); break;
     default: break;
     }
     e->seen_ms[n] = now_ms;

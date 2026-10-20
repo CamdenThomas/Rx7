@@ -28,11 +28,12 @@
 /* Bump on every change that alters behaviour; log it in bringup_log and tag the
  * commit. Printed over serial at boot. ICU_FW_NUM is the same version for the link's
  * INFO record (LL03): major*10000 + minor*100 + patch. */
-#define ICU_FW_VERSION "0.9.0-dev"   /* Y120 (D-744, D-745; engine D-723): the EMU Black's stream read (rpm, water, oil, speed, lambda as AFR), the kit's backlight on BL_PWM / BL_ON with a thermal step, the AEM's 0x180 gone */
+#define ICU_FW_VERSION "0.10.0-dev"  /* D-750, D-751: the drive page redrawn - anti-aliased on a palette, Inter, every gauge warning in place, the 2 x 2 grid; the BP's oil-pressure rule */
+/* 0.9.0-dev: Y120 (D-744, D-745; engine D-723): the EMU Black's stream read (rpm, water, oil, speed, lambda as AFR), the kit's backlight on BL_PWM / BL_ON with a thermal step, the AEM's 0x180 gone */
 /* 0.8.0-dev: D-580 (F-020): the screen knob over 0x400 - pages by its count, its level in the backlight, pairing on a 3 s hold; pin 25 not read */
 /* 0.7.0-dev: D-577 (F-019): the backlight follows the dash - IC14 on A7, the level from 0x300 byte 6 */
 /* 0.6.0-dev: the log link: the card's three logs, Serial2 at 921600, the file side of log_link (BT3) */
-#define ICU_FW_NUM     900
+#define ICU_FW_NUM     1000
 
 #include <SD.h>
 #include "cluster_core.h"
@@ -185,6 +186,7 @@ static void ecu_service(uint32_t now) {
     state.oilTempC = g_ecu.oil_temp_c;              state.sOilT = s2;
     state.oilPressCbar = ecu_oil_cbar(g_ecu.oil_bar16); state.sOilP = s2;
     state.afrX10 = ecu_afr_x10(g_ecu.lambda_raw);
+    state.gear = g_ecu.gear;                        state.sGear = ecu_fresh(&g_ecu, 4, now) ? SENSOR_OK : SENSOR_STALE;
     int ls = ecu_lambda_state(&g_ecu, now);
     state.sAfr = ls == 0 ? SENSOR_OK : ls == 1 ? SENSOR_RANGE : SENSOR_STALE;
 }
@@ -287,13 +289,17 @@ void setup() {
         }
     }
     Serial.print("PSRAM: "); Serial.print(external_psram_size); Serial.println(" MB");
-    memset(&fb, 0, sizeof(fb));             /* EXTMEM is not auto-cleared */
+    memset((void *)&fb, 0, sizeof(fb));     /* EXTMEM is not auto-cleared */
 
     Serial.print("framebuffer bytes: ");
     Serial.println((uint32_t)sizeof(fb.buf));
 
-    if (display.init(SCR_W, SCR_H))
+    if (display.init(SCR_W, SCR_H)) {
+        uint16_t pal[256];                   /* D-750: the palette the framebuffer's bytes index */
+        for (int i = 0; i < 256; i++) pal[i] = du_palette_565((uint8_t)i);
+        display.writePalette(pal);
         Serial.println("BT817: up, scanout running");
+    }
     else
         Serial.println("BT817: no answer on SPI — running headless");
 
@@ -405,6 +411,9 @@ void loop() {
         state.speed = rpm / 62;
         state.afrX10 = 120 + (rpm % 300) / 10;
     }
+
+    state.odoX10 = odo_x10();                /* the odometer and the trip (D-750's grid) */
+    state.tripX10 = tracker.trip.distanceX10;
 
     fb.clearDirty();
     uint32_t t0 = micros();

@@ -53,10 +53,7 @@ static bool     running = true;
 
 static void paletteInit() {
     for (int i = 0; i < 256; i++) {
-        uint8_t r = (uint8_t)(((i >> 5) & 7) * 255 / 7);
-        uint8_t g = (uint8_t)(((i >> 2) & 7) * 255 / 7);
-        uint8_t b = (uint8_t)(( i       & 3) * 255 / 3);
-        pal[i] = (uint32_t)((r << 16) | (g << 8) | b);
+        pal[i] = du_palette_rgb((uint8_t)i);   /* the palette the BT817 is given (D-750) */
     }
 }
 
@@ -132,6 +129,10 @@ int main(int, char **) {
     st.rpm = 900;  st.speed = 100;  st.waterC = 88;
     st.oilPressCbar = 450;         st.oilTempC = 95;
     st.fuelPct = 72;               st.voltsX10 = 142;
+    st.afrX10 = 147;
+    st.gear = 3;  st.sGear = SENSOR_OK;
+    st.battPct = 86;  st.sBatt = SENSOR_OK;
+    st.odoX10 = 1284562;  st.tripX10 = 2384;
 
     cluster.layout();
 

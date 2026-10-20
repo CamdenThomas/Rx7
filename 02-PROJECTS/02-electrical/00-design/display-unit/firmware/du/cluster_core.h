@@ -23,6 +23,8 @@
 #include <stdint.h>
 #include <string.h>
 #include <math.h>
+#include "du_gfx.h"
+#include "warn_bands.h"
 
 /* ================= geometry =================
  * 12.3-inch bar panel (D-193): 1280 x 480. At 8bpp the framebuffer is
@@ -35,31 +37,18 @@ static const int TILE   = 16;                       /* dirty granularity */
 static const int TILES_X = SCR_W / TILE;            /* 80 */
 static const int TILES_Y = SCR_H / TILE;            /* 30 */
 
-/* ================= palette, RGB332 =================
- * Format is RRRGGGBB: 8 red levels, 8 green, only 4 blue.
- *
- * EMERALD. What separates emerald from plain green is a touch of blue.
- * With 2 blue bits the only usable step is b=1 (85), so the lit tones carry
- * it and the dark tones drop to b=0 - at low luminance a fixed 85 blue
- * dominates and the hue turns teal.
- *
- * ONE LIT SHADE. Labels, bar segments, digits and the G dot are all the
- * same emerald. Nothing is emphasised by being lighter.
- *
- *   0x11  ->  RGB(  0, 145,  85)  #009155   EVERYTHING LIT
- *   0x04  ->  RGB(  0,  36,   0)  #002400   unlit / trough
- *
- * Green levels available: 0, 36, 72, 109, 145, 182, 218, 255.
- * Lit sits at 145, unlit at 36 - a 4:1 ratio, so an unlit segment reads as
- * off rather than as a dim reading. */
+/* ================= palette (D-750) =================
+ * One byte a pixel, an index into du_gfx.h's palette: sixteen inks of sixteen levels (index = ink << 4 | level).
+ * The names the pages have always used are entries in it: everything lit is the one green, its empty track the
+ * trough, a fault the warning fade's amber or red. */
 static const uint8_t C_BLACK  = 0x00;
-static const uint8_t C_GRID   = 0x04;
-static const uint8_t C_DIM    = 0x04;   /* unlit segments, off icons */
-static const uint8_t C_MID    = 0x11;   /* labels                    */
-static const uint8_t C_GREEN  = 0x11;   /* == C_MID                  */
-static const uint8_t C_BRIGHT = 0x11;   /* == C_MID                  */
-static const uint8_t C_RED    = 0xE0;   /* redline, warning          */
-static const uint8_t C_AMBER  = 0xF4;   /* sensor fault              */
+static const uint8_t C_GRID   = (INK_GRID   << 4) | 15;
+static const uint8_t C_DIM    = (INK_TROUGH << 4) | 15;   /* unlit segments, off icons */
+static const uint8_t C_MID    = (INK_G      << 4) | 15;   /* labels                    */
+static const uint8_t C_GREEN  = (INK_G      << 4) | 15;   /* == C_MID                  */
+static const uint8_t C_BRIGHT = (INK_G      << 4) | 15;   /* == C_MID                  */
+static const uint8_t C_RED    = (INK_W5     << 4) | 15;   /* redline, warning          */
+static const uint8_t C_AMBER  = (INK_W2     << 4) | 15;   /* sensor fault              */
 
 /* ================= sensor status =================
  * A missing sensor must NEVER render as a real zero. */
@@ -113,6 +102,16 @@ struct VehicleState {
 
     bool wOil = false, wTemp = false, wBatt = false;
     bool wBrake = false, wFuel = false;
+
+    /* the drive page's own (D-750) */
+    int gear = 0;             /* the ECU's 0x604/0: 0 neutral                       */
+    SensorStatus sGear  = SENSOR_STALE;
+    int battPct = 0;          /* the pack's state of charge, 0x222 - no source yet  */
+    SensorStatus sBatt  = SENSOR_STALE;
+    uint32_t odoX10 = 0;      /* miles, tenths                                      */
+    uint32_t tripX10 = 0;
+    bool turnL = false, turnR = false, highBeam = false;   /* the tell-tales, as lit now */
+    bool charge = false;      /* the charge lamp line (IC05): the volts gauge goes red    */
 
     /* PMU channel telemetry */
     uint16_t chCurrent[PMU_CHANNELS] = {0};   /* 0.01 A */
@@ -664,6 +663,197 @@ public:
     }
 };
 
+/* ================= the drive page's pieces (D-750) =================
+ * Each remembers what it last drew and redraws only its own box when that changes, so a frame pushes little. */
+
+/* thousands with a space ("4 250"), tenths with a point ("14.7") */
+inline void fmtInt(char *o, long v) {
+    char t[16]; int n = 0; bool neg = v < 0; if (neg) v = -v;
+    do { if (n && n % 4 == 3) t[n++] = ' '; t[n++] = (char)('0' + v % 10); v /= 10; } while (v);
+    int k = 0; if (neg) o[k++] = '-';
+    while (n) o[k++] = t[--n];
+    o[k] = 0;
+}
+inline void fmtX10(char *o, long v) {
+    bool neg = v < 0; if (neg) v = -v;
+    char w[16]; fmtInt(w, v / 10);
+    snprintf(o, 20, "%s%s.%ld", neg ? "-" : "", w, v % 10);
+}
+
+/* A line of up to three runs of text (a figure and its unit), anchored left, centre or right on its baseline. */
+struct TextLine {
+    enum { LEFT, CENTRE, RIGHT };
+    struct Run { const du_font_t *f; char s[24]; uint8_t ink; int spacing; int gap; };
+    int x = 0, y = 0, align = LEFT;
+    Run run[3]; int n = 0;
+    int bx0 = 0, by0 = 0, bx1 = -1, by1 = -1;      /* what it last covered */
+    char key[96] = "";                              /* its last content, inks included */
+
+    void place(int x_, int y_, int a) { x = x_; y = y_; align = a; }
+    void begin() { n = 0; }
+    void add(const du_font_t &f, const char *s, uint8_t ink, int gap = 0, int spacing = 0) {
+        if (n >= 3) return;
+        Run &r = run[n++]; r.f = &f; size_t k = strlen(s); if (k > sizeof r.s - 1) k = sizeof r.s - 1; memcpy(r.s, s, k); r.s[k] = 0;
+        r.ink = ink; r.gap = gap; r.spacing = spacing;
+    }
+    int width() const {
+        int w = 0;
+        for (int i = 0; i < n; i++) w += Gfx::width(*run[i].f, run[i].s, run[i].spacing) + (i ? run[i].gap : 0);
+        return w;
+    }
+    /* draw if it changed; true when it did */
+    template <class FB> bool draw(FB &fb, const Gfx &g, bool force = false) {
+        char k[96]; int p = 0;
+        for (int i = 0; i < n && p < 90; i++) p += snprintf(k + p, sizeof k - p, "%s|%d|", run[i].s, run[i].ink);
+        k[p] = 0;
+        if (!force && !strcmp(k, key)) return false;
+        strcpy(key, k);
+        if (bx1 >= bx0) fb.fillRect(bx0, by0, bx1 - bx0 + 1, by1 - by0 + 1, 0);
+        int w = width(), x0 = align == LEFT ? x : align == CENTRE ? x - w / 2 : x - w;
+        int top = 0, bot = 0;                      /* the glyphs' own reach above and below the baseline */
+        for (int i = 0; i < n; i++) Gfx::extent(*run[i].f, run[i].s, top, bot);
+        int pen = x0;
+        for (int i = 0; i < n; i++) { if (i) pen += run[i].gap; pen = g.text(fb, *run[i].f, pen, y, run[i].s, run[i].ink, run[i].spacing); }
+        bx0 = x0 - 2; bx1 = x0 + w + 2; by0 = y - top - 1; by1 = y + bot + 1;
+        if (bx1 <= bx0 + 4 || top + bot == 0) { bx0 = 0; bx1 = -1; }      /* nothing drawn */
+        return true;
+    }
+};
+
+/* A gauge: its label, its figure and unit, its rounded bar - every part in the gauge's ink (green, or the warning
+ * fade's when its reading is abnormal, D-750). */
+struct Gauge {
+    TextLine label, value;
+    float bx = 0, by = 0, bw = 0, bh = 0;
+    int lastFill = -1; uint8_t lastInk = 0xFF;
+    template <class FB> void draw(FB &fb, const Gfx &g, const char *lab, const char *val, const char *unit, float frac,
+                                  float sev, bool valid, bool force) {
+        uint8_t ink = valid ? warn_ink(sev) : INK_G;
+        label.begin(); label.add(FONT_LAB18, lab, valid && sev > 0 ? ink : INK_GD, 0, 1); label.draw(fb, g, force);
+        value.begin();
+        value.add(FONT_VAL30, valid ? val : "- -", valid ? ink : INK_GD);
+        value.add(FONT_UNIT15, unit, valid && sev > 0 ? ink : INK_GD, 5);
+        value.draw(fb, g, force);
+        if (frac < 0) frac = 0; if (frac > 1) frac = 1;
+        int fill = valid ? (int)(frac * bw + 0.5f) : 0;
+        if (!force && fill == lastFill && ink == lastInk) return;
+        lastFill = fill; lastInk = ink;
+        fb.fillRect((int)bx - 1, (int)by - 1, (int)bw + 3, (int)bh + 3, 0);
+        g.roundRect(fb, bx, by, bw, bh, bh / 2, INK_TROUGH);
+        if (fill >= (int)bh) g.roundRect(fb, bx, by, (float)fill, bh, bh / 2, ink);
+    }
+};
+
+/* The tach: a shallow arc across the top. Its track, the redline's zone, the fill to the rpm - green, fading yellow
+ * through orange to red from du_warn_rpm's first band to the redline. Redrawn only between the old fill's end and
+ * the new's. */
+struct Tach {
+    float cx = 640, cy = 0, R = 0, a0 = 0, hw = 10;
+    int lastRpm = -1;
+    static const int MAXR = 8000;
+    void place(float half, float sag, float y0, float width) {
+        R = (half * half + sag * sag) / (2 * sag); cy = y0 + R; a0 = asinf(half / R); hw = width / 2;
+    }
+    void at(float f, float r, float &x, float &y) const { float a = -a0 + 2 * a0 * f; x = cx + r * sinf(a); y = cy - r * cosf(a); }
+    float fracAtX(float x) const { float a = asinf((x - cx) / R); return (a + a0) / (2 * a0); }
+    /* the distance from a point to a band of the arc from f0 to f1 (round ends), less the half width */
+    float bandDist(float px, float py, float f0, float f1) const {
+        float dx = px - cx, dy = cy - py, d = sqrtf(dx * dx + dy * dy), a = atan2f(dx, dy);
+        float fa = (a + a0) / (2 * a0);
+        if (fa >= f0 && fa <= f1) return fabsf(d - R) - hw;
+        float ex, ey; at(fa < f0 ? f0 : f1, R, ex, ey);
+        return sqrtf((px - ex) * (px - ex) + (py - ey) * (py - ey)) - hw;
+    }
+    static uint8_t inkAt(float f) {
+        float rpm = f * MAXR;
+        return warn_ink(warn_sev(rpm, DU_WARN_RPM_1, DU_WARN_RPM_2, DU_WARN_RPM_3, false));
+    }
+    template <class FB> void drawStatic(FB &fb, const Gfx &g, int W) {
+        for (int k = 0; k <= 16; k++) {
+            float f = k / 16.0f, x0, y0, x1, y1;
+            at(f, R - hw - 5, x0, y0); at(f, R - hw - ((k & 1) ? 9.5f : 14.0f), x1, y1);
+            g.line(fb, x0, y0, x1, y1, (k & 1) ? 1.3f : 2.0f, k >= 14 ? INK_TICKRED : INK_GRID);
+            if (!(k & 1)) {
+                float tx, ty; at(f, R - hw - 28, tx, ty);
+                char s[2] = { (char)('0' + k / 2), 0 };
+                int w = Gfx::width(FONT_TICK16, s);
+                g.text(fb, FONT_TICK16, (int)(tx - w / 2.0f), (int)(ty + 6), s, k >= 14 ? INK_TICKRED : INK_GD);
+            }
+        }
+        (void)W;
+        lastRpm = -1;
+    }
+    /* the band's pixels between x0 and x1 */
+    template <class FB> void band(FB &fb, int x0, int x1, float fFill, int W, int H, int TILE_) {
+        float xa, ya, xb, yb; at(0, R, xa, ya); at(1, R, xb, yb);
+        if (x0 < (int)(xa - hw - 2)) x0 = (int)(xa - hw - 2);
+        if (x1 > (int)(xb + hw + 2)) x1 = (int)(xb + hw + 2);
+        for (int x = x0; x <= x1; x++) {
+            float fx = x + 0.5f; if (fx < cx - R) continue;
+            float yc = cy - sqrtf(R * R - (fx - cx) * (fx - cx));
+            for (int y = (int)(yc - hw - 3); y <= (int)(yc + hw + 3); y++) {
+                if (x < 0 || y < 0 || x >= W || y >= H) continue;
+                float py = y + 0.5f;
+                uint8_t lt = cov_level(bandDist(fx, py, 0, 1));
+                uint8_t lf = fFill > 0.002f ? cov_level(bandDist(fx, py, 0, fFill)) : 0;
+                float fa = fracAtX(fx);
+                uint8_t v;
+                if (lf && lf >= lt) v = px_idx(inkAt(fa), lf);
+                else if (lt) v = px_idx(fa >= 7.0f / 8 ? INK_REDZONE : INK_TROUGH, lt);
+                else v = 0;
+                if (fb.buf[y * W + x] != v) { fb.buf[y * W + x] = v; fb.pixelsWritten++; fb.markTile(x / TILE_, y / TILE_); }
+            }
+        }
+    }
+    template <class FB> void draw(FB &fb, int rpm, bool valid, int W, int H, int TILE_, bool force) {
+        if (!valid) rpm = 0;
+        if (rpm < 0) rpm = 0; if (rpm > MAXR) rpm = MAXR;
+        if (!force && rpm == lastRpm) return;
+        float f0 = lastRpm < 0 ? 1.0f : (float)lastRpm / MAXR, f1 = (float)rpm / MAXR;
+        float xa, ya, xb, yb; at(f0 < f1 ? f0 : f1, R, xa, ya); at(f0 < f1 ? f1 : f0, R, xb, yb);
+        if (force || lastRpm < 0) { at(0, R, xa, ya); at(1, R, xb, yb); }
+        band(fb, (int)(xa - hw - 3), (int)(xb + hw + 3), f1, W, H, TILE_);
+        lastRpm = rpm;
+    }
+};
+
+/* The G meter: rings, the cross, the dot and its fading trail (the last few positions). */
+struct GMeter2 {
+    float cx = 0, cy = 0, r = 100;
+    static const int TRAIL = 10;
+    float tx[TRAIL] = {}, ty[TRAIL] = {}; int nt = 0;
+    int lastX = -9999, lastY = -9999;
+    template <class FB> void rings(FB &fb, const Gfx &g) {
+        g.disc(fb, cx, cy, r, INK_BOX);
+        g.ring(fb, cx, cy, r, 1.4f, INK_GRID);
+        g.ring(fb, cx, cy, r * 2 / 3, 1.0f, INK_GRID);
+        g.ring(fb, cx, cy, r / 3, 1.0f, INK_GRID);
+        g.line(fb, cx - r, cy, cx + r, cy, 1.0f, INK_GRID);
+        g.line(fb, cx, cy - r, cx, cy + r, 1.0f, INK_GRID);
+    }
+    template <class FB> void draw(FB &fb, const Gfx &g, int lat, int lon, bool valid, bool force) {
+        if (!valid) { lat = 0; lon = 0; }
+        if (lat > 100) lat = 100; if (lat < -100) lat = -100;     /* full scale is the ring */
+        if (lon > 100) lon = 100; if (lon < -100) lon = -100;
+        float x = cx + lat * (r - 8) / 100.0f, y = cy - lon * (r - 8) / 100.0f;
+        int ix = (int)x, iy = (int)y;
+        if (!force && ix == lastX && iy == lastY) return;
+        lastX = ix; lastY = iy;
+        for (int i = TRAIL - 1; i > 0; i--) { tx[i] = tx[i - 1]; ty[i] = ty[i - 1]; }
+        tx[0] = x; ty[0] = y; if (nt < TRAIL) nt++;
+        fb.fillRect((int)(cx - r - 2), (int)(cy - r - 2), (int)(2 * r + 5), (int)(2 * r + 5), 0);
+        rings(fb, g);
+        for (int i = nt - 1; i >= 1; i--) g.disc(fb, tx[i], ty[i], 3.0f, INK_GDARK, (uint8_t)(15 - i * 14 / TRAIL));
+        g.disc(fb, x, y, 7.3f, valid ? INK_G : INK_GRID);
+    }
+};
+
+/* the turn arrows and the high-beam mark: lit, or their dim off ink */
+inline void arrowPts(float *p, float x, float y, int dir) {         /* the concept's arrow, a third smaller */
+    const float a[14] = { 0, 0, 21.3f, -14.7f, 21.3f, -6, 40, -6, 40, 6, 21.3f, 6, 21.3f, 14.7f };
+    for (int i = 0; i < 7; i++) { p[2 * i] = x + dir * a[2 * i]; p[2 * i + 1] = y + a[2 * i + 1]; }
+}
+
 /* ================= pages ================= */
 enum Page : uint8_t { PAGE_DRIVE = 0, PAGE_DIAG, PAGE_TRIP, PAGE_COUNT };
 
@@ -680,244 +870,176 @@ static const char *CH_NAME[PMU_CHANNELS] = {
 /* ================= the cluster ================= */
 class Cluster {
 public:
-    SegBar        rpmBar, water, oilP, oilT, fuel, volts, afr;
-    DigitField<4> rpmNum;
-    DigitField<3> speedNum;
-    DigitField<3> waterNum, oilPNum, oilTNum, fuelNum, voltsNum, afrNum;
-    WarnIcon      wOil, wTemp, wBatt, wBrake, wFuel;
-    GMeter        gmeter;
-    Compass       compass;
-    Incline       incline;
-    DigitField<2> gNum;
+    /* The layout (D-750): the concept at 1920 x 720 over 1.5. Three columns, their centres 420 apart, under the
+     * tach's band, scaled to fill it (his word: "scale things to be latger beloow the tack"); the left's heading, the
+     * middle's rpm and the right's first gauge share the band's first line; the G figure, the grid's foot and the last
+     * gauge's bar its last. */
+    static const int LX = 255, CX = 640, RX = 1025;
+    static const int TOP = 144, BOT = 462;
+    Gfx gfx { SCR_W, SCR_H, TILE };
+    Tach tach;
+    GMeter2 gm;
+    TextLine speed, mph, rpmLine, heading, pitch, gLine, gearLine, afrLine, odo, trip, brake;
+    Gauge gauges[6];
+    struct { bool l = false, r = false, hb = false, init = false; } tt;
+    uint8_t frame = 0;
 
-    /* Contiguous segments - gap 0. 80 x 14 = 1120, from 80 -> 1200. */
-    static const int RPM_N   = 80;
-    static const int RPM_RED = 66;                  /* 7000 of 8500 */
-    static const int RPM_X   = 80,  RPM_Y = 38;
-    static const int RPM_SW  = 14,  RPM_SH = 28, RPM_GAP = 0;
-    static const int RPM_PITCH = RPM_SW + RPM_GAP;
-    static const int RPM_SPAN  = RPM_N * RPM_PITCH;
-
-    /* Right column, one axis per element. Everything centres on these.
-     *
-     *   [icon]      VALUE      UNIT      [============------]
-     *    858         932        984        1012 .......... 1222
-     */
-    static const int BAR_ICON_X = 858;                 /* icon left edge   */
-    static const int BAR_VAL_CX = 932;                 /* value centre     */
-    static const int BAR_UNIT_CX = 984;                /* unit centre      */
-    static const int BAR_X = 1012, BAR_Y = 120, BAR_STEP = 48;   /* six rows since Y120: the wideband's joined them */
-    static const int BAR_ROWS = 6;
-    static const int BAR_N = 14,  BAR_SW = 15, BAR_SH = 26, BAR_GAP = 0;
-
-    static const int VAL_W = 14, VAL_H = 22, VAL_GAP = 4, VAL_T = 4;
-    static const int VAL_SPAN = 3*VAL_W + 2*VAL_GAP;   /* 50 */
-
-    /* Centre - speed. 3 digits span 212, centred on 640 -> 534..746. */
-    static const int SPD_CX = 640, SPD_Y = 168;
-    static const int SPD_W = 62,  SPD_H = 132, SPD_GAP = 13, SPD_T = 13;
-
-    /* Left column: THREE items. The G value is the circle's LABEL, not a
-     * fourth item - it stays tucked under the graph and the group spaces
-     * as one.
-     *
-     * Margins and gaps are proportional: roughly 45 above, 42 between,
-     * 54 below. Previously the gaps were 74 with only 15 above, which made
-     * the column look crammed against the tach and floating at the bottom.
-     *
-     *   margin    45   (tach numerals end at 97)
-     *   compass   30   142..172
-     *      gap    42
-     *   pitch     32   214..246
-     *      gap    42
-     *   G group  138   288..426
-     *       circle    288..388   (centre 338)
-     *       label gap   8
-     *       value      396..426
-     *   margin    54
-     */
-    static const int LCOL_CX  = 120;
-    static const int LCOL_TOP = 142;
-    static const int LCOL_GAP = 42;
-    static const int G_LBL_GAP = 8;
-
-    static const int CMP_H   = 30;
-    static const int CMP_TOP = LCOL_TOP;
-    static const int CMP_CY  = CMP_TOP + CMP_H/2;                    /* 127 */
-
-    static const int PIT_H   = 32;
-    static const int PIT_TOP = CMP_TOP + CMP_H + LCOL_GAP;           /* 216 */
-    static const int PIT_CY  = PIT_TOP + PIT_H/2;                    /* 232 */
-
-    static const int G_R     = 50;
-    static const int G_TOP   = PIT_TOP + PIT_H + LCOL_GAP;           /* 322 */
-    static const int G_CX    = LCOL_CX;
-    static const int G_CY    = G_TOP + G_R;                          /* 372 */
-
-    static const int GNUM_H   = 30;
-    static const int GNUM_TOP = G_TOP + 2*G_R + G_LBL_GAP;           /* 430 */
-    static const int GNUM_CY  = GNUM_TOP + GNUM_H/2;                 /* 445 */
-
-    static const int WARN_Y = 410, WARN_X = 440;
-    static const int WARN_STEP = 92, WARN_SCALE = 2;
-
-    /* One row. Every element shares the row's vertical centre line. */
-    void row(SegBar &b, DigitField<3> &n, int i, int dpAfter) {
-        int y = BAR_Y + i*BAR_STEP;
-        int cy = y + BAR_SH/2;                       /* the row's axis */
-
-        b.place(BAR_X, y, BAR_N, BAR_SW, BAR_SH, BAR_GAP);
-        n.place(BAR_VAL_CX - VAL_SPAN/2, cy - VAL_H/2,
-                VAL_W, VAL_H, VAL_GAP, VAL_T);
-        n.blankLeading = (dpAfter < 0);
-        if (dpAfter >= 0) n.setDecimal(dpAfter);
-        n.setCentre(BAR_VAL_CX);
-    }
+    /* where the gauges' rows fall: the first label on TOP + 2, the last bar's foot on BOT + 5 */
+    static float rowY(int k) { return TOP + k * ((BOT + 8 - 23.0f - TOP) / 5.0f); }   /* the last bar's foot at BOT + 8 */
+    /* the grid's boxes: 153 x 40, 13 apart across and 11 down, the lower row's foot just under the band's last line */
+    static constexpr float BOX_W = 180.0f, BOX_H = 52.0f, BOX_GX = 14.0f, BOX_GY = 12.0f;
+    static float boxX(int k) { return (k % 2) ? CX + BOX_GX / 2 : CX - BOX_GX / 2 - BOX_W; }
+    static float boxY(int k) { return (BOT + 8.0f) - 2 * BOX_H - BOX_GY + (k / 2) * (BOX_H + BOX_GY); }
 
     void layout() {
-        rpmBar.place(RPM_X, RPM_Y, RPM_N, RPM_SW, RPM_SH, RPM_GAP);
-        rpmBar.redFrom = RPM_RED;
-        rpmNum.place(RPM_X + RPM_SPAN - 160, 8, 16, 24, 5, 4);
-
-        speedNum.place(SPD_CX - 110, SPD_Y, SPD_W, SPD_H, SPD_GAP, SPD_T);
-        speedNum.setCentre(SPD_CX);
-
-        row(water, waterNum, 0, -1);      /* 190  F   */
-        row(oilP,  oilPNum,  1, -1);      /*  63  PSI */
-        row(oilT,  oilTNum,  2, -1);      /* 203  F   */
-        row(fuel,  fuelNum,  3, -1);      /*  72  %   */
-        row(volts, voltsNum, 4,  1);      /* 14.2 V   */
-        row(afr,   afrNum,   5,  1);      /* 14.7 AFR - where the AEM gauge's figure was (engine D-723) */
-
-        /* HDG:  042  NE  */
-        compass.place(LCOL_CX - 59, CMP_TOP, 20, CMP_H, 5, 5,
-                      LCOL_CX + 40, CMP_CY - 10, 3, 44);
-        compass.deg.setCentre(LCOL_CX - 26);
-
-        /* PITCH:  [ramp] -12 */
-        incline.place(LCOL_CX + 4, PIT_TOP - 1, 20, CMP_H, 5, 5,
-                      LCOL_CX - 16, PIT_CY - 5, 14, 8);
-        incline.num.setCentre(LCOL_CX + 29);
-
-        gmeter.place(G_CX, G_CY, G_R);
-        gNum.place(LCOL_CX - 40, GNUM_TOP, 22, GNUM_H, 6, 5);
-        gNum.blankLeading = false;
-        gNum.setDecimal(0);
-        gNum.setCentre(LCOL_CX - 12);
-
-        const Icon *ic[5] = { &ICON_OIL, &ICON_TEMP, &ICON_BATT,
-                              &ICON_BRAKE, &ICON_FUEL };
-        WarnIcon *w[5] = { &wOil, &wTemp, &wBatt, &wBrake, &wFuel };
-        for (int i = 0; i < 5; i++)
-            w[i]->place(ic[i], WARN_X + i*WARN_STEP, WARN_Y, WARN_SCALE);
+        tach.cx = CX; tach.place(520.0f, 36.7f, 29.3f, 20.0f);
+        gm.cx = LX; gm.cy = (TOP + BOT) / 2.0f - 4.0f; gm.r = 126;
+        rpmLine.place(CX, TOP, TextLine::CENTRE);
+        speed.place(CX, TOP + 145, TextLine::CENTRE);
+        mph.place(CX, TOP + 172, TextLine::CENTRE);
+        /* the 2 x 2 grid of boxed figures under the speed (his word): GEAR | AFR over ODO | TRIP */
+        TextLine *cell[4] = { &gearLine, &afrLine, &odo, &trip };
+        for (int k = 0; k < 4; k++) cell[k]->place((int)(boxX(k) + BOX_W / 2), (int)(boxY(k) + BOX_H / 2 + 9.5f), TextLine::CENTRE);
+        brake.place(CX - 150, TOP, TextLine::RIGHT);
+        heading.place(LX + 12, TOP, TextLine::RIGHT);
+        pitch.place(LX + 58, TOP, TextLine::LEFT);
+        gLine.place(LX, BOT, TextLine::CENTRE);
+        for (int k = 0; k < 6; k++) {
+            float y = rowY(k);
+            gauges[k].label.place(RX - 150, (int)y, TextLine::LEFT);
+            gauges[k].value.place(RX + 150, (int)(y + 2), TextLine::RIGHT);
+            gauges[k].bx = RX - 150.0f; gauges[k].by = y + 11.0f; gauges[k].bw = 300.0f; gauges[k].bh = 12.0f;
+        }
     }
 
-    /* Drawn ONCE at boot. Free forever after. Be as intricate as you like. */
+    /* Drawn once a page change: the tach's ticks and figures, MPH, the gear / AFR panels, the G meter's rings. */
     void drawStatic(Framebuffer &fb, bool grid = true) {
+        (void)grid;
         fb.clearAll(C_BLACK);
-
-        if (grid) {
-            for (int x = 0; x < SCR_W; x += 40) fb.fillRect(x, 0, 1, SCR_H, C_GRID);
-            for (int y = 0; y < SCR_H; y += 40) fb.fillRect(0, y, SCR_W, 1, C_GRID);
+        tach.drawStatic(fb, gfx, SCR_W);
+        mph.begin(); mph.add(FONT_MPH20, "MPH", INK_GD, 0, 6); mph.draw(fb, gfx, true);
+        for (int k = 0; k < 4; k++) {
+            gfx.roundRect(fb, boxX(k), boxY(k), BOX_W, BOX_H, 9.3f, INK_BOXLINE);
+            gfx.roundRect(fb, boxX(k) + 1, boxY(k) + 1, BOX_W - 2, BOX_H - 2, 8.3f, INK_BOX);
         }
-
-        /* drafting corner brackets */
-        const int B = 18, T = 2;
-        fb.fillRect(10, 10, B, T, C_MID);            fb.fillRect(10, 10, T, B, C_MID);
-        fb.fillRect(SCR_W-10-B, 10, B, T, C_MID);    fb.fillRect(SCR_W-10-T, 10, T, B, C_MID);
-        fb.fillRect(10, SCR_H-10-T, B, T, C_MID);    fb.fillRect(10, SCR_H-10-B, T, B, C_MID);
-        fb.fillRect(SCR_W-10-B, SCR_H-10-T, B, T, C_MID);
-        fb.fillRect(SCR_W-10-T, SCR_H-10-B, T, B, C_MID);
-
-        /* rpm scale */
-        for (int k = 0; k <= 8; k++) {
-            int x = RPM_X + (k * RPM_SPAN) / 8;
-            uint8_t c = (k >= 7) ? C_RED : C_MID;
-            fb.fillRect(x, RPM_Y + RPM_SH + 4, 2, 9, c);
-            char s[2] = { (char)('0' + k), 0 };
-            drawText(fb, s, x - 4, RPM_Y + RPM_SH + 17, 2, c);
-        }
-        drawText(fb, "RPM X1000", RPM_X, 14, 2, C_MID);
-
-        /* MPH centred under the speed digits */
-        drawTextCentred(fb, "MPH", SPD_CX, SPD_Y + SPD_H + 14, 5, C_MID);
-
-        /* Gauge column. Icon left edge, unit centred - both on the row axis. */
-        const Icon *gi[5] = { &ICON_TEMP, &ICON_OIL, &ICON_OIL,
-                              &ICON_FUEL, &ICON_BATT };
-        const char *unit[BAR_ROWS] = { "F", "PSI", "F", "%", "V", "AFR" };
-        for (int i = 0; i < BAR_ROWS; i++) {
-            int cy = BAR_Y + i*BAR_STEP + BAR_SH/2;
-            if (i < 5) drawIcon(fb, *gi[i], BAR_ICON_X, cy - 16, 2, C_MID, C_BLACK);
-            else drawTextCentred(fb, "O2", BAR_ICON_X + 16, cy - 7, 2, C_MID);   /* the wideband has no icon */
-            drawTextCentred(fb, unit[i], BAR_UNIT_CX, cy - 7, 2, C_MID);
-        }
-
-        /* Left column - ramp icon and the G suffix, both on the axis */
-        drawIcon(fb, ICON_SLOPE, LCOL_CX - 62, PIT_TOP, 2, C_MID, C_BLACK);
-        gmeter.drawStatic(fb);
-        drawTextCentred(fb, "G", LCOL_CX + 34, GNUM_CY - 10, 3, C_MID);
-
-        drawText(fb, "SA22C", SCR_W - 100, 14, 2, C_DIM);
-
-        rpmBar.drawTrough(fb);
-        water.drawTrough(fb); oilP.drawTrough(fb);
-        oilT.drawTrough(fb);  fuel.drawTrough(fb);
-        volts.drawTrough(fb); afr.drawTrough(fb);
+        gm.rings(fb, gfx);
+        invalidate();
     }
 
-    /* Called every frame. Only changed pixels are touched. */
+    /* Called every frame. Only what changed is redrawn. */
     void update(Framebuffer &fb, const VehicleState &s) {
         if (page != PAGE_DRIVE) { if (page == PAGE_DIAG) updateDiag(fb, s); return; }
-        rpmBar.draw(fb, (s.rpm * RPM_N) / 8500, s.sRpm);
-        rpmNum.draw(fb, s.rpm, C_GREEN, s.sRpm);
-        speedNum.draw(fb, s.speed, C_BRIGHT, s.sSpeed);
+        bool force = !tt.init;
+        char a[24], b[24];
 
-        water.draw(fb, (s.waterC        * BAR_N) / 130, s.sWater);
-        oilP .draw(fb, (s.oilPressCbar  * BAR_N) / 800, s.sOilP);
-        oilT .draw(fb, (s.oilTempC      * BAR_N) / 150, s.sOilT);
-        fuel .draw(fb, (s.fuelPct       * BAR_N) / 100, s.sFuel);
+        tach.draw(fb, s.rpm, s.sRpm == SENSOR_OK, SCR_W, SCR_H, TILE, force);
+        rpmLine.begin();
+        if (s.sRpm == SENSOR_OK) fmtInt(a, s.rpm); else strcpy(a, "- -");
+        rpmLine.add(FONT_VAL30, a, INK_G); rpmLine.add(FONT_UNIT15, "RPM", INK_GD, 8);
+        rpmLine.draw(fb, gfx, force);
 
-        /* volts bar spans 10.0 - 16.0 V, where the useful detail lives */
-        int vLit = ((s.voltsX10 - 100) * BAR_N) / 60;
-        if (vLit < 0) vLit = 0;
-        volts.draw(fb, vLit, s.sVolts);
+        speed.begin();
+        if (s.sSpeed == SENSOR_OK) snprintf(a, sizeof a, "%d", s.speed < 0 ? 0 : s.speed > 199 ? 199 : s.speed);
+        else strcpy(a, "--");
+        speed.add(FONT_SPEED, a, s.sSpeed == SENSOR_OK ? INK_G : INK_GD, 0, -3);
+        speed.draw(fb, gfx, force);
 
-        /* the AFR bar spans 10.0 - 20.0, rich to lean */
-        int aLit = ((s.afrX10 - 100) * BAR_N) / 100;
-        if (aLit < 0) aLit = 0;
-        if (aLit > BAR_N) aLit = BAR_N;
-        afr.draw(fb, aLit, s.sAfr);
+        gearLine.begin();
+        if (s.sGear == SENSOR_OK) { if (s.gear <= 0) strcpy(a, "N"); else snprintf(a, sizeof a, "%d", s.gear); } else strcpy(a, "-");
+        gearLine.add(FONT_VAL26, a, INK_G); gearLine.add(FONT_UNIT15, "GEAR", INK_GD, 7); gearLine.draw(fb, gfx, force);
 
-        /* Sensors are read in metric; the display converts. Keeping the raw
-         * units in VehicleState means the CAN map and the logs stay metric
-         * and only the readout is imperial. */
-        int waterF = (s.waterC   * 9) / 5 + 32;
-        int oilTF  = (s.oilTempC * 9) / 5 + 32;
-        int oilPsi = (s.oilPressCbar * 145) / 1000;   /* 1 bar = 14.5 psi */
+        afrLine.begin();
+        bool afrOk = s.sAfr == SENSOR_OK, afrFlag = s.sAfr == SENSOR_RANGE;
+        if (afrOk) fmtX10(a, s.afrX10); else strcpy(a, afrFlag ? "ERR" : "- -");
+        afrLine.add(FONT_VAL26, a, afrFlag ? INK_W5 : afrOk ? INK_G : INK_GD);
+        afrLine.add(FONT_UNIT15, "AFR", afrFlag ? INK_W5 : INK_GD, 6);
+        afrLine.draw(fb, gfx, force);
 
-        waterNum.draw(fb, waterF,      C_GREEN, s.sWater);
-        oilPNum .draw(fb, oilPsi,      C_GREEN, s.sOilP);
-        oilTNum .draw(fb, oilTF,       C_GREEN, s.sOilT);
-        fuelNum .draw(fb, s.fuelPct,   C_GREEN, s.sFuel);
-        voltsNum.draw(fb, s.voltsX10,  C_GREEN, s.sVolts);
-        afrNum  .draw(fb, s.afrX10 > 999 ? 999 : s.afrX10, C_GREEN, s.sAfr);
+        /* the warning with no gauge of its own: the brake, lit only while on */
+        brake.begin(); brake.add(FONT_LAB18, s.wBrake ? "BRAKE" : "", INK_W5, 0, 2); brake.draw(fb, gfx, force);
 
-        gmeter.draw(fb, s.latGx100, s.lonGx100, s.sImu);
-        compass.draw(fb, s.headingDeg, s.sImu);
-        incline.draw(fb, s.pitchDeg, s.sImu);
+        /* heading and pitch */
+        static const char *DIRS[8] = { "N", "NE", "E", "SE", "S", "SW", "W", "NW" };
+        bool imu = s.sImu == SENSOR_OK;
+        int hd = ((s.headingDeg % 360) + 360) % 360;
+        heading.begin();
+        heading.add(FONT_VAL30, imu ? DIRS[((hd + 22) / 45) % 8] : "-", imu ? INK_G : INK_GD);
+        snprintf(a, sizeof a, "%03d\xC2\xB0", hd);
+        heading.add(FONT_VAL30, imu ? a : "", INK_GD, 9);
+        heading.draw(fb, gfx, force);
+        pitch.begin();
+        snprintf(b, sizeof b, "%+d\xC2\xB0", s.pitchDeg);
+        pitch.add(FONT_VAL30, imu ? b : "- -", imu ? INK_G : INK_GD, 0);
+        if (pitch.draw(fb, gfx, force)) {
+            float p[6] = { (float)LX + 30, (float)TOP, (float)LX + 50, (float)TOP, (float)LX + 40, (float)TOP - 18 };
+            gfx.poly(fb, p, 3, INK_GD);
+        }
 
-        /* resultant G magnitude, integer sqrt - no float needed.
-         * mag is hundredths; /10 gives tenths for the 0.0 readout. */
-        int sq = s.latGx100*s.latGx100 + s.lonGx100*s.lonGx100;
-        int mag = 0; while ((mag+1)*(mag+1) <= sq) mag++;
-        int tenths = mag / 10;
-        if (tenths > 99) tenths = 99;
-        gNum.draw(fb, tenths, C_BRIGHT, s.sImu);
+        /* the G meter at a third of the frame rate, its figure */
+        if (force || (++frame % 3) == 0) gm.draw(fb, gfx, s.latGx100, s.lonGx100, imu, force);
+        int sq = s.latGx100 * s.latGx100 + s.lonGx100 * s.lonGx100, mag = 0;
+        while ((mag + 1) * (mag + 1) <= sq) mag++;
+        gLine.begin(); fmtX10(a, mag / 10);
+        gLine.add(FONT_VAL30, imu ? a : "- -", imu ? INK_G : INK_GD); gLine.add(FONT_UNIT15, "G", INK_GD, 8);
+        gLine.draw(fb, gfx, force);
 
-        wOil.draw(fb, s.wOil);     wTemp.draw(fb, s.wTemp);
-        wBatt.draw(fb, s.wBatt);   wBrake.draw(fb, s.wBrake);
-        wFuel.draw(fb, s.wFuel);
+        /* the odometer and the trip */
+        odo.begin(); fmtInt(a, (long)(s.odoX10 / 10)); odo.add(FONT_VAL26, a, INK_G); odo.add(FONT_UNIT15, "ODO", INK_GD, 7); odo.draw(fb, gfx, force);
+        trip.begin(); fmtX10(a, (long)s.tripX10); trip.add(FONT_VAL26, a, INK_G); trip.add(FONT_UNIT15, "TRIP", INK_GD, 7); trip.draw(fb, gfx, force);
+
+        /* the six gauges, each warning in place (D-750) */
+        bool running = s.sRpm == SENSOR_OK && s.rpm > 400;
+        int waterF = (s.waterC * 9) / 5 + 32, oilTF = (s.oilTempC * 9) / 5 + 32, psi = (s.oilPressCbar * 145 + 500) / 1000;
+        snprintf(a, sizeof a, "%d", waterF);
+        gauges[0].draw(fb, gfx, "WATER", a, "\xC2\xB0" "F", (waterF - 100) / 160.0f,
+                       warn_sev(s.waterC, DU_WARN_WATER_C_1, DU_WARN_WATER_C_2, DU_WARN_WATER_C_3, false), s.sWater == SENSOR_OK, force);
+        snprintf(a, sizeof a, "%d", psi);
+        gauges[1].draw(fb, gfx, "OIL PRESS", a, "psi", s.oilPressCbar / 700.0f,
+                       running ? warn_sev(s.oilPressCbar, du_oil_min_cbar(s.rpm) * DU_WARN_OIL_PRESS_PCT_1 / 100.0f,
+                                          du_oil_min_cbar(s.rpm) * DU_WARN_OIL_PRESS_PCT_2 / 100.0f,
+                                          du_oil_min_cbar(s.rpm) * DU_WARN_OIL_PRESS_PCT_3 / 100.0f, true) : 0,
+                       s.sOilP == SENSOR_OK, force);
+        snprintf(a, sizeof a, "%d", oilTF);
+        gauges[2].draw(fb, gfx, "OIL TEMP", a, "\xC2\xB0" "F", (oilTF - 100) / 200.0f,
+                       warn_sev(s.oilTempC, DU_WARN_OIL_TEMP_C_1, DU_WARN_OIL_TEMP_C_2, DU_WARN_OIL_TEMP_C_3, false), s.sOilT == SENSOR_OK, force);
+        snprintf(a, sizeof a, "%d", s.fuelPct);
+        gauges[3].draw(fb, gfx, "FUEL", a, "%", s.fuelPct / 100.0f,
+                       warn_sev(s.fuelPct, DU_WARN_FUEL_PCT_1, DU_WARN_FUEL_PCT_2, DU_WARN_FUEL_PCT_3, true), s.sFuel == SENSOR_OK, force);
+        fmtX10(a, s.voltsX10);
+        float sv = warn_sev(s.voltsX10, DU_WARN_VOLTS_LOW_X10_1, DU_WARN_VOLTS_LOW_X10_2, DU_WARN_VOLTS_LOW_X10_3, true);
+        float sh = warn_sev(s.voltsX10, DU_WARN_VOLTS_HIGH_X10_1, DU_WARN_VOLTS_HIGH_X10_2, DU_WARN_VOLTS_HIGH_X10_3, false);
+        if (sh > sv) sv = sh;
+        if (s.charge) sv = 1.0f;                       /* the charge lamp line folds into the volts gauge */
+        gauges[4].draw(fb, gfx, "VOLTS", a, "V", (s.voltsX10 - 100) / 60.0f, sv, s.sVolts == SENSOR_OK, force);
+        snprintf(a, sizeof a, "%d", s.battPct);
+        gauges[5].draw(fb, gfx, "BATTERY", a, "%", s.battPct / 100.0f,
+                       warn_sev(s.battPct, DU_WARN_BATTERY_PCT_1, DU_WARN_BATTERY_PCT_2, DU_WARN_BATTERY_PCT_3, true), s.sBatt == SENSOR_OK, force);
+
+        /* the tell-tales */
+        if (force || s.turnL != tt.l || s.turnR != tt.r || s.highBeam != tt.hb) {
+            float p[14];
+            fb.fillRect(40, 30, 72, 40, 0); fb.fillRect(SCR_W - 112, 30, 72, 40, 0);
+            arrowPts(p, 48, 52, 1); gfx.poly(fb, p, 7, s.turnL ? INK_G : INK_OFF);
+            arrowPts(p, SCR_W - 48, 52, -1); gfx.poly(fb, p, 7, s.turnR ? INK_G : INK_OFF);
+            /* the high-beam mark: the lamp's lens (two curves) and three level beams before it */
+            float hx = CX + 150, hy = TOP - 22;
+            fb.fillRect((int)hx - 4, (int)hy - 4, 40, 36, 0);
+            uint8_t hi = s.highBeam ? INK_G : INK_OFF;
+            float px = hx + 26.7f, py = hy + 2.7f;
+            for (int i = 1; i <= 12; i++) {                  /* q(-14.7, 12) to (0, 24) and q(21.3, -12) back */
+                float t0 = (i - 1) / 12.0f, t1 = i / 12.0f;
+                float ax = hx + 26.7f + 2 * (1 - t0) * t0 * -14.7f, ay = hy + 2.7f + 24 * t0 * t0 + 2 * (1 - t0) * t0 * 12;
+                float bx = hx + 26.7f + 2 * (1 - t1) * t1 * -14.7f, by = hy + 2.7f + 24 * t1 * t1 + 2 * (1 - t1) * t1 * 12;
+                gfx.line(fb, ax, ay, bx, by, 2.6f, hi);
+                float cx_ = hx + 26.7f + 2 * (1 - t0) * t0 * 21.3f, cy_ = hy + 2.7f + 24 * t0 * t0 + 2 * (1 - t0) * t0 * 12;
+                float dx_ = hx + 26.7f + 2 * (1 - t1) * t1 * 21.3f, dy_ = hy + 2.7f + 24 * t1 * t1 + 2 * (1 - t1) * t1 * 12;
+                gfx.line(fb, cx_, cy_, dx_, dy_, 2.6f, hi);
+            }
+            (void)px; (void)py;
+            for (int i = 0; i < 3; i++) gfx.line(fb, hx + 1, hy + 6.7f + i * 8, hx + 13, hy + 6.7f + i * 8, 2.6f, hi);
+            tt.l = s.turnL; tt.r = s.turnR; tt.hb = s.highBeam;
+        }
+        tt.init = true;
     }
 
     /* ================= page control ================= */
@@ -927,25 +1049,16 @@ public:
      * told to start again. Lives here, not in the host - it was drifting out
      * of date every time a widget was added. */
     void invalidate() {
-        SegBar *bars[7] = { &rpmBar, &water, &oilP, &oilT, &fuel, &volts, &afr };
-        for (int i = 0; i < 7; i++) bars[i]->prevLit = -1;
-
-        DigitField<3> *f3[7] = { &speedNum, &waterNum, &oilPNum,
-                                 &oilTNum, &fuelNum, &voltsNum, &afrNum };
-        for (int k = 0; k < 7; k++) {
-            for (int i = 0; i < 3; i++) f3[k]->d[i].prevMask = 0xFF;
-            f3[k]->prevDpX = -1; f3[k]->prevShown = -1;
+        tt.init = false;
+        tach.lastRpm = -1;
+        gm.lastX = -9999; gm.nt = 0;
+        TextLine *t[11] = { &speed, &mph, &rpmLine, &heading, &pitch, &gLine, &gearLine, &afrLine, &odo, &trip, &brake };
+        for (int i = 0; i < 11; i++) { t[i]->key[0] = 0; t[i]->bx1 = -1; }
+        for (int k = 0; k < 6; k++) {
+            gauges[k].label.key[0] = 0; gauges[k].label.bx1 = -1;
+            gauges[k].value.key[0] = 0; gauges[k].value.bx1 = -1;
+            gauges[k].lastFill = -1; gauges[k].lastInk = 0xFF;
         }
-        for (int i = 0; i < 4; i++) rpmNum.d[i].prevMask = 0xFF;
-        for (int i = 0; i < 3; i++) compass.deg.d[i].prevMask = 0xFF;
-        for (int i = 0; i < 2; i++) incline.num.d[i].prevMask = 0xFF;
-        for (int i = 0; i < 2; i++) gNum.d[i].prevMask = 0xFF;
-        gNum.prevDpX = -1;
-
-        wOil.init = wTemp.init = wBatt.init = wBrake.init = wFuel.init = false;
-        gmeter.prevX = -9999;
-        compass.prevIdx = -1;
-        incline.prevDeg = -999;
     }
 
     void setPage(Framebuffer &fb, Page p, bool grid = false) {

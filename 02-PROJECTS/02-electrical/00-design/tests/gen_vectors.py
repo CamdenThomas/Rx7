@@ -115,6 +115,24 @@ def main() -> int:
                 lines.append(f"#define V_{macro:<18} {int(num) + BYTE_OFFSET.get(key, 0)}")
         if seen == 0:
             errors.append(f"{key[0]} byte {key[1]}: no bits parsed from '{enc.strip()[:60]}'")
+    # the DU's warning bands (D-750, D-751): params du_warn_*, every number in order, held against warn_bands.h
+    lines.append("")
+    WARN = {"du_warn_water_c": "WATER_C", "du_warn_oil_temp_c": "OIL_TEMP_C", "du_warn_fuel_pct": "FUEL_PCT",
+            "du_warn_volts_low_x10": "VOLTS_LOW_X10", "du_warn_volts_high_x10": "VOLTS_HIGH_X10",
+            "du_warn_battery_pct": "BATTERY_PCT", "du_warn_rpm": "RPM", "du_warn_oil_press_pct": "OIL_PRESS_PCT"}
+    for r in read("params.csv"):
+        k = (r.get("key") or "").strip()
+        nums = (r.get("value") or "").split()
+        if k in WARN:
+            for i, v in enumerate(nums, start=1):
+                lines.append(f"#define V_DU_WARN_{WARN[k]}_{i:<4} {v}")
+        elif k == "du_warn_oil_press_min":
+            pairs = [(nums[i], nums[i + 1]) for i in range(0, len(nums), 2)]
+            for (rpm, cbar), tag in zip(pairs, ("LO", "HI")):
+                lines.append(f"#define V_DU_WARN_OIL_PRESS_MIN_RPM_{tag}  {rpm}")
+                lines.append(f"#define V_DU_WARN_OIL_PRESS_MIN_CBAR_{tag} {cbar}")
+        elif k.startswith("du_warn_"):
+            errors.append(f"params {k}: a DU band the firmware does not know - add it to warn_bands.h and gen_vectors.py")
     lines += ["", "#endif", ""]
     if errors:
         for e in errors:

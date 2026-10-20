@@ -102,26 +102,40 @@ int main() {
     /* ============ 2. display list — independently computed =========== */
     p = findWrite(BT_RAM_DL, &n);
     CHECK(p != nullptr, "display list written to RAM_DL");
-    CHECK(n == 13 * 4, "display list is 13 words");
-    if (p && n == 52) {
-        /* hand-computed for 1280x480 RGB332 (fmt 4):
-         *   LAYOUT   = 7<<24 | 4<<19 | (1280&0x3FF)<<9 | 480 = 0x072201E0
-         *   LAYOUT_H = 0x28<<24 | (1280>>10)<<2 | 480>>9     = 0x28000004
-         *   SIZE     = 8<<24 | (1280&0x1FF)<<9 | 480         = 0x080201E0
-         *   SIZE_H   = 0x29<<24 | (1280>>9)<<2 | 480>>9      = 0x29000008 */
+    CHECK(n == 14 * 4, "display list is 14 words");
+    if (p && n == 56) {
+        /* hand-computed for 1280x480 PALETTED565 (fmt 14, D-750), the palette at RAM_G + 614400:
+         *   PALETTE_SOURCE = 0x2A<<24 | 614400 (0x96000)               = 0x2A096000
+         *   LAYOUT   = 7<<24 | 14<<19 | (1280&0x3FF)<<9 | 480          = 0x077201E0
+         *   LAYOUT_H = 0x28<<24 | (1280>>10)<<2 | 480>>9               = 0x28000004
+         *   SIZE     = 8<<24 | (1280&0x1FF)<<9 | 480                   = 0x080201E0
+         *   SIZE_H   = 0x29<<24 | (1280>>9)<<2 | 480>>9                = 0x29000008 */
         CHECK(le32(p +  0) == 0x02000000u, "CLEAR_COLOR_RGB black");
         CHECK(le32(p +  4) == 0x26000007u, "CLEAR(1,1,1)");
         CHECK(le32(p +  8) == 0x05000000u, "BITMAP_HANDLE 0");
         CHECK(le32(p + 12) == 0x01000000u, "BITMAP_SOURCE RAM_G+0");
-        CHECK(le32(p + 16) == 0x072201E0u, "BITMAP_LAYOUT RGB332 stride 1280 h 480");
-        CHECK(le32(p + 20) == 0x28000004u, "BITMAP_LAYOUT_H carries stride bit 10");
-        CHECK(le32(p + 24) == 0x080201E0u, "BITMAP_SIZE 1280x480 nearest");
-        CHECK(le32(p + 28) == 0x29000008u, "BITMAP_SIZE_H carries width bit 9-10");
-        CHECK(le32(p + 32) == 0x1F000001u, "BEGIN(BITMAPS)");
-        CHECK(le32(p + 36) == 0x27000000u, "VERTEX_FORMAT(0) whole pixels");
-        CHECK(le32(p + 40) == 0x40000000u, "VERTEX2F(0,0)");
-        CHECK(le32(p + 44) == 0x21000000u, "END");
-        CHECK(le32(p + 48) == 0x00000000u, "DISPLAY");
+        CHECK(le32(p + 16) == 0x2A096000u, "PALETTE_SOURCE just past the framebuffer");
+        CHECK(le32(p + 20) == 0x077201E0u, "BITMAP_LAYOUT PALETTED565 stride 1280 h 480");
+        CHECK(le32(p + 24) == 0x28000004u, "BITMAP_LAYOUT_H carries stride bit 10");
+        CHECK(le32(p + 28) == 0x080201E0u, "BITMAP_SIZE 1280x480 nearest");
+        CHECK(le32(p + 32) == 0x29000008u, "BITMAP_SIZE_H carries width bit 9-10");
+        CHECK(le32(p + 36) == 0x1F000001u, "BEGIN(BITMAPS)");
+        CHECK(le32(p + 40) == 0x27000000u, "VERTEX_FORMAT(0) whole pixels");
+        CHECK(le32(p + 44) == 0x40000000u, "VERTEX2F(0,0)");
+        CHECK(le32(p + 48) == 0x21000000u, "END");
+        CHECK(le32(p + 52) == 0x00000000u, "DISPLAY");
+    }
+
+    /* the palette: 256 RGB565 entries, little-endian, just past the framebuffer (D-750) */
+    g_txns.clear();
+    {
+        uint16_t pal[256];
+        for (int i = 0; i < 256; i++) pal[i] = (uint16_t)(i * 257);
+        d.writePalette(pal);
+        p = findWrite(BT_RAM_G + 1280u * 480u, &n);
+        CHECK(p && n == 512, "the palette is 512 bytes at RAM_G + 614400");
+        CHECK(p && p[2] == (uint8_t)257 && p[3] == (uint8_t)(257 >> 8) && p[510] == (uint8_t)(255 * 257) && p[511] == (uint8_t)((255 * 257) >> 8),
+              "entry n at 2n, low byte first");
     }
 
     /* =================== 3. blit addressing, exact =================== */

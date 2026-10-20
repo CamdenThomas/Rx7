@@ -8,6 +8,7 @@
 #include <cstdint>
 #include <cstdio>
 #include "../display-unit/firmware/du/can_map.h"
+#include "../display-unit/firmware/du/warn_bands.h"
 #include "can_vectors.h"
 
 #define SAME_ID(S)  static_assert(ID_##S == V_ID_##S, "frame id " #S " disagrees with the record")
@@ -43,6 +44,18 @@ SAME_BIT(PK_DEFOG); SAME_BIT(PK_HATCH); SAME_BIT(PK_FUEL_DOOR); SAME_BIT(PK_HVAC
 SAME_BIT(PK_RECIRC); SAME_BIT(PK_WIN_DRV_UP); SAME_BIT(PK_WIN_DRV_DN); SAME_BIT(PK_WIN_PASS_UP);
 SAME_BIT(PK_WIN_PASS_DN); SAME_BIT(PK_MIRROR_PRESS); SAME_BIT(PK_MIRROR_DEFOG); SAME_BIT(PK_CENTRE_PUSH);
 SAME_BIT(PK_SCREEN_PUSH);
+
+/* the DU's warning bands (D-750, D-751): every figure in warn_bands.h is the record's params du_warn_* */
+#define SAME_WARN(M) static_assert(DU_WARN_##M == V_DU_WARN_##M, "band " #M " disagrees with the record (params du_warn_*)")
+SAME_WARN(WATER_C_1); SAME_WARN(WATER_C_2); SAME_WARN(WATER_C_3);
+SAME_WARN(OIL_TEMP_C_1); SAME_WARN(OIL_TEMP_C_2); SAME_WARN(OIL_TEMP_C_3);
+SAME_WARN(FUEL_PCT_1); SAME_WARN(FUEL_PCT_2); SAME_WARN(FUEL_PCT_3);
+SAME_WARN(VOLTS_LOW_X10_1); SAME_WARN(VOLTS_LOW_X10_2); SAME_WARN(VOLTS_LOW_X10_3);
+SAME_WARN(VOLTS_HIGH_X10_1); SAME_WARN(VOLTS_HIGH_X10_2); SAME_WARN(VOLTS_HIGH_X10_3);
+SAME_WARN(BATTERY_PCT_1); SAME_WARN(BATTERY_PCT_2); SAME_WARN(BATTERY_PCT_3);
+SAME_WARN(RPM_1); SAME_WARN(RPM_2); SAME_WARN(RPM_3);
+SAME_WARN(OIL_PRESS_PCT_1); SAME_WARN(OIL_PRESS_PCT_2); SAME_WARN(OIL_PRESS_PCT_3);
+SAME_WARN(OIL_PRESS_MIN_RPM_LO); SAME_WARN(OIL_PRESS_MIN_CBAR_LO); SAME_WARN(OIL_PRESS_MIN_RPM_HI); SAME_WARN(OIL_PRESS_MIN_CBAR_HI);
 
 /* the key-position enum carries the record's FAULT value (0x100 byte 0, R11) */
 static_assert(KEY_FAULT == 4, "KEY_FAULT must be 4 (can_fields 0x100/0)");

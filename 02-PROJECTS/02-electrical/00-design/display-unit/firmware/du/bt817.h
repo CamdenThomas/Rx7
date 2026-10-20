@@ -3,7 +3,7 @@
  *
  * The panel is driven as ONE static bitmap: the display list is written
  * once at init and never touched again. Every frame we DMA only the dirty
- * tiles of the RGB332 framebuffer into RAM_G (the BT817's 1 MB graphics
+ * tiles of the paletted framebuffer (one byte a pixel, D-750) into RAM_G (the BT817's 1 MB graphics
  * RAM — 1280x480 @ 8bpp = 614,400 B fits with room to spare). The BT817
  * scans RAM_G out to the panel continuously, so a tile lands on glass the
  * next scanout after it is written. No display-list rebuild, no OS, no
@@ -84,7 +84,8 @@ static const Bt817Timings BT817_TIMINGS = {
 
 /* ---------------- display-list word encoders --------------------------- */
 namespace btdl {
-    enum { FMT_RGB332 = 4, PRIM_BITMAPS = 1, FILTER_NEAREST = 0 };
+    enum { FMT_RGB332 = 4, FMT_PALETTED565 = 14, PRIM_BITMAPS = 1, FILTER_NEAREST = 0 };
+    inline uint32_t paletteSource(uint32_t a) { return (0x2Au << 24) | (a & 0x3FFFFF); }
     inline uint32_t clearColor(uint32_t rgb) { return (2u  << 24) | (rgb & 0xFFFFFF); }
     inline uint32_t clearAll()               { return (0x26u << 24) | 7; }
     inline uint32_t bitmapHandle(uint8_t h)  { return (5u  << 24) | h; }
@@ -183,7 +184,17 @@ struct Bt817 {
         return ok = true;
     }
 
-    /* One static bitmap covering the panel, sourced at RAM_G offset 0. */
+    /* the palette's place in RAM_G: just past the framebuffer, 256 RGB565 entries (512 bytes) */
+    uint32_t paletteAddr() const { return ((uint32_t)w * h + 3u) & ~3u; }
+
+    /* Upload a palette (256 x RGB565, little-endian) - du_gfx.h's, once at boot. */
+    void writePalette(const uint16_t *pal) {
+        uint8_t b[512];
+        for (int i = 0; i < 256; i++) { b[2 * i] = (uint8_t)pal[i]; b[2 * i + 1] = (uint8_t)(pal[i] >> 8); }
+        memWrite(BT_RAM_G + paletteAddr(), b, sizeof b);
+    }
+
+    /* One static bitmap covering the panel, sourced at RAM_G offset 0, shown through the palette. */
     void writeDisplayList() {
         using namespace btdl;
         const uint32_t dl[] = {
@@ -191,7 +202,8 @@ struct Bt817 {
             clearAll(),
             bitmapHandle(0),
             bitmapSource(BT_RAM_G),
-            bitmapLayout(FMT_RGB332, w, h),
+            paletteSource(BT_RAM_G + paletteAddr()),       /* D-750: one byte a pixel, its colour from the palette */
+            bitmapLayout(FMT_PALETTED565, w, h),
             bitmapLayoutH(w, h),
             bitmapSize(FILTER_NEAREST, w, h),
             bitmapSizeH(w, h),

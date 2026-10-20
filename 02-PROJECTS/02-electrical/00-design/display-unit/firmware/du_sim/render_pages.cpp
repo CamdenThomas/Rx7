@@ -23,10 +23,8 @@ static void write_ppm(const char *name)
     if (!f) { printf("cannot write %s\n", name); return; }
     fprintf(f, "P6\n%d %d\n255\n", SCR_W, SCR_H);
     for (int i = 0; i < SCR_W * SCR_H; i++) {
-        uint8_t c = fb.buf[i];
-        uint8_t rgb[3] = { (uint8_t)(((c >> 5) & 7) * 255 / 7),
-                           (uint8_t)(((c >> 2) & 7) * 255 / 7),
-                           (uint8_t)(( c       & 3) * 255 / 3) };
+        uint32_t c = du_palette_rgb(fb.buf[i]);   /* the palette the BT817 is given (D-750) */
+        uint8_t rgb[3] = { (uint8_t)(c >> 16), (uint8_t)(c >> 8), (uint8_t)c };
         fwrite(rgb, 1, 3, f);
     }
     fclose(f);
@@ -40,6 +38,9 @@ int main()
     st.oilPressCbar = 450;         st.oilTempC = 95;
     st.fuelPct = 72;               st.voltsX10 = 142;
     st.afrX10 = 147;               /* the wideband at stoichiometric (Y120, engine D-723) */
+    st.gear = 3;  st.sGear = SENSOR_OK;
+    st.battPct = 86;  st.sBatt = SENSOR_OK;
+    st.odoX10 = 1284562;  st.tripX10 = 2384;
 
     static const uint16_t demoLimit[PMU_CHANNELS] = {
       2500,1500,1500,1600, 500,800,800,1500, 1500,1200,1000,800,

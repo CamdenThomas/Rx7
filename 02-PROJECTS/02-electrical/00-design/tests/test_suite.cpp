@@ -325,65 +325,84 @@ static void testDigits() {
     check(SEG_DASH  == 0x40,  "dash is segment g only");
     check(SEG_BLANK == 0x00,  "blank lights nothing");
 
-    group("5  centring and the decimal point");
+    group("5  centring, anchoring, the warning fade and the palette (D-750, D-751)");
 
     cl.layout();
-    /* speed field must stay centred as the digit count changes */
-    int prevCentre = -1;
-    for (int v : { 0, 5, 9, 10, 55, 99, 100, 555, 999 }) {
-        cl.speedNum.draw(fb, v, C_GREEN, SENSOR_OK);
-        Box b = boxOf(cl.speedNum, "speed");
-        int centre = (b.x0 + b.x1) / 2;
-        checkf(abs(centre - Cluster::SPD_CX) <= 2,
-               "speed %d centred on %d (got %d)", v, Cluster::SPD_CX, centre);
-        (void)prevCentre; prevCentre = centre;
+    cl.setPage(fb, PAGE_DRIVE, false);
+    VehicleState s;
+    s.rpm = 900; s.waterC = 88; s.oilTempC = 95; s.oilPressCbar = 300; s.fuelPct = 60; s.voltsX10 = 142;
+    /* the speed stays centred as its digit count changes */
+    for (int v : { 0, 5, 9, 10, 55, 99, 100, 155, 199 }) {
+        s.speed = v; cl.update(fb, s);
+        int centre = (cl.speed.bx0 + cl.speed.bx1) / 2;
+        checkf(abs(centre - Cluster::CX) <= 3, "speed %d centred on %d (got %d)", v, Cluster::CX, centre);
     }
+    /* every gauge's figure ends on the column's right edge, whatever its width */
+    for (int k = 0; k < 6; k++)
+        checkf(abs(cl.gauges[k].value.bx1 - 2 - (Cluster::RX + 150)) <= 1, "gauge %d's figure anchored right", k);
 
-    /* decimal point must sit inside the field, not beyond it */
-    cl.voltsNum.draw(fb, 142, C_GREEN, SENSOR_OK);
-    Box vb = boxOf(cl.voltsNum, "volts");
-    checkf(cl.voltsNum.prevDpX >= vb.x0 && cl.voltsNum.prevDpX < vb.x1,
-           "volts decimal point inside the field");
+    /* the fade: green, then yellow just past the first band, orange at the second, red at the third and beyond */
+    check(warn_ink(warn_sev(99, 100, 103, 105, false)) == INK_G, "below the first band: green");
+    check(warn_ink(warn_sev(100, 100, 103, 105, false)) == INK_W1, "at the first band: yellow");
+    check(warn_ink(warn_sev(103, 100, 103, 105, false)) == INK_W3, "at the second: orange");
+    check(warn_ink(warn_sev(105, 100, 103, 105, false)) == INK_W5, "at the third: red");
+    check(warn_ink(warn_sev(150, 100, 103, 105, false)) == INK_W5, "beyond it: red");
+    check(warn_ink(warn_sev(26, 25, 15, 8, true)) == INK_G && warn_ink(warn_sev(8, 25, 15, 8, true)) == INK_W5, "a low band the same way down");
+    /* oil pressure against the BP's minimum at the rpm (D-751, SP-1885) */
+    check(du_oil_min_cbar(800) == 100 && du_oil_min_cbar(1000) == 100, "the BP's minimum below 1000 rpm: 1.0 bar");
+    check(fabsf(du_oil_min_cbar(2000) - 197.5f) < 0.01f, "half way: 1.975 bar");
+    check(du_oil_min_cbar(3000) == 295 && du_oil_min_cbar(6000) == 295, "from 3000 rpm: 2.95 bar");
+    /* the gauges paint it in place */
+    s.oilTempC = 135; s.fuelPct = 22; s.rpm = 3000; s.oilPressCbar = 200;   /* 200 of 295: 68 %, under the red's 70 % */
+    cl.update(fb, s);
+    check(cl.gauges[2].lastInk == INK_W4, "oil 135 C: orange-red, in place");
+    check(cl.gauges[3].lastInk == INK_W2, "fuel 22 %: amber, in place");
+    check(cl.gauges[1].lastInk == INK_W5, "oil pressure 2.0 bar at 3000 rpm: red");
+    check(cl.gauges[0].lastInk == INK_G, "water 88 C: green");
+    s.rpm = 900; s.oilPressCbar = 120; cl.update(fb, s);
+    check(cl.gauges[1].lastInk == INK_G, "1.2 bar at a 900 rpm idle: green (the BP's own idle)");
+    s.rpm = 0; s.oilPressCbar = 0; cl.update(fb, s);
+    check(cl.gauges[1].lastInk == INK_G, "engine stopped: no oil-pressure warning");
+    s.charge = true; s.rpm = 900; cl.update(fb, s);
+    check(cl.gauges[4].lastInk == INK_W5, "the charge lamp line turns the volts gauge red");
+
+    /* the palette: level 0 black, the green as INK_RGB says, 565 packing */
+    check(du_palette_rgb(px_idx(INK_G, 0)) == 0, "level 0 is black");
+    check(du_palette_rgb(px_idx(INK_G, 15)) == 0x3ff0a8, "the green at full");
+    check(du_palette_565(px_idx(INK_G, 15)) == (uint16_t)(((0x3f >> 3) << 11) | ((0xf0 >> 2) << 5) | (0xa8 >> 3)), "its RGB565");
+    check(C_GREEN == px_idx(INK_G, 15) && C_RED == px_idx(INK_W5, 15), "the pages' colour names are palette entries");
 }
 
 /* ================= 6. EXHAUSTIVE layout overlap =================
  * This is the test that would have caught the speed digits running into
  * the gauge icons, and the volts field crossing the warning row. Both were
  * found by eye on a screenshot, which is not a method. */
+static Box boxOf(const TextLine &t, const char *name) {
+    if (t.bx1 < t.bx0) return { 0, 0, 0, 0, name };
+    return { t.bx0 + 2, t.by0 + 1, t.bx1 - 2, t.by1 - 1, name };        /* the glyphs' own box, not its clearing margin */
+}
 static void collectBoxes(std::vector<Box> &v) {
     v.clear();
-    v.push_back(boxOf(cl.rpmBar,   "rpm bar"));
-    v.push_back(boxOf(cl.rpmNum,   "rpm number"));
-    v.push_back(boxOf(cl.speedNum, "speed"));
-    v.push_back(boxOf(cl.water,    "water bar"));
-    v.push_back(boxOf(cl.oilP,     "oilP bar"));
-    v.push_back(boxOf(cl.oilT,     "oilT bar"));
-    v.push_back(boxOf(cl.fuel,     "fuel bar"));
-    v.push_back(boxOf(cl.volts,    "volts bar"));
-    v.push_back(boxOf(cl.afr,      "AFR bar"));
-    v.push_back(boxOf(cl.waterNum, "water value"));
-    v.push_back(boxOf(cl.oilPNum,  "oilP value"));
-    v.push_back(boxOf(cl.oilTNum,  "oilT value"));
-    v.push_back(boxOf(cl.fuelNum,  "fuel value"));
-    v.push_back(boxOf(cl.voltsNum, "volts value"));
-    v.push_back(boxOf(cl.afrNum,   "AFR value"));
-    v.push_back(boxOf(cl.compass.deg, "compass digits"));
-    v.push_back(boxOf(cl.incline.num, "pitch digits"));
-    v.push_back(boxOf(cl.gNum,     "G value"));
-
-    /* static elements that have no widget object */
-    v.push_back({ Cluster::G_CX - Cluster::G_R, Cluster::G_CY - Cluster::G_R,
-                  Cluster::G_CX + Cluster::G_R, Cluster::G_CY + Cluster::G_R,
-                  "G circle" });
-    for (int i = 0; i < Cluster::BAR_ROWS; i++) {
-        int cy = Cluster::BAR_Y + i*Cluster::BAR_STEP + Cluster::BAR_SH/2;
-        v.push_back({ Cluster::BAR_ICON_X, cy - 16,
-                      Cluster::BAR_ICON_X + 32, cy + 16, "gauge icon" });
+    v.push_back(boxOf(cl.speed, "speed"));     v.push_back(boxOf(cl.mph, "MPH"));
+    v.push_back(boxOf(cl.rpmLine, "rpm"));     v.push_back(boxOf(cl.heading, "heading"));
+    v.push_back(boxOf(cl.pitch, "pitch"));     v.push_back(boxOf(cl.gLine, "G figure"));
+    v.push_back(boxOf(cl.brake, "brake"));
+    for (int k = 0; k < 4; k++)
+        v.push_back({ (int)Cluster::boxX(k), (int)Cluster::boxY(k), (int)(Cluster::boxX(k) + Cluster::BOX_W),
+                      (int)(Cluster::boxY(k) + Cluster::BOX_H), "a grid box" });
+    for (int k = 0; k < 6; k++) {
+        v.push_back(boxOf(cl.gauges[k].label, "gauge label"));
+        v.push_back(boxOf(cl.gauges[k].value, "gauge figure"));
+        v.push_back({ (int)cl.gauges[k].bx, (int)cl.gauges[k].by, (int)(cl.gauges[k].bx + cl.gauges[k].bw),
+                      (int)(cl.gauges[k].by + cl.gauges[k].bh), "gauge bar" });
     }
-    for (int i = 0; i < 5; i++)
-        v.push_back({ Cluster::WARN_X + i*Cluster::WARN_STEP, Cluster::WARN_Y,
-                      Cluster::WARN_X + i*Cluster::WARN_STEP + 32,
-                      Cluster::WARN_Y + 32, "warning icon" });
+    v.push_back({ (int)(cl.gm.cx - cl.gm.r), (int)(cl.gm.cy - cl.gm.r), (int)(cl.gm.cx + cl.gm.r), (int)(cl.gm.cy + cl.gm.r), "G meter" });
+    v.push_back({ Cluster::CX + 148, Cluster::TOP - 24, Cluster::CX + 188, Cluster::TOP + 6, "high-beam mark" });
+    /* the tach's figures */
+    for (int k = 0; k <= 16; k += 2) {
+        float tx, ty; cl.tach.at(k / 16.0f, cl.tach.R - cl.tach.hw - 28, tx, ty);
+        v.push_back({ (int)tx - 6, (int)ty - 6, (int)tx + 6, (int)ty + 7, "a tach figure" });
+    }
 }
 
 static void testOverlap() {
@@ -553,13 +572,14 @@ static void testFaults() {
     /* a fault must not render as a plausible zero */
     s.sWater = SENSOR_OPEN; s.waterC = 0;
     cl.update(fb, s);
-    check(cl.waterNum.d[2].prevMask == SEG_DASH,
-          "OPEN sensor draws a dash, not a zero");
-
+    check(strstr(cl.gauges[0].value.key, "- -") != nullptr, "OPEN sensor draws dashes, not a zero");
     s.sWater = SENSOR_OK; s.waterC = 0;
     cl.update(fb, s);
-    check(cl.waterNum.d[2].prevMask == SEG_MAP[2],
-          "a real 32 F reading draws digits");   /* 0 C -> 32 F */
+    check(strstr(cl.gauges[0].value.key, "32|") != nullptr, "a real 32 F reading draws its figure");
+    s.sAfr = SENSOR_RANGE; cl.update(fb, s);
+    check(strstr(cl.afrLine.key, "ERR") != nullptr, "the ECU's ERR_WBO: the AFR box says ERR, in red");
+    s.sBatt = SENSOR_STALE; cl.update(fb, s);
+    check(strstr(cl.gauges[5].value.key, "- -") != nullptr, "the battery's charge has no source: dashes (0x222, D-750)");
 
     /* fault colours must be distinguishable */
     check(faultColour(SENSOR_OPEN)  == C_AMBER, "OPEN is amber");
