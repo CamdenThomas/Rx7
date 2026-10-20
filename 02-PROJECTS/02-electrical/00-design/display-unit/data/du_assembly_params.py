@@ -75,6 +75,10 @@ TABLE = [
      "(from its bottom-left): B (power and the bus) lower, C (the signals) upper, the six columns running up", "Y121"),
     ("HEADER_H", 9.4, "mm", "a vertical header's body over the board", "Molex's drawing"),
     ("PLUG_H", 11.0, "mm", "its mated 43025-1200 plug beyond the header", "Molex's drawing"),
+    ("PIGTAIL_COLOURS", {"B": ("RED", "RED", "BLK", "YEL", "GRN", "RED"), "C": ("GRY", "GRY", "GRY", "GRY", "GRY", "RED", "RED", "RED")},
+     "", "the pigtail's conductors, cavity by cavity from 1, in the record's colours (02-electrical cavities DP-ICU-B / -C; "
+     "C 5 the capped phase-2 spare); the plugs' other cavities sealed", ""),
+    ("WIRE_D", 1.6, "mm", "a 20 AWG conductor over its insulation (the pigtail, Y117)", "the wire bought"),
     ("HOOD", (34.0, 64.0, 16.0), "mm", "the printed hood over the lid's opening for the two plugs and the USB lead: across, "
      "up, back from the lid - it tapers into the pigtail's boot", "a trial print"),
     # ------------------------------------------------------------------------------- the pigtail --

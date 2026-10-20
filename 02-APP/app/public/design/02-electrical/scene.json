@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-19T22:48:16-06:00",
+ "built": "2026-10-20T07:33:49-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -17,7 +17,7 @@
    "name": "Control Unit (CU)",
    "kind": "unit",
    "glb": "control-unit.glb",
-   "bytes": 4370268,
+   "bytes": 4371004,
    "parent": null,
    "place": {
     "x": -85.5,
@@ -180,7 +180,7 @@
    "name": "Display Unit (DU)",
    "kind": "unit",
    "glb": "display-unit.glb",
-   "bytes": 1516804,
+   "bytes": 4205340,
    "parent": null,
    "place": {
     "x": -527.35,
@@ -221,7 +221,9 @@
      "note": "DT04-12PC, its mating face at the end of its pigtail leg"
     }
    ],
-   "children": [],
+   "children": [
+    "du-carrier"
+   ],
    "source": "02-PROJECTS/02-electrical/00-design/display-unit/cad/du-assembly (02-PROJECTS/02-electrical/00-design/display-unit/data/du_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/du_assembly.py)",
    "nodes": {
     "case": [
@@ -258,18 +260,10 @@
      "inside:ME817EV standoff M3 x 3",
      "inside:ME817EV screw M3",
      "inside:HDMI bridge (P119)",
-     "inside:HDMI bridge HDMI type-A receptacle (Molex 2086581001)",
-     "inside:HDMI bridge FH12-50S (the RGB FFC from CN1)",
-     "inside:HDMI bridge TFP410 (HTQFP-64)",
-     "inside:HDMI bridge AP2112K-3.3",
      "inside:HDMI bridge standoff M3 x 3",
-     "inside:HDMI bridge screw M3",
      "inside:HDMI bridge standoff M3 x 3",
-     "inside:HDMI bridge screw M3",
      "inside:HDMI bridge standoff M3 x 3",
-     "inside:HDMI bridge screw M3",
      "inside:HDMI bridge standoff M3 x 3",
-     "inside:HDMI bridge screw M3",
      "inside:scaler (P118)",
      "inside:scaler HDMI type-A receptacle",
      "inside:scaler USB-A",
@@ -294,30 +288,41 @@
      "inside:LVDS converter screw M3",
      "inside:LVDS converter standoff M3 x 3",
      "inside:LVDS converter screw M3",
-     "inside:DU carrier (P103), its Y116 outline 95 x 74",
      "inside:carrier standoff M3",
      "inside:carrier standoff M3",
      "inside:carrier standoff M3",
      "inside:carrier standoff M3",
-     "inside:Teensy 4.1 on its low-profile kit (P277 class)",
-     "inside:XIAO ESP32-C3 on its socket (P116)",
-     "inside:LMR36015 buck and its inductor",
-     "inside:68 uF 63 V input capacitor",
-     "inside:TCAN1042 CAN transceiver",
-     "inside:LSM6DSOX IMU board (Adafruit 4517)",
-     "inside:host header to the ME817EV's CN8 (2 x 8 box header)",
-     "inside:Micro-Fit 43045-1212 vertical header (DP-ICU-B inside)",
      "inside:Micro-Fit 43025-1200 plug, the pigtail's leg B",
-     "inside:Micro-Fit 43045-1212 vertical header (DP-ICU-C inside)",
+     "inside:its latch arm",
+     "inside:pigtail B 1 (RED)",
+     "inside:pigtail B 2 (RED)",
+     "inside:pigtail B 3 (BLK)",
+     "inside:pigtail B 4 (YEL)",
+     "inside:pigtail B 5 (GRN)",
+     "inside:pigtail B 6 (RED)",
      "inside:Micro-Fit 43025-1200 plug, the pigtail's leg C",
+     "inside:its latch arm",
+     "inside:pigtail C 1 (GRY)",
+     "inside:pigtail C 2 (GRY)",
+     "inside:pigtail C 3 (GRY)",
+     "inside:pigtail C 4 (GRY)",
+     "inside:pigtail C 5 (GRY)",
+     "inside:pigtail C 6 (RED)",
+     "inside:pigtail C 7 (RED)",
+     "inside:pigtail C 8 (RED)",
      "inside:RGB 50-way 0.5 mm FFC, ME817EV CN1 to the bridge (P119)",
      "inside:HDMI male-to-male coupler, bridge to scaler (confirm one for the 12 mm gap)",
      "inside:LVDS 50-way FFC, the converter to the panel (in the standoffs' gap, through the tray's slot)",
-     "inside:scaler 12 V feed wire",
-     "inside:scaler 12 V feed wire",
+     "inside:the kit's 12 V lead (J2 to the scaler's DC jack)",
+     "inside:the kit's 12 V lead (J2 to the scaler's DC jack)",
+     "inside:the bridge's 5 V lead (J6 to its J3)",
+     "inside:the bridge's 5 V lead (J6 to its J3)",
+     "inside:the kit's dimming lead (J7 to its backlight header)",
+     "inside:the kit's dimming lead (J7 to its backlight header)",
+     "inside:the kit's dimming lead (J7 to its backlight header)",
      "inside:host ribbon, 16-way 1.27 mm, the carrier to the ME817EV's CN8",
      "inside:the Teensy's USB lead inside the case (micro-B to USB-C, D-742)",
-     "inside:XIAO ESP32-C3 FPC antenna on the lid's inside",
+     "inside:XIAO ESP32-C3 FPC antenna on the right wall's inside",
      "inside:antenna coax (U.FL)",
      "inside:DU pigtail trunk (sleeved 14 conductors and the USB lead)",
      "inside:DU pigtail leg B",
@@ -333,7 +338,7 @@
    "name": "Control Unit Remote (CUR)",
    "kind": "unit",
    "glb": "cur.glb",
-   "bytes": 270840,
+   "bytes": 271576,
    "parent": null,
    "place": {
     "x": -137.657,
@@ -465,6 +470,41 @@
    "connectors": [],
    "children": [],
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/cad/cu-face-board/cu-face-board.kicad_pcb",
+   "nodes": {
+    "board": [
+     "pcb:board"
+    ],
+    "parts": [
+     "pcb:parts"
+    ]
+   }
+  },
+  {
+   "id": "du-carrier",
+   "name": "ICU carrier PCB H-001",
+   "kind": "pcb",
+   "glb": "du-carrier.glb",
+   "bytes": 7443616,
+   "parent": "display-unit",
+   "place": {
+    "x": 316.5,
+    "y": 24.6,
+    "z": 82.5,
+    "rx": -90,
+    "ry": 0.0,
+    "rz": 180
+   },
+   "place_from": "mock-up report",
+   "confirm": false,
+   "size_mm": {
+    "x": 95.0,
+    "y": 74.0,
+    "z": 14.01
+   },
+   "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
+   "connectors": [],
+   "children": [],
+   "source": "02-PROJECTS/02-electrical/00-design/display-unit/cad/du-carrier/du-carrier.kicad_pcb",
    "nodes": {
     "board": [
      "pcb:board"
@@ -12974,7 +13014,7 @@
     "Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm.step"
    ],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "c27f7e46aac4242b"
+   "stamp": "38b16c97191dd1ca"
   },
   "cu-face-board": {
    "id": "cu-face-board",
@@ -13017,7 +13057,7 @@
     "TQFP-48-1EP_7x7mm_P0.5mm_EP4.11x4.11mm.step"
    ],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "38a1a9e8c2bc910c"
+   "stamp": "a60604a2fb6b15c0"
   },
   "cur-board": {
    "id": "cur-board",
@@ -13060,27 +13100,27 @@
     33.12,
     -18.3
    ],
-   "stamp": "12fb29f5c5343653"
+   "stamp": "2f2a185db1b6c7b9"
   },
   "du-carrier": {
    "id": "du-carrier",
    "kind": "pcb",
    "glb": "du-carrier.glb",
-   "bytes": 8874396,
+   "bytes": 7443616,
    "bbox": [
     [
-     97.75,
-     -130.0,
-     -3.354
+     0.0,
+     -74.0,
+     -1.805
     ],
     [
-     210.0,
-     -37.998,
-     53.694
+     95.0,
+     0.0,
+     12.204
     ]
    ],
-   "vertices": 407373,
-   "triangles": 388271,
+   "vertices": 342285,
+   "triangles": 322572,
    "nodes": {
     "board": [
      "pcb:board"
@@ -13090,20 +13130,16 @@
     ]
    },
    "outline": [
-    100.0,
-    210.0,
-    -130.0,
-    -46.0
+    0.0,
+    95.0,
+    -74.0,
+    -0.0
    ],
    "source": "02-PROJECTS/02-electrical/00-design/display-unit/cad/du-carrier/du-carrier.kicad_pcb",
-   "missing_models": [
-    "U1"
-   ],
-   "missing_files": [
-    "Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm.step"
-   ],
+   "missing_models": [],
+   "missing_files": [],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "09618e7cf0198a10"
+   "stamp": "282118316ad931a7"
   },
   "control-unit": {
    "problems": [],
@@ -13111,7 +13147,7 @@
     "seat knob left: bushing 4.9 proud of the face, its nut in a 2.5 counterbore; shaft cut by 7.6 to end 1.7 inside the knob's front (block 02.33)",
     "centre knob: bushing 0.4 proud of the face, its nut in a 2.5 counterbore; shaft cut by 8.1 to end 1.7 inside the knob's front (block 02.33)"
    ],
-   "bytes": 4370268,
+   "bytes": 4371004,
    "bbox": [
     [
      -23.3,
@@ -13292,14 +13328,14 @@
    "kind": "unit",
    "glb": "control-unit.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/cad/cu-assembly (02-PROJECTS/02-electrical/00-design/control-unit/data/cu_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cu_assembly.py)",
-   "stamp": "33aec07daf454ce6"
+   "stamp": "2b553648188fc9d4"
   },
   "display-unit": {
    "problems": [],
    "notes": [
     "the box 319.1 x 137 x 42.6 (the face 325.1 x 143), the boards' layer 24.6 to 40.6 behind the face"
    ],
-   "bytes": 1516804,
+   "bytes": 4205340,
    "bbox": [
     [
      -9.0,
@@ -13312,8 +13348,8 @@
      143.0
     ]
    ],
-   "vertices": 49148,
-   "triangles": 63332,
+   "vertices": 155594,
+   "triangles": 224310,
    "face": [
     325.1,
     143.0
@@ -13353,18 +13389,10 @@
      "inside:ME817EV standoff M3 x 3",
      "inside:ME817EV screw M3",
      "inside:HDMI bridge (P119)",
-     "inside:HDMI bridge HDMI type-A receptacle (Molex 2086581001)",
-     "inside:HDMI bridge FH12-50S (the RGB FFC from CN1)",
-     "inside:HDMI bridge TFP410 (HTQFP-64)",
-     "inside:HDMI bridge AP2112K-3.3",
      "inside:HDMI bridge standoff M3 x 3",
-     "inside:HDMI bridge screw M3",
      "inside:HDMI bridge standoff M3 x 3",
-     "inside:HDMI bridge screw M3",
      "inside:HDMI bridge standoff M3 x 3",
-     "inside:HDMI bridge screw M3",
      "inside:HDMI bridge standoff M3 x 3",
-     "inside:HDMI bridge screw M3",
      "inside:scaler (P118)",
      "inside:scaler HDMI type-A receptacle",
      "inside:scaler USB-A",
@@ -13389,30 +13417,41 @@
      "inside:LVDS converter screw M3",
      "inside:LVDS converter standoff M3 x 3",
      "inside:LVDS converter screw M3",
-     "inside:DU carrier (P103), its Y116 outline 95 x 74",
      "inside:carrier standoff M3",
      "inside:carrier standoff M3",
      "inside:carrier standoff M3",
      "inside:carrier standoff M3",
-     "inside:Teensy 4.1 on its low-profile kit (P277 class)",
-     "inside:XIAO ESP32-C3 on its socket (P116)",
-     "inside:LMR36015 buck and its inductor",
-     "inside:68 uF 63 V input capacitor",
-     "inside:TCAN1042 CAN transceiver",
-     "inside:LSM6DSOX IMU board (Adafruit 4517)",
-     "inside:host header to the ME817EV's CN8 (2 x 8 box header)",
-     "inside:Micro-Fit 43045-1212 vertical header (DP-ICU-B inside)",
      "inside:Micro-Fit 43025-1200 plug, the pigtail's leg B",
-     "inside:Micro-Fit 43045-1212 vertical header (DP-ICU-C inside)",
+     "inside:its latch arm",
+     "inside:pigtail B 1 (RED)",
+     "inside:pigtail B 2 (RED)",
+     "inside:pigtail B 3 (BLK)",
+     "inside:pigtail B 4 (YEL)",
+     "inside:pigtail B 5 (GRN)",
+     "inside:pigtail B 6 (RED)",
      "inside:Micro-Fit 43025-1200 plug, the pigtail's leg C",
+     "inside:its latch arm",
+     "inside:pigtail C 1 (GRY)",
+     "inside:pigtail C 2 (GRY)",
+     "inside:pigtail C 3 (GRY)",
+     "inside:pigtail C 4 (GRY)",
+     "inside:pigtail C 5 (GRY)",
+     "inside:pigtail C 6 (RED)",
+     "inside:pigtail C 7 (RED)",
+     "inside:pigtail C 8 (RED)",
      "inside:RGB 50-way 0.5 mm FFC, ME817EV CN1 to the bridge (P119)",
      "inside:HDMI male-to-male coupler, bridge to scaler (confirm one for the 12 mm gap)",
      "inside:LVDS 50-way FFC, the converter to the panel (in the standoffs' gap, through the tray's slot)",
-     "inside:scaler 12 V feed wire",
-     "inside:scaler 12 V feed wire",
+     "inside:the kit's 12 V lead (J2 to the scaler's DC jack)",
+     "inside:the kit's 12 V lead (J2 to the scaler's DC jack)",
+     "inside:the bridge's 5 V lead (J6 to its J3)",
+     "inside:the bridge's 5 V lead (J6 to its J3)",
+     "inside:the kit's dimming lead (J7 to its backlight header)",
+     "inside:the kit's dimming lead (J7 to its backlight header)",
+     "inside:the kit's dimming lead (J7 to its backlight header)",
      "inside:host ribbon, 16-way 1.27 mm, the carrier to the ME817EV's CN8",
      "inside:the Teensy's USB lead inside the case (micro-B to USB-C, D-742)",
-     "inside:XIAO ESP32-C3 FPC antenna on the lid's inside",
+     "inside:XIAO ESP32-C3 FPC antenna on the right wall's inside",
      "inside:antenna coax (U.FL)",
      "inside:DU pigtail trunk (sleeved 14 conductors and the USB lead)",
      "inside:DU pigtail leg B",
@@ -13421,7 +13460,7 @@
      "inside:Teensy USB lead's plug, USB-C at the hub (D-742)"
     ]
    },
-   "left_to_children": 0,
+   "left_to_children": 1,
    "connectors": [
     {
      "code": "DP-ICU-B",
@@ -13453,11 +13492,11 @@
    "boards": {
     "carrier": {
      "move": [
-      221.5,
+      316.5,
       24.6,
-      8.5
+      82.5
      ],
-     "turn": 0,
+     "turn": 180,
      "tilt": -90
     }
    },
@@ -13466,12 +13505,12 @@
    "kind": "unit",
    "glb": "display-unit.glb",
    "source": "02-PROJECTS/02-electrical/00-design/display-unit/cad/du-assembly (02-PROJECTS/02-electrical/00-design/display-unit/data/du_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/du_assembly.py)",
-   "stamp": "92a7f45f3181c9a2"
+   "stamp": "1c64b6789d98e43a"
   },
   "cur": {
    "problems": [],
    "notes": [],
-   "bytes": 270840,
+   "bytes": 271576,
    "bbox": [
     [
      -5.4,
@@ -13552,7 +13591,7 @@
    "kind": "unit",
    "glb": "cur.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/cad/cur-assembly (02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/data/cur_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cur_assembly.py)",
-   "stamp": "8915b0011bc4d0bd"
+   "stamp": "3580425868f89b44"
   },
   "pmu": {
    "problems": [],
@@ -13606,7 +13645,7 @@
    "kind": "module",
    "glb": "pmu.glb",
    "source": "02-PROJECTS/02-electrical/00-design/distribution-panel/vendor/PMU CAD info/PMU-24.STEP",
-   "stamp": "53bcfc0ec2d1447b"
+   "stamp": "4383c2342b144706"
   }
  },
  "legs": [
@@ -81281,7 +81320,7 @@
    "awg": "16",
    "colour": "RED",
    "state": "LIVE",
-   "lands_on": "On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 1 (Y117) - the ICU tail — the DRC16-24SA plug from the distribution panel into the ICU's DRC13-24PA (D-270)",
+   "lands_on": "On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 1 (43045-1212 vertical, D-743), its pigtail conductor 20 AWG for the 43030 terminal - the carrier's logic feed (IC12)",
    "src": "O10",
    "hex": "#c62828",
    "radius_mm": 1.0,
@@ -81478,7 +81517,7 @@
    "awg": "16",
    "colour": "RED",
    "state": "LIVE",
-   "lands_on": "On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 2 (Y117) - the ICU tail (D-270, D-587) — the display's backlight feed through the carrier (D-268)",
+   "lands_on": "On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 2 (43045-1212 vertical, D-743), its pigtail conductor 20 AWG for the 43030 terminal - the display's backlight feed through the carrier (IC13, D-268)",
    "src": "F16",
    "hex": "#c62828",
    "radius_mm": 1.0,
@@ -81675,7 +81714,7 @@
    "awg": "16",
    "colour": "BLK",
    "state": "LIVE",
-   "lands_on": "On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 3 (Y117) - the ICU tail (D-270, D-587)",
+   "lands_on": "On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 3 (43045-1212 vertical, D-743), its pigtail conductor 20 AWG for the 43030 terminal - the carrier's ground (IC15)",
    "src": "GND",
    "hex": "#1c1c1c",
    "radius_mm": 1.0,
@@ -81867,7 +81906,7 @@
    "awg": "16 tw",
    "colour": "YEL",
    "state": "LIVE",
-   "lands_on": "On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 4 (Y117) - the ICU tail (D-270, D-587)",
+   "lands_on": "On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 4 (43045-1212 vertical, D-743), its pigtail conductor 20 AWG for the 43030 terminal - CAN2 H to the transceiver (IC16), the pigtail's pair twisted to the Micro-Fit",
    "src": "CAN2H",
    "hex": "#e8c21c",
    "radius_mm": 1.0,
@@ -82064,7 +82103,7 @@
    "awg": "16 tw",
    "colour": "GRN",
    "state": "LIVE",
-   "lands_on": "On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 5 (Y117) - the ICU tail (D-270, D-587)",
+   "lands_on": "On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 5 (43045-1212 vertical, D-743), its pigtail conductor 20 AWG for the 43030 terminal - CAN2 L to the transceiver (IC16), the pigtail's pair twisted to the Micro-Fit",
    "src": "CAN2L",
    "hex": "#2e8b3a",
    "radius_mm": 1.0,
@@ -82261,7 +82300,7 @@
    "awg": "16",
    "colour": "RED",
    "state": "LIVE",
-   "lands_on": "On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 6 (Y117) - the ICU tail (D-270, D-587) - the illumination bus, a tap of O6 TAIL_PARK since D-687: plain on/off with PARK / HEAD, the DU's lights-on reference",
+   "lands_on": "On the DU's pigtail (D-724), plug B; inside on the carrier's Micro-Fit B pin 6 (43045-1212 vertical, D-743), its pigtail conductor 20 AWG for the 43030 terminal - the illumination bus, a tap of O6 TAIL_PARK since D-687: plain on/off with PARK / HEAD, the DU's lights-on reference (IC14)",
    "src": "O6",
    "hex": "#c62828",
    "radius_mm": 1.0,
@@ -82453,7 +82492,7 @@
    "awg": "16",
    "colour": "GRY",
    "state": "LIVE",
-   "lands_on": "On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 1 (Y117) - the ICU tail (D-270, D-587) — the ICU excites and reads the sender; the display draws it",
+   "lands_on": "On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 1 (43045-1212 vertical, D-743), its pigtail conductor 20 AWG for the 43030 terminal - the fuel sender, excited and read by the carrier (IC03); the display draws it",
    "src": "the fuel level sender (rear), direct",
    "hex": "#8a8f96",
    "radius_mm": 1.0,
@@ -82645,7 +82684,7 @@
    "awg": "16",
    "colour": "GRY",
    "state": "LIVE",
-   "lands_on": "On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 2 (Y117) - the ICU tail (D-270, D-587) — read by the ICU; the display draws one BRAKE tell-tale for both switches",
+   "lands_on": "On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 2 (43045-1212 vertical, D-743), its pigtail conductor 20 AWG for the 43030 terminal - read by the carrier (IC06); the display draws one BRAKE tell-tale for both switches",
    "src": "L1-E1 9 + L3-COL 13",
    "hex": "#8a8f96",
    "radius_mm": 1.0,
@@ -82827,7 +82866,7 @@
    "awg": "16",
    "colour": "GRY",
    "state": "LIVE",
-   "lands_on": "On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 3 (Y117) - the ICU tail (D-270, D-587) - read by the ICU (IC05); the display draws the CHARGE tell-tale; the PMU reads the same line on A7 as engine_running",
+   "lands_on": "On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 3 (43045-1212 vertical, D-743), its pigtail conductor 20 AWG for the 43030 terminal - read by the carrier (IC05); the display draws the CHARGE tell-tale; the PMU reads the same line on A7 as engine_running",
    "src": "L1-E1 7",
    "hex": "#8a8f96",
    "radius_mm": 1.0,
@@ -83019,7 +83058,7 @@
    "awg": "16",
    "colour": "GRY",
    "state": "LIVE",
-   "lands_on": "On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 4 (Y117) - the ICU tail (D-270, D-587) — channel IC08; pulses per mile is a config value (D-272)",
+   "lands_on": "On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 4 (43045-1212 vertical, D-743), its pigtail conductor 20 AWG for the 43030 terminal - road speed, input capture (IC08); pulses per mile is a config value (D-272)",
    "src": "the road-speed pulse generator (rear), direct",
    "hex": "#8a8f96",
    "radius_mm": 1.0,
@@ -83211,7 +83250,7 @@
    "awg": "16",
    "colour": "GRY",
    "state": "CAPPED",
-   "lands_on": "On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 5 (Y117) - The ICU's spare input (DRC13 pin 15) — nothing reads it until the swap brings a sensor; wired to L1-E1 11 in the distribution panel (D-271)",
+   "lands_on": "On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 5 (43045-1212 vertical, D-743), its pigtail conductor 20 AWG for the 43030 terminal - the carrier's spare input (IC17): nothing reads it until the swap brings a sensor; wired to L1-E1 11 in the distribution panel (D-271)",
    "src": "L1-E1 11",
    "hex": "#8a8f96",
    "radius_mm": 1.0,
@@ -83393,7 +83432,7 @@
    "awg": "16",
    "colour": "RED",
    "state": "LIVE",
-   "lands_on": "On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 6 (Y117) - the ICU tail (D-270, D-587) — the tell-tale follows the real lamps (D-258); the display draws it",
+   "lands_on": "On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 6 (43045-1212 vertical, D-743), its pigtail conductor 20 AWG for the 43030 terminal - the tell-tale follows the real lamps (IC09, D-258); the display draws it",
    "src": "O17",
    "hex": "#c62828",
    "radius_mm": 1.0,
@@ -83585,7 +83624,7 @@
    "awg": "16",
    "colour": "RED",
    "state": "LIVE",
-   "lands_on": "On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 7 (Y117) - the ICU tail (D-270, D-587) — the display draws it",
+   "lands_on": "On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 7 (43045-1212 vertical, D-743), its pigtail conductor 20 AWG for the 43030 terminal - IC10; the display draws it",
    "src": "O18",
    "hex": "#c62828",
    "radius_mm": 1.0,
@@ -83772,7 +83811,7 @@
    "awg": "16",
    "colour": "RED",
    "state": "LIVE",
-   "lands_on": "On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 8 (Y117) - the ICU tail (D-270, D-587) — the display draws it",
+   "lands_on": "On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 8 (43045-1212 vertical, D-743), its pigtail conductor 20 AWG for the 43030 terminal - IC11; the display draws it",
    "src": "O3",
    "hex": "#c62828",
    "radius_mm": 1.0,
@@ -99622,7 +99661,9 @@
    "holds": "the 12.3-inch display, the BT817 board, the HDMI bridge and the DU carrier (ICU in the tables, D-496) lying flat beside one another behind it (D-724), the radio; no gauge (01-engine D-723)",
    "joins": "DP-ICU-B and DP-ICU-C, two DT 12s keyed B and C on a sealed pigtail (D-724); the shielded USB lead to the glovebox hub beside it (D-725); no gland",
    "where": "the binnacle aperture",
-   "items": [],
+   "items": [
+    "du-carrier"
+   ],
    "ports": [
     "DP-ICU-B",
     "DP-ICU-C"
@@ -99762,7 +99803,7 @@
   },
   {
    "device": "P116",
-   "why": "inside display-unit: that part's glb draws it"
+   "why": "inside du-carrier: that part's glb draws it"
   },
   {
    "device": "P117",
@@ -99770,7 +99811,7 @@
   },
   {
    "device": "P142",
-   "why": "inside display-unit: that part's glb draws it"
+   "why": "inside du-carrier: that part's glb draws it"
   },
   {
    "device": "P142",
@@ -99786,5 +99827,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "5a73bf3b5a316d45"
+ "record_stamp": "9ff8af9a7f1774bc"
 }

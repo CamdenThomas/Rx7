@@ -5,17 +5,17 @@
       "Application": "Pcbnew",
       "Version": "10.0.6"
     },
-    "CreationDate": "2026-10-15T11:58:44-06:00"
+    "CreationDate": "2026-10-20T07:22:23-06:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "du-hdmi-bridge",
       "GUID": "64752d68-646d-4692-9d62-72696467652e",
-      "Revision": "0.01"
+      "Revision": "0.02"
     },
     "Size": {
-      "X": 62.05,
-      "Y": 46.05
+      "X": 46.05,
+      "Y": 62.05
     },
     "LayerNumber": 2,
     "BoardThickness": 1.6,
@@ -28,8 +28,8 @@
       "PadToTrack": 0.15,
       "TrackToTrack": 0.15,
       "MinLineWidth": 0.2,
-      "TrackToRegion": 0.25,
-      "RegionToRegion": 0.25
+      "TrackToRegion": 0.3,
+      "RegionToRegion": 0.3
     }
   ],
   "FilesAttributes": [

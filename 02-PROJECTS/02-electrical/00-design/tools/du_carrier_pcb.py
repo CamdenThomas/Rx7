@@ -6,15 +6,18 @@ Run with KiCad's own Python:
     ... du_carrier_pcb.py --finish     then: the connections freerouting left, by board_gen's grid router, in rounds
     ... du_carrier_pcb.py --resume     (or) freerouting again over the last board's wiring
     ... du_carrier_pcb.py --place      placement only
+    ... du_carrier_pcb.py --vias       then: the 2.5 A path's vias doubled or enlarged (D-549's rule)
 
 The board is copied into display-unit/cad/du-carrier only when the DRC is 0 violations, 0 unconnected, 0 parity.
 
 Owns no fact. The outline is du_assembly_params' (Y116): CARRIER_W x CARRIER_H with its bottom-right corner notched
 CARRIER_NOTCH square for the lid's corner column, on four M3 standoffs at CARRIER_HOLES. KiCad's frame here is the
-carrier seen from behind the DU (its parts face the rear lid): x = the mock-up's bx, y = CARRIER_H - bz. So the top
-edge faces the scaler, the right edge the case's right wall, and the notch is at the bottom right. The pigtail's two
-vertical Micro-Fits (J1 = DP-ICU-B, J3 = DP-ICU-C) stand at HEADERS near the right edge, under the lid's hood. The
-Teensy lies along the top on its socket, its USB end at the left. The XIAO is beside it, then the box header to the
+carrier seen from its component side, which faces the rear lid - so from behind the DU, where the driver's right is
+the viewer's left: x = CARRIER_W - bx, y = CARRIER_H - bz (bx, bz the mock-up's, from the carrier's bottom-left as the
+driver sees it). The top edge faces the scaler, KiCad's left edge the case's right wall, and the notch is at KiCad's
+bottom left. (Y122: rev 1.00's first layout took x = bx, which drew the board's mirror image.) The pigtail's two
+vertical Micro-Fits (J1 = DP-ICU-B, J3 = DP-ICU-C) stand at HEADERS by that edge, under the lid's hood. The
+Teensy lies along the top on its socket, its USB end toward the driver's left. The XIAO is beside it, then the box header to the
 ME817EV's CN8 (J4), the IMU and the small headers (J2 the kit's 12 V, J6 the bridge's 5 V, J7 the kit's dimming), as
 the mock-up draws them. Everything else is placed by board_gen.py near what it connects to, then routed by
 freerouting, poured and checked. The back faces the tray across a 3 mm standoff (STANDOFF): only parts under 2.5 mm
@@ -52,8 +55,9 @@ LAYERS = int(os.environ.get("RX7_LAYERS", "2"))
 
 
 def k(bx, bz):
-    """The mock-up's (bx, bz) from the carrier's bottom-left, seen from behind, to KiCad's (x, y)."""
-    return bx, H - bz
+    """The mock-up's (bx, bz), from the carrier's bottom-left as the driver sees it, to KiCad's (x, y) seen from the
+    component side (behind the DU)."""
+    return W - bx, H - bz
 
 
 CLASSES = [
@@ -93,27 +97,70 @@ def rules():
 ''')
 
 
-def placement():
+# the models this machine's KiCad lacks, drawn by tools/models_gen.py into 03-cad's library (Y122)
+MODEL_OF = {
+    "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-1212_2x06_P3.00mm_Vertical.step":
+        "${RX7_MODELS}/rx7-drawn/molex-43045-1212.step",
+    "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-0212_2x01_P3.00mm_Vertical.step":
+        "${RX7_MODELS}/rx7-drawn/molex-43045-0212.step",
+    "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm.step":
+        "${RX7_MODELS}/rx7-drawn/ti-rnx-vqfn14.step",
+}
+
+
+def use_models(path):
+    """Point the footprints whose KiCad model is missing here at the drawn ones (MODEL_OF)."""
+    BG.use_models(path, MODEL_OF)
+
+
+# The fixed parts: (ref, the centre of its body in the mock-up's (bx, bz), its turn in KiCad). Each footprint's
+# origin is worked out from its own box at that turn (fixed_at), so the body lands where du_assembly draws it.
+FIXED = [
+    ("J1", "HEADER_B", 90), ("J3", "HEADER_C", 90),       # the pigtail's two Micro-Fits under the hood (D-743)
+    ("J5", (32.5, 61.0), 270),                              # the Teensy along the top, its USB end at the driver's left
+    ("U8", (73.2, 61.4), 0),                                # the XIAO beside it, clear of the top edge
+    ("J4", (18.7, 34.5), 90),                               # the box header to the ME817EV's CN8
+    ("U7", (60.7, 38.9), 0),                                # the IMU
+    ("J2", (57.3, 22.8), 90), ("J6", (69.75, 22.9), 0), ("J7", (39.0, 44.9), 0),
+    ("U1", (20.0, 10.5), 90),                               # the logic buck, clear of the bottom edge (KiCad 75, 63.5)
+]
+
+# Where the buck's parts aim, in KiCad's frame (TI SNVSAY8D's layout, IC12): a 220 nF hard against each VIN / PGND
+# pair - pins 10 / 11 above the package, 2 / 1 below - the 4.7 uF bulk and the 68 uF beside it, the boot cap by pin 4,
+# the VCC cap by pin 5, the feedback divider by pin 7, the inductor off the switch pin and the output caps after it.
+# board_gen takes the free spot nearest each (its power nets give it nothing else to aim at).
+NEAR = {"C22": (74.2, 61.2), "C21": (74.2, 65.8), "L2": (80.0, 64.6), "C24": (77.2, 67.2), "C25": (77.4, 61.2),
+        "C20": (71.3, 63.5), "R41": (78.6, 59.4), "R42": (80.6, 59.4), "C26": (82.6, 59.4), "R43": (76.4, 58.6),
+        "C23": (84.6, 64.6), "C2": (84.6, 61.2), "C3": (86.6, 61.2), "C1": (68.0, 58.0)}
+
+
+def fixed_at():
+    """FIXED as board_gen's (ref, x, y, turn, side): each footprint loaded, turned, its box's centre put on its target."""
+    import pcbnew
+    m = _load("p", os.path.join(DATA, "du_carrier_parts.py"))
     (hb, hc) = A["HEADERS"]
-    return [
-        # the pigtail's two vertical Micro-Fits under the hood (D-743), their long axis up the board; pin 1 at the
-        # bottom of each (origin = pin 1: the footprint's centre is 2.0 right and 8.0 above pin 1, turned)
-        ("J1", k(*hb)[0] - 1.92, k(*hb)[1] + 7.50, 90, "F"),     # DP-ICU-B
-        ("J3", k(*hc)[0] - 1.92, k(*hc)[1] + 7.50, 90, "F"),     # DP-ICU-C
-        # the Teensy along the top, its USB end at the left; the XIAO beside it, clear of the top edge
-        ("J5", 3.83, 20.62, 90, "F"),
-        ("U8", 73.20, 13.35, 0, "F"),
-        # the box header to the ME817EV's CN8, the IMU, and the three small headers, as du_assembly draws them
-        ("J4", 9.81, 40.25, 90, "F"),
-        ("U7", 60.70, 35.10, 0, "F"),
-        ("J2", 55.38, 51.20, 90, "F"),
-        ("J6", 68.50, 50.58, 0, "F"),
-        ("J7", 36.50, 28.58, 0, "F"),
-    ]
+    out = []
+    for ref, at, rot in FIXED:
+        bx, bz = {"HEADER_B": hb, "HEADER_C": hc}.get(at, at) if isinstance(at, str) else at
+        lib, name = m.PARTS[ref]["fp"].split(":", 1)
+        fp = pcbnew.FootprintLoad(BG.lib_path(CAD, lib), name)
+        fp.SetOrientationDegrees(rot)
+        fp.SetPosition(pcbnew.VECTOR2I(0, 0))
+        b = fp.GetBoundingBox(False)
+        cx = (pcbnew.ToMM(b.GetLeft()) + pcbnew.ToMM(b.GetRight())) / 2.0
+        cy = (pcbnew.ToMM(b.GetTop()) + pcbnew.ToMM(b.GetBottom())) / 2.0
+        x, y = k(bx, bz)
+        out.append((ref, round(x - cx, 2), round(y - cy, 2), rot, "F"))
+    return out
 
 
-# The sheet's blocks (du_carrier_parts.py `group`) and where each is aimed (x0, y0, x1, y1), KiCad's frame
-REGIONS = {
+def placement():
+    return fixed_at()
+
+
+# The sheet's blocks (du_carrier_parts.py `group`) and where each is aimed: (x0, y0, x1, y1) written in the first
+# layout's frame (x = bx), turned into KiCad's by regions()
+REGIONS_BX = {
     "2 Logic supply": (2.0, 55.0, 32.0, 73.0),
     "3 Backlight switch": (56.0, 55.0, 85.0, 73.0),
     "4 Teensy": (2.0, 22.0, 33.0, 34.0),
@@ -127,6 +174,10 @@ REGIONS = {
 }
 
 
+def regions():
+    return {g: (W - x1, y0, W - x0, y1) for g, (x0, y0, x1, y1) in REGIONS_BX.items()}
+
+
 def group_of():
     m = _load("p", os.path.join(DATA, "du_carrier_parts.py"))
     return {r: p["group"] for r, p in m.PARTS.items()}
@@ -135,18 +186,89 @@ def group_of():
 def cfg():
     holes = [(k(bx, bz)[0], k(bx, bz)[1], 3.2) for (bx, bz) in A["CARRIER_HOLES"]]
     return dict(name="du-carrier", cad=CAD, work=os.path.join(SCRATCH, "du-carrier"), w=W, h=H, corner=1.5,
-                notch=NOTCH, layers=LAYERS, planes={}, fixed=placement(), auto_side={}, auto_default="F",
+                notch=NOTCH, notch_at="bl", layers=LAYERS, planes={}, fixed=placement(), auto_side={}, auto_default="F",
                 default_target=(W / 2, H / 2), holes=holes,
                 # each standoff's own courtyard (the M3 head's 6.9 mm), both sides
                 keepouts=[(x - 3.6, y - 3.6, x + 3.6, y + 3.6, "FB") for (x, y, _d) in holes],
-                texts=[("DU carrier rev 1.00", 40.0, 72.0, "B", 1.0)], fallback=[],
-                regions=REGIONS, group_of=group_of(),
+                texts=[("DU carrier rev 1.00", W - 40.0, 72.0, "B", 1.0)], fallback=[],
+                regions=regions(), group_of=group_of(),
                 ignore_nets=["+12V_LOGIC", "+12V_BL", "+12V_BL_SW", "/V12BL_RAW", "/V12L_RAW", "/BL_FUSED"],
                 title="DU carrier - the Display Unit's main board (Y121)", rev="1.00", date="2026-10-19",
                 comments=["%g x %g, its bottom-right corner notched %g, on four M3 standoffs (Y116, D-743)" % (W, H, NOTCH),
                           "the kit's 12 V 1.2 mm (2.5 A); the back faces the tray: nothing under it above 2.5 mm",
                           "Drawn by tools/du_carrier_pcb.py from the sheet; placeholders confirm (R11)"],
-                passes="40", timeout=3600, necks=True, rescue=True)
+                near=NEAR, passes="40", timeout=3600, necks=True, rescue=True)
+
+
+def power_vias(c, out):
+    """The 2.5 A path's layer changes (D-549's rule, Y121): a via that only a thin branch uses (the gate network) at
+    0.5 / 0.25; each via of the main path with a partner beside it on both layers, or where none fits a larger drill.
+    A change is kept only when the DRC is no worse."""
+    import pcbnew
+    import shutil as sh
+    MM, T = pcbnew.FromMM, pcbnew.ToMM
+    nets = {n for *_r, ns in CLASSES[:1] for n in ns}
+
+    def score():
+        s = BG.summary(BG.drc(c, out))
+        return s["violations"] + s["unconnected"] + s["parity"]
+
+    def vias(b):
+        return [t for t in b.GetTracks() if t.GetClass() == "PCB_VIA" and t.GetNetname() in nets]
+
+    def widths(b, v):
+        return [T(t.GetWidth()) for t in b.GetTracks() if t.GetClass() == "PCB_TRACK" and t.GetNetCode() == v.GetNetCode()
+                and (t.GetStart() == v.GetPosition() or t.GetEnd() == v.GetPosition())]
+    b = pcbnew.LoadBoard(out)
+    for v in [t for t in b.GetTracks() if t.GetClass() == "PCB_VIA" and t.GetNetname() not in nets]:
+        w, d = T(v.GetWidth()), T(v.GetDrillValue())          # freerouting's own via can be under the 0.1 ring:
+        if w - d < 0.2 - 1e-6:                                 # a smaller drill in the same pad keeps its clearances
+            d = max(0.25, w - 0.2)
+            v.SetDrill(MM(d)); v.SetWidth(MM(max(w, d + 0.2)))
+    for v in vias(b):
+        w = widths(b, v)
+        if w and max(w) < 1.0:
+            v.SetWidth(MM(0.5)); v.SetDrill(MM(0.25))
+        else:
+            v.SetWidth(MM(0.8)); v.SetDrill(MM(0.4))
+    pcbnew.SaveBoard(out, b)
+    base = score()
+    report = []
+    b = pcbnew.LoadBoard(out)
+    main = [(T(v.GetPosition().x), T(v.GetPosition().y), v.GetNetname()) for v in vias(b) if max(widths(b, v) or [0]) >= 1.0]
+    for (x, y, net) in main:
+        b = pcbnew.LoadBoard(out)
+        if any(abs(T(o.GetPosition().x) - x) + abs(T(o.GetPosition().y) - y) < 2.0 and o.GetNetname() == net and
+               (abs(T(o.GetPosition().x) - x) > 0.01 or abs(T(o.GetPosition().y) - y) > 0.01) for o in vias(b)):
+            continue                                        # it has its partner already
+        done = None
+        for dx, dy in ((1.0, 0), (-1.0, 0), (0, 1.0), (0, -1.0), (0.8, 0.8), (-0.8, 0.8), (0.8, -0.8), (-0.8, -0.8),
+                       (1.2, 0), (-1.2, 0), (0, 1.2), (0, -1.2), (1.5, 0), (-1.5, 0), (0, 1.5), (0, -1.5)):
+            sh.copy(out, out + ".bak")
+            b = pcbnew.LoadBoard(out)
+            v = next(t for t in vias(b) if abs(T(t.GetPosition().x) - x) < 0.01 and abs(T(t.GetPosition().y) - y) < 0.01)
+            p = v.GetPosition()
+            n = pcbnew.PCB_VIA(b)
+            n.SetPosition(pcbnew.VECTOR2I(p.x + MM(dx), p.y + MM(dy))); n.SetWidth(MM(0.8)); n.SetDrill(MM(0.4))
+            n.SetNet(v.GetNet()); b.Add(n)
+            for layer in (pcbnew.F_Cu, pcbnew.B_Cu):
+                t = pcbnew.PCB_TRACK(b); t.SetStart(p); t.SetEnd(n.GetPosition()); t.SetWidth(MM(0.8))
+                t.SetLayer(layer); t.SetNet(v.GetNet()); b.Add(t)
+            pcbnew.SaveBoard(out, b)
+            if score() <= base:
+                done = "a partner"; break
+            sh.copy(out + ".bak", out)
+        if done is None:
+            for d, dr in ((1.0, 0.6), (0.95, 0.55), (0.9, 0.5)):
+                sh.copy(out, out + ".bak")
+                b = pcbnew.LoadBoard(out)
+                v = next(t for t in vias(b) if abs(T(t.GetPosition().x) - x) < 0.01 and abs(T(t.GetPosition().y) - y) < 0.01)
+                v.SetWidth(MM(d)); v.SetDrill(MM(dr)); pcbnew.SaveBoard(out, b)
+                if score() <= base:
+                    done = "%.2f drill" % dr; break
+                sh.copy(out + ".bak", out)
+        report.append("%s (%.1f, %.1f): %s" % (net, x, y, done or "left at 0.8 / 0.4"))
+    return report
 
 
 def main():
@@ -159,7 +281,12 @@ def main():
     c["place_only"] = "--place" in sys.argv
     c["fanout"] = {n: tw for _nm, tw, _c, _vd, _vdr, nets in CLASSES for n in nets}
     problems, board = {}, None
-    if "--finish" in sys.argv:
+    if "--vias" in sys.argv:                     # the 2.5 A path's vias, over the last board (power_vias)
+        out = os.path.join(c["work"], c["name"] + ".kicad_pcb")
+        for line in power_vias(c, out):
+            print("via:", line)
+        left = 0
+    elif "--finish" in sys.argv:
         out = os.path.join(c["work"], c["name"] + ".kicad_pcb")
         rep = json.load(open(os.path.join(c["work"], c["name"] + "-drc.json"), encoding="utf-8"))
         clear = {n: cl for _nm, _tw, cl, _vd, _vdr, nets in CLASSES for n in nets}
@@ -186,6 +313,7 @@ def main():
     b = pcbnew.LoadBoard(out)
     b.GetDesignSettings().SetBoardThickness(pcbnew.FromMM(1.6))
     pcbnew.SaveBoard(out, b)
+    use_models(out)
     rep = BG.drc(c, out)
     s = BG.summary(rep)
     print("routed (%s fan-out stubs), %s connection(s) left by the router; DRC: %s" % (c.get("fanned"), left, s))

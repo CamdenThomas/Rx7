@@ -43,11 +43,12 @@ MPN = {
 # what the sheet draws as one footprint: the modules and the sockets they plug into (revision A's lines, kept)
 MODULES = [
     ("J5 (module)", 1, "Teensy 4.1", "", "Teensy 4.1 with pins", "P142"),
-    ("J5 (sockets)", 2, "1x24 female headers, the low-profile kit's", "", "PPPC241LFBN-RC", "P110"),
+    ("J5 (sockets)", 1, "Teensy 4.1 low-profile socket kit (short male headers, 3.5 mm female sockets; D-746)", "",
+     "Protosupplies Teensy 4.1 low-profile kit", "P110"),
     ("U8 (module)", 1, "XIAO ESP32C3", "", "113991054", "P116"),
-    ("U8 (sockets)", 2, "1x7 female headers", "", "PPPC071LFBN-RC", "P176"),
+    ("U8 (sockets)", 2, "1x7 low-profile female strips, 3.5 mm (D-746)", "", "class: low-profile 0.1 in female strip 1x7, 3.5 mm - confirm", "P176"),
     ("U7 (module)", 1, "Adafruit 4517 LSM6DSOX+LIS3MDL", "", "4517", "P109"),
-    ("U7 (sockets)", 1, "1x6 + 1x5 female headers", "", "PPPC061LFBN-RC + PPPC051LFBN-RC", "P176"),
+    ("U7 (sockets)", 1, "1x6 + 1x5 low-profile female strips, 3.5 mm (D-746)", "", "class: low-profile 0.1 in female strips 1x6 + 1x5, 3.5 mm - confirm", "P176"),
     ("JP2, JP8A1 | JP8B1", 2, "jumper shunts (JP2 fitted; one of J8A / J8B as the sensor needs, never both)", "", "QPC02SXGN-RC", "P169"),
 ]
 

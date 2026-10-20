@@ -6,13 +6,13 @@
 	(paper "A3")
 	(title_block
 		(title "Display bridge board - the BT817 board's RGB to HDMI (P119, D-550)")
-		(date "2026-10-13")
-		(rev "0.01")
+		(date "2026-10-20")
+		(rev "0.02")
 		(company "RX-7 FB electrical build")
 		(comment 1 "From S-500 (ME817EV CN1) and TI SLDS145D (TFP410). J1 pin k = CN1 pin 51-k (type-A cable, mouth to mouth).")
 		(comment 2 "TFP410 by pins: ISEL low, BSEL high (24-bit), VREF = DVDD (3.3 V CMOS), EDGE high (rising; JP1 for falling), DKEN low.")
 		(comment 3 "DVI on an HDMI socket: no DDC; +5V on pin 18 for the sink. Power: 5 V on J3, AP2112K-3.3 for the TFP410.")
-		(comment 4 "R11: nothing here has been measured or bought. Rev 0.01 (Y46).")
+		(comment 4 "R11: nothing here has been measured or bought. Rev 0.02 (Y46).")
 	)
 	(lib_symbols
 		(symbol "du-hdmi-bridge:GND"

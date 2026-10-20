@@ -3270,3 +3270,33 @@ Decided without asking (CLAUDE.md §3 small, and D-720 for the heat): no money b
 - Sheet rev 1.00 gains Q5, R48, D28, R49, R50, J7 and R51-R53 (106 parts; ERC 0; check.py 98 checks, 0 mismatches).
 - du_assembly gains the vents, the antenna on the right wall, and the J2 / J6 / J7 headers with their leads.
 - Y120's firmware drives BL_PWM and BL_ON from the level, and steps the backlight down on the die temperature (tempmon)."
+D-746,ICU,"The DU's Teensy, radio and IMU on low-profile sockets, so the thin box stays 42.6 deep",2026-10-20,standing,,,,D-724,"**The DU's three plug-in modules sit on low-profile sockets.** The Teensy 4.1 goes on the same low-profile kit as the CU's (P277's kind: short male headers and 3.5 mm female sockets, 10.6 mm to the Teensy's top). The XIAO ESP32-C3 and the IMU breakout go on 3.5 mm low-profile female strips. The box stays 42.6 deep behind the face (76.6 at the hood), and every module still unplugs.
+
+His words (chat, 2026-10-20), asked whether the modules on standard 8.5 mm sockets (5.5 mm too tall for the thin box) should take low-profile sockets, keep standard ones in a deeper box, or have the two small ones soldered: ""Low-profile sockets (Recommended)"".
+
+**Why it came up.** Y116 sized the stack on the Teensy at P277's 10.6 mm (CARRIER_PARTS_H). The laid-out carrier's real 3D, on the standard sockets P110 and P176, stood 16.1 mm (the Teensy), 15.5 (the IMU) and 15.3 (the XIAO), and reached into the rear lid.
+
+**What follows.**
+- P110 becomes a second low-profile Teensy kit, for the DU. P176's strips become 3.5 mm low-profile, about $12 more between them.
+- The carrier's module footprints carry the drawn low-profile socket models (tools/models_gen.py) with the modules dropped onto them. The board's 3D now stands at most 10.6 mm.
+- du-carrier-revB-bom.csv names the kit and the strips."
+D-747,ICU,"The DU's carrier laid out on its true frame with its buck to TI's pattern, and the HDMI bridge laid out again with its sockets on adjacent edges so it seats upright (rev 0.02)",2026-10-20,standing,,,,D-744,"**The DU's two boards laid out again before anything is ordered.**
+- The carrier (rev 1.00) is drawn on its true frame, seen from its component side. Its logic buck is laid out to TI's pattern.
+- The HDMI bridge goes to rev 0.02, 46 x 62 upright: its ribbon socket J1 on the edge facing the ME817EV, its HDMI J2 on the top edge, under the scaler's socket.
+- Both boards are DRC 0 / 0 / 0 with parity. Their fab packages are revision B, and neither revision A zip may be ordered.
+
+Decided without asking (CLAUDE.md §3, small): neither board has been bought, nothing in the car changes, and undoing it means re-running the layout scripts.
+
+**Why.**
+- **The carrier's frame.** Y121's first layout took KiCad's x as the mock-up's bx, the driver's view. The board's parts face the rear lid, and seen from that side the driver's right is the viewer's left, so that layout described the board's mirror image. Built from those files, its Micro-Fits would have stood at the edge away from the hood. du_carrier_pcb.py now maps x = W - bx, y = H - bz; the notch is at KiCad's bottom left. The fixed parts are put by their body's centre, worked out from each footprint at run time.
+- **The buck.** board_gen aims a part at the pins it shares nets with, but skips power nets, so the LMR36015's 220 nF input caps (IC12: one at each VIN / PGND pair) had landed 15-20 mm away. A buck switching at 2.1 MHz wants them on the pins. board_gen now takes a caller's aim for a part (cfg near) and places those parts first. The 220 nF caps now sit on pins 10 / 11 and 1 / 2, with the bulk cap beside them, the boot cap by pin 4, the VCC cap by pin 5, the divider by pin 7 and the inductor off the switch pin.
+- **The bridge.** In the DU it stands upright between the ME817EV and the carrier, its parts facing the lid. Its ribbon must come from the ME817EV's side and its HDMI must go up to the scaler. Rev 0.01 had them on opposite edges, which no turn of the board can seat.
+  - Rev 0.02 is laid out by board_gen: J1 on the right edge as seen from behind, J2 on the top edge 23 mm in, and the TFP410 turned so its TMDS side faces J2.
+  - The RGB lines run under the chip to its two data sides, because the configuration side faces J1 whatever the turn.
+  - The six 100 nF caps sit on the back under their supply pins, and the nine thermal vias stay in the exposed pad.
+- **The pours.** The pours now drop islands no via reaches (board_gen, every board). Freerouting's own vias are brought up to a 0.1 mm ring by a smaller drill in the same pad.
+
+**What follows.**
+- The DU mock-up places both boards' own STEPs (du_assembly step_rows).
+- The app's DU carries the carrier's glb again (export_boards: a half turn about z and -90 about x).
+- The 3D models this machine's KiCad lacks are drawn by tools/models_gen.py into 03-cad's library, with their colours. That covers the Micro-Fit headers, the buck's VQFN, the TFP410's TQFP and D-746's low-profile sockets."

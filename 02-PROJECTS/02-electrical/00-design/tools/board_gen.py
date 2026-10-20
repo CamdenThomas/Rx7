@@ -88,13 +88,59 @@ def tht_boxes(fp):
 
 
 # ------------------------------------------------------------------ the board
-def in_notch(cfg, x, y, edge=0.0):
-    """True inside the bottom-right notch (cfg "notch", its side in mm; KiCad's y runs down), or within edge of it."""
+def use_models(path, mapping):
+    """Point footprints whose KiCad 3D model is missing on this machine at the ones tools/models_gen.py draws
+    (mapping: the model path as the footprint names it -> the drawn one)."""
+    t = open(path, encoding="utf-8").read()
+    for a, b in mapping.items():
+        t = t.replace('"%s"' % a, '"%s"' % b)
+    open(path, "w", encoding="utf-8").write(t)
+
+
+def notch_box(cfg, edge=0.0):
+    """The notched corner as (x0, y0, x1, y1), grown by edge, or None: cfg "notch" its side in mm, "notch_at" the
+    corner - "br" (the default), "bl", "tr" or "tl", in KiCad's frame (y runs down)."""
     n = cfg.get("notch", 0.0)
-    return n > 0 and x > cfg["w"] - n - edge and y > cfg["h"] - n - edge
+    if n <= 0:
+        return None
+    w, h, at = cfg["w"], cfg["h"], cfg.get("notch_at", "br")
+    x0, x1 = (w - n - edge, w + 1.0) if at[1] == "r" else (-1.0, n + edge)
+    y0, y1 = (h - n - edge, h + 1.0) if at[0] == "b" else (-1.0, n + edge)
+    return (x0, y0, x1, y1)
 
 
-def outline(board, w, h, r, notch=0.0):
+def in_notch(cfg, x, y, edge=0.0):
+    """True inside the notched corner, or within edge of it."""
+    b = notch_box(cfg, edge)
+    return b is not None and b[0] < x < b[2] and b[1] < y < b[3]
+
+
+def notch_pts(w, h, n, at, inset=0.0):
+    """The board's outline as a polygon, the notched corner cut square (inset each side)."""
+    i = inset
+    pts = {"tl": (i, i), "tr": (w - i, i), "br": (w - i, h - i), "bl": (i, h - i)}
+    order = ["tl", "tr", "br", "bl"]
+    out = []
+    for c in order:
+        if c != at or n <= 0:
+            out.append(pts[c])
+            continue
+        x, y = pts[c]
+        dx = -n if c[1] == "r" else n
+        dy = -n if c[0] == "b" else n
+        # the corner's three points, in the clockwise walk's order
+        if c == "tl":
+            out += [(x, y + dy), (x + dx, y + dy), (x + dx, y)]
+        elif c == "tr":
+            out += [(x + dx, y), (x + dx, y + dy), (x, y + dy)]
+        elif c == "br":
+            out += [(x, y + dy), (x + dx, y + dy), (x + dx, y)]
+        else:
+            out += [(x + dx, y), (x + dx, y + dy), (x, y + dy)]
+    return out
+
+
+def outline(board, w, h, r, notch=0.0, at="br"):
     def seg(a, b):
         s = pcbnew.PCB_SHAPE(board); s.SetShape(pcbnew.SHAPE_T_SEGMENT)
         s.SetStart(V(*a)); s.SetEnd(V(*b)); s.SetLayer(pcbnew.Edge_Cuts); s.SetWidth(MM(0.05)); board.Add(s)
@@ -107,16 +153,16 @@ def outline(board, w, h, r, notch=0.0):
     if r <= 0:
         seg((0, 0), (w, 0)); seg((w, 0), (w, h)); seg((w, h), (0, h)); seg((0, h), (0, 0))
         return
-    if notch > 0:                                   # the bottom-right corner cut square (the DU carrier, Y116)
-        seg((r, 0), (w - r, 0)); seg((w, r), (w, h - notch)); seg((w, h - notch), (w - notch, h - notch))
-        seg((w - notch, h - notch), (w - notch, h)); seg((w - notch, h), (r, h)); seg((0, h - r), (0, r))
-        arc((w - r, r), 270); arc((r, h - r), 90); arc((r, r), 180)
+    if notch > 0:                                   # one corner cut square (the DU carrier, Y116), the others plain
+        pts = notch_pts(w, h, notch, at)
+        for a, b in zip(pts, pts[1:] + pts[:1]):
+            seg(a, b)
         return
     seg((r, 0), (w - r, 0)); seg((w, r), (w, h - r)); seg((w - r, h), (r, h)); seg((0, h - r), (0, r))
     arc((w - r, r), 270); arc((w - r, h - r), 0); arc((r, h - r), 90); arc((r, r), 180)
 
 
-def zone(board, net, layer, w, h, inset=0.3, rule=False, solid=False, notch=0.0):
+def zone(board, net, layer, w, h, inset=0.3, rule=False, solid=False, notch=0.0, at="br"):
     z = pcbnew.ZONE(board)
     if rule:
         z.SetIsRuleArea(True); z.SetDoNotAllowTracks(True); z.SetDoNotAllowVias(True)
@@ -126,12 +172,12 @@ def zone(board, net, layer, w, h, inset=0.3, rule=False, solid=False, notch=0.0)
     o = z.Outline(); o.NewOutline()
     pts = ((inset, inset), (w - inset, inset), (w - inset, h - inset), (inset, h - inset))
     if notch > 0:
-        pts = ((inset, inset), (w - inset, inset), (w - inset, h - notch - inset), (w - notch - inset, h - notch - inset),
-               (w - notch - inset, h - inset), (inset, h - inset))
+        pts = notch_pts(w, h, notch + inset, at, inset)
     for x, y in pts:
         o.Append(MM(x), MM(y))
     if not rule:
         z.SetLocalClearance(MM(0.3)); z.SetMinThickness(MM(0.25))
+        z.SetIslandRemovalMode(pcbnew.ISLAND_REMOVAL_MODE_ALWAYS)    # a sliver no via reaches is copper, not ground
         z.SetPadConnection(pcbnew.ZONE_CONNECTION_FULL if solid else pcbnew.ZONE_CONNECTION_THERMAL)
         z.SetThermalReliefGap(MM(0.3)); z.SetThermalReliefSpokeWidth(MM(0.35))
     board.Add(z)
@@ -161,8 +207,9 @@ def auto_place(board, cfg, placed_fps, todo, pin_net, net_pads, step=0.5, gap=0.
         holes += tht_boxes(fp)
     has_tht = lambda fp: any(p.HasHole() for p in fp.Pads())
     ko = list(cfg.get("keepouts", []))
-    if cfg.get("notch", 0.0) > 0:
-        ko.append((w - cfg["notch"] - edge, h - cfg["notch"] - edge, w + 1.0, h + 1.0, "FB"))
+    nb = notch_box(cfg, edge)
+    if nb is not None:
+        ko.append(nb + ("FB",))
     for (x0, y0, x1, y1, s) in ko:
         for ss in (("F", "B") if s == "FB" else (s,)):
             side_boxes[ss].append((x0, y0, x1, y1))
@@ -184,13 +231,16 @@ def auto_place(board, cfg, placed_fps, todo, pin_net, net_pads, step=0.5, gap=0.
         return (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts))
 
     placed_set = {fp.GetReference() for fp in placed_fps}
-    order = sorted(todo, key=lambda fp: -((fp_box(fp)[2] - fp_box(fp)[0]) * (fp_box(fp)[3] - fp_box(fp)[1])))
+    near = cfg.get("near", {})
+    # the caller's aimed parts first, in the order it lists them (the closest-coupled first); then biggest first
+    order = sorted(todo, key=lambda fp: ((list(near).index(fp.GetReference()) if fp.GetReference() in near else len(near)),
+                                         -((fp_box(fp)[2] - fp_box(fp)[0]) * (fp_box(fp)[3] - fp_box(fp)[1]))))
     failed = []
     for fp in order:
         side = cfg["auto_side"].get(fp.GetReference(), cfg.get("auto_default", "B"))
         if side == "B" and not fp.IsFlipped():
             fp.Flip(fp.GetPosition(), pcbnew.FLIP_DIRECTION_LEFT_RIGHT)
-        tx, ty = target(fp)
+        tx, ty = cfg.get("near", {}).get(fp.GetReference()) or target(fp)   # a caller's own aim (a buck's decoupling)
         tht = has_tht(fp)
         region = cfg.get("regions", {}).get(cfg.get("group_of", {}).get(fp.GetReference()))
         if region:                                       # its block's region first (cfg regions), aimed inside it
@@ -267,9 +317,9 @@ def freeroute(board, cfg, passes="10", timeout=1500):
     w, h = cfg["w"], cfg["h"]
     band = []
     rects = [(0, 0, w, 0.6), (0, h - 0.6, w, h), (0, 0, 0.6, h), (w - 0.6, 0, w, h)]
-    n = cfg.get("notch", 0.0)
-    if n > 0:
-        rects.append((w - n - 0.6, h - n - 0.6, w, h))
+    nb = notch_box(cfg, 0.6)
+    if nb is not None:
+        rects.append((max(nb[0], 0.0), max(nb[1], 0.0), min(nb[2], w), min(nb[3], h)))
     for fp in board.GetFootprints():                    # the router reads neither the edge nor an NPTH as an edge
         for p in fp.Pads():
             if p.GetAttribute() == pcbnew.PAD_ATTRIB_NPTH:
@@ -453,7 +503,7 @@ def resume(cfg, passes="20"):
     stitch(board, cfg, gnd)
     layers = [pcbnew.F_Cu, pcbnew.B_Cu] + ([pcbnew.In1_Cu, pcbnew.In2_Cu] if cfg.get("layers", 4) == 4 and not cfg.get("planes") else [])
     for layer in layers:
-        zone(board, gnd, layer, cfg["w"], cfg["h"], solid=True, notch=cfg.get("notch", 0.0))
+        zone(board, gnd, layer, cfg["w"], cfg["h"], solid=True, notch=cfg.get("notch", 0.0), at=cfg.get("notch_at", "br"))
     pcbnew.SaveBoard(out, board)
     return out, left
 
@@ -651,7 +701,7 @@ def build(cfg):
         fp.SetReference("H%d" % (len([1 for f in board.GetFootprints() if f.GetReference().startswith("H")]) + 1))
         fp.SetBoardOnly(True); board.Add(fp); fp.SetPosition(V(x, y))
         fp.Reference().SetLayer(pcbnew.F_Fab)             # a hole's name on the silk would sit on the board's edge
-    outline(board, cfg["w"], cfg["h"], cfg.get("corner", 1.0), cfg.get("notch", 0.0))
+    outline(board, cfg["w"], cfg["h"], cfg.get("corner", 1.0), cfg.get("notch", 0.0), cfg.get("notch_at", "br"))
     for (t, x, y, side, size) in cfg.get("texts", []):
         text(board, t, x, y, side, size)
     if failed_place:
@@ -659,8 +709,11 @@ def build(cfg):
     if cfg.get("place_only"):
         pcbnew.SaveBoard(out, board)
         return out, None, {}, board
+    for (x, y, d, drill, nm) in cfg.get("vias", []):       # the caller's own vias (a QFN's or a TQFP's thermal pad)
+        v = pcbnew.PCB_VIA(board); v.SetPosition(V(x, y)); v.SetWidth(MM(d)); v.SetDrill(MM(drill))
+        v.SetNet(netobj[nm]); board.Add(v)
     for nm, layer in cfg.get("planes", {}).items():
-        zone(board, netobj[nm], LAYER_OF[layer], cfg["w"], cfg["h"], notch=cfg.get("notch", 0.0))
+        zone(board, netobj[nm], LAYER_OF[layer], cfg["w"], cfg["h"], notch=cfg.get("notch", 0.0), at=cfg.get("notch_at", "br"))
     if cfg.get("necks"):
         necks(board)
     if cfg.get("fanout"):
@@ -675,7 +728,7 @@ def build(cfg):
         if cfg.get("layers", 4) == 4 and not cfg.get("planes"):
             layers += [pcbnew.In1_Cu, pcbnew.In2_Cu]       # every layer's free copper a ground
         for layer in layers:
-            zone(board, gnd, layer, cfg["w"], cfg["h"], solid=True, notch=cfg.get("notch", 0.0))
+            zone(board, gnd, layer, cfg["w"], cfg["h"], solid=True, notch=cfg.get("notch", 0.0), at=cfg.get("notch_at", "br"))
     pcbnew.SaveBoard(out, board)
     return out, left, {}, board
 

@@ -75,6 +75,9 @@ UNIT_COLOURS = [
     ("wire", (0.75, 0.15, 0.12, 1.0), 0.0, 0.5),          # loose single wires
     ("wire_black", (0.06, 0.06, 0.06, 1.0), 0.0, 0.5),    # a lead's return
     ("wire_white", (0.85, 0.85, 0.82, 1.0), 0.0, 0.5),    # a lead's signal
+    ("wire_yellow", (0.85, 0.72, 0.10, 1.0), 0.0, 0.5),   # CAN H
+    ("wire_green", (0.10, 0.50, 0.20, 1.0), 0.0, 0.5),    # CAN L
+    ("wire_grey", (0.45, 0.46, 0.48, 1.0), 0.0, 0.5),     # the sensors' signals
     ("ffc", (0.85, 0.62, 0.25, 1.0), 0.0, 0.4),           # a flat-flex's polyimide
     ("charger", (0.07, 0.30, 0.17, 1.0), 0.0, 0.55),      # a bought module's board
     ("chip", (0.05, 0.05, 0.06, 1.0), 0.0, 0.45),         # an IC's moulded body, an inductor
@@ -93,7 +96,8 @@ COLOUR_OF = {"knob": "face", "cap": "face", "bezel": "face", "rocker": "face", "
              "glass": "screen", "chip": "chip", "ffcconn": "blacknylon", "header": "blacknylon", "nylon": "blacknylon",
              "usbc": "metal", "usba": "metal", "hdmi": "metal", "jack": "chip", "heatsink": "chip", "bt817": "board",
              "scaler": "board", "cap": "metal", "ribbon": "ribbon", "antenna": "ffc", "dt": "connector",
-             "panel": "panel", "wire_black": "wire_black", "wire_white": "wire_white"}
+             "panel": "panel", "wire_black": "wire_black", "wire_white": "wire_white",
+             "wire_yellow": "wire_yellow", "wire_green": "wire_green", "wire_grey": "wire_grey"}
 
 
 def unit_colour(name):

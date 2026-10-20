@@ -99,9 +99,8 @@ UNITS = {
                                  "control-unit/cad/cu-pocket-board/cu-pocket-board.kicad_pcb"]},
     "display-unit": {"assembly": "du-assembly", "row": ("modules", "ICU"),
                      "housing": "P111",
-                     # the carrier's own glb is rev 0.07's (the old upright board) until Y121 lays the flat one out: the
-                     # unit's model draws its Y116 outline meanwhile, made from nothing but the mock-up's own files
-                     "children": {}, "sources": []},
+                     # the carrier's own glb (rev 1.00, Y121), placed by du_assembly.export_boards
+                     "children": {"du-carrier": {"kinds": ["carrier"]}}},
     # the left plate made a unit (D-514, Y25): the plate board is its child, placed from the
     # mock-up's export_boards(); no record row names the CUR yet, so its name is given here
     "cur": {"assembly": "cur-assembly", "row": ("parts", "P198"),

@@ -273,7 +273,7 @@
 		(layer "F.CrtYd")
 		(uuid "ea8317df-3677-448c-a656-fbe269c9e490")
 	)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x07_P2.54mm_Vertical.step"
+	(model "${RX7_MODELS}/rx7-drawn/lp-socket-1x7.step"
 		(offset
 			(xyz -7.62 7.62 0)
 		)
@@ -284,7 +284,7 @@
 			(xyz 0 0 0)
 		)
 	)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x07_P2.54mm_Vertical.step"
+	(model "${RX7_MODELS}/rx7-drawn/lp-socket-1x7.step"
 		(offset
 			(xyz 7.62 7.62 0)
 		)
@@ -297,7 +297,7 @@
 	)
 	(model "${RX7_MODELS}/seeeduino-xiao-step-github-frogpad/Seeeduino_Xiao.step"
 		(offset
-			(xyz -3 37.95 18.44)
+			(xyz -3 37.95 13.44)
 		)
 		(scale
 			(xyz 1 1 1)

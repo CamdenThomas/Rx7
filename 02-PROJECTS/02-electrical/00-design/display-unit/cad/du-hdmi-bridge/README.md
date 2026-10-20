@@ -1,6 +1,14 @@
 # Display bridge board — the KiCad project
 
-> **Being redrawn to the DU plan (Y114-Y122, D-724, D-725; 01-engine D-723), 2026-10-19.** Ruled since: the carrier lies flat behind the display beside the BT817 board and the HDMI bridge for the thinnest box (D-698's upright carrier and its floor connector superseded); the DU's one DRC 24 (DP-ICU) gives way to a sealed pigtail to two DT 12s keyed B and C (housings DP-ICU-B / DP-ICU-C), landing inside on two Micro-Fit 3.0 right-angle headers (D-725); the AEM wideband gauge, its fuse F20 and its gland leave (the EMU Black reads the sensor, 01-engine D-723); updates come through the 4-port hub behind the glovebox socket (D-725); the bezel is vinyl over print with nothing showing but the face (D-721's rule). The bridge is re-checked against the flat arrangement at Y118 and Y121.
+> **Rev 0.02 (2026-10-20, D-747) - laid out again for the flat DU by `../../../tools/du_hdmi_bridge_pcb.py` (board_gen).** In the DU the bridge stands upright between the ME817EV and the carrier, its parts facing the rear lid. Its ribbon must come from the ME817EV's side and its HDMI must face up, mouth to mouth with the scaler's socket through the coupler. Rev 0.01 had J1 and J2 on opposite edges, which no turn of the board can seat.
+>
+> - 46 x 62. KiCad's frame is the board seen from its component side, from behind the DU.
+> - J1 (the FH12, from CN1) sits on the right edge, toward the ME817EV. J2 (HDMI) sits on the top edge, 23 mm in, under the scaler's socket. J3 (5 V in, from the carrier's J6) sits at the bottom left.
+> - The TFP410 is turned so its TMDS side faces J2. The RGB lines run under it to its two data sides, because the configuration side faces J1 whatever the turn.
+> - The six 100 nF sit on the back under their supply pins, and the nine thermal vias stay in the exposed pad. The TQFP's model is drawn by `tools/models_gen.py`.
+> - DRC 0 violations, 0 unconnected, 0 parity; `fab/du-hdmi-bridge-revB-gerbers.zip`. Rev A's zip is not to be ordered. The sheet is unchanged but for its revision.
+>
+> What follows is rev 0.01's text.
 
 *Rev 2026-10-13 (sheet and board rev 0.01, provisional - Y46, D-550, D-561) · owns: what this KiCad
 project is for, what it may claim, and how to rebuild it. Its part is `P119` in

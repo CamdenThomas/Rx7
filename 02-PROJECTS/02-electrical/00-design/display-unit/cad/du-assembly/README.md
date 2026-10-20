@@ -15,8 +15,8 @@ with its own name:
 | --- | --- |
 | the case | `body` (the tray the boards stand on, its slots and windows, the display's locating ribs, the corner columns, two fixing tabs hidden behind the bezel), `lid` (the rear lid with the plugs' opening), `hood` (the printed hood over the opening, tapering into the pigtail's boot), `face` (the printed bezel 0.6 under the wrap, its window, the skirt and its two M2 screws), `wrap` (plain; stitching waits on his review, as the CU's, D-741) |
 | the display | the HannStar HSD123KPW2-D10's glass, frame and LVDS flex (00-CAR SP-8279) |
-| the boards | the ME817EV (BT817, P117) at the left, from its own figure (SP-8281); the HDMI bridge (P119) upright beside it; the carrier (P103) at the bottom right; the kit's scaler and LVDS converter (P118, SP-8280) above them; each on its standoffs and screws |
-| on the carrier | the Teensy 4.1, the XIAO ESP32-C3 (SP-8282) and its FPC antenna on the lid's inside, the two vertical Micro-Fit 3.0 43045-1212 headers with their mated 43025-1200 plugs (D-743) |
+| the boards | the carrier (P103, rev 1.00) and the HDMI bridge (P119, rev 0.02) from their own STEPs, every part their makers' or `tools/models_gen.py`'s model (D-747); the ME817EV (BT817, P117) at the left from its own figure (SP-8281); the kit's scaler and LVDS converter (P118, SP-8280) above; each on its standoffs and screws |
+| on the carrier | the Teensy 4.1, the XIAO ESP32-C3 (SP-8282) and the IMU on low-profile sockets (D-746); the two vertical Micro-Fit 3.0 headers with the pigtail's mated 43025-1200 plugs, their latches and a 20 AWG wire from each live cavity in the record's colours, gathered through the hood into the boot (D-743); the XIAO's FPC antenna on the right wall |
 | leads inside | the RGB FFC from the ME817EV to the bridge, the HDMI coupler, the LVDS FFC from the converter to the panel, the 12 V feed, the host ribbon, the Teensy's shielded USB lead into the hood (D-742), the antenna's coax |
 | outside | the pigtail: its boot, its sleeved trunk (14 conductors and the USB lead, D-725) and two legs ending in TE's DT04-12PB and DT04-12PC models (03-cad's library), each turned to face the harness's drop; the USB lead's branch with its USB-C plug |
 
@@ -61,6 +61,6 @@ plugs, a nonsense wall. The report is `display-unit/data/du-assembly-report.json
 
 Nothing here is measured. The panel's depth and where its LVDS bump sits, the kit's boards (the scaler, the
 converter and the HDMI board's ~107 x 50 x 15 are a listing's figures), and the binnacle's aperture and fixing
-points (`ENVELOPE` None, the tabs' slots a guess) all need checking. The carrier and the bridge are blocks of
-their outlines until Y121 and Y122 bring in their own STEPs. The pigtail's lengths wait on the dash mock-up
+points (`ENVELOPE` None, the tabs' slots a guess) all need checking. The kit's boards and the ME817EV are
+blocks of their makers' figures. The pigtail's lengths wait on the dash mock-up
 (Y104).

@@ -75,13 +75,13 @@ def load_source(cad_dir, P):
     src = {"problems": [], "notes": [], "steps": {}, "dt": {}}
     for b in ("du-carrier", "du-hdmi-bridge"):
         p = parts.board_file(b, "step")
-        if os.path.exists(p) and b != "du-carrier":          # the carrier's STEP is rev 0.07's until Y121 lays it out
+        if os.path.exists(p):                                # the boards as laid out (Y121, the bridge's rev 0.02)
             try:
                 src["steps"][b] = Part.read(p)
             except Exception as e:  # noqa: BLE001
-                src["notes"].append("%s.step unreadable (%s): its block stands in" % (b, e))
-        elif b == "du-carrier":
-            src["notes"].append("the carrier is drawn as its Y116 outline with its parts as blocks until Y121 lays it out")
+                src["notes"].append("%s.step unreadable (%s): its blocks stand in" % (b, e))
+        else:
+            src["notes"].append("%s.step is not there (kicad-cli pcb export step): its blocks stand in" % b)
     for k, p in DT.items():
         if os.path.exists(p):
             src["dt"][k] = Part.read(p)
@@ -112,6 +112,7 @@ def derive(P):
     D.y_back = D.yl0 + P["LID"]
     # the carrier and its headers in the unit's frame
     D.cx0, D.cz0 = D.dx0 + P["CARRIER_X"], D.dz0 + P["CARRIER_Z"]
+    D.cw, D.ch = P["CARRIER_W"], P["CARRIER_H"]
     D.heads = [(D.cx0 + hx, D.cz0 + hz) for (hx, hz) in P["HEADERS"]]
     D.plug_top = D.yb1 + P["HEADER_H"] + P["PLUG_H"]
     hw, hh, hd = P["HOOD"]
@@ -233,6 +234,13 @@ def build_insides(P, D, src, standin=False):
     for (name, part, w, h, t, ph, x0, z0, holes, colour) in P["BOARDS"]:
         to = board_world(P, D, x0, z0)
         step = None if standin else (src.get("steps", {}).get("du-hdmi-bridge") if name == "HDMI bridge" else None)
+        if step is not None:                                # its own STEP, seen from its component side (KiCad's frame)
+            o = to(0, 0, 0)
+            out.append(_item("%s (%s)" % (name, part), placed(step, step_rows(o, w, h, t)), "board", colour))
+            for (hx, hz) in holes:
+                c = to(hx, hz, 0)
+                out.append(_item("%s standoff M3 x %s" % (name, n(P["STANDOFF"])), cyl_y(c.x, c.z, 2.75, D.yt1, D.yb0), "part", "brass"))
+            continue
         slab = blk(to, 0, 0, w, h, -t, 0)
         for (hx, hz) in holes:
             c = to(hx, hz, 0)
@@ -246,7 +254,7 @@ def build_insides(P, D, src, standin=False):
             out.append(_item("%s standoff M3 x %s" % (name, n(P["STANDOFF"])), cyl_y(c.x, c.z, 2.75, D.yt1, D.yb0), "part", "brass"))
             out.append(_item("%s screw M3" % name, fuse([cyl_y(c.x, c.z, 1.5, D.yb0 - 2.0, D.yb1),
                                                          cyl_y(c.x, c.z, 2.75, D.yb1, D.yb1 + 2.0)]), "part", "metal"))
-    out += carrier(P, D)
+    out += carrier(P, D, None if standin else src)
     out += leads(P, D)
     if not standin:
         out += outside(P, D, src)
@@ -255,7 +263,56 @@ def build_insides(P, D, src, standin=False):
     return out
 
 
-def carrier(P, D):
+def step_rows(o, w, h, t):
+    """A board's STEP (x = KiCad's x, y = -KiCad's y, z up from its underside), KiCad's frame being the board seen from
+    its component side - from behind the DU, x toward the driver's left - put with its bottom-left (as the driver sees
+    it) at o: world X = o.x + w - x, Z = o.z + h + y, Y = the underside + z."""
+    return [[-1, 0, 0, o.x + w], [0, 0, 1, o.y - t], [0, 1, 0, o.z + h]]
+
+
+WIRE_COLOUR = {"RED": "wire", "BLK": "wire_black", "YEL": "wire_yellow", "GRN": "wire_green", "GRY": "wire_grey",
+               "WHT": "wire_white"}
+
+
+def mated_plugs(P, D, to):
+    """The pigtail's two Micro-Fit 43025-1200 plugs on the carrier's vertical headers (D-743): each housing over its
+    header with the latch arm on the second row's side and its catch, the twelve wire entries at its back, a 20 AWG
+    wire out of each cavity the record wires (PIGTAIL_COLOURS), the wires gathered up through the hood into the boot."""
+    out = []
+    c = D.boot_c
+    hd = P["HOOD"][2]
+    wr = P["WIRE_D"] / 2.0
+    for i, (hx, hz) in enumerate(P["HEADERS"]):
+        key = "BC"[i]
+        h0, h1 = P["HEADER_H"] - 2.6, P["HEADER_H"] + P["PLUG_H"]       # it sits 2.6 down over the header's top
+        body = blk(to, hx - 5.3, hz - 11.4, hx + 5.3, hz + 11.4, h0, h1)
+        # the wire entries: a square well per cavity at the back face, two columns of six at 3.0
+        for r in range(2):
+            for k in range(6):
+                bx, bz = hx - 1.5 + 3.0 * r, hz - 7.5 + 3.0 * k
+                body = body.cut(blk(to, bx - 1.05, bz - 1.05, bx + 1.05, bz + 1.05, h1 - 2.0, h1 + 0.1))
+        latch = blk(to, hx + 5.3, hz - 2.0, hx + 6.4, hz + 2.0, h0 + 1.0, h1 - 1.0).fuse(
+            blk(to, hx + 6.4, hz - 2.0, hx + 7.2, hz + 2.0, h1 - 3.0, h1 - 1.0))        # the arm and its press tab
+        out.append(_item("Micro-Fit 43025-1200 plug, the pigtail's leg %s" % key, body, "part", "nylon"))
+        out.append(_item("its latch arm", latch, "part", "nylon"))
+        cols = P["PIGTAIL_COLOURS"][key]
+        for cav, col in enumerate(cols, start=1):
+            r, k = (cav - 1) // 6, (cav - 1) % 6
+            bx, bz = hx - 1.5 + 3.0 * r, hz - 7.5 + 3.0 * k
+            a = to(bx, bz, h1 - 1.5)
+            up = to(bx, bz, h1 + 3.0)
+            fan = (len(out) % 5 - 2) * 0.9
+            # gathered to the bore before the hood's back wall (a 3.2 mm circle round its centre), then down the boot
+            ox, oz = fan * 0.6, ((k - 2.5) * 0.9 + (r - 0.5) * 1.8) * 0.55 + (i - 0.5) * 1.6
+            bore = V(c.x + ox, D.y_back + hd - 3.5, c.z + oz)
+            end = V(c.x + ox, D.y_back + hd + P["BOOT_L"] - 2.0, c.z + oz)
+            mid = V((up.x + bore.x) / 2.0, D.y_back + hd * 0.45, (up.z + bore.z) / 2.0)
+            out.append(_item("pigtail %s %d (%s)" % (key, cav, col), tube([a, up, mid, bore, end], wr), "cable",
+                             WIRE_COLOUR.get(col, "wire")))
+    return out
+
+
+def carrier(P, D, src=None):
     """The carrier at its Y116 outline: the slab, the Teensy 4.1 on its low-profile kit, the XIAO, the two vertical
     Micro-Fit headers and their plugs, the buck, the CAN transceiver, the IMU board, the host header (Y121 lays it out)."""
     out = []
@@ -267,6 +324,14 @@ def carrier(P, D):
     for (hx, hz) in corners:
         c = to(hx, hz)
         slab = slab.cut(cyl_y(c.x, c.z, 1.6, D.yb0 - 0.1, D.yb1 + 0.1))
+    step = (src or {}).get("steps", {}).get("du-carrier")
+    if step is not None:                                    # the board as laid out (Y121): its parts are its own models
+        out.append(_item("DU carrier (P103) rev 1.00", placed(step, step_rows(to(0, 0, 0), W, H, P["BOARD_T"])), "carrier", "board"))
+        for (hx, hz) in corners:
+            c = to(hx, hz)
+            out.append(_item("carrier standoff M3", cyl_y(c.x, c.z, 2.75, D.yt1, D.yb0), "part", "brass"))
+        out += mated_plugs(P, D, to)
+        return out
     out.append(_item("DU carrier (P103), its Y116 outline %s x %s" % (n(W), n(H)), slab, "board", "board"))
     for (hx, hz) in corners:
         c = to(hx, hz)
@@ -499,9 +564,10 @@ def build_case(P, D):
 
 
 def export_boards(D):
-    """Where the app's model puts the carrier's own glb: flat behind the display, its component side back (a turn of
-    -90 about X: KiCad's y then runs up the unit's Z from its bottom-left)."""
-    return {"carrier": {"move": [D.cx0, D.yb1 - 1.6, D.cz0], "turn": 0, "tilt": -90}}
+    """Where the app's model puts the carrier's own glb: flat behind the display, its component side back. The glb's
+    frame is the board's STEP's (x = KiCad's x, y = -KiCad's y, z up from its underside), KiCad's frame the board seen
+    from behind: a half turn about z then -90 about x takes (x, y, z) to (-x, z, y), as step_rows does."""
+    return {"carrier": {"move": [D.cx0 + D.cw, D.yb1 - 1.6, D.cz0 + D.ch], "turn": 180, "tilt": -90}}
 
 
 # ------------------------------------------------------------------------------------------------- checks --

@@ -51,9 +51,9 @@ U1,1,LMR36015FSCQ-Q1,Package_DFN_QFN:Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_
 U3,1,TCAN1042HVDRQ1,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,TCAN1042HVDRQ1,Digi-Key,,P104,confirm
 U8,1,"XIAO ESP32C3 2x7 socket (Seeed, S-490)",du-carrier:XIAO_ESP32C3_Socket_2x07,no part here: the module and its sockets below,Digi-Key,,P116,confirm
 J5 (module),1,Teensy 4.1,,Teensy 4.1 with pins,Digi-Key,,P142,confirm
-J5 (sockets),2,"1x24 female headers, the low-profile kit's",,PPPC241LFBN-RC,Digi-Key,,P110,confirm
+J5 (sockets),1,"Teensy 4.1 low-profile socket kit (short male headers, 3.5 mm female sockets; D-746)",,Protosupplies Teensy 4.1 low-profile kit,Digi-Key,,P110,confirm
 U8 (module),1,XIAO ESP32C3,,113991054,Digi-Key,,P116,confirm
-U8 (sockets),2,1x7 female headers,,PPPC071LFBN-RC,Digi-Key,,P176,confirm
+U8 (sockets),2,"1x7 low-profile female strips, 3.5 mm (D-746)",,"class: low-profile 0.1 in female strip 1x7, 3.5 mm - confirm",Digi-Key,,P176,confirm
 U7 (module),1,Adafruit 4517 LSM6DSOX+LIS3MDL,,4517,Digi-Key,,P109,confirm
-U7 (sockets),1,1x6 + 1x5 female headers,,PPPC061LFBN-RC + PPPC051LFBN-RC,Digi-Key,,P176,confirm
+U7 (sockets),1,"1x6 + 1x5 low-profile female strips, 3.5 mm (D-746)",,"class: low-profile 0.1 in female strips 1x6 + 1x5, 3.5 mm - confirm",Digi-Key,,P176,confirm
 "JP2, JP8A1 | JP8B1",2,"jumper shunts (JP2 fitted; one of J8A / J8B as the sensor needs, never both)",,QPC02SXGN-RC,Digi-Key,,P169,confirm

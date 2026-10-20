@@ -355,19 +355,19 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 	)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x24_P2.54mm_Vertical.step"
+	(model "${RX7_MODELS}/rx7-drawn/lp-socket-1x24.step"
 		(offset (xyz 0 0 0))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))
 	)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x24_P2.54mm_Vertical.step"
+	(model "${RX7_MODELS}/rx7-drawn/lp-socket-1x24.step"
 		(offset (xyz 15.24 0 0))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))
 	)
 	(model "${RX7_MODELS}/teensy41-step-github-xengi/Teensy_4.1_Assembly.STEP"
 		(offset
-			(xyz 7.62 -29.21 11.8)
+			(xyz 7.62 -29.21 6.3)
 		)
 		(scale
 			(xyz 1 1 1)

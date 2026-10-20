@@ -38,8 +38,8 @@ HERE = layout.cad_dir(NAME)          # the KiCad project's folder: everything th
 KICAD_SYMS = "/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/"
 KICAD_FPS = "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/"
 ROOT_UUID = "b5f0c3a2-7d41-4e6b-9c1f-2a8e5d3b7c90"
-REV = "0.01"
-DATE = "2026-10-13"
+REV = "0.02"                          # Y122: laid out again, its ribbon and HDMI sockets on adjacent edges
+DATE = "2026-10-20"
 DS_TFP410 = "https://www.ti.com/lit/ds/symlink/tfp410.pdf"
 
 

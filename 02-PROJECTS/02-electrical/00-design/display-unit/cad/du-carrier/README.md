@@ -12,13 +12,16 @@
 >   - J7, the kit's backlight dimming and enable from Teensy 2 / 14 (IC26), because the BT817's own PWM reaches no panel in this chain.
 >   - 33 R on the SPI lines that now leave on a ribbon.
 >
-> - **Board rev 1.00 (Y121)**, laid out by `../../../tools/du_carrier_pcb.py` (board_gen, freerouting, then its grid router):
->   - 95 x 74, 2 layers, its bottom-right corner notched 9 mm square for the lid's column.
->   - Four M3 standoffs at du_assembly_params' CARRIER_HOLES (the top-left one moved down the left edge, clear of the Teensy).
->   - J1 / J3 under the hood at the right edge, the Teensy along the top with its USB end at the left, then the XIAO, the box header, the IMU and J2 / J6 / J7, as the mock-up draws them.
->   - The kit's 12 V runs at 1.2 mm. Each of its layer changes is two 0.8 / 0.4 vias, or one 0.55-0.6 mm drill where no partner fitted (D-549's rule).
+> - **Board rev 1.00 (Y121, laid out again 2026-10-20: D-746, D-747)**, by `../../../tools/du_carrier_pcb.py` (board_gen, freerouting, its grid router, then `--vias`):
+>   - KiCad's frame is the board **seen from its component side**, which faces the rear lid. So x runs toward the driver's left: x = 95 - bx, y = 74 - bz. The first layout took x = bx and drew the mirror image.
+>   - 95 x 74, 2 layers, the lid column's 9 mm notch at KiCad's bottom left. Four M3 standoffs at du_assembly_params' CARRIER_HOLES.
+>   - J1 / J3, the vertical Micro-Fits, sit down KiCad's left edge, under the hood. The Teensy runs along the top, its USB end toward the driver's left; then the XIAO, the box header J4, the IMU and J2 / J6 / J7.
+>   - The modules sit on low-profile sockets (D-746): nothing on top stands above 10.6 mm.
+>   - The LMR36015 is laid out to TI's pattern: a 220 nF on each VIN / PGND pair, the bulk cap beside it, boot, VCC and divider at their pins, the inductor off the switch pin.
+>   - The kit's 12 V runs at 1.2 mm; each layer change is two 0.8 / 0.4 vias or one 0.55-0.6 mm drill.
 >   - The back faces the tray across 3 mm: only passives, SOTs and SMA / SMB underneath.
->   - DRC 0 violations, 0 unconnected, 0 parity. `fab/du-carrier-revB-gerbers.zip`, `../../data/du-carrier-revB-bom.csv` (`tools/du_bom.py`).
+>   - The models this KiCad lacks (the Micro-Fits, the VQFN, the low-profile sockets) are drawn by `tools/models_gen.py` (MODEL_OF).
+>   - DRC 0 violations, 0 unconnected, 0 parity. `fab/du-carrier-revB-gerbers.zip`; `../../data/du-carrier-revB-bom.csv` (`tools/du_bom.py`).
 >
 > ERC 0 / 0; `check.py --board du-carrier` 98 checks, 0 mismatches (105 parts; U2, rev 0.07's footprintless VN5E alternative, dropped). What follows is rev 0.07's history.
 
