@@ -223,11 +223,18 @@ add("J6", "Conn_01x04", "DP-DIAG - the flanged DT04-4P's leads", "Connector_PinH
     {"1": "CAN1_H", "2": "CAN1_L", "3": "SVC_12V", "4": "GND"},
     "DP-DIAG 1-4 (P129): the panel-mounted DT04-4P under the hatch on four short leads; the USB-to-CAN adapter (P138) "
     "plugs in there (N56, D-727)", "8 Service point")
+add("R23", "R", "10R 1W", "Resistor_SMD:R_2512_6332Metric", {"1": "SVC_12V", "2": "SVC_REG"},
+    "U2's input resistor (Y128): with D10 it holds U2 under its 28 V while the feed's clamp D1 lets about 32 V through "
+    "in a load dump; 0.25 A drops 2.5 V, leaving U2 over its 7 V at a cranking 9.5 V", "8 Service point")
+add("D10", "D_TVS_Uni", "SMAJ24A", "Diode_SMD:D_SMA", {"1": "SVC_REG", "2": "GND"},
+    "U2's input clamp (Y128), the CU's part: 24 V standoff, 26.7 V breakdown - through R23 its current is small, so it "
+    "holds near its breakdown", "8 Service point")
 add("U2", "R-78E", "R-78E5.0-0.5", "Converter_DCDC:Converter_DCDC_RECOM_R-78E-0.5_THT",
-    {"1": "SVC_12V", "2": "GND", "3": "HUB_5V"},
-    "RECOM's 5 V 0.5 A switching regulator for the hub and its ports' VBUS, on F2 - the pin-out confirm on RECOM's sheet",
+    {"1": "SVC_REG", "2": "GND", "3": "HUB_5V"},
+    "RECOM's 5 V 0.5 A switching regulator for the hub and its ports' VBUS, on F2 through R23 / D10: 7-28 V in, -40 to "
+    "85 C; 1 +Vin, 2 GND, 3 +Vout by RECOM's sheet as distributors copy it (00-CAR SP-8341) - confirm on RECOM's own",
     "8 Service point")
-add("C3", "C", "10uF 25V", FP_C1206, {"1": "SVC_12V", "2": "GND"}, "U2's input", "8 Service point")
+add("C3", "C", "10uF 50V", FP_C1206, {"1": "SVC_REG", "2": "GND"}, "U2's input", "8 Service point")
 add("C4", "C", "22uF 10V", FP_C1206, {"1": "HUB_5V", "2": "GND"}, "U2's output", "8 Service point")
 add("J7", "USB_C_Receptacle_USB2.0_16P", "the service socket - USB-C", "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
     {"VBUS": "UP_VBUS", "GND": "GND", "CC1": "UP_CC1", "CC2": "UP_CC2", "D+": "UP_DP", "D-": "UP_DM", "SBU1": None,
