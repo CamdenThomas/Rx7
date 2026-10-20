@@ -3314,3 +3314,41 @@ His answer to V-119, the choice in full: ""defog grid only"". He typed no other 
 This confirms D-736's quote (the only electronics on the hatch is the defog grid) and settles what D-748 held open (R11: the car decided). The hinge loop as drawn, which carries L4-R1 7 (release solenoid), 15 (luggage lamp) and 18 (spare) across the hatch hinge, is wrong: those three do not cross the hinge.
 
 Consequences: V-119 is done. The correction is a work row for the plan playbook: the cavities, routes and conductors of L4-R1 7, 15 and 18 moved off the hinge loop to the body side, the hatch steps of E22 / E27 (and E36, A11, their briefs) rewritten to match, and the hinge run left carrying the defog grid only; then rx7.py diagrams."
+D-750,ICU,"The DU's drive page redrawn to his concept: smooth, all one green, every gauge warning in place by fading yellow to orange to red, no outside temperature or clock",2026-10-20,standing,,,,D-745,"**The DU's drive page is redrawn to his concept.** It follows the concept reviewed 2026-10-20:
+- **Layout** (balanced sides to middle and top to bottom - his later word, ""re balance empty space so it is more even sides to middle top to bottom""):
+  - a smooth arc tach across the top;
+  - the speed large in the centre, with gear (the ECU's 0x604 byte 0) and AFR under it;
+  - turn arrows in the top corners and the high-beam mark;
+  - heading, pitch and the G-meter with its trail at the left;
+  - six gauges as rounded bars at the right: water, oil pressure, oil temperature, fuel, volts, battery;
+  - the odometer and trip centred along the bottom.
+- **Colour:** everything in the one matching green. A gauge that reads abnormal changes colour in place, fading yellow through orange to red, instead of lighting a separate warning. Only a warning with no gauge of its own (the brake) lights in its own colour, and only while it is on.
+- **Not shown:** no outside temperature and no clock; he sees both elsewhere from the seat.
+
+His words (chat, 2026-10-20):
+- Shown the concept: ""this looks wondeful, but please standard text the matching green, only warning lights like low fuel/battery should be an off color. I like how the fuel changes colors for an inplace warning, please make the other idicators do the same if and numer is abnromal in place of the additional warning light the gauge will chauge color like shown with fuel (yellow fade through orange to red) all base color green"".
+- Then: ""also no need for temo or clock i already have both displayed in clear view of driver seat and i do not like repeat information"" - ""outside temp"".
+- Asked when each gauge fades: ""Use these bands (Recommended)"".
+
+**The bands** (params du_warn_*, D-750, each yellow / orange / red; green otherwise, and green again the moment it is back):
+- water 100 / 103 / 105 C (212 / 217 / 221 F; 105 C is stats.h's HOT_WATER_C);
+- oil pressure while running 1.5 / 1.2 / 1.0 bar (22 / 17 / 15 psi; 1.0 is LOW_OIL_CBAR);
+- oil temperature 120 / 130 / 140 C (248 / 266 / 284 F);
+- fuel 25 / 15 / 8 %;
+- volts low 12.4 / 12.0 / 11.5 and high 14.6 / 15.0 / 15.5 (rules voltage's 12.0 and 15.0);
+- battery 40 / 25 / 15 %;
+- the tach fading from 6000 rpm and red at 7000;
+- AFR red only when the ECU flags the sensor (0x604 ERR_WBO): lean or rich is the tune's to judge.
+
+A gauge with no data shows dashes, never a colour or a number (D-153). The battery's figure has no source until the BMS's state of charge is read (0x222, W-330b), so its bar shows dashes until then.
+
+**How it is drawn** (decided without asking, small: no part, no money).
+- The firmware keeps drawing the screen itself, the same code on the car, in the simulator, in the tests and in the 3D model's screen. It now draws anti-aliased into a 256-colour palette, sixteen coverage levels for each of sixteen inks, at 1280 x 480.
+- The BT817 shows it as a PALETTED565 bitmap, one pass, 614 KB of its 1 MB, the palette 512 bytes beside it. The panel's scaler takes it to 1920 x 720.
+- The typeface is Inter, under the SIL Open Font License, the app's own. Its glyphs are rasterised into the firmware by tools/du_fonts.py.
+- Native 1920 x 720 drawn by the BT817 itself stays open for after V-084 proves its pixel clock.
+
+**What follows.** Work row Y146 does it:
+- params gains the bands;
+- can_fields gains 0x604/0, the gear;
+- the drive page, the BT817's bitmap and palette, the tests, the simulator's render and the 3D model's screen."

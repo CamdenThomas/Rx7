@@ -94,3 +94,4 @@ id,msg,bytes,field,encoding,note
 0x604/2-3,0x604,2-3,Battery voltage (the ECU's reading),"uint16, 0.027 V per bit (SP-5851)",Logged beside the PMU's own; the PMU's is the one the charge warning uses (D-676)
 0x606/4-7,0x606,4-7,Output flags 1-4,four 8-bit bitfields (SP-5910 to SP-5913); the fuel pump and coolant fan states among them - the bits per DOC-198.013-014,"FAN_RLY follows the coolant-fan bit, fail-on when the frame is lost (logic FAN_RLY, D-251)"
 0x604/4-5,0x604,4-5,Error flags,"16-bit bitfield (SP-6068): bit 0 ERR_CLT, 1 ERR_IAT, 2 ERR_MAP, 3 ERR_WBO the wideband sensor failed, 4 / 5 ERR_EGT1 / 2, 6 ERR_ALARM, 7 KNOCKING, 9 ERR_DBW (SP-6071)",The DU blanks lambda while bit 3 is set. The frame's place (ID+4) is inferred by the manual's page (SP-6068): confirm on the bus at TU08
+0x604/0,0x604,0,Gear,"uint8, the gear the ECU calculates (0 neutral; SP-5771)",The DU's gear figure under the speed (D-750); confirm on the bus at TU08

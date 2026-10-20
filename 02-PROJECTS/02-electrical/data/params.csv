@@ -25,3 +25,11 @@ redline_rpm,7000,,D-328,the cluster's redline and stats.h REDLINE_RPM; the app's
 hot_water_c,105,,D-328,stats.h HOT_WATER_C; the app's drive flags read it here (BL4)
 low_oil_bar,1.0,,D-328,stats.h LOW_OIL_CBAR is this in 0.01 bar (100); the app's drive flags read it here (BL4)
 tank_gal,16.6,,"D-328; S-004 (the 1982 brochure, primary)",a measured fill would supersede it (D-328 supersedes D-300); the app's fuel figures read it here
+du_warn_water_c,100 103 105,,D-750,"the DU's water gauge: yellow, orange, red at these C, green below (212 / 217 / 221 F)"
+du_warn_oil_press_cbar,150 120 100,,D-750,"the DU's oil pressure gauge while the engine runs: yellow, orange, red at or below these 0.01 bar (22 / 17 / 15 psi)"
+du_warn_oil_temp_c,120 130 140,,D-750,"the DU's oil temperature gauge: yellow, orange, red at these C (248 / 266 / 284 F)"
+du_warn_fuel_pct,25 15 8,,D-750,"the DU's fuel gauge: yellow, orange, red at or below these %"
+du_warn_volts_low_x10,124 120 115,,D-750,"the DU's volts gauge, low side: yellow, orange, red at or below these tenths of a volt"
+du_warn_volts_high_x10,146 150 155,,D-750,"the DU's volts gauge, high side: yellow, orange, red at or above these tenths of a volt"
+du_warn_battery_pct,40 25 15,,D-750,"the DU's battery gauge (state of charge, 0x222 - no source until W-330b): yellow, orange, red at or below these %"
+du_warn_rpm,6000 6500 7000,,D-750,the DU's tach: fades from green at the first through orange to red at the redline
