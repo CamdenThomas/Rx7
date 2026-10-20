@@ -1,19 +1,19 @@
 id,lights,led,part,where,follows,note
-OUT1,rear defog key,"the TLL62 white-LED version behind the cap's emerald window (D-751)'s stem LED, one",P272,"the key grid, top left",its symbol at the backlight level with the lights on; full while the rear defogger runs (O4 in a fresh 0x120),channel kept from D-380's board
-OUT2,mirror defog key,"the TLL62 white-LED version behind the cap's emerald window (D-751)'s stem LED, one",P272,"the key grid, top right",backlight with the lights on; full while the mirror heat runs,
+OUT1,rear defog key,"the TLL62AW's white LED behind the cap's emerald window (D-751, D-752)'s stem LED, one",P272,"the key grid, top left",its symbol at the backlight level with the lights on; full while the rear defogger runs (O4 in a fresh 0x120),channel kept from D-380's board
+OUT2,mirror defog key,"the TLL62AW's white LED behind the cap's emerald window (D-751, D-752)'s stem LED, one",P272,"the key grid, top right",backlight with the lights on; full while the mirror heat runs,
 OUT3,-,,,,unused,spare
-OUT4,fan-mode key,"the TLL62 white-LED version behind the cap's emerald window (D-751)'s stem LED, one",P272,"the key grid, bottom left",backlight with the lights on; full while the centre knob sets the mode,
-OUT5,recirculate key,"the TLL62 white-LED version behind the cap's emerald window (D-751)'s stem LED, one",P272,"the key grid, bottom right",backlight with the lights on; full while recirculating,
+OUT4,fan-mode key,"the TLL62AW's white LED behind the cap's emerald window (D-751, D-752)'s stem LED, one",P272,"the key grid, bottom left",backlight with the lights on; full while the centre knob sets the mode,
+OUT5,recirculate key,"the TLL62AW's white LED behind the cap's emerald window (D-751, D-752)'s stem LED, one",P272,"the key grid, bottom right",backlight with the lights on; full while recirculating,
 OUT6,"driver window rocker, up paddle",the stem LED of one of the two TLL62 white-LED version behind the cap's emerald window (D-751) under the paddle's up end,P272,"the driver's window slot, upper half",backlight with the lights on,"the paddle's second switch's LED is not wired (D-718: four rocker LEDs, two a paddle)"
 OUT7,"driver window rocker, down paddle",the stem LED of one of the two TLL62 white-LED version behind the cap's emerald window (D-751) under the down end,P272,"the driver's window slot, lower half",backlight with the lights on,as OUT6
 OUT8,"passenger window rocker, up paddle",the stem LED of one of the two TLL62 white-LED version behind the cap's emerald window (D-751) under the up end,P272,"the passenger's window slot, upper half",backlight with the lights on,as OUT6
 OUT9,"passenger window rocker, down paddle",the stem LED of one of the two TLL62 white-LED version behind the cap's emerald window (D-751) under the down end,P272,"the passenger's window slot, lower half",backlight with the lights on,as OUT6
-OUT10,"centre knob ring, upper right","APT1608CGCK (true green, 525 nm - D-751) 0603, one",P192,"round the centre knob, at half past one (the diagonal, 9.5 from the shaft)",backlight with the lights on; lights its clear index line (D-713),the four ring LEDs on the diagonals since Y102: the encoder's pins stand above and below its shaft and its tabs at its sides; a printed light ring carries the light to the 1.2 mm ring (D-713)
-OUT11,"centre knob ring, lower right","APT1608CGCK (true green, 525 nm - D-751) 0603, one",P192,"round the centre knob, at half past four",as OUT10,
-OUT12,"centre knob ring, lower left","APT1608CGCK (true green, 525 nm - D-751) 0603, one",P192,"round the centre knob, at half past seven",as OUT10,
-OUT13,"centre knob ring, upper left","APT1608CGCK (true green, 525 nm - D-751) 0603, one",P192,"round the centre knob, at half past ten",as OUT10,
-OUT14,driver USB-C pocket glow,"APT1608CGCK (true green, 525 nm - D-751) 0603, one, on the pocket board",P279,inside the driver's USB-C pocket,backlight with the lights on,reaches the pocket board on its lead from the face board (Y99)
-OUT15,passenger USB-C pocket glow,"APT1608CGCK (true green, 525 nm - D-751) 0603, one, on the pocket board",P279,inside the passenger's USB-C pocket,backlight with the lights on,as OUT14
+OUT10,"centre knob ring, upper right","APT1608LZGCK (true green, 525 nm - D-751, D-752) 0603, one",P192,"round the centre knob, at half past one (the diagonal, 9.5 from the shaft)",backlight with the lights on; lights its clear index line (D-713),the four ring LEDs on the diagonals since Y102: the encoder's pins stand above and below its shaft and its tabs at its sides; a printed light ring carries the light to the 1.2 mm ring (D-713)
+OUT11,"centre knob ring, lower right","APT1608LZGCK (true green, 525 nm - D-751, D-752) 0603, one",P192,"round the centre knob, at half past four",as OUT10,
+OUT12,"centre knob ring, lower left","APT1608LZGCK (true green, 525 nm - D-751, D-752) 0603, one",P192,"round the centre knob, at half past seven",as OUT10,
+OUT13,"centre knob ring, upper left","APT1608LZGCK (true green, 525 nm - D-751, D-752) 0603, one",P192,"round the centre knob, at half past ten",as OUT10,
+OUT14,driver USB-C pocket glow,"APT1608LZGCK (true green, 525 nm - D-751, D-752) 0603, one, on the pocket board",P279,inside the driver's USB-C pocket,backlight with the lights on,reaches the pocket board on its lead from the face board (Y99)
+OUT15,passenger USB-C pocket glow,"APT1608LZGCK (true green, 525 nm - D-751, D-752) 0603, one, on the pocket board",P279,inside the passenger's USB-C pocket,backlight with the lights on,as OUT14
 OUT16,nothing (spare),,,,unused,"the backlight needs a switch, not a second channel (OUT36, Y99)"
 OUT17,driver seat knob shaft,the PEL12S's own green LED,P270,the driver seat knob's clear symbol and ring (D-713),backlight with the lights on (I-005),
 OUT18,passenger seat knob shaft,the PEL12S's own green LED,P270,the passenger seat knob,backlight with the lights on (I-005),
@@ -22,7 +22,7 @@ OUT20,-,,,,unused,spare
 OUT21,-,,,,unused,spare
 OUT22,-,,,,unused,spare
 OUT23,-,,,,unused,spare
-OUT24,"driver seat level, cool 3","APT1608CGCK (true green, 525 nm - D-751) 0603 under a 1.4 mm dot, one",P192,"the driver seat knob's arc, cool end","n dots of the cool side for level n, nothing at OFF, at any time with the car awake",one green for heat and cool (D-718: the face is one green); the side read from the dot's place
+OUT24,"driver seat level, cool 3","APT1608LZGCK (true green, 525 nm - D-751, D-752) 0603 under a 1.4 mm dot, one",P192,"the driver seat knob's arc, cool end","n dots of the cool side for level n, nothing at OFF, at any time with the car awake",one green for heat and cool (D-718: the face is one green); the side read from the dot's place
 OUT25,"driver seat level, cool 2",as OUT24,P192,the driver's arc,as OUT24,
 OUT26,"driver seat level, cool 1",as OUT24,P192,"the driver's arc, next to OFF",as OUT24,
 OUT27,"driver seat level, heat 1",as OUT24,P192,"the driver's arc, next to OFF",n dots of the heat side for level n,

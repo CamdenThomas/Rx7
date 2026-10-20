@@ -2,8 +2,8 @@ pin,signal,dcu_side,panel_side,note
 1,+3V3,the Teensy's 3.3 V,"the screen module's VCC and logic (ER-TFT1.47A1-1, 3.3 V, D-718) and the face board's pull-ups","the thumbstick it fed is gone (the CUR's 4-way, D-615); the LEDs run from +5V_PNL (26), not here (Y98)"
 2,GND,logic ground,"encoder commons, key-matrix return path",
 3,ROW1,"GPIO, driven low one row at a time",keys: rear defog · spare · spare - the hatch and fuel-door cells left empty: those keys are the CUR's (D-615),each key through its own 1N4148W to its column (no ghosting with any combination) · · Y80: the two release keys' matrix cells are ignored by the firmware; the keys are the CUR's
-4,ROW2,"GPIO, driven low one row at a time","keys: fan mode · recirculate · window DRV up (the two TLL62BGV under the driver rocker's up end, contacts in parallel, D-718)",
-5,ROW3,"GPIO, driven low one row at a time","keys: window DRV down · window PASS up · window PASS down (each a rocker end's two TLL62BGV in parallel, D-718)",eight contacts on the matrix (D-718): the four keys and the rockers' four ends; a cell is one 1N4148W whichever of its two switches closes
+4,ROW2,"GPIO, driven low one row at a time","keys: fan mode · recirculate · window DRV up (the two TLL62AW under the driver rocker's up end, contacts in parallel, D-718)",
+5,ROW3,"GPIO, driven low one row at a time","keys: window DRV down · window PASS up · window PASS down (each a rocker end's two TLL62AW in parallel, D-718)",eight contacts on the matrix (D-718): the four keys and the rockers' four ends; a cell is one 1N4148W whichever of its two switches closes
 6,COL1,"GPIO in, pull-up, pin-change interrupt",column 1 of the matrix,"asleep: all rows held low, so any key press interrupts and wakes the DCU, which then pulls DP-DCU-A 22 (SN21)"
 7,COL2,"GPIO in, pull-up, pin-change interrupt",column 2,
 8,COL3,"GPIO in, pull-up, pin-change interrupt",column 3,

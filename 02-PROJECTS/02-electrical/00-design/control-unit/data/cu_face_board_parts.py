@@ -3,7 +3,7 @@
 The ONE place the face board's circuit lives: tools/cu_face_board_sch.py draws the sheet from it. Drawn from the record
 (02-electrical): panel_ribbon (J1, pin for pin), dcu_channels SN19 / SN20 / SN34, panel_lights (U2's OUT1-OUT36), and
 the parts round of D-718 (P192 the driver and the 0603s, P201 the screen, P270 / P271 the encoders, P272 the twelve
-keys). The makers' figures are 00-CAR's: SP-8271 / S-656 the PEL12S, SP-8272 the PEC11R, SP-8273 the TLL62BGV,
+keys). The makers' figures are 00-CAR's: SP-8271 / S-656 the PEL12S, SP-8272 the PEC11R, SP-8273 / S-649 the TLL62 (its white LED the A spec, TLL62AW - D-752),
 SP-8276 / S-655 the ER-TFT1.47A1-1. Footprints marked PLACEHOLDER are drawn from those figures where the maker's land
 pattern was not read - confirm before the board is ordered (Y102, R11).
 
@@ -42,7 +42,7 @@ add("J1", "Conn_01x26_MountingPin", "face ribbon 26-way 0.5 mm FFC - Hirose FH12
     "the 26-way flat-flex to the carrier's J4 (panel_ribbon, pin for pin): a 2.54 IDC header (40 long, through-hole) "
     "cannot stand behind the 19.4 board's controls - block 02.31 (Y102)", "1 Ribbon")
 
-# ---- the keys and the window rockers: twelve APEM TLL62BGV (P272, D-718), each a 6 x 6 tact with a green LED in its stem.
+# ---- the keys and the window rockers: twelve APEM TLL62AW (P272, D-718, D-752), each a 6 x 6 tact with a white LED in its stem.
 # (ref, the key's name as panel_ribbon writes it, diode, row, column, its LED's channel or None)
 KEYS = [("SW1", "rear defog", "D1", "ROW1", "COL1", 1),
         ("SW2", "fan mode", "D2", "ROW2", "COL1", 4),
@@ -56,7 +56,7 @@ for ref, name, d, row, col, ch in KEYS:
     pair = name.startswith("window")
     add(ref, "SW_Push_LED", "key - %s" % name, FP_KEY,
         {"1": "K_" + d, "2": col, "3": "LED_OUT%d" % ch if ch else None, "4": "+5V_PNL" if ch else None},
-        "APEM TLL62BGV (P272): 6.1 x 6.1, 7.0 tall with the stem, 160 gf, green 570 nm LED in the stem (SP-8273)%s; the land "
+        "APEM TLL62AW (P272, D-752): 6.1 x 6.1, 7.0 tall with the stem, 160 gf, white LED in the stem behind the cap's emerald window (SP-8273)%s; the land "
         "pattern a PLACEHOLDER - confirm on APEM's drawing" % (
             (" - one of the two under the rocker's %s end, contacts in parallel%s" % (name.split()[-1], "; its LED lit (OUT%d)" % ch if ch else "; its LED not wired"))
             if pair else "; its LED on OUT%d" % ch),
@@ -95,14 +95,14 @@ add("R1", "R", "10k 1%", FP_R, {"1": "LED_REXT", "2": "GND"}, "R_EXT: 7.6 mA a c
 add("R2", "R", "100k", FP_R, {"1": "+5V_PNL", "2": "LED_SDB"}, "SDB held high: on and blank until written", "4 Lights")
 RING = [("LED1", 10, "upper right"), ("LED2", 11, "lower right"), ("LED3", 12, "lower left"), ("LED4", 13, "upper left")]
 for ref, ch, where in RING:
-    add(ref, "LED", "APT1608CGCK - ring %s (OUT%d)" % (where, ch), FP_LED, {"1": "LED_OUT%d" % ch, "2": "+5V_PNL"},
+    add(ref, "LED", "APT1608LZGCK - ring %s (OUT%d)" % (where, ch), FP_LED, {"1": "LED_OUT%d" % ch, "2": "+5V_PNL"},
         "Kingbright APT1608SGC 568 nm (D-718) round the centre knob, %s on the diagonal (Y102: the encoder's pins above "
         "and below, its tabs at the sides); a printed ring carries the light to the knob's 1.2 mm ring" % where, "4 Lights")
 DOTS = ["cool 3", "cool 2", "cool 1", "heat 1", "heat 2", "heat 3"]
 for i in range(12):
     seat = "driver" if i < 6 else "passenger"
     ch = 24 + i
-    add("LED%d" % (5 + i), "LED", "APT1608CGCK - %s %s (OUT%d)" % (seat, DOTS[i % 6], ch), FP_LED,
+    add("LED%d" % (5 + i), "LED", "APT1608LZGCK - %s %s (OUT%d)" % (seat, DOTS[i % 6], ch), FP_LED,
         {"1": "LED_OUT%d" % ch, "2": "+5V_PNL"},
         "under the %s seat knob's 1.4 mm level dot, %s (panel_lights OUT%d)" % (seat, DOTS[i % 6], ch), "4 Lights")
 # ---- the USB-C pockets' ends (D-738, D-740): each pocket's socket is alone on a strip in front of the board; its six
@@ -130,7 +130,7 @@ for side, s_, n, ch, strip, lead, u, d, c, led in (
         "VBUS clamp: 24 V stand-off over a 20 V PD contract, 38.9 V clamping under the socket's 48 V (D-738) - confirm the part",
         "6 Pockets")
     add(c, "C", "100nF 50V", FP_C, {"1": n + "_VBUS", "2": "GND"}, "VBUS at the pocket's pads", "6 Pockets")
-    add(led, "LED", "APT1608CGCK - %s pocket glow (OUT%d)" % (side, ch), FP_LED, {"1": "LED_OUT%d" % ch, "2": "+5V_PNL"},
+    add(led, "LED", "APT1608LZGCK - %s pocket glow (OUT%d)" % (side, ch), FP_LED, {"1": "LED_OUT%d" % ch, "2": "+5V_PNL"},
         "on the board's front under the %s pocket's mouth, lighting the pocket through its clear trim ring (panel_lights "
         "OUT%d, D-738)" % (side, ch), "4 Lights")
 
