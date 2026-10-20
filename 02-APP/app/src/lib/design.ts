@@ -61,7 +61,7 @@ export interface Part {
   /** set on the parts of a scene merged in as a layer (mergeScenes): drawn by that scene's
    *  own rules, not the car's */
   layer?: string;
-  /** version 3 (02-electrical D-672): the box this part is (DIST, CU ...), the record row an
+  /** version 3 (02-electrical D-672): the box this part is (FRB, CU ...), the record row an
    *  item inside a box stands for (fuses F1), and the devices entry a far-end device is */
   box: string;
   ref: string;

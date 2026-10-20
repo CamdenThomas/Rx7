@@ -7,7 +7,7 @@ measured (R11): the footwell space is work row M-1's, the RTMR figures are read 
 (00-CAR SP-8260, secondary), the PMU-24 is its vendor STEP, the EMU Black its vendor IGES, and the
 rest are estimates until the parts are in hand. Change a value, run
 
-    /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/distribution-panel/cad/panel.py
+    /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/panel.py
 
 and the panel rebuilds; a part that no longer fits comes back as a sentence naming it.
 

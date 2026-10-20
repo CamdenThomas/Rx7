@@ -12,7 +12,7 @@ It writes, into DIR (default 02-APP/app/public/design/02-electrical):
   control-unit.glb  the Control Unit's case and the insides no board stands for, from the
   display-unit.glb  FreeCAD mock-ups (export_glb_fc.py imports their own tools/<assembly>.py, so nothing
                     is drawn twice), one named node per solid: case:<name>, inside:<name>
-  pmu.glb           ECUMaster's PMU-24 STEP from distribution-panel/vendor, with its own face colours
+  pmu.glb           ECUMaster's PMU-24 STEP from fuse-relay-box/vendor, with its own face colours
   connectors/       one glb per Deutsch variant and manifest.json, by tools/harness_connectors.py
                     (Y24), run here as a step
   devices/          the far ends' devices and common parts and manifest.json, by
@@ -68,7 +68,7 @@ FREECADCMD = os.environ.get("FREECADCMD",
 KICAD_MODELS = os.environ.get("KICAD10_3DMODEL_DIR",
                               "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels")
 RX7_MODELS = os.path.join(ROOT, "02-PROJECTS", "03-cad", "model", "library", "electrical")
-PMU_STEP = os.path.join(DESIGN, "distribution-panel", "vendor", "PMU CAD info", "PMU-24.STEP")
+PMU_STEP = os.path.join(DESIGN, "fuse-relay-box", "vendor", "PMU CAD info", "PMU-24.STEP")
 
 # The PMU sets the standard (D-505): fine enough that every radius reads round.
 PMU_LINEAR, PMU_ANGULAR = 0.03, 0.15          # mm, radians
@@ -168,7 +168,7 @@ WHERE = {
 TOP = {
     "control-unit": ((0.5, 0.12, 0.33), "the centre stack's opening (modules DCU)"),
     "display-unit": ((0.28, 0.1, 0.72), "the binnacle aperture ahead of the driver (modules ICU)"),
-    "pmu": ((0.5, 0.8, 0.3), "the dash node, behind the stack at the firewall (modules PMU)"),
+    "pmu": ((0.75, 0.6, 0.35), "behind the glovebox, the EMU Black beside it on their own mounts (D-727, D-730)"),
     "cur-board": ((0.43, 0.07, 0.67), "the dash face right of the wheel, high beside the DU (P198, D-586)"),
     "cur": ((0.43, 0.07, 0.67), "the dash face right of the wheel, high beside the DU (D-514, D-586)"),
 }

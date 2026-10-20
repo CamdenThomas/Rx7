@@ -1,17 +1,19 @@
-"""panel.py - the distribution panel drawn (work row Y69; D-689, D-674, D-677; 03-cad cad_plan CX17):
+"""panel.py - the distribution panel drawn (work row Y69; D-689, D-674, D-677; 03-cad cad_plan CX17). Superseded by
+D-727's Fuse & Relay Box (the box FRB, plan Y124-Y131): it draws the old plate under the FRB's name only until plan 8
+(Y131) redraws the box; the PMU-24 and the EMU Black now sit behind the glovebox (D-727). The plate as Y69 drew it:
 one mounting plate - the front zone with the two Bussmann RTMR blocks and the three single relay
 sockets under a removable cover facing the footwell; the back zone with the feed stud, the big-fuse
 bank, the ground bar and the small board; the plug wall with the five HDP20 receptacles and the
 glands of the hard-wired bundles; the PMU-24 (its vendor STEP) and the EMU Black (its vendor size)
 beside the plate on their own brackets.
 
-    /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/distribution-panel/cad/panel.py [--out DIR]
+    /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/panel.py [--out DIR]
 
 Reads: the parameter table ../data/panel_params.py (every number); through rx7.py sql, 02-electrical
-boxes DIST (its words), housings where box = DIST (the receptacles and the hard-wired bundles),
-fuses and relays where box = DIST (what each block holds); the PMU-24 STEP in ../vendor. Writes
+boxes FRB (its words), housings where box = FRB (the receptacles and the hard-wired bundles),
+fuses and relays where box = FRB (what each block holds); the PMU-24 STEP in ../vendor. Writes
 (tools/box_cad.py): panel.step beside this file, ../data/panel-manifest.json and panel-report.json,
-and the app's boxes/DIST.glb with one glb per part. Owns no fact: every size is the table's and
+and the app's boxes/FRB.glb with one glb per part. Owns no fact: every size is the table's and
 says there what it is and why; the tails' lengths it prints are K5's (01-engine) to take, straight
 lines times TAIL_SLACK, confirm until the panel is in the car.
 """
@@ -26,17 +28,17 @@ sys.path.insert(0, os.path.join(ROOT, "02-PROJECTS", "03-cad", "model"))
 import box_cad as B  # noqa: E402
 import frame  # noqa: E402
 
-PART_DIR = os.path.join(DESIGN, "distribution-panel")
+PART_DIR = os.path.join(DESIGN, "fuse-relay-box")
 PMU_STEP = os.path.join(PART_DIR, "vendor", "PMU CAD info", "PMU-24.STEP")
 
 
 def record():
-    bx = frame.sql("02-PROJECTS/02-electrical", "select id, name, holds, joins, \"where\" from boxes where id='DIST'")
-    hs = frame.sql("02-PROJECTS/02-electrical", "select code, box_side, leg_side, class from housings where box='DIST'")
-    fs = frame.sql("02-PROJECTS/02-electrical", "select id, rating, label, location from fuses where box='DIST'")
-    rs = frame.sql("02-PROJECTS/02-electrical", "select id, label, location from relays where box='DIST'")
+    bx = frame.sql("02-PROJECTS/02-electrical", "select id, name, holds, joins, \"where\" from boxes where id='FRB'")
+    hs = frame.sql("02-PROJECTS/02-electrical", "select code, box_side, leg_side, class from housings where box='FRB'")
+    fs = frame.sql("02-PROJECTS/02-electrical", "select id, rating, label, location from fuses where box='FRB'")
+    rs = frame.sql("02-PROJECTS/02-electrical", "select id, label, location from relays where box='FRB'")
     if not bx:
-        raise SystemExit("02-electrical boxes has no row DIST")
+        raise SystemExit("02-electrical boxes has no row FRB")
     return bx[0], hs, fs, rs
 
 
@@ -47,7 +49,7 @@ def in_block(rows, word):
 def main():
     P, rows, _ = B.load_params(os.path.join(PART_DIR, "data", "panel_params.py"))
     bx, housings, fuses, relays = record()
-    box = B.Box("DIST", bx["name"], PART_DIR, "panel", P, rows, holds=bx["holds"], joins=bx["joins"], where=bx["where"])
+    box = B.Box("FRB", bx["name"], PART_DIR, "panel", P, rows, holds=bx["holds"], joins=bx["joins"], where=bx["where"])
     W, D, T, M = P["PLATE_W"], P["PLATE_D"], P["PLATE_T"], P["MARGIN"]
     box.plate(W, D, T)
     hx, hy = W / 2.0, D / 2.0
@@ -79,7 +81,7 @@ def main():
         box.add(rid, "%s %s - ISO micro 280 relay (P003) in its socket" % (rid, lab),
                 B.rounded_box(cx, cy_sock, T + P["SOCKET_H"] - 4.0, P["RELAY_W"], P["RELAY_D"], P["RELAY_H"], 1.5), "black",
                 what="Song Chuan 871 micro relay", source="harness_devices.py's stand-in from the ISO 280 outline - confirm",
-                why="02-electrical relays %s (box DIST, single socket)" % rid, ref="relays %s" % rid, on=sid)
+                why="02-electrical relays %s (box FRB, single socket)" % rid, ref="relays %s" % rid, on=sid)
     span_x0 = cx_a - P["RTMR_W"] / 2.0
     span_x1 = x + 2 * (P["SOCKET_W"] + P["SOCKET_GAP"]) + P["SOCKET_W"] / 2.0
     cov_w = span_x1 - span_x0 + 2 * P["COVER_CLEAR"]
@@ -150,12 +152,12 @@ def main():
     x += -P["HDP_PITCH"] + P["HDP_FLANGE"] / 2.0 + P["GLAND_PITCH"] / 2.0 + 4.0
     zg = T + P["GLAND_ZC"]
     glands = [(h["code"], "the %s bundle (hard-wired, a plug only at its far end)" % h["code"]) for h in bundles]
-    glands.append(("DIST-DROPS", "the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, D2, DP-DIAG, L3-BLW, L3-MOD (boxes.joins)"))
+    glands.append(("FRB-DROPS", "the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, D2, DP-DIAG, L3-BLW, L3-MOD (boxes.joins)"))
     for code, carries in glands:
         shape = B.standin_gland(x, y_wall - 4.0, zg, P["GLAND_R"], P["GLAND_H"] + P["WALL_T"] + 4.0, axis="y")
         box.add(code + "-GLAND", "%s gland - %s" % (code, carries), shape, "black", what="an M20-class cable gland through the plug wall",
-                source="estimate (panel_params GLAND_*)", why="boxes.joins: " + carries, ref="housings %s" % code if code != "DIST-DROPS" else "", on="wall", kind="port")
-        box.port(code, "gland", [x, hy, zg], "+y", housing=code if code != "DIST-DROPS" else "", carries=carries, glb="boxes/parts/gland.glb")
+                source="estimate (panel_params GLAND_*)", why="boxes.joins: " + carries, ref="housings %s" % code if code != "FRB-DROPS" else "", on="wall", kind="port")
+        box.port(code, "gland", [x, hy, zg], "+y", housing=code if code != "FRB-DROPS" else "", carries=carries, glb="boxes/parts/gland.glb")
         x += P["GLAND_PITCH"]
     # the PMU's and the ECU's leads come in from the sides, through the wiring room's edge
     for code, cx_side, face, carries in (("PMU-LEAD", hx - M, "+x", "the PMU-24's 39-way lead (D-674)"),

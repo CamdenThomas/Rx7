@@ -50,10 +50,10 @@ import export_glb as G  # noqa: E402
 EST = "estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
 PLATE = ("BAY-JCT",)                     # Y74: the bay junction is one plate, no enclosure
 THROUGH_LID = {"DISCONNECT": 22.0}       # its knob's height above the lid (D-319): it stands on a riser
-BOXES = ("DIST", "BIN-BOX", "BAY-JCT", "AMP-DOCK")
+BOXES = ("FRB", "BIN-BOX", "BAY-JCT", "AMP-DOCK")
 # a box the CAD pass has drawn (tools/box_cad.py): its script under the part's cad/ and the manifest
 # entry it writes beside its parameter table; when the entry exists it replaces the layout below
-DRAWN = {"DIST": ("distribution-panel", "panel"), "BIN-BOX": ("bin-box", "bin_box"),
+DRAWN = {"FRB": ("fuse-relay-box", "panel"), "BIN-BOX": ("bin-box", "bin_box"),
          "BAY-JCT": ("bay-junction", "plate"), "AMP-DOCK": ("amp-dock", "dock")}
 FREECADCMD = os.environ.get("FREECADCMD") or "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd"
 WALL, FLOOR, LID, MARGIN, GAP, HEADROOM = 3.0, 3.0, 4.0, 14.0, 10.0, 18.0
@@ -230,7 +230,7 @@ def read_record():
 # lists row by row: (id, name, model, why). A model is a GENERIC name, or devices/<name> (the
 # devices builder's).
 BOX_EXTRAS = {
-    "DIST": [
+    "FRB": [
         ("BOARD", "The distribution panel's small board (P244): the A8 wake stage, the bias and series resistors, the diodes, the TVS", "board", "boxes.holds: one small board (P244) - D-689"),
         ("FEED-STUD", "The 2 AWG feed stud (C03 in from the bin box, C10 to the PMU's stud)", "stud", "boxes.holds: the feed stud"),
         ("GND-BAR", "The ground bar (N57, N58 out on 4 AWG, D-677)", "gnd-bus", "boxes.holds: the ground bar"),
@@ -435,9 +435,9 @@ def build(out_dir, draw=False):
             else:
                 ports.append({"code": h["code"], "kind": "receptacle", "variant": h["box_side"],
                               "plug": h["leg_side"], "housing": h["code"]})
-        if bid == "DIST":
+        if bid == "FRB":
             # the hard-wired links that leave with a plug only at their far end (boxes.joins)
-            ports.append({"code": "DIST-DROPS", "kind": "gland", "model": "gland", "housing": "",
+            ports.append({"code": "FRB-DROPS", "kind": "gland", "model": "gland", "housing": "",
                           "carries": "the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, "
                                      "D2, DP-DIAG, L3-BLW, L3-MOD (boxes.joins)"})
             # the PMU-24's and the ECU's own leads, from outside the box (D-674)

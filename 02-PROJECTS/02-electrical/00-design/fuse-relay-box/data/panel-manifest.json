@@ -1,6 +1,6 @@
 {
- "glb": "boxes/DIST.glb",
- "bytes": 4652,
+ "glb": "boxes/FRB.glb",
+ "bytes": 4648,
  "bbox_mm": [
   [
    -341.1,
@@ -31,16 +31,16 @@
   ],
   "inside": []
  },
- "name": "Distribution panel",
- "holds": "Front zone (D-689): block A, a Bussmann RTMR 15305-5-6-4 (fuse bus fed by F30 from the stud, 5 micro relays, 10 mini fuses) - fuses F1, F2, F3, F12, F19, F22, F23, F43, F44, F45 and relays K1, K2, K3, K12, K17; block B, a Bussmann RTMR 15305-4-0-4 (no bus, each fuse fed on its own cavity, 5 micro relays, 10 mini fuses) - fuses F13, F15, F16, F20, F24, F33, F37, F42, F46 and relays K4, K5, K6, K7, K8; three single sockets (P006) - K11, K13, K16. Back zone: the feed stud (C03 in, C10 to the PMU's stud), the big-fuse bank F30, F39, F40, F41 (P241), the ground bar (N57, N58 out on 4 AWG, D-677), the main-feed TVS (P136), and one small board (P244): the A8 wake stage (wake_stages WS00-WS03, WS20-WS2A), the five wake-strip diodes and their bleed (N38), the A15 / A16 bias resistors (N39), the ladders' series resistors for the switches with their own wire (the horn pad is a relay now; the clutch pedal switch's 8.2 k, the pop-up diodes N09). No smart switch, no H-bridge, no custom power board (D-678, D-680, D-689)",
- "joins": "plugs L1-E1, L1-E2, L1-E3 (engine, wired for the BP from day one, D-653), L2-F1 (front), L4-R1 (rear); hard-wired, with a plug only at the far end: L3-COL, L3-DASH, L3-HU and the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, D2, DP-DIAG, L3-BLW, L3-MOD; the 2 AWG feed on a stud; the 4 AWG ground lead from its bar to the chassis ground point (D-677); the PMU-24's 39-way lead and the EMU Black's two leads (black 39-way, grey 24-way) in through glands (D-674); the EMU Black's USB-C on a short extension to the glovebox (D-691)",
- "where": "under the dash, driver-side footwell, one mounting plate: its front zone (the two relay-and-fuse blocks and three relay sockets) faces the footwell under a removable cover so every relay and fuse comes out by hand; its back zone (the feed stud, the big-fuse bank, the ground bar, the TVS and the small board) sits behind on the same plate; the PMU-24 and the EMU Black beside it on their own leads (D-674); the space assumed until M-1 (D-603); rules water-ingress",
+ "name": "Fuse & Relay Box (FRB)",
+ "holds": "The low-profile fuse / relay board we design (D-727; plan Y124-Y131): every fuse and relay that may need replacing, plug-in and in reach from the hatch - mini fuses in PCB-mount holders and the sealed ISO micro 280 relays in PCB-mount sockets (D-678); the fuses and relays rows with box FRB until plan 3 (Y126) re-places them on the board, where the bay junction's K9 and F17 join them (Y142, D-731). Under the hatch also the service point (D-725 as amended by D-727): the one USB-C socket (P266) to its 4-port hub board, the USB-to-CAN adapter (P138) and DP-DIAG; the fuse and relay legend on the hatch's underside, generated from fuses and relays. Where the small wake board's circuits, the ground bar's job and the main-feed TVS (P136) go - into the FRB or onto the PMU side - plan 3 records (D-727). D-689's two RTMR blocks, three single sockets and plate are superseded (D-727)",
+ "joins": "One connector (D-727): a Deutsch DRB flange receptacle on the box's back carrying the 2 AWG main feed on a size-4 or size-8 contact, the ground on its own, every fused output and every relay terminal that leaves, sized 12 / 16 / 20 by current; its cavity count (48, 60, 102 or 128) from plan 3's circuit count (Y126). The FRB comes out by unplugging that one plug. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are no longer in or beside it: behind the glovebox, on their own mounts (D-727, D-730)",
+ "where": "the top of the passenger dash, under a flush access hatch like an airbag panel with a fine seam: a push-push touch latch at the hatch's rear edge pops it up on a spring, and it lifts from hinge tabs at the windscreen edge; the box sealed below it and well seated in the dash top's structure (D-727). The space is unmeasured until his measurement row (Y124's); the dash top is the luxury project's rebuild (D-727). The sun on the dash top is the FRB's heat case (D-720, D-727)",
  "items": [
   {
    "id": "BLOCK-A",
    "ref": "parts P262",
    "name": "Bussmann RTMR 15305-5-6-4, deep cover - fuses F1, F2, F3, F12, F19, F22, F23, F43, F44, F45; relays K1, K2, K3, K12, K17 (fuse bus fed by F30 from the stud)",
-   "glb": "boxes/parts/DIST-BLOCK-A.glb",
+   "glb": "boxes/parts/FRB-BLOCK-A.glb",
    "place": [
     -145.3,
     -90.0,
@@ -61,8 +61,8 @@
   {
    "id": "BLOCK-B",
    "ref": "parts P262",
-   "name": "Bussmann RTMR 15305-4-0-4, deep cover - fuses F13, F15, F16, F20, F24, F33, F37, F42, F46, F47; relays K4, K5, K6, K7, K8 (no bus - each fuse fed on its own cavity)",
-   "glb": "boxes/parts/DIST-BLOCK-B.glb",
+   "name": "Bussmann RTMR 15305-4-0-4, deep cover - fuses F13, F15, F16, F24, F33, F37, F42, F46, F47; relays K4, K5, K6, K7, K8 (no bus - each fuse fed on its own cavity)",
+   "glb": "boxes/parts/FRB-BLOCK-B.glb",
    "place": [
     -29.9,
     -90.0,
@@ -84,7 +84,7 @@
    "id": "K11-SOCKET",
    "ref": "parts P006",
    "name": "K11's panel-mount micro relay socket (P006)",
-   "glb": "boxes/parts/DIST-K11-SOCKET.glb",
+   "glb": "boxes/parts/FRB-K11-SOCKET.glb",
    "place": [
     46.3,
     -115.75,
@@ -100,13 +100,13 @@
    "source": "harness_devices.py's stand-in size; TE's drawing not read - confirm",
    "why": "boxes.holds: three single sockets (P006) - K11, K13, K16",
    "on": "plate",
-   "bytes": 1804
+   "bytes": 1800
   },
   {
    "id": "K11",
    "ref": "relays K11",
    "name": "K11 HEAD-UNIT - ISO micro 280 relay (P003) in its socket",
-   "glb": "boxes/parts/DIST-K11.glb",
+   "glb": "boxes/parts/FRB-K11.glb",
    "place": [
     46.3,
     -115.75,
@@ -120,7 +120,7 @@
    "top": 60.2,
    "what": "Song Chuan 871 micro relay",
    "source": "harness_devices.py's stand-in from the ISO 280 outline - confirm",
-   "why": "02-electrical relays K11 (box DIST, single socket)",
+   "why": "02-electrical relays K11 (box FRB, single socket)",
    "on": "K11-SOCKET",
    "bytes": 5048
   },
@@ -128,7 +128,7 @@
    "id": "K13-SOCKET",
    "ref": "parts P006",
    "name": "K13's panel-mount micro relay socket (P006)",
-   "glb": "boxes/parts/DIST-K13-SOCKET.glb",
+   "glb": "boxes/parts/FRB-K13-SOCKET.glb",
    "place": [
     79.3,
     -115.75,
@@ -144,13 +144,13 @@
    "source": "harness_devices.py's stand-in size; TE's drawing not read - confirm",
    "why": "boxes.holds: three single sockets (P006) - K11, K13, K16",
    "on": "plate",
-   "bytes": 1804
+   "bytes": 1800
   },
   {
    "id": "K13",
    "ref": "relays K13",
    "name": "K13 FUEL-PUMP - ISO micro 280 relay (P003) in its socket",
-   "glb": "boxes/parts/DIST-K13.glb",
+   "glb": "boxes/parts/FRB-K13.glb",
    "place": [
     79.3,
     -115.75,
@@ -164,7 +164,7 @@
    "top": 60.2,
    "what": "Song Chuan 871 micro relay",
    "source": "harness_devices.py's stand-in from the ISO 280 outline - confirm",
-   "why": "02-electrical relays K13 (box DIST, single socket)",
+   "why": "02-electrical relays K13 (box FRB, single socket)",
    "on": "K13-SOCKET",
    "bytes": 5048
   },
@@ -172,7 +172,7 @@
    "id": "K16-SOCKET",
    "ref": "parts P006",
    "name": "K16's panel-mount micro relay socket (P006)",
-   "glb": "boxes/parts/DIST-K16-SOCKET.glb",
+   "glb": "boxes/parts/FRB-K16-SOCKET.glb",
    "place": [
     112.3,
     -115.75,
@@ -188,13 +188,13 @@
    "source": "harness_devices.py's stand-in size; TE's drawing not read - confirm",
    "why": "boxes.holds: three single sockets (P006) - K11, K13, K16",
    "on": "plate",
-   "bytes": 1804
+   "bytes": 1800
   },
   {
    "id": "K16",
    "ref": "relays K16",
    "name": "K16 COMFORT - ISO micro 280 relay (P003) in its socket",
-   "glb": "boxes/parts/DIST-K16.glb",
+   "glb": "boxes/parts/FRB-K16.glb",
    "place": [
     112.3,
     -115.75,
@@ -208,7 +208,7 @@
    "top": 60.2,
    "what": "Song Chuan 871 micro relay",
    "source": "harness_devices.py's stand-in from the ISO 280 outline - confirm",
-   "why": "02-electrical relays K16 (box DIST, single socket)",
+   "why": "02-electrical relays K16 (box FRB, single socket)",
    "on": "K16-SOCKET",
    "bytes": 5048
   },
@@ -216,7 +216,7 @@
    "id": "FEED-STUD",
    "ref": "cables C03, C10",
    "name": "The feed stud: C03 (2 AWG from the bin box) in, C10 (2 AWG) to the PMU's stud, the big-fuse bank's leads",
-   "glb": "boxes/parts/DIST-FEED-STUD.glb",
+   "glb": "boxes/parts/FRB-FEED-STUD.glb",
    "place": [
     -178.0,
     -10.0,
@@ -232,13 +232,13 @@
    "source": "estimate (panel_params FEED_*); no part picked",
    "why": "boxes.holds: the feed stud (C03 in, C10 to the PMU's stud)",
    "on": "plate",
-   "bytes": 4936
+   "bytes": 4932
   },
   {
    "id": "F30",
    "ref": "fuses F30",
    "name": "F30 40 A BLOCK-A-FEED - a bolt-mount MIDI / MAXI holder of the big-fuse bank (P241)",
-   "glb": "boxes/parts/DIST-F30.glb",
+   "glb": "boxes/parts/FRB-F30.glb",
    "place": [
     -130.0,
     -10.0,
@@ -254,13 +254,13 @@
    "source": "estimate (panel_params BIG_*); the holder is Y69's part to pick",
    "why": "02-electrical fuses F30 (the big-fuse bank at the feed stud, D-689)",
    "on": "plate",
-   "bytes": 2220
+   "bytes": 2216
   },
   {
    "id": "F39",
    "ref": "fuses F39",
    "name": "F39 20 A WIN-D - a bolt-mount MIDI / MAXI holder of the big-fuse bank (P241)",
-   "glb": "boxes/parts/DIST-F39.glb",
+   "glb": "boxes/parts/FRB-F39.glb",
    "place": [
     -82.0,
     -10.0,
@@ -282,7 +282,7 @@
    "id": "F40",
    "ref": "fuses F40",
    "name": "F40 20 A WIN-P - a bolt-mount MIDI / MAXI holder of the big-fuse bank (P241)",
-   "glb": "boxes/parts/DIST-F40.glb",
+   "glb": "boxes/parts/FRB-F40.glb",
    "place": [
     -34.0,
     -10.0,
@@ -304,7 +304,7 @@
    "id": "F41",
    "ref": "fuses F41",
    "name": "F41 25 A COMFORT - a bolt-mount MIDI / MAXI holder of the big-fuse bank (P241)",
-   "glb": "boxes/parts/DIST-F41.glb",
+   "glb": "boxes/parts/FRB-F41.glb",
    "place": [
     14.0,
     -10.0,
@@ -326,7 +326,7 @@
    "id": "GND-BAR",
    "ref": "node_conductors N57, N58",
    "name": "The ground bar: every return screw, the 4 AWG lead to the chassis ground point (N58), the PMU's pin 25 lead (N57)",
-   "glb": "boxes/parts/DIST-GND-BAR.glb",
+   "glb": "boxes/parts/FRB-GND-BAR.glb",
    "place": [
     97.0,
     -10.0,
@@ -348,7 +348,7 @@
    "id": "BOARD",
    "ref": "parts P244",
    "name": "The small board (P244): the A8 wake stage, the wake-strip diodes and bleed, the A15 / A16 bias resistors, the ladders' series resistors, the pop-up diodes",
-   "glb": "boxes/parts/DIST-BOARD.glb",
+   "glb": "boxes/parts/FRB-BOARD.glb",
    "place": [
     -153.0,
     47.0,
@@ -364,13 +364,13 @@
    "source": "estimate (panel_params BOARD_*); drawn at Y69 from its rows",
    "why": "boxes.holds: one small board (P244)",
    "on": "plate",
-   "bytes": 14444
+   "bytes": 14440
   },
   {
    "id": "TVS",
    "ref": "parts P136",
    "name": "The main-feed TVS (P136), on the board across the feed stud and the ground bar",
-   "glb": "boxes/parts/DIST-TVS.glb",
+   "glb": "boxes/parts/FRB-TVS.glb",
    "place": [
     -153.0,
     47.0,
@@ -386,13 +386,13 @@
    "source": "estimate (panel_params TVS_*); the part is not chosen",
    "why": "boxes.holds: the main-feed TVS (P136)",
    "on": "BOARD",
-   "bytes": 4412
+   "bytes": 4408
   },
   {
    "id": "L1-E1",
    "ref": "housings L1-E1",
    "name": "L1-E1 - HDP24-24-29PE receptacle (its plug HDP26-24-29SE)",
-   "glb": "boxes/parts/DIST-L1-E1.glb",
+   "glb": "boxes/parts/FRB-L1-E1.glb",
    "place": [
     -172.6,
     113.12,
@@ -414,7 +414,7 @@
    "id": "L1-E2",
    "ref": "housings L1-E2",
    "name": "L1-E2 - HDP24-24-31PE receptacle (its plug HDP26-24-31SE)",
-   "glb": "boxes/parts/DIST-L1-E2.glb",
+   "glb": "boxes/parts/FRB-L1-E2.glb",
    "place": [
     -114.6,
     113.12,
@@ -436,7 +436,7 @@
    "id": "L1-E3",
    "ref": "housings L1-E3",
    "name": "L1-E3 - HDP24-24-31PE receptacle (its plug HDP26-24-31SE)",
-   "glb": "boxes/parts/DIST-L1-E3.glb",
+   "glb": "boxes/parts/FRB-L1-E3.glb",
    "place": [
     -56.6,
     113.12,
@@ -458,7 +458,7 @@
    "id": "L2-F1",
    "ref": "housings L2-F1",
    "name": "L2-F1 - HDP24-24-21PE receptacle (its plug HDP26-24-21SE)",
-   "glb": "boxes/parts/DIST-L2-F1.glb",
+   "glb": "boxes/parts/FRB-L2-F1.glb",
    "place": [
     1.4,
     113.12,
@@ -480,7 +480,7 @@
    "id": "L4-R1",
    "ref": "housings L4-R1",
    "name": "L4-R1 - HDP24-24-21PE receptacle (its plug HDP26-24-21SE)",
-   "glb": "boxes/parts/DIST-L4-R1.glb",
+   "glb": "boxes/parts/FRB-L4-R1.glb",
    "place": [
     59.4,
     113.12,
@@ -502,7 +502,7 @@
    "id": "L3-COL-GLAND",
    "ref": "housings L3-COL",
    "name": "L3-COL gland - the L3-COL bundle (hard-wired, a plug only at its far end)",
-   "glb": "boxes/parts/DIST-L3-COL-GLAND.glb",
+   "glb": "boxes/parts/FRB-L3-COL-GLAND.glb",
    "place": [
     103.8,
     138.5,
@@ -524,7 +524,7 @@
    "id": "L3-DASH-GLAND",
    "ref": "housings L3-DASH",
    "name": "L3-DASH gland - the L3-DASH bundle (hard-wired, a plug only at its far end)",
-   "glb": "boxes/parts/DIST-L3-DASH-GLAND.glb",
+   "glb": "boxes/parts/FRB-L3-DASH-GLAND.glb",
    "place": [
     133.8,
     138.5,
@@ -546,7 +546,7 @@
    "id": "L3-HU-GLAND",
    "ref": "housings L3-HU",
    "name": "L3-HU gland - the L3-HU bundle (hard-wired, a plug only at its far end)",
-   "glb": "boxes/parts/DIST-L3-HU-GLAND.glb",
+   "glb": "boxes/parts/FRB-L3-HU-GLAND.glb",
    "place": [
     163.8,
     138.5,
@@ -565,10 +565,10 @@
    "bytes": 4444
   },
   {
-   "id": "DIST-DROPS-GLAND",
-   "ref": "boxes DIST",
-   "name": "DIST-DROPS gland - the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, D2, DP-DIAG, L3-BLW, L3-MOD (boxes.joins)",
-   "glb": "boxes/parts/DIST-DIST-DROPS-GLAND.glb",
+   "id": "FRB-DROPS-GLAND",
+   "ref": "boxes FRB",
+   "name": "FRB-DROPS gland - the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, D2, DP-DIAG, L3-BLW, L3-MOD (boxes.joins)",
+   "glb": "boxes/parts/FRB-FRB-DROPS-GLAND.glb",
    "place": [
     193.8,
     138.5,
@@ -584,13 +584,13 @@
    "source": "estimate (panel_params GLAND_*)",
    "why": "boxes.joins: the links to DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, L3-SD, L3-SP, D1, D2, DP-DIAG, L3-BLW, L3-MOD (boxes.joins)",
    "on": "wall",
-   "bytes": 4464
+   "bytes": 4460
   },
   {
    "id": "PMU-LEAD-GLAND",
-   "ref": "boxes DIST",
+   "ref": "boxes FRB",
    "name": "PMU-LEAD gland - the PMU-24's 39-way lead (D-674)",
-   "glb": "boxes/parts/DIST-PMU-LEAD-GLAND.glb",
+   "glb": "boxes/parts/FRB-PMU-LEAD-GLAND.glb",
    "place": [
     198.0,
     71.7,
@@ -610,9 +610,9 @@
   },
   {
    "id": "ECU-LEAD-GLAND",
-   "ref": "boxes DIST",
+   "ref": "boxes FRB",
    "name": "ECU-LEAD gland - the EMU Black's two leads, black 39-way and grey 24-way (D-674)",
-   "glb": "boxes/parts/DIST-ECU-LEAD-GLAND.glb",
+   "glb": "boxes/parts/FRB-ECU-LEAD-GLAND.glb",
    "place": [
     -198.0,
     71.7,
@@ -632,9 +632,9 @@
   },
   {
    "id": "PMU-BRACKET",
-   "ref": "boxes DIST",
+   "ref": "boxes FRB",
    "name": "The PMU-24's own bracket plate, beside the panel",
-   "glb": "boxes/parts/DIST-PMU-BRACKET.glb",
+   "glb": "boxes/parts/FRB-PMU-BRACKET.glb",
    "place": [
     297.96,
     0.0,
@@ -650,13 +650,13 @@
    "source": "estimate (panel_params PMU_*)",
    "why": "D-674: the PMU-24 beside the panel on its own lead",
    "on": "beside",
-   "bytes": 1796
+   "bytes": 1792
   },
   {
    "id": "ECU-BRACKET",
-   "ref": "boxes DIST",
+   "ref": "boxes FRB",
    "name": "The EMU Black's own bracket plate, beside the panel",
-   "glb": "boxes/parts/DIST-ECU-BRACKET.glb",
+   "glb": "boxes/parts/FRB-ECU-BRACKET.glb",
    "place": [
     -285.55,
     0.0,
@@ -672,7 +672,7 @@
    "source": "estimate (panel_params ECU_GAP, PMU_BRACKET_*)",
    "why": "D-674: the EMU Black beside the panel on its own leads",
    "on": "beside",
-   "bytes": 1784
+   "bytes": 1780
   }
  ],
  "ports": [
@@ -797,7 +797,7 @@
    "face": "+y"
   },
   {
-   "code": "DIST-DROPS",
+   "code": "FRB-DROPS",
    "kind": "gland",
    "housing": "",
    "variant": "",
@@ -882,8 +882,8 @@
  "confirm": true,
  "drawn": {
   "script": "panel",
-  "step": "02-PROJECTS/02-electrical/00-design/distribution-panel/cad/panel.step",
-  "built": "2026-10-19T08:25:27-06:00"
+  "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/panel.step",
+  "built": "2026-10-20T14:58:33-06:00"
  },
  "notes": [
   "the PMU's STEP is 115.9 x 183.7 x 40.0 mm with its connector; the app's scene draws it from pmu.glb at its own place",

@@ -32,7 +32,7 @@ PARTS = {
     "du": "display-unit",
     "cu": "control-unit",
     "cur": os.path.join("control-unit", "control-unit-remote"),
-    "pmu": "distribution-panel",    # the distribution panel (D-689; the PMU box until then)
+    "pmu": "fuse-relay-box",        # the Fuse & Relay Box (D-727; the distribution panel, D-689; the PMU box before)
     "bin": "bin-box",               # the battery bin's box (D-608)
     "bay": "bay-junction",          # the engine bay's jump post and power junction (D-609)
     "amp": "amp-dock",              # the amplifier and upmix dock (D-609)

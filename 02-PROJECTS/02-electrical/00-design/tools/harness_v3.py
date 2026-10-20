@@ -29,9 +29,9 @@ import export_glb as G
 # Each box's floor centre in the car's frame and its turn about z (degrees): judgement inside its
 # 00-CAR zone and boxes.where, one line each (D-603, D-608, D-609). confirm (R11).
 TOP_BOX = {
-    "DIST": ((-420.0, -955.0, 330.0), 0.0,
-             "under the dash, driver-side footwell, its plugs facing the firewall (boxes DIST "
-             "where, D-603, D-689 - the space assumed until M-1)"),
+    "FRB": ((420.0, -790.0, 800.0), 0.0,
+            "the top of the passenger dash under its flush hatch, sealed below it (boxes FRB "
+            "where, D-727 - the space unmeasured until his row)"),
     "BIN-BOX": ((560.0, -2560.0, 430.0), 0.0,
                 "the passenger-side cargo bin round the battery (boxes BIN-BOX, D-608)"),
     "AMP-DOCK": ((190.0, -2560.0, 430.0), 0.0,
@@ -49,7 +49,7 @@ CABLE_OD = {"1/0": 12.5, "2": 9.0, "4": 7.5, "6": 6.0, "10": 3.6}
 CABLE_ENDS = {
     "C12": (("BIN-BOX", "BATTERY"), ("BIN-BOX", "DISCONNECT"), []),
     "C01": (("BIN-BOX", "DISCONNECT"), ("BIN-BOX", "Class-T"), []),
-    "C03": (("BIN-BOX", "STUD-C03"), ("DIST", "FEED-STUD"),
+    "C03": (("BIN-BOX", "STUD-C03"), ("FRB", "FEED-STUD"),
             [(450, -2300, 230), (150, -2050, 230), (150, -1150, 230), (-300, -1000, 300)]),
     "C04": (("BIN-BOX", "STUD-C04"), ("BAY-JCT", "JUMP-POST"),
             [(450, -2300, 185), (-450, -2000, 160), (-450, 0, 200)]),
@@ -58,7 +58,7 @@ CABLE_ENDS = {
     "C07": (("dev", "01-engine:DV16"), ("BAY-JCT", "F18"), []),
     "C08": (("BAY-JCT", "JUMP-POST"), ("BAY-JCT", "K9"), []),
     "C09": (("BAY-JCT", "K9"), ("dev", "01-engine:DV17"), []),
-    "C10": (("DIST", "FEED-STUD"), ("part", "pmu"), []),
+    "C10": (("FRB", "FEED-STUD"), ("part", "pmu"), []),
     "C11": (("BIN-BOX", "NEG-BUS"), ("BAY-JCT", "GND-POST"),
             [(430, -2300, 170), (-470, -2000, 145), (-470, 0, 185)]),
     "C13": (("BIN-BOX", "F34"), ("AMP-DOCK", "AMP"), []),
@@ -89,8 +89,8 @@ RETIRED = {"DV01": "the 12A's coils and igniters", "DV02": "the 12A's starter",
            "DV06": "the 12A's water temperature sender", "DV07": "the 12A's oil pressure sender",
            "DV50": "the automatic's kick-down switch", "DV51": "the automatic's kick-down solenoid"}
 # devices manifest entries drawn inside a box now (harness_boxes.py), not at a node
-IN_BOX = {"P003": "DIST", "P006": "DIST", "P001": "DIST", "P002": "DIST",
-          "P189": "DIST", "P007": "DIST", "P004": "BAY-JCT", "P005": "BAY-JCT",
+IN_BOX = {"P003": "FRB", "P006": "FRB", "P001": "FRB", "P002": "FRB",
+          "P189": "FRB", "P007": "FRB", "P004": "BAY-JCT", "P005": "BAY-JCT",
           "P053": "BAY-JCT", "DV03": "BAY-JCT", "P051": "BIN-BOX", "P047": "BIN-BOX",
           "P049": "BIN-BOX", "00-CAR:P-002": "BIN-BOX", "DV60": "AMP-DOCK", "DV66": "AMP-DOCK"}
 
@@ -133,9 +133,9 @@ TRUNKS = {
                        (("main", 2), [(-600, -2250, 600), (-700, -2700, 650)])]},
 }
 LEG_NAMES = {"L1": "L1 Engine", "L2": "L2 Front", "L3": "L3 Dash", "L4": "L4 Rear", "Audio": "Audio"}
-LEG_ROOT = {"L1": ("DIST", ["L1-E1", "L1-E2", "L1-E3"]), "L2": ("DIST", ["L2-F1"]),
-            "L3": ("DIST", ["L3-COL", "L3-DASH", "L3-HU", "DIST-DROPS"]),
-            "L4": ("DIST", ["L4-R1"]), "Audio": ("AMP-DOCK", ["L4-AMP"])}
+LEG_ROOT = {"L1": ("FRB", ["L1-E1", "L1-E2", "L1-E3"]), "L2": ("FRB", ["L2-F1"]),
+            "L3": ("FRB", ["L3-COL", "L3-DASH", "L3-HU", "FRB-DROPS"]),
+            "L4": ("FRB", ["L4-R1"]), "Audio": ("AMP-DOCK", ["L4-AMP"])}
 HOUSING_LEG = {"L1 Engine": "L1", "L2 Front": "L2", "L3 Dash": "L3", "L4 Rear": "L4",
                "L4 Rear (sill)": "L4", "Drop": "L3"}
 ROUTE_LEG = {"L1 Engine": "L1", "L2 Front": "L2", "L3 Dash": "L3", "L4 Rear": "L4", "Sill": "L4",
@@ -411,9 +411,9 @@ def harness_v3(rec, scene, metas, out):
     # ---- the PMU-24 and the EMU Black beside the distribution panel, on their own leads (D-674):
     #      where the panel's drawing puts them (its manifest's `beside`, panel.py) when it is drawn,
     #      else the old judgement against the box's outboard wall
-    pb = parts["dist"]
+    pb = parts["frb"]
     bxyz = _v(pb["place"])
-    dm = bman["DIST"]
+    dm = bman["FRB"]
     bW, bD = dm["size_mm"]["x"], dm["size_mm"]["y"]
     lo, hi = metas["pmu"]["bbox"]
     beside = {b["id"]: b for b in dm.get("beside", [])}
@@ -631,7 +631,7 @@ def harness_v3(rec, scene, metas, out):
         found: the route's one device, else nothing (the wire ends at its leg's far point)."""
         text = " ".join([cv.get("lands_on") or "", cv.get("circuit") or ""])
         if (h.get("leg") or "") == "Drop" and h.get("box"):
-            return ["dist-dist-drops"], "a drop's tail, hard-wired at the distribution panel (boxes DIST joins)"
+            return ["frb-frb-drops"], "a drop's tail, hard-wired at the FRB until the harness is drawn whole (boxes FRB joins, D-727)"
         out = []
         engine = (h.get("leg") or "").startswith("L1")
         for m in re.finditer(r"(bp_devices\s+)?\bDV(\d+)\b", text):
@@ -677,7 +677,7 @@ def harness_v3(rec, scene, metas, out):
                 return lg
         return HOUSING_LEG.get((h.get("leg") or "").strip())
 
-    drops_gland = "dist-dist-drops"
+    drops_gland = "frb-frb-drops"
     raw = []          # (wire dict, start points [cav face, rear], leg, target part or None, end pts)
     for h in housings:
         code = h["code"]
@@ -693,7 +693,7 @@ def harness_v3(rec, scene, metas, out):
                  "hex": colour_hex(cv.get("colour")), "radius_mm": round(awg_od(cv.get("awg")) / 2.0, 2),
                  "parent": None, "kind": "harness"}
             if h.get("box") and h.get("box_side") == "hard-wired":
-                gid = "dist-%s" % G._slug(code)
+                gid = "frb-%s" % G._slug(code)
                 n = len([c for c in cav_by[code] if (c.get("state") or "") in WIRED])
                 a, f = gland_pt(gid, cav - 1, n)
                 start = [f, a]
@@ -714,8 +714,8 @@ def harness_v3(rec, scene, metas, out):
             lg = leg_of(h) if h.get("leg") != "Drop" else "L3"
             if h.get("leg") == "Drop":
                 # a drop: from its unit's plug to the distribution panel's gland
-                w["to"] = {"part": drops_gland, "label": "the distribution panel (hard-wired, boxes DIST joins)"}
-                w["resolved"] = "a drop's tail (boxes DIST joins)"
+                w["to"] = {"part": drops_gland, "label": "the FRB (hard-wired until the harness is drawn whole, boxes FRB joins)"}
+                w["resolved"] = "a drop's tail (boxes FRB joins)"
                 raw.append((w, None, "L3", "%s:plug" % code, [start[1], start[0]], drops_gland))
                 continue
             targets, how = resolve(h, cv)
@@ -982,15 +982,15 @@ def harness_v3(rec, scene, metas, out):
         return None, None
 
     for nc in rec[("02-electrical", "node_conductors")]:
-        a, pa = inside_point("DIST", nc.get("src") or "")
-        b, pb = inside_point("DIST", nc.get("dst") or "")
+        a, pa = inside_point("FRB", nc.get("src") or "")
+        b, pb = inside_point("FRB", nc.get("dst") or "")
         if a is None or b is None:
             continue
         lift = 8.0 + (int(re.sub(r"\D", "", nc["id"]) or 0) % 7) * 3.0
         a2, b2 = [a[0], a[1], max(a[2], 30.0) + lift], [b[0], b[1], max(b[2], 30.0) + lift]
         path = fillet(dedupe([a, a2] + ortho(a2, b2)[1:-1] + [b2, b]), 6.0)
         aw = (nc.get("awg") or "16").split("/")[0].strip()
-        wires.append({"id": nc["id"], "kind": "inside", "parent": "dist", "circuit": "%s -> %s" % (
+        wires.append({"id": nc["id"], "kind": "inside", "parent": "frb", "circuit": "%s -> %s" % (
             nc.get("src") or "", nc.get("dst") or ""), "housing": "", "cav": 0, "awg": nc.get("awg") or "",
             "colour": nc.get("colour") or "", "state": "LIVE", "lands_on": nc.get("dst") or "",
             "src": nc.get("src") or "", "hex": colour_hex(nc.get("colour")),
@@ -1020,13 +1020,13 @@ def harness_v3(rec, scene, metas, out):
              "awg": r.get("awg") or "16", "colour": r.get("colour") or "", "to": r.get("goes_to_fixed") or "",
              "unit": "pmu"} for r in rec[("02-electrical", "pins")]
             if (r.get("state") or "") == "LIVE" and (r.get("pin") or "").isdigit()]
-    lead(pmu_face, "dist-pmu-lead", prow, "PMU", "PMU-24")
+    lead(pmu_face, "frb-pmu-lead", prow, "PMU", "PMU-24")
     ep = world("emu-black", (54.0, 0.0, 16.0))         # the generic case's plug face (+x), 91 x 150 x 32
     erow = [{"pin": "%s%s" % ("B" if r["connector"].startswith("black") else "G", r["pin"]),
              "circuit": "%s - %s" % (r.get("function") or "", r.get("use") or ""), "awg": "20", "colour": "GRY",
              "to": r.get("device") or "", "unit": "emu-black"} for r in rec[("01-engine", "ecu_pins")]
             if (r.get("use") or "").strip() and (r.get("wave") or "") in ("W1", "W2")]
-    lead(ep, "dist-ecu-lead", erow, "ECU", "EMU Black")
+    lead(ep, "frb-ecu-lead", erow, "ECU", "EMU Black")
 
     # ---- the heavy cables (02-electrical cables): bolted end to bolted end
     box_pid = {b["id"]: b["part"] for b in boxes_out}
