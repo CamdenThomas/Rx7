@@ -6,7 +6,7 @@ The ONE place the CUR board's circuit lives: tools/cur_board_sch.py draws the sh
   cavities   DP-CUR 1-9 - J1, the pigtail's pads, pad n = cavity n (D-604, D-721)
 and the parts rounds of D-722 / D-752: P204 / P226 the E-Switch TL2230s, P199 the APEM TLL62AW keys and the
 IS31FL3218, P156 the ALPS SKRHABE010, P250 the PCA9555PW and AP2112K-3.3, P274 the Kingbright 0603s, P219 the screen
-knob's encoder (D-757: the Bourns PEC11R-4220F-S0024, the CU's centre-knob encoder). The makers' figures are
+knob's encoder (D-759: the ALPS EC09E1524417). The makers' figures are
 00-CAR's SP-8284 to SP-8292 and SP-8273 / S-649.
 
 Each row: ref -> symbol (cur-board.kicad_sym), value, footprint, {pin number: net, None = no connection}, note,
@@ -24,12 +24,12 @@ FP_C0805 = "Capacitor_SMD:C_0805_2012Metric"
 FP_WINK = "cur-board:SW_E-Switch_TL2230_DPDT"
 FP_KEY = "cur-board:SW_APEM_TLL62_LED"
 FP_STICK = "cur-board:SW_ALPS_SKRHABE010"
-FP_ENC = "cur-board:RotaryEncoder_Bourns_Vertical_PEC11R-4xxxF-Sxxxx"
+FP_ENC = "cur-board:RotaryEncoder_Alps_EC09E-Switch_Vertical"
 FP_PIG = "cur-board:Pigtail_SolderPads_1x09_P2.54mm"
 DS_TL2230 = "https://configured-product-images.s3.amazonaws.com/Datasheets/TL2230.pdf"
 DS_TLL = "https://www.farnell.com/datasheets/33725.pdf"
 DS_SKRH = "https://tech.alpsalpine.com/e/products/detail/SKRHABE010/"
-DS_PEC11R = "https://www.farnell.com/datasheets/3449647.pdf"
+DS_EC09E = "https://tech.alpsalpine.com/cms.media/product_catalog_ec_01_ec09e_en_e963c12f14.pdf"
 DS_3218 = "https://www.lumissil.com/assets/pdf/core/IS31FL3218_DS.pdf"
 DS_9555 = "https://www.ti.com/lit/ds/symlink/pca9555.pdf"
 DS_2112 = "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
@@ -112,10 +112,10 @@ add("SW6", "SW_SKRH", "mirror control - 4 way + push (P156)", FP_STICK,
     "ALPS SKRHABE010 (00-CAR SP-8285): 1 A, 2 centre, 3 C, 4 B, 5 common, 6 D; its directions lie on its diagonals, so it "
     "sits turned 45 degrees clockwise seen from the front (KiCad -45) and A is up, B right, C left, D down - confirm on the bench",
     "3 Keys and controls", ds=DS_SKRH)
-add("ENC1", "ENCODER_PUSH", "screen knob - encoder with push (P219)", FP_ENC,
-    {"1": _io("KNOB_A"), "2": "GND", "3": _io("KNOB_B"), "S1": _io("KNOB_PUSH"), "S2": "GND"},
-    "Bourns PEC11R-4220F-S0024, the CU's centre-knob encoder in a 20 mm shaft (D-757; 00-CAR SP-8272): 24 clicks, 4 steps each. "
-    "1 A, 2 C, 3 B, S1 / S2 the push", "3 Keys and controls", ds=DS_PEC11R)
+add("ENC1", "RotaryEncoder_Switch", "screen knob - encoder with push (P219)", FP_ENC,
+    {"A": _io("KNOB_A"), "C": "GND", "B": _io("KNOB_B"), "S1": _io("KNOB_PUSH"), "S2": "GND"},
+    "ALPS EC09E1524417 (D-759; 00-CAR SP-8293): 30 clicks, 15 pulses - two steps a click; A, B, C the common, S1 / S2 its "
+    "push's D / E; its four frame tabs soldered, the knob on its 20 mm shaft through the face", "3 Keys and controls", ds=DS_EC09E)
 
 # ---- the lights: U1 IS31FL3218 at 0x54 (cur_io U1), anodes on +5V_PNL, R_EXT 10 k = 7.6 mA a channel
 U1 = {"5": "PNL_SDA", "6": "PNL_SCL", "24": "LED_SDB", "2": "LED_REXT", "3": "+5V_PNL", "4": "GND", "25": "GND"}

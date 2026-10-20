@@ -11,11 +11,11 @@ holds the sheet to them (check_cur_link, check_winks, check_cur_io).
 This module also keeps the face's geometry (D-602): cur-face-concept.html geo(32), the screen knob over the mirror
 control on the steering-wheel side, then the hazard across the top and the winks and releases in a 2 x 2 grid, one
 1.6 mm gap everywhere. The board is the face's control area, 38.11 x 27.0 mm, its top-left corner at the face's
-(2.5, 2.5): every switch sits on its cap's centre. cur_board_pcb.py and cur_assembly.py read it from here.
+(2.0, 2.0) since D-759 (39.11 x 28.0, 0.2 clear of the shell's wall): every switch sits on its cap's centre. cur_board_pcb.py and cur_assembly.py read it from here.
 
 The footprints are drawn here from the makers' drawings (00-CAR SP-8273, SP-8284, SP-8285): the TL2230 (winks and
 hazard), the TLL62 (keys), the SKRH (mirror control); each carries its cap or well on F.Fab (dashed), which the
-mock-up reads. The screen knob's is the CU's PEC11R footprint (D-757).
+mock-up reads. The screen knob's (the ALPS EC09E1524417, D-759) from ALPS's drawing (SP-8293).
 
 Run with KiCad's own Python (pcbnew), from anywhere:
     <kicad python> cur_board_sch.py sch      writes the symbols, the sheet, the footprints, the lib tables
@@ -49,7 +49,7 @@ def uid(seed):
 
 # ============================================================================================
 # The geometry, from the face (D-602): cur-face-concept.html geo(32). Face millimetres from its
-# top-left seen from the driver; the board's origin is the face's (EDGE, EDGE), x toward the
+# top-left seen from the driver; the board's origin is the face's (BOARD_IN, BOARD_IN), x toward the
 # centre stack, y down. F.Cu faces the driver.
 # ============================================================================================
 FACE_H = 32.0
@@ -60,28 +60,29 @@ KEY_W = KEY_H * KEY_RATIO                        # 11.107
 HAZ_W = 2 * KEY_W + GAP                          # 23.813
 KNOB_D = (INNER - GAP) / 2                       # 12.7, the screen knob and the mirror control's well
 FACE_W = 2 * EDGE + KNOB_D + GAP + HAZ_W         # 43.113
-W, H = FACE_W - 2 * EDGE, INNER                  # the board: the face's control area, 38.113 x 27.0
+BOARD_IN = 2.0                                   # the board's edge inside the face's: 0.2 clear of the shell's inner wall (D-759)
+W, H = FACE_W - 2 * BOARD_IN, FACE_H - 2 * BOARD_IN   # the board: 39.113 x 28.0
 
 
 def at_face(x, y):
     """Face millimetres -> board millimetres."""
-    return (x - EDGE, y - EDGE)
+    return (x - BOARD_IN, y - BOARD_IN)
 
 
 _col = EDGE + KNOB_D / 2
 _x0 = EDGE + KNOB_D + GAP
-KNOB = at_face(_col, EDGE + KNOB_D / 2)                          # (6.35, 6.35)
-STICK = at_face(_col, EDGE + KNOB_D + GAP + KNOB_D / 2)          # (6.35, 20.65)
+KNOB = at_face(_col, EDGE + KNOB_D / 2)                          # (6.85, 6.85)
+STICK = at_face(_col, EDGE + KNOB_D + GAP + KNOB_D / 2)          # (6.85, 21.15)
 _r0 = EDGE + KEY_H / 2
 _r1 = _r0 + KEY_H + GAP
 _r2 = _r1 + KEY_H + GAP
-K1 = _x0 + KEY_W / 2 - EDGE                      # left key column (19.853)
-K2 = _x0 + KEY_W + GAP + KEY_W / 2 - EDGE        # right key column (32.560)
-HAZ = (_x0 + HAZ_W / 2 - EDGE, _r0 - EDGE)       # (26.207, 3.967)
-WINK_Y, KEY_Y = _r1 - EDGE, _r2 - EDGE           # 13.5, 23.033
+K1 = _x0 + KEY_W / 2 - BOARD_IN                  # left key column (20.353)
+K2 = _x0 + KEY_W + GAP + KEY_W / 2 - BOARD_IN    # right key column (33.060)
+HAZ = (_x0 + HAZ_W / 2 - BOARD_IN, _r0 - BOARD_IN)   # (26.707, 4.467)
+WINK_Y, KEY_Y = _r1 - BOARD_IN, _r2 - BOARD_IN   # 14.0, 23.533
 WELL_R = KNOB_D / 2
 CORNER_R = 1.0
-CAP_LED_DX = 4.3                                 # a key's symbol LED inside its cap, beside the switch body
+CAP_LED_DX = 4.6                                 # a wink's arrow LED inside its cap, clear of the TL2230's 7.0 body (Y112)
 HAZ_LED_DX = 6.5                                 # the hazard's LED, inside its wide cap
 J1_AT = (12.8, 18.3)                             # the pigtail's pad 1, on the row between the winks and the keys
 J1_PITCH = 2.54
@@ -91,7 +92,7 @@ WINK_BODY = (7.0, 7.0)       # P204 / P226: E-Switch TL2230, 7.0 square, 7.0 tal
 HAZ_BODY = WINK_BODY
 KEY_BODY = (6.1, 6.1)        # P199: APEM TLL62AW, 6.1 square, 7.0 tall with its stem (SP-8273)
 STICK_BODY = (7.35, 7.5)     # P156: ALPS SKRHABE010, 7.35 x 7.5 x 1.8, its stem's top 5.0 up (SP-8285)
-ENC_BODY = (12.4, 13.4)      # P219: Bourns PEC11R-4220F-S0024 (D-757, SP-8272) - its body with the lugs, confirm
+ENC_BODY = (11.5, 11.5)      # P219: ALPS EC09E1524417, 11.5 over its frame tabs, 4.5 tall (D-759, SP-8293)
 
 
 # ============================================================================================
@@ -173,10 +174,7 @@ def symbols():
     out["SW_SKRH"] = SW_SKRH
     out["TPD2E2U06"] = F.custom("TPD2E2U06", "U", "TI TPD2E2U06 two-channel ESD clamp, SC-70 (DCK): 1 IO1, 2 IO2, 3 GND (00-CAR S-657)",
                                 5.08, 2.54, [(-7.62, 1.27, 0, "IO1", "1"), (-7.62, -1.27, 0, "IO2", "2"), (7.62, 0, 180, "GND", "3")])
-    out["ENCODER_PUSH"] = F.custom(
-        "ENCODER_PUSH", "SW", "Quadrature encoder with push, pads as the PEC11R footprint: 1 A, 2 C (common), 3 B, S1 / S2 the push",
-        5.08, 5.08, [(-7.62, 2.54, 0, "A", "1"), (-7.62, 0, 0, "C", "2"), (-7.62, -2.54, 0, "B", "3"),
-                     (7.62, 2.54, 180, "S1", "S1"), (7.62, -2.54, 180, "S2", "S2")])
+    out["RotaryEncoder_Switch"] = lib_symbol(KICAD_SYMS + "Device.kicad_sym", "RotaryEncoder_Switch")   # A, B, C, S1, S2
     return out
 
 
@@ -211,7 +209,7 @@ def fmt(v):
 # Footprints drawn here from the makers' drawings, the body on F.Fab (solid), its cap or well on F.Fab
 # (dashed) - the mock-up (tools/cur_assembly.py) reads the face from those
 # ============================================================================================
-def _fp(name, gen, descr, tags, attr, body_wh, cap_wh=None, well_r=None, pads="", extra="", note=""):
+def _fp(name, gen, descr, tags, attr, body_wh, cap_wh=None, well_r=None, pads="", extra="", note="", model=None):
     bw, bh = body_wh[0] / 2, body_wh[1] / 2
     u = lambda k: uid("%s.%s" % (name, k))
     g = []
@@ -221,8 +219,10 @@ def _fp(name, gen, descr, tags, attr, body_wh, cap_wh=None, well_r=None, pads=""
         g.append('\t(fp_rect (start -%s -%s) (end %s %s) (stroke (width 0.1) (type dash)) (fill no) (layer "F.Fab") (uuid "%s"))' % (fmt(cw), fmt(ch), fmt(cw), fmt(ch), u("cap")))
     if well_r:
         g.append('\t(fp_circle (center 0 0) (end %s 0) (stroke (width 0.1) (type dash)) (fill no) (layer "F.Fab") (uuid "%s"))' % (fmt(well_r), u("well")))
-    if attr != "smd":           # an SMD class's pads stand outside its body: its outline would cross them
-        g.append('\t(fp_rect (start -%s -%s) (end %s %s) (stroke (width 0.1) (type solid)) (fill no) (layer "F.SilkS") (uuid "%s"))' % (fmt(bw + 0.1), fmt(bh + 0.1), fmt(bw + 0.1), fmt(bh + 0.1), u("silk")))
+    # no silk outline: the makers' pins cross their bodies' outlines, and the face covers the board (Y112)
+    if model:                    # (the path under ${RX7_MODELS}, its lift in z, its turn about z)
+        pads += '\n\t(model "${RX7_MODELS}/%s" (offset (xyz 0 0 %s)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 %s)))' % (
+            model[0], fmt(model[1]), fmt(model[2]))
     return '''(footprint "%s"
 	(version 20260206)
 	(generator "%s")
@@ -245,6 +245,12 @@ def _fp(name, gen, descr, tags, attr, body_wh, cap_wh=None, well_r=None, pads=""
 def _crtyd(name, x0, y0, x1, y1):
     return '\t(fp_rect (start %s %s) (end %s %s) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "%s"))' % (
         fmt(x0), fmt(y0), fmt(x1), fmt(y1), uid(name + ".crtyd"))
+
+
+def _crtyd_poly(name, pts):
+    """A courtyard that follows a cross-shaped part (the SKRH: its pads out to the sides, its tabs up and down)."""
+    xy = " ".join("(xy %s %s)" % (fmt(x), fmt(y)) for x, y in pts)
+    return '\t(fp_poly (pts %s) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "%s"))' % (xy, uid(name + ".crtyd"))
 
 
 def _tht(name, num, x, y, size, drill, rect=False):
@@ -270,7 +276,24 @@ def tl2230_fp(n, cap_wh, what):
                "rows 5.0 apart - 1 NC, 2 common, 3 NO and 4-6 the second pole; 7.0 x 7.0 body, the 3.0 x 2.0 plunger on the origin, "
                "its top 12.5 above the board. The cap on F.Fab (dashed). 3D: 03-cad eswitch-tl2230-eswitch" % what,
                "pushbutton DPDT TL2230 E-Switch", "through_hole", WINK_BODY, cap_wh=cap_wh, pads=pads,
-               extra=_crtyd(n, -3.75, -3.75, 3.75, 3.75), note="maker's drawing, E-Switch TL2230")
+               extra=_crtyd(n, -3.75, -3.75, 3.75, 3.75), note="maker's drawing, E-Switch TL2230",
+               model=("rx7-drawn/eswitch-tl2230.step", 0, 0))   # drawn in its colours (the maker's STEP is in 03-cad, colourless)
+
+
+def encoder_fp():
+    """ALPS EC09E1524417 (00-CAR SP-8293): its holes seen from the mounting side, y turned to KiCad's (down)."""
+    n = "RotaryEncoder_Alps_EC09E-Switch_Vertical"
+    pads = [_tht(n, k, x, y, 1.6, 1.0, rect=(k == "A")) for k, x, y in
+            (("A", -4.4, 3.3), ("B", 3.9, -3.9), ("C", 3.9, 3.9), ("S1", -3.9, -3.9), ("S2", -2.4, 4.95))]
+    pads += [_tht(n, "MP", x, y, 2.0, 1.2) for x, y in ((-0.85, -5.1), (5.1, -0.85), (0.85, 5.1), (-5.1, 0.85))]
+    pads.append(_npth(n, 0.0, 0.0, 2.0))
+    return _fp(n, "rx7-y112", "ALPS EC09E1524417 9 mm vertical encoder with push (00-CAR SP-8293, S-672, Drawing No.2): terminals 1.0 - A, B, "
+               "C the common, S1 = D and S2 = E the push - four 1.2 frame tabs soldered on a 10.2 square (pinwheel) and the 2.0 hole "
+               "for its boss on the shaft's axis (the origin). Body 9.5 round, 11.5 over the tabs, 4.5 tall; the 6 mm shaft to 24.5. "
+               "The knob's %s mm on F.Fab (dashed)" % fmt(KNOB_D),
+               "encoder EC09E ALPS vertical push", "through_hole", ENC_BODY, well_r=KNOB_D / 2, pads="\n".join(pads),
+               extra=_crtyd(n, -6.2, -6.2, 6.2, 6.2), note="maker's drawing, ALPS EC09E",
+               model=("rx7-drawn/alps-ec09e1524417.step", 0, 0))
 
 
 def key_fp():
@@ -282,7 +305,8 @@ def key_fp():
                "holes on 6.5 x 4.5 (1 the pair at -y, 2 at +y), the LED's two 0.80 mm holes on the centre line 5.0 apart (3 K at +y, "
                "4 A at -y - the cathode's red mark confirm on the part). Origin = the stem's axis. The cap on F.Fab (dashed)",
                "tact switch LED TLL62 APEM", "through_hole", KEY_BODY, cap_wh=(KEY_W, KEY_H), pads="\n".join(pads),
-               extra=_crtyd(n, -4.35, -3.4, 4.35, 3.4), note="maker's drawing, APEM TL(L)-6")
+               extra=_crtyd(n, -4.35, -3.4, 4.35, 3.4), note="maker's drawing, APEM TL(L)-6",
+               model=("rx7-drawn/apem-tll62-led.step", 0, 0))
 
 
 def stick_fp():
@@ -296,12 +320,15 @@ def stick_fp():
                "the guide bosses' 0.75 and 1.05 holes 3.8 apart. Its directions lie on its diagonals: placed at -45 degrees, A is up. "
                "The face's %s mm well on F.Fab (dashed). 3D: 03-cad alps-skrhabe010-alps" % fmt(KNOB_D),
                "4-way switch push SKRH ALPS", "smd", STICK_BODY, well_r=WELL_R, pads="\n".join(pads),
-               extra=_crtyd(n, -4.5, -5.2, 4.5, 5.2), note="maker's drawing and STEP, ALPS SKRH")
+               extra=_crtyd_poly(n, [(-1.2, -5.2), (1.2, -5.2), (1.2, -4.0), (3.9, -4.0), (3.9, -2.1), (4.5, -2.1), (4.5, 2.1),
+                                     (3.9, 2.1), (3.9, 4.0), (1.2, 4.0), (1.2, 5.2), (-1.2, 5.2), (-1.2, 4.0), (-3.9, 4.0),
+                                     (-3.9, 2.1), (-4.5, 2.1), (-4.5, -2.1), (-3.9, -2.1), (-3.9, -4.0), (-1.2, -4.0)]),
+               note="maker's drawing and STEP, ALPS SKRH", model=("rx7-drawn/alps-skrhabe010.step", 0, 0))
 
 
 def pigtail_fp():
     n = "Pigtail_SolderPads_1x09_P2.54mm"
-    pads = [_tht(n, str(i + 1), i * J1_PITCH, 0, 1.8, 1.1, rect=(i == 0)) for i in range(9)]
+    pads = [_tht(n, str(i + 1), i * J1_PITCH, 0, 1.7, 1.1, rect=(i == 0)) for i in range(9)]
     w = 8 * J1_PITCH
     return '''(footprint "%s"
 	(version 20260206)
@@ -314,12 +341,12 @@ def pigtail_fp():
 	(property "Datasheet" "" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "%s") (effects (font (size 1 1) (thickness 0.15))))
 	(property "Description" "" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "%s") (effects (font (size 1 1) (thickness 0.15))))
 	(attr through_hole)
-	(fp_rect (start -1.2 -1.2) (end %s 1.2) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "%s"))
-	(fp_rect (start -1.1 -1.1) (end %s 1.1) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab") (uuid "%s"))
+	(fp_rect (start -1.1 -1.1) (end %s 1.1) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "%s"))
+	(fp_rect (start -1.0 -1.0) (end %s 1.0) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab") (uuid "%s"))
 %s
 )
 ''' % (n, fmt(w / 2), uid(n + "r"), n, fmt(w / 2), uid(n + "v"), uid(n + "d"), uid(n + "ds"),
-       fmt(w + 1.2), uid(n + "cy"), fmt(w + 1.1), uid(n + "fab"), "\n".join(pads))
+       fmt(w + 1.1), uid(n + "cy"), fmt(w + 1.0), uid(n + "fab"), "\n".join(pads))
 
 
 def write(path, text):
@@ -345,7 +372,7 @@ def by_number(syms, parts):
         p["nets"] = out
 
 
-OLD_FPS = ("WinkSwitch_P204_SPDT_Placeholder", "HazardSwitch_P226_Latching_Placeholder", "SW_PUSH_TL3342_Placeholder",
+OLD_FPS = ("RotaryEncoder_Bourns_Vertical_PEC11R-4xxxF-Sxxxx", "WinkSwitch_P204_SPDT_Placeholder", "HazardSwitch_P226_Latching_Placeholder", "SW_PUSH_TL3342_Placeholder",
            "Thumbstick_SKRH_4Way_Push_Placeholder", "ScreenKnob_Encoder9mm_Placeholder")
 GROUPS = [
     ("1 Pigtail", "J1 - the pigtail's nine pads, DP-CUR 1-9 (D-604, D-721)", [
@@ -356,7 +383,7 @@ GROUPS = [
         "its 47 k baseline. Their commons are DP-CUR 8, never this board's GND; the second poles are open (D-753)."]),
     ("3 Keys and controls", "The keys, the mirror control and the screen knob - read by U2 (cur_io)", [
         "Each closes its expander line to GND. The keys' white LEDs on U1 OUT3 / OUT4. The screen knob's encoder is",
-        "the CU's own PEC11R-4220F-S0024 (D-757)."]),
+        "the ALPS EC09E1524417 (D-759), on its shaft through the face."]),
     ("4 Lights", "U1 IS31FL3218 at 0x54 - the CUR's lights (cur_io U1)", [
         "Anodes on +5V_PNL, 7.6 mA a channel: the wink arrows OUT1 / 2, the hazard OUT6, the mirror OUT13, the knob OUT14."]),
     ("5 Expander", "U2 PCA9555PW at 0x20 on its own 3.3 V (cur_io U2)", [
@@ -385,13 +412,11 @@ def gen_sch():
     write("cur-board.pretty/SW_APEM_TLL62_LED.kicad_mod", key_fp())
     write("cur-board.pretty/SW_ALPS_SKRHABE010.kicad_mod", stick_fp())
     write("cur-board.pretty/Pigtail_SolderPads_1x09_P2.54mm.kicad_mod", pigtail_fp())
-    src = layout.board_file("cu-face-board", "kicad_pro")
-    enc = os.path.join(os.path.dirname(src), "cu-face-board.pretty", "RotaryEncoder_Bourns_Vertical_PEC11R-4xxxF-Sxxxx.kicad_mod")
-    write("cur-board.pretty/RotaryEncoder_Bourns_Vertical_PEC11R-4xxxF-Sxxxx.kicad_mod", open(enc, encoding="utf-8").read())
+    write("cur-board.pretty/RotaryEncoder_Alps_EC09E-Switch_Vertical.kicad_mod", encoder_fp())
     sh = S.Sheet(NAME, ROOT_UUID, "A2", "CUR board - the Control Unit Remote's controls and lights (Y109)", REV, DATE, [
         "Drawn by tools/cur_board_sch.py from control-unit-remote/data/cur_board_parts.py - edit the list, never this sheet.",
         "The record wins: DP-CUR 1-9 (J1), cur_io (U1, U2), DV21 / DV24 / DV62; check.py --board cur-board.",
-        "The makers' parts: D-722, D-752 (00-CAR SP-8273, SP-8284 to SP-8292); the screen knob the PEC11R-4220F-S0024 (D-757).",
+        "The makers' parts: D-722, D-752 (00-CAR SP-8273, SP-8284 to SP-8292); the screen knob the ALPS EC09E1524417 (D-759).",
         "Rev %s: Y71's placeholders replaced by the makers' parts (Y109)." % REV],
         syms, ("GND", "+3V3"), NAME)
     sh.layout(parts, GROUPS, ("GND", "+5V_PNL"))           # +3V3 is U3's output

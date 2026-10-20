@@ -13,6 +13,10 @@ STEP without colour, so each solid's colour is written into the file afterwards 
   ti-rnx-vqfn14      TI's RNX0012C VQFN-14 2 x 3: the LMR36015 (U1 on the DU and the CU)
   ti-tqfp64-pap      TI's PAP TQFP-64 10 x 10 with its exposed pad: the TFP410 on the HDMI bridge
   lp-socket-1xN      a 3.5 mm low-profile 0.1 in female socket strip, N = 24, 7, 6, 5: the DU's modules (D-746, P277's kind)
+  apem-tll62-led     APEM TLL62 lit 6 x 6 tact, the white-LED A spec: the CUR's release keys (P199, D-752)
+  eswitch-tl2230     E-Switch TL2230 DPDT pushbutton in its colours: the CUR's winks and hazard (P204, P226)
+  alps-skrhabe010    ALPS SKRHABE010 4-way with push in its colours: the CUR's mirror control (P156)
+  alps-ec09e1524417  ALPS EC09E1524417 9 mm vertical encoder with push: the CUR's screen knob (P219, D-759)
 Owns no fact of the record.
 """
 import os
@@ -159,6 +163,76 @@ def lp_socket(n):
     return [(body, NYLON), (Part.makeCompound(gold), GOLD), (Part.makeCompound(tin), TIN)]
 
 
+STEM = (0.93, 0.93, 0.90)         # a lit key's translucent stem, its white LED inside
+STEEL = (0.62, 0.63, 0.65)        # a tact switch's cover, an encoder's frame and bushing
+
+
+def tll62_led():
+    """APEM TLL62 (00-CAR SP-8273, S-649 - TLL-6 A, the white-LED spec): a 6.1 square black base 3.5 tall under a steel
+    cover to 4.8, the 2.9 x 4.04 stem to 7.0 with the LED in it; the switch's four legs bent down at (+-3.25, +-2.25),
+    the LED's two leads at (0, +-2.5), 3.5 below the board. Origin = the stem's axis on the board's top."""
+    base = box(-3.05, -3.05, 0.0, 3.05, 3.05, 3.5)
+    cover = box(-3.05, -3.05, 3.5, 3.05, 3.05, 4.8).cut(box(-1.6, -2.15, 3.4, 1.6, 2.15, 4.9))
+    stem = box(-1.45, -2.02, 3.5, 1.45, 2.02, 7.0)
+    legs = []
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            legs.append(box(sx * 3.05 - (0.2 if sx > 0 else 0), sy * 2.25 - 0.35, 0.3, sx * 3.45 + (0.2 if sx < 0 else 0) * 0, sy * 2.25 + 0.35, 0.6)
+                        if sx > 0 else box(-3.45, sy * 2.25 - 0.35, 0.3, -3.05, sy * 2.25 + 0.35, 0.6))
+            legs.append(box(sx * 3.25 - 0.15, sy * 2.25 - 0.35, -3.5, sx * 3.25 + 0.15, sy * 2.25 + 0.35, 0.6))
+    leads = [Part.makeCylinder(0.25, 3.5, V(0, y, -3.5)) for y in (-2.5, 2.5)]
+    return [(base, NYLON), (cover, STEEL), (stem, STEM), (Part.makeCompound(legs + leads), TIN)]
+
+
+WHITE = (0.94, 0.94, 0.92)        # the TL2230's upper housing and plunger (white nylon, E-Switch's photograph)
+
+
+def tl2230():
+    """E-Switch TL2230 (00-CAR SP-8284, S-663; the maker's photograph for its colours): a black base on four 0.75 feet,
+    the white upper housing to 7.0, the white boss with its spring to 9.0, the 3.0 x 2.0 plunger with its 2.6 x 1.6 neck
+    to 12.5; six pins on 2.0 in two rows 5.0 apart (along x, as the footprint), 3.5 below the board."""
+    feet = [box(x0, y0, 0.0, x0 + 0.8, y0 + 0.8, 0.75) for x0 in (-3.5, 2.7) for y0 in (-3.5, 2.7)]
+    base = box(-3.5, -3.5, 0.75, 3.5, 3.5, 3.6)
+    for f in feet:
+        base = base.fuse(f)
+    upper = box(-3.5, -3.5, 3.6, 3.5, 3.5, 7.0).fuse(box(-2.0, -1.5, 7.0, 2.0, 1.5, 9.0))
+    plunger = box(-1.5, -1.0, 9.0, 1.5, 1.0, 10.0).fuse(box(-1.3, -0.8, 10.0, 1.3, 0.8, 11.0)).fuse(box(-1.5, -1.0, 11.0, 1.5, 1.0, 12.5))
+    pins = [box(x - 0.25, y - 0.15, -3.5, x + 0.25, y + 0.15, 0.75) for x in (-2.0, 0.0, 2.0) for y in (-2.5, 2.5)]
+    return [(base, NYLON), (upper.fuse(plunger), WHITE), (Part.makeCompound(pins), TIN)]
+
+
+def skrh():
+    """ALPS SKRHABE010 (00-CAR SP-8285, the maker's STEP for its terminals): a black base under the steel cover to 1.8,
+    the black stem - a 3.0 collar, then 2.15 square - to 5.0; three terminals each side on 1.425 out to 4.25, the
+    frame's two tabs, the guide bosses (0.65 at +y, 0.95 at -y in the model, y up)."""
+    base = box(-3.675, -3.75, 0.0, 3.675, 3.75, 1.2)
+    base = base.fuse(Part.makeCylinder(0.325, 0.3, V(0, 1.9, -0.3))).fuse(Part.makeCylinder(0.475, 0.3, V(0, -1.9, -0.3)))
+    cover = box(-3.675, -3.75, 1.2, 3.675, 3.75, 1.8).cut(Part.makeCylinder(1.7, 1.0, V(0, 0, 1.0)))
+    stem = Part.makeCylinder(1.5, 1.05, V(0, 0, 1.8)).fuse(box(-1.075, -1.075, 2.85, 1.075, 1.075, 5.0))
+    metal = [box(min(sx * 3.0, sx * 4.25), y - 0.35, 0.0, max(sx * 3.0, sx * 4.25), y + 0.35, 0.2)
+             for sx in (-1, 1) for y in (-1.425, 0.0, 1.425)]
+    metal += [box(-0.5, 3.58, 0.0, 0.5, 4.08, 1.8), box(-0.5, -4.08, 0.0, 0.5, -3.58, 1.8)]
+    return [(base, NYLON), (cover, STEEL), (stem, NYLON), (Part.makeCompound(metal), TIN)]
+
+
+def ec09e():
+    """ALPS EC09E1524417 (00-CAR SP-8293, Drawing No.2): the black resin body 9.5 round to 3.0, the steel frame 10.5 across
+    to 4.5 (its four tabs down through the board), the 7 mm bushing to 11.5, the 6 mm shaft to 24.5 with its 4.5 flat over
+    the last 10; five terminals 3.5 below. Model frame: x right, y up (the drawing's, seen from the mounting side)."""
+    body = Part.makeCylinder(4.75, 3.0, V(0, 0, 0))
+    frame = box(-5.25, -5.25, 3.0, 5.25, 5.25, 4.5)
+    for cx, cy in ((-1, -1), (-1, 1), (1, -1), (1, 1)):          # its corners cut off: an octagon 10.5 across
+        frame = frame.cut(box(cx * 5.25 - 1.6, cy * 5.25 - 1.6, 2.9, cx * 5.25 + 1.6, cy * 5.25 + 1.6, 4.6)
+                          .rotate(V(cx * 5.25, cy * 5.25, 0), V(0, 0, 1), 45))
+    bushing = Part.makeCylinder(3.5, 7.0, V(0, 0, 4.5))
+    shaft = Part.makeCylinder(3.0, 13.0, V(0, 0, 11.5)).cut(box(-3.1, 1.5, 14.5, 3.1, 3.1, 24.6))
+    tabs = [box(x - 0.5, y - 0.3, -2.5, x + 0.5, y + 0.3, 3.0) if abs(x) < 1 else box(x - 0.3, y - 0.5, -2.5, x + 0.3, y + 0.5, 3.0)
+            for x, y in ((-0.85, 5.1), (5.1, 0.85), (0.85, -5.1), (-5.1, -0.85))]
+    pins = [box(x - 0.3, y - 0.15, -3.5, x + 0.3, y + 0.15, 0.5)
+            for x, y in ((-4.4, -3.3), (3.9, 3.9), (3.9, -3.9), (-3.9, 3.9), (-2.4, -4.95))]
+    return [(body, NYLON), (Part.makeCompound([frame] + tabs), STEEL), (bushing.fuse(shaft), STEEL), (Part.makeCompound(pins), TIN)]
+
+
 MODELS = {
     "molex-43045-1212": lambda: microfit_vertical(6),
     "molex-43045-0212": lambda: microfit_vertical(1),
@@ -168,6 +242,10 @@ MODELS = {
     "lp-socket-1x7": lambda: lp_socket(7),
     "lp-socket-1x6": lambda: lp_socket(6),
     "lp-socket-1x5": lambda: lp_socket(5),
+    "apem-tll62-led": tll62_led,
+    "eswitch-tl2230": tl2230,
+    "alps-skrhabe010": skrh,
+    "alps-ec09e1524417": ec09e,
 }
 
 for name, make in MODELS.items():

@@ -258,23 +258,25 @@ static inline uint8_t panel_frame_due(keys_tx_t *t, uint16_t down, uint16_t held
 }
 
 /* ------------------------- encoders (SN20) ------------------------- */
-#define ENC_STEPS_PER_DETENT 4           /* confirm with the chosen part */
+#define ENC_STEPS_PER_DETENT 4           /* the PEC11R / PEL12S: 24 pulses, 24 detents (00-CAR SP-8271, SP-8272) */
 
 typedef struct { uint8_t ab; int8_t sub; } enc_t;
 
 /* ab: bit1 = A, bit0 = B. Clockwise is 00 -> 01 -> 11 -> 10 -> 00; if a knob
  * reads backwards, swap its A and B in pins.h. Returns -1, 0 or
  * +1 detent. A bounce reverses its own count, so it never adds a detent. */
-static inline int8_t enc_step(enc_t *e, uint8_t ab)
+static inline int8_t enc_step_n(enc_t *e, uint8_t ab, int8_t steps)
 {
     static const int8_t T[16] = { 0, +1, -1, 0, -1, 0, 0, +1, +1, 0, 0, -1, 0, -1, +1, 0 };
     ab &= 3u;
     e->sub = (int8_t)(e->sub + T[(e->ab << 2) | ab]);
     e->ab = ab;
-    if (e->sub >= ENC_STEPS_PER_DETENT)  { e->sub = 0; return +1; }
-    if (e->sub <= -ENC_STEPS_PER_DETENT) { e->sub = 0; return -1; }
+    if (e->sub >= steps)  { e->sub = 0; return +1; }
+    if (e->sub <= -steps) { e->sub = 0; return -1; }
     return 0;
 }
+/* The CU's own knobs: the PEC11R and the PEL12S, 24 pulses and 24 detents - four steps a detent. */
+static inline int8_t enc_step(enc_t *e, uint8_t ab) { return enc_step_n(e, ab, ENC_STEPS_PER_DETENT); }
 
 /* A seat knob (I-003, D-492): a detented encoder with no push and no end stops;
  * its position is a count, -3..+3, clamped at both ends, 0 = OFF in the middle.

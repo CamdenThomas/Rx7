@@ -1,0 +1,21 @@
+refs,qty,value,footprint,mpn,supplier,supplier_pn,record_part,status
+"C1,C4,C5",3,1uF,Capacitor_SMD:C_0603_1608Metric,CL10A105KB8NNNC,Digi-Key,,P199,chosen
+"C2,C3",2,100nF,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,Digi-Key,,P199,chosen
+C6,1,10uF 16V X7R,Capacitor_SMD:C_0805_2012Metric,CL21B106KOQNNNE,Digi-Key,,P199,chosen
+ENC1,1,screen knob - encoder with push (P219),cur-board:RotaryEncoder_Alps_EC09E-Switch_Vertical,EC09E1524417,Mouser,,P219,chosen
+"LED1,LED2,LED5,LED7",4,APT1608LZGCK - wink left arrow,LED_SMD:LED_0603_1608Metric,APT1608LZGCK,Digi-Key,,P274,chosen
+LED6,1,APT1608SURCK - hazard red triangle,LED_SMD:LED_0603_1608Metric,APT1608SURCK,Digi-Key,,P274,chosen
+R1,1,10k,Resistor_SMD:R_0603_1608Metric,RC0603FR-0710KL,Digi-Key,,P199,chosen
+R2,1,100k,Resistor_SMD:R_0603_1608Metric,RC0603FR-07100KL,Digi-Key,,P199,chosen
+R3,1,18k,Resistor_SMD:R_0603_1608Metric,RC0603FR-0718KL,Digi-Key,,P199,chosen
+R4,1,33k,Resistor_SMD:R_0603_1608Metric,RC0603FR-0733KL,Digi-Key,,P199,chosen
+R5,1,4.7k,Resistor_SMD:R_0603_1608Metric,RC0603FR-074K7L,Digi-Key,,P199,chosen
+R6,1,47k,Resistor_SMD:R_0603_1608Metric,RC0603FR-0747KL,Digi-Key,,P199,chosen
+"SW1,SW2",2,key - hatch (P199),cur-board:SW_APEM_TLL62_LED,TLL62AW (packing letter confirm),Digi-Key,,P199,confirm
+"SW3,SW4",2,wink - left (P204),cur-board:SW_E-Switch_TL2230_DPDT,TL2230OAF140,Digi-Key,,P204,chosen
+SW5,1,hazard - latching (P226),cur-board:SW_E-Switch_TL2230_DPDT_Hazard,TL2230EEF140,Digi-Key,,P226,chosen
+SW6,1,mirror control - 4 way + push (P156),cur-board:SW_ALPS_SKRHABE010,SKRHABE010,Digi-Key,,P156,chosen
+U1,1,IS31FL3218-QFLS2-TR,Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm,IS31FL3218-QFLS2-TR,Digi-Key,,P199,chosen
+U2,1,PCA9555PW,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,"PCA9555PW,118",Digi-Key,,P250,chosen
+U3,1,AP2112K-3.3TRG1,Package_TO_SOT_SMD:SOT-23-5,AP2112K-3.3TRG1,Digi-Key,,P250,chosen
+"U4,U5",2,TPD2E2U06DCKR,Package_TO_SOT_SMD:SOT-323_SC-70,TPD2E2U06DCKR,Digi-Key,,P199,chosen

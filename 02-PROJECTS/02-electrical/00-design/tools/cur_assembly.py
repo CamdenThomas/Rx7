@@ -206,7 +206,7 @@ def derive(P, src):
     fps = B["footprints"]
     D = NS(problems=[], notes=[])
     D.face_w, D.face_h = G.FACE_W, G.FACE_H
-    ox, oy = G.EDGE, G.EDGE                       # the board's corner on the face (from the face's top-left)
+    ox, oy = G.BOARD_IN, G.BOARD_IN               # the board's corner on the face (from the face's top-left, D-759)
     x0, x1, y0, y1 = B["outline"]
     D.bw, D.bh, D.t = x1 - x0, y1 - y0, B["thickness"]
 

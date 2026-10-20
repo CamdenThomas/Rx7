@@ -13,9 +13,9 @@
  * exp_hal_read pair tca9539.h declares; cu.ino implements them on Wire, the tests mock them.
  *
  * Read every scan (cu.ino's loop, about 5 ms): the knob's quadrature is counted here, so
- * the poll has to see every edge - at ENC_STEPS_PER_DETENT 4, 200 scans a second keep up
- * with about ten detents a second: ENC1 is the CU's own PEC11R-4220F-S0024 (D-757), 24 pulses
- * and 24 detents a turn, so four steps a detent, as the centre knob (confirm on the bench). A silent expander (the pigtail unplugged, its regulator down) reads
+ * the poll has to see every edge - ENC1 is the ALPS EC09E1524417 (D-759), 15 pulses and 30
+ * detents a turn, two steps a detent (CUR_KNOB_STEPS): 200 scans a second keep up with 200 rpm,
+ * over its 60 rpm operating limit (cur_verify.py; confirm on the bench). A silent expander (the pigtail unplugged, its regulator down) reads
  * as nothing pressed and is set up again every CUR_RETRY_MS. The winks and the hazard are
  * not here: their lines run to the PMU box on the pigtail (D-615).
  *
@@ -62,6 +62,7 @@
 /* Clockwise must step the Display Unit's pages forward (D-580): confirm on the bench, and
  * flip this if the knob reads backwards - A and B are the sheet's, not swapped here. */
 #define CUR_KNOB_SIGN       1
+#define CUR_KNOB_STEPS      2       /* ENC1, the ALPS EC09E1524417: 15 pulses, 30 detents a turn (D-759, 00-CAR SP-8293) */
 
 typedef struct {
     uint16_t in;        /* the last read; CUR_IDLE while silent               */
@@ -82,7 +83,7 @@ static inline uint8_t cur_read(cur_t *c)
     uint8_t b[2] = { 0, 0 };
     if (!exp_hal_read(CUR_ADDR, TCA_REG_INPUT0, b, 2)) { c->ok = 0; c->in = CUR_IDLE; return 0; }
     c->in = (uint16_t)(b[0] | (b[1] << 8));
-    c->detents += enc_step(&c->knob, cur_knob_ab(c->in)) * CUR_KNOB_SIGN;
+    c->detents += enc_step_n(&c->knob, cur_knob_ab(c->in), CUR_KNOB_STEPS) * CUR_KNOB_SIGN;
     return 1;
 }
 

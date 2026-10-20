@@ -11,7 +11,6 @@
 	(attr through_hole)
 	(fp_rect (start -3.5 -3.5) (end 3.5 3.5) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab") (uuid "dd43f96d-261a-52c4-9de4-46e4b93352a6"))
 	(fp_rect (start -5.5533 -3.9667) (end 5.5533 3.9667) (stroke (width 0.1) (type dash)) (fill no) (layer "F.Fab") (uuid "b4695199-c099-5e5c-81b0-5c016aef2a5e"))
-	(fp_rect (start -3.6 -3.6) (end 3.6 3.6) (stroke (width 0.1) (type solid)) (fill no) (layer "F.SilkS") (uuid "08052b50-91d3-5c0e-807f-ee9ec9ad0b83"))
 	(fp_rect (start -3.75 -3.75) (end 3.75 3.75) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "3570149d-bc39-5432-b24e-11ec1f882509"))
 	(pad "1" thru_hole rect (at -2 -2.5) (size 1.4 1.4) (drill 0.8) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (uuid "83d9d0ee-1a47-5dd8-89fe-507841f6d91b"))
 	(pad "2" thru_hole circle (at 0 -2.5) (size 1.4 1.4) (drill 0.8) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (uuid "5d5252c7-37cf-5504-b91b-cb5421401b44"))
@@ -19,4 +18,5 @@
 	(pad "4" thru_hole circle (at -2 2.5) (size 1.4 1.4) (drill 0.8) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (uuid "609a6202-2d96-5291-8e5d-8c796015f7ac"))
 	(pad "5" thru_hole circle (at 0 2.5) (size 1.4 1.4) (drill 0.8) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (uuid "ae672b35-9251-54a6-819f-219c10cf91fc"))
 	(pad "6" thru_hole circle (at 2 2.5) (size 1.4 1.4) (drill 0.8) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (uuid "0a4b3e1d-72aa-5161-bb71-701ffc35cabf"))
+	(model "${RX7_MODELS}/rx7-drawn/eswitch-tl2230.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

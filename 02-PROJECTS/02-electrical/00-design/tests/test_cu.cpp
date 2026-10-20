@@ -528,6 +528,14 @@ int main() {
         d = 0;
         for (int k = 0; k < 50; k++) { d += enc_step(&e, 2); d += enc_step(&e, 3); }
         CHECK(d == 0, "contact bounce on one edge adds nothing");
+        {   /* the CUR's EC09E (D-759): 15 pulses, 30 detents - a click every half cycle */
+            enc_t c; memset(&c, 0, sizeof c); c.ab = 3;
+            int n = 0;
+            for (int k = 0; k < 4; k++) n += enc_step_n(&c, cw[k], CUR_KNOB_STEPS);
+            CHECK(CUR_KNOB_STEPS == 2 && n == 2, "the CUR's knob: two clicks a quadrature cycle (EC09E1524417)");
+            for (int k = 0; k < 50; k++) { n += enc_step_n(&c, 2, CUR_KNOB_STEPS); n += enc_step_n(&c, 3, CUR_KNOB_STEPS); }
+            CHECK(n == 2, "and its bounce adds nothing");
+        }
 
         dcu_state_t s = fresh();
         knob_t kn; memset(&kn, 0, sizeof kn);
@@ -1683,19 +1691,19 @@ int main() {
         g_cur.in = (uint16_t)(CUR_IDLE & ~CUR_MIR_PUSH); cur_read(&c); cur_mirror(&c, &axis, &dir);
         CHECK(axis == AXIS_NONE && (cur_keys(&c) & PK_MIRROR_PRESS), "the push alone moves nothing: it is the select (D-492)");
 
-        /* the knob: A / B levels as the pull-ups read them, counted with the panel knobs' enc_step */
+        /* the knob: A / B levels as the pull-ups read them - the EC09E, two steps a click (D-759) */
         auto levels = [&](int a, int b) {
             g_cur.in = (uint16_t)((CUR_IDLE & ~(CUR_KNOB_A | CUR_KNOB_B)) | (a ? CUR_KNOB_A : 0) | (b ? CUR_KNOB_B : 0));
             cur_read(&c);
         };
         levels(1, 1); cur_knob_take(&c);
         levels(0, 1); levels(0, 0); levels(1, 0); levels(1, 1);
-        CHECK(cur_knob_take(&c) == -CUR_KNOB_SIGN, "one cycle of the quadrature one way: one detent");
+        CHECK(cur_knob_take(&c) == -2 * CUR_KNOB_SIGN, "one cycle of the quadrature one way: two clicks");
         levels(1, 0); levels(0, 0); levels(0, 1); levels(1, 1);
-        CHECK(cur_knob_take(&c) == CUR_KNOB_SIGN, "the other way: one detent back");
+        CHECK(cur_knob_take(&c) == 2 * CUR_KNOB_SIGN, "the other way: two clicks back");
         levels(0, 1); levels(1, 1);
         CHECK(cur_knob_take(&c) == 0, "a bounce: nothing");
-        CHECK(ENC_STEPS_PER_DETENT == 4, "four steps a detent, as the panel's knobs (confirm against ENC1's sheet)");
+        CHECK(ENC_STEPS_PER_DETENT == 4 && CUR_KNOB_STEPS == 2, "the panel's knobs four steps a detent, the CUR's EC09E two (SP-8272, SP-8293)");
 
         /* a silent expander: nothing pressed, set up again after the retry time */
         g_cur.nack = true;

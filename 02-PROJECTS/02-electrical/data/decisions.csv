@@ -3447,7 +3447,7 @@ Every CUR symbol glows softly with the lights on. The rest, each small and set i
 - **The firmware's CUR pin and light names are held to the record.** gen_vectors.py writes cur_io's U2 pins and U1 channels into can_vectors.h, and test_vectors.cpp static_asserts every CUR_* in cur.h and LQ_* in lights.h against them.
 
 The encoder's steps per click move to Y147 with block 02.36, since the part is not settled. test_cu passed 492 and failed 0; test_vectors held; cu compiles for the Teensy 4.1 with no warnings."
-D-757,,"CUR screen knob: Bourns PEC11R-4220F-S0024, the CU's encoder, not the side-exit PEC09",2026-10-20,standing,D-722,,02.36,,"**The CUR screen knob uses the Bourns PEC11R-4220F-S0024, the CU centre knob encoder in a 20 mm shaft. It replaces the PEC09 of D-722.**
+D-757,,"CUR screen knob: Bourns PEC11R-4220F-S0024, the CU's encoder, not the side-exit PEC09",2026-10-20,superseded,D-722,D-759,02.36,,"**The CUR screen knob uses the Bourns PEC11R-4220F-S0024, the CU centre knob encoder in a 20 mm shaft. It replaces the PEC09 of D-722.**
 
 His answer to block 02.36, option picked in full:
 ""(a) Bourns PEC11R-4220F-S0024, the CU's own centre-knob encoder in a 20 mm shaft: straight out of the board, 24 clicks a turn, push, a 6 mm flatted shaft with its M7 nut hidden under the knob. It turns and clicks exactly like the CU's knob. About $3. Its 11 mm body fits behind the 12.7 mm knob above the mirror control. Forecloses nothing."" He typed no further words.
@@ -3461,3 +3461,15 @@ His answer to block 02.37, option picked in full:
 ""(a) A small transistor switch for each relay coil in the Fuse & Relay Box: the wink switch then carries only a signal, microamps. About $1 of parts on the box's small board, drawn in its plan (Y126 / Y127). Forecloses nothing."" He typed no further words.
 
 Why: the coil draws 98-130 mA through the TL2230 contact rated 100 mA (D-755). Consequences: Y126 / Y127 gain two coil transistors (K1, K2) on the FRB board, switched by the wink contacts as signals; the winks' second poles are not needed on the CUR board (Y112); the TL2230 (P204) stays."
+D-759,,The CUR's screen knob is the ALPS EC09E1524417 (the PEC11R's pins cannot stand in the knob's corner); two steps a click; the board grows to 39.11 x 28.0; the knob rides its shaft (supersedes D-757),2026-10-20,standing,D-757,,,,"**The CUR's screen knob is the ALPS EC09E1524417, a 9.5 mm automotive vertical encoder with push and a 20 mm shaft (00-CAR SP-8293). It supersedes D-757's PEC11R, which cannot stand in the knob's corner. With it, the CUR board grows to the shell's inside: 39.11 x 28.0 mm.**
+
+What was found at the layout (Y112): the PEC11R's push pins stand 7.0 mm on one side of its shaft and its A / C / B pins 7.5 mm on the other, with mounting lugs 6.6 mm to each side. The approved face puts the knob's centre 6.35 mm from two edges of the board, so in any rotation one set of pins falls outside the board and the box's wall. D-757 recorded his pick of block 02.36's option (a), which had said ""its 11 mm body fits behind the 12.7 mm knob""; the body does, its pins do not.
+
+His answer (chat, 2026-10-20), asked here: ""ALPS EC09E (Recommended)"". The option as asked: ""ALPS EC09E1524417, a 9.5 mm automotive-grade encoder with push and a 20 mm shaft. All its pins sit within 10.2 mm, so it fits behind the approved face unchanged. It has 30 lighter clicks a turn against the CU knob's 24. About $3.""
+
+What follows:
+- **P219 is the EC09E1524417.** ALPS's drawing is read into 00-CAR (S-672, SP-8293): terminals A, B, C, D, E with C the encoder's common and D / E the push, four soldered frame tabs and a centre boss hole. The footprint is drawn from it.
+- **Steps per click.** 15 pulses and 30 detents a turn is two quadrature steps a click. cur.h counts the CUR's knob at its own CUR_KNOB_STEPS 2; the CU's centre knob keeps its 4.
+- **The board.** It was the face's control area, 38.11 x 27.0 with its edge 2.5 inside the face's. It grows 0.5 a side to 39.11 x 28.0, its edge 2.0 inside the face's and 0.2 clear of the shell's inner wall. The frame tabs' pads then keep a 0.5 mm copper margin to the edge. Every switch stays on its cap's centre; only the board's origin moves.
+- **The knob is held on its shaft.** The TL2230's plunger stands 12.5 above the board (SP-8284), which puts the board about 12 mm behind the face's back. The EC09E's bushing (to 11.5 above the board) then stops short of the face, so the knob rides its 20 mm shaft through a clearance hole, as D-721's face has it with nothing showing. There is no nut. The encoder is held by its soldered frame and the board by the shell. Y113 draws it.
+- **Feel.** 30 lighter clicks (8 mN·m) against the CU knob's 24. D-757's ""exactly like the CU's knob"" no longer holds; the CU is unchanged."
