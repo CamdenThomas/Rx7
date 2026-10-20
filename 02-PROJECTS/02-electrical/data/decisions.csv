@@ -3307,3 +3307,10 @@ His answer, option (a) in full: ""Look at the car: with the hatch open, say what
 Reasoning: D-736 quotes him that the only electronics on the hatch is the defog grid; the record draws the release solenoid (L4-R1 7), luggage lamp (L4-R1 15) and a spare (L4-R1 18) in the hinge loop. Only the car can settle it (R11).
 
 Consequences: new work row V-119 for him (a choice, with a brief and steps) carries the look; the correction to cavities, routes and the hatch steps of E22 / E27 follows its answer, in the plan playbook. E22 / E27 keep the hatch rows as drawn until then."
+D-749,,V-119: only the defog grid is on the hatch,2026-10-20,standing,,,,,"**With the hatch open he looked: only the defog grid is on the glass hatch. The release solenoid and the luggage lamp are on the body, not the hatch.**
+
+His answer to V-119, the choice in full: ""defog grid only"". He typed no other words.
+
+This confirms D-736's quote (the only electronics on the hatch is the defog grid) and settles what D-748 held open (R11: the car decided). The hinge loop as drawn, which carries L4-R1 7 (release solenoid), 15 (luggage lamp) and 18 (spare) across the hatch hinge, is wrong: those three do not cross the hinge.
+
+Consequences: V-119 is done. The correction is a work row for the plan playbook: the cavities, routes and conductors of L4-R1 7, 15 and 18 moved off the hinge loop to the body side, the hatch steps of E22 / E27 (and E36, A11, their briefs) rewritten to match, and the hinge run left carrying the defog grid only; then rx7.py diagrams."
