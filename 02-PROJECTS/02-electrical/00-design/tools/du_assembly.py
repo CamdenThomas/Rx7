@@ -346,7 +346,7 @@ def carrier(P, D, src=None):
                                                                             blk(to, 2.0, 52.0, 63.0, 70.0, 9.0, 10.6)]), "part", "teensy"))
     out.append(_item("XIAO ESP32-C3 on its socket (P116)", blk(to, 63.5, 52.0, 81.3, 73.0, 0.0, 7.0), "part", "teensy"))
     out.append(_item("LMR36015 buck and its inductor", blk(to, 8.0, 8.0, 22.0, 18.0, 0.0, 4.0), "part", "chip"))
-    out.append(_item("68 uF 63 V input capacitor", cyl_y(to(30, 12).x, to(30, 12).z, 4.0, D.yb1, D.yb1 + 10.2), "part", "cap"))
+    out.append(_item("68 uF 63 V input capacitor", cyl_y(to(30, 12).x, to(30, 12).z, 4.0, D.yb1, D.yb1 + 10.2), "part", "electrolytic"))
     out.append(_item("TCAN1042 CAN transceiver", blk(to, 40.0, 8.0, 45.0, 14.0, 0.0, 1.75), "part", "chip"))
     out.append(_item("LSM6DSOX IMU board (Adafruit 4517)", blk(to, 48.0, 30.0, 73.4, 47.8, 0.0, 4.0), "part", "board"))
     out.append(_item("host header to the ME817EV's CN8 (2 x 8 box header)", blk(to, 6.0, 30.0, 31.4, 39.0, 0.0, 9.0), "part", "header"))

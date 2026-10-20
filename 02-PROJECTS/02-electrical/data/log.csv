@@ -251,3 +251,4 @@ L-0239,2026-10-20,plan,D-756 Y111,CUR plan 6 of 8: the CUR's lights and pins in 
 L-0240,2026-10-20,apply,D-757 D-758,"Blocks 02.36 and 02.37 applied: CUR screen knob to the PEC11R (D-757), pop-up coils by transistors in the FRB (D-758)"
 L-0241,2026-10-20,apply,D-757 D-758 Y147 Y148,"Blocks 02.36 / 02.37 carried through: the PEC11R on the CUR, the coil transistors in the FRB plan (Y147, Y148)"
 L-0242,2026-10-20,plan,D-759 Y112,"CUR plan 7 of 8: the CUR board laid out at rev 2.00 / fab B, DRC 0 with parity, the makers' models (Y112); the screen knob the ALPS EC09E (D-759)"
+L-0243,2026-10-20,plan,D-760 Y113,"CUR plan 8 of 8: the CUR's realistic 3D model on its real board, hidden mounting, light paths (Y113); the CU caps' app colour fixed"

@@ -3473,3 +3473,27 @@ What follows:
 - **The board.** It was the face's control area, 38.11 x 27.0 with its edge 2.5 inside the face's. It grows 0.5 a side to 39.11 x 28.0, its edge 2.0 inside the face's and 0.2 clear of the shell's inner wall. The frame tabs' pads then keep a 0.5 mm copper margin to the edge. Every switch stays on its cap's centre; only the board's origin moves.
 - **The knob is held on its shaft.** The TL2230's plunger stands 12.5 above the board (SP-8284), which puts the board about 12 mm behind the face's back. The EC09E's bushing (to 11.5 above the board) then stops short of the face, so the knob rides its 20 mm shaft through a clearance hole, as D-721's face has it with nothing showing. There is no nut. The encoder is held by its soldered frame and the board by the shell. Y113 draws it.
 - **Feel.** 30 lighter clicks (8 mN·m) against the CU knob's 24. D-757's ""exactly like the CU's knob"" no longer holds; the CU is unchanged."
+D-760,,"The CUR's 3D model as built: the board 17.3 behind the face, the knob on the EC09E's shaft, the vinyl and its stitching 1.0 in, the hazard's two guide pins, the ledge on the board's free edges, light pipes, the bracket behind the dash (Y113)",2026-10-20,standing,,,,,"**The CUR's 3D model as it will be built (Y113). These are the choices the drawing made, each small: rows and prints, nothing bought beyond two M2 heat-set inserts and four M2 screws.**
+
+- **Depth.** The TL2230s stand 12.5 mm (00-CAR SP-8284). With each cap's flange, travel and a 0.5 mm stem, that puts the board's front 17.3 mm behind the face's front. The box is 27.9 mm deep, and 43 mm with the bracket and the knob.
+- **The knob.** The EC09E's shaft reaches 7.2 mm into the 9 mm knob, with no nut (D-759).
+- **The face (D-707, D-717).**
+  - Printed 0.6 mm under on every edge, with the vinyl glued round its edges. The walls stand at the printed face's edge, so the vinyl cannot fold onto its back.
+  - Trim rings are 0.6 mm wide, so two neighbours keep 0.4 mm between them in the 1.6 mm gap.
+  - D-727's green stitching runs 1.0 mm in from the edge. D-727's 2 mm would run under the trim rings, the openings being 2.5 mm from the edge. D-741 took the stitching off the CU's face only; the CUR's is his to keep or drop on seeing it.
+- **The hazard's guide (D-721).**
+  - A collar round its flange cannot fit: there are 0.6 mm between the hazard's and the winks' flanges and 0.2 mm to the wall above.
+  - So the 23.8 mm cap carries two 1.4 mm pins 9 mm either side of its middle, each sliding in a printed 3 mm sleeve glued on the board, as a keyboard's wide keys are stabilised.
+- **The board's ledge.** A ledge all round would bear on the EC09E's soldered frame tabs and the LEDs near the edges. So it runs only along the free stretches of the board's edges, derived from the front parts' courtyards, about 40 mm of it. The cover's four posts press the board onto it.
+- **The well.** The mirror control's well is a 1.5 mm pocket in the face, the knob's stem through a hole in its floor. The mirror symbol is a clear window in the floor beside the knob.
+- **The light.** Each symbol is lit by a clear printed pipe from its board LED (cur_io):
+  - straight up to the wink and hazard caps;
+  - bent from the LEDs in the 1.6 mm gap to the well's symbol and to the screen knob's clear back under its rim.
+
+  The keys' white LEDs shine up their own stems.
+- **The mounting (D-721).** The rear cover's back carries two M2 heat-set inserts. A printed bracket on them reaches forward past the cut-out to the dash's back, one M2 screw in each foot. Nothing shows from the cabin, and the side screws through the walls sit inside the cut-out.
+- **The pigtail.** About 150 mm, straight out and down behind the dash, to TE's DT04-12PA (D-721).
+
+The model checks clean: no interference with the case, none among the caps, knobs, pipes, rings and sleeves and the board's own parts, and every LED reaches its symbol. The self-test's 16 parameter sets all come out as expected.
+
+Found on the way and fixed: the app's colour table gave the key ""cap"" twice, the CU's key caps (face) and the DU's capacitor (metal), and the last won. The CU's key caps showed metal grey in the app from the DU's export on. The DU's capacitor is now ""electrolytic""."

@@ -86,6 +86,8 @@ UNIT_COLOURS = [
     ("panel", (0.55, 0.56, 0.58, 1.0), 0.7, 0.45),        # a display's sheet-steel back
     ("screen", (0.01, 0.012, 0.018, 1.0), 0.0, 0.06),     # a display's glass, off: near black and glossy
     ("picture", (1.0, 1.0, 1.0, 1.0), 0.0, 0.08, {"name": "du-drive", "fit": "bbox", "emissive": 0.85}),  # the DU's page, lit
+    ("symbol", (0.62, 0.86, 0.74, 1.0), 0.0, 0.25),       # a key's or knob's symbol left clear in its paint, lit emerald behind (D-713, D-751)
+    ("redlight", (0.72, 0.08, 0.06, 1.0), 0.0, 0.25),     # the hazard's red triangle (D-589)
 ]
 # A mock-up's own `colour` on an inside solid (cu_assembly.py), to a material above
 COLOUR_OF = {"knob": "face", "cap": "face", "bezel": "face", "rocker": "face", "trim": "face", "boot": "printed",
@@ -96,9 +98,12 @@ COLOUR_OF = {"knob": "face", "cap": "face", "bezel": "face", "rocker": "face", "
              # the DU's (du_assembly.py)
              "glass": "screen", "chip": "chip", "ffcconn": "blacknylon", "header": "blacknylon", "nylon": "blacknylon",
              "usbc": "metal", "usba": "metal", "hdmi": "metal", "jack": "chip", "heatsink": "chip", "bt817": "board",
-             "scaler": "board", "cap": "metal", "ribbon": "ribbon", "antenna": "ffc", "dt": "connector",
+             "scaler": "board", "electrolytic": "metal", "ribbon": "ribbon", "antenna": "ffc", "dt": "connector",
              "panel": "panel", "picture": "picture", "wire_black": "wire_black", "wire_white": "wire_white",
-             "wire_yellow": "wire_yellow", "wire_green": "wire_green", "wire_grey": "wire_grey"}
+             "wire_yellow": "wire_yellow", "wire_green": "wire_green", "wire_grey": "wire_grey",
+             # the CUR's (cur_assembly.py, Y113)
+             "symbol": "symbol", "symbol_red": "redlight", "bracketprint": "printed"}
+# ("cap" is a key cap, "face"; the DU's capacitor is "electrolytic" - one key, one colour, Y113)
 
 
 def unit_colour(name):

@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-20T10:54:14-06:00",
+ "built": "2026-10-20T12:30:19-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -17,7 +17,7 @@
    "name": "Control Unit (CU)",
    "kind": "unit",
    "glb": "control-unit.glb",
-   "bytes": 4400728,
+   "bytes": 4401016,
    "parent": null,
    "place": {
     "x": -85.5,
@@ -180,7 +180,7 @@
    "name": "Display Unit (DU)",
    "kind": "unit",
    "glb": "display-unit.glb",
-   "bytes": 4236756,
+   "bytes": 4237048,
    "parent": null,
    "place": {
     "x": -527.35,
@@ -339,7 +339,7 @@
    "name": "Control Unit Remote (CUR)",
    "kind": "unit",
    "glb": "cur.glb",
-   "bytes": 301372,
+   "bytes": 806260,
    "parent": null,
    "place": {
     "x": -137.657,
@@ -353,9 +353,9 @@
    "confirm": true,
    "place_note": "inside 00-CAR zones dash: the dash face right of the wheel, high beside the DU (D-514, D-586), the face's centre there",
    "size_mm": {
-    "x": 53.91,
-    "y": 70.7,
-    "z": 32.0
+    "x": 62.31,
+    "y": 64.92,
+    "z": 156.39
    },
    "origin": "the mock-up's frame: the face's front, bottom-left corner seen from the cabin; x across the face, y back into the dash (= the car's forward), z up",
    "connectors": [],
@@ -365,47 +365,52 @@
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/cad/cur-assembly (02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/data/cur_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cur_assembly.py)",
    "nodes": {
     "case": [
-     "case:front_shell",
-     "case:rear_cover"
+     "case:body",
+     "case:lid",
+     "case:stitching",
+     "case:wrap"
     ],
     "inside": [
-     "inside:switch SW1",
-     "inside:cap SW1",
-     "inside:switch SW2",
-     "inside:cap SW2",
-     "inside:switch SW3",
-     "inside:cap SW3",
-     "inside:switch SW4",
-     "inside:cap SW4",
-     "inside:switch SW5",
-     "inside:cap SW5",
-     "inside:mirror control SW6",
-     "inside:mirror control's stem",
-     "inside:mirror control's knob",
-     "inside:encoder ENC1",
-     "inside:encoder's bushing",
-     "inside:encoder's shaft",
-     "inside:encoder's nut",
-     "inside:screen knob",
-     "inside:LED LED1",
-     "inside:LED LED2",
-     "inside:LED LED3",
-     "inside:LED LED4",
-     "inside:LED LED5",
-     "inside:LED LED6",
-     "inside:C1 (back)",
-     "inside:C2 (back)",
-     "inside:C3 (back)",
-     "inside:C4 (back)",
-     "inside:C5 (back)",
-     "inside:R1 (back)",
-     "inside:R2 (back)",
-     "inside:R3 (back)",
-     "inside:R4 (back)",
-     "inside:R5 (back)",
-     "inside:R6 (back)",
-     "inside:grommet",
-     "inside:pigtail (P200)"
+     "inside:SW1 cap (printed clear, painted; key - hatch (P199))",
+     "inside:SW1 cap's symbol (hatch, lit)",
+     "inside:SW1 trim ring (printed)",
+     "inside:SW2 cap (printed clear, painted; key - fuel door (P199))",
+     "inside:SW2 cap's symbol (fuel, lit)",
+     "inside:SW2 trim ring (printed)",
+     "inside:SW3 cap (printed clear, painted; wink - left (P204))",
+     "inside:SW3 cap's symbol (arrow left, lit)",
+     "inside:SW3 trim ring (printed)",
+     "inside:SW4 cap (printed clear, painted; wink - right (P204))",
+     "inside:SW4 cap's symbol (arrow right, lit)",
+     "inside:SW4 trim ring (printed)",
+     "inside:SW5 cap (printed clear, painted; hazard - latching (P226))",
+     "inside:SW5 cap's symbol (triangle, lit)",
+     "inside:SW5 trim ring (printed)",
+     "inside:hazard guide sleeve at X 19.71 (printed, glued on the board)",
+     "inside:hazard guide sleeve at X 37.71 (printed, glued on the board)",
+     "inside:mirror control's knob (printed, D-713)",
+     "inside:mirror well's trim ring (printed)",
+     "inside:mirror symbol in the well's floor (clear, lit)",
+     "inside:screen knob (printed clear, painted, D-713; ALPS EC09E's shaft, D-759)",
+     "inside:screen knob's bulb symbol (lit, D-721)",
+     "inside:screen knob's shaft trim ring (printed, under the knob)",
+     "inside:light pipe LED1 to the back of SW3's cap",
+     "inside:light pipe LED2 to the back of SW4's cap",
+     "inside:light pipe LED5 to the mirror symbol in the well's floor",
+     "inside:light pipe LED6 to the back of SW5's cap",
+     "inside:light pipe LED7 to the knob's clear back, under its rim",
+     "inside:M2 screw, the left wall into the cover's lip",
+     "inside:M2 screw, the right wall into the cover's lip",
+     "inside:M2 heat-set insert in the cover's back",
+     "inside:M2 heat-set insert in the cover's back",
+     "inside:grommet (rubber)",
+     "inside:pigtail (P200, nine 20 AWG, about 150 mm)",
+     "inside:bracket behind the dash (printed ASA, D-721)",
+     "inside:M2 screw, the bracket into its insert",
+     "inside:M2 screw, the bracket into its insert",
+     "inside:M2 screw, the bracket's foot into the dash's back",
+     "inside:M2 screw, the bracket's foot into the dash's back",
+     "inside:the dash's skin round the cut-out (a reference)"
     ]
    },
    "box": "CUR"
@@ -520,12 +525,12 @@
    "name": "CUR board",
    "kind": "pcb",
    "glb": "cur-board.glb",
-   "bytes": 1905236,
+   "bytes": 1770412,
    "parent": "cur",
    "place": {
-    "x": 2.5,
-    "y": 10.6,
-    "z": 29.5,
+    "x": 2.0,
+    "y": 18.9,
+    "z": 30.0,
     "rx": 90,
     "ry": 0.0,
     "rz": 0.0
@@ -533,17 +538,17 @@
    "place_from": "mock-up report",
    "confirm": false,
    "size_mm": {
-    "x": 38.11,
-    "y": 27.0,
-    "z": 4.33
+    "x": 39.11,
+    "y": 28.0,
+    "z": 28.0
    },
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
    "connectors": [
     {
      "code": "DP-DCU-E",
      "at": {
-      "x": 33.12,
-      "y": -18.3,
+      "x": 16.6,
+      "y": -18.95,
       "z": 0.0
      },
      "face": "rear",
@@ -7589,7 +7594,7 @@
    "parent": "cur",
    "place": {
     "x": 21.557,
-    "y": 209.6,
+    "y": 205.4,
     "z": 16.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -7708,7 +7713,7 @@
    "parent": "cur",
    "place": {
     "x": 21.557,
-    "y": 209.6,
+    "y": 205.4,
     "z": 16.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -12847,7 +12852,7 @@
     "Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm.step"
    ],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "0c3b62d887081510"
+   "stamp": "e3b14a4ea70f85bd"
   },
   "cu-face-board": {
    "id": "cu-face-board",
@@ -12890,27 +12895,27 @@
     "TQFP-48-1EP_7x7mm_P0.5mm_EP4.11x4.11mm.step"
    ],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "15d8a58b3c33f905"
+   "stamp": "15e93444904ae9b0"
   },
   "cur-board": {
    "id": "cur-board",
    "kind": "pcb",
    "glb": "cur-board.glb",
-   "bytes": 1905236,
+   "bytes": 1770412,
    "bbox": [
     [
      0.0,
-     -27.0,
-     -1.635
+     -28.0,
+     -1.905
     ],
     [
-     38.113,
+     39.113,
      0.0,
-     2.695
+     26.095
     ]
    ],
-   "vertices": 86821,
-   "triangles": 84218,
+   "vertices": 80884,
+   "triangles": 76920,
    "nodes": {
     "board": [
      "pcb:board"
@@ -12921,8 +12926,8 @@
    },
    "outline": [
     0.0,
-    38.113333,
-    -27.0,
+    39.113333,
+    -28.0,
     -0.0
    ],
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/cad/cur-board/cur-board.kicad_pcb",
@@ -12930,10 +12935,10 @@
    "missing_files": [],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
    "j1": [
-    33.12,
-    -18.3
+    16.6,
+    -18.95
    ],
-   "stamp": "d275aeff47b61dd5"
+   "stamp": "e46a7ac38da21c6f"
   },
   "du-carrier": {
    "id": "du-carrier",
@@ -12972,7 +12977,7 @@
    "missing_models": [],
    "missing_files": [],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "6c3bd23fb991fcd6"
+   "stamp": "fc72eff3411fe407"
   },
   "control-unit": {
    "problems": [],
@@ -12980,7 +12985,7 @@
     "seat knob left: bushing 4.9 proud of the face, its nut in a 2.5 counterbore; shaft cut by 7.6 to end 1.7 inside the knob's front (block 02.33)",
     "centre knob: bushing 0.4 proud of the face, its nut in a 2.5 counterbore; shaft cut by 8.1 to end 1.7 inside the knob's front (block 02.33)"
    ],
-   "bytes": 4400728,
+   "bytes": 4401016,
    "bbox": [
     [
      -23.3,
@@ -13161,14 +13166,14 @@
    "kind": "unit",
    "glb": "control-unit.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/cad/cu-assembly (02-PROJECTS/02-electrical/00-design/control-unit/data/cu_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cu_assembly.py)",
-   "stamp": "436a0a09d197358d"
+   "stamp": "da0e69ec08859544"
   },
   "display-unit": {
    "problems": [],
    "notes": [
     "the box 319.1 x 137 x 42.6 (the face 325.1 x 143), the boards' layer 24.6 to 40.6 behind the face"
    ],
-   "bytes": 4236756,
+   "bytes": 4237048,
    "bbox": [
     [
      -9.0,
@@ -13339,85 +13344,90 @@
    "kind": "unit",
    "glb": "display-unit.glb",
    "source": "02-PROJECTS/02-electrical/00-design/display-unit/cad/du-assembly (02-PROJECTS/02-electrical/00-design/display-unit/data/du_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/du_assembly.py)",
-   "stamp": "532a8ce4f4d485e2"
+   "stamp": "ed01015bd9225e8a"
   },
   "cur": {
    "problems": [],
    "notes": [],
-   "bytes": 301372,
+   "bytes": 806260,
    "bbox": [
     [
-     -5.4,
-     -11.1,
-     0.0
+     -9.6,
+     -9.52,
+     -114.787
     ],
     [
-     48.513,
-     59.6,
-     32.0
+     52.713,
+     55.4,
+     41.6
     ]
    ],
-   "vertices": 7864,
-   "triangles": 7332,
+   "vertices": 27032,
+   "triangles": 26436,
    "face": [
     43.11333333333333,
     32.0
    ],
    "nodes": {
     "case": [
-     "case:front_shell",
-     "case:rear_cover"
+     "case:body",
+     "case:lid",
+     "case:stitching",
+     "case:wrap"
     ],
     "inside": [
-     "inside:switch SW1",
-     "inside:cap SW1",
-     "inside:switch SW2",
-     "inside:cap SW2",
-     "inside:switch SW3",
-     "inside:cap SW3",
-     "inside:switch SW4",
-     "inside:cap SW4",
-     "inside:switch SW5",
-     "inside:cap SW5",
-     "inside:mirror control SW6",
-     "inside:mirror control's stem",
-     "inside:mirror control's knob",
-     "inside:encoder ENC1",
-     "inside:encoder's bushing",
-     "inside:encoder's shaft",
-     "inside:encoder's nut",
-     "inside:screen knob",
-     "inside:LED LED1",
-     "inside:LED LED2",
-     "inside:LED LED3",
-     "inside:LED LED4",
-     "inside:LED LED5",
-     "inside:LED LED6",
-     "inside:C1 (back)",
-     "inside:C2 (back)",
-     "inside:C3 (back)",
-     "inside:C4 (back)",
-     "inside:C5 (back)",
-     "inside:R1 (back)",
-     "inside:R2 (back)",
-     "inside:R3 (back)",
-     "inside:R4 (back)",
-     "inside:R5 (back)",
-     "inside:R6 (back)",
-     "inside:grommet",
-     "inside:pigtail (P200)"
+     "inside:SW1 cap (printed clear, painted; key - hatch (P199))",
+     "inside:SW1 cap's symbol (hatch, lit)",
+     "inside:SW1 trim ring (printed)",
+     "inside:SW2 cap (printed clear, painted; key - fuel door (P199))",
+     "inside:SW2 cap's symbol (fuel, lit)",
+     "inside:SW2 trim ring (printed)",
+     "inside:SW3 cap (printed clear, painted; wink - left (P204))",
+     "inside:SW3 cap's symbol (arrow left, lit)",
+     "inside:SW3 trim ring (printed)",
+     "inside:SW4 cap (printed clear, painted; wink - right (P204))",
+     "inside:SW4 cap's symbol (arrow right, lit)",
+     "inside:SW4 trim ring (printed)",
+     "inside:SW5 cap (printed clear, painted; hazard - latching (P226))",
+     "inside:SW5 cap's symbol (triangle, lit)",
+     "inside:SW5 trim ring (printed)",
+     "inside:hazard guide sleeve at X 19.71 (printed, glued on the board)",
+     "inside:hazard guide sleeve at X 37.71 (printed, glued on the board)",
+     "inside:mirror control's knob (printed, D-713)",
+     "inside:mirror well's trim ring (printed)",
+     "inside:mirror symbol in the well's floor (clear, lit)",
+     "inside:screen knob (printed clear, painted, D-713; ALPS EC09E's shaft, D-759)",
+     "inside:screen knob's bulb symbol (lit, D-721)",
+     "inside:screen knob's shaft trim ring (printed, under the knob)",
+     "inside:light pipe LED1 to the back of SW3's cap",
+     "inside:light pipe LED2 to the back of SW4's cap",
+     "inside:light pipe LED5 to the mirror symbol in the well's floor",
+     "inside:light pipe LED6 to the back of SW5's cap",
+     "inside:light pipe LED7 to the knob's clear back, under its rim",
+     "inside:M2 screw, the left wall into the cover's lip",
+     "inside:M2 screw, the right wall into the cover's lip",
+     "inside:M2 heat-set insert in the cover's back",
+     "inside:M2 heat-set insert in the cover's back",
+     "inside:grommet (rubber)",
+     "inside:pigtail (P200, nine 20 AWG, about 150 mm)",
+     "inside:bracket behind the dash (printed ASA, D-721)",
+     "inside:M2 screw, the bracket into its insert",
+     "inside:M2 screw, the bracket into its insert",
+     "inside:M2 screw, the bracket's foot into the dash's back",
+     "inside:M2 screw, the bracket's foot into the dash's back",
+     "inside:the dash's skin round the cut-out (a reference)"
     ]
    },
    "left_to_children": 1,
    "connectors": [],
    "boards": {
     "plate": [
-     2.5,
-     40.613333,
-     9.0,
-     10.6,
-     2.5,
-     29.5
+     2.0,
+     41.113333,
+     17.3,
+     18.900000000000002,
+     2.0,
+     30.0
     ]
    },
    "placeholders": [],
@@ -13425,7 +13435,7 @@
    "kind": "unit",
    "glb": "cur.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/cad/cur-assembly (02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/data/cur_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cur_assembly.py)",
-   "stamp": "5b1f39c6009afeab"
+   "stamp": "637ba3f2bf314e14"
   },
   "pmu": {
    "problems": [],
@@ -13479,7 +13489,7 @@
    "kind": "module",
    "glb": "pmu.glb",
    "source": "02-PROJECTS/02-electrical/00-design/distribution-panel/vendor/PMU CAD info/PMU-24.STEP",
-   "stamp": "908d293b0f40d8fe"
+   "stamp": "4e0ec19901b387ad"
   }
  },
  "legs": [
@@ -16448,32 +16458,32 @@
       },
       {
        "x": -116.1,
-       "y": -806.5,
+       "y": -808.9,
        "z": 690.0
       },
       {
        "x": -116.1,
-       "y": -808.9,
-       "z": 690.3
+       "y": -812.0,
+       "z": 690.5
       },
       {
        "x": -116.1,
-       "y": -810.6,
-       "z": 691.3
+       "y": -814.3,
+       "z": 691.8
       },
       {
        "x": -116.1,
-       "y": -811.6,
-       "z": 693.0
+       "y": -815.6,
+       "z": 694.1
       },
       {
        "x": -116.1,
-       "y": -811.9,
-       "z": 695.4
+       "y": -816.1,
+       "z": 697.2
       },
       {
        "x": -116.1,
-       "y": -811.9,
+       "y": -816.1,
        "z": 758.2
       }
      ],
@@ -41114,42 +41124,42 @@
     },
     {
      "x": -113.9,
-     "y": -806.8,
-     "z": 685.7
-    },
-    {
-     "x": -113.9,
-     "y": -810.3,
-     "z": 686.5
-    },
-    {
-     "x": -113.9,
-     "y": -813.3,
-     "z": 688.6
+     "y": -809.1,
+     "z": 685.9
     },
     {
      "x": -114.0,
-     "y": -815.1,
-     "z": 691.8
+     "y": -813.3,
+     "z": 686.8
     },
     {
      "x": -114.1,
-     "y": -815.5,
-     "z": 695.1
+     "y": -816.9,
+     "z": 689.2
+    },
+    {
+     "x": -114.1,
+     "y": -818.9,
+     "z": 692.9
+    },
+    {
+     "x": -114.2,
+     "y": -819.2,
+     "z": 697.0
     },
     {
      "x": -115.5,
-     "y": -811.9,
+     "y": -816.1,
      "z": 758.2
     },
     {
      "x": -105.0,
-     "y": -813.9,
+     "y": -818.1,
      "z": 762.8
     },
     {
      "x": -105.0,
-     "y": -849.9,
+     "y": -854.1,
      "z": 762.8
     }
    ]
@@ -41290,43 +41300,43 @@
      "z": 686.1
     },
     {
-     "x": -115.2,
-     "y": -806.8,
-     "z": 686.5
-    },
-    {
      "x": -115.3,
-     "y": -810.0,
-     "z": 687.2
-    },
-    {
-     "x": -115.3,
-     "y": -812.8,
-     "z": 689.1
-    },
-    {
-     "x": -115.3,
-     "y": -814.4,
-     "z": 692.0
+     "y": -809.1,
+     "z": 686.7
     },
     {
      "x": -115.4,
-     "y": -814.7,
-     "z": 695.2
+     "y": -813.0,
+     "z": 687.6
+    },
+    {
+     "x": -115.4,
+     "y": -816.3,
+     "z": 689.8
+    },
+    {
+     "x": -115.5,
+     "y": -818.1,
+     "z": 693.2
+    },
+    {
+     "x": -115.6,
+     "y": -818.5,
+     "z": 697.1
     },
     {
      "x": -116.8,
-     "y": -811.1,
+     "y": -815.3,
      "z": 758.2
     },
     {
      "x": -109.4,
-     "y": -813.9,
+     "y": -818.1,
      "z": 762.8
     },
     {
      "x": -109.4,
-     "y": -849.9,
+     "y": -854.1,
      "z": 762.8
     }
    ]
@@ -41467,43 +41477,43 @@
      "z": 684.0
     },
     {
-     "x": -114.4,
-     "y": -806.9,
-     "z": 684.4
-    },
-    {
      "x": -114.5,
-     "y": -810.7,
-     "z": 685.2
-    },
-    {
-     "x": -114.5,
-     "y": -814.3,
-     "z": 687.6
+     "y": -809.2,
+     "z": 684.6
     },
     {
      "x": -114.6,
-     "y": -816.4,
-     "z": 691.3
+     "y": -813.8,
+     "z": 685.6
     },
     {
      "x": -114.6,
-     "y": -816.8,
-     "z": 695.0
+     "y": -817.8,
+     "z": 688.3
+    },
+    {
+     "x": -114.7,
+     "y": -820.1,
+     "z": 692.5
+    },
+    {
+     "x": -114.8,
+     "y": -820.6,
+     "z": 696.9
     },
     {
      "x": -116.1,
-     "y": -813.3,
+     "y": -817.5,
      "z": 758.2
     },
     {
      "x": -113.9,
-     "y": -813.9,
+     "y": -818.1,
      "z": 762.8
     },
     {
      "x": -113.9,
-     "y": -849.9,
+     "y": -854.1,
      "z": 762.8
     }
    ]
@@ -41644,43 +41654,43 @@
      "z": 686.7
     },
     {
-     "x": -113.4,
-     "y": -806.8,
-     "z": 687.0
-    },
-    {
      "x": -113.5,
-     "y": -809.8,
-     "z": 687.7
-    },
-    {
-     "x": -113.5,
-     "y": -812.5,
-     "z": 689.4
-    },
-    {
-     "x": -113.5,
-     "y": -813.9,
-     "z": 692.2
+     "y": -809.1,
+     "z": 687.1
     },
     {
      "x": -113.6,
-     "y": -814.2,
-     "z": 695.2
+     "y": -812.9,
+     "z": 688.0
+    },
+    {
+     "x": -113.6,
+     "y": -816.0,
+     "z": 690.1
+    },
+    {
+     "x": -113.7,
+     "y": -817.7,
+     "z": 693.4
+    },
+    {
+     "x": -113.8,
+     "y": -818.0,
+     "z": 697.1
     },
     {
      "x": -115.0,
-     "y": -810.7,
+     "y": -814.9,
      "z": 758.2
     },
     {
      "x": -118.3,
-     "y": -813.9,
+     "y": -818.1,
      "z": 762.8
     },
     {
      "x": -118.3,
-     "y": -849.9,
+     "y": -854.1,
      "z": 762.8
     }
    ]
@@ -41693,7 +41703,7 @@
    "awg": "16",
    "colour": "BLU",
    "state": "LIVE",
-   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 5; Wink L switch NC terminal on J1 pin 5, the wire's far end K2's switch input in the distribution panel (D-604); wink L switch common on J1 pin 8",
+   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 5; Wink L switch NC terminal on J1 pin 5, the wire's far end the control line of K2's coil transistor in the Fuse & Relay Box - a signal, the coil's current no longer through the switch (D-604, D-758); wink L switch common on J1 pin 8",
    "src": "K2 85",
    "hex": "#1e63c8",
    "radius_mm": 1.0,
@@ -41831,43 +41841,43 @@
      "z": 685.0
     },
     {
-     "x": -116.3,
-     "y": -806.9,
-     "z": 685.6
-    },
-    {
      "x": -116.4,
-     "y": -810.3,
-     "z": 686.3
-    },
-    {
-     "x": -116.4,
-     "y": -813.5,
-     "z": 688.4
-    },
-    {
-     "x": -116.4,
-     "y": -815.3,
-     "z": 691.7
+     "y": -809.2,
+     "z": 685.7
     },
     {
      "x": -116.5,
-     "y": -815.7,
-     "z": 695.1
+     "y": -813.4,
+     "z": 686.7
+    },
+    {
+     "x": -116.5,
+     "y": -817.0,
+     "z": 689.1
+    },
+    {
+     "x": -116.6,
+     "y": -819.0,
+     "z": 692.9
+    },
+    {
+     "x": -116.7,
+     "y": -819.4,
+     "z": 697.0
     },
     {
      "x": -117.9,
-     "y": -812.1,
+     "y": -816.3,
      "z": 758.2
     },
     {
      "x": -122.8,
-     "y": -813.9,
+     "y": -818.1,
      "z": 762.8
     },
     {
      "x": -122.8,
-     "y": -849.9,
+     "y": -854.1,
      "z": 762.8
     }
    ]
@@ -41880,7 +41890,7 @@
    "awg": "16",
    "colour": "BLU",
    "state": "LIVE",
-   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 6; Wink R switch NC terminal on J1 pin 6, the wire's far end K1's switch input in the distribution panel (D-604); wink R switch common on J1 pin 8",
+   "lands_on": "On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG conductor through the rear grommet to the CUR board's J1 pin 6; Wink R switch NC terminal on J1 pin 6, the wire's far end the control line of K1's coil transistor in the Fuse & Relay Box - a signal, the coil's current no longer through the switch (D-604, D-758); wink R switch common on J1 pin 8",
    "src": "K1 85",
    "hex": "#1e63c8",
    "radius_mm": 1.0,
@@ -42008,43 +42018,43 @@
      "z": 684.3
     },
     {
-     "x": -112.8,
-     "y": -806.9,
-     "z": 684.5
-    },
-    {
      "x": -112.9,
-     "y": -810.7,
-     "z": 685.4
-    },
-    {
-     "x": -112.9,
-     "y": -814.2,
-     "z": 687.7
-    },
-    {
-     "x": -112.9,
-     "y": -816.2,
-     "z": 691.4
+     "y": -809.2,
+     "z": 684.7
     },
     {
      "x": -113.0,
-     "y": -816.6,
-     "z": 695.0
+     "y": -813.7,
+     "z": 685.7
+    },
+    {
+     "x": -113.0,
+     "y": -817.7,
+     "z": 688.4
+    },
+    {
+     "x": -113.1,
+     "y": -819.9,
+     "z": 692.5
+    },
+    {
+     "x": -113.2,
+     "y": -820.4,
+     "z": 696.9
     },
     {
      "x": -114.4,
-     "y": -813.1,
+     "y": -817.3,
      "z": 758.2
     },
     {
      "x": -127.2,
-     "y": -813.9,
+     "y": -818.1,
      "z": 762.8
     },
     {
      "x": -127.2,
-     "y": -849.9,
+     "y": -854.1,
      "z": 762.8
     }
    ]
@@ -42195,43 +42205,43 @@
      "z": 687.5
     },
     {
-     "x": -114.9,
-     "y": -806.7,
-     "z": 687.9
+     "x": -115.0,
+     "y": -809.0,
+     "z": 688.1
     },
     {
      "x": -115.0,
-     "y": -809.5,
-     "z": 688.5
-    },
-    {
-     "x": -115.0,
-     "y": -811.8,
-     "z": 690.1
+     "y": -812.6,
+     "z": 688.9
     },
     {
      "x": -115.1,
-     "y": -813.0,
-     "z": 692.5
+     "y": -815.3,
+     "z": 690.8
     },
     {
-     "x": -115.1,
-     "y": -813.3,
-     "z": 695.3
+     "x": -115.2,
+     "y": -816.8,
+     "z": 693.7
+    },
+    {
+     "x": -115.3,
+     "y": -817.1,
+     "z": 697.2
     },
     {
      "x": -116.6,
-     "y": -809.7,
+     "y": -813.9,
      "z": 758.2
     },
     {
      "x": -105.0,
-     "y": -813.9,
+     "y": -818.1,
      "z": 753.6
     },
     {
      "x": -105.0,
-     "y": -849.9,
+     "y": -854.1,
      "z": 753.6
     }
    ]
@@ -42372,43 +42382,43 @@
      "z": 683.3
     },
     {
-     "x": -115.7,
-     "y": -807.0,
-     "z": 683.7
-    },
-    {
      "x": -115.8,
-     "y": -810.9,
-     "z": 684.6
-    },
-    {
-     "x": -115.8,
-     "y": -814.8,
-     "z": 687.1
-    },
-    {
-     "x": -115.8,
-     "y": -817.0,
-     "z": 691.1
+     "y": -809.3,
+     "z": 683.9
     },
     {
      "x": -115.9,
-     "y": -817.5,
-     "z": 695.0
+     "y": -814.0,
+     "z": 684.9
+    },
+    {
+     "x": -115.9,
+     "y": -818.3,
+     "z": 687.8
+    },
+    {
+     "x": -116.0,
+     "y": -820.8,
+     "z": 692.3
+    },
+    {
+     "x": -116.0,
+     "y": -821.3,
+     "z": 696.9
     },
     {
      "x": -117.3,
-     "y": -813.9,
+     "y": -818.1,
      "z": 758.2
     },
     {
      "x": -109.4,
-     "y": -813.9,
+     "y": -818.1,
      "z": 753.6
     },
     {
      "x": -109.4,
-     "y": -849.9,
+     "y": -854.1,
      "z": 753.6
     }
    ]
@@ -42549,43 +42559,43 @@
      "z": 686.2
     },
     {
-     "x": -112.0,
-     "y": -806.8,
-     "z": 686.4
-    },
-    {
      "x": -112.1,
-     "y": -810.0,
-     "z": 687.2
-    },
-    {
-     "x": -112.1,
-     "y": -812.8,
-     "z": 689.1
+     "y": -809.1,
+     "z": 686.6
     },
     {
      "x": -112.2,
-     "y": -814.4,
-     "z": 692.0
+     "y": -813.1,
+     "z": 687.5
     },
     {
      "x": -112.3,
-     "y": -814.7,
-     "z": 695.2
+     "y": -816.3,
+     "z": 689.8
+    },
+    {
+     "x": -112.3,
+     "y": -818.1,
+     "z": 693.2
+    },
+    {
+     "x": -112.4,
+     "y": -818.5,
+     "z": 697.1
     },
     {
      "x": -113.7,
-     "y": -811.2,
+     "y": -815.4,
      "z": 758.2
     },
     {
      "x": -113.9,
-     "y": -813.9,
+     "y": -818.1,
      "z": 753.6
     },
     {
      "x": -113.9,
-     "y": -849.9,
+     "y": -854.1,
      "z": 753.6
     }
    ]
@@ -80567,7 +80577,7 @@
    "awg": "20",
    "colour": "GRY",
    "state": "LIVE",
-   "lands_on": "On the CU's pigtail (D-709), plug B; in its CUR breakout: the cable along the dash to DP-CUR at the CUR, left of the wheel (D-521); twisted with DP-DCU-B 17 (D-693)",
+   "lands_on": "On the CU's pigtail (D-709), plug B; in its CUR breakout: the cable along the dash to DP-CUR's DT 12 at the CUR, right of the wheel (D-586, D-721); twisted with DP-DCU-B 17 (D-693)",
    "src": "SN17 (the I2C bus)",
    "hex": "#8a8f96",
    "radius_mm": 0.75,
@@ -80684,7 +80694,7 @@
    "awg": "20",
    "colour": "GRY",
    "state": "LIVE",
-   "lands_on": "On the CU's pigtail (D-709), its inline DRC 24 plug B; in its CUR breakout: the cable along the dash to DP-CUR at the CUR, left of the wheel (D-521).",
+   "lands_on": "On the CU's pigtail (D-709), plug B; in its CUR breakout: the cable along the dash to DP-CUR's DT 12 at the CUR, right of the wheel (D-586, D-721).",
    "src": "SN17 (the I2C bus)",
    "hex": "#8a8f96",
    "radius_mm": 0.75,
@@ -80801,7 +80811,7 @@
    "awg": "20",
    "colour": "BLK",
    "state": "LIVE",
-   "lands_on": "On the CU's pigtail (D-709), its inline DRC 24 plug B; in its CUR breakout: the cable along the dash to DP-CUR at the CUR, left of the wheel (D-521). The second ground, as D-458 keeps the lights' current off the stick's and the matrix's returns",
+   "lands_on": "On the CU's pigtail (D-709), plug B; in its CUR breakout: the cable along the dash to DP-CUR's DT 12 at the CUR, right of the wheel (D-586, D-721). The second ground, as D-458 keeps the lights' current off the stick's and the matrix's returns",
    "src": "SN17 (the I2C bus)",
    "hex": "#1c1c1c",
    "radius_mm": 0.75,
@@ -80918,7 +80928,7 @@
    "awg": "20",
    "colour": "PNK",
    "state": "LIVE",
-   "lands_on": "On the CU's pigtail (D-709), plug B; in its CUR breakout: the cable along the dash to DP-CUR at the CUR, left of the wheel (D-521). The CUR board's six LEDs (P274) and its 3.3 V regulator for the expander",
+   "lands_on": "On the CU's pigtail (D-709), plug B; in its CUR breakout: the cable along the dash to DP-CUR's DT 12 at the CUR, right of the wheel (D-586, D-721). The CUR board's six LEDs (P274) and its 3.3 V regulator for the expander",
    "src": "SN17 (the I2C bus)",
    "hex": "#e07aa8",
    "radius_mm": 0.75,
@@ -99612,7 +99622,7 @@
    "id": "CUR",
    "part": "cur",
    "name": "Control Unit Remote (CUR)",
-   "holds": "the CUR board (rev 1.00, D-615, D-722): the hazard (E-Switch TL2230EEF140, latching), both winks (TL2230OAF140), the hatch and fuel-door keys (APEM TLL62, white LED behind emerald caps, D-751), the 4-way mirror control (ALPS SKRHABE010), the 9 mm screen-knob encoder (Bourns PEC09-2220F-S0012); an IS31FL3218 for the lights (five 525 nm green, one red, D-751) and a PCA9555 on its own 3.3 V regulator so the keys, the mirror control and the knob ride the I2C bus (D-604); the face wrapped in the CU's vinyl with its green stitching, two knobs made as the CU's (D-721, D-727)",
+   "holds": "the CUR board (rev 2.00, fab B: D-615, D-722, D-759): the hazard (E-Switch TL2230EEF140, latching), both winks (TL2230OAF140), the hatch and fuel-door keys (APEM TLL62, white LED behind emerald caps, D-751), the 4-way mirror control (ALPS SKRHABE010), the 9.5 mm screen-knob encoder (ALPS EC09E1524417, D-759); an IS31FL3218 for the lights (five 525 nm green, one red, D-751) and a PCA9555 on its own 3.3 V regulator so the keys, the mirror control and the knob ride the I2C bus (D-604); the face wrapped in the CU's vinyl with its green stitching, two knobs made as the CU's (D-721, D-727)",
    "joins": "a sealed nine-wire pigtail through its rear cover's grommet to an inline Deutsch DT 12 key A, DP-CUR (D-721): four wires to the CU, five to the distribution panel; held from behind on a bracket to the dash frame, no fixing seen from the cabin (D-721)",
    "where": "right of the steering wheel, high beside the DU (D-586), in a cut-out in the rebuilt dash with nothing showing but its face (D-721)",
    "items": [
@@ -99766,5 +99776,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "c4ba21436abda620"
+ "record_stamp": "135814ad79ee5a02"
 }

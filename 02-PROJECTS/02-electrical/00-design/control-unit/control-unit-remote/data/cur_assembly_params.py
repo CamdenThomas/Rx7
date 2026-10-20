@@ -1,128 +1,162 @@
-"""Every number of the Control Unit Remote's mock-up (Y71; D-597, D-602, D-604, D-615). The ONE place
-numbers live: tools/cur_assembly.py holds no dimension of its own.
+"""Every number of the Control Unit Remote's 3D model (Y113; D-602, D-615, D-707, D-713, D-717, D-721, D-722, D-727,
+D-752 to D-754, D-759). The ONE place numbers live: tools/cur_assembly.py holds no dimension of its own.
 
-The CUR is a small sealed box behind the ruled face (D-602): the CUR board (cad/cur-board, drawn by
-tools/cur_board_sch.py) right behind a faceplate whose openings come from the board's footprints, its
-nine wires leaving on a sealed pigtail through a grommet in the rear cover to an inline DRC 24 (D-615).
+The CUR is a small sealed box in a cut-out of the rebuilt dash right of the wheel, nothing of it showing but its face
+(D-721). Its board (cad/cur-board, laid out at Y112) carries the makers' switches, whose 3D models the board's STEP
+holds; this model draws everything else, as built:
 
-    front shell   the faceplate and the four walls, one print; a ledge inside the walls that the board's
-                  front rests on, at the depth the encoder's body sets (its bushing through the face, a nut
-                  in front)
-    rear cover    a plate with a lip that plugs into the shell, four posts that press the board's corners
-                  forward, the grommet's hole, two ears that screw to a bracket behind the dash; held by two
-                  M2 screws through the side walls into its lip
-    caps          one per key, through the face with a flange behind it, resting on its switch
+    the face       printed 0.6 under on every edge and wrapped in the CU's black vinyl, glued round its edges (D-707,
+                   D-717, D-721), with D-727's green stitching 1.0 in from its edge; a printed trim ring at every opening
+                   over the vinyl's cut edge; the mirror control's well a pocket in the face; the hazard's wide cap run
+                   in a guide collar on the face's back so it presses evenly (D-721)
+    the shell      the face and four walls one print (ASA), corner ledges the board's front rests on, the rear cover
+                   plugged in on a lip, its four posts pressing the board's corners, two M2 screws through the walls
+    the mounting   no ear, screw or bracket outside the face (D-721): the cover's two M2 heat-set inserts take a printed
+                   bracket behind the dash, its arms screwed to the dash's back past the cut-out
+    the controls   a cap per key, printed clear and painted, its symbol left clear and lit (D-713); the screen knob made
+                   as the CU's, on the EC09E's 20 mm shaft through the face - no nut (D-759); the mirror control's knob
+                   on a stem to the SKRH; light pipes from each board LED to its symbol
+    the pigtail    through a grommet in the cover, about 150 mm to its DT04-12P (D-721)
 
-Each row of TABLE is (NAME, value, unit, what it is, confirm). `confirm` says why the number is a guess:
-nothing right of the wheel is measured and no part of the CUR is in hand (R11). Change a value, run
-
+Each row of TABLE is (NAME, value, unit, what it is, confirm): `confirm` says why the number is a guess - nothing right
+of the wheel is measured and no part of the CUR is in hand (R11). Change a value, run
     freecadcmd 00-design/tools/mockup.py --pass cur-assembly
+and the unit rebuilds; a number that no longer fits comes back as a sentence naming the parameter and which way to
+move it, never as a traceback.
 
-and the whole unit rebuilds; a number that no longer fits comes back as a sentence naming the parameter
-and which way to move it, never as a traceback.
-
-Frame: X across the face (0 = the face's left edge seen from the driver), Y = depth back from the
-faceplate's front (Y = 0), Z up from the face's bottom edge. mm throughout.
-
-Read, never typed: from cad/cur-board/cur-board.kicad_pcb the board's outline and thickness and every
-footprint - each cap (the dashed F.Fab rectangle on the wink and hazard footprints; the release keys take
-KEY_CAP_FROM's), each switch body (the solid F.Fab rectangle), the mirror control's well (the dashed F.Fab
-circle), the encoder's axis, the LEDs, and every part on the back by its courtyard. The face's own size
-is the face's (cur_board_sch.py: FACE_W x FACE_H), the board sits at the face's (EDGE, EDGE).
+Frame: X across the face (0 = its left edge seen from the driver), Y back from the face's front (the vinyl's, Y = 0), Z
+up from the face's bottom edge; mm throughout. Read, never typed: from cad/cur-board/cur-board.kicad_pcb the board's
+outline, thickness and every footprint - each cap (the dashed F.Fab rectangle), each switch body, the mirror control's
+well and the knob (dashed circles), the LEDs and every part behind by its courtyard; from cur-board.step the board with
+its parts; the face's size and the board's place in it from cur_board_sch.py (FACE_W x FACE_H, BOARD_IN).
 """
-
 ENVELOPE = None                      # the dash opening right of the wheel - not measured, confirm
-
-# the parts on the board's back: their height above the board's back face, by reference prefix
+# the parts on the board's back: their height above its back face, by reference or prefix (the makers' packages)
 BACK_HEIGHTS = {
-    "U1": 0.9,      # IS31FL3218, QFN-24 4 x 4
-    "U2": 1.2,      # PCA9555PW, TSSOP-24
-    "U3": 1.45,     # AP2112K, SOT-23-5
+    "U1": 0.9,      # IS31FL3218, QFN-24 4 x 4 (SP-8290)
+    "U2": 1.2,      # PCA9555PW, TSSOP-24 (SP-8291)
+    "U3": 1.45,     # AP2112K, SOT-23-5 (SP-8292)
+    "U4": 1.1,      # TPD2E2U06, SC-70
+    "U5": 1.1,
+    "C6": 1.35,     # 0805
     "C": 0.9,       # 0603
     "R": 0.55,      # 0603
 }
-
-# the parts on the board's front that no cap rides on: height above the board's front face, by prefix
-FRONT_HEIGHTS = {"LED": 0.8}
-
+FRONT_HEIGHTS = {"LED": 0.8}         # APT1608, 0603 (SP-8287)
+# the symbol on each control's face: its shape, drawn on the cap or the knob, lit through it (D-713, D-721 tags 7-8)
+SYMBOLS = {"SW3": "arrow left", "SW4": "arrow right", "SW5": "triangle", "SW1": "hatch", "SW2": "fuel", "ENC1": "bulb",
+           "SW6": "mirror"}
+# which board LED lights which control's symbol (the record's cur_io U1 rows); the keys' lights are in their TLL62s
+LIGHTS = {"LED1": "SW3", "LED2": "SW4", "LED6": "SW5", "LED5": "SW6", "LED7": "ENC1"}
 TABLE = [
     # --------------------------------------------------------------------------- the face --
-    ("FACE_T", 2.5, "mm", "faceplate thickness", "material and print not chosen (luxury LP20)"),
-    ("BEZEL_OVERLAP", 0.6, "mm", "how far the faceplate stands proud of the shell's walls on every side, "
-     "covering the edge of the dash opening", "the opening is unmeasured"),
-    ("CAP_PROUD", 1.5, "mm", "how far a key cap stands in front of the face", "no cap made (taste)"),
+    ("WRAP_T", 0.6, "mm", "the vinyl wrap's thickness (D-707, D-717)", "the vinyl bought (LP20)"),
+    ("FACE_T", 2.5, "mm", "the printed face's thickness under the wrap", "a trial print"),
+    ("BEZEL_OVERLAP", 0.6, "mm", "how far the face stands out past the shell's walls on every side: the printed face's edge "
+     "is the walls' outer face, the vinyl wraps round it and covers the dash opening's edge", "the opening is unmeasured"),
+    ("TRIM_W", 0.6, "mm", "a trim ring's lip over the vinyl's cut edge round an opening (D-707) - two neighbours' lips "
+     "must leave room in the face's 1.6 gap", "a trial print"),
+    ("TRIM_PROUD", 0.4, "mm", "a trim ring's lip in front of the vinyl", "a trial print"),
+    ("TRIM_SLEEVE", 0.3, "mm", "the trim ring's sleeve through the vinyl, outside the opening", "a trial print"),
+    ("STITCH", True, "", "D-727's green stitching on the face's vinyl (D-741 took it off the CU's face only)", "his look at the model"),
+    ("STITCH_IN", 1.0, "mm", "the stitching's line in from the face's edge - D-727's 2 mm would cross the trim rings, "
+     "the openings 2.5 in from the edge", "a printed trial"),
+    ("STITCH_L", 2.5, "mm", "a stitch's length", "the sewing's"),
+    ("STITCH_PITCH", 3.5, "mm", "stitch to stitch", "the sewing's"),
+    ("STITCH_W", 0.5, "mm", "a stitch's width (the thread)", "the thread bought (D-727)"),
+    ("STITCH_PROUD", 0.15, "mm", "how far a stitch stands on the vinyl", ""),
+    # ---------------------------------------------------------------------------- the caps --
+    ("CAP_PROUD", 1.5, "mm", "how far a key cap stands in front of the face", "taste"),
     ("CAP_CLEAR", 0.2, "mm", "gap round a cap in its opening, per side", "the print's tolerance"),
-    ("CAP_FLANGE", 0.5, "mm", "a cap's retaining flange behind the face, past its opening per side "
-     "(it keeps the cap from falling out the front)", "no cap made"),
-    ("CAP_FLANGE_T", 0.8, "mm", "that flange's thickness", "no cap made"),
-    ("CAP_TRAVEL", 0.4, "mm", "gap between a cap's flange and the face's back with the cap at rest - "
-     "the key's travel before the flange stops it", "the switches' travel is about 0.25-0.5"),
-    ("KEY_CAP_FROM", "SW3", "", "the footprint whose dashed F.Fab cap outline the release keys' caps "
-     "take too: the face draws them all %s" % "11.1 x 7.9", "the face's (D-602)"),
-    ("WINK_SW_H", 4.6, "mm", "a wink switch (P204) from the board's front to its plunger's top",
-     "Omron D2FS class, no part chosen"),
-    ("HAZ_SW_H", 4.6, "mm", "the hazard switch (P226) from the board to its plunger's top, latched in "
-     "(a 5.8 mm self-locking switch, cut to this)", "no part chosen"),
-    ("KEY_SW_H", 2.5, "mm", "a release key (TL3342 class) from the board to its actuator's top",
-     "TL3342 class, no part chosen"),
-    ("STICK_SW_H", 3.3, "mm", "the mirror control (SKRH class) from the board to its actuator's top",
-     "ALPS SKRH class, no part chosen"),
-    ("STICK_KNOB_D", 7.1, "mm", "the mirror control's knob, in its 12.7 mm well (the face's stickD)",
-     "the face's (D-602)"),
-    ("STICK_KNOB_PROUD", 4.0, "mm", "how far that knob stands in front of the face", "taste"),
-    ("STICK_SHAFT_D", 3.0, "mm", "the knob's stem down to the switch's actuator", "no knob made"),
-    ("ENC_BODY_H", 6.5, "mm", "the encoder's body from the board's front to its bushing's shoulder: "
-     "the board's depth behind the face follows it", "PEC09 class drawing, confirm"),
-    ("ENC_BUSHING_D", 7.0, "mm", "the encoder's threaded bushing (M7), through the face", "PEC09 class"),
-    ("ENC_BUSHING_L", 5.0, "mm", "the bushing's length", "PEC09 class"),
-    ("ENC_SHAFT_D", 6.0, "mm", "the encoder's shaft", "PEC09 class"),
-    ("ENC_SHAFT_L", 12.0, "mm", "the shaft from the bushing's shoulder", "PEC09 class, 12 mm long version"),
-    ("ENC_NUT_T", 1.6, "mm", "the bushing's nut, in front of the face, under the knob", "M7 thin nut"),
-    ("ENC_NUT_AF", 9.0, "mm", "that nut across its corners (drawn round)", "M7 thin nut"),
-    ("KNOB_HOLE_CLEAR", 0.25, "mm", "the face's hole round the bushing, per side", "the print's"),
-    ("KNOB_D", 12.7, "mm", "the screen knob (the face's d)", "the face's (D-602)"),
+    ("CAP_FLANGE", 0.5, "mm", "a cap's flange behind the face, past its opening per side (it keeps the cap in)", "a trial print"),
+    ("CAP_FLANGE_T", 0.8, "mm", "that flange's thickness", "a trial print"),
+    ("CAP_TRAVEL", 0.4, "mm", "gap between a cap's flange and the face's back at rest - the cap's play forward", "a trial print"),
+    ("CAP_NECK", 0.5, "mm", "the tallest switch's cap stem past its flange before the plunger's socket: with the switch it "
+     "sets the board's depth behind the face", "a trial print"),
+    ("CAP_SOCKET", 1.5, "mm", "how deep a cap's stem sits over its switch's plunger or stem", "a trial print"),
+    ("CAP_STEM_W", 4.4, "mm", "a TL2230 cap's stem across (over the 3.0 x 2.0 plunger)", "a trial print"),
+    ("CAP_STEM_H", 3.4, "mm", "that stem's height", "a trial print"),
+    ("KEY_STEM", 4.8, "mm", "a TLL62 key cap's stem, square, over the 2.9 x 4.04 stem with its LED (SP-8273)", "a trial print"),
+    ("SYMBOL_DEPTH", 0.4, "mm", "a symbol's clear window in a cap's or knob's painted face", "a trial print"),
+    ("SYMBOL", 4.0, "mm", "a symbol's size on a key cap", "taste"),
+    ("HAZ_GUIDE_DX", 9.0, "mm", "the hazard cap's two guide pins from its middle (D-721: so it presses evenly) - a "
+     "keyboard's stabilisers: each pin slides in a printed sleeve glued on the board", "a trial print"),
+    ("HAZ_PIN_D", 1.4, "mm", "a guide pin", "a trial print"),
+    ("HAZ_SLEEVE_D", 3.0, "mm", "its sleeve", "a trial print"),
+    ("HAZ_PIN_IN", 4.0, "mm", "how far a pin sits in its sleeve at rest", "a trial print"),
+    ("HAZ_GUIDE_CLEAR", 0.15, "mm", "a pin's play in its sleeve, per side", "the print's tolerance"),
+    # --------------------------------------------------------------- the switches (makers') --
+    ("WINK_SW_H", 12.5, "mm", "a wink's TL2230 from the board to its plunger's top (SP-8284)", ""),
+    ("HAZ_SW_H", 12.5, "mm", "the hazard's TL2230, unlatched (SP-8284; 1.0 lower latched)", ""),
+    ("KEY_SW_H", 7.0, "mm", "a release key's TLL62 from the board to its stem's top (SP-8273)", ""),
+    ("STICK_SW_H", 5.0, "mm", "the SKRH from the board to its stem's top (SP-8285)", ""),
+    ("STICK_STEM_SQ", 2.15, "mm", "the SKRH's square stem (SP-8285)", ""),
+    # ------------------------------------------------------------------- the mirror control --
+    ("STICK_KNOB_D", 7.1, "mm", "the mirror control's knob, in its 12.7 mm well (the face's stickD, D-602)", "the face's"),
+    ("STICK_KNOB_PROUD", 2.5, "mm", "how far that knob stands in front of the face", "taste"),
+    ("STICK_SHAFT_D", 3.0, "mm", "the knob's stem down to the SKRH's", "a trial print"),
+    ("WELL_DEPTH", 1.5, "mm", "the well's pocket in the face, from the vinyl's front", "the face's (D-602)"),
+    ("WELL_HOLE_CLEAR", 0.6, "mm", "the stem's hole in the well's floor, per side: room to tilt it four ways", "the SKRH's travel"),
+    # ------------------------------------------------------------- the screen knob (EC09E) --
+    ("ENC_BUSHING_D", 7.0, "mm", "the EC09E's bushing (SP-8293)", ""),
+    ("ENC_BUSHING_TOP", 11.5, "mm", "the bushing's end above the board (SP-8293)", ""),
+    ("ENC_SHAFT_D", 6.0, "mm", "the shaft (SP-8293)", ""),
+    ("ENC_SHAFT_TOP", 24.5, "mm", "the shaft's tip above the board (SP-8293)", ""),
+    ("ENC_FLAT", 4.5, "mm", "the shaft across its flat (SP-8293)", ""),
+    ("ENC_FLAT_L", 10.0, "mm", "the flat's length from the tip (SP-8293)", ""),
+    ("KNOB_D", 12.7, "mm", "the screen knob (the face's d, D-602)", "the face's"),
     ("KNOB_PROUD", 9.0, "mm", "how far the screen knob stands in front of the face", "taste"),
-    ("KNOB_FLOAT", 0.5, "mm", "gap between the knob's back and the nut", "no knob made"),
-    ("LED_WINDOW", False, "", "no LED gets a window of its own: each shines through its cap or the "
-     "control's well", "the face's (D-602)"),
-
+    ("KNOB_FLOAT", 0.5, "mm", "the knob's back to the vinyl", "a trial print"),
+    ("KNOB_GRIP", 5.0, "mm", "least of the shaft inside the knob", "a trial print"),
+    ("KNOB_HOLE_CLEAR", 0.3, "mm", "the face's hole round the shaft, per side", "the print's"),
+    ("KNOB_FLUTES", 18, "", "grip flutes round the knob (made as the CU's, D-713)", "taste"),
+    # ------------------------------------------------------------------------ the light --
+    ("PIPE_D", 1.5, "mm", "a light pipe, printed clear, from a board LED to its symbol", "a trial print"),
+    ("PIPE_GAP", 0.3, "mm", "a pipe's foot above its LED", "a trial print"),
+    ("PIPE_TOP_GAP", 2.2, "mm", "a pipe's top behind a cap's back: the cap's 1.8 travel and room", "SP-8284's travel"),
     # ------------------------------------------------------------------------ the shell --
-    ("WALL", 1.2, "mm", "the shell's side walls (with BEZEL_OVERLAP they must leave the face's 2.5 mm edge room for a cap's flange)", "nothing printed yet"),
-    ("GAP", 0.3, "mm", "the board's edge to the wall beside it", "the print's"),
-    ("LEDGE_W", 1.0, "mm", "the ledge the board's front rests on, from the wall inward", "nothing printed"),
-    ("LEDGE_BEAR", 0.3, "mm", "least of the ledge under the board's edge", "nothing printed"),
+    ("WALL", 1.2, "mm", "the shell's walls: with BEZEL_OVERLAP they reach BOARD_IN less GAP", "nothing printed yet"),
+    ("GAP", 0.2, "mm", "the board's edge to the wall (cur_board_sch BOARD_IN - BEZEL_OVERLAP - WALL)", "the print's"),
+    ("LEDGE_W", 1.0, "mm", "the ledge the board's front rests on, from the walls inward: it bears GAP less under the board, "
+     "and runs only along the stretches of the board's edge its front parts leave free", "nothing printed"),
+    ("LEDGE_MIN", 3.0, "mm", "the shortest stretch of ledge kept", "nothing printed"),
     ("LEDGE_H", 1.0, "mm", "the ledge's depth in front of the board", "nothing printed"),
-    ("SOLDER_JOINT_H", 3.0, "mm", "the pigtail's soldered ends and their insulation, behind the board's back face",
-     "no pigtail made"),
-    ("BACK_ROOM", 7.0, "mm", "room behind the board's back face for the pigtail's soldered ends and their "
-     "turn to the grommet", "no pigtail made"),
+    ("PIN_TAIL", 2.0, "mm", "the switches' leads behind the board, clipped", "the build's"),
+    ("SOLDER_JOINT_H", 3.0, "mm", "the pigtail's soldered ends and their insulation behind the board", "no pigtail made"),
+    ("BACK_ROOM", 7.0, "mm", "room behind the board for the joints, the leads and their turn to the grommet", "no pigtail made"),
     ("MATERIAL", "ASA", "", "as the other boxes: the dash reaches 70 C (D-270); never PLA", ""),
-
     # --------------------------------------------------------------------- the rear cover --
     ("COVER_T", 2.0, "mm", "the rear cover's plate", "nothing printed"),
     ("COVER_LIP", 3.0, "mm", "how deep the cover's lip goes into the shell", "nothing printed"),
     ("COVER_LIP_T", 1.4, "mm", "the lip's wall", "nothing printed"),
     ("COVER_CLEAR", 0.15, "mm", "the lip's play in the shell, per side", "the print's"),
-    ("POST_D", 2.4, "mm", "the four posts pressing the board's corners", "nothing printed"),
+    ("POST_D", 2.4, "mm", "the four posts pressing the board's corners onto the ledges", "nothing printed"),
     ("POST_INSET", 1.5, "mm", "a post's centre from the board's corner, along each edge", "nothing printed"),
     ("SCREW_D", 2.2, "mm", "M2 clearance hole through a side wall", "against the screw bought"),
     ("SCREW_PILOT_D", 1.6, "mm", "pilot hole in the lip for a self-tapping M2", "against the screw bought"),
+    ("SCREW_HEAD_D", 3.8, "mm", "an M2 pan head", "against the screw bought"),
+    ("SCREW_HEAD_H", 1.3, "mm", "its height", "against the screw bought"),
     ("GROMMET_HOLE_D", 7.0, "mm", "the grommet's hole in the cover, for the nine-wire pigtail", "no cable chosen"),
     ("GROMMET_WEB", 0.5, "mm", "least rubber round the pigtail in the grommet's hole, per side", "no grommet chosen"),
     ("GROMMET_FLANGE_D", 11.0, "mm", "the grommet's lips, inside and out", "no grommet chosen"),
     ("GROMMET_FLANGE_T", 1.5, "mm", "each lip's thickness", "no grommet chosen"),
-    ("PIGTAIL_D", 6.0, "mm", "the pigtail's jacket: nine 20 AWG conductors", "no cable chosen"),
-    ("PIGTAIL_L", 40.0, "mm", "how much of the pigtail is drawn behind the cover (it runs about 150 mm to "
-     "its DRC 24)", "a picture only"),
-    ("EARS", ["left", "right"], "", "a flat tab on each named side of the cover, its screw along Y into a "
-     "bracket behind the dash; [] = none", "what it fastens to is unmeasured"),
-    ("EAR_L", 6.0, "mm", "how far an ear stands out from the shell's wall", "unmeasured"),
-    ("EAR_W", 8.0, "mm", "an ear's height (along Z)", "unmeasured"),
-    ("EAR_T", 2.0, "mm", "an ear's thickness (along Y)", "unmeasured"),
-    ("EAR_HOLE_D", 2.4, "mm", "the ear's screw hole (M2)", "unmeasured"),
-
+    ("PIGTAIL_D", 6.0, "mm", "the pigtail's jacket: nine 20 AWG conductors (P200)", "no cable chosen"),
+    ("PIGTAIL_L", 150.0, "mm", "the pigtail from the grommet to its DT04-12P (D-721)", "length confirm at the cut-out"),
+    ("PIGTAIL_BEND_R", 15.0, "mm", "its bend down behind the box", "the cable's"),
+    # --------------------------------------------------------------------- the mounting (D-721) --
+    ("INSERT_D", 3.2, "mm", "an M2 heat-set insert in the cover's back", "against the insert bought"),
+    ("INSERT_L", 3.0, "mm", "its length", "against the insert bought"),
+    ("BOSS_D", 5.5, "mm", "the boss on the cover's back that holds it", "nothing printed"),
+    ("BOSS_H", 3.0, "mm", "the boss's height behind the cover", "nothing printed"),
+    ("BOSS_DX", 12.0, "mm", "each boss's X from the face's middle", "nothing printed"),
+    ("BRACKET_T", 2.5, "mm", "the printed bracket behind the box", "nothing printed"),
+    ("BRACKET_W", 9.0, "mm", "its arms' height (along Z)", "nothing printed"),
+    ("BRACKET_REACH", 9.0, "mm", "how far an arm's foot reaches past the cut-out on the dash's back", "the dash's back is unmeasured"),
+    ("DASH_T", 3.0, "mm", "the rebuilt dash's skin round the cut-out (drawn as a reference)", "the dash is not built"),
+    ("DASH_CLEAR", 0.2, "mm", "the cut-out round the shell, per side", "the cut's tolerance"),
+    ("DASH_MARGIN", 10.0, "mm", "how much dash is drawn round the cut-out", "a picture only"),
     # ----------------------------------------------------------------- tolerances and slack --
-    ("VOLUME_EPS", 1e-4, "mm3", "an overlap smaller than this is numerical noise", ""),
+    ("VOLUME_EPS", 1e-3, "mm3", "an overlap smaller than this is numerical noise", ""),
     ("EPS", 1e-6, "mm", "slack when comparing two derived numbers", ""),
     ("OVERCUT", 1.0, "mm", "how far a cutting tool overshoots the face it cuts through (no effect)", ""),
     ("VIEW_MARGIN", 4.0, "mm", "white space round the SVG views", ""),
@@ -134,27 +168,30 @@ P = {name: value for (name, value, unit, what, confirm) in TABLE}
 P["ENVELOPE"] = ENVELOPE
 P["BACK_HEIGHTS"] = BACK_HEIGHTS
 P["FRONT_HEIGHTS"] = FRONT_HEIGHTS
+P["SYMBOLS"] = SYMBOLS
+P["LIGHTS"] = LIGHTS
 UNIT = {name: unit for (name, value, unit, what, confirm) in TABLE}
-UNIT.update({"BACK_HEIGHTS": "mm", "FRONT_HEIGHTS": "mm"})
+UNIT.update({"BACK_HEIGHTS": "mm", "FRONT_HEIGHTS": "mm", "SYMBOLS": "", "LIGHTS": ""})
 WHAT = {name: what for (name, value, unit, what, confirm) in TABLE}
 CONFIRM = {name: confirm for (name, value, unit, what, confirm) in TABLE if confirm}
 CONFIRM["ENVELOPE"] = "not measured (nothing right of the wheel is)"
-CONFIRM["BACK_HEIGHTS"] = "package classes, no part in hand"
 
-# The self-test (`freecadcmd tools/mockup_selftest.py --pass cur-assembly`): the defaults and perturbed
-# sets, each with the outcome it must have - "clear", "fails" (built, a check fails) or "refused" (a fit
-# rule says no, in words). Overrides replace whole values of P.
+# The self-test (`freecadcmd tools/mockup.py --pass cur-assembly --selftest`): the defaults and perturbed sets, each with
+# the outcome it must have - "clear", "fails" (built, a check fails) or "refused" (a fit rule says no, in words).
 SELFTEST = [
-    ("the defaults: the D-602 face, the pigtail through the rear grommet (D-615)", {}, "clear"),
-    ("no ears", {"EARS": []}, "clear"),
-    ("a deeper back room", {"BACK_ROOM": 12.0}, "clear"),
-    ("ENC_BODY_H 2: the board too near the face for the winks' switches", {"ENC_BODY_H": 2.0}, "refused"),
-    ("WALL 2.5: the shell's walls reach into the caps' openings", {"WALL": 2.5}, "refused"),
-    ("LEDGE_W 3: the ledge under the board's switches", {"LEDGE_W": 3.0}, "refused"),
+    ("the defaults: the D-602 face, the makers' switches (Y112), the hidden mounting (D-721)", {}, "clear"),
+    ("no stitching (as the CU's face, D-741)", {"STITCH": False}, "clear"),
+    ("a deeper back room", {"BACK_ROOM": 10.0}, "clear"),
+    ("CAP_NECK 0: no room for a cap's stem", {"CAP_NECK": 0.0}, "refused"),
+    ("WALL 2.0: the walls reach the board", {"WALL": 2.0}, "refused"),
+    ("TRIM_W 0.9: two keys' trim rings meet in the 1.6 gap", {"TRIM_W": 0.9}, "refused"),
+    ("LEDGE_MIN 30: no free stretch of the board's edge that long", {"LEDGE_MIN": 30.0}, "refused"),
+    ("STITCH_IN 2.0: the stitching runs under the trim rings", {"STITCH_IN": 2.0}, "refused"),
+    ("KNOB_PROUD 3: the knob shorter than its grip on the shaft", {"KNOB_PROUD": 3.0}, "refused"),
     ("GROMMET_FLANGE_D 40: wider than the cover", {"GROMMET_FLANGE_D": 40.0}, "refused"),
     ("PIGTAIL_D 8: the cable thicker than its grommet's hole", {"PIGTAIL_D": 8.0}, "refused"),
-    ("BACK_ROOM 1: the back's chips into the cover's plate", {"BACK_ROOM": 1.0}, "refused"),
-    ("CAP_FLANGE 1.2: two caps' flanges meet", {"CAP_FLANGE": 1.2}, "refused"),
+    ("BACK_ROOM 2: the joints into the cover", {"BACK_ROOM": 2.0}, "refused"),
+    ("CAP_FLANGE 1.0: two caps' flanges meet", {"CAP_FLANGE": 1.0}, "refused"),
     ("an opening it slides into", {"ENVELOPE": {"OPENING_W": 42.5, "OPENING_H": 31.5, "DEPTH": 60.0}}, "clear"),
     ("an opening too small", {"ENVELOPE": {"OPENING_W": 38.0, "OPENING_H": 28.0, "DEPTH": 60.0}}, "refused"),
     ("a nonsense value", {"WALL": -3.0}, "refused"),
