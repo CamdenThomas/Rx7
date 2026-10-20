@@ -29,7 +29,7 @@ D27 is the small zener on the back under R1 and R2: its banded end points toward
 Then the small parts by height: resistors, capacitors, the BAT54S clamps, the CAN transceiver, the FETs.
 Then the sockets and headers: the Teensy socket, the XIAO and IMU sockets, the display header, the two DT13 receptacles last.
 R18 has no value yet: leave it out until a bench result picks one of the three bought (P203).",Every joint wetted; no bridges under the magnifier.,"The buck is a 2 x 3 mm leadless package: it needs hot air or a hot plate, and its orientation mark matched to the board."
-F3.05,F3,5,"Check the power section with the meter, unpowered","Nothing connected. Meter on ohms: the Teensy socket's VIN pad to a ground pad; DP-ICU 1 to DP-ICU 21; DP-ICU 3 to DP-ICU 21. None may be a short (a reading that climbs as the capacitors charge is right).
+F3.05,F3,5,"Check the power section with the meter, unpowered","Nothing connected. Meter on ohms: the Teensy socket's VIN pad to a ground pad; DP-ICU-B 1 to DP-ICU-B 3; DP-ICU-B 2 to DP-ICU-B 3. None may be a short (a reading that climbs as the capacitors charge is right).
 Meter on diode test across each input diode (D23, D25): it conducts from the 12 V pin toward the board and blocks the other way.
 The 12 V side is not powered on the bench: its first power is in the car, when the unit boots on O10 at MG02 in E28.",No short on either rail; both input diodes the right way round.,"A reversed input diode or a bridged buck is found here with a meter, or in the car with a fuse: find it here."
 F3.06,F3,6,Fit the PSRAM and socket the Teensy,"Solder the two 8 MB PSRAM chips (P108) to the pads under the Teensy 4.1, then press the Teensy into its socket with the USB end where the board marks pad 1.","Teensy seated square, USB end at the marked end.",A Teensy in backwards puts 5 V on a ground pin.
@@ -40,16 +40,15 @@ The sketch is du.ino in the display unit's firmware folder. Do not put the simul
 F3.09,F3,9,Flash the radio,"The icu_radio sketch for the XIAO ESP32C3, over its own USB. Then seat the XIAO in its socket.",It uploads; the ICU later reports battery data from it.,Never write to the BMS and never touch its FFE7 or DFU service.
 F3.10,F3,10,Build the bench bus,"Bench Teensy 2 running pmu_sim and Teensy 3 running tach_simulator (T-048), each on its own USB lead.
 pmu_sim needs an SN65HVD230 module (P143) with its headers soldered; the carrier has its own transceiver.
-One twisted pair between them: CAN H to DP-ICU 4, CAN L to DP-ICU 5, with a 120 Ω resistor (P070) across the pair at each end.
+One twisted pair between them: CAN H to DP-ICU-B 4, CAN L to DP-ICU-B 5, with a 120 Ω resistor (P070) across the pair at each end.
 Receiving the PMU's frames is the agent's firmware row F14: if the version flashed does not have it yet, the diagnostics page shows nothing - note it and go on.",The ICU's diagnostics page shows frames arriving.,
 F3.11,F3,11,Connect the BT817 eval board,"Six signal wires from the carrier's display header to the eval board: CS 10, MOSI 11, MISO 12, SCK 13, PD 9, INT 24, plus power and ground as the eval board's sheet shows.",The eval board's screen lights and draws the DRIVE page.,"The eval board's own supply pins are on its datasheet, not in the record: read it before applying power."
-F3.12,F3,12,Feed it the signals that need no 12 V,"A potentiometer from DP-ICU 7, then 8, then 9 to ground stands in for the water-temp, oil-pressure and fuel senders.
-tach_simulator's pulse output into DP-ICU 6.
-DP-ICU 10 to ground for the brake warning.
-Left for the car, because each needs 12 V on its line: the left turn, right turn and high-beam tell-tales (DP-ICU 16, 17, 22), the illumination reference (DP-ICU 2) and the backlight feed (DP-ICU 3).",Each gauge follows its input; BRAKE shows with cavity 6 low.,
+F3.12,F3,12,Feed it the signals that need no 12 V,"A potentiometer from DP-ICU-C 1 to ground stands in for the fuel sender (water temperature, oil pressure and rpm arrive on CAN from pmu_sim, D-604, D-696).
+DP-ICU-C 2 to ground for the brake warning.
+Left for the car, because each needs 12 V on its line: the left turn, right turn and high-beam tell-tales (DP-ICU-C 6, 7, 8), the illumination reference (DP-ICU-B 6) and the backlight feed (DP-ICU-B 2).",Each gauge follows its input; BRAKE shows with cavity 6 low.,
 F3.13,F3,13,Prove the failure isolation,Unplug the PMU simulator's USB lead.,"Volts blanks; rpm, temperature, pressure and fuel carry on.","If everything blanks, stop and raise a note: the gauges must not depend on the bus."
 F3.14,F3,14,Zero the IMU and check the battery path,Board flat and still: zero the IMU. With the battery in range: the four cell counts summed agree with the advertised pack millivolts.,IMU reads zero at rest; cells sum to the pack figure.,
-F3.15,F3,15,"Prove the odometer persists, if the firmware has it","Only if the version flashed carries F-007. Run tach_simulator's speed channel into DP-ICU 14 until the odometer moves. Note the figure. Unplug the USB lead, wait, plug it in again. Then check the card (P151) holds it too.","The same odometer figure after the power cycle, and on the card - or a line in the note that the firmware flashed does not have it yet.",
+F3.15,F3,15,"Prove the odometer persists, if the firmware has it","Only if the version flashed carries F-007. Run tach_simulator's speed channel into DP-ICU-C 4 until the odometer moves. Note the figure. Unplug the USB lead, wait, plug it in again. Then check the card (P151) holds it too.","The same odometer figure after the power cycle, and on the card - or a line in the note that the firmware flashed does not have it yet.",
 F3.16,F3,16,"Bring up the real bar display, once its bridge board is back","If the panel (P118) or its bridge board (P119) is not in hand: skip this step, say so in the note, and the row is still done.
 Otherwise connect the chain: the BT817 board's 50-pin cable into the bridge board, an HDMI lead from the bridge to the panel's driver board. Then run the timing check V-084: pixel clock and sync polarity against the panel. The panel's backlight needs its own supply: read its sheet first.","A stable full-width picture, no tearing or rolling - or a note that the display waits on its bridge board.","The driver board's supply voltage is on its listing, not in the record: read it before applying power."
 F3.17,F3,17,Record it,"Note the version, what was proved, what did not match its footprint and what was left for later, in the app.","A note the agent can turn into a bring-up log row. With F6 done as well, the strip (S1) opens.",
@@ -94,7 +93,7 @@ E30.05,E30,5,Take out the dash harness with the factory cluster,The cluster is o
 E30.06,E30,6,"Take out the front harness with the fuse box, relays and control unit","Unbolt the fuse block under the dash and the control unit; free the relays from their mounts - the horn relay is toward the engine bay or cowl. Feed the harness back through its grommets. Take the body-ground lugs off at the left suspension tower and under the dash on the left, and wherever else a black wire ends on the body.","Front harness out with the fuse block, relays and control unit still attached",Do not cut a wire to get a connector through a grommet. Ease the grommet out of the panel instead.
 E30.07,E30,7,Take out the engine harness,"Free it from the engine and the firewall. Every sender, coil and alternator plug has already been moved. Anything left on it is emission or choke equipment the new harness does not serve: note what it was on before unplugging.",Engine harness out in one piece,
 E30.08,E30,8,Take out the rear and transmission harnesses,"Rear harness: from X-03 rearward, off its ground points. Transmission harness: its plugs at X-10 and X-17 are already parted; free it from the transmission and lift it out.",Both out in one piece,
-E30.09,E30,9,Check what stays is untouched,"Walk the new harness: every Deutsch plug latched, every device end still joined, the wideband gauge still on F20 and CAN2, the A/C compressor's clutch plug still unplugged and nothing else of the A/C disturbed.",Nothing of the new harness moved,
+E30.09,E30,9,Check what stays is untouched,"Walk the new harness: every Deutsch plug latched, every device end still joined, the A/C compressor's clutch plug still unplugged and nothing else of the A/C disturbed.",Nothing of the new harness moved,
 E30.10,E30,10,Box the factory harness,"Coil each harness loosely, connectors labelled, fuse block and cluster padded. One box. Write the date on it and keep it until the shakedown is passed (E34).","One box, nothing cut, nothing kinked",
 E30.11,E30,11,Close the disconnect and prove the car,"Disconnect ON. Start the engine. Run through lights, pop-ups, wipers, turn signals, brake lamps and horn once.",Everything works exactly as at E29,Garage door open.
 E2.01,E2,1,Find the factory cluster,"It was unplugged at the strip (S1) and plugged back at E12 so the meters read. It is wherever E12 left it, with the dash out.","Cluster in hand, face up",
@@ -686,8 +685,7 @@ F45 · HORN · 10 A - The horn relay K17, terminals 30 and 86 (D-690): the horns
 BLOCK B (RTMR 15305-4-0-4, each fuse fed on its own cavity):
 F13 · MOD · no fuse this build - Two held consumers, no fuse this build: L3-MOD 1, the future module (D-274, kept by D-350) - the TPMS receiver of D-318 is one such consumer; and …
 F15 · ALT-EXCITE · 7.5 A - Alternator excitation (the BP alternator's IG terminal) - L1-E1 6. The PMU no longer cuts it as a voltage guard (D-676)
-F16 · DISPLAY · 5 A - The display's backlight, ignition - DP-ICU 3 through the ICU carrier (D-268)
-F20 · WIDEBAND · 5 A - The AEM wideband gauge's own feed inside the DU, DP-ICU 18 (D-596; 5 A as AEM's sheet asks, SP-1734)
+F16 · DISPLAY · 5 A - The display's backlight, ignition - DP-ICU-B 2 through the ICU carrier (D-268)
 F24 · LIGHT-SW · 3 A - Light switch E-01 common, by its own wire L3-COL 11 (D-599); the brake-wake plunger it also fed is gone (D-679)
 F33 · RELEASE · 10 A - K3 / K4 terminals 30 and 86 - the hatch and fuel-door solenoids (L4-R1 7 / 8) and the two select coils, so a solenoid cannot trip O10 and the cluster …
 F37 · POPUP-CMD · 5 A - K1 / K2 terminal 30 - the 12 V the changeovers steer to R or RY, the four commands into the motors' own relays (N12-N15 - L2-F1 13 / 14 / 17 and …
@@ -771,7 +769,7 @@ block A relays: K1, K2, K3, K12, K17
 block B relays: K4, K5, K6, K7, K8
 sockets: K11, K13, K16
 block A fuses: F1, F2, F3, F12, F19, F22, F23, F43, F44, F45
-block B fuses: F13, F15, F16, F20, F24, F33, F37, F42, F46, F47
+block B fuses: F13, F15, F16, F24, F33, F37, F42, F46, F47
 the bank: F30, F39, F40, F41",Every position labelled; no position without a label and no label without a position,
 E51.05,E51,5,Tick and note,,,
 E52.01,E52,1,"The feed side: the stud, the bank and block A's bus","The feed stud to the bank and block A, one row each:
@@ -785,8 +783,7 @@ N134 · Block A, F45 (10 A) out → K17 terminal 30 and K17 terminal 86 (block A
 E52.02,E52,2,Block B's fuse inputs,"Each fuse of block B is fed on its own input cavity:
 N08 · PMU pin 38 (O1) → Splice - block B F37 (then K1 30 and K2 30), and the one WR feed N105 to L2-F1 3 (D-487, D-460) · 12 RED - Sealed crimp splice; the O1 soft fuse (25 A) protects the 12 AWG branch; the windows are …
 N19 · PMU pin 2 (O12) tap → F15 inline (7.5 A) → receptacle L1-E1 6 · 14 / 16 RED - Alternator excitation · The holder's own 14 AWG lead (P002) runs from the O12 splice to …
-N20 · PMU pin 2 (O12) tap → F16 inline (5 A) → receptacle DP-ICU 3 · 14 / 16 RED - The display's backlight, ignition-switched, through the ICU carrier (D-268) · The …
-N61 · PMU pin 2 (O12) tap → F20 (5 A, AEM's sheet SP-1734) -> Receptacle DP-ICU 18, the gauge's own feed inside the DU (D-596) · 14 / 16 RED - the gauge is inside the DU (D-596)
+N20 · PMU pin 2 (O12) tap → F16 inline (5 A) → receptacle DP-ICU-B 2 · 14 / 16 RED - The display's backlight, ignition-switched, through the ICU carrier (D-268) · The …
 N79 · Block B, F13 out (no fuse this build; fed always-hot by a jumper from block A) → Receptacles L3-MOD 1 and L2-F1 12 (both capped) · 16 RED - Held always-hot feed for two future consumers: the future module (D-274) and a …
 N85 · PMU pin 4 (O10) tap - block B, F33 (10 A) → F33 out - K3 and K4 terminals 30 and 86 · 14 / 16 RED - The release branch (D-465): contact and coil feed of both select relays through their own …
 N122 · Block A, F3 out - block B, F24 (3 A) → F24 out - receptacle L3-COL 11 - the light switch common · 16 RED - D-599: F24 after F3, its own wire to the column; the brake-wake plunger it fed is gone …
@@ -873,7 +870,7 @@ Then the two lugs: N57 (PMU pin 25, 10 AWG, 6 in or less) and N58 (the 4 AWG cha
 E52.05,E52,5,The small board's conductors,"From the board's labelled terminals (E50) to the PMU's pins and the panel:
 N06 · K11 terminal 86 → PMU pin 8 (O22) — tapped at the wake-strip input 5 · 16 RED
 N09 · PMU pin 39 (O2) tap and PMU pin 26 (O3) tap, each through a 1N5819 (anode to the output) on the small board → K1 terminal 86 and K2 terminal 86 (block A) · 14 RED - The pop-up coils' lamps-up command (D-482): the lamps are up whenever either beam is lit; …
-N24 · PMU pin 4 (O10) tap → K12 terminal 86; receptacle DP-ICU 1 (live); receptacle DP-DCU-B 19 (the CU's USB-C charger, N139); the hatch … · 16 RED - DP-DCU-A 18 left this output for F22 when it went constant (D-350); the USB charger joined …
+N24 · PMU pin 4 (O10) tap → K12 terminal 86; receptacle DP-ICU-B 1 (live); receptacle DP-DCU-B 19 (the CU's USB-C charger, N139); the hatch … · 16 RED - DP-DCU-A 18 left this output for F22 when it went constant (D-350); the USB charger joined …
 N36 · Wake stage 2 collector (A8 horn/hazard/wink) → Wake strip input 4 · 16 BLU
 N38 · Wake strip common rail (after the five 1N5819: ACC, RUN, the A8 stage, O22, the CU request) → PMU pin 7 (+12V SW) · 16 BLU - 10 kOhm bleed from this rail to the ground bar (D-056). Inputs 3 (door) and 6 (brake) are …
 N39 · PMU pin 15 (+5 V) → 100 kOhm to PMU pin 35 (A15) and 100 kOhm to PMU pin 22 (A16), on the small board · 16 PNK - Bias so a broken wire reads 0, not OFF (D-167). The 100 ohm oil-node pull-up is gone with …
@@ -892,7 +889,7 @@ STUD · +12V BATT · RED 2 AWG · Always-hot bus → PMU stud
 3 · SPARE (O11) · ORN 14 AWG · CAPPED - pinned, capped at the panel
 4 · ACCESSORY (O10) · ORN 14 AWG · Accessory bus - head unit (ACC), the CU's USB-C charger (DP-DCU-B 19, D-691), K12 coil, the ICU's logic rail …
 5 · WIPE_HIGH (O9) · ORN 14 AWG · Wiper HIGH brush
-6 · TURN_L (O17) · RED 16 AWG · Turn LEFT front + rear + tell-tale sense (DP-ICU 16) — flashed in the PMU
+6 · TURN_L (O17) · RED 16 AWG · Turn LEFT front + rear + tell-tale sense (DP-ICU-C 6) — flashed in the PMU
 7 · +12V SW · BLU 16 AWG · Wake strip common rail (N38)
 8 · KEEP_ALIVE (O22) · RED 16 AWG · Wake strip input 5 · K11 86
 9 · WIPE_LOW (O8) · ORN 14 AWG · Wiper LOW brush — braking channel; also feeds K12 (washer) contact 30
@@ -912,14 +909,14 @@ STUD · +12V BATT · RED 2 AWG · Always-hot bus → PMU stud
 23 · CAN1H · YEL 16 tw AWG · DP-DIAG 1
 24 · CAN2H · YEL 16 tw AWG · The CAN2 splice at the node (N55), one lead
 25 · GND · BLK 10 AWG · GND bus, ≤ 6 in
-26 · HEAD_HIGH (O3) · RED 12 AWG · Headlight HIGH, both lamps + the high-beam tell-tale sense at DP-ICU 22; also tapped through a diode (N09) as …
+26 · HEAD_HIGH (O3) · RED 12 AWG · Headlight HIGH, both lamps + the high-beam tell-tale sense at DP-ICU-C 8; also tapped through a diode (N09) as …
 27 · COMFORT (O15) · RED 12 AWG · Comfort enable - O15 switches K16's coil (N110, about 0.1 A); the comfort current itself is on F41 through …
 28 · BLOWER (O16) · RED 12 AWG · L3-BLW 1
 29 · TURN_STALK (A1) · GRY 16 AWG · Turn stalk — LEFT / OFF / RIGHT
 30 · WIPER_PARK (A3) · GRY 16 AWG · Wiper park sense - PARKED / IDLE (the brake pedal left this ladder when the brake lamps were hardwired, D-679)
 31 · SPARE (A5) · GRY 16 AWG · CAPPED - pinned, capped at the panel
 32 · SPARE (A7) · GRY 16 AWG · CAPPED - pinned, capped at the panel
-33 · TURN_R (O18) · RED 16 AWG · Turn RIGHT front + rear + tell-tale sense (DP-ICU 17)
+33 · TURN_R (O18) · RED 16 AWG · Turn RIGHT front + rear + tell-tale sense (DP-ICU-C 7)
 34 · SPARE (O20) · RED 16 AWG · CAPPED - pinned, capped at the panel
 35 · HEADLIGHT_SW (A15) · GRY 16 AWG · Headlight switch ladder — OFF / PARK / HEAD-LO / HEAD-HI / PASS (12 V side, 12-bit)
 36 · CAN1L · GRN 16 tw AWG · DP-DIAG 2
@@ -1141,23 +1138,21 @@ E54.08,E54,8,Start the L3-HU bundle at the panel,"L3-HU: The head unit and the U
 L3-HU 1 · ORN 14 AWG · from O10 · Accessory feed - head unit ACC → Head unit red (ACC) wire. The USB-C module left this cavity for the …
 L3-HU 2 · RED 14 AWG · from F1 · Head unit memory / constant → Head unit yellow (BATT) wire
 L3-HU 3 · GRY 16 AWG · from L3-COL 13 · Head unit parking-brake input → Head unit light-green lead",Every conductor of the bundle leaves the panel labelled; the far ends bare for E20,
-E54.09,E54,9,Start the DP-ICU tail at the panel,"DP-ICU - The Display Unit's one connector (D-587): a Deutsch DRC13-24PA right-angle PCB receptacle (24 size-16 pins, key A, through-hole, flange …. Its conductors from the panel, labelled, far ends bare for E20:
-DP-ICU 1 · RED 16 AWG · from O10 · +12 V switched — ICU logic
-DP-ICU 2 · RED 16 AWG · from O6 · Illumination — the ICU's dimming reference
-DP-ICU 3 · RED 16 AWG · from F16 · +12 V ignition — the display's backlight (F16)
-DP-ICU 4 · YEL 16 tw AWG · from CAN2H · CAN2 H
-DP-ICU 5 · GRN 16 tw AWG · from CAN2L · CAN2 L
-DP-ICU 9 · GRY 16 AWG · from the fuel level sender (rear), direct · Fuel level sender
-DP-ICU 10 · GRY 16 AWG · from L1-E1 9 + L3-COL 13 · Brake warning — fluid level + parking brake
-DP-ICU 11 · GRY 16 AWG · from L1-E1 7 · Charge-lamp line (alternator L)
-DP-ICU 14 · GRY 16 AWG · from the road-speed pulse generator (rear), direct · Road speed — pulse generator signal
-DP-ICU 15 · GRY 16 AWG · from L1-E1 11 · Phase-2 sensor signal spare
-DP-ICU 16 · RED 16 AWG · from O17 · Turn LEFT tell-tale sense
-DP-ICU 17 · RED 16 AWG · from O18 · Turn RIGHT tell-tale sense
-DP-ICU 18 · RED 16 AWG · from F20 · AEM wideband gauge +12 V (its own feed, D-596)
-DP-ICU 19 · BLK 16 AWG · from GND · AEM wideband gauge ground (its own, D-596)
-DP-ICU 21 · BLK 16 AWG · from GND · Ground
-DP-ICU 22 · RED 16 AWG · from O3 · High-beam tell-tale sense",Every conductor of the tail leaves the panel labelled,
+E54.09,E54,9,Start the DP-ICU-B and DP-ICU-C tails at the panel,"DP-ICU-B and DP-ICU-C - the Display Unit's two DT 12 plugs on its pigtail (D-724): the tails end in a DT06-12SB plug (key B, black) and a DT06-12SC plug (key C, green). Their conductors from the panel, labelled, far ends bare for E20:
+DP-ICU-B 1 · RED 16 AWG · from O10 · +12 V switched — ICU logic
+DP-ICU-B 2 · RED 16 AWG · from F16 · +12 V ignition — the display's backlight (F16)
+DP-ICU-B 3 · BLK 16 AWG · from GND · Ground
+DP-ICU-B 4 · YEL 16 tw AWG · from CAN2H · CAN2 H
+DP-ICU-B 5 · GRN 16 tw AWG · from CAN2L · CAN2 L
+DP-ICU-B 6 · RED 16 AWG · from O6 · Illumination — the ICU's dimming reference
+DP-ICU-C 1 · GRY 16 AWG · from the fuel level sender (rear), direct · Fuel level sender
+DP-ICU-C 2 · GRY 16 AWG · from L1-E1 9 + L3-COL 13 · Brake warning — fluid level + parking brake
+DP-ICU-C 3 · GRY 16 AWG · from L1-E1 7 · Charge-lamp line (alternator L)
+DP-ICU-C 4 · GRY 16 AWG · from the road-speed pulse generator (rear), direct · Road speed — pulse generator signal
+DP-ICU-C 5 · GRY 16 AWG · from L1-E1 11 · Phase-2 sensor signal spare
+DP-ICU-C 6 · RED 16 AWG · from O17 · Turn LEFT tell-tale sense
+DP-ICU-C 7 · RED 16 AWG · from O18 · Turn RIGHT tell-tale sense
+DP-ICU-C 8 · RED 16 AWG · from O3 · High-beam tell-tale sense",Every conductor of the tail leaves the panel labelled,
 E54.10,E54,10,Start the DP-DCU tail at the panel,"DP-DCU - D-594: one Deutsch DRC 64-way right-angle header, a 24-way and a 40-way plug, size-20 contacts. Its conductors from the panel, labelled, far ends bare for E20:
 DP-DCU-A 5 · RED 16 AWG · from SN16 · Driver seat heat + (SN16, D-597)
 DP-DCU-A 7 · RED 16 AWG · from SN16 · Passenger seat heat + (SN16)
@@ -1317,24 +1312,22 @@ RT27 distribution panel and the CU → Under the driver's seat, down the tunnel 
 RT28 distribution panel and the CU → Under the passenger's seat, down the tunnel side and under the carpet: NOT measured - confirm
 RT19 distribution panel → Each door, at the A-pillar boot, under the dash to the A-pillar, then the door's boot: about 3.8 ft from the model - NOT measured, confirm","Every run has a measured length written beside it, or is marked WAIT","A wire cut short cannot be stretched: no measured route, no cut"
 E20.02,E20,2,Cut every bundle and tail to its route,Each conductor left bare at E54 is cut at 1.5 x its run and its far-end label printed and wrapped (the panel end was labelled at E54).,"Every conductor at its length, labelled both ends",
-E20.03,E20,3,Pin the DP-ICU plug at the tail's end,"DP-ICU: The Display Unit's one connector (D-587): a Deutsch DRC13-24PA right-angle PCB receptacle (24 size-16 pins, key A, through-hole, flange sealed to the rear …. Contacts by cavity (sockets):
-DP-ICU 1 · #16 socket · RED 16 AWG · LIVE · +12 V switched — ICU logic → the ICU tail — the DRC16-24SA plug from the distribution panel into the ICU's DRC13-24PA (D-270)
-DP-ICU 2 · #16 socket · RED 16 AWG · LIVE · Illumination — the ICU's dimming reference → the ICU tail (D-270, D-587) - the illumination bus, a tap of O6 TAIL_PARK since D-687: plain on/off with PARK …
-DP-ICU 3 · #16 socket · RED 16 AWG · LIVE · +12 V ignition — the display's backlight (F16) → the ICU tail (D-270, D-587) — the display's backlight feed through the carrier (D-268)
-DP-ICU 4 · #16 socket · YEL 16 tw AWG · LIVE · CAN2 H → the ICU tail (D-270, D-587)
-DP-ICU 5 · #16 socket · GRN 16 tw AWG · LIVE · CAN2 L → the ICU tail (D-270, D-587)
-DP-ICU 9 · #16 socket · GRY 16 AWG · LIVE · Fuel level sender → the ICU tail (D-270, D-587) — the ICU excites and reads the sender; the display draws it
-DP-ICU 10 · #16 socket · GRY 16 AWG · LIVE · Brake warning — fluid level + parking brake → the ICU tail (D-270, D-587) — read by the ICU; the display draws one BRAKE tell-tale for both switches
-DP-ICU 11 · #16 socket · GRY 16 AWG · LIVE · Charge-lamp line (alternator L) → the ICU tail (D-270, D-587) - read by the ICU (IC05); the display draws the CHARGE tell-tale; the PMU reads …
-DP-ICU 14 · #16 socket · GRY 16 AWG · LIVE · Road speed — pulse generator signal → the ICU tail (D-270, D-587) — channel IC08; pulses per mile is a config value (D-272)
-DP-ICU 15 · #16 socket · GRY 16 AWG · CAPPED · Phase-2 sensor signal spare → The ICU's spare input (DRC13 pin 15) — nothing reads it until the swap brings a sensor; wired to L1-E1 11 in …
-DP-ICU 16 · #16 socket · RED 16 AWG · LIVE · Turn LEFT tell-tale sense → the ICU tail (D-270, D-587) — the tell-tale follows the real lamps (D-258); the display draws it
-DP-ICU 17 · #16 socket · RED 16 AWG · LIVE · Turn RIGHT tell-tale sense → the ICU tail (D-270, D-587) — the display draws it
-DP-ICU 18 · #16 socket · RED 16 AWG · LIVE · AEM wideband gauge +12 V (its own feed, D-596) → the gauge's pin 1 inside the DU
-DP-ICU 19 · #16 socket · BLK 16 AWG · LIVE · AEM wideband gauge ground (its own, D-596) → the gauge's pin 2 inside the DU
-DP-ICU 21 · #16 socket · BLK 16 AWG · LIVE · Ground → the ICU tail (D-270, D-587)
-DP-ICU 22 · #16 socket · RED 16 AWG · LIVE · High-beam tell-tale sense → the ICU tail (D-270, D-587) — the display draws it
-Each wire: strip, crimp the socket at its size, push in from the wire side until it clicks, tug; sealing plugs in the spares; the wedgelock or the jackscrew's plug body closed.",Every contact clicked and tugged; the spares plugged; the code DP-ICU on the shell,DRC size-20 sockets take 16-20 AWG: a 16 AWG strand outside the barrel will not seal
+E20.03,E20,3,Pin the DP-ICU-B and DP-ICU-C plugs at the tail's end,"DP-ICU-B and DP-ICU-C: the Display Unit's two DT 12s (D-724) - the tail ends in a DT06-12SB plug (key B, black) and a DT06-12SC plug (key C, green), each closed by its W12S wedgelock; they mate the DT04-12PB / -12PC receptacles on the DU's pigtail. Contacts by cavity (size-16 sockets):
+DP-ICU-B 1 · #16 socket · RED 16 AWG · LIVE · +12 V switched — ICU logic
+DP-ICU-B 2 · #16 socket · RED 16 AWG · LIVE · +12 V ignition — the display's backlight (F16)
+DP-ICU-B 3 · #16 socket · BLK 16 AWG · LIVE · Ground
+DP-ICU-B 4 · #16 socket · YEL 16 tw AWG · LIVE · CAN2 H
+DP-ICU-B 5 · #16 socket · GRN 16 tw AWG · LIVE · CAN2 L
+DP-ICU-B 6 · #16 socket · RED 16 AWG · LIVE · Illumination — the ICU's dimming reference
+DP-ICU-C 1 · #16 socket · GRY 16 AWG · LIVE · Fuel level sender
+DP-ICU-C 2 · #16 socket · GRY 16 AWG · LIVE · Brake warning — fluid level + parking brake
+DP-ICU-C 3 · #16 socket · GRY 16 AWG · LIVE · Charge-lamp line (alternator L)
+DP-ICU-C 4 · #16 socket · GRY 16 AWG · LIVE · Road speed — pulse generator signal
+DP-ICU-C 5 · #16 socket · GRY 16 AWG · CAPPED · Phase-2 sensor signal spare
+DP-ICU-C 6 · #16 socket · RED 16 AWG · LIVE · Turn LEFT tell-tale sense
+DP-ICU-C 7 · #16 socket · RED 16 AWG · LIVE · Turn RIGHT tell-tale sense
+DP-ICU-C 8 · #16 socket · RED 16 AWG · LIVE · High-beam tell-tale sense
+Each wire: strip, crimp the socket at its size, push in from the wire side until it clicks, tug; sealing plugs in the spares (B 7-12, C 9-12); each wedgelock pushed home.",Every contact clicked and tugged; the spares plugged; the codes DP-ICU-B and DP-ICU-C on the shells,Size-16 DT sockets take 14-20 AWG: a 16 AWG strand outside the barrel will not seal
 E20.04,E20,4,Pin the DP-DCU plug at the tail's end,"DP-DCU: D-594: one Deutsch DRC 64-way right-angle header, a 24-way and a 40-way plug, size-20 contacts. 1-4 the seats' heat and cool on the + side (D-597, D-694), 5-8 …. Contacts by cavity (sockets):
 DP-DCU-A 5 · #16 socket · RED 16 AWG · LIVE · Driver seat heat + (SN16, D-597) → L3-SD 1
 DP-DCU-A 7 · #16 socket · RED 16 AWG · LIVE · Passenger seat heat + (SN16) → L3-SP 1
@@ -1623,7 +1616,7 @@ D2 6 · #16 socket · GRY 16 AWG · RESERVED · Mirror clutch coil → Pinned in
 D2 7 · #16 socket · RED 16 AWG · RESERVED · Mirror heat → Pinned in the door's receptacle at the A-pillar boot, run from the boxes (D-610); sealing plug in the door …
 D2 8 · #16 socket · BLK 16 AWG · RESERVED · Door ground → Pinned in the door's receptacle at the A-pillar boot, run from the boxes (D-610); sealing plug in the door …","Both receptacles pinned and capped; both door plugs full of sealing plugs, bagged",
 E22.05,E22,5,End the leg at the tank,"Fuel pump - Walbro 255 lph in a universal in-tank hanger (01-engine FP01, D-641) - the Carter P4070 leaves with the 12A (Y83). Terminals: + -> L4-R1 2 (K13 87, D-683); - -> rear star, its OWN 12 AWG BLK (G26); The hanger's sender plate carries the pump's two studs and the fuel level sender (DV36). Plug: The hanger's own terminals on its top plate (studs or a 2-way sealed connector per the hanger bought, engine DS12) - confirm when the hanger is picked (maker; leg end: new-connector).
-Fuel level sender - C-01. Terminals: Y → DP-ICU 9; B → rear star, 16 AWG BLK. Plug: Factory connector C-01, 2 wires on the diagram (B, Y); housing style, colour and which half is on the part: not known - confirm (diagram; leg end: factory-plug).","The pump's two leads and the sender's two leads made, labelled",
+Fuel level sender - C-01. Terminals: Y → DP-ICU-C 1; B → rear star, 16 AWG BLK. Plug: Factory connector C-01, 2 wires on the diagram (B, Y); housing style, colour and which half is on the part: not known - confirm (diagram; leg end: factory-plug).","The pump's two leads and the sender's two leads made, labelled",
 E22.06,E22,6,End the leg at the rear lamps,"Rear combo lamps - F-07 LH, F-08 RH. Terminals: GR / GO (turn) → L4-R1 9 (LH) · L4-R1 10 (RH); G (stop) → L4-R1 6 splice; RW (reverse) → L4-R1 11 splice; RG (tail) → L4-R1 5 splice; B → rear star, 16 AWG BLK. Plug: Factory connector F-07 / F-08, a 6-cavity housing with 5 wires on the diagram (GR or GO, RW, one not used, over G, RG, B); housing style, colour and which half is on the part: not known - confirm (diagram; leg end: factory-plug).
 Licence lamps + rear markers - F-04 ×2, F-14, F-15. Terminals: RG → L4-R1 5 splice; B → rear star, 16 AWG BLK. Plug: F-04 licence lamps: two single-way connectors per lamp on the diagram (RG, B). F-14 / F-15 rear markers: 2-way connector, 2 wires (B, RG); housing style, colour and which half is on the part: not known - confirm (diagram; leg end: factory-plug).
 Rear defog grid - G-25. Terminals: LG → L4-R1 1; B → rear star, 12 AWG BLK. Plug: G-25: two single-way connectors on the diagram, one per side of the grid (LG, B), drawn in two different shapes; whether they are tabs on the glass, and their size: not known - confirm (diagram; leg end: factory-plug).",Every lamp end made; the grid's B on a 12 AWG to the rear star,
@@ -1632,7 +1625,7 @@ Fuel-door release solenoid (factory) - Exists — Camden 2026-09-08 (K-017 corre
 Luggage lamp - H-11 + switch H-12. Terminals: + → L4-R1 15; − via the lid switch → rear star, 16 AWG BLK. Plug: H-11 lamp: two single-way connectors on the diagram (LY, RB). H-12 lid switch: one single-way connector (RB), closing to body ground; housing style, colour and which half is on the part: not known - confirm (diagram; leg end: factory-plug).
 Interior / spot lamp - H-06. Terminals: + (LY) -> L4-R1 12, always-hot through F12 (D-462); - through its own DOOR / OFF / ON switch: ON -> roof-rail ground, 16 AWG BLK; DOOR -> RY, 16 AWG BLK, down the C-pillar with the lamp's run (RT23) and forward along the sill to both jamb switches (DV41), straight, no diodes (D-686; 00-CAR PT957 / SP-720: the factory grounds RY at the door switches PT644). Plug: H-06 on the mirror assembly: two single-way connectors on the diagram (LY, RY), read as bullet terminals in 00-CAR's terminals rows; no ground wire is drawn. Which half is on the lamp: not known - confirm (diagram; leg end: factory-plug).",Each end made; the solenoids' + leads through the hinge loop and behind the quarter trim,
 E22.08,E22,8,Make the jamb switch ends,"Door jamb switches - New plunger switches x2 (B-pillar), plain (D-686). Terminals: Each: one terminal <- the dome lamp's RY (DV39), the body grounds the switch in the jamb when the door opens - the factory circuit (00-CAR PT644). No resistor, no diodes: the door ladder A6 and the door wake are gone (D-686). Plug: New generic adjustable plunger pin switches (02-electrical P084, an unnamed 6-pack): no maker's sheet, so the terminal type and size are not known. One terminal each, the body grounding in the jamb - confirm (unknown; leg end: ring-or-spade).","One wire per switch, the lamp's RY; nothing else",
-E22.09,E22,9,End the tunnel run,"Road-speed pulse generator - Hall pulse generator on the transmission's speedo-drive boss in place of the cable — Dakota Digital SEN-01-4160 / …. Terminals: signal → DP-ICU 14, 18 in service loop; +12 V ← L4-R1 14 (an O10 tap); ground → rear star, 16 AWG BLK (G35). Plug: Not picked (02-electrical P113, Dakota Digital SEN-01-4160 / AutoMeter 5291 class, not carted, bought after M-2), so its plug cannot be known until it is; the devices row gives it 3 conductors (signal, +12 V, ground) - … (unknown; leg end: new-connector).",The road-speed sensor's three leads made (Y82 decides whether the sensor or the ECU's stream serves W2),
+E22.09,E22,9,End the tunnel run,"Road-speed pulse generator - Hall pulse generator on the transmission's speedo-drive boss in place of the cable — Dakota Digital SEN-01-4160 / …. Terminals: signal → DP-ICU-C 4, 18 in service loop; +12 V ← L4-R1 14 (an O10 tap); ground → rear star, 16 AWG BLK (G35). Plug: Not picked (02-electrical P113, Dakota Digital SEN-01-4160 / AutoMeter 5291 class, not carted, bought after M-2), so its plug cannot be known until it is; the devices row gives it 3 conductors (signal, +12 V, ground) - … (unknown; leg end: new-connector).",The road-speed sensor's three leads made (Y82 decides whether the sensor or the ECU's stream serves W2),
 E22.10,E22,10,Fit the branch-end receptacles L4-RDR and L4-HRD,"L4-RDR (DT04-4P) at the rear node and L4-HRD (DT04-4P) in the hatch behind the trim: 1-3 the radar pass-through to the radar's former DP-DCU 52-54 (removed, D-731), 4 a plug; pin contacts, wedgelocks, dust caps.",Both capped,
 E22.11,E22,11,Cap the three spares,"L4-R1 S (16) and L4-R1 T (17) end at the rear node in the cargo bin, L4-R1 U (18) in the hatch after the hinge loop, each sealed and labelled SPARE / SPARE with its moulded letter.","Three capped, labelled spares",
 E22.12,E22,12,Make the ground returns,"Every L4 return goes to the rear star stud on a ring, except the roof-rail ground:
@@ -1724,7 +1717,7 @@ BLOWER: A16 >= RUN — a steady feed; speed is set by the low-side final stage a
 DEFOG: A16 >= ACC && panel_defog  - the panel key over CAN, with a HARD A16 floor read from the ladder and never from the bus, so a bag bumping the key with the car asleep cannot switch 11.5 A of grid … · inrush 1.3× for 2 s · motor
 FUEL_PUMP: ignition_on - a plain feed to K13's terminal 30. The pump itself is the engine computer's (D-683): the EMU Black's AUX fuel-pump output grounds K13's coil (N72), with its prime at key-on, its … · inrush 3× for 150 ms · critical
 IGNITION: On when A16 >= RUN. Off only after A16 has read a clean OFF or ACC for 200 ms. While A16 reads FAULT (open, short, or supply dead - rules ladder-decode) it holds its last state as long as … · inrush 2× for 100 ms · critical
-ACCESSORY: A16 >= ACC || release_pulse || (ignition_on && engine_running) - the last term keeps O10 on while the engine runs, whatever the key ladder or the low-voltage shed says, so the ICU on DP-ICU 1 stays … · inrush 2× for 100 ms · lamp
+ACCESSORY: A16 >= ACC || release_pulse || (ignition_on && engine_running) - the last term keeps O10 on while the engine runs, whatever the key ladder or the low-voltage shed says, so the ICU on DP-ICU-B 1 stays … · inrush 2× for 100 ms · lamp
 COMFORT: A16 >= RUN - K16's coil (N110); the comfort current is on F41 (D-614). Shed with the comfort loads (rules voltage) · inrush 2× for 200 ms · lamp
 START_RLY: A16 == START && A4 == CRANK_OK - the clutch pedal pressed (D-653, Y81: the 5-speed is a manual; the automatic's inhibitor is gone) · inrush 2× for 50 ms · critical
 KEEP_ALIVE: self-hold: ON at any wake; OFF 30 s after the last input change with A16 == OFF and A8 == IDLE (the hazard or a wink holds it awake - rules flasher). The door term and the 30-minute forced sleep are … · inrush — · none
@@ -1772,7 +1765,7 @@ E27.03,E27,3,"Clip, grommet and tape",P-clips every 300 mm and within 75 mm of e
 E27.04,E27,4,Land the rear grounds,"Every L4 return ring on the rear star stud (E22's list); the grid's 12 AWG; torque, wax.","All on, torqued",
 E27.05,E27,5,Plug L4-R1 into the panel,The HDP20 plug onto its receptacle until it latches; the key engages one way only.,Latched,
 E27.06,E27,6,The BP leg into the three circulars,"The engine project's leg (CP09): L1-E1, L1-E2 and L1-E3 onto their receptacles, each keyed apart; K9 (P004) into its socket at the bay junction with L1-E1 5's wire on terminal 86; the ECU's three grounds (L1-E1 14-16) on the ground post with the bay junction's lugs.",Three plugs latched; K9 in; the grounds torqued,
-E27.07,E27,7,Connect the fuel pump and the sender,At the tank: the Walbro's + from L4-R1 2 and its own 12 AWG return to the rear star; the sender's two leads to DP-ICU 9's run and the rear star. Every other L4 far end stays capped.,The pump and the sender joined,
+E27.07,E27,7,Connect the fuel pump and the sender,At the tank: the Walbro's + from L4-R1 2 and its own 12 AWG return to the rear star; the sender's two leads to DP-ICU-C 1's run and the rear star. Every other L4 far end stays capped.,The pump and the sender joined,
 E27.08,E27,8,"Close the disconnect; enable O5, O12 and O13 with their limits","In the client: O5 FUEL_PUMP (its enable 25 A, the soft fuse re-set from the Walbro's measured draw after the first run), O12 IGNITION and O13 BP_ECU enabled with pins.enable_a; nothing else.",Three outputs enabled,
 E27.09,E27,9,Key to RUN: the prime,"The PMU wakes, the ECU boots, the ECU's fuel-pump output grounds K13 for its prime: the pump runs a few seconds and stops; the ECU client shows the fuel pump state.","A prime, then silence",
 E27.10,E27,10,Key OFF: the pump cannot run,"With the key OFF, K13's 86 is dead: the ECU cannot run the pump; prove it in its client (force the output: nothing runs).",Silence with the key off,
@@ -1801,10 +1794,10 @@ E28.20,E28,20,"MG16 - Pop-up RIGHT — the same session as MG15, both sides at o
 E28.21,E28,21,"MG17 - Blower — receptacle L3-BLW only, no motor (K-023 · D-253)","Channel: O16. Open the disconnect; join the device's plug (cut from the boxed harness with 150 mm of lead, or its new one) to the leg's end as the device rows say; close the disconnect; enable the channel with its limit from pins.enable_a; work it from its switch; read the current in the client and the voltage at the device under load; enter them in migration.measured_a, drop_v and return_v. Blower — receptacle L3-BLW only, no motor (K-023 · D-253)","The circuit works from its switch; the current is near its loads row's design figure; drop 0.5 V or under, return 0.3 V or under",A circuit that does not come up: stop there - the fault is in what you just joined
 E28.22,E28,22,MG18 - Courtesy lamps,"Channel: F19. Open the disconnect; join the device's plug (cut from the boxed harness with 150 mm of lead, or its new one) to the leg's end as the device rows say; close the disconnect; enable the channel with its limit from pins.enable_a; work it from its switch; read the current in the client and the voltage at the device under load; enter them in migration.measured_a, drop_v and return_v. Courtesy lamps","The circuit works from its switch; the current is near its loads row's design figure; drop 0.5 V or under, return 0.3 V or under",A circuit that does not come up: stop there - the fault is in what you just joined
 E28.23,E28,23,"MG27 - Rear defog grid, as it is (K-026, CK21) - the panel's defog key drives it (D-374, D-442); …","Channel: O4. Open the disconnect; join the device's plug (cut from the boxed harness with 150 mm of lead, or its new one) to the leg's end as the device rows say; close the disconnect; enable the channel with its limit from pins.enable_a; work it from its switch; read the current in the client and the voltage at the device under load; enter them in migration.measured_a, drop_v and return_v. Rear defog grid, as it is (K-026, CK21) - the panel's defog key drives it (D-374, D-442); with MG18 (R10)","The circuit works from its switch; the current is near its loads row's design figure; drop 0.5 V or under, return 0.3 V or under",A circuit that does not come up: stop there - the fault is in what you just joined
-E28.24,E28,24,MG20 - Fuel pump + fuel sender (the ICU's node from D-258): O5 feeds K13 30; the engine computer …,"Channel: O5 / K13 / DP-ICU 9. Open the disconnect; join the device's plug (cut from the boxed harness with 150 mm of lead, or its new one) to the leg's end as the device rows say; close the disconnect; enable the channel with its limit from pins.enable_a; work it from its switch; read the current in the client and the voltage at the device under load; enter them in migration.measured_a, drop_v and return_v. Fuel pump + fuel sender (the ICU's node from D-258): O5 feeds K13 30; the engine computer grounds K13's coil (D-683) - so the pump is proven with the ECU alive (MG28), on its prime at key-on","The circuit works from its switch; the current is near its loads row's design figure; drop 0.5 V or under, return 0.3 V or under",A circuit that does not come up: stop there - the fault is in what you just joined
+E28.24,E28,24,MG20 - Fuel pump + fuel sender (the ICU's node from D-258): O5 feeds K13 30; the engine computer …,"Channel: O5 / K13 / DP-ICU-C 1. Open the disconnect; join the device's plug (cut from the boxed harness with 150 mm of lead, or its new one) to the leg's end as the device rows say; close the disconnect; enable the channel with its limit from pins.enable_a; work it from its switch; read the current in the client and the voltage at the device under load; enter them in migration.measured_a, drop_v and return_v. Fuel pump + fuel sender (the ICU's node from D-258): O5 feeds K13 30; the engine computer grounds K13's coil (D-683) - so the pump is proven with the ECU alive (MG28), on its prime at key-on","The circuit works from its switch; the current is near its loads row's design figure; drop 0.5 V or under, return 0.3 V or under",A circuit that does not come up: stop there - the fault is in what you just joined
 E28.25,E28,25,"MG21 - Ignition: the BP coil pack on O12, the injectors and valves on O13 (BP_ECU), the …","Channel: O12 / O13 / F15 / F16 / F46. Open the disconnect; join the device's plug (cut from the boxed harness with 150 mm of lead, or its new one) to the leg's end as the device rows say; close the disconnect; enable the channel with its limit from pins.enable_a; work it from its switch; read the current in the client and the voltage at the device under load; enter them in migration.measured_a, drop_v and return_v. Ignition: the BP coil pack on O12, the injectors and valves on O13 (BP_ECU), the alternator excitation F15, the display backlight F16 and the reverse lamps F46 come alive with O12 here","The circuit works from its switch; the current is near its loads row's design figure; drop 0.5 V or under, return 0.3 V or under",A circuit that does not come up: stop there - the fault is in what you just joined
-E28.26,E28,26,"MG25 - Wideband gauge - F20 feed and its AEMnet pair onto CAN2 at the node; with MG21, ignition …","Channel: F20 / CAN2. Open the disconnect; join the device's plug (cut from the boxed harness with 150 mm of lead, or its new one) to the leg's end as the device rows say; close the disconnect; enable the channel with its limit from pins.enable_a; work it from its switch; read the current in the client and the voltage at the device under load; enter them in migration.measured_a, drop_v and return_v. Wideband gauge - F20 feed and its AEMnet pair onto CAN2 at the node; with MG21, ignition on (R10)","The circuit works from its switch; the current is near its loads row's design figure; drop 0.5 V or under, return 0.3 V or under",A circuit that does not come up: stop there - the fault is in what you just joined
-E28.27,E28,27,"MG22 - The display's own senders and lines → DP-ICU: the fuel level and the road speed direct, …","Channel: DP-ICU. Open the disconnect; join the device's plug (cut from the boxed harness with 150 mm of lead, or its new one) to the leg's end as the device rows say; close the disconnect; enable the channel with its limit from pins.enable_a; work it from its switch; read the current in the client and the voltage at the device under load; enter them in migration.measured_a, drop_v and return_v. The display's own senders and lines → DP-ICU: the fuel level and the road speed direct, the charge line (and its A7 tap), the brake warning; rpm, water temperature and oil pressure arrive from the ECU's stream (D-604, D-683) - the ICU and the display go live - GATED on the display proven on the …","The circuit works from its switch; the current is near its loads row's design figure; drop 0.5 V or under, return 0.3 V or under",A circuit that does not come up: stop there - the fault is in what you just joined
+E28.26,E28,26,MG25 - The wideband gauge comes out with the old harness (01-engine D-723),"Nothing to connect: the AEM gauge, its feed, ground and AEMnet lead leave with the old harness (E30); the LSU 4.9 sensor moves to the EMU Black's own wideband controller (01-engine CP59) and lambda reaches the DU on the ECU's stream (0x603). Bag the gauge and its leads with the boxed harness.","The circuit works from its switch; the current is near its loads row's design figure; drop 0.5 V or under, return 0.3 V or under",A circuit that does not come up: stop there - the fault is in what you just joined
+E28.27,E28,27,"MG22 - The display's own senders and lines → DP-ICU-B / -C: the fuel level and the road speed direct, …","Channel: DP-ICU-B / -C. Open the disconnect; join the device's plug (cut from the boxed harness with 150 mm of lead, or its new one) to the leg's end as the device rows say; close the disconnect; enable the channel with its limit from pins.enable_a; work it from its switch; read the current in the client and the voltage at the device under load; enter them in migration.measured_a, drop_v and return_v. The display's own senders and lines → DP-ICU-B / -C: the fuel level and the road speed direct, the charge line (and its A7 tap), the brake warning; rpm, water temperature and oil pressure arrive from the ECU's stream (D-604, D-683) - the ICU and the display go live - GATED on the display proven on the …","The circuit works from its switch; the current is near its loads row's design figure; drop 0.5 V or under, return 0.3 V or under",A circuit that does not come up: stop there - the fault is in what you just joined
 E28.28,E28,28,MG23 - Start,"Channel: O21 / K9. Open the disconnect; join the device's plug (cut from the boxed harness with 150 mm of lead, or its new one) to the leg's end as the device rows say; close the disconnect; enable the channel with its limit from pins.enable_a; work it from its switch; read the current in the client and the voltage at the device under load; enter them in migration.measured_a, drop_v and return_v. Start","The circuit works from its switch; the current is near its loads row's design figure; drop 0.5 V or under, return 0.3 V or under",A circuit that does not come up: stop there - the fault is in what you just joined
 E28.29,E28,29,The deliberate soft-fuse trip,"On one lamp channel (O6): set its Max Current just under its measured figure, switch on, see it trip and retry as its class says, then put the limit back.",The trip seen and understood (D-143),
 E28.30,E28,30,Save a new revision,RevA-04.,Saved,

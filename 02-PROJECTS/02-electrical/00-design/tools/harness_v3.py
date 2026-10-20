@@ -383,17 +383,22 @@ def harness_v3(rec, scene, metas, out):
                 continue
             code = h["code"]
             c = conns.get(code) or conns.get("DP-DCU" if code == "DP-DCU-P" else code)
-            if c is None:
-                c = next(iter(conns.values()), None)
+            # a housing the mock-up has no connector for stands beside the others, 70 mm on per housing
+            k = sum(1 for p in new if p.get("parent") == uid and p["id"].endswith(":receptacle"))
+            if c is None and not any(h2["code"] in conns for h2 in housings if h2.get("box") == bid):
+                c0 = next(iter(conns.values()), None)
+                if c0 is not None:
+                    y = c0.get("tip_y") if c0.get("tip_y") is not None else c0["at"][1]
+                    pl = G._place(c0["at"][0] + 70.0 * k, y, c0["at"][2])
             if c is not None:
                 y = c.get("tip_y") if c.get("tip_y") is not None else c["at"][1]
                 x = c["at"][0] + (95.0 if code == "DP-DCU-P" else 0.0)
                 pl = G._place(x, y, c["at"][2])
-            else:
+            elif not conns or any(h2["code"] in conns for h2 in housings if h2.get("box") == bid):
                 # no connector on the mock-up: an in-line housing on the unit's pigtail, about
                 # 150 mm behind it (housings.where, D-615) - a judgement
                 fw, fh = metas[uid].get("face", [40.0, 30.0])
-                pl = G._place(fw / 2.0, metas[uid]["bbox"][1][1] + 150.0, fh / 2.0)
+                pl = G._place(fw / 2.0 + 70.0 * k, metas[uid]["bbox"][1][1] + 150.0, fh / 2.0)   # side by side
             cavs = G._cavity_rows(cav_by.get(code, []))
             new.append(G._conn_part(code, "receptacle", h["box_side"], cman, pl, uid, "mock-up report",
                                     h.get("leg", ""), cavs, "the unit's rear face (%s)" % (c or {}).get("note", "on its pigtail")))

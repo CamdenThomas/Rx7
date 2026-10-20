@@ -16,11 +16,11 @@
 <text x="64.0" y="504.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">(MIDI), the start relay K9 (D-609)</text>
 <rect x="420.0" y="130.0" width="330.0" height="150.0" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
 <text x="434.0" y="156.0" font-size="16" text-anchor="start" font-weight="700" fill="#1f2328">Display Unit</text>
-<text x="434.0" y="178.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-ICU · DRC16-24SA · 16 of 24 in use</text>
-<text x="434.0" y="198.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the 12.3-inch display, the BT817 board, the DU carrier</text>
-<text x="434.0" y="214.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">(ICU in the tables, D-496), the radio; the AEM wideband</text>
-<text x="434.0" y="230.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">gauge whole, in its case, on its own feed and ground,</text>
-<text x="434.0" y="246.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">its CAN on the DU's CAN2 pair inside (D-596)</text>
+<text x="434.0" y="178.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-ICU-B · DT06-12SB · 6 of 12 in use</text>
+<text x="434.0" y="194.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-ICU-C · DT06-12SC · 8 of 12 in use</text>
+<text x="434.0" y="214.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the 12.3-inch display, the BT817 board, the HDMI bridge</text>
+<text x="434.0" y="230.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">and the DU carrier (ICU in the tables, D-496) lying flat</text>
+<text x="434.0" y="246.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">beside one another behind it (D-724), the radio; no</text>
 <rect x="860.0" y="130.0" width="290.0" height="150.0" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
 <text x="874.0" y="156.0" font-size="16" text-anchor="start" font-weight="700" fill="#1f2328">Control Unit Remote</text>
 <text x="874.0" y="178.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-CUR · DRC16-24SA · 9 of 24 in use</text>

@@ -1,5 +1,7 @@
 # Display bridge board — the KiCad project
 
+> **Being redrawn to the DU plan (Y114-Y122, D-724, D-725; 01-engine D-723), 2026-10-19.** Ruled since: the carrier lies flat behind the display beside the BT817 board and the HDMI bridge for the thinnest box (D-698's upright carrier and its floor connector superseded); the DU's one DRC 24 (DP-ICU) gives way to a sealed pigtail to two DT 12s keyed B and C (housings DP-ICU-B / DP-ICU-C), landing inside on two Micro-Fit 3.0 right-angle headers (D-725); the AEM wideband gauge, its fuse F20 and its gland leave (the EMU Black reads the sensor, 01-engine D-723); updates come through the 4-port hub behind the glovebox socket (D-725); the bezel is vinyl over print with nothing showing but the face (D-721's rule). The bridge is re-checked against the flat arrangement at Y118 and Y121.
+
 *Rev 2026-10-13 (sheet and board rev 0.01, provisional - Y46, D-550, D-561) · owns: what this KiCad
 project is for, what it may claim, and how to rebuild it. Its part is `P119` in
 `../../../../data/parts.csv`. Read `../../../README.md` first: it is the fence.*

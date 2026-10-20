@@ -187,7 +187,8 @@ BOXES_BUILDER = os.path.join(HERE, "harness_boxes.py")
 STEPS = ["connectors", "devices", "boxes"]
 UNIT_OF = {"ICU unit": "display-unit", "Control Unit": "control-unit",   # housings.where -> unit
            "CUR": "cur", "On the CUR's pigtail": "cur",                  # D-615: the CUR's DRC 24 on its pigtail
-           "On the CU's pigtail": "control-unit"}                         # D-709: the CU's two DRC 24s on its pigtail
+           "On the CU's pigtail": "control-unit",                         # D-709: the CU's two DRC 24s on its pigtail
+           "On the DU's pigtail": "display-unit"}                         # D-724: the DU's two DT 12s on its pigtail
 
 # Nodes no housings.where names, judgement: (zone, box, fx fy fz, name, why).
 NODES_EXTRA = {

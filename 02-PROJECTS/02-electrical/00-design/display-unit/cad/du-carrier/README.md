@@ -1,6 +1,6 @@
 # ICU carrier — the KiCad project
 
-> **OUTDATED by the overhaul (D-612).** This is the last drawn state from before the boxes: the AEM wideband gauge goes inside the DU on DP-ICU 18 / 19 with a gland for its sensor lead (D-596). It is kept as it is until row Y72 redraws it; the brief is `00-design/diagrams/overhaul-plan.html`, and the record (`../data/`) is what it must match.
+> **Being redrawn to the DU plan (Y114-Y122, D-724, D-725; 01-engine D-723), 2026-10-19.** Ruled since: the carrier lies flat behind the display beside the BT817 board and the HDMI bridge for the thinnest box (D-698's upright carrier and its floor connector superseded); the DU's one DRC 24 (DP-ICU) gives way to a sealed pigtail to two DT 12s keyed B and C (housings DP-ICU-B / DP-ICU-C), landing inside on two Micro-Fit 3.0 right-angle headers (D-725); the AEM wideband gauge, its fuse F20 and its gland leave (the EMU Black reads the sensor, 01-engine D-723); updates come through the 4-port hub behind the glovebox socket (D-725); the bezel is vinyl over print with nothing showing but the face (D-721's rule). The sheet is redrawn at Y118 and the board at Y121; until then what follows is rev 0.07.
 
 *Rev 2026-10-14 (sheet and board rev 0.07 - Y63, the one DRC connector, D-587 / D-590; rev 0.06 was Y44's fix pass, D-549; 0.05 Y44's one value, 0.04 Y42, 0.03 2026-10-09) · owns: what this KiCad project is for, what it
 may claim, and how to start. The board's design is `../../../../data/icu_channels.csv` — that is the

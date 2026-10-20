@@ -1801,6 +1801,180 @@
   "stamp": "f0213e97a4e5a175",
   "note": "deutsch-dt04-12pa-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
  },
+ "DT04-12PB": {
+  "glb": "connectors/DT04-12PB.glb",
+  "family": "DT",
+  "half": "receptacle",
+  "ways": 12,
+  "size_mm": {
+   "x": 41.0,
+   "y": 46.0,
+   "z": 23.0
+  },
+  "bbox_mm": [
+   [
+    -20.5,
+    -31.8,
+    -10.5
+   ],
+   [
+    20.5,
+    14.2,
+    12.5
+   ]
+  ],
+  "origin": "mating face centre; mate +Y; wires -Y",
+  "confirm": true,
+  "source": "cad deutsch-dt04-12pa-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w12p-te",
+  "standin": true,
+  "cad": "deutsch-dt04-12pa-te",
+  "bytes": 89512,
+  "nodes": [
+   "body",
+   "shroud",
+   "cavities",
+   "wedgelock"
+  ],
+  "cavities": [
+   [
+    -11.125,
+    4.56
+   ],
+   [
+    -6.675,
+    4.56
+   ],
+   [
+    -2.225,
+    4.56
+   ],
+   [
+    2.225,
+    4.56
+   ],
+   [
+    6.675,
+    4.56
+   ],
+   [
+    11.125,
+    4.56
+   ],
+   [
+    -11.125,
+    -4.56
+   ],
+   [
+    -6.675,
+    -4.56
+   ],
+   [
+    -2.225,
+    -4.56
+   ],
+   [
+    2.225,
+    -4.56
+   ],
+   [
+    6.675,
+    -4.56
+   ],
+   [
+    11.125,
+    -4.56
+   ]
+  ],
+  "stamp": "20581660dcd07b91",
+  "note": "deutsch-dt04-12pa-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+ },
+ "DT04-12PC": {
+  "glb": "connectors/DT04-12PC.glb",
+  "family": "DT",
+  "half": "receptacle",
+  "ways": 12,
+  "size_mm": {
+   "x": 41.0,
+   "y": 46.0,
+   "z": 23.0
+  },
+  "bbox_mm": [
+   [
+    -20.5,
+    -31.8,
+    -10.5
+   ],
+   [
+    20.5,
+    14.2,
+    12.5
+   ]
+  ],
+  "origin": "mating face centre; mate +Y; wires -Y",
+  "confirm": true,
+  "source": "cad deutsch-dt04-12pa-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w12p-te",
+  "standin": true,
+  "cad": "deutsch-dt04-12pa-te",
+  "bytes": 89512,
+  "nodes": [
+   "body",
+   "shroud",
+   "cavities",
+   "wedgelock"
+  ],
+  "cavities": [
+   [
+    -11.125,
+    4.56
+   ],
+   [
+    -6.675,
+    4.56
+   ],
+   [
+    -2.225,
+    4.56
+   ],
+   [
+    2.225,
+    4.56
+   ],
+   [
+    6.675,
+    4.56
+   ],
+   [
+    11.125,
+    4.56
+   ],
+   [
+    -11.125,
+    -4.56
+   ],
+   [
+    -6.675,
+    -4.56
+   ],
+   [
+    -2.225,
+    -4.56
+   ],
+   [
+    2.225,
+    -4.56
+   ],
+   [
+    6.675,
+    -4.56
+   ],
+   [
+    11.125,
+    -4.56
+   ]
+  ],
+  "stamp": "b9db781750222fd8",
+  "note": "deutsch-dt04-12pa-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+ },
  "DT04-2P": {
   "glb": "connectors/DT04-2P.glb",
   "family": "DT",
@@ -2122,6 +2296,180 @@
    ]
   ],
   "stamp": "9750a0a187c8285b",
+  "note": "deutsch-dt06-12sa-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+ },
+ "DT06-12SB": {
+  "glb": "connectors/DT06-12SB.glb",
+  "family": "DT",
+  "half": "plug",
+  "ways": 12,
+  "size_mm": {
+   "x": 41.0,
+   "y": 31.0,
+   "z": 19.0
+  },
+  "bbox_mm": [
+   [
+    -20.5,
+    -31.0,
+    -8.0
+   ],
+   [
+    20.5,
+    0.0,
+    11.0
+   ]
+  ],
+  "origin": "mating face centre; mate +Y; wires -Y",
+  "confirm": true,
+  "source": "cad deutsch-dt06-12sa-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w12s-te",
+  "standin": true,
+  "cad": "deutsch-dt06-12sa-te",
+  "bytes": 119824,
+  "nodes": [
+   "body",
+   "latch",
+   "cavities",
+   "wedgelock"
+  ],
+  "cavities": [
+   [
+    -11.125,
+    4.56
+   ],
+   [
+    -6.675,
+    4.56
+   ],
+   [
+    -2.225,
+    4.56
+   ],
+   [
+    2.225,
+    4.56
+   ],
+   [
+    6.675,
+    4.56
+   ],
+   [
+    11.125,
+    4.56
+   ],
+   [
+    -11.125,
+    -4.56
+   ],
+   [
+    -6.675,
+    -4.56
+   ],
+   [
+    -2.225,
+    -4.56
+   ],
+   [
+    2.225,
+    -4.56
+   ],
+   [
+    6.675,
+    -4.56
+   ],
+   [
+    11.125,
+    -4.56
+   ]
+  ],
+  "stamp": "6df1647af6f2bd29",
+  "note": "deutsch-dt06-12sa-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+ },
+ "DT06-12SC": {
+  "glb": "connectors/DT06-12SC.glb",
+  "family": "DT",
+  "half": "plug",
+  "ways": 12,
+  "size_mm": {
+   "x": 41.0,
+   "y": 31.0,
+   "z": 19.0
+  },
+  "bbox_mm": [
+   [
+    -20.5,
+    -31.0,
+    -8.0
+   ],
+   [
+    20.5,
+    0.0,
+    11.0
+   ]
+  ],
+  "origin": "mating face centre; mate +Y; wires -Y",
+  "confirm": true,
+  "source": "cad deutsch-dt06-12sa-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w12s-te",
+  "standin": true,
+  "cad": "deutsch-dt06-12sa-te",
+  "bytes": 119824,
+  "nodes": [
+   "body",
+   "latch",
+   "cavities",
+   "wedgelock"
+  ],
+  "cavities": [
+   [
+    -11.125,
+    4.56
+   ],
+   [
+    -6.675,
+    4.56
+   ],
+   [
+    -2.225,
+    4.56
+   ],
+   [
+    2.225,
+    4.56
+   ],
+   [
+    6.675,
+    4.56
+   ],
+   [
+    11.125,
+    4.56
+   ],
+   [
+    -11.125,
+    -4.56
+   ],
+   [
+    -6.675,
+    -4.56
+   ],
+   [
+    -2.225,
+    -4.56
+   ],
+   [
+    2.225,
+    -4.56
+   ],
+   [
+    6.675,
+    -4.56
+   ],
+   [
+    11.125,
+    -4.56
+   ]
+  ],
+  "stamp": "9cf8bec87d504fda",
   "note": "deutsch-dt06-12sa-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
  },
  "DT06-2S": {
