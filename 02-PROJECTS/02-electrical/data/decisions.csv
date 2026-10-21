@@ -3705,3 +3705,19 @@ His words (chat, 2026-10-20), on D-773's face:
 - **J4 / J5** stay under the socket's column, under the face. Their bolt heads clear the socket's body by 1.2 mm.
 
 The box stays 216 x 79 x 35 mm."
+D-775,,"The FRB board's feed and ground on two Würth REDCUBE M6 press-fit terminals under it, the lugs bolted from below; the board 4 layers, 2 oz outer and 1 oz inner (Y130)",2026-10-20,standing,,,,,"**The FRB board takes the pigtail's feed and ground on two Würth REDCUBE press-fit M6 terminals on its underside, the lugs bolted on from below. The board is ordered as 4 layers with 2 oz outer and 1 oz inner copper.**
+
+His words (chat, 2026-10-20), asked to ""finish the rest of the cad for the inside and box and connecorts"" (Y130, Y131). On being asked how the 2 AWG feed and the 4 AWG ground join the board, he chose **""Bolted studs under board (Recommended)""**. That option read: ""Two Würth REDCUBE-style threaded power terminals pressed into the board's underside; each lug bolts on from below in the wiring space. Nothing shows on top, it's serviceable and it's how commercial power boxes do it. Adds two parts (about $4-6 each)."" On the copper he chose **""2 oz outer, 1 oz inner (Recommended)""**. That option read: ""4 layers, the outer layers doubled. Carries the 52 A feed and the 40 A bus with a small temperature rise, and keeps the tracks narrow enough to route. Adds roughly $15-30 to the board order.""
+
+**Why it was asked.** The sheet's J4 / J5 were plain M8 lug pads (MountingHole_8.4mm_M8_Pad, 14 mm across), bolted through from above. Each needs a clear 14 mm patch on the board's top. Under D-767's face there is none: the holders, the sockets and DP-DIAG's body fill it, and the face is 8.7 mm above the board. frb_box_params.py's 11 mm LUG_PAD had been wrong.
+
+**The terminal (00-CAR SP-8344, S-691): Würth 7461097, WP-BUFU, M6 internal thread.**
+
+- 180 A, 3.9 N-m; 10 x 10, 10.5 tall; 16 press-fit pins on a 2.54 grid.
+- It hangs below the board in the pigtail's 20 mm loom space. Its height plus a lug and an M6 bolt's head is about 17.5 mm, inside D-768's 20.
+- On the top only the pins' tips show, about 2 mm, so J4 / J5 can sit under any part that clears them.
+- The family's M8 (7461090) and M10 terminals stand 13.5 and 17.5 tall, and with a lug and a bolt they would not fit under the board. The M5 and smaller take no common 2 AWG lug.
+- Pressed in, never soldered; its holes 3 mm at least from other parts and the board's edge (SP-8344).
+- The parts: P303 (three, one a spare) and P304 (the board-end lugs, 2 AWG and 4 AWG with M6 holes, and the bolts). The stud ends keep their M8 / M10 lugs (P064, P298).
+
+**The copper.** 4 layers, 2 oz outer, 1 oz inner. The feed (J4 to F30, F17, F39 to F41, about 52 A in use) and the always-hot bus (F30's 40 A along the minis' row) are pours on the outer layers, with the inner layers under them where they reach. The ground (J5) is an inner plane. Y128's IPC-2152 case for 60 A at a 20 C rise is the check (Y130)."
