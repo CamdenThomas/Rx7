@@ -1,5 +1,5 @@
 """frb_box.py - the Fuse & Relay Box drawn (Y131's first pass, from Y129's envelope and Y130's face layout; D-727,
-D-764 to D-778).
+D-764 to D-779).
 
     /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.py [--out DIR]
 
@@ -153,7 +153,7 @@ def main():
         ow, od = o
         cx, cy = at(x, y)
         if kind == "usb":                            # the plug's overmold, round-ended (D-777)
-            plate = plate.cut(stadium(cx, cy, face_bot - 1, od, ow, P["PLATE_T"] + 2, along_y=True))
+            plate = plate.cut(stadium(cx, cy, face_bot - 1, max(ow, od), min(ow, od), P["PLATE_T"] + 2, along_y=od > ow))
         else:
             plate = plate.cut(B.cuboid(cx, cy, face_bot - 1, ow, od, P["PLATE_T"] + 2))
         if kind == "relay":

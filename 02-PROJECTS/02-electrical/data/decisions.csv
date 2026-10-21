@@ -3773,3 +3773,18 @@ then, before that was done:
 - **The size:** 184 x 79 x 35 mm. The relays stand 28.7 proud as before.
 
 **What waits.** The board's layout (Y130) follows this face. frb_board_layout.py's bands and frb_board_pcb.py's placement are redone from it next, once he has seen it."
+D-779,,"The FRB's minis in one boxed grid of seven by three, F30's MAXI and the USB-C lying under them, the USB-C on the right; no spare slot (Y129; amends D-778)",2026-10-20,standing,,,,,"**The FRB's minis' block is regrouped. The 21 minis form one boxed grid of seven by three at the top. Under them, F30's MAXI lies across five slots and the laptop's USB-C lies across the last two, on the MAXI's right. The block's spare slot is gone. This amends D-778's GRID; the rest of D-778 stands.**
+
+His words (chat, 2026-10-20), after weighing other packings (two minis lying in the bottom gap, a bottom row of standing fuses; neither smaller):
+
+> ""at least in can we fic the small fesses to all the in a bozed grid at the top and move the usb c and the large rectange bellow usb c on the right of the rectangle instead of the left and horizontle""
+
+**What follows (frb_box_params.py GRID).**
+
+- **Rows one to three:** the 21 minis in the feed order, so each group's inputs still share copper.
+  - Row one: F1, F2, F3, F12, F13, F19, F22.
+  - Row two: F23, F43, F44, F45, F24, F15, F16.
+  - Row three: F42, F46, F33, F47, F37, F48, F49.
+- **Row four:** F30 lying across the first five slots, and the USB4115 turned so its length runs along the box across the last two (its opening and its body).
+- **J4 / J5** stay under the plain patch beside the USB-C, 3 mm clear of it (SP-8344).
+- **The box** stays 184 x 79 x 35 mm."

@@ -1,4 +1,4 @@
-"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-778). Owns no fact of the record:
+"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-779). Owns no fact of the record:
 every figure is a part's (00-CAR specs, named on its line) or a choice said here, and derive() computes the rest. The
 board's layout (Y130, fuse-relay-box/data/frb_board_layout.py, tools/frb_board_pcb.py) and the 3D model (Y131) read it.
 
@@ -7,8 +7,8 @@ outboard; Y across it from its forward edge (toward the windscreen, Y = 0) back 
 plate's top (Z = 0; the box hangs below it, the relays stand above it).
 
 The face (D-778), packed with one gap (GAP) between every two openings and every label strip under its part:
-  - the minis' block at the inboard end, a grid of 8 mm columns and four rows: the 21 minis standing, the laptop's USB-C
-    standing in one slot (D-777) and F30's MAXI lying across five;
+  - the minis' block at the inboard end, a grid of 8 mm columns and four rows: the 21 minis standing in a boxed grid of
+    three rows, under them F30's MAXI lying across five slots and the laptop's USB-C lying across the last two (D-779);
   - the relays' block beside it, the relays turned so their width runs along X, two rows of seven;
   - under the relays, on the seat's side, the four blade fuses lying in a row, and at its inboard end the plain patch
     over the REDCUBE terminals J4 / J5 (D-775), whose pins need clear board above them.
@@ -37,7 +37,7 @@ P = {
     "GAP": 1.4,                # between every two openings, a relay's rib (its 15.5 body at 17.5)
     "LABEL": 3.6,              # every part's label strip, two lines of 1.8 text: its code, its rating or job (D-767)
     "MINI_PITCH": 8.0,         # the minis' block's columns: a 3568 6.73 thick, 1.27 between for the fingers
-    "MINI_COLS": 7,            # its grid: 7 columns x 4 rows = 21 minis, the USB-C, F30 across 5, one slot spare
+    "MINI_COLS": 7,            # its grid: 7 columns x 4 rows = 21 minis, then F30 across 5 and the USB-C across 2
     "MINI_ROWS": 4,
     "SLOT_OPEN": 12.6,         # a slot's opening along Y: a mini's 11.9, the USB-C plug's overmold (12.35 at most)
     "RELAY_PITCH": 17.5,       # the relays turned: 15.5 wide along X at 17.5, the DZ82s (15.71) 1.8 apart
@@ -165,11 +165,12 @@ MINIS = ("F1", "F2", "F3", "F12", "F13", "F19", "F22", "F23", "F43", "F44", "F45
          "F15", "F16", "F42", "F46", "F33", "F47", "F37",                              # O12, O10, O1
          "F48", "F49")                                                                 # K16's 87
 ATOS = ("F17", "F39", "F40", "F41")
-# the minis' block, row by row (D-778): "USB" the USB-C, "F30" the MAXI across five slots, None the spare slot
-GRID = (("USB", "F30", "F30", "F30", "F30", "F30", "F1"),
-        ("F2", "F3", "F12", "F13", "F19", "F22", "F23"),
-        ("F43", "F44", "F45", "F24", "F15", "F16", "F42"),
-        ("F46", "F33", "F47", "F37", "F48", "F49", None))
+# the minis' block, row by row (D-778, D-779): the 21 minis in a boxed grid of three rows in their feed order, under them
+# F30's MAXI lying across five slots and the USB-C lying across the last two ("USB")
+GRID = (("F1", "F2", "F3", "F12", "F13", "F19", "F22"),
+        ("F23", "F43", "F44", "F45", "F24", "F15", "F16"),
+        ("F42", "F46", "F33", "F47", "F37", "F48", "F49"),
+        ("F30", "F30", "F30", "F30", "F30", "USB", "USB"))
 
 
 def face_layout(p=P):
@@ -182,15 +183,13 @@ def face_layout(p=P):
     assert sorted(r for row in GRID for r in row if r and r not in ("USB", "F30")) == sorted(MINIS)
     for i, row in enumerate(GRID):
         y = d["mb_y0"] + i * pr + p["SLOT_OPEN"] / 2
-        cols = [j for j, r in enumerate(row) if r == "F30"]
         for j, ref in enumerate(row):
-            x = d["mb_x0"] + (j + 0.5) * pm
-            if ref == "USB":
-                out["J7"] = ("usb", x, y, 90)
-            elif ref in MINIS:
-                out[ref] = ("mini", x, y, 90)
-        if cols:
-            out["F30"] = ("maxi", d["mb_x0"] + (cols[0] + cols[-1] + 1) / 2 * pm, y, 0)
+            if ref in MINIS:
+                out[ref] = ("mini", d["mb_x0"] + (j + 0.5) * pm, y, 90)
+        for ref, kind, key in (("F30", "maxi", "F30"), ("J7", "usb", "USB")):     # the wide ones, lying across their slots
+            cols = [j for j, r in enumerate(row) if r == key]
+            if cols:
+                out[ref] = (kind, d["mb_x0"] + (cols[0] + cols[-1] + 1) / 2 * pm, y, 0)
     for k, refs in enumerate(RELAY_ROWS):
         for i, ref in enumerate(refs):
             out[ref] = ("relay", d["rb_x0"] + (i + 0.5) * p["RELAY_PITCH"], d["relay_y"][k], 90)
@@ -202,8 +201,9 @@ def face_layout(p=P):
     # J4 / J5 under the plain patch at the strip's inboard end: their pins' 3 mm clear of the minis' last holders, the
     # relays' sockets above and the board's edge; their lugs side by side, pointing forward at the grommet (D-776)
     k = p["REDCUBE_PINS"] / 2 + p["REDCUBE_HOLE"] / 2 + p["REDCUBE_CLEAR"]
-    holder_edge = max(x for ref, (kind, x, y, r) in out.items() if kind == "mini" and y > d["relay_y"][1]) \
-        + p["MINI_THICK"] / 2
+    foot = {"mini": p["MINI_THICK"] / 2, "usb": 5.015, "maxi": p["MAXI_LEN"] / 2}   # the USB4115's courtyard half-length
+    holder_edge = max(x + foot[kind] for ref, (kind, x, y, r) in out.items()
+                      if kind in foot and y > d["relay_y"][1])               # the block's bottom row's last part
     sock_edge = d["relay_y"][1] + p["SOCKET_W"] / 2
     y_lo, y_hi = sock_edge + k, INSIDE_Y + p["WALL"] + 0.5 - k
     if y_lo > y_hi + 1e-6:

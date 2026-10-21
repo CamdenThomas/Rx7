@@ -1,6 +1,6 @@
 {
  "glb": "boxes/FRB.glb",
- "bytes": 940820,
+ "bytes": 940876,
  "bbox_mm": [
   [
    -343.872,
@@ -32,9 +32,9 @@
   "inside": []
  },
  "name": "Fuse & Relay Box (FRB)",
- "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face in three rows along the box - the 21 minis, then two rows of 7 relays - with the service block beside them at the inboard end (D-768, D-769): F17 and F39 to F41 in a row running on from the minis, F30's MAXI below them against the relays, and to its left DP-DIAG for the USB-to-CAN adapter (P138) and the laptop's USB-C socket with the FE1.1 hub behind it (D-725, D-766). Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776)",
+ "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, two rows of seven; at the inboard end a minis' block of 7 x 4 - the 21 minis, the laptop's USB-C (D-777) and F30's MAXI lying across five slots; under the relays the four blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776)",
  "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair in a DRBM-3A flange whose M8 and M10 studs take the 2 AWG feed and the ground (D-765), on a bracket inboard of the box at the end of a short sealed pigtail from the box's inboard end (D-768). The FRB comes out by unplugging that one plug and undoing the studs' two cable nuts. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)",
- "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 213 x 79 x 35 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-769, D-771, D-773, D-775). Its wires leave through one flat sealed grommet in the forward wall by the inboard corner (D-776), on a pigtail that turns inboard along the box to the DRB plug and the two power studs on a bracket about 200 mm inboard of it (D-768), the pigtail's length confirm with the dash. The space in the dash is the dash's to make round it (D-767); nothing measured (R11). The sun on the dash top is its heat case (D-720, Y128: 85 C)",
+ "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 184 x 79 x 35 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778). Its wires leave through one flat sealed grommet in the forward wall by the inboard corner (D-776), on a pigtail that turns inboard along the box to the DRB plug and the two power studs on a bracket about 200 mm inboard of it (D-768), the pigtail's length confirm with the dash. The space in the dash is the dash's to make round it (D-767); nothing measured (R11). The sun on the dash top is its heat case (D-720, Y128: 85 C)",
  "items": [
   {
    "id": "FACE-LABELS",
@@ -42,13 +42,13 @@
    "name": "the face's codes and ratings, filled white (D-767)",
    "glb": "boxes/parts/FRB-FACE-LABELS.glb",
    "place": [
-    -1.4,
-    -6.66,
+    -0.83,
+    -6.68,
     12.38
    ],
    "size_mm": [
-    174.28,
-    56.41,
+    173.13,
+    56.47,
     0.4
    ],
    "top": 12.78,
@@ -56,29 +56,7 @@
    "source": "fuses, relays (box FRB)",
    "why": "",
    "on": "beside",
-   "bytes": 906888
-  },
-  {
-   "id": "J7",
-   "ref": "boxes FRB",
-   "name": "J7 - the laptop's USB-C, GCT USB4115-03-C on the board (D-777)",
-   "glb": "boxes/parts/FRB-J7.glb",
-   "place": [
-    -84.97,
-    27.5,
-    1.6
-   ],
-   "size_mm": [
-    3.16,
-    8.94,
-    9.3
-   ],
-   "top": 10.9,
-   "what": "the service socket, its mouth up under the face's circle",
-   "source": "00-CAR SP-8345 (8.94 x 3.16, 9.30 tall)",
-   "why": "",
-   "on": "plate",
-   "bytes": 8724
+   "bytes": 906916
   },
   {
    "id": "F1-HOLDER",
@@ -86,7 +64,7 @@
    "name": "F1's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F1-HOLDER.glb",
    "place": [
-    -36.97,
+    -84.97,
     27.5,
     1.6
    ],
@@ -108,7 +86,7 @@
    "name": "F1 10 A - HEAD-UNIT",
    "glb": "boxes/parts/FRB-F1.glb",
    "place": [
-    -36.97,
+    -84.97,
     27.5,
     8.97
    ],
@@ -125,57 +103,13 @@
    "bytes": 1828
   },
   {
-   "id": "F30-HOLDER",
-   "ref": "boxes FRB",
-   "name": "F30's holder - Keystone 3555-2",
-   "glb": "boxes/parts/FRB-F30-HOLDER.glb",
-   "place": [
-    -60.97,
-    27.5,
-    1.6
-   ],
-   "size_mm": [
-    35.8,
-    11.0,
-    11.3
-   ],
-   "top": 12.9,
-   "what": "the fuse's PCB holder",
-   "source": "00-CAR SP-8323 to SP-8325",
-   "why": "",
-   "on": "plate",
-   "bytes": 1752
-  },
-  {
-   "id": "F30",
-   "ref": "boxes FRB",
-   "name": "F30 40 A - BLOCK-A-FEED",
-   "glb": "boxes/parts/FRB-F30.glb",
-   "place": [
-    -60.97,
-    27.5,
-    12.9
-   ],
-   "size_mm": [
-    29.2,
-    8.5,
-    26.0
-   ],
-   "top": 38.9,
-   "what": "the fuse, its top standing up out of it",
-   "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
-   "why": "",
-   "on": "F30-HOLDER",
-   "bytes": 1776
-  },
-  {
    "id": "F2-HOLDER",
    "ref": "boxes FRB",
    "name": "F2's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F2-HOLDER.glb",
    "place": [
-    -84.97,
-    9.9,
+    -76.97,
+    27.5,
     1.6
    ],
    "size_mm": [
@@ -188,7 +122,7 @@
    "source": "00-CAR SP-8323 to SP-8325",
    "why": "",
    "on": "plate",
-   "bytes": 45308
+   "bytes": 45336
   },
   {
    "id": "F2",
@@ -196,8 +130,8 @@
    "name": "F2 2 A - DIAG",
    "glb": "boxes/parts/FRB-F2.glb",
    "place": [
-    -84.97,
-    9.9,
+    -76.97,
+    27.5,
     8.97
    ],
    "size_mm": [
@@ -218,8 +152,8 @@
    "name": "F3's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F3-HOLDER.glb",
    "place": [
-    -76.97,
-    9.9,
+    -68.97,
+    27.5,
     1.6
    ],
    "size_mm": [
@@ -232,7 +166,7 @@
    "source": "00-CAR SP-8323 to SP-8325",
    "why": "",
    "on": "plate",
-   "bytes": 45308
+   "bytes": 45336
   },
   {
    "id": "F3",
@@ -240,8 +174,8 @@
    "name": "F3 5 A - SWITCH",
    "glb": "boxes/parts/FRB-F3.glb",
    "place": [
-    -76.97,
-    9.9,
+    -68.97,
+    27.5,
     8.97
    ],
    "size_mm": [
@@ -262,8 +196,8 @@
    "name": "F12's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F12-HOLDER.glb",
    "place": [
-    -68.97,
-    9.9,
+    -60.97,
+    27.5,
     1.6
    ],
    "size_mm": [
@@ -276,7 +210,7 @@
    "source": "00-CAR SP-8323 to SP-8325",
    "why": "",
    "on": "plate",
-   "bytes": 45312
+   "bytes": 45340
   },
   {
    "id": "F12",
@@ -284,8 +218,8 @@
    "name": "F12 5 A - INTERIOR",
    "glb": "boxes/parts/FRB-F12.glb",
    "place": [
-    -68.97,
-    9.9,
+    -60.97,
+    27.5,
     8.97
    ],
    "size_mm": [
@@ -306,8 +240,8 @@
    "name": "F13's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F13-HOLDER.glb",
    "place": [
-    -60.97,
-    9.9,
+    -52.97,
+    27.5,
     1.6
    ],
    "size_mm": [
@@ -320,7 +254,7 @@
    "source": "00-CAR SP-8323 to SP-8325",
    "why": "",
    "on": "plate",
-   "bytes": 45312
+   "bytes": 45340
   },
   {
    "id": "F19-HOLDER",
@@ -328,8 +262,8 @@
    "name": "F19's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F19-HOLDER.glb",
    "place": [
-    -52.97,
-    9.9,
+    -44.97,
+    27.5,
     1.6
    ],
    "size_mm": [
@@ -342,7 +276,7 @@
    "source": "00-CAR SP-8323 to SP-8325",
    "why": "",
    "on": "plate",
-   "bytes": 45312
+   "bytes": 45340
   },
   {
    "id": "F19",
@@ -350,8 +284,8 @@
    "name": "F19 3 A - COURTESY",
    "glb": "boxes/parts/FRB-F19.glb",
    "place": [
-    -52.97,
-    9.9,
+    -44.97,
+    27.5,
     8.97
    ],
    "size_mm": [
@@ -372,8 +306,8 @@
    "name": "F22's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F22-HOLDER.glb",
    "place": [
-    -44.97,
-    9.9,
+    -36.97,
+    27.5,
     1.6
    ],
    "size_mm": [
@@ -386,7 +320,7 @@
    "source": "00-CAR SP-8323 to SP-8325",
    "why": "",
    "on": "plate",
-   "bytes": 45312
+   "bytes": 45340
   },
   {
    "id": "F22",
@@ -394,8 +328,8 @@
    "name": "F22 3 A - CU-CONST",
    "glb": "boxes/parts/FRB-F22.glb",
    "place": [
-    -44.97,
-    9.9,
+    -36.97,
+    27.5,
     8.97
    ],
    "size_mm": [
@@ -416,7 +350,7 @@
    "name": "F23's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F23-HOLDER.glb",
    "place": [
-    -36.97,
+    -84.97,
     9.9,
     1.6
    ],
@@ -438,7 +372,7 @@
    "name": "F23 3 A - WAKE",
    "glb": "boxes/parts/FRB-F23.glb",
    "place": [
-    -36.97,
+    -84.97,
     9.9,
     8.97
    ],
@@ -460,8 +394,8 @@
    "name": "F43's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F43-HOLDER.glb",
    "place": [
-    -84.97,
-    -7.7,
+    -76.97,
+    9.9,
     1.6
    ],
    "size_mm": [
@@ -474,7 +408,7 @@
    "source": "00-CAR SP-8323 to SP-8325",
    "why": "",
    "on": "plate",
-   "bytes": 45340
+   "bytes": 45312
   },
   {
    "id": "F43",
@@ -482,8 +416,8 @@
    "name": "F43 10 A - BRAKE",
    "glb": "boxes/parts/FRB-F43.glb",
    "place": [
-    -84.97,
-    -7.7,
+    -76.97,
+    9.9,
     8.97
    ],
    "size_mm": [
@@ -504,8 +438,8 @@
    "name": "F44's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F44-HOLDER.glb",
    "place": [
-    -76.97,
-    -7.7,
+    -68.97,
+    9.9,
     1.6
    ],
    "size_mm": [
@@ -518,7 +452,7 @@
    "source": "00-CAR SP-8323 to SP-8325",
    "why": "",
    "on": "plate",
-   "bytes": 45340
+   "bytes": 45312
   },
   {
    "id": "F44",
@@ -526,8 +460,8 @@
    "name": "F44 5 A - ECU-CONST",
    "glb": "boxes/parts/FRB-F44.glb",
    "place": [
-    -76.97,
-    -7.7,
+    -68.97,
+    9.9,
     8.97
    ],
    "size_mm": [
@@ -548,8 +482,8 @@
    "name": "F45's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F45-HOLDER.glb",
    "place": [
-    -68.97,
-    -7.7,
+    -60.97,
+    9.9,
     1.6
    ],
    "size_mm": [
@@ -562,7 +496,7 @@
    "source": "00-CAR SP-8323 to SP-8325",
    "why": "",
    "on": "plate",
-   "bytes": 45340
+   "bytes": 45312
   },
   {
    "id": "F45",
@@ -570,8 +504,8 @@
    "name": "F45 10 A - HORN",
    "glb": "boxes/parts/FRB-F45.glb",
    "place": [
-    -68.97,
-    -7.7,
+    -60.97,
+    9.9,
     8.97
    ],
    "size_mm": [
@@ -592,8 +526,8 @@
    "name": "F24's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F24-HOLDER.glb",
    "place": [
-    -60.97,
-    -7.7,
+    -52.97,
+    9.9,
     1.6
    ],
    "size_mm": [
@@ -606,7 +540,7 @@
    "source": "00-CAR SP-8323 to SP-8325",
    "why": "",
    "on": "plate",
-   "bytes": 45340
+   "bytes": 45312
   },
   {
    "id": "F24",
@@ -614,8 +548,8 @@
    "name": "F24 3 A - LIGHT-SW",
    "glb": "boxes/parts/FRB-F24.glb",
    "place": [
-    -60.97,
-    -7.7,
+    -52.97,
+    9.9,
     8.97
    ],
    "size_mm": [
@@ -636,8 +570,8 @@
    "name": "F15's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F15-HOLDER.glb",
    "place": [
-    -52.97,
-    -7.7,
+    -44.97,
+    9.9,
     1.6
    ],
    "size_mm": [
@@ -650,7 +584,7 @@
    "source": "00-CAR SP-8323 to SP-8325",
    "why": "",
    "on": "plate",
-   "bytes": 45340
+   "bytes": 45312
   },
   {
    "id": "F15",
@@ -658,8 +592,8 @@
    "name": "F15 7.5 A - ALT-EXCITE",
    "glb": "boxes/parts/FRB-F15.glb",
    "place": [
-    -52.97,
-    -7.7,
+    -44.97,
+    9.9,
     8.97
    ],
    "size_mm": [
@@ -680,8 +614,8 @@
    "name": "F16's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F16-HOLDER.glb",
    "place": [
-    -44.97,
-    -7.7,
+    -36.97,
+    9.9,
     1.6
    ],
    "size_mm": [
@@ -694,7 +628,7 @@
    "source": "00-CAR SP-8323 to SP-8325",
    "why": "",
    "on": "plate",
-   "bytes": 45340
+   "bytes": 45312
   },
   {
    "id": "F16",
@@ -702,8 +636,8 @@
    "name": "F16 5 A - DISPLAY",
    "glb": "boxes/parts/FRB-F16.glb",
    "place": [
-    -44.97,
-    -7.7,
+    -36.97,
+    9.9,
     8.97
    ],
    "size_mm": [
@@ -724,7 +658,7 @@
    "name": "F42's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F42-HOLDER.glb",
    "place": [
-    -36.97,
+    -84.97,
     -7.7,
     1.6
    ],
@@ -746,7 +680,7 @@
    "name": "F42 7.5 A - AC-CLUTCH",
    "glb": "boxes/parts/FRB-F42.glb",
    "place": [
-    -36.97,
+    -84.97,
     -7.7,
     8.97
    ],
@@ -768,8 +702,8 @@
    "name": "F46's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F46-HOLDER.glb",
    "place": [
-    -84.97,
-    -25.3,
+    -76.97,
+    -7.7,
     1.6
    ],
    "size_mm": [
@@ -790,8 +724,8 @@
    "name": "F46 7.5 A - REVERSE",
    "glb": "boxes/parts/FRB-F46.glb",
    "place": [
-    -84.97,
-    -25.3,
+    -76.97,
+    -7.7,
     8.97
    ],
    "size_mm": [
@@ -812,8 +746,8 @@
    "name": "F33's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F33-HOLDER.glb",
    "place": [
-    -76.97,
-    -25.3,
+    -68.97,
+    -7.7,
     1.6
    ],
    "size_mm": [
@@ -834,8 +768,8 @@
    "name": "F33 10 A - RELEASE",
    "glb": "boxes/parts/FRB-F33.glb",
    "place": [
-    -76.97,
-    -25.3,
+    -68.97,
+    -7.7,
     8.97
    ],
    "size_mm": [
@@ -856,8 +790,8 @@
    "name": "F47's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F47-HOLDER.glb",
    "place": [
-    -68.97,
-    -25.3,
+    -60.97,
+    -7.7,
     1.6
    ],
    "size_mm": [
@@ -878,8 +812,8 @@
    "name": "F47 5 A - USB",
    "glb": "boxes/parts/FRB-F47.glb",
    "place": [
-    -68.97,
-    -25.3,
+    -60.97,
+    -7.7,
     8.97
    ],
    "size_mm": [
@@ -900,8 +834,8 @@
    "name": "F37's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F37-HOLDER.glb",
    "place": [
-    -60.97,
-    -25.3,
+    -52.97,
+    -7.7,
     1.6
    ],
    "size_mm": [
@@ -922,8 +856,8 @@
    "name": "F37 5 A - POPUP-CMD",
    "glb": "boxes/parts/FRB-F37.glb",
    "place": [
-    -60.97,
-    -25.3,
+    -52.97,
+    -7.7,
     8.97
    ],
    "size_mm": [
@@ -944,8 +878,8 @@
    "name": "F48's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F48-HOLDER.glb",
    "place": [
-    -52.97,
-    -25.3,
+    -44.97,
+    -7.7,
     1.6
    ],
    "size_mm": [
@@ -966,8 +900,8 @@
    "name": "F48 10 A - COMFORT-1",
    "glb": "boxes/parts/FRB-F48.glb",
    "place": [
-    -52.97,
-    -25.3,
+    -44.97,
+    -7.7,
     8.97
    ],
    "size_mm": [
@@ -988,8 +922,8 @@
    "name": "F49's holder - Keystone 3568",
    "glb": "boxes/parts/FRB-F49-HOLDER.glb",
    "place": [
-    -44.97,
-    -25.3,
+    -36.97,
+    -7.7,
     1.6
    ],
    "size_mm": [
@@ -1010,8 +944,8 @@
    "name": "F49 10 A - COMFORT-2",
    "glb": "boxes/parts/FRB-F49.glb",
    "place": [
-    -44.97,
-    -25.3,
+    -36.97,
+    -7.7,
     8.97
    ],
    "size_mm": [
@@ -1025,6 +959,72 @@
    "why": "",
    "on": "F49-HOLDER",
    "bytes": 1832
+  },
+  {
+   "id": "F30-HOLDER",
+   "ref": "boxes FRB",
+   "name": "F30's holder - Keystone 3555-2",
+   "glb": "boxes/parts/FRB-F30-HOLDER.glb",
+   "place": [
+    -68.97,
+    -25.3,
+    1.6
+   ],
+   "size_mm": [
+    35.8,
+    11.0,
+    11.3
+   ],
+   "top": 12.9,
+   "what": "the fuse's PCB holder",
+   "source": "00-CAR SP-8323 to SP-8325",
+   "why": "",
+   "on": "plate",
+   "bytes": 1752
+  },
+  {
+   "id": "F30",
+   "ref": "boxes FRB",
+   "name": "F30 40 A - BLOCK-A-FEED",
+   "glb": "boxes/parts/FRB-F30.glb",
+   "place": [
+    -68.97,
+    -25.3,
+    12.9
+   ],
+   "size_mm": [
+    29.2,
+    8.5,
+    26.0
+   ],
+   "top": 38.9,
+   "what": "the fuse, its top standing up out of it",
+   "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+   "why": "",
+   "on": "F30-HOLDER",
+   "bytes": 1776
+  },
+  {
+   "id": "J7",
+   "ref": "boxes FRB",
+   "name": "J7 - the laptop's USB-C, GCT USB4115-03-C on the board (D-777)",
+   "glb": "boxes/parts/FRB-J7.glb",
+   "place": [
+    -40.97,
+    -25.3,
+    1.6
+   ],
+   "size_mm": [
+    8.94,
+    3.16,
+    9.3
+   ],
+   "top": 10.9,
+   "what": "the service socket, its mouth up under the face's circle",
+   "source": "00-CAR SP-8345 (8.94 x 3.16, 9.30 tall)",
+   "why": "",
+   "on": "plate",
+   "bytes": 8728
   },
   {
    "id": "K1-SOCKET",
@@ -2134,7 +2134,7 @@
  "drawn": {
   "script": "frb_box",
   "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.step",
-  "built": "2026-10-20T21:08:27-06:00"
+  "built": "2026-10-20T21:59:20-06:00"
  },
  "notes": [
   "the box 184 x 79 x 35 mm, the relays 28.7 mm proud of the face; the plug's bracket 200 mm inboard (Y129, D-768)"
