@@ -1,0 +1,4537 @@
+{
+ "generator": "tools/frb_board_pcb.py",
+ "board": [
+  177.665,
+  73.0
+ ],
+ "holes": [
+  [
+   59.465,
+   29.150000000000002,
+   3.2
+  ],
+  [
+   124.965,
+   29.150000000000002,
+   3.2
+  ],
+  [
+   172.965,
+   29.150000000000002,
+   3.2
+  ],
+  [
+   88.0325,
+   63.985,
+   3.2
+  ]
+ ],
+ "parts": [
+  {
+   "ref": "C1",
+   "value": "2.2uF 50V film",
+   "fp": "Capacitor_SMD:C_1812_4532Metric",
+   "side": "B",
+   "x": 75.345,
+   "y": 20.795,
+   "rot": 0.0,
+   "box": [
+    72.3,
+    18.8,
+    78.39,
+    22.79
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_1812_4532Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "C10",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "side": "B",
+   "x": 92.545,
+   "y": 52.825,
+   "rot": 0.0,
+   "box": [
+    90.8,
+    51.8,
+    94.29,
+    53.85
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "C11",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "side": "B",
+   "x": 88.545,
+   "y": 52.825,
+   "rot": 0.0,
+   "box": [
+    86.8,
+    51.8,
+    90.29,
+    53.85
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "C12",
+   "value": "1uF",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "side": "B",
+   "x": 111.045,
+   "y": 46.325,
+   "rot": 0.0,
+   "box": [
+    109.3,
+    45.3,
+    112.79,
+    47.35
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "C2",
+   "value": "100nF 50V",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "side": "B",
+   "x": 35.045,
+   "y": 28.825,
+   "rot": 0.0,
+   "box": [
+    33.3,
+    27.8,
+    36.79,
+    29.85
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "C3",
+   "value": "10uF 50V",
+   "fp": "Capacitor_SMD:C_1206_3216Metric",
+   "side": "B",
+   "x": 86.145,
+   "y": 14.995,
+   "rot": 0.0,
+   "box": [
+    83.8,
+    13.8,
+    88.49,
+    16.19
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "C4",
+   "value": "22uF 10V",
+   "fp": "Capacitor_SMD:C_1206_3216Metric",
+   "side": "B",
+   "x": 107.995,
+   "y": 41.645,
+   "rot": 90.0,
+   "box": [
+    106.8,
+    39.3,
+    109.19,
+    43.99
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "C5",
+   "value": "10uF 10V",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "side": "B",
+   "x": 92.045,
+   "y": 55.325,
+   "rot": 0.0,
+   "box": [
+    90.3,
+    54.3,
+    93.79,
+    56.35
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "C6",
+   "value": "10uF 10V",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "side": "B",
+   "x": 88.045,
+   "y": 55.325,
+   "rot": 0.0,
+   "box": [
+    86.3,
+    54.3,
+    89.79,
+    56.35
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "C7",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "side": "B",
+   "x": 95.825,
+   "y": 54.545,
+   "rot": 90.0,
+   "box": [
+    94.8,
+    52.8,
+    96.85,
+    56.29
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "C8",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "side": "B",
+   "x": 92.045,
+   "y": 57.825,
+   "rot": 0.0,
+   "box": [
+    90.3,
+    56.8,
+    93.79,
+    58.85
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "C9",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "side": "B",
+   "x": 88.045,
+   "y": 57.825,
+   "rot": 0.0,
+   "box": [
+    86.3,
+    56.8,
+    89.79,
+    58.85
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "D1",
+   "value": "5.0SMDJ20A",
+   "fp": "Diode_SMD:D_SMC",
+   "side": "B",
+   "x": 70.99,
+   "y": 54.485,
+   "rot": 0.0,
+   "box": [
+    66.045,
+    51.09,
+    75.935,
+    57.88
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Diode_SMD.3dshapes/D_SMC.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "D10",
+   "value": "SMAJ24A",
+   "fp": "Diode_SMD:D_SMA",
+   "side": "B",
+   "x": 85.595,
+   "y": 20.345,
+   "rot": 90.0,
+   "box": [
+    83.8,
+    16.8,
+    87.39,
+    23.89
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Diode_SMD.3dshapes/D_SMA.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "D2",
+   "value": "1N5819HW",
+   "fp": "Diode_SMD:D_SOD-123",
+   "side": "B",
+   "x": 160.995,
+   "y": 12.695,
+   "rot": 90.0,
+   "box": [
+    159.8,
+    10.3,
+    162.19,
+    15.09
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "D3",
+   "value": "1N5819HW",
+   "fp": "Diode_SMD:D_SOD-123",
+   "side": "B",
+   "x": 157.995,
+   "y": 13.195,
+   "rot": 90.0,
+   "box": [
+    156.8,
+    10.8,
+    159.19,
+    15.59
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "D4",
+   "value": "1N5819HW",
+   "fp": "Diode_SMD:D_SOD-123",
+   "side": "B",
+   "x": 119.995,
+   "y": 21.195,
+   "rot": 90.0,
+   "box": [
+    118.8,
+    18.8,
+    121.19,
+    23.59
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "D5",
+   "value": "1N5819HW",
+   "fp": "Diode_SMD:D_SOD-123",
+   "side": "B",
+   "x": 92.695,
+   "y": 22.495,
+   "rot": 0.0,
+   "box": [
+    90.3,
+    21.3,
+    95.09,
+    23.69
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "D6",
+   "value": "1N5819HW",
+   "fp": "Diode_SMD:D_SOD-123",
+   "side": "B",
+   "x": 90.195,
+   "y": 19.495,
+   "rot": 0.0,
+   "box": [
+    87.8,
+    18.3,
+    92.59,
+    20.69
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "D7",
+   "value": "1N5819HW",
+   "fp": "Diode_SMD:D_SOD-123",
+   "side": "B",
+   "x": 92.195,
+   "y": 16.495,
+   "rot": 0.0,
+   "box": [
+    89.8,
+    15.3,
+    94.59,
+    17.69
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "D8",
+   "value": "1N5819HW",
+   "fp": "Diode_SMD:D_SOD-123",
+   "side": "B",
+   "x": 102.495,
+   "y": 22.195,
+   "rot": 90.0,
+   "box": [
+    101.3,
+    19.8,
+    103.69,
+    24.59
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "D9",
+   "value": "1N4148W",
+   "fp": "Diode_SMD:D_SOD-123",
+   "side": "B",
+   "x": 59.195,
+   "y": 23.995,
+   "rot": 0.0,
+   "box": [
+    56.8,
+    22.8,
+    61.59,
+    25.19
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F1",
+   "value": "F1 10 A - HEAD-UNIT",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 53.565,
+   "y": 4.04,
+   "rot": -90.0,
+   "box": [
+    48.2,
+    0.705,
+    55.53,
+    17.295
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F12",
+   "value": "F12 5 A - INTERIOR",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 21.565,
+   "y": 4.04,
+   "rot": -90.0,
+   "box": [
+    16.2,
+    0.705,
+    23.53,
+    17.295
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F13",
+   "value": "F13 no fuse this build - MOD",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 29.565,
+   "y": 4.04,
+   "rot": -90.0,
+   "box": [
+    24.2,
+    0.705,
+    31.53,
+    17.295
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F15",
+   "value": "F15 7.5 A - ALT-EXCITE",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 21.565,
+   "y": 39.24,
+   "rot": -90.0,
+   "box": [
+    16.2,
+    35.905,
+    23.53,
+    52.495
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F16",
+   "value": "F16 5 A - DISPLAY",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 29.565,
+   "y": 39.24,
+   "rot": -90.0,
+   "box": [
+    24.2,
+    35.905,
+    31.53,
+    52.495
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F17",
+   "value": "F17 30 A - START-RLY",
+   "fp": "frb-board:Fuseholder_Blade_ATO_Keystone_3557-2",
+   "side": "F",
+   "x": 145.215,
+   "y": 63.3,
+   "rot": 180.0,
+   "box": [
+    135.02,
+    59.605,
+    155.41,
+    66.995
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "F19",
+   "value": "F19 3 A - COURTESY",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 5.565,
+   "y": 4.04,
+   "rot": -90.0,
+   "box": [
+    0.2,
+    0.705,
+    7.53,
+    17.295
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F2",
+   "value": "F2 2 A - DIAG",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 37.565,
+   "y": 4.04,
+   "rot": -90.0,
+   "box": [
+    32.2,
+    0.705,
+    39.53,
+    17.295
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F22",
+   "value": "F22 3 A - CU-CONST",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 13.565,
+   "y": 4.04,
+   "rot": -90.0,
+   "box": [
+    8.2,
+    0.705,
+    15.53,
+    17.295
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F23",
+   "value": "F23 3 A - WAKE",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 5.565,
+   "y": 21.64,
+   "rot": -90.0,
+   "box": [
+    0.2,
+    18.305,
+    7.53,
+    34.895
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F24",
+   "value": "F24 3 A - LIGHT-SW",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 37.565,
+   "y": 21.64,
+   "rot": -90.0,
+   "box": [
+    32.2,
+    18.305,
+    39.53,
+    34.895
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F3",
+   "value": "F3 5 A - SWITCH",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 29.565,
+   "y": 21.64,
+   "rot": -90.0,
+   "box": [
+    24.2,
+    18.305,
+    31.53,
+    34.895
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F30",
+   "value": "F30 40 A - BLOCK-A-FEED",
+   "fp": "Fuse:Fuseholder_Keystone_3555-2",
+   "side": "F",
+   "x": 34.615,
+   "y": 61.8,
+   "rot": 180.0,
+   "box": [
+    1.67,
+    58.505,
+    38.06,
+    65.095
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Keystone_3555-2.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F33",
+   "value": "F33 10 A - RELEASE",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 45.565,
+   "y": 21.64,
+   "rot": -90.0,
+   "box": [
+    40.2,
+    18.305,
+    47.53,
+    34.895
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F37",
+   "value": "F37 5 A - POPUP-CMD",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 37.565,
+   "y": 39.24,
+   "rot": -90.0,
+   "box": [
+    32.2,
+    35.905,
+    39.53,
+    52.495
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F39",
+   "value": "F39 20 A - WIN-D",
+   "fp": "frb-board:Fuseholder_Blade_ATO_Keystone_3557-2",
+   "side": "F",
+   "x": 123.715,
+   "y": 63.3,
+   "rot": 180.0,
+   "box": [
+    113.52,
+    59.605,
+    133.91,
+    66.995
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "F40",
+   "value": "F40 20 A - WIN-P",
+   "fp": "frb-board:Fuseholder_Blade_ATO_Keystone_3557-2",
+   "side": "F",
+   "x": 166.715,
+   "y": 63.3,
+   "rot": 180.0,
+   "box": [
+    156.52,
+    59.605,
+    176.91,
+    66.995
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "F41",
+   "value": "F41 25 A - COMFORT",
+   "fp": "frb-board:Fuseholder_Blade_ATO_Keystone_3557-2",
+   "side": "F",
+   "x": 102.215,
+   "y": 63.3,
+   "rot": 180.0,
+   "box": [
+    92.02,
+    59.605,
+    112.41,
+    66.995
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "F42",
+   "value": "F42 7.5 A - AC-CLUTCH",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 5.565,
+   "y": 39.24,
+   "rot": -90.0,
+   "box": [
+    0.2,
+    35.905,
+    7.53,
+    52.495
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F43",
+   "value": "F43 10 A - BRAKE",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 13.565,
+   "y": 21.64,
+   "rot": -90.0,
+   "box": [
+    8.2,
+    18.305,
+    15.53,
+    34.895
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F44",
+   "value": "F44 5 A - ECU-CONST",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 21.565,
+   "y": 21.64,
+   "rot": -90.0,
+   "box": [
+    16.2,
+    18.305,
+    23.53,
+    34.895
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F45",
+   "value": "F45 10 A - HORN",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 45.565,
+   "y": 4.04,
+   "rot": -90.0,
+   "box": [
+    40.2,
+    0.705,
+    47.53,
+    17.295
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F46",
+   "value": "F46 7.5 A - REVERSE",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 13.565,
+   "y": 39.24,
+   "rot": -90.0,
+   "box": [
+    8.2,
+    35.905,
+    15.53,
+    52.495
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F47",
+   "value": "F47 5 A - USB",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 53.565,
+   "y": 21.64,
+   "rot": -90.0,
+   "box": [
+    48.2,
+    18.305,
+    55.53,
+    34.895
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F48",
+   "value": "F48 10 A - COMFORT-1",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 45.565,
+   "y": 39.24,
+   "rot": -90.0,
+   "box": [
+    40.2,
+    35.905,
+    47.53,
+    52.495
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F49",
+   "value": "F49 10 A - COMFORT-2",
+   "fp": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+   "side": "F",
+   "x": 53.565,
+   "y": 39.24,
+   "rot": -90.0,
+   "box": [
+    48.2,
+    35.905,
+    55.53,
+    52.495
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F61",
+   "value": "0.5A",
+   "fp": "Fuse:Fuse_1812_4532Metric",
+   "side": "B",
+   "x": 124.795,
+   "y": 35.795,
+   "rot": 90.0,
+   "box": [
+    122.8,
+    32.8,
+    126.79,
+    38.79
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuse_1812_4532Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F62",
+   "value": "0.5A",
+   "fp": "Fuse:Fuse_1812_4532Metric",
+   "side": "B",
+   "x": 121.795,
+   "y": 41.295,
+   "rot": 0.0,
+   "box": [
+    118.8,
+    39.3,
+    124.79,
+    43.29
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuse_1812_4532Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "F63",
+   "value": "0.5A",
+   "fp": "Fuse:Fuse_1812_4532Metric",
+   "side": "B",
+   "x": 111.795,
+   "y": 41.795,
+   "rot": 90.0,
+   "box": [
+    109.8,
+    38.8,
+    113.79,
+    44.79
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Fuse.3dshapes/Fuse_1812_4532Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "H1",
+   "value": "MountingHole_3.2mm_M3",
+   "fp": "MountingHole_3.2mm_M3",
+   "side": "F",
+   "x": 59.465,
+   "y": 29.15,
+   "rot": 0.0,
+   "box": [
+    55.973,
+    25.652,
+    62.96,
+    32.648
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "H2",
+   "value": "MountingHole_3.2mm_M3",
+   "fp": "MountingHole_3.2mm_M3",
+   "side": "F",
+   "x": 124.965,
+   "y": 29.15,
+   "rot": 0.0,
+   "box": [
+    121.473,
+    25.652,
+    128.46,
+    32.648
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "H3",
+   "value": "MountingHole_3.2mm_M3",
+   "fp": "MountingHole_3.2mm_M3",
+   "side": "F",
+   "x": 172.965,
+   "y": 29.15,
+   "rot": 0.0,
+   "box": [
+    169.473,
+    25.652,
+    176.46,
+    32.648
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "H4",
+   "value": "MountingHole_3.2mm_M3",
+   "fp": "MountingHole_3.2mm_M3",
+   "side": "F",
+   "x": 88.0325,
+   "y": 63.985,
+   "rot": 0.0,
+   "box": [
+    84.54,
+    60.487,
+    91.527,
+    67.483
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "J1",
+   "value": "DP-FRB J1 - the DRB's size-16 leads, 14-20 AWG",
+   "fp": "frb-board:DRB_LapPads_Size16",
+   "side": "B",
+   "x": 0.0,
+   "y": 0.0,
+   "rot": 180.0,
+   "box": [
+    -0.55,
+    -0.55,
+    170.965,
+    58.525
+   ],
+   "models": [],
+   "pads": [
+    {
+     "n": "10",
+     "x": 165.17,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "11",
+     "x": 162.17,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "12",
+     "x": 133.715,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "13",
+     "x": 68.215,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "14",
+     "x": 138.215,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "15",
+     "x": 85.715,
+     "y": 3.125,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "16",
+     "x": 85.715,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "17",
+     "x": 159.17,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "18",
+     "x": 76.715,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "19",
+     "x": 152.715,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "20",
+     "x": 149.715,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "21",
+     "x": 146.715,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "22",
+     "x": 143.715,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "23",
+     "x": 94.215,
+     "y": 3.125,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "24",
+     "x": 111.715,
+     "y": 3.125,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "25",
+     "x": 103.215,
+     "y": 56.275,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "26",
+     "x": 120.715,
+     "y": 56.275,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "27",
+     "x": 155.715,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "28",
+     "x": 168.17,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "29",
+     "x": 135.215,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "30",
+     "x": 129.215,
+     "y": 3.125,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "31",
+     "x": 59.215,
+     "y": 3.125,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "32",
+     "x": 132.215,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "33",
+     "x": 120.17,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "34",
+     "x": 117.17,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "35",
+     "x": 99.865,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "36",
+     "x": 96.865,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "37",
+     "x": 93.865,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "38",
+     "x": 82.715,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "39",
+     "x": 81.215,
+     "y": 17.85,
+     "w": 4.5,
+     "h": 2.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "40",
+     "x": 27.865,
+     "y": 35.4,
+     "w": 4.5,
+     "h": 2.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "41",
+     "x": 35.865,
+     "y": 35.4,
+     "w": 4.5,
+     "h": 2.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "42",
+     "x": 19.865,
+     "y": 17.8,
+     "w": 4.5,
+     "h": 2.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "44",
+     "x": 27.865,
+     "y": 17.8,
+     "w": 4.5,
+     "h": 2.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "45",
+     "x": 22.562,
+     "y": 54.675,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "46",
+     "x": 27.865,
+     "y": 54.675,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "47",
+     "x": 3.865,
+     "y": 17.8,
+     "w": 4.5,
+     "h": 2.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "50",
+     "x": 11.865,
+     "y": 17.8,
+     "w": 4.5,
+     "h": 2.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "51",
+     "x": 3.865,
+     "y": 54.675,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "52",
+     "x": 11.865,
+     "y": 35.4,
+     "w": 4.5,
+     "h": 2.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "53",
+     "x": 19.865,
+     "y": 35.4,
+     "w": 4.5,
+     "h": 2.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "56",
+     "x": 11.865,
+     "y": 54.675,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "57",
+     "x": 51.865,
+     "y": 35.4,
+     "w": 4.5,
+     "h": 2.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "58",
+     "x": 151.215,
+     "y": 17.85,
+     "w": 4.5,
+     "h": 2.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "59",
+     "x": 151.215,
+     "y": 3.125,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "61",
+     "x": 168.715,
+     "y": 17.85,
+     "w": 4.5,
+     "h": 2.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "62",
+     "x": 168.715,
+     "y": 3.125,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "63",
+     "x": 98.715,
+     "y": 17.85,
+     "w": 4.5,
+     "h": 2.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "64",
+     "x": 116.215,
+     "y": 17.85,
+     "w": 4.5,
+     "h": 2.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "65",
+     "x": 133.715,
+     "y": 17.85,
+     "w": 4.5,
+     "h": 2.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "66",
+     "x": 88.715,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "67",
+     "x": 79.715,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "68",
+     "x": 73.715,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "69",
+     "x": 65.215,
+     "y": 31.8,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "70",
+     "x": 168.17,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "71",
+     "x": 165.17,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "72",
+     "x": 162.17,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "73",
+     "x": 159.17,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "74",
+     "x": 156.17,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "75",
+     "x": 153.17,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "76",
+     "x": 150.17,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "77",
+     "x": 147.17,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "78",
+     "x": 144.17,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "79",
+     "x": 141.17,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "80",
+     "x": 138.17,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "81",
+     "x": 130.715,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "82",
+     "x": 120.17,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "83",
+     "x": 117.17,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "84",
+     "x": 99.865,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "85",
+     "x": 96.865,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "86",
+     "x": 93.865,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "87",
+     "x": 90.865,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "88",
+     "x": 87.865,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "89",
+     "x": 84.865,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "90",
+     "x": 81.865,
+     "y": 26.5,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    }
+   ]
+  },
+  {
+   "ref": "J2",
+   "value": "DP-FRB J2 - the DRB's size-12 leads, 12-14 AWG",
+   "fp": "frb-board:DRB_LapPads_Size12",
+   "side": "B",
+   "x": 0.0,
+   "y": 0.0,
+   "rot": 180.0,
+   "box": [
+    -0.55,
+    -0.55,
+    176.465,
+    58.975
+   ],
+   "models": [],
+   "pads": [
+    {
+     "n": "1",
+     "x": 13.865,
+     "y": 44.2,
+     "w": 5.4,
+     "h": 3.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "2",
+     "x": 47.865,
+     "y": 17.8,
+     "w": 5.4,
+     "h": 3.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "3",
+     "x": 83.75,
+     "y": 56.275,
+     "w": 3.0,
+     "h": 5.4,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "4",
+     "x": 81.215,
+     "y": 46.45,
+     "w": 5.4,
+     "h": 3.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "5",
+     "x": 98.715,
+     "y": 56.275,
+     "w": 3.0,
+     "h": 5.4,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "6",
+     "x": 116.215,
+     "y": 56.275,
+     "w": 3.0,
+     "h": 5.4,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "7",
+     "x": 151.215,
+     "y": 56.275,
+     "w": 3.0,
+     "h": 5.4,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "8",
+     "x": 168.715,
+     "y": 56.275,
+     "w": 3.0,
+     "h": 5.4,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "95",
+     "x": 63.715,
+     "y": 17.85,
+     "w": 5.4,
+     "h": 3.0,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "96",
+     "x": 43.865,
+     "y": 54.675,
+     "w": 3.0,
+     "h": 5.4,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "97",
+     "x": 51.865,
+     "y": 54.675,
+     "w": 3.0,
+     "h": 5.4,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "98",
+     "x": 174.965,
+     "y": 56.275,
+     "w": 3.0,
+     "h": 5.4,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "99",
+     "x": 164.515,
+     "y": 56.275,
+     "w": 3.0,
+     "h": 5.4,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "100",
+     "x": 160.315,
+     "y": 56.275,
+     "w": 3.0,
+     "h": 5.4,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "101",
+     "x": 41.415,
+     "y": 35.4,
+     "w": 5.4,
+     "h": 3.0,
+     "hole": 0.0,
+     "b": true
+    }
+   ]
+  },
+  {
+   "ref": "J3",
+   "value": "DP-FRB J3 - the DRB's size-8 leads, 8-10 AWG",
+   "fp": "frb-board:DRB_LapPads_Size8",
+   "side": "B",
+   "x": 0.0,
+   "y": 0.0,
+   "rot": 180.0,
+   "box": [
+    -0.55,
+    -0.55,
+    144.715,
+    59.525
+   ],
+   "models": [],
+   "pads": [
+    {
+     "n": "48",
+     "x": 142.465,
+     "y": 56.275,
+     "w": 4.5,
+     "h": 6.5,
+     "hole": 0.0,
+     "b": true
+    }
+   ]
+  },
+  {
+   "ref": "J4",
+   "value": "FEED - the pigtail's 2 AWG from the DRBM-3A's M8 stud",
+   "fp": "frb-board:REDCUBE_Wurth_7461097_M6",
+   "side": "B",
+   "x": 62.84,
+   "y": 63.985,
+   "rot": 180.0,
+   "box": [
+    56.685,
+    57.83,
+    68.995,
+    70.14
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "J5",
+   "value": "GND - the pigtail's 4 AWG from the DRBM-3A's M10 stud",
+   "fp": "frb-board:REDCUBE_Wurth_7461097_M6",
+   "side": "B",
+   "x": 76.14,
+   "y": 63.985,
+   "rot": 180.0,
+   "box": [
+    69.985,
+    57.83,
+    82.295,
+    70.14
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "J6",
+   "value": "DP-DIAG's lead - 1 CAN1 H, 2 CAN1 L, 3 +12 V, 4 GND",
+   "fp": "frb-board:LapPads_DIAG_1x04",
+   "side": "B",
+   "x": 72.345,
+   "y": 13.095,
+   "rot": 0.0,
+   "box": [
+    66.3,
+    10.3,
+    78.39,
+    15.89
+   ],
+   "models": [],
+   "pads": [
+    {
+     "n": "1",
+     "x": 67.845,
+     "y": 13.095,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "2",
+     "x": 70.845,
+     "y": 13.095,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "3",
+     "x": 73.845,
+     "y": 13.095,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "4",
+     "x": 76.845,
+     "y": 13.095,
+     "w": 2.0,
+     "h": 4.5,
+     "hole": 0.0,
+     "b": true
+    }
+   ]
+  },
+  {
+   "ref": "J7",
+   "value": "USB4115-03-C",
+   "fp": "Connector_USB:USB_C_Receptacle_GCT_USB4115-03-C",
+   "side": "F",
+   "x": 47.865,
+   "y": 61.8,
+   "rot": 0.0,
+   "box": [
+    42.85,
+    58.555,
+    52.88,
+    65.045
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4115-03-C.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "J8",
+   "value": "the links' board ends - 1 the always-hot bus's (three), 2 the feed's (two)",
+   "fp": "frb-board:Links_FRB",
+   "side": "B",
+   "x": 0.0,
+   "y": 0.0,
+   "rot": 180.0,
+   "box": [
+    -0.55,
+    -0.55,
+    165.715,
+    72.3
+   ],
+   "models": [],
+   "pads": [
+    {
+     "n": "1",
+     "x": 12.3,
+     "y": 68.8,
+     "w": 6.0,
+     "h": 6.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "1",
+     "x": 4.25,
+     "y": 9.0,
+     "w": 6.5,
+     "h": 3.8,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "1",
+     "x": 4.25,
+     "y": 26.6,
+     "w": 6.5,
+     "h": 3.8,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "2",
+     "x": 30.415,
+     "y": 68.8,
+     "w": 3.8,
+     "h": 6.5,
+     "hole": 0.0,
+     "b": true
+    },
+    {
+     "n": "2",
+     "x": 162.715,
+     "y": 69.55,
+     "w": 6.0,
+     "h": 5.5,
+     "hole": 0.0,
+     "b": true
+    }
+   ]
+  },
+  {
+   "ref": "K1",
+   "value": "K1 - POPUP-L (871-1C-C-D1-12VDC, P003)",
+   "fp": "frb-board:RelaySocket_Durakool_DZ82AB-5-PCB",
+   "side": "F",
+   "x": 151.215,
+   "y": 14.85,
+   "rot": 90.0,
+   "box": [
+    143.07,
+    4.035,
+    159.36,
+    25.665
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "K11",
+   "value": "K11 - HEAD-UNIT (871-1C-C-D1-12VDC, P003)",
+   "fp": "frb-board:RelaySocket_Durakool_DZ82AB-5-PCB",
+   "side": "F",
+   "x": 81.215,
+   "y": 14.85,
+   "rot": 90.0,
+   "box": [
+    73.07,
+    4.035,
+    89.36,
+    25.665
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "K12",
+   "value": "K12 - WASHER (871-1C-C-D1-12VDC, P003)",
+   "fp": "frb-board:RelaySocket_Durakool_DZ82AB-5-PCB",
+   "side": "F",
+   "x": 133.715,
+   "y": 14.85,
+   "rot": 90.0,
+   "box": [
+    125.57,
+    4.035,
+    141.86,
+    25.665
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "K13",
+   "value": "K13 - FUEL-PUMP (871-1C-C-D1-12VDC, P003)",
+   "fp": "frb-board:RelaySocket_Durakool_DZ82AB-5-PCB",
+   "side": "F",
+   "x": 81.215,
+   "y": 43.45,
+   "rot": 90.0,
+   "box": [
+    73.07,
+    32.635,
+    89.36,
+    54.265
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "K16",
+   "value": "K16 - COMFORT (871-1C-C-D1-12VDC, P003)",
+   "fp": "frb-board:RelaySocket_Durakool_DZ82AB-5-PCB",
+   "side": "F",
+   "x": 63.715,
+   "y": 43.45,
+   "rot": 90.0,
+   "box": [
+    55.57,
+    32.635,
+    71.86,
+    54.265
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "K17",
+   "value": "K17 - HORN (871-1C-C-D1-12VDC, P003)",
+   "fp": "frb-board:RelaySocket_Durakool_DZ82AB-5-PCB",
+   "side": "F",
+   "x": 63.715,
+   "y": 14.85,
+   "rot": 90.0,
+   "box": [
+    55.57,
+    4.035,
+    71.86,
+    25.665
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "K2",
+   "value": "K2 - POPUP-R (871-1C-C-D1-12VDC, P003)",
+   "fp": "frb-board:RelaySocket_Durakool_DZ82AB-5-PCB",
+   "side": "F",
+   "x": 168.715,
+   "y": 14.85,
+   "rot": 90.0,
+   "box": [
+    160.57,
+    4.035,
+    176.86,
+    25.665
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "K3",
+   "value": "K3 - HATCH-REL (871-1C-C-D1-12VDC, P003)",
+   "fp": "frb-board:RelaySocket_Durakool_DZ82AB-5-PCB",
+   "side": "F",
+   "x": 98.715,
+   "y": 14.85,
+   "rot": 90.0,
+   "box": [
+    90.57,
+    4.035,
+    106.86,
+    25.665
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "K4",
+   "value": "K4 - FUEL-REL (871-1C-C-D1-12VDC, P003)",
+   "fp": "frb-board:RelaySocket_Durakool_DZ82AB-5-PCB",
+   "side": "F",
+   "x": 116.215,
+   "y": 14.85,
+   "rot": 90.0,
+   "box": [
+    108.07,
+    4.035,
+    124.36,
+    25.665
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "K5",
+   "value": "K5 - WIN-D-UP (871-1C-C-D1-12VDC, P003)",
+   "fp": "frb-board:RelaySocket_Durakool_DZ82AB-5-PCB",
+   "side": "F",
+   "x": 98.715,
+   "y": 43.45,
+   "rot": 90.0,
+   "box": [
+    90.57,
+    32.635,
+    106.86,
+    54.265
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "K6",
+   "value": "K6 - WIN-D-DN (871-1C-C-D1-12VDC, P003)",
+   "fp": "frb-board:RelaySocket_Durakool_DZ82AB-5-PCB",
+   "side": "F",
+   "x": 116.215,
+   "y": 43.45,
+   "rot": 90.0,
+   "box": [
+    108.07,
+    32.635,
+    124.36,
+    54.265
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "K7",
+   "value": "K7 - WIN-P-UP (871-1C-C-D1-12VDC, P003)",
+   "fp": "frb-board:RelaySocket_Durakool_DZ82AB-5-PCB",
+   "side": "F",
+   "x": 151.215,
+   "y": 43.45,
+   "rot": 90.0,
+   "box": [
+    143.07,
+    32.635,
+    159.36,
+    54.265
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "K8",
+   "value": "K8 - WIN-P-DN (871-1C-C-D1-12VDC, P003)",
+   "fp": "frb-board:RelaySocket_Durakool_DZ82AB-5-PCB",
+   "side": "F",
+   "x": 168.715,
+   "y": 43.45,
+   "rot": 90.0,
+   "box": [
+    160.57,
+    32.635,
+    176.86,
+    54.265
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "K9",
+   "value": "K9 - START (871-1C-C-D1-12VDC, P003)",
+   "fp": "frb-board:RelaySocket_Durakool_DZ82AB-5-PCB",
+   "side": "F",
+   "x": 133.715,
+   "y": 43.45,
+   "rot": 90.0,
+   "box": [
+    125.57,
+    32.635,
+    141.86,
+    54.265
+   ],
+   "models": [],
+   "pads": []
+  },
+  {
+   "ref": "Q1",
+   "value": "SQ2361ES",
+   "fp": "Package_TO_SOT_SMD:SOT-23",
+   "side": "B",
+   "x": 155.775,
+   "y": 4.045,
+   "rot": 0.0,
+   "box": [
+    153.8,
+    2.3,
+    157.75,
+    5.79
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "Q2",
+   "value": "SQ2361ES",
+   "fp": "Package_TO_SOT_SMD:SOT-23",
+   "side": "B",
+   "x": 164.275,
+   "y": 4.045,
+   "rot": 0.0,
+   "box": [
+    162.3,
+    2.3,
+    166.25,
+    5.79
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "Q3",
+   "value": "MMBT3904",
+   "fp": "Package_TO_SOT_SMD:SOT-23",
+   "side": "B",
+   "x": 98.275,
+   "y": 46.545,
+   "rot": 0.0,
+   "box": [
+    96.3,
+    44.8,
+    100.25,
+    48.29
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "Q4",
+   "value": "MMBT3904",
+   "fp": "Package_TO_SOT_SMD:SOT-23",
+   "side": "B",
+   "x": 46.775,
+   "y": 35.045,
+   "rot": 0.0,
+   "box": [
+    44.8,
+    33.3,
+    48.75,
+    36.79
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "Q5",
+   "value": "MMBT3904",
+   "fp": "Package_TO_SOT_SMD:SOT-23",
+   "side": "B",
+   "x": 42.275,
+   "y": 28.045,
+   "rot": 0.0,
+   "box": [
+    40.3,
+    26.3,
+    44.25,
+    29.79
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R1",
+   "value": "10k",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 154.795,
+   "y": 18.525,
+   "rot": 90.0,
+   "box": [
+    153.8,
+    16.8,
+    155.79,
+    20.25
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R10",
+   "value": "1M 1%",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 38.795,
+   "y": 28.025,
+   "rot": 90.0,
+   "box": [
+    37.8,
+    26.3,
+    39.79,
+    29.75
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R11",
+   "value": "130k 1%",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 54.795,
+   "y": 25.525,
+   "rot": 90.0,
+   "box": [
+    53.8,
+    23.8,
+    55.79,
+    27.25
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R12",
+   "value": "47k",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 45.795,
+   "y": 28.025,
+   "rot": 90.0,
+   "box": [
+    44.8,
+    26.3,
+    46.79,
+    29.75
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R13",
+   "value": "1M",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 64.295,
+   "y": 26.025,
+   "rot": 90.0,
+   "box": [
+    63.3,
+    24.3,
+    65.29,
+    27.75
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R14",
+   "value": "100k 1%",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 114.795,
+   "y": 32.025,
+   "rot": 90.0,
+   "box": [
+    113.8,
+    30.3,
+    115.79,
+    33.75
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R15",
+   "value": "100k 1%",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 107.525,
+   "y": 23.795,
+   "rot": 0.0,
+   "box": [
+    105.8,
+    22.8,
+    109.25,
+    24.79
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R16",
+   "value": "8.2k 1%",
+   "fp": "Resistor_SMD:R_1206_3216Metric",
+   "side": "B",
+   "x": 140.975,
+   "y": 31.625,
+   "rot": 90.0,
+   "box": [
+    139.8,
+    29.3,
+    142.15,
+    33.95
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_1206_3216Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R19",
+   "value": "10k",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 54.795,
+   "y": 60.025,
+   "rot": 90.0,
+   "box": [
+    53.8,
+    58.3,
+    55.79,
+    61.75
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R2",
+   "value": "100k",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 159.525,
+   "y": 8.795,
+   "rot": 0.0,
+   "box": [
+    157.8,
+    7.8,
+    161.25,
+    9.79
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R20",
+   "value": "20k",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 77.295,
+   "y": 53.525,
+   "rot": 90.0,
+   "box": [
+    76.3,
+    51.8,
+    78.29,
+    55.25
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R21",
+   "value": "2.7k 1%",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 101.795,
+   "y": 46.525,
+   "rot": 90.0,
+   "box": [
+    100.8,
+    44.8,
+    102.79,
+    48.25
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R22",
+   "value": "10k",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 102.295,
+   "y": 50.525,
+   "rot": 90.0,
+   "box": [
+    101.3,
+    48.8,
+    103.29,
+    52.25
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R23",
+   "value": "10R 1W",
+   "fp": "Resistor_SMD:R_2512_6332Metric",
+   "side": "B",
+   "x": 58.275,
+   "y": 17.175,
+   "rot": 90.0,
+   "box": [
+    56.3,
+    13.3,
+    60.25,
+    21.05
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_2512_6332Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R24",
+   "value": "5.1k",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "F",
+   "x": 48.025,
+   "y": 56.295,
+   "rot": 0.0,
+   "box": [
+    46.3,
+    55.3,
+    49.75,
+    57.29
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R25",
+   "value": "5.1k",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "F",
+   "x": 48.025,
+   "y": 67.295,
+   "rot": 0.0,
+   "box": [
+    46.3,
+    66.3,
+    49.75,
+    68.29
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R3",
+   "value": "10k",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 157.295,
+   "y": 18.525,
+   "rot": 90.0,
+   "box": [
+    156.3,
+    16.8,
+    158.29,
+    20.25
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R4",
+   "value": "100k",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 160.025,
+   "y": 6.295,
+   "rot": 0.0,
+   "box": [
+    158.3,
+    5.3,
+    161.75,
+    7.29
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R5",
+   "value": "10k",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 102.295,
+   "y": 17.525,
+   "rot": 90.0,
+   "box": [
+    101.3,
+    15.8,
+    103.29,
+    19.25
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R6",
+   "value": "10k",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 90.525,
+   "y": 13.795,
+   "rot": 0.0,
+   "box": [
+    88.8,
+    12.8,
+    92.25,
+    14.79
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R7",
+   "value": "100k",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 91.295,
+   "y": 31.025,
+   "rot": 90.0,
+   "box": [
+    90.3,
+    29.3,
+    92.29,
+    32.75
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R8",
+   "value": "100k",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 48.295,
+   "y": 28.025,
+   "rot": 90.0,
+   "box": [
+    47.3,
+    26.3,
+    49.29,
+    29.75
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "R9",
+   "value": "220k",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "side": "B",
+   "x": 103.025,
+   "y": 39.795,
+   "rot": 0.0,
+   "box": [
+    101.3,
+    38.8,
+    104.75,
+    40.79
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "U1",
+   "value": "LM2903QDRQ1",
+   "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "side": "B",
+   "x": 75.045,
+   "y": 26.045,
+   "rot": 0.0,
+   "box": [
+    71.3,
+    23.3,
+    78.79,
+    28.79
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "U2",
+   "value": "R-78E5.0-0.5",
+   "fp": "Converter_DCDC:Converter_DCDC_RECOM_R-78E-0.5_THT",
+   "side": "B",
+   "x": 104.915,
+   "y": 27.595,
+   "rot": 0.0,
+   "box": [
+    101.3,
+    25.3,
+    113.5,
+    34.39
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Converter_DCDC.3dshapes/Converter_DCDC_RECOM_R-78E-0.5_THT.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "U3",
+   "value": "USBLC6-2SC6",
+   "fp": "Package_TO_SOT_SMD:SOT-23-6",
+   "side": "B",
+   "x": 42.395,
+   "y": 64.545,
+   "rot": 0.0,
+   "box": [
+    40.3,
+    62.8,
+    44.49,
+    66.29
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "U4",
+   "value": "FE1.1-AQFP48AT",
+   "fp": "Package_QFP:LQFP-48_7x7mm_P0.5mm",
+   "side": "B",
+   "x": 90.495,
+   "y": 45.995,
+   "rot": 0.0,
+   "box": [
+    85.3,
+    40.8,
+    95.69,
+    51.19
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_QFP.3dshapes/LQFP-48_7x7mm_P0.5mm.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "U5",
+   "value": "USBLC6-2SC6",
+   "fp": "Package_TO_SOT_SMD:SOT-23-6",
+   "side": "B",
+   "x": 127.545,
+   "y": 41.395,
+   "rot": 90.0,
+   "box": [
+    125.8,
+    39.3,
+    129.29,
+    43.49
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "U6",
+   "value": "USBLC6-2SC6",
+   "fp": "Package_TO_SOT_SMD:SOT-23-6",
+   "side": "B",
+   "x": 123.895,
+   "y": 23.545,
+   "rot": 0.0,
+   "box": [
+    121.8,
+    21.8,
+    125.99,
+    25.29
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "U7",
+   "value": "USBLC6-2SC6",
+   "fp": "Package_TO_SOT_SMD:SOT-23-6",
+   "side": "B",
+   "x": 107.545,
+   "y": 36.895,
+   "rot": 90.0,
+   "box": [
+    105.8,
+    34.8,
+    109.29,
+    38.99
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  },
+  {
+   "ref": "Y1",
+   "value": "12MHz 18pF 50ohm",
+   "fp": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+   "side": "B",
+   "x": 89.945,
+   "y": 38.595,
+   "rot": 0.0,
+   "box": [
+    87.8,
+    36.8,
+    92.09,
+    40.39
+   ],
+   "models": [
+    {
+     "file": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rotate": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "show": true
+    }
+   ],
+   "pads": []
+  }
+ ]
+}

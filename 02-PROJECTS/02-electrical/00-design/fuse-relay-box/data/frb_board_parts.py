@@ -2,7 +2,7 @@
 
 The ONE place the Fuse & Relay Box board's circuit lives: tools/frb_board_sch.py draws the sheet from it. Drawn from
 the record (02-electrical), read here at import so the sheet cannot drift from it:
-  cavities        DP-FRB 1-102 - J1 / J2 / J3, the pigtail's lap pads under the board, pad n = cavity n (D-764, D-768)
+  cavities        DP-FRB 1-102 - J1 / J2 / J3, the pigtail's lap pads under the board, pad n = cavity n (D-764, D-768); a plug has none (D-783)
   fuses, relays   every fuse and relay with box FRB, its rating and its terminals (D-727, D-764, D-765)
   wake_stages     the A8 wake stage's parts, WS00-WS2A (D-686)
   node_conductors the board's inside connections, box FRB (N145-N172)
@@ -48,9 +48,11 @@ WS = {r["id"]: r for r in _rows("wake_stages")}
 PARTS = {}
 
 
-def add(ref, sym, value, fp, nets, note="", group="", dnp=False, ds=""):
+def add(ref, sym, value, fp, nets, note="", group="", dnp=False, ds="", bom=True):
+    """A part of the sheet; bom False for a field of pads alone (the wires' and the links'), which nobody buys or
+    places (D-783)."""
     assert ref not in PARTS, ref
-    PARTS[ref] = dict(sym=sym, value=value, fp=fp, nets=nets, note=note, dnp=dnp, ds=ds, group=group)
+    PARTS[ref] = dict(sym=sym, value=value, fp=fp, nets=nets, note=note, dnp=dnp, ds=ds, group=group, bom=bom)
 
 
 # ---- the plug: DP-FRB's cavities, each a short lead from the DRB receptacle to its pad (pad n = cavity n). The net
@@ -94,13 +96,22 @@ for cav, rec in CAV.items():
 GROUPS_OF = {"4": "J4", "8": "J3", "12": "J2", "16": "J1"}
 for j, size, what in (("J1", "16", "size-16 leads, 14-20 AWG"), ("J2", "12", "size-12 leads, 12-14 AWG"),
                       ("J3", "8", "size-8 leads, 8-10 AWG")):
-    cavs = sorted(c for c, r in CAV.items() if r["contact"] == size)
+    cavs = sorted(c for c, r in CAV.items() if r["contact"] == size and r["state"] != "PLUG")   # a plug: no hole (D-783)
     add(j, "DRB_LEADS_%s" % size, "DP-FRB %s - the DRB's %s" % (j, what), "frb-board:DRB_LapPads_Size%s" % size,
         {str(c): PLUG[c][0] if c in PLUG else None for c in cavs},
         "the DRB12-102PAE-L018 receptacle (P286) on the end of the pigtail (D-768): each wire crimped in its cavity and "
         "lap-soldered to its pad under the board, pad n = DP-FRB n (D-764), the pad beside the part it serves "
-        "(frb_board_layout.py); a plugged spare's pad stays empty", "1 Plug")
+        "(frb_board_layout.py); a plugged spare has none", "1 Plug", bom=False)
 # the size-4 pair is spare since D-765: the feed and the ground come in on the DRBM-3A's studs
+# the soldered links under the board (D-782): what the board's copper cannot carry at a 20 C rise, each an insulated wire
+# lap-soldered like the pigtail's, the feed's two on J4's stud at their other end (frb_board_layout.links())
+add("J8", "Conn_01x02", "the links' board ends - 1 the always-hot bus's (three), 2 the feed's (two)",
+    "frb-board:Links_FRB", {"1": "BUS_AH", "2": "FEED"},
+    "the wires under the board (D-782), each lap-soldered at its board end; pads of one number are joined by them "
+    "(KiCad's duplicate pad numbers as jumpers): F30's output to the second row's bus inputs (about 21 A) and to the "
+    "first row's (about 35 A), each pad inside its row, 10 AWG each; J4's stud to F30's input (40 A, 10 AWG) and to the "
+    "blade fuses' feed strip (60 A, two 10 AWG side by side), their J4 ends on a lug stacked under the pigtail's - the "
+    "copper between the minis' pins and past J7 and J5 carries less at a 20 C rise; all from P018", "1 Plug", bom=False)
 add("J4", "Conn_01x01", "FEED - the pigtail's 2 AWG from the DRBM-3A's M8 stud", "frb-board:REDCUBE_Wurth_7461097_M6",
     {"1": "FEED"}, "the FRB's 2 AWG feed (C03) on the DRBM-3A's M8 positive post (D-765); the pigtail's 2 AWG from its "
     "inner end, its M6 lug bolted from below to this Würth 7461097 REDCUBE pressed into the board's underside (D-775, "
@@ -149,7 +160,7 @@ RELAYS = {  # relay: (30, 85, 86, 87, 87a)
     "K8": ("WIN_P_B", "GND", "WIN_P_DN", "WIN_P", "GND"),
     "K9": ("K9_30", "GND", "O21", "STARTER_S", None),
     "K11": ("K11_30", "GND", "O22", "HU_MEM", None),
-    "K12": ("O8", "WASH_SW", "O10", "WASHER", None),
+    "K12": ("O8", "WASH_SW", "REL_FEED", "WASHER", None),   # its coil on F33 like K3 / K4's (D-784)
     "K13": ("O5", "ECU_FP", "IG", "FUEL_PUMP", None),
     "K16": ("K16_30", "GND", "O15", "K16_87", None),
     "K17": ("HORN_FEED", "HORN_PAD", "HORN_FEED", "HORNS", None),
@@ -223,7 +234,8 @@ add("R16", "R", "8.2k 1%", "Resistor_SMD:R_1206_3216Metric", {"1": "A4_SW", "2":
 add("J6", "Conn_01x04", "DP-DIAG's lead - 1 CAN1 H, 2 CAN1 L, 3 +12 V, 4 GND", "frb-board:LapPads_DIAG_1x04",
     {"1": "CAN1_H", "2": "CAN1_L", "3": "SVC_12V", "4": "GND"},
     "DP-DIAG 1-4 (P129): a plain inline DT04-4P on a short lead lap-soldered to these four pads under the board and out "
-    "with the pigtail, beside the USB-to-CAN adapter (P138) that lives behind the glovebox (D-725, D-777)", "8 Service point")
+    "with the pigtail, beside the USB-to-CAN adapter (P138) that lives behind the glovebox (D-725, D-777)", "8 Service point",
+    bom=False)
 add("R23", "R", "10R 1W", "Resistor_SMD:R_2512_6332Metric", {"1": "SVC_12V", "2": "SVC_REG"},
     "U2's input resistor (Y128): with D10 it holds U2 under its 28 V while the feed's clamp D1 lets about 32 V through "
     "in a load dump; 0.25 A drops 2.5 V, leaving U2 over its 7 V at a cranking 9.5 V", "8 Service point")

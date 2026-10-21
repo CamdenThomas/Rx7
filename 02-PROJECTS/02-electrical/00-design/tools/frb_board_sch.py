@@ -67,7 +67,7 @@ def symbols(parts):
         out[n] = lib_symbol(KICAD_SYMS + "Device.kicad_sym", n)
     out["USBLC6-2SC6"] = lib_symbol(KICAD_SYMS + "Power_Protection.kicad_sym", "USBLC6-2SC6")
     out["USB_C_Receptacle_USB2.0_16P"] = lib_symbol(KICAD_SYMS + "Connector.kicad_sym", "USB_C_Receptacle_USB2.0_16P")
-    for n in ("Conn_01x01", "Conn_01x04"):
+    for n in ("Conn_01x01", "Conn_01x02", "Conn_01x04"):
         out[n] = lib_symbol(KICAD_SYMS + "Connector_Generic.kicad_sym", n)
     import sheet_gen as S
     car = S.lib_from_file(CARRIER_SYM)
@@ -138,18 +138,41 @@ def frb_layout():
     return m
 
 
+def pads_only(text):
+    """A footprint of pads alone - the wires' and the links' - kept out of the BOM and the placement file (D-783)."""
+    return text.replace("\t(attr smd)", "\t(attr smd exclude_from_pos_files exclude_from_bom)", 1)
+
+
 def lap_fp(size, pads_at):
     """The pigtail's wires of one contact size, each lap-soldered to its own pad on the board's underside: pad n = DP-FRB
     n (D-764, D-768). The footprint's origin is the board's (0, 0) and each pad stands where frb_board_layout.lap_pads()
-    puts it, in its band beside the part it serves; placed on F.Cu at the origin, its pads are B.Cu's."""
+    puts it, in its band beside the part it serves; drawn mirrored and flipped onto B.Cu at the origin. A plugged spare
+    has none (D-783)."""
     n = "DRB_LapPads_Size%s" % size
     pads = []
-    for c, (x, y, w, l, _s, _band) in sorted(pads_at.items()):
-        pads.append('\t(pad "%s" smd roundrect (at %s %s) (size %s %s) (layers "B.Cu" "B.Mask") (roundrect_rratio 0.2) (uuid "%s"))'
-                    % (c, fmt(x), fmt(y), fmt(w), fmt(l), uid("%s.pad%s" % (n, c))))
-    return _fp(n, "frb_board_sch.py", "The DRB 102-way's size-%s wires on the pigtail (P286, D-768), lap-soldered under the "
+    for c, (x, y, w, l, _s, _band) in sorted(pads_at.items()):      # drawn mirrored: the footprint is flipped onto B.Cu
+        pads.append('\t(pad "%s" smd rect (at %s %s) (size %s %s) (layers "F.Cu" "F.Mask") (uuid "%s"))'
+                    % (c, fmt(-x), fmt(y), fmt(w), fmt(l), uid("%s.pad%s" % (n, c))))
+    return pads_only(_fp(n, "frb_board_sch.py", "The DRB 102-way's size-%s wires on the pigtail (P286, D-768), lap-soldered under the "
                "board, pad n = DP-FRB n (D-764); each pad in frb_board_layout.py's band beside the part it serves" % size,
-               "DRB pigtail lap pads", "smd", (1.0, 1.0), pads="\n".join(pads))
+               "DRB pigtail lap pads", "smd", (1.0, 1.0), pads="\n".join(pads)))
+
+
+def links_fp():
+    """The soldered links' board ends under the board (D-782), where frb_board_layout.links() puts them, numbered by net
+    (1 the bus, 2 the feed) and declared joined pad to pad of one number (duplicate pad numbers are jumpers), as the
+    wires join them: the footprint's origin is the board's (0, 0), drawn mirrored and flipped onto B.Cu like the lap
+    pads."""
+    n = "Links_FRB"
+    num = {"BUS_AH": 1, "FEED": 2}
+    pads = []
+    for c, (x, y, w, l, net, _band) in sorted(frb_layout().links().items()):
+        pads.append('\t(pad "%d" smd rect (at %s %s) (size %s %s) (layers "F.Cu" "F.Mask") (uuid "%s"))'
+                    % (num[net], fmt(-x), fmt(y), fmt(w), fmt(l), uid("%s.pad.%s" % (n, c))))
+    text = _fp(n, "frb_board_sch.py", "The FRB's soldered links' board ends under the board (D-782): 1 the always-hot bus's, "
+               "2 the feed's (their J4 ends on J4's stud); each an insulated wire lap-soldered, joining its number's pads",
+               "links lap pads", "smd", (1.0, 1.0), pads="\n".join(pads))
+    return pads_only(text.replace("\t(attr ", "\t(duplicate_pad_numbers_are_jumpers yes)\n\t(attr ", 1))
 
 
 def diag_lap_fp():
@@ -159,24 +182,25 @@ def diag_lap_fp():
     w, l, pitch = frb_layout().LAP["16"]
     pads = []
     for i in range(4):
-        pads.append('\t(pad "%d" smd roundrect (at %s 0) (size %s %s) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.2) (uuid "%s"))'
+        pads.append('\t(pad "%d" smd rect (at %s 0) (size %s %s) (layers "F.Cu" "F.Mask") (uuid "%s"))'
                     % (i + 1, fmt((i - 1.5) * pitch), fmt(w), fmt(l), uid("%s.pad%d" % (n, i + 1))))
     k = 1.5 * pitch + w / 2 + 0.5
-    return _fp(n, "frb_board_sch.py", "DP-DIAG's lead (P129) lap-soldered under the board, pad n = DP-DIAG n (D-777)",
+    return pads_only(_fp(n, "frb_board_sch.py", "DP-DIAG's lead (P129) lap-soldered under the board, pad n = DP-DIAG n (D-777)",
                "lap pads DIAG", "smd", (2 * k, l + 1.0), pads="\n".join(pads),
-               extra=_crtyd(n, -k, -l / 2 - 0.5, k, l / 2 + 0.5))
+               extra=_crtyd(n, -k, -l / 2 - 0.5, k, l / 2 + 0.5)))
 
 
 def redcube_fp():
     """Würth 7461097 WP-BUFU REDCUBE PRESS-FIT, M6 internal thread (00-CAR SP-8344, S-691): 16 press-fit pins in a 4 x 4
-    grid on 2.54 in 1.60 holes (finished 1.475), the body 10.0 square. Its courtyard keeps the datasheet's 3 mm from
-    other parts round the holes on both sides (D-775)."""
+    grid on 2.54 in 1.60 holes (finished 1.475), the body 10.0 square. Its courtyard keeps half the datasheet's 3 mm
+    round the holes, so two terminals keep it between them; frb_board_pcb.py's keep-outs hold the full 3 mm from the
+    other parts on both sides (D-775)."""
     n = "REDCUBE_Wurth_7461097_M6"
     pads = []
     for i in range(4):
         for j in range(4):
             pads.append(_tht(n, "1", (i - 1.5) * 2.54, (j - 1.5) * 2.54, 2.2, 1.6, rect=(i == 0 and j == 0)))
-    k = 1.5 * 2.54 + 0.8 + 3.0
+    k = 1.5 * 2.54 + 0.8 + 1.5                         # half the 3 mm a side: two terminals' courtyards meeting keep 3 mm
     crt = _crtyd(n, -k, -k, k, k) + "\n" + _crtyd(n + "B", -k, -k, k, k).replace('"F.CrtYd"', '"B.CrtYd"')
     return _fp(n, "frb_board_sch.py", "Würth 7461097 REDCUBE PRESS-FIT M6 power terminal, 180 A (00-CAR SP-8344): pressed in, "
                "never soldered; the lug bolted to it from the side its body stands on (D-775)",
@@ -232,9 +256,11 @@ def gen_sch():
     pads_at = frb_layout().lap_pads(parts, m.PLUG, m.CAV)
     for ref in ("J1", "J2", "J3"):
         size = parts[ref]["sym"].split("_")[-1]
-        write(NAME + ".pretty/DRB_LapPads_Size%s.kicad_mod" % size, lap_fp(size, {c: v for c, v in pads_at.items() if v[4] == size}))
+        write(NAME + ".pretty/DRB_LapPads_Size%s.kicad_mod" % size,
+              lap_fp(size, {c: v for c, v in pads_at.items() if v[4] == size}))
     write(NAME + ".pretty/REDCUBE_Wurth_7461097_M6.kicad_mod", redcube_fp())
     write(NAME + ".pretty/LapPads_DIAG_1x04.kicad_mod", diag_lap_fp())
+    write(NAME + ".pretty/Links_FRB.kicad_mod", links_fp())
     sh = S.Sheet(NAME, ROOT_UUID, "A1", "FRB board - fuses, relays, wake strip, service hub (Y127)",
                  REV, DATE, [
                      "Drawn by tools/frb_board_sch.py from fuse-relay-box/data/frb_board_parts.py - edit the list, never this sheet.",

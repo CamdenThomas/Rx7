@@ -203,8 +203,9 @@ def auto_place(board, cfg, placed_fps, todo, pin_net, net_pads, step=0.5, gap=0.
     holes = []
     for fp in placed_fps:
         s = "B" if fp.IsFlipped() else "F"
-        if not any(fp.GetCourtyard(ly).OutlineCount() for ly in (pcbnew.F_CrtYd, pcbnew.B_CrtYd)) and len(fp.Pads()) > 1:
-            for p in fp.Pads():                         # a courtyard-less pad field (the FRB's lap pads): each pad on its side
+        if not any(fp.GetCourtyard(ly).OutlineCount() for ly in (pcbnew.F_CrtYd, pcbnew.B_CrtYd)) and fp.Pads():
+            for p in fp.Pads():                         # a courtyard-less pad field (the FRB's wire holes, even one alone):
+                                                        # each pad on its side, never the box from its origin to it
                 if p.HasHole():
                     continue
                 b = p.GetBoundingBox()
@@ -323,6 +324,34 @@ def auto_place(board, cfg, placed_fps, todo, pin_net, net_pads, step=0.5, gap=0.
 
 
 # ------------------------------------------------------------------ routing
+def tidy_tracks(board, tol=0.005):
+    """A net's track ends within `tol` mm of each other on one layer made one point, then the tracks of no length and
+    the exact duplicates taken up: the debris a session's snapping leaves, which the router cannot normalise (its log's
+    "The normalization of net ... failed") and keeps as it is. Returns how many tracks went."""
+    t_ = [t for t in board.GetTracks() if t.GetClass() == "PCB_TRACK"]
+    ends = {}
+    for t in t_:
+        for get, put in ((t.GetStart, t.SetStart), (t.GetEnd, t.SetEnd)):
+            q = get()
+            key = (t.GetNetCode(), t.GetLayer())
+            for a in ends.setdefault(key, []):
+                if a != q and abs(a.x - q.x) <= MM(tol) and abs(a.y - q.y) <= MM(tol):
+                    put(pcbnew.VECTOR2I(a.x, a.y))
+                    break
+            else:
+                ends[key].append(pcbnew.VECTOR2I(q.x, q.y))
+    seen, gone = set(), 0
+    for t in t_:
+        a, b = t.GetStart(), t.GetEnd()
+        key = (t.GetNetCode(), t.GetLayer(), t.GetWidth()) + tuple(sorted(((a.x, a.y), (b.x, b.y))))
+        if a == b or key in seen:
+            board.RemoveNative(t)
+            gone += 1
+        else:
+            seen.add(key)
+    return gone
+
+
 def freeroute(board, cfg, passes="10", timeout=1500):
     if not os.path.exists(FREEROUTING):
         return None
@@ -345,6 +374,29 @@ def freeroute(board, cfg, passes="10", timeout=1500):
     ls = pcbnew.LSET()
     for li in (pcbnew.F_Cu, pcbnew.B_Cu, pcbnew.In1_Cu, pcbnew.In2_Cu)[:board.GetCopperLayerCount()]:
         ls.AddLayer(li)
+    for (x0, y0, x1, y1, layers) in cfg.get("route_keepouts", []):   # a board's own: no track nor via on its layers
+        z = pcbnew.ZONE(board)
+        z.SetIsRuleArea(True); z.SetDoNotAllowTracks(True); z.SetDoNotAllowVias(True)
+        z.SetDoNotAllowZoneFills(False); z.SetDoNotAllowPads(False); z.SetDoNotAllowFootprints(False)
+        lk = pcbnew.LSET()
+        for li in layers:
+            lk.AddLayer(li)
+        z.SetLayerSet(lk)
+        o = z.Outline(); o.NewOutline()
+        for (x, y) in ((x0, y0), (x1, y0), (x1, y1), (x0, y1)):
+            o.Append(MM(x), MM(y))
+        board.Add(z); band.append(z)
+    for poly, layers in cfg.get("route_keepout_polys", []):   # a board's own, by outline (a track's shape)
+        z = pcbnew.ZONE(board)
+        z.SetIsRuleArea(True); z.SetDoNotAllowTracks(True); z.SetDoNotAllowVias(True)
+        z.SetDoNotAllowZoneFills(False); z.SetDoNotAllowPads(False); z.SetDoNotAllowFootprints(False)
+        lk = pcbnew.LSET()
+        for li in layers:
+            lk.AddLayer(li)
+        z.SetLayerSet(lk)
+        z.Outline().RemoveAllContours()
+        z.Outline().Append(poly)
+        board.Add(z); band.append(z)
     for (x0, y0, x1, y1) in rects:
         z = pcbnew.ZONE(board)
         z.SetIsRuleArea(True); z.SetDoNotAllowTracks(True); z.SetDoNotAllowVias(True)
@@ -356,7 +408,17 @@ def freeroute(board, cfg, passes="10", timeout=1500):
         board.Add(z); band.append(z)
     dsn = os.path.join(cfg["work"], cfg["name"] + ".dsn")
     ses = os.path.join(cfg["work"], cfg["name"] + ".ses")
+    tidy_tracks(board)
     pcbnew.ExportSpecctraDSN(board, dsn)
+    if cfg.get("dsn_margin") or cfg.get("dsn_edit"):
+        import re
+        t = open(dsn, encoding="utf-8").read()
+        if cfg.get("dsn_margin"):                       # the router's polygons cut a round pad's clearance by a hair:
+            t = re.sub(r"\(clearance (\d+)\)",           # it is asked for a little more than the DRC holds
+                       lambda m: "(clearance %d)" % (int(m.group(1)) + cfg["dsn_margin"]), t)
+        if cfg.get("dsn_edit"):                         # a board's own say over the router (its classes' layers)
+            t = cfg["dsn_edit"](t)
+        open(dsn, "w", encoding="utf-8").write(t)
     try:
         subprocess.call(["java", "-jar", FREEROUTING, "-de", dsn, "-do", ses, "-mp", passes],
                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=timeout)
@@ -490,7 +552,9 @@ def prune_dangling(board, drc_json, types=("track_dangling", "via_dangling", "cl
                     continue
                 a, b = t.GetStart(), t.GetEnd()
                 same = not L or abs(TOMM(t.GetLength()) - float(L.group(1))) <= 0.01
-                pts = [(TOMM(a.x), TOMM(a.y)), (TOMM(b.x), TOMM(b.y))] + ([(TOMM(a.x + b.x) / 2, TOMM(a.y + b.y) / 2)] if same else [])
+                if not same:                            # the length DRC gave picks the track: another of the net may
+                    continue                            # end at the same place (a pad's own joint) and carry a link
+                pts = [(TOMM(a.x), TOMM(a.y)), (TOMM(b.x), TOMM(b.y)), (TOMM(a.x + b.x) / 2, TOMM(a.y + b.y) / 2)]
                 if any(math.hypot(x - px, y - py) < 0.05 for x, y in pts):
                     board.RemoveNative(t); gone += 1
                     break

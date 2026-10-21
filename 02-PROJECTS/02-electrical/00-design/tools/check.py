@@ -1406,7 +1406,7 @@ def check_cur_io(rep, nl, cfg):
 
 def check_frb(rep, nl, cfg, cavities):
     """The Fuse & Relay Box's board (Y127, D-764): its plug, its fuses and its relays held to the record.
-    Every DP-FRB cavity: a plugged spare's pad is unconnected; a live or reserved one's pad (on J1 / J2 / J3 by its
+    Every DP-FRB cavity: a plugged spare has no hole, or an unconnected one (D-783); a live or reserved one's pad (on J1 / J2 / J3 by its
     contact size, pad n = cavity n) is on the net its src names - a fuse's output (pin 2), a relay's terminal (K1 / K2's
     85 through D-758's switch: the pad drives a P-channel MOSFET's gate whose drain is the relay's 86), GND for a
     return, and a PMU output or a control line on a net that goes somewhere. Every fuse and relay with box FRB is on
@@ -1437,7 +1437,10 @@ def check_frb(rep, nl, cfg, cavities):
             continue
         pad = by_size.get(c.get("contact") or "")
         if pad is None or pad not in nl.pins or str(cav) not in nl.pins[pad]:
-            rep.bad(housing, cav, "a pad %s %d" % (pad, cav), "none")
+            if state == "PLUG":                          # a plugged spare carries no wire: it needs no hole (D-783)
+                rep.ok("%s %d plugged, no hole" % (housing, cav))
+            else:
+                rep.bad(housing, cav, "a pad %s %d" % (pad, cav), "none")
             continue
         got = nl.net(pad, str(cav))
         if state == "PLUG":

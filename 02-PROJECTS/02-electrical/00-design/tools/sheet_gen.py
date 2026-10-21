@@ -115,15 +115,15 @@ class Sheet:
         self.taken.setdefault(k, (net, who))
 
     # ------------------------------------------------------------------ a part
-    def part(self, ref, sym, value, fp, X, Y, nets, note="", dnp=False, ds=""):
+    def part(self, ref, sym, value, fp, X, Y, nets, note="", dnp=False, ds="", bom=True):
         if sym not in self.syms:
             raise KeyError("%s: no symbol %s" % (ref, sym))
         plist = pins_of(self.syms[sym])
         x0, y0, x1, y1 = body_box(self.syms[sym])
         q = lambda v: v.replace('"', "'")
         self.o.append('\t(symbol (lib_id "%s:%s") (at %s %s 0) (unit 1) (body_style 1)' % (self.name, sym, fmt(X), fmt(Y)))
-        self.o.append('\t\t(exclude_from_sim no) (in_bom %s) (on_board yes) (in_pos_files yes) (dnp %s)' % (
-            "yes", "yes" if dnp else "no"))
+        self.o.append('\t\t(exclude_from_sim no) (in_bom %s) (on_board yes) (in_pos_files %s) (dnp %s)' % (
+            "yes" if bom else "no", "yes" if bom else "no", "yes" if dnp else "no"))   # bom: no for pads alone
         self.o.append('\t\t(uuid "%s")' % self.uid("sym" + ref))
         self.o.append('\t\t(property "Reference" "%s" (at %s %s 0) (effects (font (size 1.27 1.27))))' % (ref, fmt(X), fmt(Y - y1 - 2.0)))
         self.o.append('\t\t(property "Value" "%s" (at %s %s 0) (effects (font (size 1.1 1.1))))' % (q(value), fmt(X), fmt(Y - y0 + 2.6)))
@@ -231,7 +231,7 @@ class Sheet:
             for r, cx, cy, dx, dy in pos:
                 p = parts[r]
                 self.part(r, p["sym"], p["value"], p["fp"], snap(x + cx + dx), snap(y + cy + dy), p["nets"],
-                          p.get("note", ""), p.get("dnp", False), p.get("ds", ""))
+                          p.get("note", ""), p.get("dnp", False), p.get("ds", ""), p.get("bom", True))
             x += w + 12.7
             shelf_h = max(shelf_h, h)
         y = snap(y + shelf_h + 15.24)

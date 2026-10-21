@@ -1,4 +1,4 @@
-"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-779). Owns no fact of the record:
+"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-780). Owns no fact of the record:
 every figure is a part's (00-CAR specs, named on its line) or a choice said here, and derive() computes the rest. The
 board's layout (Y130, fuse-relay-box/data/frb_board_layout.py, tools/frb_board_pcb.py) and the 3D model (Y131) read it.
 
@@ -158,18 +158,29 @@ def derive(p=P):
     return d
 
 
-RELAY_ROWS = (("K1", "K2", "K3", "K4", "K11", "K12", "K17"), ("K5", "K6", "K7", "K8", "K9", "K13", "K16"))
+# the relays by what feeds them, so each high-current path is short and none crosses another (D-781): the first row's
+# from the minis' block on its left - the horn's and the head unit's nearest their fuses at the block's top right, then
+# the releases' K3 / K4 and K12, whose coil is on their F33 (D-784), then the pop-ups'; the second row's from the blade
+# fuses under it, each blade fuse's output (turned inboard) under or between what it feeds - K16 at the block's edge by
+# F48 / F49, which its 87 feeds, its 30 from F41 across over J4 / J5; K13 (fed by its own wires alone) over J5; the
+# driver's pair K5 / K6 over F39; K9 straight over F17; the passenger's pair K7 / K8 over F40
+RELAY_ROWS = (("K17", "K11", "K3", "K4", "K12", "K1", "K2"), ("K16", "K13", "K5", "K6", "K9", "K7", "K8"))
 # the minis by the net that feeds them, so each group's inputs share one strip of copper (Y127's sheet)
 MINIS = ("F1", "F2", "F3", "F12", "F13", "F19", "F22", "F23", "F43", "F44", "F45",      # the always-hot bus (F30)
          "F24",                                                                        # F3's output
          "F15", "F16", "F42", "F46", "F33", "F47", "F37",                              # O12, O10, O1
          "F48", "F49")                                                                 # K16's 87
-ATOS = ("F17", "F39", "F40", "F41")
-# the minis' block, row by row (D-778, D-779): the 21 minis in a boxed grid of three rows in their feed order, under them
-# F30's MAXI lying across five slots and the USB-C lying across the last two ("USB")
-GRID = (("F1", "F2", "F3", "F12", "F13", "F19", "F22"),
-        ("F23", "F43", "F44", "F45", "F24", "F15", "F16"),
-        ("F42", "F46", "F33", "F47", "F37", "F48", "F49"),
+ATOS = ("F41", "F39", "F17", "F40")      # inboard to outboard: K16's, the driver's pair's, K9's, the passenger's (D-781)
+# the minis' block, row by row (D-778, D-779): the 21 minis in a boxed grid of three rows, under them F30's MAXI lying
+# across five slots and the USB-C lying across the last two ("USB"). Each feed's group together (D-781): the always-hot
+# bus's in the first row and the second's left, F45 and F1 at the first row's right end nearest K17 and K11 (F1's
+# feed on the top above F45's, so they never cross), F2 (whose
+# output stays on the board) past the bus's strip, F3 beside F24, which its output feeds, inside the second row; O10's
+# (F33, F47) at the second row's right end toward K3 / K4 and K12; O12's four in the third row's left, F37, then
+# K16's F48 / F49 at its right end beside K16
+GRID = (("F19", "F22", "F12", "F13", "F2", "F45", "F1"),
+        ("F23", "F43", "F44", "F3", "F24", "F33", "F47"),
+        ("F42", "F46", "F15", "F16", "F37", "F48", "F49"),
         ("F30", "F30", "F30", "F30", "F30", "USB", "USB"))
 
 

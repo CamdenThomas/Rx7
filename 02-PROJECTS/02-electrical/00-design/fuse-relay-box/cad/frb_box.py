@@ -3,14 +3,16 @@ D-764 to D-779).
 
     /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.py [--out DIR]
 
-The box as it mounts under the dash (D-767), its long side across the car (D-768): a printed shell hanging below a
-printed face plate. On the face, through fitted openings, three rows - the minis, two rows of relays - with the service
-block beside them at the inboard end: F30's MAXI, the four blade fuses and the laptop's USB-C in its circle. Every
-fuse's top stands 5 mm proud for the fingers (D-771) and every relay stands up out of the face on its socket; each
-position's code and rating is moulded on the seat's side of it, filled white. Under the face the board (Y127's sheet)
-with the holders and sockets and the USB-C (D-777), and under the board the REDCUBE terminals and the pigtail's wires to
-one flat sealed grommet in the forward wall (D-776). On the pigtail, on a bracket inboard of the box: the
-DRBM-3A flange with the DRB plug and receptacle (TE's models) and the M8 / M10 power studs (D-765, D-768).
+The box as it mounts under the dash (D-767), its long side across the car (D-768), its face packed (D-778, D-779). The
+face plate and its four walls are one print, open below: the board hangs from four standoffs under the plate, screwed
+from below, and a cover closes the bottom on four corner bosses, its posts holding up the minis' block; a tab on each end
+wall fixes the box to the dash's frame. On the face, through fitted openings: the minis' block (21 minis, F30's MAXI and
+the laptop's USB-C), the relays turned in two rows of seven, the blade fuses under them; every fuse's top 5 mm proud
+(D-771), every code and rating moulded under its part and filled white. On the board, every other part from its KiCad
+model where tools/frb_board_pcb.py placed it (data/frb_board_placement.json); under it the pigtail's lap pads (D-768),
+the REDCUBE terminals with the feed and ground lugs (D-775), and the wires gathered to one flat sealed grommet in the
+forward wall (D-776). On the pigtail, on a bracket inboard of the box: the DRBM-3A flange with the DRB plug and
+receptacle (TE's models) and the M8 / M10 power studs (D-765, D-768).
 
 Reads ../data/frb_box_params.py (every size, and face_layout()) and, through rx7.py sql, the fuses' ratings and the
 relays' labels with box FRB. Writes through tools/box_cad.py: frb_box.step beside this file, ../data/frb_box-manifest.json
@@ -108,6 +110,65 @@ def stadium(cx, cy, z0, length, width, h, along_y=False):
     return out.removeSplitter()
 
 
+def layout():
+    spec = importlib.util.spec_from_file_location("frb_board_layout", os.path.join(PART_DIR, "data", "frb_board_layout.py"))
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def placement():
+    """The board's placement file (tools/frb_board_pcb.py), or None before the board is placed."""
+    import json
+    path = os.path.join(PART_DIR, "data", "frb_board_placement.json")
+    return json.load(open(path, encoding="utf-8")) if os.path.exists(path) else None
+
+
+MODELS = {}
+
+
+def board_part(e, bc, T):
+    """A board part from its KiCad 3D model, placed as KiCad places it: the model's own offset and turn, then the
+    footprint's turn, a bottom part flipped under the board. The turn that best fits the footprint's courtyard is taken,
+    so a model's convention cannot set it astray; without a model, its courtyard 1 mm tall."""
+    x0, y0, x1, y1 = e["box"]
+    (ax, ay), (bx_, by_) = bc(x0, y0), bc(x1, y1)
+    cw, ch = abs(bx_ - ax), abs(by_ - ay)
+    ccx, ccy = (ax + bx_) / 2, (ay + by_) / 2
+    side_b = e["side"] == "B"
+    raw = None
+    for mdl in e.get("models", []):
+        f = mdl["file"]
+        if not mdl.get("show", True) or not os.path.exists(f):
+            continue
+        if f not in MODELS:
+            MODELS[f] = B.vendor_shape(f)
+        if MODELS[f] is None:
+            continue
+        s0 = MODELS[f].copy()
+        for axis, ang in ((V(1, 0, 0), mdl["rotate"][0]), (V(0, 1, 0), mdl["rotate"][1]), (V(0, 0, 1), mdl["rotate"][2])):
+            if ang:
+                s0.rotate(V(0, 0, 0), axis, -ang)
+        s0.translate(V(*mdl["offset"]))
+        raw = s0 if raw is None else raw.fuse(s0)
+    px, py = bc(e["x"], e["y"])
+    if raw is None:
+        return B.cuboid(ccx, ccy, -1.0 if side_b else T, cw, ch, 1.0)
+    best = None
+    for turn in (e["rot"], -e["rot"], 180 + e["rot"], 180 - e["rot"]):
+        s = raw.copy()
+        if side_b:
+            s.rotate(V(0, 0, 0), V(0, 1, 0), 180)
+        s.rotate(V(0, 0, 0), V(0, 0, 1), turn)
+        s.translate(V(px, py, 0.0 if side_b else T))
+        bb = s.BoundBox
+        score = abs((bb.XMin + bb.XMax) / 2 - ccx) + abs((bb.YMin + bb.YMax) / 2 - ccy) + \
+            0.5 * (abs(bb.XLength - cw) + abs(bb.YLength - ch))
+        if best is None or score < best[0]:
+            best = (score, s)
+    return best[1]
+
+
 def tube(a, b, r):
     """A round bundle from point a to point b."""
     d = V(*b) - V(*a)
@@ -132,15 +193,47 @@ def main():
         return x - BX / 2, BY / 2 - y
 
 
-    # ---- the shell: four walls and a floor under the face plate; the inboard end cut for the pigtail's flat grommet
+    L = layout()
+
+    def bc(x, y):                                    # the board's frame (from its inboard and forward edges) -> box_cad's
+        return x + L.EDGE - BX / 2, BY / 2 - (y + L.EDGE)
+
+    # ---- the shell (Y131): the face plate and its four walls are one print, open below; the board hangs from the plate's
+    #      standoffs, screwed from below; a cover closes the bottom on four corner bosses and holds up the minis' block on
+    #      its posts; a tab on each end wall fixes the box to the dash's frame
     wt = P["WALL"]
-    outer = B.cuboid(0, 0, bottom, BX, BY, face_bot - bottom)
-    inner = B.cuboid(0, 0, bottom + wt, BX - 2 * wt, BY - 2 * wt, face_bot - bottom)
+    outer = B.cuboid(0, 0, bottom + wt, BX, BY, face_bot - bottom - wt)
+    inner = B.cuboid(0, 0, bottom, BX - 2 * wt, BY - 2 * wt, face_bot - bottom + 1)
     shell = outer.cut(inner)
     slot_z0 = face_top + d["slot_z"][0]
     sx = at(m.slot_x(), 0)[0]                        # the slot in the forward wall (+y), in line with J4 / J5 (D-776, D-778)
     shell = shell.cut(B.cuboid(sx, BY / 2, slot_z0, P["SLOT_W"], 3 * wt, P["SLOT_H"]))
+    boss, boss_h = 7.0, -1.0 - (bottom + wt)         # the corner bosses, up from the cover to 1 mm under the board
+    corners = [(kx * (BX / 2 - wt - boss / 2), ky * (BY / 2 - wt - boss / 2)) for kx in (-1, 1) for ky in (-1, 1)]
+    for (cx_, cy_) in corners:
+        shell = shell.fuse(B.cuboid(cx_, cy_, bottom + wt, boss, boss, boss_h).cut(
+            Part.makeCylinder(1.25, boss_h + 1, V(cx_, cy_, bottom + wt - 0.5))))   # an M3 thread-forming screw's hole
+    tab_w, tab_l, tab_t = 30.0, 14.0, 3.0
+    for k in (-1, 1):                                # the tabs at the face's level, an M5 hole each
+        tx = k * (BX / 2 + tab_l / 2)
+        tab = B.cuboid(tx, 0, face_bot - tab_t, tab_l, tab_w, tab_t)
+        tab = tab.cut(Part.makeCylinder(2.75, tab_t + 2, V(tx + k * 1.5, 0, face_bot - tab_t - 1)))
+        shell = shell.fuse(tab.fuse(B.cuboid(k * (BX / 2 + 2.0), 0, face_bot - tab_t - 6.0, 4.0, tab_w, 6.0)))
     box.case.append(("case:walls", shell.removeSplitter(), "face"))
+    cover = B.cuboid(0, 0, bottom, BX, BY, wt)
+    for (cx_, cy_) in corners:
+        cover = cover.cut(Part.makeCylinder(1.7, wt + 2, V(cx_, cy_, bottom - 1)))
+    for (px, py) in L.posts():                       # the cover's posts up to the board's underside
+        qx, qy = bc(px, py)
+        cover = cover.fuse(Part.makeCylinder(L.POST_KEEP - 0.5, -bottom - wt, V(qx, qy, bottom + wt)))
+    box.case.append(("case:floor", cover.removeSplitter(), "face"))
+    # the board: its fixing holes
+    i_b = [c[0] for c in box.case].index("case:board")
+    nm_b, sh_b, col_b = box.case[i_b]
+    for (hx, hy, hd) in L.holes():
+        qx, qy = bc(hx, hy)
+        sh_b = sh_b.cut(Part.makeCylinder(hd / 2, T + 2, V(qx, qy, -1)))
+    box.case[i_b] = (nm_b, sh_b, col_b)
 
     # ---- the face plate: openings for every fuse and relay and the service parts, a code and rating behind each
     plate = B.cuboid(0, 0, face_bot, BX, BY, P["PLATE_T"])
@@ -173,6 +266,10 @@ def main():
             inlay.append(t)
     lab_solid = Part.makeCompound(inlay)
     plate = plate.cut(lab_solid)
+    for (hx, hy, _hd) in L.holes():                 # the standoffs the board screws to from below (M3 heat-set inserts)
+        qx, qy = bc(hx, hy)
+        so = Part.makeCylinder(3.0, face_bot - T, V(qx, qy, T)).cut(Part.makeCylinder(2.0, 5.0, V(qx, qy, T - 0.5)))
+        plate = plate.fuse(so)
     box.case.append(("case:lid", plate.removeSplitter(), "face"))
     box.add("FACE-LABELS", "the face's codes and ratings, filled white (D-767)", lab_solid, "white",
             what="every position's code and rating moulded in the face plate and filled white", source="fuses, relays (box FRB)",
@@ -241,6 +338,84 @@ def main():
             sock = sock.fuse(B.cuboid(cx, cy, T + P["USBC_H"] - 6.4, 0.7 if ay else 6.6, 6.6 if ay else 0.7, 5.6))
             box.add("J7", "J7 - the laptop's USB-C, GCT USB4115-03-C on the board (D-777)", sock, "metal",
                     what="the service socket, its mouth up under the face's circle", source="00-CAR SP-8345 (8.94 x 3.16, 9.30 tall)")
+
+    # ---- the board's other parts, each from its KiCad 3D model where frb_board_pcb.py placed it (its placement file),
+    #      the lap pads under the board, and the pigtail's wires gathered from each band of pads to the grommet
+    drawn = set(face) | {"J1", "J2", "J3", "J4", "J5", "J6", "J8"}
+    pl = placement()
+    under = []
+    for e in (pl or {}).get("parts", []):
+        ref = e["ref"]
+        if ref in drawn or ref.startswith("H"):
+            continue
+        shape = board_part(e, bc, T)
+        if shape is None:
+            continue
+        colour = {"R": "black", "C": "tan", "D": "black", "Q": "black", "U": "black", "Y": "metal", "F": "amber",
+                  "J": "metal"}.get(ref[0], "grey")
+        if ref == "J7":
+            for p_ in [p_ for p_ in box.parts if p_["id"] == "J7"]:
+                box.parts.remove(p_)                 # the USB4115's own model over the drawn one
+        box.add(ref, "%s - %s" % (ref, e["value"]), shape, colour, what="on the board's %s" % ("top" if e["side"] == "F" else "underside"),
+                source="KiCad's model (%s)" % os.path.basename(e["models"][0]["file"]) if e["models"] else "its courtyard",
+                on="plate")
+        if e["side"] == "B":
+            under.append(ref)
+    pads = []
+    for e in (pl or {}).get("parts", []):
+        for pd in e.get("pads", []):
+            if pd["b"]:
+                qx, qy = bc(pd["x"], pd["y"])
+                rot = abs(e["rot"]) % 180 == 90
+                w, h = (pd["h"], pd["w"]) if rot else (pd["w"], pd["h"])
+                pads.append(B.cuboid(qx, qy, -0.07, w, h, 0.07))
+    if pads:
+        box.add("LAP-PADS", "the pigtail's lap pads under the board, pad n = DP-FRB n (D-764, D-768)", Part.makeCompound(pads),
+                "copper", what="each wire lap-soldered to its pad", source="frb_board_layout.lap_pads()", on="plate")
+    # the wires: from each band of pads, along the band to the grommet's line, then forward to the grommet, near the cover
+    area = {"16": 2.9, "12": 5.3, "8": 11.0}                # a wire's outside, mm2: TXL 16 / 12 / 8 AWG, 1.9 / 2.6 / 3.7 OD
+    bands = {}
+    for c, (x, y, w, l, size, band) in L.lap_pads().items():   # a pad the plan sets apart (band None) is its own bundle
+        bands.setdefault(band if band else ("pad", c), []).append((x, y, size))
+    zf = bottom + wt
+    trunk = []
+    for band, items in bands.items():
+        r = max(1.5, (sum(area[s_] for _x, _y, s_ in items) / 3.1416 / 0.75) ** 0.5)   # a bundle packs to about 75 %
+        z = zf + r + 0.3
+        xs = [x for x, _y, _s in items]
+        by = items[0][1]
+        far = min(xs) if abs(min(xs) - L.board(m.slot_x(), 0)[0]) > abs(max(xs) - L.board(m.slot_x(), 0)[0]) else max(xs)
+        p1, p2 = (*bc(far, by), z), (sx, bc(0, by)[1], z)
+        p3 = (sx, BY / 2 - wt - 1.0, slot_z0 + P["SLOT_H"] / 2)
+        seg = tube(p1, p2, r).fuse(Part.makeSphere(r, V(*p2))).fuse(tube(p2, p3, r))
+        trunk.append(seg)
+    if trunk:
+        inside = trunk[0]
+        for t_ in trunk[1:]:
+            inside = inside.fuse(t_)
+        box.add("PIGTAIL-INSIDE", "the pigtail's wires inside, from each band of lap pads to the grommet (D-768, D-776)",
+                inside, "black", what="the wires gathered under the board", source="a judgement - frb_board_layout.lap_pads()",
+                on="beside")
+
+    # ---- the soldered links under the board (D-782): the bus's two from F30's output to each row's pad, the feed's from
+    #      J4's stud to F30's input and to the blade fuses' strip, each a 10 AWG wire (two for the strip) near the board
+    lk = L.links()
+    j4 = bc(*L.terminals()["J4"])
+    r10 = 3.4 / 2                                           # a 10 AWG GXL's outside
+    zl = bottom + wt + 8.0                                  # clear of the pigtail's bundles, under the board
+    runs = [(lk["bus_f30"], lk["bus_row2"]), (lk["bus_f30"], lk["bus_row1"])]
+    ends = [bc(lk["feed_f30"][0], lk["feed_f30"][1]), bc(lk["feed_strip"][0], lk["feed_strip"][1])]
+    wires = []
+    for a_, b_ in runs:
+        wires.append(tube((*bc(a_[0], a_[1]), zl), (*bc(b_[0], b_[1]), zl), r10))
+    for e_ in ends:
+        wires.append(tube((*j4, zl), (*e_, zl), r10))
+    links = wires[0]
+    for w_ in wires[1:]:
+        links = links.fuse(w_)
+    box.add("LINKS", "the soldered links under the board: the always-hot bus to each row of minis, the feed from J4 to F30 and "
+            "to the blade fuses' strip (D-782)", links, "red", what="10 AWG GXL (P018), lap-soldered; the feed's on J4's stud",
+            source="frb_board_layout.links()", on="beside")
 
     # ---- the pigtail's grommet in the forward wall by the inboard corner, flat, under the board (D-776)
     xe = -BX / 2
@@ -322,6 +497,11 @@ def main():
     for a_, b_ in (("J5-CABLE", "J4-REDCUBE"), ("J5-CABLE", "J4-LUG"), ("J5-LUG", "J4-REDCUBE"), ("J5-LUG", "J4-LUG"),
                    ("J4-CABLE", "J5-LUG"), ("J5-LUG", "J4-CABLE")):
         box.allow_touch(a_, b_)
+    for p_ in box.parts:                             # the wires inside lie among the parts under the board
+        if p_["id"] != "PIGTAIL-INSIDE" and p_["shape"].BoundBox.ZMin < 0:
+            box.allow_touch("PIGTAIL-INSIDE", p_["id"])
+    for a_ in ("J4-LUG", "J4-CABLE", "J4-REDCUBE", "J5-LUG", "J5-CABLE", "PIGTAIL-INSIDE"):   # the feed's links start on
+        box.allow_touch("LINKS", a_)                 # J4's stud and lie with the cables and the bundles under the board
     # no port: the DRB pair is drawn as parts from TE's models; DP-FRB's scene link is export_glb's (D-764)
     box.note("the box %.0f x %.0f x %.0f mm, the relays %.1f mm proud of the face; the plug's bracket %.0f mm inboard (Y129, D-768)"
              % (BX, BY, d["box_z"], d["relay_top"], P["PIGTAIL_LEN"]))

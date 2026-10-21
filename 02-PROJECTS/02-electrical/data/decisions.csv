@@ -3788,3 +3788,133 @@ His words (chat, 2026-10-20), after weighing other packings (two minis lying in 
 - **Row four:** F30 lying across the first five slots, and the USB4115 turned so its length runs along the box across the last two (its opening and its body).
 - **J4 / J5** stay under the plain patch beside the USB-C, 3 mm clear of it (SP-8344).
 - **The box** stays 184 x 79 x 35 mm."
+D-780,,"The FRB's relays and blade fuses reordered in their rows so each high-current path on the board is short; the face's shape unchanged (Y130; within D-778, D-779)",2026-10-21,superseded,,D-781,,,"**The FRB's relays and blade fuses are reordered within their rows, so each high-current path on the board is short. The face's shape and grid (D-778, D-779) are unchanged; only which code stands in which cell moves.**
+
+Laying the board out (Y130) on D-779's face, the router could not join several 10 to 25 A paths that crossed the whole board. The horn relay K17 stood in the outboard column while F45, which feeds it, is in the minis' block at the inboard end. K16's output feeds F48 and F49 in that block from the far end too. A 2 mm track across 150 mm at those currents is also poor work, not only a routing failure.
+
+**The order (frb_box_params.py RELAY_ROWS, ATOS).**
+
+- **The first row**, fed from the minis' block on its left, nearest first by current:
+  - K17, the horn (F45), and K11, the head unit (F1);
+  - K3 and K4, the hatch and fuel-door releases (F33);
+  - K1 and K2, the pop-ups (F37);
+  - K12, the washer (PMU O8, its coil O10).
+- **The second row**, fed by the blade fuses lying under it:
+  - K16, the comfort feed: F41 in, F48 / F49 out, nearest the minis;
+  - K9, the starter (F17);
+  - K5 and K6, the driver's window (F39);
+  - K7 and K8, the passenger's (F40);
+  - K13, the fuel pump (PMU O5).
+- **The blade fuses**, inboard to outboard: F41, F17, F39, F40, each under the relays it feeds.
+
+A small ruling, mine: rows only, nothing bought, cut or re-wired. He can ask for any order back."
+D-781,,The FRB's face codes re-sequenced and the blade fuses' holders turned so every high-current path on the board is short and none crosses another; the face's shape unchanged (Y130; supersedes D-780),2026-10-21,standing,D-780,,,,"**The FRB's face codes are re-sequenced, and the blade fuses' holders turned end for end, so every high-current path on the board is short and none crosses another. This supersedes D-780. The face's shape, grid and openings are unchanged (D-778, D-779): only which code stands in which cell moves, and the face does not show the holders' turn.**
+
+D-780 said each blade fuse sat under the relays it feeds; it did not. The blade fuses stand right-aligned at a 21.5 pitch under relays at a 17.5 pitch, so each output stood a column or more from what it fed. K9's 30 A starter feed ran 50 mm across every window circuit. A board routed that way passed DRC with parity while its power copper was 1.1 to 1.5 mm where 6 to 11 mm was needed: no pour widens a track where another power net crosses it.
+
+**The order (frb_box_params.py RELAY_ROWS, ATOS, GRID; frb_board_layout.py TURN).**
+
+- **The second relay row**, inboard to outboard: K16, K13, K5, K6, K9, K7, K8.
+  - K16 stands at the minis' edge beside F48 / F49, which its 87 feeds; its 30 comes from F41 across, over J4 / J5.
+  - K13 is fed by its own wires alone and stands over J5.
+  - The driver's pair K5 / K6 has F39's output rising between them, and K9 stands straight over F17's.
+  - The passenger's pair K7 / K8 has F40's output rising between them.
+- **The blade fuses**, inboard to outboard: F41, F39, F17, F40. Each holder is turned so its output pin is at its inboard end and its feed pin at the outboard end, on the feed's strip under them.
+- **The first relay row**: K17, K11, K3, K4, K12, K1, K2. The horn's and the head unit's relays are nearest their fuses; K12 is beside K3 / K4, whose fuse now feeds its coil (D-784).
+- **The minis**, each feed's group together, in three rows:
+  - the first row: F19, F22, F12, F13, F2, F45, F1. F45 and F1 are at the right end, nearest K17 and K11; F1's feed runs on the top above F45's, so the two never cross. F2, whose output stays on the board, sits past the bus's strip.
+  - the second row: the bus's F23, F43, F44 and F3, then F24 beside F3, whose output feeds it, then O10's F33 and F47.
+  - the third row: O12's F42, F46, F15 and F16, then F37, then K16's F48 and F49 beside K16.
+
+**And the currents the copper is sized to (frb_board_route.net_currents).** A fuse's output carries that fuse's rating. A sum is taken only for a source no fuse on the board protects. The output of F3 (KEY_SUP), for example, carries F3's 5 A, not 5 A plus what F24 feeds.
+
+A small ruling, mine: codes in cells, nothing bought, cut or rewired. He can ask for any order back."
+D-782,,Soldered links under the FRB's board carry the always-hot bus from F30 to the minis' first two rows and the feed from J4's stud to F30 and the blade fuses' strip (Y130),2026-10-21,standing,,,,,"**Soldered links under the FRB's board carry what its copper cannot at a 20 C rise: the always-hot bus from F30's output to the minis' first two rows, and the feed from J4 to F30's input and to the blade fuses' strip. The board stays 4 layers, 2 oz outer and 1 oz inner (D-775).**
+
+His answer, asked in the session on 2026-10-21. The question was: ""The FRB board's copper can't carry the always-hot bus's 40 A from F30 (bottom of the minis' block) up to the minis it feeds in the top rows - the only path is ~1 mm gaps between the holders' pins. How should that current be carried?"" He picked: **""Soldered link (Recommended)""**. The other two options were a 6-layer board with 2 oz on every layer (about 2-3x the board's cost, still marginal at the gaps) and lowering F30 to about 20 A.
+
+**Why.** F30's MAXI lies under the minis' block (D-779), and eleven of the minis it feeds stand in the block's first two rows. Every way up crosses rows of holder pins about 1 mm apart, on every layer. The feed has the same trouble in two places, which the same ruling covers:
+
+- J4 to F30's input (40 A) must pass the USB-C; under it stands the post that holds J7 when the laptop's plug goes in.
+- J4 to the blade fuses (60 A at most) must pass J5, the fixing beside it and F41's output.
+
+**The links (frb_board_layout.links(), J8 on the sheet)** - insulated GXL from P018 (10 AWG red, already in the cart), lap-soldered at their board ends like the pigtail's wires. J8's pads are numbered by net (1 the bus, 2 the feed) and declared joined by the wires (KiCad's duplicate pad numbers as jumpers):
+
+| link | from - to | current | wire |
+|---|---|---|---|
+| bus | F30's output (a pair pad in MB, beside its pins) - a pad inside the second row, under its first fuse | about 21 A | 10 AWG |
+| bus | F30's output - a pad inside the first row, under its first fuse | about 35 A | 10 AWG |
+| feed | J4's stud - F30's input (a pad in MB under it) | 40 A | 10 AWG |
+| feed | J4's stud - the blade fuses' feed strip (AU, between F17's and F40's feed pins) | 60 A | two 10 AWG side by side |
+
+The feed's links take their J4 end on a lug stacked under the pigtail's feed lug on J4's own stud (P304), so nothing of theirs stands over J4. Each link pad is joined to the pins it serves by fixed pours on every layer (frb_board_pcb.regions()), and the router keeps clear of those pours.
+
+**Held, across their cuts (frb_board_pcb.cuts()):**
+
+| section | needs | carries |
+|---|---|---|
+| the bus along the first row from its pad | 30 A | 78 A |
+| the bus along the second row from its pad | 20 A | 37 A |
+| the strip inboard of its link, with J4's own copper | 75 A | 80 A |
+| the strip outboard of its link | 20 A | 49 A |
+
+The links cost nothing new to buy and foreclose nothing. Undoing them means a board revision before it is made."
+D-783,,"The FRB's board bought assembled and designed for it: the wires lapped under the board, the heavy power drawn and routed first and held to every fuse, DRC 0 with parity (Y130)",2026-10-21,standing,,,,,"**The FRB's board is bought assembled, and designed for that: for function and safety, not for hand soldering. The pigtail's wires stay lapped onto pads under the board. The heavy power is drawn and routed first, sized to every fuse and checked, and the board passes DRC with parity. The face is unchanged.**
+
+His words, 2026-10-21: ""we migth have gotten carried away with space efficiency and forotten to consider how i will sugter this together, i am an amature ... can i buy assembles boards that have some parts already sougtered on?"" and then ""please start with this board and design it under the plan that it will be bought assebmled, maximized for function and saftey not restricted by my skill. with this in mind do you expect we could condence the face? if not please make the board and cad and complete this part with this face shape"".
+
+**The face stays as D-779 left it** (with D-781's codes). Its size is set by what he pulls by hand: 21 minis, 4 blade fuses, F30 and 14 relays, each with its opening, its label and finger room. Assembly changes nothing above the board.
+
+**Weighed and not taken:**
+
+- **Plug-in crimp headers** do not fit. The underside is a field of the holders' and sockets' pins, with only 4-7 mm strips clear between their rows.
+- **Plated through-holes for the wires** do not fit either. The holders and sockets cover the top over every strip: the minis' holders stand wall to wall across their block, and only 5-7 mm is clear between the relay rows. A wire up through a hole would meet a body. Lap pads on the underside meet nothing.
+
+**What the factory does:** it fits every part on the board, including:
+
+- the fine-pitch USB-C and the hub;
+- the regulator and the small parts;
+- every fuse holder and relay socket;
+- the feed and ground terminals.
+
+The surface parts stay on the underside, except J7 and its two pull-downs. The pigtail's wires, DP-DIAG's lead and the links (D-782) are lap-soldered afterwards, by a harness shop or by him. They are strain-relieved by the grommet's clamp and by ties to the cover's posts. A plugged spare cavity has no pad (check.py now passes it so).
+
+**The copper (tools/frb_board_route.py, frb_board_pcb.py, frb_board_layout.power_plan()):**
+
+- **The plan.** The heavy paths between the second relay row, the blade fuses and the minis are drawn from the parts' own pins before anything is routed:
+  - each blade fuse's output to what it feeds;
+  - a bar along each window pair's 87s;
+  - K16's 87 to F48 / F49;
+  - O12's bar along its minis' inputs.
+
+  These are drawn on the top, with the In1 pour under them. K9's starter output runs on the underside, round its 30, to its pad. A relay's 87 that goes out on a wire has its pad right under it, between it and its own 30.
+- **The power router.** The rest of the power is routed next, on the outer layers only and alone. A class to 10 A runs at the width one 2 oz layer carries it (IPC-2221, 20 C rise); a heavier class runs at the width F with In1 carries it.
+- **The signals** are routed last, on F, In2 and B. They are kept off In1, and off the inner layer under every power track.
+- **The pours.** Each power net is poured on every layer along its own path: its own layers first, then the inner layer under them, the larger current first. The feed's and the bus's regions sit above all. The ground fills the rest, stitched layer to layer by vias.
+- **The check.** Every power track is sampled every millimetre with its layers summed, and the feed's and the bus's pours are checked across their cuts. **No net is short.**
+
+**The board (cad/frb-board):**
+
+| | |
+|---|---|
+| size | 177.7 x 73.1 mm, 4 layers |
+| parts | 113 |
+| track | 4.15 m |
+| vias | 459, of which 343 ground stitching |
+| KiCad's DRC with schematic parity | 0 violations, 0 unconnected, 0 parity |
+
+**The fab package (cad/frb-board/fab)** carries:
+
+- Gerbers and drills, revision A, for the board house;
+- the BOM and the placement file for the assembler.
+
+The wires' and the links' pad fields are kept out of both.
+
+The REDCUBE terminals are press-fit (SP-8344). The assembler presses them, or the solder-in version replaces them. Either way the part is confirmed when the board is quoted."
+D-784,,"K12's coil fed from F33's output like K3 / K4's, K12 beside K4 in the FRB's first relay row (Y130)",2026-10-21,standing,,,,,"**K12's coil (the washer pump's relay) is fed from F33's output, as K3 / K4's coils already are (D-465), not from O10 directly. K12 moves to the first relay row's fifth column, beside K4.**
+
+O10 is a 15 A PMU output. Its copper on the board must carry 15 A wherever it runs, because a fault drawing less than the channel's limit would never trip it, and K12's coil draws about 0.1 A. Fed straight from O10 at the row's far end, that coil needed 2.9 mm of copper across 130 mm of the board's busiest part.
+
+F33 is itself fed by O10, so the coil is live exactly when it was before. It now sits behind F33's 10 A fuse, on copper sized to that (1.65 mm), and beside K3 / K4, whose coils share the same feed. When the washer works is unchanged; only the fuse in the coil's feed is new.
+
+A small ruling, mine: copper on a board not yet made, nothing bought, cut or wired differently in the harness. The relays row in the record says it, and so does the board's sheet (frb_board_parts.py)."
