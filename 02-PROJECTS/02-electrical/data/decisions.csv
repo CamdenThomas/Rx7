@@ -3721,3 +3721,17 @@ His words (chat, 2026-10-20), asked to ""finish the rest of the cad for the insi
 - The parts: P303 (three, one a spare) and P304 (the board-end lugs, 2 AWG and 4 AWG with M6 holes, and the bolts). The stud ends keep their M8 / M10 lugs (P064, P298).
 
 **The copper.** 4 layers, 2 oz outer, 1 oz inner. The feed (J4 to F30, F17, F39 to F41, about 52 A in use) and the always-hot bus (F30's 40 A along the minis' row) are pours on the outer layers, with the inner layers under them where they reach. The ground (J5) is an inner plane. Y128's IPC-2152 case for 60 A at a 20 C rise is the check (Y130)."
+D-776,,"The FRB's pigtail leaves through the forward wall by the inboard corner, the feed and ground lugs pointing straight at it; the box 213 x 79 x 35 mm (Y129; amends D-768)",2026-10-20,standing,,,,,"**The FRB's pigtail leaves through the box's forward wall (toward the windscreen) by the inboard corner, not its inboard end. It turns inboard along the box's forward face to the plug's bracket. The feed and ground lugs under the board point straight at it. This amends D-768's ""one flat sealed grommet in the inboard end""; the rest of D-768 stands.**
+
+Asked (chat, 2026-10-20) ""The 2 AWG feed lug needs about 25 mm of straight run from its bolt, but the bolt can only sit 10 mm from the box's inboard end. Which change do you prefer?"", he chose **""Pigtail exits forward side (Recommended)""**. That option read: ""The pigtail's grommet moves from the inboard end to the forward (windscreen-side) wall near the inboard corner. The feed and ground lugs point straight at it under the board. Box stays 213 x 79 x 35 and the face is unchanged; the bundle leaves toward the windscreen, then turns inboard to the plug bracket.""
+
+**Why it was asked.** D-775's terminals can sit only under the USB-C socket's column, which is the one patch of board with nothing on top. A 2 AWG ring lug with its barrel needs about 25 mm from its bolt, and 2 AWG bends no tighter than about 50 mm. From the inboard end the bolt is 10 mm away.
+
+**What follows (frb_box_params.py, frb_box.py).**
+
+- **The terminals.** J4 (feed) stands by the inboard wall, 3 mm plus its pins' half from the board's edge. J5 (ground) stands behind it and to the outboard side, so the 4 AWG passes J4's body and the 2 AWG by CABLE_CLEAR (0.3 mm). Both are clear of DP-DIAG's cut-out, and J5's pins are clear of F30's holder; face_layout() refuses either if not. Their lugs' barrels point forward (toward the windscreen).
+- **The grommet** keeps D-768's 40 x 20 flat slot, now in the forward wall, starting 2 mm from the inboard wall (slot_x).
+- **Outside,** the bundle and the two cables leave forward, turn inboard about 30 mm out and run along the box's forward face to the bracket, still about 200 mm inboard. The route is confirm with the dash (R11).
+- **The box** stays 213 x 79 x 35 mm. The face is unchanged.
+
+**The check.** tools/box_cad.py's overlap check now confirms every bounding-box overlap with a solid intersection (solids_meet), so a cable that bends round a part is no longer called a clash."

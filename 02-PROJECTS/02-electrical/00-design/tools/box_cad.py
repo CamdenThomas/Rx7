@@ -118,6 +118,15 @@ def fuse(shapes):
     return out.removeSplitter() if out is not None and hasattr(out, "removeSplitter") else out
 
 
+def solids_meet(a, b, tol=1.0):
+    """Whether two parts' solids share more than `tol` mm3 - asked only when their bounding boxes overlap, so a cable
+    that bends round a part, or a part beside a long diagonal one, is not called a clash. A boolean that fails says yes."""
+    try:
+        return a.common(b).Volume > tol
+    except Exception:  # noqa: BLE001
+        return True
+
+
 def bbox(shape):
     b = shape.BoundBox
     return [round(b.XMin, 3), round(b.YMin, 3), round(b.ZMin, 3)], [round(b.XMax, 3), round(b.YMax, 3), round(b.ZMax, 3)]
@@ -207,6 +216,7 @@ class Box:
     def check(self):
         probs = []
         bb = {p["id"]: bbox(p["shape"]) for p in self.parts}
+        shape_of = {p["id"]: p["shape"] for p in self.parts}
         ids = [p["id"] for p in self.parts]
         for i, a in enumerate(ids):
             for b in ids[i + 1:]:
@@ -217,7 +227,7 @@ class Box:
                 ox = min(ax1, bx1) - max(ax0, bx0)
                 oy = min(ay1, by1) - max(ay0, by0)
                 oz = min(az1, bz1) - max(az0, bz0)
-                if ox > CONTACT and oy > CONTACT and oz > CONTACT:
+                if ox > CONTACT and oy > CONTACT and oz > CONTACT and solids_meet(shape_of[a], shape_of[b]):
                     probs.append("%s and %s overlap by %.1f x %.1f x %.1f mm: move one of them apart" % (a, b, ox, oy, oz))
         if self.size:
             hx, hy = self.plate_w / 2.0, self.plate_d / 2.0

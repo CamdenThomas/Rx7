@@ -1,5 +1,5 @@
 """frb_box.py - the Fuse & Relay Box drawn (Y131's first pass, from Y129's envelope and Y130's face layout; D-727,
-D-764 to D-774).
+D-764 to D-775).
 
     /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.py [--out DIR]
 
@@ -131,13 +131,20 @@ def main():
     def at(x, y):                                    # face_layout's frame (from the inboard end, from the forward edge) -> box_cad's
         return x - BX / 2, BY / 2 - y
 
+    # the board's cut-out for DP-DIAG's body, which reaches below it since D-771
+    dcx, dcy = at(face["J6"][1], face["J6"][2])
+    i_b = [c[0] for c in box.case].index("case:board")
+    nm_b, sh_b, col_b = box.case[i_b]
+    box.case[i_b] = (nm_b, sh_b.cut(Part.makeCylinder(P["DIAG_HOLE"] / 2 + 0.5, T + 2, V(dcx, dcy, -1))), col_b)
+
     # ---- the shell: four walls and a floor under the face plate; the inboard end cut for the pigtail's flat grommet
     wt = P["WALL"]
     outer = B.cuboid(0, 0, bottom, BX, BY, face_bot - bottom)
     inner = B.cuboid(0, 0, bottom + wt, BX - 2 * wt, BY - 2 * wt, face_bot - bottom)
     shell = outer.cut(inner)
     slot_z0 = face_top + d["slot_z"][0]
-    shell = shell.cut(B.cuboid(-BX / 2, 0, slot_z0, 3 * wt, P["SLOT_W"], P["SLOT_H"]))
+    sx = at(d["slot_x"], 0)[0]                       # the slot in the forward wall (+y) by the inboard corner (D-776)
+    shell = shell.cut(B.cuboid(sx, BY / 2, slot_z0, P["SLOT_W"], 3 * wt, P["SLOT_H"]))
     box.case.append(("case:walls", shell.removeSplitter(), "face"))
 
     # ---- the face plate: openings for every fuse and relay and the service parts, a code and rating behind each
@@ -181,6 +188,7 @@ def main():
             on="beside")
 
     # ---- the fuses, the relays and their holders on the board
+    leads = {}                                       # the feed and ground cables' starts, from the lugs
     mini_holder = vendor(os.path.join(KICAD_3D, "Fuse.3dshapes", "Fuseholder_Blade_Mini_Keystone_3568.step"))
     for ref, (kind, x, y, rot) in face.items():
         cx, cy = at(x, y)
@@ -213,11 +221,24 @@ def main():
                     what="the fuse, its top %s" % ("5 mm proud of the face, for the fingers" if kind != "maxi" else "standing up out of it"),
                     source="00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures", on="%s-HOLDER" % ref)
         elif kind == "lug":
-            # the pigtail's lead bolted to the pad from under the board, the bolt's head on top under the face
-            lug = Part.makeCylinder(5.5, 1.5, V(cx, cy, -1.5)).fuse(Part.makeCylinder(3.0, 8.0, V(cx, cy, -5.0)))
-            lug = lug.fuse(Part.makeCylinder(5.0, 4.0, V(cx, cy, T)))
-            box.add("%s-LUG" % ref, "%s - the pigtail's %s lead, bolted under the board" % (ref, "2 AWG feed" if ref == "J4" else "4 AWG ground"),
-                    lug, "metal", what="the lug pad's bolt and lug", source="KiCad MountingHole_6.4mm_M6_Pad (Y130)")
+            # a Würth 7461097 REDCUBE pressed into the board's underside, the pigtail's lug and an M6 bolt under it (D-775)
+            rc, rh = P["REDCUBE"], P["REDCUBE_H"]
+            term = B.cuboid(cx, cy, -rh, rc, rc, rh).cut(Part.makeCylinder(3.0, rh + 1, V(cx, cy, -rh - 0.5)))
+            box.add("%s-REDCUBE" % ref, "%s - Würth 7461097 REDCUBE M6 press-fit terminal (P303)" % ref, term, "metal",
+                    what="the board's %s terminal, hanging under it" % ("feed" if ref == "J4" else "ground"),
+                    source="00-CAR SP-8344 (10 x 10, 10.5 tall)", on="plate")
+            # the lug's palm under the terminal, its barrel pointing forward (+y) at the grommet (D-776)
+            awg_d = P["AWG2_OD"] if ref == "J4" else P["AWG4_OD"]
+            pr, zl = P["LUG_PALM_R"], -rh - 2.5
+            palm = Part.makeCylinder(pr, 2.5, V(cx, cy, zl)).cut(Part.makeCylinder(3.25, 3, V(cx, cy, zl - 0.5)))
+            palm = palm.fuse(B.cuboid(cx, cy + 6.5, zl, 9.0, 13.0, 2.5))
+            zc = zl - awg_d / 2 + 1.5
+            palm = palm.fuse(Part.makeCylinder(awg_d / 2, 18.0, V(cx, cy + 12.0, zc), V(0, 1, 0)))
+            bolt = Part.makeCylinder(5.0, 4.0, V(cx, cy, zl - 4.0)).fuse(Part.makeCylinder(3.0, 9.0, V(cx, cy, zl)))
+            box.add("%s-LUG" % ref, "%s - the pigtail's %s, its M6 lug and bolt (P304)" % (ref, "2 AWG feed" if ref == "J4" else "4 AWG ground"),
+                    palm.fuse(bolt), "metal", what="the lug bolted on from below, its barrel toward the forward wall's grommet",
+                    source="P304 - the lug a class figure", on="%s-REDCUBE" % ref)
+            leads[ref] = (cx, cy + 30.0, zc, awg_d / 2)      # where its cable leaves the barrel
         elif kind == "usb":
             # a USB-C receptacle: the round-ended body and mouth, its tongue, the flange on the face; turned by rot (D-774)
             ay = rot == 90
@@ -235,11 +256,12 @@ def main():
             box.add("DP-DIAG", "DP-DIAG - the Deutsch DT04-4P flush in its round hole under its cap (P129)", dt, "grey",
                     what="the CAN diagnostic plug, facing up", source="a class figure - confirm on P129", on="beside")
 
-    # ---- the pigtail's grommet in the inboard end, flat, under the board
+    # ---- the pigtail's grommet in the forward wall by the inboard corner, flat, under the board (D-776)
     xe = -BX / 2
-    grom = B.cuboid(xe + wt / 2, 0, slot_z0, wt + 2.0, P["SLOT_W"], P["SLOT_H"])
-    grom = grom.fuse(B.cuboid(xe - 1.5, 0, slot_z0 - 3.0, 3.0, P["SLOT_W"] + 6.0, P["SLOT_H"] + 6.0))
-    box.add("PIGTAIL-GROMMET", "the pigtail's flat sealed grommet in the inboard end (D-768)", grom, "black",
+    yw = BY / 2
+    grom = B.cuboid(sx, yw - wt / 2, slot_z0, P["SLOT_W"], wt + 2.0, P["SLOT_H"])
+    grom = grom.fuse(B.cuboid(sx, yw + 1.5, slot_z0 - 3.0, P["SLOT_W"] + 6.0, 3.0, P["SLOT_H"] + 6.0))
+    box.add("PIGTAIL-GROMMET", "the pigtail's flat sealed grommet in the forward wall (D-768, D-776)", grom, "black",
             what="the wires' one way out of the box, sealed", source="a choice - frb_box_params.py SLOT_W x SLOT_H", on="beside")
 
     # ---- the bracket inboard of the box (D-768): the DRBM-3A (drawn from SP-8327 / SP-8330), TE's receptacle and plug,
@@ -285,19 +307,34 @@ def main():
         studs[sid] = (xb + P["STUD_IN"], stud_y, sz)
 
     # ---- the pigtail: the bundle from the grommet to the receptacle's back, the feed and ground leads to the studs' inner ends
+    #      (D-776): out of the forward wall, a turn, then inboard to the bracket; the feed and ground from their lugs
     zs = slot_z0 + P["SLOT_H"] / 2
-    a = (xe - 3.0, 0.0, zs)
-    pig = tube(a, (rec_back, open_cy, fl_mid), P["PIGTAIL_D"] / 2)
-    for sid, r in (("FEED-STUD", 5.0), ("GND-BAR", 4.3)):     # 2 AWG and 4 AWG with their insulation
-        pig = pig.fuse(tube(a, studs[sid], r))
-    box.add("FRB-PIGTAIL", "the FRB's pigtail - about 100 conductors in its sleeve, the 2 AWG feed and the 4 AWG ground (D-768)",
-            pig, "black", what="the box's wires out to the plug and the studs", source="a choice - its length confirm (R11)",
+    a = (sx, yw + 3.0, zs)
+    bend = (sx, yw + 30.0, zs)
+    r = P["PIGTAIL_D"] / 2
+    run = (xe - 40.0, yw + 30.0, zs)                 # along the box's forward face, then on to the bracket
+    pig = tube(a, bend, r).fuse(Part.makeSphere(r, V(*bend))).fuse(tube(bend, run, r)).fuse(Part.makeSphere(r, V(*run)))
+    pig = pig.fuse(tube(run, (rec_back, open_cy, fl_mid), r))
+    box.add("FRB-PIGTAIL", "the FRB's pigtail - about 100 conductors in its sleeve (D-768, D-776)",
+            pig, "black", what="the box's wires out to the plug", source="a choice - its length confirm (R11)",
             on="PIGTAIL-GROMMET")
-    for a_, b_ in (("DRB-RECEPTACLE", "DRBM-3A"), ("DRB-PLUG", "DRBM-3A"), ("FEED-STUD", "DRBM-3A"), ("GND-BAR", "DRBM-3A"),
-                   ("DRB-BRACKET", "DRBM-3A"), ("DRB-BRACKET", "DRB-RECEPTACLE"), ("DRB-BRACKET", "FEED-STUD"),
-                   ("DRB-BRACKET", "GND-BAR"), ("DRB-BRACKET", "DRB-PLUG"), ("FRB-PIGTAIL", "PIGTAIL-GROMMET"),
-                   ("FRB-PIGTAIL", "DRB-RECEPTACLE"), ("FRB-PIGTAIL", "FEED-STUD"), ("FRB-PIGTAIL", "GND-BAR"),
-                   ("FRB-PIGTAIL", "DRB-BRACKET"), ("FRB-PIGTAIL", "DRBM-3A"), ("FEED-STUD", "GND-BAR")):
+    outside = ["FRB-PIGTAIL", "PIGTAIL-GROMMET", "DRB-RECEPTACLE", "DRB-PLUG", "DRBM-3A", "DRB-BRACKET", "FEED-STUD", "GND-BAR"]
+    for ref, sid, what in (("J4", "FEED-STUD", "2 AWG feed"), ("J5", "GND-BAR", "4 AWG ground")):
+        lx, ly, lz, lr = leads[ref]
+        p1, p2 = (lx, yw + 3.0, lz), (lx, yw + 30.0, lz)
+        p3 = (xe - 40.0, yw + 30.0, lz)
+        lead = tube((lx, ly, lz), p1, lr).fuse(tube(p1, p2, lr)).fuse(Part.makeSphere(lr, V(*p2))).fuse(tube(p2, p3, lr))
+        lead = lead.fuse(Part.makeSphere(lr, V(*p3))).fuse(tube(p3, studs[sid], lr))
+        box.add("%s-CABLE" % ref, "the pigtail's %s, %s's lug to the %s stud (D-775, D-776)" % (what, ref, sid.split("-")[0].lower()),
+                lead, "black", what="under the board to the grommet, then with the pigtail to the bracket",
+                source="a choice - its route confirm (R11)", on="beside")
+        outside.append("%s-CABLE" % ref)
+    for i, a_ in enumerate(outside):                 # all of these meet or run together beyond the box: their boxes overlap
+        for b_ in outside[i + 1:]:
+            box.allow_touch(a_, b_)
+    # inside, the two cables pass each other's terminal and lug by CABLE_CLEAR (face_layout()): their bounding boxes overlap
+    for a_, b_ in (("J5-CABLE", "J4-REDCUBE"), ("J5-CABLE", "J4-LUG"), ("J5-LUG", "J4-REDCUBE"), ("J5-LUG", "J4-LUG"),
+                   ("J4-CABLE", "J5-LUG"), ("J5-LUG", "J4-CABLE"), ("J4-CABLE", "DP-DIAG"), ("J5-CABLE", "DP-DIAG")):
         box.allow_touch(a_, b_)
     # no port: the DRB pair is drawn as parts from TE's models; DP-FRB's scene link is export_glb's (D-764)
     box.note("the box %.0f x %.0f x %.0f mm, the relays %.1f mm proud of the face; the plug's bracket %.0f mm inboard (Y129, D-768)"

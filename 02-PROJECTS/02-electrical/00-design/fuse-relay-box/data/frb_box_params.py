@@ -1,4 +1,4 @@
-"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-774). Owns no fact of the record:
+"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-776). Owns no fact of the record:
 every figure is a part's (00-CAR specs, named on its line) or a choice said here, and derive() computes the rest. The
 board's layout (Y130, tools/frb_board_pcb.py) and the 3D model (Y131) read it.
 
@@ -10,8 +10,8 @@ The face plate (D-767) is on top: the fuse tops 5 mm proud of it (D-771), the re
 the minis, then two rows of relays, each with its label strip on the seat's side of it. Beside the rows, at the inboard
 end, the service block: F30's MAXI, the four blade fuses, the USB-C socket and DP-DIAG. The board sits right under the
 plate; under the board only its own leads and the pigtail's wires, soldered to pads on its underside and gathered to one
-flat sealed grommet in the inboard end (D-768). The DRB pair and its studs are on a bracket inboard of the box, on that
-pigtail.
+flat sealed grommet in the forward wall by the inboard corner (D-768, D-776). The DRB pair and its studs are on a
+bracket inboard of the box, on that pigtail.
 """
 
 P = {
@@ -25,9 +25,9 @@ P = {
     "RECEPT_IN": 58.19,        # its length behind the flange, toward the box
     "PIGTAIL_LEN": 200.0,      # the box's inboard end to the flange's outer face (a choice - confirm with the dash, R11)
     "BRACKET_T": 3.0,          # the bracket's plate (a choice: 3 mm aluminium)
-    # ---- the pigtail through the inboard end (D-768): about 100 conductors, 16 to 2 AWG, about 500 mm2 of wire
+    # ---- the pigtail through the forward wall (D-768, D-776): about 100 conductors, 16 to 2 AWG, about 500 mm2 of wire
     "PIGTAIL_D": 28.0,         # the bundle in its sleeve, round, between the box and the receptacle
-    "SLOT_W": 40.0,            # the flat grommet's slot in the inboard end, along Y
+    "SLOT_W": 40.0,            # the flat grommet's slot in the forward wall by the inboard corner, along X (D-776)
     "SLOT_H": 20.0,            # and along Z: 800 mm2, the bundle at about 60 % fill
     "LOOM": 20.0,              # the space under the board for the wires to gather to the slot (= SLOT_H)
     # ---- the face (00-CAR SP-8323 to SP-8325, SP-8318, S-499)
@@ -40,7 +40,18 @@ P = {
     "ATO_LEN": 19.8,
     "MAXI_LEN": 35.8,          # a 3555-2, its length along Y in the service block
     "MAXI_FOOT": 11.0,         # its width
-    "LUG_PAD": 11.0,           # J4 / J5, the pigtail's feed and ground lugs bolted under the board (KiCad MountingHole_6.4mm_M6_Pad)
+    # J4 / J5, the pigtail's feed and ground on Würth 7461097 REDCUBE M6 press-fit terminals under the board (D-775;
+    # 00-CAR SP-8344): a 10 square body 10.5 tall, 16 pins on 2.54 (7.62 square) in 1.60 holes, each hole 3 mm at least
+    # from other parts and the board's edge
+    "REDCUBE": 10.0,
+    "REDCUBE_H": 10.5,
+    "REDCUBE_PINS": 7.62,
+    "REDCUBE_HOLE": 1.60,
+    "REDCUBE_CLEAR": 3.0,
+    "LUG_PALM_R": 6.5,         # an M6 ring lug's palm round its bolt, and the cables' outsides (class figures - confirm on P304)
+    "AWG2_OD": 10.5,
+    "AWG4_OD": 8.5,
+    "CABLE_CLEAR": 0.3,        # a cable passing a terminal (a choice)
     "USB_W": 14.0,             # the panel-mount USB-C socket's flange along its mouth, turned to run along Y (D-774) (a class
                                # figure - confirm on P300)
     "USB_D": 9.0,              # and across it
@@ -95,7 +106,8 @@ def derive(p=P):
     # the service block beside the rows (D-769): the four blade fuses in a row at its top, running on from the minis;
     # below them F30's MAXI along Y against the relays (column B) and, to its left, DP-DIAG with the USB-C socket behind
     # it (column A), the J4 / J5 lugs under the USB-C socket
-    d["col_a"] = max(p["DIAG_W"], p["USB_W"], 2 * p["LUG_PAD"] + p["GAP"])
+    d["col_a"] = max(p["DIAG_W"], p["USB_W"], p["REDCUBE_PINS"] + p["REDCUBE_HOLE"] + 2 * p["REDCUBE_CLEAR"] - 2 * p["GAP"])
+    d["redcube_keep"] = p["REDCUBE_PINS"] / 2 + p["REDCUBE_HOLE"] / 2 + p["REDCUBE_CLEAR"]   # a terminal's centre to what it must clear
     d["col_b"] = p["MAXI_FOOT"]
     d["service_x"] = max(4 * p["ATO_PITCH"], d["col_a"] + p["GAP"] + d["col_b"])
     d["service_y"] = p["ATO_LEN"] + p["LABEL"] + p["GAP"] + max(
@@ -117,6 +129,7 @@ def derive(p=P):
     d["relay_top"] = d["board_top"] + p["SOCKET_H"] + p["RELAY_H"]
     d["box_z"] = -d["board_bottom"] + p["LOOM"] + p["WALL"]
     d["slot_z"] = (d["board_bottom"] - p["SLOT_H"], d["board_bottom"])
+    d["slot_x"] = p["WALL"] + p["GAP"] + p["SLOT_W"] / 2          # its centre from the inboard end (D-776)
     d["board_x"] = d["box_x"] - 2 * p["WALL"] - 1.0
     d["board_y"] = d["box_y"] - 2 * p["WALL"] - 1.0
     return d
@@ -165,8 +178,20 @@ def face_layout(p=P):
     y_top = y0 + p["ATO_LEN"] + p["LABEL"]          # under the blade fuses' labels
     slack = (yu - p["USB_W"] / 2) - y_top - (p["DIAG_D"] + p["LABEL"])
     out["J6"] = ("diag", xa, y_top + slack / 2 + p["DIAG_D"] / 2, 0)
-    for ref, dx in (("J4", -1), ("J5", 1)):         # the feed and ground lugs under the USB-C socket, nearest the grommet
-        out[ref] = ("lug", xa + dx * (p["LUG_PAD"] + p["GAP"]) / 2, yu, 0)
+    # the feed and ground terminals under the USB-C socket's column, their lugs pointing straight at the forward wall's grommet
+    # (D-776): J4 by the inboard wall, J5 behind it and to the side so its cable passes J4's body; each clear of the board's
+    # edge, DP-DIAG's cut-out and the other by REDCUBE_CLEAR (D-775), J5's pins clear of F30's holder
+    k = d["redcube_keep"]
+    x4 = p["WALL"] + 0.5 + k
+    y4 = out["J6"][2] + p["DIAG_HOLE"] / 2 + 0.5 + k
+    x5 = x4 + max(p["REDCUBE"], p["AWG2_OD"]) / 2 + p["CABLE_CLEAR"] + p["AWG4_OD"] / 2   # past J4's body and its cable
+    y5 = y4 + p["REDCUBE"] / 2 + p["CABLE_CLEAR"] + p["LUG_PALM_R"]
+    if x5 + k - p["REDCUBE_CLEAR"] > out["F30"][1] - p["MAXI_FOOT"] / 2:
+        raise ValueError("J5's pins run under F30's holder: widen the service block")
+    if y5 + k > d["board_y"] + p["WALL"] + 0.5:
+        raise ValueError("J5 runs off the board's edge")
+    for ref, xx, yy in (("J4", x4, y4), ("J5", x5, y5)):
+        out[ref] = ("lug", xx, yy, 0)
     return out
 
 
