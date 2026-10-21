@@ -3652,3 +3652,21 @@ Asked whether the fuse tops should (a) stand about 4 mm above the face for a pul
 - **The board** rises 5 mm with the fuses, so the box is 35 mm deep behind the face, down from 40. It stays 218 x 79 mm.
 - **The relays** now stand 28.7 mm proud of the face, gripped by hand. Each relay's socket top rises 3.3 mm through its opening as a collar under it. The overall height from the box's floor to a relay's top is unchanged, and the dash's cover over the opening clears the relays.
 - **DP-DIAG's body** reaches below the board now, so the board takes a cut-out under it (Y130)."
+D-772,,"F30's slot in the FRB's face halfway between DP-DIAG and the relays and centred on the two relay rows, its label on the bottom label line (Y129; amends D-770)",2026-10-20,standing,,,,,"**F30's slot in the FRB's face sits halfway between DP-DIAG and the relays, and is centred on the two relay rows. This amends D-770's placing of F30; the rest of D-770 stands.**
+
+His words (chat, 2026-10-20), on D-771's face:
+
+> ""the long big slot of the face plate to the far left, sould be eqidistant the the circle as the relays make that spacing even""
+
+and straight after:
+
+> ""and center that to the relays""
+
+**What follows (frb_box_params.py face_layout()).**
+
+- **Across:** F30's slot, cut to its 3555-2 holder since D-771, sits halfway between DP-DIAG's flange and the first relays' openings, about 1.6 mm from each. Before, it was 2.0 mm from DP-DIAG and 1.2 mm from the relays. Read as the part he called ""the circle"", DP-DIAG shows in the face as its square flange.
+- **Along:** its centre is level with the middle of the two relay rows.
+- **Its label** moves to the second relay row's label line, beside the USB-C socket's label and K5's, so it stays clear of the slot.
+- **RELAY_OPEN** (0.6 mm over a relay's body) is named in frb_box_params.py, so the drawing and the layout share one figure.
+
+The box stays 218 x 79 x 35 mm."

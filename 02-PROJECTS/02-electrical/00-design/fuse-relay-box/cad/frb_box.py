@@ -1,5 +1,5 @@
 """frb_box.py - the Fuse & Relay Box drawn (Y131's first pass, from Y129's envelope and Y130's face layout; D-727,
-D-764 to D-771).
+D-764 to D-772).
 
     /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.py [--out DIR]
 
@@ -137,7 +137,7 @@ def main():
     for ref, (kind, x, y, rot) in face.items():
         cx, cy = at(x, y)
         if kind == "relay":
-            plate = plate.cut(B.cuboid(cx, cy, face_bot - 1, P["RELAY_W"] + 0.6, P["RELAY_D"] + 0.6, P["PLATE_T"] + 2))
+            plate = plate.cut(B.cuboid(cx, cy, face_bot - 1, P["RELAY_W"] + P["RELAY_OPEN"], P["RELAY_D"] + P["RELAY_OPEN"], P["PLATE_T"] + 2))
             row = "relays1" if ref in m.RELAY_ROWS[0] else "relays2"
             labels.append(("%s %s" % (ref, relays[ref]["label"]), cx, at(0, strip[row])[1]))
         elif kind in ("mini", "ato", "maxi"):
@@ -147,7 +147,8 @@ def main():
             ow, od = (t + 1.0, w + 1.0) if rot == 90 else (w + 1.0, t + 1.0)
             plate = plate.cut(B.cuboid(cx, cy, face_bot - 1, ow, od, P["PLATE_T"] + 2))
             rating = (fuses[ref]["rating"] or "").replace(" A", "").strip() or "-"
-            ls = strip["minis"] if kind == "mini" else y + {"ato": P["ATO_LEN"], "maxi": P["MAXI_LEN"]}[kind] / 2 + P["LABEL"] / 2
+            ls = (strip["minis"] if kind == "mini" else strip["relays2"] if kind == "maxi"     # F30's on the bottom line (D-772)
+                  else y + P["ATO_LEN"] / 2 + P["LABEL"] / 2)
             labels.append((ref, cx, at(0, ls - 1.2)[1]))
             labels.append(("%sA" % rating if rating != "-" else "-", cx, at(0, ls + 1.2)[1]))
         elif kind == "usb":

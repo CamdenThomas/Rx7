@@ -1,4 +1,4 @@
-"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-771). Owns no fact of the record:
+"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-772). Owns no fact of the record:
 every figure is a part's (00-CAR specs, named on its line) or a choice said here, and derive() computes the rest. The
 board's layout (Y130, tools/frb_board_pcb.py) and the 3D model (Y131) read it.
 
@@ -45,6 +45,7 @@ P = {
     "USB_D": 9.0,
     "DIAG_W": 26.0,            # DP-DIAG's flanged DT04-4P (P129) in the face (a class figure - confirm on the part)
     "DIAG_D": 20.0,
+    "RELAY_OPEN": 0.6,         # a relay's opening in the face over its body (a choice)
     "LABEL": 5.0,              # each row's label strip: the code and rating, moulded (D-767)
     "GAP": 2.0,                # between rows and blocks (a choice)
     # ---- the stack (Z): the fuse tops proud of the face plate, enough for fingers (D-771)
@@ -140,16 +141,18 @@ def face_layout(p=P):
     for i, ref in enumerate(MINIS):
         out[ref] = ("mini", x0 + p["MINI_PITCH"] * (i + 0.5), ym, 90)
     # the service block (D-769), snapped to the rows' grid (D-770): the blade fuses one pitch before F1, so they and the
-    # minis run as one row; F30's MAXI one GAP from the first relay's body; F30 and the USB-C socket ending on the second
-    # relay row's edge, their labels on its label line; DP-DIAG halfway between the blade fuses' labels and the socket
+    # minis run as one row; the USB-C socket ending on the second relay row's edge, its label on that row's label line;
+    # DP-DIAG halfway between the blade fuses' labels and the socket; F30 as D-772 below
     y0 = p["WALL"] + p["GAP"]
     x0s = p["WALL"] + p["GAP"]
     for i, ref in enumerate(("F17", "F39", "F40", "F41")):
         out[ref] = ("ato", x0 + p["MINI_PITCH"] / 2 - p["ATO_PITCH"] * (4 - i), y0 + p["ATO_LEN"] / 2, 90)
     y_line = d["rows"]["relays2"][1]                 # the bottom label line
-    x_relay = x0 + (p["RELAY_PITCH_X"] - p["RELAY_W"]) / 2
-    out["F30"] = ("maxi", x_relay - p["GAP"] - p["MAXI_FOOT"] / 2, y_line - p["MAXI_LEN"] / 2, 90)
     xa = x0s + d["col_a"] / 2
+    # F30's slot halfway between DP-DIAG's flange and the first relays' openings, and centred on the two relay rows (D-772)
+    x_relay_open = x0 + (p["RELAY_PITCH_X"] - p["RELAY_W"]) / 2 - p["RELAY_OPEN"] / 2
+    y_relays = (sum(d["rows"]["relays1"]) + sum(d["rows"]["relays2"])) / 4
+    out["F30"] = ("maxi", (xa + p["DIAG_W"] / 2 + x_relay_open) / 2, y_relays, 90)
     yu = y_line - p["USB_D"] / 2
     out["J7"] = ("usb", xa, yu, 0)
     y_top = y0 + p["ATO_LEN"] + p["LABEL"]          # under the blade fuses' labels

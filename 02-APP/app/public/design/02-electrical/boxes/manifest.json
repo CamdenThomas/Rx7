@@ -1,7 +1,7 @@
 {
  "FRB": {
   "glb": "boxes/FRB.glb",
-  "bytes": 948224,
+  "bytes": 949188,
   "bbox_mm": [
    [
     -361.039,
@@ -1759,8 +1759,8 @@
     "name": "F30's holder - Keystone 3555-2",
     "glb": "boxes/parts/FRB-F30-HOLDER.glb",
     "place": [
-     -70.5,
-     -12.1,
+     -70.9,
+     -9.0,
      1.6
     ],
     "size_mm": [
@@ -1781,8 +1781,8 @@
     "name": "F30 40 A - BLOCK-A-FEED",
     "glb": "boxes/parts/FRB-F30.glb",
     "place": [
-     -70.5,
-     -12.1,
+     -70.9,
+     -9.0,
      12.9
     ],
     "size_mm": [
@@ -2069,7 +2069,7 @@
   "drawn": {
    "script": "frb_box",
    "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.step",
-   "built": "2026-10-20T18:41:51-06:00"
+   "built": "2026-10-20T18:55:38-06:00"
   },
   "notes": [
    "the box 218 x 79 x 35 mm, the relays 28.7 mm proud of the face; the plug's bracket 200 mm inboard (Y129, D-768)"
@@ -2828,7 +2828,7 @@
   "source": "harness_boxes.py: a mock-up from 02-electrical boxes, fuses, relays and housings - the layout a judgement, every size an estimate or a vendor's (confirm until the box's CAD pass)"
  },
  "_meta": {
-  "built": "2026-10-20T18:47:01-06:00",
+  "built": "2026-10-20T19:00:33-06:00",
   "work": "Y69 Y73 Y74 Y75 - drawn boxes from their CAD pass (box_cad.py), the rest at mock-up level (D-672)",
   "drawn": [
    "FRB",
