@@ -554,3 +554,8 @@ How it is done, as D-572 did it:
 - **The app** reads its areas from the export, so its list now opens with the library and then the engine. Two places hard-code folders: the desktop app's photo roots (`photos.rs`: `03-cad/model/sa`, `02-electrical/.../harness/diagrams`) and the home page's model path (`03-cad`). They are rewritten in the source and take effect at the next desktop and phone build.
 
 Undoing it is the same moves backwards. Nothing is bought, cut or wired."
+D-786,,"The Design page's assembly draws every box and unit full, its parts inside it (the FRB's board, fuses, relays, wiring)",2026-10-21,standing,,,,,"**The Design page's assembly draws every box and unit full: its own parts inside it, at their places, as it will be built - the FRB's board, fuses in their holders, relays in their sockets and its wiring; a unit's boards.**
+
+Camden, 2026-10-21: ""why is the pbc board missing from the design page the box is still empty with no wires or board and no fuses/relays or parts plugged in, anything that is filled when the project is don should be filled now"". Until now the assembly drew only each top-level part's own glb - for a box, its shell - and its insides only on the box's own page, so the FRB read as an empty case in the car.
+
+The insides load into the box's own group (designView.fillInside), so a tap still picks the box and isolating it fades or keeps it whole; its connectors stay drawn on their own as before. A view only; nothing in the record changes. Mine, small: undone by editing code."

@@ -84,6 +84,7 @@ interface Loaded {
   group: THREE.Group; // the part's frame
   base: THREE.Matrix4; // its place, before the car is taken apart
   model?: THREE.Object3D; // the model (or its stand-in) inside it; a node has none
+  inside?: THREE.Group; // in the assembly, a box's or unit's own parts drawn in it (fillInside)
 }
 
 /** A label the declutter decides on: its kind sets when it may show and how much it matters. */
@@ -237,6 +238,7 @@ export class DesignView {
       group.add(label);
       this.tag(label, conn ? 'housing' : 'part', p.id);
     }
+    if (this.mode.kind === 'assembly' && !p.parent && !this.s.car && !isConnector(p)) this.fillInside(p, entry);
     if (!p.glb) {
       this.setModel(p, entry, this.standIn(p));
       this.hooks.status(p.id, { state: 'none' });
@@ -271,6 +273,38 @@ export class DesignView {
         this.hooks.status(p.id, { state: 'failed', why: reason(e) });
         this.afterLoad();
       });
+  }
+
+  /** The assembly draws a box or unit full, as it will be built: every part inside it (the FRB's
+   *  board, fuses, relays and wiring; a unit's boards) at its place in the part's frame, in the
+   *  part's own group, so it picks, fades and hides with the part as one. Its connectors are drawn
+   *  on their own already (drawnIds). */
+  private fillInside(p: Part, entry: Loaded) {
+    const inside = new THREE.Group();
+    entry.group.add(inside);
+    entry.inside = inside;
+    const walk = (id: string) => {
+      for (const c of childrenOf(this.s, id)) {
+        if (!isConnector(c) && c.glb) {
+          const at = matrixUnder(this.s, c.id, p.id);
+          this.model(c.glb)
+            .then((model) => {
+              if (this.dead) return dispose(model);
+              const holder = new THREE.Group();
+              holder.matrixAutoUpdate = false;
+              const reading = frameGlb(this.s.frame.glb) ?? glbReading(new THREE.Box3().setFromObject(model).getSize(new THREE.Vector3()), c.size_mm);
+              holder.matrix.copy(at.clone().multiply(glbMatrix(reading)));
+              holder.add(model);
+              inside.add(holder);
+              this.fade(holder, this.faded(p.id));
+              this.request();
+            })
+            .catch(() => undefined);
+        }
+        walk(c.id);
+      }
+    };
+    walk(p.id);
   }
 
   /** A model file, loaded once however many parts use it (every DT06-12S half is one file),
@@ -654,6 +688,7 @@ export class DesignView {
         if (o instanceof CSS2DObject && !o.userData.tag) o.visible = !faded;
       });
       if (e.model) this.fade(e.model, faded);
+      if (e.inside) this.fade(e.inside, faded);
     }
     // with the wires drawn the tape goes see-through, so each wire shows inside its bundle
     const thin = asm && t.wires && this.wireObjs.size > 0;
