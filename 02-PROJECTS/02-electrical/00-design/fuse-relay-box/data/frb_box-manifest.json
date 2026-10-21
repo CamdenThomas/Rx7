@@ -1,11 +1,11 @@
 {
  "glb": "boxes/FRB.glb",
- "bytes": 951456,
+ "bytes": 948224,
  "bbox_mm": [
   [
    -361.039,
    -95.525,
-   -87.78
+   -92.78
   ],
   [
    109.0,
@@ -16,7 +16,7 @@
  "size_mm": {
   "x": 470.0,
   "y": 191.1,
-  "z": 129.3
+  "z": 134.3
  },
  "plate_mm": {
   "x": 212.0,
@@ -44,19 +44,19 @@
    "place": [
     3.48,
     -8.0,
-    17.38
+    12.38
    ],
    "size_mm": [
     198.16,
     53.12,
     0.4
    ],
-   "top": 17.78,
+   "top": 12.78,
    "what": "every position's code and rating moulded in the face plate and filled white",
    "source": "fuses, relays (box FRB)",
    "why": "",
    "on": "beside",
-   "bytes": 913628
+   "bytes": 913892
   },
   {
    "id": "K1-SOCKET",
@@ -712,11 +712,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F1-HOLDER",
-   "bytes": 1808
+   "bytes": 1828
   },
   {
    "id": "F2-HOLDER",
@@ -756,11 +756,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F2-HOLDER",
-   "bytes": 1808
+   "bytes": 1828
   },
   {
    "id": "F3-HOLDER",
@@ -800,11 +800,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F3-HOLDER",
-   "bytes": 1804
+   "bytes": 1824
   },
   {
    "id": "F12-HOLDER",
@@ -844,11 +844,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F12-HOLDER",
-   "bytes": 1808
+   "bytes": 1828
   },
   {
    "id": "F13-HOLDER",
@@ -910,11 +910,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F19-HOLDER",
-   "bytes": 1812
+   "bytes": 1832
   },
   {
    "id": "F22-HOLDER",
@@ -954,11 +954,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F22-HOLDER",
-   "bytes": 1812
+   "bytes": 1832
   },
   {
    "id": "F23-HOLDER",
@@ -998,11 +998,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F23-HOLDER",
-   "bytes": 1812
+   "bytes": 1832
   },
   {
    "id": "F43-HOLDER",
@@ -1042,11 +1042,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F43-HOLDER",
-   "bytes": 1812
+   "bytes": 1832
   },
   {
    "id": "F44-HOLDER",
@@ -1086,11 +1086,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F44-HOLDER",
-   "bytes": 1808
+   "bytes": 1828
   },
   {
    "id": "F45-HOLDER",
@@ -1130,11 +1130,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F45-HOLDER",
-   "bytes": 1812
+   "bytes": 1832
   },
   {
    "id": "F24-HOLDER",
@@ -1174,11 +1174,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F24-HOLDER",
-   "bytes": 1812
+   "bytes": 1832
   },
   {
    "id": "F15-HOLDER",
@@ -1218,11 +1218,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F15-HOLDER",
-   "bytes": 1836
+   "bytes": 1856
   },
   {
    "id": "F16-HOLDER",
@@ -1262,11 +1262,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F16-HOLDER",
-   "bytes": 1808
+   "bytes": 1828
   },
   {
    "id": "F42-HOLDER",
@@ -1306,11 +1306,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F42-HOLDER",
-   "bytes": 1836
+   "bytes": 1856
   },
   {
    "id": "F46-HOLDER",
@@ -1350,11 +1350,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F46-HOLDER",
-   "bytes": 1836
+   "bytes": 1856
   },
   {
    "id": "F33-HOLDER",
@@ -1394,11 +1394,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F33-HOLDER",
-   "bytes": 1812
+   "bytes": 1832
   },
   {
    "id": "F47-HOLDER",
@@ -1438,11 +1438,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F47-HOLDER",
-   "bytes": 1808
+   "bytes": 1828
   },
   {
    "id": "F37-HOLDER",
@@ -1482,11 +1482,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F37-HOLDER",
-   "bytes": 1808
+   "bytes": 1828
   },
   {
    "id": "F48-HOLDER",
@@ -1526,11 +1526,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F48-HOLDER",
-   "bytes": 1812
+   "bytes": 1832
   },
   {
    "id": "F49-HOLDER",
@@ -1570,11 +1570,11 @@
     8.8
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F49-HOLDER",
-   "bytes": 1812
+   "bytes": 1832
   },
   {
    "id": "F17-HOLDER",
@@ -1614,11 +1614,11 @@
     8.77
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F17-HOLDER",
-   "bytes": 1812
+   "bytes": 1832
   },
   {
    "id": "F39-HOLDER",
@@ -1658,11 +1658,11 @@
     8.77
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F39-HOLDER",
-   "bytes": 1836
+   "bytes": 1856
   },
   {
    "id": "F40-HOLDER",
@@ -1702,11 +1702,11 @@
     8.77
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F40-HOLDER",
-   "bytes": 1836
+   "bytes": 1856
   },
   {
    "id": "F41-HOLDER",
@@ -1746,11 +1746,11 @@
     8.77
    ],
    "top": 17.77,
-   "what": "the fuse, its top flush with the face",
+   "what": "the fuse, its top 5 mm proud of the face, for the fingers",
    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "why": "",
    "on": "F41-HOLDER",
-   "bytes": 1836
+   "bytes": 1856
   },
   {
    "id": "F30-HOLDER",
@@ -1804,14 +1804,14 @@
    "place": [
     -91.5,
     -25.5,
-    11.77
+    6.77
    ],
    "size_mm": [
     14.0,
     9.0,
     6.8
    ],
-   "top": 18.57,
+   "top": 13.57,
    "what": "the service socket, its mouth up",
    "source": "a class figure - confirm on P300",
    "why": "",
@@ -1826,14 +1826,14 @@
    "place": [
     -91.5,
     -2.9,
-    3.77
+    -1.23
    ],
    "size_mm": [
     26.0,
     20.0,
     15.6
    ],
-   "top": 19.37,
+   "top": 14.37,
    "what": "the CAN diagnostic plug, facing up",
    "source": "a class figure - confirm on P129",
    "why": "",
@@ -1914,14 +1914,14 @@
    "place": [
     -306.0,
     0.0,
-    -82.78
+    -87.78
    ],
    "size_mm": [
     6.0,
     181.05,
     98.55
    ],
-   "top": 15.77,
+   "top": 10.77,
    "what": "the flange on its bracket",
    "source": "00-CAR SP-8327 to SP-8330 (TE DRBM-3X)",
    "why": "",
@@ -1936,14 +1936,14 @@
    "place": [
     -283.0,
     0.0,
-    -87.78
+    -92.78
    ],
    "size_mm": [
     40.0,
     191.05,
     105.55
    ],
-   "top": 17.77,
+   "top": 12.77,
    "what": "3 mm aluminium angle carrying the DRBM-3A",
    "source": "a choice - its place confirm with the dash (R11)",
    "why": "",
@@ -1958,14 +1958,14 @@
    "place": [
     -268.57,
     16.0,
-    -72.43
+    -77.43
    ],
    "size_mm": [
     62.85,
     129.57,
     77.85
    ],
-   "top": 5.42,
+   "top": 0.42,
    "what": "the plug's receptacle",
    "source": "TE's model (03-cad deutsch-drb12-102pae-l018-te)",
    "why": "",
@@ -1980,14 +1980,14 @@
    "place": [
     -335.02,
     16.0,
-    -72.43
+    -77.43
    ],
    "size_mm": [
     52.04,
     129.57,
     77.85
    ],
-   "top": 5.42,
+   "top": 0.42,
    "what": "the harness's plug",
    "source": "TE's model (03-cad deutsch-drb16-102sae-l018-te)",
    "why": "",
@@ -2002,14 +2002,14 @@
    "place": [
     -297.69,
     -68.0,
-    -21.5
+    -26.5
    ],
    "size_mm": [
     60.0,
     15.0,
     15.0
    ],
-   "top": -6.5,
+   "top": -11.51,
    "what": "a 125 A power stud through the flange",
    "source": "00-CAR SP-8328",
    "why": "",
@@ -2024,19 +2024,19 @@
    "place": [
     -297.69,
     -68.0,
-    -61.51
+    -66.5
    ],
    "size_mm": [
     60.0,
     17.0,
     17.0
    ],
-   "top": -44.51,
+   "top": -49.51,
    "what": "a 125 A power stud through the flange",
    "source": "00-CAR SP-8328",
    "why": "",
    "on": "beside",
-   "bytes": 10756
+   "bytes": 10736
   },
   {
    "id": "FRB-PIGTAIL",
@@ -2044,16 +2044,16 @@
    "name": "the FRB's pigtail - about 100 conductors in its sleeve, the 2 AWG feed and the 4 AWG ground (D-768)",
    "glb": "boxes/parts/FRB-FRB-PIGTAIL.glb",
    "place": [
-    -189.3,
+    -189.09,
     -21.35,
-    -57.17
+    -62.14
    ],
    "size_mm": [
-    160.8,
+    161.25,
     102.47,
-    60.94
+    65.8
    ],
-   "top": 3.76,
+   "top": 3.66,
    "what": "the box's wires out to the plug and the studs",
    "source": "a choice - its length confirm (R11)",
    "why": "",
@@ -2068,10 +2068,10 @@
  "drawn": {
   "script": "frb_box",
   "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.step",
-  "built": "2026-10-20T18:25:11-06:00"
+  "built": "2026-10-20T18:41:51-06:00"
  },
  "notes": [
-  "the box 218 x 79 x 40 mm, the relays 23.7 mm proud of the face; the plug's bracket 200 mm inboard (Y129, D-768)"
+  "the box 218 x 79 x 35 mm, the relays 28.7 mm proud of the face; the plug's bracket 200 mm inboard (Y129, D-768)"
  ],
  "source": "frb_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
 }

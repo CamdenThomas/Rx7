@@ -1,14 +1,15 @@
 """frb_box.py - the Fuse & Relay Box drawn (Y131's first pass, from Y129's envelope and Y130's face layout; D-727,
-D-764 to D-770).
+D-764 to D-771).
 
     /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.py [--out DIR]
 
 The box as it mounts under the dash (D-767), its long side across the car (D-768): a printed shell hanging below a
 printed face plate. On the face, through fitted openings, three rows - the minis, two rows of relays - with the service
 block beside them at the inboard end: F30's MAXI, the four blade fuses, the laptop's USB-C socket and DP-DIAG. Every
-fuse's top is flush and every relay stands up out of the face; each position's code and rating is moulded on the seat's
-side of it, filled white. Under the face the board (Y127's sheet) with the holders and sockets, and under the board the
-pigtail's wires to one flat sealed grommet in the inboard end. On the pigtail, on a bracket inboard of the box: the
+fuse's top stands 5 mm proud for the fingers (D-771) and every relay stands up out of the face on its socket; each
+position's code and rating is moulded on the seat's side of it, filled white. Under the face the board (Y127's sheet)
+with the holders and sockets, DP-DIAG's body down through a cut-out in it, and under the board the pigtail's wires to
+one flat sealed grommet in the inboard end. On the pigtail, on a bracket inboard of the box: the
 DRBM-3A flange with the DRB plug and receptacle (TE's models) and the M8 / M10 power studs (D-765, D-768).
 
 Reads ../data/frb_box_params.py (every size, and face_layout()) and, through rx7.py sql, the fuses' ratings and the
@@ -141,6 +142,8 @@ def main():
             labels.append(("%s %s" % (ref, relays[ref]["label"]), cx, at(0, strip[row])[1]))
         elif kind in ("mini", "ato", "maxi"):
             w, t = {"mini": (P["MINI_W"], P["MINI_T"]), "ato": (P["ATO_W"], P["ATO_T"]), "maxi": (P["MAXI_W"], P["MAXI_T"])}[kind]
+            if kind == "maxi":                       # the 3555-2's top meets the face: open to the holder (D-771)
+                w, t = P["MAXI_LEN"], P["MAXI_FOOT"]
             ow, od = (t + 1.0, w + 1.0) if rot == 90 else (w + 1.0, t + 1.0)
             plate = plate.cut(B.cuboid(cx, cy, face_bot - 1, ow, od, P["PLATE_T"] + 2))
             rating = (fuses[ref]["rating"] or "").replace(" A", "").strip() or "-"
@@ -190,12 +193,12 @@ def main():
             if not rating:
                 continue                              # F13: held empty this build
             w, t = {"mini": (P["MINI_W"], P["MINI_T"]), "ato": (P["ATO_W"], P["ATO_T"]), "maxi": (P["MAXI_W"], P["MAXI_T"])}[kind]
-            top = face_top if kind != "maxi" else T + hh + P["MAXI_H"] - 8.0
+            top = face_top + P["FUSE_PROUD"] if kind != "maxi" else T + hh + P["MAXI_H"] - 8.0
             z0 = T + hh
             fw, fd = (t, w) if rot == 90 else (w, t)
             fz = B.cuboid(cx, cy, z0, fw, fd, top - z0)
             box.add(ref, "%s %s A - %s" % (ref, rating, fuses[ref]["label"]), fz, FUSE_COLOUR.get(rating, "white"),
-                    what="the fuse, its top %s" % ("flush with the face" if kind != "maxi" else "standing up out of it"),
+                    what="the fuse, its top %s" % ("5 mm proud of the face, for the fingers" if kind != "maxi" else "standing up out of it"),
                     source="00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures", on="%s-HOLDER" % ref)
         elif kind == "lug":
             # the pigtail's lead bolted to the pad from under the board, the bolt's head on top under the face

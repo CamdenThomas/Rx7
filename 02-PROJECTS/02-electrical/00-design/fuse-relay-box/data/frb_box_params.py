@@ -1,4 +1,4 @@
-"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-770). Owns no fact of the record:
+"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-771). Owns no fact of the record:
 every figure is a part's (00-CAR specs, named on its line) or a choice said here, and derive() computes the rest. The
 board's layout (Y130, tools/frb_board_pcb.py) and the 3D model (Y131) read it.
 
@@ -6,7 +6,7 @@ The frame (D-768): X along the box's length, across the car, from its inboard en
 outboard; Y across it from its forward edge (toward the windscreen, Y = 0) back toward the seat; Z up from the face
 plate's top (Z = 0; the box hangs below it, the relays stand above it).
 
-The face plate (D-767) is on top: the fuse tops flush with it, the relays standing up out of it, in three rows along X -
+The face plate (D-767) is on top: the fuse tops 5 mm proud of it (D-771), the relays standing up out of it, in three rows along X -
 the minis, then two rows of relays, each with its label strip on the seat's side of it. Beside the rows, at the inboard
 end, the service block: F30's MAXI, the four blade fuses, the USB-C socket and DP-DIAG. The board sits right under the
 plate; under the board only its own leads and the pigtail's wires, soldered to pads on its underside and gathered to one
@@ -47,7 +47,8 @@ P = {
     "DIAG_D": 20.0,
     "LABEL": 5.0,              # each row's label strip: the code and rating, moulded (D-767)
     "GAP": 2.0,                # between rows and blocks (a choice)
-    # ---- the stack (Z): the fuse's top flush with the face plate's
+    # ---- the stack (Z): the fuse tops proud of the face plate, enough for fingers (D-771)
+    "FUSE_PROUD": 5.0,         # a mini or blade fuse's top above the face: his 4 mm or more, leaving 1.3 under the plate (D-771)
     "PLATE_T": 2.5,            # the printed face plate
     "MINI_HOLDER_H": 7.37,     # the 3568 above the board (SP-8323)
     "MINI_BODY_H": 8.8,        # the mini fuse's body above its blades (00-CAR SP-8343's sheet: 8.8)
@@ -103,8 +104,10 @@ def derive(p=P):
     d["inside_x"] = d["rows_x0"] - p["WALL"] + max(d["len_relays"], d["len_minis"]) + p["GAP"]
     d["box_x"] = d["inside_x"] + 2 * p["WALL"]
     d["box_y"] = d["inside_y"] + 2 * p["WALL"]
-    # the stack: the board under the plate at the depth that brings a fuse's top flush; the loom under it; the floor
-    d["board_top"] = -(p["MINI_HOLDER_H"] + p["MINI_BODY_H"])
+    # the stack: the board under the plate at the height that stands a fuse's top FUSE_PROUD above it; the loom under it;
+    # the floor. The relay sockets then rise through their openings and the MAXI holder's top meets the face (D-771)
+    d["board_top"] = -(p["MINI_HOLDER_H"] + p["MINI_BODY_H"] - p["FUSE_PROUD"])
+    d["socket_top"] = d["board_top"] + p["SOCKET_H"]
     d["board_bottom"] = d["board_top"] - p["BOARD_T"]
     d["relay_top"] = d["board_top"] + p["SOCKET_H"] + p["RELAY_H"]
     d["box_z"] = -d["board_bottom"] + p["LOOM"] + p["WALL"]
@@ -159,7 +162,7 @@ def face_layout(p=P):
 
 if __name__ == "__main__":
     d = derive()
-    for k in ("box_x", "box_y", "box_z", "board_x", "board_y", "board_top", "relay_top", "slot_z", "service_x",
+    for k in ("box_x", "box_y", "box_z", "board_x", "board_y", "board_top", "socket_top", "relay_top", "slot_z", "service_x",
               "service_y", "rows_x0", "len_relays", "len_minis", "rows"):
         v = d[k]
         print("%-12s %s" % (k, tuple(round(x, 2) for x in v) if isinstance(v, tuple) else
