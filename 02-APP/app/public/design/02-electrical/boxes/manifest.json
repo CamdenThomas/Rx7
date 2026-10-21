@@ -1,7 +1,7 @@
 {
  "FRB": {
   "glb": "boxes/FRB.glb",
-  "bytes": 940876,
+  "bytes": 1025652,
   "bbox_mm": [
    [
     -343.872,
@@ -9,13 +9,13 @@
     -92.78
    ],
    [
-    91.833,
+    105.833,
     95.525,
     41.5
    ]
   ],
   "size_mm": {
-   "x": 435.7,
+   "x": 449.7,
    "y": 191.1,
    "z": 134.3
   },
@@ -28,6 +28,7 @@
    "case": [
     "case:board",
     "case:walls",
+    "case:floor",
     "case:lid"
    ],
    "inside": []
@@ -43,12 +44,12 @@
     "name": "the face's codes and ratings, filled white (D-767)",
     "glb": "boxes/parts/FRB-FACE-LABELS.glb",
     "place": [
-     -0.83,
+     -1.03,
      -6.68,
      12.38
     ],
     "size_mm": [
-     173.13,
+     172.72,
      56.47,
      0.4
     ],
@@ -57,205 +58,7 @@
     "source": "fuses, relays (box FRB)",
     "why": "",
     "on": "beside",
-    "bytes": 906916
-   },
-   {
-    "id": "F1-HOLDER",
-    "ref": "boxes FRB",
-    "name": "F1's holder - Keystone 3568",
-    "glb": "boxes/parts/FRB-F1-HOLDER.glb",
-    "place": [
-     -84.97,
-     27.5,
-     1.6
-    ],
-    "size_mm": [
-     6.73,
-     16.0,
-     10.16
-    ],
-    "top": 11.76,
-    "what": "the fuse's PCB holder",
-    "source": "00-CAR SP-8323 to SP-8325",
-    "why": "",
-    "on": "plate",
-    "bytes": 45336
-   },
-   {
-    "id": "F1",
-    "ref": "boxes FRB",
-    "name": "F1 10 A - HEAD-UNIT",
-    "glb": "boxes/parts/FRB-F1.glb",
-    "place": [
-     -84.97,
-     27.5,
-     8.97
-    ],
-    "size_mm": [
-     3.8,
-     10.9,
-     8.8
-    ],
-    "top": 17.77,
-    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
-    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
-    "why": "",
-    "on": "F1-HOLDER",
-    "bytes": 1828
-   },
-   {
-    "id": "F2-HOLDER",
-    "ref": "boxes FRB",
-    "name": "F2's holder - Keystone 3568",
-    "glb": "boxes/parts/FRB-F2-HOLDER.glb",
-    "place": [
-     -76.97,
-     27.5,
-     1.6
-    ],
-    "size_mm": [
-     6.73,
-     16.0,
-     10.16
-    ],
-    "top": 11.76,
-    "what": "the fuse's PCB holder",
-    "source": "00-CAR SP-8323 to SP-8325",
-    "why": "",
-    "on": "plate",
-    "bytes": 45336
-   },
-   {
-    "id": "F2",
-    "ref": "boxes FRB",
-    "name": "F2 2 A - DIAG",
-    "glb": "boxes/parts/FRB-F2.glb",
-    "place": [
-     -76.97,
-     27.5,
-     8.97
-    ],
-    "size_mm": [
-     3.8,
-     10.9,
-     8.8
-    ],
-    "top": 17.77,
-    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
-    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
-    "why": "",
-    "on": "F2-HOLDER",
-    "bytes": 1832
-   },
-   {
-    "id": "F3-HOLDER",
-    "ref": "boxes FRB",
-    "name": "F3's holder - Keystone 3568",
-    "glb": "boxes/parts/FRB-F3-HOLDER.glb",
-    "place": [
-     -68.97,
-     27.5,
-     1.6
-    ],
-    "size_mm": [
-     6.73,
-     16.0,
-     10.16
-    ],
-    "top": 11.76,
-    "what": "the fuse's PCB holder",
-    "source": "00-CAR SP-8323 to SP-8325",
-    "why": "",
-    "on": "plate",
-    "bytes": 45336
-   },
-   {
-    "id": "F3",
-    "ref": "boxes FRB",
-    "name": "F3 5 A - SWITCH",
-    "glb": "boxes/parts/FRB-F3.glb",
-    "place": [
-     -68.97,
-     27.5,
-     8.97
-    ],
-    "size_mm": [
-     3.8,
-     10.9,
-     8.8
-    ],
-    "top": 17.77,
-    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
-    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
-    "why": "",
-    "on": "F3-HOLDER",
-    "bytes": 1828
-   },
-   {
-    "id": "F12-HOLDER",
-    "ref": "boxes FRB",
-    "name": "F12's holder - Keystone 3568",
-    "glb": "boxes/parts/FRB-F12-HOLDER.glb",
-    "place": [
-     -60.97,
-     27.5,
-     1.6
-    ],
-    "size_mm": [
-     6.73,
-     16.0,
-     10.16
-    ],
-    "top": 11.76,
-    "what": "the fuse's PCB holder",
-    "source": "00-CAR SP-8323 to SP-8325",
-    "why": "",
-    "on": "plate",
-    "bytes": 45340
-   },
-   {
-    "id": "F12",
-    "ref": "boxes FRB",
-    "name": "F12 5 A - INTERIOR",
-    "glb": "boxes/parts/FRB-F12.glb",
-    "place": [
-     -60.97,
-     27.5,
-     8.97
-    ],
-    "size_mm": [
-     3.8,
-     10.9,
-     8.8
-    ],
-    "top": 17.77,
-    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
-    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
-    "why": "",
-    "on": "F12-HOLDER",
-    "bytes": 1832
-   },
-   {
-    "id": "F13-HOLDER",
-    "ref": "boxes FRB",
-    "name": "F13's holder - Keystone 3568",
-    "glb": "boxes/parts/FRB-F13-HOLDER.glb",
-    "place": [
-     -52.97,
-     27.5,
-     1.6
-    ],
-    "size_mm": [
-     6.73,
-     16.0,
-     10.16
-    ],
-    "top": 11.76,
-    "what": "the fuse's PCB holder",
-    "source": "00-CAR SP-8323 to SP-8325",
-    "why": "",
-    "on": "plate",
-    "bytes": 45340
+    "bytes": 907112
    },
    {
     "id": "F19-HOLDER",
@@ -263,7 +66,7 @@
     "name": "F19's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F19-HOLDER.glb",
     "place": [
-     -44.97,
+     -84.97,
      27.5,
      1.6
     ],
@@ -285,7 +88,7 @@
     "name": "F19 3 A - COURTESY",
     "glb": "boxes/parts/FRB-F19.glb",
     "place": [
-     -44.97,
+     -84.97,
      27.5,
      8.97
     ],
@@ -307,7 +110,7 @@
     "name": "F22's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F22-HOLDER.glb",
     "place": [
-     -36.97,
+     -76.97,
      27.5,
      1.6
     ],
@@ -329,7 +132,7 @@
     "name": "F22 3 A - CU-CONST",
     "glb": "boxes/parts/FRB-F22.glb",
     "place": [
-     -36.97,
+     -76.97,
      27.5,
      8.97
     ],
@@ -344,6 +147,204 @@
     "why": "",
     "on": "F22-HOLDER",
     "bytes": 1836
+   },
+   {
+    "id": "F12-HOLDER",
+    "ref": "boxes FRB",
+    "name": "F12's holder - Keystone 3568",
+    "glb": "boxes/parts/FRB-F12-HOLDER.glb",
+    "place": [
+     -68.97,
+     27.5,
+     1.6
+    ],
+    "size_mm": [
+     6.73,
+     16.0,
+     10.16
+    ],
+    "top": 11.76,
+    "what": "the fuse's PCB holder",
+    "source": "00-CAR SP-8323 to SP-8325",
+    "why": "",
+    "on": "plate",
+    "bytes": 45340
+   },
+   {
+    "id": "F12",
+    "ref": "boxes FRB",
+    "name": "F12 5 A - INTERIOR",
+    "glb": "boxes/parts/FRB-F12.glb",
+    "place": [
+     -68.97,
+     27.5,
+     8.97
+    ],
+    "size_mm": [
+     3.8,
+     10.9,
+     8.8
+    ],
+    "top": 17.77,
+    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
+    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+    "why": "",
+    "on": "F12-HOLDER",
+    "bytes": 1832
+   },
+   {
+    "id": "F13-HOLDER",
+    "ref": "boxes FRB",
+    "name": "F13's holder - Keystone 3568",
+    "glb": "boxes/parts/FRB-F13-HOLDER.glb",
+    "place": [
+     -60.97,
+     27.5,
+     1.6
+    ],
+    "size_mm": [
+     6.73,
+     16.0,
+     10.16
+    ],
+    "top": 11.76,
+    "what": "the fuse's PCB holder",
+    "source": "00-CAR SP-8323 to SP-8325",
+    "why": "",
+    "on": "plate",
+    "bytes": 45340
+   },
+   {
+    "id": "F2-HOLDER",
+    "ref": "boxes FRB",
+    "name": "F2's holder - Keystone 3568",
+    "glb": "boxes/parts/FRB-F2-HOLDER.glb",
+    "place": [
+     -52.97,
+     27.5,
+     1.6
+    ],
+    "size_mm": [
+     6.73,
+     16.0,
+     10.16
+    ],
+    "top": 11.76,
+    "what": "the fuse's PCB holder",
+    "source": "00-CAR SP-8323 to SP-8325",
+    "why": "",
+    "on": "plate",
+    "bytes": 45336
+   },
+   {
+    "id": "F2",
+    "ref": "boxes FRB",
+    "name": "F2 2 A - DIAG",
+    "glb": "boxes/parts/FRB-F2.glb",
+    "place": [
+     -52.97,
+     27.5,
+     8.97
+    ],
+    "size_mm": [
+     3.8,
+     10.9,
+     8.8
+    ],
+    "top": 17.77,
+    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
+    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+    "why": "",
+    "on": "F2-HOLDER",
+    "bytes": 1832
+   },
+   {
+    "id": "F45-HOLDER",
+    "ref": "boxes FRB",
+    "name": "F45's holder - Keystone 3568",
+    "glb": "boxes/parts/FRB-F45-HOLDER.glb",
+    "place": [
+     -44.97,
+     27.5,
+     1.6
+    ],
+    "size_mm": [
+     6.73,
+     16.0,
+     10.16
+    ],
+    "top": 11.76,
+    "what": "the fuse's PCB holder",
+    "source": "00-CAR SP-8323 to SP-8325",
+    "why": "",
+    "on": "plate",
+    "bytes": 45340
+   },
+   {
+    "id": "F45",
+    "ref": "boxes FRB",
+    "name": "F45 10 A - HORN",
+    "glb": "boxes/parts/FRB-F45.glb",
+    "place": [
+     -44.97,
+     27.5,
+     8.97
+    ],
+    "size_mm": [
+     3.8,
+     10.9,
+     8.8
+    ],
+    "top": 17.77,
+    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
+    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+    "why": "",
+    "on": "F45-HOLDER",
+    "bytes": 1832
+   },
+   {
+    "id": "F1-HOLDER",
+    "ref": "boxes FRB",
+    "name": "F1's holder - Keystone 3568",
+    "glb": "boxes/parts/FRB-F1-HOLDER.glb",
+    "place": [
+     -36.97,
+     27.5,
+     1.6
+    ],
+    "size_mm": [
+     6.73,
+     16.0,
+     10.16
+    ],
+    "top": 11.76,
+    "what": "the fuse's PCB holder",
+    "source": "00-CAR SP-8323 to SP-8325",
+    "why": "",
+    "on": "plate",
+    "bytes": 45336
+   },
+   {
+    "id": "F1",
+    "ref": "boxes FRB",
+    "name": "F1 10 A - HEAD-UNIT",
+    "glb": "boxes/parts/FRB-F1.glb",
+    "place": [
+     -36.97,
+     27.5,
+     8.97
+    ],
+    "size_mm": [
+     3.8,
+     10.9,
+     8.8
+    ],
+    "top": 17.77,
+    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
+    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+    "why": "",
+    "on": "F1-HOLDER",
+    "bytes": 1828
    },
    {
     "id": "F23-HOLDER",
@@ -478,10 +479,10 @@
     "bytes": 1832
    },
    {
-    "id": "F45-HOLDER",
+    "id": "F3-HOLDER",
     "ref": "boxes FRB",
-    "name": "F45's holder - Keystone 3568",
-    "glb": "boxes/parts/FRB-F45-HOLDER.glb",
+    "name": "F3's holder - Keystone 3568",
+    "glb": "boxes/parts/FRB-F3-HOLDER.glb",
     "place": [
      -60.97,
      9.9,
@@ -497,13 +498,13 @@
     "source": "00-CAR SP-8323 to SP-8325",
     "why": "",
     "on": "plate",
-    "bytes": 45312
+    "bytes": 45308
    },
    {
-    "id": "F45",
+    "id": "F3",
     "ref": "boxes FRB",
-    "name": "F45 10 A - HORN",
-    "glb": "boxes/parts/FRB-F45.glb",
+    "name": "F3 5 A - SWITCH",
+    "glb": "boxes/parts/FRB-F3.glb",
     "place": [
      -60.97,
      9.9,
@@ -518,8 +519,8 @@
     "what": "the fuse, its top 5 mm proud of the face, for the fingers",
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
-    "on": "F45-HOLDER",
-    "bytes": 1832
+    "on": "F3-HOLDER",
+    "bytes": 1828
    },
    {
     "id": "F24-HOLDER",
@@ -566,10 +567,10 @@
     "bytes": 1836
    },
    {
-    "id": "F15-HOLDER",
+    "id": "F33-HOLDER",
     "ref": "boxes FRB",
-    "name": "F15's holder - Keystone 3568",
-    "glb": "boxes/parts/FRB-F15-HOLDER.glb",
+    "name": "F33's holder - Keystone 3568",
+    "glb": "boxes/parts/FRB-F33-HOLDER.glb",
     "place": [
      -44.97,
      9.9,
@@ -588,10 +589,10 @@
     "bytes": 45312
    },
    {
-    "id": "F15",
+    "id": "F33",
     "ref": "boxes FRB",
-    "name": "F15 7.5 A - ALT-EXCITE",
-    "glb": "boxes/parts/FRB-F15.glb",
+    "name": "F33 10 A - RELEASE",
+    "glb": "boxes/parts/FRB-F33.glb",
     "place": [
      -44.97,
      9.9,
@@ -606,14 +607,14 @@
     "what": "the fuse, its top 5 mm proud of the face, for the fingers",
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
-    "on": "F15-HOLDER",
-    "bytes": 1856
+    "on": "F33-HOLDER",
+    "bytes": 1832
    },
    {
-    "id": "F16-HOLDER",
+    "id": "F47-HOLDER",
     "ref": "boxes FRB",
-    "name": "F16's holder - Keystone 3568",
-    "glb": "boxes/parts/FRB-F16-HOLDER.glb",
+    "name": "F47's holder - Keystone 3568",
+    "glb": "boxes/parts/FRB-F47-HOLDER.glb",
     "place": [
      -36.97,
      9.9,
@@ -632,10 +633,10 @@
     "bytes": 45312
    },
    {
-    "id": "F16",
+    "id": "F47",
     "ref": "boxes FRB",
-    "name": "F16 5 A - DISPLAY",
-    "glb": "boxes/parts/FRB-F16.glb",
+    "name": "F47 5 A - USB",
+    "glb": "boxes/parts/FRB-F47.glb",
     "place": [
      -36.97,
      9.9,
@@ -650,7 +651,7 @@
     "what": "the fuse, its top 5 mm proud of the face, for the fingers",
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
-    "on": "F16-HOLDER",
+    "on": "F47-HOLDER",
     "bytes": 1832
    },
    {
@@ -742,10 +743,10 @@
     "bytes": 1856
    },
    {
-    "id": "F33-HOLDER",
+    "id": "F15-HOLDER",
     "ref": "boxes FRB",
-    "name": "F33's holder - Keystone 3568",
-    "glb": "boxes/parts/FRB-F33-HOLDER.glb",
+    "name": "F15's holder - Keystone 3568",
+    "glb": "boxes/parts/FRB-F15-HOLDER.glb",
     "place": [
      -68.97,
      -7.7,
@@ -764,10 +765,10 @@
     "bytes": 45340
    },
    {
-    "id": "F33",
+    "id": "F15",
     "ref": "boxes FRB",
-    "name": "F33 10 A - RELEASE",
-    "glb": "boxes/parts/FRB-F33.glb",
+    "name": "F15 7.5 A - ALT-EXCITE",
+    "glb": "boxes/parts/FRB-F15.glb",
     "place": [
      -68.97,
      -7.7,
@@ -782,14 +783,14 @@
     "what": "the fuse, its top 5 mm proud of the face, for the fingers",
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
-    "on": "F33-HOLDER",
-    "bytes": 1832
+    "on": "F15-HOLDER",
+    "bytes": 1856
    },
    {
-    "id": "F47-HOLDER",
+    "id": "F16-HOLDER",
     "ref": "boxes FRB",
-    "name": "F47's holder - Keystone 3568",
-    "glb": "boxes/parts/FRB-F47-HOLDER.glb",
+    "name": "F16's holder - Keystone 3568",
+    "glb": "boxes/parts/FRB-F16-HOLDER.glb",
     "place": [
      -60.97,
      -7.7,
@@ -808,10 +809,10 @@
     "bytes": 45340
    },
    {
-    "id": "F47",
+    "id": "F16",
     "ref": "boxes FRB",
-    "name": "F47 5 A - USB",
-    "glb": "boxes/parts/FRB-F47.glb",
+    "name": "F16 5 A - DISPLAY",
+    "glb": "boxes/parts/FRB-F16.glb",
     "place": [
      -60.97,
      -7.7,
@@ -826,7 +827,7 @@
     "what": "the fuse, its top 5 mm proud of the face, for the fingers",
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
-    "on": "F47-HOLDER",
+    "on": "F16-HOLDER",
     "bytes": 1832
    },
    {
@@ -1028,10 +1029,10 @@
     "bytes": 8728
    },
    {
-    "id": "K1-SOCKET",
+    "id": "K17-SOCKET",
     "ref": "boxes FRB",
-    "name": "K1's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K1-SOCKET.glb",
+    "name": "K17's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K17-SOCKET.glb",
     "place": [
      -25.12,
      21.65,
@@ -1047,13 +1048,13 @@
     "source": "00-CAR SP-8318, SP-8319",
     "why": "",
     "on": "plate",
-    "bytes": 1760
+    "bytes": 1764
    },
    {
-    "id": "K1",
+    "id": "K17",
     "ref": "boxes FRB",
-    "name": "K1 - POPUP-L (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K1.glb",
+    "name": "K17 - HORN (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K17.glb",
     "place": [
      -25.12,
      21.65,
@@ -1068,14 +1069,14 @@
     "what": "the relay, plugged in from above",
     "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
     "why": "",
-    "on": "K1-SOCKET",
-    "bytes": 8192
+    "on": "K17-SOCKET",
+    "bytes": 10416
    },
    {
-    "id": "K2-SOCKET",
+    "id": "K11-SOCKET",
     "ref": "boxes FRB",
-    "name": "K2's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K2-SOCKET.glb",
+    "name": "K11's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K11-SOCKET.glb",
     "place": [
      -7.62,
      21.65,
@@ -1091,13 +1092,13 @@
     "source": "00-CAR SP-8318, SP-8319",
     "why": "",
     "on": "plate",
-    "bytes": 1760
+    "bytes": 1764
    },
    {
-    "id": "K2",
+    "id": "K11",
     "ref": "boxes FRB",
-    "name": "K2 - POPUP-R (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K2.glb",
+    "name": "K11 - HEAD-UNIT (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K11.glb",
     "place": [
      -7.62,
      21.65,
@@ -1112,8 +1113,8 @@
     "what": "the relay, plugged in from above",
     "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
     "why": "",
-    "on": "K2-SOCKET",
-    "bytes": 13488
+    "on": "K11-SOCKET",
+    "bytes": 9900
    },
    {
     "id": "K3-SOCKET",
@@ -1204,56 +1205,12 @@
     "bytes": 8168
    },
    {
-    "id": "K11-SOCKET",
-    "ref": "boxes FRB",
-    "name": "K11's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K11-SOCKET.glb",
-    "place": [
-     44.88,
-     21.65,
-     1.6
-    ],
-    "size_mm": [
-     15.71,
-     21.04,
-     14.5
-    ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
-    "why": "",
-    "on": "plate",
-    "bytes": 1764
-   },
-   {
-    "id": "K11",
-    "ref": "boxes FRB",
-    "name": "K11 - HEAD-UNIT (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K11.glb",
-    "place": [
-     44.88,
-     21.65,
-     16.1
-    ],
-    "size_mm": [
-     15.5,
-     23.0,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K11-SOCKET",
-    "bytes": 9900
-   },
-   {
     "id": "K12-SOCKET",
     "ref": "boxes FRB",
     "name": "K12's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K12-SOCKET.glb",
     "place": [
-     62.38,
+     44.88,
      21.65,
      1.6
     ],
@@ -1275,7 +1232,7 @@
     "name": "K12 - WASHER (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K12.glb",
     "place": [
-     62.38,
+     44.88,
      21.65,
      16.1
     ],
@@ -1292,10 +1249,54 @@
     "bytes": 15196
    },
    {
-    "id": "K17-SOCKET",
+    "id": "K1-SOCKET",
     "ref": "boxes FRB",
-    "name": "K17's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K17-SOCKET.glb",
+    "name": "K1's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K1-SOCKET.glb",
+    "place": [
+     62.38,
+     21.65,
+     1.6
+    ],
+    "size_mm": [
+     15.71,
+     21.04,
+     14.5
+    ],
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
+    "why": "",
+    "on": "plate",
+    "bytes": 1760
+   },
+   {
+    "id": "K1",
+    "ref": "boxes FRB",
+    "name": "K1 - POPUP-L (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K1.glb",
+    "place": [
+     62.38,
+     21.65,
+     16.1
+    ],
+    "size_mm": [
+     15.5,
+     23.0,
+     25.4
+    ],
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
+    "why": "",
+    "on": "K1-SOCKET",
+    "bytes": 8192
+   },
+   {
+    "id": "K2-SOCKET",
+    "ref": "boxes FRB",
+    "name": "K2's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K2-SOCKET.glb",
     "place": [
      79.88,
      21.65,
@@ -1311,13 +1312,13 @@
     "source": "00-CAR SP-8318, SP-8319",
     "why": "",
     "on": "plate",
-    "bytes": 1764
+    "bytes": 1760
    },
    {
-    "id": "K17",
+    "id": "K2",
     "ref": "boxes FRB",
-    "name": "K17 - HORN (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K17.glb",
+    "name": "K2 - POPUP-R (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K2.glb",
     "place": [
      79.88,
      21.65,
@@ -1332,8 +1333,96 @@
     "what": "the relay, plugged in from above",
     "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
     "why": "",
-    "on": "K17-SOCKET",
-    "bytes": 10416
+    "on": "K2-SOCKET",
+    "bytes": 13488
+   },
+   {
+    "id": "K16-SOCKET",
+    "ref": "boxes FRB",
+    "name": "K16's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K16-SOCKET.glb",
+    "place": [
+     -25.12,
+     -6.95,
+     1.6
+    ],
+    "size_mm": [
+     15.71,
+     21.04,
+     14.5
+    ],
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
+    "why": "",
+    "on": "plate",
+    "bytes": 1764
+   },
+   {
+    "id": "K16",
+    "ref": "boxes FRB",
+    "name": "K16 - COMFORT (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K16.glb",
+    "place": [
+     -25.12,
+     -6.95,
+     16.1
+    ],
+    "size_mm": [
+     15.5,
+     23.0,
+     25.4
+    ],
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
+    "why": "",
+    "on": "K16-SOCKET",
+    "bytes": 19952
+   },
+   {
+    "id": "K13-SOCKET",
+    "ref": "boxes FRB",
+    "name": "K13's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K13-SOCKET.glb",
+    "place": [
+     -7.62,
+     -6.95,
+     1.6
+    ],
+    "size_mm": [
+     15.71,
+     21.04,
+     14.5
+    ],
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
+    "why": "",
+    "on": "plate",
+    "bytes": 1764
+   },
+   {
+    "id": "K13",
+    "ref": "boxes FRB",
+    "name": "K13 - FUEL-PUMP (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K13.glb",
+    "place": [
+     -7.62,
+     -6.95,
+     16.1
+    ],
+    "size_mm": [
+     15.5,
+     23.0,
+     25.4
+    ],
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
+    "why": "",
+    "on": "K13-SOCKET",
+    "bytes": 19916
    },
    {
     "id": "K5-SOCKET",
@@ -1341,7 +1430,7 @@
     "name": "K5's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K5-SOCKET.glb",
     "place": [
-     -25.12,
+     9.88,
      -6.95,
      1.6
     ],
@@ -1363,7 +1452,7 @@
     "name": "K5 - WIN-D-UP (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K5.glb",
     "place": [
-     -25.12,
+     9.88,
      -6.95,
      16.1
     ],
@@ -1385,7 +1474,7 @@
     "name": "K6's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K6-SOCKET.glb",
     "place": [
-     -7.62,
+     27.38,
      -6.95,
      1.6
     ],
@@ -1407,7 +1496,7 @@
     "name": "K6 - WIN-D-DN (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K6.glb",
     "place": [
-     -7.62,
+     27.38,
      -6.95,
      16.1
     ],
@@ -1422,94 +1511,6 @@
     "why": "",
     "on": "K6-SOCKET",
     "bytes": 18240
-   },
-   {
-    "id": "K7-SOCKET",
-    "ref": "boxes FRB",
-    "name": "K7's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K7-SOCKET.glb",
-    "place": [
-     9.88,
-     -6.95,
-     1.6
-    ],
-    "size_mm": [
-     15.71,
-     21.04,
-     14.5
-    ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
-    "why": "",
-    "on": "plate",
-    "bytes": 1760
-   },
-   {
-    "id": "K7",
-    "ref": "boxes FRB",
-    "name": "K7 - WIN-P-UP (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K7.glb",
-    "place": [
-     9.88,
-     -6.95,
-     16.1
-    ],
-    "size_mm": [
-     15.5,
-     23.0,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K7-SOCKET",
-    "bytes": 8708
-   },
-   {
-    "id": "K8-SOCKET",
-    "ref": "boxes FRB",
-    "name": "K8's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K8-SOCKET.glb",
-    "place": [
-     27.38,
-     -6.95,
-     1.6
-    ],
-    "size_mm": [
-     15.71,
-     21.04,
-     14.5
-    ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
-    "why": "",
-    "on": "plate",
-    "bytes": 1760
-   },
-   {
-    "id": "K8",
-    "ref": "boxes FRB",
-    "name": "K8 - WIN-P-DN (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K8.glb",
-    "place": [
-     27.38,
-     -6.95,
-     16.1
-    ],
-    "size_mm": [
-     15.5,
-     23.0,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K8-SOCKET",
-    "bytes": 21304
    },
    {
     "id": "K9-SOCKET",
@@ -1556,10 +1557,10 @@
     "bytes": 18328
    },
    {
-    "id": "K13-SOCKET",
+    "id": "K7-SOCKET",
     "ref": "boxes FRB",
-    "name": "K13's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K13-SOCKET.glb",
+    "name": "K7's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K7-SOCKET.glb",
     "place": [
      62.38,
      -6.95,
@@ -1575,13 +1576,13 @@
     "source": "00-CAR SP-8318, SP-8319",
     "why": "",
     "on": "plate",
-    "bytes": 1764
+    "bytes": 1760
    },
    {
-    "id": "K13",
+    "id": "K7",
     "ref": "boxes FRB",
-    "name": "K13 - FUEL-PUMP (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K13.glb",
+    "name": "K7 - WIN-P-UP (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K7.glb",
     "place": [
      62.38,
      -6.95,
@@ -1596,14 +1597,14 @@
     "what": "the relay, plugged in from above",
     "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
     "why": "",
-    "on": "K13-SOCKET",
-    "bytes": 19916
+    "on": "K7-SOCKET",
+    "bytes": 8708
    },
    {
-    "id": "K16-SOCKET",
+    "id": "K8-SOCKET",
     "ref": "boxes FRB",
-    "name": "K16's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K16-SOCKET.glb",
+    "name": "K8's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K8-SOCKET.glb",
     "place": [
      79.88,
      -6.95,
@@ -1619,13 +1620,13 @@
     "source": "00-CAR SP-8318, SP-8319",
     "why": "",
     "on": "plate",
-    "bytes": 1764
+    "bytes": 1760
    },
    {
-    "id": "K16",
+    "id": "K8",
     "ref": "boxes FRB",
-    "name": "K16 - COMFORT (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K16.glb",
+    "name": "K8 - WIN-P-DN (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K8.glb",
     "place": [
      79.88,
      -6.95,
@@ -1640,52 +1641,8 @@
     "what": "the relay, plugged in from above",
     "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
     "why": "",
-    "on": "K16-SOCKET",
-    "bytes": 19952
-   },
-   {
-    "id": "F41-HOLDER",
-    "ref": "boxes FRB",
-    "name": "F41's holder - Keystone 3557-2",
-    "glb": "boxes/parts/FRB-F41-HOLDER.glb",
-    "place": [
-     77.88,
-     -26.8,
-     1.6
-    ],
-    "size_mm": [
-     19.8,
-     6.8,
-     7.4
-    ],
-    "top": 9.0,
-    "what": "the fuse's PCB holder",
-    "source": "00-CAR SP-8323 to SP-8325",
-    "why": "",
-    "on": "plate",
-    "bytes": 1780
-   },
-   {
-    "id": "F41",
-    "ref": "boxes FRB",
-    "name": "F41 25 A - COMFORT",
-    "glb": "boxes/parts/FRB-F41.glb",
-    "place": [
-     77.88,
-     -26.8,
-     9.0
-    ],
-    "size_mm": [
-     19.1,
-     5.1,
-     8.77
-    ],
-    "top": 17.77,
-    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
-    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
-    "why": "",
-    "on": "F41-HOLDER",
-    "bytes": 1856
+    "on": "K8-SOCKET",
+    "bytes": 21304
    },
    {
     "id": "F40-HOLDER",
@@ -1693,7 +1650,7 @@
     "name": "F40's holder - Keystone 3557-2",
     "glb": "boxes/parts/FRB-F40-HOLDER.glb",
     "place": [
-     56.38,
+     77.88,
      -26.8,
      1.6
     ],
@@ -1715,7 +1672,7 @@
     "name": "F40 20 A - WIN-P",
     "glb": "boxes/parts/FRB-F40.glb",
     "place": [
-     56.38,
+     77.88,
      -26.8,
      9.0
     ],
@@ -1730,6 +1687,50 @@
     "why": "",
     "on": "F40-HOLDER",
     "bytes": 1856
+   },
+   {
+    "id": "F17-HOLDER",
+    "ref": "boxes FRB",
+    "name": "F17's holder - Keystone 3557-2",
+    "glb": "boxes/parts/FRB-F17-HOLDER.glb",
+    "place": [
+     56.38,
+     -26.8,
+     1.6
+    ],
+    "size_mm": [
+     19.8,
+     6.8,
+     7.4
+    ],
+    "top": 9.0,
+    "what": "the fuse's PCB holder",
+    "source": "00-CAR SP-8323 to SP-8325",
+    "why": "",
+    "on": "plate",
+    "bytes": 1780
+   },
+   {
+    "id": "F17",
+    "ref": "boxes FRB",
+    "name": "F17 30 A - START-RLY",
+    "glb": "boxes/parts/FRB-F17.glb",
+    "place": [
+     56.38,
+     -26.8,
+     9.0
+    ],
+    "size_mm": [
+     19.1,
+     5.1,
+     8.77
+    ],
+    "top": 17.77,
+    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
+    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+    "why": "",
+    "on": "F17-HOLDER",
+    "bytes": 1832
    },
    {
     "id": "F39-HOLDER",
@@ -1776,10 +1777,10 @@
     "bytes": 1856
    },
    {
-    "id": "F17-HOLDER",
+    "id": "F41-HOLDER",
     "ref": "boxes FRB",
-    "name": "F17's holder - Keystone 3557-2",
-    "glb": "boxes/parts/FRB-F17-HOLDER.glb",
+    "name": "F41's holder - Keystone 3557-2",
+    "glb": "boxes/parts/FRB-F41-HOLDER.glb",
     "place": [
      13.38,
      -26.8,
@@ -1798,10 +1799,10 @@
     "bytes": 1780
    },
    {
-    "id": "F17",
+    "id": "F41",
     "ref": "boxes FRB",
-    "name": "F17 30 A - START-RLY",
-    "glb": "boxes/parts/FRB-F17.glb",
+    "name": "F41 25 A - COMFORT",
+    "glb": "boxes/parts/FRB-F41.glb",
     "place": [
      13.38,
      -26.8,
@@ -1816,8 +1817,8 @@
     "what": "the fuse, its top 5 mm proud of the face, for the fingers",
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
-    "on": "F17-HOLDER",
-    "bytes": 1832
+    "on": "F41-HOLDER",
+    "bytes": 1856
    },
    {
     "id": "J4-REDCUBE",
@@ -1906,6 +1907,1414 @@
     "why": "",
     "on": "J5-REDCUBE",
     "bytes": 17564
+   },
+   {
+    "id": "C1",
+    "ref": "boxes FRB",
+    "name": "C1 - 2.2uF 50V film",
+    "glb": "boxes/parts/FRB-C1.glb",
+    "place": [
+     -13.49,
+     15.71,
+     -2.5
+    ],
+    "size_mm": [
+     4.5,
+     3.2,
+     2.5
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (C_1812_4532Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 6284
+   },
+   {
+    "id": "C10",
+    "ref": "boxes FRB",
+    "name": "C10 - 100nF",
+    "glb": "boxes/parts/FRB-C10.glb",
+    "place": [
+     3.71,
+     -16.32,
+     -1.25
+    ],
+    "size_mm": [
+     2.0,
+     1.25,
+     1.25
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (C_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 6264
+   },
+   {
+    "id": "C11",
+    "ref": "boxes FRB",
+    "name": "C11 - 100nF",
+    "glb": "boxes/parts/FRB-C11.glb",
+    "place": [
+     -0.29,
+     -16.32,
+     -1.25
+    ],
+    "size_mm": [
+     2.0,
+     1.25,
+     1.25
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (C_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 6264
+   },
+   {
+    "id": "C12",
+    "ref": "boxes FRB",
+    "name": "C12 - 1uF",
+    "glb": "boxes/parts/FRB-C12.glb",
+    "place": [
+     22.21,
+     -9.82,
+     -1.25
+    ],
+    "size_mm": [
+     2.0,
+     1.25,
+     1.25
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (C_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 6264
+   },
+   {
+    "id": "C2",
+    "ref": "boxes FRB",
+    "name": "C2 - 100nF 50V",
+    "glb": "boxes/parts/FRB-C2.glb",
+    "place": [
+     -53.79,
+     7.68,
+     -1.25
+    ],
+    "size_mm": [
+     2.0,
+     1.25,
+     1.25
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (C_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 6260
+   },
+   {
+    "id": "C3",
+    "ref": "boxes FRB",
+    "name": "C3 - 10uF 50V",
+    "glb": "boxes/parts/FRB-C3.glb",
+    "place": [
+     -2.69,
+     21.5,
+     -1.6
+    ],
+    "size_mm": [
+     3.2,
+     1.6,
+     1.6
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (C_1206_3216Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 6300
+   },
+   {
+    "id": "C4",
+    "ref": "boxes FRB",
+    "name": "C4 - 22uF 10V",
+    "glb": "boxes/parts/FRB-C4.glb",
+    "place": [
+     19.16,
+     -5.14,
+     -1.6
+    ],
+    "size_mm": [
+     1.6,
+     3.2,
+     1.6
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (C_1206_3216Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 6300
+   },
+   {
+    "id": "C5",
+    "ref": "boxes FRB",
+    "name": "C5 - 10uF 10V",
+    "glb": "boxes/parts/FRB-C5.glb",
+    "place": [
+     3.21,
+     -18.82,
+     -1.25
+    ],
+    "size_mm": [
+     2.0,
+     1.25,
+     1.25
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (C_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 6260
+   },
+   {
+    "id": "C6",
+    "ref": "boxes FRB",
+    "name": "C6 - 10uF 10V",
+    "glb": "boxes/parts/FRB-C6.glb",
+    "place": [
+     -0.79,
+     -18.82,
+     -1.25
+    ],
+    "size_mm": [
+     2.0,
+     1.25,
+     1.25
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (C_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 6260
+   },
+   {
+    "id": "C7",
+    "ref": "boxes FRB",
+    "name": "C7 - 100nF",
+    "glb": "boxes/parts/FRB-C7.glb",
+    "place": [
+     6.99,
+     -18.05,
+     -1.25
+    ],
+    "size_mm": [
+     1.25,
+     2.0,
+     1.25
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (C_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 6260
+   },
+   {
+    "id": "C8",
+    "ref": "boxes FRB",
+    "name": "C8 - 100nF",
+    "glb": "boxes/parts/FRB-C8.glb",
+    "place": [
+     3.21,
+     -21.32,
+     -1.25
+    ],
+    "size_mm": [
+     2.0,
+     1.25,
+     1.25
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (C_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 6260
+   },
+   {
+    "id": "C9",
+    "ref": "boxes FRB",
+    "name": "C9 - 100nF",
+    "glb": "boxes/parts/FRB-C9.glb",
+    "place": [
+     -0.79,
+     -21.32,
+     -1.25
+    ],
+    "size_mm": [
+     2.0,
+     1.25,
+     1.25
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (C_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 6260
+   },
+   {
+    "id": "D1",
+    "ref": "boxes FRB",
+    "name": "D1 - 5.0SMDJ20A",
+    "glb": "boxes/parts/FRB-D1.glb",
+    "place": [
+     -17.84,
+     -17.98,
+     -2.31
+    ],
+    "size_mm": [
+     8.0,
+     5.9,
+     2.31
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (D_SMC.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 6564
+   },
+   {
+    "id": "D10",
+    "ref": "boxes FRB",
+    "name": "D10 - SMAJ24A",
+    "glb": "boxes/parts/FRB-D10.glb",
+    "place": [
+     -3.24,
+     16.16,
+     -2.22
+    ],
+    "size_mm": [
+     2.7,
+     5.0,
+     2.22
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (D_SMA.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 6540
+   },
+   {
+    "id": "D2",
+    "ref": "boxes FRB",
+    "name": "D2 - 1N5819HW",
+    "glb": "boxes/parts/FRB-D2.glb",
+    "place": [
+     72.16,
+     23.8,
+     -1.26
+    ],
+    "size_mm": [
+     1.6,
+     3.8,
+     1.26
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (D_SOD-123.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 10296
+   },
+   {
+    "id": "D3",
+    "ref": "boxes FRB",
+    "name": "D3 - 1N5819HW",
+    "glb": "boxes/parts/FRB-D3.glb",
+    "place": [
+     69.16,
+     23.3,
+     -1.26
+    ],
+    "size_mm": [
+     1.6,
+     3.8,
+     1.26
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (D_SOD-123.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 10296
+   },
+   {
+    "id": "D4",
+    "ref": "boxes FRB",
+    "name": "D4 - 1N5819HW",
+    "glb": "boxes/parts/FRB-D4.glb",
+    "place": [
+     31.16,
+     15.3,
+     -1.26
+    ],
+    "size_mm": [
+     1.6,
+     3.8,
+     1.26
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (D_SOD-123.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 10296
+   },
+   {
+    "id": "D5",
+    "ref": "boxes FRB",
+    "name": "D5 - 1N5819HW",
+    "glb": "boxes/parts/FRB-D5.glb",
+    "place": [
+     3.86,
+     14.0,
+     -1.26
+    ],
+    "size_mm": [
+     3.8,
+     1.6,
+     1.26
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (D_SOD-123.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 10296
+   },
+   {
+    "id": "D6",
+    "ref": "boxes FRB",
+    "name": "D6 - 1N5819HW",
+    "glb": "boxes/parts/FRB-D6.glb",
+    "place": [
+     1.36,
+     17.0,
+     -1.26
+    ],
+    "size_mm": [
+     3.8,
+     1.6,
+     1.26
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (D_SOD-123.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 10296
+   },
+   {
+    "id": "D7",
+    "ref": "boxes FRB",
+    "name": "D7 - 1N5819HW",
+    "glb": "boxes/parts/FRB-D7.glb",
+    "place": [
+     3.36,
+     20.0,
+     -1.26
+    ],
+    "size_mm": [
+     3.8,
+     1.6,
+     1.26
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (D_SOD-123.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 10296
+   },
+   {
+    "id": "D8",
+    "ref": "boxes FRB",
+    "name": "D8 - 1N5819HW",
+    "glb": "boxes/parts/FRB-D8.glb",
+    "place": [
+     13.66,
+     14.3,
+     -1.26
+    ],
+    "size_mm": [
+     1.6,
+     3.8,
+     1.26
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (D_SOD-123.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 10296
+   },
+   {
+    "id": "D9",
+    "ref": "boxes FRB",
+    "name": "D9 - 1N4148W",
+    "glb": "boxes/parts/FRB-D9.glb",
+    "place": [
+     -29.64,
+     12.5,
+     -1.26
+    ],
+    "size_mm": [
+     3.8,
+     1.6,
+     1.26
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (D_SOD-123.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 10296
+   },
+   {
+    "id": "F61",
+    "ref": "boxes FRB",
+    "name": "F61 - 0.5A",
+    "glb": "boxes/parts/FRB-F61.glb",
+    "place": [
+     35.96,
+     0.71,
+     -1.0
+    ],
+    "size_mm": [
+     3.99,
+     5.99,
+     1.0
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (Fuse_1812_4532Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 1752
+   },
+   {
+    "id": "F62",
+    "ref": "boxes FRB",
+    "name": "F62 - 0.5A",
+    "glb": "boxes/parts/FRB-F62.glb",
+    "place": [
+     32.96,
+     -4.79,
+     -1.0
+    ],
+    "size_mm": [
+     5.99,
+     3.99,
+     1.0
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (Fuse_1812_4532Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 1752
+   },
+   {
+    "id": "F63",
+    "ref": "boxes FRB",
+    "name": "F63 - 0.5A",
+    "glb": "boxes/parts/FRB-F63.glb",
+    "place": [
+     22.96,
+     -5.29,
+     -1.0
+    ],
+    "size_mm": [
+     3.99,
+     5.99,
+     1.0
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (Fuse_1812_4532Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 1752
+   },
+   {
+    "id": "Q1",
+    "ref": "boxes FRB",
+    "name": "Q1 - SQ2361ES",
+    "glb": "boxes/parts/FRB-Q1.glb",
+    "place": [
+     66.94,
+     32.45,
+     -1.2
+    ],
+    "size_mm": [
+     2.5,
+     3.0,
+     1.2
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (SOT-23.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 11992
+   },
+   {
+    "id": "Q2",
+    "ref": "boxes FRB",
+    "name": "Q2 - SQ2361ES",
+    "glb": "boxes/parts/FRB-Q2.glb",
+    "place": [
+     75.44,
+     32.45,
+     -1.2
+    ],
+    "size_mm": [
+     2.5,
+     3.0,
+     1.2
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (SOT-23.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 11992
+   },
+   {
+    "id": "Q3",
+    "ref": "boxes FRB",
+    "name": "Q3 - MMBT3904",
+    "glb": "boxes/parts/FRB-Q3.glb",
+    "place": [
+     9.44,
+     -10.04,
+     -1.2
+    ],
+    "size_mm": [
+     2.5,
+     3.0,
+     1.2
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (SOT-23.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 11992
+   },
+   {
+    "id": "Q4",
+    "ref": "boxes FRB",
+    "name": "Q4 - MMBT3904",
+    "glb": "boxes/parts/FRB-Q4.glb",
+    "place": [
+     -42.06,
+     1.46,
+     -1.2
+    ],
+    "size_mm": [
+     2.5,
+     3.0,
+     1.2
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (SOT-23.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 11992
+   },
+   {
+    "id": "Q5",
+    "ref": "boxes FRB",
+    "name": "Q5 - MMBT3904",
+    "glb": "boxes/parts/FRB-Q5.glb",
+    "place": [
+     -46.56,
+     8.46,
+     -1.2
+    ],
+    "size_mm": [
+     2.5,
+     3.0,
+     1.2
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (SOT-23.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 11992
+   },
+   {
+    "id": "R1",
+    "ref": "boxes FRB",
+    "name": "R1 - 10k",
+    "glb": "boxes/parts/FRB-R1.glb",
+    "place": [
+     65.96,
+     17.98,
+     -0.45
+    ],
+    "size_mm": [
+     1.2,
+     2.0,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5396
+   },
+   {
+    "id": "R10",
+    "ref": "boxes FRB",
+    "name": "R10 - 1M 1%",
+    "glb": "boxes/parts/FRB-R10.glb",
+    "place": [
+     -50.04,
+     8.47,
+     -0.45
+    ],
+    "size_mm": [
+     1.2,
+     2.0,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5400
+   },
+   {
+    "id": "R11",
+    "ref": "boxes FRB",
+    "name": "R11 - 130k 1%",
+    "glb": "boxes/parts/FRB-R11.glb",
+    "place": [
+     -34.04,
+     10.97,
+     -0.45
+    ],
+    "size_mm": [
+     1.2,
+     2.0,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5400
+   },
+   {
+    "id": "R12",
+    "ref": "boxes FRB",
+    "name": "R12 - 47k",
+    "glb": "boxes/parts/FRB-R12.glb",
+    "place": [
+     -43.04,
+     8.47,
+     -0.45
+    ],
+    "size_mm": [
+     1.2,
+     2.0,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5400
+   },
+   {
+    "id": "R13",
+    "ref": "boxes FRB",
+    "name": "R13 - 1M",
+    "glb": "boxes/parts/FRB-R13.glb",
+    "place": [
+     -24.54,
+     10.47,
+     -0.45
+    ],
+    "size_mm": [
+     1.2,
+     2.0,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5400
+   },
+   {
+    "id": "R14",
+    "ref": "boxes FRB",
+    "name": "R14 - 100k 1%",
+    "glb": "boxes/parts/FRB-R14.glb",
+    "place": [
+     25.96,
+     4.47,
+     -0.45
+    ],
+    "size_mm": [
+     1.2,
+     2.0,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5400
+   },
+   {
+    "id": "R15",
+    "ref": "boxes FRB",
+    "name": "R15 - 100k 1%",
+    "glb": "boxes/parts/FRB-R15.glb",
+    "place": [
+     18.69,
+     12.71,
+     -0.45
+    ],
+    "size_mm": [
+     2.0,
+     1.2,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5432
+   },
+   {
+    "id": "R16",
+    "ref": "boxes FRB",
+    "name": "R16 - 8.2k 1%",
+    "glb": "boxes/parts/FRB-R16.glb",
+    "place": [
+     52.14,
+     4.88,
+     -0.55
+    ],
+    "size_mm": [
+     1.6,
+     3.2,
+     0.55
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_1206_3216Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5428
+   },
+   {
+    "id": "R19",
+    "ref": "boxes FRB",
+    "name": "R19 - 10k",
+    "glb": "boxes/parts/FRB-R19.glb",
+    "place": [
+     -34.04,
+     -23.52,
+     -0.45
+    ],
+    "size_mm": [
+     1.2,
+     2.0,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5400
+   },
+   {
+    "id": "R2",
+    "ref": "boxes FRB",
+    "name": "R2 - 100k",
+    "glb": "boxes/parts/FRB-R2.glb",
+    "place": [
+     70.69,
+     27.7,
+     -0.45
+    ],
+    "size_mm": [
+     2.0,
+     1.2,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5428
+   },
+   {
+    "id": "R20",
+    "ref": "boxes FRB",
+    "name": "R20 - 20k",
+    "glb": "boxes/parts/FRB-R20.glb",
+    "place": [
+     -11.54,
+     -17.02,
+     -0.45
+    ],
+    "size_mm": [
+     1.2,
+     2.0,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5400
+   },
+   {
+    "id": "R21",
+    "ref": "boxes FRB",
+    "name": "R21 - 2.7k 1%",
+    "glb": "boxes/parts/FRB-R21.glb",
+    "place": [
+     12.96,
+     -10.03,
+     -0.45
+    ],
+    "size_mm": [
+     1.2,
+     2.0,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5400
+   },
+   {
+    "id": "R22",
+    "ref": "boxes FRB",
+    "name": "R22 - 10k",
+    "glb": "boxes/parts/FRB-R22.glb",
+    "place": [
+     13.46,
+     -14.03,
+     -0.45
+    ],
+    "size_mm": [
+     1.2,
+     2.0,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5400
+   },
+   {
+    "id": "R23",
+    "ref": "boxes FRB",
+    "name": "R23 - 10R 1W",
+    "glb": "boxes/parts/FRB-R23.glb",
+    "place": [
+     -30.56,
+     19.33,
+     -0.6
+    ],
+    "size_mm": [
+     3.2,
+     6.3,
+     0.6
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_2512_6332Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5432
+   },
+   {
+    "id": "R24",
+    "ref": "boxes FRB",
+    "name": "R24 - 5.1k",
+    "glb": "boxes/parts/FRB-R24.glb",
+    "place": [
+     -40.81,
+     -19.8,
+     1.6
+    ],
+    "size_mm": [
+     2.0,
+     1.2,
+     0.45
+    ],
+    "top": 2.05,
+    "what": "on the board's top",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5404
+   },
+   {
+    "id": "R25",
+    "ref": "boxes FRB",
+    "name": "R25 - 5.1k",
+    "glb": "boxes/parts/FRB-R25.glb",
+    "place": [
+     -40.81,
+     -30.8,
+     1.6
+    ],
+    "size_mm": [
+     2.0,
+     1.2,
+     0.45
+    ],
+    "top": 2.05,
+    "what": "on the board's top",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5404
+   },
+   {
+    "id": "R3",
+    "ref": "boxes FRB",
+    "name": "R3 - 10k",
+    "glb": "boxes/parts/FRB-R3.glb",
+    "place": [
+     68.46,
+     17.98,
+     -0.45
+    ],
+    "size_mm": [
+     1.2,
+     2.0,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5396
+   },
+   {
+    "id": "R4",
+    "ref": "boxes FRB",
+    "name": "R4 - 100k",
+    "glb": "boxes/parts/FRB-R4.glb",
+    "place": [
+     71.19,
+     30.2,
+     -0.45
+    ],
+    "size_mm": [
+     2.0,
+     1.2,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5428
+   },
+   {
+    "id": "R5",
+    "ref": "boxes FRB",
+    "name": "R5 - 10k",
+    "glb": "boxes/parts/FRB-R5.glb",
+    "place": [
+     13.46,
+     18.98,
+     -0.45
+    ],
+    "size_mm": [
+     1.2,
+     2.0,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5396
+   },
+   {
+    "id": "R6",
+    "ref": "boxes FRB",
+    "name": "R6 - 10k",
+    "glb": "boxes/parts/FRB-R6.glb",
+    "place": [
+     1.69,
+     22.7,
+     -0.45
+    ],
+    "size_mm": [
+     2.0,
+     1.2,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5428
+   },
+   {
+    "id": "R7",
+    "ref": "boxes FRB",
+    "name": "R7 - 100k",
+    "glb": "boxes/parts/FRB-R7.glb",
+    "place": [
+     2.46,
+     5.47,
+     -0.45
+    ],
+    "size_mm": [
+     1.2,
+     2.0,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5396
+   },
+   {
+    "id": "R8",
+    "ref": "boxes FRB",
+    "name": "R8 - 100k",
+    "glb": "boxes/parts/FRB-R8.glb",
+    "place": [
+     -40.54,
+     8.47,
+     -0.45
+    ],
+    "size_mm": [
+     1.2,
+     2.0,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5396
+   },
+   {
+    "id": "R9",
+    "ref": "boxes FRB",
+    "name": "R9 - 220k",
+    "glb": "boxes/parts/FRB-R9.glb",
+    "place": [
+     14.19,
+     -3.29,
+     -0.45
+    ],
+    "size_mm": [
+     2.0,
+     1.2,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5428
+   },
+   {
+    "id": "U1",
+    "ref": "boxes FRB",
+    "name": "U1 - LM2903QDRQ1",
+    "glb": "boxes/parts/FRB-U1.glb",
+    "place": [
+     -13.79,
+     10.46,
+     -1.75
+    ],
+    "size_mm": [
+     6.0,
+     4.9,
+     1.75
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (SOIC-8_3.9x4.9mm_P1.27mm.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 29504
+   },
+   {
+    "id": "U2",
+    "ref": "boxes FRB",
+    "name": "U2 - R-78E5.0-0.5",
+    "glb": "boxes/parts/FRB-U2.glb",
+    "place": [
+     18.57,
+     6.65,
+     -10.5
+    ],
+    "size_mm": [
+     11.67,
+     8.57,
+     14.5
+    ],
+    "top": 4.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (Converter_DCDC_RECOM_R-78E-0.5_THT.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 29068
+   },
+   {
+    "id": "U3",
+    "ref": "boxes FRB",
+    "name": "U3 - USBLC6-2SC6",
+    "glb": "boxes/parts/FRB-U3.glb",
+    "place": [
+     -46.44,
+     -28.05,
+     -1.55
+    ],
+    "size_mm": [
+     2.8,
+     2.9,
+     1.55
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (SOT-23-6.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 21572
+   },
+   {
+    "id": "U4",
+    "ref": "boxes FRB",
+    "name": "U4 - FE1.1-AQFP48AT",
+    "glb": "boxes/parts/FRB-U4.glb",
+    "place": [
+     1.66,
+     -9.49,
+     -1.5
+    ],
+    "size_mm": [
+     9.0,
+     9.0,
+     1.5
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (LQFP-48_7x7mm_P0.5mm.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 150272
+   },
+   {
+    "id": "U5",
+    "ref": "boxes FRB",
+    "name": "U5 - USBLC6-2SC6",
+    "glb": "boxes/parts/FRB-U5.glb",
+    "place": [
+     38.71,
+     -4.89,
+     -1.55
+    ],
+    "size_mm": [
+     2.9,
+     2.8,
+     1.55
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (SOT-23-6.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 21572
+   },
+   {
+    "id": "U6",
+    "ref": "boxes FRB",
+    "name": "U6 - USBLC6-2SC6",
+    "glb": "boxes/parts/FRB-U6.glb",
+    "place": [
+     35.06,
+     12.96,
+     -1.55
+    ],
+    "size_mm": [
+     2.8,
+     2.9,
+     1.55
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (SOT-23-6.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 21572
+   },
+   {
+    "id": "U7",
+    "ref": "boxes FRB",
+    "name": "U7 - USBLC6-2SC6",
+    "glb": "boxes/parts/FRB-U7.glb",
+    "place": [
+     18.71,
+     -0.4,
+     -1.55
+    ],
+    "size_mm": [
+     2.9,
+     2.8,
+     1.55
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (SOT-23-6.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 21572
+   },
+   {
+    "id": "Y1",
+    "ref": "boxes FRB",
+    "name": "Y1 - 12MHz 18pF 50ohm",
+    "glb": "boxes/parts/FRB-Y1.glb",
+    "place": [
+     1.11,
+     -2.09,
+     -0.64
+    ],
+    "size_mm": [
+     3.2,
+     2.5,
+     0.64
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (Crystal_SMD_3225-4Pin_3.2x2.5mm.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 8432
+   },
+   {
+    "id": "LAP-PADS",
+    "ref": "boxes FRB",
+    "name": "the pigtail's lap pads under the board, pad n = DP-FRB n (D-764, D-768)",
+    "glb": "boxes/parts/FRB-LAP-PADS.glb",
+    "place": [
+     -0.1,
+     -0.09,
+     -0.07
+    ],
+    "size_mm": [
+     175.47,
+     71.42,
+     0.07
+    ],
+    "top": 0.0,
+    "what": "each wire lap-soldered to its pad",
+    "source": "frb_board_layout.lap_pads()",
+    "why": "",
+    "on": "plate",
+    "bytes": 46952
+   },
+   {
+    "id": "PIGTAIL-INSIDE",
+    "ref": "boxes FRB",
+    "name": "the pigtail's wires inside, from each band of lap pads to the grommet (D-768, D-776)",
+    "glb": "boxes/parts/FRB-PIGTAIL-INSIDE.glb",
+    "place": [
+     0.58,
+     6.97,
+     -19.7
+    ],
+    "size_mm": [
+     171.1,
+     63.52,
+     15.2
+    ],
+    "top": -4.5,
+    "what": "the wires gathered under the board",
+    "source": "a judgement - frb_board_layout.lap_pads()",
+    "why": "",
+    "on": "beside",
+    "bytes": 76260
+   },
+   {
+    "id": "LINKS",
+    "ref": "boxes FRB",
+    "name": "the soldered links under the board: the always-hot bus to each row of minis, the feed from J4 to F30 and to the blade fuses' strip (D-782)",
+    "glb": "boxes/parts/FRB-LINKS.glb",
+    "place": [
+     -6.14,
+     -3.51,
+     -13.7
+    ],
+    "size_mm": [
+     160.24,
+     62.47,
+     3.4
+    ],
+    "top": -10.3,
+    "what": "10 AWG GXL (P018), lap-soldered; the feed's on J4's stud",
+    "source": "frb_board_layout.links()",
+    "why": "",
+    "on": "beside",
+    "bytes": 12196
    },
    {
     "id": "PIGTAIL-GROMMET",
@@ -2135,7 +3544,7 @@
   "drawn": {
    "script": "frb_box",
    "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.step",
-   "built": "2026-10-20T21:59:20-06:00"
+   "built": "2026-10-21T15:49:46-06:00"
   },
   "notes": [
    "the box 184 x 79 x 35 mm, the relays 28.7 mm proud of the face; the plug's bracket 200 mm inboard (Y129, D-768)"
@@ -2894,7 +4303,7 @@
   "source": "harness_boxes.py: a mock-up from 02-electrical boxes, fuses, relays and housings - the layout a judgement, every size an estimate or a vendor's (confirm until the box's CAD pass)"
  },
  "_meta": {
-  "built": "2026-10-20T22:04:21-06:00",
+  "built": "2026-10-21T15:54:31-06:00",
   "work": "Y69 Y73 Y74 Y75 - drawn boxes from their CAD pass (box_cad.py), the rest at mock-up level (D-672)",
   "drawn": [
    "FRB",
