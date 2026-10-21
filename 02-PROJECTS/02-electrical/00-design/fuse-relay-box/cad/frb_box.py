@@ -1,5 +1,5 @@
 """frb_box.py - the Fuse & Relay Box drawn (Y131's first pass, from Y129's envelope and Y130's face layout; D-727,
-D-764 to D-773).
+D-764 to D-774).
 
     /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.py [--out DIR]
 
@@ -97,6 +97,17 @@ def to_bbox(s, x0=None, x1=None, y0=None, y1=None, z0=None, z1=None, cx=None, cy
     return s
 
 
+def stadium(cx, cy, z0, length, width, h, along_y=False):
+    """A slot with fully round ends - a USB-C mouth - `length` along x (or y), standing h from z0."""
+    r, s = width / 2, length - width
+    w, d = (width, s) if along_y else (s, width)
+    out = B.cuboid(cx, cy, z0, w, d, h)
+    for k in (-1, 1):
+        ex, ey = (0, k * s / 2) if along_y else (k * s / 2, 0)
+        out = out.fuse(Part.makeCylinder(r, h, V(cx + ex, cy + ey, z0)))
+    return out.removeSplitter()
+
+
 def tube(a, b, r):
     """A round bundle from point a to point b."""
     d = V(*b) - V(*a)
@@ -151,9 +162,9 @@ def main():
                   else y + P["ATO_LEN"] / 2 + P["LABEL"] / 2)
             labels.append((ref, cx, at(0, ls - 1.2)[1]))
             labels.append(("%sA" % rating if rating != "-" else "-", cx, at(0, ls + 1.2)[1]))
-        elif kind == "usb":
-            plate = plate.cut(B.cuboid(cx, cy, face_bot - 1, 9.6, 3.8, P["PLATE_T"] + 2))
-            labels.append(("USB", cx, at(0, y + P["USB_D"] / 2 + P["LABEL"] / 2)[1]))
+        elif kind == "usb":                          # the socket's body through a round-ended hole (D-774)
+            plate = plate.cut(stadium(cx, cy, face_bot - 1, 12.8, 6.6, P["PLATE_T"] + 2, along_y=rot == 90))
+            labels.append(("USB-C", cx, at(0, y + (P["USB_W"] if rot == 90 else P["USB_D"]) / 2 + P["LABEL"] / 2)[1]))
         elif kind == "diag":
             plate = plate.cut(Part.makeCylinder(P["DIAG_HOLE"] / 2, P["PLATE_T"] + 2, V(cx, cy, face_bot - 1)))
             labels.append(("DIAG", cx, at(0, y + P["DIAG_D"] / 2 + P["LABEL"] / 2)[1]))
@@ -208,10 +219,17 @@ def main():
             box.add("%s-LUG" % ref, "%s - the pigtail's %s lead, bolted under the board" % (ref, "2 AWG feed" if ref == "J4" else "4 AWG ground"),
                     lug, "metal", what="the lug pad's bolt and lug", source="KiCad MountingHole_6.4mm_M6_Pad (Y130)")
         elif kind == "usb":
-            sock = B.cuboid(cx, cy, face_top - 6.0, 12.4, 6.2, 6.0).cut(B.cuboid(cx, cy, face_top - 5.0, 8.4, 2.6, 5.1))
-            sock = sock.fuse(B.cuboid(cx, cy, face_top, P["USB_W"], P["USB_D"], 0.8).cut(B.cuboid(cx, cy, face_top - 1, 8.6, 2.8, 3)))
+            # a USB-C receptacle: the round-ended body and mouth, its tongue, the flange on the face; turned by rot (D-774)
+            ay = rot == 90
+            ml, mw = P["USBC_MOUTH"]
+            fw, fd = (P["USB_D"], P["USB_W"]) if ay else (P["USB_W"], P["USB_D"])
+            sock = stadium(cx, cy, face_top - 6.0, 12.4, 6.2, 6.0, ay).cut(stadium(cx, cy, face_top - 5.0, ml, mw, 5.1, ay))
+            flange = B.rounded_box(cx, cy, face_top, fw, fd, 0.8, 1.5).cut(stadium(cx, cy, face_top - 1, ml, mw, 3, ay))
+            tongue = B.cuboid(cx, cy, face_top - 4.5, 0.7 if ay else 6.6, 6.6 if ay else 0.7, 4.0)
+            sock = sock.fuse(flange).fuse(tongue)
             box.add("SERVICE-USB", "the laptop's USB-C socket, panel-mounted in the face (P300)", sock, "metal",
-                    what="the service socket, its mouth up", source="a class figure - confirm on P300", on="beside")
+                    what="the service socket, its USB-C mouth up and its length fore and aft",
+                    source="the USB-C mouth 8.94 x 3.26; the body and flange a class figure - confirm on P300", on="beside")
         elif kind == "diag":
             dt = Part.makeCylinder(P["DIAG_HOLE"] / 2, 14.0, V(cx, cy, face_top - 14.0)).fuse(Part.makeCylinder(P["DIAG_W"] / 2, 1.6, V(cx, cy, face_top)))
             box.add("DP-DIAG", "DP-DIAG - the Deutsch DT04-4P flush in its round hole under its cap (P129)", dt, "grey",

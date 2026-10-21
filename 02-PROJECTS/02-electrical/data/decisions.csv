@@ -3687,3 +3687,21 @@ and, after reloading the app, with a screenshot:
 - **DIAG_HOLE** (16 mm) is the circle. DP-DIAG is drawn flush in it at that size (DIAG_W 16), held from under the face. Its panel-mount form confirm on the part.
 - **F30's slot** sits halfway between the circle's edge and the first relays' openings: 3.6 mm each side. It is still centred on the two relay rows (D-772). face_layout() refuses a slot that would run under DP-DIAG.
 - **The service block** narrows from 39 to 37 mm (its lugs now set column A's 24 mm), so the box is 216 x 79 x 35 mm."
+D-774,,"The FRB's laptop socket drawn as the USB-C it is, turned 90 degrees to run fore and aft under DP-DIAG, its label on the bottom label line (Y129)",2026-10-20,standing,,,,,"**The FRB's laptop socket shows as USB-C in the face, turned 90 degrees so its length runs fore and aft under DP-DIAG. It was already a USB-C part (P300); the drawing now reads as one.**
+
+His words (chat, 2026-10-20), on D-773's face:
+
+> ""face plate looks great but id like the usb to be type c and rotate it 90 degrees to fill that space best""
+
+**What follows (frb_box_params.py, frb_box.py).**
+
+- **The socket** is drawn as a USB-C receptacle:
+  - the round-ended mouth, 8.94 x 3.26 (USBC_MOUTH), with its centre tongue;
+  - a round-ended body through a round-ended hole in the face;
+  - a rounded flange.
+  The body and flange are still a class figure, confirm on P300. Its label reads ""USB-C"".
+- **Turned:** its 14 mm length runs along Y and its foot ends on the second relay row's edge, so its label stays on the bottom label line beside F30's and K5's.
+- **DP-DIAG's room** along Y is now its 16 mm circle (DIAG_D 16, since D-773 drew it flush in its hole). That leaves an even 2.6 mm above and below it, between the blade fuses' labels and the turned socket.
+- **J4 / J5** stay under the socket's column, under the face. Their bolt heads clear the socket's body by 1.2 mm.
+
+The box stays 216 x 79 x 35 mm."

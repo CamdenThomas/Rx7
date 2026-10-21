@@ -1,4 +1,4 @@
-"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-773). Owns no fact of the record:
+"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-774). Owns no fact of the record:
 every figure is a part's (00-CAR specs, named on its line) or a choice said here, and derive() computes the rest. The
 board's layout (Y130, tools/frb_board_pcb.py) and the 3D model (Y131) read it.
 
@@ -41,12 +41,14 @@ P = {
     "MAXI_LEN": 35.8,          # a 3555-2, its length along Y in the service block
     "MAXI_FOOT": 11.0,         # its width
     "LUG_PAD": 11.0,           # J4 / J5, the pigtail's feed and ground lugs bolted under the board (KiCad MountingHole_6.4mm_M6_Pad)
-    "USB_W": 14.0,             # the panel-mount USB-C socket's flange in the face (a class figure - confirm on the part)
-    "USB_D": 9.0,
+    "USB_W": 14.0,             # the panel-mount USB-C socket's flange along its mouth, turned to run along Y (D-774) (a class
+                               # figure - confirm on P300)
+    "USB_D": 9.0,              # and across it
+    "USBC_MOUTH": (8.94, 3.26),  # a USB-C receptacle's mouth, its ends fully round (USB Type-C spec's receptacle opening)
     "DIAG_W": 16.0,            # DP-DIAG's cap, flush in its hole and held from under the face (a class figure: P129 is the plain DT04-4P, 20 x 21 -
                                # the panel-mount form and its flange confirm on the part; D-773)
     "DIAG_HOLE": 16.0,         # DP-DIAG's round hole in the face, the circle seen (D-773)
-    "DIAG_D": 20.0,
+    "DIAG_D": 16.0,            # DP-DIAG's room along Y: its circle (D-774)
     "RELAY_OPEN": 0.6,         # a relay's opening in the face over its body (a choice)
     "LABEL": 5.0,              # each row's label strip: the code and rating, moulded (D-767)
     "GAP": 2.0,                # between rows and blocks (a choice)
@@ -97,7 +99,7 @@ def derive(p=P):
     d["col_b"] = p["MAXI_FOOT"]
     d["service_x"] = max(4 * p["ATO_PITCH"], d["col_a"] + p["GAP"] + d["col_b"])
     d["service_y"] = p["ATO_LEN"] + p["LABEL"] + p["GAP"] + max(
-        p["MAXI_LEN"] + p["LABEL"], p["DIAG_D"] + p["LABEL"] + p["GAP"] + p["USB_D"] + p["LABEL"])
+        p["MAXI_LEN"] + p["LABEL"], p["DIAG_D"] + p["LABEL"] + p["GAP"] + p["USB_W"] + p["LABEL"])
     d["inside_y"] = max(d["inside_y"], d["service_y"] + 2 * p["GAP"])
     # the length: the service block, then the rows
     n_mini = 21                                      # the 3568s (fuses with box FRB, holder mini - Y127)
@@ -158,10 +160,10 @@ def face_layout(p=P):
     if x30 - (p["MAXI_FOOT"] + 1.0) / 2 < xa + p["DIAG_W"] / 2:     # its slot must clear DP-DIAG's flange
         raise ValueError("F30's slot runs under DP-DIAG's flange: narrow DIAG_W or widen the block")
     out["F30"] = ("maxi", x30, y_relays, 90)
-    yu = y_line - p["USB_D"] / 2
-    out["J7"] = ("usb", xa, yu, 0)
+    yu = y_line - p["USB_W"] / 2                 # the socket turned, its mouth along Y (D-774)
+    out["J7"] = ("usb", xa, yu, 90)
     y_top = y0 + p["ATO_LEN"] + p["LABEL"]          # under the blade fuses' labels
-    slack = (yu - p["USB_D"] / 2) - y_top - (p["DIAG_D"] + p["LABEL"])
+    slack = (yu - p["USB_W"] / 2) - y_top - (p["DIAG_D"] + p["LABEL"])
     out["J6"] = ("diag", xa, y_top + slack / 2 + p["DIAG_D"] / 2, 0)
     for ref, dx in (("J4", -1), ("J5", 1)):         # the feed and ground lugs under the USB-C socket, nearest the grommet
         out[ref] = ("lug", xa + dx * (p["LUG_PAD"] + p["GAP"]) / 2, yu, 0)
