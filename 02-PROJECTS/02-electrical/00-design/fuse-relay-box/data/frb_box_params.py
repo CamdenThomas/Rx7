@@ -95,6 +95,21 @@ P = {
     "STUD_PITCH": 39.0,        # the two studs apart (SP-8327)
     "STUD_X": 84.0,            # the studs' line from the DRB opening's centre (SP-8327)
     "FLANGE_T": 46.56,         # the flange's depth (SP-8327)
+    # ---- the drawing whole (Y131): the wires' outsides by gauge (TXL / GXL class figures, confirm on P018), the ring
+    # lugs and the fasteners (ISO 4032 nuts, ISO 7089 washers), the DRBF-1A's sections the DRBM-3A is drawn from (TE's
+    # model, read 2026-10-21: the plate's panel face 19.3 from the sleeve's back end, the receptacle's collar at 33.7 in
+    # its own frame, the plug's front 37.1 from that end - so the collars meet the sleeve's two ends)
+    "WIRE_OD": {"20": 1.4, "18": 1.6, "16": 1.8, "14": 2.1, "12": 2.5, "10": 3.0, "8": 4.0, "4": 8.5, "2": 10.5},
+    "NUT": {"M3": (5.5, 2.4), "M5": (8.0, 4.0), "M6": (10.0, 5.0), "M8": (13.0, 6.5), "M10": (16.0, 8.0)},
+    "WASHER": {"M3": (7.0, 3.2, 0.5), "M5": (10.0, 5.3, 1.0), "M6": (12.0, 6.4, 1.6), "M8": (16.0, 8.4, 1.6),
+               "M10": (20.0, 10.5, 2.0)},
+    "DRBF_PANEL_Z": -19.3,     # the DRBF-1A's panel face in TE's frame (its sleeve's back end at 0, its front at -46.56)
+    "DRBF_CUT_X": 61.0,        # TE's DRBF-1A kept to here along its length, the DRBM-3A's stud end drawn on from it
+    "DRBF_LEFT": -74.2,        # its end, so the DRBM-3A's 181.05 runs to -74.2 + 181.05
+    "RECEPT_COLLAR": 33.7,     # the DRB12's collar face, from its own origin (TE's model)
+    "PLUG_FRONT": 37.1,        # the DRB16's front, from the sleeve's back end, its collar on the sleeve's front end
+    "STUD_BOSS_R": 11.2,       # the studs' bosses through the panel's 22.99 holes
+    "HARNESS_STUB": 150.0,     # the harness drawn on from the plug and the studs, then left to the harness (D-727)
 }
 
 INSIDE_Y = 74.0                # the box's width inside its walls, held since D-768 (79 outside)

@@ -3918,3 +3918,24 @@ O10 is a 15 A PMU output. Its copper on the board must carry 15 A wherever it ru
 F33 is itself fed by O10, so the coil is live exactly when it was before. It now sits behind F33's 10 A fuse, on copper sized to that (1.65 mm), and beside K3 / K4, whose coils share the same feed. When the washer works is unchanged; only the fuse in the coil's feed is new.
 
 A small ruling, mine: copper on a board not yet made, nothing bought, cut or wired differently in the harness. The relays row in the record says it, and so does the board's sheet (frb_board_parts.py)."
+D-785,,"The FRB drawn whole to its plug: KiCad's board, the makers' parts, the DRBM-3A from TE's DRBF-1A, DP-FRB the box's port (Y131)",2026-10-21,standing,,,,,"**The FRB is drawn whole, inside and out to its plug (Y131). DP-FRB is the box's one port on the Design page, the DRB pair its two connectors with the record's 102 cavities.**
+
+The board in the model is KiCad's own: kicad-cli's export of frb-board.kicad_pcb, board only, with the copper, mask and silkscreen. Every other board part comes from its KiCad model where the layout placed it. The face's parts are drawn to their makers' figures:
+- the Keystone holders, each with its blade slots;
+- the Durakool sockets, each with its latch windows;
+- every through-hole pin's tail and solder fillet under the board;
+- the REDCUBEs, with their 16 press-fit pins through the board;
+- the fuses, with clear coloured bodies, grips, test points, blades and moulded ratings;
+- the Song Chuan relays, with their print.
+
+Under the board are each pigtail wire from its cavity's lap pad, at that cavity's gauge, and the band bundles with their ties. The soldered links lie on their pads, the feed's two on ring lugs on J4's bolt. The feed and ground lugs have their washers and bolts. The box's screws and the tabs' M5 bolts are drawn.
+
+Outside are the grommet with its ribs and boot, the sleeved pigtail and the moulded boot at the receptacle.
+
+The DRBM-3A is drawn from TE's DRBF-1A model (the same 98.55 x 46.56 section), lengthened to SP-8327's 181.05 for its studs, with the stud bosses through SP-8330's panel holes and the four screws on 162 x 79.5. TE's receptacle and plug are mated in its sleeve, each collar on one end. The sections of the three models put the two noses in the sleeve's 113.5 x 63.3 bore from opposite ends.
+
+Each stud carries its O-ring, nuts and washers (SP-8328). The pigtail's feed and ground are lugged on the inner ends, and the harness's C03 and C10 (M8) and C16 (M10) on the outer ends, with their record gauges and colours. The harness is drawn on 150 mm from the plug and the studs, then left to the harness (D-727). The bracket, its screws and its bolts to the dash frame complete it.
+
+The record gives no wire colours (cavities.colour is empty), so every pigtail wire is drawn white.
+
+A small ruling, mine: a drawing only. Nothing is bought, cut or wired differently, and every place stays confirm (R11)."

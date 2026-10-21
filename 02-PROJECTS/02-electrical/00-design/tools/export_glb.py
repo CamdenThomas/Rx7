@@ -599,11 +599,12 @@ def write_glb(path, nodes, materials, root_name, extras=None):
     return {"bytes": total, "bbox": box, "vertices": nverts, "triangles": ntris}
 
 
-def repack_kicad(src, dst, root_name, hide=()):
+def repack_kicad(src, dst, root_name, hide=(), offset=(0.0, 0.0, 0.0)):
     """kicad-cli's glb (metres, y up, one node per part and per layer, 40 000-odd primitives)
     -> ours: mm, z up, the board frame (x = KiCad x, y = -KiCad y, z up from the board's
     underside - the frame of the board's STEP and of enclosure_extract's board.json), two nodes:
-    `pcb:board` (the laminate, copper, mask, silkscreen) and `pcb:parts` (the parts' models)."""
+    `pcb:board` (the laminate, copper, mask, silkscreen) and `pcb:parts` (the parts' models).
+    `offset` (mm) is added after: a box's item frame wants its footprint centred on the origin."""
     js, bin_ = read_glb(src)
     mats, mat_of = [], {}
     for i, m in enumerate(js.get("materials", [])):
@@ -628,6 +629,8 @@ def repack_kicad(src, dst, root_name, hide=()):
         c = [[1000 * m[0][j] for j in range(4)],
              [-1000 * m[2][j] for j in range(4)],
              [1000 * m[1][j] for j in range(4)]]
+        for k in range(3):
+            c[k][3] += offset[k]
         tname = names[top].get("name", "") if top is not None else ""
         if tname in hide:
             return
@@ -2038,7 +2041,7 @@ def _validate_v2(s, base, ids):
         if p.get("kind") != "connector":
             continue
         e = cman.get(p.get("family"))
-        if e is None or e.get("glb") != p.get("glb"):
+        if (e is None or e.get("glb") != p.get("glb")) and not p.get("drawn_by"):
             bad.append("%s: %s is not its family's glb in connectors/manifest.json"
                        % (p["id"], p.get("glb")))
         if p.get("half") not in ("plug", "receptacle"):

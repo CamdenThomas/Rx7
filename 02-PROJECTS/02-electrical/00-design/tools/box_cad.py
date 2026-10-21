@@ -35,6 +35,7 @@ import importlib.util
 import json
 import math
 import os
+import shutil
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -62,6 +63,17 @@ COLOURS = {
     "face": ((0.022, 0.022, 0.025, 1.0), 0.0, 0.7), "relay": ((0.012, 0.012, 0.014, 1.0), 0.0, 0.5),   # linear: black plastic
     "pink": ((0.95, 0.55, 0.70, 0.92), 0.0, 0.35), "brown": ((0.45, 0.28, 0.15, 0.92), 0.0, 0.35),
     "yellow": ((0.95, 0.85, 0.15, 0.92), 0.0, 0.35), "natural": ((0.92, 0.90, 0.84, 0.92), 0.0, 0.35),
+    # the FRB drawn whole (Y131): the metals, the seals, the wires' and the fuses' clear bodies
+    "brass": ((0.78, 0.62, 0.30, 1.0), 0.85, 0.3), "tin": ((0.80, 0.81, 0.82, 1.0), 0.8, 0.25),
+    "nickel": ((0.74, 0.74, 0.72, 1.0), 0.9, 0.2), "steel": ((0.45, 0.46, 0.48, 1.0), 0.8, 0.35),
+    "zinc": ((0.62, 0.64, 0.60, 1.0), 0.75, 0.35), "alu": ((0.80, 0.81, 0.83, 1.0), 0.6, 0.45),
+    "solder": ((0.83, 0.84, 0.86, 1.0), 0.9, 0.15), "seal": ((0.30, 0.32, 0.36, 1.0), 0.0, 0.8),
+    "shrink-red": ((0.70, 0.06, 0.05, 1.0), 0.0, 0.55), "shrink": ((0.03, 0.03, 0.035, 1.0), 0.0, 0.55),
+    "wire-red": ((0.62, 0.05, 0.04, 1.0), 0.0, 0.45), "wire-black": ((0.04, 0.04, 0.045, 1.0), 0.0, 0.45),
+    "wire": ((0.86, 0.86, 0.84, 1.0), 0.0, 0.5), "sleeve": ((0.05, 0.05, 0.06, 1.0), 0.0, 0.9),
+    "plastic": ((0.10, 0.10, 0.11, 1.0), 0.0, 0.55), "drb": ((0.16, 0.17, 0.18, 1.0), 0.0, 0.55),
+    "maxi-green": ((0.15, 0.62, 0.25, 0.85), 0.0, 0.3), "amber-clear": ((0.95, 0.62, 0.10, 0.85), 0.0, 0.3),
+    "clear": ((0.92, 0.92, 0.92, 0.45), 0.0, 0.15),
 }
 LINEAR = 0.6          # tessellation deflection, mm
 CONTACT = 0.05        # an overlap thinner than this is two faces touching
@@ -148,6 +160,8 @@ class Box:
         self.size = None        # (x, y, z) of the assembly's envelope, set by plate()
         self.problems = []
         self.notes = []
+        self.extra = []         # items drawn by another tool: dicts id, name, src (a glb), place, size, what, source, on
+        self.glb_skip = set()   # case nodes kept in the STEP but left out of the case glb (an item draws them)
 
     # --- declaring ---------------------------------------------------------------------------
     def plate(self, w, d, t, colour="plate", lip=0.0, lip_t=3.0, name="case:walls"):
@@ -190,24 +204,43 @@ class Box:
         self.case.append((name, outer.cut(inner), colour))
         self.size[2] = max(self.size[2], z0 + h)
 
-    def add(self, pid, name, shape, colour, *, what, source, why="", ref="", on="plate", kind="part", scene=True):
+    def add(self, pid, name, shape, colour, *, what, source, why="", ref="", on="plate", kind="part", scene=True,
+            layers=None):
         """A part in the box frame. `on`: 'plate', or the id of the part it stands on (then its
         overlap with that part is allowed). `scene` False keeps the part in the STEP and the report
-        but gives it no glb and no item: a module the scene already draws from its own file."""
+        but gives it no glb and no item: a module the scene already draws from its own file.
+        `layers` [(shape, colour)]: a part of several materials (a fuse's clear body and its blades),
+        one glb node each; `shape` and `colour` may then be None - the shape is their compound."""
+        if layers:
+            layers = [(s_, c_) for s_, c_ in layers if s_ is not None]
+            if shape is None:
+                shape = _fc().makeCompound([s_ for s_, _ in layers])
+            colour = colour or layers[0][1]
         self.parts.append({"id": pid, "name": name, "shape": shape, "colour": colour, "what": what,
-                           "source": source, "why": why, "ref": ref, "on": on, "kind": kind, "scene": scene})
+                           "source": source, "why": why, "ref": ref, "on": on, "kind": kind, "scene": scene,
+                           "layers": layers})
         if on != "plate":
             self.allow.add(frozenset((pid, on)))
         return shape
 
+    def glb_item(self, pid, name, src, lo, hi, *, what, source, why="", ref="", on="plate"):
+        """An item another tool drew (kicad-cli's board): `src` a glb already in the item frame (its footprint
+        centred on the origin, its lowest point at z 0), `lo` / `hi` its box in the box frame. Not checked for
+        clashes and not in the STEP: what it stands for is there in its own shape."""
+        self.extra.append({"id": pid, "name": name, "src": src, "lo": list(lo), "hi": list(hi), "what": what,
+                           "source": source, "why": why, "ref": ref, "on": on})
+
     def allow_touch(self, a, b):
         self.allow.add(frozenset((a, b)))
 
-    def port(self, code, kind, place, face, *, housing="", variant="", plug="", carries="", glb=""):
+    def port(self, code, kind, place, face, *, housing="", variant="", plug="", carries="", glb="", parts=()):
         """A receptacle or a gland on a wall: `place` where its glb's origin goes, `face` which way
-        it looks out ('+y', '-x' ...)."""
+        it looks out ('+y', '-x' ...). Kind 'drawn': a housing whose two halves the script draws as its
+        own parts from the vendor's models (`parts`: the receptacle's id, then the plug's) - the scene
+        makes those two items its connectors (harness_v3.py)."""
         self.ports.append({"code": code, "kind": kind, "housing": housing, "variant": variant, "plug": plug,
-                           "carries": carries, "glb": glb, "place": [round(v, 2) for v in place], "face": face})
+                           "carries": carries, "glb": glb, "place": [round(v, 2) for v in place], "face": face,
+                           "parts": list(parts)})
 
     def note(self, text):
         self.notes.append(text)
@@ -286,7 +319,7 @@ class Box:
         step = os.path.join(cad, self.script + ".step")
         L.write_step(step, named)
         # the case glb
-        info = self._glb(os.path.join(bdir, "%s.glb" % self.bid), self.case, self.bid,
+        info = self._glb(os.path.join(bdir, "%s.glb" % self.bid), [c for c in self.case if c[0] not in self.glb_skip], self.bid,
                          {"source": "%s (box_cad.py) - the CAD pass's drawing, every size confirm" % self.script, "confirm": True})
         items, beside = [], []
         for p in self.parts:
@@ -296,21 +329,34 @@ class Box:
                 beside.append({"id": p["id"], "name": p["name"], "place": [round(cx, 2), round(cy, 2), round(lo[2], 2)],
                                "size_mm": [round(hi[k] - lo[k], 2) for k in range(3)], "what": p["what"], "source": p["source"], "why": p["why"]})
                 continue
-            local = p["shape"].copy()
-            local.translate(L.V(-cx, -cy, -lo[2]))
             gname = "%s-%s" % (self.bid, p["id"])
-            gi = self._glb(os.path.join(pdir, gname + ".glb"), [("part:%s" % p["id"], local, p["colour"])], gname,
+            nodes = []
+            for k, (sh, col) in enumerate(p["layers"] or [(p["shape"], p["colour"])]):
+                local = sh.copy()
+                local.translate(L.V(-cx, -cy, -lo[2]))
+                nodes.append(("part:%s" % p["id"] + (":%s" % col if k else ""), local, col))
+            gi = self._glb(os.path.join(pdir, gname + ".glb"), nodes, gname,
                            {"source": p["source"], "what": p["what"], "confirm": True})
             items.append({"id": p["id"], "ref": p["ref"] or ("boxes %s" % self.bid), "name": p["name"],
                           "glb": "boxes/parts/%s.glb" % gname, "place": [round(cx, 2), round(cy, 2), round(lo[2], 2)],
                           "size_mm": [round(hi[k] - lo[k], 2) for k in range(3)], "top": round(hi[2], 2),
                           "what": p["what"], "source": p["source"], "why": p["why"], "on": p["on"],
                           "bytes": gi["bytes"]})
+        for e in self.extra:
+            gname = "%s-%s" % (self.bid, e["id"])
+            shutil.copyfile(e["src"], os.path.join(pdir, gname + ".glb"))
+            lo_, hi_ = e["lo"], e["hi"]
+            items.append({"id": e["id"], "ref": e["ref"] or ("boxes %s" % self.bid), "name": e["name"],
+                          "glb": "boxes/parts/%s.glb" % gname,
+                          "place": [round((lo_[0] + hi_[0]) / 2.0, 2), round((lo_[1] + hi_[1]) / 2.0, 2), round(lo_[2], 2)],
+                          "size_mm": [round(hi_[k] - lo_[k], 2) for k in range(3)], "top": round(hi_[2], 2),
+                          "what": e["what"], "source": e["source"], "why": e["why"], "on": e["on"],
+                          "bytes": os.path.getsize(os.path.join(pdir, gname + ".glb"))})
         lo, hi = self.envelope()
         entry = {"glb": "boxes/%s.glb" % self.bid, "bytes": info["bytes"], "bbox_mm": [lo, hi],
                  "size_mm": {"x": round(hi[0] - lo[0], 1), "y": round(hi[1] - lo[1], 1), "z": round(hi[2] - lo[2], 1)},
                  "plate_mm": {"x": self.plate_w, "y": self.plate_d, "t": self.plate_t},
-                 "nodes": {"case": [n for n, _, _ in self.case], "inside": []},
+                 "nodes": {"case": [n for n, _, _ in self.case if n not in self.glb_skip], "inside": []},
                  "name": self.name, "holds": self.holds, "joins": self.joins, "where": self.where,
                  "items": items, "ports": self.ports, "beside": beside, "origin": self.origin_note, "confirm": True,
                  "drawn": {"script": self.script, "step": os.path.relpath(step, ROOT),

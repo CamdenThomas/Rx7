@@ -340,6 +340,28 @@ def harness_v3(rec, scene, metas, out):
             items.append(iid)
         ports = []
         for po in bm["ports"]:
+            if po["kind"] == "drawn":
+                # a housing the box's drawing carries as its own parts, from the vendor's models (Y131: the
+                # FRB's DRB pair): those two items become the housing's connectors, their cavities the record's
+                code = po["code"]
+                h = by_code[code]
+                cavs = G._cavity_rows(cav_by.get(code, []))
+                ids = {}
+                for half, item, variant in (("receptacle", po["parts"][0], po["variant"]),
+                                            ("plug", po["parts"][1], po["plug"])):
+                    iid = "%s-%s" % (pid, G._slug(item))
+                    q = parts.pop(iid)
+                    parts[pid]["children"].remove(iid)
+                    items.remove(iid)
+                    cid = "%s:%s" % (code, half)
+                    q.update({"id": cid, "kind": "connector", "family": variant, "half": half, "housing": code,
+                              "leg": h.get("leg", ""), "mate": "%s:%s" % (code, "plug" if half == "receptacle" else "receptacle"),
+                              "cavities": cavs, "drawn_by": "boxes %s (%s)" % (bid, bm.get("drawn", {}).get("script", "")),
+                              "place_note": "drawn on its bracket by the box's CAD pass, from the vendor's model"})
+                    ids[half] = cid
+                    new.append(q)
+                ports.append(code)
+                continue
             pl = G._place(*po["place"])
             if po["kind"] == "gland":
                 gid = "%s-%s" % (pid, G._slug(po["code"]))
@@ -685,7 +707,9 @@ def harness_v3(rec, scene, metas, out):
     for h in housings:
         code = h["code"]
         if h.get("box") and h.get("box_side") != "hard-wired" and "%s:plug" % code not in parts:
-            continue                  # a box's plug its drawing does not carry yet - the FRB's DRB until Y131 (D-764)
+            continue                  # a box's plug its drawing does not carry yet
+        if parts.get("%s:plug" % code, {}).get("drawn_by"):
+            continue                  # the FRB's DRB, drawn by the box (Y131): its harness side waits for the harness (D-727)
         for cv in cav_by.get(code, []):
             st = (cv.get("state") or "").strip()
             door = h.get("class") == "Door" and st == "RESERVED"
