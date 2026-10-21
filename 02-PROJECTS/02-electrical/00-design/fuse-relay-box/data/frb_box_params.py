@@ -1,4 +1,4 @@
-"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-772). Owns no fact of the record:
+"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-773). Owns no fact of the record:
 every figure is a part's (00-CAR specs, named on its line) or a choice said here, and derive() computes the rest. The
 board's layout (Y130, tools/frb_board_pcb.py) and the 3D model (Y131) read it.
 
@@ -43,7 +43,9 @@ P = {
     "LUG_PAD": 11.0,           # J4 / J5, the pigtail's feed and ground lugs bolted under the board (KiCad MountingHole_6.4mm_M6_Pad)
     "USB_W": 14.0,             # the panel-mount USB-C socket's flange in the face (a class figure - confirm on the part)
     "USB_D": 9.0,
-    "DIAG_W": 26.0,            # DP-DIAG's flanged DT04-4P (P129) in the face (a class figure - confirm on the part)
+    "DIAG_W": 16.0,            # DP-DIAG's cap, flush in its hole and held from under the face (a class figure: P129 is the plain DT04-4P, 20 x 21 -
+                               # the panel-mount form and its flange confirm on the part; D-773)
+    "DIAG_HOLE": 16.0,         # DP-DIAG's round hole in the face, the circle seen (D-773)
     "DIAG_D": 20.0,
     "RELAY_OPEN": 0.6,         # a relay's opening in the face over its body (a choice)
     "LABEL": 5.0,              # each row's label strip: the code and rating, moulded (D-767)
@@ -149,10 +151,13 @@ def face_layout(p=P):
         out[ref] = ("ato", x0 + p["MINI_PITCH"] / 2 - p["ATO_PITCH"] * (4 - i), y0 + p["ATO_LEN"] / 2, 90)
     y_line = d["rows"]["relays2"][1]                 # the bottom label line
     xa = x0s + d["col_a"] / 2
-    # F30's slot halfway between DP-DIAG's flange and the first relays' openings, and centred on the two relay rows (D-772)
+    # F30's slot halfway between DP-DIAG's hole and the first relays' openings (D-773), centred on the two relay rows (D-772)
     x_relay_open = x0 + (p["RELAY_PITCH_X"] - p["RELAY_W"]) / 2 - p["RELAY_OPEN"] / 2
     y_relays = (sum(d["rows"]["relays1"]) + sum(d["rows"]["relays2"])) / 4
-    out["F30"] = ("maxi", (xa + p["DIAG_W"] / 2 + x_relay_open) / 2, y_relays, 90)
+    x30 = (xa + p["DIAG_HOLE"] / 2 + x_relay_open) / 2
+    if x30 - (p["MAXI_FOOT"] + 1.0) / 2 < xa + p["DIAG_W"] / 2:     # its slot must clear DP-DIAG's flange
+        raise ValueError("F30's slot runs under DP-DIAG's flange: narrow DIAG_W or widen the block")
+    out["F30"] = ("maxi", x30, y_relays, 90)
     yu = y_line - p["USB_D"] / 2
     out["J7"] = ("usb", xa, yu, 0)
     y_top = y0 + p["ATO_LEN"] + p["LABEL"]          # under the blade fuses' labels

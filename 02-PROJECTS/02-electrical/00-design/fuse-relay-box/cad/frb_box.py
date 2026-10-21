@@ -1,5 +1,5 @@
 """frb_box.py - the Fuse & Relay Box drawn (Y131's first pass, from Y129's envelope and Y130's face layout; D-727,
-D-764 to D-772).
+D-764 to D-773).
 
     /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.py [--out DIR]
 
@@ -155,7 +155,7 @@ def main():
             plate = plate.cut(B.cuboid(cx, cy, face_bot - 1, 9.6, 3.8, P["PLATE_T"] + 2))
             labels.append(("USB", cx, at(0, y + P["USB_D"] / 2 + P["LABEL"] / 2)[1]))
         elif kind == "diag":
-            plate = plate.cut(Part.makeCylinder(8.0, P["PLATE_T"] + 2, V(cx, cy, face_bot - 1)))
+            plate = plate.cut(Part.makeCylinder(P["DIAG_HOLE"] / 2, P["PLATE_T"] + 2, V(cx, cy, face_bot - 1)))
             labels.append(("DIAG", cx, at(0, y + P["DIAG_D"] / 2 + P["LABEL"] / 2)[1]))
     inlay = []
     for s, cx, cy in labels:
@@ -213,8 +213,8 @@ def main():
             box.add("SERVICE-USB", "the laptop's USB-C socket, panel-mounted in the face (P300)", sock, "metal",
                     what="the service socket, its mouth up", source="a class figure - confirm on P300", on="beside")
         elif kind == "diag":
-            dt = Part.makeCylinder(8.0, 14.0, V(cx, cy, face_top - 14.0)).fuse(B.cuboid(cx, cy, face_top, P["DIAG_W"], P["DIAG_D"], 1.6))
-            box.add("DP-DIAG", "DP-DIAG - the flanged Deutsch DT04-4P under its cap (P129)", dt, "grey",
+            dt = Part.makeCylinder(P["DIAG_HOLE"] / 2, 14.0, V(cx, cy, face_top - 14.0)).fuse(Part.makeCylinder(P["DIAG_W"] / 2, 1.6, V(cx, cy, face_top)))
+            box.add("DP-DIAG", "DP-DIAG - the Deutsch DT04-4P flush in its round hole under its cap (P129)", dt, "grey",
                     what="the CAN diagnostic plug, facing up", source="a class figure - confirm on P129", on="beside")
 
     # ---- the pigtail's grommet in the inboard end, flat, under the board

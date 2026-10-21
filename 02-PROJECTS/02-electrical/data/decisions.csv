@@ -3670,3 +3670,20 @@ and straight after:
 - **RELAY_OPEN** (0.6 mm over a relay's body) is named in frb_box_params.py, so the drawing and the layout share one figure.
 
 The box stays 218 x 79 x 35 mm."
+D-773,,"F30's slot in the FRB's face evenly between DP-DIAG's round hole and the relays, 3.6 mm each side; DP-DIAG flush in its 16 mm hole; the box 216 x 79 x 35 mm (Y129; amends D-772)",2026-10-20,standing,,,,,"**F30's slot in the FRB's face is spaced evenly between DP-DIAG's round hole and the relays, 3.6 mm each side. DP-DIAG shows only as that 16 mm circle, flush in the face and held from under it. This amends D-772's measure, which spaced the slot from a flange the face does not show.**
+
+His words (chat, 2026-10-20), on D-772's face:
+
+> ""please also evenly space that same rectabgle left and right between the relay rows and the circle to the left it is too close to the relays and has odd empty space near btween the circle""
+
+and, after reloading the app, with a screenshot:
+
+> ""i just reloded the app to verify it clearly has a circle to the farthest left then a wide gap then that long big rictangle then the smallest gap ever and the relays begin""
+
+**What was wrong.** D-772 measured from a 26 x 20 flange drawn round DP-DIAG. That flange was a class figure; the record's P129 is the plain DT04-4P (20 x 21, 00-CAR connector_dims). The app's view of the face shows only the 16 mm hole, so the gaps he saw were 6.6 mm to the circle and 1.6 mm to the relays.
+
+**What follows (frb_box_params.py).**
+
+- **DIAG_HOLE** (16 mm) is the circle. DP-DIAG is drawn flush in it at that size (DIAG_W 16), held from under the face. Its panel-mount form confirm on the part.
+- **F30's slot** sits halfway between the circle's edge and the first relays' openings: 3.6 mm each side. It is still centred on the two relay rows (D-772). face_layout() refuses a slot that would run under DP-DIAG.
+- **The service block** narrows from 39 to 37 mm (its lugs now set column A's 24 mm), so the box is 216 x 79 x 35 mm."

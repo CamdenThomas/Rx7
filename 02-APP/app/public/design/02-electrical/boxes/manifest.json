@@ -1,26 +1,26 @@
 {
  "FRB": {
   "glb": "boxes/FRB.glb",
-  "bytes": 949188,
+  "bytes": 949300,
   "bbox_mm": [
    [
-    -361.039,
+    -360.039,
     -95.525,
     -92.78
    ],
    [
-    109.0,
+    108.0,
     95.525,
     41.5
    ]
   ],
   "size_mm": {
-   "x": 470.0,
+   "x": 468.0,
    "y": 191.1,
    "z": 134.3
   },
   "plate_mm": {
-   "x": 212.0,
+   "x": 210.0,
    "y": 73.0,
    "t": 1.6
   },
@@ -43,7 +43,7 @@
     "name": "the face's codes and ratings, filled white (D-767)",
     "glb": "boxes/parts/FRB-FACE-LABELS.glb",
     "place": [
-     3.48,
+     2.48,
      -8.0,
      12.38
     ],
@@ -57,7 +57,7 @@
     "source": "fuses, relays (box FRB)",
     "why": "",
     "on": "beside",
-    "bytes": 913892
+    "bytes": 913864
    },
    {
     "id": "K1-SOCKET",
@@ -65,7 +65,7 @@
     "name": "K1's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K1-SOCKET.glb",
     "place": [
-     -51.5,
+     -52.5,
      3.25,
      1.6
     ],
@@ -87,7 +87,7 @@
     "name": "K1 - POPUP-L (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K1.glb",
     "place": [
-     -51.5,
+     -52.5,
      3.25,
      16.1
     ],
@@ -109,7 +109,7 @@
     "name": "K2's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K2-SOCKET.glb",
     "place": [
-     -27.5,
+     -28.5,
      3.25,
      1.6
     ],
@@ -131,7 +131,7 @@
     "name": "K2 - POPUP-R (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K2.glb",
     "place": [
-     -27.5,
+     -28.5,
      3.25,
      16.1
     ],
@@ -153,7 +153,7 @@
     "name": "K3's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K3-SOCKET.glb",
     "place": [
-     -3.5,
+     -4.5,
      3.25,
      1.6
     ],
@@ -175,7 +175,7 @@
     "name": "K3 - HATCH-REL (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K3.glb",
     "place": [
-     -3.5,
+     -4.5,
      3.25,
      16.1
     ],
@@ -197,7 +197,7 @@
     "name": "K4's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K4-SOCKET.glb",
     "place": [
-     20.5,
+     19.5,
      3.25,
      1.6
     ],
@@ -219,7 +219,7 @@
     "name": "K4 - FUEL-REL (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K4.glb",
     "place": [
-     20.5,
+     19.5,
      3.25,
      16.1
     ],
@@ -241,7 +241,7 @@
     "name": "K11's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K11-SOCKET.glb",
     "place": [
-     44.5,
+     43.5,
      3.25,
      1.6
     ],
@@ -263,7 +263,7 @@
     "name": "K11 - HEAD-UNIT (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K11.glb",
     "place": [
-     44.5,
+     43.5,
      3.25,
      16.1
     ],
@@ -285,7 +285,7 @@
     "name": "K12's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K12-SOCKET.glb",
     "place": [
-     68.5,
+     67.5,
      3.25,
      1.6
     ],
@@ -307,7 +307,7 @@
     "name": "K12 - WASHER (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K12.glb",
     "place": [
-     68.5,
+     67.5,
      3.25,
      16.1
     ],
@@ -329,7 +329,7 @@
     "name": "K17's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K17-SOCKET.glb",
     "place": [
-     92.5,
+     91.5,
      3.25,
      1.6
     ],
@@ -351,7 +351,7 @@
     "name": "K17 - HORN (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K17.glb",
     "place": [
-     92.5,
+     91.5,
      3.25,
      16.1
     ],
@@ -373,7 +373,7 @@
     "name": "K5's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K5-SOCKET.glb",
     "place": [
-     -51.5,
+     -52.5,
      -21.25,
      1.6
     ],
@@ -395,7 +395,7 @@
     "name": "K5 - WIN-D-UP (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K5.glb",
     "place": [
-     -51.5,
+     -52.5,
      -21.25,
      16.1
     ],
@@ -417,7 +417,7 @@
     "name": "K6's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K6-SOCKET.glb",
     "place": [
-     -27.5,
+     -28.5,
      -21.25,
      1.6
     ],
@@ -439,7 +439,7 @@
     "name": "K6 - WIN-D-DN (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K6.glb",
     "place": [
-     -27.5,
+     -28.5,
      -21.25,
      16.1
     ],
@@ -461,7 +461,7 @@
     "name": "K7's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K7-SOCKET.glb",
     "place": [
-     -3.5,
+     -4.5,
      -21.25,
      1.6
     ],
@@ -483,7 +483,7 @@
     "name": "K7 - WIN-P-UP (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K7.glb",
     "place": [
-     -3.5,
+     -4.5,
      -21.25,
      16.1
     ],
@@ -505,7 +505,7 @@
     "name": "K8's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K8-SOCKET.glb",
     "place": [
-     20.5,
+     19.5,
      -21.25,
      1.6
     ],
@@ -527,7 +527,7 @@
     "name": "K8 - WIN-P-DN (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K8.glb",
     "place": [
-     20.5,
+     19.5,
      -21.25,
      16.1
     ],
@@ -549,7 +549,7 @@
     "name": "K9's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K9-SOCKET.glb",
     "place": [
-     44.5,
+     43.5,
      -21.25,
      1.6
     ],
@@ -571,7 +571,7 @@
     "name": "K9 - START (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K9.glb",
     "place": [
-     44.5,
+     43.5,
      -21.25,
      16.1
     ],
@@ -593,7 +593,7 @@
     "name": "K13's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K13-SOCKET.glb",
     "place": [
-     68.5,
+     67.5,
      -21.25,
      1.6
     ],
@@ -615,7 +615,7 @@
     "name": "K13 - FUEL-PUMP (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K13.glb",
     "place": [
-     68.5,
+     67.5,
      -21.25,
      16.1
     ],
@@ -637,7 +637,7 @@
     "name": "K16's socket - Durakool DZ82AB-5-PCB (P292)",
     "glb": "boxes/parts/FRB-K16-SOCKET.glb",
     "place": [
-     92.5,
+     91.5,
      -21.25,
      1.6
     ],
@@ -659,7 +659,7 @@
     "name": "K16 - COMFORT (Song Chuan 871-1C-C-D1, P003)",
     "glb": "boxes/parts/FRB-K16.glb",
     "place": [
-     92.5,
+     91.5,
      -21.25,
      16.1
     ],
@@ -681,7 +681,7 @@
     "name": "F1's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F1-HOLDER.glb",
     "place": [
-     -59.5,
+     -60.5,
      27.0,
      1.6
     ],
@@ -703,7 +703,7 @@
     "name": "F1 10 A - HEAD-UNIT",
     "glb": "boxes/parts/FRB-F1.glb",
     "place": [
-     -59.5,
+     -60.5,
      27.0,
      8.97
     ],
@@ -725,7 +725,7 @@
     "name": "F2's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F2-HOLDER.glb",
     "place": [
-     -51.5,
+     -52.5,
      27.0,
      1.6
     ],
@@ -747,7 +747,7 @@
     "name": "F2 2 A - DIAG",
     "glb": "boxes/parts/FRB-F2.glb",
     "place": [
-     -51.5,
+     -52.5,
      27.0,
      8.97
     ],
@@ -769,7 +769,7 @@
     "name": "F3's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F3-HOLDER.glb",
     "place": [
-     -43.5,
+     -44.5,
      27.0,
      1.6
     ],
@@ -791,7 +791,7 @@
     "name": "F3 5 A - SWITCH",
     "glb": "boxes/parts/FRB-F3.glb",
     "place": [
-     -43.5,
+     -44.5,
      27.0,
      8.97
     ],
@@ -813,7 +813,7 @@
     "name": "F12's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F12-HOLDER.glb",
     "place": [
-     -35.5,
+     -36.5,
      27.0,
      1.6
     ],
@@ -835,7 +835,7 @@
     "name": "F12 5 A - INTERIOR",
     "glb": "boxes/parts/FRB-F12.glb",
     "place": [
-     -35.5,
+     -36.5,
      27.0,
      8.97
     ],
@@ -857,7 +857,7 @@
     "name": "F13's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F13-HOLDER.glb",
     "place": [
-     -27.5,
+     -28.5,
      27.0,
      1.6
     ],
@@ -879,7 +879,7 @@
     "name": "F19's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F19-HOLDER.glb",
     "place": [
-     -19.5,
+     -20.5,
      27.0,
      1.6
     ],
@@ -901,7 +901,7 @@
     "name": "F19 3 A - COURTESY",
     "glb": "boxes/parts/FRB-F19.glb",
     "place": [
-     -19.5,
+     -20.5,
      27.0,
      8.97
     ],
@@ -923,7 +923,7 @@
     "name": "F22's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F22-HOLDER.glb",
     "place": [
-     -11.5,
+     -12.5,
      27.0,
      1.6
     ],
@@ -945,7 +945,7 @@
     "name": "F22 3 A - CU-CONST",
     "glb": "boxes/parts/FRB-F22.glb",
     "place": [
-     -11.5,
+     -12.5,
      27.0,
      8.97
     ],
@@ -967,7 +967,7 @@
     "name": "F23's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F23-HOLDER.glb",
     "place": [
-     -3.5,
+     -4.5,
      27.0,
      1.6
     ],
@@ -989,7 +989,7 @@
     "name": "F23 3 A - WAKE",
     "glb": "boxes/parts/FRB-F23.glb",
     "place": [
-     -3.5,
+     -4.5,
      27.0,
      8.97
     ],
@@ -1011,7 +1011,7 @@
     "name": "F43's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F43-HOLDER.glb",
     "place": [
-     4.5,
+     3.5,
      27.0,
      1.6
     ],
@@ -1025,7 +1025,7 @@
     "source": "00-CAR SP-8323 to SP-8325",
     "why": "",
     "on": "plate",
-    "bytes": 45340
+    "bytes": 45368
    },
    {
     "id": "F43",
@@ -1033,7 +1033,7 @@
     "name": "F43 10 A - BRAKE",
     "glb": "boxes/parts/FRB-F43.glb",
     "place": [
-     4.5,
+     3.5,
      27.0,
      8.97
     ],
@@ -1055,7 +1055,7 @@
     "name": "F44's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F44-HOLDER.glb",
     "place": [
-     12.5,
+     11.5,
      27.0,
      1.6
     ],
@@ -1077,7 +1077,7 @@
     "name": "F44 5 A - ECU-CONST",
     "glb": "boxes/parts/FRB-F44.glb",
     "place": [
-     12.5,
+     11.5,
      27.0,
      8.97
     ],
@@ -1099,7 +1099,7 @@
     "name": "F45's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F45-HOLDER.glb",
     "place": [
-     20.5,
+     19.5,
      27.0,
      1.6
     ],
@@ -1121,7 +1121,7 @@
     "name": "F45 10 A - HORN",
     "glb": "boxes/parts/FRB-F45.glb",
     "place": [
-     20.5,
+     19.5,
      27.0,
      8.97
     ],
@@ -1143,7 +1143,7 @@
     "name": "F24's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F24-HOLDER.glb",
     "place": [
-     28.5,
+     27.5,
      27.0,
      1.6
     ],
@@ -1165,7 +1165,7 @@
     "name": "F24 3 A - LIGHT-SW",
     "glb": "boxes/parts/FRB-F24.glb",
     "place": [
-     28.5,
+     27.5,
      27.0,
      8.97
     ],
@@ -1187,7 +1187,7 @@
     "name": "F15's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F15-HOLDER.glb",
     "place": [
-     36.5,
+     35.5,
      27.0,
      1.6
     ],
@@ -1209,7 +1209,7 @@
     "name": "F15 7.5 A - ALT-EXCITE",
     "glb": "boxes/parts/FRB-F15.glb",
     "place": [
-     36.5,
+     35.5,
      27.0,
      8.97
     ],
@@ -1231,7 +1231,7 @@
     "name": "F16's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F16-HOLDER.glb",
     "place": [
-     44.5,
+     43.5,
      27.0,
      1.6
     ],
@@ -1253,7 +1253,7 @@
     "name": "F16 5 A - DISPLAY",
     "glb": "boxes/parts/FRB-F16.glb",
     "place": [
-     44.5,
+     43.5,
      27.0,
      8.97
     ],
@@ -1275,7 +1275,7 @@
     "name": "F42's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F42-HOLDER.glb",
     "place": [
-     52.5,
+     51.5,
      27.0,
      1.6
     ],
@@ -1297,7 +1297,7 @@
     "name": "F42 7.5 A - AC-CLUTCH",
     "glb": "boxes/parts/FRB-F42.glb",
     "place": [
-     52.5,
+     51.5,
      27.0,
      8.97
     ],
@@ -1319,7 +1319,7 @@
     "name": "F46's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F46-HOLDER.glb",
     "place": [
-     60.5,
+     59.5,
      27.0,
      1.6
     ],
@@ -1341,7 +1341,7 @@
     "name": "F46 7.5 A - REVERSE",
     "glb": "boxes/parts/FRB-F46.glb",
     "place": [
-     60.5,
+     59.5,
      27.0,
      8.97
     ],
@@ -1363,7 +1363,7 @@
     "name": "F33's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F33-HOLDER.glb",
     "place": [
-     68.5,
+     67.5,
      27.0,
      1.6
     ],
@@ -1385,7 +1385,7 @@
     "name": "F33 10 A - RELEASE",
     "glb": "boxes/parts/FRB-F33.glb",
     "place": [
-     68.5,
+     67.5,
      27.0,
      8.97
     ],
@@ -1407,7 +1407,7 @@
     "name": "F47's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F47-HOLDER.glb",
     "place": [
-     76.5,
+     75.5,
      27.0,
      1.6
     ],
@@ -1429,7 +1429,7 @@
     "name": "F47 5 A - USB",
     "glb": "boxes/parts/FRB-F47.glb",
     "place": [
-     76.5,
+     75.5,
      27.0,
      8.97
     ],
@@ -1451,7 +1451,7 @@
     "name": "F37's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F37-HOLDER.glb",
     "place": [
-     84.5,
+     83.5,
      27.0,
      1.6
     ],
@@ -1473,7 +1473,7 @@
     "name": "F37 5 A - POPUP-CMD",
     "glb": "boxes/parts/FRB-F37.glb",
     "place": [
-     84.5,
+     83.5,
      27.0,
      8.97
     ],
@@ -1495,7 +1495,7 @@
     "name": "F48's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F48-HOLDER.glb",
     "place": [
-     92.5,
+     91.5,
      27.0,
      1.6
     ],
@@ -1517,7 +1517,7 @@
     "name": "F48 10 A - COMFORT-1",
     "glb": "boxes/parts/FRB-F48.glb",
     "place": [
-     92.5,
+     91.5,
      27.0,
      8.97
     ],
@@ -1539,7 +1539,7 @@
     "name": "F49's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F49-HOLDER.glb",
     "place": [
-     100.5,
+     99.5,
      27.0,
      1.6
     ],
@@ -1561,7 +1561,7 @@
     "name": "F49 10 A - COMFORT-2",
     "glb": "boxes/parts/FRB-F49.glb",
     "place": [
-     100.5,
+     99.5,
      27.0,
      8.97
     ],
@@ -1583,7 +1583,7 @@
     "name": "F17's holder - Keystone 3557-2",
     "glb": "boxes/parts/FRB-F17-HOLDER.glb",
     "place": [
-     -93.5,
+     -94.5,
      25.1,
      1.6
     ],
@@ -1605,7 +1605,7 @@
     "name": "F17 30 A - START-RLY",
     "glb": "boxes/parts/FRB-F17.glb",
     "place": [
-     -93.5,
+     -94.5,
      25.1,
      9.0
     ],
@@ -1627,7 +1627,7 @@
     "name": "F39's holder - Keystone 3557-2",
     "glb": "boxes/parts/FRB-F39-HOLDER.glb",
     "place": [
-     -85.0,
+     -86.0,
      25.1,
      1.6
     ],
@@ -1649,7 +1649,7 @@
     "name": "F39 20 A - WIN-D",
     "glb": "boxes/parts/FRB-F39.glb",
     "place": [
-     -85.0,
+     -86.0,
      25.1,
      9.0
     ],
@@ -1671,7 +1671,7 @@
     "name": "F40's holder - Keystone 3557-2",
     "glb": "boxes/parts/FRB-F40-HOLDER.glb",
     "place": [
-     -76.5,
+     -77.5,
      25.1,
      1.6
     ],
@@ -1693,7 +1693,7 @@
     "name": "F40 20 A - WIN-P",
     "glb": "boxes/parts/FRB-F40.glb",
     "place": [
-     -76.5,
+     -77.5,
      25.1,
      9.0
     ],
@@ -1715,7 +1715,7 @@
     "name": "F41's holder - Keystone 3557-2",
     "glb": "boxes/parts/FRB-F41-HOLDER.glb",
     "place": [
-     -68.0,
+     -69.0,
      25.1,
      1.6
     ],
@@ -1737,7 +1737,7 @@
     "name": "F41 25 A - COMFORT",
     "glb": "boxes/parts/FRB-F41.glb",
     "place": [
-     -68.0,
+     -69.0,
      25.1,
      9.0
     ],
@@ -1759,7 +1759,7 @@
     "name": "F30's holder - Keystone 3555-2",
     "glb": "boxes/parts/FRB-F30-HOLDER.glb",
     "place": [
-     -70.9,
+     -73.9,
      -9.0,
      1.6
     ],
@@ -1781,7 +1781,7 @@
     "name": "F30 40 A - BLOCK-A-FEED",
     "glb": "boxes/parts/FRB-F30.glb",
     "place": [
-     -70.9,
+     -73.9,
      -9.0,
      12.9
     ],
@@ -1822,7 +1822,7 @@
    {
     "id": "DP-DIAG",
     "ref": "boxes FRB",
-    "name": "DP-DIAG - the flanged Deutsch DT04-4P under its cap (P129)",
+    "name": "DP-DIAG - the Deutsch DT04-4P flush in its round hole under its cap (P129)",
     "glb": "boxes/parts/FRB-DP-DIAG.glb",
     "place": [
      -91.5,
@@ -1830,8 +1830,8 @@
      -1.23
     ],
     "size_mm": [
-     26.0,
-     20.0,
+     16.0,
+     16.0,
      15.6
     ],
     "top": 14.37,
@@ -1839,7 +1839,7 @@
     "source": "a class figure - confirm on P129",
     "why": "",
     "on": "beside",
-    "bytes": 4928
+    "bytes": 6028
    },
    {
     "id": "J4-LUG",
@@ -1891,7 +1891,7 @@
     "name": "the pigtail's flat sealed grommet in the inboard end (D-768)",
     "glb": "boxes/parts/FRB-PIGTAIL-GROMMET.glb",
     "place": [
-     -108.75,
+     -107.75,
      0.0,
      -23.0
     ],
@@ -1913,7 +1913,7 @@
     "name": "the DRBM-3A interface flange with its two 125 A studs, on the bracket (D-765, D-768)",
     "glb": "boxes/parts/FRB-DRBM-3A.glb",
     "place": [
-     -306.0,
+     -305.0,
      0.0,
      -87.78
     ],
@@ -1935,7 +1935,7 @@
     "name": "the plug's bracket, fixed to the dash frame inboard of the box (D-768)",
     "glb": "boxes/parts/FRB-DRB-BRACKET.glb",
     "place": [
-     -283.0,
+     -282.0,
      0.0,
      -92.78
     ],
@@ -1957,7 +1957,7 @@
     "name": "DP-FRB - the DRB12-102PAE-L018 receptacle, on the pigtail's end (P286)",
     "glb": "boxes/parts/FRB-DRB-RECEPTACLE.glb",
     "place": [
-     -268.57,
+     -267.57,
      16.0,
      -77.43
     ],
@@ -1979,7 +1979,7 @@
     "name": "DP-FRB - the DRB16-102SAE-L018 plug on the harness (P286)",
     "glb": "boxes/parts/FRB-DRB-PLUG.glb",
     "place": [
-     -335.02,
+     -334.02,
      16.0,
      -77.43
     ],
@@ -2001,7 +2001,7 @@
     "name": "the M8 feed stud - C03's 2 AWG, C10 on to the PMU-24 (D-765)",
     "glb": "boxes/parts/FRB-FEED-STUD.glb",
     "place": [
-     -297.69,
+     -296.69,
      -68.0,
      -26.5
     ],
@@ -2023,7 +2023,7 @@
     "name": "the M10 ground stud - C16 to the chassis (D-765)",
     "glb": "boxes/parts/FRB-GND-BAR.glb",
     "place": [
-     -297.69,
+     -296.69,
      -68.0,
      -66.5
     ],
@@ -2045,7 +2045,7 @@
     "name": "the FRB's pigtail - about 100 conductors in its sleeve, the 2 AWG feed and the 4 AWG ground (D-768)",
     "glb": "boxes/parts/FRB-FRB-PIGTAIL.glb",
     "place": [
-     -189.09,
+     -188.09,
      -21.35,
      -62.14
     ],
@@ -2069,10 +2069,10 @@
   "drawn": {
    "script": "frb_box",
    "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.step",
-   "built": "2026-10-20T18:55:38-06:00"
+   "built": "2026-10-20T19:10:10-06:00"
   },
   "notes": [
-   "the box 218 x 79 x 35 mm, the relays 28.7 mm proud of the face; the plug's bracket 200 mm inboard (Y129, D-768)"
+   "the box 216 x 79 x 35 mm, the relays 28.7 mm proud of the face; the plug's bracket 200 mm inboard (Y129, D-768)"
   ],
   "source": "frb_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
  },
@@ -2828,7 +2828,7 @@
   "source": "harness_boxes.py: a mock-up from 02-electrical boxes, fuses, relays and housings - the layout a judgement, every size an estimate or a vendor's (confirm until the box's CAD pass)"
  },
  "_meta": {
-  "built": "2026-10-20T19:00:33-06:00",
+  "built": "2026-10-20T19:17:00-06:00",
   "work": "Y69 Y73 Y74 Y75 - drawn boxes from their CAD pass (box_cad.py), the rest at mock-up level (D-672)",
   "drawn": [
    "FRB",
