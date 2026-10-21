@@ -29,9 +29,10 @@ import export_glb as G
 # Each box's floor centre in the car's frame and its turn about z (degrees): judgement inside its
 # 00-CAR zone and boxes.where, one line each (D-603, D-608, D-609). confirm (R11).
 TOP_BOX = {
-    "FRB": ((420.0, -790.0, 760.0), 90.0,
-            "the top of the passenger dash, mounted first with the dash over it, its face up and its "
-            "plug face inboard (boxes FRB where, D-767 - nothing measured)"),
+    "FRB": ((420.0, -790.0, 760.0), 0.0,
+            "the top of the passenger dash, mounted first with the dash over it, its face up, its long "
+            "side across the car and its plug on a pigtail inboard (boxes FRB where, D-767, D-768 - "
+            "nothing measured)"),
     "BIN-BOX": ((560.0, -2560.0, 430.0), 0.0,
                 "the passenger-side cargo bin round the battery (boxes BIN-BOX, D-608)"),
     "AMP-DOCK": ((190.0, -2560.0, 430.0), 0.0,

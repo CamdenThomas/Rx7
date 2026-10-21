@@ -1,18 +1,21 @@
 """frb_box.py - the Fuse & Relay Box drawn (Y131's first pass, from Y129's envelope and Y130's face layout; D-727,
-D-764 to D-767).
+D-764 to D-768).
 
     /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.py [--out DIR]
 
-The box as it mounts under the dash (D-767): a printed shell hanging below a printed face plate. On the face, through
-fitted openings, every fuse with its top flush and every relay standing up out of it; each position's code and rating
-moulded beside its row, filled white. In the face's service row the laptop's USB-C socket and DP-DIAG. Under the face
-the board (Y127's sheet) with the holders and sockets. On the inboard face (+y, toward the car's centre) the DRBM-3A
-flange with the DRB plug and receptacle (TE's models) and the M8 / M10 power studs (D-765).
+The box as it mounts under the dash (D-767), its long side across the car (D-768): a printed shell hanging below a
+printed face plate. On the face, through fitted openings, three rows - the minis, two rows of relays - with the service
+block beside them at the inboard end: F30's MAXI, the four blade fuses, the laptop's USB-C socket and DP-DIAG. Every
+fuse's top is flush and every relay stands up out of the face; each position's code and rating is moulded on the seat's
+side of it, filled white. Under the face the board (Y127's sheet) with the holders and sockets, and under the board the
+pigtail's wires to one flat sealed grommet in the inboard end. On the pigtail, on a bracket inboard of the box: the
+DRBM-3A flange with the DRB plug and receptacle (TE's models) and the M8 / M10 power studs (D-765, D-768).
 
 Reads ../data/frb_box_params.py (every size, and face_layout()) and, through rx7.py sql, the fuses' ratings and the
 relays' labels with box FRB. Writes through tools/box_cad.py: frb_box.step beside this file, ../data/frb_box-manifest.json
 and -report.json, and the app's boxes/FRB.glb with a glb per part. Frame: box_cad's - the board's centre at the
-origin, its top at z = BOARD_T, x along the box, +y the inboard face. Owns no fact: nothing measured (R11).
+origin, its top at z = BOARD_T, x along the box outboard (-x the inboard end, toward the car's centre), +y forward.
+Owns no fact: nothing measured (R11).
 """
 import importlib.util
 import os
@@ -93,13 +96,19 @@ def to_bbox(s, x0=None, x1=None, y0=None, y1=None, z0=None, z1=None, cx=None, cy
     return s
 
 
+def tube(a, b, r):
+    """A round bundle from point a to point b."""
+    d = V(*b) - V(*a)
+    return Part.makeCylinder(r, d.Length, V(*a), d)
+
+
 def main():
     m = params()
     P, d, face = m.P, m.derive(), m.face_layout()
     bx, fuses, relays = record()
     rows = [(k, v, "mm", "frb_box_params.py", "") for k, v in P.items()]
     box = B.Box("FRB", bx["name"], PART_DIR, "frb_box", P, rows, holds=bx["holds"], joins=bx["joins"], where=bx["where"],
-                origin_note="the board's centre; x along the box, +y the inboard face (toward the car's centre), z up")
+                origin_note="the board's centre; x along the box outboard (-x the inboard end), +y forward, z up")
     W, D, T = d["board_x"], d["board_y"], P["BOARD_T"]
     BX, BY = d["box_x"], d["box_y"]
     box.plate(W, D, T, colour="pcb", name="case:board")
@@ -107,28 +116,23 @@ def main():
     face_bot = face_top - P["PLATE_T"]
     bottom = face_top - d["box_z"]
 
-    def at(x, y):                                    # face_layout's frame (from the end, from the inboard face) -> box_cad's
+    def at(x, y):                                    # face_layout's frame (from the inboard end, from the forward edge) -> box_cad's
         return x - BX / 2, BY / 2 - y
 
-    # ---- the shell: four walls and a floor under the face plate; the inboard wall cut for the DRBM-3A
+    # ---- the shell: four walls and a floor under the face plate; the inboard end cut for the pigtail's flat grommet
     wt = P["WALL"]
     outer = B.cuboid(0, 0, bottom, BX, BY, face_bot - bottom)
     inner = B.cuboid(0, 0, bottom + wt, BX - 2 * wt, BY - 2 * wt, face_bot - bottom)
     shell = outer.cut(inner)
-    fl_mid = face_top + (d["flange_z"][0] + d["flange_z"][1]) / 2
-    open_cx = -(P["FLANGE_L"] / 2 - (P["FLANGE_L"] - P["FLANGE_SCREW_X"]) / 2 - 65.0)   # the DRB opening's centre (SP-8330)
-    open_cx = -open_cx                               # the flange turned so its studs sit at the -x end, by J4 / J5
-    stud_x = open_cx - P["STUD_X"]
-    shell = shell.cut(B.cuboid(open_cx, BY / 2, fl_mid - 71.17 / 2, 121.03, 3 * wt, 71.17))
-    for dz in (-P["STUD_PITCH"] / 2, P["STUD_PITCH"] / 2):
-        shell = shell.cut(Part.makeCylinder(22.99 / 2, 3 * wt, V(stud_x, BY / 2 - 2 * wt, fl_mid + dz), V(0, 1, 0)))
+    slot_z0 = face_top + d["slot_z"][0]
+    shell = shell.cut(B.cuboid(-BX / 2, 0, slot_z0, 3 * wt, P["SLOT_W"], P["SLOT_H"]))
     box.case.append(("case:walls", shell.removeSplitter(), "face"))
 
-    # ---- the face plate: openings for every fuse and relay and the service parts, a code and rating beside each
+    # ---- the face plate: openings for every fuse and relay and the service parts, a code and rating behind each
     plate = B.cuboid(0, 0, face_bot, BX, BY, P["PLATE_T"])
     labels = []
     lab_h, lab_d = 1.8, 0.4
-    strip = {r: d["rows"][r][1] + P["LABEL"] / 2 for r in d["rows"]}   # each row's label strip, below it
+    strip = {r: d["rows"][r][1] + P["LABEL"] / 2 for r in d["rows"]}   # each row's label strip, on the seat's side
     for ref, (kind, x, y, rot) in face.items():
         cx, cy = at(x, y)
         if kind == "relay":
@@ -140,15 +144,15 @@ def main():
             ow, od = (t + 1.0, w + 1.0) if rot == 90 else (w + 1.0, t + 1.0)
             plate = plate.cut(B.cuboid(cx, cy, face_bot - 1, ow, od, P["PLATE_T"] + 2))
             rating = (fuses[ref]["rating"] or "").replace(" A", "").strip() or "-"
-            row = "minis" if kind == "mini" else "service"
-            labels.append((ref, cx, at(0, strip[row] - 1.2)[1]))
-            labels.append(("%sA" % rating if rating != "-" else "-", cx, at(0, strip[row] + 1.2)[1]))
+            ls = strip["minis"] if kind == "mini" else y + {"ato": P["ATO_LEN"], "maxi": P["MAXI_LEN"]}[kind] / 2 + P["LABEL"] / 2
+            labels.append((ref, cx, at(0, ls - 1.2)[1]))
+            labels.append(("%sA" % rating if rating != "-" else "-", cx, at(0, ls + 1.2)[1]))
         elif kind == "usb":
             plate = plate.cut(B.cuboid(cx, cy, face_bot - 1, 9.6, 3.8, P["PLATE_T"] + 2))
-            labels.append(("USB", cx, at(0, strip["service"])[1]))
+            labels.append(("USB", cx, at(0, y + P["USB_D"] / 2 + P["LABEL"] / 2)[1]))
         elif kind == "diag":
             plate = plate.cut(Part.makeCylinder(8.0, P["PLATE_T"] + 2, V(cx, cy, face_bot - 1)))
-            labels.append(("DIAG", cx, at(0, strip["service"])[1]))
+            labels.append(("DIAG", cx, at(0, y + P["DIAG_D"] / 2 + P["LABEL"] / 2)[1]))
     inlay = []
     for s, cx, cy in labels:
         t = text_solid(s, cx, cy, face_top + 0.01, lab_h, lab_d)
@@ -194,47 +198,88 @@ def main():
                     what="the fuse, its top %s" % ("flush with the face" if kind != "maxi" else "standing up out of it"),
                     source="00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures", on="%s-HOLDER" % ref)
         elif kind == "lug":
-            lug = Part.makeCylinder(5.5, 1.0, V(cx, cy, T)).fuse(Part.makeCylinder(3.0, 9.0, V(cx, cy, T)))
-            box.add("%s-LUG" % ref, "%s - the %s stud's lead, bolted to the board" % (ref, "M8 feed" if ref == "J4" else "M10 ground"),
+            # the pigtail's lead bolted to the pad from under the board, the bolt's head on top under the face
+            lug = Part.makeCylinder(5.5, 1.5, V(cx, cy, -1.5)).fuse(Part.makeCylinder(3.0, 8.0, V(cx, cy, -5.0)))
+            lug = lug.fuse(Part.makeCylinder(5.0, 4.0, V(cx, cy, T)))
+            box.add("%s-LUG" % ref, "%s - the pigtail's %s lead, bolted under the board" % (ref, "2 AWG feed" if ref == "J4" else "4 AWG ground"),
                     lug, "metal", what="the lug pad's bolt and lug", source="KiCad MountingHole_6.4mm_M6_Pad (Y130)")
         elif kind == "usb":
             sock = B.cuboid(cx, cy, face_top - 6.0, 12.4, 6.2, 6.0).cut(B.cuboid(cx, cy, face_top - 5.0, 8.4, 2.6, 5.1))
-            sock = sock.fuse(B.cuboid(cx, cy, face_top, 14.0, 9.0, 0.8).cut(B.cuboid(cx, cy, face_top - 1, 8.6, 2.8, 3)))
+            sock = sock.fuse(B.cuboid(cx, cy, face_top, P["USB_W"], P["USB_D"], 0.8).cut(B.cuboid(cx, cy, face_top - 1, 8.6, 2.8, 3)))
             box.add("SERVICE-USB", "the laptop's USB-C socket, panel-mounted in the face (P300)", sock, "metal",
                     what="the service socket, its mouth up", source="a class figure - confirm on P300", on="beside")
         elif kind == "diag":
-            dt = Part.makeCylinder(8.0, 18.0, V(cx, cy, face_top - 14.0)).fuse(B.cuboid(cx, cy, face_top, 26.0, 20.0, 1.6))
+            dt = Part.makeCylinder(8.0, 14.0, V(cx, cy, face_top - 14.0)).fuse(B.cuboid(cx, cy, face_top, P["DIAG_W"], P["DIAG_D"], 1.6))
             box.add("DP-DIAG", "DP-DIAG - the flanged Deutsch DT04-4P under its cap (P129)", dt, "grey",
                     what="the CAN diagnostic plug, facing up", source="a class figure - confirm on P129", on="beside")
 
-    # ---- the plug on the inboard face: the DRBM-3A (drawn from SP-8327 / SP-8330), TE's receptacle and plug, the studs
-    yw = BY / 2
-    fl = B.cuboid(0, 0, 0, P["FLANGE_L"], 6.0, P["FLANGE_H"])
-    fl = to_bbox(fl, cx=0, y0=yw, cz=fl_mid)
-    box.add("DRBM-3A", "the DRBM-3A interface flange with its two 125 A studs (D-765)", fl, "black",
-            what="the flange on the inboard face", source="00-CAR SP-8327 to SP-8330 (TE DRBM-3X)", on="beside")
-    rec = vendor(os.path.join(LIB, "deutsch-drb12-102pae-l018-te", "c-drb12-102pae-l018-99-3d.stp"), rot_x=90)
+    # ---- the pigtail's grommet in the inboard end, flat, under the board
+    xe = -BX / 2
+    grom = B.cuboid(xe + wt / 2, 0, slot_z0, wt + 2.0, P["SLOT_W"], P["SLOT_H"])
+    grom = grom.fuse(B.cuboid(xe - 1.5, 0, slot_z0 - 3.0, 3.0, P["SLOT_W"] + 6.0, P["SLOT_H"] + 6.0))
+    box.add("PIGTAIL-GROMMET", "the pigtail's flat sealed grommet in the inboard end (D-768)", grom, "black",
+            what="the wires' one way out of the box, sealed", source="a choice - frb_box_params.py SLOT_W x SLOT_H", on="beside")
+
+    # ---- the bracket inboard of the box (D-768): the DRBM-3A (drawn from SP-8327 / SP-8330), TE's receptacle and plug,
+    #      the studs; the flange's long side along y, its top level with the face, the plug mated from the inboard side
+    xf = xe - P["PIGTAIL_LEN"]                       # the flange's outer face
+    fl_mid = face_top - P["FLANGE_H"] / 2 - 2.0
+    open_cy = P["FLANGE_L"] / 2 - (P["FLANGE_L"] - P["FLANGE_SCREW_X"]) / 2 - 65.0   # the DRB opening's centre (SP-8330)
+    stud_y = open_cy - P["STUD_X"]
+    fl = B.cuboid(xf + 3.0, 0, fl_mid - P["FLANGE_H"] / 2, 6.0, P["FLANGE_L"], P["FLANGE_H"])
+    box.add("DRBM-3A", "the DRBM-3A interface flange with its two 125 A studs, on the bracket (D-765, D-768)", fl, "black",
+            what="the flange on its bracket", source="00-CAR SP-8327 to SP-8330 (TE DRBM-3X)", on="beside")
+    xb = xf + 6.0
+    brk = B.cuboid(xb + P["BRACKET_T"] / 2, 0, fl_mid - P["FLANGE_H"] / 2 - 5.0, P["BRACKET_T"], P["FLANGE_L"] + 10.0,
+                   P["FLANGE_H"] + 5.0 + 2.0)
+    brk = brk.cut(B.cuboid(xb + P["BRACKET_T"] / 2, open_cy, fl_mid - 71.17 / 2, 3 * P["BRACKET_T"], 121.03, 71.17))
+    for dz in (-P["STUD_PITCH"] / 2, P["STUD_PITCH"] / 2):     # the studs one above the other, across the flange's short side
+        brk = brk.cut(Part.makeCylinder(22.99 / 2, 3 * P["BRACKET_T"], V(xb - P["BRACKET_T"], stud_y, fl_mid + dz), V(1, 0, 0)))
+    brk = brk.fuse(B.cuboid(xb + 20.0, 0, face_top - 2.0 - P["BRACKET_T"], 40.0, P["FLANGE_L"] + 10.0, P["BRACKET_T"]))
+    box.add("DRB-BRACKET", "the plug's bracket, fixed to the dash frame inboard of the box (D-768)", brk, "metal",
+            what="3 mm aluminium angle carrying the DRBM-3A", source="a choice - its place confirm with the dash (R11)",
+            on="beside")
+    xr = xb + P["BRACKET_T"]
+    rec = vendor(os.path.join(LIB, "deutsch-drb12-102pae-l018-te", "c-drb12-102pae-l018-99-3d.stp"), rot_x=90, rot_z=90)
+    rec_back = xr + P["RECEPT_IN"]
     if rec is not None:
-        rec = to_bbox(rec, cx=open_cx, y1=yw - wt, cz=fl_mid)
-        box.add("DRB-RECEPTACLE", "DP-FRB - the DRB12-102PAE-L018 receptacle inside, its leads up to the board (P286)",
+        rec = to_bbox(rec, x0=xr, cy=open_cy, cz=fl_mid)
+        rec_back = rec.BoundBox.XMax
+        box.add("DRB-RECEPTACLE", "DP-FRB - the DRB12-102PAE-L018 receptacle, on the pigtail's end (P286)",
                 rec, "black", what="the plug's receptacle", source="TE's model (03-cad deutsch-drb12-102pae-l018-te)", on="beside")
-    plug = vendor(os.path.join(LIB, "deutsch-drb16-102sae-l018-te", "c-drb16-102sae-l018-99-3d.stp"), rot_x=-90)
+    plug = vendor(os.path.join(LIB, "deutsch-drb16-102sae-l018-te", "c-drb16-102sae-l018-99-3d.stp"), rot_x=-90, rot_z=90)
     if plug is not None:
-        plug = to_bbox(plug, cx=open_cx, y0=yw + 6.0, cz=fl_mid)
+        plug = to_bbox(plug, x1=xf, cy=open_cy, cz=fl_mid)
         box.add("DRB-PLUG", "DP-FRB - the DRB16-102SAE-L018 plug on the harness (P286)", plug, "black",
                 what="the harness's plug", source="TE's model (03-cad deutsch-drb16-102sae-l018-te)", on="beside")
+    studs = {}
     for sid, dz, r, nm in (("FEED-STUD", P["STUD_PITCH"] / 2, 4.0, "the M8 feed stud - C03's 2 AWG, C10 on to the PMU-24"),
                            ("GND-BAR", -P["STUD_PITCH"] / 2, 5.0, "the M10 ground stud - C16 to the chassis")):
-        st = Part.makeCylinder(r, P["STUD_IN"] + P["STUD_OUT"], V(stud_x, yw - P["STUD_IN"], fl_mid + dz), V(0, 1, 0))
-        st = st.fuse(Part.makeCylinder(r + 3.5, 6.0, V(stud_x, yw + 6.0, fl_mid + dz), V(0, 1, 0)))
+        sz = fl_mid + dz
+        st = Part.makeCylinder(r, P["STUD_IN"] + P["STUD_OUT"], V(xb - P["STUD_OUT"], stud_y, sz), V(1, 0, 0))
+        st = st.fuse(Part.makeCylinder(r + 3.5, 6.0, V(xf - 6.0, stud_y, sz), V(1, 0, 0)))
         box.add(sid, nm + " (D-765)", st, "metal", what="a 125 A power stud through the flange",
                 source="00-CAR SP-8328", on="beside")
-    box.allow_touch("DRB-RECEPTACLE", "DRBM-3A")
-    box.allow_touch("DRB-PLUG", "DRBM-3A")
-    box.allow_touch("FEED-STUD", "DRBM-3A")
-    box.allow_touch("GND-BAR", "DRBM-3A")
+        studs[sid] = (xb + P["STUD_IN"], stud_y, sz)
+
+    # ---- the pigtail: the bundle from the grommet to the receptacle's back, the feed and ground leads to the studs' inner ends
+    zs = slot_z0 + P["SLOT_H"] / 2
+    a = (xe - 3.0, 0.0, zs)
+    pig = tube(a, (rec_back, open_cy, fl_mid), P["PIGTAIL_D"] / 2)
+    for sid, r in (("FEED-STUD", 5.0), ("GND-BAR", 4.3)):     # 2 AWG and 4 AWG with their insulation
+        pig = pig.fuse(tube(a, studs[sid], r))
+    box.add("FRB-PIGTAIL", "the FRB's pigtail - about 100 conductors in its sleeve, the 2 AWG feed and the 4 AWG ground (D-768)",
+            pig, "black", what="the box's wires out to the plug and the studs", source="a choice - its length confirm (R11)",
+            on="PIGTAIL-GROMMET")
+    for a_, b_ in (("DRB-RECEPTACLE", "DRBM-3A"), ("DRB-PLUG", "DRBM-3A"), ("FEED-STUD", "DRBM-3A"), ("GND-BAR", "DRBM-3A"),
+                   ("DRB-BRACKET", "DRBM-3A"), ("DRB-BRACKET", "DRB-RECEPTACLE"), ("DRB-BRACKET", "FEED-STUD"),
+                   ("DRB-BRACKET", "GND-BAR"), ("DRB-BRACKET", "DRB-PLUG"), ("FRB-PIGTAIL", "PIGTAIL-GROMMET"),
+                   ("FRB-PIGTAIL", "DRB-RECEPTACLE"), ("FRB-PIGTAIL", "FEED-STUD"), ("FRB-PIGTAIL", "GND-BAR"),
+                   ("FRB-PIGTAIL", "DRB-BRACKET"), ("FRB-PIGTAIL", "DRBM-3A"), ("FEED-STUD", "GND-BAR")):
+        box.allow_touch(a_, b_)
     # no port: the DRB pair is drawn as parts from TE's models; DP-FRB's scene link is export_glb's (D-764)
-    box.note("the box %.0f x %.0f x %.0f mm, the relays %.1f mm proud of the face (Y129)" % (BX, BY, d["box_z"], d["relay_top"]))
+    box.note("the box %.0f x %.0f x %.0f mm, the relays %.1f mm proud of the face; the plug's bracket %.0f mm inboard (Y129, D-768)"
+             % (BX, BY, d["box_z"], d["relay_top"], P["PIGTAIL_LEN"]))
     for p_ in box.parts:                             # the face's inlay spans the face: its box meets every part's
         box.allow_touch("FACE-LABELS", p_["id"])
     return B.run(box, B.out_dir_from_argv())
