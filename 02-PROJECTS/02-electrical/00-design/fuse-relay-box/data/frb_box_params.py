@@ -1,26 +1,35 @@
-"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767). Owns no fact of the record: every
-figure is a part's (00-CAR specs, named on its line) or a choice said here, and derive() computes the rest. The board's
-layout (Y130, tools/frb_board_pcb.py) and the 3D model (Y131) read it.
+"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767, D-768). Owns no fact of the record:
+every figure is a part's (00-CAR specs, named on its line) or a choice said here, and derive() computes the rest. The
+board's layout (Y130, tools/frb_board_pcb.py) and the 3D model (Y131) read it.
 
-The frame: X along the box's length (fore and aft in the car), Y across it from the inboard face (toward the car's centre,
-Y = 0) outboard, Z up from the face plate's top (Z = 0; the box hangs below it, the relays stand above it).
+The frame (D-768): X along the box's length, across the car, from its inboard end (X = 0, toward the car's centre)
+outboard; Y across it from its forward edge (toward the windscreen, Y = 0) back toward the seat; Z up from the face
+plate's top (Z = 0; the box hangs below it, the relays stand above it).
 
-The face plate (D-767) is on top: the fuse tops flush with it, the relays standing up out of it. The board sits under it
-at the depth that brings a mini fuse's top flush. The DRB receptacle in the DRBM-3A flange is on the inboard face, under
-the board; its leads bend up to the board's pads.
+The face plate (D-767) is on top: the fuse tops flush with it, the relays standing up out of it, in three rows along X -
+the minis, then two rows of relays, each with its label strip on the seat's side of it. Beside the rows, at the inboard
+end, the service block: F30's MAXI, the four blade fuses, the USB-C socket and DP-DIAG. The board sits right under the
+plate; under the board only its own leads and the pigtail's wires, soldered to pads on its underside and gathered to one
+flat sealed grommet in the inboard end (D-768). The DRB pair and its studs are on a bracket inboard of the box, on that
+pigtail.
 """
 
 P = {
-    # ---- the plug on the inboard face (00-CAR SP-8327 to SP-8330, SP-8308)
-    "FLANGE_L": 181.05,        # the DRBM-3A's outline, its long side along X
-    "FLANGE_H": 98.55,         # its short side along Z
+    # ---- the plug on its bracket, inboard of the box (00-CAR SP-8327 to SP-8330, SP-8308; D-768)
+    "FLANGE_L": 181.05,        # the DRBM-3A's outline
+    "FLANGE_H": 98.55,
     "FLANGE_SCREW_X": 162.00,  # its four screws' centres
     "FLANGE_SCREW_Z": 79.50,
-    "FLANGE_SCREW_D": 7.00,    # their holes in the wall
-    "SCREW_LAND": 2.5,         # wall left round each screw hole (a choice: a printed wall's edge)
+    "FLANGE_SCREW_D": 7.00,
     "RECEPT_H": 75.34,         # the receptacle's height (SP-8308), centred on the flange's cutout
-    "RECEPT_IN": 58.19,        # its length inside the wall
-    "LEAD_BEND": 25.0,         # room behind it for its leads to turn up to the board (a choice: 14 AWG at 6 x OD)
+    "RECEPT_IN": 58.19,        # its length behind the flange, toward the box
+    "PIGTAIL_LEN": 200.0,      # the box's inboard end to the flange's outer face (a choice - confirm with the dash, R11)
+    "BRACKET_T": 3.0,          # the bracket's plate (a choice: 3 mm aluminium)
+    # ---- the pigtail through the inboard end (D-768): about 100 conductors, 16 to 2 AWG, about 500 mm2 of wire
+    "PIGTAIL_D": 28.0,         # the bundle in its sleeve, round, between the box and the receptacle
+    "SLOT_W": 40.0,            # the flat grommet's slot in the inboard end, along Y
+    "SLOT_H": 20.0,            # and along Z: 800 mm2, the bundle at about 60 % fill
+    "LOOM": 20.0,              # the space under the board for the wires to gather to the slot (= SLOT_H)
     # ---- the face (00-CAR SP-8323 to SP-8325, SP-8318, S-499)
     "RELAY_PITCH_X": 24.0,     # a socket 21.04 long, a relay 23 wide: 1 mm rib between (a choice)
     "RELAY_PITCH_Y": 17.5,     # a socket 15.71 deep, a relay 15.5: 1.8 between
@@ -29,23 +38,24 @@ P = {
     "MINI_LEN": 16.0,          # the 3568 across its row
     "ATO_PITCH": 8.5,          # a 3557-2 6.8 thick
     "ATO_LEN": 19.8,
-    "MAXI_LEN": 35.8,          # a 3555-2, laid along the row
-    "MAXI_PITCH": 13.0,
-    "SERVICE_W": 40.0,         # the USB-C socket and DP-DIAG's flanged DT04-4P side by side in the service row (a choice)
-    "LUG_PAD": 11.0,           # J4 / J5, the stud leads' M6 lug pads under the face (KiCad MountingHole_6.4mm_M6_Pad)
+    "MAXI_LEN": 35.8,          # a 3555-2, its length along Y in the service block
+    "MAXI_FOOT": 11.0,         # its width
+    "LUG_PAD": 11.0,           # J4 / J5, the pigtail's feed and ground lugs bolted under the board (KiCad MountingHole_6.4mm_M6_Pad)
     "USB_W": 14.0,             # the panel-mount USB-C socket's flange in the face (a class figure - confirm on the part)
+    "USB_D": 9.0,
     "DIAG_W": 26.0,            # DP-DIAG's flanged DT04-4P (P129) in the face (a class figure - confirm on the part)
+    "DIAG_D": 20.0,
     "LABEL": 5.0,              # each row's label strip: the code and rating, moulded (D-767)
-    "GAP": 2.0,                # between rows (a choice)
+    "GAP": 2.0,                # between rows and blocks (a choice)
     # ---- the stack (Z): the fuse's top flush with the face plate's
     "PLATE_T": 2.5,            # the printed face plate
     "MINI_HOLDER_H": 7.37,     # the 3568 above the board (SP-8323)
     "MINI_BODY_H": 8.8,        # the mini fuse's body above its blades (00-CAR SP-8343's sheet: 8.8)
     "BOARD_T": 1.6,
-    "THT_TAIL": 3.0,           # the through-hole leads under the board
+    "THT_TAIL": 3.0,           # the through-hole leads under the board - inside LOOM
     "SOCKET_H": 14.50,         # the DZ82 above the board (SP-8318)
     "RELAY_H": 25.4,           # the 871's body (S-499)
-    "WALL": 2.5,               # the printed box's walls (a choice, as the CU's)
+    "WALL": 2.5,               # the printed box's walls and floor (a choice, as the CU's)
     "RELAY_W": 23.0,           # the 871's body across its terminals' row (S-499: 23 x 15.5 x 25.4)
     "RELAY_D": 15.5,
     "SOCKET_W": 21.04,         # the DZ82 (SP-8319)
@@ -63,44 +73,41 @@ P = {
     "STUD_IN": 35.31,
     "STUD_PITCH": 39.0,        # the two studs apart (SP-8327)
     "STUD_X": 84.0,            # the studs' line from the DRB opening's centre (SP-8327)
-    "FLANGE_T": 46.56,         # the flange's depth through the wall (SP-8327)
+    "FLANGE_T": 46.56,         # the flange's depth (SP-8327)
 }
 
 
 def derive(p=P):
     d = {}
-    # the inboard face must carry the flange's screws; the flange's own outline may overhang it a little
-    d["face_min_x"] = p["FLANGE_SCREW_X"] + p["FLANGE_SCREW_D"] + 2 * p["SCREW_LAND"]
-    d["face_min_z"] = p["FLANGE_SCREW_Z"] + p["FLANGE_SCREW_D"] + 2 * p["SCREW_LAND"]
-    # the face's rows across Y, from the inboard side: the service row, the minis, two relay rows
-    # each row with its own label strip below it, so every label sits by its part (D-767)
-    rows = [("service", max(p["MAXI_LEN"] / 2 + 2, p["ATO_LEN"], 20.0)), ("minis", p["MINI_LEN"]),
-            ("relays1", p["RELAY_PITCH_Y"]), ("relays2", p["RELAY_PITCH_Y"])]
+    # the three rows across Y, from the forward edge: the minis, two relay rows, each with its label strip behind it
+    rows = [("minis", p["MINI_LEN"]), ("relays1", p["RELAY_PITCH_Y"]), ("relays2", p["RELAY_PITCH_Y"])]
     y, d["rows"] = p["WALL"] + p["GAP"], {}
     for name, h in rows:
         d["rows"][name] = (y, y + h)
         y += h + p["LABEL"] + p["GAP"]
     d["inside_y"] = y - p["WALL"]
-    # the length: the relays' row, the minis' row, the service row, against the flange's face
+    # the service block beside the rows, in two columns: F30's MAXI along Y with the USB-C socket behind it; the four
+    # blade fuses in a row with DP-DIAG behind them; the J4 / J5 lugs under the face behind DP-DIAG
+    d["col_a"] = max(p["MAXI_FOOT"], p["USB_W"])
+    d["col_b"] = max(4 * p["ATO_PITCH"], p["DIAG_W"], 2 * p["LUG_PAD"] + p["GAP"])
+    d["service_x"] = d["col_a"] + p["GAP"] + d["col_b"]
+    d["service_y"] = max(p["MAXI_LEN"] + p["LABEL"] + p["GAP"] + p["USB_D"] + p["LABEL"],
+                         p["ATO_LEN"] + p["LABEL"] + p["GAP"] + p["DIAG_D"] + p["LABEL"] + p["GAP"] + p["LUG_PAD"])
+    d["inside_y"] = max(d["inside_y"], d["service_y"] + 2 * p["GAP"])
+    # the length: the service block, then the rows
     n_mini = 21                                      # the 3568s (fuses with box FRB, holder mini - Y127)
     d["len_relays"] = p["RELAYS_PER_ROW"] * p["RELAY_PITCH_X"]
     d["len_minis"] = n_mini * p["MINI_PITCH"]
-    # the service row: J4, F30 (MAXI), F17 F39 F40 F41 (3557-2 - F17 at 30 A in Keystone's UL 30 A holder, Y130), J5,
-    # the USB-C socket, DP-DIAG
-    d["len_service"] = (2 * p["LUG_PAD"] + p["MAXI_LEN"] + 4 * p["ATO_PITCH"] + p["USB_W"] + p["DIAG_W"]
-                        + 7 * p["GAP"])
-    d["inside_x"] = max(d["len_relays"], d["len_minis"], d["len_service"]) + 2 * p["GAP"]
-    d["box_x"] = max(d["inside_x"] + 2 * p["WALL"], d["face_min_x"])
-    d["box_y"] = max(d["inside_y"] + 2 * p["WALL"], p["RECEPT_IN"] + p["LEAD_BEND"] + 2 * p["WALL"])
-    # the stack: the board under the plate at the depth that brings a fuse's top flush
+    d["rows_x0"] = p["WALL"] + p["GAP"] + d["service_x"] + p["GAP"]
+    d["inside_x"] = d["rows_x0"] - p["WALL"] + max(d["len_relays"], d["len_minis"]) + p["GAP"]
+    d["box_x"] = d["inside_x"] + 2 * p["WALL"]
+    d["box_y"] = d["inside_y"] + 2 * p["WALL"]
+    # the stack: the board under the plate at the depth that brings a fuse's top flush; the loom under it; the floor
     d["board_top"] = -(p["MINI_HOLDER_H"] + p["MINI_BODY_H"])
     d["board_bottom"] = d["board_top"] - p["BOARD_T"]
     d["relay_top"] = d["board_top"] + p["SOCKET_H"] + p["RELAY_H"]
-    # the receptacle under the board's leads, the flange centred on it
-    recept_top = d["board_bottom"] - p["THT_TAIL"] - 1.0
-    recept_mid = recept_top - p["RECEPT_H"] / 2
-    d["flange_z"] = (recept_mid - p["FLANGE_H"] / 2, recept_mid + p["FLANGE_H"] / 2)
-    d["box_z"] = -min(d["flange_z"][0], recept_mid - d["face_min_z"] / 2) + p["WALL"]
+    d["box_z"] = -d["board_bottom"] + p["LOOM"] + p["WALL"]
+    d["slot_z"] = (d["board_bottom"] - p["SLOT_H"], d["board_bottom"])
     d["board_x"] = d["box_x"] - 2 * p["WALL"] - 1.0
     d["board_y"] = d["box_y"] - 2 * p["WALL"] - 1.0
     return d
@@ -115,32 +122,42 @@ MINIS = ("F1", "F2", "F3", "F12", "F13", "F19", "F22", "F23", "F43", "F44", "F45
 
 
 def face_layout(p=P):
-    """Where each face part stands: {ref: (kind, x, y, rot)} in the box's frame - x from the box's end, y from its
-    inboard face, both to the part's centre; rot about z (degrees). The board's own frame is this less WALL + 0.5."""
+    """Where each face part stands: {ref: (kind, x, y, rot)} in the box's frame - x from the inboard end, y from the
+    forward edge, both to the part's centre; rot about z (degrees, 90 = the part's length along Y). The board's own
+    frame is this less WALL + 0.5. Each part's label strip is on the seat's side of it (+y)."""
     d = derive(p)
     out = {}
-    x0 = p["WALL"] + p["GAP"]
-    ys, ym = [sum(d["rows"][r]) / 2 for r in ("service", "minis")]
+    x0 = d["rows_x0"]
+    ym = sum(d["rows"]["minis"]) / 2
     for row, refs in enumerate(RELAY_ROWS):
         y = sum(d["rows"]["relays%d" % (row + 1)]) / 2
         for i, ref in enumerate(refs):
             out[ref] = ("relay", x0 + p["RELAY_PITCH_X"] * (i + 0.5), y, 0)
     for i, ref in enumerate(MINIS):
         out[ref] = ("mini", x0 + p["MINI_PITCH"] * (i + 0.5), ym, 90)
-    x = x0
-    # the feed and ground lugs first, at the end where the DRBM-3A's studs are, so their 2 AWG / 4 AWG leads are short
-    for ref, kind, w in (("J4", "lug", p["LUG_PAD"]), ("J5", "lug", p["LUG_PAD"]), ("F30", "maxi", p["MAXI_LEN"]),
-                         ("F17", "ato", p["ATO_PITCH"]), ("F39", "ato", p["ATO_PITCH"]), ("F40", "ato", p["ATO_PITCH"]),
-                         ("F41", "ato", p["ATO_PITCH"]), ("J7", "usb", p["USB_W"]), ("J6", "diag", p["DIAG_W"])):
-        out[ref] = (kind, x + w / 2, ys, 0 if kind in ("maxi", "lug", "usb", "diag") else 90)
-        x += w + p["GAP"]
+    # the service block: column A by the inboard wall, column B beside it toward the rows
+    y0 = p["WALL"] + p["GAP"]
+    xa = p["WALL"] + p["GAP"] + d["col_a"] / 2
+    xb = p["WALL"] + p["GAP"] + d["col_a"] + p["GAP"] + d["col_b"] / 2
+    out["F30"] = ("maxi", xa, y0 + p["MAXI_LEN"] / 2, 90)
+    out["J7"] = ("usb", xa, y0 + p["MAXI_LEN"] + p["LABEL"] + p["GAP"] + p["USB_D"] / 2, 0)
+    for i, ref in enumerate(("F17", "F39", "F40", "F41")):
+        out[ref] = ("ato", xb + p["ATO_PITCH"] * (i - 1.5), y0 + p["ATO_LEN"] / 2, 90)
+    yd = y0 + p["ATO_LEN"] + p["LABEL"] + p["GAP"]
+    out["J6"] = ("diag", xb, yd + p["DIAG_D"] / 2, 0)
+    yl = yd + p["DIAG_D"] + p["LABEL"] + p["GAP"] + p["LUG_PAD"] / 2
+    for ref, dx in (("J4", -1), ("J5", 1)):         # the feed and ground lugs, nearest the pigtail's slot
+        out[ref] = ("lug", xb + dx * (p["LUG_PAD"] + p["GAP"]) / 2, yl, 0)
     return out
 
 
 if __name__ == "__main__":
     d = derive()
-    for k in ("box_x", "box_y", "box_z", "board_x", "board_y", "board_top", "relay_top", "flange_z",
-              "len_relays", "len_minis", "len_service", "face_min_x", "face_min_z", "rows"):
+    for k in ("box_x", "box_y", "box_z", "board_x", "board_y", "board_top", "relay_top", "slot_z", "service_x",
+              "service_y", "rows_x0", "len_relays", "len_minis", "rows"):
         v = d[k]
         print("%-12s %s" % (k, tuple(round(x, 2) for x in v) if isinstance(v, tuple) else
                             {a: tuple(round(x, 2) for x in b) for a, b in v.items()} if isinstance(v, dict) else round(v, 2)))
+    for ref, v in sorted(face_layout().items()):
+        if v[0] not in ("relay", "mini"):
+            print("%-4s %s" % (ref, tuple(round(x, 1) if isinstance(x, float) else x for x in v)))

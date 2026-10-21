@@ -3596,3 +3596,19 @@ His words (chat, 2026-10-20):
 - **The cover** over the dash's opening is now the dash's, not a hatch on the box. D-727's touch latch, hinge tabs, vinyl and stitching move with it, and the box itself has no hatch. This amends D-727 on the hatch.
 - **The connector side:** the DRBM-3A flange, with the DRB plug and the M8 / M10 studs (D-765), is on the box's inboard face, toward the car's centre line. The face plate is on top.
 - **The size (Y129):** the flange's footprint (181 x 99, its screws on 162 x 79.5; 00-CAR SP-8327 to SP-8330) sets the inboard face. The 13 relays in two rows of 7 and 6 set the length (about 168 mm). Under the board, the receptacle (75 tall, 58 deep inside) sets the height. The result is about 178 x 100 x 110 mm, with the relays standing about 24 mm proud of the face plate. Plan 6 records the envelope; plan 8 draws it."
+D-768,,"The FRB turned long side across the car, the service parts beside its three rows, as slim as it can be: about 40 mm behind the face, the plug and studs on a short sealed pigtail to a bracket inboard of it (Y129)",2026-10-20,standing,,,,,"**The Fuse & Relay Box turns so its long side runs across the car, with everything that is not in the three rows of fuses and relays gathered beside those rows. It is as slim as it can be behind the face plate: the plug leaves the box and goes on a short sealed pigtail, as the CUR's does.**
+
+His words (chat, 2026-10-20), on the first drawing of D-767's box:
+
+> ""i clear rows of just fues and relays there are 3 look great, please rotate to whol. box so it sits long ways side to side not front to back, then reorganise the other things not in the three rows to tbe next to those three rows in width, this should make the londer side longer and the sorter side shorter of ther face plate, also what are the holes on the side? how shallow in depth can the box protrude please organise it as neat and tidy inside as possble to reduse box depth behind the face plate as much as possble slim to win""
+
+Asked where the plug goes once the box is turned - its flange is 181 x 99 and the turned box's inboard end only about 80 wide - he chose ""Pigtail to plug (Recommended)"". That option read: ""The box is about 35 mm deep behind the face. A short sealed pigtail leaves the inboard end through a grommet to the DRB plug and its two studs on a small bracket just beyond the box, as the CUR's pigtail does. Still one connector; the FRB comes out by unplugging it.""
+
+**What follows.**
+
+- **The face.** Its long side runs across the car. The three rows he likes stay as they are: the 21 minis, then the two rows of 7 relays, each row with its label strip. Beside them, at the inboard end, one block holds:
+  - the 40 A MAXI (F30) and the four blade fuses F17, F39, F40, F41;
+  - the laptop's USB-C socket and DP-DIAG.
+- **The depth.** The board sits right under the face plate, at the depth that brings a fuse's top flush. Under it are only the board's own parts and the pigtail's wires, soldered to pads on its underside and gathered to one flat sealed grommet in the inboard end. That makes the box about 40 mm deep behind the face (frb_box_params.py derives it). The 35 mm in the question was before the grommet: the bundle of about 100 conductors needs a 20 mm slot under the board.
+- **The plug and the studs.** The DRB 102-way pair and the DRBM-3A with its M8 / M10 studs (D-765) sit on a small bracket about 200 mm inboard of the box, the length confirm with the dash (R11). The pigtail carries the 2 AWG feed and the 4 AWG ground from the studs into the box. This amends D-767's ""the plug and the two power studs on its inboard face"": they are reached from that face, on its pigtail.
+- **The holes he asked about.** They were the back of the DRB plug on the old inboard face - one sealed wire hole per cavity - and the two studs. Both now sit on the bracket."

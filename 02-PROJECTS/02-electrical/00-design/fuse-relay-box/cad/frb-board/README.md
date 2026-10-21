@@ -1,6 +1,6 @@
 # FRB board — the KiCad project
 
-*Rev 2026-10-20 (sheet rev 1.00, no layout yet — Y127: D-727, D-758, D-764 to D-766) · owns: what this KiCad project
+*Rev 2026-10-20 (sheet rev 1.00, no layout yet — Y127: D-727, D-758, D-764 to D-766, D-768) · owns: what this KiCad project
 is for and what it may claim. The FRB's design is the record: box `FRB`, the housing `DP-FRB` and its 102 cavities,
 the fuses and relays with box FRB, `wake_stages`, and the board's inside connections in `node_conductors` (box FRB).
 Read `00-design/README.md` first: it is the fence.*
@@ -9,9 +9,11 @@ Read `00-design/README.md` first: it is the fence.*
 
 The Fuse & Relay Box's one board, under the flush hatch at the top of the passenger dash (D-727). It carries:
 
-- **The plug's leads.** The Deutsch DRB 102-way receptacle sits in the box's wall, in the DRBM-3A flange. Its leads come
-  in on short wires to `J1`–`J3`, pad n = DP-FRB n (J1 the size-16 cavities, J2 size 12, J3 size 8). The 2 AWG feed and
-  the ground come from the flange's M8 and M10 studs to the two lug pads `J4` / `J5` (D-765).
+- **The plug's leads.** The Deutsch DRB 102-way receptacle and its DRBM-3A flange sit on a bracket inboard of the box
+  (D-768). Its wires come in on the box's pigtail, through the flat grommet in the inboard end, to pads on the board's
+  underside: `J1`–`J3`, pad n = DP-FRB n (J1 the size-16 cavities, J2 size 12, J3 size 8). The 2 AWG feed and the
+  ground come on the same pigtail from the flange's M8 and M10 studs to the two lug pads `J4` / `J5`, bolted from below
+  (D-765).
 - **Every fuse that may need changing.** Keystone holders: 3555-2 MAXI for F30 and F17, 3557-2 for F39–F41, 3568 for
   the minis.
 - **Every relay.** Song Chuan 871s in Durakool DZ82 sockets.
