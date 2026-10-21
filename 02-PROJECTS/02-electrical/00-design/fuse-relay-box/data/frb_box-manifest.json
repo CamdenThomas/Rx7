@@ -1,6 +1,6 @@
 {
  "glb": "boxes/FRB.glb",
- "bytes": 963172,
+ "bytes": 945088,
  "bbox_mm": [
   [
    -358.539,
@@ -32,9 +32,9 @@
   "inside": []
  },
  "name": "Fuse & Relay Box (FRB)",
- "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face in three rows along the box - the 21 minis, then two rows of 7 relays - with the service block beside them at the inboard end (D-768, D-769): F17 and F39 to F41 in a row running on from the minis, F30's MAXI below them against the relays, and to its left DP-DIAG for the USB-to-CAN adapter (P138) and the laptop's USB-C socket with the FE1.1 hub behind it (D-725, D-766). Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground leads bolted to J4 / J5, all gathered to the flat grommet in the inboard end (D-768)",
+ "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face in three rows along the box - the 21 minis, then two rows of 7 relays - with the service block beside them at the inboard end (D-768, D-769): F17 and F39 to F41 in a row running on from the minis, F30's MAXI below them against the relays, and to its left DP-DIAG for the USB-to-CAN adapter (P138) and the laptop's USB-C socket with the FE1.1 hub behind it (D-725, D-766). Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776)",
  "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair in a DRBM-3A flange whose M8 and M10 studs take the 2 AWG feed and the ground (D-765), on a bracket inboard of the box at the end of a short sealed pigtail from the box's inboard end (D-768). The FRB comes out by unplugging that one plug and undoing the studs' two cable nuts. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)",
- "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 216 x 79 x 35 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-769, D-771, D-773). Its wires leave the inboard end through one flat sealed grommet on a pigtail to the DRB plug and the two power studs on a bracket about 200 mm inboard of the box (D-768), the pigtail's length confirm with the dash. The space in the dash is the dash's to make round it (D-767); nothing measured (R11). The sun on the dash top is its heat case (D-720, Y128: 85 C)",
+ "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 213 x 79 x 35 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-769, D-771, D-773, D-775). Its wires leave through one flat sealed grommet in the forward wall by the inboard corner (D-776), on a pigtail that turns inboard along the box to the DRB plug and the two power studs on a bracket about 200 mm inboard of it (D-768), the pigtail's length confirm with the dash. The space in the dash is the dash's to make round it (D-767); nothing measured (R11). The sun on the dash top is its heat case (D-720, Y128: 85 C)",
  "items": [
   {
    "id": "FACE-LABELS",
@@ -56,7 +56,7 @@
    "source": "fuses, relays (box FRB)",
    "why": "",
    "on": "beside",
-   "bytes": 921628
+   "bytes": 906804
   },
   {
    "id": "K1-SOCKET",
@@ -1797,48 +1797,26 @@
    "bytes": 1776
   },
   {
-   "id": "SERVICE-USB",
+   "id": "J7",
    "ref": "boxes FRB",
-   "name": "the laptop's USB-C socket, panel-mounted in the face (P300)",
-   "glb": "boxes/parts/FRB-SERVICE-USB.glb",
-   "place": [
-    -94.0,
-    -23.0,
-    6.77
-   ],
-   "size_mm": [
-    9.0,
-    14.0,
-    6.8
-   ],
-   "top": 13.57,
-   "what": "the service socket, its USB-C mouth up and its length fore and aft",
-   "source": "the USB-C mouth 8.94 x 3.26; the body and flange a class figure - confirm on P300",
-   "why": "",
-   "on": "beside",
-   "bytes": 14352
-  },
-  {
-   "id": "DP-DIAG",
-   "ref": "boxes FRB",
-   "name": "DP-DIAG - the Deutsch DT04-4P flush in its round hole under its cap (P129)",
-   "glb": "boxes/parts/FRB-DP-DIAG.glb",
+   "name": "J7 - the laptop's USB-C, GCT USB4115-03-C on the board (D-777)",
+   "glb": "boxes/parts/FRB-J7.glb",
    "place": [
     -94.0,
     -0.4,
-    -1.23
+    1.6
    ],
    "size_mm": [
-    16.0,
-    16.0,
-    15.6
+    3.16,
+    8.94,
+    9.3
    ],
-   "top": 14.37,
-   "what": "the CAN diagnostic plug, facing up",
-   "source": "a class figure - confirm on P129",
+   "top": 10.9,
+   "what": "the service socket, its mouth up under the face's circle",
+   "source": "00-CAR SP-8345 (8.94 x 3.16, 9.30 tall)",
    "why": "",
-   "on": "beside",
-   "bytes": 6028
+   "on": "plate",
+   "bytes": 8724
   },
   {
    "id": "J4-REDCUBE",
@@ -2156,7 +2134,7 @@
  "drawn": {
   "script": "frb_box",
   "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.step",
-  "built": "2026-10-20T19:45:44-06:00"
+  "built": "2026-10-20T20:27:30-06:00"
  },
  "notes": [
   "the box 213 x 79 x 35 mm, the relays 28.7 mm proud of the face; the plug's bracket 200 mm inboard (Y129, D-768)"

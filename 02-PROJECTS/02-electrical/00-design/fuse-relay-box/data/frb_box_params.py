@@ -1,4 +1,4 @@
-"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-776). Owns no fact of the record:
+"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-777). Owns no fact of the record:
 every figure is a part's (00-CAR specs, named on its line) or a choice said here, and derive() computes the rest. The
 board's layout (Y130, tools/frb_board_pcb.py) and the 3D model (Y131) read it.
 
@@ -52,11 +52,16 @@ P = {
     "AWG2_OD": 10.5,
     "AWG4_OD": 8.5,
     "CABLE_CLEAR": 0.3,        # a cable passing a terminal (a choice)
-    "USB_W": 14.0,             # the panel-mount USB-C socket's flange along its mouth, turned to run along Y (D-774) (a class
+    "USB_W": 14.0,             # the room the face keeps under the circle along Y (the old panel socket's, D-774), plain face
+                               # over J4 / J5 since D-777 - kept so the face's grid stays D-773's (a class
                                # figure - confirm on P300)
     "USB_D": 9.0,              # and across it
-    "USBC_MOUTH": (8.94, 3.26),  # a USB-C receptacle's mouth, its ends fully round (USB Type-C spec's receptacle opening)
-    "DIAG_W": 16.0,            # DP-DIAG's cap, flush in its hole and held from under the face (a class figure: P129 is the plain DT04-4P, 20 x 21 -
+    "USBC_MOUTH": (8.34, 2.56),  # the USB4115's shell mouth (00-CAR SP-8345), its ends fully round
+    "USBC_BODY": (8.94, 3.16),   # its body on the board, 9.30 tall (SP-8345; D-777)
+    "USBC_H": 9.30,
+    "USBC_PLUG": (12.8, 7.0),    # the plug's overmold, which the face's opening takes so the plug seats (USB-C's 12.35 x 6.5 max)
+    "RING_DEPTH": 1.0,           # the circle's recess in the face round the USB-C's opening (D-777)
+    "DIAG_W": 16.0,            # the circle in the face (D-773): DP-DIAG's until D-777, now the USB-C's round recess (P129 is the plain DT04-4P, 20 x 21 -
                                # the panel-mount form and its flange confirm on the part; D-773)
     "DIAG_HOLE": 16.0,         # DP-DIAG's round hole in the face, the circle seen (D-773)
     "DIAG_D": 16.0,            # DP-DIAG's room along Y: its circle (D-774)
@@ -158,32 +163,34 @@ def face_layout(p=P):
     for i, ref in enumerate(MINIS):
         out[ref] = ("mini", x0 + p["MINI_PITCH"] * (i + 0.5), ym, 90)
     # the service block (D-769), snapped to the rows' grid (D-770): the blade fuses one pitch before F1, so they and the
-    # minis run as one row; the USB-C socket ending on the second relay row's edge, its label on that row's label line;
-    # DP-DIAG halfway between the blade fuses' labels and the socket; F30 as D-772 below
+    # minis run as one row; the circle halfway between the blade fuses' labels and the room kept under it (D-770, D-774),
+    # the USB-C in it since D-777; F30 as D-772 below
     y0 = p["WALL"] + p["GAP"]
     x0s = p["WALL"] + p["GAP"]
     for i, ref in enumerate(("F17", "F39", "F40", "F41")):
         out[ref] = ("ato", x0 + p["MINI_PITCH"] / 2 - p["ATO_PITCH"] * (4 - i), y0 + p["ATO_LEN"] / 2, 90)
     y_line = d["rows"]["relays2"][1]                 # the bottom label line
     xa = x0s + d["col_a"] / 2
-    # F30's slot halfway between DP-DIAG's hole and the first relays' openings (D-773), centred on the two relay rows (D-772)
+    # F30's slot halfway between the circle and the first relays' openings (D-773), centred on the two relay rows (D-772)
     x_relay_open = x0 + (p["RELAY_PITCH_X"] - p["RELAY_W"]) / 2 - p["RELAY_OPEN"] / 2
     y_relays = (sum(d["rows"]["relays1"]) + sum(d["rows"]["relays2"])) / 4
     x30 = (xa + p["DIAG_HOLE"] / 2 + x_relay_open) / 2
-    if x30 - (p["MAXI_FOOT"] + 1.0) / 2 < xa + p["DIAG_W"] / 2:     # its slot must clear DP-DIAG's flange
-        raise ValueError("F30's slot runs under DP-DIAG's flange: narrow DIAG_W or widen the block")
+    if x30 - (p["MAXI_FOOT"] + 1.0) / 2 < xa + p["DIAG_W"] / 2:     # its slot must clear the circle
+        raise ValueError("F30's slot runs into the circle: narrow DIAG_W or widen the block")
     out["F30"] = ("maxi", x30, y_relays, 90)
-    yu = y_line - p["USB_W"] / 2                 # the socket turned, its mouth along Y (D-774)
-    out["J7"] = ("usb", xa, yu, 90)
+    yu = y_line - p["USB_W"] / 2                 # the room under the circle, plain face over J4 / J5 (D-777)
     y_top = y0 + p["ATO_LEN"] + p["LABEL"]          # under the blade fuses' labels
     slack = (yu - p["USB_W"] / 2) - y_top - (p["DIAG_D"] + p["LABEL"])
-    out["J6"] = ("diag", xa, y_top + slack / 2 + p["DIAG_D"] / 2, 0)
+    ring_y = y_top + slack / 2 + p["DIAG_D"] / 2
+    out["J7"] = ("usb", xa, ring_y, 90)             # the USB-C in the circle, its length along Y (D-774, D-777)
     # the feed and ground terminals under the USB-C socket's column, their lugs pointing straight at the forward wall's grommet
     # (D-776): J4 by the inboard wall, J5 behind it and to the side so its cable passes J4's body; each clear of the board's
-    # edge, DP-DIAG's cut-out and the other by REDCUBE_CLEAR (D-775), J5's pins clear of F30's holder
+    # edge, the USB-C's pads and the other by REDCUBE_CLEAR (D-775), J5's pins clear of F30's holder
     k = d["redcube_keep"]
     x4 = p["WALL"] + 0.5 + k
-    y4 = out["J6"][2] + p["DIAG_HOLE"] / 2 + 0.5 + k
+    y4 = ring_y + p["DIAG_HOLE"] / 2 + 0.5 + k        # as when DP-DIAG's body came through the board here (D-776)
+    if y4 - k + p["REDCUBE_CLEAR"] < ring_y + 5.015 + p["REDCUBE_CLEAR"]:   # the USB4115's courtyard, half its length
+        raise ValueError("J4 runs into the USB-C's pads")
     x5 = x4 + max(p["REDCUBE"], p["AWG2_OD"]) / 2 + p["CABLE_CLEAR"] + p["AWG4_OD"] / 2   # past J4's body and its cable
     y5 = y4 + p["REDCUBE"] / 2 + p["CABLE_CLEAR"] + p["LUG_PALM_R"]
     if x5 + k - p["REDCUBE_CLEAR"] > out["F30"][1] - p["MAXI_FOOT"] / 2:

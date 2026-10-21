@@ -2,7 +2,7 @@
 
 The ONE place the Fuse & Relay Box board's circuit lives: tools/frb_board_sch.py draws the sheet from it. Drawn from
 the record (02-electrical), read here at import so the sheet cannot drift from it:
-  cavities        DP-FRB 1-102 - J1 / J2 / J3, the DRB receptacle's short leads, pad n = cavity n (D-764)
+  cavities        DP-FRB 1-102 - J1 / J2 / J3, the pigtail's lap pads under the board, pad n = cavity n (D-764, D-768)
   fuses, relays   every fuse and relay with box FRB, its rating and its terminals (D-727, D-764, D-765)
   wake_stages     the A8 wake stage's parts, WS00-WS2A (D-686)
   node_conductors the board's inside connections, box FRB (N145-N172)
@@ -95,18 +95,19 @@ GROUPS_OF = {"4": "J4", "8": "J3", "12": "J2", "16": "J1"}
 for j, size, what in (("J1", "16", "size-16 leads, 14-20 AWG"), ("J2", "12", "size-12 leads, 12-14 AWG"),
                       ("J3", "8", "size-8 leads, 8-10 AWG")):
     cavs = sorted(c for c, r in CAV.items() if r["contact"] == size)
-    add(j, "DRB_LEADS_%s" % size, "DP-FRB %s - the DRB's %s" % (j, what), "frb-board:DRB_Leads_Size%s" % size,
+    add(j, "DRB_LEADS_%s" % size, "DP-FRB %s - the DRB's %s" % (j, what), "frb-board:DRB_LapPads_Size%s" % size,
         {str(c): PLUG[c][0] if c in PLUG else None for c in cavs},
-        "the DRB12-102PAE-L018 receptacle (P286) inside the box on short leads, each crimped in its cavity and soldered "
-        "in its pad here, pad n = DP-FRB n (D-764); a plugged spare's pad stays empty", "1 Plug")
+        "the DRB12-102PAE-L018 receptacle (P286) on the end of the pigtail (D-768): each wire crimped in its cavity and "
+        "lap-soldered to its pad under the board, pad n = DP-FRB n (D-764), the pad beside the part it serves "
+        "(frb_board_layout.py); a plugged spare's pad stays empty", "1 Plug")
 # the size-4 pair is spare since D-765: the feed and the ground come in on the DRBM-3A's studs
-add("J4", "Conn_01x01", "FEED - the DRBM-3A's M8 stud's lead", "MountingHole:MountingHole_8.4mm_M8_Pad_TopBottom",
-    {"1": "FEED"}, "the FRB's 2 AWG feed (C03) bolted to the DRBM-3A's M8 positive post (D-765); a short 2 AWG lead from "
-    "its inner end to this pad, an M8 lug bolted through the board's plated hole - the copper's width and weight are "
-    "plan 5's (Y128)", "1 Plug")
-add("J5", "Conn_01x01", "GND - the DRBM-3A's M10 stud's lead", "MountingHole:MountingHole_8.4mm_M8_Pad_TopBottom",
-    {"1": "GND"}, "the ground star (D-764): a short 4 AWG lead from the DRBM-3A's M10 ground post (C16 outside, D-765) "
-    "to this pad", "1 Plug")
+add("J4", "Conn_01x01", "FEED - the pigtail's 2 AWG from the DRBM-3A's M8 stud", "frb-board:REDCUBE_Wurth_7461097_M6",
+    {"1": "FEED"}, "the FRB's 2 AWG feed (C03) on the DRBM-3A's M8 positive post (D-765); the pigtail's 2 AWG from its "
+    "inner end, its M6 lug bolted from below to this Würth 7461097 REDCUBE pressed into the board's underside (D-775, "
+    "P303 / P304) - the copper's width and weight are plan 5's (Y128), 2 oz outer (D-775)", "1 Plug")
+add("J5", "Conn_01x01", "GND - the pigtail's 4 AWG from the DRBM-3A's M10 stud", "frb-board:REDCUBE_Wurth_7461097_M6",
+    {"1": "GND"}, "the ground star (D-764): the pigtail's 4 AWG from the DRBM-3A's M10 ground post (C16 outside, D-765), "
+    "its M6 lug bolted from below to this REDCUBE (D-775)", "1 Plug")
 add("D1", "D_TVS_Uni", "5.0SMDJ20A", "Diode_SMD:D_SMC", {"1": "FEED", "2": "GND"},
     "P136, the load-dump backstop across the FRB's feed (D-764): 5 kW, 20 V standoff, clamping about 32 V - the "
     "alternator-side clamp at the jump post is the one sized for the dump (D-731); the part confirm on Littelfuse's sheet",
@@ -219,10 +220,10 @@ add("R16", "R", "8.2k 1%", "Resistor_SMD:R_1206_3216Metric", {"1": "A4_SW", "2":
     "the clutch pedal switch's 8.2 k in series to A4 (D-653)", "7 Ladders")
 
 # ---- the service point under the hatch (D-725, D-727, D-764): DP-DIAG, the hub and its upstream socket
-add("J6", "Conn_01x04", "DP-DIAG - the flanged DT04-4P's leads", "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+add("J6", "Conn_01x04", "DP-DIAG's lead - 1 CAN1 H, 2 CAN1 L, 3 +12 V, 4 GND", "frb-board:LapPads_DIAG_1x04",
     {"1": "CAN1_H", "2": "CAN1_L", "3": "SVC_12V", "4": "GND"},
-    "DP-DIAG 1-4 (P129): the panel-mounted DT04-4P under the hatch on four short leads; the USB-to-CAN adapter (P138) "
-    "plugs in there (N56, D-727)", "8 Service point")
+    "DP-DIAG 1-4 (P129): a plain inline DT04-4P on a short lead lap-soldered to these four pads under the board and out "
+    "with the pigtail, beside the USB-to-CAN adapter (P138) that lives behind the glovebox (D-725, D-777)", "8 Service point")
 add("R23", "R", "10R 1W", "Resistor_SMD:R_2512_6332Metric", {"1": "SVC_12V", "2": "SVC_REG"},
     "U2's input resistor (Y128): with D10 it holds U2 under its 28 V while the feed's clamp D1 lets about 32 V through "
     "in a load dump; 0.25 A drops 2.5 V, leaving U2 over its 7 V at a cranking 9.5 V", "8 Service point")
@@ -236,10 +237,14 @@ add("U2", "R-78E", "R-78E5.0-0.5", "Converter_DCDC:Converter_DCDC_RECOM_R-78E-0.
     "8 Service point")
 add("C3", "C", "10uF 50V", FP_C1206, {"1": "SVC_REG", "2": "GND"}, "U2's input", "8 Service point")
 add("C4", "C", "22uF 10V", FP_C1206, {"1": "HUB_5V", "2": "GND"}, "U2's output", "8 Service point")
-add("J7", "Conn_01x04", "the service socket's lead - 1 VBUS, 2 D-, 3 D+, 4 GND", "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
-    {"1": "UP_VBUS", "2": "UP_DM", "3": "UP_DP", "4": "GND"},
-    "the laptop's USB-C socket, panel-mounted in the face plate with its own 5.1 k CC pull-downs (P300), on a short "
-    "4-wire lead to this header (D-766, D-767: the socket faces up through the face)", "8 Service point")
+add("J7", "USB_C_Receptacle_USB2.0_16P", "USB4115-03-C", "Connector_USB:USB_C_Receptacle_GCT_USB4115-03-C",
+    {"VBUS": "UP_VBUS", "D-": "UP_DM", "D+": "UP_DP", "GND": "GND", "SHIELD": "GND", "CC1": "UP_CC1", "CC2": "UP_CC2",
+     "SBU1": None, "SBU2": None},
+    "the laptop's USB-C: GCT's vertical receptacle on the board's top, its mouth 1.9 under the face in the circle's "
+    "recess (00-CAR SP-8345; D-777) - rated to 85 C, the dash top's heat case: confirm", "8 Service point")
+add("R24", "R", "5.1k", FP_R, {"1": "UP_CC1", "2": "GND"}, "J7's CC1 pull-down: the laptop sees a USB device (D-777)",
+    "8 Service point")
+add("R25", "R", "5.1k", FP_R, {"1": "UP_CC2", "2": "GND"}, "J7's CC2 pull-down (D-777)", "8 Service point")
 add("U3", "USBLC6-2SC6", "USBLC6-2SC6", "Package_TO_SOT_SMD:SOT-23-6",
     {"1": "UP_DP", "6": "UP_DP", "3": "UP_DM", "4": "UP_DM", "2": "GND", "5": "UP_VBUS"},
     "the service socket's ESD clamp", "8 Service point")

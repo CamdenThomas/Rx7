@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-20T19:51:23-06:00",
+ "built": "2026-10-20T20:32:58-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -1225,7 +1225,7 @@
    "kind": "unit",
    "box": "FRB",
    "glb": "boxes/FRB.glb",
-   "bytes": 963172,
+   "bytes": 945088,
    "parent": null,
    "place": {
     "x": 420.0,
@@ -1326,8 +1326,7 @@
     "frb-f41",
     "frb-f30-holder",
     "frb-f30",
-    "frb-service-usb",
-    "frb-dp-diag",
+    "frb-j7",
     "frb-j4-redcube",
     "frb-j4-lug",
     "frb-j5-redcube",
@@ -1361,7 +1360,7 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-FACE-LABELS.glb",
-   "bytes": 921628,
+   "bytes": 906804,
    "parent": "frb",
    "place": {
     "x": 0.98,
@@ -3756,47 +3755,17 @@
    "box_item": "F30"
   },
   {
-   "id": "frb-service-usb",
-   "name": "the laptop's USB-C socket, panel-mounted in the face (P300)",
+   "id": "frb-j7",
+   "name": "J7 - the laptop's USB-C, GCT USB4115-03-C on the board (D-777)",
    "kind": "module",
    "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-SERVICE-USB.glb",
-   "bytes": 14352,
-   "parent": "frb",
-   "place": {
-    "x": -94.0,
-    "y": -23.0,
-    "z": 6.77,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 9.0,
-    "y": 14.0,
-    "z": 6.8
-   },
-   "origin": "the USB-C mouth 8.94 x 3.26; the body and flange a class figure - confirm on P300",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "SERVICE-USB"
-  },
-  {
-   "id": "frb-dp-diag",
-   "name": "DP-DIAG - the Deutsch DT04-4P flush in its round hole under its cap (P129)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-DP-DIAG.glb",
-   "bytes": 6028,
+   "glb": "boxes/parts/FRB-J7.glb",
+   "bytes": 8724,
    "parent": "frb",
    "place": {
     "x": -94.0,
     "y": -0.4,
-    "z": -1.23,
+    "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -3805,15 +3774,15 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 16.0,
-    "y": 16.0,
-    "z": 15.6
+    "x": 3.16,
+    "y": 8.94,
+    "z": 9.3
    },
-   "origin": "a class figure - confirm on P129",
+   "origin": "00-CAR SP-8345 (8.94 x 3.16, 9.30 tall)",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "DP-DIAG"
+   "box_item": "J7"
   },
   {
    "id": "frb-j4-redcube",
@@ -22653,8 +22622,7 @@
     "frb-f41",
     "frb-f30-holder",
     "frb-f30",
-    "frb-service-usb",
-    "frb-dp-diag",
+    "frb-j7",
     "frb-j4-redcube",
     "frb-j4-lug",
     "frb-j5-redcube",
@@ -22929,5 +22897,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "32d39395bb46cff6"
+ "record_stamp": "2ec8f87a43f85ca4"
 }

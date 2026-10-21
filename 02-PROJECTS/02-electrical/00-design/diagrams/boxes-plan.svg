@@ -38,8 +38,8 @@
 <text x="434.0" y="558.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-HU · hard-wired bundle · 3 of 3 in use</text>
 <text x="434.0" y="574.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-R1 · circular · 15 of 21 in use</text>
 <text x="434.0" y="594.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">One board under a printed face plate (D-727, D-767):</text>
-<text x="434.0" y="610.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the 26 fuses in Keystone holders, their tops flush with</text>
-<text x="434.0" y="626.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the plate, and the 14 relays in Durakool sockets</text>
+<text x="434.0" y="610.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the 26 fuses in Keystone holders, their tops 5 mm</text>
+<text x="434.0" y="626.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">proud of the plate, and the 14 relays in Durakool</text>
 <rect x="860.0" y="470.0" width="290.0" height="170.0" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
 <text x="874.0" y="496.0" font-size="16" text-anchor="start" font-weight="700" fill="#1f2328">Control Unit</text>
 <text x="874.0" y="518.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DCU-A · DRC16-24SA · 22 of 24 in use</text>

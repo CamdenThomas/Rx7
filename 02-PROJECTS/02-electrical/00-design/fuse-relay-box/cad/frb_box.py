@@ -1,15 +1,15 @@
 """frb_box.py - the Fuse & Relay Box drawn (Y131's first pass, from Y129's envelope and Y130's face layout; D-727,
-D-764 to D-775).
+D-764 to D-777).
 
     /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.py [--out DIR]
 
 The box as it mounts under the dash (D-767), its long side across the car (D-768): a printed shell hanging below a
 printed face plate. On the face, through fitted openings, three rows - the minis, two rows of relays - with the service
-block beside them at the inboard end: F30's MAXI, the four blade fuses, the laptop's USB-C socket and DP-DIAG. Every
+block beside them at the inboard end: F30's MAXI, the four blade fuses and the laptop's USB-C in its circle. Every
 fuse's top stands 5 mm proud for the fingers (D-771) and every relay stands up out of the face on its socket; each
 position's code and rating is moulded on the seat's side of it, filled white. Under the face the board (Y127's sheet)
-with the holders and sockets, DP-DIAG's body down through a cut-out in it, and under the board the pigtail's wires to
-one flat sealed grommet in the inboard end. On the pigtail, on a bracket inboard of the box: the
+with the holders and sockets and the USB-C (D-777), and under the board the REDCUBE terminals and the pigtail's wires to
+one flat sealed grommet in the forward wall (D-776). On the pigtail, on a bracket inboard of the box: the
 DRBM-3A flange with the DRB plug and receptacle (TE's models) and the M8 / M10 power studs (D-765, D-768).
 
 Reads ../data/frb_box_params.py (every size, and face_layout()) and, through rx7.py sql, the fuses' ratings and the
@@ -131,11 +131,6 @@ def main():
     def at(x, y):                                    # face_layout's frame (from the inboard end, from the forward edge) -> box_cad's
         return x - BX / 2, BY / 2 - y
 
-    # the board's cut-out for DP-DIAG's body, which reaches below it since D-771
-    dcx, dcy = at(face["J6"][1], face["J6"][2])
-    i_b = [c[0] for c in box.case].index("case:board")
-    nm_b, sh_b, col_b = box.case[i_b]
-    box.case[i_b] = (nm_b, sh_b.cut(Part.makeCylinder(P["DIAG_HOLE"] / 2 + 0.5, T + 2, V(dcx, dcy, -1))), col_b)
 
     # ---- the shell: four walls and a floor under the face plate; the inboard end cut for the pigtail's flat grommet
     wt = P["WALL"]
@@ -169,12 +164,11 @@ def main():
                   else y + P["ATO_LEN"] / 2 + P["LABEL"] / 2)
             labels.append((ref, cx, at(0, ls - 1.2)[1]))
             labels.append(("%sA" % rating if rating != "-" else "-", cx, at(0, ls + 1.2)[1]))
-        elif kind == "usb":                          # the socket's body through a round-ended hole (D-774)
-            plate = plate.cut(stadium(cx, cy, face_bot - 1, 12.8, 6.6, P["PLATE_T"] + 2, along_y=rot == 90))
-            labels.append(("USB-C", cx, at(0, y + (P["USB_W"] if rot == 90 else P["USB_D"]) / 2 + P["LABEL"] / 2)[1]))
-        elif kind == "diag":
-            plate = plate.cut(Part.makeCylinder(P["DIAG_HOLE"] / 2, P["PLATE_T"] + 2, V(cx, cy, face_bot - 1)))
-            labels.append(("DIAG", cx, at(0, y + P["DIAG_D"] / 2 + P["LABEL"] / 2)[1]))
+        elif kind == "usb":                          # the circle a recess, the plug's overmold through it (D-777)
+            plate = plate.cut(Part.makeCylinder(P["DIAG_HOLE"] / 2, P["RING_DEPTH"] + 1, V(cx, cy, face_top - P["RING_DEPTH"])))
+            pl, pw = P["USBC_PLUG"]
+            plate = plate.cut(stadium(cx, cy, face_bot - 1, pl, pw, P["PLATE_T"] + 2, along_y=rot == 90))
+            labels.append(("USB-C", cx, at(0, y + P["DIAG_D"] / 2 + P["LABEL"] / 2)[1]))
     inlay = []
     for s, cx, cy in labels:
         t = text_solid(s, cx, cy, face_top + 0.01, lab_h, lab_d)
@@ -240,21 +234,14 @@ def main():
                     source="P304 - the lug a class figure", on="%s-REDCUBE" % ref)
             leads[ref] = (cx, cy + 30.0, zc, awg_d / 2)      # where its cable leaves the barrel
         elif kind == "usb":
-            # a USB-C receptacle: the round-ended body and mouth, its tongue, the flange on the face; turned by rot (D-774)
+            # GCT's USB4115 standing on the board, its mouth 1.9 under the face's top (00-CAR SP-8345; D-777)
             ay = rot == 90
+            bl, bw = P["USBC_BODY"]
             ml, mw = P["USBC_MOUTH"]
-            fw, fd = (P["USB_D"], P["USB_W"]) if ay else (P["USB_W"], P["USB_D"])
-            sock = stadium(cx, cy, face_top - 6.0, 12.4, 6.2, 6.0, ay).cut(stadium(cx, cy, face_top - 5.0, ml, mw, 5.1, ay))
-            flange = B.rounded_box(cx, cy, face_top, fw, fd, 0.8, 1.5).cut(stadium(cx, cy, face_top - 1, ml, mw, 3, ay))
-            tongue = B.cuboid(cx, cy, face_top - 4.5, 0.7 if ay else 6.6, 6.6 if ay else 0.7, 4.0)
-            sock = sock.fuse(flange).fuse(tongue)
-            box.add("SERVICE-USB", "the laptop's USB-C socket, panel-mounted in the face (P300)", sock, "metal",
-                    what="the service socket, its USB-C mouth up and its length fore and aft",
-                    source="the USB-C mouth 8.94 x 3.26; the body and flange a class figure - confirm on P300", on="beside")
-        elif kind == "diag":
-            dt = Part.makeCylinder(P["DIAG_HOLE"] / 2, 14.0, V(cx, cy, face_top - 14.0)).fuse(Part.makeCylinder(P["DIAG_W"] / 2, 1.6, V(cx, cy, face_top)))
-            box.add("DP-DIAG", "DP-DIAG - the Deutsch DT04-4P flush in its round hole under its cap (P129)", dt, "grey",
-                    what="the CAN diagnostic plug, facing up", source="a class figure - confirm on P129", on="beside")
+            sock = stadium(cx, cy, T, bl, bw, P["USBC_H"], ay).cut(stadium(cx, cy, T + P["USBC_H"] - 6.6, ml, mw, 7.0, ay))
+            sock = sock.fuse(B.cuboid(cx, cy, T + P["USBC_H"] - 6.4, 0.7 if ay else 6.6, 6.6 if ay else 0.7, 5.6))
+            box.add("J7", "J7 - the laptop's USB-C, GCT USB4115-03-C on the board (D-777)", sock, "metal",
+                    what="the service socket, its mouth up under the face's circle", source="00-CAR SP-8345 (8.94 x 3.16, 9.30 tall)")
 
     # ---- the pigtail's grommet in the forward wall by the inboard corner, flat, under the board (D-776)
     xe = -BX / 2
@@ -334,7 +321,7 @@ def main():
             box.allow_touch(a_, b_)
     # inside, the two cables pass each other's terminal and lug by CABLE_CLEAR (face_layout()): their bounding boxes overlap
     for a_, b_ in (("J5-CABLE", "J4-REDCUBE"), ("J5-CABLE", "J4-LUG"), ("J5-LUG", "J4-REDCUBE"), ("J5-LUG", "J4-LUG"),
-                   ("J4-CABLE", "J5-LUG"), ("J5-LUG", "J4-CABLE"), ("J4-CABLE", "DP-DIAG"), ("J5-CABLE", "DP-DIAG")):
+                   ("J4-CABLE", "J5-LUG"), ("J5-LUG", "J4-CABLE")):
         box.allow_touch(a_, b_)
     # no port: the DRB pair is drawn as parts from TE's models; DP-FRB's scene link is export_glb's (D-764)
     box.note("the box %.0f x %.0f x %.0f mm, the relays %.1f mm proud of the face; the plug's bracket %.0f mm inboard (Y129, D-768)"

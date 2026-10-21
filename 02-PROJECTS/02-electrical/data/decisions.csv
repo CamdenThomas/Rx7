@@ -3735,3 +3735,17 @@ Asked (chat, 2026-10-20) ""The 2 AWG feed lug needs about 25 mm of straight run 
 - **The box** stays 213 x 79 x 35 mm. The face is unchanged.
 
 **The check.** tools/box_cad.py's overlap check now confirms every bounding-box overlap with a solid intersection (solids_meet), so a cable that bends round a part is no longer called a clash."
+D-777,,"DP-DIAG off the FRB's face on a short lead to the CAN adapter; the laptop's USB-C a vertical GCT USB4115 on the board in the circle's spot, the circle a recess round it (Y130; amends D-766, D-773)",2026-10-20,standing,,,,,"**DP-DIAG leaves the FRB's face. It is a plain inline DT04-4P on a short lead out of the pigtail to the USB-to-CAN adapter behind the glovebox. The laptop's USB-C becomes a vertical socket on the FRB's board, its mouth just under the face in the circle's old spot. The face keeps its 16 mm circle, now a round recess with the USB-C in it, and the old USB spot is plain face.**
+
+Asked (chat, 2026-10-20): ""The DIAG plug (a Deutsch DT04-4P, 46 mm long plus its wires) can't stand in the face of a box only 35 mm deep, and a panel USB-C socket needs more than the 8.7 mm free between the face and the board. The CAN adapter on DIAG is permanently installed behind the glovebox (D-725), so it's never plugged in at the face. How should the face's service column be?"" He chose **""DIAG off face, USB-C in its place (Recommended)""**. That option read: ""DIAG moves to a short sealed lead out through the pigtail's grommet, to wherever the CAN adapter sits behind the dash. The USB-C becomes a vertical socket soldered on the board, its mouth just under the face, in the circle's old spot. The face's column then shows only the USB-C, with blank plastic below it over the feed and ground terminals. Box size unchanged.""
+
+**What follows.**
+
+- **DP-DIAG** (P129, the plain DT04-4P - no flange variant now) hangs on a short lead from four lap pads under the board (J6), out with the pigtail. It sits beside the USB-to-CAN adapter (P138) that D-725 installed for good.
+- **The USB-C** (J7) is a GCT USB4115-03-C (00-CAR SP-8345, S-692) on the board's top, turned so its length runs along the box's width (D-774).
+  - It stands 9.30 tall, so its mouth is 1.9 under the face's top. The face takes the plug's overmold (12.8 x 7.0, round-ended) down into the plate, so the plug seats fully.
+  - The two 5.1 k CC pull-downs a panel socket carried are now on the board (R24, R25).
+  - It is rated to 85 C, the dash top's heat case (Y128): confirm against the dash's own measure.
+  - P300 (the panel socket and its lead) is dropped; P299's electronics take the USB4115.
+- **The face** keeps D-773's geometry: the 16 mm circle is a round recess about 1 mm deep with the USB-C's opening in it. F30's slot stays evenly spaced from it and the relays, and J4 / J5 stay where D-776 put them.
+- **The box** stays 213 x 79 x 35 mm."

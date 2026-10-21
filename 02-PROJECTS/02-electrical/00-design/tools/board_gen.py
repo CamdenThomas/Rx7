@@ -203,10 +203,20 @@ def auto_place(board, cfg, placed_fps, todo, pin_net, net_pads, step=0.5, gap=0.
     holes = []
     for fp in placed_fps:
         s = "B" if fp.IsFlipped() else "F"
-        side_boxes[s].append(fp_box(fp))
+        if not any(fp.GetCourtyard(ly).OutlineCount() for ly in (pcbnew.F_CrtYd, pcbnew.B_CrtYd)) and len(fp.Pads()) > 1:
+            for p in fp.Pads():                         # a courtyard-less pad field (the FRB's lap pads): each pad on its side
+                if p.HasHole():
+                    continue
+                b = p.GetBoundingBox()
+                ps = "B" if p.IsOnLayer(pcbnew.B_Cu) and not p.IsOnLayer(pcbnew.F_Cu) else "F"
+                side_boxes[ps].append((TOMM(b.GetLeft()), TOMM(b.GetTop()), TOMM(b.GetRight()), TOMM(b.GetBottom())))
+        else:
+            side_boxes[s].append(fp_box(fp))
         holes += tht_boxes(fp)
     has_tht = lambda fp: any(p.HasHole() for p in fp.Pads())
     ko = list(cfg.get("keepouts", []))
+    for (x, y, r) in cfg.get("cutouts", []):
+        ko.append((x - r - edge, y - r - edge, x + r + edge, y + r + edge, "FB"))
     nb = notch_box(cfg, edge)
     if nb is not None:
         ko.append(nb + ("FB",))
@@ -254,6 +264,7 @@ def auto_place(board, cfg, placed_fps, todo, pin_net, net_pads, step=0.5, gap=0.
                 fp.SetOrientationDegrees(rot)
                 fp.SetPosition(V(0, 0))
                 b0 = fp_box(fp)
+                pins0 = tht_boxes(fp)                       # its pins, which alone come through to the other side
                 bw, bh = b0[2] - b0[0], b0[3] - b0[1]
                 ys = [ry0 + i * step for i in range(int((ry1 - ry0 - bh) / step) + 1)]
                 xs = [rx0 + i * step for i in range(int((rx1 - rx0 - bw) / step) + 1)]
@@ -268,8 +279,11 @@ def auto_place(board, cfg, placed_fps, todo, pin_net, net_pads, step=0.5, gap=0.
                             continue
                         if any(overlaps(box, o, gap) for o in side_boxes[side]):
                             continue
-                        if tht and any(overlaps(box, o, gap) for o in side_boxes["F" if side == "B" else "B"]):
-                            continue                         # its pins come through to the other side
+                        if tht:
+                            dx, dy = x - b0[0], y - b0[1]
+                            pins = [(a + dx, b + dy, c + dx, e + dy) for (a, b, c, e) in pins0]
+                            if any(overlaps(pb, o, gap) for pb in pins for o in side_boxes["F" if side == "B" else "B"]):
+                                continue                     # its pins come through to the other side
                         if any(overlaps(box, o, gap) for o in holes):
                             continue
                         best = (d, rot, x - b0[0], y - b0[1], box)
@@ -298,8 +312,6 @@ def auto_place(board, cfg, placed_fps, todo, pin_net, net_pads, step=0.5, gap=0.
         fp.SetOrientationDegrees(rot)
         fp.SetPosition(V(px, py))
         side_boxes[side].append(fp_box(fp))
-        if tht:
-            side_boxes["F" if side == "B" else "B"].append(fp_box(fp))
         holes += tht_boxes(fp)
         placed_set.add(fp.GetReference())
         for p in fp.Pads():
@@ -320,6 +332,8 @@ def freeroute(board, cfg, passes="10", timeout=1500):
     nb = notch_box(cfg, 0.6)
     if nb is not None:
         rects.append((max(nb[0], 0.0), max(nb[1], 0.0), min(nb[2], w), min(nb[3], h)))
+    for (x, y, r) in cfg.get("cutouts", []):            # nor a cut-out's edge
+        rects.append((x - r - 0.6, y - r - 0.6, x + r + 0.6, y + r + 0.6))
     for fp in board.GetFootprints():                    # the router reads neither the edge nor an NPTH as an edge
         for p in fp.Pads():
             if p.GetAttribute() == pcbnew.PAD_ATTRIB_NPTH:
@@ -702,6 +716,10 @@ def build(cfg):
         fp.SetBoardOnly(True); board.Add(fp); fp.SetPosition(V(x, y))
         fp.Reference().SetLayer(pcbnew.F_Fab)             # a hole's name on the silk would sit on the board's edge
     outline(board, cfg["w"], cfg["h"], cfg.get("corner", 1.0), cfg.get("notch", 0.0), cfg.get("notch_at", "br"))
+    for (x, y, r) in cfg.get("cutouts", []):            # round cut-outs through the board (the FRB's DP-DIAG body)
+        c = pcbnew.PCB_SHAPE(board, pcbnew.SHAPE_T_CIRCLE)
+        c.SetCenter(V(x, y)); c.SetEnd(V(x + r, y)); c.SetLayer(pcbnew.Edge_Cuts); c.SetWidth(MM(0.1))
+        board.Add(c)
     for (t, x, y, side, size) in cfg.get("texts", []):
         text(board, t, x, y, side, size)
     if failed_place:

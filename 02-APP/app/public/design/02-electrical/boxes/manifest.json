@@ -1,7 +1,7 @@
 {
  "FRB": {
   "glb": "boxes/FRB.glb",
-  "bytes": 963172,
+  "bytes": 945088,
   "bbox_mm": [
    [
     -358.539,
@@ -57,7 +57,7 @@
     "source": "fuses, relays (box FRB)",
     "why": "",
     "on": "beside",
-    "bytes": 921628
+    "bytes": 906804
    },
    {
     "id": "K1-SOCKET",
@@ -1798,48 +1798,26 @@
     "bytes": 1776
    },
    {
-    "id": "SERVICE-USB",
+    "id": "J7",
     "ref": "boxes FRB",
-    "name": "the laptop's USB-C socket, panel-mounted in the face (P300)",
-    "glb": "boxes/parts/FRB-SERVICE-USB.glb",
-    "place": [
-     -94.0,
-     -23.0,
-     6.77
-    ],
-    "size_mm": [
-     9.0,
-     14.0,
-     6.8
-    ],
-    "top": 13.57,
-    "what": "the service socket, its USB-C mouth up and its length fore and aft",
-    "source": "the USB-C mouth 8.94 x 3.26; the body and flange a class figure - confirm on P300",
-    "why": "",
-    "on": "beside",
-    "bytes": 14352
-   },
-   {
-    "id": "DP-DIAG",
-    "ref": "boxes FRB",
-    "name": "DP-DIAG - the Deutsch DT04-4P flush in its round hole under its cap (P129)",
-    "glb": "boxes/parts/FRB-DP-DIAG.glb",
+    "name": "J7 - the laptop's USB-C, GCT USB4115-03-C on the board (D-777)",
+    "glb": "boxes/parts/FRB-J7.glb",
     "place": [
      -94.0,
      -0.4,
-     -1.23
+     1.6
     ],
     "size_mm": [
-     16.0,
-     16.0,
-     15.6
+     3.16,
+     8.94,
+     9.3
     ],
-    "top": 14.37,
-    "what": "the CAN diagnostic plug, facing up",
-    "source": "a class figure - confirm on P129",
+    "top": 10.9,
+    "what": "the service socket, its mouth up under the face's circle",
+    "source": "00-CAR SP-8345 (8.94 x 3.16, 9.30 tall)",
     "why": "",
-    "on": "beside",
-    "bytes": 6028
+    "on": "plate",
+    "bytes": 8724
    },
    {
     "id": "J4-REDCUBE",
@@ -2157,7 +2135,7 @@
   "drawn": {
    "script": "frb_box",
    "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.step",
-   "built": "2026-10-20T19:45:44-06:00"
+   "built": "2026-10-20T20:27:30-06:00"
   },
   "notes": [
    "the box 213 x 79 x 35 mm, the relays 28.7 mm proud of the face; the plug's bracket 200 mm inboard (Y129, D-768)"
@@ -2916,7 +2894,7 @@
   "source": "harness_boxes.py: a mock-up from 02-electrical boxes, fuses, relays and housings - the layout a judgement, every size an estimate or a vendor's (confirm until the box's CAD pass)"
  },
  "_meta": {
-  "built": "2026-10-20T19:51:22-06:00",
+  "built": "2026-10-20T20:32:57-06:00",
   "work": "Y69 Y73 Y74 Y75 - drawn boxes from their CAD pass (box_cad.py), the rest at mock-up level (D-672)",
   "drawn": [
    "FRB",
