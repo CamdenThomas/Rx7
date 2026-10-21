@@ -1,26 +1,26 @@
 {
  "FRB": {
   "glb": "boxes/FRB.glb",
-  "bytes": 945088,
+  "bytes": 940820,
   "bbox_mm": [
    [
-    -358.539,
+    -343.872,
     -95.525,
     -92.78
    ],
    [
-    106.5,
+    91.833,
     95.525,
     41.5
    ]
   ],
   "size_mm": {
-   "x": 465.0,
+   "x": 435.7,
    "y": 191.1,
    "z": 134.3
   },
   "plate_mm": {
-   "x": 207.0,
+   "x": 177.66500000000002,
    "y": 73.0,
    "t": 1.6
   },
@@ -33,9 +33,9 @@
    "inside": []
   },
   "name": "Fuse & Relay Box (FRB)",
-  "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face in three rows along the box - the 21 minis, then two rows of 7 relays - with the service block beside them at the inboard end (D-768, D-769): F17 and F39 to F41 in a row running on from the minis, F30's MAXI below them against the relays, and to its left DP-DIAG for the USB-to-CAN adapter (P138) and the laptop's USB-C socket with the FE1.1 hub behind it (D-725, D-766). Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776)",
+  "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, two rows of seven; at the inboard end a minis' block of 7 x 4 - the 21 minis, the laptop's USB-C (D-777) and F30's MAXI lying across five slots; under the relays the four blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776)",
   "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair in a DRBM-3A flange whose M8 and M10 studs take the 2 AWG feed and the ground (D-765), on a bracket inboard of the box at the end of a short sealed pigtail from the box's inboard end (D-768). The FRB comes out by unplugging that one plug and undoing the studs' two cable nuts. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)",
-  "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 213 x 79 x 35 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-769, D-771, D-773, D-775). Its wires leave through one flat sealed grommet in the forward wall by the inboard corner (D-776), on a pigtail that turns inboard along the box to the DRB plug and the two power studs on a bracket about 200 mm inboard of it (D-768), the pigtail's length confirm with the dash. The space in the dash is the dash's to make round it (D-767); nothing measured (R11). The sun on the dash top is its heat case (D-720, Y128: 85 C)",
+  "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 184 x 79 x 35 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778). Its wires leave through one flat sealed grommet in the forward wall by the inboard corner (D-776), on a pigtail that turns inboard along the box to the DRB plug and the two power studs on a bracket about 200 mm inboard of it (D-768), the pigtail's length confirm with the dash. The space in the dash is the dash's to make round it (D-767); nothing measured (R11). The sun on the dash top is its heat case (D-720, Y128: 85 C)",
   "items": [
    {
     "id": "FACE-LABELS",
@@ -43,13 +43,13 @@
     "name": "the face's codes and ratings, filled white (D-767)",
     "glb": "boxes/parts/FRB-FACE-LABELS.glb",
     "place": [
-     0.98,
-     -8.0,
+     -1.4,
+     -6.66,
      12.38
     ],
     "size_mm": [
-     198.16,
-     53.12,
+     174.28,
+     56.41,
      0.4
     ],
     "top": 12.78,
@@ -57,623 +57,29 @@
     "source": "fuses, relays (box FRB)",
     "why": "",
     "on": "beside",
-    "bytes": 906804
+    "bytes": 906888
    },
    {
-    "id": "K1-SOCKET",
+    "id": "J7",
     "ref": "boxes FRB",
-    "name": "K1's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K1-SOCKET.glb",
+    "name": "J7 - the laptop's USB-C, GCT USB4115-03-C on the board (D-777)",
+    "glb": "boxes/parts/FRB-J7.glb",
     "place": [
-     -54.0,
-     3.25,
+     -84.97,
+     27.5,
      1.6
     ],
     "size_mm": [
-     21.04,
-     15.71,
-     14.5
+     3.16,
+     8.94,
+     9.3
     ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
+    "top": 10.9,
+    "what": "the service socket, its mouth up under the face's circle",
+    "source": "00-CAR SP-8345 (8.94 x 3.16, 9.30 tall)",
     "why": "",
     "on": "plate",
-    "bytes": 1760
-   },
-   {
-    "id": "K1",
-    "ref": "boxes FRB",
-    "name": "K1 - POPUP-L (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K1.glb",
-    "place": [
-     -54.0,
-     3.25,
-     16.1
-    ],
-    "size_mm": [
-     23.0,
-     15.5,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K1-SOCKET",
-    "bytes": 8164
-   },
-   {
-    "id": "K2-SOCKET",
-    "ref": "boxes FRB",
-    "name": "K2's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K2-SOCKET.glb",
-    "place": [
-     -30.0,
-     3.25,
-     1.6
-    ],
-    "size_mm": [
-     21.04,
-     15.71,
-     14.5
-    ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
-    "why": "",
-    "on": "plate",
-    "bytes": 1760
-   },
-   {
-    "id": "K2",
-    "ref": "boxes FRB",
-    "name": "K2 - POPUP-R (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K2.glb",
-    "place": [
-     -30.0,
-     3.25,
-     16.1
-    ],
-    "size_mm": [
-     23.0,
-     15.5,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K2-SOCKET",
-    "bytes": 13464
-   },
-   {
-    "id": "K3-SOCKET",
-    "ref": "boxes FRB",
-    "name": "K3's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K3-SOCKET.glb",
-    "place": [
-     -6.0,
-     3.25,
-     1.6
-    ],
-    "size_mm": [
-     21.04,
-     15.71,
-     14.5
-    ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
-    "why": "",
-    "on": "plate",
-    "bytes": 1760
-   },
-   {
-    "id": "K3",
-    "ref": "boxes FRB",
-    "name": "K3 - HATCH-REL (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K3.glb",
-    "place": [
-     -6.0,
-     3.25,
-     16.1
-    ],
-    "size_mm": [
-     23.0,
-     15.5,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K3-SOCKET",
-    "bytes": 18180
-   },
-   {
-    "id": "K4-SOCKET",
-    "ref": "boxes FRB",
-    "name": "K4's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K4-SOCKET.glb",
-    "place": [
-     18.0,
-     3.25,
-     1.6
-    ],
-    "size_mm": [
-     21.04,
-     15.71,
-     14.5
-    ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
-    "why": "",
-    "on": "plate",
-    "bytes": 1760
-   },
-   {
-    "id": "K4",
-    "ref": "boxes FRB",
-    "name": "K4 - FUEL-REL (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K4.glb",
-    "place": [
-     18.0,
-     3.25,
-     16.1
-    ],
-    "size_mm": [
-     23.0,
-     15.5,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K4-SOCKET",
-    "bytes": 8140
-   },
-   {
-    "id": "K11-SOCKET",
-    "ref": "boxes FRB",
-    "name": "K11's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K11-SOCKET.glb",
-    "place": [
-     42.0,
-     3.25,
-     1.6
-    ],
-    "size_mm": [
-     21.04,
-     15.71,
-     14.5
-    ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
-    "why": "",
-    "on": "plate",
-    "bytes": 1764
-   },
-   {
-    "id": "K11",
-    "ref": "boxes FRB",
-    "name": "K11 - HEAD-UNIT (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K11.glb",
-    "place": [
-     42.0,
-     3.25,
-     16.1
-    ],
-    "size_mm": [
-     23.0,
-     15.5,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K11-SOCKET",
-    "bytes": 9872
-   },
-   {
-    "id": "K12-SOCKET",
-    "ref": "boxes FRB",
-    "name": "K12's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K12-SOCKET.glb",
-    "place": [
-     66.0,
-     3.25,
-     1.6
-    ],
-    "size_mm": [
-     21.04,
-     15.71,
-     14.5
-    ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
-    "why": "",
-    "on": "plate",
-    "bytes": 1764
-   },
-   {
-    "id": "K12",
-    "ref": "boxes FRB",
-    "name": "K12 - WASHER (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K12.glb",
-    "place": [
-     66.0,
-     3.25,
-     16.1
-    ],
-    "size_mm": [
-     23.0,
-     15.5,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K12-SOCKET",
-    "bytes": 15172
-   },
-   {
-    "id": "K17-SOCKET",
-    "ref": "boxes FRB",
-    "name": "K17's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K17-SOCKET.glb",
-    "place": [
-     90.0,
-     3.25,
-     1.6
-    ],
-    "size_mm": [
-     21.04,
-     15.71,
-     14.5
-    ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
-    "why": "",
-    "on": "plate",
-    "bytes": 1764
-   },
-   {
-    "id": "K17",
-    "ref": "boxes FRB",
-    "name": "K17 - HORN (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K17.glb",
-    "place": [
-     90.0,
-     3.25,
-     16.1
-    ],
-    "size_mm": [
-     23.0,
-     15.5,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K17-SOCKET",
-    "bytes": 10388
-   },
-   {
-    "id": "K5-SOCKET",
-    "ref": "boxes FRB",
-    "name": "K5's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K5-SOCKET.glb",
-    "place": [
-     -54.0,
-     -21.25,
-     1.6
-    ],
-    "size_mm": [
-     21.04,
-     15.71,
-     14.5
-    ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
-    "why": "",
-    "on": "plate",
-    "bytes": 1760
-   },
-   {
-    "id": "K5",
-    "ref": "boxes FRB",
-    "name": "K5 - WIN-D-UP (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K5.glb",
-    "place": [
-     -54.0,
-     -21.25,
-     16.1
-    ],
-    "size_mm": [
-     23.0,
-     15.5,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K5-SOCKET",
-    "bytes": 14348
-   },
-   {
-    "id": "K6-SOCKET",
-    "ref": "boxes FRB",
-    "name": "K6's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K6-SOCKET.glb",
-    "place": [
-     -30.0,
-     -21.25,
-     1.6
-    ],
-    "size_mm": [
-     21.04,
-     15.71,
-     14.5
-    ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
-    "why": "",
-    "on": "plate",
-    "bytes": 1760
-   },
-   {
-    "id": "K6",
-    "ref": "boxes FRB",
-    "name": "K6 - WIN-D-DN (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K6.glb",
-    "place": [
-     -30.0,
-     -21.25,
-     16.1
-    ],
-    "size_mm": [
-     23.0,
-     15.5,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K6-SOCKET",
-    "bytes": 18216
-   },
-   {
-    "id": "K7-SOCKET",
-    "ref": "boxes FRB",
-    "name": "K7's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K7-SOCKET.glb",
-    "place": [
-     -6.0,
-     -21.25,
-     1.6
-    ],
-    "size_mm": [
-     21.04,
-     15.71,
-     14.5
-    ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
-    "why": "",
-    "on": "plate",
-    "bytes": 1760
-   },
-   {
-    "id": "K7",
-    "ref": "boxes FRB",
-    "name": "K7 - WIN-P-UP (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K7.glb",
-    "place": [
-     -6.0,
-     -21.25,
-     16.1
-    ],
-    "size_mm": [
-     23.0,
-     15.5,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K7-SOCKET",
-    "bytes": 8680
-   },
-   {
-    "id": "K8-SOCKET",
-    "ref": "boxes FRB",
-    "name": "K8's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K8-SOCKET.glb",
-    "place": [
-     18.0,
-     -21.25,
-     1.6
-    ],
-    "size_mm": [
-     21.04,
-     15.71,
-     14.5
-    ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
-    "why": "",
-    "on": "plate",
-    "bytes": 1760
-   },
-   {
-    "id": "K8",
-    "ref": "boxes FRB",
-    "name": "K8 - WIN-P-DN (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K8.glb",
-    "place": [
-     18.0,
-     -21.25,
-     16.1
-    ],
-    "size_mm": [
-     23.0,
-     15.5,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K8-SOCKET",
-    "bytes": 21276
-   },
-   {
-    "id": "K9-SOCKET",
-    "ref": "boxes FRB",
-    "name": "K9's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K9-SOCKET.glb",
-    "place": [
-     42.0,
-     -21.25,
-     1.6
-    ],
-    "size_mm": [
-     21.04,
-     15.71,
-     14.5
-    ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
-    "why": "",
-    "on": "plate",
-    "bytes": 1760
-   },
-   {
-    "id": "K9",
-    "ref": "boxes FRB",
-    "name": "K9 - START (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K9.glb",
-    "place": [
-     42.0,
-     -21.25,
-     16.1
-    ],
-    "size_mm": [
-     23.0,
-     15.5,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K9-SOCKET",
-    "bytes": 18304
-   },
-   {
-    "id": "K13-SOCKET",
-    "ref": "boxes FRB",
-    "name": "K13's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K13-SOCKET.glb",
-    "place": [
-     66.0,
-     -21.25,
-     1.6
-    ],
-    "size_mm": [
-     21.04,
-     15.71,
-     14.5
-    ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
-    "why": "",
-    "on": "plate",
-    "bytes": 1764
-   },
-   {
-    "id": "K13",
-    "ref": "boxes FRB",
-    "name": "K13 - FUEL-PUMP (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K13.glb",
-    "place": [
-     66.0,
-     -21.25,
-     16.1
-    ],
-    "size_mm": [
-     23.0,
-     15.5,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K13-SOCKET",
-    "bytes": 19888
-   },
-   {
-    "id": "K16-SOCKET",
-    "ref": "boxes FRB",
-    "name": "K16's socket - Durakool DZ82AB-5-PCB (P292)",
-    "glb": "boxes/parts/FRB-K16-SOCKET.glb",
-    "place": [
-     90.0,
-     -21.25,
-     1.6
-    ],
-    "size_mm": [
-     21.04,
-     15.71,
-     14.5
-    ],
-    "top": 16.1,
-    "what": "the relay's PCB socket",
-    "source": "00-CAR SP-8318, SP-8319",
-    "why": "",
-    "on": "plate",
-    "bytes": 1764
-   },
-   {
-    "id": "K16",
-    "ref": "boxes FRB",
-    "name": "K16 - COMFORT (Song Chuan 871-1C-C-D1, P003)",
-    "glb": "boxes/parts/FRB-K16.glb",
-    "place": [
-     90.0,
-     -21.25,
-     16.1
-    ],
-    "size_mm": [
-     23.0,
-     15.5,
-     25.4
-    ],
-    "top": 41.5,
-    "what": "the relay, plugged in from above",
-    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
-    "why": "",
-    "on": "K16-SOCKET",
-    "bytes": 19924
+    "bytes": 8724
    },
    {
     "id": "F1-HOLDER",
@@ -681,8 +87,8 @@
     "name": "F1's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F1-HOLDER.glb",
     "place": [
-     -62.0,
-     27.0,
+     -36.97,
+     27.5,
      1.6
     ],
     "size_mm": [
@@ -703,8 +109,8 @@
     "name": "F1 10 A - HEAD-UNIT",
     "glb": "boxes/parts/FRB-F1.glb",
     "place": [
-     -62.0,
-     27.0,
+     -36.97,
+     27.5,
      8.97
     ],
     "size_mm": [
@@ -720,13 +126,57 @@
     "bytes": 1828
    },
    {
+    "id": "F30-HOLDER",
+    "ref": "boxes FRB",
+    "name": "F30's holder - Keystone 3555-2",
+    "glb": "boxes/parts/FRB-F30-HOLDER.glb",
+    "place": [
+     -60.97,
+     27.5,
+     1.6
+    ],
+    "size_mm": [
+     35.8,
+     11.0,
+     11.3
+    ],
+    "top": 12.9,
+    "what": "the fuse's PCB holder",
+    "source": "00-CAR SP-8323 to SP-8325",
+    "why": "",
+    "on": "plate",
+    "bytes": 1752
+   },
+   {
+    "id": "F30",
+    "ref": "boxes FRB",
+    "name": "F30 40 A - BLOCK-A-FEED",
+    "glb": "boxes/parts/FRB-F30.glb",
+    "place": [
+     -60.97,
+     27.5,
+     12.9
+    ],
+    "size_mm": [
+     29.2,
+     8.5,
+     26.0
+    ],
+    "top": 38.9,
+    "what": "the fuse, its top standing up out of it",
+    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+    "why": "",
+    "on": "F30-HOLDER",
+    "bytes": 1776
+   },
+   {
     "id": "F2-HOLDER",
     "ref": "boxes FRB",
     "name": "F2's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F2-HOLDER.glb",
     "place": [
-     -54.0,
-     27.0,
+     -84.97,
+     9.9,
      1.6
     ],
     "size_mm": [
@@ -739,7 +189,7 @@
     "source": "00-CAR SP-8323 to SP-8325",
     "why": "",
     "on": "plate",
-    "bytes": 45336
+    "bytes": 45308
    },
    {
     "id": "F2",
@@ -747,8 +197,8 @@
     "name": "F2 2 A - DIAG",
     "glb": "boxes/parts/FRB-F2.glb",
     "place": [
-     -54.0,
-     27.0,
+     -84.97,
+     9.9,
      8.97
     ],
     "size_mm": [
@@ -761,7 +211,7 @@
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
     "on": "F2-HOLDER",
-    "bytes": 1828
+    "bytes": 1832
    },
    {
     "id": "F3-HOLDER",
@@ -769,8 +219,8 @@
     "name": "F3's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F3-HOLDER.glb",
     "place": [
-     -46.0,
-     27.0,
+     -76.97,
+     9.9,
      1.6
     ],
     "size_mm": [
@@ -783,7 +233,7 @@
     "source": "00-CAR SP-8323 to SP-8325",
     "why": "",
     "on": "plate",
-    "bytes": 45336
+    "bytes": 45308
    },
    {
     "id": "F3",
@@ -791,8 +241,8 @@
     "name": "F3 5 A - SWITCH",
     "glb": "boxes/parts/FRB-F3.glb",
     "place": [
-     -46.0,
-     27.0,
+     -76.97,
+     9.9,
      8.97
     ],
     "size_mm": [
@@ -805,7 +255,7 @@
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
     "on": "F3-HOLDER",
-    "bytes": 1824
+    "bytes": 1828
    },
    {
     "id": "F12-HOLDER",
@@ -813,8 +263,8 @@
     "name": "F12's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F12-HOLDER.glb",
     "place": [
-     -38.0,
-     27.0,
+     -68.97,
+     9.9,
      1.6
     ],
     "size_mm": [
@@ -827,7 +277,7 @@
     "source": "00-CAR SP-8323 to SP-8325",
     "why": "",
     "on": "plate",
-    "bytes": 45340
+    "bytes": 45312
    },
    {
     "id": "F12",
@@ -835,8 +285,8 @@
     "name": "F12 5 A - INTERIOR",
     "glb": "boxes/parts/FRB-F12.glb",
     "place": [
-     -38.0,
-     27.0,
+     -68.97,
+     9.9,
      8.97
     ],
     "size_mm": [
@@ -849,7 +299,7 @@
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
     "on": "F12-HOLDER",
-    "bytes": 1828
+    "bytes": 1832
    },
    {
     "id": "F13-HOLDER",
@@ -857,8 +307,8 @@
     "name": "F13's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F13-HOLDER.glb",
     "place": [
-     -30.0,
-     27.0,
+     -60.97,
+     9.9,
      1.6
     ],
     "size_mm": [
@@ -871,7 +321,7 @@
     "source": "00-CAR SP-8323 to SP-8325",
     "why": "",
     "on": "plate",
-    "bytes": 45340
+    "bytes": 45312
    },
    {
     "id": "F19-HOLDER",
@@ -879,8 +329,8 @@
     "name": "F19's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F19-HOLDER.glb",
     "place": [
-     -22.0,
-     27.0,
+     -52.97,
+     9.9,
      1.6
     ],
     "size_mm": [
@@ -893,7 +343,7 @@
     "source": "00-CAR SP-8323 to SP-8325",
     "why": "",
     "on": "plate",
-    "bytes": 45340
+    "bytes": 45312
    },
    {
     "id": "F19",
@@ -901,8 +351,8 @@
     "name": "F19 3 A - COURTESY",
     "glb": "boxes/parts/FRB-F19.glb",
     "place": [
-     -22.0,
-     27.0,
+     -52.97,
+     9.9,
      8.97
     ],
     "size_mm": [
@@ -915,7 +365,7 @@
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
     "on": "F19-HOLDER",
-    "bytes": 1832
+    "bytes": 1836
    },
    {
     "id": "F22-HOLDER",
@@ -923,8 +373,8 @@
     "name": "F22's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F22-HOLDER.glb",
     "place": [
-     -14.0,
-     27.0,
+     -44.97,
+     9.9,
      1.6
     ],
     "size_mm": [
@@ -937,7 +387,7 @@
     "source": "00-CAR SP-8323 to SP-8325",
     "why": "",
     "on": "plate",
-    "bytes": 45340
+    "bytes": 45312
    },
    {
     "id": "F22",
@@ -945,8 +395,8 @@
     "name": "F22 3 A - CU-CONST",
     "glb": "boxes/parts/FRB-F22.glb",
     "place": [
-     -14.0,
-     27.0,
+     -44.97,
+     9.9,
      8.97
     ],
     "size_mm": [
@@ -959,7 +409,7 @@
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
     "on": "F22-HOLDER",
-    "bytes": 1832
+    "bytes": 1836
    },
    {
     "id": "F23-HOLDER",
@@ -967,8 +417,52 @@
     "name": "F23's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F23-HOLDER.glb",
     "place": [
-     -6.0,
-     27.0,
+     -36.97,
+     9.9,
+     1.6
+    ],
+    "size_mm": [
+     6.73,
+     16.0,
+     10.16
+    ],
+    "top": 11.76,
+    "what": "the fuse's PCB holder",
+    "source": "00-CAR SP-8323 to SP-8325",
+    "why": "",
+    "on": "plate",
+    "bytes": 45312
+   },
+   {
+    "id": "F23",
+    "ref": "boxes FRB",
+    "name": "F23 3 A - WAKE",
+    "glb": "boxes/parts/FRB-F23.glb",
+    "place": [
+     -36.97,
+     9.9,
+     8.97
+    ],
+    "size_mm": [
+     3.8,
+     10.9,
+     8.8
+    ],
+    "top": 17.77,
+    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
+    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+    "why": "",
+    "on": "F23-HOLDER",
+    "bytes": 1836
+   },
+   {
+    "id": "F43-HOLDER",
+    "ref": "boxes FRB",
+    "name": "F43's holder - Keystone 3568",
+    "glb": "boxes/parts/FRB-F43-HOLDER.glb",
+    "place": [
+     -84.97,
+     -7.7,
      1.6
     ],
     "size_mm": [
@@ -984,57 +478,13 @@
     "bytes": 45340
    },
    {
-    "id": "F23",
-    "ref": "boxes FRB",
-    "name": "F23 3 A - WAKE",
-    "glb": "boxes/parts/FRB-F23.glb",
-    "place": [
-     -6.0,
-     27.0,
-     8.97
-    ],
-    "size_mm": [
-     3.8,
-     10.9,
-     8.8
-    ],
-    "top": 17.77,
-    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
-    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
-    "why": "",
-    "on": "F23-HOLDER",
-    "bytes": 1832
-   },
-   {
-    "id": "F43-HOLDER",
-    "ref": "boxes FRB",
-    "name": "F43's holder - Keystone 3568",
-    "glb": "boxes/parts/FRB-F43-HOLDER.glb",
-    "place": [
-     2.0,
-     27.0,
-     1.6
-    ],
-    "size_mm": [
-     6.73,
-     16.0,
-     10.16
-    ],
-    "top": 11.76,
-    "what": "the fuse's PCB holder",
-    "source": "00-CAR SP-8323 to SP-8325",
-    "why": "",
-    "on": "plate",
-    "bytes": 45368
-   },
-   {
     "id": "F43",
     "ref": "boxes FRB",
     "name": "F43 10 A - BRAKE",
     "glb": "boxes/parts/FRB-F43.glb",
     "place": [
-     2.0,
-     27.0,
+     -84.97,
+     -7.7,
      8.97
     ],
     "size_mm": [
@@ -1055,8 +505,8 @@
     "name": "F44's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F44-HOLDER.glb",
     "place": [
-     10.0,
-     27.0,
+     -76.97,
+     -7.7,
      1.6
     ],
     "size_mm": [
@@ -1077,8 +527,8 @@
     "name": "F44 5 A - ECU-CONST",
     "glb": "boxes/parts/FRB-F44.glb",
     "place": [
-     10.0,
-     27.0,
+     -76.97,
+     -7.7,
      8.97
     ],
     "size_mm": [
@@ -1091,7 +541,7 @@
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
     "on": "F44-HOLDER",
-    "bytes": 1828
+    "bytes": 1832
    },
    {
     "id": "F45-HOLDER",
@@ -1099,8 +549,8 @@
     "name": "F45's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F45-HOLDER.glb",
     "place": [
-     18.0,
-     27.0,
+     -68.97,
+     -7.7,
      1.6
     ],
     "size_mm": [
@@ -1121,8 +571,8 @@
     "name": "F45 10 A - HORN",
     "glb": "boxes/parts/FRB-F45.glb",
     "place": [
-     18.0,
-     27.0,
+     -68.97,
+     -7.7,
      8.97
     ],
     "size_mm": [
@@ -1143,8 +593,8 @@
     "name": "F24's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F24-HOLDER.glb",
     "place": [
-     26.0,
-     27.0,
+     -60.97,
+     -7.7,
      1.6
     ],
     "size_mm": [
@@ -1165,8 +615,8 @@
     "name": "F24 3 A - LIGHT-SW",
     "glb": "boxes/parts/FRB-F24.glb",
     "place": [
-     26.0,
-     27.0,
+     -60.97,
+     -7.7,
      8.97
     ],
     "size_mm": [
@@ -1179,7 +629,7 @@
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
     "on": "F24-HOLDER",
-    "bytes": 1832
+    "bytes": 1836
    },
    {
     "id": "F15-HOLDER",
@@ -1187,8 +637,8 @@
     "name": "F15's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F15-HOLDER.glb",
     "place": [
-     34.0,
-     27.0,
+     -52.97,
+     -7.7,
      1.6
     ],
     "size_mm": [
@@ -1209,8 +659,8 @@
     "name": "F15 7.5 A - ALT-EXCITE",
     "glb": "boxes/parts/FRB-F15.glb",
     "place": [
-     34.0,
-     27.0,
+     -52.97,
+     -7.7,
      8.97
     ],
     "size_mm": [
@@ -1231,8 +681,8 @@
     "name": "F16's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F16-HOLDER.glb",
     "place": [
-     42.0,
-     27.0,
+     -44.97,
+     -7.7,
      1.6
     ],
     "size_mm": [
@@ -1253,8 +703,8 @@
     "name": "F16 5 A - DISPLAY",
     "glb": "boxes/parts/FRB-F16.glb",
     "place": [
-     42.0,
-     27.0,
+     -44.97,
+     -7.7,
      8.97
     ],
     "size_mm": [
@@ -1267,7 +717,7 @@
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
     "on": "F16-HOLDER",
-    "bytes": 1828
+    "bytes": 1832
    },
    {
     "id": "F42-HOLDER",
@@ -1275,8 +725,8 @@
     "name": "F42's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F42-HOLDER.glb",
     "place": [
-     50.0,
-     27.0,
+     -36.97,
+     -7.7,
      1.6
     ],
     "size_mm": [
@@ -1297,8 +747,8 @@
     "name": "F42 7.5 A - AC-CLUTCH",
     "glb": "boxes/parts/FRB-F42.glb",
     "place": [
-     50.0,
-     27.0,
+     -36.97,
+     -7.7,
      8.97
     ],
     "size_mm": [
@@ -1319,8 +769,8 @@
     "name": "F46's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F46-HOLDER.glb",
     "place": [
-     58.0,
-     27.0,
+     -84.97,
+     -25.3,
      1.6
     ],
     "size_mm": [
@@ -1341,8 +791,8 @@
     "name": "F46 7.5 A - REVERSE",
     "glb": "boxes/parts/FRB-F46.glb",
     "place": [
-     58.0,
-     27.0,
+     -84.97,
+     -25.3,
      8.97
     ],
     "size_mm": [
@@ -1363,8 +813,8 @@
     "name": "F33's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F33-HOLDER.glb",
     "place": [
-     66.0,
-     27.0,
+     -76.97,
+     -25.3,
      1.6
     ],
     "size_mm": [
@@ -1385,8 +835,8 @@
     "name": "F33 10 A - RELEASE",
     "glb": "boxes/parts/FRB-F33.glb",
     "place": [
-     66.0,
-     27.0,
+     -76.97,
+     -25.3,
      8.97
     ],
     "size_mm": [
@@ -1407,8 +857,8 @@
     "name": "F47's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F47-HOLDER.glb",
     "place": [
-     74.0,
-     27.0,
+     -68.97,
+     -25.3,
      1.6
     ],
     "size_mm": [
@@ -1429,8 +879,8 @@
     "name": "F47 5 A - USB",
     "glb": "boxes/parts/FRB-F47.glb",
     "place": [
-     74.0,
-     27.0,
+     -68.97,
+     -25.3,
      8.97
     ],
     "size_mm": [
@@ -1443,7 +893,7 @@
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
     "on": "F47-HOLDER",
-    "bytes": 1828
+    "bytes": 1832
    },
    {
     "id": "F37-HOLDER",
@@ -1451,8 +901,8 @@
     "name": "F37's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F37-HOLDER.glb",
     "place": [
-     82.0,
-     27.0,
+     -60.97,
+     -25.3,
      1.6
     ],
     "size_mm": [
@@ -1473,8 +923,8 @@
     "name": "F37 5 A - POPUP-CMD",
     "glb": "boxes/parts/FRB-F37.glb",
     "place": [
-     82.0,
-     27.0,
+     -60.97,
+     -25.3,
      8.97
     ],
     "size_mm": [
@@ -1487,7 +937,7 @@
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
     "on": "F37-HOLDER",
-    "bytes": 1828
+    "bytes": 1832
    },
    {
     "id": "F48-HOLDER",
@@ -1495,8 +945,8 @@
     "name": "F48's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F48-HOLDER.glb",
     "place": [
-     90.0,
-     27.0,
+     -52.97,
+     -25.3,
      1.6
     ],
     "size_mm": [
@@ -1517,8 +967,8 @@
     "name": "F48 10 A - COMFORT-1",
     "glb": "boxes/parts/FRB-F48.glb",
     "place": [
-     90.0,
-     27.0,
+     -52.97,
+     -25.3,
      8.97
     ],
     "size_mm": [
@@ -1539,8 +989,8 @@
     "name": "F49's holder - Keystone 3568",
     "glb": "boxes/parts/FRB-F49-HOLDER.glb",
     "place": [
-     98.0,
-     27.0,
+     -44.97,
+     -25.3,
      1.6
     ],
     "size_mm": [
@@ -1561,8 +1011,8 @@
     "name": "F49 10 A - COMFORT-2",
     "glb": "boxes/parts/FRB-F49.glb",
     "place": [
-     98.0,
-     27.0,
+     -44.97,
+     -25.3,
      8.97
     ],
     "size_mm": [
@@ -1578,136 +1028,620 @@
     "bytes": 1832
    },
    {
-    "id": "F17-HOLDER",
+    "id": "K1-SOCKET",
     "ref": "boxes FRB",
-    "name": "F17's holder - Keystone 3557-2",
-    "glb": "boxes/parts/FRB-F17-HOLDER.glb",
+    "name": "K1's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K1-SOCKET.glb",
     "place": [
-     -96.0,
-     25.1,
+     -25.12,
+     21.65,
      1.6
     ],
     "size_mm": [
-     6.8,
-     19.8,
-     7.4
+     15.71,
+     21.04,
+     14.5
     ],
-    "top": 9.0,
-    "what": "the fuse's PCB holder",
-    "source": "00-CAR SP-8323 to SP-8325",
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
     "why": "",
     "on": "plate",
-    "bytes": 1780
+    "bytes": 1760
    },
    {
-    "id": "F17",
+    "id": "K1",
     "ref": "boxes FRB",
-    "name": "F17 30 A - START-RLY",
-    "glb": "boxes/parts/FRB-F17.glb",
+    "name": "K1 - POPUP-L (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K1.glb",
     "place": [
-     -96.0,
-     25.1,
-     9.0
+     -25.12,
+     21.65,
+     16.1
     ],
     "size_mm": [
-     5.1,
-     19.1,
-     8.77
+     15.5,
+     23.0,
+     25.4
     ],
-    "top": 17.77,
-    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
-    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
     "why": "",
-    "on": "F17-HOLDER",
-    "bytes": 1832
+    "on": "K1-SOCKET",
+    "bytes": 8192
    },
    {
-    "id": "F39-HOLDER",
+    "id": "K2-SOCKET",
     "ref": "boxes FRB",
-    "name": "F39's holder - Keystone 3557-2",
-    "glb": "boxes/parts/FRB-F39-HOLDER.glb",
+    "name": "K2's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K2-SOCKET.glb",
     "place": [
-     -87.5,
-     25.1,
+     -7.62,
+     21.65,
      1.6
     ],
     "size_mm": [
-     6.8,
-     19.8,
-     7.4
+     15.71,
+     21.04,
+     14.5
     ],
-    "top": 9.0,
-    "what": "the fuse's PCB holder",
-    "source": "00-CAR SP-8323 to SP-8325",
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
     "why": "",
     "on": "plate",
-    "bytes": 1780
+    "bytes": 1760
    },
    {
-    "id": "F39",
+    "id": "K2",
     "ref": "boxes FRB",
-    "name": "F39 20 A - WIN-D",
-    "glb": "boxes/parts/FRB-F39.glb",
+    "name": "K2 - POPUP-R (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K2.glb",
     "place": [
-     -87.5,
-     25.1,
-     9.0
+     -7.62,
+     21.65,
+     16.1
     ],
     "size_mm": [
-     5.1,
-     19.1,
-     8.77
+     15.5,
+     23.0,
+     25.4
     ],
-    "top": 17.77,
-    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
-    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
     "why": "",
-    "on": "F39-HOLDER",
-    "bytes": 1856
+    "on": "K2-SOCKET",
+    "bytes": 13488
    },
    {
-    "id": "F40-HOLDER",
+    "id": "K3-SOCKET",
     "ref": "boxes FRB",
-    "name": "F40's holder - Keystone 3557-2",
-    "glb": "boxes/parts/FRB-F40-HOLDER.glb",
+    "name": "K3's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K3-SOCKET.glb",
     "place": [
-     -79.0,
-     25.1,
+     9.88,
+     21.65,
      1.6
     ],
     "size_mm": [
-     6.8,
-     19.8,
-     7.4
+     15.71,
+     21.04,
+     14.5
     ],
-    "top": 9.0,
-    "what": "the fuse's PCB holder",
-    "source": "00-CAR SP-8323 to SP-8325",
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
     "why": "",
     "on": "plate",
-    "bytes": 1780
+    "bytes": 1760
    },
    {
-    "id": "F40",
+    "id": "K3",
     "ref": "boxes FRB",
-    "name": "F40 20 A - WIN-P",
-    "glb": "boxes/parts/FRB-F40.glb",
+    "name": "K3 - HATCH-REL (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K3.glb",
     "place": [
-     -79.0,
-     25.1,
-     9.0
+     9.88,
+     21.65,
+     16.1
     ],
     "size_mm": [
-     5.1,
-     19.1,
-     8.77
+     15.5,
+     23.0,
+     25.4
     ],
-    "top": 17.77,
-    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
-    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
     "why": "",
-    "on": "F40-HOLDER",
-    "bytes": 1856
+    "on": "K3-SOCKET",
+    "bytes": 18204
+   },
+   {
+    "id": "K4-SOCKET",
+    "ref": "boxes FRB",
+    "name": "K4's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K4-SOCKET.glb",
+    "place": [
+     27.38,
+     21.65,
+     1.6
+    ],
+    "size_mm": [
+     15.71,
+     21.04,
+     14.5
+    ],
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
+    "why": "",
+    "on": "plate",
+    "bytes": 1760
+   },
+   {
+    "id": "K4",
+    "ref": "boxes FRB",
+    "name": "K4 - FUEL-REL (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K4.glb",
+    "place": [
+     27.38,
+     21.65,
+     16.1
+    ],
+    "size_mm": [
+     15.5,
+     23.0,
+     25.4
+    ],
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
+    "why": "",
+    "on": "K4-SOCKET",
+    "bytes": 8168
+   },
+   {
+    "id": "K11-SOCKET",
+    "ref": "boxes FRB",
+    "name": "K11's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K11-SOCKET.glb",
+    "place": [
+     44.88,
+     21.65,
+     1.6
+    ],
+    "size_mm": [
+     15.71,
+     21.04,
+     14.5
+    ],
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
+    "why": "",
+    "on": "plate",
+    "bytes": 1764
+   },
+   {
+    "id": "K11",
+    "ref": "boxes FRB",
+    "name": "K11 - HEAD-UNIT (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K11.glb",
+    "place": [
+     44.88,
+     21.65,
+     16.1
+    ],
+    "size_mm": [
+     15.5,
+     23.0,
+     25.4
+    ],
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
+    "why": "",
+    "on": "K11-SOCKET",
+    "bytes": 9900
+   },
+   {
+    "id": "K12-SOCKET",
+    "ref": "boxes FRB",
+    "name": "K12's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K12-SOCKET.glb",
+    "place": [
+     62.38,
+     21.65,
+     1.6
+    ],
+    "size_mm": [
+     15.71,
+     21.04,
+     14.5
+    ],
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
+    "why": "",
+    "on": "plate",
+    "bytes": 1764
+   },
+   {
+    "id": "K12",
+    "ref": "boxes FRB",
+    "name": "K12 - WASHER (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K12.glb",
+    "place": [
+     62.38,
+     21.65,
+     16.1
+    ],
+    "size_mm": [
+     15.5,
+     23.0,
+     25.4
+    ],
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
+    "why": "",
+    "on": "K12-SOCKET",
+    "bytes": 15196
+   },
+   {
+    "id": "K17-SOCKET",
+    "ref": "boxes FRB",
+    "name": "K17's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K17-SOCKET.glb",
+    "place": [
+     79.88,
+     21.65,
+     1.6
+    ],
+    "size_mm": [
+     15.71,
+     21.04,
+     14.5
+    ],
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
+    "why": "",
+    "on": "plate",
+    "bytes": 1764
+   },
+   {
+    "id": "K17",
+    "ref": "boxes FRB",
+    "name": "K17 - HORN (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K17.glb",
+    "place": [
+     79.88,
+     21.65,
+     16.1
+    ],
+    "size_mm": [
+     15.5,
+     23.0,
+     25.4
+    ],
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
+    "why": "",
+    "on": "K17-SOCKET",
+    "bytes": 10416
+   },
+   {
+    "id": "K5-SOCKET",
+    "ref": "boxes FRB",
+    "name": "K5's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K5-SOCKET.glb",
+    "place": [
+     -25.12,
+     -6.95,
+     1.6
+    ],
+    "size_mm": [
+     15.71,
+     21.04,
+     14.5
+    ],
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
+    "why": "",
+    "on": "plate",
+    "bytes": 1760
+   },
+   {
+    "id": "K5",
+    "ref": "boxes FRB",
+    "name": "K5 - WIN-D-UP (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K5.glb",
+    "place": [
+     -25.12,
+     -6.95,
+     16.1
+    ],
+    "size_mm": [
+     15.5,
+     23.0,
+     25.4
+    ],
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
+    "why": "",
+    "on": "K5-SOCKET",
+    "bytes": 14372
+   },
+   {
+    "id": "K6-SOCKET",
+    "ref": "boxes FRB",
+    "name": "K6's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K6-SOCKET.glb",
+    "place": [
+     -7.62,
+     -6.95,
+     1.6
+    ],
+    "size_mm": [
+     15.71,
+     21.04,
+     14.5
+    ],
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
+    "why": "",
+    "on": "plate",
+    "bytes": 1760
+   },
+   {
+    "id": "K6",
+    "ref": "boxes FRB",
+    "name": "K6 - WIN-D-DN (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K6.glb",
+    "place": [
+     -7.62,
+     -6.95,
+     16.1
+    ],
+    "size_mm": [
+     15.5,
+     23.0,
+     25.4
+    ],
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
+    "why": "",
+    "on": "K6-SOCKET",
+    "bytes": 18240
+   },
+   {
+    "id": "K7-SOCKET",
+    "ref": "boxes FRB",
+    "name": "K7's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K7-SOCKET.glb",
+    "place": [
+     9.88,
+     -6.95,
+     1.6
+    ],
+    "size_mm": [
+     15.71,
+     21.04,
+     14.5
+    ],
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
+    "why": "",
+    "on": "plate",
+    "bytes": 1760
+   },
+   {
+    "id": "K7",
+    "ref": "boxes FRB",
+    "name": "K7 - WIN-P-UP (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K7.glb",
+    "place": [
+     9.88,
+     -6.95,
+     16.1
+    ],
+    "size_mm": [
+     15.5,
+     23.0,
+     25.4
+    ],
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
+    "why": "",
+    "on": "K7-SOCKET",
+    "bytes": 8708
+   },
+   {
+    "id": "K8-SOCKET",
+    "ref": "boxes FRB",
+    "name": "K8's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K8-SOCKET.glb",
+    "place": [
+     27.38,
+     -6.95,
+     1.6
+    ],
+    "size_mm": [
+     15.71,
+     21.04,
+     14.5
+    ],
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
+    "why": "",
+    "on": "plate",
+    "bytes": 1760
+   },
+   {
+    "id": "K8",
+    "ref": "boxes FRB",
+    "name": "K8 - WIN-P-DN (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K8.glb",
+    "place": [
+     27.38,
+     -6.95,
+     16.1
+    ],
+    "size_mm": [
+     15.5,
+     23.0,
+     25.4
+    ],
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
+    "why": "",
+    "on": "K8-SOCKET",
+    "bytes": 21304
+   },
+   {
+    "id": "K9-SOCKET",
+    "ref": "boxes FRB",
+    "name": "K9's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K9-SOCKET.glb",
+    "place": [
+     44.88,
+     -6.95,
+     1.6
+    ],
+    "size_mm": [
+     15.71,
+     21.04,
+     14.5
+    ],
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
+    "why": "",
+    "on": "plate",
+    "bytes": 1760
+   },
+   {
+    "id": "K9",
+    "ref": "boxes FRB",
+    "name": "K9 - START (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K9.glb",
+    "place": [
+     44.88,
+     -6.95,
+     16.1
+    ],
+    "size_mm": [
+     15.5,
+     23.0,
+     25.4
+    ],
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
+    "why": "",
+    "on": "K9-SOCKET",
+    "bytes": 18328
+   },
+   {
+    "id": "K13-SOCKET",
+    "ref": "boxes FRB",
+    "name": "K13's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K13-SOCKET.glb",
+    "place": [
+     62.38,
+     -6.95,
+     1.6
+    ],
+    "size_mm": [
+     15.71,
+     21.04,
+     14.5
+    ],
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
+    "why": "",
+    "on": "plate",
+    "bytes": 1764
+   },
+   {
+    "id": "K13",
+    "ref": "boxes FRB",
+    "name": "K13 - FUEL-PUMP (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K13.glb",
+    "place": [
+     62.38,
+     -6.95,
+     16.1
+    ],
+    "size_mm": [
+     15.5,
+     23.0,
+     25.4
+    ],
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
+    "why": "",
+    "on": "K13-SOCKET",
+    "bytes": 19916
+   },
+   {
+    "id": "K16-SOCKET",
+    "ref": "boxes FRB",
+    "name": "K16's socket - Durakool DZ82AB-5-PCB (P292)",
+    "glb": "boxes/parts/FRB-K16-SOCKET.glb",
+    "place": [
+     79.88,
+     -6.95,
+     1.6
+    ],
+    "size_mm": [
+     15.71,
+     21.04,
+     14.5
+    ],
+    "top": 16.1,
+    "what": "the relay's PCB socket",
+    "source": "00-CAR SP-8318, SP-8319",
+    "why": "",
+    "on": "plate",
+    "bytes": 1764
+   },
+   {
+    "id": "K16",
+    "ref": "boxes FRB",
+    "name": "K16 - COMFORT (Song Chuan 871-1C-C-D1, P003)",
+    "glb": "boxes/parts/FRB-K16.glb",
+    "place": [
+     79.88,
+     -6.95,
+     16.1
+    ],
+    "size_mm": [
+     15.5,
+     23.0,
+     25.4
+    ],
+    "top": 41.5,
+    "what": "the relay, plugged in from above",
+    "source": "00-CAR S-499 (23 x 15.5 x 25.4)",
+    "why": "",
+    "on": "K16-SOCKET",
+    "bytes": 19952
    },
    {
     "id": "F41-HOLDER",
@@ -1715,13 +1649,13 @@
     "name": "F41's holder - Keystone 3557-2",
     "glb": "boxes/parts/FRB-F41-HOLDER.glb",
     "place": [
-     -70.5,
-     25.1,
+     77.88,
+     -26.8,
      1.6
     ],
     "size_mm": [
-     6.8,
      19.8,
+     6.8,
      7.4
     ],
     "top": 9.0,
@@ -1737,13 +1671,13 @@
     "name": "F41 25 A - COMFORT",
     "glb": "boxes/parts/FRB-F41.glb",
     "place": [
-     -70.5,
-     25.1,
+     77.88,
+     -26.8,
      9.0
     ],
     "size_mm": [
-     5.1,
      19.1,
+     5.1,
      8.77
     ],
     "top": 17.77,
@@ -1754,70 +1688,136 @@
     "bytes": 1856
    },
    {
-    "id": "F30-HOLDER",
+    "id": "F40-HOLDER",
     "ref": "boxes FRB",
-    "name": "F30's holder - Keystone 3555-2",
-    "glb": "boxes/parts/FRB-F30-HOLDER.glb",
+    "name": "F40's holder - Keystone 3557-2",
+    "glb": "boxes/parts/FRB-F40-HOLDER.glb",
     "place": [
-     -75.9,
-     -9.0,
+     56.38,
+     -26.8,
      1.6
     ],
     "size_mm": [
-     11.0,
-     35.8,
-     11.3
+     19.8,
+     6.8,
+     7.4
     ],
-    "top": 12.9,
+    "top": 9.0,
     "what": "the fuse's PCB holder",
     "source": "00-CAR SP-8323 to SP-8325",
     "why": "",
     "on": "plate",
-    "bytes": 1752
+    "bytes": 1780
    },
    {
-    "id": "F30",
+    "id": "F40",
     "ref": "boxes FRB",
-    "name": "F30 40 A - BLOCK-A-FEED",
-    "glb": "boxes/parts/FRB-F30.glb",
+    "name": "F40 20 A - WIN-P",
+    "glb": "boxes/parts/FRB-F40.glb",
     "place": [
-     -75.9,
-     -9.0,
-     12.9
+     56.38,
+     -26.8,
+     9.0
     ],
     "size_mm": [
-     8.5,
-     29.2,
-     26.0
+     19.1,
+     5.1,
+     8.77
     ],
-    "top": 38.9,
-    "what": "the fuse, its top standing up out of it",
+    "top": 17.77,
+    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
     "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
     "why": "",
-    "on": "F30-HOLDER",
-    "bytes": 1776
+    "on": "F40-HOLDER",
+    "bytes": 1856
    },
    {
-    "id": "J7",
+    "id": "F39-HOLDER",
     "ref": "boxes FRB",
-    "name": "J7 - the laptop's USB-C, GCT USB4115-03-C on the board (D-777)",
-    "glb": "boxes/parts/FRB-J7.glb",
+    "name": "F39's holder - Keystone 3557-2",
+    "glb": "boxes/parts/FRB-F39-HOLDER.glb",
     "place": [
-     -94.0,
-     -0.4,
+     34.88,
+     -26.8,
      1.6
     ],
     "size_mm": [
-     3.16,
-     8.94,
-     9.3
+     19.8,
+     6.8,
+     7.4
     ],
-    "top": 10.9,
-    "what": "the service socket, its mouth up under the face's circle",
-    "source": "00-CAR SP-8345 (8.94 x 3.16, 9.30 tall)",
+    "top": 9.0,
+    "what": "the fuse's PCB holder",
+    "source": "00-CAR SP-8323 to SP-8325",
     "why": "",
     "on": "plate",
-    "bytes": 8724
+    "bytes": 1780
+   },
+   {
+    "id": "F39",
+    "ref": "boxes FRB",
+    "name": "F39 20 A - WIN-D",
+    "glb": "boxes/parts/FRB-F39.glb",
+    "place": [
+     34.88,
+     -26.8,
+     9.0
+    ],
+    "size_mm": [
+     19.1,
+     5.1,
+     8.77
+    ],
+    "top": 17.77,
+    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
+    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+    "why": "",
+    "on": "F39-HOLDER",
+    "bytes": 1856
+   },
+   {
+    "id": "F17-HOLDER",
+    "ref": "boxes FRB",
+    "name": "F17's holder - Keystone 3557-2",
+    "glb": "boxes/parts/FRB-F17-HOLDER.glb",
+    "place": [
+     13.38,
+     -26.8,
+     1.6
+    ],
+    "size_mm": [
+     19.8,
+     6.8,
+     7.4
+    ],
+    "top": 9.0,
+    "what": "the fuse's PCB holder",
+    "source": "00-CAR SP-8323 to SP-8325",
+    "why": "",
+    "on": "plate",
+    "bytes": 1780
+   },
+   {
+    "id": "F17",
+    "ref": "boxes FRB",
+    "name": "F17 30 A - START-RLY",
+    "glb": "boxes/parts/FRB-F17.glb",
+    "place": [
+     13.38,
+     -26.8,
+     9.0
+    ],
+    "size_mm": [
+     19.1,
+     5.1,
+     8.77
+    ],
+    "top": 17.77,
+    "what": "the fuse, its top 5 mm proud of the face, for the fingers",
+    "source": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+    "why": "",
+    "on": "F17-HOLDER",
+    "bytes": 1832
    },
    {
     "id": "J4-REDCUBE",
@@ -1825,8 +1825,8 @@
     "name": "J4 - Würth 7461097 REDCUBE M6 press-fit terminal (P303)",
     "glb": "boxes/parts/FRB-J4-REDCUBE.glb",
     "place": [
-     -95.89,
-     -16.51,
+     -25.99,
+     -27.48,
      -10.5
     ],
     "size_mm": [
@@ -1839,7 +1839,7 @@
     "source": "00-CAR SP-8344 (10 x 10, 10.5 tall)",
     "why": "",
     "on": "plate",
-    "bytes": 4940
+    "bytes": 4968
    },
    {
     "id": "J4-LUG",
@@ -1847,8 +1847,8 @@
     "name": "J4 - the pigtail's 2 AWG feed, its M6 lug and bolt (P304)",
     "glb": "boxes/parts/FRB-J4-LUG.glb",
     "place": [
-     -95.89,
-     -4.76,
+     -25.99,
+     -15.73,
      -22.0
     ],
     "size_mm": [
@@ -1861,7 +1861,7 @@
     "source": "P304 - the lug a class figure",
     "why": "",
     "on": "J4-REDCUBE",
-    "bytes": 17640
+    "bytes": 17652
    },
    {
     "id": "J5-REDCUBE",
@@ -1869,8 +1869,8 @@
     "name": "J5 - Würth 7461097 REDCUBE M6 press-fit terminal (P303)",
     "glb": "boxes/parts/FRB-J5-REDCUBE.glb",
     "place": [
-     -86.09,
-     -28.31,
+     -12.69,
+     -27.48,
      -10.5
     ],
     "size_mm": [
@@ -1883,7 +1883,7 @@
     "source": "00-CAR SP-8344 (10 x 10, 10.5 tall)",
     "why": "",
     "on": "plate",
-    "bytes": 4940
+    "bytes": 4968
    },
    {
     "id": "J5-LUG",
@@ -1891,8 +1891,8 @@
     "name": "J5 - the pigtail's 4 AWG ground, its M6 lug and bolt (P304)",
     "glb": "boxes/parts/FRB-J5-LUG.glb",
     "place": [
-     -86.09,
-     -16.56,
+     -12.69,
+     -15.73,
      -20.0
     ],
     "size_mm": [
@@ -1905,7 +1905,7 @@
     "source": "P304 - the lug a class figure",
     "why": "",
     "on": "J5-REDCUBE",
-    "bytes": 17552
+    "bytes": 17564
    },
    {
     "id": "PIGTAIL-GROMMET",
@@ -1913,7 +1913,7 @@
     "name": "the pigtail's flat sealed grommet in the forward wall (D-768, D-776)",
     "glb": "boxes/parts/FRB-PIGTAIL-GROMMET.glb",
     "place": [
-     -82.0,
+     -19.34,
      39.25,
      -23.0
     ],
@@ -1927,7 +1927,7 @@
     "source": "a choice - frb_box_params.py SLOT_W x SLOT_H",
     "why": "",
     "on": "beside",
-    "bytes": 2252
+    "bytes": 2280
    },
    {
     "id": "DRBM-3A",
@@ -1935,7 +1935,7 @@
     "name": "the DRBM-3A interface flange with its two 125 A studs, on the bracket (D-765, D-768)",
     "glb": "boxes/parts/FRB-DRBM-3A.glb",
     "place": [
-     -303.5,
+     -288.83,
      0.0,
      -87.78
     ],
@@ -1949,7 +1949,7 @@
     "source": "00-CAR SP-8327 to SP-8330 (TE DRBM-3X)",
     "why": "",
     "on": "beside",
-    "bytes": 1752
+    "bytes": 1780
    },
    {
     "id": "DRB-BRACKET",
@@ -1957,7 +1957,7 @@
     "name": "the plug's bracket, fixed to the dash frame inboard of the box (D-768)",
     "glb": "boxes/parts/FRB-DRB-BRACKET.glb",
     "place": [
-     -280.5,
+     -265.83,
      0.0,
      -92.78
     ],
@@ -1971,7 +1971,7 @@
     "source": "a choice - its place confirm with the dash (R11)",
     "why": "",
     "on": "beside",
-    "bytes": 9608
+    "bytes": 9636
    },
    {
     "id": "DRB-RECEPTACLE",
@@ -1979,7 +1979,7 @@
     "name": "DP-FRB - the DRB12-102PAE-L018 receptacle, on the pigtail's end (P286)",
     "glb": "boxes/parts/FRB-DRB-RECEPTACLE.glb",
     "place": [
-     -266.07,
+     -251.41,
      16.0,
      -77.43
     ],
@@ -2001,7 +2001,7 @@
     "name": "DP-FRB - the DRB16-102SAE-L018 plug on the harness (P286)",
     "glb": "boxes/parts/FRB-DRB-PLUG.glb",
     "place": [
-     -332.52,
+     -317.85,
      16.0,
      -77.43
     ],
@@ -2023,7 +2023,7 @@
     "name": "the M8 feed stud - C03's 2 AWG, C10 on to the PMU-24 (D-765)",
     "glb": "boxes/parts/FRB-FEED-STUD.glb",
     "place": [
-     -295.19,
+     -280.52,
      -68.0,
      -26.5
     ],
@@ -2037,7 +2037,7 @@
     "source": "00-CAR SP-8328",
     "why": "",
     "on": "beside",
-    "bytes": 10764
+    "bytes": 10792
    },
    {
     "id": "GND-BAR",
@@ -2045,7 +2045,7 @@
     "name": "the M10 ground stud - C16 to the chassis (D-765)",
     "glb": "boxes/parts/FRB-GND-BAR.glb",
     "place": [
-     -295.19,
+     -280.52,
      -68.0,
      -66.5
     ],
@@ -2059,7 +2059,7 @@
     "source": "00-CAR SP-8328",
     "why": "",
     "on": "beside",
-    "bytes": 10736
+    "bytes": 10764
    },
    {
     "id": "FRB-PIGTAIL",
@@ -2067,12 +2067,12 @@
     "name": "the FRB's pigtail - about 100 conductors in its sleeve (D-768, D-776)",
     "glb": "boxes/parts/FRB-FRB-PIGTAIL.glb",
     "place": [
-     -155.29,
+     -116.63,
      43.69,
      -52.0
     ],
     "size_mm": [
-     174.58,
+     222.57,
      79.62,
      56.0
     ],
@@ -2081,7 +2081,7 @@
     "source": "a choice - its length confirm (R11)",
     "why": "",
     "on": "PIGTAIL-GROMMET",
-    "bytes": 12680
+    "bytes": 12684
    },
    {
     "id": "J4-CABLE",
@@ -2089,12 +2089,12 @@
     "name": "the pigtail's 2 AWG feed, J4's lug to the feed stud (D-775, D-776)",
     "glb": "boxes/parts/FRB-J4-CABLE.glb",
     "place": [
-     -179.9,
+     -137.62,
      1.66,
      -24.25
     ],
     "size_mm": [
-     178.52,
+     233.75,
      146.18,
      12.75
     ],
@@ -2103,7 +2103,7 @@
     "source": "a choice - its route confirm (R11)",
     "why": "",
     "on": "beside",
-    "bytes": 14776
+    "bytes": 14780
    },
    {
     "id": "J5-CABLE",
@@ -2111,12 +2111,12 @@
     "name": "the pigtail's 4 AWG ground, J5's lug to the gnd stud (D-775, D-776)",
     "glb": "boxes/parts/FRB-J5-CABLE.glb",
     "place": [
-     -175.15,
+     -131.12,
      1.44,
      -62.14
     ],
     "size_mm": [
-     186.63,
+     245.36,
      144.62,
      50.64
     ],
@@ -2135,10 +2135,10 @@
   "drawn": {
    "script": "frb_box",
    "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.step",
-   "built": "2026-10-20T20:27:30-06:00"
+   "built": "2026-10-20T21:08:27-06:00"
   },
   "notes": [
-   "the box 213 x 79 x 35 mm, the relays 28.7 mm proud of the face; the plug's bracket 200 mm inboard (Y129, D-768)"
+   "the box 184 x 79 x 35 mm, the relays 28.7 mm proud of the face; the plug's bracket 200 mm inboard (Y129, D-768)"
   ],
   "source": "frb_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
  },
@@ -2894,7 +2894,7 @@
   "source": "harness_boxes.py: a mock-up from 02-electrical boxes, fuses, relays and housings - the layout a judgement, every size an estimate or a vendor's (confirm until the box's CAD pass)"
  },
  "_meta": {
-  "built": "2026-10-20T20:32:57-06:00",
+  "built": "2026-10-20T21:14:05-06:00",
   "work": "Y69 Y73 Y74 Y75 - drawn boxes from their CAD pass (box_cad.py), the rest at mock-up level (D-672)",
   "drawn": [
    "FRB",

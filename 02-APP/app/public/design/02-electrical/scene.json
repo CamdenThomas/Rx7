@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-20T20:32:58-06:00",
+ "built": "2026-10-20T21:14:06-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -1225,7 +1225,7 @@
    "kind": "unit",
    "box": "FRB",
    "glb": "boxes/FRB.glb",
-   "bytes": 945088,
+   "bytes": 940820,
    "parent": null,
    "place": {
     "x": 420.0,
@@ -1239,7 +1239,7 @@
    "confirm": true,
    "place_note": "a judgement: the top of the passenger dash, mounted first with the dash over it, its face up, its long side across the car and its plug on a pigtail inboard (boxes FRB where, D-767, D-768 - nothing measured)",
    "size_mm": {
-    "x": 465.0,
+    "x": 435.7,
     "y": 191.1,
     "z": 134.3
    },
@@ -1247,36 +1247,11 @@
    "connectors": [],
    "children": [
     "frb-face-labels",
-    "frb-k1-socket",
-    "frb-k1",
-    "frb-k2-socket",
-    "frb-k2",
-    "frb-k3-socket",
-    "frb-k3",
-    "frb-k4-socket",
-    "frb-k4",
-    "frb-k11-socket",
-    "frb-k11",
-    "frb-k12-socket",
-    "frb-k12",
-    "frb-k17-socket",
-    "frb-k17",
-    "frb-k5-socket",
-    "frb-k5",
-    "frb-k6-socket",
-    "frb-k6",
-    "frb-k7-socket",
-    "frb-k7",
-    "frb-k8-socket",
-    "frb-k8",
-    "frb-k9-socket",
-    "frb-k9",
-    "frb-k13-socket",
-    "frb-k13",
-    "frb-k16-socket",
-    "frb-k16",
+    "frb-j7",
     "frb-f1-holder",
     "frb-f1",
+    "frb-f30-holder",
+    "frb-f30",
     "frb-f2-holder",
     "frb-f2",
     "frb-f3-holder",
@@ -1316,17 +1291,42 @@
     "frb-f48",
     "frb-f49-holder",
     "frb-f49",
-    "frb-f17-holder",
-    "frb-f17",
-    "frb-f39-holder",
-    "frb-f39",
-    "frb-f40-holder",
-    "frb-f40",
+    "frb-k1-socket",
+    "frb-k1",
+    "frb-k2-socket",
+    "frb-k2",
+    "frb-k3-socket",
+    "frb-k3",
+    "frb-k4-socket",
+    "frb-k4",
+    "frb-k11-socket",
+    "frb-k11",
+    "frb-k12-socket",
+    "frb-k12",
+    "frb-k17-socket",
+    "frb-k17",
+    "frb-k5-socket",
+    "frb-k5",
+    "frb-k6-socket",
+    "frb-k6",
+    "frb-k7-socket",
+    "frb-k7",
+    "frb-k8-socket",
+    "frb-k8",
+    "frb-k9-socket",
+    "frb-k9",
+    "frb-k13-socket",
+    "frb-k13",
+    "frb-k16-socket",
+    "frb-k16",
     "frb-f41-holder",
     "frb-f41",
-    "frb-f30-holder",
-    "frb-f30",
-    "frb-j7",
+    "frb-f40-holder",
+    "frb-f40",
+    "frb-f39-holder",
+    "frb-f39",
+    "frb-f17-holder",
+    "frb-f17",
     "frb-j4-redcube",
     "frb-j4-lug",
     "frb-j5-redcube",
@@ -1351,7 +1351,7 @@
     ],
     "inside": []
    },
-   "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face in three rows along the box - the 21 minis, then two rows of 7 relays - with the service block beside them at the inboard end (D-768, D-769): F17 and F39 to F41 in a row running on from the minis, F30's MAXI below them against the relays, and to its left DP-DIAG for the USB-to-CAN adapter (P138) and the laptop's USB-C socket with the FE1.1 hub behind it (D-725, D-766). Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776)",
+   "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, two rows of seven; at the inboard end a minis' block of 7 x 4 - the 21 minis, the laptop's USB-C (D-777) and F30's MAXI lying across five slots; under the relays the four blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776)",
    "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair in a DRBM-3A flange whose M8 and M10 studs take the 2 AWG feed and the ground (D-765), on a bracket inboard of the box at the end of a short sealed pigtail from the box's inboard end (D-768). The FRB comes out by unplugging that one plug and undoing the studs' two cable nuts. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)"
   },
   {
@@ -1360,11 +1360,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-FACE-LABELS.glb",
-   "bytes": 906804,
+   "bytes": 906888,
    "parent": "frb",
    "place": {
-    "x": 0.98,
-    "y": -8.0,
+    "x": -1.4,
+    "y": -6.66,
     "z": 12.38,
     "rx": 0.0,
     "ry": 0.0,
@@ -1374,8 +1374,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 198.16,
-    "y": 53.12,
+    "x": 174.28,
+    "y": 56.41,
     "z": 0.4
    },
    "origin": "fuses, relays (box FRB)",
@@ -1385,16 +1385,16 @@
    "box_item": "FACE-LABELS"
   },
   {
-   "id": "frb-k1-socket",
-   "name": "K1's socket - Durakool DZ82AB-5-PCB (P292)",
+   "id": "frb-j7",
+   "name": "J7 - the laptop's USB-C, GCT USB4115-03-C on the board (D-777)",
    "kind": "module",
    "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K1-SOCKET.glb",
-   "bytes": 1760,
+   "glb": "boxes/parts/FRB-J7.glb",
+   "bytes": 8724,
    "parent": "frb",
    "place": {
-    "x": -54.0,
-    "y": 3.25,
+    "x": -84.97,
+    "y": 27.5,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -1404,825 +1404,15 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 21.04,
-    "y": 15.71,
-    "z": 14.5
+    "x": 3.16,
+    "y": 8.94,
+    "z": 9.3
    },
-   "origin": "00-CAR SP-8318, SP-8319",
+   "origin": "00-CAR SP-8345 (8.94 x 3.16, 9.30 tall)",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "K1-SOCKET"
-  },
-  {
-   "id": "frb-k1",
-   "name": "K1 - POPUP-L (Song Chuan 871-1C-C-D1, P003)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K1.glb",
-   "bytes": 8164,
-   "parent": "frb",
-   "place": {
-    "x": -54.0,
-    "y": 3.25,
-    "z": 16.1,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 23.0,
-    "y": 15.5,
-    "z": 25.4
-   },
-   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K1"
-  },
-  {
-   "id": "frb-k2-socket",
-   "name": "K2's socket - Durakool DZ82AB-5-PCB (P292)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K2-SOCKET.glb",
-   "bytes": 1760,
-   "parent": "frb",
-   "place": {
-    "x": -30.0,
-    "y": 3.25,
-    "z": 1.6,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 21.04,
-    "y": 15.71,
-    "z": 14.5
-   },
-   "origin": "00-CAR SP-8318, SP-8319",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K2-SOCKET"
-  },
-  {
-   "id": "frb-k2",
-   "name": "K2 - POPUP-R (Song Chuan 871-1C-C-D1, P003)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K2.glb",
-   "bytes": 13464,
-   "parent": "frb",
-   "place": {
-    "x": -30.0,
-    "y": 3.25,
-    "z": 16.1,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 23.0,
-    "y": 15.5,
-    "z": 25.4
-   },
-   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K2"
-  },
-  {
-   "id": "frb-k3-socket",
-   "name": "K3's socket - Durakool DZ82AB-5-PCB (P292)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K3-SOCKET.glb",
-   "bytes": 1760,
-   "parent": "frb",
-   "place": {
-    "x": -6.0,
-    "y": 3.25,
-    "z": 1.6,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 21.04,
-    "y": 15.71,
-    "z": 14.5
-   },
-   "origin": "00-CAR SP-8318, SP-8319",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K3-SOCKET"
-  },
-  {
-   "id": "frb-k3",
-   "name": "K3 - HATCH-REL (Song Chuan 871-1C-C-D1, P003)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K3.glb",
-   "bytes": 18180,
-   "parent": "frb",
-   "place": {
-    "x": -6.0,
-    "y": 3.25,
-    "z": 16.1,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 23.0,
-    "y": 15.5,
-    "z": 25.4
-   },
-   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K3"
-  },
-  {
-   "id": "frb-k4-socket",
-   "name": "K4's socket - Durakool DZ82AB-5-PCB (P292)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K4-SOCKET.glb",
-   "bytes": 1760,
-   "parent": "frb",
-   "place": {
-    "x": 18.0,
-    "y": 3.25,
-    "z": 1.6,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 21.04,
-    "y": 15.71,
-    "z": 14.5
-   },
-   "origin": "00-CAR SP-8318, SP-8319",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K4-SOCKET"
-  },
-  {
-   "id": "frb-k4",
-   "name": "K4 - FUEL-REL (Song Chuan 871-1C-C-D1, P003)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K4.glb",
-   "bytes": 8140,
-   "parent": "frb",
-   "place": {
-    "x": 18.0,
-    "y": 3.25,
-    "z": 16.1,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 23.0,
-    "y": 15.5,
-    "z": 25.4
-   },
-   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K4"
-  },
-  {
-   "id": "frb-k11-socket",
-   "name": "K11's socket - Durakool DZ82AB-5-PCB (P292)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K11-SOCKET.glb",
-   "bytes": 1764,
-   "parent": "frb",
-   "place": {
-    "x": 42.0,
-    "y": 3.25,
-    "z": 1.6,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 21.04,
-    "y": 15.71,
-    "z": 14.5
-   },
-   "origin": "00-CAR SP-8318, SP-8319",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K11-SOCKET"
-  },
-  {
-   "id": "frb-k11",
-   "name": "K11 - HEAD-UNIT (Song Chuan 871-1C-C-D1, P003)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K11.glb",
-   "bytes": 9872,
-   "parent": "frb",
-   "place": {
-    "x": 42.0,
-    "y": 3.25,
-    "z": 16.1,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 23.0,
-    "y": 15.5,
-    "z": 25.4
-   },
-   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K11"
-  },
-  {
-   "id": "frb-k12-socket",
-   "name": "K12's socket - Durakool DZ82AB-5-PCB (P292)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K12-SOCKET.glb",
-   "bytes": 1764,
-   "parent": "frb",
-   "place": {
-    "x": 66.0,
-    "y": 3.25,
-    "z": 1.6,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 21.04,
-    "y": 15.71,
-    "z": 14.5
-   },
-   "origin": "00-CAR SP-8318, SP-8319",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K12-SOCKET"
-  },
-  {
-   "id": "frb-k12",
-   "name": "K12 - WASHER (Song Chuan 871-1C-C-D1, P003)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K12.glb",
-   "bytes": 15172,
-   "parent": "frb",
-   "place": {
-    "x": 66.0,
-    "y": 3.25,
-    "z": 16.1,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 23.0,
-    "y": 15.5,
-    "z": 25.4
-   },
-   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K12"
-  },
-  {
-   "id": "frb-k17-socket",
-   "name": "K17's socket - Durakool DZ82AB-5-PCB (P292)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K17-SOCKET.glb",
-   "bytes": 1764,
-   "parent": "frb",
-   "place": {
-    "x": 90.0,
-    "y": 3.25,
-    "z": 1.6,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 21.04,
-    "y": 15.71,
-    "z": 14.5
-   },
-   "origin": "00-CAR SP-8318, SP-8319",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K17-SOCKET"
-  },
-  {
-   "id": "frb-k17",
-   "name": "K17 - HORN (Song Chuan 871-1C-C-D1, P003)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K17.glb",
-   "bytes": 10388,
-   "parent": "frb",
-   "place": {
-    "x": 90.0,
-    "y": 3.25,
-    "z": 16.1,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 23.0,
-    "y": 15.5,
-    "z": 25.4
-   },
-   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K17"
-  },
-  {
-   "id": "frb-k5-socket",
-   "name": "K5's socket - Durakool DZ82AB-5-PCB (P292)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K5-SOCKET.glb",
-   "bytes": 1760,
-   "parent": "frb",
-   "place": {
-    "x": -54.0,
-    "y": -21.25,
-    "z": 1.6,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 21.04,
-    "y": 15.71,
-    "z": 14.5
-   },
-   "origin": "00-CAR SP-8318, SP-8319",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K5-SOCKET"
-  },
-  {
-   "id": "frb-k5",
-   "name": "K5 - WIN-D-UP (Song Chuan 871-1C-C-D1, P003)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K5.glb",
-   "bytes": 14348,
-   "parent": "frb",
-   "place": {
-    "x": -54.0,
-    "y": -21.25,
-    "z": 16.1,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 23.0,
-    "y": 15.5,
-    "z": 25.4
-   },
-   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K5"
-  },
-  {
-   "id": "frb-k6-socket",
-   "name": "K6's socket - Durakool DZ82AB-5-PCB (P292)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K6-SOCKET.glb",
-   "bytes": 1760,
-   "parent": "frb",
-   "place": {
-    "x": -30.0,
-    "y": -21.25,
-    "z": 1.6,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 21.04,
-    "y": 15.71,
-    "z": 14.5
-   },
-   "origin": "00-CAR SP-8318, SP-8319",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K6-SOCKET"
-  },
-  {
-   "id": "frb-k6",
-   "name": "K6 - WIN-D-DN (Song Chuan 871-1C-C-D1, P003)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K6.glb",
-   "bytes": 18216,
-   "parent": "frb",
-   "place": {
-    "x": -30.0,
-    "y": -21.25,
-    "z": 16.1,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 23.0,
-    "y": 15.5,
-    "z": 25.4
-   },
-   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K6"
-  },
-  {
-   "id": "frb-k7-socket",
-   "name": "K7's socket - Durakool DZ82AB-5-PCB (P292)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K7-SOCKET.glb",
-   "bytes": 1760,
-   "parent": "frb",
-   "place": {
-    "x": -6.0,
-    "y": -21.25,
-    "z": 1.6,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 21.04,
-    "y": 15.71,
-    "z": 14.5
-   },
-   "origin": "00-CAR SP-8318, SP-8319",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K7-SOCKET"
-  },
-  {
-   "id": "frb-k7",
-   "name": "K7 - WIN-P-UP (Song Chuan 871-1C-C-D1, P003)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K7.glb",
-   "bytes": 8680,
-   "parent": "frb",
-   "place": {
-    "x": -6.0,
-    "y": -21.25,
-    "z": 16.1,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 23.0,
-    "y": 15.5,
-    "z": 25.4
-   },
-   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K7"
-  },
-  {
-   "id": "frb-k8-socket",
-   "name": "K8's socket - Durakool DZ82AB-5-PCB (P292)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K8-SOCKET.glb",
-   "bytes": 1760,
-   "parent": "frb",
-   "place": {
-    "x": 18.0,
-    "y": -21.25,
-    "z": 1.6,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 21.04,
-    "y": 15.71,
-    "z": 14.5
-   },
-   "origin": "00-CAR SP-8318, SP-8319",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K8-SOCKET"
-  },
-  {
-   "id": "frb-k8",
-   "name": "K8 - WIN-P-DN (Song Chuan 871-1C-C-D1, P003)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K8.glb",
-   "bytes": 21276,
-   "parent": "frb",
-   "place": {
-    "x": 18.0,
-    "y": -21.25,
-    "z": 16.1,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 23.0,
-    "y": 15.5,
-    "z": 25.4
-   },
-   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K8"
-  },
-  {
-   "id": "frb-k9-socket",
-   "name": "K9's socket - Durakool DZ82AB-5-PCB (P292)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K9-SOCKET.glb",
-   "bytes": 1760,
-   "parent": "frb",
-   "place": {
-    "x": 42.0,
-    "y": -21.25,
-    "z": 1.6,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 21.04,
-    "y": 15.71,
-    "z": 14.5
-   },
-   "origin": "00-CAR SP-8318, SP-8319",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K9-SOCKET"
-  },
-  {
-   "id": "frb-k9",
-   "name": "K9 - START (Song Chuan 871-1C-C-D1, P003)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K9.glb",
-   "bytes": 18304,
-   "parent": "frb",
-   "place": {
-    "x": 42.0,
-    "y": -21.25,
-    "z": 16.1,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 23.0,
-    "y": 15.5,
-    "z": 25.4
-   },
-   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K9"
-  },
-  {
-   "id": "frb-k13-socket",
-   "name": "K13's socket - Durakool DZ82AB-5-PCB (P292)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K13-SOCKET.glb",
-   "bytes": 1764,
-   "parent": "frb",
-   "place": {
-    "x": 66.0,
-    "y": -21.25,
-    "z": 1.6,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 21.04,
-    "y": 15.71,
-    "z": 14.5
-   },
-   "origin": "00-CAR SP-8318, SP-8319",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K13-SOCKET"
-  },
-  {
-   "id": "frb-k13",
-   "name": "K13 - FUEL-PUMP (Song Chuan 871-1C-C-D1, P003)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K13.glb",
-   "bytes": 19888,
-   "parent": "frb",
-   "place": {
-    "x": 66.0,
-    "y": -21.25,
-    "z": 16.1,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 23.0,
-    "y": 15.5,
-    "z": 25.4
-   },
-   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K13"
-  },
-  {
-   "id": "frb-k16-socket",
-   "name": "K16's socket - Durakool DZ82AB-5-PCB (P292)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K16-SOCKET.glb",
-   "bytes": 1764,
-   "parent": "frb",
-   "place": {
-    "x": 90.0,
-    "y": -21.25,
-    "z": 1.6,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 21.04,
-    "y": 15.71,
-    "z": 14.5
-   },
-   "origin": "00-CAR SP-8318, SP-8319",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K16-SOCKET"
-  },
-  {
-   "id": "frb-k16",
-   "name": "K16 - COMFORT (Song Chuan 871-1C-C-D1, P003)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-K16.glb",
-   "bytes": 19924,
-   "parent": "frb",
-   "place": {
-    "x": 90.0,
-    "y": -21.25,
-    "z": 16.1,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 23.0,
-    "y": 15.5,
-    "z": 25.4
-   },
-   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "K16"
+   "box_item": "J7"
   },
   {
    "id": "frb-f1-holder",
@@ -2233,8 +1423,8 @@
    "bytes": 45336,
    "parent": "frb",
    "place": {
-    "x": -62.0,
-    "y": 27.0,
+    "x": -36.97,
+    "y": 27.5,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -2263,8 +1453,8 @@
    "bytes": 1828,
    "parent": "frb",
    "place": {
-    "x": -62.0,
-    "y": 27.0,
+    "x": -36.97,
+    "y": 27.5,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -2285,16 +1475,76 @@
    "box_item": "F1"
   },
   {
+   "id": "frb-f30-holder",
+   "name": "F30's holder - Keystone 3555-2",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-F30-HOLDER.glb",
+   "bytes": 1752,
+   "parent": "frb",
+   "place": {
+    "x": -60.97,
+    "y": 27.5,
+    "z": 1.6,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 35.8,
+    "y": 11.0,
+    "z": 11.3
+   },
+   "origin": "00-CAR SP-8323 to SP-8325",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "F30-HOLDER"
+  },
+  {
+   "id": "frb-f30",
+   "name": "F30 40 A - BLOCK-A-FEED",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-F30.glb",
+   "bytes": 1776,
+   "parent": "frb",
+   "place": {
+    "x": -60.97,
+    "y": 27.5,
+    "z": 12.9,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 29.2,
+    "y": 8.5,
+    "z": 26.0
+   },
+   "origin": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "F30"
+  },
+  {
    "id": "frb-f2-holder",
    "name": "F2's holder - Keystone 3568",
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F2-HOLDER.glb",
-   "bytes": 45336,
+   "bytes": 45308,
    "parent": "frb",
    "place": {
-    "x": -54.0,
-    "y": 27.0,
+    "x": -84.97,
+    "y": 9.9,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -2320,11 +1570,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F2.glb",
-   "bytes": 1828,
+   "bytes": 1832,
    "parent": "frb",
    "place": {
-    "x": -54.0,
-    "y": 27.0,
+    "x": -84.97,
+    "y": 9.9,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -2350,11 +1600,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F3-HOLDER.glb",
-   "bytes": 45336,
+   "bytes": 45308,
    "parent": "frb",
    "place": {
-    "x": -46.0,
-    "y": 27.0,
+    "x": -76.97,
+    "y": 9.9,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -2380,11 +1630,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F3.glb",
-   "bytes": 1824,
+   "bytes": 1828,
    "parent": "frb",
    "place": {
-    "x": -46.0,
-    "y": 27.0,
+    "x": -76.97,
+    "y": 9.9,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -2410,11 +1660,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F12-HOLDER.glb",
-   "bytes": 45340,
+   "bytes": 45312,
    "parent": "frb",
    "place": {
-    "x": -38.0,
-    "y": 27.0,
+    "x": -68.97,
+    "y": 9.9,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -2440,11 +1690,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F12.glb",
-   "bytes": 1828,
+   "bytes": 1832,
    "parent": "frb",
    "place": {
-    "x": -38.0,
-    "y": 27.0,
+    "x": -68.97,
+    "y": 9.9,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -2470,11 +1720,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F13-HOLDER.glb",
-   "bytes": 45340,
+   "bytes": 45312,
    "parent": "frb",
    "place": {
-    "x": -30.0,
-    "y": 27.0,
+    "x": -60.97,
+    "y": 9.9,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -2500,11 +1750,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F19-HOLDER.glb",
-   "bytes": 45340,
+   "bytes": 45312,
    "parent": "frb",
    "place": {
-    "x": -22.0,
-    "y": 27.0,
+    "x": -52.97,
+    "y": 9.9,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -2530,11 +1780,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F19.glb",
-   "bytes": 1832,
+   "bytes": 1836,
    "parent": "frb",
    "place": {
-    "x": -22.0,
-    "y": 27.0,
+    "x": -52.97,
+    "y": 9.9,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -2560,11 +1810,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F22-HOLDER.glb",
-   "bytes": 45340,
+   "bytes": 45312,
    "parent": "frb",
    "place": {
-    "x": -14.0,
-    "y": 27.0,
+    "x": -44.97,
+    "y": 9.9,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -2590,11 +1840,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F22.glb",
-   "bytes": 1832,
+   "bytes": 1836,
    "parent": "frb",
    "place": {
-    "x": -14.0,
-    "y": 27.0,
+    "x": -44.97,
+    "y": 9.9,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -2620,11 +1870,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F23-HOLDER.glb",
-   "bytes": 45340,
+   "bytes": 45312,
    "parent": "frb",
    "place": {
-    "x": -6.0,
-    "y": 27.0,
+    "x": -36.97,
+    "y": 9.9,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -2650,11 +1900,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F23.glb",
-   "bytes": 1832,
+   "bytes": 1836,
    "parent": "frb",
    "place": {
-    "x": -6.0,
-    "y": 27.0,
+    "x": -36.97,
+    "y": 9.9,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -2680,11 +1930,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F43-HOLDER.glb",
-   "bytes": 45368,
+   "bytes": 45340,
    "parent": "frb",
    "place": {
-    "x": 2.0,
-    "y": 27.0,
+    "x": -84.97,
+    "y": -7.7,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -2713,8 +1963,8 @@
    "bytes": 1832,
    "parent": "frb",
    "place": {
-    "x": 2.0,
-    "y": 27.0,
+    "x": -84.97,
+    "y": -7.7,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -2743,8 +1993,8 @@
    "bytes": 45340,
    "parent": "frb",
    "place": {
-    "x": 10.0,
-    "y": 27.0,
+    "x": -76.97,
+    "y": -7.7,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -2770,11 +2020,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F44.glb",
-   "bytes": 1828,
+   "bytes": 1832,
    "parent": "frb",
    "place": {
-    "x": 10.0,
-    "y": 27.0,
+    "x": -76.97,
+    "y": -7.7,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -2803,8 +2053,8 @@
    "bytes": 45340,
    "parent": "frb",
    "place": {
-    "x": 18.0,
-    "y": 27.0,
+    "x": -68.97,
+    "y": -7.7,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -2833,8 +2083,8 @@
    "bytes": 1832,
    "parent": "frb",
    "place": {
-    "x": 18.0,
-    "y": 27.0,
+    "x": -68.97,
+    "y": -7.7,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -2863,8 +2113,8 @@
    "bytes": 45340,
    "parent": "frb",
    "place": {
-    "x": 26.0,
-    "y": 27.0,
+    "x": -60.97,
+    "y": -7.7,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -2890,11 +2140,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F24.glb",
-   "bytes": 1832,
+   "bytes": 1836,
    "parent": "frb",
    "place": {
-    "x": 26.0,
-    "y": 27.0,
+    "x": -60.97,
+    "y": -7.7,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -2923,8 +2173,8 @@
    "bytes": 45340,
    "parent": "frb",
    "place": {
-    "x": 34.0,
-    "y": 27.0,
+    "x": -52.97,
+    "y": -7.7,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -2953,8 +2203,8 @@
    "bytes": 1856,
    "parent": "frb",
    "place": {
-    "x": 34.0,
-    "y": 27.0,
+    "x": -52.97,
+    "y": -7.7,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -2983,8 +2233,8 @@
    "bytes": 45340,
    "parent": "frb",
    "place": {
-    "x": 42.0,
-    "y": 27.0,
+    "x": -44.97,
+    "y": -7.7,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -3010,11 +2260,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F16.glb",
-   "bytes": 1828,
+   "bytes": 1832,
    "parent": "frb",
    "place": {
-    "x": 42.0,
-    "y": 27.0,
+    "x": -44.97,
+    "y": -7.7,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -3043,8 +2293,8 @@
    "bytes": 45340,
    "parent": "frb",
    "place": {
-    "x": 50.0,
-    "y": 27.0,
+    "x": -36.97,
+    "y": -7.7,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -3073,8 +2323,8 @@
    "bytes": 1856,
    "parent": "frb",
    "place": {
-    "x": 50.0,
-    "y": 27.0,
+    "x": -36.97,
+    "y": -7.7,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -3103,8 +2353,8 @@
    "bytes": 45340,
    "parent": "frb",
    "place": {
-    "x": 58.0,
-    "y": 27.0,
+    "x": -84.97,
+    "y": -25.3,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -3133,8 +2383,8 @@
    "bytes": 1856,
    "parent": "frb",
    "place": {
-    "x": 58.0,
-    "y": 27.0,
+    "x": -84.97,
+    "y": -25.3,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -3163,8 +2413,8 @@
    "bytes": 45340,
    "parent": "frb",
    "place": {
-    "x": 66.0,
-    "y": 27.0,
+    "x": -76.97,
+    "y": -25.3,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -3193,8 +2443,8 @@
    "bytes": 1832,
    "parent": "frb",
    "place": {
-    "x": 66.0,
-    "y": 27.0,
+    "x": -76.97,
+    "y": -25.3,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -3223,8 +2473,8 @@
    "bytes": 45340,
    "parent": "frb",
    "place": {
-    "x": 74.0,
-    "y": 27.0,
+    "x": -68.97,
+    "y": -25.3,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -3250,11 +2500,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F47.glb",
-   "bytes": 1828,
+   "bytes": 1832,
    "parent": "frb",
    "place": {
-    "x": 74.0,
-    "y": 27.0,
+    "x": -68.97,
+    "y": -25.3,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -3283,8 +2533,8 @@
    "bytes": 45340,
    "parent": "frb",
    "place": {
-    "x": 82.0,
-    "y": 27.0,
+    "x": -60.97,
+    "y": -25.3,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -3310,11 +2560,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-F37.glb",
-   "bytes": 1828,
+   "bytes": 1832,
    "parent": "frb",
    "place": {
-    "x": 82.0,
-    "y": 27.0,
+    "x": -60.97,
+    "y": -25.3,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -3343,8 +2593,8 @@
    "bytes": 45340,
    "parent": "frb",
    "place": {
-    "x": 90.0,
-    "y": 27.0,
+    "x": -52.97,
+    "y": -25.3,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -3373,8 +2623,8 @@
    "bytes": 1832,
    "parent": "frb",
    "place": {
-    "x": 90.0,
-    "y": 27.0,
+    "x": -52.97,
+    "y": -25.3,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -3403,8 +2653,8 @@
    "bytes": 45340,
    "parent": "frb",
    "place": {
-    "x": 98.0,
-    "y": 27.0,
+    "x": -44.97,
+    "y": -25.3,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -3433,8 +2683,8 @@
    "bytes": 1832,
    "parent": "frb",
    "place": {
-    "x": 98.0,
-    "y": 27.0,
+    "x": -44.97,
+    "y": -25.3,
     "z": 8.97,
     "rx": 0.0,
     "ry": 0.0,
@@ -3455,16 +2705,16 @@
    "box_item": "F49"
   },
   {
-   "id": "frb-f17-holder",
-   "name": "F17's holder - Keystone 3557-2",
+   "id": "frb-k1-socket",
+   "name": "K1's socket - Durakool DZ82AB-5-PCB (P292)",
    "kind": "module",
    "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-F17-HOLDER.glb",
-   "bytes": 1780,
+   "glb": "boxes/parts/FRB-K1-SOCKET.glb",
+   "bytes": 1760,
    "parent": "frb",
    "place": {
-    "x": -96.0,
-    "y": 25.1,
+    "x": -25.12,
+    "y": 21.65,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -3474,28 +2724,28 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 6.8,
-    "y": 19.8,
-    "z": 7.4
+    "x": 15.71,
+    "y": 21.04,
+    "z": 14.5
    },
-   "origin": "00-CAR SP-8323 to SP-8325",
+   "origin": "00-CAR SP-8318, SP-8319",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "F17-HOLDER"
+   "box_item": "K1-SOCKET"
   },
   {
-   "id": "frb-f17",
-   "name": "F17 30 A - START-RLY",
+   "id": "frb-k1",
+   "name": "K1 - POPUP-L (Song Chuan 871-1C-C-D1, P003)",
    "kind": "module",
    "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-F17.glb",
-   "bytes": 1832,
+   "glb": "boxes/parts/FRB-K1.glb",
+   "bytes": 8192,
    "parent": "frb",
    "place": {
-    "x": -96.0,
-    "y": 25.1,
-    "z": 9.0,
+    "x": -25.12,
+    "y": 21.65,
+    "z": 16.1,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -3504,27 +2754,27 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 5.1,
-    "y": 19.1,
-    "z": 8.77
+    "x": 15.5,
+    "y": 23.0,
+    "z": 25.4
    },
-   "origin": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "F17"
+   "box_item": "K1"
   },
   {
-   "id": "frb-f39-holder",
-   "name": "F39's holder - Keystone 3557-2",
+   "id": "frb-k2-socket",
+   "name": "K2's socket - Durakool DZ82AB-5-PCB (P292)",
    "kind": "module",
    "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-F39-HOLDER.glb",
-   "bytes": 1780,
+   "glb": "boxes/parts/FRB-K2-SOCKET.glb",
+   "bytes": 1760,
    "parent": "frb",
    "place": {
-    "x": -87.5,
-    "y": 25.1,
+    "x": -7.62,
+    "y": 21.65,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -3534,28 +2784,28 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 6.8,
-    "y": 19.8,
-    "z": 7.4
+    "x": 15.71,
+    "y": 21.04,
+    "z": 14.5
    },
-   "origin": "00-CAR SP-8323 to SP-8325",
+   "origin": "00-CAR SP-8318, SP-8319",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "F39-HOLDER"
+   "box_item": "K2-SOCKET"
   },
   {
-   "id": "frb-f39",
-   "name": "F39 20 A - WIN-D",
+   "id": "frb-k2",
+   "name": "K2 - POPUP-R (Song Chuan 871-1C-C-D1, P003)",
    "kind": "module",
    "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-F39.glb",
-   "bytes": 1856,
+   "glb": "boxes/parts/FRB-K2.glb",
+   "bytes": 13488,
    "parent": "frb",
    "place": {
-    "x": -87.5,
-    "y": 25.1,
-    "z": 9.0,
+    "x": -7.62,
+    "y": 21.65,
+    "z": 16.1,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -3564,27 +2814,27 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 5.1,
-    "y": 19.1,
-    "z": 8.77
+    "x": 15.5,
+    "y": 23.0,
+    "z": 25.4
    },
-   "origin": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "F39"
+   "box_item": "K2"
   },
   {
-   "id": "frb-f40-holder",
-   "name": "F40's holder - Keystone 3557-2",
+   "id": "frb-k3-socket",
+   "name": "K3's socket - Durakool DZ82AB-5-PCB (P292)",
    "kind": "module",
    "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-F40-HOLDER.glb",
-   "bytes": 1780,
+   "glb": "boxes/parts/FRB-K3-SOCKET.glb",
+   "bytes": 1760,
    "parent": "frb",
    "place": {
-    "x": -79.0,
-    "y": 25.1,
+    "x": 9.88,
+    "y": 21.65,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -3594,28 +2844,28 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 6.8,
-    "y": 19.8,
-    "z": 7.4
+    "x": 15.71,
+    "y": 21.04,
+    "z": 14.5
    },
-   "origin": "00-CAR SP-8323 to SP-8325",
+   "origin": "00-CAR SP-8318, SP-8319",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "F40-HOLDER"
+   "box_item": "K3-SOCKET"
   },
   {
-   "id": "frb-f40",
-   "name": "F40 20 A - WIN-P",
+   "id": "frb-k3",
+   "name": "K3 - HATCH-REL (Song Chuan 871-1C-C-D1, P003)",
    "kind": "module",
    "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-F40.glb",
-   "bytes": 1856,
+   "glb": "boxes/parts/FRB-K3.glb",
+   "bytes": 18204,
    "parent": "frb",
    "place": {
-    "x": -79.0,
-    "y": 25.1,
-    "z": 9.0,
+    "x": 9.88,
+    "y": 21.65,
+    "z": 16.1,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -3624,15 +2874,675 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 5.1,
-    "y": 19.1,
-    "z": 8.77
+    "x": 15.5,
+    "y": 23.0,
+    "z": 25.4
    },
-   "origin": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "F40"
+   "box_item": "K3"
+  },
+  {
+   "id": "frb-k4-socket",
+   "name": "K4's socket - Durakool DZ82AB-5-PCB (P292)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K4-SOCKET.glb",
+   "bytes": 1760,
+   "parent": "frb",
+   "place": {
+    "x": 27.38,
+    "y": 21.65,
+    "z": 1.6,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.71,
+    "y": 21.04,
+    "z": 14.5
+   },
+   "origin": "00-CAR SP-8318, SP-8319",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K4-SOCKET"
+  },
+  {
+   "id": "frb-k4",
+   "name": "K4 - FUEL-REL (Song Chuan 871-1C-C-D1, P003)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K4.glb",
+   "bytes": 8168,
+   "parent": "frb",
+   "place": {
+    "x": 27.38,
+    "y": 21.65,
+    "z": 16.1,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.5,
+    "y": 23.0,
+    "z": 25.4
+   },
+   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K4"
+  },
+  {
+   "id": "frb-k11-socket",
+   "name": "K11's socket - Durakool DZ82AB-5-PCB (P292)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K11-SOCKET.glb",
+   "bytes": 1764,
+   "parent": "frb",
+   "place": {
+    "x": 44.88,
+    "y": 21.65,
+    "z": 1.6,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.71,
+    "y": 21.04,
+    "z": 14.5
+   },
+   "origin": "00-CAR SP-8318, SP-8319",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K11-SOCKET"
+  },
+  {
+   "id": "frb-k11",
+   "name": "K11 - HEAD-UNIT (Song Chuan 871-1C-C-D1, P003)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K11.glb",
+   "bytes": 9900,
+   "parent": "frb",
+   "place": {
+    "x": 44.88,
+    "y": 21.65,
+    "z": 16.1,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.5,
+    "y": 23.0,
+    "z": 25.4
+   },
+   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K11"
+  },
+  {
+   "id": "frb-k12-socket",
+   "name": "K12's socket - Durakool DZ82AB-5-PCB (P292)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K12-SOCKET.glb",
+   "bytes": 1764,
+   "parent": "frb",
+   "place": {
+    "x": 62.38,
+    "y": 21.65,
+    "z": 1.6,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.71,
+    "y": 21.04,
+    "z": 14.5
+   },
+   "origin": "00-CAR SP-8318, SP-8319",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K12-SOCKET"
+  },
+  {
+   "id": "frb-k12",
+   "name": "K12 - WASHER (Song Chuan 871-1C-C-D1, P003)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K12.glb",
+   "bytes": 15196,
+   "parent": "frb",
+   "place": {
+    "x": 62.38,
+    "y": 21.65,
+    "z": 16.1,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.5,
+    "y": 23.0,
+    "z": 25.4
+   },
+   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K12"
+  },
+  {
+   "id": "frb-k17-socket",
+   "name": "K17's socket - Durakool DZ82AB-5-PCB (P292)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K17-SOCKET.glb",
+   "bytes": 1764,
+   "parent": "frb",
+   "place": {
+    "x": 79.88,
+    "y": 21.65,
+    "z": 1.6,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.71,
+    "y": 21.04,
+    "z": 14.5
+   },
+   "origin": "00-CAR SP-8318, SP-8319",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K17-SOCKET"
+  },
+  {
+   "id": "frb-k17",
+   "name": "K17 - HORN (Song Chuan 871-1C-C-D1, P003)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K17.glb",
+   "bytes": 10416,
+   "parent": "frb",
+   "place": {
+    "x": 79.88,
+    "y": 21.65,
+    "z": 16.1,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.5,
+    "y": 23.0,
+    "z": 25.4
+   },
+   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K17"
+  },
+  {
+   "id": "frb-k5-socket",
+   "name": "K5's socket - Durakool DZ82AB-5-PCB (P292)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K5-SOCKET.glb",
+   "bytes": 1760,
+   "parent": "frb",
+   "place": {
+    "x": -25.12,
+    "y": -6.95,
+    "z": 1.6,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.71,
+    "y": 21.04,
+    "z": 14.5
+   },
+   "origin": "00-CAR SP-8318, SP-8319",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K5-SOCKET"
+  },
+  {
+   "id": "frb-k5",
+   "name": "K5 - WIN-D-UP (Song Chuan 871-1C-C-D1, P003)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K5.glb",
+   "bytes": 14372,
+   "parent": "frb",
+   "place": {
+    "x": -25.12,
+    "y": -6.95,
+    "z": 16.1,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.5,
+    "y": 23.0,
+    "z": 25.4
+   },
+   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K5"
+  },
+  {
+   "id": "frb-k6-socket",
+   "name": "K6's socket - Durakool DZ82AB-5-PCB (P292)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K6-SOCKET.glb",
+   "bytes": 1760,
+   "parent": "frb",
+   "place": {
+    "x": -7.62,
+    "y": -6.95,
+    "z": 1.6,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.71,
+    "y": 21.04,
+    "z": 14.5
+   },
+   "origin": "00-CAR SP-8318, SP-8319",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K6-SOCKET"
+  },
+  {
+   "id": "frb-k6",
+   "name": "K6 - WIN-D-DN (Song Chuan 871-1C-C-D1, P003)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K6.glb",
+   "bytes": 18240,
+   "parent": "frb",
+   "place": {
+    "x": -7.62,
+    "y": -6.95,
+    "z": 16.1,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.5,
+    "y": 23.0,
+    "z": 25.4
+   },
+   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K6"
+  },
+  {
+   "id": "frb-k7-socket",
+   "name": "K7's socket - Durakool DZ82AB-5-PCB (P292)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K7-SOCKET.glb",
+   "bytes": 1760,
+   "parent": "frb",
+   "place": {
+    "x": 9.88,
+    "y": -6.95,
+    "z": 1.6,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.71,
+    "y": 21.04,
+    "z": 14.5
+   },
+   "origin": "00-CAR SP-8318, SP-8319",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K7-SOCKET"
+  },
+  {
+   "id": "frb-k7",
+   "name": "K7 - WIN-P-UP (Song Chuan 871-1C-C-D1, P003)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K7.glb",
+   "bytes": 8708,
+   "parent": "frb",
+   "place": {
+    "x": 9.88,
+    "y": -6.95,
+    "z": 16.1,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.5,
+    "y": 23.0,
+    "z": 25.4
+   },
+   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K7"
+  },
+  {
+   "id": "frb-k8-socket",
+   "name": "K8's socket - Durakool DZ82AB-5-PCB (P292)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K8-SOCKET.glb",
+   "bytes": 1760,
+   "parent": "frb",
+   "place": {
+    "x": 27.38,
+    "y": -6.95,
+    "z": 1.6,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.71,
+    "y": 21.04,
+    "z": 14.5
+   },
+   "origin": "00-CAR SP-8318, SP-8319",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K8-SOCKET"
+  },
+  {
+   "id": "frb-k8",
+   "name": "K8 - WIN-P-DN (Song Chuan 871-1C-C-D1, P003)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K8.glb",
+   "bytes": 21304,
+   "parent": "frb",
+   "place": {
+    "x": 27.38,
+    "y": -6.95,
+    "z": 16.1,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.5,
+    "y": 23.0,
+    "z": 25.4
+   },
+   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K8"
+  },
+  {
+   "id": "frb-k9-socket",
+   "name": "K9's socket - Durakool DZ82AB-5-PCB (P292)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K9-SOCKET.glb",
+   "bytes": 1760,
+   "parent": "frb",
+   "place": {
+    "x": 44.88,
+    "y": -6.95,
+    "z": 1.6,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.71,
+    "y": 21.04,
+    "z": 14.5
+   },
+   "origin": "00-CAR SP-8318, SP-8319",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K9-SOCKET"
+  },
+  {
+   "id": "frb-k9",
+   "name": "K9 - START (Song Chuan 871-1C-C-D1, P003)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K9.glb",
+   "bytes": 18328,
+   "parent": "frb",
+   "place": {
+    "x": 44.88,
+    "y": -6.95,
+    "z": 16.1,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.5,
+    "y": 23.0,
+    "z": 25.4
+   },
+   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K9"
+  },
+  {
+   "id": "frb-k13-socket",
+   "name": "K13's socket - Durakool DZ82AB-5-PCB (P292)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K13-SOCKET.glb",
+   "bytes": 1764,
+   "parent": "frb",
+   "place": {
+    "x": 62.38,
+    "y": -6.95,
+    "z": 1.6,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.71,
+    "y": 21.04,
+    "z": 14.5
+   },
+   "origin": "00-CAR SP-8318, SP-8319",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K13-SOCKET"
+  },
+  {
+   "id": "frb-k13",
+   "name": "K13 - FUEL-PUMP (Song Chuan 871-1C-C-D1, P003)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K13.glb",
+   "bytes": 19916,
+   "parent": "frb",
+   "place": {
+    "x": 62.38,
+    "y": -6.95,
+    "z": 16.1,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.5,
+    "y": 23.0,
+    "z": 25.4
+   },
+   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K13"
+  },
+  {
+   "id": "frb-k16-socket",
+   "name": "K16's socket - Durakool DZ82AB-5-PCB (P292)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K16-SOCKET.glb",
+   "bytes": 1764,
+   "parent": "frb",
+   "place": {
+    "x": 79.88,
+    "y": -6.95,
+    "z": 1.6,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.71,
+    "y": 21.04,
+    "z": 14.5
+   },
+   "origin": "00-CAR SP-8318, SP-8319",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K16-SOCKET"
+  },
+  {
+   "id": "frb-k16",
+   "name": "K16 - COMFORT (Song Chuan 871-1C-C-D1, P003)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-K16.glb",
+   "bytes": 19952,
+   "parent": "frb",
+   "place": {
+    "x": 79.88,
+    "y": -6.95,
+    "z": 16.1,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 15.5,
+    "y": 23.0,
+    "z": 25.4
+   },
+   "origin": "00-CAR S-499 (23 x 15.5 x 25.4)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "K16"
   },
   {
    "id": "frb-f41-holder",
@@ -3643,8 +3553,8 @@
    "bytes": 1780,
    "parent": "frb",
    "place": {
-    "x": -70.5,
-    "y": 25.1,
+    "x": 77.88,
+    "y": -26.8,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -3654,8 +3564,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 6.8,
-    "y": 19.8,
+    "x": 19.8,
+    "y": 6.8,
     "z": 7.4
    },
    "origin": "00-CAR SP-8323 to SP-8325",
@@ -3673,8 +3583,8 @@
    "bytes": 1856,
    "parent": "frb",
    "place": {
-    "x": -70.5,
-    "y": 25.1,
+    "x": 77.88,
+    "y": -26.8,
     "z": 9.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -3684,8 +3594,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 5.1,
-    "y": 19.1,
+    "x": 19.1,
+    "y": 5.1,
     "z": 8.77
    },
    "origin": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
@@ -3695,16 +3605,16 @@
    "box_item": "F41"
   },
   {
-   "id": "frb-f30-holder",
-   "name": "F30's holder - Keystone 3555-2",
+   "id": "frb-f40-holder",
+   "name": "F40's holder - Keystone 3557-2",
    "kind": "module",
    "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-F30-HOLDER.glb",
-   "bytes": 1752,
+   "glb": "boxes/parts/FRB-F40-HOLDER.glb",
+   "bytes": 1780,
    "parent": "frb",
    "place": {
-    "x": -75.9,
-    "y": -9.0,
+    "x": 56.38,
+    "y": -26.8,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -3714,28 +3624,28 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 11.0,
-    "y": 35.8,
-    "z": 11.3
+    "x": 19.8,
+    "y": 6.8,
+    "z": 7.4
    },
    "origin": "00-CAR SP-8323 to SP-8325",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "F30-HOLDER"
+   "box_item": "F40-HOLDER"
   },
   {
-   "id": "frb-f30",
-   "name": "F30 40 A - BLOCK-A-FEED",
+   "id": "frb-f40",
+   "name": "F40 20 A - WIN-P",
    "kind": "module",
    "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-F30.glb",
-   "bytes": 1776,
+   "glb": "boxes/parts/FRB-F40.glb",
+   "bytes": 1856,
    "parent": "frb",
    "place": {
-    "x": -75.9,
-    "y": -9.0,
-    "z": 12.9,
+    "x": 56.38,
+    "y": -26.8,
+    "z": 9.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -3744,27 +3654,27 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 8.5,
-    "y": 29.2,
-    "z": 26.0
+    "x": 19.1,
+    "y": 5.1,
+    "z": 8.77
    },
    "origin": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "F30"
+   "box_item": "F40"
   },
   {
-   "id": "frb-j7",
-   "name": "J7 - the laptop's USB-C, GCT USB4115-03-C on the board (D-777)",
+   "id": "frb-f39-holder",
+   "name": "F39's holder - Keystone 3557-2",
    "kind": "module",
    "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-J7.glb",
-   "bytes": 8724,
+   "glb": "boxes/parts/FRB-F39-HOLDER.glb",
+   "bytes": 1780,
    "parent": "frb",
    "place": {
-    "x": -94.0,
-    "y": -0.4,
+    "x": 34.88,
+    "y": -26.8,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -3774,15 +3684,105 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 3.16,
-    "y": 8.94,
-    "z": 9.3
+    "x": 19.8,
+    "y": 6.8,
+    "z": 7.4
    },
-   "origin": "00-CAR SP-8345 (8.94 x 3.16, 9.30 tall)",
+   "origin": "00-CAR SP-8323 to SP-8325",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "J7"
+   "box_item": "F39-HOLDER"
+  },
+  {
+   "id": "frb-f39",
+   "name": "F39 20 A - WIN-D",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-F39.glb",
+   "bytes": 1856,
+   "parent": "frb",
+   "place": {
+    "x": 34.88,
+    "y": -26.8,
+    "z": 9.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 19.1,
+    "y": 5.1,
+    "z": 8.77
+   },
+   "origin": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "F39"
+  },
+  {
+   "id": "frb-f17-holder",
+   "name": "F17's holder - Keystone 3557-2",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-F17-HOLDER.glb",
+   "bytes": 1780,
+   "parent": "frb",
+   "place": {
+    "x": 13.38,
+    "y": -26.8,
+    "z": 1.6,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 19.8,
+    "y": 6.8,
+    "z": 7.4
+   },
+   "origin": "00-CAR SP-8323 to SP-8325",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "F17-HOLDER"
+  },
+  {
+   "id": "frb-f17",
+   "name": "F17 30 A - START-RLY",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-F17.glb",
+   "bytes": 1832,
+   "parent": "frb",
+   "place": {
+    "x": 13.38,
+    "y": -26.8,
+    "z": 9.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 19.1,
+    "y": 5.1,
+    "z": 8.77
+   },
+   "origin": "00-CAR S-689 (the MINI's 10.9 x 3.8 x 8.8); the ATO and MAXI class figures",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "F17"
   },
   {
    "id": "frb-j4-redcube",
@@ -3790,11 +3790,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-J4-REDCUBE.glb",
-   "bytes": 4940,
+   "bytes": 4968,
    "parent": "frb",
    "place": {
-    "x": -95.89,
-    "y": -16.51,
+    "x": -25.99,
+    "y": -27.48,
     "z": -10.5,
     "rx": 0.0,
     "ry": 0.0,
@@ -3820,11 +3820,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-J4-LUG.glb",
-   "bytes": 17640,
+   "bytes": 17652,
    "parent": "frb",
    "place": {
-    "x": -95.89,
-    "y": -4.76,
+    "x": -25.99,
+    "y": -15.73,
     "z": -22.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -3850,11 +3850,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-J5-REDCUBE.glb",
-   "bytes": 4940,
+   "bytes": 4968,
    "parent": "frb",
    "place": {
-    "x": -86.09,
-    "y": -28.31,
+    "x": -12.69,
+    "y": -27.48,
     "z": -10.5,
     "rx": 0.0,
     "ry": 0.0,
@@ -3880,11 +3880,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-J5-LUG.glb",
-   "bytes": 17552,
+   "bytes": 17564,
    "parent": "frb",
    "place": {
-    "x": -86.09,
-    "y": -16.56,
+    "x": -12.69,
+    "y": -15.73,
     "z": -20.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -3910,10 +3910,10 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-PIGTAIL-GROMMET.glb",
-   "bytes": 2252,
+   "bytes": 2280,
    "parent": "frb",
    "place": {
-    "x": -82.0,
+    "x": -19.34,
     "y": 39.25,
     "z": -23.0,
     "rx": 0.0,
@@ -3940,10 +3940,10 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-DRBM-3A.glb",
-   "bytes": 1752,
+   "bytes": 1780,
    "parent": "frb",
    "place": {
-    "x": -303.5,
+    "x": -288.83,
     "y": 0.0,
     "z": -87.78,
     "rx": 0.0,
@@ -3970,10 +3970,10 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-DRB-BRACKET.glb",
-   "bytes": 9608,
+   "bytes": 9636,
    "parent": "frb",
    "place": {
-    "x": -280.5,
+    "x": -265.83,
     "y": 0.0,
     "z": -92.78,
     "rx": 0.0,
@@ -4003,7 +4003,7 @@
    "bytes": 2044144,
    "parent": "frb",
    "place": {
-    "x": -266.07,
+    "x": -251.41,
     "y": 16.0,
     "z": -77.43,
     "rx": 0.0,
@@ -4033,7 +4033,7 @@
    "bytes": 1911780,
    "parent": "frb",
    "place": {
-    "x": -332.52,
+    "x": -317.85,
     "y": 16.0,
     "z": -77.43,
     "rx": 0.0,
@@ -4060,10 +4060,10 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-FEED-STUD.glb",
-   "bytes": 10764,
+   "bytes": 10792,
    "parent": "frb",
    "place": {
-    "x": -295.19,
+    "x": -280.52,
     "y": -68.0,
     "z": -26.5,
     "rx": 0.0,
@@ -4090,10 +4090,10 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-GND-BAR.glb",
-   "bytes": 10736,
+   "bytes": 10764,
    "parent": "frb",
    "place": {
-    "x": -295.19,
+    "x": -280.52,
     "y": -68.0,
     "z": -66.5,
     "rx": 0.0,
@@ -4120,10 +4120,10 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-FRB-PIGTAIL.glb",
-   "bytes": 12680,
+   "bytes": 12684,
    "parent": "frb",
    "place": {
-    "x": -155.29,
+    "x": -116.63,
     "y": 43.69,
     "z": -52.0,
     "rx": 0.0,
@@ -4134,7 +4134,7 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 174.58,
+    "x": 222.57,
     "y": 79.62,
     "z": 56.0
    },
@@ -4150,10 +4150,10 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-J4-CABLE.glb",
-   "bytes": 14776,
+   "bytes": 14780,
    "parent": "frb",
    "place": {
-    "x": -179.9,
+    "x": -137.62,
     "y": 1.66,
     "z": -24.25,
     "rx": 0.0,
@@ -4164,7 +4164,7 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 178.52,
+    "x": 233.75,
     "y": 146.18,
     "z": 12.75
    },
@@ -4183,7 +4183,7 @@
    "bytes": 14784,
    "parent": "frb",
    "place": {
-    "x": -175.15,
+    "x": -131.12,
     "y": 1.44,
     "z": -62.14,
     "rx": 0.0,
@@ -4194,7 +4194,7 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 186.63,
+    "x": 245.36,
     "y": 144.62,
     "z": 50.64
    },
@@ -21149,32 +21149,32 @@
      "z": 600.0
     },
     {
-     "x": 154.8,
+     "x": 169.5,
      "y": -858.0,
      "z": 600.0
     },
     {
-     "x": 141.7,
+     "x": 156.4,
      "y": -858.0,
      "z": 601.9
     },
     {
-     "x": 132.3,
+     "x": 147.0,
      "y": -858.0,
      "z": 607.5
     },
     {
-     "x": 126.7,
+     "x": 141.4,
      "y": -858.0,
      "z": 616.9
     },
     {
-     "x": 124.8,
+     "x": 139.5,
      "y": -858.0,
      "z": 630.0
     },
     {
-     "x": 124.8,
+     "x": 139.5,
      "y": -858.0,
      "z": 745.5
     }
@@ -21754,57 +21754,57 @@
    },
    "path": [
     {
-     "x": 87.5,
+     "x": 102.1,
      "y": -774.0,
      "z": 744.9
     },
     {
-     "x": 87.5,
+     "x": 102.1,
      "y": -774.0,
      "z": 380.6
     },
     {
-     "x": 87.5,
+     "x": 102.1,
      "y": -772.1,
      "z": 367.5
     },
     {
-     "x": 87.5,
+     "x": 102.1,
      "y": -766.5,
      "z": 358.1
     },
     {
-     "x": 87.5,
+     "x": 102.1,
      "y": -757.1,
      "z": 352.5
     },
     {
-     "x": 87.5,
+     "x": 102.1,
      "y": -744.0,
      "z": 350.6
     },
     {
-     "x": 87.5,
-     "y": -559.6,
-     "z": 350.6
-    },
-    {
-     "x": 88.4,
-     "y": -553.2,
-     "z": 350.6
-    },
-    {
-     "x": 91.1,
-     "y": -548.7,
-     "z": 350.6
-    },
-    {
-     "x": 95.7,
-     "y": -545.9,
-     "z": 350.6
-    },
-    {
      "x": 102.1,
+     "y": -553.0,
+     "z": 350.6
+    },
+    {
+     "x": 102.7,
+     "y": -549.5,
+     "z": 350.6
+    },
+    {
+     "x": 104.2,
+     "y": -547.0,
+     "z": 350.6
+    },
+    {
+     "x": 106.7,
+     "y": -545.5,
+     "z": 350.6
+    },
+    {
+     "x": 110.2,
      "y": -545.0,
      "z": 350.6
     },
@@ -21841,57 +21841,57 @@
    },
    "path": [
     {
-     "x": 124.8,
+     "x": 139.5,
      "y": -858.0,
      "z": 745.5
     },
     {
-     "x": 124.8,
+     "x": 139.5,
      "y": -858.0,
      "z": 661.6
     },
     {
-     "x": 124.8,
+     "x": 139.5,
      "y": -857.0,
      "z": 654.5
     },
     {
-     "x": 124.8,
+     "x": 139.5,
      "y": -854.0,
      "z": 649.5
     },
     {
-     "x": 124.8,
+     "x": 139.5,
      "y": -848.9,
      "z": 646.4
     },
     {
-     "x": 124.8,
+     "x": 139.5,
      "y": -841.8,
      "z": 645.4
     },
     {
-     "x": 124.8,
+     "x": 139.5,
      "y": -838.2,
      "z": 645.4
     },
     {
-     "x": 125.8,
+     "x": 140.5,
      "y": -831.1,
      "z": 645.4
     },
     {
-     "x": 128.9,
+     "x": 143.5,
      "y": -826.0,
      "z": 645.4
     },
     {
-     "x": 133.9,
+     "x": 148.6,
      "y": -823.0,
      "z": 645.4
     },
     {
-     "x": 141.0,
+     "x": 155.7,
      "y": -822.0,
      "z": 645.4
     },
@@ -22471,57 +22471,57 @@
    },
    "path": [
     {
-     "x": 124.8,
+     "x": 139.5,
      "y": -858.0,
      "z": 707.1
     },
     {
-     "x": 124.8,
+     "x": 139.5,
      "y": -858.0,
      "z": 670.0
     },
     {
-     "x": 124.8,
+     "x": 139.5,
      "y": -856.1,
      "z": 656.9
     },
     {
-     "x": 124.8,
+     "x": 139.5,
      "y": -850.5,
      "z": 647.5
     },
     {
-     "x": 124.8,
+     "x": 139.5,
      "y": -841.1,
      "z": 641.9
     },
     {
-     "x": 124.8,
+     "x": 139.5,
      "y": -828.0,
      "z": 640.0
     },
     {
-     "x": 124.8,
+     "x": 139.5,
      "y": -750.0,
      "z": 640.0
     },
     {
-     "x": 126.7,
+     "x": 141.4,
      "y": -736.9,
      "z": 640.0
     },
     {
-     "x": 132.3,
+     "x": 147.0,
      "y": -727.5,
      "z": 640.0
     },
     {
-     "x": 141.7,
+     "x": 156.4,
      "y": -721.9,
      "z": 640.0
     },
     {
-     "x": 154.8,
+     "x": 169.5,
      "y": -720.0,
      "z": 640.0
     },
@@ -22538,41 +22538,16 @@
    "id": "FRB",
    "part": "frb",
    "name": "Fuse & Relay Box (FRB)",
-   "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face in three rows along the box - the 21 minis, then two rows of 7 relays - with the service block beside them at the inboard end (D-768, D-769): F17 and F39 to F41 in a row running on from the minis, F30's MAXI below them against the relays, and to its left DP-DIAG for the USB-to-CAN adapter (P138) and the laptop's USB-C socket with the FE1.1 hub behind it (D-725, D-766). Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776)",
+   "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, two rows of seven; at the inboard end a minis' block of 7 x 4 - the 21 minis, the laptop's USB-C (D-777) and F30's MAXI lying across five slots; under the relays the four blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776)",
    "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair in a DRBM-3A flange whose M8 and M10 studs take the 2 AWG feed and the ground (D-765), on a bracket inboard of the box at the end of a short sealed pigtail from the box's inboard end (D-768). The FRB comes out by unplugging that one plug and undoing the studs' two cable nuts. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)",
-   "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 213 x 79 x 35 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-769, D-771, D-773, D-775). Its wires leave through one flat sealed grommet in the forward wall by the inboard corner (D-776), on a pigtail that turns inboard along the box to the DRB plug and the two power studs on a bracket about 200 mm inboard of it (D-768), the pigtail's length confirm with the dash. The space in the dash is the dash's to make round it (D-767); nothing measured (R11). The sun on the dash top is its heat case (D-720, Y128: 85 C)",
+   "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 184 x 79 x 35 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778). Its wires leave through one flat sealed grommet in the forward wall by the inboard corner (D-776), on a pigtail that turns inboard along the box to the DRB plug and the two power studs on a bracket about 200 mm inboard of it (D-768), the pigtail's length confirm with the dash. The space in the dash is the dash's to make round it (D-767); nothing measured (R11). The sun on the dash top is its heat case (D-720, Y128: 85 C)",
    "items": [
     "frb-face-labels",
-    "frb-k1-socket",
-    "frb-k1",
-    "frb-k2-socket",
-    "frb-k2",
-    "frb-k3-socket",
-    "frb-k3",
-    "frb-k4-socket",
-    "frb-k4",
-    "frb-k11-socket",
-    "frb-k11",
-    "frb-k12-socket",
-    "frb-k12",
-    "frb-k17-socket",
-    "frb-k17",
-    "frb-k5-socket",
-    "frb-k5",
-    "frb-k6-socket",
-    "frb-k6",
-    "frb-k7-socket",
-    "frb-k7",
-    "frb-k8-socket",
-    "frb-k8",
-    "frb-k9-socket",
-    "frb-k9",
-    "frb-k13-socket",
-    "frb-k13",
-    "frb-k16-socket",
-    "frb-k16",
+    "frb-j7",
     "frb-f1-holder",
     "frb-f1",
+    "frb-f30-holder",
+    "frb-f30",
     "frb-f2-holder",
     "frb-f2",
     "frb-f3-holder",
@@ -22612,17 +22587,42 @@
     "frb-f48",
     "frb-f49-holder",
     "frb-f49",
-    "frb-f17-holder",
-    "frb-f17",
-    "frb-f39-holder",
-    "frb-f39",
-    "frb-f40-holder",
-    "frb-f40",
+    "frb-k1-socket",
+    "frb-k1",
+    "frb-k2-socket",
+    "frb-k2",
+    "frb-k3-socket",
+    "frb-k3",
+    "frb-k4-socket",
+    "frb-k4",
+    "frb-k11-socket",
+    "frb-k11",
+    "frb-k12-socket",
+    "frb-k12",
+    "frb-k17-socket",
+    "frb-k17",
+    "frb-k5-socket",
+    "frb-k5",
+    "frb-k6-socket",
+    "frb-k6",
+    "frb-k7-socket",
+    "frb-k7",
+    "frb-k8-socket",
+    "frb-k8",
+    "frb-k9-socket",
+    "frb-k9",
+    "frb-k13-socket",
+    "frb-k13",
+    "frb-k16-socket",
+    "frb-k16",
     "frb-f41-holder",
     "frb-f41",
-    "frb-f30-holder",
-    "frb-f30",
-    "frb-j7",
+    "frb-f40-holder",
+    "frb-f40",
+    "frb-f39-holder",
+    "frb-f39",
+    "frb-f17-holder",
+    "frb-f17",
     "frb-j4-redcube",
     "frb-j4-lug",
     "frb-j5-redcube",
@@ -22897,5 +22897,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "2ec8f87a43f85ca4"
+ "record_stamp": "103758b7389e3297"
 }

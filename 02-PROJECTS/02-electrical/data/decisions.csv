@@ -3749,3 +3749,27 @@ Asked (chat, 2026-10-20): ""The DIAG plug (a Deutsch DT04-4P, 46 mm long plus it
   - P300 (the panel socket and its lead) is dropped; P299's electronics take the USB4115.
 - **The face** keeps D-773's geometry: the 16 mm circle is a round recess about 1 mm deep with the USB-C's opening in it. F30's slot stays evenly spaced from it and the relays, and J4 / J5 stay where D-776 put them.
 - **The box** stays 213 x 79 x 35 mm."
+D-778,,"The FRB's face repacked: relays turned in two rows of seven, a minis' block with the USB-C and F30, the blade fuses under the relays; one 1.4 gap everywhere; the box 184 x 79 x 35 mm (Y129; replaces D-768 to D-774's arrangement)",2026-10-20,standing,,,,,"**The FRB's face is repacked to its smallest without getting wider. The box goes from 213 to 184 x 79 x 35 mm, with one even 1.4 mm gap between every two openings. This replaces the arrangement D-768 to D-774 set out. Their other rulings stand: the long side across the car, the fuse tops 5 mm proud, the USB-C on the board (D-777), the pigtail out of the forward wall (D-776).**
+
+His words (chat, 2026-10-20), first:
+
+> ""please move the usb c torards the rear of the car, and move just the one left most 4 medium rectangles and move it down to where the usb was this should keep the short face side the same and shorten the long side depth unchanged""
+
+then, before that was done:
+
+> ""actually please optimize how ever you see fit to reduce the face size without making it wider. you can rotate and shuffle and move however you see fit to organize them and place them but i like minimal empy space and even empty space everywhere, please try and minimize all the empty space and organize the fuses and realays and other things to be a as tighly tetris packes in with even spacing no gaps""
+
+**The face (frb_box_params.py: GRID, face_layout()).**
+
+- **The relays turn 90 degrees.** Their 15.5 width runs along the box at 17.5, so a row of seven is 122.5 long, not 168. They stand in two rows of seven, in the same order as before.
+- **The minis' block** sits at the inboard end: 7 columns at 8 mm by 4 rows.
+  - The top row holds the USB-C standing (D-777), F30's MAXI lying across five slots, and F1.
+  - The other three rows hold the other 20 minis in the feed-group order, so each group's inputs still share copper.
+  - One slot is spare, bottom right.
+  - Its first row's openings are level with the relays' first row.
+- **The blade fuses** F17, F39, F40 and F41 lie in a row under the relays, on the seat's side. Their right end is level with the relays'.
+- **The plain patch** at that row's inboard end covers J4 / J5 (D-775). Their press-fit pins need bare board above them, 3 mm clear of every part (SP-8344). Their lugs point forward under the board at the grommet in the forward wall, now in line with them (D-776).
+- **One gap, GAP 1.4,** between every two openings and before every label strip. The label strips are 3.6, each two lines: the code, and its rating or job. That lets the minis' holders, which are 16 long, fit the board with their first row level with the relays'.
+- **The size:** 184 x 79 x 35 mm. The relays stand 28.7 proud as before.
+
+**What waits.** The board's layout (Y130) follows this face. frb_board_layout.py's bands and frb_board_pcb.py's placement are redone from it next, once he has seen it."

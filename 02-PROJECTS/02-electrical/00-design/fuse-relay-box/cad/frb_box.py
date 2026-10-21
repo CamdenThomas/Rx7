@@ -1,5 +1,5 @@
 """frb_box.py - the Fuse & Relay Box drawn (Y131's first pass, from Y129's envelope and Y130's face layout; D-727,
-D-764 to D-777).
+D-764 to D-778).
 
     /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.py [--out DIR]
 
@@ -138,7 +138,7 @@ def main():
     inner = B.cuboid(0, 0, bottom + wt, BX - 2 * wt, BY - 2 * wt, face_bot - bottom)
     shell = outer.cut(inner)
     slot_z0 = face_top + d["slot_z"][0]
-    sx = at(d["slot_x"], 0)[0]                       # the slot in the forward wall (+y) by the inboard corner (D-776)
+    sx = at(m.slot_x(), 0)[0]                        # the slot in the forward wall (+y), in line with J4 / J5 (D-776, D-778)
     shell = shell.cut(B.cuboid(sx, BY / 2, slot_z0, P["SLOT_W"], 3 * wt, P["SLOT_H"]))
     box.case.append(("case:walls", shell.removeSplitter(), "face"))
 
@@ -146,29 +146,26 @@ def main():
     plate = B.cuboid(0, 0, face_bot, BX, BY, P["PLATE_T"])
     labels = []
     lab_h, lab_d = 1.8, 0.4
-    strip = {r: d["rows"][r][1] + P["LABEL"] / 2 for r in d["rows"]}   # each row's label strip, on the seat's side
-    for ref, (kind, x, y, rot) in face.items():
+    for ref, (kind, x, y, rot) in face.items():     # every opening, its label strip on the seat's side of it (D-778)
+        o = m.opening(kind, rot)
+        if o is None:
+            continue
+        ow, od = o
         cx, cy = at(x, y)
-        if kind == "relay":
-            plate = plate.cut(B.cuboid(cx, cy, face_bot - 1, P["RELAY_W"] + P["RELAY_OPEN"], P["RELAY_D"] + P["RELAY_OPEN"], P["PLATE_T"] + 2))
-            row = "relays1" if ref in m.RELAY_ROWS[0] else "relays2"
-            labels.append(("%s %s" % (ref, relays[ref]["label"]), cx, at(0, strip[row])[1]))
-        elif kind in ("mini", "ato", "maxi"):
-            w, t = {"mini": (P["MINI_W"], P["MINI_T"]), "ato": (P["ATO_W"], P["ATO_T"]), "maxi": (P["MAXI_W"], P["MAXI_T"])}[kind]
-            if kind == "maxi":                       # the 3555-2's top meets the face: open to the holder (D-771)
-                w, t = P["MAXI_LEN"], P["MAXI_FOOT"]
-            ow, od = (t + 1.0, w + 1.0) if rot == 90 else (w + 1.0, t + 1.0)
+        if kind == "usb":                            # the plug's overmold, round-ended (D-777)
+            plate = plate.cut(stadium(cx, cy, face_bot - 1, od, ow, P["PLATE_T"] + 2, along_y=True))
+        else:
             plate = plate.cut(B.cuboid(cx, cy, face_bot - 1, ow, od, P["PLATE_T"] + 2))
-            rating = (fuses[ref]["rating"] or "").replace(" A", "").strip() or "-"
-            ls = (strip["minis"] if kind == "mini" else strip["relays2"] if kind == "maxi"     # F30's on the bottom line (D-772)
-                  else y + P["ATO_LEN"] / 2 + P["LABEL"] / 2)
-            labels.append((ref, cx, at(0, ls - 1.2)[1]))
-            labels.append(("%sA" % rating if rating != "-" else "-", cx, at(0, ls + 1.2)[1]))
-        elif kind == "usb":                          # the circle a recess, the plug's overmold through it (D-777)
-            plate = plate.cut(Part.makeCylinder(P["DIAG_HOLE"] / 2, P["RING_DEPTH"] + 1, V(cx, cy, face_top - P["RING_DEPTH"])))
-            pl, pw = P["USBC_PLUG"]
-            plate = plate.cut(stadium(cx, cy, face_bot - 1, pl, pw, P["PLATE_T"] + 2, along_y=rot == 90))
-            labels.append(("USB-C", cx, at(0, y + P["DIAG_D"] / 2 + P["LABEL"] / 2)[1]))
+        if kind == "relay":
+            lines = [ref, relays[ref]["label"]]
+        elif kind == "usb":
+            lines = ["USB-C"]
+        else:
+            rating = (fuses[ref]["rating"] or "").replace(" A", "").strip()
+            lines = [ref, "%sA" % rating if rating else "-"]
+        ly = y + od / 2 + P["LABEL"] / 2
+        for i, t in enumerate(lines):
+            labels.append((t, cx, at(0, ly + (i - (len(lines) - 1) / 2) * 1.9)[1]))
     inlay = []
     for s, cx, cy in labels:
         t = text_solid(s, cx, cy, face_top + 0.01, lab_h, lab_d)
@@ -187,10 +184,12 @@ def main():
     for ref, (kind, x, y, rot) in face.items():
         cx, cy = at(x, y)
         if kind == "relay":
-            sock = B.cuboid(cx, cy, T, P["SOCKET_W"], P["SOCKET_D"], P["SOCKET_H"])
+            sw, sd = (P["SOCKET_D"], P["SOCKET_W"]) if rot == 90 else (P["SOCKET_W"], P["SOCKET_D"])
+            sock = B.cuboid(cx, cy, T, sw, sd, P["SOCKET_H"])
             box.add("%s-SOCKET" % ref, "%s's socket - Durakool DZ82AB-5-PCB (P292)" % ref, sock, "black",
                     what="the relay's PCB socket", source="00-CAR SP-8318, SP-8319")
-            body = B.rounded_box(cx, cy, T + P["SOCKET_H"], P["RELAY_W"], P["RELAY_D"], P["RELAY_H"], 1.0)
+            rw, rd = (P["RELAY_D"], P["RELAY_W"]) if rot == 90 else (P["RELAY_W"], P["RELAY_D"])
+            body = B.rounded_box(cx, cy, T + P["SOCKET_H"], rw, rd, P["RELAY_H"], 1.0)
             body = body.cut(text_solid(ref, cx, cy, T + P["SOCKET_H"] + P["RELAY_H"] + 0.01, 4.0, 0.3))
             box.add(ref, "%s - %s (Song Chuan 871-1C-C-D1, P003)" % (ref, relays[ref]["label"]), body, "relay",
                     what="the relay, plugged in from above", source="00-CAR S-499 (23 x 15.5 x 25.4)", on="%s-SOCKET" % ref)

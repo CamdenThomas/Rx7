@@ -1,6 +1,6 @@
 # fuse-relay-box - the Fuse & Relay Box (FRB)
 
-*Rev 2026-10-20 (Y124-Y129: D-727, D-764 to D-777; D-689, D-719, D-725, D-730, D-731) · owns: what this folder is, what it may claim, and
+*Rev 2026-10-20 (Y124-Y129: D-727, D-764 to D-778; D-689, D-719, D-725, D-730, D-731) · owns: what this folder is, what it may claim, and
 what in it is still the old distribution panel's. Read `00-design/README.md` first: it is the fence. The FRB's design is
 the record's - box `FRB` (`../../data/boxes.csv`), the fuses and relays with box FRB, and the housings it carries; this
 folder draws and tests it.*
@@ -11,21 +11,21 @@ A sealed box that mounts first at the top of the passenger dash, with the rebuil
 Its printed face plate points up through an opening in the dash, under the dash's own cover. Its long side runs across
 the car (D-768):
 
-- **The face.** Every fuse and relay is pulled by hand from above (D-771): the fuse tops stand 5 mm proud and the relays
-  stand up out of it. There are three rows along the box: the 21 minis, then two rows of 7 relays. Each position's code
-  and rating is moulded behind its row. The full legend, generated from the record, goes on the back of the dash's
-  cover.
-- **The service block,** beside the rows at the inboard end (D-769):
-  - the four blade fuses F17 and F39 to F41 in a row, running on from the minis;
-  - below them, F30's MAXI against the relays;
-  - to its left, the laptop's USB-C in a round recess, standing on the board with the FE1.1 hub behind it (D-766,
-    D-777). DP-DIAG left the face (D-777): it hangs on a short lead out of the pigtail beside the USB-to-CAN adapter.
-- **The plug** is off the box (D-768). The wires leave through one flat sealed grommet in the forward wall by the
-  inboard corner (D-776), on a short pigtail that turns inboard along the box to a bracket about 200 mm inboard. The
+- **The face** (D-778), packed with one 1.4 mm gap between every two openings. Every fuse and relay is pulled by hand
+  from above (D-771): the fuse tops stand 5 mm proud and the relays stand up out of it. Each position's code and rating
+  is moulded under it, and the full legend, generated from the record, goes on the back of the dash's cover.
+  - At the inboard end, a block of 7 x 4 slots: the 21 minis, the laptop's USB-C standing on the board with the FE1.1
+    hub behind it (D-766, D-777), and F30's MAXI lying across five slots.
+  - Beside it, the 14 relays turned so their width runs along the box, in two rows of seven.
+  - Under the relays, on the seat's side, the four blade fuses F17 and F39 to F41 lying in a row, and a plain patch
+    over the feed and ground terminals.
+  - DP-DIAG left the face (D-777): it hangs on a short lead out of the pigtail beside the USB-to-CAN adapter.
+- **The plug** is off the box (D-768). The wires leave through one flat sealed grommet in the forward wall, in line
+  with the terminals (D-776, D-778), on a short pigtail that turns inboard along the box to a bracket about 200 mm inboard. The
   bracket carries one Deutsch DRB 102-way in a DRBM-3A flange, whose two studs take the 2 AWG feed and the ground
   (D-765). Inside, the feed and the ground are lugged onto two Würth REDCUBE M6 terminals pressed into the board's
   underside (D-775). The FRB comes out by unplugging the plug and undoing the studs' two cable nuts.
-- **The size:** the box is 213 x 79 mm on the face and 35 mm deep behind it, with the relays 29 mm proud of the face
+- **The size:** the box is 184 x 79 mm on the face and 35 mm deep behind it, with the relays 29 mm proud of the face
   (Y129, `data/frb_box_params.py`). It is designed without measurements; the dash is made round it.
 - **What is not in it:** the PMU-24 and the EMU Black sit near it on their own mounts (D-731).
 
