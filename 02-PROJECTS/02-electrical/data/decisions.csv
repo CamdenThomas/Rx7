@@ -3625,3 +3625,18 @@ His words (chat, 2026-10-20), on the turned box:
 - **To its left:** DP-DIAG, with the USB-C socket behind it on the seat's side.
 - **The feed and ground lugs** (J4 / J5) go under the USB-C socket. The socket is 6 mm deep, which leaves room over the lugs' bolt heads, and they stay nearest the inboard end's grommet.
 - **The size:** the service block narrows from 50 to 39 mm, so the box's length drops by 11 mm. Its width and depth are unchanged."
+D-770,,"The FRB's face snapped to a grid, D-769's arrangement kept: the blade fuses one pitch before F1, F30 and the USB-C socket on the bottom label line, DP-DIAG evenly spaced, F30 one gap from the relays (Y129)",2026-10-20,standing,,,,,"**The FRB's face is snapped to a grid, keeping D-769's arrangement: the service block's parts line up with the rows beside them and the empty space between them is evened out. Nothing changes place or size.**
+
+His words (chat, 2026-10-20), on D-769's face:
+
+> ""looks greats withough moving them any more please just do a a quick grid snap sorta effect to attept to minimalise empty space and even all the epty space to make it like a grid as much as you can keeping this general structrure""
+
+**The grid (frb_box_params.py face_layout()).**
+
+- **One rhythm along the top row.** The four blade fuses keep their 8.5 mm pitch and sit one pitch before F1, so the blade fuses and the minis run as one row with the same gap between every pair.
+- **One label line at the bottom.** F30's MAXI and the USB-C socket end on the second relay row's edge, so their labels sit on that row's label line.
+- **An even gap round DP-DIAG.** It sits halfway between the blade fuses' labels and the USB-C socket, with the same gap above and below.
+- **One gap to the relays.** F30's MAXI stands one GAP (2 mm) from the first relay's body, the same gap the rows keep.
+- **What cannot line up without growing the box.** The blade fuses are 19.8 long against the minis' 16, so their labels sit 3.8 mm below the minis' labels. Lining them up would add 3.8 mm to the box's width.
+
+The box stays 218 x 79 x 40 mm."

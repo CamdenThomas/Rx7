@@ -42,13 +42,13 @@
    "name": "the face's codes and ratings, filled white (D-767)",
    "glb": "boxes/parts/FRB-FACE-LABELS.glb",
    "place": [
-    2.6,
-    -7.41,
+    3.48,
+    -8.0,
     17.38
    ],
    "size_mm": [
-    199.91,
-    51.93,
+    198.16,
+    53.12,
     0.4
    ],
    "top": 17.78,
@@ -56,7 +56,7 @@
    "source": "fuses, relays (box FRB)",
    "why": "",
    "on": "beside",
-   "bytes": 913684
+   "bytes": 913628
   },
   {
    "id": "K1-SOCKET",
@@ -1582,7 +1582,7 @@
    "name": "F17's holder - Keystone 3557-2",
    "glb": "boxes/parts/FRB-F17-HOLDER.glb",
    "place": [
-    -95.25,
+    -93.5,
     25.1,
     1.6
    ],
@@ -1604,7 +1604,7 @@
    "name": "F17 30 A - START-RLY",
    "glb": "boxes/parts/FRB-F17.glb",
    "place": [
-    -95.25,
+    -93.5,
     25.1,
     9.0
    ],
@@ -1626,7 +1626,7 @@
    "name": "F39's holder - Keystone 3557-2",
    "glb": "boxes/parts/FRB-F39-HOLDER.glb",
    "place": [
-    -86.75,
+    -85.0,
     25.1,
     1.6
    ],
@@ -1648,7 +1648,7 @@
    "name": "F39 20 A - WIN-D",
    "glb": "boxes/parts/FRB-F39.glb",
    "place": [
-    -86.75,
+    -85.0,
     25.1,
     9.0
    ],
@@ -1670,7 +1670,7 @@
    "name": "F40's holder - Keystone 3557-2",
    "glb": "boxes/parts/FRB-F40-HOLDER.glb",
    "place": [
-    -78.25,
+    -76.5,
     25.1,
     1.6
    ],
@@ -1692,7 +1692,7 @@
    "name": "F40 20 A - WIN-P",
    "glb": "boxes/parts/FRB-F40.glb",
    "place": [
-    -78.25,
+    -76.5,
     25.1,
     9.0
    ],
@@ -1714,7 +1714,7 @@
    "name": "F41's holder - Keystone 3557-2",
    "glb": "boxes/parts/FRB-F41-HOLDER.glb",
    "place": [
-    -69.75,
+    -68.0,
     25.1,
     1.6
    ],
@@ -1736,7 +1736,7 @@
    "name": "F41 25 A - COMFORT",
    "glb": "boxes/parts/FRB-F41.glb",
    "place": [
-    -69.75,
+    -68.0,
     25.1,
     9.0
    ],
@@ -1758,8 +1758,8 @@
    "name": "F30's holder - Keystone 3555-2",
    "glb": "boxes/parts/FRB-F30-HOLDER.glb",
    "place": [
-    -71.0,
-    -9.7,
+    -70.5,
+    -12.1,
     1.6
    ],
    "size_mm": [
@@ -1780,8 +1780,8 @@
    "name": "F30 40 A - BLOCK-A-FEED",
    "glb": "boxes/parts/FRB-F30.glb",
    "place": [
-    -71.0,
-    -9.7,
+    -70.5,
+    -12.1,
     12.9
    ],
    "size_mm": [
@@ -1797,35 +1797,13 @@
    "bytes": 1776
   },
   {
-   "id": "DP-DIAG",
-   "ref": "boxes FRB",
-   "name": "DP-DIAG - the flanged Deutsch DT04-4P under its cap (P129)",
-   "glb": "boxes/parts/FRB-DP-DIAG.glb",
-   "place": [
-    -91.5,
-    -1.8,
-    3.77
-   ],
-   "size_mm": [
-    26.0,
-    20.0,
-    15.6
-   ],
-   "top": 19.37,
-   "what": "the CAN diagnostic plug, facing up",
-   "source": "a class figure - confirm on P129",
-   "why": "",
-   "on": "beside",
-   "bytes": 4928
-  },
-  {
    "id": "SERVICE-USB",
    "ref": "boxes FRB",
    "name": "the laptop's USB-C socket, panel-mounted in the face (P300)",
    "glb": "boxes/parts/FRB-SERVICE-USB.glb",
    "place": [
     -91.5,
-    -23.3,
+    -25.5,
     11.77
    ],
    "size_mm": [
@@ -1841,13 +1819,35 @@
    "bytes": 3208
   },
   {
+   "id": "DP-DIAG",
+   "ref": "boxes FRB",
+   "name": "DP-DIAG - the flanged Deutsch DT04-4P under its cap (P129)",
+   "glb": "boxes/parts/FRB-DP-DIAG.glb",
+   "place": [
+    -91.5,
+    -2.9,
+    3.77
+   ],
+   "size_mm": [
+    26.0,
+    20.0,
+    15.6
+   ],
+   "top": 19.37,
+   "what": "the CAN diagnostic plug, facing up",
+   "source": "a class figure - confirm on P129",
+   "why": "",
+   "on": "beside",
+   "bytes": 4928
+  },
+  {
    "id": "J4-LUG",
    "ref": "boxes FRB",
    "name": "J4 - the pigtail's 2 AWG feed lead, bolted under the board",
    "glb": "boxes/parts/FRB-J4-LUG.glb",
    "place": [
     -98.0,
-    -23.3,
+    -25.5,
     -5.0
    ],
    "size_mm": [
@@ -1869,7 +1869,7 @@
    "glb": "boxes/parts/FRB-J5-LUG.glb",
    "place": [
     -85.0,
-    -23.3,
+    -25.5,
     -5.0
    ],
    "size_mm": [
@@ -2068,7 +2068,7 @@
  "drawn": {
   "script": "frb_box",
   "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.step",
-  "built": "2026-10-20T18:14:31-06:00"
+  "built": "2026-10-20T18:25:11-06:00"
  },
  "notes": [
   "the box 218 x 79 x 40 mm, the relays 23.7 mm proud of the face; the plug's bracket 200 mm inboard (Y129, D-768)"

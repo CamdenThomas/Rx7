@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-20T18:19:11-06:00",
+ "built": "2026-10-20T18:30:20-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -1326,8 +1326,8 @@
     "frb-f41",
     "frb-f30-holder",
     "frb-f30",
-    "frb-dp-diag",
     "frb-service-usb",
+    "frb-dp-diag",
     "frb-j4-lug",
     "frb-j5-lug",
     "frb-pigtail-grommet",
@@ -1357,11 +1357,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-FACE-LABELS.glb",
-   "bytes": 913684,
+   "bytes": 913628,
    "parent": "frb",
    "place": {
-    "x": 2.6,
-    "y": -7.41,
+    "x": 3.48,
+    "y": -8.0,
     "z": 17.38,
     "rx": 0.0,
     "ry": 0.0,
@@ -1371,8 +1371,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 199.91,
-    "y": 51.93,
+    "x": 198.16,
+    "y": 53.12,
     "z": 0.4
    },
    "origin": "fuses, relays (box FRB)",
@@ -3460,7 +3460,7 @@
    "bytes": 1780,
    "parent": "frb",
    "place": {
-    "x": -95.25,
+    "x": -93.5,
     "y": 25.1,
     "z": 1.6,
     "rx": 0.0,
@@ -3490,7 +3490,7 @@
    "bytes": 1812,
    "parent": "frb",
    "place": {
-    "x": -95.25,
+    "x": -93.5,
     "y": 25.1,
     "z": 9.0,
     "rx": 0.0,
@@ -3520,7 +3520,7 @@
    "bytes": 1780,
    "parent": "frb",
    "place": {
-    "x": -86.75,
+    "x": -85.0,
     "y": 25.1,
     "z": 1.6,
     "rx": 0.0,
@@ -3550,7 +3550,7 @@
    "bytes": 1836,
    "parent": "frb",
    "place": {
-    "x": -86.75,
+    "x": -85.0,
     "y": 25.1,
     "z": 9.0,
     "rx": 0.0,
@@ -3580,7 +3580,7 @@
    "bytes": 1780,
    "parent": "frb",
    "place": {
-    "x": -78.25,
+    "x": -76.5,
     "y": 25.1,
     "z": 1.6,
     "rx": 0.0,
@@ -3610,7 +3610,7 @@
    "bytes": 1836,
    "parent": "frb",
    "place": {
-    "x": -78.25,
+    "x": -76.5,
     "y": 25.1,
     "z": 9.0,
     "rx": 0.0,
@@ -3640,7 +3640,7 @@
    "bytes": 1780,
    "parent": "frb",
    "place": {
-    "x": -69.75,
+    "x": -68.0,
     "y": 25.1,
     "z": 1.6,
     "rx": 0.0,
@@ -3670,7 +3670,7 @@
    "bytes": 1836,
    "parent": "frb",
    "place": {
-    "x": -69.75,
+    "x": -68.0,
     "y": 25.1,
     "z": 9.0,
     "rx": 0.0,
@@ -3700,8 +3700,8 @@
    "bytes": 1752,
    "parent": "frb",
    "place": {
-    "x": -71.0,
-    "y": -9.7,
+    "x": -70.5,
+    "y": -12.1,
     "z": 1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -3730,8 +3730,8 @@
    "bytes": 1776,
    "parent": "frb",
    "place": {
-    "x": -71.0,
-    "y": -9.7,
+    "x": -70.5,
+    "y": -12.1,
     "z": 12.9,
     "rx": 0.0,
     "ry": 0.0,
@@ -3752,36 +3752,6 @@
    "box_item": "F30"
   },
   {
-   "id": "frb-dp-diag",
-   "name": "DP-DIAG - the flanged Deutsch DT04-4P under its cap (P129)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-DP-DIAG.glb",
-   "bytes": 4928,
-   "parent": "frb",
-   "place": {
-    "x": -91.5,
-    "y": -1.8,
-    "z": 3.77,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 26.0,
-    "y": 20.0,
-    "z": 15.6
-   },
-   "origin": "a class figure - confirm on P129",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "DP-DIAG"
-  },
-  {
    "id": "frb-service-usb",
    "name": "the laptop's USB-C socket, panel-mounted in the face (P300)",
    "kind": "module",
@@ -3791,7 +3761,7 @@
    "parent": "frb",
    "place": {
     "x": -91.5,
-    "y": -23.3,
+    "y": -25.5,
     "z": 11.77,
     "rx": 0.0,
     "ry": 0.0,
@@ -3812,6 +3782,36 @@
    "box_item": "SERVICE-USB"
   },
   {
+   "id": "frb-dp-diag",
+   "name": "DP-DIAG - the flanged Deutsch DT04-4P under its cap (P129)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-DP-DIAG.glb",
+   "bytes": 4928,
+   "parent": "frb",
+   "place": {
+    "x": -91.5,
+    "y": -2.9,
+    "z": 3.77,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 26.0,
+    "y": 20.0,
+    "z": 15.6
+   },
+   "origin": "a class figure - confirm on P129",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "DP-DIAG"
+  },
+  {
    "id": "frb-j4-lug",
    "name": "J4 - the pigtail's 2 AWG feed lead, bolted under the board",
    "kind": "module",
@@ -3821,7 +3821,7 @@
    "parent": "frb",
    "place": {
     "x": -98.0,
-    "y": -23.3,
+    "y": -25.5,
     "z": -5.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -3851,7 +3851,7 @@
    "parent": "frb",
    "place": {
     "x": -85.0,
-    "y": -23.3,
+    "y": -25.5,
     "z": -5.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -22529,8 +22529,8 @@
     "frb-f41",
     "frb-f30-holder",
     "frb-f30",
-    "frb-dp-diag",
     "frb-service-usb",
+    "frb-dp-diag",
     "frb-j4-lug",
     "frb-j5-lug",
     "frb-pigtail-grommet",

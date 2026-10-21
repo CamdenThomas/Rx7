@@ -1,4 +1,4 @@
-"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-769). Owns no fact of the record:
+"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-770). Owns no fact of the record:
 every figure is a part's (00-CAR specs, named on its line) or a choice said here, and derive() computes the rest. The
 board's layout (Y130, tools/frb_board_pcb.py) and the 3D model (Y131) read it.
 
@@ -136,19 +136,22 @@ def face_layout(p=P):
             out[ref] = ("relay", x0 + p["RELAY_PITCH_X"] * (i + 0.5), y, 0)
     for i, ref in enumerate(MINIS):
         out[ref] = ("mini", x0 + p["MINI_PITCH"] * (i + 0.5), ym, 90)
-    # the service block (D-769): the blade fuses across its top at its right, so they run on from the minis; below them
-    # F30's MAXI against the relays, DP-DIAG and the USB-C socket to its left
+    # the service block (D-769), snapped to the rows' grid (D-770): the blade fuses one pitch before F1, so they and the
+    # minis run as one row; F30's MAXI one GAP from the first relay's body; F30 and the USB-C socket ending on the second
+    # relay row's edge, their labels on its label line; DP-DIAG halfway between the blade fuses' labels and the socket
     y0 = p["WALL"] + p["GAP"]
     x0s = p["WALL"] + p["GAP"]
-    x1s = x0s + d["service_x"]
     for i, ref in enumerate(("F17", "F39", "F40", "F41")):
-        out[ref] = ("ato", x1s - p["ATO_PITCH"] * (3.5 - i), y0 + p["ATO_LEN"] / 2, 90)
-    yb = y0 + p["ATO_LEN"] + p["LABEL"] + p["GAP"]
-    out["F30"] = ("maxi", x1s - d["col_b"] / 2, yb + p["MAXI_LEN"] / 2, 90)
+        out[ref] = ("ato", x0 + p["MINI_PITCH"] / 2 - p["ATO_PITCH"] * (4 - i), y0 + p["ATO_LEN"] / 2, 90)
+    y_line = d["rows"]["relays2"][1]                 # the bottom label line
+    x_relay = x0 + (p["RELAY_PITCH_X"] - p["RELAY_W"]) / 2
+    out["F30"] = ("maxi", x_relay - p["GAP"] - p["MAXI_FOOT"] / 2, y_line - p["MAXI_LEN"] / 2, 90)
     xa = x0s + d["col_a"] / 2
-    out["J6"] = ("diag", xa, yb + p["DIAG_D"] / 2, 0)
-    yu = yb + p["DIAG_D"] + p["LABEL"] + p["GAP"] + p["USB_D"] / 2
+    yu = y_line - p["USB_D"] / 2
     out["J7"] = ("usb", xa, yu, 0)
+    y_top = y0 + p["ATO_LEN"] + p["LABEL"]          # under the blade fuses' labels
+    slack = (yu - p["USB_D"] / 2) - y_top - (p["DIAG_D"] + p["LABEL"])
+    out["J6"] = ("diag", xa, y_top + slack / 2 + p["DIAG_D"] / 2, 0)
     for ref, dx in (("J4", -1), ("J5", 1)):         # the feed and ground lugs under the USB-C socket, nearest the grommet
         out[ref] = ("lug", xa + dx * (p["LUG_PAD"] + p["GAP"]) / 2, yu, 0)
     return out
