@@ -1,4 +1,4 @@
-"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767, D-768). Owns no fact of the record:
+"""The Fuse & Relay Box's envelope - plan 6 (Y129; D-727, D-764, D-765, D-767 to D-769). Owns no fact of the record:
 every figure is a part's (00-CAR specs, named on its line) or a choice said here, and derive() computes the rest. The
 board's layout (Y130, tools/frb_board_pcb.py) and the 3D model (Y131) read it.
 
@@ -86,13 +86,14 @@ def derive(p=P):
         d["rows"][name] = (y, y + h)
         y += h + p["LABEL"] + p["GAP"]
     d["inside_y"] = y - p["WALL"]
-    # the service block beside the rows, in two columns: F30's MAXI along Y with the USB-C socket behind it; the four
-    # blade fuses in a row with DP-DIAG behind them; the J4 / J5 lugs under the face behind DP-DIAG
-    d["col_a"] = max(p["MAXI_FOOT"], p["USB_W"])
-    d["col_b"] = max(4 * p["ATO_PITCH"], p["DIAG_W"], 2 * p["LUG_PAD"] + p["GAP"])
-    d["service_x"] = d["col_a"] + p["GAP"] + d["col_b"]
-    d["service_y"] = max(p["MAXI_LEN"] + p["LABEL"] + p["GAP"] + p["USB_D"] + p["LABEL"],
-                         p["ATO_LEN"] + p["LABEL"] + p["GAP"] + p["DIAG_D"] + p["LABEL"] + p["GAP"] + p["LUG_PAD"])
+    # the service block beside the rows (D-769): the four blade fuses in a row at its top, running on from the minis;
+    # below them F30's MAXI along Y against the relays (column B) and, to its left, DP-DIAG with the USB-C socket behind
+    # it (column A), the J4 / J5 lugs under the USB-C socket
+    d["col_a"] = max(p["DIAG_W"], p["USB_W"], 2 * p["LUG_PAD"] + p["GAP"])
+    d["col_b"] = p["MAXI_FOOT"]
+    d["service_x"] = max(4 * p["ATO_PITCH"], d["col_a"] + p["GAP"] + d["col_b"])
+    d["service_y"] = p["ATO_LEN"] + p["LABEL"] + p["GAP"] + max(
+        p["MAXI_LEN"] + p["LABEL"], p["DIAG_D"] + p["LABEL"] + p["GAP"] + p["USB_D"] + p["LABEL"])
     d["inside_y"] = max(d["inside_y"], d["service_y"] + 2 * p["GAP"])
     # the length: the service block, then the rows
     n_mini = 21                                      # the 3568s (fuses with box FRB, holder mini - Y127)
@@ -135,19 +136,21 @@ def face_layout(p=P):
             out[ref] = ("relay", x0 + p["RELAY_PITCH_X"] * (i + 0.5), y, 0)
     for i, ref in enumerate(MINIS):
         out[ref] = ("mini", x0 + p["MINI_PITCH"] * (i + 0.5), ym, 90)
-    # the service block: column A by the inboard wall, column B beside it toward the rows
+    # the service block (D-769): the blade fuses across its top at its right, so they run on from the minis; below them
+    # F30's MAXI against the relays, DP-DIAG and the USB-C socket to its left
     y0 = p["WALL"] + p["GAP"]
-    xa = p["WALL"] + p["GAP"] + d["col_a"] / 2
-    xb = p["WALL"] + p["GAP"] + d["col_a"] + p["GAP"] + d["col_b"] / 2
-    out["F30"] = ("maxi", xa, y0 + p["MAXI_LEN"] / 2, 90)
-    out["J7"] = ("usb", xa, y0 + p["MAXI_LEN"] + p["LABEL"] + p["GAP"] + p["USB_D"] / 2, 0)
+    x0s = p["WALL"] + p["GAP"]
+    x1s = x0s + d["service_x"]
     for i, ref in enumerate(("F17", "F39", "F40", "F41")):
-        out[ref] = ("ato", xb + p["ATO_PITCH"] * (i - 1.5), y0 + p["ATO_LEN"] / 2, 90)
-    yd = y0 + p["ATO_LEN"] + p["LABEL"] + p["GAP"]
-    out["J6"] = ("diag", xb, yd + p["DIAG_D"] / 2, 0)
-    yl = yd + p["DIAG_D"] + p["LABEL"] + p["GAP"] + p["LUG_PAD"] / 2
-    for ref, dx in (("J4", -1), ("J5", 1)):         # the feed and ground lugs, nearest the pigtail's slot
-        out[ref] = ("lug", xb + dx * (p["LUG_PAD"] + p["GAP"]) / 2, yl, 0)
+        out[ref] = ("ato", x1s - p["ATO_PITCH"] * (3.5 - i), y0 + p["ATO_LEN"] / 2, 90)
+    yb = y0 + p["ATO_LEN"] + p["LABEL"] + p["GAP"]
+    out["F30"] = ("maxi", x1s - d["col_b"] / 2, yb + p["MAXI_LEN"] / 2, 90)
+    xa = x0s + d["col_a"] / 2
+    out["J6"] = ("diag", xa, yb + p["DIAG_D"] / 2, 0)
+    yu = yb + p["DIAG_D"] + p["LABEL"] + p["GAP"] + p["USB_D"] / 2
+    out["J7"] = ("usb", xa, yu, 0)
+    for ref, dx in (("J4", -1), ("J5", 1)):         # the feed and ground lugs under the USB-C socket, nearest the grommet
+        out[ref] = ("lug", xa + dx * (p["LUG_PAD"] + p["GAP"]) / 2, yu, 0)
     return out
 
 

@@ -1,6 +1,6 @@
 # fuse-relay-box - the Fuse & Relay Box (FRB)
 
-*Rev 2026-10-20 (Y124-Y129: D-727, D-764 to D-768; D-689, D-719, D-725, D-730, D-731) · owns: what this folder is, what it may claim, and
+*Rev 2026-10-20 (Y124-Y129: D-727, D-764 to D-769; D-689, D-719, D-725, D-730, D-731) · owns: what this folder is, what it may claim, and
 what in it is still the old distribution panel's. Read `00-design/README.md` first: it is the fence. The FRB's design is
 the record's - box `FRB` (`../../data/boxes.csv`), the fuses and relays with box FRB, and the housings it carries; this
 folder draws and tests it.*
@@ -15,15 +15,16 @@ the car (D-768):
   stand up out of it. There are three rows along the box: the 21 minis, then two rows of 7 relays. Each position's code
   and rating is moulded behind its row. The full legend, generated from the record, goes on the back of the dash's
   cover.
-- **The service block,** beside the rows at the inboard end:
-  - F30's MAXI and the four blade fuses F17 and F39 to F41;
-  - the laptop's USB-C socket with the FE1.1 hub behind it (D-766);
-  - DP-DIAG for the USB-to-CAN adapter.
+- **The service block,** beside the rows at the inboard end (D-769):
+  - the four blade fuses F17 and F39 to F41 in a row, running on from the minis;
+  - below them, F30's MAXI against the relays;
+  - to its left, DP-DIAG for the USB-to-CAN adapter, and the laptop's USB-C socket with the FE1.1 hub behind it
+    (D-766).
 - **The plug** is off the box (D-768). The wires leave the inboard end through one flat sealed grommet, on a short
   pigtail to a bracket about 200 mm inboard. The bracket carries one Deutsch DRB 102-way in a DRBM-3A flange, whose
   two studs take the 2 AWG feed and the ground (D-765). The FRB comes out by unplugging the plug and undoing those two
   cable nuts.
-- **The size:** the box is 229 x 79 mm on the face and 40 mm deep behind it, with the relays 24 mm proud of the face
+- **The size:** the box is 218 x 79 mm on the face and 40 mm deep behind it, with the relays 24 mm proud of the face
   (Y129, `data/frb_box_params.py`). It is designed without measurements; the dash is made round it.
 - **What is not in it:** the PMU-24 and the EMU Black sit near it on their own mounts (D-731).
 
@@ -40,7 +41,7 @@ housings keep box FRB meanwhile, and the app still draws them from it.
 | Y126 | the interfaces as tables: every circuit on the DRB, the board's connections, the legend's table |
 | Y127 | the board's schematic, a new KiCad project here |
 | Y128 | the electronics on paper, the dash top's heat included |
-| Y129 | the envelope from the parts alone: `data/frb_box_params.py` (D-767, turned by D-768) |
+| Y129 | the envelope from the parts alone: `data/frb_box_params.py` (D-767, turned by D-768, D-769) |
 | Y130 | the board laid out, DRC 0 with parity, the fab package |
 | Y131 | the realistic 3D model, the hatch, the legend; the PMU-24 and the EMU Black each on its own mount (D-731) |
 

@@ -3612,3 +3612,16 @@ Asked where the plug goes once the box is turned - its flange is 181 x 99 and th
 - **The depth.** The board sits right under the face plate, at the depth that brings a fuse's top flush. Under it are only the board's own parts and the pigtail's wires, soldered to pads on its underside and gathered to one flat sealed grommet in the inboard end. That makes the box about 40 mm deep behind the face (frb_box_params.py derives it). The 35 mm in the question was before the grommet: the bundle of about 100 conductors needs a 20 mm slot under the board.
 - **The plug and the studs.** The DRB 102-way pair and the DRBM-3A with its M8 / M10 studs (D-765) sit on a small bracket about 200 mm inboard of the box, the length confirm with the dash (R11). The pigtail carries the 2 AWG feed and the 4 AWG ground from the studs into the box. This amends D-767's ""the plug and the two power studs on its inboard face"": they are reached from that face, on its pigtail.
 - **The holes he asked about.** They were the back of the DRB plug on the old inboard face - one sealed wire hole per cavity - and the two studs. Both now sit on the bracket."
+D-769,,"The FRB's service block regrouped: F30's MAXI down beside the relays, DP-DIAG and the USB-C socket to its left, the face 11 mm shorter (Y129; amends D-768)",2026-10-20,standing,,,,,"**The FRB's service block is regrouped to shorten the face: F30's MAXI moves down beside the relays, and DP-DIAG and the USB-C socket go to its left. This amends D-768's arrangement of the service block; the rest of D-768 stands.**
+
+His words (chat, 2026-10-20), on the turned box:
+
+> ""now the largeest bost farthest to the left should move down and to the right as close to the relays as is practical, then to the left of that should be the circle and the usb port, this should allow you to shorten the longest side of the face""
+
+**What follows (frb_box_params.py face_layout()).**
+
+- **The top of the block:** the four blade fuses F17 and F39 to F41 stay in a row beside the minis, now at the block's right so they run on from the minis.
+- **Below them, by the relays:** F30's MAXI stands along the box's width against the relays' end, one gap from the first relay.
+- **To its left:** DP-DIAG, with the USB-C socket behind it on the seat's side.
+- **The feed and ground lugs** (J4 / J5) go under the USB-C socket. The socket is 6 mm deep, which leaves room over the lugs' bolt heads, and they stay nearest the inboard end's grommet.
+- **The size:** the service block narrows from 50 to 39 mm, so the box's length drops by 11 mm. Its width and depth are unchanged."
