@@ -3966,3 +3966,10 @@ His words (chat, 2026-10-21): ""lets work on the power box now comine the amp an
 - Y73's drawing (bin_box.py) and the dock's mock-up are retired. Their parameter figures stay in power-box/data as the packing's starting point (Y138).
 - His build rows E9, E10, E11 and E41 are re-worded to the box. Their steps wait on Y139's drawing as they waited on Y73's.
 - His cargo-bin measurement (01-engine M28) is the packing's input."
+D-788,,"Upmix reaches a bought DSP amplifier by short analog leads, not digitally",2026-10-21,standing,,,02.39,,"**The upmix board feeds a bought DSP amplifier by short analog leads (option a).** The board turns its six channels to analog with one good DAC chip and feeds the amplifier RCA inputs on a 15 cm shielded lead inside the Power Box; the amplifier does the crossovers, time alignment and EQ, tuned from the Mac.
+
+His answer, block 02.39, option (a), no words added. The option as offered: ""Upmix board into a bought DSP amplifier by short analog leads: the board turns its six channels to analog (one good DAC chip, about $20) and feeds the amplifier RCA inputs on a 15 cm shielded lead inside the box. The amplifier does the crossovers, time alignment and EQ, tuned from your Mac. Primary JL Audio VX800/8i: 8 x 75 W at 4 ohms, 287 x 168 x 54 mm, Mac app TuN 3.0 over USB, about $1,850. Costs one extra analog step inside the box (practically silent at 15 cm on one ground); keeps your own upmix.""
+
+Reasoning: no car amplifier takes six channels digitally (stereo optical or coax only), so the digital link of D-503 cannot be built as ruled; (a) keeps his own upmix and a bought, Mac-tunable DSP. The VX800/8i is the primary candidate, to be confirmed in Y135 picks with a runner-up; nothing is bought.
+
+Consequences: the digital link of D-503 becomes a 6-channel analog link inside the box (DAC on the upmix board); Y135 is unblocked and picks the amplifier, sizes F34, C13 and the heatsink wall; Y134 and Y136-Y139 follow from the pick."
