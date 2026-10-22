@@ -598,3 +598,14 @@ D-732,,"The radar and laser detector is removed from the project (his chat, 2026
 His words (chat, 2026-10-19, in the electrical review of its boxes): ""lets ignore the radar/laser and remove it from this project it costs to much for to little reward and the system is expensive and complicated as it is"".
 
 **What follows.** The radar's feature, provisions, stage, parts (LP44), work (Z-002) and steps here are dropped or removed; the electrical project removes its wiring and inputs (electrical D-731)."
+D-790,,Amplifier / DSP-amplifier LP57: JL Audio VX800/8i (PK045),2026-10-21,standing,,,,,"**The amplifier / DSP-amplifier (LP57) is the JL Audio VX800/8i, 8 channels with integrated DSP, $1,849.99 at OnlineCarStereo (pick PK045).**
+
+His answer, on pick PK045 (JL Audio VX800/8i 8-channel amplifier with integrated DSP, primary): ""yes"". No further words.
+
+Reasoning: it takes the upmix board's six analog channels (D-788), keeps all the tuning on the amplifier, and is tuned natively from his Mac with JL's TuN 3.0 over USB (D-726). Its flat heatsink chassis is the Power Box's outer wall (D-729). 8 x 75 W at 4 ohm covers the seven processed channels and the sub pair (I-001). Drawbacks accepted: the dearest candidate, and 287 mm long, so the Power Box already packed round it (D-789).
+
+The runner-up PK046 (Audison Forza AF M8.14 bit) is no longer needed and stays `reserve`.
+
+Still to confirm (R11): the input harness pinout for the six upmix channels, which end panel carries power, harness and USB (Y138), the current at real system power against the 80 A F34 ceiling (Y137), and the price when bought.
+
+Consequences in the data: PK045 accepted; LP57 `status` chosen, its spec naming the product."
