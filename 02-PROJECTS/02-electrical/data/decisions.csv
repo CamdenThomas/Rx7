@@ -3989,3 +3989,23 @@ His words (chat, 2026-10-21): ""continue, please hmake the box as tigly packed a
 **One risk, for Y137.** JL's guide (SP-8349) wants the shell exposed to as much air as possible, and a fan if the amplifier is enclosed. Here one face is outside and the box is sealed. Y137 works out the heat through that face against the battery's limits. If it needs a fan or a vent, that costs money and is a block.
 
 A small ruling, mine: a drawing on proposed parts, nothing bought."
+D-791,,"The Power Box as small as its parts allow (361 x 235 x 221 mm) and held to the floor on one backing plate: the battery's clamp on two M8 bolts, the box on three, the amplifier on a spine (Y138)",2026-10-21,standing,,,,D-063 D-789,"**The Power Box is made as small as its parts allow, 361 x 235 x 221 mm outside (18.7 L, from 19.1), and held to the floor the way D-063 holds a battery: one steel backing plate under the bin's floor takes every bolt.**
+
+His words (chat, 2026-10-21): ""skip car measument for now, please make thin box as small as possible in cad with a way to hold the batery and itself to the floor"".
+
+**Smaller.** Every clearance is at its least:
+- the fuse bay 96 mm, the disconnect's round body and 2 mm a side, its flange reaching over the battery's corner;
+- the signal end 30 mm, the HDP24's depth behind the wall;
+- the battery's top to the lid 26 mm, a post and its boot.
+
+The disconnect moves 8 mm toward the - side to clear the clamp bar, and the Class-T moves past the clamp's bay bolt. The battery and the amplifier set the rest. A smaller amplifier (PK046) would only take 7 mm off the width.
+
+**Held down** (D-063, P057, P092):
+- **The plate.** 3 mm steel under the bin's floor, the box's footprint. The bin's floor sheet sits between it and the box, and no bolt holds by the sheet alone.
+- **The battery.** A steel clamp bar runs across its top on two M8 grade-8 bolts up from the plate, one in the signal end and one in the bay, with nyloc nuts on top. So the battery is held to the car, not to the box. A rim moulded in the box's floor keeps its base from sliding.
+- **The spine.** 3 mm aluminium stands between the battery and the amplifier. The battery's +y side rests on it, and the amplifier's four corner holes take M5 screws from outside into PEM nuts in it. Its foot runs under the amplifier.
+- **The box.** Three M8 grade-8 bolts into the plate: two through the spine's foot (one countersunk under the amplifier, one in the bay) and one in the signal end's corner. That is five bolts into the plate in all.
+
+What lies under the bin's floor is still to be seen before drilling (E8). The bolt positions come from the drawing, so his E8 cuts the plate to the box's footprint and its five holes, not to a cardboard mock-up, and waits on the box's final drawing (Y139).
+
+A small ruling, mine: a drawing, nothing bought. The hardware is P057's and the plate is P092's stock."

@@ -1,26 +1,26 @@
 {
  "glb": "boxes/PWR.glb",
- "bytes": 39276,
+ "bytes": 40240,
  "bbox_mm": [
   [
-   -184.5,
-   -116.0,
-   0.0
+   -180.5,
+   -117.5,
+   -13.8
   ],
   [
-   226.5,
-   116.5,
-   247.0
+   222.5,
+   117.5,
+   245.0
   ]
  ],
  "size_mm": {
-  "x": 411.0,
-  "y": 232.5,
-  "z": 247.0
+  "x": 403.0,
+  "y": 235.0,
+  "z": 258.8
  },
  "plate_mm": {
-  "x": 369.0,
-  "y": 232.0,
+  "x": 361.0,
+  "y": 235.0,
   "t": 3.0
  },
  "nodes": {
@@ -43,20 +43,20 @@
    "glb": "boxes/parts/PWR-SEAL.glb",
    "place": [
     -4.0,
-    114.75,
-    2.5
+    116.0,
+    5.5
    ],
    "size_mm": [
     290.0,
-    3.5,
+    3.0,
     171.5
    ],
-   "top": 174.0,
+   "top": 177.0,
    "what": "the seal between the shell and the box",
    "source": "a choice (SEAL_T)",
    "why": "",
    "on": "beside",
-   "bytes": 2204
+   "bytes": 2200
   },
   {
    "id": "BATTERY",
@@ -65,7 +65,7 @@
    "glb": "boxes/parts/PWR-BATTERY.glb",
    "place": [
     -33.0,
-    -26.5,
+    -28.0,
     3.0
    ],
    "size_mm": [
@@ -81,26 +81,92 @@
    "bytes": 32076
   },
   {
-   "id": "BATTERY-TRAY",
+   "id": "HOLD-DOWN",
    "ref": "boxes PWR",
-   "name": "the battery's hold-down: a bar across its top, two M8 J-bolts into the floor (D-063, D-787)",
-   "glb": "boxes/parts/PWR-BATTERY-TRAY.glb",
+   "name": "the battery's clamp: a steel bar across its top on two M8 grade-8 bolts up from the backing plate (D-063, P057)",
+   "glb": "boxes/parts/PWR-HOLD-DOWN.glb",
    "place": [
-    -39.0,
-    -16.5,
+    -33.0,
+    -18.0,
+    -9.8
+   ],
+   "size_mm": [
+    261.0,
+    25.0,
+    215.8
+   ],
+   "top": 206.0,
+   "what": "holds the battery to the car, not to the box: a crash load goes into the plate under the floor",
+   "source": "D-063, P057 (M8 grade 8, nyloc, fender washers); the bar a choice (HOLD_*)",
+   "why": "",
+   "on": "BATTERY",
+   "bytes": 39436
+  },
+  {
+   "id": "SPINE",
+   "ref": "boxes PWR",
+   "name": "the spine: 3 mm aluminium between the battery and the amplifier, its foot under the amplifier and bolted down",
+   "glb": "boxes/parts/PWR-SPINE.glb",
+   "place": [
+    10.0,
+    86.75,
     3.0
    ],
    "size_mm": [
-    277.0,
-    25.0,
-    201.0
+    319.0,
+    54.5,
+    170.0
    ],
-   "top": 204.0,
-   "what": "holds the battery for a crash load, part of the box",
-   "source": "a choice (HOLD_*)",
+   "top": 173.0,
+   "what": "the amplifier's four corner screws go into it; the battery's +y side rests on it",
+   "source": "P092's 3 mm stock; a choice",
    "why": "",
-   "on": "BATTERY",
-   "bytes": 18028
+   "on": "plate",
+   "bytes": 8848
+  },
+  {
+   "id": "FLOOR-BOLTS",
+   "ref": "boxes PWR",
+   "name": "the box's three M8 grade-8 floor bolts into the backing plate, and the amplifier's four M5 corner screws",
+   "glb": "boxes/parts/PWR-FLOOR-BOLTS.glb",
+   "place": [
+    -5.0,
+    3.25,
+    -13.8
+   ],
+   "size_mm": [
+    338.0,
+    226.51,
+    176.8
+   ],
+   "top": 163.0,
+   "what": "the box held to the car: two through the spine's foot, one in the signal end's corner",
+   "source": "D-063, P057",
+   "why": "",
+   "on": "beside",
+   "bytes": 40084
+  },
+  {
+   "id": "BACKING-PLATE",
+   "ref": "boxes PWR",
+   "name": "the steel backing plate under the bin's floor - every bolt's load into it, never the sheet alone (D-063, P092)",
+   "glb": "boxes/parts/PWR-BACKING-PLATE.glb",
+   "place": [
+    0.0,
+    0.5,
+    -3.8
+   ],
+   "size_mm": [
+    355.0,
+    222.0,
+    3.0
+   ],
+   "top": -0.8,
+   "what": "3 mm steel under the car's floor, the box's footprint; the bin's floor sheet between it and the box",
+   "source": "D-063, P092 - look under the floor before drilling (E8)",
+   "why": "",
+   "on": "beside",
+   "bytes": 17808
   },
   {
    "id": "AMP",
@@ -109,19 +175,19 @@
    "glb": "boxes/parts/PWR-AMP.glb",
    "place": [
     -4.0,
-    89.0,
-    3.0
+    90.5,
+    6.0
    ],
    "size_mm": [
     287.0,
     54.0,
     202.0
    ],
-   "top": 205.0,
+   "top": 208.0,
    "what": "standing on its connection edge, every plug reachable from the lid; its shell's outer face in the bin's air",
    "source": "JL's connection guide VX800/8i_MAN_041118 (287 x 168 x 54)",
    "why": "",
-   "on": "plate",
+   "on": "SPINE",
    "bytes": 17404
   },
   {
@@ -130,16 +196,16 @@
    "name": "Blue Sea 9003e master disconnect (P049), its red knob through the lid (D-319)",
    "glb": "boxes/parts/PWR-DISCONNECT.glb",
    "place": [
-    133.5,
-    -55.0,
-    138.8
+    129.5,
+    -64.5,
+    136.8
    ],
    "size_mm": [
     98.0,
     98.0,
     108.2
    ],
-   "top": 247.0,
+   "top": 245.0,
    "what": "the one switch that kills the car, on the + side; the 2151 on its output stud",
    "source": "Blue Sea's 3/8-16 studs; the body an estimate (its drawing refuses the fetch) - confirm",
    "why": "",
@@ -152,16 +218,16 @@
    "name": "Blue Sea 2151 dual MRBF block (P051) on the disconnect's output stud (D-560)",
    "glb": "boxes/parts/PWR-MRBF-HOLDER.glb",
    "place": [
-    133.5,
-    3.5,
-    110.8
+    129.5,
+    -6.0,
+    108.8
    ],
    "size_mm": [
     64.0,
     89.0,
     32.0
    ],
-   "top": 142.8,
+   "top": 140.8,
    "what": "the starter's 250 A and the amplifier's F34, straight off the disconnect",
    "source": "a retailer's 6.4 x 8.9 cm - confirm",
    "why": "",
@@ -174,16 +240,16 @@
    "name": "MRBF - MRBF fuse in the 2151 (the starter's 250 A)",
    "glb": "boxes/parts/PWR-MRBF.glb",
    "place": [
-    133.5,
-    -12.52,
-    108.8
+    129.5,
+    -22.02,
+    106.8
    ],
    "size_mm": [
     18.0,
     22.0,
     4.0
    ],
-   "top": 112.8,
+   "top": 110.8,
    "what": "a terminal fuse in its window",
    "source": "fuses MRBF",
    "why": "",
@@ -196,16 +262,16 @@
    "name": "F34 - MRBF fuse in the 2151 (the amplifier's, 80 A by JL)",
    "glb": "boxes/parts/PWR-F34.glb",
    "place": [
-    133.5,
-    24.86,
-    108.8
+    129.5,
+    15.36,
+    106.8
    ],
    "size_mm": [
     18.0,
     22.0,
     4.0
    ],
-   "top": 112.8,
+   "top": 110.8,
    "what": "a terminal fuse in its window",
    "source": "fuses F34",
    "why": "",
@@ -218,8 +284,8 @@
    "name": "Blue Sea 5007100 Class-T 150 A block with cover (P047) - the PMU system's main fuse",
    "glb": "boxes/parts/PWR-Class-T.glb",
    "place": [
-    114.5,
-    -42.5,
+    116.5,
+    -44.0,
     3.0
    ],
    "size_mm": [
@@ -240,8 +306,8 @@
    "name": "the negative bus - the box's star: the battery's -, C14, the bond and return plugs (D-274)",
    "glb": "boxes/parts/PWR-NEG-BUS.glb",
    "place": [
-    150.5,
-    -60.0,
+    152.5,
+    -61.5,
     3.0
    ],
    "size_mm": [
@@ -262,8 +328,8 @@
    "name": "Quick plug, red: C03 2 AWG - the FRB's feed (SurLok Plus class, Y134)",
    "glb": "boxes/parts/PWR-QP-C03.glb",
    "place": [
-    187.0,
-    -79.0,
+    183.0,
+    -80.5,
     29.0
    ],
    "size_mm": [
@@ -284,8 +350,8 @@
    "name": "Quick plug, red: C04 1/0 - the starter feed (SurLok Plus class, Y134)",
    "glb": "boxes/parts/PWR-QP-C04.glb",
    "place": [
-    187.0,
-    -39.0,
+    183.0,
+    -40.5,
     29.0
    ],
    "size_mm": [
@@ -306,8 +372,8 @@
    "name": "Quick plug, black: C11 1/0 - the cranking return (SurLok Plus class, Y134)",
    "glb": "boxes/parts/PWR-QP-C11.glb",
    "place": [
-    187.0,
-    1.0,
+    183.0,
+    -0.5,
     29.0
    ],
    "size_mm": [
@@ -328,8 +394,8 @@
    "name": "Quick plug, black: C05 1/0 - the chassis bond (SurLok Plus class, Y134)",
    "glb": "boxes/parts/PWR-QP-C05.glb",
    "place": [
-    187.0,
-    41.0,
+    183.0,
+    39.5,
     29.0
    ],
    "size_mm": [
@@ -350,8 +416,8 @@
    "name": "the upmix board (DV66, luxury LP56) - its six channels out to the amplifier's analog inputs (D-788)",
    "glb": "boxes/parts/PWR-UPMIX.glb",
    "place": [
-    -168.5,
-    56.0,
+    -166.5,
+    57.5,
     3.0
    ],
    "size_mm": [
@@ -372,8 +438,8 @@
    "name": "F38 - the upmix board's 3 A sealed inline fuse (P002)",
    "glb": "boxes/parts/PWR-F38.glb",
    "place": [
-    -163.5,
-    -63.0,
+    -161.5,
+    -64.5,
     118.0
    ],
    "size_mm": [
@@ -394,21 +460,21 @@
    "name": "the heavy conductors inside: C12 and the battery's -, C01, the Class-T and MRBF outputs to their plugs, C13 and C14 to the amplifier, the bus to the black plugs (D-729)",
    "glb": "boxes/parts/PWR-CONDUCTORS.glb",
    "place": [
-    17.73,
-    -7.48,
+    18.72,
+    -8.33,
     25.68
    ],
    "size_mm": [
-    300.54,
-    212.72,
-    204.35
+    302.54,
+    214.02,
+    204.28
    ],
-   "top": 230.03,
+   "top": 229.96,
    "what": "1/0, 2 and 4 AWG, the shortest the packing allows; C12 the one unprotected length (D-062)",
    "source": "the packing - lengths confirm at the build",
    "why": "",
    "on": "beside",
-   "bytes": 309964
+   "bytes": 312096
   },
   {
    "id": "SIGNAL",
@@ -416,21 +482,21 @@
    "name": "the signal end's leads: L4-AMP to the upmix, the upmix's six channels to the amplifier's harness, the speaker harnesses to L4-AMP, F38's feed (D-787, D-788)",
    "glb": "boxes/parts/PWR-SIGNAL.glb",
    "place": [
-    -40.47,
-    -1.98,
+    -39.45,
+    -1.89,
     96.74
    ],
    "size_mm": [
-    276.06,
-    201.84,
-    120.74
+    274.1,
+    205.01,
+    123.36
    ],
-   "top": 217.48,
+   "top": 220.1,
    "what": "the line-level pair and the six channels shielded, at the far end from the heavy currents",
    "source": "the packing",
    "why": "",
    "on": "beside",
-   "bytes": 127652
+   "bytes": 125544
   },
   {
    "id": "QUARTER-TURNS",
@@ -439,15 +505,15 @@
    "glb": "boxes/parts/PWR-QUARTER-TURNS.glb",
    "place": [
     0.0,
-    86.0,
-    207.0
+    6.5,
+    205.0
    ],
    "size_mm": [
-    341.0,
-    14.0,
+    333.0,
+    176.0,
     17.6
    ],
-   "top": 224.6,
+   "top": 222.6,
    "what": "the lid lifts off with a coin's quarter turn each",
    "source": "estimate (QT_R) - Y134 picks them",
    "why": "",
@@ -465,8 +531,8 @@
    "carries": "",
    "glb": "",
    "place": [
-    -39.54,
-    77.0,
+    -35.54,
+    75.5,
     187.0,
     0.0,
     0.0,
@@ -481,8 +547,8 @@
    "id": "L4-AMP-BODY",
    "name": "L4-AMP's receptacle body and jam nut inside the -x wall (the scene draws the pair)",
    "place": [
-    -168.5,
-    77.0,
+    -164.5,
+    75.5,
     165.6
    ],
    "size_mm": [
@@ -500,10 +566,10 @@
  "drawn": {
   "script": "pwr_box",
   "step": "02-PROJECTS/02-electrical/00-design/power-box/cad/pwr_box.step",
-  "built": "2026-10-21T22:20:48-06:00"
+  "built": "2026-10-21T22:46:20-06:00"
  },
  "notes": [
-  "the box 369 x 232 x 223 mm outside (19.1 L), the knob 24 above the lid; packed round the battery (229 x 173 x 188) and the amplifier (287 x 168 x 54) as the +y wall (Y138, D-787)"
+  "the box 361 x 235 x 221 mm outside (18.7 L), the knob 24 above the lid; packed round the battery (229 x 173 x 188) and the amplifier (287 x 168 x 54) as the +y wall (Y138, D-787)"
  ],
  "source": "pwr_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
 }

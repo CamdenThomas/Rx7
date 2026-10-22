@@ -18,7 +18,12 @@ from the floor's top; the interior from x = -SIGNAL to BATTERY_L + BAY, y 0 to t
   - the signal end at -x: the upmix board standing beside the battery's end, F38, and L4-AMP in the -x wall, the
     amplifier's speaker and input harnesses dropping into it - every line-level conductor at the far end from the
     heavy currents (D-787);
-  - the hold-down bar across the battery's top from end to end, its two J-bolts down into the bay and the signal end.
+  - held to the floor as D-063 holds a battery: one steel backing plate under the bin's floor takes every bolt - the
+    battery's clamp bar on two M8 grade-8 bolts up from it (one in the signal end, one in the bay), the box's floor on
+    three more, two of them through the foot of the aluminium spine that stands between the battery and the amplifier;
+    the amplifier's four corner screws go into the spine, and a rim in the floor holds the battery's base.
+His 2026-10-21 words "make thin box as small as possible": every clearance at its least - the bay the disconnect's
+round body and 2 mm, the signal end the HDP24's depth, the top a post and its boot.
 """
 
 TABLE = [
@@ -38,14 +43,14 @@ TABLE = [
     ("AMP_POWER_X", 30.0, "mm", "the power connector's centre in from the amplifier's power end", "estimate from the guide's drawing"),
     ("AMP_DSUB_X", 150.0, "mm", "the 25-pin input harness's centre from the power end", "estimate from the drawing"),
     ("AMP_SPK_X", 245.0, "mm", "the speaker harnesses' centre from the power end", "estimate from the drawing"),
-    ("AMP_GAP", 2.0, "mm", "between the battery's +y face and the amplifier's inner face", "a choice"),
+    ("AMP_GAP", 5.0, "mm", "between the battery's +y face and the amplifier's inner face: the spine and 2 mm", "SPINE_T and a choice"),
     # --- the box
     ("WALL_T", 3.0, "mm", "the walls (printed or bent aluminium, P245 not picked)", "estimate"),
     ("FLOOR_T", 3.0, "mm", "the floor", "estimate"),
     ("LID_T", 4.0, "mm", "the lid", "estimate"),
-    ("TOP_CLEAR", 28.0, "mm", "the battery's top to the lid's underside: a post, its lug and boot", "POST_H and a 1/0 lug under its boot"),
-    ("BAY", 100.0, "mm", "the fuse bay along x past the battery's +x end", "the disconnect's 94 and its fingers' room"),
-    ("SIGNAL", 34.0, "mm", "the signal end along x past the battery's -x end", "the upmix board's 20, the HDP24's body behind the wall"),
+    ("TOP_CLEAR", 26.0, "mm", "the battery's top to the lid's underside: a post, its lug and boot", "POST_H and a 1/0 lug under its boot"),
+    ("BAY", 96.0, "mm", "the fuse bay along x past the battery's +x end", "the disconnect's round body (2 x DISC_R) and 2 mm each side"),
+    ("SIGNAL", 30.0, "mm", "the signal end along x past the battery's -x end", "the HDP24's body behind the wall (HDP_DEPTH)"),
     ("SEAL_T", 3.0, "mm", "the gasket round the amplifier's shell where it is the wall", "a choice"),
     ("QT_R", 7.0, "mm", "a quarter-turn fastener's head on the lid (two)", "estimate - a flush quarter-turn, Y134 picks it"),
     # --- the master disconnect (P049, Blue Sea 9003e), hanging from the lid, its knob through it (D-319)
@@ -85,10 +90,16 @@ TABLE = [
     ("HDP_FLANGE_R", 25.4, "mm", "its round flange outside the wall", "TE: 2.000 in (SP-8270)"),
     ("HDP_BODY_R", 21.4, "mm", "its threaded body", "box_cad's stand-in"),
     ("HDP_DEPTH", 30.0, "mm", "its body and jam nut inside the wall", "estimate - confirm on TE's drawing"),
-    # --- the hold-down
-    ("HOLD_W", 25.0, "mm", "the bar across the battery's top", "a choice"),
-    ("HOLD_T", 5.0, "mm", "the bar's thickness", "a choice"),
-    ("JBOLT_R", 4.0, "mm", "its two M8 J-bolts", "a choice"),
+    # --- holding it all to the floor (D-063: a backing plate under the floor, never sheet metal alone; P057, P092)
+    ("HOLD_W", 25.0, "mm", "the clamp bar across the battery's top", "a choice"),
+    ("HOLD_T", 5.0, "mm", "the clamp bar's thickness (steel)", "a choice"),
+    ("RIM_H", 8.0, "mm", "the rim in the box's floor round the battery's base", "a choice: holds the base from sliding"),
+    ("RIM_T", 3.0, "mm", "the rim's thickness", "a choice"),
+    ("SPINE_T", 3.0, "mm", "the aluminium spine between the battery and the amplifier, its foot under the amplifier", "P092's stock, 3 to 4 mm"),
+    ("SPINE_H", 170.0, "mm", "the spine's height", "the amplifier's 168 and its foot"),
+    ("BACKING_T", 3.0, "mm", "the steel backing plate under the bin's floor (D-063)", "P092's stock"),
+    ("BIN_SHEET", 0.8, "mm", "the bin floor's sheet between the box and the plate", "estimate - look under the car before drilling (E8)"),
+    ("BOLT_D", 8.0, "mm", "every floor bolt: M8 grade 8, nyloc, fender washers (P057)", "D-063, P057"),
 ]
 
 

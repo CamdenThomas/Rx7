@@ -29,7 +29,7 @@ sys.path.insert(0, os.path.join(DESIGN, "tools"))
 sys.path.insert(0, os.path.join(ROOT, "02-PROJECTS", "03-cad", "model"))
 import box_cad as B  # noqa: E402
 import frame  # noqa: E402
-from cad_shapes import (bolt, matrix, nut, orient, ring_lug, soften, sweep, text_solid, washer)  # noqa: E402,F401
+from cad_shapes import (hex_prism, nut, soften, sweep, text_solid, washer)  # noqa: E402
 
 import Part  # noqa: E402
 from FreeCAD import Vector as V  # noqa: E402
@@ -78,17 +78,22 @@ def main():
 
     W, D = ox1 - ox0, oy1 - oy0
     box.plate(W, D, ft, colour="face", name="case:floor")
+    i_f = [c[0] for c in box.case].index("case:floor")
+    rt, rh = P["RIM_T"], P["RIM_H"]                   # the rim round the battery's base, moulded in the floor
+    rim = cub(-rt, 0.0, 0.0, BW, 0.0, rh).fuse(cub(BL, BL + rt, 0.0, BW, 0.0, rh))
+    box.case[i_f] = ("case:floor", box.case[i_f][1].fuse(rim).removeSplitter(), "face")
 
     # ---- the walls, open where the amplifier is the wall; the lid with the knob's hole and two quarter-turn heads
     amp_x0, amp_x1 = 0.0, P["AMP_L"]                 # the amplifier from the battery's -x end to past its +x end, into the bay
     aw = P["AMP_W"]
+    st = P["SPINE_T"]                                 # the amplifier stands on the spine's foot
     walls = [cub(ox0, ox1, oy0, 0.0, 0.0, HI), cub(ox0, x0, 0.0, oy1, 0.0, HI), cub(x1, ox1, 0.0, oy1, 0.0, HI),
              cub(x0, amp_x0, y1 - wt, y1, 0.0, HI), cub(amp_x1, x1, y1 - wt, y1, 0.0, HI),
-             cub(amp_x0, amp_x1, y1 - wt, y1, aw + P["SEAL_T"], HI)]
+             cub(amp_x0, amp_x1, y1 - wt, y1, st + aw + P["SEAL_T"], HI)]
     shell = walls[0]
     for w_ in walls[1:]:
         shell = shell.fuse(w_)
-    disc_c = (BL + P["BAY"] / 2.0 + 2.0, 58.0)        # the disconnect under the lid, by the + post
+    disc_c = (BL + P["BAY"] / 2.0, 50.0)              # the disconnect under the lid, by the + post, clear of the clamp bar's end
     qp_z = 76.0
     qps = [("QP-C03", "red", 34.0, "C03 2 AWG - the FRB's feed"), ("QP-C04", "red", 74.0, "C04 1/0 - the starter feed"),
            ("QP-C11", "black", 114.0, "C11 1/0 - the cranking return"), ("QP-C05", "black", 154.0, "C05 1/0 - the chassis bond")]
@@ -100,8 +105,8 @@ def main():
     lid = soften(cub(ox0, ox1, oy0, oy1, HI, HI + lt), 3.0, 1.0)
     lid = lid.cut(cyl(P["DISC_R"] * 0.62, disc_c[0], disc_c[1], HI - 1.0, lt + 2.0))
     box.case.append(("case:lid", lid.removeSplitter(), "face"))
-    gasket = cub(amp_x0 - 1.5, amp_x1 + 1.5, y1 - wt, y1 + 0.5, -0.5, aw + P["SEAL_T"]).cut(
-        cub(amp_x0 + 1.5, amp_x1 - 1.5, y1 - wt - 1.0, y1 + 1.0, 1.5, aw))
+    gasket = cub(amp_x0 - 1.5, amp_x1 + 1.5, y1 - wt, y1, st - 0.5, st + aw + P["SEAL_T"]).cut(
+        cub(amp_x0 + 1.5, amp_x1 - 1.5, y1 - wt - 1.0, y1 + 1.0, st + 1.5, st + aw))
     box.add("SEAL", "the gasket round the amplifier's shell where it is the box's wall (D-729)", gasket, "seal",
             what="the seal between the shell and the box", source="a choice (SEAL_T)", on="beside")
 
@@ -124,28 +129,77 @@ def main():
             layers=[(batt, "black"), (label, "blue"), (Part.makeCompound(post_sh), "tin"), (Part.makeCompound(marks), "white")],
             what="the car's one battery, its posts along the -y edge (+ at the bay's end - confirm)",
             source="00-CAR SP-8264 (229 x 173 x 188)", on="plate")
+    # ---- holding it all down (D-063): a steel backing plate under the bin's floor; the battery's clamp bar on two M8 bolts
+    #      up from it; the box's floor on three more, two of them through the spine's foot
+    bd = P["BOLT_D"]
+    zb = -ft - P["BIN_SHEET"] - P["BACKING_T"]        # the backing plate's underside, in the packing's frame
     hy = BW / 2.0 + 10.0
-    bar = soften(cub(-6.0, BL + 6.0, hy - P["HOLD_W"] / 2, hy + P["HOLD_W"] / 2, BH, BH + P["HOLD_T"]), 0.0, 1.0)
-    jb = []
-    for jx in (-P["SIGNAL"] + 12.0, BL + 6.0 + 4.0):
-        jb.append(cyl(P["JBOLT_R"], jx, hy, 0.0, BH + P["HOLD_T"] + 8.0))
-        jb.append(cyl(P["JBOLT_R"] + 4.0, jx, hy, BH + P["HOLD_T"], 6.0))
-    bar = bar.fuse(cub(-P["SIGNAL"] + 4.0, -6.0, hy - P["HOLD_W"] / 2, hy + P["HOLD_W"] / 2, BH, BH + P["HOLD_T"]))
-    bar = bar.fuse(cub(BL + 6.0, BL + 16.0, hy - P["HOLD_W"] / 2, hy + P["HOLD_W"] / 2, BH, BH + P["HOLD_T"]))
-    box.add("BATTERY-TRAY", "the battery's hold-down: a bar across its top, two M8 J-bolts into the floor (D-063, D-787)",
-            None, None, layers=[(bar, "steel"), (Part.makeCompound(jb), "zinc")],
-            what="holds the battery for a crash load, part of the box", source="a choice (HOLD_*)", on="BATTERY")
+    hb = [(-8.0, hy), (BL + 8.0, hy)]                 # the clamp's bolts: in the signal end and in the bay, clear of the rim
+    bar = soften(cub(-13.0, BL + 13.0, hy - P["HOLD_W"] / 2, hy + P["HOLD_W"] / 2, BH, BH + P["HOLD_T"]), 0.0, 1.0)
+    for (bxh, _) in hb:
+        bar = bar.cut(cyl(bd / 2 + 0.3, bxh, hy, BH - 1.0, P["HOLD_T"] + 2.0))
+    hw = []
+    for (bxh, byh) in hb:
+        hw.append(cyl(bd / 2, bxh, byh, zb - 6.0, BH + P["HOLD_T"] - zb + 16.0))                 # the bolt, its head under the plate
+        n_ = nut("M8")
+        n_.translate(V(*q(bxh, byh, BH + P["HOLD_T"] + 2.0)))
+        hw.append(n_)
+        w_ = washer("M8")
+        w_.translate(V(*q(bxh, byh, BH + P["HOLD_T"])))
+        hw.append(w_)
+        hd = hex_prism(13.0, 5.3)
+        hd.translate(V(*q(bxh, byh, zb - 5.3)))
+        hw.append(hd)
+    box.add("HOLD-DOWN", "the battery's clamp: a steel bar across its top on two M8 grade-8 bolts up from the backing plate (D-063, P057)",
+            None, None, layers=[(bar, "steel"), (Part.makeCompound(hw), "zinc")],
+            what="holds the battery to the car, not to the box: a crash load goes into the plate under the floor",
+            source="D-063, P057 (M8 grade 8, nyloc, fender washers); the bar a choice (HOLD_*)", on="BATTERY")
+    sp_y0 = BW + 1.0                                  # the spine: 1 mm off the battery, the amplifier screwed to it
+    spine = cub(-2.0, P["AMP_L"] + 2.0, sp_y0, sp_y0 + st, 0.0, P["SPINE_H"])
+    spine = spine.fuse(cub(-2.0, P["AMP_L"] + 30.0, sp_y0, y1 - wt - 0.5, 0.0, st))
+    amp_holes = [(amp_x0 + (P["AMP_L"] - P["AMP_HOLES"][0]) / 2 + i * P["AMP_HOLES"][0],
+                  st + (aw - P["AMP_HOLES"][1]) / 2 + j * P["AMP_HOLES"][1]) for i in (0, 1) for j in (0, 1)]
+    fb = [(40.0, (sp_y0 + y1) / 2.0, "csk"), (P["AMP_L"] + 18.0, (sp_y0 + y1) / 2.0, "hex"), (x0 + 10.0, 12.0, "hex")]
+    for (fx_, fy_, _k) in fb[:2]:
+        spine = spine.cut(cyl(bd / 2 + 0.3, fx_, fy_, -1.0, st + 2.0))
+    box.add("SPINE", "the spine: 3 mm aluminium between the battery and the amplifier, its foot under the amplifier and bolted down",
+            spine, "alu", what="the amplifier's four corner screws go into it; the battery's +y side rests on it",
+            source="P092's 3 mm stock; a choice", on="plate")
+    fw = []
+    for (fx_, fy_, kind) in fb:                       # the floor's three bolts, nyloc under the plate
+        top = st if fy_ > BW else 0.0
+        fw.append(cyl(bd / 2, fx_, fy_, zb - 10.0, top - zb + 10.0 - (0.0 if kind == "csk" else 0.0)))
+        if kind == "csk":
+            fw.append(Part.makeCone(bd / 2, bd, min(st, 2.9), V(*q(fx_, fy_, top - min(st, 2.9)))))
+        else:
+            hd = hex_prism(13.0, 5.3)
+            hd.translate(V(*q(fx_, fy_, top)))
+            fw.append(hd)
+        n_ = nut("M8")
+        n_.translate(V(*q(fx_, fy_, zb - 6.5)))
+        fw.append(n_)
+    for (sx_, sz_) in amp_holes:                      # the amplifier's corner screws, M5 from outside into PEM nuts in the spine
+        fw.append(cyl(2.5, sx_, y1 - 1.0, sz_, y1 - 1.0 - sp_y0, (0, -1, 0)))
+    box.add("FLOOR-BOLTS", "the box's three M8 grade-8 floor bolts into the backing plate, and the amplifier's four M5 corner screws",
+            Part.makeCompound(fw), "zinc", what="the box held to the car: two through the spine's foot, one in the signal end's corner",
+            source="D-063, P057", on="beside")
+    bp = cub(x0, x1, 4.0, y1 - 6.0, zb, zb + P["BACKING_T"])
+    for (hx_, hy_) in hb + [(f[0], f[1]) for f in fb]:
+        bp = bp.cut(cyl(bd / 2 + 0.5, hx_, hy_, zb - 1.0, P["BACKING_T"] + 2.0))
+    box.add("BACKING-PLATE", "the steel backing plate under the bin's floor - every bolt's load into it, never the sheet alone (D-063, P092)",
+            bp, "steel", what="3 mm steel under the car's floor, the box's footprint; the bin's floor sheet between it and the box",
+            source="D-063, P092 - look under the floor before drilling (E8)", on="beside")
 
     # ---- the amplifier: standing on its connection edge-up as the +y wall, its power end at the bay
-    shellA = soften(cub(amp_x0, amp_x1, ya, y1, 0.0, aw), 8.0)
+    shellA = soften(cub(amp_x0, amp_x1, ya, y1, st, st + aw), 8.0)
     fins = []
     for k in range(13):                               # the shell's ribs on its outer face
         fx = amp_x0 + 18.0 + k * (P["AMP_L"] - 36.0) / 12.0
-        fins.append(cub(fx - 1.5, fx + 1.5, y1 - 2.5, y1, 12.0, aw - 12.0))
+        fins.append(cub(fx - 1.5, fx + 1.5, y1 - 2.5, y1, st + 12.0, st + aw - 12.0))
     shellA = shellA.cut(Part.makeCompound(fins))
-    logo = cyl(30.0, P["AMP_L"] / 2.0, y1 - 1.0, aw / 2.0, 0.8, (0, 1, 0))
+    logo = cyl(30.0, P["AMP_L"] / 2.0, y1 - 1.0, st + aw / 2.0, 0.8, (0, 1, 0))
     plugs = []
-    pz = aw
+    pz = st + aw
     pw = P["AMP_PLUG_H"]
     xp = amp_x1 - P["AMP_POWER_X"]
     plugs.append(cub(xp - 25.0, xp + 25.0, ya + 8.0, y1 - 8.0, pz, pz + pw))                    # the power plug
@@ -156,7 +210,7 @@ def main():
     box.add("AMP", "JL Audio VX800/8i 8-channel DSP amplifier (DV60, luxury LP57 - PK045 proposed), its shell the +y wall",
             None, None, layers=[(shellA, "plastic"), (logo, "alu"), (Part.makeCompound(plugs), "black")],
             what="standing on its connection edge, every plug reachable from the lid; its shell's outer face in the bin's air",
-            source="JL's connection guide VX800/8i_MAN_041118 (287 x 168 x 54)", on="plate")
+            source="JL's connection guide VX800/8i_MAN_041118 (287 x 168 x 54)", on="SPINE")
 
     # ---- the fuse bay: the disconnect hangs from the lid, the 2151 on its output stud, Class-T and the bus on the floor
     dcx, dcy = disc_c
@@ -184,7 +238,7 @@ def main():
         fz = cub(dcx - 9.0, dcx + 9.0, fy - 11.0, fy + 11.0, mz1 - mh - 2.0, mz1 - mh + 2.0)
         box.add(fid, "%s - MRBF fuse in the 2151 (%s)" % (fid, "the starter's 250 A" if fid == "MRBF" else "the amplifier's, 80 A by JL"),
                 fz, col, what="a terminal fuse in its window", source="fuses %s" % fid, on="MRBF-HOLDER")
-    ct_x0 = BL + 12.0
+    ct_x0 = BL + 14.0                                 # past the clamp's bay bolt
     ct = soften(cub(ct_x0, ct_x0 + P["CLASST_W"], 8.0, 8.0 + P["CLASST_L"], 0.0, P["CLASST_H"] - 14.0), 3.0)
     ct_cover = soften(cub(ct_x0 + 2.0, ct_x0 + P["CLASST_W"] - 2.0, 30.0, 8.0 + P["CLASST_L"] - 22.0, P["CLASST_H"] - 14.0, P["CLASST_H"]), 3.0)
     ct_in, ct_out = (ct_x0 + P["CLASST_W"] / 2, 18.0), (ct_x0 + P["CLASST_W"] / 2, 8.0 + P["CLASST_L"] - 10.0)
@@ -222,7 +276,7 @@ def main():
         qp_in[qid] = q(x1 - P["QP_DEPTH"], y, qp_z)
 
     # ---- the signal end: the upmix board standing at the battery's -x end, F38 beside it, L4-AMP's body in the -x wall
-    ux = x0 + 6.0
+    ux = x0 + 4.0
     uy0 = y1 - wt - 2.0 - P["UPMIX_L"]               # past the hold-down's J-bolt, into the amplifier's end of the strip
     board = cub(ux, ux + 1.6, uy0, uy0 + P["UPMIX_L"], 14.0, 14.0 + P["UPMIX_H"])
     comps = [cub(ux + 1.6, ux + 8.0, uy0 + 12.0, uy0 + 34.0, 30.0, 52.0), cub(ux + 1.6, ux + 5.0, uy0 + 46.0, uy0 + 74.0, 24.0, 40.0),
@@ -267,12 +321,12 @@ def main():
                      q(x1 - P["QP_DEPTH"] - 10.0, 74.0, qp_z), q(x1 - P["QP_DEPTH"], 74.0, qp_z)], r10, bend=14.0)
     heavy.append((starter, "wire-red"))
     f34_out = q(dcx - mw / 2 + 6.0, m_y0 + md * 0.74, mz1 - mh)
-    amp_pw = q(xp - 12.0, (ya + y1) / 2.0, aw + pw)
+    amp_pw = q(xp - 12.0, (ya + y1) / 2.0, st + aw + pw)
     c13 = sweep([f34_out, (f34_out[0], f34_out[1], f34_out[2] - 8.0), q(xp - 12.0, ya - 30.0, mz1 - mh - 8.0),
-                 q(xp - 12.0, ya - 30.0, aw + pw + 6.0), (amp_pw[0], amp_pw[1], amp_pw[2] + 6.0), amp_pw], r4, bend=12.0)
+                 q(xp - 12.0, ya - 30.0, st + aw + pw + 6.0), (amp_pw[0], amp_pw[1], amp_pw[2] + 6.0), amp_pw], r4, bend=12.0)
     heavy.append((c13, "wire-red"))
-    amp_gd = q(xp + 4.0, (ya + y1) / 2.0, aw + pw)
-    c14 = sweep([amp_gd, (amp_gd[0], amp_gd[1], amp_gd[2] + 8.0), q(xp + 4.0, ya - 40.0, aw + pw + 8.0),
+    amp_gd = q(xp + 4.0, (ya + y1) / 2.0, st + aw + pw)
+    c14 = sweep([amp_gd, (amp_gd[0], amp_gd[1], amp_gd[2] + 8.0), q(xp + 4.0, ya - 40.0, st + aw + pw + 8.0),
                  q(nb_pts[3][0] + 14.0, nb_pts[3][1] + 20.0, 60.0), q(nb_pts[3][0], nb_pts[3][1], P["NEGBUS_H"] + 4.0)], r4, bend=12.0)
     heavy.append((c14, "wire-black"))
     for qid, k in (("QP-C11", 1), ("QP-C05", 2)):
@@ -290,10 +344,10 @@ def main():
     sig = []
     hdp_in = q(x0 + P["HDP_DEPTH"] - 4.0, hdp_c[1], hdp_c[2])
     sig.append(sweep([hdp_in, (hdp_in[0] + 6.0, hdp_in[1], hdp_in[2]), q(ux + 8.0, uy0 + 60.0, 120.0), q(ux + 8.0, uy0 + 60.0, 96.0)], 3.0, bend=8.0))
-    xd_top = q(xd, (ya + y1) / 2.0, aw + pw - 6.0)
+    xd_top = q(xd, (ya + y1) / 2.0, st + aw + pw - 6.0)
     sig.append(sweep([q(ux + 8.0, uy0 + 20.0, 96.0), q(ux + 8.0, uy0 + 20.0, HI - 14.0), q(xd - 30.0, ya - 8.0, HI - 14.0),
                       (xd_top[0], xd_top[1], xd_top[2] + 8.0), xd_top], 4.0, bend=10.0))
-    xs_top = q(xs, (ya + y1) / 2.0, aw + pw - 4.0)
+    xs_top = q(xs, (ya + y1) / 2.0, st + aw + pw - 4.0)
     sig.append(sweep([xs_top, (xs_top[0], xs_top[1], xs_top[2] + 8.0), q(x0 + 34.0, hdp_c[1], HI - 10.0),
                       (hdp_in[0] + 4.0, hdp_in[1], hdp_in[2] + 10.0), hdp_in], 4.5, bend=10.0))
     sig.append(sweep([q(ux + 12.0, 20.0, 124.0), q(ux + 12.0, 12.0, 124.0), q(ux + 12.0, 12.0, HI - 8.0),
@@ -307,21 +361,22 @@ def main():
 
     # ---- the lid's two quarter-turn fasteners
     qt = []
-    for qx in (x0 + 18.0, x1 - 18.0):
-        qy = y1 - 30.0                               # along the amplifier's side, clear of the knob
+    for qx, qy in ((x0 + 18.0, 40.0), (x1 - 18.0, y1 - 30.0)):   # diagonal corners, clear of the knob and L4-AMP
         h_ = cyl(P["QT_R"], qx, qy, HI + lt, 1.6)
         h_ = h_.cut(cub(qx - 4.5, qx + 4.5, qy - 0.6, qy + 0.6, HI + lt + 0.8, HI + lt + 2.0))
         qt.append(h_.fuse(cyl(3.0, qx, qy, HI - 12.0, 12.0)))
     box.add("QUARTER-TURNS", "the lid's two flush quarter-turn fasteners (D-729)", Part.makeCompound(qt), "steel",
             what="the lid lifts off with a coin's quarter turn each", source="estimate (QT_R) - Y134 picks them", on="beside")
 
-    # ---- what may touch: everything inside lies close by design; the heavy and signal leads among the parts
+    # ---- what may touch: the leads are routed by judgement among the parts; the rest only where it bears on another
     ids = [p_["id"] for p_ in box.parts]
-    for a_ in ("CONDUCTORS", "SIGNAL", "SEAL", "BATTERY-TRAY", "QUARTER-TURNS"):
+    for a_ in ("CONDUCTORS", "SIGNAL"):
         for b_ in ids:
             if a_ != b_:
                 box.allow_touch(a_, b_)
-    for a_, b_ in (("MRBF-HOLDER", "DISCONNECT"), ("F34", "MRBF-HOLDER"), ("MRBF", "MRBF-HOLDER"), ("F38", "UPMIX")):
+    for a_, b_ in (("MRBF-HOLDER", "DISCONNECT"), ("F34", "MRBF-HOLDER"), ("MRBF", "MRBF-HOLDER"), ("SEAL", "AMP"),
+                   ("SEAL", "SPINE"), ("FLOOR-BOLTS", "SPINE"), ("FLOOR-BOLTS", "AMP"), ("FLOOR-BOLTS", "BACKING-PLATE"),
+                   ("HOLD-DOWN", "BACKING-PLATE"), ("HOLD-DOWN", "BATTERY"), ("AMP", "SPINE")):
         box.allow_touch(a_, b_)
     vol = W * D * (HI + ft + lt) / 1e6
     box.note("the box %.0f x %.0f x %.0f mm outside (%.1f L), the knob %.0f above the lid; packed round the battery (%.0f x %.0f x %.0f) "
