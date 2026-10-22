@@ -43,6 +43,8 @@ ROOT = os.path.abspath(os.path.join(DESIGN, "..", "..", ".."))
 sys.path.insert(0, os.path.join(DESIGN, "tools"))
 sys.path.insert(0, os.path.join(ROOT, "02-PROJECTS", "03-cad", "model"))
 import box_cad as B  # noqa: E402
+from cad_shapes import (NUT, WASHER, bolt, boot, hex_prism, matrix, nut, orient, ring_lug, round_corners,  # noqa: E402
+                        rrect_wire, soften, stadium, sweep, text_solid, to_bbox, tube, vendor, washer)
 import frame  # noqa: E402
 
 import FreeCAD  # noqa: E402
@@ -53,7 +55,6 @@ PART_DIR = os.path.join(DESIGN, "fuse-relay-box")
 PCB = os.path.join(PART_DIR, "cad", "frb-board", "frb-board.kicad_pcb")
 LIB = os.path.join(ROOT, "02-PROJECTS", "03-cad", "model", "library", "electrical")
 KICAD_3D = "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels"
-FONT_DIR, FONT = "/System/Library/Fonts/Supplemental/", "Arial Bold.ttf"
 # a fuse's body colour by its rating (Littelfuse's MINI table, 00-CAR S-689; the ATO and MAXI keep the code)
 FUSE_COLOUR = {"2": "grey", "3": "violet", "4": "pink", "5": "tan", "7.5": "brown", "10": "red", "15": "blue",
                "20": "yellow", "25": "natural", "30": "green", "40": "amber"}
@@ -77,242 +78,6 @@ def record():
 
 
 # ======================================================================================= shapes ==
-def text_solid(s, cx, cy, z_top, h, depth, rot=0.0):
-    """Flat text, centred on (cx, cy), its top face at z_top, `depth` down; `rot` degrees about z."""
-    chars = Part.makeWireString(s, FONT_DIR, FONT, h, 0.0)
-    faces = []
-    for ch in chars:
-        if not ch:
-            continue
-        try:
-            faces.append(Part.makeFace(ch, "Part::FaceMakerBullseye"))
-        except Exception:
-            continue
-    if not faces:
-        return None
-    comp = Part.makeCompound(faces)
-    if rot:
-        comp.rotate(V(0, 0, 0), V(0, 0, 1), rot)
-    bb = comp.BoundBox
-    comp.translate(V(cx - (bb.XMin + bb.XMax) / 2, cy - (bb.YMin + bb.YMax) / 2, z_top - depth))
-    return comp.extrude(V(0, 0, depth))
-
-
-def vendor(path, rot_x=0.0, rot_z=0.0):
-    s = B.vendor_shape(path)
-    if s is None:
-        return None
-    if rot_x:
-        s.rotate(V(0, 0, 0), V(1, 0, 0), rot_x)
-    if rot_z:
-        s.rotate(V(0, 0, 0), V(0, 0, 1), rot_z)
-    return s
-
-
-def matrix(rows, shape):
-    """`shape` taken through the rigid map rows = [[a, b, c, d] x 3] (x' = a x + b y + c z + d)."""
-    M = FreeCAD.Matrix(*rows[0], *rows[1], *rows[2], 0, 0, 0, 1)
-    s = shape.copy()
-    s.transformShape(M)
-    return s
-
-
-def orient(shape, origin, zdir, xdir):
-    """`shape` drawn about its own origin with its axis along z, set at `origin` with z along zdir and x along xdir."""
-    z = V(*zdir)
-    z.normalize()
-    x = V(*xdir)
-    x = x - z * x.dot(z)
-    x.normalize()
-    y = z.cross(x)
-    o = V(*origin)
-    return matrix([[x.x, y.x, z.x, o.x], [x.y, y.y, z.y, o.y], [x.z, y.z, z.z, o.z]], shape)
-
-
-def soften(shape, r_vert=0.0, r_top=0.0):
-    """Round a block's vertical edges by r_vert and its top face's edges by r_top, where the kernel can."""
-    try:
-        if r_vert:
-            es = [e for e in shape.Edges if abs(e.tangentAt(e.FirstParameter).z) > 0.99]
-            shape = shape.makeFillet(r_vert, es)
-        if r_top:
-            zt = shape.BoundBox.ZMax
-            es = [e for e in shape.Edges if abs(e.BoundBox.ZMin - zt) < 1e-6 and abs(e.BoundBox.ZMax - zt) < 1e-6]
-            shape = shape.makeFillet(r_top, es)
-    except Exception:  # noqa: BLE001
-        pass
-    return shape
-
-
-def round_corners(shape, corners, r, z0, h):
-    """Round a block's vertical corners at (x, y, sx, sy) - the corner and which way is outward - by r."""
-    for (x, y, sx, sy) in corners:
-        cutter = B.cuboid(x - sx * r / 2.0, y - sy * r / 2.0, z0 - 1.0, r + 0.01, r + 0.01, h + 2.0).cut(
-            Part.makeCylinder(r, h + 4.0, V(x - sx * r, y - sy * r, z0 - 2.0)))
-        shape = shape.cut(cutter)
-    return shape
-
-
-def to_bbox(s, x0=None, x1=None, y0=None, y1=None, z0=None, z1=None, cx=None, cy=None, cz=None):
-    """Move a shape so its box meets the given faces or centres."""
-    b = s.BoundBox
-    dx = (x0 - b.XMin) if x0 is not None else (x1 - b.XMax) if x1 is not None else (cx - (b.XMin + b.XMax) / 2 if cx is not None else 0)
-    dy = (y0 - b.YMin) if y0 is not None else (y1 - b.YMax) if y1 is not None else (cy - (b.YMin + b.YMax) / 2 if cy is not None else 0)
-    dz = (z0 - b.ZMin) if z0 is not None else (z1 - b.ZMax) if z1 is not None else (cz - (b.ZMin + b.ZMax) / 2 if cz is not None else 0)
-    s.translate(V(dx, dy, dz))
-    return s
-
-
-def stadium(cx, cy, z0, length, width, h, along_y=False):
-    """A slot with fully round ends - a USB-C mouth - `length` along x (or y), standing h from z0."""
-    r, s = width / 2, length - width
-    w, d = (width, s) if along_y else (s, width)
-    out = B.cuboid(cx, cy, z0, w, d, h)
-    for k in (-1, 1):
-        ex, ey = (0, k * s / 2) if along_y else (k * s / 2, 0)
-        out = out.fuse(Part.makeCylinder(r, h, V(cx + ex, cy + ey, z0)))
-    return out.removeSplitter()
-
-
-def tube(a, b, r):
-    """A round bundle from point a to point b."""
-    d = V(*b) - V(*a)
-    return Part.makeCylinder(r, d.Length, V(*a), d)
-
-
-def path_wire(pts, bend):
-    """A polyline through pts with each corner rounded (a quadratic Bezier tangent to both legs, `bend` back along each)."""
-    P = [V(*p) for p in pts]
-    P = [p for i, p in enumerate(P) if i == 0 or (p - P[i - 1]).Length > 1e-3]
-    edges, cur = [], P[0]
-    for i in range(1, len(P) - 1):
-        a, b, c = P[i - 1], P[i], P[i + 1]
-        d1, d2 = a - b, c - b
-        l1, l2 = d1.Length, d2.Length
-        u1, u2 = V(d1) * (1.0 / l1), V(d2) * (1.0 / l2)
-        if u1.dot(u2) < -0.9999:                    # straight on: no corner
-            continue
-        k = min(bend, l1 * 0.45, l2 * 0.45)
-        pin, pout = b + u1 * k, b + u2 * k
-        if (pin - cur).Length > 1e-3:
-            edges.append(Part.LineSegment(cur, pin).toShape())
-        bz = Part.BezierCurve()
-        bz.setPoles([pin, b, pout])
-        edges.append(bz.toShape())
-        cur = pout
-    edges.append(Part.LineSegment(cur, P[-1]).toShape())
-    return Part.Wire(edges)
-
-
-def sweep(pts, r, bend=None):
-    """A round wire or bundle of radius r along pts, its corners bent (bend: how far back each bend starts)."""
-    if len(pts) == 2:
-        return tube(pts[0], pts[1], r)
-    w = path_wire(pts, bend if bend is not None else 3.0 * r)
-    e0 = w.Edges[0]
-    prof = Part.Wire([Part.makeCircle(r, e0.valueAt(e0.FirstParameter), e0.tangentAt(e0.FirstParameter))])
-    try:
-        s = w.makePipeShell([prof], True, True)
-        if s.isValid() and s.Volume > 0:
-            return s
-    except Exception:  # noqa: BLE001
-        pass
-    out = None                                       # the kernel refused the sweep: straight pieces and balls
-    for a, b in zip(pts, pts[1:]):
-        t = tube(a, b, r).fuse(Part.makeSphere(r, V(*b)))
-        out = t if out is None else out.fuse(t)
-    return out
-
-
-def rrect_wire(c, u, v, w, h, r):
-    """A rounded rectangle w along u by h along v about centre c, its corners r."""
-    c, u, v = V(*c), V(*u), V(*v)
-    hw, hh = w / 2.0, h / 2.0
-    pts = lambda a, b: c + u * a + v * b  # noqa: E731
-    edges = []
-    corners = [(hw, hh, 1, 1), (-hw, hh, -1, 1), (-hw, -hh, -1, -1), (hw, -hh, 1, -1)]
-    for i, (x, y, sx, sy) in enumerate(corners):
-        a0 = math.atan2(sy, sx) - math.pi / 4
-        cc = (x - sx * r, y - sy * r)
-        p1 = pts(cc[0] + r * math.cos(a0), cc[1] + r * math.sin(a0))
-        pm = pts(cc[0] + r * math.cos(a0 + math.pi / 4), cc[1] + r * math.sin(a0 + math.pi / 4))
-        p2 = pts(cc[0] + r * math.cos(a0 + math.pi / 2), cc[1] + r * math.sin(a0 + math.pi / 2))
-        edges.append(Part.Arc(p1, pm, p2).toShape())
-    out = []
-    for i, e in enumerate(edges):
-        out.append(e)
-        nxt = edges[(i + 1) % 4]
-        out.append(Part.LineSegment(e.Vertexes[-1].Point, nxt.Vertexes[0].Point).toShape())
-    return Part.Wire(out)
-
-
-def boot(c0, n, u, w, h, r, c1, rr):
-    """A moulded boot from a rounded rectangle (w x h about c0, facing n, w along u) to a circle of radius rr at c1."""
-    n = V(*n)
-    u = V(*u)
-    v = n.cross(u)
-    a = rrect_wire(c0, u, v, w, h, r)
-    b = Part.Wire([Part.makeCircle(rr, V(*c1), n)])
-    return Part.makeLoft([a, b], True)
-
-
-def hex_prism(af, h):
-    """A hexagon `af` across its flats, standing h from z 0, about the z axis."""
-    rc = af / math.sqrt(3.0)
-    pts = [V(rc * math.cos(math.radians(30 + 60 * k)), rc * math.sin(math.radians(30 + 60 * k)), 0) for k in range(7)]
-    return Part.Face(Part.makePolygon(pts)).extrude(V(0, 0, h))
-
-
-def nut(size, P):
-    af, h = P["NUT"][size]
-    d = float(size[1:])
-    n = hex_prism(af, h).cut(Part.makeCylinder(d / 2.0, h + 2, V(0, 0, -1)))
-    try:
-        n = n.common(Part.makeCone(af * 0.62 + h, af * 0.62, h, V(0, 0, 0)).common(
-            Part.makeCone(af * 0.62, af * 0.62 + h, h, V(0, 0, 0))))   # both faces chamfered, as a nut is
-    except Exception:  # noqa: BLE001
-        pass
-    return n
-
-
-def washer(size, P):
-    od, idd, t = P["WASHER"][size]
-    return Part.makeCylinder(od / 2.0, t).cut(Part.makeCylinder(idd / 2.0, t + 2, V(0, 0, -1)))
-
-
-def bolt(size, length, P, head="hex"):
-    """A bolt about the z axis, its head under z 0 and its shank up from 0."""
-    d = float(size[1:])
-    if head == "hex":
-        af, _ = P["NUT"][size]
-        hd = hex_prism(af, 0.65 * d)
-        hd.translate(V(0, 0, -0.65 * d))
-    else:                                           # a pan head with its cross recess
-        hd = Part.makeCylinder(0.95 * d, 0.6 * d, V(0, 0, -0.6 * d))
-        hd = soften(hd, 0.0, 0.25 * d)
-        hd = hd.cut(B.cuboid(0, 0, -0.6 * d - 0.1, 0.25 * d, 1.1 * d, 0.3 * d)).cut(
-            B.cuboid(0, 0, -0.6 * d - 0.1, 1.1 * d, 0.25 * d, 0.3 * d))
-    return hd.fuse(Part.makeCylinder(d / 2.0 * 0.92, length))
-
-
-def ring_lug(hole_r, palm_r, t, barrel_od, barrel_len):
-    """A ring lug about the z axis, its palm from z 0 to t, its barrel along +x: (the lug, its heat-shrink)."""
-    palm = Part.makeCylinder(palm_r, t)
-    tongue = B.cuboid(palm_r * 0.9, 0, 0, palm_r * 1.8, palm_r * 1.5, t)
-    lug = palm.fuse(tongue).cut(Part.makeCylinder(hole_r, t + 2, V(0, 0, -1)))
-    x0 = palm_r * 1.6
-    zc = t - barrel_od / 2.0                        # the barrel's top flush with the palm's, hanging off its back
-    barrel = Part.makeCylinder(barrel_od / 2.0, barrel_len, V(x0, 0, zc), V(1, 0, 0))
-    neck = Part.makeLoft([Part.Wire(Part.makePolygon([V(x0 - 3.0, -palm_r * 0.75, 0), V(x0 - 3.0, palm_r * 0.75, 0),
-                                                      V(x0 - 3.0, palm_r * 0.75, t), V(x0 - 3.0, -palm_r * 0.75, t),
-                                                      V(x0 - 3.0, -palm_r * 0.75, 0)])),
-                          Part.Wire([Part.makeCircle(barrel_od / 2.0, V(x0 + 0.5, 0, zc), V(1, 0, 0))])], True)
-    lug = lug.fuse(barrel).fuse(neck)
-    shrink = Part.makeCylinder(barrel_od / 2.0 + 0.6, barrel_len * 0.55 + 10.0, V(x0 + barrel_len * 0.45, 0, zc), V(1, 0, 0))
-    return lug, shrink, (x0 + barrel_len, 0.0, zc)
-
-
-# ========================================================================================= main ==
 def main():
     m = params()
     P, d, face = m.P, m.derive(), m.face_layout()
@@ -674,15 +439,15 @@ def main():
             source="a choice - its place confirm with the dash (R11)", on="beside")
     fixings = []
     for (qx, qy) in screws_m:                        # the four 10-14 thread-forming screws from behind (SP-8329)
-        sc = bolt("M5", 14.0, P, head="pan")
+        sc = bolt("M5", 14.0, head="pan")
         sc.rotate(V(0, 0, 0), V(1, 0, 0), 180)
         sc.translate(V(qx, qy, zp + bt))
         fixings.append(matrix(F, sc))
     for k in (-1, 1):                                # the leg's two M6 flange bolts up into the dash's frame
-        b_ = bolt("M6", 16.0, P)
+        b_ = bolt("M6", 16.0)
         b_.rotate(V(0, 0, 0), V(1, 0, 0), -90)
         b_.translate(V((by0 + by1) / 2 + k * 60.0, ytop - 1.6, zp + 24.0))
-        w_ = washer("M6", P)
+        w_ = washer("M6")
         w_.rotate(V(0, 0, 0), V(1, 0, 0), -90)
         w_.translate(V((by0 + by1) / 2 + k * 60.0, ytop, zp + 24.0))
         fixings += [matrix(F, b_), matrix(F, w_)]
@@ -727,8 +492,8 @@ def main():
                 stud_end.setdefault(sid, {}).setdefault("out", []).append((cid, od, z))
                 z -= 2.6
                 continue
-            p_ = washer(size, P) if piece == "washer" else nut(size, P)
-            th = P["WASHER"][size][2] if piece == "washer" else P["NUT"][size][1]
+            p_ = washer(size) if piece == "washer" else nut(size)
+            th = WASHER[size][2] if piece == "washer" else NUT[size][1]
             p_.translate(V(smx, smy, z - th))
             hw.append(p_)
             z -= th
@@ -738,10 +503,10 @@ def main():
                 stud_end.setdefault(sid, {})["in"] = z
                 z += 2.6
                 continue
-            p_ = nut(size, P) if piece == "nut" else washer(size, P)
+            p_ = nut(size) if piece == "nut" else washer(size)
             p_.translate(V(smx, smy, z))
             hw.append(p_)
-            z += P["NUT"][size][1] if piece == "nut" else P["WASHER"][size][2]
+            z += NUT[size][1] if piece == "nut" else WASHER[size][2]
         layers = [(matrix(F, st), "nickel"), (matrix(F, orng), "seal"), (matrix(F, Part.makeCompound(hw)), "zinc")]
         box.add(sid, nm + " (D-765)", None, None, layers=layers, what="a 125 A power stud through the flange, its nuts and washers",
                 source="00-CAR SP-8328 (M8 x 1.25 +, M10 x 1.50; washer, two nuts and an O-ring each)", on="beside")
@@ -819,19 +584,19 @@ def main():
     fx = []
     for (hx, hy, _hd) in L.holes():
         qx, qy = bc(hx, hy)
-        s_ = bolt("M3", 7.0, P, head="pan")
+        s_ = bolt("M3", 7.0, head="pan")
         s_.translate(V(qx, qy, 0.0))
         fx.append(s_)
     for (cx_, cy_) in corners:
-        s_ = bolt("M3", 10.0, P, head="pan")
+        s_ = bolt("M3", 10.0, head="pan")
         s_.translate(V(cx_, cy_, bottom))
         fx.append(s_)
     for (tx, ty) in tab_holes:
-        w_ = washer("M5", P)
+        w_ = washer("M5")
         w_.translate(V(tx, ty, face_bot))
-        s_ = bolt("M5", 14.0, P, head="pan")
+        s_ = bolt("M5", 14.0, head="pan")
         s_.rotate(V(0, 0, 0), V(1, 0, 0), 180)
-        s_.translate(V(tx, ty, face_bot + P["WASHER"]["M5"][2]))
+        s_.translate(V(tx, ty, face_bot + WASHER["M5"][2]))
         fx += [w_, s_]
     box.add("BOX-FIXINGS", "the board's four M3 screws, the cover's four and the tabs' two M5 bolts to the dash's frame",
             Part.makeCompound(fx), "zinc", what="pan heads, the board's into M3 heat-set inserts in the plate's standoffs",
@@ -978,10 +743,10 @@ def terminal(box, P, ref, cx, cy, T):
     links = 2 if ref == "J4" else 0
     zb = zl - 1.2 * links
     stack = []
-    w_ = washer("M6", P)
-    w_.translate(V(cx, cy, zb - P["WASHER"]["M6"][2]))
-    b_ = bolt("M6", 12.0, P)
-    b_.translate(V(cx, cy, zb - P["WASHER"]["M6"][2]))
+    w_ = washer("M6")
+    w_.translate(V(cx, cy, zb - WASHER["M6"][2]))
+    b_ = bolt("M6", 12.0)
+    b_.translate(V(cx, cy, zb - WASHER["M6"][2]))
     stack += [w_, b_]
     box.add("%s-LUG" % ref, "%s - the pigtail's %s, its M6 lug, washer and bolt (P304)" % (ref, "2 AWG feed" if ref == "J4" else "4 AWG ground"),
             None, None, layers=[(lug, "tin"), (shrink, "shrink-red" if ref == "J4" else "shrink"), (Part.makeCompound(stack), "zinc")],

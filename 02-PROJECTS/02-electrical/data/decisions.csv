@@ -3973,3 +3973,19 @@ His answer, block 02.39, option (a), no words added. The option as offered: ""Up
 Reasoning: no car amplifier takes six channels digitally (stereo optical or coax only), so the digital link of D-503 cannot be built as ruled; (a) keeps his own upmix and a bought, Mac-tunable DSP. The VX800/8i is the primary candidate, to be confirmed in Y135 picks with a runner-up; nothing is bought.
 
 Consequences: the digital link of D-503 becomes a 6-channel analog link inside the box (DAC on the upmix board); Y135 is unblocked and picks the amplifier, sizes F34, C13 and the heatsink wall; Y134 and Y136-Y139 follow from the pick."
+D-789,,"The Power Box packed as tight as its parts allow: 369 x 232 x 223 mm, the amplifier the +y wall connection edge up, the fuse bay and the signal end at either end (Y138)",2026-10-21,standing,,,,D-729 D-787 D-788,"**The Power Box packed as tight as its parts allow: 369 x 232 x 223 mm outside (19.1 L) round a battery and amplifier that are 10 L themselves. It is drawn on the proposed amplifier (luxury PK045, JL Audio VX800/8i) ahead of its gates, at his word.**
+
+His words (chat, 2026-10-21): ""continue, please hmake the box as tigly packed as you can"". So Y138's packing is drawn now, before plans 2, 4 and 5 (Y134, Y136, Y137) and before his bin measurement (01-engine M28). It is redrawn when they land; every figure is in power-box/data/pwr_box_params.py with how it is known.
+
+**The packing** (power-box/cad/pwr_box.py, the app's PWR):
+- The battery sits in the middle, its posts along one long edge, + toward the fuse bay. A bar across its top holds it down on two J-bolts into the floor, one in the bay and one at the signal end.
+- The amplifier stands on its connection edge as the box's +y wall. JL's guide (00-CAR SP-8346) puts every connection on one long edge, so standing it there puts every plug up under the lid, reachable when the lid is off, with its shell as the outside (D-729). A gasket seals round the shell. Its power end is at the bay, its speaker harnesses at the signal end.
+- The fuse bay is 100 mm past the battery's + end. The disconnect hangs from the lid with its knob through it, and the 2151 block is on its output stud with the starter's MRBF and F34. The Class-T and the negative bus sit on the floor. The four quick plugs are in the +x wall, red C03 and C04 and black C11 and C05, with their plugs mated outside.
+- The signal end is 34 mm past the battery's - end. It holds the upmix board standing, F38, and L4-AMP's receptacle in the -x wall above the amplifier's speaker end. Every line-level conductor is at the far end of the box from the heavy currents (D-787). The six channels run from the board to the amplifier's 25-pin harness (D-788).
+- The lid lifts on two quarter-turn fasteners along the amplifier's side.
+
+**What is still estimated.** Blue Sea's drawings refuse the fetch, so the disconnect, the 2151 and the Class-T are a retailer's or the old bin box's figures. The quick plugs and the fasteners wait on their pick (Y134), the upmix board is sized by us, and the battery is LithiumHub's listing. A part that comes in bigger grows the bay or the signal end, not the box's height.
+
+**One risk, for Y137.** JL's guide (SP-8349) wants the shell exposed to as much air as possible, and a fan if the amplifier is enclosed. Here one face is outside and the box is sealed. Y137 works out the heat through that face against the battery's limits. If it needs a fan or a vent, that costs money and is a block.
+
+A small ruling, mine: a drawing on proposed parts, nothing bought."

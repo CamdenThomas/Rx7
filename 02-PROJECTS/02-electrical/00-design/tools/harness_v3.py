@@ -46,8 +46,7 @@ UNIT_BOX = {"CU": "control-unit", "DU": "display-unit", "CUR": "cur"}
 # ("part", id) a scene part; ("at", (x, y, z)) a point. Inside one box: drawn in its frame.
 CABLE_OD = {"1/0": 12.5, "2": 9.0, "4": 7.5, "6": 6.0, "10": 3.6}
 CABLE_ENDS = {
-    "C12": (("PWR", "BATTERY"), ("PWR", "DISCONNECT"), []),
-    "C01": (("PWR", "DISCONNECT"), ("PWR", "Class-T"), []),
+    # C12, C01, C13, C14: inside the Power Box, drawn by its own script (power-box/cad/pwr_box.py, Y138)
     "C03": (("PWR", "QP-C03"), ("FRB", "FEED-STUD"),
             [(450, -2300, 230), (150, -2050, 230), (150, -1150, 230), (300, -950, 600)]),   # up to the FRB (D-765)
     "C04": (("PWR", "QP-C04"), ("BAY-JCT", "JUMP-POST"),
@@ -59,8 +58,6 @@ CABLE_ENDS = {
     "C10": (("FRB", "FEED-STUD"), ("part", "pmu"), []),
     "C11": (("PWR", "QP-C11"), ("BAY-JCT", "GND-POST"),
             [(430, -2300, 170), (-470, -2000, 145), (-470, 0, 185)]),
-    "C13": (("PWR", "F34"), ("PWR", "AMP"), []),          # inside the Power Box (D-729)
-    "C14": (("PWR", "AMP"), ("PWR", "NEG-BUS"), []),
     "C15": (("BAY-JCT", "JUMP-POST"), ("dev", "01-engine:DV17"), []),
     "C16": (("FRB", "GND-BAR"), ("at", (480.0, -720.0, 640.0)), []),   # the FRB's ground stud to the chassis (D-765)
 }

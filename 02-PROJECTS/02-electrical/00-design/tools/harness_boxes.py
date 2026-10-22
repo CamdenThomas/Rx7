@@ -53,7 +53,7 @@ THROUGH_LID = {"DISCONNECT": 22.0}       # its knob's height above the lid (D-31
 BOXES = ("FRB", "PWR", "BAY-JCT")
 # a box the CAD pass has drawn (tools/box_cad.py): its script under the part's cad/ and the manifest
 # entry it writes beside its parameter table; when the entry exists it replaces the layout below
-DRAWN = {"FRB": ("fuse-relay-box", "frb_box"), "BAY-JCT": ("bay-junction", "plate")}   # PWR: a mock-up until Y139
+DRAWN = {"FRB": ("fuse-relay-box", "frb_box"), "PWR": ("power-box", "pwr_box"), "BAY-JCT": ("bay-junction", "plate")}
 FREECADCMD = os.environ.get("FREECADCMD") or "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd"
 WALL, FLOOR, LID, MARGIN, GAP, HEADROOM = 3.0, 3.0, 4.0, 14.0, 10.0, 18.0
 

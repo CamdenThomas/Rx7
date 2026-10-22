@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-21T21:26:34-06:00",
+ "built": "2026-10-21T22:23:55-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -6349,7 +6349,7 @@
    "kind": "unit",
    "box": "PWR",
    "glb": "boxes/PWR.glb",
-   "bytes": 6984,
+   "bytes": 39276,
    "parent": null,
    "place": {
     "x": 450.0,
@@ -6363,31 +6363,37 @@
    "confirm": true,
    "place_note": "a judgement: the passenger-side cargo bin, one box round the battery and the amplifier (boxes PWR, D-729)",
    "size_mm": {
-    "x": 577.0,
-    "y": 480.0,
-    "z": 235.0
+    "x": 411.0,
+    "y": 232.5,
+    "z": 247.0
    },
-   "origin": "the floor's centre; x across, +y the plug wall, z up",
+   "origin": "the floor's centre; x along the battery toward the fuse bay, +y the amplifier's wall, z up",
    "connectors": [],
    "children": [
-    "pwr-class-t",
-    "pwr-f34",
-    "pwr-f38",
-    "pwr-mrbf",
-    "pwr-battery-tray",
+    "pwr-seal",
     "pwr-battery",
+    "pwr-battery-tray",
+    "pwr-amp",
     "pwr-disconnect",
+    "pwr-mrbf-holder",
+    "pwr-mrbf",
+    "pwr-f34",
+    "pwr-class-t",
     "pwr-neg-bus",
     "pwr-qp-c03",
     "pwr-qp-c04",
     "pwr-qp-c11",
     "pwr-qp-c05",
-    "pwr-amp",
-    "pwr-upmix"
+    "pwr-upmix",
+    "pwr-f38",
+    "pwr-conductors",
+    "pwr-signal",
+    "pwr-quarter-turns"
    ],
-   "source": "harness_boxes.py: a mock-up from 02-electrical boxes, fuses, relays and housings - the layout a judgement, every size an estimate or a vendor's (confirm until the box's CAD pass)",
+   "source": "pwr_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)",
    "nodes": {
     "case": [
+     "case:floor",
      "case:walls",
      "case:lid"
     ],
@@ -6397,137 +6403,17 @@
    "joins": "four sealed, touch-safe single-pole quick plugs in the wall, keyed red and black (Amphenol SurLok Plus class, picked at Y134): the 2 AWG feed to the FRB (C03), the 1/0 starter feed (C04), the 1/0 cranking return (C11), the 1/0 chassis bond to the rear ground stud (C05); one multi-pin plug, L4-AMP, on the amplifier's side apart from them: every speaker output, the head unit's line-level pair with its drain, the remote (an HDP20 24-29 until Y134 / Y136 pick it). Inside: the battery's two booted leads (C12, C05), the amplifier's feed and return (C13, C14). The lid lifts on two flush quarter-turn fasteners, its legend underneath (D-729)"
   },
   {
-   "id": "pwr-class-t",
-   "name": "Class-T 150 A - The whole PMU system",
-   "kind": "module",
-   "ref": "fuses Class-T",
-   "glb": "devices/class-t-block.glb",
-   "bytes": 17196,
-   "parent": "pwr",
-   "place": {
-    "x": -209.0,
-    "y": -202.0,
-    "z": 3.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 125.0,
-    "y": 42.0,
-    "z": 46.0
-   },
-   "origin": "devices/manifest.json class-t-block (harness_devices.py)",
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical fuses Class-T (box PWR)",
-   "box_item": "Class-T"
-  },
-  {
-   "id": "pwr-f34",
-   "name": "F34 confirm - from the amplifier's current when luxury 03.13 / X-012 picks it, up to about 100 A on the 4 AWG - The amplifier DV60 + through C13 (4 AWG), inside the Power B",
-   "kind": "module",
-   "ref": "fuses F34",
-   "glb": "devices/inline-atc-sealed.glb",
-   "bytes": 17224,
-   "parent": "pwr",
-   "place": {
-    "x": -52.5,
-    "y": -202.0,
-    "z": 3.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 168.0,
-    "y": 22.0,
-    "z": 26.0
-   },
-   "origin": "devices/manifest.json inline-atc-sealed (harness_devices.py)",
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical fuses F34 (box PWR)",
-   "box_item": "F34"
-  },
-  {
-   "id": "pwr-f38",
-   "name": "F38 3 A - The upmix board DV66, inside the Power Box beside the amplif",
-   "kind": "module",
-   "ref": "fuses F38",
-   "glb": "devices/inline-atc-sealed.glb",
-   "bytes": 17224,
-   "parent": "pwr",
-   "place": {
-    "x": 125.5,
-    "y": -202.0,
-    "z": 3.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 168.0,
-    "y": 22.0,
-    "z": 26.0
-   },
-   "origin": "devices/manifest.json inline-atc-sealed (harness_devices.py)",
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical fuses F38 (box PWR)",
-   "box_item": "F38"
-  },
-  {
-   "id": "pwr-mrbf",
-   "name": "MRBF 250 A - Starter main cable",
-   "kind": "module",
-   "ref": "fuses MRBF",
-   "glb": "devices/mrbf-holder.glb",
-   "bytes": 17196,
-   "parent": "pwr",
-   "place": {
-    "x": 245.5,
-    "y": -202.0,
-    "z": 3.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 52.0,
-    "y": 38.0,
-    "z": 32.0
-   },
-   "origin": "devices/manifest.json mrbf-holder (harness_devices.py)",
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical fuses MRBF (box PWR)",
-   "box_item": "MRBF"
-  },
-  {
-   "id": "pwr-battery-tray",
-   "name": "The battery's hold-down, part of the box (D-787)",
+   "id": "pwr-seal",
+   "name": "the gasket round the amplifier's shell where it is the box's wall (D-729)",
    "kind": "module",
    "ref": "boxes PWR",
-   "glb": "boxes/parts/battery-tray.glb",
-   "bytes": 5520,
+   "glb": "boxes/parts/PWR-SEAL.glb",
+   "bytes": 2204,
    "parent": "pwr",
    "place": {
-    "x": -149.5,
-    "y": -79.0,
-    "z": 3.0,
+    "x": -4.0,
+    "y": 114.75,
+    "z": 2.5,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6536,87 +6422,27 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 244.0,
-    "y": 184.0,
-    "z": 24.0
+    "x": 290.0,
+    "y": 3.5,
+    "z": 171.5
    },
-   "origin": "a tray 4 mm round the Ionic S9's 230 x 170 base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
+   "origin": "a choice (SEAL_T)",
    "connectors": [],
    "children": [],
-   "source": "D-729: a mock-up round the Ionic S9 until the packing (Y138)",
-   "box_item": "BATTERY-TRAY"
+   "source": "",
+   "box_item": "SEAL"
   },
   {
    "id": "pwr-battery",
-   "name": "Ionic S9 LiFePO4 battery (00-CAR planned P-002)",
+   "name": "Ionic IC-12V40-S9H LiFePO4 battery (00-CAR planned P-002)",
    "kind": "module",
    "ref": "boxes PWR",
-   "glb": "devices/battery-ionic-s9.glb",
-   "bytes": 25048,
+   "glb": "boxes/parts/PWR-BATTERY.glb",
+   "bytes": 32076,
    "parent": "pwr",
    "place": {
-    "x": -149.5,
-    "y": -79.0,
-    "z": 7.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 230.0,
-    "y": 170.0,
-    "z": 206.0
-   },
-   "origin": "devices/manifest.json battery-ionic-s9 (harness_devices.py)",
-   "connectors": [],
-   "children": [],
-   "source": "boxes.joins: two booted battery leads tightened onto the battery's brass terminals",
-   "box_item": "BATTERY"
-  },
-  {
-   "id": "pwr-disconnect",
-   "name": "Master disconnect (P049), its knob through the lid",
-   "kind": "module",
-   "ref": "boxes PWR",
-   "glb": "devices/disconnect.glb",
-   "bytes": 10836,
-   "parent": "pwr",
-   "place": {
-    "x": 27.5,
-    "y": -79.0,
-    "z": 187.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 90.0,
-    "y": 90.0,
-    "z": 70.0
-   },
-   "origin": "devices/manifest.json disconnect (harness_devices.py)",
-   "connectors": [],
-   "children": [],
-   "source": "boxes.holds: the master disconnect, its knob through the lid",
-   "box_item": "DISCONNECT"
-  },
-  {
-   "id": "pwr-neg-bus",
-   "name": "The negative bus",
-   "kind": "module",
-   "ref": "boxes PWR",
-   "glb": "boxes/parts/gnd-bus.glb",
-   "bytes": 15024,
-   "parent": "pwr",
-   "place": {
-    "x": 126.5,
-    "y": -79.0,
+    "x": -33.0,
+    "y": -26.5,
     "z": 3.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -6626,28 +6452,268 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 88.0,
-    "y": 16.0,
-    "z": 13.0
+    "x": 229.99,
+    "y": 173.99,
+    "z": 204.0
    },
-   "origin": "a 5-way ground bus - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
+   "origin": "00-CAR SP-8264 (229 x 173 x 188)",
    "connectors": [],
    "children": [],
-   "source": "boxes.holds: a negative bus",
+   "source": "",
+   "box_item": "BATTERY"
+  },
+  {
+   "id": "pwr-battery-tray",
+   "name": "the battery's hold-down: a bar across its top, two M8 J-bolts into the floor (D-063, D-787)",
+   "kind": "module",
+   "ref": "boxes PWR",
+   "glb": "boxes/parts/PWR-BATTERY-TRAY.glb",
+   "bytes": 18028,
+   "parent": "pwr",
+   "place": {
+    "x": -39.0,
+    "y": -16.5,
+    "z": 3.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 277.0,
+    "y": 25.0,
+    "z": 201.0
+   },
+   "origin": "a choice (HOLD_*)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "BATTERY-TRAY"
+  },
+  {
+   "id": "pwr-amp",
+   "name": "JL Audio VX800/8i 8-channel DSP amplifier (DV60, luxury LP57 - PK045 proposed), its shell the +y wall",
+   "kind": "module",
+   "ref": "boxes PWR",
+   "glb": "boxes/parts/PWR-AMP.glb",
+   "bytes": 17404,
+   "parent": "pwr",
+   "place": {
+    "x": -4.0,
+    "y": 89.0,
+    "z": 3.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 287.0,
+    "y": 54.0,
+    "z": 202.0
+   },
+   "origin": "JL's connection guide VX800/8i_MAN_041118 (287 x 168 x 54)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "AMP"
+  },
+  {
+   "id": "pwr-disconnect",
+   "name": "Blue Sea 9003e master disconnect (P049), its red knob through the lid (D-319)",
+   "kind": "module",
+   "ref": "boxes PWR",
+   "glb": "boxes/parts/PWR-DISCONNECT.glb",
+   "bytes": 17080,
+   "parent": "pwr",
+   "place": {
+    "x": 133.5,
+    "y": -55.0,
+    "z": 138.8,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 98.0,
+    "y": 98.0,
+    "z": 108.2
+   },
+   "origin": "Blue Sea's 3/8-16 studs; the body an estimate (its drawing refuses the fetch) - confirm",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "DISCONNECT"
+  },
+  {
+   "id": "pwr-mrbf-holder",
+   "name": "Blue Sea 2151 dual MRBF block (P051) on the disconnect's output stud (D-560)",
+   "kind": "module",
+   "ref": "boxes PWR",
+   "glb": "boxes/parts/PWR-MRBF-HOLDER.glb",
+   "bytes": 5100,
+   "parent": "pwr",
+   "place": {
+    "x": 133.5,
+    "y": 3.5,
+    "z": 110.8,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 64.0,
+    "y": 89.0,
+    "z": 32.0
+   },
+   "origin": "a retailer's 6.4 x 8.9 cm - confirm",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "MRBF-HOLDER"
+  },
+  {
+   "id": "pwr-mrbf",
+   "name": "MRBF - MRBF fuse in the 2151 (the starter's 250 A)",
+   "kind": "module",
+   "ref": "boxes PWR",
+   "glb": "boxes/parts/PWR-MRBF.glb",
+   "bytes": 1692,
+   "parent": "pwr",
+   "place": {
+    "x": 133.5,
+    "y": -12.52,
+    "z": 108.8,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 18.0,
+    "y": 22.0,
+    "z": 4.0
+   },
+   "origin": "fuses MRBF",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "MRBF"
+  },
+  {
+   "id": "pwr-f34",
+   "name": "F34 - MRBF fuse in the 2151 (the amplifier's, 80 A by JL)",
+   "kind": "module",
+   "ref": "boxes PWR",
+   "glb": "boxes/parts/PWR-F34.glb",
+   "bytes": 1688,
+   "parent": "pwr",
+   "place": {
+    "x": 133.5,
+    "y": 24.86,
+    "z": 108.8,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 18.0,
+    "y": 22.0,
+    "z": 4.0
+   },
+   "origin": "fuses F34",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "F34"
+  },
+  {
+   "id": "pwr-class-t",
+   "name": "Blue Sea 5007100 Class-T 150 A block with cover (P047) - the PMU system's main fuse",
+   "kind": "module",
+   "ref": "boxes PWR",
+   "glb": "boxes/parts/PWR-Class-T.glb",
+   "bytes": 16648,
+   "parent": "pwr",
+   "place": {
+    "x": 114.5,
+    "y": -42.5,
+    "z": 3.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 42.0,
+    "y": 125.0,
+    "z": 48.0
+   },
+   "origin": "harness_devices' stand-in figures - confirm",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "Class-T"
+  },
+  {
+   "id": "pwr-neg-bus",
+   "name": "the negative bus - the box's star: the battery's -, C14, the bond and return plugs (D-274)",
+   "kind": "module",
+   "ref": "boxes PWR",
+   "glb": "boxes/parts/PWR-NEG-BUS.glb",
+   "bytes": 16152,
+   "parent": "pwr",
+   "place": {
+    "x": 150.5,
+    "y": -60.0,
+    "z": 3.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 22.0,
+    "y": 90.0,
+    "z": 46.0
+   },
+   "origin": "estimate",
+   "connectors": [],
+   "children": [],
+   "source": "",
    "box_item": "NEG-BUS"
   },
   {
    "id": "pwr-qp-c03",
-   "name": "Quick plug, red: the 2 AWG feed to the FRB (C03)",
+   "name": "Quick plug, red: C03 2 AWG - the FRB's feed (SurLok Plus class, Y134)",
    "kind": "module",
    "ref": "boxes PWR",
-   "glb": "boxes/parts/stud.glb",
-   "bytes": 11404,
+   "glb": "boxes/parts/PWR-QP-C03.glb",
+   "bytes": 19320,
    "parent": "pwr",
    "place": {
-    "x": 191.5,
+    "x": 187.0,
     "y": -79.0,
-    "z": 3.0,
+    "z": 29.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6656,28 +6722,28 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 22.0,
-    "y": 22.0,
-    "z": 32.0
+    "x": 79.0,
+    "y": 32.0,
+    "z": 66.0
    },
-   "origin": "an M8 class stud on a 22 mm base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
+   "origin": "estimate (QP_*) - Y134 picks it",
    "connectors": [],
    "children": [],
-   "source": "boxes.joins: four touch-safe quick plugs in the wall (D-729)",
+   "source": "",
    "box_item": "QP-C03"
   },
   {
    "id": "pwr-qp-c04",
-   "name": "Quick plug, red: the 1/0 starter feed (C04)",
+   "name": "Quick plug, red: C04 1/0 - the starter feed (SurLok Plus class, Y134)",
    "kind": "module",
    "ref": "boxes PWR",
-   "glb": "boxes/parts/stud.glb",
-   "bytes": 11404,
+   "glb": "boxes/parts/PWR-QP-C04.glb",
+   "bytes": 19320,
    "parent": "pwr",
    "place": {
-    "x": 223.5,
-    "y": -79.0,
-    "z": 3.0,
+    "x": 187.0,
+    "y": -39.0,
+    "z": 29.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6686,28 +6752,28 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 22.0,
-    "y": 22.0,
-    "z": 32.0
+    "x": 79.0,
+    "y": 32.0,
+    "z": 66.0
    },
-   "origin": "an M8 class stud on a 22 mm base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
+   "origin": "estimate (QP_*) - Y134 picks it",
    "connectors": [],
    "children": [],
-   "source": "boxes.joins",
+   "source": "",
    "box_item": "QP-C04"
   },
   {
    "id": "pwr-qp-c11",
-   "name": "Quick plug, black: the 1/0 cranking return (C11)",
+   "name": "Quick plug, black: C11 1/0 - the cranking return (SurLok Plus class, Y134)",
    "kind": "module",
    "ref": "boxes PWR",
-   "glb": "boxes/parts/stud.glb",
-   "bytes": 11404,
+   "glb": "boxes/parts/PWR-QP-C11.glb",
+   "bytes": 19300,
    "parent": "pwr",
    "place": {
-    "x": 255.5,
-    "y": -79.0,
-    "z": 3.0,
+    "x": 187.0,
+    "y": 1.0,
+    "z": 29.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6716,27 +6782,57 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 22.0,
-    "y": 22.0,
-    "z": 32.0
+    "x": 79.0,
+    "y": 32.0,
+    "z": 66.0
    },
-   "origin": "an M8 class stud on a 22 mm base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
+   "origin": "estimate (QP_*) - Y134 picks it",
    "connectors": [],
    "children": [],
-   "source": "boxes.joins",
+   "source": "",
    "box_item": "QP-C11"
   },
   {
    "id": "pwr-qp-c05",
-   "name": "Quick plug, black: the chassis bond to the rear ground stud (C05)",
+   "name": "Quick plug, black: C05 1/0 - the chassis bond (SurLok Plus class, Y134)",
    "kind": "module",
    "ref": "boxes PWR",
-   "glb": "boxes/parts/stud.glb",
-   "bytes": 11404,
+   "glb": "boxes/parts/PWR-QP-C05.glb",
+   "bytes": 19300,
    "parent": "pwr",
    "place": {
-    "x": -260.5,
-    "y": 123.0,
+    "x": 187.0,
+    "y": 41.0,
+    "z": 29.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 79.0,
+    "y": 32.0,
+    "z": 66.0
+   },
+   "origin": "estimate (QP_*) - Y134 picks it",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "QP-C05"
+  },
+  {
+   "id": "pwr-upmix",
+   "name": "the upmix board (DV66, luxury LP56) - its six channels out to the amplifier's analog inputs (D-788)",
+   "kind": "module",
+   "ref": "boxes PWR",
+   "glb": "boxes/parts/PWR-UPMIX.glb",
+   "bytes": 6076,
+   "parent": "pwr",
+   "place": {
+    "x": -168.5,
+    "y": 56.0,
     "z": 3.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -6747,74 +6843,134 @@
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
     "x": 22.0,
-    "y": 22.0,
-    "z": 32.0
+    "y": 110.0,
+    "z": 94.0
    },
-   "origin": "an M8 class stud on a 22 mm base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
+   "origin": "a choice (UPMIX_*) - the board is ours",
    "connectors": [],
    "children": [],
-   "source": "boxes.joins",
-   "box_item": "QP-C05"
-  },
-  {
-   "id": "pwr-amp",
-   "name": "DSP amplifier (DV60, luxury LP57 - picked at Y135), its heatsink a wall",
-   "kind": "module",
-   "ref": "boxes PWR",
-   "glb": "devices/amplifier.glb",
-   "bytes": 12268,
-   "parent": "pwr",
-   "place": {
-    "x": -89.5,
-    "y": 123.0,
-    "z": 3.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 300.0,
-    "y": 200.0,
-    "z": 63.0
-   },
-   "origin": "devices/manifest.json amplifier (harness_devices.py)",
-   "connectors": [],
-   "children": [],
-   "source": "boxes.holds: the DSP amplifier",
-   "box_item": "AMP"
-  },
-  {
-   "id": "pwr-upmix",
-   "name": "Upmix board (DV66, luxury LP56) beside the amplifier's inputs",
-   "kind": "module",
-   "ref": "boxes PWR",
-   "glb": "devices/upmix-box.glb",
-   "bytes": 3700,
-   "parent": "pwr",
-   "place": {
-    "x": 130.5,
-    "y": 123.0,
-    "z": 3.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 120.0,
-    "y": 90.0,
-    "z": 35.0
-   },
-   "origin": "devices/manifest.json upmix-box (harness_devices.py)",
-   "connectors": [],
-   "children": [],
-   "source": "boxes.holds: the upmix board",
+   "source": "",
    "box_item": "UPMIX"
+  },
+  {
+   "id": "pwr-f38",
+   "name": "F38 - the upmix board's 3 A sealed inline fuse (P002)",
+   "kind": "module",
+   "ref": "boxes PWR",
+   "glb": "boxes/parts/PWR-F38.glb",
+   "bytes": 4380,
+   "parent": "pwr",
+   "place": {
+    "x": -163.5,
+    "y": -63.0,
+    "z": 118.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 18.0,
+    "y": 60.0,
+    "z": 18.0
+   },
+   "origin": "estimate",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "F38"
+  },
+  {
+   "id": "pwr-conductors",
+   "name": "the heavy conductors inside: C12 and the battery's -, C01, the Class-T and MRBF outputs to their plugs, C13 and C14 to the amplifier, the bus to the black plugs (D-729)",
+   "kind": "module",
+   "ref": "boxes PWR",
+   "glb": "boxes/parts/PWR-CONDUCTORS.glb",
+   "bytes": 309964,
+   "parent": "pwr",
+   "place": {
+    "x": 17.73,
+    "y": -7.48,
+    "z": 25.68,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 300.54,
+    "y": 212.72,
+    "z": 204.35
+   },
+   "origin": "the packing - lengths confirm at the build",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "CONDUCTORS"
+  },
+  {
+   "id": "pwr-signal",
+   "name": "the signal end's leads: L4-AMP to the upmix, the upmix's six channels to the amplifier's harness, the speaker harnesses to L4-AMP, F38's feed (D-787, D-788)",
+   "kind": "module",
+   "ref": "boxes PWR",
+   "glb": "boxes/parts/PWR-SIGNAL.glb",
+   "bytes": 127652,
+   "parent": "pwr",
+   "place": {
+    "x": -40.47,
+    "y": -1.98,
+    "z": 96.74,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 276.06,
+    "y": 201.84,
+    "z": 120.74
+   },
+   "origin": "the packing",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "SIGNAL"
+  },
+  {
+   "id": "pwr-quarter-turns",
+   "name": "the lid's two flush quarter-turn fasteners (D-729)",
+   "kind": "module",
+   "ref": "boxes PWR",
+   "glb": "boxes/parts/PWR-QUARTER-TURNS.glb",
+   "bytes": 14868,
+   "parent": "pwr",
+   "place": {
+    "x": 0.0,
+    "y": 86.0,
+    "z": 207.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 341.0,
+    "y": 14.0,
+    "z": 17.6
+   },
+   "origin": "estimate (QT_R) - Y134 picks them",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "QUARTER-TURNS"
   },
   {
    "id": "bay-jct",
@@ -8751,12 +8907,12 @@
    "bytes": 185908,
    "parent": "pwr",
    "place": {
-    "x": 0.0,
-    "y": 240.0,
-    "z": 117.0,
+    "x": -39.54,
+    "y": 77.0,
+    "z": 187.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": 0.0
+    "rz": 90.0
    },
    "place_from": "harness_boxes.py layout",
    "confirm": true,
@@ -8989,12 +9145,12 @@
    "bytes": 185980,
    "parent": "pwr",
    "place": {
-    "x": 0.0,
-    "y": 240.0,
-    "z": 117.0,
+    "x": -39.54,
+    "y": 77.0,
+    "z": 187.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": -180.0
+    "rz": -90.0
    },
    "place_from": "harness_boxes.py layout",
    "confirm": true,
@@ -16431,17 +16587,17 @@
    "name": "Audio",
    "path": [
     {
-     "x": 450.0,
-     "y": -2250.0,
-     "z": 547.0
+     "x": 340.5,
+     "y": -2483.0,
+     "z": 617.0
     },
     {
-     "x": 450.0,
-     "y": -2250.0,
+     "x": 340.5,
+     "y": -2483.0,
      "z": 480
     },
     {
-     "x": 450.0,
+     "x": 340.5,
      "y": -2330,
      "z": 480
     },
@@ -17148,13 +17304,13 @@
     {
      "path": [
       {
-       "x": 450.0,
-       "y": -2250.0,
-       "z": 547.0
+       "x": 340.5,
+       "y": -2483.0,
+       "z": 617.0
       },
       {
-       "x": 450.0,
-       "y": -2250.0,
+       "x": 340.5,
+       "y": -2483.0,
        "z": 480
       }
      ],
@@ -17164,12 +17320,12 @@
     {
      "path": [
       {
-       "x": 450.0,
-       "y": -2250.0,
+       "x": 340.5,
+       "y": -2483.0,
        "z": 480
       },
       {
-       "x": 450.0,
+       "x": 340.5,
        "y": -2330,
        "z": 480
       }
@@ -17180,7 +17336,7 @@
     {
      "path": [
       {
-       "x": 450.0,
+       "x": 340.5,
        "y": -2330,
        "z": 480
       },
@@ -17598,232 +17754,237 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 450.0,
-     "y": -2319.0,
-     "z": 560.8
+     "x": 409.5,
+     "y": -2483.0,
+     "z": 630.8
     },
     {
-     "x": 450.0,
-     "y": -2252.0,
-     "z": 560.8
+     "x": 342.5,
+     "y": -2483.0,
+     "z": 630.8
     },
     {
-     "x": 450.0,
-     "y": -2252.0,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2483.0,
+     "z": 617.0
     },
     {
-     "x": 450.0,
-     "y": -2251.3,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2484.3,
+     "z": 617.0
     },
     {
-     "x": 450.0,
-     "y": -2251.3,
-     "z": 505.1
+     "x": 340.5,
+     "y": -2484.3,
+     "z": 617.0
     },
     {
-     "x": 450.0,
-     "y": -2252.7,
-     "z": 494.5
+     "x": 340.5,
+     "y": -2484.3,
+     "z": 504.9
     },
     {
-     "x": 450.0,
-     "y": -2257.1,
-     "z": 487.1
+     "x": 340.5,
+     "y": -2482.6,
+     "z": 493.6
     },
     {
-     "x": 450.0,
-     "y": -2264.5,
-     "z": 482.7
+     "x": 340.5,
+     "y": -2477.6,
+     "z": 485.4
     },
     {
-     "x": 450.0,
-     "y": -2275.1,
-     "z": 481.3
+     "x": 340.5,
+     "y": -2469.4,
+     "z": 480.4
     },
     {
-     "x": 450.0,
-     "y": -2305.0,
-     "z": 481.3
+     "x": 340.5,
+     "y": -2458.1,
+     "z": 478.7
     },
     {
-     "x": 448.4,
-     "y": -2315.9,
-     "z": 481.3
+     "x": 340.5,
+     "y": -2355.0,
+     "z": 478.7
     },
     {
-     "x": 443.8,
-     "y": -2323.8,
-     "z": 481.3
+     "x": 338.9,
+     "y": -2344.1,
+     "z": 478.7
     },
     {
-     "x": 435.9,
-     "y": -2328.4,
-     "z": 481.3
+     "x": 334.2,
+     "y": -2336.3,
+     "z": 478.7
     },
     {
-     "x": 425.0,
+     "x": 326.4,
+     "y": -2331.6,
+     "z": 478.7
+    },
+    {
+     "x": 315.5,
      "y": -2330.0,
-     "z": 481.3
+     "z": 478.7
     },
     {
-     "x": 204.4,
+     "x": 204.6,
      "y": -2330.0,
-     "z": 481.3
+     "z": 478.7
     },
     {
-     "x": 202.1,
+     "x": 203.0,
      "y": -2330.0,
-     "z": 480.9
+     "z": 478.5
     },
     {
-     "x": 200.2,
+     "x": 202.0,
      "y": -2330.0,
-     "z": 479.8
+     "z": 478.0
     },
     {
-     "x": 199.1,
+     "x": 201.5,
      "y": -2330.0,
-     "z": 477.9
+     "z": 477.0
     },
     {
-     "x": 198.7,
+     "x": 201.3,
      "y": -2330.0,
-     "z": 475.6
+     "z": 475.4
     },
     {
-     "x": 198.7,
+     "x": 201.3,
      "y": -2330.0,
      "z": 474.5
     },
     {
-     "x": 198.7,
+     "x": 201.3,
      "y": -2329.7,
      "z": 472.5
     },
     {
-     "x": 198.7,
+     "x": 201.3,
      "y": -2328.9,
      "z": 471.1
     },
     {
-     "x": 198.7,
+     "x": 201.3,
      "y": -2327.5,
      "z": 470.3
     },
     {
-     "x": 198.7,
+     "x": 201.3,
      "y": -2325.5,
      "z": 470.0
     },
     {
-     "x": 198.7,
-     "y": -2272.6,
+     "x": 201.3,
+     "y": -2272.4,
      "z": 470.0
     },
     {
-     "x": 197.4,
-     "y": -2263.1,
+     "x": 199.8,
+     "y": -2262.2,
      "z": 470.0
     },
     {
-     "x": 193.5,
-     "y": -2256.5,
+     "x": 195.3,
+     "y": -2254.7,
      "z": 470.0
     },
     {
-     "x": 186.9,
-     "y": -2252.6,
+     "x": 187.8,
+     "y": -2250.2,
      "z": 470.0
     },
     {
-     "x": 177.4,
-     "y": -2251.3,
+     "x": 177.6,
+     "y": -2248.7,
      "z": 470.0
     },
     {
-     "x": 172.6,
-     "y": -2251.3,
+     "x": 172.4,
+     "y": -2248.7,
      "z": 470.0
     },
     {
-     "x": 163.1,
-     "y": -2252.6,
+     "x": 162.2,
+     "y": -2250.2,
      "z": 470.0
     },
     {
-     "x": 156.5,
-     "y": -2256.5,
+     "x": 154.7,
+     "y": -2254.7,
      "z": 470.0
     },
     {
-     "x": 152.6,
-     "y": -2263.1,
+     "x": 150.2,
+     "y": -2262.2,
      "z": 470.0
     },
     {
-     "x": 151.3,
-     "y": -2272.6,
+     "x": 148.7,
+     "y": -2272.4,
      "z": 470.0
     },
     {
-     "x": 151.3,
-     "y": -2277.6,
+     "x": 148.7,
+     "y": -2277.4,
      "z": 470.0
     },
     {
-     "x": 149.8,
-     "y": -2287.8,
+     "x": 147.4,
+     "y": -2286.9,
      "z": 470.0
     },
     {
-     "x": 145.3,
-     "y": -2295.3,
+     "x": 143.5,
+     "y": -2293.5,
      "z": 470.0
     },
     {
-     "x": 137.8,
-     "y": -2299.8,
+     "x": 136.9,
+     "y": -2297.4,
      "z": 470.0
     },
     {
-     "x": 127.6,
-     "y": -2301.3,
+     "x": 127.4,
+     "y": -2298.7,
      "z": 470.0
     },
     {
-     "x": -274.1,
-     "y": -2300.9,
+     "x": -275.9,
+     "y": -2299.1,
      "z": 470.0
     },
     {
-     "x": -274.4,
-     "y": -2549.8,
+     "x": -275.6,
+     "y": -2549.7,
      "z": 470.0
     },
     {
-     "x": -274.4,
+     "x": -275.6,
      "y": -2554.7,
      "z": 470.7
     },
     {
-     "x": -274.4,
+     "x": -275.6,
      "y": -2558.2,
      "z": 472.8
     },
     {
-     "x": -274.4,
+     "x": -275.6,
      "y": -2560.3,
      "z": 476.3
     },
     {
-     "x": -274.4,
+     "x": -275.6,
      "y": -2561.0,
-     "z": 481.2
+     "z": 481.3
     },
     {
-     "x": -274.4,
+     "x": -275.6,
      "y": -2561.0,
      "z": 495.0
     }
@@ -17855,238 +18016,238 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 444.0,
-     "y": -2319.0,
-     "z": 559.4
+     "x": 409.5,
+     "y": -2489.0,
+     "z": 629.4
     },
     {
-     "x": 444.0,
-     "y": -2252.0,
-     "z": 559.4
+     "x": 342.5,
+     "y": -2489.0,
+     "z": 629.4
     },
     {
-     "x": 444.0,
-     "y": -2252.0,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2489.0,
+     "z": 617.0
     },
     {
-     "x": 444.0,
-     "y": -2249.8,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2482.8,
+     "z": 617.0
     },
     {
-     "x": 449.3,
-     "y": -2249.8,
-     "z": 547.0
+     "x": 339.7,
+     "y": -2482.8,
+     "z": 617.0
     },
     {
-     "x": 449.3,
-     "y": -2249.8,
+     "x": 339.7,
+     "y": -2482.8,
      "z": 505.0
     },
     {
-     "x": 449.3,
-     "y": -2251.4,
-     "z": 494.0
+     "x": 339.7,
+     "y": -2481.3,
+     "z": 494.1
     },
     {
-     "x": 449.3,
-     "y": -2256.1,
-     "z": 486.1
+     "x": 339.7,
+     "y": -2476.6,
+     "z": 486.4
     },
     {
-     "x": 449.3,
-     "y": -2264.0,
-     "z": 481.4
+     "x": 339.7,
+     "y": -2468.9,
+     "z": 481.7
     },
     {
-     "x": 449.3,
-     "y": -2275.0,
-     "z": 479.8
+     "x": 339.7,
+     "y": -2458.0,
+     "z": 480.2
     },
     {
-     "x": 449.3,
-     "y": -2304.9,
-     "z": 479.8
+     "x": 339.7,
+     "y": -2355.1,
+     "z": 480.2
     },
     {
-     "x": 447.7,
-     "y": -2315.7,
-     "z": 479.8
+     "x": 338.2,
+     "y": -2344.3,
+     "z": 480.2
     },
     {
-     "x": 443.2,
-     "y": -2323.2,
-     "z": 479.8
+     "x": 333.7,
+     "y": -2336.8,
+     "z": 480.2
     },
     {
-     "x": 435.7,
-     "y": -2327.7,
-     "z": 479.8
+     "x": 326.1,
+     "y": -2332.3,
+     "z": 480.2
     },
     {
-     "x": 424.9,
-     "y": -2329.3,
-     "z": 479.8
+     "x": 315.4,
+     "y": -2330.7,
+     "z": 480.2
     },
     {
      "x": 204.5,
-     "y": -2329.3,
-     "z": 479.8
+     "y": -2330.7,
+     "z": 480.2
     },
     {
-     "x": 202.6,
-     "y": -2329.3,
-     "z": 479.5
+     "x": 202.5,
+     "y": -2330.7,
+     "z": 479.9
     },
     {
-     "x": 201.3,
-     "y": -2329.3,
-     "z": 478.7
+     "x": 201.0,
+     "y": -2330.7,
+     "z": 479.0
     },
     {
-     "x": 200.5,
-     "y": -2329.3,
-     "z": 477.4
+     "x": 200.1,
+     "y": -2330.7,
+     "z": 477.5
     },
     {
-     "x": 200.2,
-     "y": -2329.3,
+     "x": 199.8,
+     "y": -2330.7,
      "z": 475.5
     },
     {
-     "x": 200.2,
-     "y": -2329.3,
-     "z": 474.6
+     "x": 199.8,
+     "y": -2330.7,
+     "z": 474.4
     },
     {
-     "x": 200.2,
-     "y": -2329.0,
-     "z": 472.8
+     "x": 199.8,
+     "y": -2330.4,
+     "z": 472.3
     },
     {
-     "x": 200.2,
-     "y": -2328.3,
-     "z": 471.7
+     "x": 199.8,
+     "y": -2329.4,
+     "z": 470.6
     },
     {
-     "x": 200.2,
-     "y": -2327.2,
-     "z": 471.0
+     "x": 199.8,
+     "y": -2327.7,
+     "z": 469.6
     },
     {
-     "x": 200.2,
-     "y": -2325.4,
-     "z": 470.7
+     "x": 199.8,
+     "y": -2325.6,
+     "z": 469.3
     },
     {
-     "x": 200.2,
+     "x": 199.8,
      "y": -2272.5,
-     "z": 470.7
+     "z": 469.3
     },
     {
-     "x": 198.8,
-     "y": -2262.6,
-     "z": 470.7
+     "x": 198.4,
+     "y": -2262.7,
+     "z": 469.3
     },
     {
-     "x": 194.5,
-     "y": -2255.5,
-     "z": 470.7
+     "x": 194.2,
+     "y": -2255.8,
+     "z": 469.3
     },
     {
-     "x": 187.4,
-     "y": -2251.2,
-     "z": 470.7
+     "x": 187.3,
+     "y": -2251.6,
+     "z": 469.3
     },
     {
      "x": 177.5,
-     "y": -2249.8,
-     "z": 470.7
+     "y": -2250.2,
+     "z": 469.3
     },
     {
      "x": 172.5,
-     "y": -2249.8,
-     "z": 470.7
+     "y": -2250.2,
+     "z": 469.3
     },
     {
-     "x": 162.6,
-     "y": -2251.2,
-     "z": 470.7
+     "x": 162.7,
+     "y": -2251.6,
+     "z": 469.3
     },
     {
-     "x": 155.5,
-     "y": -2255.5,
-     "z": 470.7
+     "x": 155.8,
+     "y": -2255.8,
+     "z": 469.3
     },
     {
-     "x": 151.2,
-     "y": -2262.6,
-     "z": 470.7
+     "x": 151.6,
+     "y": -2262.7,
+     "z": 469.3
     },
     {
-     "x": 149.8,
+     "x": 150.2,
      "y": -2272.5,
-     "z": 470.7
+     "z": 469.3
     },
     {
-     "x": 149.8,
+     "x": 150.2,
      "y": -2277.5,
-     "z": 470.7
+     "z": 469.3
     },
     {
-     "x": 148.4,
-     "y": -2287.3,
-     "z": 470.7
+     "x": 148.8,
+     "y": -2287.4,
+     "z": 469.3
     },
     {
-     "x": 144.2,
-     "y": -2294.2,
-     "z": 470.7
+     "x": 144.5,
+     "y": -2294.5,
+     "z": 469.3
     },
     {
-     "x": 137.3,
-     "y": -2298.4,
-     "z": 470.7
+     "x": 137.4,
+     "y": -2298.8,
+     "z": 469.3
     },
     {
      "x": 127.5,
-     "y": -2299.8,
-     "z": 470.7
+     "y": -2300.2,
+     "z": 469.3
     },
     {
-     "x": -275.1,
-     "y": -2299.9,
-     "z": 470.7
+     "x": -274.9,
+     "y": -2300.1,
+     "z": 469.3
     },
     {
-     "x": -275.8,
-     "y": -2549.7,
-     "z": 470.8
+     "x": -274.2,
+     "y": -2549.8,
+     "z": 469.2
     },
     {
-     "x": -275.8,
-     "y": -2554.4,
-     "z": 471.5
+     "x": -274.2,
+     "y": -2554.9,
+     "z": 470.0
     },
     {
-     "x": -275.8,
-     "y": -2557.6,
-     "z": 473.4
+     "x": -274.2,
+     "y": -2558.7,
+     "z": 472.3
     },
     {
-     "x": -275.8,
-     "y": -2559.6,
-     "z": 476.6
+     "x": -274.2,
+     "y": -2561.0,
+     "z": 476.1
     },
     {
-     "x": -275.8,
-     "y": -2560.2,
-     "z": 481.3
+     "x": -274.2,
+     "y": -2561.8,
+     "z": 481.2
     },
     {
-     "x": -275.8,
-     "y": -2560.2,
+     "x": -274.2,
+     "y": -2561.8,
      "z": 495.0
     }
    ]
@@ -18117,238 +18278,238 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 439.2,
-     "y": -2319.0,
-     "z": 555.6
+     "x": 409.5,
+     "y": -2493.8,
+     "z": 625.6
     },
     {
-     "x": 439.2,
-     "y": -2252.0,
-     "z": 555.6
+     "x": 342.5,
+     "y": -2493.8,
+     "z": 625.6
     },
     {
-     "x": 439.2,
-     "y": -2252.0,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2493.8,
+     "z": 617.0
     },
     {
-     "x": 439.2,
-     "y": -2250.7,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2483.7,
+     "z": 617.0
     },
     {
-     "x": 451.4,
-     "y": -2250.7,
-     "z": 547.0
+     "x": 341.9,
+     "y": -2483.7,
+     "z": 617.0
     },
     {
-     "x": 451.4,
-     "y": -2250.7,
-     "z": 505.1
+     "x": 341.9,
+     "y": -2483.7,
+     "z": 504.9
     },
     {
-     "x": 451.4,
-     "y": -2252.3,
-     "z": 494.3
+     "x": 341.9,
+     "y": -2482.1,
+     "z": 493.8
     },
     {
-     "x": 451.4,
-     "y": -2256.8,
-     "z": 486.8
+     "x": 341.9,
+     "y": -2477.3,
+     "z": 485.7
     },
     {
-     "x": 451.4,
-     "y": -2264.3,
-     "z": 482.3
+     "x": 341.9,
+     "y": -2469.2,
+     "z": 480.9
     },
     {
-     "x": 451.4,
-     "y": -2275.1,
-     "z": 480.7
+     "x": 341.9,
+     "y": -2458.1,
+     "z": 479.3
     },
     {
-     "x": 451.4,
-     "y": -2305.1,
-     "z": 480.7
+     "x": 341.9,
+     "y": -2354.9,
+     "z": 479.2
     },
     {
-     "x": 449.8,
-     "y": -2316.4,
-     "z": 480.7
+     "x": 340.2,
+     "y": -2343.6,
+     "z": 479.2
     },
     {
-     "x": 444.8,
-     "y": -2324.8,
-     "z": 480.7
+     "x": 335.2,
+     "y": -2335.2,
+     "z": 479.2
     },
     {
-     "x": 436.4,
-     "y": -2329.8,
-     "z": 480.7
+     "x": 326.9,
+     "y": -2330.2,
+     "z": 479.2
     },
     {
-     "x": 425.1,
-     "y": -2331.4,
-     "z": 480.7
+     "x": 315.6,
+     "y": -2328.6,
+     "z": 479.2
     },
     {
-     "x": 204.4,
-     "y": -2331.4,
-     "z": 480.7
+     "x": 204.6,
+     "y": -2328.6,
+     "z": 479.3
     },
     {
-     "x": 202.3,
-     "y": -2331.4,
-     "z": 480.4
+     "x": 202.8,
+     "y": -2328.6,
+     "z": 479.0
     },
     {
-     "x": 200.6,
-     "y": -2331.4,
-     "z": 479.4
+     "x": 201.7,
+     "y": -2328.6,
+     "z": 478.3
     },
     {
-     "x": 199.6,
-     "y": -2331.4,
-     "z": 477.7
+     "x": 201.0,
+     "y": -2328.6,
+     "z": 477.2
     },
     {
-     "x": 199.3,
-     "y": -2331.4,
-     "z": 475.6
+     "x": 200.8,
+     "y": -2328.6,
+     "z": 475.4
     },
     {
-     "x": 199.3,
-     "y": -2331.4,
-     "z": 474.4
+     "x": 200.8,
+     "y": -2328.6,
+     "z": 474.6
     },
     {
-     "x": 199.3,
-     "y": -2331.1,
+     "x": 200.8,
+     "y": -2328.4,
+     "z": 473.0
+    },
+    {
+     "x": 200.8,
+     "y": -2327.9,
      "z": 472.1
     },
     {
-     "x": 199.3,
-     "y": -2329.9,
-     "z": 470.1
+     "x": 200.8,
+     "y": -2327.0,
+     "z": 471.6
+    },
+    {
+     "x": 200.8,
+     "y": -2325.4,
+     "z": 471.4
+    },
+    {
+     "x": 200.8,
+     "y": -2272.4,
+     "z": 471.4
     },
     {
      "x": 199.3,
-     "y": -2327.9,
-     "z": 468.9
+     "y": -2262.4,
+     "z": 471.4
     },
     {
-     "x": 199.3,
-     "y": -2325.6,
-     "z": 468.6
+     "x": 194.9,
+     "y": -2255.1,
+     "z": 471.4
     },
     {
-     "x": 199.3,
-     "y": -2272.6,
-     "z": 468.6
-    },
-    {
-     "x": 197.9,
-     "y": -2262.9,
-     "z": 468.6
-    },
-    {
-     "x": 193.8,
-     "y": -2256.2,
-     "z": 468.6
-    },
-    {
-     "x": 187.1,
-     "y": -2252.1,
-     "z": 468.6
-    },
-    {
-     "x": 177.4,
+     "x": 187.6,
      "y": -2250.7,
-     "z": 468.6
+     "z": 471.4
     },
     {
-     "x": 172.6,
+     "x": 177.6,
+     "y": -2249.2,
+     "z": 471.4
+    },
+    {
+     "x": 172.4,
+     "y": -2249.2,
+     "z": 471.4
+    },
+    {
+     "x": 162.4,
      "y": -2250.7,
-     "z": 468.6
+     "z": 471.4
     },
     {
-     "x": 162.9,
-     "y": -2252.1,
-     "z": 468.6
-    },
-    {
-     "x": 156.2,
-     "y": -2256.2,
-     "z": 468.6
-    },
-    {
-     "x": 152.1,
-     "y": -2262.9,
-     "z": 468.6
+     "x": 155.1,
+     "y": -2255.1,
+     "z": 471.4
     },
     {
      "x": 150.7,
-     "y": -2272.6,
-     "z": 468.6
+     "y": -2262.4,
+     "z": 471.4
     },
     {
-     "x": 150.7,
-     "y": -2277.6,
-     "z": 468.6
+     "x": 149.2,
+     "y": -2272.4,
+     "z": 471.4
     },
     {
-     "x": 149.3,
-     "y": -2287.6,
-     "z": 468.6
+     "x": 149.2,
+     "y": -2277.4,
+     "z": 471.4
     },
     {
-     "x": 144.9,
-     "y": -2294.9,
-     "z": 468.6
+     "x": 147.9,
+     "y": -2287.1,
+     "z": 471.4
     },
     {
-     "x": 137.6,
-     "y": -2299.3,
-     "z": 468.6
+     "x": 143.8,
+     "y": -2293.8,
+     "z": 471.4
     },
     {
-     "x": 127.6,
-     "y": -2300.7,
-     "z": 468.6
+     "x": 137.1,
+     "y": -2297.9,
+     "z": 471.4
     },
     {
-     "x": -274.5,
-     "y": -2300.5,
-     "z": 468.6
+     "x": 127.4,
+     "y": -2299.2,
+     "z": 471.4
     },
     {
-     "x": -275.0,
-     "y": -2549.9,
-     "z": 468.6
+     "x": -275.6,
+     "y": -2299.4,
+     "z": 471.4
     },
     {
-     "x": -275.0,
-     "y": -2555.1,
-     "z": 469.4
+     "x": -275.1,
+     "y": -2549.6,
+     "z": 471.4
     },
     {
-     "x": -275.0,
-     "y": -2559.2,
-     "z": 471.8
+     "x": -275.1,
+     "y": -2554.2,
+     "z": 472.0
     },
     {
-     "x": -275.0,
-     "y": -2561.6,
-     "z": 475.9
+     "x": -275.1,
+     "y": -2557.2,
+     "z": 473.8
     },
     {
-     "x": -275.0,
-     "y": -2562.4,
-     "z": 481.1
+     "x": -275.1,
+     "y": -2559.0,
+     "z": 476.8
     },
     {
-     "x": -275.0,
-     "y": -2562.4,
+     "x": -275.1,
+     "y": -2559.6,
+     "z": 481.4
+    },
+    {
+     "x": -275.1,
+     "y": -2559.6,
      "z": 495.0
     }
    ]
@@ -18379,233 +18540,238 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 436.5,
-     "y": -2319.0,
-     "z": 550.1
+     "x": 409.5,
+     "y": -2496.5,
+     "z": 620.1
     },
     {
-     "x": 436.5,
-     "y": -2252.0,
-     "z": 550.1
+     "x": 342.5,
+     "y": -2496.5,
+     "z": 620.1
     },
     {
-     "x": 436.5,
-     "y": -2252.0,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2496.5,
+     "z": 617.0
     },
     {
-     "x": 448.7,
-     "y": -2251.6,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2484.6,
+     "z": 617.0
     },
     {
-     "x": 448.7,
-     "y": -2251.6,
-     "z": 505.1
+     "x": 339.1,
+     "y": -2484.6,
+     "z": 617.0
     },
     {
-     "x": 448.7,
-     "y": -2253.1,
-     "z": 494.6
+     "x": 339.1,
+     "y": -2484.6,
+     "z": 504.9
     },
     {
-     "x": 448.7,
-     "y": -2257.4,
-     "z": 487.4
+     "x": 339.1,
+     "y": -2483.0,
+     "z": 493.5
     },
     {
-     "x": 448.7,
-     "y": -2264.6,
-     "z": 483.1
+     "x": 339.1,
+     "y": -2477.9,
+     "z": 485.1
     },
     {
-     "x": 448.7,
-     "y": -2275.1,
-     "z": 481.6
-    },
-    {
-     "x": 448.7,
-     "y": -2304.9,
-     "z": 481.7
-    },
-    {
-     "x": 447.2,
-     "y": -2315.5,
-     "z": 481.7
-    },
-    {
-     "x": 442.8,
-     "y": -2322.8,
-     "z": 481.7
-    },
-    {
-     "x": 435.5,
-     "y": -2327.2,
-     "z": 481.7
-    },
-    {
-     "x": 424.9,
-     "y": -2328.7,
-     "z": 481.7
-    },
-    {
-     "x": 204.4,
-     "y": -2328.7,
-     "z": 481.6
-    },
-    {
-     "x": 202.0,
-     "y": -2328.7,
-     "z": 481.3
-    },
-    {
-     "x": 200.0,
-     "y": -2328.7,
+     "x": 339.1,
+     "y": -2469.5,
      "z": 480.0
     },
     {
-     "x": 198.7,
-     "y": -2328.7,
-     "z": 478.0
+     "x": 339.1,
+     "y": -2458.1,
+     "z": 478.4
     },
     {
-     "x": 198.4,
-     "y": -2328.7,
-     "z": 475.6
+     "x": 339.1,
+     "y": -2355.1,
+     "z": 478.4
     },
     {
-     "x": 198.4,
-     "y": -2328.7,
-     "z": 474.6
+     "x": 337.6,
+     "y": -2344.5,
+     "z": 478.4
     },
     {
-     "x": 198.4,
-     "y": -2328.5,
-     "z": 473.0
+     "x": 333.3,
+     "y": -2337.2,
+     "z": 478.4
     },
     {
-     "x": 198.4,
-     "y": -2327.9,
+     "x": 325.9,
+     "y": -2332.8,
+     "z": 478.4
+    },
+    {
+     "x": 315.4,
+     "y": -2331.3,
+     "z": 478.4
+    },
+    {
+     "x": 204.6,
+     "y": -2331.3,
+     "z": 478.4
+    },
+    {
+     "x": 203.1,
+     "y": -2331.3,
+     "z": 478.2
+    },
+    {
+     "x": 202.3,
+     "y": -2331.3,
+     "z": 477.7
+    },
+    {
+     "x": 201.8,
+     "y": -2331.3,
+     "z": 476.9
+    },
+    {
+     "x": 201.6,
+     "y": -2331.3,
+     "z": 475.4
+    },
+    {
+     "x": 201.6,
+     "y": -2331.3,
+     "z": 474.4
+    },
+    {
+     "x": 201.6,
+     "y": -2331.0,
      "z": 472.1
     },
     {
-     "x": 198.4,
-     "y": -2327.0,
-     "z": 471.5
+     "x": 201.6,
+     "y": -2329.8,
+     "z": 470.2
     },
     {
-     "x": 198.4,
-     "y": -2325.4,
-     "z": 471.3
+     "x": 201.6,
+     "y": -2327.9,
+     "z": 469.0
     },
     {
-     "x": 198.4,
-     "y": -2272.6,
-     "z": 471.3
+     "x": 201.6,
+     "y": -2325.6,
+     "z": 468.7
     },
     {
-     "x": 197.0,
-     "y": -2263.2,
-     "z": 471.3
+     "x": 201.6,
+     "y": -2272.4,
+     "z": 468.7
     },
     {
-     "x": 193.2,
-     "y": -2256.8,
-     "z": 471.3
+     "x": 200.1,
+     "y": -2262.1,
+     "z": 468.7
     },
     {
-     "x": 186.8,
-     "y": -2253.0,
-     "z": 471.3
+     "x": 195.5,
+     "y": -2254.5,
+     "z": 468.6
     },
     {
-     "x": 177.4,
-     "y": -2251.6,
-     "z": 471.3
+     "x": 187.9,
+     "y": -2249.9,
+     "z": 468.6
     },
     {
-     "x": 172.6,
-     "y": -2251.6,
-     "z": 471.3
+     "x": 177.6,
+     "y": -2248.4,
+     "z": 468.6
     },
     {
-     "x": 163.2,
-     "y": -2253.0,
-     "z": 471.3
+     "x": 172.4,
+     "y": -2248.4,
+     "z": 468.6
     },
     {
-     "x": 156.8,
-     "y": -2256.8,
-     "z": 471.3
+     "x": 162.1,
+     "y": -2249.9,
+     "z": 468.6
     },
     {
-     "x": 153.0,
-     "y": -2263.2,
-     "z": 471.3
+     "x": 154.5,
+     "y": -2254.5,
+     "z": 468.6
     },
     {
-     "x": 151.6,
-     "y": -2272.6,
-     "z": 471.3
+     "x": 149.9,
+     "y": -2262.1,
+     "z": 468.6
     },
     {
-     "x": 151.6,
-     "y": -2277.6,
-     "z": 471.3
+     "x": 148.4,
+     "y": -2272.4,
+     "z": 468.6
     },
     {
-     "x": 150.1,
-     "y": -2287.9,
-     "z": 471.3
+     "x": 148.4,
+     "y": -2277.4,
+     "z": 468.6
     },
     {
-     "x": 145.5,
-     "y": -2295.5,
-     "z": 471.3
+     "x": 147.1,
+     "y": -2286.8,
+     "z": 468.6
     },
     {
-     "x": 137.9,
-     "y": -2300.1,
-     "z": 471.3
+     "x": 143.2,
+     "y": -2293.2,
+     "z": 468.6
     },
     {
-     "x": 127.6,
-     "y": -2301.6,
-     "z": 471.3
+     "x": 136.8,
+     "y": -2297.1,
+     "z": 468.6
     },
     {
-     "x": -273.8,
-     "y": -2301.2,
-     "z": 471.3
+     "x": 127.4,
+     "y": -2298.4,
+     "z": 468.6
     },
     {
-     "x": -273.9,
-     "y": -2549.7,
-     "z": 471.3
+     "x": -276.1,
+     "y": -2298.9,
+     "z": 468.6
     },
     {
-     "x": -273.9,
-     "y": -2554.2,
+     "x": -276.1,
+     "y": -2549.8,
+     "z": 468.7
+    },
+    {
+     "x": -276.1,
+     "y": -2555.1,
+     "z": 469.5
+    },
+    {
+     "x": -276.1,
+     "y": -2559.1,
      "z": 471.9
     },
     {
-     "x": -273.9,
-     "y": -2557.3,
-     "z": 473.7
+     "x": -276.1,
+     "y": -2561.5,
+     "z": 475.9
     },
     {
-     "x": -273.9,
-     "y": -2559.1,
-     "z": 476.8
+     "x": -276.1,
+     "y": -2562.3,
+     "z": 481.2
     },
     {
-     "x": -273.9,
-     "y": -2559.7,
-     "z": 481.3
-    },
-    {
-     "x": -273.9,
-     "y": -2559.7,
+     "x": -276.1,
+     "y": -2562.3,
      "z": 495.0
     }
    ]
@@ -18636,273 +18802,273 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 436.5,
-     "y": -2319.0,
-     "z": 543.9
+     "x": 409.5,
+     "y": -2496.5,
+     "z": 613.9
     },
     {
-     "x": 436.5,
-     "y": -2252.0,
-     "z": 543.9
+     "x": 342.5,
+     "y": -2496.5,
+     "z": 613.9
     },
     {
-     "x": 436.5,
-     "y": -2250.2,
-     "z": 543.9
+     "x": 342.5,
+     "y": -2483.2,
+     "z": 613.9
     },
     {
-     "x": 449.3,
-     "y": -2250.2,
-     "z": 543.9
+     "x": 339.7,
+     "y": -2483.2,
+     "z": 613.9
     },
     {
-     "x": 449.3,
-     "y": -2250.2,
-     "z": 547.0
+     "x": 339.7,
+     "y": -2483.2,
+     "z": 617.0
     },
     {
-     "x": 449.3,
-     "y": -2250.2,
+     "x": 339.7,
+     "y": -2483.2,
      "z": 505.0
     },
     {
-     "x": 449.3,
-     "y": -2251.8,
-     "z": 494.1
+     "x": 339.7,
+     "y": -2481.6,
+     "z": 494.0
     },
     {
-     "x": 449.3,
-     "y": -2256.4,
-     "z": 486.4
+     "x": 339.7,
+     "y": -2476.9,
+     "z": 486.1
     },
     {
-     "x": 449.3,
-     "y": -2264.1,
-     "z": 481.8
+     "x": 339.7,
+     "y": -2469.0,
+     "z": 481.4
     },
     {
-     "x": 449.3,
-     "y": -2275.0,
-     "z": 480.2
+     "x": 339.7,
+     "y": -2458.0,
+     "z": 479.8
     },
     {
-     "x": 449.3,
-     "y": -2304.9,
-     "z": 480.2
+     "x": 339.7,
+     "y": -2355.1,
+     "z": 479.8
     },
     {
-     "x": 447.8,
-     "y": -2315.7,
-     "z": 480.2
+     "x": 338.2,
+     "y": -2344.3,
+     "z": 479.8
     },
     {
-     "x": 443.2,
-     "y": -2323.2,
-     "z": 480.2
+     "x": 333.7,
+     "y": -2336.8,
+     "z": 479.8
     },
     {
-     "x": 435.7,
-     "y": -2327.8,
-     "z": 480.2
+     "x": 326.2,
+     "y": -2332.2,
+     "z": 479.8
     },
     {
-     "x": 424.9,
-     "y": -2329.3,
-     "z": 480.2
+     "x": 315.4,
+     "y": -2330.7,
+     "z": 479.8
     },
     {
      "x": 204.5,
-     "y": -2329.3,
-     "z": 480.2
+     "y": -2330.7,
+     "z": 479.8
     },
     {
-     "x": 202.5,
-     "y": -2329.3,
-     "z": 479.9
+     "x": 202.6,
+     "y": -2330.7,
+     "z": 479.5
     },
     {
-     "x": 201.0,
-     "y": -2329.3,
-     "z": 479.0
+     "x": 201.3,
+     "y": -2330.7,
+     "z": 478.7
     },
     {
-     "x": 200.1,
-     "y": -2329.3,
-     "z": 477.5
+     "x": 200.5,
+     "y": -2330.7,
+     "z": 477.4
     },
     {
-     "x": 199.8,
-     "y": -2329.3,
+     "x": 200.2,
+     "y": -2330.7,
      "z": 475.5
     },
     {
-     "x": 199.8,
-     "y": -2329.3,
-     "z": 474.6
+     "x": 200.2,
+     "y": -2330.7,
+     "z": 474.4
     },
     {
-     "x": 199.8,
-     "y": -2329.0,
-     "z": 472.8
+     "x": 200.2,
+     "y": -2330.4,
+     "z": 472.3
     },
     {
-     "x": 199.8,
-     "y": -2328.4,
-     "z": 471.6
+     "x": 200.2,
+     "y": -2329.4,
+     "z": 470.6
     },
     {
-     "x": 199.8,
-     "y": -2327.2,
-     "z": 471.0
+     "x": 200.2,
+     "y": -2327.7,
+     "z": 469.6
     },
     {
-     "x": 199.8,
-     "y": -2325.4,
-     "z": 470.7
-    },
-    {
-     "x": 199.8,
-     "y": -2272.5,
-     "z": 470.7
-    },
-    {
-     "x": 198.4,
-     "y": -2262.7,
-     "z": 470.7
-    },
-    {
-     "x": 194.2,
-     "y": -2255.8,
-     "z": 470.7
-    },
-    {
-     "x": 187.3,
-     "y": -2251.6,
-     "z": 470.7
-    },
-    {
-     "x": 177.5,
-     "y": -2250.2,
-     "z": 470.7
-    },
-    {
-     "x": 172.4,
-     "y": -2250.2,
-     "z": 470.7
-    },
-    {
-     "x": 162.4,
-     "y": -2250.2,
+     "x": 200.2,
+     "y": -2325.6,
      "z": 469.3
     },
     {
-     "x": 155.1,
-     "y": -2250.2,
-     "z": 464.9
+     "x": 200.2,
+     "y": -2272.5,
+     "z": 469.3
+    },
+    {
+     "x": 198.8,
+     "y": -2262.6,
+     "z": 469.3
+    },
+    {
+     "x": 194.5,
+     "y": -2255.5,
+     "z": 469.3
+    },
+    {
+     "x": 187.4,
+     "y": -2251.2,
+     "z": 469.3
+    },
+    {
+     "x": 177.5,
+     "y": -2249.8,
+     "z": 469.3
+    },
+    {
+     "x": 172.6,
+     "y": -2249.8,
+     "z": 469.3
+    },
+    {
+     "x": 162.9,
+     "y": -2249.8,
+     "z": 467.9
+    },
+    {
+     "x": 156.1,
+     "y": -2249.8,
+     "z": 463.9
+    },
+    {
+     "x": 152.1,
+     "y": -2249.8,
+     "z": 457.1
     },
     {
      "x": 150.7,
-     "y": -2250.2,
-     "z": 457.6
+     "y": -2249.8,
+     "z": 447.4
     },
     {
-     "x": 149.3,
-     "y": -2250.2,
-     "z": 447.6
-    },
-    {
-     "x": 149.3,
-     "y": -2250.2,
+     "x": 150.7,
+     "y": -2249.8,
      "z": 255.0
     },
     {
-     "x": 149.3,
-     "y": -2248.6,
-     "z": 244.0
+     "x": 150.7,
+     "y": -2248.3,
+     "z": 244.1
     },
     {
-     "x": 149.3,
-     "y": -2243.9,
-     "z": 236.1
+     "x": 150.7,
+     "y": -2243.6,
+     "z": 236.4
     },
     {
-     "x": 149.3,
-     "y": -2236.0,
-     "z": 231.4
-    },
-    {
-     "x": 149.3,
-     "y": -2225.0,
-     "z": 229.8
-    },
-    {
-     "x": 149.3,
-     "y": -2050.0,
-     "z": 229.8
-    },
-    {
-     "x": 149.3,
-     "y": -1353.4,
-     "z": 229.8
-    },
-    {
-     "x": 149.3,
-     "y": -1175.1,
-     "z": 229.8
-    },
-    {
-     "x": 147.8,
-     "y": -1164.3,
-     "z": 229.8
-    },
-    {
-     "x": 143.2,
-     "y": -1156.8,
-     "z": 229.8
-    },
-    {
-     "x": 135.7,
-     "y": -1152.2,
-     "z": 229.8
-    },
-    {
-     "x": 124.9,
-     "y": -1150.7,
-     "z": 229.8
-    },
-    {
-     "x": -645.5,
-     "y": -1150.5,
-     "z": 229.8
-    },
-    {
-     "x": -645.7,
-     "y": -1146.1,
-     "z": 229.7
-    },
-    {
-     "x": -645.7,
-     "y": -1144.6,
-     "z": 229.9
-    },
-    {
-     "x": -645.6,
-     "y": -1143.5,
-     "z": 230.6
-    },
-    {
-     "x": -645.6,
-     "y": -1142.8,
+     "x": 150.7,
+     "y": -2235.9,
      "z": 231.7
     },
     {
-     "x": -645.6,
-     "y": -1142.6,
+     "x": 150.7,
+     "y": -2225.0,
+     "z": 230.2
+    },
+    {
+     "x": 150.7,
+     "y": -2050.0,
+     "z": 230.2
+    },
+    {
+     "x": 150.7,
+     "y": -1353.4,
+     "z": 230.2
+    },
+    {
+     "x": 150.7,
+     "y": -1174.9,
+     "z": 230.2
+    },
+    {
+     "x": 149.1,
+     "y": -1163.8,
+     "z": 230.2
+    },
+    {
+     "x": 144.3,
+     "y": -1155.7,
+     "z": 230.2
+    },
+    {
+     "x": 136.2,
+     "y": -1150.9,
+     "z": 230.2
+    },
+    {
+     "x": 125.1,
+     "y": -1149.3,
+     "z": 230.2
+    },
+    {
+     "x": -644.5,
+     "y": -1149.5,
+     "z": 230.2
+    },
+    {
+     "x": -644.3,
+     "y": -1146.1,
+     "z": 230.3
+    },
+    {
+     "x": -644.3,
+     "y": -1144.8,
+     "z": 230.5
+    },
+    {
+     "x": -644.4,
+     "y": -1143.9,
+     "z": 231.0
+    },
+    {
+     "x": -644.4,
+     "y": -1143.4,
+     "z": 231.9
+    },
+    {
+     "x": -644.4,
+     "y": -1143.2,
      "z": 233.2
     },
     {
      "x": -645.0,
-     "y": -1141.9,
+     "y": -1143.9,
      "z": 290.9
     }
    ]
@@ -18933,268 +19099,273 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 439.2,
-     "y": -2319.0,
-     "z": 538.4
+     "x": 409.5,
+     "y": -2493.8,
+     "z": 608.4
     },
     {
-     "x": 439.2,
-     "y": -2252.0,
-     "z": 538.4
+     "x": 342.5,
+     "y": -2493.8,
+     "z": 608.4
     },
     {
-     "x": 439.2,
-     "y": -2247.9,
-     "z": 538.4
+     "x": 342.5,
+     "y": -2480.9,
+     "z": 608.4
     },
     {
-     "x": 448.1,
-     "y": -2247.9,
-     "z": 538.4
+     "x": 338.6,
+     "y": -2480.9,
+     "z": 608.4
     },
     {
-     "x": 448.1,
-     "y": -2247.9,
-     "z": 547.0
+     "x": 338.6,
+     "y": -2480.9,
+     "z": 617.0
     },
     {
-     "x": 448.1,
-     "y": -2247.9,
-     "z": 504.9
+     "x": 338.6,
+     "y": -2480.9,
+     "z": 505.1
     },
     {
-     "x": 448.1,
-     "y": -2249.6,
-     "z": 493.4
+     "x": 338.6,
+     "y": -2479.5,
+     "z": 494.8
     },
     {
-     "x": 448.1,
-     "y": -2254.8,
-     "z": 484.8
+     "x": 338.6,
+     "y": -2475.3,
+     "z": 487.7
     },
     {
-     "x": 448.1,
+     "x": 338.6,
+     "y": -2468.2,
+     "z": 483.5
+    },
+    {
+     "x": 338.6,
+     "y": -2457.9,
+     "z": 482.1
+    },
+    {
+     "x": 338.6,
+     "y": -2355.1,
+     "z": 482.1
+    },
+    {
+     "x": 337.1,
+     "y": -2344.7,
+     "z": 482.1
+    },
+    {
+     "x": 332.9,
+     "y": -2337.6,
+     "z": 482.1
+    },
+    {
+     "x": 325.8,
+     "y": -2333.3,
+     "z": 482.1
+    },
+    {
+     "x": 315.3,
+     "y": -2331.9,
+     "z": 482.1
+    },
+    {
+     "x": 204.4,
+     "y": -2331.9,
+     "z": 482.1
+    },
+    {
+     "x": 201.8,
+     "y": -2331.9,
+     "z": 481.7
+    },
+    {
+     "x": 199.7,
+     "y": -2331.9,
+     "z": 480.3
+    },
+    {
+     "x": 198.3,
+     "y": -2331.9,
+     "z": 478.2
+    },
+    {
+     "x": 197.9,
+     "y": -2331.9,
+     "z": 475.6
+    },
+    {
+     "x": 197.9,
+     "y": -2331.9,
+     "z": 474.4
+    },
+    {
+     "x": 197.9,
+     "y": -2331.5,
+     "z": 471.9
+    },
+    {
+     "x": 197.9,
+     "y": -2330.2,
+     "z": 469.8
+    },
+    {
+     "x": 197.9,
+     "y": -2328.1,
+     "z": 468.5
+    },
+    {
+     "x": 197.9,
+     "y": -2325.6,
+     "z": 468.1
+    },
+    {
+     "x": 197.9,
+     "y": -2272.6,
+     "z": 468.1
+    },
+    {
+     "x": 196.6,
      "y": -2263.4,
-     "z": 479.6
+     "z": 468.1
     },
     {
-     "x": 448.1,
-     "y": -2274.9,
-     "z": 477.9
+     "x": 192.9,
+     "y": -2257.1,
+     "z": 468.1
     },
     {
-     "x": 448.1,
-     "y": -2304.9,
-     "z": 477.9
+     "x": 186.6,
+     "y": -2253.4,
+     "z": 468.1
     },
     {
-     "x": 446.6,
-     "y": -2315.3,
-     "z": 477.9
+     "x": 177.4,
+     "y": -2252.1,
+     "z": 468.1
     },
     {
-     "x": 442.4,
-     "y": -2322.4,
-     "z": 477.9
+     "x": 172.6,
+     "y": -2252.1,
+     "z": 468.1
     },
     {
-     "x": 435.3,
-     "y": -2326.6,
-     "z": 477.9
+     "x": 163.3,
+     "y": -2252.1,
+     "z": 466.8
     },
     {
-     "x": 424.9,
-     "y": -2328.1,
-     "z": 477.9
+     "x": 156.9,
+     "y": -2252.1,
+     "z": 463.1
     },
     {
-     "x": 204.6,
-     "y": -2328.1,
-     "z": 477.9
+     "x": 153.2,
+     "y": -2252.1,
+     "z": 456.7
     },
     {
-     "x": 203.2,
-     "y": -2328.1,
-     "z": 477.8
+     "x": 151.9,
+     "y": -2252.1,
+     "z": 447.4
     },
     {
-     "x": 202.6,
-     "y": -2328.1,
-     "z": 477.4
+     "x": 151.9,
+     "y": -2252.1,
+     "z": 254.9
     },
     {
-     "x": 202.2,
-     "y": -2328.1,
-     "z": 476.8
+     "x": 151.9,
+     "y": -2250.4,
+     "z": 243.4
     },
     {
-     "x": 202.1,
-     "y": -2328.1,
-     "z": 475.4
+     "x": 151.9,
+     "y": -2245.2,
+     "z": 234.8
     },
     {
-     "x": 202.1,
-     "y": -2328.1,
-     "z": 474.6
+     "x": 151.9,
+     "y": -2236.6,
+     "z": 229.6
     },
     {
-     "x": 202.1,
-     "y": -2327.9,
-     "z": 473.2
+     "x": 151.9,
+     "y": -2225.1,
+     "z": 227.9
     },
     {
-     "x": 202.1,
-     "y": -2327.5,
-     "z": 472.5
-    },
-    {
-     "x": 202.1,
-     "y": -2326.8,
-     "z": 472.1
-    },
-    {
-     "x": 202.1,
-     "y": -2325.4,
-     "z": 471.9
-    },
-    {
-     "x": 202.1,
-     "y": -2272.4,
-     "z": 471.9
-    },
-    {
-     "x": 200.5,
-     "y": -2262.0,
-     "z": 471.9
-    },
-    {
-     "x": 195.8,
-     "y": -2254.2,
-     "z": 471.9
-    },
-    {
-     "x": 188.0,
-     "y": -2249.5,
-     "z": 471.9
-    },
-    {
-     "x": 177.6,
-     "y": -2247.9,
-     "z": 471.9
-    },
-    {
-     "x": 172.4,
-     "y": -2247.9,
-     "z": 471.9
-    },
-    {
-     "x": 162.0,
-     "y": -2247.9,
-     "z": 470.4
-    },
-    {
-     "x": 154.3,
-     "y": -2247.9,
-     "z": 465.7
-    },
-    {
-     "x": 149.6,
-     "y": -2247.9,
-     "z": 458.0
-    },
-    {
-     "x": 148.1,
-     "y": -2247.9,
-     "z": 447.6
-    },
-    {
-     "x": 148.1,
-     "y": -2247.9,
-     "z": 255.1
-    },
-    {
-     "x": 148.1,
-     "y": -2246.5,
-     "z": 244.8
-    },
-    {
-     "x": 148.1,
-     "y": -2242.3,
-     "z": 237.7
-    },
-    {
-     "x": 148.1,
-     "y": -2235.2,
-     "z": 233.5
-    },
-    {
-     "x": 148.1,
-     "y": -2224.9,
-     "z": 232.1
-    },
-    {
-     "x": 148.1,
+     "x": 151.9,
      "y": -2050.0,
-     "z": 232.1
+     "z": 227.9
     },
     {
-     "x": 148.1,
+     "x": 151.9,
      "y": -1353.4,
-     "z": 232.1
+     "z": 227.9
     },
     {
-     "x": 148.1,
-     "y": -1175.1,
-     "z": 232.1
+     "x": 151.9,
+     "y": -1174.9,
+     "z": 227.9
     },
     {
-     "x": 146.7,
-     "y": -1164.7,
-     "z": 232.1
+     "x": 150.2,
+     "y": -1163.4,
+     "z": 227.9
     },
     {
-     "x": 142.4,
-     "y": -1157.6,
-     "z": 232.1
+     "x": 145.1,
+     "y": -1154.9,
+     "z": 227.9
     },
     {
-     "x": 135.3,
-     "y": -1153.3,
-     "z": 232.1
+     "x": 136.6,
+     "y": -1149.8,
+     "z": 227.9
     },
     {
-     "x": 124.9,
-     "y": -1151.9,
-     "z": 232.1
+     "x": 125.1,
+     "y": -1148.1,
+     "z": 227.9
     },
     {
-     "x": -646.3,
-     "y": -1151.3,
-     "z": 232.1
+     "x": -643.7,
+     "y": -1148.7,
+     "z": 227.9
     },
     {
-     "x": -646.8,
-     "y": -1146.2,
-     "z": 232.0
+     "x": -643.2,
+     "y": -1146.0,
+     "z": 228.0
     },
     {
-     "x": -646.8,
-     "y": -1145.4,
-     "z": 232.1
+     "x": -643.2,
+     "y": -1144.0,
+     "z": 228.3
     },
     {
-     "x": -646.8,
-     "y": -1145.0,
-     "z": 232.5
+     "x": -643.2,
+     "y": -1142.3,
+     "z": 229.4
     },
     {
-     "x": -646.8,
-     "y": -1144.8,
-     "z": 233.3
+     "x": -643.2,
+     "y": -1141.2,
+     "z": 231.1
     },
     {
-     "x": -646.2,
-     "y": -1144.2,
+     "x": -643.2,
+     "y": -1140.9,
+     "z": 233.1
+    },
+    {
+     "x": -643.8,
+     "y": -1141.6,
      "z": 290.9
     }
    ]
@@ -19225,297 +19396,297 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 444.0,
-     "y": -2319.0,
-     "z": 534.6
+     "x": 409.5,
+     "y": -2489.0,
+     "z": 604.6
     },
     {
-     "x": 444.0,
-     "y": -2252.0,
-     "z": 534.6
+     "x": 342.5,
+     "y": -2489.0,
+     "z": 604.6
     },
     {
-     "x": 444.0,
-     "y": -2251.1,
-     "z": 534.6
+     "x": 342.5,
+     "y": -2484.1,
+     "z": 604.6
     },
     {
-     "x": 451.4,
-     "y": -2251.1,
-     "z": 534.6
+     "x": 341.8,
+     "y": -2484.1,
+     "z": 604.6
     },
     {
-     "x": 451.4,
-     "y": -2251.1,
-     "z": 547.0
+     "x": 341.8,
+     "y": -2484.1,
+     "z": 617.0
     },
     {
-     "x": 451.4,
-     "y": -2251.1,
-     "z": 505.1
+     "x": 341.8,
+     "y": -2484.1,
+     "z": 504.9
     },
     {
-     "x": 451.4,
-     "y": -2252.6,
-     "z": 494.4
+     "x": 341.8,
+     "y": -2482.5,
+     "z": 493.7
     },
     {
-     "x": 451.4,
-     "y": -2257.0,
-     "z": 487.0
+     "x": 341.8,
+     "y": -2477.5,
+     "z": 485.5
     },
     {
-     "x": 451.4,
-     "y": -2264.4,
-     "z": 482.6
+     "x": 341.8,
+     "y": -2469.3,
+     "z": 480.5
     },
     {
-     "x": 451.4,
-     "y": -2275.1,
-     "z": 481.1
+     "x": 341.8,
+     "y": -2458.1,
+     "z": 478.9
     },
     {
-     "x": 451.4,
-     "y": -2305.1,
-     "z": 481.1
+     "x": 341.8,
+     "y": -2354.9,
+     "z": 478.9
     },
     {
-     "x": 449.7,
-     "y": -2316.4,
-     "z": 481.1
+     "x": 340.2,
+     "y": -2343.6,
+     "z": 478.9
     },
     {
-     "x": 444.7,
-     "y": -2324.7,
-     "z": 481.1
+     "x": 335.2,
+     "y": -2335.3,
+     "z": 478.9
     },
     {
-     "x": 436.4,
-     "y": -2329.7,
-     "z": 481.1
+     "x": 326.9,
+     "y": -2330.3,
+     "z": 478.9
     },
     {
-     "x": 425.1,
-     "y": -2331.4,
-     "z": 481.1
+     "x": 315.6,
+     "y": -2328.6,
+     "z": 478.9
     },
     {
-     "x": 204.4,
-     "y": -2331.4,
-     "z": 481.1
+     "x": 204.6,
+     "y": -2328.6,
+     "z": 478.9
     },
     {
-     "x": 202.2,
-     "y": -2331.4,
-     "z": 480.8
+     "x": 202.9,
+     "y": -2328.6,
+     "z": 478.7
     },
     {
-     "x": 200.3,
-     "y": -2331.4,
-     "z": 479.7
+     "x": 201.9,
+     "y": -2328.6,
+     "z": 478.1
     },
     {
-     "x": 199.2,
-     "y": -2331.4,
-     "z": 477.8
+     "x": 201.3,
+     "y": -2328.6,
+     "z": 477.1
     },
     {
-     "x": 198.9,
-     "y": -2331.4,
-     "z": 475.6
+     "x": 201.1,
+     "y": -2328.6,
+     "z": 475.4
     },
     {
-     "x": 198.9,
-     "y": -2331.4,
-     "z": 474.4
+     "x": 201.1,
+     "y": -2328.6,
+     "z": 474.6
     },
     {
-     "x": 198.9,
-     "y": -2331.0,
+     "x": 201.1,
+     "y": -2328.4,
+     "z": 473.0
+    },
+    {
+     "x": 201.1,
+     "y": -2327.9,
      "z": 472.1
     },
     {
-     "x": 198.9,
-     "y": -2329.9,
-     "z": 470.1
+     "x": 201.1,
+     "y": -2327.0,
+     "z": 471.6
     },
     {
-     "x": 198.9,
-     "y": -2327.9,
-     "z": 469.0
+     "x": 201.1,
+     "y": -2325.4,
+     "z": 471.4
     },
     {
-     "x": 198.9,
-     "y": -2325.6,
-     "z": 468.6
+     "x": 201.1,
+     "y": -2272.4,
+     "z": 471.4
     },
     {
-     "x": 198.9,
-     "y": -2272.6,
-     "z": 468.6
+     "x": 199.7,
+     "y": -2262.3,
+     "z": 471.4
     },
     {
-     "x": 197.5,
-     "y": -2263.0,
-     "z": 468.6
+     "x": 195.2,
+     "y": -2254.8,
+     "z": 471.4
     },
     {
-     "x": 193.6,
-     "y": -2256.4,
-     "z": 468.6
+     "x": 187.7,
+     "y": -2250.3,
+     "z": 471.4
     },
     {
-     "x": 187.0,
-     "y": -2252.5,
-     "z": 468.6
+     "x": 177.6,
+     "y": -2248.9,
+     "z": 471.4
     },
     {
-     "x": 177.4,
-     "y": -2251.1,
-     "z": 468.6
+     "x": 172.4,
+     "y": -2248.9,
+     "z": 471.4
     },
     {
-     "x": 172.6,
-     "y": -2251.1,
-     "z": 468.6
+     "x": 162.2,
+     "y": -2248.9,
+     "z": 469.9
     },
     {
-     "x": 163.1,
-     "y": -2251.1,
-     "z": 467.3
+     "x": 154.7,
+     "y": -2248.9,
+     "z": 465.3
     },
     {
-     "x": 156.6,
-     "y": -2251.1,
-     "z": 463.4
+     "x": 150.1,
+     "y": -2248.9,
+     "z": 457.8
     },
     {
-     "x": 152.7,
-     "y": -2251.1,
-     "z": 456.9
+     "x": 148.6,
+     "y": -2248.9,
+     "z": 447.6
     },
     {
-     "x": 151.4,
-     "y": -2251.1,
-     "z": 447.4
+     "x": 148.6,
+     "y": -2248.9,
+     "z": 255.1
     },
     {
-     "x": 151.4,
-     "y": -2251.1,
-     "z": 254.9
+     "x": 148.6,
+     "y": -2247.4,
+     "z": 244.4
     },
     {
-     "x": 151.4,
-     "y": -2249.5,
-     "z": 243.7
+     "x": 148.6,
+     "y": -2242.9,
+     "z": 237.1
     },
     {
-     "x": 151.4,
-     "y": -2244.5,
-     "z": 235.5
+     "x": 148.6,
+     "y": -2235.6,
+     "z": 232.6
     },
     {
-     "x": 151.4,
-     "y": -2236.3,
-     "z": 230.5
+     "x": 148.6,
+     "y": -2224.9,
+     "z": 231.1
     },
     {
-     "x": 151.4,
-     "y": -2225.1,
-     "z": 228.9
-    },
-    {
-     "x": 151.4,
+     "x": 148.6,
      "y": -2050.0,
-     "z": 228.9
+     "z": 231.1
     },
     {
-     "x": 151.4,
+     "x": 148.6,
      "y": -1353.4,
-     "z": 228.9
+     "z": 231.1
     },
     {
-     "x": 151.4,
-     "y": -1175.1,
-     "z": 228.9
+     "x": 148.6,
+     "y": -1174.9,
+     "z": 231.1
     },
     {
-     "x": 152.9,
-     "y": -1164.5,
-     "z": 228.9
+     "x": 150.3,
+     "y": -1163.6,
+     "z": 231.1
     },
     {
-     "x": 157.2,
-     "y": -1157.2,
-     "z": 228.9
+     "x": 155.3,
+     "y": -1155.3,
+     "z": 231.1
     },
     {
-     "x": 164.5,
-     "y": -1152.9,
-     "z": 228.9
+     "x": 163.6,
+     "y": -1150.3,
+     "z": 231.1
     },
     {
-     "x": 175.1,
-     "y": -1151.4,
-     "z": 228.9
+     "x": 174.9,
+     "y": -1148.6,
+     "z": 231.1
     },
     {
-     "x": 661.0,
-     "y": -1151.0,
-     "z": 228.9
+     "x": 659.0,
+     "y": -1149.0,
+     "z": 231.1
     },
     {
-     "x": 661.3,
-     "y": -1146.2,
-     "z": 228.9
+     "x": 658.7,
+     "y": -1146.0,
+     "z": 231.1
+    },
+    {
+     "x": 659.0,
+     "y": -1144.3,
+     "z": 231.1
+    },
+    {
+     "x": 659.9,
+     "y": -1142.8,
+     "z": 231.1
     },
     {
      "x": 661.4,
-     "y": -1145.1,
-     "z": 228.9
+     "y": -1142.0,
+     "z": 231.1
     },
     {
-     "x": 661.7,
-     "y": -1144.6,
-     "z": 228.9
+     "x": 663.1,
+     "y": -1141.7,
+     "z": 231.1
     },
     {
-     "x": 662.2,
-     "y": -1144.2,
-     "z": 228.9
-    },
-    {
-     "x": 663.3,
-     "y": -1144.1,
-     "z": 228.9
-    },
-    {
-     "x": 795.1,
+     "x": 794.9,
      "y": -1142.9,
-     "z": 229.0
+     "z": 231.0
     },
     {
-     "x": 806.3,
+     "x": 805.6,
      "y": -1142.9,
-     "z": 230.6
+     "z": 232.5
     },
     {
-     "x": 814.5,
+     "x": 813.0,
      "y": -1142.9,
-     "z": 235.5
+     "z": 237.0
     },
     {
-     "x": 819.4,
+     "x": 817.5,
      "y": -1142.9,
-     "z": 243.7
+     "z": 244.4
     },
     {
-     "x": 821.0,
+     "x": 819.0,
      "y": -1142.9,
-     "z": 254.9
+     "z": 255.1
     },
     {
-     "x": 821.0,
+     "x": 819.0,
      "y": -1142.9,
      "z": 290.9
     }
@@ -19547,293 +19718,298 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 450.0,
-     "y": -2319.0,
-     "z": 533.2
+     "x": 409.5,
+     "y": -2483.0,
+     "z": 603.2
     },
     {
-     "x": 450.0,
-     "y": -2252.0,
-     "z": 533.2
+     "x": 342.5,
+     "y": -2483.0,
+     "z": 603.2
     },
     {
-     "x": 450.0,
-     "y": -2248.8,
-     "z": 533.2
+     "x": 342.5,
+     "y": -2481.8,
+     "z": 603.2
     },
     {
-     "x": 450.2,
-     "y": -2248.8,
-     "z": 547.0
+     "x": 340.7,
+     "y": -2481.8,
+     "z": 603.2
     },
     {
-     "x": 450.2,
-     "y": -2248.8,
-     "z": 504.9
+     "x": 340.7,
+     "y": -2481.8,
+     "z": 617.0
     },
     {
-     "x": 450.2,
-     "y": -2250.5,
-     "z": 493.7
+     "x": 340.7,
+     "y": -2481.8,
+     "z": 505.1
     },
     {
-     "x": 450.2,
-     "y": -2255.4,
-     "z": 485.4
+     "x": 340.7,
+     "y": -2480.3,
+     "z": 494.4
     },
     {
-     "x": 450.2,
-     "y": -2263.7,
-     "z": 480.5
+     "x": 340.7,
+     "y": -2475.9,
+     "z": 487.1
     },
     {
-     "x": 450.2,
-     "y": -2274.9,
-     "z": 478.8
+     "x": 340.7,
+     "y": -2468.6,
+     "z": 482.7
     },
     {
-     "x": 450.2,
-     "y": -2305.0,
-     "z": 478.8
+     "x": 340.7,
+     "y": -2457.9,
+     "z": 481.2
     },
     {
-     "x": 448.6,
-     "y": -2316.0,
-     "z": 478.8
+     "x": 340.7,
+     "y": -2355.0,
+     "z": 481.2
     },
     {
-     "x": 443.9,
-     "y": -2323.9,
-     "z": 478.8
+     "x": 339.1,
+     "y": -2344.0,
+     "z": 481.2
     },
     {
-     "x": 436.0,
-     "y": -2328.6,
-     "z": 478.8
+     "x": 334.4,
+     "y": -2336.1,
+     "z": 481.2
     },
     {
-     "x": 425.0,
-     "y": -2330.2,
-     "z": 478.8
+     "x": 326.5,
+     "y": -2331.4,
+     "z": 481.2
     },
     {
-     "x": 204.6,
-     "y": -2330.2,
-     "z": 478.8
+     "x": 315.5,
+     "y": -2329.8,
+     "z": 481.2
     },
     {
-     "x": 202.9,
-     "y": -2330.2,
-     "z": 478.6
+     "x": 204.4,
+     "y": -2329.8,
+     "z": 481.2
     },
     {
-     "x": 201.9,
-     "y": -2330.2,
-     "z": 478.1
+     "x": 202.1,
+     "y": -2329.8,
+     "z": 480.8
     },
     {
-     "x": 201.4,
-     "y": -2330.2,
-     "z": 477.1
+     "x": 200.3,
+     "y": -2329.8,
+     "z": 479.7
     },
     {
-     "x": 201.2,
-     "y": -2330.2,
-     "z": 475.4
+     "x": 199.2,
+     "y": -2329.8,
+     "z": 477.9
     },
     {
-     "x": 201.2,
-     "y": -2330.2,
+     "x": 198.8,
+     "y": -2329.8,
+     "z": 475.6
+    },
+    {
+     "x": 198.8,
+     "y": -2329.8,
      "z": 474.5
     },
     {
-     "x": 201.2,
-     "y": -2329.9,
-     "z": 472.5
+     "x": 198.8,
+     "y": -2329.5,
+     "z": 472.6
     },
     {
-     "x": 201.2,
-     "y": -2329.0,
-     "z": 471.0
+     "x": 198.8,
+     "y": -2328.7,
+     "z": 471.3
     },
     {
-     "x": 201.2,
-     "y": -2327.5,
-     "z": 470.1
+     "x": 198.8,
+     "y": -2327.4,
+     "z": 470.5
     },
     {
-     "x": 201.2,
+     "x": 198.8,
      "y": -2325.5,
-     "z": 469.8
+     "z": 470.2
     },
     {
-     "x": 201.2,
-     "y": -2272.4,
-     "z": 469.8
+     "x": 198.8,
+     "y": -2272.6,
+     "z": 470.2
     },
     {
-     "x": 199.7,
-     "y": -2262.3,
-     "z": 469.8
+     "x": 197.5,
+     "y": -2263.0,
+     "z": 470.2
     },
     {
-     "x": 195.2,
-     "y": -2254.8,
-     "z": 469.8
+     "x": 193.6,
+     "y": -2256.4,
+     "z": 470.2
     },
     {
-     "x": 187.7,
-     "y": -2250.3,
-     "z": 469.8
+     "x": 187.0,
+     "y": -2252.5,
+     "z": 470.2
     },
     {
-     "x": 177.6,
-     "y": -2248.8,
-     "z": 469.8
+     "x": 177.4,
+     "y": -2251.2,
+     "z": 470.2
     },
     {
      "x": 172.5,
-     "y": -2248.8,
-     "z": 469.8
+     "y": -2251.2,
+     "z": 470.2
     },
     {
-     "x": 162.7,
-     "y": -2248.8,
-     "z": 468.4
+     "x": 162.6,
+     "y": -2251.2,
+     "z": 468.8
     },
     {
-     "x": 155.8,
-     "y": -2248.8,
-     "z": 464.2
+     "x": 155.5,
+     "y": -2251.2,
+     "z": 464.5
     },
     {
-     "x": 151.6,
-     "y": -2248.8,
-     "z": 457.3
+     "x": 151.2,
+     "y": -2251.2,
+     "z": 457.4
     },
     {
-     "x": 150.2,
-     "y": -2248.8,
+     "x": 149.8,
+     "y": -2251.2,
      "z": 447.5
     },
     {
-     "x": 150.2,
-     "y": -2248.8,
-     "z": 255.1
+     "x": 149.8,
+     "y": -2251.2,
+     "z": 254.9
     },
     {
-     "x": 150.2,
-     "y": -2247.3,
-     "z": 244.4
+     "x": 149.8,
+     "y": -2249.5,
+     "z": 243.7
     },
     {
-     "x": 150.2,
-     "y": -2242.9,
-     "z": 237.1
+     "x": 149.8,
+     "y": -2244.6,
+     "z": 235.4
     },
     {
-     "x": 150.2,
-     "y": -2235.6,
-     "z": 232.7
+     "x": 149.8,
+     "y": -2236.3,
+     "z": 230.5
     },
     {
-     "x": 150.2,
-     "y": -2224.9,
-     "z": 231.2
+     "x": 149.8,
+     "y": -2225.1,
+     "z": 228.9
     },
     {
-     "x": 150.2,
+     "x": 149.8,
      "y": -2050.0,
-     "z": 231.2
+     "z": 228.8
     },
     {
-     "x": 150.2,
+     "x": 149.8,
      "y": -1353.4,
-     "z": 231.2
+     "z": 228.8
     },
     {
-     "x": 150.2,
+     "x": 149.8,
      "y": -1175.0,
-     "z": 231.2
+     "z": 228.8
     },
     {
-     "x": 151.8,
-     "y": -1164.1,
-     "z": 231.2
+     "x": 151.3,
+     "y": -1164.0,
+     "z": 228.8
     },
     {
-     "x": 156.4,
-     "y": -1156.4,
-     "z": 231.2
+     "x": 156.1,
+     "y": -1156.1,
+     "z": 228.8
     },
     {
-     "x": 164.1,
-     "y": -1151.8,
-     "z": 231.2
+     "x": 164.0,
+     "y": -1151.3,
+     "z": 228.8
     },
     {
      "x": 175.0,
-     "y": -1150.2,
-     "z": 231.2
+     "y": -1149.8,
+     "z": 228.8
     },
     {
-     "x": 660.2,
-     "y": -1150.2,
-     "z": 231.2
+     "x": 659.8,
+     "y": -1149.8,
+     "z": 228.8
+    },
+    {
+     "x": 659.9,
+     "y": -1146.1,
+     "z": 228.8
     },
     {
      "x": 660.1,
-     "y": -1146.1,
-     "z": 231.2
-    },
-    {
-     "x": 660.3,
      "y": -1144.7,
-     "z": 231.2
+     "z": 228.8
     },
     {
-     "x": 660.8,
-     "y": -1143.7,
-     "z": 231.2
+     "x": 660.7,
+     "y": -1143.6,
+     "z": 228.8
     },
     {
      "x": 661.8,
      "y": -1143.1,
-     "z": 231.2
+     "z": 228.8
     },
     {
      "x": 663.2,
      "y": -1142.9,
-     "z": 231.2
+     "z": 228.8
     },
     {
-     "x": 794.9,
-     "y": -1141.7,
-     "z": 231.3
+     "x": 795.1,
+     "y": -1144.1,
+     "z": 228.7
     },
     {
-     "x": 805.5,
-     "y": -1141.7,
-     "z": 232.8
+     "x": 806.4,
+     "y": -1144.1,
+     "z": 230.4
     },
     {
-     "x": 812.8,
-     "y": -1141.7,
-     "z": 237.2
+     "x": 814.7,
+     "y": -1144.1,
+     "z": 235.3
     },
     {
-     "x": 817.2,
-     "y": -1141.7,
-     "z": 244.5
+     "x": 819.6,
+     "y": -1144.1,
+     "z": 243.6
     },
     {
-     "x": 818.7,
-     "y": -1141.7,
-     "z": 255.1
+     "x": 821.3,
+     "y": -1144.1,
+     "z": 254.9
     },
     {
-     "x": 818.7,
-     "y": -1141.7,
+     "x": 821.3,
+     "y": -1144.1,
      "z": 290.9
     }
    ]
@@ -19864,297 +20040,302 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 456.0,
-     "y": -2319.0,
-     "z": 534.6
+     "x": 409.5,
+     "y": -2477.0,
+     "z": 604.6
     },
     {
-     "x": 456.0,
-     "y": -2252.0,
-     "z": 534.6
+     "x": 342.5,
+     "y": -2477.0,
+     "z": 604.6
     },
     {
-     "x": 448.7,
-     "y": -2252.0,
-     "z": 534.6
+     "x": 342.5,
+     "y": -2485.0,
+     "z": 604.6
     },
     {
-     "x": 448.7,
-     "y": -2252.0,
-     "z": 547.0
+     "x": 339.2,
+     "y": -2485.0,
+     "z": 604.6
     },
     {
-     "x": 448.7,
-     "y": -2252.0,
-     "z": 505.1
+     "x": 339.2,
+     "y": -2485.0,
+     "z": 617.0
     },
     {
-     "x": 448.7,
-     "y": -2253.4,
-     "z": 494.7
+     "x": 339.2,
+     "y": -2485.0,
+     "z": 504.9
     },
     {
-     "x": 448.7,
-     "y": -2257.7,
-     "z": 487.7
+     "x": 339.2,
+     "y": -2483.3,
+     "z": 493.4
     },
     {
-     "x": 448.7,
-     "y": -2264.7,
-     "z": 483.4
+     "x": 339.2,
+     "y": -2478.2,
+     "z": 484.8
     },
     {
-     "x": 448.7,
-     "y": -2275.1,
-     "z": 482.0
+     "x": 339.2,
+     "y": -2469.6,
+     "z": 479.7
     },
     {
-     "x": 448.7,
-     "y": -2304.9,
-     "z": 482.0
+     "x": 339.2,
+     "y": -2458.1,
+     "z": 478.0
     },
     {
-     "x": 447.2,
-     "y": -2315.5,
-     "z": 482.0
+     "x": 339.2,
+     "y": -2355.1,
+     "z": 478.0
     },
     {
-     "x": 442.8,
-     "y": -2322.8,
-     "z": 482.0
+     "x": 337.7,
+     "y": -2344.5,
+     "z": 478.0
     },
     {
-     "x": 435.5,
-     "y": -2327.2,
-     "z": 482.0
+     "x": 333.3,
+     "y": -2337.2,
+     "z": 478.0
     },
     {
-     "x": 424.9,
-     "y": -2328.7,
-     "z": 482.0
+     "x": 326.0,
+     "y": -2332.8,
+     "z": 478.0
     },
     {
-     "x": 204.4,
-     "y": -2328.7,
-     "z": 482.0
+     "x": 315.4,
+     "y": -2331.3,
+     "z": 478.0
     },
     {
-     "x": 201.9,
-     "y": -2328.7,
-     "z": 481.6
+     "x": 204.6,
+     "y": -2331.3,
+     "z": 478.0
     },
     {
-     "x": 199.7,
-     "y": -2328.7,
-     "z": 480.3
+     "x": 203.2,
+     "y": -2331.3,
+     "z": 477.8
     },
     {
-     "x": 198.4,
-     "y": -2328.7,
-     "z": 478.1
+     "x": 202.5,
+     "y": -2331.3,
+     "z": 477.5
     },
     {
-     "x": 198.0,
-     "y": -2328.7,
-     "z": 475.6
+     "x": 202.2,
+     "y": -2331.3,
+     "z": 476.8
     },
     {
-     "x": 198.0,
-     "y": -2328.7,
-     "z": 474.6
+     "x": 202.0,
+     "y": -2331.3,
+     "z": 475.4
     },
     {
-     "x": 198.0,
-     "y": -2328.5,
-     "z": 473.0
+     "x": 202.0,
+     "y": -2331.3,
+     "z": 474.4
     },
     {
-     "x": 198.0,
-     "y": -2328.0,
-     "z": 472.0
+     "x": 202.0,
+     "y": -2331.0,
+     "z": 472.1
     },
     {
-     "x": 198.0,
-     "y": -2327.0,
-     "z": 471.5
+     "x": 202.0,
+     "y": -2329.8,
+     "z": 470.2
     },
     {
-     "x": 198.0,
-     "y": -2325.4,
-     "z": 471.3
+     "x": 202.0,
+     "y": -2327.9,
+     "z": 469.0
     },
     {
-     "x": 198.0,
-     "y": -2272.6,
-     "z": 471.3
+     "x": 202.0,
+     "y": -2325.6,
+     "z": 468.7
     },
     {
-     "x": 196.7,
-     "y": -2263.3,
-     "z": 471.3
+     "x": 202.0,
+     "y": -2272.4,
+     "z": 468.7
     },
     {
-     "x": 193.0,
-     "y": -2257.0,
-     "z": 471.3
+     "x": 200.5,
+     "y": -2262.0,
+     "z": 468.7
     },
     {
-     "x": 186.7,
-     "y": -2253.3,
-     "z": 471.3
+     "x": 195.8,
+     "y": -2254.2,
+     "z": 468.7
     },
     {
-     "x": 177.4,
-     "y": -2252.0,
-     "z": 471.3
+     "x": 188.0,
+     "y": -2249.5,
+     "z": 468.7
     },
     {
-     "x": 172.4,
-     "y": -2252.0,
-     "z": 471.3
+     "x": 177.6,
+     "y": -2248.0,
+     "z": 468.7
     },
     {
-     "x": 162.2,
-     "y": -2252.0,
-     "z": 469.8
+     "x": 172.6,
+     "y": -2248.0,
+     "z": 468.7
     },
     {
-     "x": 154.7,
-     "y": -2252.0,
-     "z": 465.3
+     "x": 163.1,
+     "y": -2248.0,
+     "z": 467.3
     },
     {
-     "x": 150.2,
-     "y": -2252.0,
-     "z": 457.8
+     "x": 156.6,
+     "y": -2248.0,
+     "z": 463.4
     },
     {
-     "x": 148.7,
-     "y": -2252.0,
-     "z": 447.6
+     "x": 152.7,
+     "y": -2248.0,
+     "z": 456.9
     },
     {
-     "x": 148.7,
-     "y": -2252.0,
-     "z": 254.9
+     "x": 151.3,
+     "y": -2248.0,
+     "z": 447.4
     },
     {
-     "x": 148.7,
-     "y": -2250.3,
-     "z": 243.4
+     "x": 151.3,
+     "y": -2248.0,
+     "z": 255.1
     },
     {
-     "x": 148.7,
-     "y": -2245.2,
-     "z": 234.8
+     "x": 151.3,
+     "y": -2246.6,
+     "z": 244.7
     },
     {
-     "x": 148.7,
-     "y": -2236.6,
-     "z": 229.7
+     "x": 151.3,
+     "y": -2242.3,
+     "z": 237.7
     },
     {
-     "x": 148.7,
-     "y": -2225.1,
-     "z": 228.0
+     "x": 151.3,
+     "y": -2235.3,
+     "z": 233.4
     },
     {
-     "x": 148.7,
+     "x": 151.3,
+     "y": -2224.9,
+     "z": 232.0
+    },
+    {
+     "x": 151.3,
      "y": -2050.0,
-     "z": 228.0
+     "z": 232.0
     },
     {
-     "x": 148.7,
+     "x": 151.3,
      "y": -1353.4,
-     "z": 228.0
+     "z": 232.0
     },
     {
-     "x": 148.7,
-     "y": -1175.1,
-     "z": 228.0
+     "x": 151.3,
+     "y": -1174.9,
+     "z": 232.0
     },
     {
-     "x": 147.2,
-     "y": -1164.5,
-     "z": 228.0
+     "x": 149.7,
+     "y": -1163.6,
+     "z": 232.0
     },
     {
-     "x": 142.8,
-     "y": -1157.2,
-     "z": 228.0
+     "x": 144.7,
+     "y": -1155.3,
+     "z": 232.0
     },
     {
-     "x": 135.5,
-     "y": -1152.8,
-     "z": 228.0
+     "x": 136.4,
+     "y": -1150.3,
+     "z": 232.0
     },
     {
-     "x": 124.9,
-     "y": -1151.3,
-     "z": 228.0
+     "x": 125.1,
+     "y": -1148.7,
+     "z": 232.0
     },
     {
      "x": -645.0,
-     "y": -1151.3,
-     "z": 228.0
+     "y": -1148.7,
+     "z": 232.0
     },
     {
-     "x": -660.9,
-     "y": -1150.9,
-     "z": 228.0
+     "x": -659.1,
+     "y": -1149.1,
+     "z": 232.0
     },
     {
      "x": -660.0,
      "y": -1016.0,
-     "z": 229.0
+     "z": 231.0
     },
     {
      "x": -661.6,
      "y": -1005.1,
-     "z": 229.0
+     "z": 231.0
     },
     {
-     "x": -666.3,
-     "y": -997.3,
-     "z": 229.0
+     "x": -666.2,
+     "y": -997.2,
+     "z": 231.0
     },
     {
      "x": -674.1,
      "y": -992.6,
-     "z": 229.0
+     "z": 231.0
     },
     {
      "x": -685.0,
      "y": -991.0,
-     "z": 229.0
+     "z": 231.0
     },
     {
-     "x": -711.1,
+     "x": -710.9,
      "y": -991.0,
-     "z": 229.0
+     "z": 231.0
     },
     {
-     "x": -722.3,
+     "x": -721.6,
      "y": -991.0,
-     "z": 230.6
+     "z": 232.5
     },
     {
-     "x": -730.5,
+     "x": -729.0,
      "y": -991.0,
-     "z": 235.5
+     "z": 237.0
     },
     {
-     "x": -735.4,
+     "x": -733.5,
      "y": -991.0,
-     "z": 243.7
+     "z": 244.4
     },
     {
-     "x": -737.0,
+     "x": -735.0,
      "y": -991.0,
-     "z": 254.9
+     "z": 255.1
     },
     {
-     "x": -737.0,
+     "x": -735.0,
      "y": -991.0,
      "z": 894.6
     }
@@ -20186,303 +20367,303 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 460.8,
-     "y": -2319.0,
-     "z": 538.4
+     "x": 409.5,
+     "y": -2472.2,
+     "z": 608.4
     },
     {
-     "x": 460.8,
-     "y": -2252.0,
-     "z": 538.4
+     "x": 342.5,
+     "y": -2472.2,
+     "z": 608.4
     },
     {
-     "x": 460.8,
-     "y": -2249.7,
-     "z": 538.4
+     "x": 342.5,
+     "y": -2482.7,
+     "z": 608.4
     },
     {
-     "x": 447.5,
-     "y": -2249.7,
-     "z": 538.4
+     "x": 338.0,
+     "y": -2482.7,
+     "z": 608.4
     },
     {
-     "x": 447.5,
-     "y": -2249.7,
-     "z": 547.0
+     "x": 338.0,
+     "y": -2482.7,
+     "z": 617.0
     },
     {
-     "x": 447.5,
-     "y": -2249.7,
+     "x": 338.0,
+     "y": -2482.7,
      "z": 505.0
     },
     {
-     "x": 447.5,
-     "y": -2251.3,
-     "z": 494.0
+     "x": 338.0,
+     "y": -2481.2,
+     "z": 494.2
     },
     {
-     "x": 447.5,
-     "y": -2256.1,
-     "z": 486.1
+     "x": 338.0,
+     "y": -2476.6,
+     "z": 486.4
     },
     {
-     "x": 447.5,
-     "y": -2264.0,
-     "z": 481.3
+     "x": 338.0,
+     "y": -2468.8,
+     "z": 481.8
     },
     {
-     "x": 447.5,
-     "y": -2275.0,
-     "z": 479.7
+     "x": 338.0,
+     "y": -2458.0,
+     "z": 480.3
     },
     {
-     "x": 447.5,
-     "y": -2304.8,
-     "z": 479.7
+     "x": 338.0,
+     "y": -2355.2,
+     "z": 480.3
     },
     {
-     "x": 446.1,
-     "y": -2315.1,
-     "z": 479.7
+     "x": 336.6,
+     "y": -2344.9,
+     "z": 480.3
     },
     {
-     "x": 442.0,
-     "y": -2322.0,
-     "z": 479.7
+     "x": 332.5,
+     "y": -2338.0,
+     "z": 480.3
     },
     {
-     "x": 435.1,
-     "y": -2326.1,
-     "z": 479.7
+     "x": 325.6,
+     "y": -2333.9,
+     "z": 480.3
     },
     {
-     "x": 424.8,
-     "y": -2327.5,
-     "z": 479.7
+     "x": 315.3,
+     "y": -2332.5,
+     "z": 480.3
     },
     {
      "x": 204.5,
-     "y": -2327.5,
-     "z": 479.7
+     "y": -2332.5,
+     "z": 480.3
     },
     {
-     "x": 202.6,
-     "y": -2327.5,
-     "z": 479.5
+     "x": 202.4,
+     "y": -2332.5,
+     "z": 480.0
     },
     {
-     "x": 201.3,
-     "y": -2327.5,
-     "z": 478.7
+     "x": 200.9,
+     "y": -2332.5,
+     "z": 479.1
     },
     {
-     "x": 200.5,
-     "y": -2327.5,
-     "z": 477.4
+     "x": 200.0,
+     "y": -2332.5,
+     "z": 477.6
     },
     {
-     "x": 200.3,
-     "y": -2327.5,
+     "x": 199.7,
+     "y": -2332.5,
      "z": 475.5
     },
     {
-     "x": 200.3,
-     "y": -2327.5,
-     "z": 474.7
+     "x": 199.7,
+     "y": -2332.5,
+     "z": 474.3
     },
     {
-     "x": 200.3,
-     "y": -2327.4,
-     "z": 473.4
+     "x": 199.7,
+     "y": -2332.0,
+     "z": 471.7
     },
     {
-     "x": 200.3,
-     "y": -2327.1,
-     "z": 472.9
+     "x": 199.7,
+     "y": -2330.6,
+     "z": 469.4
     },
     {
-     "x": 200.3,
-     "y": -2326.6,
-     "z": 472.6
+     "x": 199.7,
+     "y": -2328.3,
+     "z": 468.0
     },
     {
-     "x": 200.3,
-     "y": -2325.3,
-     "z": 472.5
+     "x": 199.7,
+     "y": -2325.7,
+     "z": 467.5
     },
     {
-     "x": 200.3,
+     "x": 199.7,
      "y": -2272.5,
-     "z": 472.5
+     "z": 467.5
     },
     {
-     "x": 198.9,
-     "y": -2262.6,
-     "z": 472.5
+     "x": 198.3,
+     "y": -2262.8,
+     "z": 467.5
     },
     {
-     "x": 194.6,
-     "y": -2255.4,
-     "z": 472.5
+     "x": 194.2,
+     "y": -2255.8,
+     "z": 467.5
     },
     {
-     "x": 187.4,
-     "y": -2251.1,
-     "z": 472.5
+     "x": 187.2,
+     "y": -2251.7,
+     "z": 467.5
     },
     {
      "x": 177.5,
-     "y": -2249.7,
-     "z": 472.5
+     "y": -2250.3,
+     "z": 467.5
     },
     {
-     "x": 172.3,
-     "y": -2249.7,
-     "z": 472.5
+     "x": 172.7,
+     "y": -2250.3,
+     "z": 467.5
     },
     {
-     "x": 161.8,
-     "y": -2249.7,
-     "z": 470.9
+     "x": 163.5,
+     "y": -2250.3,
+     "z": 466.3
     },
     {
-     "x": 153.9,
-     "y": -2249.7,
-     "z": 466.1
+     "x": 157.4,
+     "y": -2250.3,
+     "z": 462.6
     },
     {
-     "x": 149.1,
-     "y": -2249.7,
-     "z": 458.2
+     "x": 153.7,
+     "y": -2250.3,
+     "z": 456.5
     },
     {
-     "x": 147.5,
-     "y": -2249.7,
-     "z": 447.7
+     "x": 152.5,
+     "y": -2250.3,
+     "z": 447.3
     },
     {
-     "x": 147.5,
-     "y": -2249.7,
+     "x": 152.5,
+     "y": -2250.3,
      "z": 255.0
     },
     {
-     "x": 147.5,
-     "y": -2248.2,
-     "z": 244.2
+     "x": 152.5,
+     "y": -2248.7,
+     "z": 244.0
     },
     {
-     "x": 147.5,
-     "y": -2243.5,
-     "z": 236.5
+     "x": 152.5,
+     "y": -2244.0,
+     "z": 236.0
     },
     {
-     "x": 147.5,
-     "y": -2235.8,
-     "z": 231.8
+     "x": 152.5,
+     "y": -2236.0,
+     "z": 231.3
     },
     {
-     "x": 147.5,
+     "x": 152.5,
      "y": -2225.0,
-     "z": 230.3
+     "z": 229.7
     },
     {
-     "x": 147.5,
+     "x": 152.5,
      "y": -2050.0,
-     "z": 230.3
+     "z": 229.7
     },
     {
-     "x": 147.5,
+     "x": 152.5,
      "y": -1353.4,
-     "z": 230.3
+     "z": 229.7
     },
     {
-     "x": 147.5,
-     "y": -1175.2,
-     "z": 230.3
+     "x": 152.5,
+     "y": -1174.8,
+     "z": 229.7
     },
     {
-     "x": 146.1,
-     "y": -1164.9,
-     "z": 230.3
+     "x": 150.8,
+     "y": -1163.2,
+     "z": 229.7
     },
     {
-     "x": 142.0,
-     "y": -1158.0,
-     "z": 230.3
+     "x": 145.5,
+     "y": -1154.5,
+     "z": 229.7
     },
     {
-     "x": 135.1,
-     "y": -1153.9,
-     "z": 230.3
+     "x": 136.8,
+     "y": -1149.2,
+     "z": 229.7
     },
     {
-     "x": 124.8,
-     "y": -1152.5,
-     "z": 230.3
+     "x": 125.2,
+     "y": -1147.5,
+     "z": 229.7
     },
     {
      "x": -645.0,
-     "y": -1152.5,
-     "z": 230.3
+     "y": -1147.5,
+     "z": 229.7
     },
     {
-     "x": -661.7,
-     "y": -1151.7,
-     "z": 230.3
+     "x": -658.3,
+     "y": -1148.3,
+     "z": 229.7
     },
     {
-     "x": -661.2,
-     "y": -1016.1,
-     "z": 231.3
+     "x": -658.8,
+     "y": -1015.9,
+     "z": 228.7
     },
     {
-     "x": -662.7,
-     "y": -1005.5,
-     "z": 231.3
+     "x": -660.5,
+     "y": -1004.7,
+     "z": 228.7
     },
     {
-     "x": -667.1,
-     "y": -998.1,
-     "z": 231.3
+     "x": -665.4,
+     "y": -996.4,
+     "z": 228.7
     },
     {
-     "x": -674.5,
-     "y": -993.7,
-     "z": 231.3
+     "x": -673.7,
+     "y": -991.5,
+     "z": 228.7
     },
     {
-     "x": -685.1,
-     "y": -992.2,
-     "z": 231.3
+     "x": -684.9,
+     "y": -989.8,
+     "z": 228.7
     },
     {
-     "x": -710.9,
-     "y": -992.2,
-     "z": 231.3
+     "x": -711.1,
+     "y": -989.8,
+     "z": 228.7
     },
     {
-     "x": -721.5,
-     "y": -992.2,
-     "z": 232.8
+     "x": -722.4,
+     "y": -989.8,
+     "z": 230.4
     },
     {
-     "x": -728.8,
-     "y": -992.2,
-     "z": 237.2
+     "x": -730.7,
+     "y": -989.8,
+     "z": 235.3
     },
     {
-     "x": -733.2,
-     "y": -992.2,
-     "z": 244.5
+     "x": -735.6,
+     "y": -989.8,
+     "z": 243.6
     },
     {
-     "x": -734.7,
-     "y": -992.2,
-     "z": 255.1
+     "x": -737.3,
+     "y": -989.8,
+     "z": 254.9
     },
     {
-     "x": -734.7,
-     "y": -992.2,
+     "x": -737.3,
+     "y": -989.8,
      "z": 894.6
     }
    ]
@@ -20513,297 +20694,297 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 463.5,
-     "y": -2319.0,
-     "z": 543.9
+     "x": 409.5,
+     "y": -2469.5,
+     "z": 613.9
     },
     {
-     "x": 463.5,
-     "y": -2252.0,
-     "z": 543.9
+     "x": 342.5,
+     "y": -2469.5,
+     "z": 613.9
     },
     {
-     "x": 463.5,
-     "y": -2249.2,
-     "z": 543.9
+     "x": 342.5,
+     "y": -2482.2,
+     "z": 613.9
     },
     {
-     "x": 450.3,
-     "y": -2249.2,
-     "z": 543.9
+     "x": 340.8,
+     "y": -2482.2,
+     "z": 613.9
     },
     {
-     "x": 450.3,
-     "y": -2249.2,
-     "z": 547.0
+     "x": 340.8,
+     "y": -2482.2,
+     "z": 617.0
     },
     {
-     "x": 450.3,
-     "y": -2249.2,
-     "z": 504.9
+     "x": 340.8,
+     "y": -2482.2,
+     "z": 505.1
     },
     {
-     "x": 450.3,
-     "y": -2250.8,
-     "z": 493.8
+     "x": 340.8,
+     "y": -2480.7,
+     "z": 494.3
     },
     {
-     "x": 450.3,
-     "y": -2255.7,
-     "z": 485.7
+     "x": 340.8,
+     "y": -2476.2,
+     "z": 486.8
     },
     {
-     "x": 450.3,
-     "y": -2263.8,
+     "x": 340.8,
+     "y": -2468.7,
+     "z": 482.3
+    },
+    {
+     "x": 340.8,
+     "y": -2457.9,
      "z": 480.8
     },
     {
-     "x": 450.3,
-     "y": -2274.9,
-     "z": 479.2
+     "x": 340.8,
+     "y": -2355.0,
+     "z": 480.8
     },
     {
-     "x": 450.3,
-     "y": -2305.0,
-     "z": 479.2
+     "x": 339.2,
+     "y": -2344.0,
+     "z": 480.8
     },
     {
-     "x": 448.7,
-     "y": -2316.0,
-     "z": 479.2
+     "x": 334.4,
+     "y": -2336.0,
+     "z": 480.8
     },
     {
-     "x": 444.0,
-     "y": -2324.0,
-     "z": 479.2
+     "x": 326.5,
+     "y": -2331.3,
+     "z": 480.8
     },
     {
-     "x": 436.0,
-     "y": -2328.7,
-     "z": 479.2
+     "x": 315.5,
+     "y": -2329.7,
+     "z": 480.8
     },
     {
-     "x": 425.0,
-     "y": -2330.3,
-     "z": 479.2
+     "x": 204.4,
+     "y": -2329.7,
+     "z": 480.8
     },
     {
-     "x": 204.6,
-     "y": -2330.3,
-     "z": 479.2
+     "x": 202.3,
+     "y": -2329.7,
+     "z": 480.5
     },
     {
-     "x": 202.8,
-     "y": -2330.3,
-     "z": 478.9
+     "x": 200.5,
+     "y": -2329.7,
+     "z": 479.5
     },
     {
-     "x": 201.7,
-     "y": -2330.3,
-     "z": 478.3
+     "x": 199.5,
+     "y": -2329.7,
+     "z": 477.7
     },
     {
-     "x": 201.1,
-     "y": -2330.3,
-     "z": 477.2
+     "x": 199.2,
+     "y": -2329.7,
+     "z": 475.6
     },
     {
-     "x": 200.8,
-     "y": -2330.3,
-     "z": 475.4
-    },
-    {
-     "x": 200.8,
-     "y": -2330.3,
+     "x": 199.2,
+     "y": -2329.7,
      "z": 474.5
     },
     {
-     "x": 200.8,
-     "y": -2330.0,
-     "z": 472.4
+     "x": 199.2,
+     "y": -2329.4,
+     "z": 472.6
     },
     {
-     "x": 200.8,
-     "y": -2329.1,
-     "z": 470.9
+     "x": 199.2,
+     "y": -2328.6,
+     "z": 471.4
     },
     {
-     "x": 200.8,
-     "y": -2327.6,
-     "z": 470.0
+     "x": 199.2,
+     "y": -2327.4,
+     "z": 470.6
     },
     {
-     "x": 200.8,
+     "x": 199.2,
      "y": -2325.5,
-     "z": 469.7
+     "z": 470.3
     },
     {
-     "x": 200.8,
-     "y": -2272.4,
-     "z": 469.7
+     "x": 199.2,
+     "y": -2272.6,
+     "z": 470.3
     },
     {
-     "x": 199.4,
-     "y": -2262.4,
-     "z": 469.7
+     "x": 197.8,
+     "y": -2262.9,
+     "z": 470.3
     },
     {
-     "x": 195.0,
-     "y": -2255.0,
-     "z": 469.7
+     "x": 193.8,
+     "y": -2256.2,
+     "z": 470.3
     },
     {
-     "x": 187.6,
-     "y": -2250.6,
-     "z": 469.7
+     "x": 187.1,
+     "y": -2252.2,
+     "z": 470.3
     },
     {
-     "x": 177.6,
-     "y": -2249.2,
-     "z": 469.7
+     "x": 177.4,
+     "y": -2250.8,
+     "z": 470.3
     },
     {
      "x": 172.5,
-     "y": -2249.2,
-     "z": 469.7
+     "y": -2250.8,
+     "z": 470.3
     },
     {
-     "x": 162.8,
-     "y": -2249.2,
-     "z": 468.3
+     "x": 162.5,
+     "y": -2250.8,
+     "z": 468.9
     },
     {
-     "x": 155.9,
-     "y": -2249.2,
-     "z": 464.1
+     "x": 155.4,
+     "y": -2250.8,
+     "z": 464.6
     },
     {
-     "x": 151.7,
-     "y": -2249.2,
-     "z": 457.2
+     "x": 151.1,
+     "y": -2250.8,
+     "z": 457.5
     },
     {
-     "x": 150.3,
-     "y": -2249.2,
+     "x": 149.7,
+     "y": -2250.8,
      "z": 447.5
     },
     {
-     "x": 150.3,
+     "x": 149.7,
+     "y": -2250.8,
+     "z": 254.9
+    },
+    {
+     "x": 149.7,
      "y": -2249.2,
-     "z": 255.1
+     "z": 243.8
     },
     {
-     "x": 150.3,
-     "y": -2247.7,
-     "z": 244.3
+     "x": 149.7,
+     "y": -2244.3,
+     "z": 235.7
     },
     {
-     "x": 150.3,
-     "y": -2243.2,
-     "z": 236.8
-    },
-    {
-     "x": 150.3,
-     "y": -2235.7,
-     "z": 232.3
-    },
-    {
-     "x": 150.3,
-     "y": -2224.9,
+     "x": 149.7,
+     "y": -2236.2,
      "z": 230.8
     },
     {
-     "x": 150.3,
+     "x": 149.7,
+     "y": -2225.1,
+     "z": 229.2
+    },
+    {
+     "x": 149.7,
      "y": -2050.0,
-     "z": 230.8
+     "z": 229.2
     },
     {
-     "x": 150.3,
+     "x": 149.7,
      "y": -1353.4,
-     "z": 230.8
+     "z": 229.2
     },
     {
-     "x": 150.3,
+     "x": 149.7,
      "y": -1175.0,
-     "z": 230.8
+     "z": 229.2
     },
     {
-     "x": 151.9,
-     "y": -1164.2,
-     "z": 230.8
+     "x": 151.2,
+     "y": -1163.9,
+     "z": 229.2
     },
     {
-     "x": 156.5,
-     "y": -1156.5,
-     "z": 230.8
+     "x": 156.0,
+     "y": -1156.0,
+     "z": 229.2
     },
     {
-     "x": 164.2,
-     "y": -1151.9,
-     "z": 230.8
+     "x": 164.0,
+     "y": -1151.2,
+     "z": 229.2
     },
     {
      "x": 175.0,
-     "y": -1150.3,
-     "z": 230.8
+     "y": -1149.7,
+     "z": 229.2
     },
     {
-     "x": 660.2,
-     "y": -1150.2,
-     "z": 230.8
+     "x": 659.8,
+     "y": -1149.8,
+     "z": 229.2
     },
     {
      "x": 660.0,
      "y": -1013.1,
-     "z": 229.0
+     "z": 231.0
     },
     {
      "x": 661.6,
      "y": -1002.2,
-     "z": 229.0
+     "z": 231.0
     },
     {
-     "x": 666.2,
-     "y": -994.3,
-     "z": 229.0
+     "x": 666.3,
+     "y": -994.4,
+     "z": 231.0
     },
     {
      "x": 674.1,
      "y": -989.7,
-     "z": 229.0
+     "z": 231.0
     },
     {
      "x": 685.0,
      "y": -988.1,
-     "z": 229.0
+     "z": 231.0
     },
     {
-     "x": 754.4,
+     "x": 754.2,
      "y": -988.1,
-     "z": 229.0
+     "z": 231.0
     },
     {
-     "x": 765.6,
+     "x": 764.9,
      "y": -988.1,
-     "z": 230.6
+     "z": 232.5
     },
     {
-     "x": 773.8,
+     "x": 772.3,
      "y": -988.1,
-     "z": 235.5
+     "z": 237.0
     },
     {
-     "x": 778.7,
+     "x": 776.8,
      "y": -988.1,
-     "z": 243.7
+     "z": 244.4
     },
     {
-     "x": 780.3,
+     "x": 778.3,
      "y": -988.1,
-     "z": 254.9
+     "z": 255.1
     },
     {
-     "x": 780.3,
+     "x": 778.3,
      "y": -988.1,
      "z": 894.6
     }
@@ -20835,293 +21016,298 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 463.5,
-     "y": -2319.0,
-     "z": 550.1
+     "x": 409.5,
+     "y": -2469.5,
+     "z": 620.1
     },
     {
-     "x": 463.5,
-     "y": -2252.0,
-     "z": 550.1
+     "x": 342.5,
+     "y": -2469.5,
+     "z": 620.1
     },
     {
-     "x": 463.5,
-     "y": -2252.0,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2469.5,
+     "z": 617.0
     },
     {
-     "x": 463.5,
-     "y": -2246.9,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2479.9,
+     "z": 617.0
     },
     {
-     "x": 449.2,
-     "y": -2246.9,
-     "z": 547.0
+     "x": 339.6,
+     "y": -2479.9,
+     "z": 617.0
     },
     {
-     "x": 449.2,
-     "y": -2246.9,
-     "z": 504.8
+     "x": 339.6,
+     "y": -2479.9,
+     "z": 505.2
     },
     {
-     "x": 449.2,
-     "y": -2248.6,
-     "z": 493.0
+     "x": 339.6,
+     "y": -2478.5,
+     "z": 495.1
     },
     {
-     "x": 449.2,
-     "y": -2254.1,
-     "z": 484.1
+     "x": 339.6,
+     "y": -2474.6,
+     "z": 488.4
     },
     {
-     "x": 449.2,
-     "y": -2263.0,
-     "z": 478.6
+     "x": 339.6,
+     "y": -2467.9,
+     "z": 484.5
     },
     {
-     "x": 449.2,
-     "y": -2274.8,
-     "z": 476.9
+     "x": 339.6,
+     "y": -2457.8,
+     "z": 483.1
     },
     {
-     "x": 449.1,
-     "y": -2304.9,
-     "z": 476.9
+     "x": 339.6,
+     "y": -2355.1,
+     "z": 483.1
     },
     {
-     "x": 447.6,
-     "y": -2315.6,
-     "z": 476.9
+     "x": 338.1,
+     "y": -2344.3,
+     "z": 483.1
     },
     {
-     "x": 443.1,
-     "y": -2323.1,
-     "z": 476.9
+     "x": 333.6,
+     "y": -2336.8,
+     "z": 483.1
     },
     {
-     "x": 435.7,
-     "y": -2327.6,
-     "z": 476.9
+     "x": 326.1,
+     "y": -2332.3,
+     "z": 483.1
     },
     {
-     "x": 424.9,
-     "y": -2329.1,
-     "z": 476.9
+     "x": 315.4,
+     "y": -2330.8,
+     "z": 483.1
     },
     {
-     "x": 204.7,
-     "y": -2329.1,
-     "z": 476.9
-    },
-    {
-     "x": 203.6,
-     "y": -2329.1,
-     "z": 476.8
-    },
-    {
-     "x": 203.2,
-     "y": -2329.1,
-     "z": 476.4
-    },
-    {
-     "x": 203.1,
-     "y": -2329.1,
-     "z": 475.3
-    },
-    {
-     "x": 203.1,
-     "y": -2329.2,
-     "z": 474.6
-    },
-    {
-     "x": 203.1,
-     "y": -2328.9,
-     "z": 472.8
-    },
-    {
-     "x": 203.1,
-     "y": -2328.3,
-     "z": 471.7
-    },
-    {
-     "x": 203.1,
-     "y": -2327.2,
-     "z": 471.1
-    },
-    {
-     "x": 203.1,
-     "y": -2325.4,
-     "z": 470.8
-    },
-    {
-     "x": 203.1,
-     "y": -2272.3,
-     "z": 470.8
+     "x": 204.3,
+     "y": -2330.8,
+     "z": 483.1
     },
     {
      "x": 201.5,
-     "y": -2261.6,
-     "z": 470.8
+     "y": -2330.8,
+     "z": 482.7
     },
     {
-     "x": 196.6,
-     "y": -2253.4,
-     "z": 470.8
+     "x": 198.9,
+     "y": -2330.8,
+     "z": 481.1
     },
     {
-     "x": 188.4,
-     "y": -2248.5,
-     "z": 470.8
+     "x": 197.3,
+     "y": -2330.8,
+     "z": 478.5
     },
     {
-     "x": 177.7,
-     "y": -2246.9,
-     "z": 470.8
+     "x": 196.9,
+     "y": -2330.8,
+     "z": 475.7
     },
     {
-     "x": 172.4,
-     "y": -2246.9,
-     "z": 470.8
+     "x": 196.9,
+     "y": -2330.8,
+     "z": 474.4
     },
     {
-     "x": 162.4,
-     "y": -2246.9,
-     "z": 469.4
+     "x": 196.9,
+     "y": -2330.5,
+     "z": 472.3
     },
     {
-     "x": 155.0,
-     "y": -2246.9,
-     "z": 465.0
+     "x": 196.9,
+     "y": -2329.5,
+     "z": 470.5
     },
     {
-     "x": 150.6,
-     "y": -2246.9,
-     "z": 457.6
+     "x": 196.9,
+     "y": -2327.7,
+     "z": 469.5
     },
     {
-     "x": 149.2,
-     "y": -2246.9,
-     "z": 447.6
+     "x": 196.9,
+     "y": -2325.6,
+     "z": 469.2
     },
     {
-     "x": 149.2,
-     "y": -2246.9,
-     "z": 255.2
+     "x": 196.9,
+     "y": -2272.7,
+     "z": 469.2
     },
     {
-     "x": 149.2,
-     "y": -2245.5,
-     "z": 245.1
+     "x": 195.7,
+     "y": -2263.7,
+     "z": 469.2
     },
     {
-     "x": 149.2,
-     "y": -2241.5,
-     "z": 238.5
+     "x": 192.2,
+     "y": -2257.8,
+     "z": 469.2
     },
     {
-     "x": 149.2,
-     "y": -2234.9,
-     "z": 234.5
+     "x": 186.3,
+     "y": -2254.3,
+     "z": 469.2
     },
     {
-     "x": 149.2,
-     "y": -2224.8,
-     "z": 233.1
+     "x": 177.3,
+     "y": -2253.1,
+     "z": 469.2
     },
     {
-     "x": 149.2,
-     "y": -2050.0,
-     "z": 233.1
+     "x": 172.6,
+     "y": -2253.1,
+     "z": 469.2
     },
     {
-     "x": 149.2,
-     "y": -1353.4,
-     "z": 233.1
+     "x": 162.9,
+     "y": -2253.1,
+     "z": 467.8
     },
     {
-     "x": 149.2,
-     "y": -1174.9,
-     "z": 233.1
+     "x": 156.2,
+     "y": -2253.1,
+     "z": 463.8
+    },
+    {
+     "x": 152.2,
+     "y": -2253.1,
+     "z": 457.1
     },
     {
      "x": 150.8,
-     "y": -1163.8,
-     "z": 233.1
+     "y": -2253.1,
+     "z": 447.4
     },
     {
-     "x": 155.7,
-     "y": -1155.7,
-     "z": 233.1
+     "x": 150.8,
+     "y": -2253.1,
+     "z": 254.8
     },
     {
-     "x": 163.8,
+     "x": 150.8,
+     "y": -2251.4,
+     "z": 243.0
+    },
+    {
+     "x": 150.8,
+     "y": -2246.0,
+     "z": 234.0
+    },
+    {
+     "x": 150.8,
+     "y": -2237.0,
+     "z": 228.6
+    },
+    {
+     "x": 150.8,
+     "y": -2225.2,
+     "z": 226.9
+    },
+    {
+     "x": 150.8,
+     "y": -2050.0,
+     "z": 226.9
+    },
+    {
+     "x": 150.8,
+     "y": -1353.4,
+     "z": 226.9
+    },
+    {
+     "x": 150.8,
+     "y": -1175.1,
+     "z": 226.9
+    },
+    {
+     "x": 152.3,
+     "y": -1164.3,
+     "z": 226.9
+    },
+    {
+     "x": 156.8,
+     "y": -1156.8,
+     "z": 226.9
+    },
+    {
+     "x": 164.3,
+     "y": -1152.3,
+     "z": 226.9
+    },
+    {
+     "x": 175.1,
      "y": -1150.8,
-     "z": 233.1
+     "z": 226.9
     },
     {
-     "x": 174.9,
-     "y": -1149.2,
-     "z": 233.1
+     "x": 660.6,
+     "y": -1150.6,
+     "z": 226.9
     },
     {
-     "x": 659.4,
-     "y": -1149.4,
-     "z": 233.1
+     "x": 661.2,
+     "y": -1013.2,
+     "z": 228.7
     },
     {
-     "x": 658.8,
-     "y": -1013.0,
-     "z": 231.3
+     "x": 662.7,
+     "y": -1002.6,
+     "z": 228.7
     },
     {
-     "x": 660.5,
-     "y": -1001.8,
-     "z": 231.3
+     "x": 667.1,
+     "y": -995.2,
+     "z": 228.7
     },
     {
-     "x": 665.4,
-     "y": -993.5,
-     "z": 231.3
+     "x": 674.5,
+     "y": -990.8,
+     "z": 228.7
     },
     {
-     "x": 673.7,
-     "y": -988.6,
-     "z": 231.3
+     "x": 685.1,
+     "y": -989.3,
+     "z": 228.7
     },
     {
-     "x": 684.9,
-     "y": -986.9,
-     "z": 231.3
+     "x": 754.4,
+     "y": -989.3,
+     "z": 228.7
     },
     {
-     "x": 754.2,
-     "y": -986.9,
-     "z": 231.3
+     "x": 765.7,
+     "y": -989.3,
+     "z": 230.4
     },
     {
-     "x": 764.8,
-     "y": -986.9,
-     "z": 232.8
+     "x": 774.0,
+     "y": -989.3,
+     "z": 235.3
     },
     {
-     "x": 772.1,
-     "y": -986.9,
-     "z": 237.2
+     "x": 778.9,
+     "y": -989.3,
+     "z": 243.6
     },
     {
-     "x": 776.5,
-     "y": -986.9,
-     "z": 244.5
+     "x": 780.6,
+     "y": -989.3,
+     "z": 254.9
     },
     {
-     "x": 778.0,
-     "y": -986.9,
-     "z": 255.1
-    },
-    {
-     "x": 778.0,
-     "y": -986.9,
+     "x": 780.6,
+     "y": -989.3,
      "z": 894.6
     }
    ]
@@ -21152,242 +21338,237 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 460.8,
-     "y": -2319.0,
-     "z": 555.6
+     "x": 409.5,
+     "y": -2472.2,
+     "z": 625.6
     },
     {
-     "x": 460.8,
-     "y": -2252.0,
-     "z": 555.6
+     "x": 342.5,
+     "y": -2472.2,
+     "z": 625.6
     },
     {
-     "x": 460.8,
-     "y": -2252.0,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2472.2,
+     "z": 617.0
     },
     {
-     "x": 460.8,
-     "y": -2252.7,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2485.7,
+     "z": 617.0
     },
     {
-     "x": 451.1,
-     "y": -2252.7,
-     "z": 547.0
+     "x": 341.6,
+     "y": -2485.7,
+     "z": 617.0
     },
     {
-     "x": 451.1,
-     "y": -2252.7,
-     "z": 505.2
+     "x": 341.6,
+     "y": -2485.7,
+     "z": 504.8
     },
     {
-     "x": 451.1,
-     "y": -2254.1,
-     "z": 495.0
+     "x": 341.6,
+     "y": -2484.0,
+     "z": 493.1
     },
     {
-     "x": 451.1,
-     "y": -2258.2,
-     "z": 488.2
+     "x": 341.6,
+     "y": -2478.7,
+     "z": 484.3
     },
     {
-     "x": 451.1,
-     "y": -2265.0,
-     "z": 484.1
+     "x": 341.6,
+     "y": -2469.9,
+     "z": 479.0
     },
     {
-     "x": 451.1,
-     "y": -2275.2,
-     "z": 482.7
+     "x": 341.6,
+     "y": -2458.2,
+     "z": 477.3
     },
     {
-     "x": 451.1,
-     "y": -2305.1,
-     "z": 482.7
+     "x": 341.5,
+     "y": -2354.9,
+     "z": 477.3
     },
     {
-     "x": 449.5,
-     "y": -2316.3,
-     "z": 482.7
+     "x": 339.9,
+     "y": -2343.7,
+     "z": 477.3
     },
     {
-     "x": 444.5,
-     "y": -2324.5,
-     "z": 482.7
+     "x": 335.0,
+     "y": -2335.5,
+     "z": 477.3
     },
     {
-     "x": 436.3,
-     "y": -2329.5,
-     "z": 482.7
+     "x": 326.8,
+     "y": -2330.5,
+     "z": 477.3
     },
     {
-     "x": 425.1,
-     "y": -2331.1,
-     "z": 482.7
+     "x": 315.5,
+     "y": -2328.9,
+     "z": 477.3
     },
     {
-     "x": 204.3,
-     "y": -2331.1,
-     "z": 482.7
+     "x": 204.7,
+     "y": -2328.9,
+     "z": 477.3
     },
     {
-     "x": 201.6,
-     "y": -2331.1,
-     "z": 482.3
+     "x": 203.4,
+     "y": -2328.9,
+     "z": 477.1
     },
     {
-     "x": 199.2,
-     "y": -2331.1,
-     "z": 480.8
+     "x": 202.9,
+     "y": -2328.9,
+     "z": 476.6
     },
     {
-     "x": 197.7,
-     "y": -2331.1,
-     "z": 478.4
+     "x": 202.7,
+     "y": -2328.9,
+     "z": 475.3
     },
     {
-     "x": 197.3,
-     "y": -2331.1,
-     "z": 475.7
+     "x": 202.7,
+     "y": -2328.9,
+     "z": 474.6
     },
     {
-     "x": 197.3,
-     "y": -2331.1,
-     "z": 474.4
+     "x": 202.7,
+     "y": -2328.7,
+     "z": 472.9
     },
     {
-     "x": 197.3,
-     "y": -2330.8,
-     "z": 472.2
+     "x": 202.7,
+     "y": -2328.1,
+     "z": 471.9
     },
     {
-     "x": 197.3,
-     "y": -2329.7,
-     "z": 470.3
+     "x": 202.7,
+     "y": -2327.1,
+     "z": 471.3
     },
     {
-     "x": 197.3,
-     "y": -2327.8,
-     "z": 469.2
+     "x": 202.7,
+     "y": -2325.4,
+     "z": 471.1
     },
     {
-     "x": 197.3,
-     "y": -2325.6,
-     "z": 468.9
+     "x": 202.7,
+     "y": -2272.3,
+     "z": 471.1
     },
     {
-     "x": 197.3,
-     "y": -2272.7,
-     "z": 468.9
+     "x": 201.2,
+     "y": -2261.7,
+     "z": 471.1
     },
     {
-     "x": 196.0,
-     "y": -2263.6,
-     "z": 468.9
+     "x": 196.3,
+     "y": -2253.7,
+     "z": 471.1
     },
     {
-     "x": 192.4,
-     "y": -2257.6,
-     "z": 468.9
+     "x": 188.3,
+     "y": -2248.8,
+     "z": 471.1
     },
     {
-     "x": 186.4,
-     "y": -2254.0,
-     "z": 468.9
+     "x": 177.7,
+     "y": -2247.3,
+     "z": 471.1
     },
     {
-     "x": 177.3,
-     "y": -2252.7,
-     "z": 468.9
+     "x": 172.4,
+     "y": -2247.2,
+     "z": 471.1
     },
     {
-     "x": 172.6,
-     "y": -2252.7,
-     "z": 468.9
+     "x": 162.3,
+     "y": -2247.2,
+     "z": 469.6
     },
     {
-     "x": 163.0,
-     "y": -2252.7,
-     "z": 467.6
+     "x": 154.9,
+     "y": -2247.2,
+     "z": 465.1
     },
     {
-     "x": 156.4,
-     "y": -2252.7,
-     "z": 463.6
+     "x": 150.4,
+     "y": -2247.3,
+     "z": 457.7
     },
     {
-     "x": 152.4,
-     "y": -2252.7,
-     "z": 457.0
+     "x": 148.9,
+     "y": -2247.3,
+     "z": 447.6
     },
     {
-     "x": 151.1,
-     "y": -2252.7,
-     "z": 447.4
+     "x": 148.9,
+     "y": -2247.3,
+     "z": 255.2
     },
     {
-     "x": 151.1,
-     "y": -2252.7,
-     "z": 254.8
+     "x": 148.9,
+     "y": -2245.8,
+     "z": 245.0
     },
     {
-     "x": 151.1,
-     "y": -2251.0,
-     "z": 243.1
+     "x": 148.9,
+     "y": -2241.8,
+     "z": 238.2
     },
     {
-     "x": 151.1,
-     "y": -2245.7,
-     "z": 234.3
+     "x": 148.9,
+     "y": -2235.0,
+     "z": 234.2
     },
     {
-     "x": 151.1,
-     "y": -2236.9,
-     "z": 229.0
+     "x": 148.9,
+     "y": -2224.8,
+     "z": 232.7
     },
     {
-     "x": 151.1,
-     "y": -2225.2,
-     "z": 227.3
-    },
-    {
-     "x": 151.1,
+     "x": 148.9,
      "y": -2050.0,
-     "z": 227.3
+     "z": 232.8
     },
     {
-     "x": 150.8,
-     "y": -1352.6,
-     "z": 227.3
+     "x": 149.2,
+     "y": -1354.2,
+     "z": 232.7
     },
     {
-     "x": 79.9,
+     "x": 80.1,
      "y": -1353.4,
-     "z": 229.0
+     "z": 231.0
     },
     {
-     "x": 68.7,
+     "x": 69.4,
      "y": -1353.4,
-     "z": 230.6
+     "z": 232.5
     },
     {
-     "x": 60.5,
+     "x": 62.0,
      "y": -1353.4,
-     "z": 235.5
+     "z": 237.0
     },
     {
-     "x": 55.6,
+     "x": 57.5,
      "y": -1353.4,
-     "z": 243.7
+     "z": 244.4
     },
     {
-     "x": 54.0,
+     "x": 56.0,
      "y": -1353.4,
-     "z": 254.9
+     "z": 255.1
     },
     {
-     "x": 54.0,
+     "x": 56.0,
      "y": -1353.4,
      "z": 490.6
     }
@@ -21419,243 +21600,243 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 456.0,
-     "y": -2319.0,
-     "z": 559.4
+     "x": 409.5,
+     "y": -2477.0,
+     "z": 629.4
     },
     {
-     "x": 456.0,
-     "y": -2252.0,
-     "z": 559.4
+     "x": 342.5,
+     "y": -2477.0,
+     "z": 629.4
     },
     {
-     "x": 456.0,
-     "y": -2252.0,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2477.0,
+     "z": 617.0
     },
     {
-     "x": 456.0,
-     "y": -2250.5,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2483.5,
+     "z": 617.0
     },
     {
-     "x": 449.9,
-     "y": -2250.5,
-     "z": 547.0
+     "x": 340.4,
+     "y": -2483.5,
+     "z": 617.0
     },
     {
-     "x": 449.9,
-     "y": -2250.5,
+     "x": 340.4,
+     "y": -2483.5,
      "z": 505.0
     },
     {
-     "x": 449.9,
-     "y": -2252.0,
-     "z": 494.2
+     "x": 340.4,
+     "y": -2481.9,
+     "z": 493.9
     },
     {
-     "x": 449.9,
-     "y": -2256.6,
-     "z": 486.6
+     "x": 340.4,
+     "y": -2477.1,
+     "z": 485.9
     },
     {
-     "x": 449.9,
-     "y": -2264.2,
-     "z": 482.0
+     "x": 340.4,
+     "y": -2469.1,
+     "z": 481.1
     },
     {
-     "x": 449.9,
-     "y": -2275.0,
-     "z": 480.5
+     "x": 340.4,
+     "y": -2458.0,
+     "z": 479.5
     },
     {
-     "x": 449.9,
-     "y": -2305.0,
-     "z": 480.5
+     "x": 340.4,
+     "y": -2355.0,
+     "z": 479.5
     },
     {
-     "x": 448.4,
-     "y": -2315.9,
-     "z": 480.5
+     "x": 338.8,
+     "y": -2344.1,
+     "z": 479.5
     },
     {
-     "x": 443.7,
-     "y": -2323.7,
-     "z": 480.5
+     "x": 334.2,
+     "y": -2336.3,
+     "z": 479.5
     },
     {
-     "x": 435.9,
-     "y": -2328.4,
-     "z": 480.5
+     "x": 326.4,
+     "y": -2331.6,
+     "z": 479.5
     },
     {
-     "x": 425.0,
-     "y": -2329.9,
-     "z": 480.5
+     "x": 315.5,
+     "y": -2330.1,
+     "z": 479.5
     },
     {
      "x": 204.5,
-     "y": -2329.9,
-     "z": 480.5
+     "y": -2330.1,
+     "z": 479.5
     },
     {
-     "x": 202.4,
-     "y": -2329.9,
-     "z": 480.2
+     "x": 202.7,
+     "y": -2330.1,
+     "z": 479.3
     },
     {
-     "x": 200.8,
-     "y": -2329.9,
-     "z": 479.2
+     "x": 201.4,
+     "y": -2330.1,
+     "z": 478.6
     },
     {
-     "x": 199.8,
-     "y": -2329.9,
-     "z": 477.6
+     "x": 200.7,
+     "y": -2330.1,
+     "z": 477.3
     },
     {
-     "x": 199.5,
-     "y": -2329.9,
+     "x": 200.5,
+     "y": -2330.1,
      "z": 475.5
     },
     {
-     "x": 199.5,
-     "y": -2329.9,
+     "x": 200.5,
+     "y": -2330.1,
      "z": 474.5
     },
     {
-     "x": 199.5,
-     "y": -2329.7,
-     "z": 472.6
+     "x": 200.5,
+     "y": -2329.8,
+     "z": 472.5
     },
     {
-     "x": 199.5,
-     "y": -2328.8,
-     "z": 471.2
+     "x": 200.5,
+     "y": -2328.9,
+     "z": 471.1
     },
     {
-     "x": 199.5,
-     "y": -2327.4,
-     "z": 470.3
+     "x": 200.5,
+     "y": -2327.5,
+     "z": 470.2
     },
     {
-     "x": 199.5,
+     "x": 200.5,
      "y": -2325.5,
-     "z": 470.1
+     "z": 469.9
     },
     {
-     "x": 199.5,
+     "x": 200.5,
      "y": -2272.5,
-     "z": 470.1
+     "z": 469.9
     },
     {
-     "x": 198.2,
-     "y": -2262.8,
-     "z": 470.1
+     "x": 199.0,
+     "y": -2262.5,
+     "z": 469.9
     },
     {
-     "x": 194.1,
-     "y": -2255.9,
-     "z": 470.1
+     "x": 194.7,
+     "y": -2255.3,
+     "z": 469.9
     },
     {
-     "x": 187.2,
-     "y": -2251.8,
-     "z": 470.1
+     "x": 187.5,
+     "y": -2251.0,
+     "z": 469.9
     },
     {
      "x": 177.5,
-     "y": -2250.5,
-     "z": 470.1
+     "y": -2249.5,
+     "z": 469.9
     },
     {
      "x": 172.5,
-     "y": -2250.5,
-     "z": 470.1
+     "y": -2249.5,
+     "z": 469.9
     },
     {
-     "x": 162.6,
-     "y": -2250.5,
-     "z": 468.7
+     "x": 162.7,
+     "y": -2249.5,
+     "z": 468.5
     },
     {
-     "x": 155.6,
-     "y": -2250.5,
-     "z": 464.4
+     "x": 155.7,
+     "y": -2249.5,
+     "z": 464.3
     },
     {
-     "x": 151.3,
-     "y": -2250.5,
-     "z": 457.4
+     "x": 151.5,
+     "y": -2249.5,
+     "z": 457.3
     },
     {
-     "x": 149.9,
-     "y": -2250.5,
+     "x": 150.1,
+     "y": -2249.5,
      "z": 447.5
     },
     {
-     "x": 149.9,
-     "y": -2250.5,
+     "x": 150.1,
+     "y": -2249.5,
      "z": 255.0
     },
     {
-     "x": 149.9,
-     "y": -2248.9,
-     "z": 243.9
+     "x": 150.1,
+     "y": -2248.0,
+     "z": 244.2
     },
     {
-     "x": 149.9,
-     "y": -2244.1,
-     "z": 235.9
+     "x": 150.1,
+     "y": -2243.4,
+     "z": 236.6
     },
     {
-     "x": 149.9,
-     "y": -2236.1,
-     "z": 231.1
+     "x": 150.1,
+     "y": -2235.8,
+     "z": 232.0
     },
     {
-     "x": 149.9,
+     "x": 150.1,
      "y": -2225.0,
-     "z": 229.5
+     "z": 230.5
     },
     {
-     "x": 149.9,
+     "x": 150.1,
      "y": -2050.0,
-     "z": 229.5
+     "z": 230.5
     },
     {
      "x": 150.0,
      "y": -1353.4,
-     "z": 229.5
+     "z": 230.5
     },
     {
-     "x": 80.1,
-     "y": -1354.6,
-     "z": 231.3
+     "x": 79.9,
+     "y": -1352.2,
+     "z": 228.7
     },
     {
-     "x": 69.5,
-     "y": -1354.6,
-     "z": 232.8
+     "x": 68.6,
+     "y": -1352.2,
+     "z": 230.4
     },
     {
-     "x": 62.2,
-     "y": -1354.6,
-     "z": 237.2
+     "x": 60.3,
+     "y": -1352.2,
+     "z": 235.3
     },
     {
-     "x": 57.8,
-     "y": -1354.6,
-     "z": 244.5
+     "x": 55.3,
+     "y": -1352.2,
+     "z": 243.6
     },
     {
-     "x": 56.3,
-     "y": -1354.6,
-     "z": 255.1
+     "x": 53.7,
+     "y": -1352.2,
+     "z": 254.9
     },
     {
-     "x": 56.3,
-     "y": -1354.6,
+     "x": 53.7,
+     "y": -1352.2,
      "z": 490.6
     }
    ]
@@ -21686,243 +21867,238 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 450.0,
-     "y": -2319.0,
-     "z": 556.2
+     "x": 409.5,
+     "y": -2483.0,
+     "z": 626.2
     },
     {
-     "x": 450.0,
-     "y": -2252.0,
-     "z": 556.2
+     "x": 342.5,
+     "y": -2483.0,
+     "z": 626.2
     },
     {
-     "x": 450.0,
-     "y": -2252.0,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2483.0,
+     "z": 617.0
     },
     {
-     "x": 450.0,
-     "y": -2250.4,
-     "z": 547.0
+     "x": 338.3,
+     "y": -2483.4,
+     "z": 617.0
     },
     {
-     "x": 447.8,
-     "y": -2250.4,
-     "z": 547.0
-    },
-    {
-     "x": 447.8,
-     "y": -2250.4,
+     "x": 338.3,
+     "y": -2483.4,
      "z": 505.0
     },
     {
-     "x": 447.8,
-     "y": -2252.0,
-     "z": 494.2
+     "x": 338.3,
+     "y": -2481.8,
+     "z": 493.9
     },
     {
-     "x": 447.8,
-     "y": -2256.5,
-     "z": 486.5
+     "x": 338.3,
+     "y": -2477.0,
+     "z": 486.0
     },
     {
-     "x": 447.8,
-     "y": -2264.2,
-     "z": 482.0
+     "x": 338.3,
+     "y": -2469.1,
+     "z": 481.2
     },
     {
-     "x": 447.8,
-     "y": -2275.0,
-     "z": 480.4
+     "x": 338.3,
+     "y": -2458.0,
+     "z": 479.6
     },
     {
-     "x": 447.8,
-     "y": -2304.8,
-     "z": 480.4
+     "x": 338.3,
+     "y": -2355.2,
+     "z": 479.6
     },
     {
-     "x": 446.4,
-     "y": -2315.2,
-     "z": 480.4
+     "x": 336.9,
+     "y": -2344.8,
+     "z": 479.6
     },
     {
-     "x": 442.2,
-     "y": -2322.2,
-     "z": 480.4
+     "x": 332.7,
+     "y": -2337.8,
+     "z": 479.6
     },
     {
-     "x": 435.2,
-     "y": -2326.4,
-     "z": 480.4
+     "x": 325.7,
+     "y": -2333.6,
+     "z": 479.6
     },
     {
-     "x": 424.8,
-     "y": -2327.8,
-     "z": 480.4
+     "x": 315.3,
+     "y": -2332.2,
+     "z": 479.6
     },
     {
      "x": 204.5,
-     "y": -2327.8,
-     "z": 480.4
+     "y": -2332.2,
+     "z": 479.6
     },
     {
-     "x": 202.4,
-     "y": -2327.8,
-     "z": 480.1
+     "x": 202.7,
+     "y": -2332.2,
+     "z": 479.3
     },
     {
-     "x": 200.8,
-     "y": -2327.8,
-     "z": 479.2
+     "x": 201.4,
+     "y": -2332.2,
+     "z": 478.6
     },
     {
-     "x": 199.9,
-     "y": -2327.8,
-     "z": 477.6
+     "x": 200.7,
+     "y": -2332.2,
+     "z": 477.3
     },
     {
-     "x": 199.6,
-     "y": -2327.8,
+     "x": 200.4,
+     "y": -2332.2,
      "z": 475.5
     },
     {
-     "x": 199.6,
-     "y": -2327.8,
-     "z": 474.7
+     "x": 200.4,
+     "y": -2332.2,
+     "z": 474.3
     },
     {
-     "x": 199.6,
-     "y": -2327.7,
-     "z": 473.3
+     "x": 200.4,
+     "y": -2331.8,
+     "z": 471.8
     },
     {
-     "x": 199.6,
-     "y": -2327.3,
-     "z": 472.7
+     "x": 200.4,
+     "y": -2330.4,
+     "z": 469.6
     },
     {
-     "x": 199.6,
-     "y": -2326.7,
-     "z": 472.3
+     "x": 200.4,
+     "y": -2328.2,
+     "z": 468.2
     },
     {
-     "x": 199.6,
-     "y": -2325.3,
-     "z": 472.2
+     "x": 200.4,
+     "y": -2325.7,
+     "z": 467.8
     },
     {
-     "x": 199.6,
+     "x": 200.4,
      "y": -2272.5,
-     "z": 472.2
+     "z": 467.8
     },
     {
-     "x": 198.2,
-     "y": -2262.8,
-     "z": 472.2
+     "x": 199.0,
+     "y": -2262.5,
+     "z": 467.8
     },
     {
-     "x": 194.1,
-     "y": -2255.9,
-     "z": 472.2
+     "x": 194.7,
+     "y": -2255.3,
+     "z": 467.8
     },
     {
-     "x": 187.2,
-     "y": -2251.8,
-     "z": 472.2
+     "x": 187.5,
+     "y": -2251.0,
+     "z": 467.8
     },
     {
      "x": 177.5,
-     "y": -2250.4,
-     "z": 472.2
+     "y": -2249.6,
+     "z": 467.8
     },
     {
      "x": 150.0,
-     "y": -2250.4,
-     "z": 472.2
+     "y": -2249.6,
+     "z": 467.8
     },
     {
-     "x": -574.8,
-     "y": -2250.4,
-     "z": 472.2
+     "x": -575.2,
+     "y": -2249.6,
+     "z": 467.8
     },
     {
-     "x": -585.2,
-     "y": -2250.4,
-     "z": 473.6
+     "x": -586.7,
+     "y": -2249.6,
+     "z": 469.5
     },
     {
-     "x": -592.2,
-     "y": -2250.4,
-     "z": 477.8
+     "x": -595.3,
+     "y": -2249.6,
+     "z": 474.7
     },
     {
-     "x": -596.4,
-     "y": -2250.4,
-     "z": 484.8
+     "x": -600.5,
+     "y": -2249.6,
+     "z": 483.3
     },
     {
-     "x": -597.8,
-     "y": -2250.4,
-     "z": 495.2
+     "x": -602.2,
+     "y": -2249.6,
+     "z": 494.8
     },
     {
-     "x": -597.8,
-     "y": -2250.4,
+     "x": -602.2,
+     "y": -2249.6,
      "z": 575.0
     },
     {
-     "x": -597.8,
-     "y": -2252.0,
-     "z": 585.8
+     "x": -602.2,
+     "y": -2251.2,
+     "z": 586.1
     },
     {
-     "x": -597.8,
-     "y": -2256.5,
-     "z": 593.5
+     "x": -602.2,
+     "y": -2256.0,
+     "z": 594.0
     },
     {
-     "x": -597.8,
-     "y": -2264.2,
-     "z": 598.0
+     "x": -602.2,
+     "y": -2263.9,
+     "z": 598.8
     },
     {
-     "x": -597.8,
+     "x": -602.2,
      "y": -2275.0,
-     "z": 599.6
+     "z": 600.4
     },
     {
-     "x": -598.5,
-     "y": -2389.4,
-     "z": 599.7
+     "x": -601.5,
+     "y": -2386.4,
+     "z": 600.3
     },
     {
-     "x": -624.8,
-     "y": -2389.2,
-     "z": 599.4
-    },
-    {
-     "x": -633.8,
-     "y": -2388.9,
+     "x": -624.7,
+     "y": -2386.6,
      "z": 600.6
     },
     {
-     "x": -640.5,
-     "y": -2388.6,
-     "z": 604.5
+     "x": -633.4,
+     "y": -2386.9,
+     "z": 601.9
     },
     {
-     "x": -644.6,
-     "y": -2388.4,
-     "z": 611.1
+     "x": -639.4,
+     "y": -2387.2,
+     "z": 605.6
     },
     {
-     "x": -646.0,
-     "y": -2388.0,
-     "z": 620.2
+     "x": -642.9,
+     "y": -2387.4,
+     "z": 611.7
     },
     {
-     "x": -646.0,
-     "y": -2387.9,
+     "x": -644.0,
+     "y": -2387.8,
+     "z": 620.3
+    },
+    {
+     "x": -644.0,
+     "y": -2387.8,
      "z": 685.6
     }
    ]
@@ -21953,233 +22129,243 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 444.1,
-     "y": -2319.0,
-     "z": 554.0
+     "x": 409.5,
+     "y": -2488.9,
+     "z": 624.0
     },
     {
-     "x": 444.1,
-     "y": -2252.0,
-     "z": 554.0
+     "x": 342.5,
+     "y": -2488.9,
+     "z": 624.0
     },
     {
-     "x": 444.1,
-     "y": -2252.0,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2488.9,
+     "z": 617.0
     },
     {
-     "x": 444.1,
-     "y": -2248.1,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2481.1,
+     "z": 617.0
     },
     {
-     "x": 446.7,
-     "y": -2248.1,
-     "z": 547.0
+     "x": 337.1,
+     "y": -2481.1,
+     "z": 617.0
     },
     {
-     "x": 446.7,
-     "y": -2248.1,
-     "z": 504.9
+     "x": 337.1,
+     "y": -2481.1,
+     "z": 505.1
     },
     {
-     "x": 446.7,
-     "y": -2249.8,
-     "z": 493.4
+     "x": 337.1,
+     "y": -2479.7,
+     "z": 494.7
     },
     {
-     "x": 446.7,
-     "y": -2254.9,
-     "z": 484.9
+     "x": 337.1,
+     "y": -2475.4,
+     "z": 487.6
     },
     {
-     "x": 446.7,
-     "y": -2263.4,
-     "z": 479.8
+     "x": 337.1,
+     "y": -2468.3,
+     "z": 483.3
     },
     {
-     "x": 446.7,
-     "y": -2274.9,
+     "x": 337.1,
+     "y": -2457.9,
+     "z": 481.9
+    },
+    {
+     "x": 337.1,
+     "y": -2355.2,
+     "z": 481.9
+    },
+    {
+     "x": 335.8,
+     "y": -2345.2,
+     "z": 481.9
+    },
+    {
+     "x": 331.9,
+     "y": -2338.6,
+     "z": 481.9
+    },
+    {
+     "x": 325.3,
+     "y": -2334.7,
+     "z": 481.9
+    },
+    {
+     "x": 315.2,
+     "y": -2333.3,
+     "z": 481.9
+    },
+    {
+     "x": 204.4,
+     "y": -2333.3,
+     "z": 481.9
+    },
+    {
+     "x": 201.9,
+     "y": -2333.3,
+     "z": 481.5
+    },
+    {
+     "x": 199.8,
+     "y": -2333.3,
+     "z": 480.2
+    },
+    {
+     "x": 198.5,
+     "y": -2333.3,
      "z": 478.1
     },
     {
-     "x": 446.7,
-     "y": -2304.8,
-     "z": 478.2
+     "x": 198.1,
+     "y": -2333.3,
+     "z": 475.6
     },
     {
-     "x": 445.3,
-     "y": -2314.8,
-     "z": 478.2
+     "x": 198.1,
+     "y": -2333.3,
+     "z": 474.3
     },
     {
-     "x": 441.4,
-     "y": -2321.4,
-     "z": 478.2
+     "x": 198.1,
+     "y": -2332.8,
+     "z": 471.4
     },
     {
-     "x": 434.8,
-     "y": -2325.3,
-     "z": 478.2
+     "x": 198.1,
+     "y": -2331.2,
+     "z": 468.8
     },
     {
-     "x": 424.8,
-     "y": -2326.7,
-     "z": 478.2
+     "x": 198.1,
+     "y": -2328.6,
+     "z": 467.2
     },
     {
-     "x": 204.6,
-     "y": -2326.7,
-     "z": 478.2
+     "x": 198.1,
+     "y": -2325.7,
+     "z": 466.7
     },
     {
-     "x": 203.1,
-     "y": -2326.7,
-     "z": 478.0
+     "x": 198.1,
+     "y": -2272.6,
+     "z": 466.7
     },
     {
-     "x": 202.4,
-     "y": -2326.7,
-     "z": 477.6
+     "x": 196.8,
+     "y": -2263.3,
+     "z": 466.7
     },
     {
-     "x": 202.0,
-     "y": -2326.7,
-     "z": 476.9
+     "x": 193.0,
+     "y": -2257.0,
+     "z": 466.7
     },
     {
-     "x": 201.8,
-     "y": -2326.7,
-     "z": 475.4
+     "x": 186.7,
+     "y": -2253.2,
+     "z": 466.7
     },
     {
-     "x": 201.9,
-     "y": -2326.7,
-     "z": 474.7
-    },
-    {
-     "x": 201.9,
-     "y": -2326.6,
-     "z": 473.6
-    },
-    {
-     "x": 201.9,
-     "y": -2325.3,
-     "z": 473.3
-    },
-    {
-     "x": 201.9,
-     "y": -2272.4,
-     "z": 473.3
-    },
-    {
-     "x": 200.3,
-     "y": -2262.0,
-     "z": 473.3
-    },
-    {
-     "x": 195.7,
-     "y": -2254.3,
-     "z": 473.3
-    },
-    {
-     "x": 188.0,
-     "y": -2249.7,
-     "z": 473.3
-    },
-    {
-     "x": 177.6,
-     "y": -2248.1,
-     "z": 473.3
+     "x": 177.4,
+     "y": -2251.9,
+     "z": 466.7
     },
     {
      "x": 150.0,
-     "y": -2248.1,
-     "z": 473.3
+     "y": -2251.9,
+     "z": 466.7
     },
     {
-     "x": -574.8,
-     "y": -2248.1,
-     "z": 473.3
+     "x": -575.2,
+     "y": -2251.9,
+     "z": 466.7
     },
     {
-     "x": -584.8,
-     "y": -2248.1,
-     "z": 474.7
+     "x": -587.0,
+     "y": -2251.9,
+     "z": 468.4
     },
     {
-     "x": -591.4,
-     "y": -2248.1,
-     "z": 478.6
+     "x": -596.1,
+     "y": -2251.9,
+     "z": 473.9
     },
     {
-     "x": -595.3,
-     "y": -2248.1,
-     "z": 485.2
+     "x": -601.6,
+     "y": -2251.9,
+     "z": 483.0
     },
     {
-     "x": -596.7,
-     "y": -2248.1,
-     "z": 495.2
+     "x": -603.3,
+     "y": -2251.9,
+     "z": 494.8
     },
     {
-     "x": -596.7,
-     "y": -2248.1,
-     "z": 575.1
+     "x": -603.3,
+     "y": -2251.9,
+     "z": 574.9
     },
     {
-     "x": -596.7,
-     "y": -2249.8,
-     "z": 586.6
+     "x": -603.3,
+     "y": -2253.3,
+     "z": 585.3
     },
     {
-     "x": -596.7,
-     "y": -2254.9,
-     "z": 595.1
+     "x": -603.3,
+     "y": -2257.6,
+     "z": 592.4
     },
     {
-     "x": -596.7,
-     "y": -2263.4,
-     "z": 600.2
+     "x": -603.3,
+     "y": -2264.7,
+     "z": 596.7
     },
     {
-     "x": -596.7,
-     "y": -2274.9,
-     "z": 601.9
+     "x": -603.3,
+     "y": -2275.1,
+     "z": 598.1
     },
     {
-     "x": -597.7,
-     "y": -2390.2,
-     "z": 602.0
+     "x": -602.3,
+     "y": -2385.6,
+     "z": 598.0
     },
     {
-     "x": -624.6,
-     "y": -2390.3,
-     "z": 601.7
+     "x": -624.9,
+     "y": -2385.5,
+     "z": 598.3
     },
     {
-     "x": -633.1,
-     "y": -2390.0,
-     "z": 602.8
+     "x": -634.2,
+     "y": -2385.8,
+     "z": 599.7
     },
     {
-     "x": -638.9,
-     "y": -2389.7,
-     "z": 606.1
+     "x": -641.0,
+     "y": -2386.1,
+     "z": 604.0
     },
     {
-     "x": -642.4,
-     "y": -2389.4,
-     "z": 611.9
+     "x": -645.1,
+     "y": -2386.4,
+     "z": 610.9
     },
     {
-     "x": -643.6,
-     "y": -2389.1,
-     "z": 620.3
+     "x": -646.4,
+     "y": -2386.7,
+     "z": 620.2
     },
     {
-     "x": -643.7,
-     "y": -2389.0,
+     "x": -646.3,
+     "y": -2386.8,
      "z": 685.6
     }
    ]
@@ -22210,262 +22396,257 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 440.9,
-     "y": -2319.0,
-     "z": 548.6
+     "x": 409.5,
+     "y": -2492.1,
+     "z": 618.6
     },
     {
-     "x": 440.9,
-     "y": -2252.0,
-     "z": 548.6
+     "x": 342.5,
+     "y": -2492.1,
+     "z": 618.6
     },
     {
-     "x": 440.9,
-     "y": -2252.0,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2492.1,
+     "z": 617.0
     },
     {
-     "x": 440.9,
-     "y": -2249.9,
-     "z": 547.0
+     "x": 342.6,
+     "y": -2482.9,
+     "z": 617.0
     },
     {
-     "x": 452.1,
-     "y": -2249.9,
-     "z": 547.0
-    },
-    {
-     "x": 452.1,
-     "y": -2249.9,
+     "x": 342.6,
+     "y": -2482.9,
      "z": 505.0
     },
     {
-     "x": 452.1,
-     "y": -2251.5,
-     "z": 494.0
+     "x": 342.6,
+     "y": -2481.3,
+     "z": 494.1
     },
     {
-     "x": 452.1,
-     "y": -2256.2,
-     "z": 486.2
+     "x": 342.6,
+     "y": -2476.7,
+     "z": 486.3
     },
     {
-     "x": 452.1,
-     "y": -2264.0,
-     "z": 481.5
+     "x": 342.6,
+     "y": -2468.9,
+     "z": 481.7
     },
     {
-     "x": 452.1,
-     "y": -2275.0,
-     "z": 479.9
+     "x": 342.6,
+     "y": -2458.0,
+     "z": 480.1
     },
     {
-     "x": 452.1,
-     "y": -2305.2,
-     "z": 479.9
+     "x": 342.6,
+     "y": -2354.8,
+     "z": 480.1
     },
     {
-     "x": 450.4,
-     "y": -2316.7,
-     "z": 479.9
+     "x": 340.9,
+     "y": -2343.3,
+     "z": 480.1
     },
     {
-     "x": 445.3,
-     "y": -2325.3,
-     "z": 479.9
+     "x": 335.7,
+     "y": -2334.7,
+     "z": 480.1
     },
     {
-     "x": 436.7,
-     "y": -2330.4,
-     "z": 479.9
+     "x": 327.1,
+     "y": -2329.6,
+     "z": 480.1
     },
     {
-     "x": 425.2,
-     "y": -2332.1,
-     "z": 479.9
+     "x": 315.6,
+     "y": -2327.9,
+     "z": 480.1
     },
     {
      "x": 204.5,
-     "y": -2332.1,
-     "z": 479.9
+     "y": -2327.9,
+     "z": 480.1
     },
     {
-     "x": 202.6,
-     "y": -2332.1,
-     "z": 479.6
+     "x": 202.5,
+     "y": -2327.9,
+     "z": 479.8
     },
     {
-     "x": 201.2,
-     "y": -2332.1,
-     "z": 478.8
+     "x": 201.1,
+     "y": -2327.9,
+     "z": 478.9
     },
     {
-     "x": 200.4,
-     "y": -2332.1,
-     "z": 477.4
+     "x": 200.2,
+     "y": -2327.9,
+     "z": 477.5
     },
     {
-     "x": 200.1,
-     "y": -2332.1,
+     "x": 199.9,
+     "y": -2327.9,
      "z": 475.5
     },
     {
-     "x": 200.1,
-     "y": -2332.1,
-     "z": 474.3
+     "x": 199.9,
+     "y": -2327.9,
+     "z": 474.7
     },
     {
-     "x": 200.1,
-     "y": -2331.7,
-     "z": 471.8
+     "x": 199.9,
+     "y": -2327.7,
+     "z": 473.2
     },
     {
-     "x": 200.1,
-     "y": -2330.4,
-     "z": 469.6
+     "x": 199.9,
+     "y": -2327.4,
+     "z": 472.6
     },
     {
-     "x": 200.1,
-     "y": -2328.2,
-     "z": 468.3
+     "x": 199.9,
+     "y": -2326.8,
+     "z": 472.3
     },
     {
-     "x": 200.1,
-     "y": -2325.7,
-     "z": 467.9
+     "x": 199.9,
+     "y": -2325.3,
+     "z": 472.1
     },
     {
-     "x": 200.1,
+     "x": 199.9,
      "y": -2272.5,
-     "z": 467.9
+     "z": 472.1
     },
     {
-     "x": 198.7,
-     "y": -2262.6,
-     "z": 467.9
+     "x": 198.5,
+     "y": -2262.7,
+     "z": 472.1
     },
     {
-     "x": 194.5,
-     "y": -2255.5,
-     "z": 467.9
+     "x": 194.3,
+     "y": -2255.7,
+     "z": 472.1
     },
     {
-     "x": 187.4,
-     "y": -2251.3,
-     "z": 467.9
+     "x": 187.3,
+     "y": -2251.5,
+     "z": 472.1
     },
     {
      "x": 177.5,
-     "y": -2249.9,
-     "z": 467.9
+     "y": -2250.1,
+     "z": 472.1
     },
     {
      "x": 172.5,
-     "y": -2249.9,
-     "z": 467.9
+     "y": -2250.1,
+     "z": 472.1
     },
     {
      "x": 164.1,
-     "y": -2249.9,
-     "z": 467.9
+     "y": -2250.1,
+     "z": 472.1
     },
     {
-     "x": 159.1,
-     "y": -2249.9,
+     "x": 163.4,
+     "y": -2250.1,
      "z": 470.0
     },
     {
      "x": 164.1,
-     "y": -2249.9,
-     "z": 472.1
+     "y": -2250.1,
+     "z": 467.9
     },
     {
      "x": 172.5,
-     "y": -2249.9,
-     "z": 472.1
+     "y": -2250.1,
+     "z": 467.9
     },
     {
-     "x": 574.8,
-     "y": -2249.9,
-     "z": 472.1
+     "x": 575.2,
+     "y": -2250.1,
+     "z": 467.9
     },
     {
-     "x": 585.2,
-     "y": -2249.9,
-     "z": 473.6
+     "x": 586.7,
+     "y": -2250.1,
+     "z": 469.6
     },
     {
-     "x": 592.2,
-     "y": -2249.9,
-     "z": 477.8
+     "x": 595.3,
+     "y": -2250.1,
+     "z": 474.7
     },
     {
-     "x": 596.4,
-     "y": -2249.9,
-     "z": 484.8
+     "x": 600.4,
+     "y": -2250.1,
+     "z": 483.3
     },
     {
-     "x": 597.9,
-     "y": -2249.9,
-     "z": 495.2
+     "x": 602.1,
+     "y": -2250.1,
+     "z": 494.8
     },
     {
-     "x": 597.9,
-     "y": -2249.9,
+     "x": 602.1,
+     "y": -2250.1,
      "z": 575.0
     },
     {
-     "x": 597.9,
-     "y": -2251.5,
-     "z": 586.0
+     "x": 602.1,
+     "y": -2251.7,
+     "z": 585.9
     },
     {
-     "x": 597.9,
-     "y": -2256.2,
-     "z": 593.8
+     "x": 602.1,
+     "y": -2256.3,
+     "z": 593.7
     },
     {
-     "x": 597.9,
-     "y": -2264.0,
-     "z": 598.5
+     "x": 602.1,
+     "y": -2264.1,
+     "z": 598.3
     },
     {
-     "x": 597.9,
+     "x": 602.1,
      "y": -2275.0,
-     "z": 600.1
+     "z": 599.9
     },
     {
-     "x": 598.5,
-     "y": -2389.4,
-     "z": 600.2
+     "x": 601.5,
+     "y": -2386.4,
+     "z": 599.8
     },
     {
-     "x": 795.1,
+     "x": 794.9,
      "y": -2387.9,
-     "z": 599.0
+     "z": 601.0
     },
     {
-     "x": 806.3,
+     "x": 805.6,
      "y": -2387.9,
-     "z": 600.6
+     "z": 602.5
     },
     {
-     "x": 814.5,
+     "x": 813.0,
      "y": -2387.9,
-     "z": 605.5
+     "z": 607.0
     },
     {
-     "x": 819.4,
+     "x": 817.5,
      "y": -2387.9,
-     "z": 613.7
+     "z": 614.4
     },
     {
-     "x": 821.0,
+     "x": 819.0,
      "y": -2387.9,
-     "z": 624.9
+     "z": 625.1
     },
     {
-     "x": 821.0,
+     "x": 819.0,
      "y": -2387.9,
      "z": 685.6
     }
@@ -22497,263 +22678,263 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 442.0,
-     "y": -2319.0,
-     "z": 542.4
+     "x": 409.5,
+     "y": -2491.0,
+     "z": 612.4
     },
     {
-     "x": 442.0,
-     "y": -2252.0,
-     "z": 542.4
+     "x": 342.5,
+     "y": -2491.0,
+     "z": 612.4
     },
     {
-     "x": 442.0,
-     "y": -2247.6,
-     "z": 542.4
+     "x": 342.5,
+     "y": -2480.6,
+     "z": 612.4
     },
     {
-     "x": 451.0,
-     "y": -2247.6,
-     "z": 542.4
+     "x": 341.4,
+     "y": -2480.6,
+     "z": 612.4
     },
     {
-     "x": 451.0,
-     "y": -2247.6,
-     "z": 547.0
+     "x": 341.4,
+     "y": -2480.6,
+     "z": 617.0
     },
     {
-     "x": 451.0,
-     "y": -2247.6,
-     "z": 504.8
+     "x": 341.4,
+     "y": -2480.6,
+     "z": 505.2
     },
     {
-     "x": 451.0,
-     "y": -2249.3,
-     "z": 493.3
+     "x": 341.4,
+     "y": -2479.2,
+     "z": 494.9
     },
     {
-     "x": 451.0,
-     "y": -2254.6,
-     "z": 484.6
+     "x": 341.4,
+     "y": -2475.1,
+     "z": 487.9
     },
     {
-     "x": 451.0,
-     "y": -2263.3,
-     "z": 479.3
+     "x": 341.4,
+     "y": -2468.1,
+     "z": 483.8
     },
     {
-     "x": 451.0,
-     "y": -2274.8,
-     "z": 477.6
+     "x": 341.4,
+     "y": -2457.8,
+     "z": 482.4
     },
     {
-     "x": 450.9,
-     "y": -2305.1,
-     "z": 477.6
+     "x": 341.4,
+     "y": -2354.9,
+     "z": 482.4
     },
     {
-     "x": 449.3,
-     "y": -2316.3,
-     "z": 477.6
+     "x": 339.8,
+     "y": -2343.7,
+     "z": 482.4
     },
     {
-     "x": 444.4,
-     "y": -2324.4,
-     "z": 477.6
+     "x": 334.9,
+     "y": -2335.6,
+     "z": 482.4
     },
     {
-     "x": 436.3,
-     "y": -2329.3,
-     "z": 477.6
-    },
-    {
-     "x": 425.1,
-     "y": -2331.0,
-     "z": 477.6
-    },
-    {
-     "x": 204.7,
-     "y": -2331.0,
-     "z": 477.6
-    },
-    {
-     "x": 203.3,
-     "y": -2331.0,
-     "z": 477.5
-    },
-    {
-     "x": 202.8,
-     "y": -2331.0,
-     "z": 477.2
-    },
-    {
-     "x": 202.5,
-     "y": -2331.0,
-     "z": 476.7
-    },
-    {
-     "x": 202.4,
-     "y": -2331.0,
-     "z": 475.3
-    },
-    {
-     "x": 202.4,
-     "y": -2331.0,
-     "z": 474.4
-    },
-    {
-     "x": 202.4,
+     "x": 326.7,
      "y": -2330.6,
-     "z": 472.2
+     "z": 482.4
     },
     {
-     "x": 202.4,
-     "y": -2329.6,
-     "z": 470.4
+     "x": 315.5,
+     "y": -2329.0,
+     "z": 482.4
     },
     {
-     "x": 202.4,
-     "y": -2327.8,
-     "z": 469.4
+     "x": 204.3,
+     "y": -2329.0,
+     "z": 482.4
     },
     {
-     "x": 202.4,
-     "y": -2325.6,
-     "z": 469.0
+     "x": 201.7,
+     "y": -2329.0,
+     "z": 482.0
     },
     {
-     "x": 202.4,
-     "y": -2272.3,
-     "z": 469.0
+     "x": 199.4,
+     "y": -2329.0,
+     "z": 480.6
     },
     {
-     "x": 200.8,
-     "y": -2261.9,
-     "z": 469.0
+     "x": 198.0,
+     "y": -2329.0,
+     "z": 478.3
     },
     {
-     "x": 196.1,
-     "y": -2253.9,
-     "z": 469.0
+     "x": 197.6,
+     "y": -2329.0,
+     "z": 475.7
     },
     {
-     "x": 188.1,
-     "y": -2249.2,
-     "z": 469.0
+     "x": 197.6,
+     "y": -2329.0,
+     "z": 474.6
     },
     {
-     "x": 177.7,
-     "y": -2247.6,
-     "z": 469.0
+     "x": 197.6,
+     "y": -2328.8,
+     "z": 472.9
+    },
+    {
+     "x": 197.6,
+     "y": -2328.2,
+     "z": 471.8
+    },
+    {
+     "x": 197.6,
+     "y": -2327.1,
+     "z": 471.2
+    },
+    {
+     "x": 197.6,
+     "y": -2325.4,
+     "z": 471.0
+    },
+    {
+     "x": 197.6,
+     "y": -2272.7,
+     "z": 471.0
+    },
+    {
+     "x": 196.4,
+     "y": -2263.5,
+     "z": 471.0
+    },
+    {
+     "x": 192.7,
+     "y": -2257.3,
+     "z": 471.0
+    },
+    {
+     "x": 186.5,
+     "y": -2253.6,
+     "z": 471.0
+    },
+    {
+     "x": 177.3,
+     "y": -2252.4,
+     "z": 471.0
     },
     {
      "x": 172.5,
-     "y": -2247.6,
-     "z": 469.0
+     "y": -2252.4,
+     "z": 471.0
     },
     {
      "x": 164.1,
-     "y": -2247.6,
-     "z": 469.0
+     "y": -2252.4,
+     "z": 471.0
     },
     {
-     "x": 160.3,
-     "y": -2247.6,
+     "x": 162.2,
+     "y": -2252.4,
      "z": 470.0
     },
     {
      "x": 164.1,
-     "y": -2247.6,
-     "z": 471.0
+     "y": -2252.4,
+     "z": 469.0
     },
     {
      "x": 172.5,
-     "y": -2247.6,
-     "z": 471.0
+     "y": -2252.4,
+     "z": 469.0
     },
     {
-     "x": 574.9,
-     "y": -2247.6,
-     "z": 471.0
+     "x": 575.1,
+     "y": -2252.4,
+     "z": 469.0
     },
     {
-     "x": 585.6,
-     "y": -2247.6,
-     "z": 472.5
+     "x": 586.3,
+     "y": -2252.4,
+     "z": 470.7
     },
     {
-     "x": 593.1,
-     "y": -2247.6,
-     "z": 476.9
+     "x": 594.4,
+     "y": -2252.4,
+     "z": 475.6
     },
     {
-     "x": 597.5,
-     "y": -2247.6,
-     "z": 484.4
+     "x": 599.3,
+     "y": -2252.4,
+     "z": 483.7
     },
     {
-     "x": 599.0,
-     "y": -2247.6,
-     "z": 495.1
+     "x": 601.0,
+     "y": -2252.4,
+     "z": 494.9
     },
     {
-     "x": 599.0,
-     "y": -2247.6,
-     "z": 575.2
+     "x": 601.0,
+     "y": -2252.4,
+     "z": 574.8
     },
     {
-     "x": 599.0,
-     "y": -2249.3,
-     "z": 586.7
+     "x": 601.0,
+     "y": -2253.8,
+     "z": 585.1
     },
     {
-     "x": 599.0,
-     "y": -2254.6,
-     "z": 595.4
+     "x": 601.0,
+     "y": -2257.9,
+     "z": 592.1
     },
     {
-     "x": 599.0,
-     "y": -2263.3,
-     "z": 600.7
+     "x": 601.0,
+     "y": -2264.9,
+     "z": 596.2
     },
     {
-     "x": 599.0,
-     "y": -2274.8,
-     "z": 602.4
+     "x": 601.0,
+     "y": -2275.2,
+     "z": 597.6
     },
     {
-     "x": 599.4,
-     "y": -2388.5,
-     "z": 602.4
+     "x": 600.6,
+     "y": -2387.3,
+     "z": 597.6
     },
     {
-     "x": 794.9,
-     "y": -2386.7,
-     "z": 601.2
+     "x": 795.1,
+     "y": -2389.1,
+     "z": 598.8
     },
     {
-     "x": 805.5,
-     "y": -2386.7,
-     "z": 602.7
+     "x": 806.4,
+     "y": -2389.1,
+     "z": 600.4
     },
     {
-     "x": 812.9,
-     "y": -2386.7,
-     "z": 607.1
+     "x": 814.6,
+     "y": -2389.1,
+     "z": 605.4
     },
     {
-     "x": 817.3,
-     "y": -2386.7,
-     "z": 614.5
+     "x": 819.6,
+     "y": -2389.1,
+     "z": 613.7
     },
     {
-     "x": 818.8,
-     "y": -2386.7,
-     "z": 625.1
+     "x": 821.2,
+     "y": -2389.1,
+     "z": 624.9
     },
     {
-     "x": 818.8,
-     "y": -2386.7,
+     "x": 821.2,
+     "y": -2389.1,
      "z": 685.6
     }
    ]
@@ -22784,328 +22965,303 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 446.9,
-     "y": -2319.0,
-     "z": 538.4
+     "x": 409.5,
+     "y": -2486.1,
+     "z": 608.4
     },
     {
-     "x": 446.9,
-     "y": -2252.0,
-     "z": 538.4
+     "x": 342.5,
+     "y": -2486.1,
+     "z": 608.4
     },
     {
-     "x": 446.9,
-     "y": -2253.5,
-     "z": 538.4
+     "x": 339.6,
+     "y": -2486.5,
+     "z": 608.4
     },
     {
-     "x": 449.1,
-     "y": -2253.5,
-     "z": 538.4
+     "x": 339.6,
+     "y": -2486.5,
+     "z": 617.0
     },
     {
-     "x": 449.1,
-     "y": -2253.5,
-     "z": 547.0
+     "x": 339.6,
+     "y": -2486.5,
+     "z": 504.7
     },
     {
-     "x": 449.1,
-     "y": -2253.5,
-     "z": 505.3
+     "x": 339.6,
+     "y": -2484.8,
+     "z": 492.9
     },
     {
-     "x": 449.1,
-     "y": -2254.9,
-     "z": 495.2
+     "x": 339.6,
+     "y": -2479.2,
+     "z": 483.8
     },
     {
-     "x": 449.1,
-     "y": -2258.7,
-     "z": 488.7
+     "x": 339.6,
+     "y": -2470.1,
+     "z": 478.2
     },
     {
-     "x": 449.1,
-     "y": -2265.2,
-     "z": 484.9
+     "x": 339.6,
+     "y": -2458.3,
+     "z": 476.5
     },
     {
-     "x": 449.1,
-     "y": -2275.3,
-     "z": 483.5
+     "x": 339.6,
+     "y": -2355.1,
+     "z": 476.5
     },
     {
-     "x": 449.1,
-     "y": -2304.9,
-     "z": 483.5
+     "x": 338.1,
+     "y": -2344.4,
+     "z": 476.5
     },
     {
-     "x": 447.6,
-     "y": -2315.6,
-     "z": 483.5
+     "x": 333.6,
+     "y": -2336.9,
+     "z": 476.5
     },
     {
-     "x": 443.1,
-     "y": -2323.1,
-     "z": 483.5
+     "x": 326.1,
+     "y": -2332.4,
+     "z": 476.5
     },
     {
-     "x": 435.6,
-     "y": -2327.6,
-     "z": 483.5
+     "x": 315.4,
+     "y": -2330.9,
+     "z": 476.5
     },
     {
-     "x": 424.9,
-     "y": -2329.1,
-     "z": 483.5
+     "x": 204.7,
+     "y": -2330.9,
+     "z": 476.5
     },
     {
-     "x": 204.2,
-     "y": -2329.1,
-     "z": 483.5
+     "x": 203.7,
+     "y": -2330.9,
+     "z": 476.4
     },
     {
-     "x": 201.3,
-     "y": -2329.1,
-     "z": 483.0
+     "x": 203.5,
+     "y": -2330.9,
+     "z": 475.3
     },
     {
-     "x": 198.6,
-     "y": -2329.1,
-     "z": 481.4
+     "x": 203.5,
+     "y": -2330.9,
+     "z": 474.4
     },
     {
-     "x": 197.0,
-     "y": -2329.1,
-     "z": 478.7
+     "x": 203.5,
+     "y": -2330.6,
+     "z": 472.2
     },
     {
-     "x": 196.5,
-     "y": -2329.1,
-     "z": 475.8
+     "x": 203.5,
+     "y": -2329.5,
+     "z": 470.5
     },
     {
-     "x": 196.5,
-     "y": -2329.1,
-     "z": 474.6
-    },
-    {
-     "x": 196.5,
-     "y": -2328.9,
-     "z": 472.8
-    },
-    {
-     "x": 196.5,
-     "y": -2328.3,
-     "z": 471.7
-    },
-    {
-     "x": 196.5,
-     "y": -2327.2,
-     "z": 471.1
-    },
-    {
-     "x": 196.5,
-     "y": -2325.4,
-     "z": 470.9
-    },
-    {
-     "x": 196.5,
-     "y": -2272.8,
-     "z": 470.9
-    },
-    {
-     "x": 195.3,
-     "y": -2263.8,
-     "z": 470.9
-    },
-    {
-     "x": 191.9,
-     "y": -2258.1,
-     "z": 470.9
-    },
-    {
-     "x": 186.2,
-     "y": -2254.7,
-     "z": 470.9
-    },
-    {
-     "x": 177.2,
-     "y": -2253.5,
-     "z": 470.9
-    },
-    {
-     "x": 172.4,
-     "y": -2253.5,
-     "z": 470.9
-    },
-    {
-     "x": 162.4,
-     "y": -2253.5,
+     "x": 203.5,
+     "y": -2327.8,
      "z": 469.4
     },
     {
-     "x": 155.0,
-     "y": -2253.5,
-     "z": 465.0
+     "x": 203.5,
+     "y": -2325.6,
+     "z": 469.1
     },
     {
-     "x": 150.6,
-     "y": -2253.5,
-     "z": 457.6
+     "x": 203.5,
+     "y": -2272.3,
+     "z": 469.1
     },
     {
-     "x": 149.1,
-     "y": -2253.5,
-     "z": 447.6
+     "x": 201.9,
+     "y": -2261.5,
+     "z": 469.1
     },
     {
-     "x": 149.1,
-     "y": -2253.5,
-     "z": 254.8
+     "x": 196.9,
+     "y": -2253.1,
+     "z": 469.1
     },
     {
-     "x": 149.1,
-     "y": -2251.8,
-     "z": 242.9
+     "x": 188.5,
+     "y": -2248.1,
+     "z": 469.1
     },
     {
-     "x": 149.1,
-     "y": -2246.2,
-     "z": 233.8
+     "x": 177.7,
+     "y": -2246.5,
+     "z": 469.1
     },
     {
-     "x": 149.1,
-     "y": -2237.1,
-     "z": 228.2
+     "x": 172.6,
+     "y": -2246.5,
+     "z": 469.1
     },
     {
-     "x": 149.1,
-     "y": -2225.2,
-     "z": 226.5
+     "x": 163.0,
+     "y": -2246.5,
+     "z": 467.7
     },
     {
-     "x": 149.1,
+     "x": 156.3,
+     "y": -2246.5,
+     "z": 463.7
+    },
+    {
+     "x": 152.3,
+     "y": -2246.5,
+     "z": 457.0
+    },
+    {
+     "x": 150.9,
+     "y": -2246.5,
+     "z": 447.4
+    },
+    {
+     "x": 150.9,
+     "y": -2246.5,
+     "z": 255.2
+    },
+    {
+     "x": 150.9,
+     "y": -2245.1,
+     "z": 245.2
+    },
+    {
+     "x": 150.9,
+     "y": -2241.3,
+     "z": 238.7
+    },
+    {
+     "x": 150.9,
+     "y": -2234.8,
+     "z": 234.9
+    },
+    {
+     "x": 150.9,
+     "y": -2224.8,
+     "z": 233.5
+    },
+    {
+     "x": 150.9,
      "y": -2050.0,
-     "z": 226.5
+     "z": 233.5
     },
     {
-     "x": 149.1,
+     "x": 150.9,
      "y": -1353.4,
-     "z": 226.5
+     "z": 233.5
     },
     {
-     "x": 149.1,
+     "x": 150.9,
      "y": -1150.0,
-     "z": 226.5
+     "z": 233.5
     },
     {
-     "x": 149.1,
-     "y": -1024.8,
-     "z": 226.5
+     "x": 150.9,
+     "y": -1025.2,
+     "z": 233.5
     },
     {
-     "x": 149.1,
-     "y": -1012.9,
-     "z": 228.2
+     "x": 150.9,
+     "y": -1015.2,
+     "z": 234.9
     },
     {
-     "x": 149.1,
-     "y": -1003.8,
-     "z": 233.8
+     "x": 150.9,
+     "y": -1008.7,
+     "z": 238.7
     },
     {
-     "x": 149.1,
-     "y": -998.2,
-     "z": 242.9
+     "x": 150.9,
+     "y": -1004.9,
+     "z": 245.2
     },
     {
-     "x": 149.1,
-     "y": -996.5,
-     "z": 254.8
+     "x": 150.9,
+     "y": -1003.5,
+     "z": 255.2
     },
     {
-     "x": 149.1,
-     "y": -996.5,
-     "z": 404.9
+     "x": 151.0,
+     "y": -1003.5,
+     "z": 405.1
     },
     {
-     "x": 147.6,
-     "y": -996.5,
-     "z": 415.6
+     "x": 149.3,
+     "y": -1003.5,
+     "z": 416.3
     },
     {
-     "x": 143.1,
-     "y": -996.5,
-     "z": 423.1
+     "x": 144.4,
+     "y": -1003.5,
+     "z": 424.4
     },
     {
-     "x": 135.6,
-     "y": -996.5,
-     "z": 427.6
+     "x": 136.3,
+     "y": -1003.5,
+     "z": 429.3
     },
     {
-     "x": 124.9,
-     "y": -996.5,
-     "z": 429.1
+     "x": 125.1,
+     "y": -1003.5,
+     "z": 430.9
     },
     {
-     "x": 24.9,
-     "y": -996.5,
-     "z": 429.1
+     "x": 25.1,
+     "y": -1003.5,
+     "z": 430.9
     },
     {
-     "x": 13.8,
-     "y": -996.5,
-     "z": 430.7
+     "x": 14.4,
+     "y": -1003.5,
+     "z": 432.5
     },
     {
-     "x": 5.6,
-     "y": -996.5,
-     "z": 435.6
+     "x": 6.9,
+     "y": -1003.5,
+     "z": 436.9
     },
     {
-     "x": 0.7,
-     "y": -996.5,
-     "z": 443.8
+     "x": 2.4,
+     "y": -1003.5,
+     "z": 444.4
     },
     {
-     "x": -0.9,
-     "y": -996.5,
-     "z": 454.9
+     "x": 0.9,
+     "y": -1003.5,
+     "z": 455.1
     },
     {
-     "x": -0.9,
+     "x": 0.9,
+     "y": -1002.5,
+     "z": 642.5
+    },
+    {
+     "x": 0.9,
      "y": -997.5,
-     "z": 637.5
+     "z": 643.4
     },
     {
-     "x": -0.9,
-     "y": -997.0,
-     "z": 636.6
+     "x": 0.9,
+     "y": -997.9,
+     "z": 642.9
     },
     {
-     "x": -0.9,
-     "y": -995.1,
-     "z": 637.0
+     "x": 0.9,
+     "y": -998.2,
+     "z": 642.4
     },
     {
-     "x": -0.9,
-     "y": -993.2,
-     "z": 638.2
-    },
-    {
-     "x": -0.9,
-     "y": -992.0,
-     "z": 640.2
-    },
-    {
-     "x": -0.8,
-     "y": -991.7,
-     "z": 642.0
-    },
-    {
-     "x": -0.3,
-     "y": -993.2,
+     "x": 0.3,
+     "y": -996.8,
      "z": 680.0
     }
    ]
@@ -23136,328 +23292,323 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 453.1,
-     "y": -2319.0,
-     "z": 538.4
+     "x": 409.5,
+     "y": -2479.9,
+     "z": 608.4
     },
     {
-     "x": 453.1,
-     "y": -2252.0,
-     "z": 538.4
+     "x": 342.5,
+     "y": -2479.9,
+     "z": 608.4
     },
     {
-     "x": 453.1,
-     "y": -2251.0,
-     "z": 538.4
+     "x": 342.5,
+     "y": -2484.0,
+     "z": 608.4
     },
     {
-     "x": 447.8,
-     "y": -2251.0,
-     "z": 538.4
+     "x": 338.3,
+     "y": -2484.0,
+     "z": 608.4
     },
     {
-     "x": 447.8,
-     "y": -2251.0,
-     "z": 547.0
+     "x": 338.3,
+     "y": -2484.0,
+     "z": 617.0
     },
     {
-     "x": 447.8,
-     "y": -2251.0,
-     "z": 505.1
+     "x": 338.3,
+     "y": -2484.0,
+     "z": 504.9
     },
     {
-     "x": 447.8,
-     "y": -2252.5,
-     "z": 494.4
+     "x": 338.3,
+     "y": -2482.3,
+     "z": 493.7
     },
     {
-     "x": 447.8,
-     "y": -2256.9,
-     "z": 486.9
+     "x": 338.3,
+     "y": -2477.4,
+     "z": 485.6
     },
     {
-     "x": 447.8,
-     "y": -2264.4,
-     "z": 482.5
+     "x": 338.3,
+     "y": -2469.3,
+     "z": 480.7
     },
     {
-     "x": 447.8,
-     "y": -2275.1,
-     "z": 481.0
+     "x": 338.3,
+     "y": -2458.1,
+     "z": 479.0
     },
     {
-     "x": 447.8,
-     "y": -2304.8,
-     "z": 481.0
+     "x": 338.3,
+     "y": -2355.2,
+     "z": 479.0
     },
     {
-     "x": 446.4,
-     "y": -2315.2,
-     "z": 481.0
+     "x": 336.8,
+     "y": -2344.8,
+     "z": 479.0
     },
     {
-     "x": 442.2,
-     "y": -2322.2,
-     "z": 481.0
+     "x": 332.7,
+     "y": -2337.8,
+     "z": 479.0
     },
     {
-     "x": 435.2,
-     "y": -2326.4,
-     "z": 481.0
+     "x": 325.7,
+     "y": -2333.6,
+     "z": 479.0
     },
     {
-     "x": 424.8,
-     "y": -2327.8,
-     "z": 481.0
+     "x": 315.3,
+     "y": -2332.2,
+     "z": 479.0
     },
     {
-     "x": 204.4,
-     "y": -2327.8,
-     "z": 481.0
+     "x": 204.6,
+     "y": -2332.2,
+     "z": 479.0
     },
     {
-     "x": 202.2,
-     "y": -2327.8,
-     "z": 480.6
+     "x": 202.9,
+     "y": -2332.2,
+     "z": 478.8
     },
     {
-     "x": 200.4,
-     "y": -2327.8,
-     "z": 479.6
+     "x": 201.8,
+     "y": -2332.2,
+     "z": 478.2
     },
     {
-     "x": 199.4,
-     "y": -2327.8,
-     "z": 477.8
+     "x": 201.2,
+     "y": -2332.2,
+     "z": 477.1
     },
     {
-     "x": 199.0,
-     "y": -2327.8,
-     "z": 475.6
+     "x": 201.0,
+     "y": -2332.2,
+     "z": 475.4
     },
     {
-     "x": 199.0,
-     "y": -2327.8,
-     "z": 474.7
+     "x": 200.9,
+     "y": -2332.2,
+     "z": 474.3
     },
     {
-     "x": 199.0,
-     "y": -2327.7,
-     "z": 473.3
+     "x": 200.9,
+     "y": -2331.8,
+     "z": 471.8
     },
     {
-     "x": 199.0,
-     "y": -2327.3,
-     "z": 472.7
+     "x": 200.9,
+     "y": -2330.4,
+     "z": 469.6
     },
     {
-     "x": 199.0,
-     "y": -2326.7,
-     "z": 472.3
+     "x": 200.9,
+     "y": -2328.2,
+     "z": 468.2
     },
     {
-     "x": 199.0,
-     "y": -2325.3,
-     "z": 472.2
+     "x": 200.9,
+     "y": -2325.7,
+     "z": 467.8
     },
     {
-     "x": 199.0,
-     "y": -2272.6,
-     "z": 472.2
+     "x": 200.9,
+     "y": -2272.4,
+     "z": 467.8
     },
     {
-     "x": 197.7,
-     "y": -2263.0,
-     "z": 472.2
+     "x": 199.5,
+     "y": -2262.3,
+     "z": 467.8
     },
     {
-     "x": 193.7,
-     "y": -2256.3,
-     "z": 472.2
+     "x": 195.0,
+     "y": -2255.0,
+     "z": 467.8
     },
     {
-     "x": 187.0,
-     "y": -2252.3,
-     "z": 472.2
+     "x": 187.7,
+     "y": -2250.5,
+     "z": 467.8
     },
     {
-     "x": 177.4,
-     "y": -2251.0,
-     "z": 472.2
+     "x": 177.6,
+     "y": -2249.1,
+     "z": 467.8
     },
     {
-     "x": 172.3,
-     "y": -2251.0,
-     "z": 472.2
+     "x": 172.7,
+     "y": -2249.1,
+     "z": 467.8
     },
     {
-     "x": 161.9,
-     "y": -2251.0,
-     "z": 470.7
+     "x": 163.4,
+     "y": -2249.1,
+     "z": 466.5
     },
     {
-     "x": 154.1,
-     "y": -2251.0,
-     "z": 465.9
+     "x": 157.2,
+     "y": -2249.1,
+     "z": 462.8
     },
     {
-     "x": 149.3,
-     "y": -2251.0,
-     "z": 458.1
+     "x": 153.5,
+     "y": -2249.1,
+     "z": 456.6
     },
     {
-     "x": 147.8,
-     "y": -2251.0,
-     "z": 447.7
+     "x": 152.2,
+     "y": -2249.1,
+     "z": 447.3
     },
     {
-     "x": 147.8,
-     "y": -2251.0,
-     "z": 254.9
+     "x": 152.2,
+     "y": -2249.1,
+     "z": 255.1
     },
     {
-     "x": 147.8,
-     "y": -2249.3,
-     "z": 243.7
+     "x": 152.2,
+     "y": -2247.6,
+     "z": 244.4
     },
     {
-     "x": 147.8,
-     "y": -2244.4,
-     "z": 235.6
+     "x": 152.2,
+     "y": -2243.1,
+     "z": 236.9
     },
     {
-     "x": 147.8,
-     "y": -2236.3,
-     "z": 230.7
+     "x": 152.2,
+     "y": -2235.6,
+     "z": 232.4
     },
     {
-     "x": 147.8,
-     "y": -2225.1,
-     "z": 229.0
+     "x": 152.2,
+     "y": -2224.9,
+     "z": 230.9
     },
     {
-     "x": 147.8,
+     "x": 152.2,
      "y": -2050.0,
-     "z": 229.0
+     "z": 230.9
     },
     {
-     "x": 147.8,
+     "x": 152.2,
      "y": -1353.4,
-     "z": 229.0
+     "z": 230.9
     },
     {
-     "x": 147.8,
+     "x": 152.2,
      "y": -1150.0,
-     "z": 229.0
+     "z": 230.9
     },
     {
-     "x": 147.8,
-     "y": -1024.9,
-     "z": 229.0
+     "x": 152.2,
+     "y": -1025.1,
+     "z": 230.9
     },
     {
-     "x": 147.8,
-     "y": -1013.7,
-     "z": 230.7
+     "x": 152.2,
+     "y": -1014.4,
+     "z": 232.4
     },
     {
-     "x": 147.8,
-     "y": -1005.6,
-     "z": 235.6
+     "x": 152.2,
+     "y": -1006.9,
+     "z": 236.9
     },
     {
-     "x": 147.8,
+     "x": 152.2,
+     "y": -1002.4,
+     "z": 244.4
+    },
+    {
+     "x": 152.2,
+     "y": -1000.9,
+     "z": 255.1
+    },
+    {
+     "x": 152.2,
+     "y": -1000.9,
+     "z": 405.2
+    },
+    {
+     "x": 150.5,
+     "y": -1000.9,
+     "z": 416.7
+    },
+    {
+     "x": 145.3,
+     "y": -1000.9,
+     "z": 425.3
+    },
+    {
+     "x": 136.7,
+     "y": -1000.9,
+     "z": 430.5
+    },
+    {
+     "x": 125.2,
+     "y": -1000.9,
+     "z": 432.2
+    },
+    {
+     "x": 25.2,
+     "y": -1000.9,
+     "z": 432.2
+    },
+    {
+     "x": 14.8,
+     "y": -1000.9,
+     "z": 433.6
+    },
+    {
+     "x": 7.8,
+     "y": -1000.9,
+     "z": 437.8
+    },
+    {
+     "x": 3.6,
+     "y": -1000.9,
+     "z": 444.8
+    },
+    {
+     "x": 2.2,
+     "y": -1000.9,
+     "z": 455.2
+    },
+    {
+     "x": 2.2,
      "y": -1000.7,
-     "z": 243.7
+     "z": 640.7
     },
     {
-     "x": 147.8,
-     "y": -999.1,
-     "z": 254.9
+     "x": 2.2,
+     "y": -997.3,
+     "z": 640.8
     },
     {
-     "x": 147.8,
-     "y": -999.1,
-     "z": 404.8
+     "x": 2.2,
+     "y": -996.5,
+     "z": 640.9
     },
     {
-     "x": 146.4,
-     "y": -999.1,
-     "z": 415.2
-    },
-    {
-     "x": 142.2,
-     "y": -999.1,
-     "z": 422.2
-    },
-    {
-     "x": 135.2,
-     "y": -999.1,
-     "z": 426.4
-    },
-    {
-     "x": 124.8,
-     "y": -999.1,
-     "z": 427.8
-    },
-    {
-     "x": 24.8,
-     "y": -999.1,
-     "z": 427.8
-    },
-    {
-     "x": 13.3,
-     "y": -999.1,
-     "z": 429.5
-    },
-    {
-     "x": 4.7,
-     "y": -999.1,
-     "z": 434.7
-    },
-    {
-     "x": -0.5,
-     "y": -999.0,
-     "z": 443.3
-    },
-    {
-     "x": -2.2,
-     "y": -999.0,
-     "z": 454.8
-    },
-    {
-     "x": -2.2,
-     "y": -999.3,
-     "z": 639.3
-    },
-    {
-     "x": -2.2,
-     "y": -997.2,
-     "z": 639.2
-    },
-    {
-     "x": -2.1,
-     "y": -996.0,
-     "z": 639.4
-    },
-    {
-     "x": -2.1,
-     "y": -995.0,
-     "z": 640.0
-    },
-    {
-     "x": -2.1,
-     "y": -994.5,
-     "z": 641.0
-    },
-    {
-     "x": -2.1,
-     "y": -994.3,
-     "z": 642.2
-    },
-    {
-     "x": -1.5,
+     "x": 2.1,
      "y": -995.8,
+     "z": 641.5
+    },
+    {
+     "x": 2.1,
+     "y": -995.6,
+     "z": 642.3
+    },
+    {
+     "x": 1.5,
+     "y": -994.1,
      "z": 680.0
     }
    ]
@@ -23488,298 +23639,298 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 458.0,
-     "y": -2319.0,
-     "z": 542.4
+     "x": 409.5,
+     "y": -2475.0,
+     "z": 612.4
     },
     {
-     "x": 458.0,
-     "y": -2252.0,
-     "z": 542.4
+     "x": 342.5,
+     "y": -2475.0,
+     "z": 612.4
     },
     {
-     "x": 458.0,
-     "y": -2248.4,
-     "z": 542.4
+     "x": 342.5,
+     "y": -2481.4,
+     "z": 612.4
     },
     {
-     "x": 449.0,
-     "y": -2248.4,
-     "z": 542.4
+     "x": 339.4,
+     "y": -2481.4,
+     "z": 612.4
     },
     {
-     "x": 449.0,
-     "y": -2248.4,
-     "z": 547.0
+     "x": 339.4,
+     "y": -2481.4,
+     "z": 617.0
     },
     {
-     "x": 449.0,
-     "y": -2248.4,
-     "z": 504.9
+     "x": 339.4,
+     "y": -2481.4,
+     "z": 505.1
     },
     {
-     "x": 449.0,
-     "y": -2250.1,
-     "z": 493.5
+     "x": 339.4,
+     "y": -2479.9,
+     "z": 494.6
     },
     {
-     "x": 449.0,
-     "y": -2255.1,
-     "z": 485.1
+     "x": 339.4,
+     "y": -2475.6,
+     "z": 487.4
     },
     {
-     "x": 449.0,
-     "y": -2263.5,
-     "z": 480.1
+     "x": 339.4,
+     "y": -2468.4,
+     "z": 483.1
     },
     {
-     "x": 449.0,
-     "y": -2274.9,
-     "z": 478.4
+     "x": 339.4,
+     "y": -2457.9,
+     "z": 481.6
     },
     {
-     "x": 449.0,
-     "y": -2304.9,
-     "z": 478.4
+     "x": 339.4,
+     "y": -2355.1,
+     "z": 481.6
     },
     {
-     "x": 447.5,
-     "y": -2315.6,
-     "z": 478.4
+     "x": 337.9,
+     "y": -2344.4,
+     "z": 481.6
     },
     {
-     "x": 443.0,
-     "y": -2323.0,
-     "z": 478.4
+     "x": 333.5,
+     "y": -2337.0,
+     "z": 481.6
     },
     {
-     "x": 435.6,
-     "y": -2327.5,
-     "z": 478.4
+     "x": 326.1,
+     "y": -2332.5,
+     "z": 481.6
     },
     {
-     "x": 424.9,
-     "y": -2329.0,
-     "z": 478.4
+     "x": 315.4,
+     "y": -2331.0,
+     "z": 481.6
     },
     {
-     "x": 204.6,
-     "y": -2329.0,
-     "z": 478.4
+     "x": 204.4,
+     "y": -2331.0,
+     "z": 481.6
     },
     {
-     "x": 203.1,
-     "y": -2329.0,
-     "z": 478.2
+     "x": 202.0,
+     "y": -2331.0,
+     "z": 481.2
     },
     {
-     "x": 202.2,
-     "y": -2329.0,
-     "z": 477.8
+     "x": 200.0,
+     "y": -2331.0,
+     "z": 480.0
     },
     {
-     "x": 201.8,
-     "y": -2329.0,
-     "z": 476.9
+     "x": 198.8,
+     "y": -2331.0,
+     "z": 478.0
     },
     {
-     "x": 201.6,
-     "y": -2329.0,
-     "z": 475.4
+     "x": 198.4,
+     "y": -2331.0,
+     "z": 475.6
     },
     {
-     "x": 201.6,
-     "y": -2329.0,
-     "z": 474.6
+     "x": 198.4,
+     "y": -2331.0,
+     "z": 474.4
     },
     {
-     "x": 201.6,
-     "y": -2328.7,
-     "z": 472.9
+     "x": 198.4,
+     "y": -2330.7,
+     "z": 472.2
     },
     {
-     "x": 201.6,
-     "y": -2328.1,
-     "z": 471.9
+     "x": 198.4,
+     "y": -2329.6,
+     "z": 470.4
     },
     {
-     "x": 201.6,
-     "y": -2327.1,
-     "z": 471.3
+     "x": 198.4,
+     "y": -2327.8,
+     "z": 469.3
     },
     {
-     "x": 201.6,
-     "y": -2325.4,
-     "z": 471.0
+     "x": 198.4,
+     "y": -2325.6,
+     "z": 469.0
     },
     {
-     "x": 201.6,
-     "y": -2272.4,
-     "z": 471.0
+     "x": 198.4,
+     "y": -2272.6,
+     "z": 469.0
     },
     {
-     "x": 200.1,
-     "y": -2262.1,
-     "z": 471.0
+     "x": 197.1,
+     "y": -2263.2,
+     "z": 469.0
     },
     {
-     "x": 195.5,
-     "y": -2254.5,
-     "z": 471.0
+     "x": 193.3,
+     "y": -2256.7,
+     "z": 469.0
     },
     {
-     "x": 187.9,
+     "x": 186.8,
+     "y": -2252.9,
+     "z": 469.0
+    },
+    {
+     "x": 177.4,
+     "y": -2251.6,
+     "z": 469.0
+    },
+    {
+     "x": 172.6,
+     "y": -2251.6,
+     "z": 469.0
+    },
+    {
+     "x": 163.0,
+     "y": -2251.6,
+     "z": 467.6
+    },
+    {
+     "x": 156.3,
+     "y": -2251.6,
+     "z": 463.7
+    },
+    {
+     "x": 152.4,
+     "y": -2251.6,
+     "z": 457.0
+    },
+    {
+     "x": 151.0,
+     "y": -2251.6,
+     "z": 447.4
+    },
+    {
+     "x": 151.0,
+     "y": -2251.6,
+     "z": 254.9
+    },
+    {
+     "x": 151.0,
      "y": -2249.9,
-     "z": 471.0
+     "z": 243.5
     },
     {
-     "x": 177.6,
-     "y": -2248.4,
-     "z": 471.0
+     "x": 151.0,
+     "y": -2244.9,
+     "z": 235.1
     },
     {
-     "x": 172.4,
-     "y": -2248.4,
-     "z": 471.0
+     "x": 151.0,
+     "y": -2236.5,
+     "z": 230.1
     },
     {
-     "x": 162.3,
-     "y": -2248.4,
-     "z": 469.6
+     "x": 151.0,
+     "y": -2225.1,
+     "z": 228.4
     },
     {
-     "x": 154.9,
-     "y": -2248.4,
-     "z": 465.1
-    },
-    {
-     "x": 150.4,
-     "y": -2248.4,
-     "z": 457.7
-    },
-    {
-     "x": 149.0,
-     "y": -2248.4,
-     "z": 447.6
-    },
-    {
-     "x": 149.0,
-     "y": -2248.4,
-     "z": 255.1
-    },
-    {
-     "x": 149.0,
-     "y": -2246.9,
-     "z": 244.6
-    },
-    {
-     "x": 149.0,
-     "y": -2242.6,
-     "z": 237.4
-    },
-    {
-     "x": 149.0,
-     "y": -2235.4,
-     "z": 233.1
-    },
-    {
-     "x": 149.0,
-     "y": -2224.9,
-     "z": 231.6
-    },
-    {
-     "x": 149.0,
+     "x": 151.0,
      "y": -2050.0,
-     "z": 231.6
+     "z": 228.4
     },
     {
-     "x": 149.0,
+     "x": 151.0,
      "y": -1353.4,
-     "z": 231.6
+     "z": 228.4
     },
     {
-     "x": 149.0,
+     "x": 151.0,
      "y": -1150.0,
-     "z": 231.6
+     "z": 228.4
     },
     {
-     "x": 149.0,
-     "y": -1025.1,
-     "z": 231.6
+     "x": 151.0,
+     "y": -1024.9,
+     "z": 228.4
     },
     {
-     "x": 149.0,
-     "y": -1014.6,
-     "z": 233.1
+     "x": 151.0,
+     "y": -1013.5,
+     "z": 230.1
     },
     {
-     "x": 149.0,
-     "y": -1007.4,
-     "z": 237.4
+     "x": 151.0,
+     "y": -1005.1,
+     "z": 235.1
     },
     {
-     "x": 149.0,
-     "y": -1003.1,
-     "z": 244.6
+     "x": 151.0,
+     "y": -1000.1,
+     "z": 243.5
     },
     {
-     "x": 149.0,
-     "y": -1001.6,
-     "z": 255.1
+     "x": 151.0,
+     "y": -998.4,
+     "z": 254.9
     },
     {
-     "x": 149.0,
-     "y": -1001.6,
-     "z": 404.9
+     "x": 151.0,
+     "y": -998.4,
+     "z": 405.1
     },
     {
-     "x": 147.5,
-     "y": -1001.6,
-     "z": 415.6
+     "x": 149.4,
+     "y": -998.4,
+     "z": 416.3
     },
     {
-     "x": 143.0,
-     "y": -1001.6,
-     "z": 423.0
+     "x": 144.5,
+     "y": -998.4,
+     "z": 424.5
     },
     {
-     "x": 135.6,
-     "y": -1001.6,
-     "z": 427.5
+     "x": 136.3,
+     "y": -998.4,
+     "z": 429.4
     },
     {
-     "x": 124.9,
-     "y": -1001.6,
-     "z": 429.0
+     "x": 125.1,
+     "y": -998.4,
+     "z": 431.0
     },
     {
-     "x": 24.9,
-     "y": -1001.6,
-     "z": 429.0
+     "x": 25.1,
+     "y": -998.4,
+     "z": 431.0
     },
     {
-     "x": 13.7,
-     "y": -1001.6,
-     "z": 430.6
+     "x": 14.4,
+     "y": -998.4,
+     "z": 432.5
     },
     {
-     "x": 5.5,
-     "y": -1001.6,
-     "z": 435.5
+     "x": 7.0,
+     "y": -998.4,
+     "z": 437.0
     },
     {
-     "x": 0.6,
-     "y": -1001.6,
-     "z": 443.7
+     "x": 2.5,
+     "y": -998.4,
+     "z": 444.4
     },
     {
-     "x": -1.0,
-     "y": -1001.6,
-     "z": 454.9
+     "x": 1.0,
+     "y": -998.4,
+     "z": 455.1
     },
     {
-     "x": -1.0,
-     "y": -1001.6,
+     "x": 1.0,
+     "y": -998.4,
      "z": 640.0
     }
    ]
@@ -23810,288 +23961,298 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 459.1,
-     "y": -2319.0,
-     "z": 548.6
+     "x": 409.5,
+     "y": -2473.9,
+     "z": 618.6
     },
     {
-     "x": 459.1,
-     "y": -2252.0,
-     "z": 548.6
+     "x": 342.5,
+     "y": -2473.9,
+     "z": 618.6
     },
     {
-     "x": 459.1,
-     "y": -2252.0,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2473.9,
+     "z": 617.0
     },
     {
-     "x": 459.1,
-     "y": -2246.3,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2479.3,
+     "z": 617.0
     },
     {
-     "x": 447.9,
-     "y": -2246.3,
-     "z": 547.0
+     "x": 338.4,
+     "y": -2479.3,
+     "z": 617.0
     },
     {
-     "x": 447.9,
-     "y": -2246.3,
-     "z": 504.7
+     "x": 338.4,
+     "y": -2479.3,
+     "z": 505.3
     },
     {
-     "x": 447.9,
-     "y": -2248.1,
-     "z": 492.8
+     "x": 338.4,
+     "y": -2478.0,
+     "z": 495.3
     },
     {
-     "x": 447.9,
-     "y": -2253.7,
+     "x": 338.4,
+     "y": -2474.2,
+     "z": 488.8
+    },
+    {
+     "x": 338.4,
+     "y": -2467.7,
+     "z": 485.0
+    },
+    {
+     "x": 338.4,
+     "y": -2457.7,
      "z": 483.7
     },
     {
-     "x": 447.9,
-     "y": -2262.8,
-     "z": 478.1
+     "x": 338.4,
+     "y": -2355.1,
+     "z": 483.7
     },
     {
-     "x": 447.9,
-     "y": -2274.7,
-     "z": 476.3
+     "x": 336.9,
+     "y": -2344.8,
+     "z": 483.7
     },
     {
-     "x": 447.9,
-     "y": -2304.8,
-     "z": 476.3
+     "x": 332.7,
+     "y": -2337.7,
+     "z": 483.7
     },
     {
-     "x": 446.4,
-     "y": -2315.2,
-     "z": 476.3
+     "x": 325.7,
+     "y": -2333.5,
+     "z": 483.7
     },
     {
-     "x": 442.2,
-     "y": -2322.2,
-     "z": 476.3
+     "x": 315.3,
+     "y": -2332.1,
+     "z": 483.7
     },
     {
-     "x": 435.2,
-     "y": -2326.4,
-     "z": 476.3
+     "x": 204.2,
+     "y": -2332.1,
+     "z": 483.7
     },
     {
-     "x": 424.8,
-     "y": -2327.9,
-     "z": 476.3
+     "x": 201.3,
+     "y": -2332.1,
+     "z": 483.2
     },
     {
-     "x": 204.8,
-     "y": -2327.9,
-     "z": 476.3
+     "x": 198.5,
+     "y": -2332.1,
+     "z": 481.5
     },
     {
-     "x": 203.8,
-     "y": -2327.9,
-     "z": 476.3
+     "x": 196.8,
+     "y": -2332.1,
+     "z": 478.7
     },
     {
-     "x": 203.7,
-     "y": -2327.9,
-     "z": 475.2
+     "x": 196.3,
+     "y": -2332.1,
+     "z": 475.8
     },
     {
-     "x": 203.7,
-     "y": -2327.9,
-     "z": 474.6
+     "x": 196.3,
+     "y": -2332.1,
+     "z": 474.4
     },
     {
-     "x": 203.7,
-     "y": -2327.7,
-     "z": 473.2
+     "x": 196.3,
+     "y": -2331.7,
+     "z": 471.8
     },
     {
-     "x": 203.7,
-     "y": -2327.4,
-     "z": 472.6
+     "x": 196.3,
+     "y": -2330.3,
+     "z": 469.7
     },
     {
-     "x": 203.7,
-     "y": -2326.8,
-     "z": 472.3
+     "x": 196.3,
+     "y": -2328.2,
+     "z": 468.3
     },
     {
-     "x": 203.7,
-     "y": -2325.4,
-     "z": 472.1
+     "x": 196.3,
+     "y": -2325.6,
+     "z": 467.9
     },
     {
-     "x": 203.7,
-     "y": -2272.2,
-     "z": 472.1
+     "x": 196.3,
+     "y": -2272.8,
+     "z": 467.9
     },
     {
-     "x": 202.1,
-     "y": -2261.4,
-     "z": 472.1
+     "x": 195.1,
+     "y": -2263.9,
+     "z": 467.9
     },
     {
-     "x": 197.0,
-     "y": -2253.0,
-     "z": 472.1
+     "x": 191.8,
+     "y": -2258.2,
+     "z": 467.9
     },
     {
-     "x": 188.6,
-     "y": -2247.9,
-     "z": 472.1
+     "x": 186.1,
+     "y": -2254.9,
+     "z": 467.9
     },
     {
-     "x": 177.8,
-     "y": -2246.3,
-     "z": 472.1
+     "x": 177.2,
+     "y": -2253.7,
+     "z": 467.9
     },
     {
-     "x": 172.4,
-     "y": -2246.3,
-     "z": 472.1
+     "x": 172.6,
+     "y": -2253.7,
+     "z": 468.0
     },
     {
-     "x": 162.0,
-     "y": -2246.3,
-     "z": 470.6
+     "x": 163.3,
+     "y": -2253.7,
+     "z": 466.7
     },
     {
-     "x": 154.1,
-     "y": -2246.3,
-     "z": 465.9
+     "x": 157.1,
+     "y": -2253.7,
+     "z": 462.9
     },
     {
-     "x": 149.4,
-     "y": -2246.3,
-     "z": 458.0
+     "x": 153.4,
+     "y": -2253.7,
+     "z": 456.7
     },
     {
-     "x": 147.9,
-     "y": -2246.3,
-     "z": 447.6
+     "x": 152.1,
+     "y": -2253.7,
+     "z": 447.4
     },
     {
-     "x": 147.9,
-     "y": -2246.3,
-     "z": 255.3
+     "x": 152.1,
+     "y": -2253.7,
+     "z": 254.7
     },
     {
-     "x": 147.9,
-     "y": -2245.0,
-     "z": 245.3
+     "x": 152.1,
+     "y": -2251.9,
+     "z": 242.8
     },
     {
-     "x": 147.9,
-     "y": -2241.1,
-     "z": 238.9
+     "x": 152.1,
+     "y": -2246.4,
+     "z": 233.6
     },
     {
-     "x": 147.9,
-     "y": -2234.7,
-     "z": 235.0
+     "x": 152.1,
+     "y": -2237.2,
+     "z": 228.1
     },
     {
-     "x": 147.9,
-     "y": -2224.7,
-     "z": 233.7
+     "x": 152.1,
+     "y": -2225.3,
+     "z": 226.3
     },
     {
-     "x": 147.9,
+     "x": 152.1,
      "y": -2050.0,
-     "z": 233.7
+     "z": 226.3
     },
     {
-     "x": 147.9,
+     "x": 152.1,
      "y": -1353.4,
-     "z": 233.7
+     "z": 226.3
     },
     {
-     "x": 147.9,
+     "x": 152.1,
      "y": -1150.0,
-     "z": 233.7
+     "z": 226.3
     },
     {
-     "x": 147.9,
-     "y": -1025.3,
-     "z": 233.7
+     "x": 152.1,
+     "y": -1024.7,
+     "z": 226.3
     },
     {
-     "x": 147.9,
-     "y": -1015.3,
-     "z": 235.0
+     "x": 152.0,
+     "y": -1012.8,
+     "z": 228.1
     },
     {
-     "x": 147.9,
-     "y": -1008.9,
-     "z": 238.9
+     "x": 152.0,
+     "y": -1003.6,
+     "z": 233.6
     },
     {
-     "x": 147.9,
-     "y": -1005.0,
-     "z": 245.3
+     "x": 152.0,
+     "y": -998.1,
+     "z": 242.8
     },
     {
-     "x": 147.9,
-     "y": -1003.7,
-     "z": 255.3
+     "x": 152.0,
+     "y": -996.3,
+     "z": 254.7
     },
     {
-     "x": 147.9,
-     "y": -1003.7,
-     "z": 404.9
+     "x": 152.0,
+     "y": -996.3,
+     "z": 405.1
     },
     {
-     "x": 146.5,
-     "y": -1003.7,
-     "z": 415.2
+     "x": 150.3,
+     "y": -996.3,
+     "z": 416.6
     },
     {
-     "x": 142.3,
-     "y": -1003.7,
-     "z": 422.3
+     "x": 145.2,
+     "y": -996.3,
+     "z": 425.2
     },
     {
-     "x": 135.2,
-     "y": -1003.7,
-     "z": 426.5
+     "x": 136.6,
+     "y": -996.3,
+     "z": 430.4
     },
     {
-     "x": 124.9,
-     "y": -1003.7,
-     "z": 427.9
+     "x": 125.1,
+     "y": -996.3,
+     "z": 432.0
     },
     {
-     "x": 24.9,
-     "y": -1003.7,
-     "z": 427.9
+     "x": 25.1,
+     "y": -996.3,
+     "z": 432.0
     },
     {
-     "x": 13.4,
-     "y": -1003.7,
-     "z": 429.6
+     "x": 14.7,
+     "y": -996.3,
+     "z": 433.5
     },
     {
-     "x": 4.8,
-     "y": -1003.7,
-     "z": 434.8
+     "x": 7.7,
+     "y": -996.3,
+     "z": 437.7
     },
     {
-     "x": -0.4,
-     "y": -1003.7,
-     "z": 443.4
+     "x": 3.5,
+     "y": -996.3,
+     "z": 444.7
     },
     {
-     "x": -2.1,
-     "y": -1003.7,
-     "z": 454.9
+     "x": 2.0,
+     "y": -996.3,
+     "z": 455.1
     },
     {
-     "x": -2.1,
-     "y": -1003.7,
+     "x": 2.1,
+     "y": -996.3,
      "z": 640.0
     }
    ]
@@ -24122,411 +24283,299 @@
    "leg": "Audio",
    "path": [
     {
-     "x": 455.9,
-     "y": -2319.0,
-     "z": 554.0
+     "x": 409.5,
+     "y": -2477.1,
+     "z": 624.0
     },
     {
-     "x": 455.9,
-     "y": -2252.0,
-     "z": 554.0
+     "x": 342.5,
+     "y": -2477.1,
+     "z": 624.0
     },
     {
-     "x": 455.9,
-     "y": -2252.0,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2477.1,
+     "z": 617.0
     },
     {
-     "x": 455.9,
-     "y": -2247.7,
-     "z": 547.0
+     "x": 342.5,
+     "y": -2480.7,
+     "z": 617.0
     },
     {
-     "x": 451.0,
-     "y": -2247.7,
-     "z": 547.0
+     "x": 341.5,
+     "y": -2480.7,
+     "z": 617.0
     },
     {
-     "x": 451.0,
-     "y": -2247.7,
-     "z": 504.8
+     "x": 341.5,
+     "y": -2480.7,
+     "z": 505.2
     },
     {
-     "x": 451.0,
-     "y": -2249.4,
-     "z": 493.3
+     "x": 341.5,
+     "y": -2479.3,
+     "z": 494.8
     },
     {
-     "x": 451.0,
-     "y": -2254.6,
-     "z": 484.6
+     "x": 341.5,
+     "y": -2475.1,
+     "z": 487.9
     },
     {
-     "x": 451.0,
-     "y": -2263.3,
-     "z": 479.4
+     "x": 341.5,
+     "y": -2468.2,
+     "z": 483.7
     },
     {
-     "x": 451.0,
-     "y": -2274.8,
-     "z": 477.7
+     "x": 341.5,
+     "y": -2457.8,
+     "z": 482.3
     },
     {
-     "x": 451.0,
-     "y": -2305.1,
-     "z": 477.7
+     "x": 341.5,
+     "y": -2354.9,
+     "z": 482.3
     },
     {
-     "x": 449.4,
-     "y": -2316.3,
-     "z": 477.7
+     "x": 339.9,
+     "y": -2343.7,
+     "z": 482.3
     },
     {
-     "x": 444.5,
-     "y": -2324.5,
-     "z": 477.7
+     "x": 334.9,
+     "y": -2335.5,
+     "z": 482.3
     },
     {
-     "x": 436.3,
-     "y": -2329.4,
-     "z": 477.7
+     "x": 326.7,
+     "y": -2330.6,
+     "z": 482.3
     },
     {
-     "x": 425.1,
-     "y": -2331.0,
-     "z": 477.7
+     "x": 315.5,
+     "y": -2329.0,
+     "z": 482.3
     },
     {
-     "x": 204.7,
-     "y": -2331.0,
-     "z": 477.7
+     "x": 204.3,
+     "y": -2329.0,
+     "z": 482.3
     },
     {
-     "x": 203.3,
-     "y": -2331.0,
-     "z": 477.5
+     "x": 201.8,
+     "y": -2329.0,
+     "z": 481.9
     },
     {
-     "x": 202.8,
-     "y": -2331.0,
-     "z": 477.2
+     "x": 199.5,
+     "y": -2329.0,
+     "z": 480.5
     },
     {
-     "x": 202.5,
-     "y": -2331.0,
-     "z": 476.7
+     "x": 198.1,
+     "y": -2329.0,
+     "z": 478.2
     },
     {
-     "x": 202.3,
-     "y": -2331.0,
-     "z": 475.3
+     "x": 197.7,
+     "y": -2329.0,
+     "z": 475.7
     },
     {
-     "x": 202.3,
-     "y": -2331.0,
-     "z": 474.4
+     "x": 197.7,
+     "y": -2329.0,
+     "z": 474.6
     },
     {
-     "x": 202.3,
-     "y": -2330.7,
-     "z": 472.2
+     "x": 197.7,
+     "y": -2328.7,
+     "z": 472.9
     },
     {
-     "x": 202.3,
-     "y": -2329.6,
-     "z": 470.4
+     "x": 197.7,
+     "y": -2328.1,
+     "z": 471.9
     },
     {
-     "x": 202.3,
-     "y": -2327.8,
-     "z": 469.3
+     "x": 197.7,
+     "y": -2327.1,
+     "z": 471.3
     },
     {
-     "x": 202.3,
-     "y": -2325.6,
-     "z": 469.0
+     "x": 197.7,
+     "y": -2325.4,
+     "z": 471.0
     },
     {
-     "x": 202.3,
-     "y": -2272.3,
-     "z": 469.0
+     "x": 197.7,
+     "y": -2272.7,
+     "z": 471.0
     },
     {
-     "x": 200.8,
-     "y": -2261.9,
-     "z": 469.0
+     "x": 196.4,
+     "y": -2263.4,
+     "z": 471.0
     },
     {
-     "x": 196.0,
-     "y": -2254.0,
-     "z": 469.0
+     "x": 192.7,
+     "y": -2257.3,
+     "z": 471.0
     },
     {
-     "x": 188.1,
-     "y": -2249.2,
-     "z": 469.0
+     "x": 186.6,
+     "y": -2253.6,
+     "z": 471.0
     },
     {
-     "x": 177.7,
-     "y": -2247.7,
-     "z": 469.0
+     "x": 177.3,
+     "y": -2252.3,
+     "z": 471.0
     },
     {
-     "x": 172.6,
-     "y": -2247.7,
-     "z": 469.0
+     "x": 172.4,
+     "y": -2252.3,
+     "z": 471.0
     },
     {
-     "x": 163.0,
-     "y": -2247.7,
-     "z": 467.6
+     "x": 162.3,
+     "y": -2252.3,
+     "z": 469.6
     },
     {
-     "x": 156.3,
-     "y": -2247.7,
-     "z": 463.7
+     "x": 154.9,
+     "y": -2252.3,
+     "z": 465.1
     },
     {
-     "x": 152.4,
-     "y": -2247.7,
-     "z": 457.0
+     "x": 150.4,
+     "y": -2252.3,
+     "z": 457.7
     },
     {
-     "x": 151.0,
-     "y": -2247.7,
-     "z": 447.4
+     "x": 149.0,
+     "y": -2252.3,
+     "z": 447.6
     },
     {
-     "x": 151.0,
-     "y": -2247.7,
-     "z": 255.2
+     "x": 149.0,
+     "y": -2252.3,
+     "z": 254.8
     },
     {
-     "x": 151.0,
-     "y": -2246.3,
-     "z": 244.8
+     "x": 149.0,
+     "y": -2250.6,
+     "z": 243.3
     },
     {
-     "x": 151.0,
-     "y": -2242.1,
-     "z": 237.9
+     "x": 149.0,
+     "y": -2245.4,
+     "z": 234.6
     },
     {
-     "x": 151.0,
-     "y": -2235.2,
-     "z": 233.7
+     "x": 149.0,
+     "y": -2236.7,
+     "z": 229.4
     },
     {
-     "x": 151.0,
-     "y": -2224.8,
-     "z": 232.3
+     "x": 149.0,
+     "y": -2225.2,
+     "z": 227.7
     },
     {
-     "x": 151.0,
+     "x": 149.0,
      "y": -2050.0,
-     "z": 232.3
+     "z": 227.7
     },
     {
-     "x": 151.0,
+     "x": 149.0,
      "y": -1353.4,
-     "z": 232.3
+     "z": 227.7
     },
     {
-     "x": 151.0,
+     "x": 149.0,
      "y": -1150.0,
-     "z": 232.3
+     "z": 227.7
     },
     {
-     "x": 151.0,
-     "y": -1025.2,
-     "z": 232.3
+     "x": 149.0,
+     "y": -1024.8,
+     "z": 227.7
     },
     {
-     "x": 151.0,
-     "y": -1014.8,
-     "z": 233.7
+     "x": 148.9,
+     "y": -1013.3,
+     "z": 229.4
     },
     {
-     "x": 151.0,
-     "y": -1007.9,
-     "z": 237.9
+     "x": 148.9,
+     "y": -1004.6,
+     "z": 234.6
     },
     {
-     "x": 151.0,
-     "y": -1003.7,
-     "z": 244.8
+     "x": 148.9,
+     "y": -999.4,
+     "z": 243.3
     },
     {
-     "x": 151.0,
-     "y": -1002.3,
-     "z": 255.2
+     "x": 148.9,
+     "y": -997.7,
+     "z": 254.8
     },
     {
-     "x": 151.0,
-     "y": -1002.3,
-     "z": 405.1
+     "x": 148.9,
+     "y": -997.7,
+     "z": 404.9
     },
     {
-     "x": 149.4,
-     "y": -1002.3,
-     "z": 416.3
+     "x": 147.4,
+     "y": -997.7,
+     "z": 415.6
     },
     {
-     "x": 144.5,
-     "y": -1002.3,
-     "z": 424.5
+     "x": 143.0,
+     "y": -997.7,
+     "z": 423.0
     },
     {
-     "x": 136.3,
-     "y": -1002.3,
-     "z": 429.4
+     "x": 135.6,
+     "y": -997.7,
+     "z": 427.4
     },
     {
-     "x": 125.1,
-     "y": -1002.3,
-     "z": 431.0
+     "x": 124.9,
+     "y": -997.7,
+     "z": 428.9
     },
     {
-     "x": 25.1,
-     "y": -1002.3,
-     "z": 431.0
+     "x": 24.9,
+     "y": -997.7,
+     "z": 428.9
     },
     {
-     "x": 14.4,
-     "y": -1002.3,
-     "z": 432.5
+     "x": 13.7,
+     "y": -997.7,
+     "z": 430.6
     },
     {
-     "x": 7.0,
-     "y": -1002.3,
-     "z": 437.0
+     "x": 5.5,
+     "y": -997.7,
+     "z": 435.5
     },
     {
-     "x": 2.5,
-     "y": -1002.3,
-     "z": 444.4
+     "x": 0.6,
+     "y": -997.7,
+     "z": 443.7
     },
     {
-     "x": 1.0,
-     "y": -1002.3,
-     "z": 455.1
+     "x": -1.0,
+     "y": -997.7,
+     "z": 454.9
     },
     {
-     "x": 1.0,
-     "y": -1002.3,
+     "x": -1.0,
+     "y": -997.7,
      "z": 640.0
-    }
-   ]
-  },
-  {
-   "id": "C01",
-   "kind": "cable",
-   "parent": "pwr",
-   "circuit": "Master disconnect output stud -> Class-T block input, inside the Power Box (D-729)",
-   "housing": "",
-   "cav": 0,
-   "awg": "2",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "",
-   "src": "02-electrical cables C01",
-   "hex": "#c62828",
-   "radius_mm": 4.5,
-   "leg": "",
-   "resolved": "the cable's run (cables C01); its length 1.0 ft is the record's, confirm",
-   "from": {
-    "part": "pwr-disconnect",
-    "label": "Master disconnect output stud"
-   },
-   "to": {
-    "part": "pwr-class-t",
-    "label": "Class-T block input, inside the Power Box (D-729)"
-   },
-   "path": [
-    {
-     "x": 27.5,
-     "y": -79.0,
-     "z": 243.0
-    },
-    {
-     "x": 27.5,
-     "y": -79.0,
-     "z": 251.2
-    },
-    {
-     "x": 27.5,
-     "y": -79.4,
-     "z": 254.2
-    },
-    {
-     "x": 27.5,
-     "y": -80.7,
-     "z": 256.3
-    },
-    {
-     "x": 27.5,
-     "y": -82.8,
-     "z": 257.6
-    },
-    {
-     "x": 27.5,
-     "y": -85.8,
-     "z": 258.0
-    },
-    {
-     "x": 27.5,
-     "y": -172.0,
-     "z": 258.0
-    },
-    {
-     "x": 25.6,
-     "y": -185.1,
-     "z": 258.0
-    },
-    {
-     "x": 20.0,
-     "y": -194.5,
-     "z": 258.0
-    },
-    {
-     "x": 10.6,
-     "y": -200.1,
-     "z": 258.0
-    },
-    {
-     "x": -2.5,
-     "y": -202.0,
-     "z": 258.0
-    },
-    {
-     "x": -179.0,
-     "y": -202.0,
-     "z": 258.0
-    },
-    {
-     "x": -192.1,
-     "y": -202.0,
-     "z": 256.1
-    },
-    {
-     "x": -201.5,
-     "y": -202.0,
-     "z": 250.5
-    },
-    {
-     "x": -207.1,
-     "y": -202.0,
-     "z": 241.1
-    },
-    {
-     "x": -209.0,
-     "y": -202.0,
-     "z": 228.0
-    },
-    {
-     "x": -209.0,
-     "y": -202.0,
-     "z": 39.8
     }
    ]
   },
@@ -24556,57 +24605,57 @@
    },
    "path": [
     {
-     "x": 641.5,
+     "x": 637.0,
      "y": -2639.0,
-     "z": 458.6
+     "z": 511.8
     },
     {
-     "x": 641.5,
+     "x": 637.0,
      "y": -2639.0,
      "z": 260.0
     },
     {
-     "x": 641.5,
+     "x": 637.0,
      "y": -2637.1,
      "z": 246.9
     },
     {
-     "x": 641.5,
+     "x": 637.0,
      "y": -2631.5,
      "z": 237.5
     },
     {
-     "x": 641.5,
+     "x": 637.0,
      "y": -2622.1,
      "z": 231.9
     },
     {
-     "x": 641.5,
+     "x": 637.0,
      "y": -2609.0,
      "z": 230.0
     },
     {
-     "x": 641.5,
+     "x": 637.0,
      "y": -2330.0,
      "z": 230.0
     },
     {
-     "x": 639.6,
+     "x": 635.1,
      "y": -2316.9,
      "z": 230.0
     },
     {
-     "x": 634.0,
+     "x": 629.5,
      "y": -2307.5,
      "z": 230.0
     },
     {
-     "x": 624.6,
+     "x": 620.1,
      "y": -2301.9,
      "z": 230.0
     },
     {
-     "x": 611.5,
+     "x": 607.0,
      "y": -2300.0,
      "z": 230.0
     },
@@ -24848,57 +24897,57 @@
    },
    "path": [
     {
-     "x": 673.5,
-     "y": -2639.0,
-     "z": 458.6
+     "x": 637.0,
+     "y": -2599.0,
+     "z": 511.8
     },
     {
-     "x": 673.5,
-     "y": -2639.0,
+     "x": 637.0,
+     "y": -2599.0,
      "z": 215.0
     },
     {
-     "x": 673.5,
-     "y": -2637.1,
+     "x": 637.0,
+     "y": -2597.1,
      "z": 201.9
     },
     {
-     "x": 673.5,
-     "y": -2631.5,
+     "x": 637.0,
+     "y": -2591.5,
      "z": 192.5
     },
     {
-     "x": 673.5,
-     "y": -2622.1,
+     "x": 637.0,
+     "y": -2582.1,
      "z": 186.9
     },
     {
-     "x": 673.5,
-     "y": -2609.0,
+     "x": 637.0,
+     "y": -2569.0,
      "z": 185.0
     },
     {
-     "x": 673.5,
+     "x": 637.0,
      "y": -2330.0,
      "z": 185.0
     },
     {
-     "x": 671.6,
+     "x": 635.1,
      "y": -2316.9,
      "z": 185.0
     },
     {
-     "x": 666.0,
+     "x": 629.5,
      "y": -2307.5,
      "z": 185.0
     },
     {
-     "x": 656.6,
+     "x": 620.1,
      "y": -2301.9,
      "z": 185.0
     },
     {
-     "x": 643.5,
+     "x": 607.0,
      "y": -2300.0,
      "z": 185.0
     },
@@ -25135,59 +25184,59 @@
    },
    "path": [
     {
-     "x": 189.5,
-     "y": -2437.0,
-     "z": 458.6
+     "x": 637.0,
+     "y": -2519.0,
+     "z": 511.8
     },
     {
-     "x": 189.5,
-     "y": -2513.4,
-     "z": 458.6
+     "x": 637.0,
+     "y": -2532.4,
+     "z": 511.8
     },
     {
-     "x": 187.6,
-     "y": -2526.5,
-     "z": 458.6
+     "x": 636.3,
+     "y": -2537.2,
+     "z": 511.8
     },
     {
-     "x": 182.0,
-     "y": -2535.9,
-     "z": 458.6
+     "x": 634.3,
+     "y": -2540.7,
+     "z": 511.8
     },
     {
-     "x": 172.6,
-     "y": -2541.5,
-     "z": 458.6
+     "x": 630.8,
+     "y": -2542.7,
+     "z": 511.8
     },
     {
-     "x": 159.5,
+     "x": 626.0,
      "y": -2543.4,
-     "z": 458.6
+     "z": 511.8
     },
     {
-     "x": 30.0,
+     "x": 19.0,
      "y": -2543.4,
-     "z": 458.6
+     "z": 511.8
     },
     {
-     "x": 16.9,
+     "x": 10.7,
      "y": -2543.4,
-     "z": 460.5
+     "z": 513.0
     },
     {
-     "x": 7.5,
+     "x": 4.7,
      "y": -2543.4,
-     "z": 466.1
+     "z": 516.5
     },
     {
-     "x": 1.9,
+     "x": 1.2,
      "y": -2543.4,
-     "z": 475.5
+     "z": 522.5
     },
     {
      "x": 0.0,
      "y": -2543.4,
-     "z": 488.6
+     "z": 530.8
     },
     {
      "x": 0.0,
@@ -25483,57 +25532,57 @@
    },
    "path": [
     {
-     "x": 705.5,
-     "y": -2639.0,
-     "z": 458.6
+     "x": 637.0,
+     "y": -2559.0,
+     "z": 511.8
     },
     {
-     "x": 705.5,
-     "y": -2639.0,
+     "x": 637.0,
+     "y": -2559.0,
      "z": 200.0
     },
     {
-     "x": 705.5,
-     "y": -2637.1,
+     "x": 637.0,
+     "y": -2557.1,
      "z": 186.9
     },
     {
-     "x": 705.5,
-     "y": -2631.5,
+     "x": 637.0,
+     "y": -2551.5,
      "z": 177.5
     },
     {
-     "x": 705.5,
-     "y": -2622.1,
+     "x": 637.0,
+     "y": -2542.1,
      "z": 171.9
     },
     {
-     "x": 705.5,
-     "y": -2609.0,
+     "x": 637.0,
+     "y": -2529.0,
      "z": 170.0
     },
     {
-     "x": 705.5,
+     "x": 637.0,
      "y": -2330.0,
      "z": 170.0
     },
     {
-     "x": 703.6,
+     "x": 635.1,
      "y": -2316.9,
      "z": 170.0
     },
     {
-     "x": 698.0,
+     "x": 629.5,
      "y": -2307.5,
      "z": 170.0
     },
     {
-     "x": 688.6,
+     "x": 620.1,
      "y": -2301.9,
      "z": 170.0
     },
     {
-     "x": 675.5,
+     "x": 607.0,
      "y": -2300.0,
      "z": 170.0
     },
@@ -25711,317 +25760,6 @@
      "x": -471.2,
      "y": -260.0,
      "z": 367.6
-    }
-   ]
-  },
-  {
-   "id": "C12",
-   "kind": "cable",
-   "parent": "pwr",
-   "circuit": "Battery + post -> master disconnect input stud, inside the Power Box - the one unprotected length, as short as the box allows (D-729, D-787)",
-   "housing": "",
-   "cav": 0,
-   "awg": "1/0",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "",
-   "src": "02-electrical cables C12",
-   "hex": "#c62828",
-   "radius_mm": 6.25,
-   "leg": "",
-   "resolved": "the cable's run (cables C12); its length 1.0 ft is the record's, confirm",
-   "from": {
-    "part": "pwr-battery",
-    "label": "Battery + post"
-   },
-   "to": {
-    "part": "pwr-disconnect",
-    "label": "master disconnect input stud, inside the Power Box - the one unprotected length, as short as the box allows (D-729, D-787)"
-   },
-   "path": [
-    {
-     "x": -149.5,
-     "y": -79.0,
-     "z": 171.8
-    },
-    {
-     "x": -149.5,
-     "y": -79.0,
-     "z": 228.0
-    },
-    {
-     "x": -147.6,
-     "y": -79.0,
-     "z": 241.1
-    },
-    {
-     "x": -142.0,
-     "y": -79.0,
-     "z": 250.5
-    },
-    {
-     "x": -132.6,
-     "y": -79.0,
-     "z": 256.1
-    },
-    {
-     "x": -119.5,
-     "y": -79.0,
-     "z": 258.0
-    },
-    {
-     "x": 20.8,
-     "y": -79.0,
-     "z": 258.0
-    },
-    {
-     "x": 23.7,
-     "y": -79.0,
-     "z": 257.6
-    },
-    {
-     "x": 25.8,
-     "y": -79.0,
-     "z": 256.3
-    },
-    {
-     "x": 27.1,
-     "y": -79.0,
-     "z": 254.2
-    },
-    {
-     "x": 27.5,
-     "y": -79.0,
-     "z": 251.2
-    },
-    {
-     "x": 27.5,
-     "y": -79.0,
-     "z": 243.0
-    }
-   ]
-  },
-  {
-   "id": "C13",
-   "kind": "cable",
-   "parent": "pwr",
-   "circuit": "Amplifier + : F34 on the disconnect's output -> the amplifier's + terminal, inside the Power Box (D-729)",
-   "housing": "",
-   "cav": 0,
-   "awg": "4",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "",
-   "src": "02-electrical cables C13",
-   "hex": "#c62828",
-   "radius_mm": 3.75,
-   "leg": "",
-   "resolved": "the cable's run (cables C13); its length 3 ft is the record's, confirm",
-   "from": {
-    "part": "pwr-f34",
-    "label": "Amplifier + : F34 on the disconnect's output"
-   },
-   "to": {
-    "part": "pwr-amp",
-    "label": "the amplifier's + terminal, inside the Power Box (D-729)"
-   },
-   "path": [
-    {
-     "x": -52.5,
-     "y": -202.0,
-     "z": 23.8
-    },
-    {
-     "x": -52.5,
-     "y": -202.0,
-     "z": 48.3
-    },
-    {
-     "x": -52.5,
-     "y": -200.7,
-     "z": 57.1
-    },
-    {
-     "x": -52.5,
-     "y": -197.0,
-     "z": 63.4
-    },
-    {
-     "x": -52.5,
-     "y": -190.7,
-     "z": 67.1
-    },
-    {
-     "x": -52.5,
-     "y": -181.9,
-     "z": 68.4
-    },
-    {
-     "x": -52.5,
-     "y": 106.3,
-     "z": 68.4
-    },
-    {
-     "x": -53.5,
-     "y": 113.6,
-     "z": 68.4
-    },
-    {
-     "x": -56.7,
-     "y": 118.8,
-     "z": 68.4
-    },
-    {
-     "x": -61.9,
-     "y": 122.0,
-     "z": 68.4
-    },
-    {
-     "x": -69.2,
-     "y": 123.0,
-     "z": 68.4
-    },
-    {
-     "x": -82.8,
-     "y": 123.0,
-     "z": 68.4
-    },
-    {
-     "x": -85.7,
-     "y": 123.0,
-     "z": 68.0
-    },
-    {
-     "x": -87.8,
-     "y": 123.0,
-     "z": 66.7
-    },
-    {
-     "x": -89.1,
-     "y": 123.0,
-     "z": 64.6
-    },
-    {
-     "x": -89.5,
-     "y": 123.0,
-     "z": 61.7
-    },
-    {
-     "x": -89.5,
-     "y": 123.0,
-     "z": 53.4
-    }
-   ]
-  },
-  {
-   "id": "C14",
-   "kind": "cable",
-   "parent": "pwr",
-   "circuit": "Amplifier - : the amplifier's - terminal -> the Power Box's negative bus, inside it (D-729)",
-   "housing": "",
-   "cav": 0,
-   "awg": "4",
-   "colour": "BLK",
-   "state": "LIVE",
-   "lands_on": "",
-   "src": "02-electrical cables C14",
-   "hex": "#1c1c1c",
-   "radius_mm": 3.75,
-   "leg": "",
-   "resolved": "the cable's run (cables C14); its length 3 ft is the record's, confirm",
-   "from": {
-    "part": "pwr-amp",
-    "label": "Amplifier - : the amplifier's - terminal"
-   },
-   "to": {
-    "part": "pwr-neg-bus",
-    "label": "the Power Box's negative bus, inside it (D-729)"
-   },
-   "path": [
-    {
-     "x": -89.5,
-     "y": 123.0,
-     "z": 53.4
-    },
-    {
-     "x": -89.5,
-     "y": 123.0,
-     "z": 61.7
-    },
-    {
-     "x": -89.5,
-     "y": 122.6,
-     "z": 64.6
-    },
-    {
-     "x": -89.5,
-     "y": 121.3,
-     "z": 66.7
-    },
-    {
-     "x": -89.5,
-     "y": 119.2,
-     "z": 68.0
-    },
-    {
-     "x": -89.5,
-     "y": 116.2,
-     "z": 68.4
-    },
-    {
-     "x": -89.5,
-     "y": -49.0,
-     "z": 68.4
-    },
-    {
-     "x": -87.6,
-     "y": -62.1,
-     "z": 68.4
-    },
-    {
-     "x": -82.0,
-     "y": -71.5,
-     "z": 68.4
-    },
-    {
-     "x": -72.6,
-     "y": -77.1,
-     "z": 68.4
-    },
-    {
-     "x": -59.5,
-     "y": -79.0,
-     "z": 68.4
-    },
-    {
-     "x": 101.8,
-     "y": -79.0,
-     "z": 68.4
-    },
-    {
-     "x": 112.6,
-     "y": -79.0,
-     "z": 66.9
-    },
-    {
-     "x": 120.3,
-     "y": -79.0,
-     "z": 62.2
-    },
-    {
-     "x": 125.0,
-     "y": -79.0,
-     "z": 54.5
-    },
-    {
-     "x": 126.5,
-     "y": -79.0,
-     "z": 43.7
-    },
-    {
-     "x": 126.5,
-     "y": -79.0,
-     "z": 13.4
     }
    ]
   },
@@ -26386,20 +26124,25 @@
    "joins": "four sealed, touch-safe single-pole quick plugs in the wall, keyed red and black (Amphenol SurLok Plus class, picked at Y134): the 2 AWG feed to the FRB (C03), the 1/0 starter feed (C04), the 1/0 cranking return (C11), the 1/0 chassis bond to the rear ground stud (C05); one multi-pin plug, L4-AMP, on the amplifier's side apart from them: every speaker output, the head unit's line-level pair with its drain, the remote (an HDP20 24-29 until Y134 / Y136 pick it). Inside: the battery's two booted leads (C12, C05), the amplifier's feed and return (C13, C14). The lid lifts on two flush quarter-turn fasteners, its legend underneath (D-729)",
    "where": "the passenger-side cargo bin, where the battery sits (D-063, D-729); one sealed enclosure round the battery and everything that serves it; its size the packing's (Y138) from his bin measurement (01-engine M28) - nothing measured yet (R11)",
    "items": [
-    "pwr-class-t",
-    "pwr-f34",
-    "pwr-f38",
-    "pwr-mrbf",
-    "pwr-battery-tray",
+    "pwr-seal",
     "pwr-battery",
+    "pwr-battery-tray",
+    "pwr-amp",
     "pwr-disconnect",
+    "pwr-mrbf-holder",
+    "pwr-mrbf",
+    "pwr-f34",
+    "pwr-class-t",
     "pwr-neg-bus",
     "pwr-qp-c03",
     "pwr-qp-c04",
     "pwr-qp-c11",
     "pwr-qp-c05",
-    "pwr-amp",
-    "pwr-upmix"
+    "pwr-upmix",
+    "pwr-f38",
+    "pwr-conductors",
+    "pwr-signal",
+    "pwr-quarter-turns"
    ],
    "ports": [
     "L4-AMP"
@@ -26617,5 +26360,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "7a2891017992302d"
+ "record_stamp": "c387dd1acd9b1acc"
 }

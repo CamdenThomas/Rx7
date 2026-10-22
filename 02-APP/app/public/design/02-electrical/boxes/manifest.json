@@ -3717,7 +3717,7 @@
   "drawn": {
    "script": "frb_box",
    "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.step",
-   "built": "2026-10-21T17:13:54-06:00"
+   "built": "2026-10-21T22:23:46-06:00"
   },
   "notes": [
    "the box 184 x 79 x 35 mm, the relays 28.7 mm proud of the face; the plug's bracket 200 mm inboard (Y129, D-768)",
@@ -3727,26 +3727,32 @@
  },
  "PWR": {
   "glb": "boxes/PWR.glb",
-  "bytes": 6984,
+  "bytes": 39276,
   "bbox_mm": [
    [
-    -289.5,
-    -241.0,
+    -184.5,
+    -116.0,
     0.0
    ],
    [
-    289.5,
-    241.0,
-    235.0
+    226.5,
+    116.5,
+    247.0
    ]
   ],
   "size_mm": {
-   "x": 577.0,
-   "y": 480.0,
-   "z": 235.0
+   "x": 411.0,
+   "y": 232.5,
+   "z": 247.0
+  },
+  "plate_mm": {
+   "x": 369.0,
+   "y": 232.0,
+   "t": 3.0
   },
   "nodes": {
    "case": [
+    "case:floor",
     "case:walls",
     "case:lid"
    ],
@@ -3758,304 +3764,475 @@
   "where": "the passenger-side cargo bin, where the battery sits (D-063, D-729); one sealed enclosure round the battery and everything that serves it; its size the packing's (Y138) from his bin measurement (01-engine M28) - nothing measured yet (R11)",
   "items": [
    {
-    "id": "Class-T",
-    "ref": "fuses Class-T",
-    "name": "Class-T 150 A - The whole PMU system",
-    "glb": "devices/class-t-block.glb",
-    "place": [
-     -209.0,
-     -202.0,
-     3.0
-    ],
-    "size_mm": [
-     125.0,
-     42.0,
-     46.0
-    ],
-    "top": 49.0,
-    "what": "class-t-block",
-    "source": "devices/manifest.json class-t-block (harness_devices.py)",
-    "why": "02-electrical fuses Class-T (box PWR)"
-   },
-   {
-    "id": "F34",
-    "ref": "fuses F34",
-    "name": "F34 confirm - from the amplifier's current when luxury 03.13 / X-012 picks it, up to about 100 A on the 4 AWG - The amplifier DV60 + through C13 (4 AWG), inside the Power B",
-    "glb": "devices/inline-atc-sealed.glb",
-    "place": [
-     -52.5,
-     -202.0,
-     3.0
-    ],
-    "size_mm": [
-     168.0,
-     22.0,
-     26.0
-    ],
-    "top": 29.0,
-    "what": "inline-atc-sealed",
-    "source": "devices/manifest.json inline-atc-sealed (harness_devices.py)",
-    "why": "02-electrical fuses F34 (box PWR)"
-   },
-   {
-    "id": "F38",
-    "ref": "fuses F38",
-    "name": "F38 3 A - The upmix board DV66, inside the Power Box beside the amplif",
-    "glb": "devices/inline-atc-sealed.glb",
-    "place": [
-     125.5,
-     -202.0,
-     3.0
-    ],
-    "size_mm": [
-     168.0,
-     22.0,
-     26.0
-    ],
-    "top": 29.0,
-    "what": "inline-atc-sealed",
-    "source": "devices/manifest.json inline-atc-sealed (harness_devices.py)",
-    "why": "02-electrical fuses F38 (box PWR)"
-   },
-   {
-    "id": "MRBF",
-    "ref": "fuses MRBF",
-    "name": "MRBF 250 A - Starter main cable",
-    "glb": "devices/mrbf-holder.glb",
-    "place": [
-     245.5,
-     -202.0,
-     3.0
-    ],
-    "size_mm": [
-     52.0,
-     38.0,
-     32.0
-    ],
-    "top": 35.0,
-    "what": "mrbf-holder",
-    "source": "devices/manifest.json mrbf-holder (harness_devices.py)",
-    "why": "02-electrical fuses MRBF (box PWR)"
-   },
-   {
-    "id": "BATTERY-TRAY",
+    "id": "SEAL",
     "ref": "boxes PWR",
-    "name": "The battery's hold-down, part of the box (D-787)",
-    "glb": "boxes/parts/battery-tray.glb",
+    "name": "the gasket round the amplifier's shell where it is the box's wall (D-729)",
+    "glb": "boxes/parts/PWR-SEAL.glb",
     "place": [
-     -149.5,
-     -79.0,
-     3.0
+     -4.0,
+     114.75,
+     2.5
     ],
     "size_mm": [
-     244.0,
-     184.0,
-     24.0
+     290.0,
+     3.5,
+     171.5
     ],
-    "top": 27.0,
-    "what": "Battery tray with its hold-down lip",
-    "source": "a tray 4 mm round the Ionic S9's 230 x 170 base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
-    "why": "D-729: a mock-up round the Ionic S9 until the packing (Y138)"
+    "top": 174.0,
+    "what": "the seal between the shell and the box",
+    "source": "a choice (SEAL_T)",
+    "why": "",
+    "on": "beside",
+    "bytes": 2204
    },
    {
     "id": "BATTERY",
     "ref": "boxes PWR",
-    "name": "Ionic S9 LiFePO4 battery (00-CAR planned P-002)",
-    "glb": "devices/battery-ionic-s9.glb",
+    "name": "Ionic IC-12V40-S9H LiFePO4 battery (00-CAR planned P-002)",
+    "glb": "boxes/parts/PWR-BATTERY.glb",
     "place": [
-     -149.5,
-     -79.0,
-     7.0
-    ],
-    "size_mm": [
-     230.0,
-     170.0,
-     206.0
-    ],
-    "top": 213.0,
-    "what": "battery-ionic-s9",
-    "source": "devices/manifest.json battery-ionic-s9 (harness_devices.py)",
-    "why": "boxes.joins: two booted battery leads tightened onto the battery's brass terminals"
-   },
-   {
-    "id": "DISCONNECT",
-    "ref": "boxes PWR",
-    "name": "Master disconnect (P049), its knob through the lid",
-    "glb": "devices/disconnect.glb",
-    "place": [
-     27.5,
-     -79.0,
-     187.0
-    ],
-    "size_mm": [
-     90.0,
-     90.0,
-     70.0
-    ],
-    "top": 257.0,
-    "what": "disconnect",
-    "source": "devices/manifest.json disconnect (harness_devices.py)",
-    "why": "boxes.holds: the master disconnect, its knob through the lid"
-   },
-   {
-    "id": "NEG-BUS",
-    "ref": "boxes PWR",
-    "name": "The negative bus",
-    "glb": "boxes/parts/gnd-bus.glb",
-    "place": [
-     126.5,
-     -79.0,
+     -33.0,
+     -26.5,
      3.0
     ],
     "size_mm": [
-     88.0,
-     16.0,
-     13.0
+     229.99,
+     173.99,
+     204.0
     ],
-    "top": 16.0,
-    "what": "Ground bus bar",
-    "source": "a 5-way ground bus - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
-    "why": "boxes.holds: a negative bus"
+    "top": 207.0,
+    "what": "the car's one battery, its posts along the -y edge (+ at the bay's end - confirm)",
+    "source": "00-CAR SP-8264 (229 x 173 x 188)",
+    "why": "",
+    "on": "plate",
+    "bytes": 32076
    },
    {
-    "id": "QP-C03",
+    "id": "BATTERY-TRAY",
     "ref": "boxes PWR",
-    "name": "Quick plug, red: the 2 AWG feed to the FRB (C03)",
-    "glb": "boxes/parts/stud.glb",
+    "name": "the battery's hold-down: a bar across its top, two M8 J-bolts into the floor (D-063, D-787)",
+    "glb": "boxes/parts/PWR-BATTERY-TRAY.glb",
     "place": [
-     191.5,
-     -79.0,
+     -39.0,
+     -16.5,
      3.0
     ],
     "size_mm": [
-     22.0,
-     22.0,
-     32.0
+     277.0,
+     25.0,
+     201.0
     ],
-    "top": 35.0,
-    "what": "Bolted stud on an insulated base",
-    "source": "an M8 class stud on a 22 mm base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
-    "why": "boxes.joins: four touch-safe quick plugs in the wall (D-729)"
-   },
-   {
-    "id": "QP-C04",
-    "ref": "boxes PWR",
-    "name": "Quick plug, red: the 1/0 starter feed (C04)",
-    "glb": "boxes/parts/stud.glb",
-    "place": [
-     223.5,
-     -79.0,
-     3.0
-    ],
-    "size_mm": [
-     22.0,
-     22.0,
-     32.0
-    ],
-    "top": 35.0,
-    "what": "Bolted stud on an insulated base",
-    "source": "an M8 class stud on a 22 mm base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
-    "why": "boxes.joins"
-   },
-   {
-    "id": "QP-C11",
-    "ref": "boxes PWR",
-    "name": "Quick plug, black: the 1/0 cranking return (C11)",
-    "glb": "boxes/parts/stud.glb",
-    "place": [
-     255.5,
-     -79.0,
-     3.0
-    ],
-    "size_mm": [
-     22.0,
-     22.0,
-     32.0
-    ],
-    "top": 35.0,
-    "what": "Bolted stud on an insulated base",
-    "source": "an M8 class stud on a 22 mm base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
-    "why": "boxes.joins"
-   },
-   {
-    "id": "QP-C05",
-    "ref": "boxes PWR",
-    "name": "Quick plug, black: the chassis bond to the rear ground stud (C05)",
-    "glb": "boxes/parts/stud.glb",
-    "place": [
-     -260.5,
-     123.0,
-     3.0
-    ],
-    "size_mm": [
-     22.0,
-     22.0,
-     32.0
-    ],
-    "top": 35.0,
-    "what": "Bolted stud on an insulated base",
-    "source": "an M8 class stud on a 22 mm base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
-    "why": "boxes.joins"
+    "top": 204.0,
+    "what": "holds the battery for a crash load, part of the box",
+    "source": "a choice (HOLD_*)",
+    "why": "",
+    "on": "BATTERY",
+    "bytes": 18028
    },
    {
     "id": "AMP",
     "ref": "boxes PWR",
-    "name": "DSP amplifier (DV60, luxury LP57 - picked at Y135), its heatsink a wall",
-    "glb": "devices/amplifier.glb",
+    "name": "JL Audio VX800/8i 8-channel DSP amplifier (DV60, luxury LP57 - PK045 proposed), its shell the +y wall",
+    "glb": "boxes/parts/PWR-AMP.glb",
     "place": [
-     -89.5,
-     123.0,
+     -4.0,
+     89.0,
      3.0
     ],
     "size_mm": [
-     300.0,
-     200.0,
-     63.0
+     287.0,
+     54.0,
+     202.0
     ],
-    "top": 66.0,
-    "what": "amplifier",
-    "source": "devices/manifest.json amplifier (harness_devices.py)",
-    "why": "boxes.holds: the DSP amplifier"
+    "top": 205.0,
+    "what": "standing on its connection edge, every plug reachable from the lid; its shell's outer face in the bin's air",
+    "source": "JL's connection guide VX800/8i_MAN_041118 (287 x 168 x 54)",
+    "why": "",
+    "on": "plate",
+    "bytes": 17404
+   },
+   {
+    "id": "DISCONNECT",
+    "ref": "boxes PWR",
+    "name": "Blue Sea 9003e master disconnect (P049), its red knob through the lid (D-319)",
+    "glb": "boxes/parts/PWR-DISCONNECT.glb",
+    "place": [
+     133.5,
+     -55.0,
+     138.8
+    ],
+    "size_mm": [
+     98.0,
+     98.0,
+     108.2
+    ],
+    "top": 247.0,
+    "what": "the one switch that kills the car, on the + side; the 2151 on its output stud",
+    "source": "Blue Sea's 3/8-16 studs; the body an estimate (its drawing refuses the fetch) - confirm",
+    "why": "",
+    "on": "beside",
+    "bytes": 17080
+   },
+   {
+    "id": "MRBF-HOLDER",
+    "ref": "boxes PWR",
+    "name": "Blue Sea 2151 dual MRBF block (P051) on the disconnect's output stud (D-560)",
+    "glb": "boxes/parts/PWR-MRBF-HOLDER.glb",
+    "place": [
+     133.5,
+     3.5,
+     110.8
+    ],
+    "size_mm": [
+     64.0,
+     89.0,
+     32.0
+    ],
+    "top": 142.8,
+    "what": "the starter's 250 A and the amplifier's F34, straight off the disconnect",
+    "source": "a retailer's 6.4 x 8.9 cm - confirm",
+    "why": "",
+    "on": "DISCONNECT",
+    "bytes": 5100
+   },
+   {
+    "id": "MRBF",
+    "ref": "boxes PWR",
+    "name": "MRBF - MRBF fuse in the 2151 (the starter's 250 A)",
+    "glb": "boxes/parts/PWR-MRBF.glb",
+    "place": [
+     133.5,
+     -12.52,
+     108.8
+    ],
+    "size_mm": [
+     18.0,
+     22.0,
+     4.0
+    ],
+    "top": 112.8,
+    "what": "a terminal fuse in its window",
+    "source": "fuses MRBF",
+    "why": "",
+    "on": "MRBF-HOLDER",
+    "bytes": 1692
+   },
+   {
+    "id": "F34",
+    "ref": "boxes PWR",
+    "name": "F34 - MRBF fuse in the 2151 (the amplifier's, 80 A by JL)",
+    "glb": "boxes/parts/PWR-F34.glb",
+    "place": [
+     133.5,
+     24.86,
+     108.8
+    ],
+    "size_mm": [
+     18.0,
+     22.0,
+     4.0
+    ],
+    "top": 112.8,
+    "what": "a terminal fuse in its window",
+    "source": "fuses F34",
+    "why": "",
+    "on": "MRBF-HOLDER",
+    "bytes": 1688
+   },
+   {
+    "id": "Class-T",
+    "ref": "boxes PWR",
+    "name": "Blue Sea 5007100 Class-T 150 A block with cover (P047) - the PMU system's main fuse",
+    "glb": "boxes/parts/PWR-Class-T.glb",
+    "place": [
+     114.5,
+     -42.5,
+     3.0
+    ],
+    "size_mm": [
+     42.0,
+     125.0,
+     48.0
+    ],
+    "top": 51.0,
+    "what": "C01 in from the disconnect, C03 out to its red plug",
+    "source": "harness_devices' stand-in figures - confirm",
+    "why": "",
+    "on": "plate",
+    "bytes": 16648
+   },
+   {
+    "id": "NEG-BUS",
+    "ref": "boxes PWR",
+    "name": "the negative bus - the box's star: the battery's -, C14, the bond and return plugs (D-274)",
+    "glb": "boxes/parts/PWR-NEG-BUS.glb",
+    "place": [
+     150.5,
+     -60.0,
+     3.0
+    ],
+    "size_mm": [
+     22.0,
+     90.0,
+     46.0
+    ],
+    "top": 49.0,
+    "what": "four 3/8 studs on a tinned bar",
+    "source": "estimate",
+    "why": "",
+    "on": "plate",
+    "bytes": 16152
+   },
+   {
+    "id": "QP-C03",
+    "ref": "boxes PWR",
+    "name": "Quick plug, red: C03 2 AWG - the FRB's feed (SurLok Plus class, Y134)",
+    "glb": "boxes/parts/PWR-QP-C03.glb",
+    "place": [
+     187.0,
+     -79.0,
+     29.0
+    ],
+    "size_mm": [
+     79.0,
+     32.0,
+     66.0
+    ],
+    "top": 95.0,
+    "what": "the panel receptacle and its mated right-angle plug, keyed by colour",
+    "source": "estimate (QP_*) - Y134 picks it",
+    "why": "",
+    "on": "beside",
+    "bytes": 19320
+   },
+   {
+    "id": "QP-C04",
+    "ref": "boxes PWR",
+    "name": "Quick plug, red: C04 1/0 - the starter feed (SurLok Plus class, Y134)",
+    "glb": "boxes/parts/PWR-QP-C04.glb",
+    "place": [
+     187.0,
+     -39.0,
+     29.0
+    ],
+    "size_mm": [
+     79.0,
+     32.0,
+     66.0
+    ],
+    "top": 95.0,
+    "what": "the panel receptacle and its mated right-angle plug, keyed by colour",
+    "source": "estimate (QP_*) - Y134 picks it",
+    "why": "",
+    "on": "beside",
+    "bytes": 19320
+   },
+   {
+    "id": "QP-C11",
+    "ref": "boxes PWR",
+    "name": "Quick plug, black: C11 1/0 - the cranking return (SurLok Plus class, Y134)",
+    "glb": "boxes/parts/PWR-QP-C11.glb",
+    "place": [
+     187.0,
+     1.0,
+     29.0
+    ],
+    "size_mm": [
+     79.0,
+     32.0,
+     66.0
+    ],
+    "top": 95.0,
+    "what": "the panel receptacle and its mated right-angle plug, keyed by colour",
+    "source": "estimate (QP_*) - Y134 picks it",
+    "why": "",
+    "on": "beside",
+    "bytes": 19300
+   },
+   {
+    "id": "QP-C05",
+    "ref": "boxes PWR",
+    "name": "Quick plug, black: C05 1/0 - the chassis bond (SurLok Plus class, Y134)",
+    "glb": "boxes/parts/PWR-QP-C05.glb",
+    "place": [
+     187.0,
+     41.0,
+     29.0
+    ],
+    "size_mm": [
+     79.0,
+     32.0,
+     66.0
+    ],
+    "top": 95.0,
+    "what": "the panel receptacle and its mated right-angle plug, keyed by colour",
+    "source": "estimate (QP_*) - Y134 picks it",
+    "why": "",
+    "on": "beside",
+    "bytes": 19300
    },
    {
     "id": "UPMIX",
     "ref": "boxes PWR",
-    "name": "Upmix board (DV66, luxury LP56) beside the amplifier's inputs",
-    "glb": "devices/upmix-box.glb",
+    "name": "the upmix board (DV66, luxury LP56) - its six channels out to the amplifier's analog inputs (D-788)",
+    "glb": "boxes/parts/PWR-UPMIX.glb",
     "place": [
-     130.5,
-     123.0,
+     -168.5,
+     56.0,
      3.0
     ],
     "size_mm": [
-     120.0,
-     90.0,
-     35.0
+     22.0,
+     110.0,
+     94.0
     ],
-    "top": 38.0,
-    "what": "upmix-box",
-    "source": "devices/manifest.json upmix-box (harness_devices.py)",
-    "why": "boxes.holds: the upmix board"
+    "top": 97.0,
+    "what": "home-built, sized to the signal end: the head unit's pair in balanced, six channels out (D-700, D-788)",
+    "source": "a choice (UPMIX_*) - the board is ours",
+    "why": "",
+    "on": "plate",
+    "bytes": 6076
+   },
+   {
+    "id": "F38",
+    "ref": "boxes PWR",
+    "name": "F38 - the upmix board's 3 A sealed inline fuse (P002)",
+    "glb": "boxes/parts/PWR-F38.glb",
+    "place": [
+     -163.5,
+     -63.0,
+     118.0
+    ],
+    "size_mm": [
+     18.0,
+     60.0,
+     18.0
+    ],
+    "top": 136.0,
+    "what": "tapped off C13 at the amplifier's feed",
+    "source": "estimate",
+    "why": "",
+    "on": "beside",
+    "bytes": 4380
+   },
+   {
+    "id": "CONDUCTORS",
+    "ref": "boxes PWR",
+    "name": "the heavy conductors inside: C12 and the battery's -, C01, the Class-T and MRBF outputs to their plugs, C13 and C14 to the amplifier, the bus to the black plugs (D-729)",
+    "glb": "boxes/parts/PWR-CONDUCTORS.glb",
+    "place": [
+     17.73,
+     -7.48,
+     25.68
+    ],
+    "size_mm": [
+     300.54,
+     212.72,
+     204.35
+    ],
+    "top": 230.03,
+    "what": "1/0, 2 and 4 AWG, the shortest the packing allows; C12 the one unprotected length (D-062)",
+    "source": "the packing - lengths confirm at the build",
+    "why": "",
+    "on": "beside",
+    "bytes": 309964
+   },
+   {
+    "id": "SIGNAL",
+    "ref": "boxes PWR",
+    "name": "the signal end's leads: L4-AMP to the upmix, the upmix's six channels to the amplifier's harness, the speaker harnesses to L4-AMP, F38's feed (D-787, D-788)",
+    "glb": "boxes/parts/PWR-SIGNAL.glb",
+    "place": [
+     -40.47,
+     -1.98,
+     96.74
+    ],
+    "size_mm": [
+     276.06,
+     201.84,
+     120.74
+    ],
+    "top": 217.48,
+    "what": "the line-level pair and the six channels shielded, at the far end from the heavy currents",
+    "source": "the packing",
+    "why": "",
+    "on": "beside",
+    "bytes": 127652
+   },
+   {
+    "id": "QUARTER-TURNS",
+    "ref": "boxes PWR",
+    "name": "the lid's two flush quarter-turn fasteners (D-729)",
+    "glb": "boxes/parts/PWR-QUARTER-TURNS.glb",
+    "place": [
+     0.0,
+     86.0,
+     207.0
+    ],
+    "size_mm": [
+     341.0,
+     14.0,
+     17.6
+    ],
+    "top": 224.6,
+    "what": "the lid lifts off with a coin's quarter turn each",
+    "source": "estimate (QT_R) - Y134 picks them",
+    "why": "",
+    "on": "beside",
+    "bytes": 14868
    }
   ],
   "ports": [
    {
     "code": "L4-AMP",
     "kind": "receptacle",
+    "housing": "L4-AMP",
     "variant": "HDP24-24-29PE",
     "plug": "HDP26-24-29SE",
-    "housing": "L4-AMP",
+    "carries": "",
+    "glb": "",
     "place": [
+     -39.54,
+     77.0,
+     187.0,
      0.0,
-     240.0,
-     117.0
+     0.0,
+     90.0
     ],
-    "face": "+y"
+    "face": "-x",
+    "parts": []
    }
   ],
-  "origin": "the floor's centre; x across, +y the plug wall, z up",
+  "beside": [
+   {
+    "id": "L4-AMP-BODY",
+    "name": "L4-AMP's receptacle body and jam nut inside the -x wall (the scene draws the pair)",
+    "place": [
+     -168.5,
+     77.0,
+     165.6
+    ],
+    "size_mm": [
+     26.0,
+     42.8,
+     42.8
+    ],
+    "what": "the multi-pin plug's body behind the wall",
+    "source": "00-CAR SP-8270",
+    "why": ""
+   }
+  ],
+  "origin": "the floor's centre; x along the battery toward the fuse bay, +y the amplifier's wall, z up",
   "confirm": true,
-  "source": "harness_boxes.py: a mock-up from 02-electrical boxes, fuses, relays and housings - the layout a judgement, every size an estimate or a vendor's (confirm until the box's CAD pass)"
+  "drawn": {
+   "script": "pwr_box",
+   "step": "02-PROJECTS/02-electrical/00-design/power-box/cad/pwr_box.step",
+   "built": "2026-10-21T22:20:48-06:00"
+  },
+  "notes": [
+   "the box 369 x 232 x 223 mm outside (19.1 L), the knob 24 above the lid; packed round the battery (229 x 173 x 188) and the amplifier (287 x 168 x 54) as the +y wall (Y138, D-787)"
+  ],
+  "source": "pwr_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
  },
  "BAY-JCT": {
   "glb": "boxes/BAY-JCT.glb",
@@ -4323,10 +4500,11 @@
   "source": "plate (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
  },
  "_meta": {
-  "built": "2026-10-21T21:26:33-06:00",
+  "built": "2026-10-21T22:23:54-06:00",
   "work": "Y69 Y73 Y74 Y75 - drawn boxes from their CAD pass (box_cad.py), the rest at mock-up level (D-672)",
   "drawn": [
    "FRB",
+   "PWR",
    "BAY-JCT"
   ],
   "parts": {
