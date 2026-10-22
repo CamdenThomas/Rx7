@@ -34,9 +34,8 @@ PARTS = {
     "cur": os.path.join("control-unit", "control-unit-remote"),
     "pmu": "fuse-relay-box",        # the Fuse & Relay Box (D-727; the distribution panel, D-689; the PMU box before)
     "frb": "fuse-relay-box",        # the same folder by the box's own name (D-764)
-    "bin": "bin-box",               # the battery bin's box (D-608)
+    "pwr": "power-box",             # the Power Box: the battery, the disconnect, the main fuses, the amplifier (D-729)
     "bay": "bay-junction",          # the engine bay's jump post and power junction (D-609)
-    "amp": "amp-dock",              # the amplifier and upmix dock (D-609)
     "harness": "harness",
 }
 

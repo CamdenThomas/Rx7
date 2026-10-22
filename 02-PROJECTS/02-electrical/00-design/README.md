@@ -55,9 +55,8 @@ junction and the amplifier dock - and the harness. Paths in this README are from
 │   ├── firmware/                 pmu_sim (the bench stand-in for the PMU), ladder_decode_test
 │   └── vendor/                   ECUMaster's PMU-24 STEP (S-029), the one vendor model in git; the manual and
 │                                 pinout (S-027, S-028) were read into the record and deleted (D-661)
-├── bin-box/                      THE BIN BOX beside the battery (D-608, D-609): cad, data, diagrams - Y73
+├── power-box/                    THE POWER BOX round the battery and the amplifier (D-729, D-787): cad, data, diagrams - Y133-Y139
 ├── bay-junction/                 THE BAY JUNCTION, the jump post and power junction (D-609): cad, data, diagrams - Y74
-├── amp-dock/                     THE AMPLIFIER DOCK and its upmix board (D-609): cad, data, diagrams - Y75
 ├── harness/
 │   ├── cad/connectors/, devices/ what the harness's connectors and devices are drawn from (READMEs; §13)
 │   ├── data/                     (reserved)
@@ -419,9 +418,9 @@ outputs at the last count; the simulator prints the number at boot.
 
 ## 13 · The design in 3D for the app (`tools/export_glb.py`, D-505, Y23)
 
-> **The boxes since the CAD pass (D-698, 2026-10-19).** The distribution panel (now the FRB's stand-in, D-727), the bin box and the bay
-> junction are drawn by their own scripts on `tools/box_cad.py` - `fuse-relay-box/cad/panel.py`,
-> `bin-box/cad/bin_box.py`, `bay-junction/cad/plate.py`, each from the parameter table in its part's
+> **The boxes since the CAD pass (D-698, 2026-10-19).** The FRB (D-785) and the bay junction are drawn by their own
+> scripts on `tools/box_cad.py` - `fuse-relay-box/cad/frb_box.py`, `bay-junction/cad/plate.py` (the Power Box is a
+> mock-up from its row until Y139 draws it, D-787), each from the parameter table in its part's
 > `data/` (every figure with how it is known; all confirm, nothing measured). A script writes the STEP
 > beside itself (git-ignored, rebuilt by running it under `freecadcmd`), a report and a manifest entry
 > in `data/`, and the app's `boxes/<BOX>.glb` with one glb per part; `tools/harness_boxes.py` takes that
@@ -566,7 +565,7 @@ or in `unplaced`.
 the harness wire by wire. `tools/harness_v3.py` takes version 1's units and boards and replaces
 everything after them - the dash post and its PMU are gone, the boxes stand in their place:
 
-- `parts[]` of `kind: "unit"` with `box` (PMU-BOX, BIN-BOX, BAY-JCT, AMP-DOCK; the units carry
+- `parts[]` of `kind: "unit"` with `box` (FRB, PWR, BAY-JCT; the units carry
   CU, DU, CUR) for each box `tools/harness_boxes.py` draws (`boxes/<BOX>.glb`, nodes
   `case:walls` and `case:lid`), placed by `TOP_BOX` (judgement in its zone and `boxes.where`);
   its insides as `kind: "module"` children (`ref`: the record row - `fuses F1`, `relays K13`,

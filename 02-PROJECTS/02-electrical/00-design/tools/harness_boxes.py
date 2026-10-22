@@ -50,11 +50,10 @@ import export_glb as G  # noqa: E402
 EST = "estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
 PLATE = ("BAY-JCT",)                     # Y74: the bay junction is one plate, no enclosure
 THROUGH_LID = {"DISCONNECT": 22.0}       # its knob's height above the lid (D-319): it stands on a riser
-BOXES = ("FRB", "BIN-BOX", "BAY-JCT", "AMP-DOCK")
+BOXES = ("FRB", "PWR", "BAY-JCT")
 # a box the CAD pass has drawn (tools/box_cad.py): its script under the part's cad/ and the manifest
 # entry it writes beside its parameter table; when the entry exists it replaces the layout below
-DRAWN = {"FRB": ("fuse-relay-box", "frb_box"), "BIN-BOX": ("bin-box", "bin_box"),
-         "BAY-JCT": ("bay-junction", "plate"), "AMP-DOCK": ("amp-dock", "dock")}
+DRAWN = {"FRB": ("fuse-relay-box", "frb_box"), "BAY-JCT": ("bay-junction", "plate")}   # PWR: a mock-up until Y139
 FREECADCMD = os.environ.get("FREECADCMD") or "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd"
 WALL, FLOOR, LID, MARGIN, GAP, HEADROOM = 3.0, 3.0, 4.0, 14.0, 10.0, 18.0
 
@@ -239,24 +238,22 @@ BOX_EXTRAS = {
         ("K16-SOCKET", "K16's panel socket (P006)", "devices/socket-micro-iso-panel", "boxes.holds: three single sockets (P006) - K11, K13, K16"),
         ("TVS", "The main-feed TVS (P136), on the small board", "strip", "boxes.holds: the main-feed TVS (P136)"),
     ],
-    "BIN-BOX": [
-        ("BATTERY-TRAY", "The battery's tray and hold-down", "battery-tray", "Y73: a mock-up round the Ionic S9 and its tray"),
+    "PWR": [
+        ("BATTERY-TRAY", "The battery's hold-down, part of the box (D-787)", "battery-tray", "D-729: a mock-up round the Ionic S9 until the packing (Y138)"),
         ("BATTERY", "Ionic S9 LiFePO4 battery (00-CAR planned P-002)", "devices/battery-ionic-s9", "boxes.joins: two booted battery leads tightened onto the battery's brass terminals"),
         ("DISCONNECT", "Master disconnect (P049), its knob through the lid", "devices/disconnect", "boxes.holds: the master disconnect, its knob through the lid"),
         ("NEG-BUS", "The negative bus", "gnd-bus", "boxes.holds: a negative bus"),
-        ("STUD-C03", "Stud: the 2 AWG PMU feed (C03)", "stud", "boxes.joins: four bolted studs under the lid"),
-        ("STUD-C04", "Stud: the 1/0 starter feed (C04)", "stud", "boxes.joins"),
-        ("STUD-C11", "Stud: the 1/0 cranking return (C11)", "stud", "boxes.joins"),
-        ("STUD-C05", "Stud: the chassis bond to the rear ground stud (C05)", "stud", "boxes.joins"),
+        ("QP-C03", "Quick plug, red: the 2 AWG feed to the FRB (C03)", "stud", "boxes.joins: four touch-safe quick plugs in the wall (D-729)"),
+        ("QP-C04", "Quick plug, red: the 1/0 starter feed (C04)", "stud", "boxes.joins"),
+        ("QP-C11", "Quick plug, black: the 1/0 cranking return (C11)", "stud", "boxes.joins"),
+        ("QP-C05", "Quick plug, black: the chassis bond to the rear ground stud (C05)", "stud", "boxes.joins"),
+        ("AMP", "DSP amplifier (DV60, luxury LP57 - picked at Y135), its heatsink a wall", "devices/amplifier", "boxes.holds: the DSP amplifier"),
+        ("UPMIX", "Upmix board (DV66, luxury LP56) beside the amplifier's inputs", "devices/upmix-box", "boxes.holds: the upmix board"),
     ],
     "BAY-JCT": [
         ("JUMP-POST", "The covered positive jump post", "jump-post", "boxes.holds: the covered positive jump post"),
         ("GND-POST", "The ground post, bonded to the engine block", "stud", "boxes.holds: the ground post beside it"),
         ("K9-SOCKET", "K9's weatherproof socket (P005)", "devices/socket-mini-weatherproof", "boxes.holds: the start relay K9"),
-    ],
-    "AMP-DOCK": [
-        ("AMP", "DSP amplifier (DV60, luxury LP57 - not picked; the largest class)", "devices/amplifier", "boxes.holds: the DSP amplifier"),
-        ("UPMIX", "Upmix board (DV66, luxury LP56) - the dock's connector board", "devices/upmix-box", "boxes.holds: the home-built upmix (LP56) built as its connector board"),
     ],
 }
 # a fuse's or relay's model from its row's words
@@ -372,7 +369,7 @@ def build(out_dir, draw=False):
     for bid in BOXES:
         if bid not in boxes:
             raise SystemExit("02-electrical boxes has no row %s" % bid)
-        entry = drawn_entry(bid, out_dir, draw)
+        entry = drawn_entry(bid, out_dir, draw) if bid in DRAWN else None
         if entry is not None:
             entry["holds"], entry["joins"], entry["where"] = boxes[bid]["holds"], boxes[bid]["joins"], boxes[bid]["where"]
             manifest[bid] = entry
@@ -445,7 +442,7 @@ def build(out_dir, draw=False):
                           "carries": "the PMU-24's 39-way lead (D-674)", "wall": "-x"})
             ports.append({"code": "ECU-LEAD", "kind": "gland", "model": "gland", "housing": "",
                           "carries": "the EMU Black's two leads (D-674)", "wall": "-y"})
-        if bid in ("BIN-BOX", "BAY-JCT"):
+        if bid == "BAY-JCT":
             ports.append({"code": "%s-CABLES" % bid, "kind": "gland", "model": "gland", "housing": "",
                           "carries": "the heavy cables (boxes.joins)"})
 

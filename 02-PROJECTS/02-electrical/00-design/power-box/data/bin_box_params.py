@@ -1,4 +1,7 @@
-"""Every number of the bin box's drawing (D-608, D-609, D-319, D-560; work row Y73; 03-cad cad_plan
+"""Retired with the bin box (D-787, 2026-10-21): kept as the Power Box packing's starting figures (Y138), read by
+no script until then.
+
+Every number of the bin box's drawing (D-608, D-609, D-319, D-560; work row Y73; 03-cad cad_plan
 CX18). The ONE place numbers live: `cad/bin_box.py` and `tools/box_cad.py` hold no dimension of
 their own. Each row of TABLE is (NAME, value, unit, what it is, confirm).
 

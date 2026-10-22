@@ -3725,96 +3725,46 @@
   ],
   "source": "frb_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
  },
- "BIN-BOX": {
-  "glb": "boxes/BIN-BOX.glb",
-  "bytes": 4556,
+ "PWR": {
+  "glb": "boxes/PWR.glb",
+  "bytes": 6984,
   "bbox_mm": [
    [
-    -382.0,
-    -93.75,
+    -289.5,
+    -241.0,
     0.0
    ],
    [
-    144.0,
-    93.75,
-    209.2
+    289.5,
+    241.0,
+    235.0
    ]
   ],
   "size_mm": {
-   "x": 526.0,
-   "y": 187.5,
-   "z": 209.2
-  },
-  "plate_mm": {
-   "x": 286.0,
-   "y": 185.5,
-   "t": 3.0
+   "x": 577.0,
+   "y": 480.0,
+   "z": 235.0
   },
   "nodes": {
    "case": [
     "case:walls",
-    "case:walls-up",
     "case:lid"
    ],
    "inside": []
   },
-  "name": "Bin box",
-  "holds": "the master disconnect, its knob through the lid (D-319); the Class-T 150 A; the 2151 dual MRBF block with the starter's 250 A and the amplifier's F34 (D-560); F38; a negative bus",
-  "joins": "two booted battery leads tightened onto the battery's brass terminals (D-235, P095); four bolted studs under the lid: the 2 AWG PMU feed (C03), the 1/0 starter feed (C04), the 1/0 cranking return (C11), the chassis bond to the rear ground stud (C05); the amplifier dock's two bolted leads (C13, C14) (D-609)",
-  "where": "the passenger-side cargo bin, in the battery tray beside the battery, held down as the battery is (D-063, D-608)",
+  "name": "Power Box (PWR)",
+  "holds": "the LiFePO4 battery (00-CAR planned P-002, the Ionic S9) held down within the box; the master disconnect, its knob through the lid (D-319); the Class-T 150 A; the 2151 dual MRBF block with the starter's 250 A and the amplifier's F34 on the disconnect's output stud (D-560); F38; the negative bus, the box's star; the DSP amplifier (DV60, luxury LP57 - picked at Y135), its heatsink one of the box's walls; the upmix board (DV66, luxury LP56) beside the amplifier's inputs (D-729, D-787)",
+  "joins": "four sealed, touch-safe single-pole quick plugs in the wall, keyed red and black (Amphenol SurLok Plus class, picked at Y134): the 2 AWG feed to the FRB (C03), the 1/0 starter feed (C04), the 1/0 cranking return (C11), the 1/0 chassis bond to the rear ground stud (C05); one multi-pin plug, L4-AMP, on the amplifier's side apart from them: every speaker output, the head unit's line-level pair with its drain, the remote (an HDP20 24-29 until Y134 / Y136 pick it). Inside: the battery's two booted leads (C12, C05), the amplifier's feed and return (C13, C14). The lid lifts on two flush quarter-turn fasteners, its legend underneath (D-729)",
+  "where": "the passenger-side cargo bin, where the battery sits (D-063, D-729); one sealed enclosure round the battery and everything that serves it; its size the packing's (Y138) from his bin measurement (01-engine M28) - nothing measured yet (R11)",
   "items": [
    {
-    "id": "DISCONNECT",
-    "ref": "parts P049",
-    "name": "Master disconnect (P049, Blue Sea 9003e): hanging from the lid, its knob through it (D-319); the input stud (-y) takes C12 from the + post, the output stud (+y) the MRBF block and C01",
-    "glb": "boxes/parts/BIN-BOX-DISCONNECT.glb",
+    "id": "Class-T",
+    "ref": "fuses Class-T",
+    "name": "Class-T 150 A - The whole PMU system",
+    "glb": "devices/class-t-block.glb",
     "place": [
-     -83.0,
-     -32.75,
-     101.0
-    ],
-    "size_mm": [
-     94.0,
-     94.0,
-     108.2
-    ],
-    "top": 209.2,
-    "what": "the e-Series on/off switch, rear-stud type, mounted on the lid's underside",
-    "source": "estimate (bin_box_params DISC_*); Blue Sea's drawing not read - confirm",
-    "why": "boxes.holds: the master disconnect, its knob through the lid",
-    "on": "lid",
-    "bytes": 17832
-   },
-   {
-    "id": "MRBF",
-    "ref": "parts P051",
-    "name": "Blue Sea 2151 dual MRBF block (P051) on the disconnect's output stud (D-560): the starter's 250 A (C04) and the amplifier's F34 (C13)",
-    "glb": "boxes/parts/BIN-BOX-MRBF.glb",
-    "place": [
-     -83.0,
-     21.75,
-     67.0
-    ],
-    "size_mm": [
-     64.0,
-     89.0,
-     40.0
-    ],
-    "top": 107.0,
-    "what": "a two-position terminal fuse block that bolts onto a 3/8 stud",
-    "source": "a retailer's 64 x 89; Blue Sea's drawing not read - confirm",
-    "why": "boxes.holds: the 2151 dual MRBF block with the starter's 250 A and the amplifier's F34",
-    "on": "DISCONNECT",
-    "bytes": 1788
-   },
-   {
-    "id": "CLASS-T",
-    "ref": "parts P047",
-    "name": "Class-T fuse block with cover, 150 A (P047, P048): C01 in from the disconnect's output stud, C03 out to the panel's feed stud",
-    "glb": "boxes/parts/BIN-BOX-CLASS-T.glb",
-    "place": [
-     36.5,
-     -58.75,
+     -209.0,
+     -202.0,
      3.0
     ],
     "size_mm": [
@@ -3823,301 +3773,289 @@
      46.0
     ],
     "top": 49.0,
-    "what": "Blue Sea 5007100",
-    "source": "harness_devices.py's stand-in 125 x 42 x 46; the drawing not read - confirm",
-    "why": "boxes.holds: the Class-T 150 A",
-    "on": "plate",
-    "bytes": 1752
+    "what": "class-t-block",
+    "source": "devices/manifest.json class-t-block (harness_devices.py)",
+    "why": "02-electrical fuses Class-T (box PWR)"
+   },
+   {
+    "id": "F34",
+    "ref": "fuses F34",
+    "name": "F34 confirm - from the amplifier's current when luxury 03.13 / X-012 picks it, up to about 100 A on the 4 AWG - The amplifier DV60 + through C13 (4 AWG), inside the Power B",
+    "glb": "devices/inline-atc-sealed.glb",
+    "place": [
+     -52.5,
+     -202.0,
+     3.0
+    ],
+    "size_mm": [
+     168.0,
+     22.0,
+     26.0
+    ],
+    "top": 29.0,
+    "what": "inline-atc-sealed",
+    "source": "devices/manifest.json inline-atc-sealed (harness_devices.py)",
+    "why": "02-electrical fuses F34 (box PWR)"
    },
    {
     "id": "F38",
     "ref": "fuses F38",
-    "name": "F38 3 A UPMIX - the sealed inline holder (P002) at a tap of C13, the upmix board's feed",
-    "glb": "boxes/parts/BIN-BOX-F38.glb",
+    "name": "F38 3 A - The upmix board DV66, inside the Power Box beside the amplif",
+    "glb": "devices/inline-atc-sealed.glb",
     "place": [
-     36.5,
-     -17.75,
+     125.5,
+     -202.0,
      3.0
     ],
     "size_mm": [
-     60.0,
-     20.0,
-     15.0
+     168.0,
+     22.0,
+     26.0
     ],
-    "top": 18.0,
-    "what": "a sealed inline ATC holder",
-    "source": "estimate (bin_box_params F38_*)",
-    "why": "02-electrical fuses F38 (box BIN-BOX)",
-    "on": "plate",
-    "bytes": 1700
+    "top": 29.0,
+    "what": "inline-atc-sealed",
+    "source": "devices/manifest.json inline-atc-sealed (harness_devices.py)",
+    "why": "02-electrical fuses F38 (box PWR)"
    },
    {
-    "id": "STUD-C03",
-    "ref": "cables C03",
-    "name": "Stud under the lid: the 2 AWG PMU feed (C03) to the panel's feed stud",
-    "glb": "boxes/parts/BIN-BOX-STUD-C03.glb",
+    "id": "MRBF",
+    "ref": "fuses MRBF",
+    "name": "MRBF 250 A - Starter main cable",
+    "glb": "devices/mrbf-holder.glb",
     "place": [
-     -115.0,
-     64.75,
+     245.5,
+     -202.0,
      3.0
     ],
     "size_mm": [
-     30.0,
-     30.0,
-     45.0
+     52.0,
+     38.0,
+     32.0
     ],
-    "top": 48.0,
-    "what": "an insulated 3/8 in stud base on the floor at the cable wall",
-    "source": "estimate (bin_box_params STUD_*)",
-    "why": "boxes.joins: four bolted studs under the lid",
-    "on": "plate",
-    "bytes": 4932
+    "top": 35.0,
+    "what": "mrbf-holder",
+    "source": "devices/manifest.json mrbf-holder (harness_devices.py)",
+    "why": "02-electrical fuses MRBF (box PWR)"
    },
    {
-    "id": "STUD-C04",
-    "ref": "cables C04",
-    "name": "Stud under the lid: the 1/0 starter feed (C04) from the MRBF to the bay junction's jump post",
-    "glb": "boxes/parts/BIN-BOX-STUD-C04.glb",
+    "id": "BATTERY-TRAY",
+    "ref": "boxes PWR",
+    "name": "The battery's hold-down, part of the box (D-787)",
+    "glb": "boxes/parts/battery-tray.glb",
     "place": [
-     -75.0,
-     64.75,
+     -149.5,
+     -79.0,
      3.0
     ],
     "size_mm": [
-     30.0,
-     30.0,
-     45.0
+     244.0,
+     184.0,
+     24.0
     ],
-    "top": 48.0,
-    "what": "an insulated 3/8 in stud base on the floor at the cable wall",
-    "source": "estimate (bin_box_params STUD_*)",
-    "why": "boxes.joins: four bolted studs under the lid",
-    "on": "plate",
-    "bytes": 4932
-   },
-   {
-    "id": "STUD-C11",
-    "ref": "cables C11",
-    "name": "Stud under the lid: the 1/0 cranking return (C11) from the negative bus to the bay junction's ground post",
-    "glb": "boxes/parts/BIN-BOX-STUD-C11.glb",
-    "place": [
-     -35.0,
-     64.75,
-     3.0
-    ],
-    "size_mm": [
-     30.0,
-     30.0,
-     45.0
-    ],
-    "top": 48.0,
-    "what": "an insulated 3/8 in stud base on the floor at the cable wall",
-    "source": "estimate (bin_box_params STUD_*)",
-    "why": "boxes.joins: four bolted studs under the lid",
-    "on": "plate",
-    "bytes": 4932
-   },
-   {
-    "id": "STUD-C05",
-    "ref": "cables C05",
-    "name": "Stud under the lid: the 1/0 chassis bond (C05) from the negative bus to the rear ground stud",
-    "glb": "boxes/parts/BIN-BOX-STUD-C05.glb",
-    "place": [
-     5.0,
-     64.75,
-     3.0
-    ],
-    "size_mm": [
-     30.0,
-     30.0,
-     45.0
-    ],
-    "top": 48.0,
-    "what": "an insulated 3/8 in stud base on the floor at the cable wall",
-    "source": "estimate (bin_box_params STUD_*)",
-    "why": "boxes.joins: four bolted studs under the lid",
-    "on": "plate",
-    "bytes": 4932
-   },
-   {
-    "id": "NEG-BUS",
-    "ref": "cables C05, C11, C14",
-    "name": "The negative bus: C05 from the - post, the cranking return C11, the chassis bond C05 on, the amplifier's return C14",
-    "glb": "boxes/parts/BIN-BOX-NEG-BUS.glb",
-    "place": [
-     80.0,
-     64.75,
-     3.0
-    ],
-    "size_mm": [
-     100.0,
-     20.0,
-     43.0
-    ],
-    "top": 46.0,
-    "what": "a four-stud copper bus on insulators",
-    "source": "estimate (bin_box_params NEGBUS_*)",
-    "why": "boxes.holds: a negative bus",
-    "on": "plate",
-    "bytes": 14420
+    "top": 27.0,
+    "what": "Battery tray with its hold-down lip",
+    "source": "a tray 4 mm round the Ionic S9's 230 x 170 base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
+    "why": "D-729: a mock-up round the Ionic S9 until the packing (Y138)"
    },
    {
     "id": "BATTERY",
-    "ref": "00-CAR parts PT024",
-    "name": "Ionic IC-12V40-S9H heated LiFePO4 (00-CAR planned P-002), in the tray beside the box, its car posts toward the box",
-    "glb": "boxes/parts/BIN-BOX-BATTERY.glb",
+    "ref": "boxes PWR",
+    "name": "Ionic S9 LiFePO4 battery (00-CAR planned P-002)",
+    "glb": "devices/battery-ionic-s9.glb",
     "place": [
-     -267.5,
-     0.0,
-     0.0
+     -149.5,
+     -79.0,
+     7.0
     ],
     "size_mm": [
-     229.0,
-     173.0,
+     230.0,
+     170.0,
      206.0
     ],
-    "top": 206.0,
-    "what": "the rear battery, drawn at its listed size with two SAE car posts",
-    "source": "LithiumHub's listing (00-CAR SP-8264, 229 x 173 x 188) - measure it (M03 14)",
-    "why": "boxes.where: in the battery tray beside the battery, held down as the battery is (D-608)",
-    "on": "beside",
-    "bytes": 11448
+    "top": 213.0,
+    "what": "battery-ionic-s9",
+    "source": "devices/manifest.json battery-ionic-s9 (harness_devices.py)",
+    "why": "boxes.joins: two booted battery leads tightened onto the battery's brass terminals"
+   },
+   {
+    "id": "DISCONNECT",
+    "ref": "boxes PWR",
+    "name": "Master disconnect (P049), its knob through the lid",
+    "glb": "devices/disconnect.glb",
+    "place": [
+     27.5,
+     -79.0,
+     187.0
+    ],
+    "size_mm": [
+     90.0,
+     90.0,
+     70.0
+    ],
+    "top": 257.0,
+    "what": "disconnect",
+    "source": "devices/manifest.json disconnect (harness_devices.py)",
+    "why": "boxes.holds: the master disconnect, its knob through the lid"
+   },
+   {
+    "id": "NEG-BUS",
+    "ref": "boxes PWR",
+    "name": "The negative bus",
+    "glb": "boxes/parts/gnd-bus.glb",
+    "place": [
+     126.5,
+     -79.0,
+     3.0
+    ],
+    "size_mm": [
+     88.0,
+     16.0,
+     13.0
+    ],
+    "top": 16.0,
+    "what": "Ground bus bar",
+    "source": "a 5-way ground bus - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
+    "why": "boxes.holds: a negative bus"
+   },
+   {
+    "id": "QP-C03",
+    "ref": "boxes PWR",
+    "name": "Quick plug, red: the 2 AWG feed to the FRB (C03)",
+    "glb": "boxes/parts/stud.glb",
+    "place": [
+     191.5,
+     -79.0,
+     3.0
+    ],
+    "size_mm": [
+     22.0,
+     22.0,
+     32.0
+    ],
+    "top": 35.0,
+    "what": "Bolted stud on an insulated base",
+    "source": "an M8 class stud on a 22 mm base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
+    "why": "boxes.joins: four touch-safe quick plugs in the wall (D-729)"
+   },
+   {
+    "id": "QP-C04",
+    "ref": "boxes PWR",
+    "name": "Quick plug, red: the 1/0 starter feed (C04)",
+    "glb": "boxes/parts/stud.glb",
+    "place": [
+     223.5,
+     -79.0,
+     3.0
+    ],
+    "size_mm": [
+     22.0,
+     22.0,
+     32.0
+    ],
+    "top": 35.0,
+    "what": "Bolted stud on an insulated base",
+    "source": "an M8 class stud on a 22 mm base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
+    "why": "boxes.joins"
+   },
+   {
+    "id": "QP-C11",
+    "ref": "boxes PWR",
+    "name": "Quick plug, black: the 1/0 cranking return (C11)",
+    "glb": "boxes/parts/stud.glb",
+    "place": [
+     255.5,
+     -79.0,
+     3.0
+    ],
+    "size_mm": [
+     22.0,
+     22.0,
+     32.0
+    ],
+    "top": 35.0,
+    "what": "Bolted stud on an insulated base",
+    "source": "an M8 class stud on a 22 mm base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
+    "why": "boxes.joins"
+   },
+   {
+    "id": "QP-C05",
+    "ref": "boxes PWR",
+    "name": "Quick plug, black: the chassis bond to the rear ground stud (C05)",
+    "glb": "boxes/parts/stud.glb",
+    "place": [
+     -260.5,
+     123.0,
+     3.0
+    ],
+    "size_mm": [
+     22.0,
+     22.0,
+     32.0
+    ],
+    "top": 35.0,
+    "what": "Bolted stud on an insulated base",
+    "source": "an M8 class stud on a 22 mm base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass",
+    "why": "boxes.joins"
+   },
+   {
+    "id": "AMP",
+    "ref": "boxes PWR",
+    "name": "DSP amplifier (DV60, luxury LP57 - picked at Y135), its heatsink a wall",
+    "glb": "devices/amplifier.glb",
+    "place": [
+     -89.5,
+     123.0,
+     3.0
+    ],
+    "size_mm": [
+     300.0,
+     200.0,
+     63.0
+    ],
+    "top": 66.0,
+    "what": "amplifier",
+    "source": "devices/manifest.json amplifier (harness_devices.py)",
+    "why": "boxes.holds: the DSP amplifier"
+   },
+   {
+    "id": "UPMIX",
+    "ref": "boxes PWR",
+    "name": "Upmix board (DV66, luxury LP56) beside the amplifier's inputs",
+    "glb": "devices/upmix-box.glb",
+    "place": [
+     130.5,
+     123.0,
+     3.0
+    ],
+    "size_mm": [
+     120.0,
+     90.0,
+     35.0
+    ],
+    "top": 38.0,
+    "what": "upmix-box",
+    "source": "devices/manifest.json upmix-box (harness_devices.py)",
+    "why": "boxes.holds: the upmix board"
    }
   ],
   "ports": [
    {
-    "code": "C03",
-    "kind": "gland",
-    "housing": "",
-    "variant": "",
-    "plug": "",
-    "carries": "C03 through a grommet in the cable wall",
-    "glb": "boxes/parts/gland.glb",
+    "code": "L4-AMP",
+    "kind": "receptacle",
+    "variant": "HDP24-24-29PE",
+    "plug": "HDP26-24-29SE",
+    "housing": "L4-AMP",
     "place": [
-     -115.0,
-     92.75,
-     29.0
+     0.0,
+     240.0,
+     117.0
     ],
     "face": "+y"
-   },
-   {
-    "code": "C04",
-    "kind": "gland",
-    "housing": "",
-    "variant": "",
-    "plug": "",
-    "carries": "C04 through a grommet in the cable wall",
-    "glb": "boxes/parts/gland.glb",
-    "place": [
-     -75.0,
-     92.75,
-     29.0
-    ],
-    "face": "+y"
-   },
-   {
-    "code": "C11",
-    "kind": "gland",
-    "housing": "",
-    "variant": "",
-    "plug": "",
-    "carries": "C11 through a grommet in the cable wall",
-    "glb": "boxes/parts/gland.glb",
-    "place": [
-     -35.0,
-     92.75,
-     29.0
-    ],
-    "face": "+y"
-   },
-   {
-    "code": "C05",
-    "kind": "gland",
-    "housing": "",
-    "variant": "",
-    "plug": "",
-    "carries": "C05 through a grommet in the cable wall",
-    "glb": "boxes/parts/gland.glb",
-    "place": [
-     5.0,
-     92.75,
-     29.0
-    ],
-    "face": "+y"
-   },
-   {
-    "code": "C12",
-    "kind": "gland",
-    "housing": "",
-    "variant": "",
-    "plug": "",
-    "carries": "C12, the + post to the disconnect's input stud (1/0, inches long)",
-    "glb": "boxes/parts/gland.glb",
-    "place": [
-     -143.0,
-     -60.75,
-     43.0
-    ],
-    "face": "-x"
-   },
-   {
-    "code": "C05-POST",
-    "kind": "gland",
-    "housing": "",
-    "variant": "",
-    "plug": "",
-    "carries": "C05, the - post to the negative bus (1/0)",
-    "glb": "boxes/parts/gland.glb",
-    "place": [
-     -143.0,
-     64.75,
-     23.0
-    ],
-    "face": "-x"
-   },
-   {
-    "code": "C13",
-    "kind": "gland",
-    "housing": "",
-    "variant": "",
-    "plug": "",
-    "carries": "C13, the amplifier's 4 AWG feed from F34 on the MRBF block",
-    "glb": "boxes/parts/gland.glb",
-    "place": [
-     143.0,
-     15.25,
-     33.0
-    ],
-    "face": "+x"
-   },
-   {
-    "code": "C14",
-    "kind": "gland",
-    "housing": "",
-    "variant": "",
-    "plug": "",
-    "carries": "C14, the amplifier's 4 AWG return to the negative bus",
-    "glb": "boxes/parts/gland.glb",
-    "place": [
-     143.0,
-     64.75,
-     23.0
-    ],
-    "face": "+x"
    }
   ],
-  "origin": "the plate's centre; x across, +y the plug wall, z up (out of the plate)",
+  "origin": "the floor's centre; x across, +y the plug wall, z up",
   "confirm": true,
-  "drawn": {
-   "script": "bin_box",
-   "step": "02-PROJECTS/02-electrical/00-design/bin-box/cad/bin_box.step",
-   "built": "2026-10-19T00:34:09-06:00"
-  },
-  "notes": [
-   "the box is 286 x 186 x 187 outside (the knob 22 above the lid); the battery beside it is 188 tall - the tray's width for both is M03 13's",
-   "the hanging stack: lid, the disconnect's body 60, its studs 22, the MRBF block 40 - 12 mm of headroom over the Class-T"
-  ],
-  "source": "bin_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
+  "source": "harness_boxes.py: a mock-up from 02-electrical boxes, fuses, relays and housings - the layout a judgement, every size an estimate or a vendor's (confirm until the box's CAD pass)"
  },
  "BAY-JCT": {
   "glb": "boxes/BAY-JCT.glb",
@@ -4384,104 +4322,11 @@
   ],
   "source": "plate (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
  },
- "AMP-DOCK": {
-  "glb": "boxes/AMP-DOCK.glb",
-  "bytes": 6996,
-  "bbox_mm": [
-   [
-    -168.0,
-    -168.0,
-    0.0
-   ],
-   [
-    168.0,
-    168.0,
-    88.0
-   ]
-  ],
-  "size_mm": {
-   "x": 334.0,
-   "y": 334.0,
-   "z": 88.0
-  },
-  "nodes": {
-   "case": [
-    "case:walls",
-    "case:lid"
-   ],
-   "inside": []
-  },
-  "name": "Amplifier dock",
-  "holds": "the DSP amplifier (luxury LP57, not picked) and the home-built upmix (LP56) built as its connector board, the digital link between them inside (D-503, D-609)",
-  "joins": "L4-AMP, one HDP20 24-29: every speaker output, the head unit's line-level pair with its drain, the remote; power by two short bolted leads from the bin box (C13 from F34, C14 to the negative bus)",
-  "where": "against the bin box in the passenger-side cargo bin, its fins in open air away from the battery (D-609)",
-  "items": [
-   {
-    "id": "AMP",
-    "ref": "boxes AMP-DOCK",
-    "name": "DSP amplifier (DV60, luxury LP57 - not picked; the largest class)",
-    "glb": "devices/amplifier.glb",
-    "place": [
-     0.0,
-     -50.0,
-     3.0
-    ],
-    "size_mm": [
-     300.0,
-     200.0,
-     63.0
-    ],
-    "top": 66.0,
-    "what": "amplifier",
-    "source": "devices/manifest.json amplifier (harness_devices.py)",
-    "why": "boxes.holds: the DSP amplifier"
-   },
-   {
-    "id": "UPMIX",
-    "ref": "boxes AMP-DOCK",
-    "name": "Upmix board (DV66, luxury LP56) - the dock's connector board",
-    "glb": "devices/upmix-box.glb",
-    "place": [
-     -90.0,
-     105.0,
-     3.0
-    ],
-    "size_mm": [
-     120.0,
-     90.0,
-     35.0
-    ],
-    "top": 38.0,
-    "what": "upmix-box",
-    "source": "devices/manifest.json upmix-box (harness_devices.py)",
-    "why": "boxes.holds: the home-built upmix (LP56) built as its connector board"
-   }
-  ],
-  "ports": [
-   {
-    "code": "L4-AMP",
-    "kind": "receptacle",
-    "variant": "HDP24-24-29PE",
-    "plug": "HDP26-24-29SE",
-    "housing": "L4-AMP",
-    "place": [
-     0.0,
-     167.0,
-     43.5
-    ],
-    "face": "+y"
-   }
-  ],
-  "origin": "the floor's centre; x across, +y the plug wall, z up",
-  "confirm": true,
-  "source": "harness_boxes.py: a mock-up from 02-electrical boxes, fuses, relays and housings - the layout a judgement, every size an estimate or a vendor's (confirm until the box's CAD pass)"
- },
  "_meta": {
-  "built": "2026-10-21T17:13:55-06:00",
+  "built": "2026-10-21T21:26:33-06:00",
   "work": "Y69 Y73 Y74 Y75 - drawn boxes from their CAD pass (box_cad.py), the rest at mock-up level (D-672)",
   "drawn": [
    "FRB",
-   "BIN-BOX",
    "BAY-JCT"
   ],
   "parts": {

@@ -1,13 +1,13 @@
 id,contact,wire,rated,used_for
 DTP,size 12,10–14 AWG seal,25 A,All `-P` housings
 DT,size 16,"14–20 AWG seal, insulation OD 1.35–3.05 mm (TE DT catalogue .053–.120 in)",13 A,"All -M and -S housings, D1 / D2, every DP- drop, the DU's DP-ICU-B / -C (D-724), the CUR's DP-CUR (D-721)"
-HD12,size 12 solid (HD30 / HDP20),10–14 AWG seal,25 A,"the #12 cavities of the distribution panel's and the amplifier dock's circulars (D-600, D-612)"
+HD12,size 12 solid (HD30 / HDP20),10–14 AWG seal,25 A,"the #12 cavities of the distribution panel's circulars and the Power Box's multi-pin plug while it is an HDP (D-600, D-612, D-729)"
 HD16,size 16 solid (HD30 / HDP20),14–20 AWG seal,13 A,their #16 cavities
 HD20,size 20 solid (HD30 / HDP20),16–20 AWG seal - confirm against the contact bought,7.5 A,their #20 cavities
 DRC16,size 16 (DRC),14–20 AWG seal,13 A,"DP-DCU-A / -B, the CU's pigtail (D-709); DP-CUR left it for a DT 12 (D-721), DP-ICU for two (D-724)"
 DRC20,size 20 (DRC),16–20 AWG seal - confirm against the contact bought,7.5 A,"DP-DCU, the DRC 64-way header's plugs (D-594)"
 HW,none - hard-wired at the box,,,"a bundle soldered or crimped into its box, its far end the device's own plug (D-600)"
-DRB4,size 4 solid (DRB),6–6 AWG seal,100 A,"the FRB's DP-FRB feed and ground (D-764); insulation OD 6.63-7.42 mm (00-CAR SP-8309)"
+DRB4,size 4 solid (DRB),6–6 AWG seal,100 A,the FRB's DP-FRB feed and ground (D-764); insulation OD 6.63-7.42 mm (00-CAR SP-8309)
 DRB8,size 8 solid (DRB),8–10 AWG seal,60 A,"DP-FRB's size-8 cavities - K9's S wire (D-731, D-764)"
 DRB12,size 12 solid (DRB),12–14 AWG seal,25 A,DP-FRB's size-12 cavities (D-764)
 DRB16,size 16 solid (DRB),14–20 AWG seal,13 A,DP-FRB's size-16 cavities (D-764)

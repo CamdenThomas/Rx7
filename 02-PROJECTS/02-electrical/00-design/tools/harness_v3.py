@@ -33,10 +33,8 @@ TOP_BOX = {
             "the top of the passenger dash, mounted first with the dash over it, its face up, its long "
             "side across the car and its plug on a pigtail inboard (boxes FRB where, D-767, D-768 - "
             "nothing measured)"),
-    "BIN-BOX": ((560.0, -2560.0, 430.0), 0.0,
-                "the passenger-side cargo bin round the battery (boxes BIN-BOX, D-608)"),
-    "AMP-DOCK": ((190.0, -2560.0, 430.0), 0.0,
-                 "against the bin box, inboard of it (boxes AMP-DOCK, D-609)"),
+    "PWR": ((450.0, -2560.0, 430.0), 0.0,
+            "the passenger-side cargo bin, one box round the battery and the amplifier (boxes PWR, D-729)"),
     "BAY-JCT": ((-470.0, -260.0, 330.0), 0.0,
                 "the engine bay's lower left, on the inner fender clear of the engine (boxes BAY-JCT, "
                 "D-609)"),
@@ -48,21 +46,21 @@ UNIT_BOX = {"CU": "control-unit", "DU": "display-unit", "CUR": "cur"}
 # ("part", id) a scene part; ("at", (x, y, z)) a point. Inside one box: drawn in its frame.
 CABLE_OD = {"1/0": 12.5, "2": 9.0, "4": 7.5, "6": 6.0, "10": 3.6}
 CABLE_ENDS = {
-    "C12": (("BIN-BOX", "BATTERY"), ("BIN-BOX", "DISCONNECT"), []),
-    "C01": (("BIN-BOX", "DISCONNECT"), ("BIN-BOX", "Class-T"), []),
-    "C03": (("BIN-BOX", "STUD-C03"), ("FRB", "FEED-STUD"),
+    "C12": (("PWR", "BATTERY"), ("PWR", "DISCONNECT"), []),
+    "C01": (("PWR", "DISCONNECT"), ("PWR", "Class-T"), []),
+    "C03": (("PWR", "QP-C03"), ("FRB", "FEED-STUD"),
             [(450, -2300, 230), (150, -2050, 230), (150, -1150, 230), (300, -950, 600)]),   # up to the FRB (D-765)
-    "C04": (("BIN-BOX", "STUD-C04"), ("BAY-JCT", "JUMP-POST"),
+    "C04": (("PWR", "QP-C04"), ("BAY-JCT", "JUMP-POST"),
             [(450, -2300, 185), (-450, -2000, 160), (-450, 0, 200)]),
-    "C05": (("BIN-BOX", "STUD-C05"), ("part", "rear-node"), []),
+    "C05": (("PWR", "QP-C05"), ("part", "rear-node"), []),
     "C06": (("at", (-110.0, -150.0, 300.0)), ("at", (-300.0, -300.0, 250.0)), []),
     "C07": (("dev", "01-engine:DV16"), ("BAY-JCT", "F18"), []),
     "C09": (("FRB", "DRB-PLUG"), ("dev", "01-engine:DV17"), []),  # K9 in the FRB, out on DP-FRB 48 (D-731); C08 went with it
     "C10": (("FRB", "FEED-STUD"), ("part", "pmu"), []),
-    "C11": (("BIN-BOX", "NEG-BUS"), ("BAY-JCT", "GND-POST"),
+    "C11": (("PWR", "QP-C11"), ("BAY-JCT", "GND-POST"),
             [(430, -2300, 170), (-470, -2000, 145), (-470, 0, 185)]),
-    "C13": (("BIN-BOX", "F34"), ("AMP-DOCK", "AMP"), []),
-    "C14": (("AMP-DOCK", "AMP"), ("BIN-BOX", "NEG-BUS"), []),
+    "C13": (("PWR", "F34"), ("PWR", "AMP"), []),          # inside the Power Box (D-729)
+    "C14": (("PWR", "AMP"), ("PWR", "NEG-BUS"), []),
     "C15": (("BAY-JCT", "JUMP-POST"), ("dev", "01-engine:DV17"), []),
     "C16": (("FRB", "GND-BAR"), ("at", (480.0, -720.0, 640.0)), []),   # the FRB's ground stud to the chassis (D-765)
 }
@@ -92,8 +90,8 @@ RETIRED = {"DV01": "the 12A's coils and igniters", "DV02": "the 12A's starter",
 # devices manifest entries drawn inside a box now (harness_boxes.py), not at a node
 IN_BOX = {"P003": "FRB", "P006": "FRB", "P001": "FRB", "P002": "FRB",
           "P189": "FRB", "P007": "FRB", "P004": "BAY-JCT", "P005": "BAY-JCT",
-          "P053": "BAY-JCT", "DV03": "BAY-JCT", "P051": "BIN-BOX", "P047": "BIN-BOX",
-          "P049": "BIN-BOX", "00-CAR:P-002": "BIN-BOX", "DV60": "AMP-DOCK", "DV66": "AMP-DOCK"}
+          "P053": "BAY-JCT", "DV03": "BAY-JCT", "P051": "PWR", "P047": "PWR",
+          "P049": "PWR", "00-CAR:P-002": "PWR", "DV60": "PWR", "DV66": "PWR"}
 
 # ------------------------------------------------------------------- the trunks (judgement) ---
 # As export_glb.py's TRUNKS (D-583), redrawn from the boxes (D-672): each leg's trunk starts at
@@ -136,7 +134,7 @@ TRUNKS = {
 LEG_NAMES = {"L1": "L1 Engine", "L2": "L2 Front", "L3": "L3 Dash", "L4": "L4 Rear", "Audio": "Audio"}
 LEG_ROOT = {"L1": ("FRB", ["L1-E1", "L1-E2", "L1-E3"]), "L2": ("FRB", ["L2-F1"]),
             "L3": ("FRB", ["L3-COL", "L3-DASH", "L3-HU", "FRB-DROPS"]),
-            "L4": ("FRB", ["L4-R1"]), "Audio": ("AMP-DOCK", ["L4-AMP"])}
+            "L4": ("FRB", ["L4-R1"]), "Audio": ("PWR", ["L4-AMP"])}
 HOUSING_LEG = {"L1 Engine": "L1", "L2 Front": "L2", "L3 Dash": "L3", "L4 Rear": "L4",
                "L4 Rear (sill)": "L4", "Drop": "L3"}
 ROUTE_LEG = {"L1 Engine": "L1", "L2 Front": "L2", "L3 Dash": "L3", "L4 Rear": "L4", "Sill": "L4",

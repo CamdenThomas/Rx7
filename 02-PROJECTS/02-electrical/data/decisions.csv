@@ -3939,3 +3939,30 @@ Each stud carries its O-ring, nuts and washers (SP-8328). The pigtail's feed and
 The record gives no wire colours (cavities.colour is empty), so every pigtail wire is drawn white.
 
 A small ruling, mine: a drawing only. Nothing is bought, cut or wired differently, and every place stays confirm (R11)."
+D-787,,"The Power Box held to his three aims - space-conscious, audio-perfecting, safe - and the record brought to PWR (Y133)",2026-10-21,standing,,,,D-729,"**The Power Box (D-729) is held to three aims in his words: space-conscious, audio-perfecting and safe. Every later step of its plan (Y134-Y139) is judged against them. Y133 brings the record to PWR now: one box row in place of BIN-BOX and AMP-DOCK.**
+
+His words (chat, 2026-10-21): ""lets work on the power box now comine the amp and battery box/hold down into one super sace concous audio perfecting safe battrey box"".
+
+**Space-conscious.** As D-729 and I-010 already say: the least volume that still leaves every terminal reachable from the lid and the battery liftable out. The amplifier's heatsink is one of the box's walls, not a box beside it. The hold-down is part of the box, not a tray plus a box.
+
+**Audio-perfecting.** For the box, this means the amplifier gets clean power and a quiet signal path:
+- F34 sits on the disconnect's output, and the amplifier's feed and return (C13, C14) are the shortest heavy conductors inside the box. The return goes to the battery's negative bus, the star, never to the body (D-274).
+- The signal side is kept apart from the heavy currents. The multi-pin plug with the speaker outputs, the line-level pair, its drain and the remote is on the amplifier's side of the box. The heavy quick plugs are on another wall. Inside, a line-level or speaker conductor crosses a heavy one only at a right angle, never alongside it.
+- The upmix board sits beside the amplifier's inputs. It takes the head unit's pair balanced or through an isolation transformer (luxury D-700), and its drain is grounded at the board only.
+- The amplifier is picked for sound first (plan 3, Y135): a DSP with per-channel time alignment and EQ, low noise, set up from the Mac (D-726).
+
+**Safe.**
+- The battery is held down within the box as firmly as the tray held it (D-063), for a crash load.
+- The one unprotected length from the + post to the disconnect (D-062, C12) is as short as the box allows.
+- Every other conductor is fused at the box: the Class-T, the MRBF, F34 and F38.
+- The quick plugs are touch-safe and keyed red and black so none goes in the wrong socket.
+- The terminals inside stay booted when the lid is off.
+- A LiFePO4 needs no vent (D-729), and the amplifier's heat leaves through its wall, outside the seal.
+
+**Y133's calls**, mine and small: rows and folders only, nothing bought.
+- One row, PWR, part folder power-box. BIN-BOX and AMP-DOCK go; every fuse, housing, cable, ground, device, part, backbone and step that named them now names PWR.
+- The four heavy runs (C03, C04, C05, C11) end on the box's quick plugs. C13 and C14 are short conductors inside it.
+- L4-AMP stays the code of the box's one multi-pin plug. Its family stays HDP until plans 2 and 4 (Y134, Y136) pick the plug.
+- Y73's drawing (bin_box.py) and the dock's mock-up are retired. Their parameter figures stay in power-box/data as the packing's starting point (Y138).
+- His build rows E9, E10, E11 and E41 are re-worded to the box. Their steps wait on Y139's drawing as they waited on Y73's.
+- His cargo-bin measurement (01-engine M28) is the packing's input."

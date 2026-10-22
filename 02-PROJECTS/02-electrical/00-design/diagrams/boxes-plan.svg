@@ -48,17 +48,18 @@
 <text x="874.0" y="570.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">low-profile Teensy, the two seats' BTS7008-2EPA</text>
 <text x="874.0" y="586.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">high-side switches, the mirror driver and the</text>
 <text x="874.0" y="602.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">comfort feeds (D-719); the face board behind the</text>
-<rect x="1290.0" y="400.0" width="350.0" height="170.0" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
-<text x="1304.0" y="426.0" font-size="16" text-anchor="start" font-weight="700" fill="#1f2328">Bin box</text>
-<text x="1304.0" y="452.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the master disconnect, its knob through the lid (D-319); the</text>
-<text x="1304.0" y="468.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">Class-T 150 A; the 2151 dual MRBF block with the starter's</text>
-<text x="1304.0" y="484.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">250 A and the amplifier's F34 (D-560); F38; a negative bus</text>
-<rect x="1290.0" y="690.0" width="350.0" height="150.0" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
-<text x="1304.0" y="716.0" font-size="16" text-anchor="start" font-weight="700" fill="#1f2328">Amplifier dock</text>
-<text x="1304.0" y="738.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-AMP · circular · 23 of 29 in use</text>
-<text x="1304.0" y="758.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the DSP amplifier (luxury LP57, not picked) and the</text>
-<text x="1304.0" y="774.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">home-built upmix (LP56) built as its connector board, the</text>
-<text x="1304.0" y="790.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">digital link between them inside (D-503, D-609)</text>
+<rect x="1290.0" y="400.0" width="350.0" height="440.0" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="1304.0" y="426.0" font-size="16" text-anchor="start" font-weight="700" fill="#1f2328">Power Box (PWR)</text>
+<text x="1304.0" y="448.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-AMP · circular · 23 of 29 in use</text>
+<text x="1304.0" y="468.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the LiFePO4 battery (00-CAR planned P-002, the Ionic S9)</text>
+<text x="1304.0" y="484.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">held down within the box; the master disconnect, its knob</text>
+<text x="1304.0" y="500.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">through the lid (D-319); the Class-T 150 A; the 2151 dual</text>
+<text x="1304.0" y="516.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">MRBF block with the starter's 250 A and the amplifier's F34</text>
+<text x="1304.0" y="532.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">on the disconnect's output stud (D-560); F38; the negative</text>
+<text x="1304.0" y="548.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">bus, the box's star; the DSP amplifier (DV60, luxury LP57 -</text>
+<text x="1304.0" y="564.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">picked at Y135), its heatsink one of the box's walls; the</text>
+<text x="1304.0" y="580.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">upmix board (DV66, luxury LP56) beside the amplifier's</text>
+<text x="1304.0" y="596.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">inputs (D-729, D-787)</text>
 <path d="M585.0,430.0 L585.0,280.0" fill="none" stroke="#1f2328" stroke-width="6" stroke-linejoin="round"/>
 <path d="M585.0,430.0 L585.0,280.0" fill="none" stroke="#b8bec6" stroke-width="4" stroke-linejoin="round"/>
 <text x="600.0" y="345.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">0 wires</text>
@@ -78,15 +79,11 @@
 <text x="1105.0" y="397.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">I²C</text>
 <path d="M700.0,660.0 L700.0,700.0 L1220.0,700.0 L1220.0,500.0 L1290.0,500.0" fill="none" stroke="#1f2328" stroke-width="8" stroke-linejoin="round"/>
 <path d="M700.0,660.0 L700.0,700.0 L1220.0,700.0 L1220.0,500.0 L1290.0,500.0" fill="none" stroke="#d32f2f" stroke-width="6" stroke-linejoin="round"/>
-<text x="960.0" y="726.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">the feed</text>
-<text x="960.0" y="743.0" font-size="11" text-anchor="middle" font-weight="400" fill="#57606a">the PMU box's feed</text>
-<path d="M1465.0,570.0 L1465.0,690.0" fill="none" stroke="#1f2328" stroke-width="8" stroke-linejoin="round"/>
-<path d="M1465.0,570.0 L1465.0,690.0" fill="none" stroke="#d32f2f" stroke-width="6" stroke-linejoin="round"/>
-<text x="1480.0" y="620.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">C13 4 AWG · C14 4 AWG</text>
-<text x="1480.0" y="637.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">two bolted leads</text>
+<text x="960.0" y="726.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">C03 2 AWG</text>
+<text x="960.0" y="743.0" font-size="11" text-anchor="middle" font-weight="400" fill="#57606a">the FRB's feed, on its red quick plug</text>
 <path d="M175.0,590.0 L175.0,870.0 L1655.0,870.0 L1655.0,485.0 L1640.0,485.0" fill="none" stroke="#1f2328" stroke-width="8" stroke-linejoin="round"/>
 <path d="M175.0,590.0 L175.0,870.0 L1655.0,870.0 L1655.0,485.0 L1640.0,485.0" fill="none" stroke="#d32f2f" stroke-width="6" stroke-linejoin="round"/>
-<text x="915.0" y="828.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">C04 1/0 AWG · C11 1/0 AWG</text>
+<text x="915.0" y="828.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">C04 · C11 1/0</text>
 <text x="915.0" y="845.0" font-size="11" text-anchor="middle" font-weight="400" fill="#57606a">forward under the car: the starter feed and the cranking return</text>
 <path d="M420.0,600.0 L330.0,600.0" fill="none" stroke="#1f2328" stroke-width="6" stroke-linejoin="round"/>
 <path d="M420.0,600.0 L330.0,600.0" fill="none" stroke="#8d949e" stroke-width="4" stroke-linejoin="round"/>

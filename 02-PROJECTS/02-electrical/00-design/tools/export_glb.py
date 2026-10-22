@@ -155,10 +155,10 @@ WHERE = {
     "Driver-side cargo bin": ("cargo-bin", "cargo", (0.15, 0.5, 0.15), "Driver-side cargo bin"),
     "Passenger-side cargo bin": ("cargo-bin-passenger", "cargo", (0.85, 0.5, 0.15),
                                  "Passenger-side cargo bin"),
-    # the overhaul's places (D-610, D-609): the doors' plugs at the A-pillar boot, the amplifier's dock
+    # the overhaul's places (D-610, D-729): the doors' plugs at the A-pillar boot, the Power Box
     "Door, at the A-pillar boot": ("pillar-driver", "dash", (0.03, 0.15, 0.95), "Driver A-pillar base"),
-    "Amplifier dock, passenger-side cargo bin": ("cargo-bin-passenger", "cargo", (0.85, 0.5, 0.15),
-                                                 "Passenger-side cargo bin"),
+    "Power Box, passenger-side cargo bin": ("cargo-bin-passenger", "cargo", (0.85, 0.5, 0.15),
+                                            "Passenger-side cargo bin"),
 }
 # The top-level parts: no row places any of them yet (00-CAR parts has no model_at_mm for the
 # cluster, the radio or the PMU, and D-416 says nothing places the dash node), so each is a

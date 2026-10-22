@@ -80,7 +80,7 @@ PV130,cavity,DP-DCU-A / -B,FT28,radar alert - inside the CU to SN30 (electrical 
 PV131,cavity,"the radar's former DP-DCU 49 (removed, D-731)",FT28,radar front sensor A - L2-RDR 1 to the CU direct,CAPPED,electrical D-584 → D-597
 PV132,cavity,"the radar's former DP-DCU 50 (removed, D-731)",FT28,radar front sensor B - L2-RDR 2 to the CU direct,CAPPED,electrical D-584 → D-597
 PV133,cavity,"the radar's former DP-DCU 51 (removed, D-731)",FT28,radar front sensor C - L2-RDR 3 to the CU direct,CAPPED,electrical D-584 → D-597
-PV136,housing,L4-AMP,FT29,"the amplifier dock's one plug in the passenger-side bin; the upmix is its connector board (D-503, electrical D-609)",,electrical D-584 → D-609
+PV136,housing,L4-AMP,FT29,"the Power Box's one multi-pin plug in the passenger-side bin; the upmix board inside the box beside the amplifier (D-503, electrical D-729)",,electrical D-584 → D-609
 PV137,housing,L4-AMP,FT29,"upmix box +12 V through F38, 3 A, at a tap of the amplifier's feed",CAPPED,electrical D-584 → D-609
 PV138,housing,L4-AMP,FT29,upmix box ground to the rear star G41,CAPPED,electrical D-584 → D-609
 PV139,cavity,L4-AMP 23,FT29,"upmix box remote, spliced onto the head unit's remote lead",CAPPED,electrical D-584 → D-609

@@ -23,8 +23,8 @@ from diagrams import FAINT, MUTED, RULE, TEXT, Refused, Sheet, shorten, table, t
 
 DESIGN = D.AREA / "00-design"
 W = D.DX + D.RW + 30            # every box sheet is as wide as a leg's pin ladder
-SLUG = {"FRB": "frb", "DU": "du", "CU": "cu", "CUR": "cur", "BIN-BOX": "bin-box",
-        "BAY-JCT": "bay-junction", "AMP-DOCK": "amp-dock"}
+SLUG = {"FRB": "frb", "DU": "du", "CU": "cu", "CUR": "cur", "PWR": "power-box",
+        "BAY-JCT": "bay-junction"}
 
 
 def slug(box):
@@ -215,7 +215,7 @@ def overview():
     # where each box is drawn: layout only, no fact - the zones follow boxes.where
     POS = {"BAY-JCT": (50, 420, 250, 170), "DU": (420, 130, 330, 150), "CUR": (860, 130, 290, 150),
            "FRB": (420, 430, 330, 230), "CU": (860, 470, 290, 170),
-           "BIN-BOX": (1290, 400, 350, 170), "AMP-DOCK": (1290, 690, 350, 150)}
+           "PWR": (1290, 400, 350, 440)}
     s = Sheet("The boxes - overview")
     s.text(30, 40, "THE BOXES · OVERVIEW", 20, weight=700)
     s.text(30, 64, "Every box of the overhaul in its zone, with the wires and cables that join them (D-596 to D-612). "
@@ -264,15 +264,12 @@ def overview():
     # CU - CUR
     s.wire([(1090, 470), (1090, 280)], "", width=4)
     label(1105, 380, [f"{n('CU', 'CUR')} wires", "I²C"])
-    # bin box - PMU box: the feed
+    # Power Box - FRB: the feed
     s.wire([(700, 660), (700, 700), (1220, 700), (1220, 500), (1290, 500)], "RED", width=6)
-    label(960, 726, [" · ".join(cl("BIN-BOX", "FRB")) or "the feed", "the PMU box's feed"], anchor="middle")
-    # bin box - amplifier dock
-    s.wire([(1465, 570), (1465, 690)], "RED", width=6)
-    label(1480, 620, [" · ".join(cl("AMP-DOCK", "BIN-BOX")) or "two leads", "two bolted leads"])
-    # bin box - bay junction: under the car
+    label(960, 726, [" · ".join(cl("PWR", "FRB")) or "C03 2 AWG", "the FRB's feed, on its red quick plug"], anchor="middle")
+    # Power Box - bay junction: under the car
     s.wire([(175, 590), (175, 870), (1655, 870), (1655, 485), (1640, 485)], "RED", width=6)
-    label(915, 828, [" · ".join(cl("BAY-JCT", "BIN-BOX")) or "starter feed", "forward under the car: the starter feed and the cranking return"], anchor="middle")
+    label(915, 828, [" · ".join(cl("BAY-JCT", "PWR")) or "C04 · C11 1/0", "forward under the car: the starter feed and the cranking return"], anchor="middle")
     # out to the car
     s.wire([(420, 600), (330, 600)], "GRY", width=4)
     label(345, 625, ["engine", "L1-E1 to E3"])
