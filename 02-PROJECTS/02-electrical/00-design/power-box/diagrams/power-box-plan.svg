@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="2375" viewBox="0 0 1310 2375" font-family="Noto Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="2689" viewBox="0 0 1310 2689" font-family="Noto Sans, sans-serif">
 <title>Power Box (PWR) - plan sheet</title>
 <rect width="100%" height="100%" fill="#fff"/>
 <text x="30.0" y="40.0" font-size="20" text-anchor="start" font-weight="700" fill="#1f2328">POWER BOX (PWR) · PLAN SHEET</text>
@@ -13,352 +13,419 @@
 <text x="670.0" y="154.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">on the proposed JL VX800/8i (pwr_box.py) · · 2026-10-22 (D-794): drawn whole on the makers' figures - 372</text>
 <text x="670.0" y="172.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">x 235 x 221 mm outside (19.3 L): the bay grew to 117 mm for the Class-T's real 177.8 x 50.8 · · · 2026-10-22</text>
 <text x="670.0" y="190.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(D-796): the Class-T and C03's plug gone - one feed forward (C04), the FRB's branch fused at the jump box;</text>
-<text x="670.0" y="208.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the bay shrinks · · 355 x 235 x 221 mm outside (18.4 L), the bay 100 mm</text>
-<text x="30.0" y="236.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">WHAT IT HOLDS</text>
-<text x="30.0" y="254.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the LiFePO4 battery (00-CAR planned P-002, the Ionic S9) held down within the box; the master disconnect, its knob through the lid (D-319); the 2151 dual MRBF block with the starter's 250 A - since D-796 the whole car's</text>
-<text x="30.0" y="272.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">feed - and the amplifier's F34 on the disconnect's output stud (D-560); F38; the battery's negative clamp stud as the car's one star - C11, C05 and C14 stacked on it, no bus (D-803); the DSP amplifier (DV60, luxury LP57 -</text>
-<text x="30.0" y="290.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">picked at Y135), its heatsink one of the box's walls; the upmix board (DV66, luxury LP56) beside the amplifier's inputs (D-729, D-787, D-796)</text>
-<text x="30.0" y="318.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">HOW IT JOINS THE HARNESS</text>
-<text x="30.0" y="336.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">two booted 3/8 posts in the passenger-facing wall: red + for C04 (the 1/0 feed forward to the jump box) and black - for C11 (the 1/0 cranking return); the body bond inside, C05 from the battery's negative clamp stud to a</text>
-<text x="30.0" y="354.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">ground stud through the floor; one multi-pin plug, L4-AMP, on the amplifier's side: every speaker output, the head unit's line-level pair with its drain, the remote. Inside: the battery's two booted leads (C12, C05), the</text>
-<text x="30.0" y="372.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">amplifier's feed and return (C13, C14). The lid lifts on two flush quarter-turn fasteners, its legend underneath (D-729, D-796, D-801)</text>
-<text x="30.0" y="400.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">FUSES IN THE BOX</text>
-<rect x="30.0" y="412.0" width="1150.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-<text x="38.0" y="429.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Fuse</text>
-<text x="128.0" y="429.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rating</text>
-<text x="218.0" y="429.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Feeds</text>
-<text x="858.0" y="429.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Fed from</text>
-<line x1="30" y1="482.0" x2="1180" y2="482.0" stroke="#d0d7de"/>
-<text x="38.0" y="453.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF</text>
-<text x="128.0" y="453.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">250 A</text>
-<text x="218.0" y="453.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Starter main cable — 250 A sized to the 1/0 cable D-246 fitted, not to the load (D-321)</text>
-<text x="858.0" y="453.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Master disconnect output stud (D-319): post → C12 →</text>
-<text x="858.0" y="470.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">switch → holder</text>
-<line x1="30" y1="526.0" x2="1180" y2="526.0" stroke="#d0d7de"/>
-<text x="38.0" y="497.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F34</text>
-<text x="128.0" y="497.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">80 A</text>
-<text x="218.0" y="497.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The amplifier DV60 + through C13 (4 AWG), inside the Power Box - the disconnect kills the amplifier too (D-466,</text>
-<text x="218.0" y="514.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-729)</text>
-<text x="858.0" y="497.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Master disconnect output stud (D-319)</text>
-<line x1="30" y1="553.0" x2="1180" y2="553.0" stroke="#d0d7de"/>
-<text x="38.0" y="541.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F38</text>
-<text x="128.0" y="541.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">3 A</text>
-<text x="218.0" y="541.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The upmix board DV66, inside the Power Box beside the amplifier (D-503, D-729)</text>
-<text x="858.0" y="541.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C13, the amplifier's 4 AWG feed after F34</text>
-<text x="30.0" y="577.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ITS HEAVY CABLES</text>
-<rect x="30.0" y="589.0" width="1250.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-<text x="38.0" y="606.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Cable</text>
-<text x="108.0" y="606.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Run</text>
-<text x="868.0" y="606.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">AWG</text>
-<text x="938.0" y="606.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
-<line x1="30" y1="795.0" x2="1280" y2="795.0" stroke="#d0d7de"/>
-<text x="38.0" y="630.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04</text>
-<text x="108.0" y="630.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF -&gt; the Power Box's red booted post -&gt; the jump box's cabin-side + post (D-801), forward along the passenger side, not the tunnel</text>
-<text x="108.0" y="647.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-729, D-792)</text>
-<text x="868.0" y="630.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="630.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured · · 2026-10-22 (D-793):</text>
-<text x="938.0" y="647.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">quick plugs at both ends: the Power Box's red and the jump</text>
-<text x="938.0" y="664.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's (10.3 mm) · · · 2026-10-22 (D-795): its jump box end is the</text>
-<text x="938.0" y="681.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">cabin-side red quick plug, through the firewall · · · 2026-10-22</text>
-<text x="938.0" y="698.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-796): the car's one feed forward - the starter, the</text>
-<text x="938.0" y="715.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">alternator's charge and the electronics all on it, its 250 A</text>
-<text x="938.0" y="732.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF at the disconnect · · · 2026-10-22 (D-797): its jump box</text>
-<text x="938.0" y="749.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end a 1/0 lug on the cabin-side + post · · · 2026-10-22 (D-801):</text>
-<text x="938.0" y="766.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">both ends ring lugs - the Power Box's red + post, the jump</text>
-<text x="938.0" y="783.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's cabin + post</text>
-<line x1="30" y1="941.0" x2="1280" y2="941.0" stroke="#d0d7de"/>
-<text x="38.0" y="810.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C05</text>
-<text x="108.0" y="810.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The battery's negative clamp stud -&gt; a short 1/0 strap to the body ground stud through the Power Box's floor (FLOOR), inside the box</text>
-<text x="108.0" y="827.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-801, D-803)</text>
-<text x="868.0" y="810.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="810.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The only home for</text>
-<text x="938.0" y="827.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">this conductor: the heavy battery and bond cables live here</text>
-<text x="938.0" y="844.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">and are bought from here (P062 / P097); grounds holds the</text>
-<text x="938.0" y="861.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">zone returns (A9, 2026-09-21) · · 2026-10-22 (D-793): a quick</text>
-<text x="938.0" y="878.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plug at the Power Box and at the rear ground stud (10.3 mm);</text>
-<text x="938.0" y="895.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">its battery end stays the post clamp · · · 2026-10-22 (D-801):</text>
-<text x="938.0" y="912.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">inside the box now - the body bond through its floor; no</text>
-<text x="938.0" y="929.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">external run, no quick plug</text>
-<line x1="30" y1="1121.0" x2="1280" y2="1121.0" stroke="#d0d7de"/>
-<text x="38.0" y="956.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C11</text>
-<text x="108.0" y="956.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The Power Box's black booted post (inside, to the battery's - clamp stud, D-803) -&gt; the jump box's cabin-side - post and its - bar (D-801); on</text>
-<text x="108.0" y="973.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">to the block as C17 - the dedicated cranking return (D-729, D-795)</text>
-<text x="868.0" y="956.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="956.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The only home for</text>
-<text x="938.0" y="973.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">this conductor: the heavy battery and bond cables live here</text>
-<text x="938.0" y="990.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">and are bought from here (P062 / P097); grounds holds the</text>
-<text x="938.0" y="1007.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">zone returns (A9, 2026-09-21) · · 2026-10-22 (D-793): quick</text>
-<text x="938.0" y="1024.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plugs at both ends: the Power Box's black and the jump box's</text>
-<text x="938.0" y="1041.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground post (10.3 mm) · · · 2026-10-22 (D-795): it ends at the</text>
-<text x="938.0" y="1058.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">jump box on the firewall, through its cabin side · · ·</text>
-<text x="938.0" y="1075.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22 (D-797): its jump box end a 1/0 lug on the</text>
-<text x="938.0" y="1092.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">cabin-side - post · · · 2026-10-22 (D-801): both ends ring lugs -</text>
-<text x="938.0" y="1109.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the Power Box's black - post, the jump box's cabin - post</text>
-<line x1="30" y1="1199.0" x2="1280" y2="1199.0" stroke="#d0d7de"/>
-<text x="38.0" y="1136.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C12</text>
-<text x="108.0" y="1136.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Battery + post -&gt; master disconnect input stud, inside the Power Box - the one unprotected length, as short as the box allows (D-729,</text>
-<text x="108.0" y="1153.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-787)</text>
-<text x="868.0" y="1136.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="1136.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The one</text>
-<text x="938.0" y="1153.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">unprotected length (D-062, D-319): the positive clamp's 3/8</text>
-<text x="938.0" y="1170.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">stud take-off (P095) to the switch's input stud, kept to inches.</text>
-<text x="938.0" y="1187.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Bought from P096 (R9, review 2026-09-28)</text>
-<line x1="30" y1="1311.0" x2="1280" y2="1311.0" stroke="#d0d7de"/>
-<text x="38.0" y="1214.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C13</text>
-<text x="108.0" y="1214.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Amplifier + : F34 on the disconnect's output -&gt; the amplifier's + terminal, inside the Power Box (D-729)</text>
-<text x="868.0" y="1214.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4</text>
-<text x="938.0" y="1214.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4 AWG sized for the largest amplifier class luxury 03.13 leaves</text>
-<text x="938.0" y="1231.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">open (about 100 A fused); the run stays inside the bin. Fed</text>
-<text x="938.0" y="1248.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">from the disconnect's output, so the disconnect kills the</text>
-<text x="938.0" y="1265.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">amplifier (D-466). confirm — hand estimate, not measured</text>
-<text x="938.0" y="1282.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(A17, 2026-10-09) · · D-729 (Y133): inside the Power Box now -</text>
-<text x="938.0" y="1299.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">its length is the box's, about 1 ft, confirm at Y138</text>
-<line x1="30" y1="1389.0" x2="1280" y2="1389.0" stroke="#d0d7de"/>
-<text x="38.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C14</text>
-<text x="108.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Amplifier - : the amplifier's - terminal -&gt; the battery's negative clamp stud, inside the Power Box (D-729, D-803)</text>
-<text x="868.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4</text>
-<text x="938.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Its own return to the star, never the body panel (D-274,</text>
-<text x="938.0" y="1343.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">K-008). confirm — hand estimate (A17) · · D-729 (Y133): inside</text>
-<text x="938.0" y="1360.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the Power Box now - its length is the box's, about 1 ft,</text>
-<text x="938.0" y="1377.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm at Y138</text>
-<text x="30.0" y="1413.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ITS PLUGS, CAVITY BY CAVITY</text>
-<rect x="30.0" y="1429.0" width="360.0" height="850.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="1451.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L4-AMP · HDP26-24-29SE / HDP24-24-29PE · mixed-contact circular · Power Box, passenger-side …</text>
-<line x1="30" y1="1463.0" x2="390" y2="1463.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1480.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1484.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
-<text x="70.0" y="1484.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Speaker sub a +</text>
-<text x="380.0" y="1484.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier sub a +</text>
-<path d="M390.0,1480.0 L720.0,1480.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,1480.0 L720.0,1480.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="1470.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-1 · 14 AWG speaker · RT31 · capped at the far …</text>
-<rect x="720.0" y="1466.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1484.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-SUB 1</text>
-<line x1="30" y1="1497.0" x2="390" y2="1497.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1514.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1518.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">2</text>
-<text x="70.0" y="1518.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Speaker sub a -</text>
-<text x="380.0" y="1518.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier sub a −</text>
-<path d="M390.0,1514.0 L720.0,1514.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,1514.0 L720.0,1514.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="1504.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-2 · 14 AWG speaker · RT31 · capped at the far …</text>
-<rect x="720.0" y="1500.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1518.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-SUB 2</text>
-<line x1="30" y1="1531.0" x2="390" y2="1531.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1548.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1552.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">3</text>
-<text x="70.0" y="1552.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Speaker sub b +</text>
-<text x="380.0" y="1552.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier sub b +</text>
-<path d="M390.0,1548.0 L720.0,1548.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,1548.0 L720.0,1548.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="1538.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-3 · 14 AWG speaker · RT31 · capped at the far …</text>
-<rect x="720.0" y="1534.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1552.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-SUB 3</text>
-<line x1="30" y1="1565.0" x2="390" y2="1565.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1582.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1586.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">4</text>
-<text x="70.0" y="1586.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Speaker sub b -</text>
-<text x="380.0" y="1586.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier sub b −</text>
-<path d="M390.0,1582.0 L720.0,1582.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,1582.0 L720.0,1582.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="1572.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-4 · 14 AWG speaker · RT31 · capped at the far …</text>
-<rect x="720.0" y="1568.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1586.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-SUB 4</text>
-<line x1="30" y1="1599.0" x2="390" y2="1599.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1616.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1620.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
-<text x="70.0" y="1620.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker front l +</text>
-<text x="380.0" y="1620.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier front l +</text>
-<path d="M390.0,1616.0 L720.0,1616.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,1616.0 L720.0,1616.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="1606.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-5 · 16 AWG speaker · RT32 · capped at the far …</text>
-<rect x="720.0" y="1602.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1620.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-SPF-L 1</text>
-<line x1="30" y1="1633.0" x2="390" y2="1633.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1650.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1654.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
-<text x="70.0" y="1654.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker front l -</text>
-<text x="380.0" y="1654.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier front l −</text>
-<path d="M390.0,1650.0 L720.0,1650.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,1650.0 L720.0,1650.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="1640.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-6 · 16 AWG speaker · RT32 · capped at the far …</text>
-<rect x="720.0" y="1636.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1654.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-SPF-L 2</text>
-<line x1="30" y1="1667.0" x2="390" y2="1667.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1684.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1688.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
-<text x="70.0" y="1688.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker front r +</text>
-<text x="380.0" y="1688.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier front r +</text>
-<path d="M390.0,1684.0 L720.0,1684.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,1684.0 L720.0,1684.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="1674.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-7 · 16 AWG speaker · RT32 · capped at the far …</text>
-<rect x="720.0" y="1670.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1688.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-SPF-R 1</text>
-<line x1="30" y1="1701.0" x2="390" y2="1701.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1718.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1722.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
-<text x="70.0" y="1722.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker front r -</text>
-<text x="380.0" y="1722.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier front r −</text>
-<path d="M390.0,1718.0 L720.0,1718.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,1718.0 L720.0,1718.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="1708.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-8 · 16 AWG speaker · RT32 · capped at the far …</text>
-<rect x="720.0" y="1704.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1722.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-SPF-R 2</text>
-<line x1="30" y1="1735.0" x2="390" y2="1735.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1752.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1756.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
-<text x="70.0" y="1756.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker tweeter l +</text>
-<text x="380.0" y="1756.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier tweeter l +</text>
-<path d="M390.0,1752.0 L720.0,1752.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,1752.0 L720.0,1752.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="1742.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-9 · 16 AWG speaker · RT32 · capped at the far …</text>
-<rect x="720.0" y="1738.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1756.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-TW-L 1</text>
-<line x1="30" y1="1769.0" x2="390" y2="1769.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1786.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1790.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">10</text>
-<text x="70.0" y="1790.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker tweeter l -</text>
-<text x="380.0" y="1790.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier tweeter l −</text>
-<path d="M390.0,1786.0 L720.0,1786.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,1786.0 L720.0,1786.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="1776.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-10 · 16 AWG speaker · RT32 · capped at the far …</text>
-<rect x="720.0" y="1772.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1790.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-TW-L 2</text>
-<line x1="30" y1="1803.0" x2="390" y2="1803.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1820.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1824.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">11</text>
-<text x="70.0" y="1824.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker tweeter r +</text>
-<text x="380.0" y="1824.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier tweeter r +</text>
-<path d="M390.0,1820.0 L720.0,1820.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,1820.0 L720.0,1820.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="1810.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-11 · 16 AWG speaker · RT32 · capped at the far …</text>
-<rect x="720.0" y="1806.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1824.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-TW-R 1</text>
-<line x1="30" y1="1837.0" x2="390" y2="1837.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1854.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1858.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">12</text>
-<text x="70.0" y="1858.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker tweeter r -</text>
-<text x="380.0" y="1858.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier tweeter r −</text>
-<path d="M390.0,1854.0 L720.0,1854.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,1854.0 L720.0,1854.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="1844.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-12 · 16 AWG speaker · RT32 · capped at the far …</text>
-<rect x="720.0" y="1840.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1858.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-TW-R 2</text>
-<line x1="30" y1="1871.0" x2="390" y2="1871.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1888.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1892.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">13</text>
-<text x="70.0" y="1892.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker centre +</text>
-<text x="380.0" y="1892.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier centre +</text>
-<path d="M390.0,1888.0 L720.0,1888.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,1888.0 L720.0,1888.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="1878.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-13 · 16 AWG speaker · RT32 · capped at the far …</text>
-<rect x="720.0" y="1874.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1892.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-CTR 1</text>
-<line x1="30" y1="1905.0" x2="390" y2="1905.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1922.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1926.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">14</text>
-<text x="70.0" y="1926.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker centre -</text>
-<text x="380.0" y="1926.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier centre −</text>
-<path d="M390.0,1922.0 L720.0,1922.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,1922.0 L720.0,1922.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="1912.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-14 · 16 AWG speaker · RT32 · capped at the far …</text>
-<rect x="720.0" y="1908.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1926.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-CTR 2</text>
-<line x1="30" y1="1939.0" x2="390" y2="1939.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1956.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1960.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">15</text>
-<text x="70.0" y="1960.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker surround l +</text>
-<text x="380.0" y="1960.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier surround l +</text>
-<path d="M390.0,1956.0 L720.0,1956.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,1956.0 L720.0,1956.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="1946.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-15 · 16 AWG speaker · RT32 · capped at the far …</text>
-<rect x="720.0" y="1942.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1960.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-SPR-L 1</text>
-<line x1="30" y1="1973.0" x2="390" y2="1973.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1990.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1994.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">16</text>
-<text x="70.0" y="1994.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker surround l -</text>
-<text x="380.0" y="1994.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier surround l −</text>
-<path d="M390.0,1990.0 L720.0,1990.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,1990.0 L720.0,1990.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="1980.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-16 · 16 AWG speaker · RT32 · capped at the far …</text>
-<rect x="720.0" y="1976.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1994.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-SPR-L 2</text>
-<line x1="30" y1="2007.0" x2="390" y2="2007.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2024.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2028.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">17</text>
-<text x="70.0" y="2028.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker surround r +</text>
-<text x="380.0" y="2028.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier surround r +</text>
-<path d="M390.0,2024.0 L720.0,2024.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,2024.0 L720.0,2024.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="2014.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-17 · 16 AWG speaker · RT32 · capped at the far …</text>
-<rect x="720.0" y="2010.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2028.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-SPR-R 1</text>
-<line x1="30" y1="2041.0" x2="390" y2="2041.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2058.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2062.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">18</text>
-<text x="70.0" y="2062.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker surround r -</text>
-<text x="380.0" y="2062.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier surround r −</text>
-<path d="M390.0,2058.0 L720.0,2058.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,2058.0 L720.0,2058.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="2048.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-18 · 16 AWG speaker · RT32 · capped at the far …</text>
-<rect x="720.0" y="2044.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2062.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-SPR-R 2</text>
-<line x1="30" y1="2075.0" x2="390" y2="2075.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2092.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2096.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">19</text>
-<text x="70.0" y="2096.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Head unit line-level front L</text>
-<text x="380.0" y="2096.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">DV28 pre-out</text>
-<path d="M390.0,2092.0 L720.0,2092.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,2092.0 L720.0,2092.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="2082.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-19 · 20 AWG speaker · RT11/RT30 · capped at the …</text>
-<rect x="720.0" y="2078.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<line x1="30" y1="2109.0" x2="390" y2="2109.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2126.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2130.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">20</text>
-<text x="70.0" y="2130.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Head unit line-level front R</text>
-<text x="380.0" y="2130.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">DV28 pre-out</text>
-<path d="M390.0,2126.0 L720.0,2126.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,2126.0 L720.0,2126.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="2116.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-20 · 20 AWG speaker · RT11/RT30 · capped at the …</text>
-<rect x="720.0" y="2112.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<line x1="30" y1="2143.0" x2="390" y2="2143.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2160.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2164.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">21</text>
-<text x="70.0" y="2164.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Line-level ground</text>
-<text x="380.0" y="2164.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">DV28 pre-out ground</text>
-<path d="M390.0,2160.0 L720.0,2160.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,2160.0 L720.0,2160.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="2150.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-21 · 20 AWG BLK · RT11/RT30 · capped at the far …</text>
-<rect x="720.0" y="2146.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<line x1="30" y1="2177.0" x2="390" y2="2177.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2194.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2198.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">22</text>
-<text x="70.0" y="2198.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Line-level shield drain</text>
-<text x="380.0" y="2198.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
-<path d="M390.0,2194.0 L720.0,2194.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,2194.0 L720.0,2194.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="2184.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-22 · 20 AWG BLK · RT11/RT30 · capped at the far …</text>
-<rect x="720.0" y="2180.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<line x1="30" y1="2211.0" x2="390" y2="2211.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2228.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2232.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">23</text>
-<text x="70.0" y="2232.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Remote turn-on</text>
-<text x="380.0" y="2232.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">DV28 REM</text>
-<path d="M390.0,2228.0 L720.0,2228.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M390.0,2228.0 L720.0,2228.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<text x="406.0" y="2218.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-23 · 20 AWG BLU · RT11/RT30 · capped at the far …</text>
-<rect x="720.0" y="2214.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<line x1="30" y1="2245.0" x2="390" y2="2245.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2262.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2266.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328"></text>
-<text x="70.0" y="2266.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#20 24–29: spare, sealing plugs</text>
-<text x="406.0" y="2266.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<path d="M30.0,2315.0 L66.0,2315.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M30.0,2315.0 L66.0,2315.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="76.0" y="2319.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLU</text>
-<path d="M123.6,2315.0 L159.6,2315.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M123.6,2315.0 L159.6,2315.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="169.6" y="2319.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
-<text x="30.0" y="2345.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
+<text x="670.0" y="208.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the bay shrinks · · 355 x 235 x 221 mm outside (18.4 L), the bay 100 mm · · · · 2026-10-23 (D-803, Y166):</text>
+<text x="670.0" y="226.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">sealed first; if Y175 finds the pack above 40 °C (its charge limit is 45 °C, 00-CAR SP-8304) with the amplifier</text>
+<text x="670.0" y="244.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">at full, filtered vents on a hidden face, and if those are not enough a small thermostatic fan</text>
+<text x="30.0" y="272.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">WHAT IT HOLDS</text>
+<text x="30.0" y="290.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the LiFePO4 battery (00-CAR planned P-002, the Ionic S9) held down within the box; the master disconnect, its knob through the lid (D-319); the 2151 dual MRBF block with the starter's 250 A - since D-796 the whole car's</text>
+<text x="30.0" y="308.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">feed - and the amplifier's F34 on the disconnect's output stud (D-560); F38; the battery's negative clamp stud as the car's one star - C11, C05 and C14 stacked on it, no bus (D-803); the DSP amplifier (DV60, luxury LP57 -</text>
+<text x="30.0" y="326.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">picked at Y135), its heatsink one of the box's walls; the upmix board (DV66, luxury LP56) beside the amplifier's inputs (D-729, D-787, D-796)</text>
+<text x="30.0" y="354.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">HOW IT JOINS THE HARNESS</text>
+<text x="30.0" y="372.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">two booted 3/8 posts in the passenger-facing wall: red + for C04 (the 1/0 feed forward to the jump box) and black - for C11 (the 1/0 cranking return); the body bond inside, C05 from the battery's negative clamp stud to a</text>
+<text x="30.0" y="390.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">ground stud through the floor; one multi-pin plug, L4-AMP, on the amplifier's side: every speaker output, the head unit's line-level pair with its drain, the remote. Inside: the battery's two booted leads (C12, C05), the</text>
+<text x="30.0" y="408.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">amplifier's feed and return (C13, C14). The lid lifts on two flush quarter-turn fasteners, its legend underneath (D-729, D-796, D-801)</text>
+<text x="30.0" y="436.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">FUSES IN THE BOX</text>
+<rect x="30.0" y="448.0" width="1150.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="38.0" y="465.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Fuse</text>
+<text x="128.0" y="465.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rating</text>
+<text x="218.0" y="465.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Feeds</text>
+<text x="858.0" y="465.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Fed from</text>
+<line x1="30" y1="518.0" x2="1180" y2="518.0" stroke="#d0d7de"/>
+<text x="38.0" y="489.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF</text>
+<text x="128.0" y="489.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">250 A</text>
+<text x="218.0" y="489.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04 to the jump box's + bar, so the whole car: the starter on C15, and through the jump box's 2151 the FRB (C03)</text>
+<text x="218.0" y="506.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">and the PMU-24 (C10) (D-796) - 250 A sized to the 1/0 cable, not to the load (D-321)</text>
+<text x="858.0" y="489.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Master disconnect output stud (D-319): post → C12 →</text>
+<text x="858.0" y="506.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">switch → holder</text>
+<line x1="30" y1="562.0" x2="1180" y2="562.0" stroke="#d0d7de"/>
+<text x="38.0" y="533.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F34</text>
+<text x="128.0" y="533.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">80 A</text>
+<text x="218.0" y="533.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The amplifier DV60 + through C13 (4 AWG), inside the Power Box - the disconnect kills the amplifier too (D-466,</text>
+<text x="218.0" y="550.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-729)</text>
+<text x="858.0" y="533.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Master disconnect output stud (D-319)</text>
+<line x1="30" y1="589.0" x2="1180" y2="589.0" stroke="#d0d7de"/>
+<text x="38.0" y="577.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F38</text>
+<text x="128.0" y="577.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">3 A</text>
+<text x="218.0" y="577.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The upmix board DV66, inside the Power Box beside the amplifier (D-503, D-729)</text>
+<text x="858.0" y="577.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C13, the amplifier's 4 AWG feed after F34</text>
+<text x="30.0" y="613.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ITS HEAVY CABLES</text>
+<rect x="30.0" y="625.0" width="1250.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="38.0" y="642.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Cable</text>
+<text x="108.0" y="642.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Run</text>
+<text x="868.0" y="642.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">AWG</text>
+<text x="938.0" y="642.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
+<line x1="30" y1="831.0" x2="1280" y2="831.0" stroke="#d0d7de"/>
+<text x="38.0" y="666.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04</text>
+<text x="108.0" y="666.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF -&gt; the Power Box's red booted post -&gt; the jump box's cabin-side + post (D-801), forward along the passenger side, not the tunnel</text>
+<text x="108.0" y="683.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-729, D-792)</text>
+<text x="868.0" y="666.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="666.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured · · 2026-10-22 (D-793):</text>
+<text x="938.0" y="683.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">quick plugs at both ends: the Power Box's red and the jump</text>
+<text x="938.0" y="700.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's (10.3 mm) · · · 2026-10-22 (D-795): its jump box end is the</text>
+<text x="938.0" y="717.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">cabin-side red quick plug, through the firewall · · · 2026-10-22</text>
+<text x="938.0" y="734.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-796): the car's one feed forward - the starter, the</text>
+<text x="938.0" y="751.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">alternator's charge and the electronics all on it, its 250 A</text>
+<text x="938.0" y="768.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF at the disconnect · · · 2026-10-22 (D-797): its jump box</text>
+<text x="938.0" y="785.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end a 1/0 lug on the cabin-side + post · · · 2026-10-22 (D-801):</text>
+<text x="938.0" y="802.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">both ends ring lugs - the Power Box's red + post, the jump</text>
+<text x="938.0" y="819.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's cabin + post</text>
+<line x1="30" y1="977.0" x2="1280" y2="977.0" stroke="#d0d7de"/>
+<text x="38.0" y="846.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C05</text>
+<text x="108.0" y="846.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The battery's negative clamp stud -&gt; a short 1/0 strap to the body ground stud through the Power Box's floor (FLOOR), inside the box</text>
+<text x="108.0" y="863.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-801, D-803)</text>
+<text x="868.0" y="846.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="846.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The only home for</text>
+<text x="938.0" y="863.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">this conductor: the heavy battery and bond cables live here</text>
+<text x="938.0" y="880.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">and are bought from here (P062 / P097); grounds holds the</text>
+<text x="938.0" y="897.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">zone returns (A9, 2026-09-21) · · 2026-10-22 (D-793): a quick</text>
+<text x="938.0" y="914.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plug at the Power Box and at the rear ground stud (10.3 mm);</text>
+<text x="938.0" y="931.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">its battery end stays the post clamp · · · 2026-10-22 (D-801):</text>
+<text x="938.0" y="948.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">inside the box now - the body bond through its floor; no</text>
+<text x="938.0" y="965.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">external run, no quick plug</text>
+<line x1="30" y1="1157.0" x2="1280" y2="1157.0" stroke="#d0d7de"/>
+<text x="38.0" y="992.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C11</text>
+<text x="108.0" y="992.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The Power Box's black booted post (inside, to the battery's - clamp stud, D-803) -&gt; the jump box's cabin-side - post and its - bar (D-801); on</text>
+<text x="108.0" y="1009.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">to the block as C17 - the dedicated cranking return (D-729, D-795)</text>
+<text x="868.0" y="992.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="992.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The only home for</text>
+<text x="938.0" y="1009.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">this conductor: the heavy battery and bond cables live here</text>
+<text x="938.0" y="1026.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">and are bought from here (P062 / P097); grounds holds the</text>
+<text x="938.0" y="1043.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">zone returns (A9, 2026-09-21) · · 2026-10-22 (D-793): quick</text>
+<text x="938.0" y="1060.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plugs at both ends: the Power Box's black and the jump box's</text>
+<text x="938.0" y="1077.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground post (10.3 mm) · · · 2026-10-22 (D-795): it ends at the</text>
+<text x="938.0" y="1094.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">jump box on the firewall, through its cabin side · · ·</text>
+<text x="938.0" y="1111.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22 (D-797): its jump box end a 1/0 lug on the</text>
+<text x="938.0" y="1128.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">cabin-side - post · · · 2026-10-22 (D-801): both ends ring lugs -</text>
+<text x="938.0" y="1145.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the Power Box's black - post, the jump box's cabin - post</text>
+<line x1="30" y1="1235.0" x2="1280" y2="1235.0" stroke="#d0d7de"/>
+<text x="38.0" y="1172.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C12</text>
+<text x="108.0" y="1172.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Battery + post -&gt; master disconnect input stud, inside the Power Box - the one unprotected length, as short as the box allows (D-729,</text>
+<text x="108.0" y="1189.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-787)</text>
+<text x="868.0" y="1172.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="1172.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The one</text>
+<text x="938.0" y="1189.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">unprotected length (D-062, D-319): the positive clamp's 3/8</text>
+<text x="938.0" y="1206.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">stud take-off (P095) to the switch's input stud, kept to inches.</text>
+<text x="938.0" y="1223.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Bought from P096 (R9, review 2026-09-28)</text>
+<line x1="30" y1="1347.0" x2="1280" y2="1347.0" stroke="#d0d7de"/>
+<text x="38.0" y="1250.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C13</text>
+<text x="108.0" y="1250.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Amplifier + : F34 on the disconnect's output -&gt; the amplifier's + terminal, inside the Power Box (D-729)</text>
+<text x="868.0" y="1250.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4</text>
+<text x="938.0" y="1250.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4 AWG sized for the largest amplifier class luxury 03.13 leaves</text>
+<text x="938.0" y="1267.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">open (about 100 A fused); the run stays inside the bin. Fed</text>
+<text x="938.0" y="1284.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">from the disconnect's output, so the disconnect kills the</text>
+<text x="938.0" y="1301.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">amplifier (D-466). confirm — hand estimate, not measured</text>
+<text x="938.0" y="1318.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(A17, 2026-10-09) · · D-729 (Y133): inside the Power Box now -</text>
+<text x="938.0" y="1335.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">its length is the box's, about 1 ft, confirm at Y138</text>
+<line x1="30" y1="1425.0" x2="1280" y2="1425.0" stroke="#d0d7de"/>
+<text x="38.0" y="1362.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C14</text>
+<text x="108.0" y="1362.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Amplifier - : the amplifier's - terminal -&gt; the battery's negative clamp stud, inside the Power Box (D-729, D-803)</text>
+<text x="868.0" y="1362.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4</text>
+<text x="938.0" y="1362.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Its own return to the star, never the body panel (D-274,</text>
+<text x="938.0" y="1379.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">K-008). confirm — hand estimate (A17) · · D-729 (Y133): inside</text>
+<text x="938.0" y="1396.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the Power Box now - its length is the box's, about 1 ft,</text>
+<text x="938.0" y="1413.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm at Y138</text>
+<text x="30.0" y="1449.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ITS PLUGS, CAVITY BY CAVITY</text>
+<rect x="30.0" y="1465.0" width="360.0" height="860.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="42.0" y="1487.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L4-AMP · HDP26-24-29SE / HDP24-24-29PE · mixed-contact circular · Power Box, passenger-side …</text>
+<line x1="30" y1="1499.0" x2="390" y2="1499.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1516.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1520.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
+<text x="70.0" y="1520.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Speaker sub a +</text>
+<text x="380.0" y="1520.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier sub a +</text>
+<path d="M390.0,1516.0 L720.0,1516.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1516.0 L720.0,1516.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1506.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-1 · 14 AWG speaker · RT31 · capped at the far …</text>
+<rect x="720.0" y="1502.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1520.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-SUB 1</text>
+<line x1="30" y1="1533.0" x2="390" y2="1533.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1550.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1554.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">2</text>
+<text x="70.0" y="1554.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Speaker sub a -</text>
+<text x="380.0" y="1554.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier sub a −</text>
+<path d="M390.0,1550.0 L720.0,1550.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1550.0 L720.0,1550.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1540.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-2 · 14 AWG speaker · RT31 · capped at the far …</text>
+<rect x="720.0" y="1536.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1554.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-SUB 2</text>
+<line x1="30" y1="1567.0" x2="390" y2="1567.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1584.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1588.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">3</text>
+<text x="70.0" y="1588.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Speaker sub b +</text>
+<text x="380.0" y="1588.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier sub b +</text>
+<path d="M390.0,1584.0 L720.0,1584.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1584.0 L720.0,1584.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1574.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-3 · 14 AWG speaker · RT31 · capped at the far …</text>
+<rect x="720.0" y="1570.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1588.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-SUB 3</text>
+<line x1="30" y1="1601.0" x2="390" y2="1601.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1618.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1622.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">4</text>
+<text x="70.0" y="1622.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Speaker sub b -</text>
+<text x="380.0" y="1622.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier sub b −</text>
+<path d="M390.0,1618.0 L720.0,1618.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1618.0 L720.0,1618.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1608.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-4 · 14 AWG speaker · RT31 · capped at the far …</text>
+<rect x="720.0" y="1604.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1622.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-SUB 4</text>
+<line x1="30" y1="1635.0" x2="390" y2="1635.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1652.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1656.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
+<text x="70.0" y="1656.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker front l +</text>
+<text x="380.0" y="1656.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier front l +</text>
+<path d="M390.0,1652.0 L720.0,1652.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1652.0 L720.0,1652.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1642.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-5 · 16 AWG speaker · RT32 · capped at the far …</text>
+<rect x="720.0" y="1638.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1656.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-SPF-L 1</text>
+<line x1="30" y1="1669.0" x2="390" y2="1669.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1686.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1690.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
+<text x="70.0" y="1690.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker front l -</text>
+<text x="380.0" y="1690.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier front l −</text>
+<path d="M390.0,1686.0 L720.0,1686.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1686.0 L720.0,1686.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1676.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-6 · 16 AWG speaker · RT32 · capped at the far …</text>
+<rect x="720.0" y="1672.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1690.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-SPF-L 2</text>
+<line x1="30" y1="1703.0" x2="390" y2="1703.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1720.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1724.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
+<text x="70.0" y="1724.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker front r +</text>
+<text x="380.0" y="1724.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier front r +</text>
+<path d="M390.0,1720.0 L720.0,1720.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1720.0 L720.0,1720.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1710.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-7 · 16 AWG speaker · RT32 · capped at the far …</text>
+<rect x="720.0" y="1706.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1724.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-SPF-R 1</text>
+<line x1="30" y1="1737.0" x2="390" y2="1737.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1754.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1758.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
+<text x="70.0" y="1758.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker front r -</text>
+<text x="380.0" y="1758.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier front r −</text>
+<path d="M390.0,1754.0 L720.0,1754.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1754.0 L720.0,1754.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1744.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-8 · 16 AWG speaker · RT32 · capped at the far …</text>
+<rect x="720.0" y="1740.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1758.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-SPF-R 2</text>
+<line x1="30" y1="1771.0" x2="390" y2="1771.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1788.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1792.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
+<text x="70.0" y="1792.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker tweeter l +</text>
+<text x="380.0" y="1792.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier tweeter l +</text>
+<path d="M390.0,1788.0 L720.0,1788.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1788.0 L720.0,1788.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1778.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-9 · 16 AWG speaker · RT32 · capped at the far …</text>
+<rect x="720.0" y="1774.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1792.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-TW-L 1</text>
+<line x1="30" y1="1805.0" x2="390" y2="1805.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1822.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1826.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">10</text>
+<text x="70.0" y="1826.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker tweeter l -</text>
+<text x="380.0" y="1826.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier tweeter l −</text>
+<path d="M390.0,1822.0 L720.0,1822.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1822.0 L720.0,1822.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1812.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-10 · 16 AWG speaker · RT32 · capped at the far …</text>
+<rect x="720.0" y="1808.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1826.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-TW-L 2</text>
+<line x1="30" y1="1839.0" x2="390" y2="1839.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1856.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1860.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">11</text>
+<text x="70.0" y="1860.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker tweeter r +</text>
+<text x="380.0" y="1860.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier tweeter r +</text>
+<path d="M390.0,1856.0 L720.0,1856.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1856.0 L720.0,1856.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1846.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-11 · 16 AWG speaker · RT32 · capped at the far …</text>
+<rect x="720.0" y="1842.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1860.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-TW-R 1</text>
+<line x1="30" y1="1873.0" x2="390" y2="1873.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1890.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1894.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">12</text>
+<text x="70.0" y="1894.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker tweeter r -</text>
+<text x="380.0" y="1894.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier tweeter r −</text>
+<path d="M390.0,1890.0 L720.0,1890.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1890.0 L720.0,1890.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1880.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-12 · 16 AWG speaker · RT32 · capped at the far …</text>
+<rect x="720.0" y="1876.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1894.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-TW-R 2</text>
+<line x1="30" y1="1907.0" x2="390" y2="1907.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1924.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1928.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">13</text>
+<text x="70.0" y="1928.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker centre +</text>
+<text x="380.0" y="1928.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier centre +</text>
+<path d="M390.0,1924.0 L720.0,1924.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1924.0 L720.0,1924.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1914.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-13 · 16 AWG speaker · RT32 · capped at the far …</text>
+<rect x="720.0" y="1910.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1928.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-CTR 1</text>
+<line x1="30" y1="1941.0" x2="390" y2="1941.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1958.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1962.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">14</text>
+<text x="70.0" y="1962.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker centre -</text>
+<text x="380.0" y="1962.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier centre −</text>
+<path d="M390.0,1958.0 L720.0,1958.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1958.0 L720.0,1958.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1948.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-14 · 16 AWG speaker · RT32 · capped at the far …</text>
+<rect x="720.0" y="1944.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1962.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-CTR 2</text>
+<line x1="30" y1="1975.0" x2="390" y2="1975.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1992.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1996.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">15</text>
+<text x="70.0" y="1996.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker surround l +</text>
+<text x="380.0" y="1996.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier surround l +</text>
+<path d="M390.0,1992.0 L720.0,1992.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,1992.0 L720.0,1992.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="1982.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-15 · 16 AWG speaker · RT32 · capped at the far …</text>
+<rect x="720.0" y="1978.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1996.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-SPR-L 1</text>
+<line x1="30" y1="2009.0" x2="390" y2="2009.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2026.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2030.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">16</text>
+<text x="70.0" y="2030.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker surround l -</text>
+<text x="380.0" y="2030.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier surround l −</text>
+<path d="M390.0,2026.0 L720.0,2026.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,2026.0 L720.0,2026.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="2016.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-16 · 16 AWG speaker · RT32 · capped at the far …</text>
+<rect x="720.0" y="2012.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2030.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-SPR-L 2</text>
+<line x1="30" y1="2043.0" x2="390" y2="2043.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2060.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2064.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">17</text>
+<text x="70.0" y="2064.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker surround r +</text>
+<text x="380.0" y="2064.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier surround r +</text>
+<path d="M390.0,2060.0 L720.0,2060.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,2060.0 L720.0,2060.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="2050.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-17 · 16 AWG speaker · RT32 · capped at the far …</text>
+<rect x="720.0" y="2046.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2064.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-SPR-R 1</text>
+<line x1="30" y1="2077.0" x2="390" y2="2077.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2094.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2098.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">18</text>
+<text x="70.0" y="2098.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Speaker surround r -</text>
+<text x="380.0" y="2098.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Amplifier surround r −</text>
+<path d="M390.0,2094.0 L720.0,2094.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,2094.0 L720.0,2094.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="2084.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-18 · 16 AWG speaker · RT32 · capped at the far …</text>
+<rect x="720.0" y="2080.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2098.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-SPR-R 2</text>
+<line x1="30" y1="2111.0" x2="390" y2="2111.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2133.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2137.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">19</text>
+<text x="70.0" y="2137.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Head unit line-level front L</text>
+<text x="380.0" y="2137.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">DV28 pre-out</text>
+<path d="M390.0,2133.0 L720.0,2133.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,2133.0 L720.0,2133.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="2123.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-19 · 20 AWG speaker · RT11/RT30 · capped at the …</text>
+<rect x="720.0" y="2114.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2129.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The head unit's front pre-out L (DV28's RCA, through the multicore P168 along RT30); inside the box</text>
+<text x="730.0" y="2145.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">to the upmix's input (luxury D-700)</text>
+<line x1="30" y1="2155.0" x2="390" y2="2155.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2172.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2176.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">20</text>
+<text x="70.0" y="2176.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Head unit line-level front R</text>
+<text x="380.0" y="2176.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">DV28 pre-out</text>
+<path d="M390.0,2172.0 L720.0,2172.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,2172.0 L720.0,2172.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="2162.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-20 · 20 AWG speaker · RT11/RT30 · capped at the …</text>
+<rect x="720.0" y="2158.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2176.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The head unit's front pre-out R (DV28's RCA, through P168 along RT30); inside to the upmix's input</text>
+<line x1="30" y1="2189.0" x2="390" y2="2189.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2206.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2210.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">21</text>
+<text x="70.0" y="2210.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Line-level ground</text>
+<text x="380.0" y="2210.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">DV28 pre-out ground</text>
+<path d="M390.0,2206.0 L720.0,2206.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,2206.0 L720.0,2206.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="2196.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-21 · 20 AWG BLK · RT11/RT30 · capped at the far …</text>
+<rect x="720.0" y="2192.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2210.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The pre-outs' ground (P168's), inside to the upmix's input ground</text>
+<line x1="30" y1="2223.0" x2="390" y2="2223.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2240.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2244.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">22</text>
+<text x="70.0" y="2244.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Line-level shield drain</text>
+<text x="380.0" y="2244.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
+<path d="M390.0,2240.0 L720.0,2240.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,2240.0 L720.0,2240.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="2230.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-22 · 20 AWG BLK · RT11/RT30 · capped at the far …</text>
+<rect x="720.0" y="2226.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2244.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">P168's shield, its drain landed at the Power Box end only (rules shielded)</text>
+<line x1="30" y1="2257.0" x2="390" y2="2257.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2274.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2278.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">23</text>
+<text x="70.0" y="2278.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Remote turn-on</text>
+<text x="380.0" y="2278.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">DV28 REM</text>
+<path d="M390.0,2274.0 L720.0,2274.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M390.0,2274.0 L720.0,2274.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="406.0" y="2264.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-AMP-23 · 20 AWG BLU · RT11/RT30 · capped at the far …</text>
+<rect x="720.0" y="2260.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2278.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The head unit's remote turn-on, blue / white (DV28 REM, along RT30); inside to the amplifier's REM</text>
+<line x1="30" y1="2291.0" x2="390" y2="2291.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2308.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2312.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328"></text>
+<text x="70.0" y="2312.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#20 24–29: spare, sealing plugs</text>
+<text x="406.0" y="2312.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="30.0" y="2361.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">INSIDE THE BOX: EVERY CONNECTION (7, NODE_CONDUCTORS)</text>
+<rect x="30.0" y="2373.0" width="1250.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="38.0" y="2390.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Id</text>
+<text x="98.0" y="2390.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From</text>
+<text x="528.0" y="2390.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To</text>
+<text x="998.0" y="2390.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">AWG</text>
+<text x="1068.0" y="2390.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Colour</text>
+<text x="1148.0" y="2390.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
+<line x1="30" y1="2426.0" x2="1280" y2="2426.0" stroke="#d0d7de"/>
+<text x="38.0" y="2414.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N178</text>
+<text x="98.0" y="2414.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">POST-C04's inner end (the red booted post in the passenger wall)</text>
+<text x="528.0" y="2414.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The 2151's MAIN fuse stud (MRBF, 250 A) on the disconnect's output</text>
+<text x="998.0" y="2414.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="1068.0" y="2414.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<text x="1148.0" y="2414.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Inside the Power …</text>
+<line x1="30" y1="2453.0" x2="1280" y2="2453.0" stroke="#d0d7de"/>
+<text x="38.0" y="2441.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N179</text>
+<text x="98.0" y="2441.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">POST-C11's inner end (the black booted post in the passenger wall)</text>
+<text x="528.0" y="2441.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The battery's negative clamp stud (star BATT)</text>
+<text x="998.0" y="2441.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="1068.0" y="2441.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
+<text x="1148.0" y="2441.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Inside the Power …</text>
+<line x1="30" y1="2480.0" x2="1280" y2="2480.0" stroke="#d0d7de"/>
+<text x="38.0" y="2468.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N180</text>
+<text x="98.0" y="2468.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F38, an inline sealed holder at a tap of C13 after F34</text>
+<text x="528.0" y="2468.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The upmix board's +12 V (DV66)</text>
+<text x="998.0" y="2468.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">16</text>
+<text x="1068.0" y="2468.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<text x="1148.0" y="2468.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">3 A (fuses F38); the …</text>
+<line x1="30" y1="2507.0" x2="1280" y2="2507.0" stroke="#d0d7de"/>
+<text x="38.0" y="2495.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N181</text>
+<text x="98.0" y="2495.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The upmix board's ground (DV66)</text>
+<text x="528.0" y="2495.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The battery's negative clamp stud (star BATT), with the amplifier's return</text>
+<text x="998.0" y="2495.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">16</text>
+<text x="1068.0" y="2495.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
+<text x="1148.0" y="2495.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Its signal ground is …</text>
+<line x1="30" y1="2534.0" x2="1280" y2="2534.0" stroke="#d0d7de"/>
+<text x="38.0" y="2522.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N182</text>
+<text x="98.0" y="2522.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-AMP 19-22, the line level from the head unit</text>
+<text x="528.0" y="2522.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The upmix board's balanced inputs, then the amplifier's inputs</text>
+<text x="998.0" y="2522.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">20</text>
+<text x="1068.0" y="2522.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
+<text x="1148.0" y="2522.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Inside the Power …</text>
+<line x1="30" y1="2561.0" x2="1280" y2="2561.0" stroke="#d0d7de"/>
+<text x="38.0" y="2549.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N183</text>
+<text x="98.0" y="2549.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-AMP 23, the remote turn-on</text>
+<text x="528.0" y="2549.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The amplifier's REM terminal</text>
+<text x="998.0" y="2549.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">20</text>
+<text x="1068.0" y="2549.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLU</text>
+<text x="1148.0" y="2549.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Inside the Power Box</text>
+<line x1="30" y1="2605.0" x2="1280" y2="2605.0" stroke="#d0d7de"/>
+<text x="38.0" y="2576.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N184</text>
+<text x="98.0" y="2576.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-AMP 1-18, the speaker pairs</text>
+<text x="528.0" y="2576.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The amplifier's speaker outputs, pair for pair (DV60's terminals when luxury LP57 is</text>
+<text x="528.0" y="2593.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">picked)</text>
+<text x="998.0" y="2576.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">14 / 16</text>
+<text x="1068.0" y="2576.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">per pair</text>
+<text x="1148.0" y="2576.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The subs on #12 at …</text>
+<path d="M30.0,2629.0 L66.0,2629.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M30.0,2629.0 L66.0,2629.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="76.0" y="2633.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLU</text>
+<path d="M123.6,2629.0 L159.6,2629.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M123.6,2629.0 L159.6,2629.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="169.6" y="2633.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
+<text x="30.0" y="2659.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
 </svg>
