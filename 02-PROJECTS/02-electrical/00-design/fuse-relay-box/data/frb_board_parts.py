@@ -88,7 +88,7 @@ PLUG = {
 for cav, (net, src) in PLUG.items():
     rec = CAV[cav]
     assert (rec["src"] or "").strip() == src, "DP-FRB %d: the record's src is %r, the board expects %r" % (cav, rec["src"], src)
-    assert rec["state"] in ("LIVE", "RESERVED"), "DP-FRB %d is %s in the record" % (cav, rec["state"])
+    assert rec["state"] in ("LIVE", "CAPPED", "RESERVED"), "DP-FRB %d is %s in the record" % (cav, rec["state"])
 for cav, rec in CAV.items():
     if cav not in PLUG:
         assert rec["state"] == "PLUG", "DP-FRB %d is %s in the record but has no net on the board" % (cav, rec["state"])

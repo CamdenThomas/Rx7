@@ -969,7 +969,7 @@
 				)
 			)
 		)
-		(property "Note" "10 A in Keystone 3568 (P290); feeds The horn relay K17, terminals 30 and 86 (D-690): the horns at L2-F1 7 through K17 87; the horn pad grounds the coil · 10 (fuses F45)"
+		(property "Note" "10 A in Keystone 3568 (P290); feeds The horn relay K17, terminals 30 and 86 (D-690): the horns at DP-FRB 95 through K17 87; the horn pad grounds the coil ·  (fuses F45)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -1248,7 +1248,7 @@
 				)
 			)
 		)
-		(property "Note" "3 A in Keystone 3568 (P290); feeds Courtesy lamps - glove box (L3-DASH 2) + luggage (L4-R1 15) (fuses F19)"
+		(property "Note" "3 A in Keystone 3568 (P290); feeds Courtesy lamps - glove box (DP-FRB 47) + luggage (DP-FRB 47) (fuses F19)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2080,7 +2080,7 @@
 				)
 			)
 		)
-		(property "Note" "10 A in Keystone 3568 (P290); feeds The brake lamps, hardwired (D-679): through the pedal switch F-11 (L3-COL 5 out, L3-COL 6 back) to the stop filaments at (fuses F43)"
+		(property "Note" "10 A in Keystone 3568 (P290); feeds The brake lamps, hardwired (D-679): through the pedal switch F-11 (DP-FRB 52 out, N129 back) to the stop filaments at N1 (fuses F43)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2359,7 +2359,7 @@
 				)
 			)
 		)
-		(property "Note" "7.5 A in Keystone 3568 (P290); feeds The reverse lamps, hardwired (D-690): to the 5-speed's reverse switch on L1-E1 10, back on L1-E1 17, out to L4-R1 11 (fuses F46)"
+		(property "Note" "7.5 A in Keystone 3568 (P290); feeds The reverse lamps, hardwired (D-690): to the 5-speed's reverse switch on L1-E1 10, back on L1-E1 17, out to N138 (fuses F46)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2638,7 +2638,7 @@
 				)
 			)
 		)
-		(property "Note" "3 A in Keystone 3568 (P290); feeds Light switch E-01 common, by its own wire L3-COL 11 (D-599); the brake-wake plunger it also fed is gone (D-679) (fuses F24)"
+		(property "Note" "3 A in Keystone 3568 (P290); feeds Light switch E-01 common, by its own wire DP-FRB 41 (D-599); the brake-wake plunger it also fed is gone (D-679) (fuses F24)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -6624,7 +6624,7 @@
 				)
 			)
 		)
-		(property "Note" "10 A in Keystone 3568 (P290); feeds K3 / K4 terminals 30 and 86 - the hatch and fuel-door solenoids (L4-R1 7 / 8) and the two select coils, so a solenoid ca (fuses F33)"
+		(property "Note" "10 A in Keystone 3568 (P290); feeds K3 / K4 terminals 30 and 86 - the hatch and fuel-door solenoids (DP-FRB 63 / DP-FRB 64) and the two select coils, so a s (fuses F33)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -8054,7 +8054,7 @@
 				)
 			)
 		)
-		(property "Note" "10 A in Keystone 3568 (P290); feeds Head unit memory / constant - through K11 to L3-HU 2 (D-688: always-hot bus, F1, K11, the stereo) (fuses F1)"
+		(property "Note" "10 A in Keystone 3568 (P290); feeds Head unit memory / constant - through K11 to DP-FRB 39 (D-688: always-hot bus, F1, K11, the stereo) (fuses F1)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -9558,7 +9558,7 @@
 				)
 			)
 		)
-		(property "Note" "5 A in Keystone 3568 (P290); feeds Interior / spot lamp H-06 - L4-R1 12, always-hot as the factory had it; the lamp's own DOOR / OFF / ON switch decides (D (fuses F12)"
+		(property "Note" "5 A in Keystone 3568 (P290); feeds Interior / spot lamp H-06 - DP-FRB 42, always-hot as the factory had it; the lamp's own DOOR / OFF / ON switch decides ( (fuses F12)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)

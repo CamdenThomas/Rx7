@@ -33,8 +33,8 @@
    "inside": []
   },
   "name": "Fuse & Relay Box (FRB)",
-  "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, two rows of seven; at the inboard end a minis' block of 7 x 4 - the 21 minis in a boxed grid of three rows, under them F30's MAXI lying across five slots and the laptop's USB-C (D-777) lying across two (D-779); under the relays the four blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776)",
-  "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair mated in a DRBF-1A flange inboard of the box at the end of a short sealed pigtail out of the box's inboard end face, low (D-768, D-797). The power on two booted 3/8 posts low in its outboard end face: C03's red feed from the jump box and C16's black ground back to it (D-797, D-798, D-801), each on a short lead under the board to J4 / J5 (D-799). The FRB comes out by unplugging its DRB and undoing the two posts' nuts. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)",
+  "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, two rows of seven; at the inboard end a minis' block of 7 x 4 - the 21 minis in a boxed grid of three rows, under them F30's MAXI lying across five slots and the laptop's USB-C (D-777) lying across two (D-779); under the relays the four blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776) · · · · 2026-10-23 (D-803, Y166): the face under a gasketed printed flip cover (P321), hinged at its windscreen edge, latched at its rear, inside the dash's own cover - the water from the cowl seam stops at the gasket",
+  "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair mated in a DRBF-1A flange inboard of the box at the end of a short sealed pigtail out of the box's inboard end face, low (D-768, D-797). The power on two booted 3/8 posts low in its outboard end face: C03's red feed from the jump box and C16's black ground back to it (D-797, D-798, D-801), each on a short lead under the board to J4 / J5 (D-799). The FRB comes out by unplugging its DRB and undoing the two posts' nuts. The harness runs unbroken from the DRB to every device's own plug (D-803, Y161): the old panel's leg plugs and dash bundles are struck; the engine leg's L1-E1 to L1-E3 wait on the jump box's connector (Y162). The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)",
   "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 184 x 79 x 38 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778, D-799). Its power's two booted 3/8 posts leave its outboard (passenger) end low (D-801), room for a wrench beside it (confirm with the dash); its wires leave through one flat sealed grommet low in its inboard end, on a pigtail to the DRB pair about 200 mm inboard of it (D-768, D-797)",
   "items": [
    {
@@ -3278,20 +3278,20 @@
     "glb": "boxes/parts/FRB-PIGTAIL-INSIDE.glb",
     "place": [
      -3.77,
-     5.86,
+     6.0,
      -31.14
     ],
     "size_mm": [
      181.91,
-     67.47,
+     67.73,
      32.29
     ],
     "top": 1.15,
-    "what": "91 wires, each its cavity's gauge (TXL), white - the record gives no colours",
-    "source": "frb_board_layout.lap_pads(), 02-electrical cavities DP-FRB (awg); the route a judgement",
+    "what": "91 wires, each its cavity's gauge (TXL) and colour (cavities.colour, Y173)",
+    "source": "frb_board_layout.lap_pads(), 02-electrical cavities DP-FRB (awg, colour); the route a judgement",
     "why": "",
     "on": "beside",
-    "bytes": 3053172
+    "bytes": 3058892
    },
    {
     "id": "LINKS",
@@ -3695,7 +3695,7 @@
   "drawn": {
    "script": "frb_box",
    "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.step",
-   "built": "2026-10-22T23:04:56-06:00"
+   "built": "2026-10-23T01:49:29-06:00"
   },
   "notes": [
    "the box 184 x 79 x 38 mm, the relays 28.7 mm proud of the face; the power's two booted posts low on its outboard end, its pigtail low out of its inboard end to the DRB 200 mm inboard (Y129, D-768, D-797)",
@@ -3737,8 +3737,8 @@
    "inside": []
   },
   "name": "Power Box (PWR)",
-  "holds": "the LiFePO4 battery (00-CAR planned P-002, the Ionic S9) held down within the box; the master disconnect, its knob through the lid (D-319); the 2151 dual MRBF block with the starter's 250 A - since D-796 the whole car's feed - and the amplifier's F34 on the disconnect's output stud (D-560); F38; the negative bus, the box's star; the DSP amplifier (DV60, luxury LP57 - picked at Y135), its heatsink one of the box's walls; the upmix board (DV66, luxury LP56) beside the amplifier's inputs (D-729, D-787, D-796)",
-  "joins": "two booted 3/8 posts in the passenger-facing wall: red + for C04 (the 1/0 feed forward to the jump box) and black - for C11 (the 1/0 cranking return); the body bond inside, the negative bus to a ground stud through the floor (C05); one multi-pin plug, L4-AMP, on the amplifier's side: every speaker output, the head unit's line-level pair with its drain, the remote. Inside: the battery's two booted leads (C12, C05), the amplifier's feed and return (C13, C14). The lid lifts on two flush quarter-turn fasteners, its legend underneath (D-729, D-796, D-801)",
+  "holds": "the LiFePO4 battery (00-CAR planned P-002, the Ionic S9) held down within the box; the master disconnect, its knob through the lid (D-319); the 2151 dual MRBF block with the starter's 250 A - since D-796 the whole car's feed - and the amplifier's F34 on the disconnect's output stud (D-560); F38; the battery's negative clamp stud as the car's one star - C11, C05 and C14 stacked on it, no bus (D-803); the DSP amplifier (DV60, luxury LP57 - picked at Y135), its heatsink one of the box's walls; the upmix board (DV66, luxury LP56) beside the amplifier's inputs (D-729, D-787, D-796)",
+  "joins": "two booted 3/8 posts in the passenger-facing wall: red + for C04 (the 1/0 feed forward to the jump box) and black - for C11 (the 1/0 cranking return); the body bond inside, C05 from the battery's negative clamp stud to a ground stud through the floor; one multi-pin plug, L4-AMP, on the amplifier's side: every speaker output, the head unit's line-level pair with its drain, the remote. Inside: the battery's two booted leads (C12, C05), the amplifier's feed and return (C13, C14). The lid lifts on two flush quarter-turn fasteners, its legend underneath (D-729, D-796, D-801)",
   "where": "the passenger-side cargo bin, where the battery sits (D-063, D-729); one sealed enclosure round the battery and everything that serves it; its size the packing's (Y138) from his bin measurement (01-engine M28) - nothing measured yet (R11)",
   "items": [
    {
@@ -4399,8 +4399,8 @@
    "inside": []
   },
   "name": "Jump Box (JMP)",
-  "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the jump posts and the booted posts (D-801); the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
-  "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and, on the 150 A MRBF block's stud, C03 (2 AWG to the FRB) and C10 (2 AWG to the PMU-24); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, three booted posts in the inboard wall: red C15 to the starter, red C07 from the alternator (F18 inside), black C17 to the engine block - and the engine leg's bay pigtail to one Deutsch DRB (D-795, D-796, D-797, D-798, D-801)",
+  "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the jump posts and the booted posts (D-801); the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with a 2151 dual MRBF on it - 80 A for the FRB, 150 A for the PMU-24 (D-803) (D-795, D-796, D-797) · · · · 2026-10-23 (D-803, Y166): a grounded 3 mm aluminium divider between the bars and the engine leg's path, bonded to the - bar, so the sensor wires never run beside a 1/0 bar",
+  "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and, on the 2151's two fuse studs, C03 (2 AWG to the FRB, 80 A) and C10 (2 AWG to the PMU-24, 150 A) (D-803); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, three booted posts in the inboard wall: red C15 to the starter, red C07 from the alternator (F18 inside), black C17 to the engine block - and the engine leg's bay pigtail to one Deutsch DRB (D-795, D-796, D-797, D-798, D-801)",
   "where": "the passenger side of the firewall, on its bay face over the engine leg's pass-through, held to and through it as a brake booster is - the box is the harness's grommet (D-795); the spot and the hole a look at the car",
   "items": [
    {
@@ -5101,7 +5101,7 @@
   "source": "jmp_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
  },
  "_meta": {
-  "built": "2026-10-23T01:13:21-06:00",
+  "built": "2026-10-23T01:49:59-06:00",
   "work": "Y131, Y139, Y177 - each box from its CAD pass (box_cad.py); Y159 removed the mock-up (D-802)",
   "drawn": [
    "FRB",

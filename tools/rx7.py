@@ -1324,7 +1324,7 @@ def check_electrical(area: Path, rows=None):
             report("node_conductors", nid, n.get("hold"),
                    f"{g} AWG carries {cap:g} A in air but sits behind {basis}")
 
-    # E10 - a heavy cable carries what the fuse protecting it lets through (Y165): its own rated
+    # E11 - a heavy cable carries what the fuse protecting it lets through (Y165): its own rated
     # ampacity where a decision gives one (cables.ampacity), else the awg table's figure in air.
     frate = {(f.get("id") or "").strip(): _first_num(f.get("rating")) for f in rows["fuses"]}
     for cb in rows.get("cables", []):
@@ -4260,7 +4260,7 @@ def cmd_selftest(args):
            efind(harness(cavities=cav(lambda x: dict(x, awg="16") if x["id"] == "L2-P 3" else x)), "L2-P 3")[0])
     pr, wt = efind(harness(cavities=cav(lambda x: dict(x, awg="16", hold="01.23") if x["id"] == "L2-P 1" else x)), "L2-P 1")
     expect("a held finding waits instead of refusing", not pr and wt)
-    # E10 (Y165): a heavy cable against the fuse that protects it
+    # E11 (Y165): a heavy cable against the fuse that protects it
     expect("a cable within its fuse raises nothing",
            not efind(harness(cables=[{"id": "C03", "awg": "10", "fuse": "F12"}]), "C03")[0])
     expect("a cable thinner than its fuse is refused",

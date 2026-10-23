@@ -29,7 +29,7 @@ and through rx7.py sql the fuses' ratings, the relays' labels and DP-FRB's cavit
 frb_box.step beside this file, ../data/frb_box-manifest.json and -report.json, and the app's boxes/FRB.glb with a glb
 per part. Frame: box_cad's - the board's centre at the origin, its top at z = BOARD_T, x along the box outboard (-x the
 inboard end, toward the car's centre), +y forward. Owns no fact: nothing measured (R11); the wires' colours are not in
-the record (cavities.colour is empty), so every pigtail wire is drawn white.
+cavities.colour (the colours table's families, Y173), each pigtail wire drawn in its own colour.
 """
 import importlib.util
 import math
@@ -56,6 +56,9 @@ PART_DIR = os.path.join(DESIGN, "fuse-relay-box")
 PCB = os.path.join(PART_DIR, "cad", "frb-board", "frb-board.kicad_pcb")
 LIB = os.path.join(ROOT, "02-PROJECTS", "03-cad", "model", "library", "electrical")
 KICAD_3D = "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels"
+# a wire's colour word in the record (colours) -> its display material (tools/box_cad.py); a pair's first word
+WIRE_MAT = {"RED": "wire-red", "BLK": "wire-black", "ORN": "wire-orange", "GRY": "wire-grey", "BLU": "wire-blue",
+            "PNK": "wire-pink", "YEL": "wire-yellow", "GRN": "wire-green", "WHT": "wire"}
 # a fuse's body colour by its rating (Littelfuse's MINI table, 00-CAR S-689; the ATO and MAXI keep the code)
 FUSE_COLOUR = {"2": "grey", "3": "violet", "4": "pink", "5": "tan", "7.5": "brown", "10": "red", "15": "blue",
                "20": "yellow", "25": "natural", "30": "green", "40": "amber"}
@@ -73,7 +76,7 @@ def record():
     fs = {r["id"]: r for r in frame.sql("02-PROJECTS/02-electrical", "select id, rating, label from fuses where box='FRB'")}
     rs = {r["id"]: r for r in frame.sql("02-PROJECTS/02-electrical", "select id, label from relays where box='FRB'")}
     cv = {int(r["cav"]): r for r in frame.sql("02-PROJECTS/02-electrical",
-                                              "select cav, awg, circuit, state from cavities where housing='DP-FRB'")}
+                                              "select cav, awg, circuit, state, colour from cavities where housing='DP-FRB'")}
     hs = frame.sql("02-PROJECTS/02-electrical", "select code, box_side, leg_side from housings where code='DP-FRB'")[0]
     return bx, fs, rs, cv, hs
 
@@ -312,11 +315,16 @@ def main():
                 a, b_ = (qx, qy - sgn * l * 0.42, zw), (qx, qy + sgn * l * 0.42, zw)
                 c1 = (qx, b_[1] + sgn * 3.0, zw - 2.0)
             c2 = (c1[0] + dirx * 4.0, bc(0, by)[1], zb + rb * 0.4)
-            wires.append(sweep([a, b_, c1, c2], r, bend=1.5))
+            col = (cavs.get(c) or {}).get("colour") or ""
+            wires.append((WIRE_MAT.get(col.split()[0].upper() if col else "", "wire"), sweep([a, b_, c1, c2], r, bend=1.5)))
+    by_mat = {}
+    for mat, shp in wires:
+        by_mat.setdefault(mat, []).append(shp)
     box.add("PIGTAIL-INSIDE", "the pigtail's wires inside: each from its lap pad to its band's bundle, tied, to the grommet (D-768, D-776)",
-            None, None, layers=[(Part.makeCompound(wires + bundles), "wire"), (Part.makeCompound(ties), "plastic")],
-            what="%d wires, each its cavity's gauge (TXL), white - the record gives no colours" % sum(len(v) for v in bands.values()),
-            source="frb_board_layout.lap_pads(), 02-electrical cavities DP-FRB (awg); the route a judgement", on="beside")
+            None, None, layers=[(Part.makeCompound(v), m) for m, v in sorted(by_mat.items())] +
+            [(Part.makeCompound(bundles), "wire"), (Part.makeCompound(ties), "plastic")],
+            what="%d wires, each its cavity's gauge (TXL) and colour (cavities.colour, Y173)" % sum(len(v) for v in bands.values()),
+            source="frb_board_layout.lap_pads(), 02-electrical cavities DP-FRB (awg, colour); the route a judgement", on="beside")
 
     # ---- the soldered links under the board (D-782): the bus's two from F30's output to each row's pad, the feed's from
     #      J4's stud (their lugs stacked under the pigtail's) to F30's input and to the blade fuses' strip, 10 AWG GXL

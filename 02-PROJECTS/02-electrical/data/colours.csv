@@ -7,3 +7,4 @@ BLU,"Commands — wake sources, relay-coil returns, window commands",16 · 20
 PNK,Switch supply from F3 (+12 V always) and the +5 V reference,16 · 20
 YEL / GRN,"CAN high / low — both buses, hand-twisted pairs",16 · 20
 shielded,"Tachometer pulse, drain grounded in the FRB only",16
+WHT / GRN,"USB data - D- white, D+ green, a twisted pair in each of the service hub's leads, with RED VBUS and BLK GND (D-766)",20

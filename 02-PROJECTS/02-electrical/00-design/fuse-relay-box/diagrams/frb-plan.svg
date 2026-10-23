@@ -923,8 +923,8 @@
 <text x="70.0" y="6573.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 O12 in - feeds F15, F16, F42, F46</text>
 <text x="380.0" y="6573.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O12</text>
 <path d="M390.0,6569.0 L720.0,6569.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,6569.0 L720.0,6569.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6559.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-1  ·  12 AWG</text>
+<path d="M390.0,6569.0 L720.0,6569.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="6559.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-1  ·  12 AWG RED</text>
 <rect x="720.0" y="6555.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6573.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">From the PMU-24's O12 (pin 2); its own run to the coil pack L1-E1 1 stays the PMU's (D-764)</text>
 <line x1="30" y1="6586.0" x2="390" y2="6586.0" stroke="#d0d7de"/>
@@ -933,8 +933,8 @@
 <text x="70.0" y="6612.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 O10 in - feeds F33, F47 and K12 86</text>
 <text x="380.0" y="6612.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O10</text>
 <path d="M390.0,6608.0 L720.0,6608.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,6608.0 L720.0,6608.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6598.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-2  ·  14 AWG</text>
+<path d="M390.0,6608.0 L720.0,6608.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="6598.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-2  ·  14 AWG ORN</text>
 <rect x="720.0" y="6589.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6604.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">From the PMU-24's O10 (pin 4); its own runs to N23 (the PMU-24's pin 4, O10), DP-ICU-B 1 and N73</text>
 <text x="730.0" y="6620.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(the PMU-24's pin 4, O10) stay the PMU's</text>
@@ -945,8 +945,8 @@
 <text x="70.0" y="6666.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">feed</text>
 <text x="380.0" y="6658.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O5</text>
 <path d="M390.0,6654.0 L720.0,6654.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,6654.0 L720.0,6654.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6644.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-3  ·  12 AWG</text>
+<path d="M390.0,6654.0 L720.0,6654.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="6644.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-3  ·  12 AWG RED</text>
 <rect x="720.0" y="6633.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6658.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">From the PMU-24's O5 (pin 12), FUEL_PUMP, on with IGNITION (D-352)</text>
 <line x1="30" y1="6678.0" x2="390" y2="6678.0" stroke="#d0d7de"/>
@@ -966,8 +966,8 @@
 <text x="70.0" y="6743.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Driver window motor leg A - K5 30</text>
 <text x="380.0" y="6743.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K5 30</text>
 <path d="M390.0,6739.0 L720.0,6739.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,6739.0 L720.0,6739.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6729.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-5  ·  14 AWG</text>
+<path d="M390.0,6739.0 L720.0,6739.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="6729.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-5  ·  14 AWG RED</text>
 <rect x="720.0" y="6725.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6743.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The driver window motor, D1 1 (D-680)</text>
 <line x1="30" y1="6756.0" x2="390" y2="6756.0" stroke="#d0d7de"/>
@@ -976,8 +976,8 @@
 <text x="70.0" y="6777.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Driver window motor leg B - K6 30</text>
 <text x="380.0" y="6777.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K6 30</text>
 <path d="M390.0,6773.0 L720.0,6773.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,6773.0 L720.0,6773.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6763.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-6  ·  14 AWG</text>
+<path d="M390.0,6773.0 L720.0,6773.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="6763.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-6  ·  14 AWG RED</text>
 <rect x="720.0" y="6759.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6777.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The driver window motor, D1 2 (D-680)</text>
 <line x1="30" y1="6790.0" x2="390" y2="6790.0" stroke="#d0d7de"/>
@@ -986,8 +986,8 @@
 <text x="70.0" y="6811.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Passenger window motor leg A - K7 30</text>
 <text x="380.0" y="6811.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K7 30</text>
 <path d="M390.0,6807.0 L720.0,6807.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,6807.0 L720.0,6807.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6797.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-7  ·  14 AWG</text>
+<path d="M390.0,6807.0 L720.0,6807.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="6797.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-7  ·  14 AWG RED</text>
 <rect x="720.0" y="6793.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6811.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The passenger window motor, D2 1 (D-680)</text>
 <line x1="30" y1="6824.0" x2="390" y2="6824.0" stroke="#d0d7de"/>
@@ -996,8 +996,8 @@
 <text x="70.0" y="6845.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Passenger window motor leg B - K8 30</text>
 <text x="380.0" y="6845.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K8 30</text>
 <path d="M390.0,6841.0 L720.0,6841.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,6841.0 L720.0,6841.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6831.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-8  ·  14 AWG</text>
+<path d="M390.0,6841.0 L720.0,6841.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="6831.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-8  ·  14 AWG RED</text>
 <rect x="720.0" y="6827.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6845.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The passenger window motor, D2 2 (D-680)</text>
 <line x1="30" y1="6858.0" x2="390" y2="6858.0" stroke="#d0d7de"/>
@@ -1013,8 +1013,8 @@
 <text x="70.0" y="6928.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">through its diode</text>
 <text x="380.0" y="6920.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O2</text>
 <path d="M390.0,6916.0 L720.0,6916.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,6916.0 L720.0,6916.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6906.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-10  ·  16 AWG</text>
+<path d="M390.0,6916.0 L720.0,6916.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="6906.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-10  ·  16 AWG RED</text>
 <rect x="720.0" y="6895.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6920.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">From the PMU-24's O2 (pin 39) - a tap of the low-beam output (N09, D-482)</text>
 <line x1="30" y1="6940.0" x2="390" y2="6940.0" stroke="#d0d7de"/>
@@ -1024,8 +1024,8 @@
 <text x="70.0" y="6976.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">through its diode</text>
 <text x="380.0" y="6968.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O3</text>
 <path d="M390.0,6964.0 L720.0,6964.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,6964.0 L720.0,6964.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6954.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-11  ·  16 AWG</text>
+<path d="M390.0,6964.0 L720.0,6964.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="6954.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-11  ·  16 AWG RED</text>
 <rect x="720.0" y="6943.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="6968.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">From the PMU-24's O3 (pin 26) - a tap of the high-beam output (N09)</text>
 <line x1="30" y1="6988.0" x2="390" y2="6988.0" stroke="#d0d7de"/>
@@ -1034,8 +1034,8 @@
 <text x="70.0" y="7009.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 O8 in - the washer relay K12's contact feed</text>
 <text x="380.0" y="7009.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O8</text>
 <path d="M390.0,7005.0 L720.0,7005.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7005.0 L720.0,7005.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="6995.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-12  ·  16 AWG</text>
+<path d="M390.0,7005.0 L720.0,7005.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="6995.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-12  ·  16 AWG RED</text>
 <rect x="720.0" y="6991.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7009.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">From the PMU-24's O8 (pin 9), the wiper low output (N26)</text>
 <line x1="30" y1="7022.0" x2="390" y2="7022.0" stroke="#d0d7de"/>
@@ -1044,8 +1044,8 @@
 <text x="70.0" y="7043.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 O15 in - the comfort relay K16's coil</text>
 <text x="380.0" y="7043.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O15</text>
 <path d="M390.0,7039.0 L720.0,7039.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7039.0 L720.0,7039.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7029.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-13  ·  16 AWG</text>
+<path d="M390.0,7039.0 L720.0,7039.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="7029.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-13  ·  16 AWG RED</text>
 <rect x="720.0" y="7025.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7043.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">From the PMU-24's O15 (pin 27) (D-694)</text>
 <line x1="30" y1="7056.0" x2="390" y2="7056.0" stroke="#d0d7de"/>
@@ -1054,8 +1054,8 @@
 <text x="70.0" y="7077.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 O21 in - the start relay K9's coil</text>
 <text x="380.0" y="7077.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O21</text>
 <path d="M390.0,7073.0 L720.0,7073.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7073.0 L720.0,7073.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7063.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-14  ·  16 AWG</text>
+<path d="M390.0,7073.0 L720.0,7073.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="7063.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-14  ·  16 AWG RED</text>
 <rect x="720.0" y="7059.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7077.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">From the PMU-24's O21 (L1-E1 5's source before D-731)</text>
 <line x1="30" y1="7090.0" x2="390" y2="7090.0" stroke="#d0d7de"/>
@@ -1064,8 +1064,8 @@
 <text x="70.0" y="7111.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 O22 in - K11 86 and the wake strip's input 5</text>
 <text x="380.0" y="7111.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O22</text>
 <path d="M390.0,7107.0 L720.0,7107.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7107.0 L720.0,7107.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7097.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-15  ·  16 AWG</text>
+<path d="M390.0,7107.0 L720.0,7107.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="7097.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-15  ·  16 AWG RED</text>
 <rect x="720.0" y="7093.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7111.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">From the PMU-24's O22 (pin 8) (N06, N37)</text>
 <line x1="30" y1="7124.0" x2="390" y2="7124.0" stroke="#d0d7de"/>
@@ -1102,8 +1102,8 @@
 <text x="70.0" y="7252.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">K13 85</text>
 <text x="380.0" y="7244.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K13 85</text>
 <path d="M390.0,7240.0 L720.0,7240.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7240.0 L720.0,7240.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7230.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-18  ·  16 AWG</text>
+<path d="M390.0,7240.0 L720.0,7240.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="7230.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-18  ·  16 AWG BLU</text>
 <rect x="720.0" y="7219.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7244.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The EMU Black's grey 24 pin 20, a low-side output (D-683, N72)</text>
 <line x1="30" y1="7264.0" x2="390" y2="7264.0" stroke="#d0d7de"/>
@@ -1112,8 +1112,8 @@
 <text x="70.0" y="7285.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wink R NC - K1's coil transistor</text>
 <text x="380.0" y="7285.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K1 85</text>
 <path d="M390.0,7281.0 L720.0,7281.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7281.0 L720.0,7281.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7271.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-19  ·  16 AWG</text>
+<path d="M390.0,7281.0 L720.0,7281.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="7271.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-19  ·  16 AWG BLU</text>
 <rect x="720.0" y="7267.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7285.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The CUR's wink R NC, DP-CUR 6 (D-758)</text>
 <line x1="30" y1="7298.0" x2="390" y2="7298.0" stroke="#d0d7de"/>
@@ -1122,8 +1122,8 @@
 <text x="70.0" y="7319.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wink L NC - K2's coil transistor</text>
 <text x="380.0" y="7319.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K2 85</text>
 <path d="M390.0,7315.0 L720.0,7315.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7315.0 L720.0,7315.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7305.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-20  ·  16 AWG</text>
+<path d="M390.0,7315.0 L720.0,7315.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="7305.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-20  ·  16 AWG BLU</text>
 <rect x="720.0" y="7301.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7319.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The CUR's wink L NC, DP-CUR 5 (D-758)</text>
 <line x1="30" y1="7332.0" x2="390" y2="7332.0" stroke="#d0d7de"/>
@@ -1133,8 +1133,8 @@
 <text x="70.0" y="7368.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">stage</text>
 <text x="380.0" y="7360.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">A8</text>
 <path d="M390.0,7356.0 L720.0,7356.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7356.0 L720.0,7356.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7346.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-21  ·  16 AWG</text>
+<path d="M390.0,7356.0 L720.0,7356.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="7346.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-21  ·  16 AWG GRY</text>
 <rect x="720.0" y="7335.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7360.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The CUR's WINK_REQ, DP-CUR 7 (N43)</text>
 <line x1="30" y1="7380.0" x2="390" y2="7380.0" stroke="#d0d7de"/>
@@ -1144,8 +1144,8 @@
 <text x="70.0" y="7416.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">wake stage</text>
 <text x="380.0" y="7408.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">A8</text>
 <path d="M390.0,7404.0 L720.0,7404.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7404.0 L720.0,7404.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7394.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-22  ·  16 AWG</text>
+<path d="M390.0,7404.0 L720.0,7404.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="7394.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-22  ·  16 AWG GRY</text>
 <rect x="720.0" y="7383.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7408.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The CUR's HAZ_LADDER, DP-CUR 9 (N43, D-368)</text>
 <line x1="30" y1="7428.0" x2="390" y2="7428.0" stroke="#d0d7de"/>
@@ -1154,8 +1154,8 @@
 <text x="70.0" y="7449.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Hatch select - K3 85</text>
 <text x="380.0" y="7449.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K3 85</text>
 <path d="M390.0,7445.0 L720.0,7445.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7445.0 L720.0,7445.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7435.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-23  ·  16 AWG</text>
+<path d="M390.0,7445.0 L720.0,7445.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="7435.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-23  ·  16 AWG BLU</text>
 <rect x="720.0" y="7431.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7449.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The CU grounds it to pick the hatch (D-370)</text>
 <line x1="30" y1="7462.0" x2="390" y2="7462.0" stroke="#d0d7de"/>
@@ -1164,8 +1164,8 @@
 <text x="70.0" y="7483.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Fuel-door select - K4 85</text>
 <text x="380.0" y="7483.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K4 85</text>
 <path d="M390.0,7479.0 L720.0,7479.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7479.0 L720.0,7479.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7469.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-24  ·  16 AWG</text>
+<path d="M390.0,7479.0 L720.0,7479.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="7469.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-24  ·  16 AWG BLU</text>
 <rect x="720.0" y="7465.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7483.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The CU grounds it to pick the fuel door (D-370)</text>
 <line x1="30" y1="7496.0" x2="390" y2="7496.0" stroke="#d0d7de"/>
@@ -1174,8 +1174,8 @@
 <text x="70.0" y="7517.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Driver window up - K5 86</text>
 <text x="380.0" y="7517.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K5 86</text>
 <path d="M390.0,7513.0 L720.0,7513.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7513.0 L720.0,7513.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7503.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-25  ·  16 AWG</text>
+<path d="M390.0,7513.0 L720.0,7513.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="7503.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-25  ·  16 AWG BLU</text>
 <rect x="720.0" y="7499.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7517.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The CU's window command, 12 V high-side (SN22, D-680)</text>
 <line x1="30" y1="7530.0" x2="390" y2="7530.0" stroke="#d0d7de"/>
@@ -1184,8 +1184,8 @@
 <text x="70.0" y="7551.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Driver window down - K6 86</text>
 <text x="380.0" y="7551.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K6 86</text>
 <path d="M390.0,7547.0 L720.0,7547.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7547.0 L720.0,7547.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7537.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-26  ·  16 AWG</text>
+<path d="M390.0,7547.0 L720.0,7547.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="7537.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-26  ·  16 AWG BLU</text>
 <rect x="720.0" y="7533.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7551.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The CU's window command (D-680)</text>
 <line x1="30" y1="7564.0" x2="390" y2="7564.0" stroke="#d0d7de"/>
@@ -1194,8 +1194,8 @@
 <text x="70.0" y="7585.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Passenger window up - K7 86</text>
 <text x="380.0" y="7585.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K7 86</text>
 <path d="M390.0,7581.0 L720.0,7581.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7581.0 L720.0,7581.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7571.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-27  ·  16 AWG</text>
+<path d="M390.0,7581.0 L720.0,7581.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="7571.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-27  ·  16 AWG BLU</text>
 <rect x="720.0" y="7567.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7585.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The CU's window command (D-680)</text>
 <line x1="30" y1="7598.0" x2="390" y2="7598.0" stroke="#d0d7de"/>
@@ -1204,8 +1204,8 @@
 <text x="70.0" y="7619.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Passenger window down - K8 86</text>
 <text x="380.0" y="7619.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K8 86</text>
 <path d="M390.0,7615.0 L720.0,7615.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7615.0 L720.0,7615.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7605.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-28  ·  16 AWG</text>
+<path d="M390.0,7615.0 L720.0,7615.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="7605.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-28  ·  16 AWG BLU</text>
 <rect x="720.0" y="7601.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7619.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The CU's window command (D-680)</text>
 <line x1="30" y1="7632.0" x2="390" y2="7632.0" stroke="#d0d7de"/>
@@ -1215,8 +1215,8 @@
 <text x="70.0" y="7668.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">7</text>
 <text x="380.0" y="7660.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">WAKE 7</text>
 <path d="M390.0,7656.0 L720.0,7656.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7656.0 L720.0,7656.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7646.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-29  ·  16 AWG</text>
+<path d="M390.0,7656.0 L720.0,7656.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="7646.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-29  ·  16 AWG BLU</text>
 <rect x="720.0" y="7635.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7660.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The CU pulls it to wake the PMU (N76)</text>
 <line x1="30" y1="7680.0" x2="390" y2="7680.0" stroke="#d0d7de"/>
@@ -1248,8 +1248,8 @@
 <text x="70.0" y="7805.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 PMU +5 V in - the A15 / A16 bias</text>
 <text x="380.0" y="7805.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">PMU +5V</text>
 <path d="M390.0,7801.0 L720.0,7801.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,7801.0 L720.0,7801.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7791.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-32  ·  16 AWG</text>
+<path d="M390.0,7801.0 L720.0,7801.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="7791.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-32  ·  16 AWG PNK</text>
 <rect x="720.0" y="7787.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7805.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The PMU-24's +5 V (pin 15) for the 100 k biases (N39, D-167)</text>
 <line x1="30" y1="7818.0" x2="390" y2="7818.0" stroke="#d0d7de"/>
@@ -1296,8 +1296,8 @@
 <text x="70.0" y="8051.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 CAN1 H - DP-DIAG 1</text>
 <text x="380.0" y="8051.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">CAN1 H</text>
 <path d="M390.0,8047.0 L720.0,8047.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,8047.0 L720.0,8047.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="8037.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-36  ·  20 AWG</text>
+<path d="M390.0,8047.0 L720.0,8047.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="8037.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-36  ·  20 AWG YEL</text>
 <rect x="720.0" y="8033.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="8051.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The PMU-24's CAN1 H (pin 23), twisted with CAN1 L, to DP-DIAG beside the FRB (D-777) (N56)</text>
 <line x1="30" y1="8064.0" x2="390" y2="8064.0" stroke="#d0d7de"/>
@@ -1306,8 +1306,8 @@
 <text x="70.0" y="8085.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 CAN1 L - DP-DIAG 2</text>
 <text x="380.0" y="8085.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">CAN1 L</text>
 <path d="M390.0,8081.0 L720.0,8081.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,8081.0 L720.0,8081.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="8071.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-37  ·  20 AWG</text>
+<path d="M390.0,8081.0 L720.0,8081.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="8071.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-37  ·  20 AWG GRN</text>
 <rect x="720.0" y="8067.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="8085.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The PMU-24's CAN1 L (pin 36) (N56)</text>
 <line x1="30" y1="8098.0" x2="390" y2="8098.0" stroke="#d0d7de"/>
@@ -1316,8 +1316,8 @@
 <text x="70.0" y="8119.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wake strip out - the PMU's +12 V SW</text>
 <text x="380.0" y="8119.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">WAKE RAIL</text>
 <path d="M390.0,8115.0 L720.0,8115.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,8115.0 L720.0,8115.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="8105.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-38  ·  16 AWG</text>
+<path d="M390.0,8115.0 L720.0,8115.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="8105.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-38  ·  16 AWG BLU</text>
 <rect x="720.0" y="8101.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="8119.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The PMU-24's +12V SW (pin 7) (N38)</text>
 <line x1="30" y1="8132.0" x2="390" y2="8132.0" stroke="#d0d7de"/>
@@ -1387,8 +1387,8 @@
 <text x="70.0" y="8439.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Alternator excitation - F15</text>
 <text x="380.0" y="8439.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F15</text>
 <path d="M390.0,8435.0 L720.0,8435.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,8435.0 L720.0,8435.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="8425.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-45  ·  16 AWG</text>
+<path d="M390.0,8435.0 L720.0,8435.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="8425.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-45  ·  16 AWG RED</text>
 <rect x="720.0" y="8421.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="8439.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The BP alternator's excitation terminal, L1-E1 6's run (DV16)</text>
 <line x1="30" y1="8452.0" x2="390" y2="8452.0" stroke="#d0d7de"/>
@@ -1397,8 +1397,8 @@
 <text x="70.0" y="8473.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Display backlight - F16</text>
 <text x="380.0" y="8473.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F16</text>
 <path d="M390.0,8469.0 L720.0,8469.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,8469.0 L720.0,8469.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="8459.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-46  ·  16 AWG</text>
+<path d="M390.0,8469.0 L720.0,8469.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="8459.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-46  ·  16 AWG RED</text>
 <rect x="720.0" y="8455.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="8473.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The DU's backlight, DP-ICU-B 2 (D-724)</text>
 <line x1="30" y1="8486.0" x2="390" y2="8486.0" stroke="#d0d7de"/>
@@ -1420,8 +1420,8 @@
 <text x="70.0" y="8582.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">terminal</text>
 <text x="380.0" y="8574.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K9 87</text>
 <path d="M390.0,8570.0 L720.0,8570.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,8570.0 L720.0,8570.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="8560.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-48  ·  10 AWG</text>
+<path d="M390.0,8570.0 L720.0,8570.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="8560.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-48  ·  10 AWG RED</text>
 <rect x="720.0" y="8549.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="8574.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The starter solenoid's S terminal, 10 AWG (D-731); its drop and pull-in checked at plan 5 (Y128)</text>
 <line x1="30" y1="8594.0" x2="390" y2="8594.0" stroke="#d0d7de"/>
@@ -1436,8 +1436,8 @@
 <text x="70.0" y="8649.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 CU logic constant - F22</text>
 <text x="380.0" y="8649.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F22</text>
 <path d="M390.0,8645.0 L720.0,8645.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,8645.0 L720.0,8645.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="8635.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-50  ·  16 AWG</text>
+<path d="M390.0,8645.0 L720.0,8645.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="8635.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-50  ·  16 AWG RED</text>
 <rect x="720.0" y="8631.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="8649.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DCU-A 18 (D-350)</text>
 <line x1="30" y1="8662.0" x2="390" y2="8662.0" stroke="#d0d7de"/>
@@ -1465,8 +1465,8 @@
 <text x="70.0" y="8775.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 The EMU Black's constant +12 V - F44</text>
 <text x="380.0" y="8775.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F44</text>
 <path d="M390.0,8771.0 L720.0,8771.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,8771.0 L720.0,8771.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="8761.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-53  ·  16 AWG</text>
+<path d="M390.0,8771.0 L720.0,8771.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="8761.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-53  ·  16 AWG RED</text>
 <rect x="720.0" y="8757.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="8775.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The EMU Black's black 39 pin 13 (B13) (D-681)</text>
 <line x1="30" y1="8788.0" x2="390" y2="8788.0" stroke="#d0d7de"/>
@@ -1487,8 +1487,8 @@
 <text x="70.0" y="8877.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Reverse lamps - the switch's feed - F46</text>
 <text x="380.0" y="8877.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F46</text>
 <path d="M390.0,8873.0 L720.0,8873.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,8873.0 L720.0,8873.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="8863.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-56  ·  16 AWG</text>
+<path d="M390.0,8873.0 L720.0,8873.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="8863.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-56  ·  16 AWG RED</text>
 <rect x="720.0" y="8859.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="8877.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The 5-speed's reverse switch, L1-E1 10's run (D-690)</text>
 <line x1="30" y1="8890.0" x2="390" y2="8890.0" stroke="#d0d7de"/>
@@ -1497,8 +1497,8 @@
 <text x="70.0" y="8911.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 CU USB-C charger - F47</text>
 <text x="380.0" y="8911.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F47</text>
 <path d="M390.0,8907.0 L720.0,8907.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,8907.0 L720.0,8907.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="8897.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-57  ·  16 AWG</text>
+<path d="M390.0,8907.0 L720.0,8907.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="8897.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-57  ·  16 AWG RED</text>
 <rect x="720.0" y="8893.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="8911.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DCU-B 19, the CU's passenger-side charger (D-691)</text>
 <line x1="30" y1="8924.0" x2="390" y2="8924.0" stroke="#d0d7de"/>
@@ -1599,8 +1599,8 @@
 <text x="70.0" y="9425.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 IG out - the EMU Black's ignition signal</text>
 <text x="380.0" y="9425.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">WAKE 2</text>
 <path d="M390.0,9421.0 L720.0,9421.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,9421.0 L720.0,9421.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="9411.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-66  ·  16 AWG</text>
+<path d="M390.0,9421.0 L720.0,9421.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="9411.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-66  ·  16 AWG BLU</text>
 <rect x="720.0" y="9407.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="9425.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The EMU Black's grey 24 pin 18 (G18), under 1 mA (D-681, N131)</text>
 <line x1="30" y1="9438.0" x2="390" y2="9438.0" stroke="#d0d7de"/>
@@ -1610,8 +1610,8 @@
 <text x="70.0" y="9474.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">PMU</text>
 <text x="380.0" y="9466.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">A8</text>
 <path d="M390.0,9462.0 L720.0,9462.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,9462.0 L720.0,9462.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="9452.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-67  ·  16 AWG</text>
+<path d="M390.0,9462.0 L720.0,9462.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="9452.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-67  ·  16 AWG GRY</text>
 <rect x="720.0" y="9441.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="9466.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The PMU-24's A8 (pin 19) (N43)</text>
 <line x1="30" y1="9486.0" x2="390" y2="9486.0" stroke="#d0d7de"/>
@@ -1620,8 +1620,8 @@
 <text x="70.0" y="9507.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 A15 out - the light switch ladder, biased</text>
 <text x="380.0" y="9507.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">A15</text>
 <path d="M390.0,9503.0 L720.0,9503.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,9503.0 L720.0,9503.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="9493.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-68  ·  16 AWG</text>
+<path d="M390.0,9503.0 L720.0,9503.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="9493.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-68  ·  16 AWG GRY</text>
 <rect x="720.0" y="9489.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="9507.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The PMU-24's A15 (pin 35)</text>
 <line x1="30" y1="9520.0" x2="390" y2="9520.0" stroke="#d0d7de"/>
@@ -1630,8 +1630,8 @@
 <text x="70.0" y="9541.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 A16 out - the key ladder, biased</text>
 <text x="380.0" y="9541.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">A16</text>
 <path d="M390.0,9537.0 L720.0,9537.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,9537.0 L720.0,9537.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="9527.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-69  ·  16 AWG</text>
+<path d="M390.0,9537.0 L720.0,9537.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="9527.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-69  ·  16 AWG GRY</text>
 <rect x="720.0" y="9523.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="9541.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The PMU-24's A16 (pin 22)</text>
 <line x1="30" y1="9554.0" x2="390" y2="9554.0" stroke="#d0d7de"/>
@@ -1640,8 +1640,8 @@
 <text x="70.0" y="9575.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 A4 out - the clutch switch through its 8.2 k</text>
 <text x="380.0" y="9575.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">A4</text>
 <path d="M390.0,9571.0 L720.0,9571.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,9571.0 L720.0,9571.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="9561.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-70  ·  16 AWG</text>
+<path d="M390.0,9571.0 L720.0,9571.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="9561.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-70  ·  16 AWG GRY</text>
 <rect x="720.0" y="9557.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="9575.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The PMU-24's A4 (pin 17)</text>
 <line x1="30" y1="9588.0" x2="390" y2="9588.0" stroke="#d0d7de"/>
@@ -1651,8 +1651,8 @@
 <text x="70.0" y="9624.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Black (D-691)</text>
 <text x="380.0" y="9616.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 1 VBUS</text>
 <path d="M390.0,9612.0 L720.0,9612.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,9612.0 L720.0,9612.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="9602.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-71  ·  20 AWG  ·  RT01</text>
+<path d="M390.0,9612.0 L720.0,9612.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="9602.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-71  ·  20 AWG RED  ·  RT01</text>
 <rect x="720.0" y="9591.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="9608.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="9624.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -1663,8 +1663,8 @@
 <text x="70.0" y="9672.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(D-691)</text>
 <text x="380.0" y="9664.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 1 D+</text>
 <path d="M390.0,9660.0 L720.0,9660.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,9660.0 L720.0,9660.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="9650.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-72  ·  20 AWG  ·  RT01</text>
+<path d="M390.0,9660.0 L720.0,9660.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="9650.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-72  ·  20 AWG GRN  ·  RT01</text>
 <rect x="720.0" y="9639.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="9656.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="9672.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -1676,7 +1676,7 @@
 <text x="380.0" y="9712.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 1 D-</text>
 <path d="M390.0,9708.0 L720.0,9708.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,9708.0 L720.0,9708.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="9698.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-73  ·  20 AWG  ·  RT01</text>
+<text x="406.0" y="9698.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-73  ·  20 AWG WHT  ·  RT01</text>
 <rect x="720.0" y="9687.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="9704.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="9720.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -1687,8 +1687,8 @@
 <text x="70.0" y="9768.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Black (D-691)</text>
 <text x="380.0" y="9760.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 1 GND</text>
 <path d="M390.0,9756.0 L720.0,9756.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,9756.0 L720.0,9756.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="9746.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-74  ·  20 AWG  ·  RT01</text>
+<path d="M390.0,9756.0 L720.0,9756.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="9746.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-74  ·  20 AWG BLK  ·  RT01</text>
 <rect x="720.0" y="9735.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="9752.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="9768.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -1699,8 +1699,8 @@
 <text x="70.0" y="9816.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Teensy (D-725)</text>
 <text x="380.0" y="9808.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 2 VBUS</text>
 <path d="M390.0,9804.0 L720.0,9804.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,9804.0 L720.0,9804.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="9794.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-75  ·  20 AWG  ·  RT01</text>
+<path d="M390.0,9804.0 L720.0,9804.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="9794.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-75  ·  20 AWG RED  ·  RT01</text>
 <rect x="720.0" y="9783.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="9800.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="9816.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -1711,8 +1711,8 @@
 <text x="70.0" y="9864.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Teensy (D-725)</text>
 <text x="380.0" y="9856.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 2 D+</text>
 <path d="M390.0,9852.0 L720.0,9852.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,9852.0 L720.0,9852.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="9842.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-76  ·  20 AWG  ·  RT01</text>
+<path d="M390.0,9852.0 L720.0,9852.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="9842.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-76  ·  20 AWG GRN  ·  RT01</text>
 <rect x="720.0" y="9831.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="9848.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="9864.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -1724,7 +1724,7 @@
 <text x="380.0" y="9904.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 2 D-</text>
 <path d="M390.0,9900.0 L720.0,9900.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,9900.0 L720.0,9900.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="9890.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-77  ·  20 AWG  ·  RT01</text>
+<text x="406.0" y="9890.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-77  ·  20 AWG WHT  ·  RT01</text>
 <rect x="720.0" y="9879.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="9896.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="9912.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -1735,8 +1735,8 @@
 <text x="70.0" y="9960.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Teensy (D-725)</text>
 <text x="380.0" y="9952.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 2 GND</text>
 <path d="M390.0,9948.0 L720.0,9948.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,9948.0 L720.0,9948.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="9938.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-78  ·  20 AWG  ·  RT01</text>
+<path d="M390.0,9948.0 L720.0,9948.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="9938.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-78  ·  20 AWG BLK  ·  RT01</text>
 <rect x="720.0" y="9927.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="9944.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="9960.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -1747,8 +1747,8 @@
 <text x="70.0" y="10008.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Teensy (P284, D-742)</text>
 <text x="380.0" y="10000.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 3 VBUS</text>
 <path d="M390.0,9996.0 L720.0,9996.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,9996.0 L720.0,9996.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="9986.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-79  ·  20 AWG  ·  RT01</text>
+<path d="M390.0,9996.0 L720.0,9996.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="9986.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-79  ·  20 AWG RED  ·  RT01</text>
 <rect x="720.0" y="9975.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="9992.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far end's form with the harness, the</text>
 <text x="730.0" y="10008.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pairs checked at plan 5 (D-764)</text>
@@ -1759,8 +1759,8 @@
 <text x="70.0" y="10056.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Teensy (P284, D-742)</text>
 <text x="380.0" y="10048.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 3 D+</text>
 <path d="M390.0,10044.0 L720.0,10044.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,10044.0 L720.0,10044.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="10034.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-80  ·  20 AWG  ·  RT01</text>
+<path d="M390.0,10044.0 L720.0,10044.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="10034.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-80  ·  20 AWG GRN  ·  RT01</text>
 <rect x="720.0" y="10023.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="10040.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far end's form with the harness, the</text>
 <text x="730.0" y="10056.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pairs checked at plan 5 (D-764)</text>
@@ -1772,7 +1772,7 @@
 <text x="380.0" y="10096.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 3 D-</text>
 <path d="M390.0,10092.0 L720.0,10092.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,10092.0 L720.0,10092.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="10082.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-81  ·  20 AWG  ·  RT01</text>
+<text x="406.0" y="10082.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-81  ·  20 AWG WHT  ·  RT01</text>
 <rect x="720.0" y="10071.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="10088.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far end's form with the harness, the</text>
 <text x="730.0" y="10104.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pairs checked at plan 5 (D-764)</text>
@@ -1783,8 +1783,8 @@
 <text x="70.0" y="10152.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Teensy (P284, D-742)</text>
 <text x="380.0" y="10144.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 3 GND</text>
 <path d="M390.0,10140.0 L720.0,10140.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,10140.0 L720.0,10140.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="10130.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-82  ·  20 AWG  ·  RT01</text>
+<path d="M390.0,10140.0 L720.0,10140.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="10130.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-82  ·  20 AWG BLK  ·  RT01</text>
 <rect x="720.0" y="10119.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="10136.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far end's form with the harness, the</text>
 <text x="730.0" y="10152.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pairs checked at plan 5 (D-764)</text>
@@ -1794,8 +1794,8 @@
 <text x="70.0" y="10185.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Driver door ground - to the ground star</text>
 <text x="380.0" y="10185.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
 <path d="M390.0,10181.0 L720.0,10181.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,10181.0 L720.0,10181.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="10171.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-83  ·  16 AWG</text>
+<path d="M390.0,10181.0 L720.0,10181.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="10171.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-83  ·  16 AWG BLK</text>
 <rect x="720.0" y="10167.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="10185.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The driver door's D1 8 (N123)</text>
 <line x1="30" y1="10198.0" x2="390" y2="10198.0" stroke="#d0d7de"/>
@@ -1805,8 +1805,8 @@
 <text x="70.0" y="10234.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">star</text>
 <text x="380.0" y="10226.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
 <path d="M390.0,10222.0 L720.0,10222.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,10222.0 L720.0,10222.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="10212.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-84  ·  16 AWG</text>
+<path d="M390.0,10222.0 L720.0,10222.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="10212.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-84  ·  16 AWG BLK</text>
 <rect x="720.0" y="10201.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="10226.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The passenger door's D2 8 (N123)</text>
 <line x1="30" y1="10246.0" x2="390" y2="10246.0" stroke="#d0d7de"/>
@@ -1815,8 +1815,8 @@
 <text x="70.0" y="10267.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Winks' common - to the ground star</text>
 <text x="380.0" y="10267.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
 <path d="M390.0,10263.0 L720.0,10263.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,10263.0 L720.0,10263.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="10253.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-85  ·  16 AWG</text>
+<path d="M390.0,10263.0 L720.0,10263.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="10253.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-85  ·  16 AWG BLK</text>
 <rect x="720.0" y="10249.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="10267.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The CUR's WINK_COM, DP-CUR 8 - never the CUR board's GND (D-603, D-610)</text>
 <line x1="30" y1="10280.0" x2="390" y2="10280.0" stroke="#d0d7de"/>
@@ -1825,8 +1825,8 @@
 <text x="70.0" y="10301.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 DU ground - to the ground star</text>
 <text x="380.0" y="10301.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
 <path d="M390.0,10297.0 L720.0,10297.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,10297.0 L720.0,10297.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="10287.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-86  ·  16 AWG</text>
+<path d="M390.0,10297.0 L720.0,10297.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="10287.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-86  ·  16 AWG BLK</text>
 <rect x="720.0" y="10283.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="10301.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The DU's DP-ICU-B 3 (N59)</text>
 <line x1="30" y1="10314.0" x2="390" y2="10314.0" stroke="#d0d7de"/>
@@ -1835,8 +1835,8 @@
 <text x="70.0" y="10335.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 CU ground - to the ground star</text>
 <text x="380.0" y="10335.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
 <path d="M390.0,10331.0 L720.0,10331.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,10331.0 L720.0,10331.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="10321.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-87  ·  16 AWG</text>
+<path d="M390.0,10331.0 L720.0,10331.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="10321.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-87  ·  16 AWG BLK</text>
 <rect x="720.0" y="10317.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="10335.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The CU's DP-DCU-A 19 (N59)</text>
 <line x1="30" y1="10348.0" x2="390" y2="10348.0" stroke="#d0d7de"/>
@@ -1846,8 +1846,8 @@
 <text x="70.0" y="10384.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">star</text>
 <text x="380.0" y="10376.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
 <path d="M390.0,10372.0 L720.0,10372.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,10372.0 L720.0,10372.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="10362.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-88  ·  16 AWG</text>
+<path d="M390.0,10372.0 L720.0,10372.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="10362.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-88  ·  16 AWG BLK</text>
 <rect x="720.0" y="10351.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="10376.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DCU-B 20 (D-691)</text>
 <line x1="30" y1="10396.0" x2="390" y2="10396.0" stroke="#d0d7de"/>
@@ -1864,8 +1864,8 @@
 <text x="70.0" y="10466.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">ground star</text>
 <text x="380.0" y="10458.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
 <path d="M390.0,10454.0 L720.0,10454.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,10454.0 L720.0,10454.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="10444.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-90  ·  16 AWG</text>
+<path d="M390.0,10454.0 L720.0,10454.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="10444.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-90  ·  16 AWG BLK</text>
 <rect x="720.0" y="10433.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="10458.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The EMU Black's black 39 pin 28 (B28) (D-681, N132); its power grounds stay at the jump box's - bar</text>
 <line x1="30" y1="10478.0" x2="390" y2="10478.0" stroke="#d0d7de"/>
@@ -1909,8 +1909,8 @@
 <text x="70.0" y="10679.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 CU comfort feed 1 - F48</text>
 <text x="380.0" y="10679.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F48</text>
 <path d="M390.0,10675.0 L720.0,10675.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,10675.0 L720.0,10675.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="10665.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-96  ·  14 AWG</text>
+<path d="M390.0,10675.0 L720.0,10675.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="10665.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-96  ·  14 AWG RED</text>
 <rect x="720.0" y="10661.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="10679.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DCU-A 1, the driver's seat heat or cool and the mirror heat (D-719)</text>
 <line x1="30" y1="10692.0" x2="390" y2="10692.0" stroke="#d0d7de"/>
@@ -1919,8 +1919,8 @@
 <text x="70.0" y="10713.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 CU comfort feed 2 - F49</text>
 <text x="380.0" y="10713.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F49</text>
 <path d="M390.0,10709.0 L720.0,10709.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,10709.0 L720.0,10709.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="10699.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-97  ·  14 AWG</text>
+<path d="M390.0,10709.0 L720.0,10709.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="10699.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-97  ·  14 AWG RED</text>
 <rect x="720.0" y="10695.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="10713.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DCU-A 3, the passenger's seat heat or cool and the servo rail (D-719)</text>
 <line x1="30" y1="10726.0" x2="390" y2="10726.0" stroke="#d0d7de"/>
@@ -1929,8 +1929,8 @@
 <text x="70.0" y="10747.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 CU comfort return 1 - to the ground star</text>
 <text x="380.0" y="10747.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
 <path d="M390.0,10743.0 L720.0,10743.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,10743.0 L720.0,10743.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="10733.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-98  ·  14 AWG</text>
+<path d="M390.0,10743.0 L720.0,10743.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="10733.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-98  ·  14 AWG BLK</text>
 <rect x="720.0" y="10729.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="10747.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DCU-A 2, feed 1's return (D-719)</text>
 <line x1="30" y1="10760.0" x2="390" y2="10760.0" stroke="#d0d7de"/>
@@ -1939,8 +1939,8 @@
 <text x="70.0" y="10781.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 CU comfort return 2 - to the ground star</text>
 <text x="380.0" y="10781.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
 <path d="M390.0,10777.0 L720.0,10777.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,10777.0 L720.0,10777.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="10767.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-99  ·  14 AWG</text>
+<path d="M390.0,10777.0 L720.0,10777.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="10767.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-99  ·  14 AWG BLK</text>
 <rect x="720.0" y="10763.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="10781.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DCU-A 4, feed 2's return (D-719)</text>
 <line x1="30" y1="10794.0" x2="390" y2="10794.0" stroke="#d0d7de"/>
@@ -1949,8 +1949,8 @@
 <text x="70.0" y="10815.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Blower return - to the ground star</text>
 <text x="380.0" y="10815.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
 <path d="M390.0,10811.0 L720.0,10811.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,10811.0 L720.0,10811.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="10801.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-100  ·  12 AWG</text>
+<path d="M390.0,10811.0 L720.0,10811.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="10801.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-100  ·  12 AWG BLK</text>
 <rect x="720.0" y="10797.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="10815.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The blower driver DV55's return, L3-BLW 2 (D-614, D-731)</text>
 <line x1="30" y1="10828.0" x2="390" y2="10828.0" stroke="#d0d7de"/>
@@ -1959,8 +1959,8 @@
 <text x="70.0" y="10854.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 O1 in - feeds F37, the pop-up commands</text>
 <text x="380.0" y="10854.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O1</text>
 <path d="M390.0,10850.0 L720.0,10850.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,10850.0 L720.0,10850.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="10840.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-101  ·  14 AWG</text>
+<path d="M390.0,10850.0 L720.0,10850.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="10840.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-101  ·  14 AWG RED</text>
 <rect x="720.0" y="10831.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="10846.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">From the PMU-24's O1 (pin 38); its own WR run to N105 (the PMU-24's pin 38, O1) stays the PMU's</text>
 <text x="730.0" y="10862.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-487). On a size-12 contact: the lead sits behind O1's 25 A soft fuse, above a size 16's 13 A</text>
@@ -2217,10 +2217,13 @@
 <path d="M407.6,12168.0 L443.6,12168.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
 <text x="453.6" y="12172.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
 <path d="M500.2,12168.0 L536.2,12168.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M500.2,12168.0 L536.2,12168.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
-<text x="546.2" y="12172.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PNK</text>
-<path d="M594.9,12168.0 L630.9,12168.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M594.9,12168.0 L630.9,12168.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="640.9" y="12172.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328"></text>
+<path d="M500.2,12168.0 L536.2,12168.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
+<text x="546.2" y="12172.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRN</text>
+<path d="M595.9,12168.0 L631.9,12168.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M595.9,12168.0 L631.9,12168.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
+<text x="641.9" y="12172.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">YEL</text>
+<path d="M686.4,12168.0 L722.4,12168.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M686.4,12168.0 L722.4,12168.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
+<text x="732.4" y="12172.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PNK</text>
 <text x="30.0" y="12198.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
 </svg>
