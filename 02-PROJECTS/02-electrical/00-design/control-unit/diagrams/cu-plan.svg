@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="2524" viewBox="0 0 1310 2524" font-family="Noto Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="2630" viewBox="0 0 1310 2630" font-family="Noto Sans, sans-serif">
 <title>Control Unit - plan sheet</title>
 <rect width="100%" height="100%" fill="#fff"/>
 <text x="30.0" y="40.0" font-size="20" text-anchor="start" font-weight="700" fill="#1f2328">CONTROL UNIT · PLAN SHEET</text>
@@ -201,9 +201,9 @@
 <path d="M390.0,1042.0 L720.0,1042.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="1032.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-18  ·  20 AWG RED</text>
 <rect x="720.0" y="1015.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1030.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the distribution panel along RT11.</text>
-<text x="730.0" y="1046.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">CONSTANT, not switched: the DCU has to be alive with the key out to see a panel press and pull the</text>
-<text x="730.0" y="1062.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wake line (D-350). It was an O10 tap until then</text>
+<text x="730.0" y="1030.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the FRB along RT11. CONSTANT, not</text>
+<text x="730.0" y="1046.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">switched: the DCU has to be alive with the key out to see a panel press and pull the wake line</text>
+<text x="730.0" y="1062.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-350). It was an O10 tap until then</text>
 <line x1="30" y1="1072.0" x2="390" y2="1072.0" stroke="#d0d7de"/>
 <circle cx="50" cy="1089.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="1093.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">19</text>
@@ -213,7 +213,7 @@
 <path d="M390.0,1089.0 L720.0,1089.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="1079.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-19  ·  20 AWG BLK</text>
 <rect x="720.0" y="1075.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1093.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the distribution panel along RT11.</text>
+<text x="730.0" y="1093.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the FRB along RT11.</text>
 <line x1="30" y1="1106.0" x2="390" y2="1106.0" stroke="#d0d7de"/>
 <circle cx="50" cy="1123.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="1127.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">20</text>
@@ -223,7 +223,7 @@
 <path d="M390.0,1123.0 L720.0,1123.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="1113.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-20  ·  20 tw AWG YEL</text>
 <rect x="720.0" y="1109.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1127.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the distribution panel along RT11.</text>
+<text x="730.0" y="1127.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the FRB along RT11.</text>
 <line x1="30" y1="1140.0" x2="390" y2="1140.0" stroke="#d0d7de"/>
 <circle cx="50" cy="1157.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="1161.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">21</text>
@@ -233,7 +233,7 @@
 <path d="M390.0,1157.0 L720.0,1157.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="1147.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-21  ·  20 tw AWG GRN</text>
 <rect x="720.0" y="1143.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1161.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the distribution panel along RT11.</text>
+<text x="730.0" y="1161.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the FRB along RT11.</text>
 <line x1="30" y1="1174.0" x2="390" y2="1174.0" stroke="#d0d7de"/>
 <circle cx="50" cy="1204.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="1208.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">22</text>
@@ -243,9 +243,9 @@
 <path d="M390.0,1204.0 L720.0,1204.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="1194.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-22  ·  20 AWG BLU</text>
 <rect x="720.0" y="1177.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1192.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the distribution panel along RT11.</text>
-<text x="730.0" y="1208.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The DCU pulls this to wake the PMU when a panel key is pressed with the car asleep; The seventh</text>
-<text x="730.0" y="1224.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">diode-OR input on the wake strip (D-350). This was the housing's last spare cavity</text>
+<text x="730.0" y="1192.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug A; in its tail to the FRB along RT11. The DCU pulls</text>
+<text x="730.0" y="1208.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">this to wake the PMU when a panel key is pressed with the car asleep; The seventh diode-OR input</text>
+<text x="730.0" y="1224.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">on the wake strip (D-350). This was the housing's last spare cavity</text>
 <line x1="30" y1="1234.0" x2="390" y2="1234.0" stroke="#d0d7de"/>
 <circle cx="50" cy="1251.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="1255.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328"></text>
@@ -405,7 +405,7 @@
 <path d="M390.0,2035.0 L720.0,2035.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="2025.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-13  ·  20 AWG BLU</text>
 <rect x="720.0" y="2021.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2039.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the distribution panel: K3's smart switch input (D-597)</text>
+<text x="730.0" y="2039.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the FRB: K3's smart switch input (D-597)</text>
 <line x1="30" y1="2052.0" x2="390" y2="2052.0" stroke="#d0d7de"/>
 <circle cx="50" cy="2069.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="2073.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">14</text>
@@ -415,7 +415,7 @@
 <path d="M390.0,2069.0 L720.0,2069.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="2059.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-14  ·  20 AWG BLU</text>
 <rect x="720.0" y="2055.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2073.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the distribution panel: K4's smart switch input (D-597)</text>
+<text x="730.0" y="2073.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the FRB: K4's smart switch input (D-597)</text>
 <line x1="30" y1="2086.0" x2="390" y2="2086.0" stroke="#d0d7de"/>
 <circle cx="50" cy="2110.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="2114.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">15</text>
@@ -492,26 +492,42 @@
 <text x="50.0" y="2415.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328"></text>
 <text x="70.0" y="2415.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 21–24: spare, sealing plugs</text>
 <text x="406.0" y="2415.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<path d="M30.0,2464.0 L66.0,2464.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M30.0,2464.0 L66.0,2464.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="76.0" y="2468.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<path d="M123.6,2464.0 L159.6,2464.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M123.6,2464.0 L159.6,2464.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="169.6" y="2468.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
-<path d="M217.3,2464.0 L253.3,2464.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M217.3,2464.0 L253.3,2464.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="263.3" y="2468.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLU</text>
-<path d="M310.9,2464.0 L346.9,2464.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M310.9,2464.0 L346.9,2464.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="356.9" y="2468.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
-<path d="M403.5,2464.0 L439.5,2464.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M403.5,2464.0 L439.5,2464.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
-<text x="449.5" y="2468.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRN</text>
-<path d="M499.2,2464.0 L535.2,2464.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M499.2,2464.0 L535.2,2464.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
-<text x="545.2" y="2468.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">YEL</text>
-<path d="M589.7,2464.0 L625.7,2464.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M589.7,2464.0 L625.7,2464.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
-<text x="635.7" y="2468.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PNK</text>
-<text x="30.0" y="2494.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
+<text x="30.0" y="2464.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">INSIDE THE BOX: EVERY CONNECTION (1, NODE_CONDUCTORS)</text>
+<rect x="30.0" y="2476.0" width="1250.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="38.0" y="2493.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Id</text>
+<text x="98.0" y="2493.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From</text>
+<text x="528.0" y="2493.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To</text>
+<text x="998.0" y="2493.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">AWG</text>
+<text x="1068.0" y="2493.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Colour</text>
+<text x="1148.0" y="2493.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
+<line x1="30" y1="2546.0" x2="1280" y2="2546.0" stroke="#d0d7de"/>
+<text x="38.0" y="2517.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N74</text>
+<text x="98.0" y="2517.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">CAN2 pair, the chain's far end</text>
+<text x="528.0" y="2517.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">120 ohm across CAN2H / CAN2L inside the CU, the far end of FRB -&gt; DU -&gt; CU</text>
+<text x="528.0" y="2534.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-612); the PMU's own termination the other end (D-346)</text>
+<text x="998.0" y="2517.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">—</text>
+<text x="1068.0" y="2517.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">—</text>
+<text x="1148.0" y="2517.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The bus's second …</text>
+<path d="M30.0,2570.0 L66.0,2570.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M30.0,2570.0 L66.0,2570.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="76.0" y="2574.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<path d="M123.6,2570.0 L159.6,2570.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M123.6,2570.0 L159.6,2570.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="169.6" y="2574.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
+<path d="M217.3,2570.0 L253.3,2570.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M217.3,2570.0 L253.3,2570.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="263.3" y="2574.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLU</text>
+<path d="M310.9,2570.0 L346.9,2570.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M310.9,2570.0 L346.9,2570.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="356.9" y="2574.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
+<path d="M403.5,2570.0 L439.5,2570.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M403.5,2570.0 L439.5,2570.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
+<text x="449.5" y="2574.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRN</text>
+<path d="M499.2,2570.0 L535.2,2570.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M499.2,2570.0 L535.2,2570.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
+<text x="545.2" y="2574.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">YEL</text>
+<path d="M589.7,2570.0 L625.7,2570.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M589.7,2570.0 L625.7,2570.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
+<text x="635.7" y="2574.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PNK</text>
+<text x="30.0" y="2600.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
 </svg>

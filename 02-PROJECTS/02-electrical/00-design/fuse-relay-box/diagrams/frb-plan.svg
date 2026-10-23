@@ -415,7 +415,7 @@
 <text x="938.0" y="3156.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">black post (D-801)</text>
 <text x="30.0" y="3192.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ITS PLUGS, CAVITY BY CAVITY</text>
 <rect x="30.0" y="3208.0" width="360.0" height="1278.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="3230.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L1-E1  ·  HDP26-24-29SE / HDP24-24-29PE · mixed-contact circular  ·  distribution panel</text>
+<text x="42.0" y="3230.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L1-E1  ·  HDP26-24-29SE / HDP24-24-29PE · mixed-contact circular  ·  FRB</text>
 <line x1="30" y1="3242.0" x2="390" y2="3242.0" stroke="#d0d7de"/>
 <circle cx="50" cy="3266.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="3270.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
@@ -436,7 +436,7 @@
 <text x="380.0" y="3326.5" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O13</text>
 <path d="M390.0,3322.5 L720.0,3322.5" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,3322.5 L720.0,3322.5" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3312.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-2  ·  12 AWG RED</text>
+<text x="406.0" y="3312.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-2  ·  12 AWG RED  ·  RT02</text>
 <rect x="720.0" y="3293.0" width="560.0" height="59.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="3318.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">A splice in the engine leg to the four injectors, the idle valve and the purge solenoid; their low sides</text>
 <text x="730.0" y="3334.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">are the ECU's drivers on L1-E2 (D-653). LIVE at W1 (D-666)</text>
@@ -448,7 +448,7 @@
 <text x="380.0" y="3383.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O14</text>
 <path d="M390.0,3379.0 L720.0,3379.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,3379.0 L720.0,3379.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3369.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-3  ·  12 AWG RED</text>
+<text x="406.0" y="3369.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-3  ·  12 AWG RED  ·  RT01</text>
 <rect x="720.0" y="3358.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="3375.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The fan relay's coil in the bay; the fan itself on its own relay and fuse off the battery side (D-468). 12</text>
 <text x="730.0" y="3391.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">AWG only because the cavity is a #12; LIVE at W1</text>
@@ -560,7 +560,7 @@
 <text x="70.0" y="3928.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(G17) (D-681)</text>
 <path d="M390.0,3916.0 L720.0,3916.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,3916.0 L720.0,3916.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3906.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-15  ·  16 AWG BLK</text>
+<text x="406.0" y="3906.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-15  ·  16 AWG BLK  ·  RT01</text>
 <rect x="720.0" y="3895.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="3920.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's ground post (G43). Was the tach pulse (gone)</text>
 <line x1="30" y1="3940.0" x2="390" y2="3940.0" stroke="#d0d7de"/>
@@ -570,7 +570,7 @@
 <text x="70.0" y="3976.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(G24) (D-681)</text>
 <path d="M390.0,3964.0 L720.0,3964.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,3964.0 L720.0,3964.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3954.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-16  ·  16 AWG BLK</text>
+<text x="406.0" y="3954.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-16  ·  16 AWG BLK  ·  RT01</text>
 <rect x="720.0" y="3943.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="3968.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's ground post (G43). Was the tach shield's drain (gone)</text>
 <line x1="30" y1="3988.0" x2="390" y2="3988.0" stroke="#d0d7de"/>
@@ -647,7 +647,7 @@
 <text x="70.0" y="4474.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">intercooler (DV23)</text>
 <text x="406.0" y="4466.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
 <rect x="30.0" y="4522.0" width="360.0" height="946.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="4544.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L1-E2  ·  HDP26-24-31SE / HDP24-24-31PE · mixed-contact circular  ·  distribution panel</text>
+<text x="42.0" y="4544.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L1-E2  ·  HDP26-24-31SE / HDP24-24-31PE · mixed-contact circular  ·  FRB</text>
 <line x1="30" y1="4556.0" x2="390" y2="4556.0" stroke="#d0d7de"/>
 <circle cx="50" cy="4573.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="4577.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
@@ -781,7 +781,7 @@
 <text x="70.0" y="5455.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 26–31: spare, sealing plugs</text>
 <text x="406.0" y="5455.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
 <rect x="30.0" y="5504.0" width="360.0" height="943.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="5526.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L1-E3  ·  HDP26-24-31SE / HDP24-24-31PE · mixed-contact circular  ·  distribution panel</text>
+<text x="42.0" y="5526.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L1-E3  ·  HDP26-24-31SE / HDP24-24-31PE · mixed-contact circular  ·  FRB</text>
 <line x1="30" y1="5538.0" x2="390" y2="5538.0" stroke="#d0d7de"/>
 <circle cx="50" cy="5570.5" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="5574.5" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
@@ -912,7 +912,7 @@
 <text x="70.0" y="6434.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 25–31: spare, sealing plugs</text>
 <text x="406.0" y="6434.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
 <rect x="30.0" y="6483.0" width="360.0" height="906.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="6505.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L2-F1  ·  HDP26-24-21SE / HDP24-24-21PE · mixed-contact circular  ·  distribution panel</text>
+<text x="42.0" y="6505.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L2-F1  ·  HDP26-24-21SE / HDP24-24-21PE · mixed-contact circular  ·  FRB</text>
 <line x1="30" y1="6517.0" x2="390" y2="6517.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6534.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="6538.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">B</text>
@@ -1073,9 +1073,9 @@
 <text x="730.0" y="7109.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">47 kΩ baseline to the front star ground at the L2-F1 plug (D-368; A4 / A5's baselines are at the</text>
 <text x="730.0" y="7125.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">inhibitor switch since D-487) - covers the run to the park contact; a break in the brake branch reads</text>
 <text x="730.0" y="7141.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">as brake never pressed. Wiper motor D-02 park terminal L through 12 kΩ. Terminal LB is left</text>
-<text x="730.0" y="7157.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">unconnected (capped). D-610: the series resistor sits on the distribution panel's board at this wire's</text>
-<text x="730.0" y="7173.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end, not in the harness; D-610: the 47 kΩ baseline stays at the far end, potted into the switch's</text>
-<text x="730.0" y="7189.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">sealed pigtail, so a broken wire still reads as a fault</text>
+<text x="730.0" y="7157.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">unconnected (capped). D-610: the series resistor sits on the FRB's board at this wire's end, not in the</text>
+<text x="730.0" y="7173.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">harness; D-610: the 47 kΩ baseline stays at the far end, potted into the switch's sealed pigtail, so a</text>
+<text x="730.0" y="7189.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">broken wire still reads as a fault</text>
 <line x1="30" y1="7199.0" x2="390" y2="7199.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7221.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="7225.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">S</text>
@@ -1122,7 +1122,7 @@
 <text x="70.0" y="7376.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 20–21: spare, sealing plugs</text>
 <text x="406.0" y="7376.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
 <rect x="30.0" y="7425.0" width="360.0" height="746.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="7447.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L4-R1  ·  HDP26-24-21SE / HDP24-24-21PE · mixed-contact circular  ·  distribution panel</text>
+<text x="42.0" y="7447.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L4-R1  ·  HDP26-24-21SE / HDP24-24-21PE · mixed-contact circular  ·  FRB</text>
 <line x1="30" y1="7459.0" x2="390" y2="7459.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7476.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="7480.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">B</text>
@@ -1179,8 +1179,8 @@
 <text x="406.0" y="7659.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-F  ·  14 AWG ORN  ·  RT18  ·  capped at the far end</text>
 <rect x="720.0" y="7642.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7657.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The hatch-release solenoid's + terminal, on the body at the hatch opening, not across the hinge</text>
-<text x="730.0" y="7673.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-749) — it exists and is believed to work (Camden 2026-09-08, DV48); fed through K3 in the</text>
-<text x="730.0" y="7689.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">distribution panel, fitted this build (D-451, D-370) (D-274)</text>
+<text x="730.0" y="7673.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-749) — it exists and is believed to work (Camden 2026-09-08, DV48); fed through K3 in the FRB,</text>
+<text x="730.0" y="7689.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">fitted this build (D-451, D-370) (D-274)</text>
 <line x1="30" y1="7699.0" x2="390" y2="7699.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7721.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="7725.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">H</text>
@@ -1191,7 +1191,7 @@
 <text x="406.0" y="7711.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L4-R1-H  ·  14 AWG ORN  ·  RT25  ·  capped at the far end</text>
 <rect x="720.0" y="7702.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7717.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The fuel-door solenoid's + terminal behind the quarter trim — it exists (Camden 2026-09-08, DV49;</text>
-<text x="730.0" y="7733.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">K-017 corrected); fed through K4 in the distribution panel, fitted this build (D-451, D-370) (D-274)</text>
+<text x="730.0" y="7733.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">K-017 corrected); fed through K4 in the FRB, fitted this build (D-451, D-370) (D-274)</text>
 <line x1="30" y1="7743.0" x2="390" y2="7743.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7760.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="7764.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">J</text>
@@ -1297,7 +1297,7 @@
 <text x="70.0" y="8158.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 19–21: spare, sealing plugs</text>
 <text x="406.0" y="8158.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
 <rect x="30.0" y="8207.0" width="360.0" height="718.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="8229.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L3-COL  ·  hard-wired at the box, no plug there  ·  distribution panel</text>
+<text x="42.0" y="8229.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L3-COL  ·  hard-wired at the box, no plug there  ·  FRB</text>
 <line x1="30" y1="8241.0" x2="390" y2="8241.0" stroke="#d0d7de"/>
 <circle cx="50" cy="8271.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="8275.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
@@ -1411,8 +1411,8 @@
 <path d="M390.0,8701.0 L720.0,8701.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="8691.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L3-COL-10  ·  16 AWG PNK  ·  RT10</text>
 <rect x="720.0" y="8682.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="8697.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Ignition switch B terminal · light switch E-01 common through F24 in the distribution panel after F3,</text>
-<text x="730.0" y="8713.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">on its own wire L3-COL 11 (D-599)</text>
+<text x="730.0" y="8697.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Ignition switch B terminal · light switch E-01 common through F24 in the FRB after F3, on its own</text>
+<text x="730.0" y="8713.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wire L3-COL 11 (D-599)</text>
 <line x1="30" y1="8723.0" x2="390" y2="8723.0" stroke="#d0d7de"/>
 <circle cx="50" cy="8747.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="8751.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">11</text>
@@ -1459,7 +1459,7 @@
 <text x="730.0" y="8899.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">CRANK_OK, released IDLE, open a fault. Was the kick-down switch's feed (F21), which left with the</text>
 <text x="730.0" y="8915.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">automatic</text>
 <rect x="30.0" y="8961.0" width="360.0" height="112.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="8983.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L3-DASH  ·  hard-wired at the box, no plug there  ·  distribution panel</text>
+<text x="42.0" y="8983.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L3-DASH  ·  hard-wired at the box, no plug there  ·  FRB</text>
 <line x1="30" y1="8995.0" x2="390" y2="8995.0" stroke="#d0d7de"/>
 <circle cx="50" cy="9017.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="9021.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
@@ -1482,7 +1482,7 @@
 <rect x="720.0" y="9042.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="9060.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Glove box lamp H-01 +; lamp − → lid switch H-02 → dash ground</text>
 <rect x="30.0" y="9109.0" width="360.0" height="136.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="9131.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L3-HU  ·  hard-wired at the box, no plug there  ·  distribution panel</text>
+<text x="42.0" y="9131.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L3-HU  ·  hard-wired at the box, no plug there  ·  FRB</text>
 <line x1="30" y1="9143.0" x2="390" y2="9143.0" stroke="#d0d7de"/>
 <circle cx="50" cy="9160.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="9164.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>

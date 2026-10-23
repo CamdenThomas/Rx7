@@ -239,7 +239,7 @@ def route_tree(leg):
     parent = {}
     for r in mine:
         for p in mine:
-            if p is not r and r["from_node"] not in ("Dash post", "PMU box", "distribution panel") and p["to_node"].startswith(r["from_node"]):
+            if p is not r and r["from_node"] not in ("Dash post", "PMU box", "distribution panel", "FRB") and p["to_node"].startswith(r["from_node"]):
                 parent[r["id"]] = p["id"]
     return mine, parent
 
@@ -252,7 +252,7 @@ DX = HX + HW + MID
 
 def at_box(h):
     """A housing whose box side is at the FRB (D-727; the PMU box, D-596, D-612), or at the dash post before it."""
-    return (h.get("box") or "") == "FRB" or (h.get("where") or "") in ("Dash post", "PMU box", "distribution panel")
+    return (h.get("box") or "") == "FRB" or (h.get("where") or "") in ("Dash post", "PMU box", "distribution panel", "FRB")
 
 
 def housing_block(s, h, rows, ends, route_of, used, y):

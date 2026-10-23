@@ -118,8 +118,8 @@ ASSETS = list(BOARDS) + list(UNITS) + ["pmu"]
 # one line each: (node id, the 00-CAR zone, fx fy fz as fractions across that zone's first box).
 # The zone box is the record's (zones.model_box_mm); the fractions are not, so every node made
 # from this table is provisional and confirm.
-# a housing at the distribution panel (housings.where since D-689; "Dash post" and "PMU box" before it)
-AT_PANEL = ("Dash post", "PMU box", "distribution panel")
+# a housing at the FRB (housings.where "FRB" since Y157; "distribution panel", "Dash post" and "PMU box" before it)
+AT_PANEL = ("Dash post", "PMU box", "distribution panel", "FRB")
 WHERE = {
     "L1 Engine": ("leg-l1", "engine_bay", (0.5, 0.5, 0.5), "L1 Engine - the leg's far end"),
     "L2 Front": ("leg-l2", "front", (0.5, 0.5, 0.5), "L2 Front - the leg's far end"),

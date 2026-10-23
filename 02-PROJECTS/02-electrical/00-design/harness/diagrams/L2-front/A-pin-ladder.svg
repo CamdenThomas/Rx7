@@ -22,7 +22,7 @@
 <text x="406.0" y="199.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
 <text x="730.0" y="199.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16</text>
 <rect x="30.0" y="248.0" width="360.0" height="940.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="270.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L2-F1  ·  HDP26-24-21SE / HDP24-24-21PE · mixed-contact circular  ·  distribution panel</text>
+<text x="42.0" y="270.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L2-F1  ·  HDP26-24-21SE / HDP24-24-21PE · mixed-contact circular  ·  FRB</text>
 <line x1="30" y1="282.0" x2="390" y2="282.0" stroke="#d0d7de"/>
 <circle cx="50" cy="299.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="303.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">B</text>
@@ -183,9 +183,9 @@
 <text x="730.0" y="874.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">47 kΩ baseline to the front star ground at the L2-F1 plug (D-368; A4 / A5's baselines are at the</text>
 <text x="730.0" y="890.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">inhibitor switch since D-487) - covers the run to the park contact; a break in the brake branch reads</text>
 <text x="730.0" y="906.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">as brake never pressed. Wiper motor D-02 park terminal L through 12 kΩ. Terminal LB is left</text>
-<text x="730.0" y="922.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">unconnected (capped). D-610: the series resistor sits on the distribution panel's board at this wire's</text>
-<text x="730.0" y="938.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end, not in the harness; D-610: the 47 kΩ baseline stays at the far end, potted into the switch's</text>
-<text x="730.0" y="954.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">sealed pigtail, so a broken wire still reads as a fault</text>
+<text x="730.0" y="922.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">unconnected (capped). D-610: the series resistor sits on the FRB's board at this wire's end, not in the</text>
+<text x="730.0" y="938.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">harness; D-610: the 47 kΩ baseline stays at the far end, potted into the switch's sealed pigtail, so a</text>
+<text x="730.0" y="954.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">broken wire still reads as a fault</text>
 <line x1="30" y1="964.0" x2="390" y2="964.0" stroke="#d0d7de"/>
 <circle cx="50" cy="986.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="990.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">S</text>

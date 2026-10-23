@@ -37,3 +37,12 @@ cur-unit,D-611,"00-design reorganised by part, 2026-10-15: the Control Unit, du-
 bridge-board,D-611,"00-design reorganised by part, 2026-10-15: the Control Unit, du-carrier, cu-carrier, du-assembly, cu-assembly, cur-assembly, du-hdmi-bridge"
 PMU-BOX,D-689,"the boxes id is DIST since 2026-10-18 (the words 'PMU box' stay in his verbatim idea I-012 and in the decisions, so the phrase is not retired, only the id)"
 02.20,02.23,replaced by a plainer block on 2026-10-19; his words are in its why
+distribution panel,D-727,"the Fuse & Relay Box (FRB), box FRB; its ground star is the FRB's ground bar J5 (Y157)"
+dash post,D-727,the old legs' breakout at the dash; the FRB and its DRB plug (Y157)
+dash node,D-727,"the FRB, or the units behind the dash (Y157)"
+PMU box,D-727,"was the box before the distribution panel (D-689); the FRB now, the PMU-24 behind the glovebox (Y157)"
+sill node,D-610,gone: the doors run from the boxes to D1 / D2 at the A-pillar boot (RT19)
+bin box,D-787,the Power Box (PWR)
+amplifier dock,D-787,the Power Box's amplifier side; its plug L4-AMP
+bay junction,D-792,the jump box (JMP) on the passenger firewall
+engine-bay junction,D-792,the jump box (JMP)

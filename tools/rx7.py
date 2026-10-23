@@ -1224,8 +1224,9 @@ class _Electrical:
         return (min(nums), max(nums)) if len(nums) >= 2 else None
 
     def at_post(self, housing):
-        """Where a leg leaves the dash: the dash post until the overhaul, the PMU box since (D-596)."""
-        return (self.housings.get(housing, {}).get("where") or "").strip() in ("Dash post", "PMU box")
+        """Where a leg leaves the dash: the dash post until the overhaul, the PMU box (D-596), the
+        distribution panel (D-689), the FRB since D-727 (housings.where, Y157)."""
+        return (self.housings.get(housing, {}).get("where") or "").strip() in ("Dash post", "PMU box", "distribution panel", "FRB")
 
     def protection(self, text, depth=0):
         """(amps, basis) that the device upstream of a conductor lets through: a PMU channel's
@@ -1858,17 +1859,33 @@ def unresolved_cites():
         _, rr = read_table(a, "retired")
         terms |= {(r.get("term") or "").strip() for r in rr}
     terms = {t for t in terms if len(t) >= 5 and not t.startswith("BLK-")}
+    # History may name a retired term; live rows may not (Y157). History is: a closed work row
+    # (done or dropped) and its briefs and steps, a dropped part, his own words in an idea or
+    # the inbox, and a mention that says it is history ("was the bin box", "replaces ...").
+    past = re.compile(r"\b(was|were|replaces?|replaced|old|in place of|before that|formerly|"
+                      r"retired|superseded|renamed)\b[^.;\u00b7]{0,60}$", re.I)
     for a in areas():
+        _, wrows = read_table(a, "work")
+        closed = {(r.get("id") or "").strip() for r in wrows
+                  if (r.get("state") or "").strip() in ("done", "dropped")}
         for f in sorted((a / "data").glob("*.csv")):
-            if f.stem.startswith("_") or f.stem in ("decisions", "retired", "log"):
+            if f.stem.startswith("_") or f.stem in ("decisions", "retired", "log", "inbox"):
                 continue
-            _, body = read_csv_rows(f)
+            hdr, body = read_csv_rows(f)
+            col = {h: j for j, h in enumerate(hdr)}
             # Whole terms only: the retired block id 03.05 must not match 203.058 in a note.
             pats = [(t, retired_pattern(t)) for t in terms]
             for i, row in enumerate(body, start=2):
-                for cell in row:
+                cell_of = lambda name: (row[col[name]] if name in col and col[name] < len(row) else "").strip()
+                wid = cell_of("work") if f.stem in ("briefs", "steps") else (cell_of("id") if f.stem == "work" else "")
+                if wid in closed or (f.stem == "parts" and cell_of("status") == "dropped"):
+                    continue
+                for j, cell in enumerate(row):
+                    if f.stem == "ideas" and j == col.get("idea"):
+                        continue
                     for t, pat in pats:
-                        if pat.search(cell or ""):
+                        if any(not past.search(cell[max(0, m.start() - 70):m.start()])
+                               for m in pat.finditer(cell or "")):
                             out.append(f"{rel(a)}:{f.stem} line {i} uses the retired term {t!r}")
     for a in areas():
         for f in sorted((a / "data").glob("*.csv")):

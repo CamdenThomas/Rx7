@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-23T00:47:29-06:00",
+ "built": "2026-10-23T00:54:31-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -11423,7 +11423,7 @@
     },
     {
      "cav": 8,
-     "circuit": "Wink and hazard commons - the distribution panel's ground star",
+     "circuit": "Wink and hazard commons - the FRB's ground bar J5",
      "awg": "16",
      "colour": "BLK",
      "state": "LIVE"
@@ -11542,7 +11542,7 @@
     },
     {
      "cav": 8,
-     "circuit": "Wink and hazard commons - the distribution panel's ground star",
+     "circuit": "Wink and hazard commons - the FRB's ground bar J5",
      "awg": "16",
      "colour": "BLK",
      "state": "LIVE"
@@ -25842,7 +25842,7 @@
    "part": "cur",
    "name": "Control Unit Remote (CUR)",
    "holds": "the CUR board (rev 2.00, fab B: D-615, D-722, D-759): the hazard (E-Switch TL2230EEF140, latching), both winks (TL2230OAF140), the hatch and fuel-door keys (APEM TLL62, white LED behind emerald caps, D-751), the 4-way mirror control (ALPS SKRHABE010), the 9.5 mm screen-knob encoder (ALPS EC09E1524417, D-759); an IS31FL3218 for the lights (five 525 nm green, one red, D-751) and a PCA9555 on its own 3.3 V regulator so the keys, the mirror control and the knob ride the I2C bus (D-604); the face wrapped in the CU's plain vinyl (D-721, D-761), the knobs printed as the CU's - the screen knob 10 x 5.5 on its cut shaft (D-761)",
-   "joins": "a sealed nine-wire pigtail through its rear cover's grommet to an inline Deutsch DT 12 key A, DP-CUR (D-721): four wires to the CU, five to the distribution panel; held from behind on a bracket to the dash frame, no fixing seen from the cabin (D-721)",
+   "joins": "a sealed nine-wire pigtail through its rear cover's grommet to an inline Deutsch DT 12 key A, DP-CUR (D-721): four wires to the CU, five to the FRB; held from behind on a bracket to the dash frame, no fixing seen from the cabin (D-721)",
    "where": "right of the steering wheel, high beside the DU (D-586), in a cut-out in the rebuilt dash with nothing showing but its face (D-721)",
    "items": [
     "cur-board"
@@ -25975,5 +25975,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "4b99e6cd66e1034d"
+ "record_stamp": "ce7c48b8e07d1f10"
 }

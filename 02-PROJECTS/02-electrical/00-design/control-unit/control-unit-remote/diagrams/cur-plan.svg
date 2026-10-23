@@ -15,8 +15,8 @@
 <text x="30.0" y="218.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">4-way mirror control (ALPS SKRHABE010), the 9.5 mm screen-knob encoder (ALPS EC09E1524417, D-759); an IS31FL3218 for the lights (five 525 nm green, one red, D-751) and a PCA9555 on its own 3.3 V regulator so</text>
 <text x="30.0" y="236.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the keys, the mirror control and the knob ride the I2C bus (D-604); the face wrapped in the CU's plain vinyl (D-721, D-761), the knobs printed as the CU's - the screen knob 10 x 5.5 on its cut shaft (D-761)</text>
 <text x="30.0" y="264.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">HOW IT JOINS THE HARNESS</text>
-<text x="30.0" y="282.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">a sealed nine-wire pigtail through its rear cover's grommet to an inline Deutsch DT 12 key A, DP-CUR (D-721): four wires to the CU, five to the distribution panel; held from behind on a bracket to the dash frame, no fixing</text>
-<text x="30.0" y="300.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">seen from the cabin (D-721)</text>
+<text x="30.0" y="282.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">a sealed nine-wire pigtail through its rear cover's grommet to an inline Deutsch DT 12 key A, DP-CUR (D-721): four wires to the CU, five to the FRB; held from behind on a bracket to the dash frame, no fixing seen from</text>
+<text x="30.0" y="300.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the cabin (D-721)</text>
 <text x="30.0" y="328.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ALSO IN ITS DIAGRAMS FOLDER</text>
 <text x="30.0" y="346.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">cur-face-concept.html</text>
 <text x="30.0" y="374.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ITS PLUGS, CAVITY BY CAVITY</text>
@@ -114,12 +114,12 @@
 <text x="730.0" y="844.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="860.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 7; the wink resistors on the CUR</text>
 <text x="730.0" y="876.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">board reach it on J1 pin 7: wink L NO through 18 kΩ, wink R NO through 33 kΩ (D-499); the wire's far</text>
-<text x="730.0" y="892.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end is A8 in the distribution panel</text>
+<text x="730.0" y="892.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end is A8 in the FRB</text>
 <line x1="30" y1="902.0" x2="390" y2="902.0" stroke="#d0d7de"/>
 <circle cx="50" cy="940.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="944.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
-<text x="70.0" y="935.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Wink and hazard commons - the distribution</text>
-<text x="70.0" y="952.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">panel's ground star</text>
+<text x="70.0" y="935.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Wink and hazard commons - the FRB's ground</text>
+<text x="70.0" y="952.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">bar J5</text>
 <text x="380.0" y="944.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">GND</text>
 <path d="M390.0,940.0 L720.0,940.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,940.0 L720.0,940.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
@@ -127,8 +127,8 @@
 <rect x="720.0" y="905.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="920.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="936.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 8; wink L switch common on J1 pin</text>
-<text x="730.0" y="952.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">8; wink R switch common on J1 pin 8; the hazard's return too - the wire's far end is the distribution</text>
-<text x="730.0" y="968.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">panel's ground star (D-603), never the board's GND</text>
+<text x="730.0" y="952.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">8; wink R switch common on J1 pin 8; the hazard's return too - the wire's far end is the FRB's ground</text>
+<text x="730.0" y="968.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bar J5 (D-603), never the board's GND</text>
 <line x1="30" y1="978.0" x2="390" y2="978.0" stroke="#d0d7de"/>
 <circle cx="50" cy="1016.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="1020.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
@@ -141,7 +141,7 @@
 <text x="730.0" y="996.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="1012.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 9; the hazard on J1 pin 9: through</text>
 <text x="730.0" y="1028.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4.7 kΩ to the latching button, the 47 kΩ baseline beside it to the winks' commons (D-368, D-589); the</text>
-<text x="730.0" y="1044.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wire's far end is A8 in the distribution panel</text>
+<text x="730.0" y="1044.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wire's far end is A8 in the FRB</text>
 <line x1="30" y1="1054.0" x2="390" y2="1054.0" stroke="#d0d7de"/>
 <circle cx="50" cy="1071.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="1075.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328"></text>

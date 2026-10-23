@@ -24,7 +24,7 @@ U2 IO0_3,U2,7,MIR_PUSH,mirror control centre push (the select),SW6,P156,CUR_MIR_
 U2 IO0_4,U2,8,KEY_HATCH,hatch release key,SW1,P199,CUR_KEY_HATCH,the PCA9555's own 100 k pull-up to +3V3; the switch closes it to the board's GND,
 U2 IO0_5,U2,9,KEY_FUEL,fuel-door release key,SW2,P199,CUR_KEY_FUEL,the PCA9555's own 100 k pull-up to +3V3; the switch closes it to the board's GND,
 U2 IO0_6,U2,10,MIR_LEFT,mirror control left,SW6,P156,CUR_MIR_LEFT,the PCA9555's own 100 k pull-up to +3V3; the switch closes it to the board's GND,the SKRH's directions lie on its diagonals: which of its A-D is this one is set where Y112 places it turned 45 degrees
-U2 IO0_7,U2,11,,-,,,,its own pull-up; read and ignored,"spare - the winks' and the hazard's second poles are not read: their commons are the distribution panel's (DP-CUR 8), not this board's GND (D-604)"
+U2 IO0_7,U2,11,,-,,,,its own pull-up; read and ignored,"spare - the winks' and the hazard's second poles are not read: their commons are the FRB's (DP-CUR 8), not this board's GND (D-604)"
 U2 IO1_0,U2,13,,-,,,,its own pull-up; read and ignored,spare
 U2 IO1_1,U2,14,,-,,,,its own pull-up; read and ignored,spare
 U2 IO1_2,U2,15,MIR_DOWN,mirror control down,SW6,P156,CUR_MIR_DOWN,the PCA9555's own 100 k pull-up to +3V3; the switch closes it to the board's GND,the SKRH's directions lie on its diagonals: which of its A-D is this one is set where Y112 places it turned 45 degrees

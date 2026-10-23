@@ -4,7 +4,7 @@
 <text x="30.0" y="40.0" font-size="20" text-anchor="start" font-weight="700" fill="#1f2328">L1 ENGINE · A · PIN LADDER</text>
 <text x="30.0" y="64.0" font-size="12" text-anchor="start" font-weight="400" fill="#57606a">One block per housing, one row per cavity. Every wire runs straight from its cavity to where it lands. Read left to right.</text>
 <rect x="30.0" y="110.0" width="360.0" height="1278.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="132.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L1-E1  ·  HDP26-24-29SE / HDP24-24-29PE · mixed-contact circular  ·  distribution panel</text>
+<text x="42.0" y="132.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L1-E1  ·  HDP26-24-29SE / HDP24-24-29PE · mixed-contact circular  ·  FRB</text>
 <line x1="30" y1="144.0" x2="390" y2="144.0" stroke="#d0d7de"/>
 <circle cx="50" cy="168.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="172.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
@@ -25,7 +25,7 @@
 <text x="380.0" y="228.5" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O13</text>
 <path d="M390.0,224.5 L720.0,224.5" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,224.5 L720.0,224.5" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="214.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-2  ·  12 AWG RED</text>
+<text x="406.0" y="214.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-2  ·  12 AWG RED  ·  RT02</text>
 <rect x="720.0" y="195.0" width="560.0" height="59.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="220.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">A splice in the engine leg to the four injectors, the idle valve and the purge solenoid; their low sides</text>
 <text x="730.0" y="236.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">are the ECU's drivers on L1-E2 (D-653). LIVE at W1 (D-666)</text>
@@ -37,7 +37,7 @@
 <text x="380.0" y="285.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O14</text>
 <path d="M390.0,281.0 L720.0,281.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,281.0 L720.0,281.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="271.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-3  ·  12 AWG RED</text>
+<text x="406.0" y="271.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-3  ·  12 AWG RED  ·  RT01</text>
 <rect x="720.0" y="260.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="277.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The fan relay's coil in the bay; the fan itself on its own relay and fuse off the battery side (D-468). 12</text>
 <text x="730.0" y="293.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">AWG only because the cavity is a #12; LIVE at W1</text>
@@ -149,7 +149,7 @@
 <text x="70.0" y="830.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(G17) (D-681)</text>
 <path d="M390.0,818.0 L720.0,818.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,818.0 L720.0,818.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="808.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-15  ·  16 AWG BLK</text>
+<text x="406.0" y="808.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-15  ·  16 AWG BLK  ·  RT01</text>
 <rect x="720.0" y="797.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="822.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's ground post (G43). Was the tach pulse (gone)</text>
 <line x1="30" y1="842.0" x2="390" y2="842.0" stroke="#d0d7de"/>
@@ -159,7 +159,7 @@
 <text x="70.0" y="878.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(G24) (D-681)</text>
 <path d="M390.0,866.0 L720.0,866.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,866.0 L720.0,866.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="856.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-16  ·  16 AWG BLK</text>
+<text x="406.0" y="856.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-16  ·  16 AWG BLK  ·  RT01</text>
 <rect x="720.0" y="845.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="870.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's ground post (G43). Was the tach shield's drain (gone)</text>
 <line x1="30" y1="890.0" x2="390" y2="890.0" stroke="#d0d7de"/>
@@ -236,7 +236,7 @@
 <text x="70.0" y="1376.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">intercooler (DV23)</text>
 <text x="406.0" y="1368.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
 <rect x="30.0" y="1424.0" width="360.0" height="1116.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="1446.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L1-E2  ·  HDP26-24-31SE / HDP24-24-31PE · mixed-contact circular  ·  distribution panel</text>
+<text x="42.0" y="1446.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L1-E2  ·  HDP26-24-31SE / HDP24-24-31PE · mixed-contact circular  ·  FRB</text>
 <line x1="30" y1="1458.0" x2="390" y2="1458.0" stroke="#d0d7de"/>
 <circle cx="50" cy="1475.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="1479.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
@@ -395,7 +395,7 @@
 <text x="70.0" y="2527.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 sealing plug</text>
 <text x="406.0" y="2527.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
 <rect x="30.0" y="2576.0" width="360.0" height="1147.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="2598.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L1-E3  ·  HDP26-24-31SE / HDP24-24-31PE · mixed-contact circular  ·  distribution panel</text>
+<text x="42.0" y="2598.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">L1-E3  ·  HDP26-24-31SE / HDP24-24-31PE · mixed-contact circular  ·  FRB</text>
 <line x1="30" y1="2610.0" x2="390" y2="2610.0" stroke="#d0d7de"/>
 <circle cx="50" cy="2642.5" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="2646.5" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
