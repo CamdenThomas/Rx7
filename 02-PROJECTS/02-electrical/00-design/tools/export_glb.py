@@ -1180,6 +1180,10 @@ def assemble(rec, metas, built, out=None):
             if leg not in WHERE:
                 raise Fail("housing %s: leg %r has no far end in WHERE" % (code, leg))
             to = {"part": node(leg), "connector": code}
+        elif where.startswith("Through the jump box's"):   # the jump box's DRB (D-808): the engine leg out of it
+            frm = {"part": "pmu", "connector": code}
+            post.append(code)
+            to = {"part": node("L1 Engine"), "connector": code}
         elif where.startswith(("Through the FRB's wall", "On the FRB's pigtail")):   # the FRB's DRB (D-764, D-768): most of its circuits are the
             frm = {"part": "pmu", "connector": code}        # PMU's; drawn to behind the dash until the harness is
             post.append(code)                               # drawn whole (D-727)
