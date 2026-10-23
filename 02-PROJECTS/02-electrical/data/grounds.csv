@@ -1,7 +1,7 @@
 id,zone,return,awg,qty,ft,note,star,kind,hold
 G02,L3,"K9 85 → the FRB's ground bar J5, on its board (K9 moved onto the FRB, D-731)",16,1,3,"confirm — hand estimate, not measured",FRB,return,
 G04,L1,Brake fluid switch B → block,16,1,3,"confirm — hand estimate, not measured",BLOCK,return,
-G05,L2,Front star stud → chassis,10,1,2,"confirm — hand estimate, not measured",FRONT,stud,
+G05,L2,Front star stud → chassis,8,1,2,"confirm — hand estimate, not measured · · 2026-10-23 (D-810): 8 AWG, was 10",FRONT,stud,
 G06,L2,"Headlight B → front star, each",14,2,4,"confirm — hand estimate, not measured",FRONT,return,
 G07,L2,"Pop-up bucket strap → front star, each",14,2,4,"confirm — hand estimate, not measured",FRONT,return,
 G08,L2,"Front combo lamp B → front star, each",16,2,4,"confirm — hand estimate, not measured",FRONT,return,
@@ -19,7 +19,7 @@ G19,L3,Glove box lamp switch → the FRB's ground bar J5,16,1,3,"confirm — han
 G20,L3,Wink switch commons → the FRB's ground bar J5,16,2,3,"confirm — hand estimate, not measured D-603: every dash return comes back to the FRB's ground bar J5.",FRB,return,
 G21,L3,Brake pedal switch → the FRB's ground bar J5,16,1,3,"confirm — hand estimate, not measured D-603: every dash return comes back to the FRB's ground bar J5.",FRB,return,
 G22,L3,Turn / hazard / wiper stalk returns → the FRB's ground bar J5,16,3,2,"confirm — hand estimate, not measured. The A1 / A2 / A8 ladders' 47 kΩ baselines and their stalk contacts all return here, at the column (D-368; R8) D-603: every dash return comes back to the FRB's ground bar J5.",FRB,return,
-G23,L4,Rear star stud → chassis,10,1,2,"confirm — hand estimate, not measured · · · 2026-10-22 (D-801): the rear loads' star only - the battery's bond is now inside the Power Box, through its floor",REAR,stud,
+G23,L4,Rear star stud → chassis,8,1,2,"confirm — hand estimate, not measured · · · 2026-10-22 (D-801): the rear loads' star only - the battery's bond is now inside the Power Box, through its floor · · 2026-10-23 (D-810): 8 AWG, was 10",REAR,stud,
 G25,L4,Defog grid B → rear star,12,1,6,"confirm — hand estimate, not measured",REAR,return,
 G26,L4,Fuel pump − → rear star (dedicated),12,1,4,"confirm — hand estimate, not measured",REAR,return,
 G28,L4,Fuel sender B → rear star,16,1,5,"confirm — hand estimate, not measured",REAR,return,

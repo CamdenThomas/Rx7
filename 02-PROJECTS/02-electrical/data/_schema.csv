@@ -65,7 +65,7 @@ fuses,label,str,no,,
 grounds,id,key,yes,,
 grounds,zone,enum(L1|L2|L3|L4|Sill),no,,
 grounds,return,str,no,,
-grounds,awg,enum(1/0|10|12|14|16|2|4|6),no,,4 and 6 added 2026-10-09 (A17): the amplifier's return
+grounds,awg,enum(1/0|10|12|14|16|2|4|6|8),no,,4 and 6 added 2026-10-09 (A17): the amplifier's return; 8 added 2026-10-23 (D-810): the body studs' leads
 grounds,qty,int,no,,
 grounds,ft,int,no,,
 grounds,note,text,no,,R11 - a length nobody has measured carries confirm (2026-09-21)

@@ -4321,3 +4321,8 @@ His answer: yes (pick PK093, no further words).
 Reasoning: it is his D-803 choice (each fuse on its own, 2151 dual), about $101 on the day; 230 A together is under the block's 300 A rating.
 
 Consequences: P313's spec names the product, status chosen; pick PK093 accepted."
+D-810,,The front and rear ground studs' leads are 8 AWG,2026-10-23,standing,,,02.42,,"**The front and rear ground studs' leads to the body (G05, G23) are 8 AWG, not 10 AWG.**
+
+Block 02.42 asked: Should the front and rear ground studs' leads to the body be 8 AWG instead of 10 AWG? He answered (a): ""(a) 8 AWG for both studs' leads: about $6 more in cable and four 8 AWG lugs; carries 73 A in open air, so both worst moments with margin."" No words typed.
+
+Reasoning: the front stud sees about 25 A steady and near 60 A at the worst moment, the rear about 38 A; a 10 AWG lead is about 55 A in air. Consequences: grounds G05 and G23 go to 8 AWG; the FRONT and REAR stars' bond text is updated; a new parts row buys 8 AWG GXL black and four 8 AWG tinned lugs plus spares for the cut list (Y183) and the cart (Y170). Settles the proposal made at Y182 (D-805)."
