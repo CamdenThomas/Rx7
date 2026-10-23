@@ -4115,3 +4115,33 @@ A small decision (CLAUDE.md §3): it costs no money, nothing is bought or cut di
 - Y150 is done in the drawing. The board's sheet text still names the DRBM-3A's studs for J4 / J5 (frb_board_sch.py), and is corrected with its next revision.
 - The leads are about 120 mm each, 2 AWG red and 4 AWG black, with a flag lug at the receptacle and the M6 lug at J4 / J5 (P304 gains two flag lugs). The pigtail's bundles pass between the two receptacles' bodies (confirm at the build).
 - P286's flange is the DRBF-1A (D-793). P302's bracket carries the DRBF-1A. P301's pigtail no longer carries the power."
+D-800,electrical,"The Power Box's and the jump box's parts chosen - every primary pick of rounds 3 and 4 accepted (SurLok Plus quick plugs, the 2127 bus, NY-N6 lid fasteners, the 5191 and 150 A MRBFs, the pass-thru studs, the 46210 jump terminals, the DRB 102-way pairs, the MIDI 498 base)",2026-10-22,standing,,,,D-793 D-794 D-795 D-796 D-797 D-798,"**The Power Box's and the jump box's parts chosen: every primary pick of rounds 3 and 4 accepted. The products:**
+
+- P306 (PK069): Amphenol SurLok Plus 10.3 mm red, panel receptacle and sealed right-angle plug, 50 mm2 crimp - 2 pairs, about $48 each (C04 at the Power Box keyway 1, C15 at the jump box keyway 3).
+- P307 (PK071): Amphenol SurLok Plus 10.3 mm black, sealed right-angle - 4 pairs, about $48 each (C11, C05 x2, C17).
+- P308 (PK073): Amphenol SurLok Plus 8 mm red, 35 mm2 crimp, sealed right-angle - 2 pairs, about $40 each (C03 at the FRB, C10 at the PMU-24).
+- P309 (PK075): Amphenol SurLok Plus 8 mm black, 25 mm2 crimp, sealed right-angle - 1 pair, about $40 (C16 at the FRB).
+- P310 (PK077): Amphenol SurLok Plus 5.7 mm red, 16 mm2 crimp, sealed right-angle - 1 pair, about $35 (C07 at the jump box).
+- P311 (PK079): Blue Sea 2127 MaxiBus 250 A, four 5/16 studs - Delcity, about $52.
+- P312 (PK081): Southco Nylatch NY-N6, black - 4, about $2 each (the grip variant to the lid).
+- P313 (PK089): Blue Sea 5191 MRBF block with two 5185 150 A MRBF fuses - Defender, about $66.
+- P314 (PK091): Littelfuse JBPT0001Z red + JBPT0002Z black pass-thru studs, 3/8.
+- P315 (PK083): Cole Hersee / Littelfuse 46210-02 + 46210-03 jumper terminals - Waytek, about $44 the pair.
+- P316 (PK085): Deutsch DRB12-102PAE-L018 + DRB16-102SAE-L018 + DRBF-1A + wedgelocks, x2 - about $220 a pair.
+- P317 (PK087): Littelfuse MIDI 498 base style 1, 04980902ZXT.
+
+His answers (chat, 2026-10-22), asked part by part with what to like and dislike about each option:
+- P306: ""Right-angle plug (Recommended)"".
+- P307: ""Right-angle plug (Recommended)"".
+- P308: ""8 mm size (Recommended)"".
+- P309: ""Right-angle plug (Recommended)"".
+- P310: ""5.7 mm for today (Recommended)"".
+- P311: ""Blue Sea 2127 (Recommended)"".
+- P312: ""Southco Nylatch NY-N6 (Recommended)"".
+- P313: ""Defender (Recommended)"".
+- P314: ""Littelfuse pass-thru (Recommended)"".
+- P315: ""Cole Hersee 46210 (Recommended)"".
+- P316: ""DRB 102-way (Recommended)"".
+- P317: ""Littelfuse MIDI 498 (Recommended)"".
+
+**What follows.** Each pick is accepted and its runner-up unused. Each parts row is chosen and its spec names the product. The codes still marked confirm (the right-angle plugs' and the threaded receptacles' configurator codes and keyway digits, the NY-N6's grip variant, the prices not found) are read at the cart (A1) and checked against the paper checks (Y137, Y155) before money is spent. A failed check comes back as a block."
