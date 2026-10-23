@@ -79,7 +79,7 @@ L4-R1 1,L4-R1,1,Rear defog grid,O4,,12,RED,LIVE,Grid G-25 terminal LG; grid term
 L4-R1 2,L4-R1,2,Fuel pump +,K13 87,"K13's contact, fed from O5 at terminal 30 (N69, N70) - the pump's mechanical back-stop (D-352, D-367); was written O5 (R8, Y1 2026-10-09)",12,RED,LIVE,Carter P4070 + ; pump − → its OWN 12 AWG to the rear star ground,,12,,D
 L4-R1 5,L4-R1,5,Tail · licence · rear markers,O6,,14,ORN,LIVE,"Splice at the hatch → F-07 RG, F-08 RG, F-04 RG (×2), F-14 RG, F-15 RG",,16,,A
 L4-R1 6,L4-R1,6,Brake lamps,L3-COL 6,,14,ORN,LIVE,"Splice - F-07 G, F-08 G - the stop filaments, fed from F43 through the brake pedal switch (L3-COL 5 out, L3-COL 6 back), no PMU in the path (D-679)",,16,,C
-L4-R1 7,L4-R1,7,Hatch release solenoid,K3 87,"through K3, which the DCU selects (D-370)",14,ORN,CAPPED,"The hatch-release solenoid's + terminal, through the hinge loop with the tail-lamp conductors — it exists and is believed to work (Camden 2026-09-08, DV48); fed through K3 in the distribution panel, fitted this build (D-451, D-370) (D-274)",,16,,F
+L4-R1 7,L4-R1,7,Hatch release solenoid,K3 87,"through K3, which the DCU selects (D-370)",14,ORN,CAPPED,"The hatch-release solenoid's + terminal, on the body at the hatch opening, not across the hinge (D-749) — it exists and is believed to work (Camden 2026-09-08, DV48); fed through K3 in the distribution panel, fitted this build (D-451, D-370) (D-274)",,16,,F
 L4-R1 8,L4-R1,8,Fuel-door release solenoid,K4 87,"through K4, which the DCU selects (D-370)",14,ORN,CAPPED,"The fuel-door solenoid's + terminal behind the quarter trim — it exists (Camden 2026-09-08, DV49; K-017 corrected); fed through K4 in the distribution panel, fitted this build (D-451, D-370) (D-274)",,16,,H
 L4-R1 9,L4-R1,9,Turn LEFT rear,O17,,16,RED,LIVE,"Rear combo F-07, terminal GR",,16,,J
 L4-R1 10,L4-R1,10,Turn RIGHT rear,O18,,16,RED,LIVE,"Rear combo F-08, terminal GO",,16,,K
@@ -189,7 +189,7 @@ L4-R1 3,L4-R1,3,,,,,,PLUG,,,12,,E
 L4-R1 4,L4-R1,4,,,,,,PLUG,,,12,,G
 L4-R1 16,L4-R1,16,Spare conductor (D-692),,"a deliberate exception to D-218: run with the leg, capped and labelled SPARE at both ends",16,GRY,CAPPED,Capped and labelled SPARE at the rear node in the cargo bin (RT15),RT15,16,,S
 L4-R1 17,L4-R1,17,Spare conductor (D-692),,as L4-R1 16,16,GRY,CAPPED,Capped and labelled SPARE at the rear node (RT15),RT15,16,,T
-L4-R1 18,L4-R1,18,Spare conductor (D-692),,"as L4-R1 16, run on through the hinge loop",16,GRY,CAPPED,"Capped and labelled SPARE in the hatch behind the trim, after the hinge loop (RT15 then RT18)",RT18,16,,U
+L4-R1 18,L4-R1,18,Spare conductor (D-692),,"as L4-R1 16, run on to the hatch opening on the body side",16,GRY,CAPPED,"Capped and labelled SPARE behind the rear trim at the hatch opening, on the body side (RT15 then RT18)",RT18,16,,U
 L4-R1 19,L4-R1,19,,,,,,PLUG,,,16,,V
 L4-R1 20,L4-R1,20,,,,,,PLUG,,,16,,W
 L4-R1 21,L4-R1,21,,,,,,PLUG,,,16,,X
