@@ -1,397 +1,42 @@
 {
- "P003": {
-  "glb": "devices/relay-micro-iso.glb",
-  "name": "ISO micro relay, Song Chuan 871-1C-C-D1 (P003)",
+ "P049": {
+  "glb": "devices/disconnect.glb",
+  "name": "Master battery disconnect switch (P049, not chosen)",
   "kind": "module",
-  "node": "frb",
-  "count": 0,
-  "size_mm": {
-   "x": 15.5,
-   "y": 23.0,
-   "z": 36.6
-  },
-  "bytes": 9416,
-  "origin": "z=0 the tab face (the socket's face), body +z, tabs -z; x across the 86-85 row",
-  "standin": true,
-  "cad": null,
-  "confirm": true,
-  "model": "relay-micro-iso",
-  "source": "drawn here (harness_devices.py STANDINS['relay-micro-iso']): ISO micro relay, Song Chuan 871-1C-C-D1 (P003)",
-  "node_note": "the dash node (the PMU stands for it in the scene)",
-  "params": {
-   "w": {
-    "mm": 15.5,
-    "source": "Song Chuan 871 datasheet p.238 outline (relay-datasheets-picker-songchuan)"
-   },
-   "d": {
-    "mm": 23.0,
-    "source": "Song Chuan 871 datasheet p.238 outline (relay-datasheets-picker-songchuan)"
-   },
-   "h": {
-    "mm": 25.4,
-    "source": "Song Chuan 871 datasheet p.238 outline (relay-datasheets-picker-songchuan)"
-   },
-   "tab_len": {
-    "mm": 11.2,
-    "source": "Song Chuan 871 datasheet p.238 outline (relay-datasheets-picker-songchuan)"
-   },
-   "tab_t": {
-    "mm": 0.8,
-    "source": "Song Chuan 871 datasheet p.238 outline (relay-datasheets-picker-songchuan)"
-   },
-   "power_tab_w": {
-    "mm": 6.3,
-    "source": "Song Chuan 871 datasheet p.238 outline (relay-datasheets-picker-songchuan)"
-   },
-   "coil_tab_w": {
-    "mm": 4.8,
-    "source": "Song Chuan 871 datasheet p.238 outline (relay-datasheets-picker-songchuan)"
-   },
-   "coil_pitch": {
-    "mm": 4.5,
-    "source": "Song Chuan 871 datasheet p.238 outline (relay-datasheets-picker-songchuan) (9 between 86 and 85)"
-   },
-   "row1": {
-    "mm": 7.0,
-    "source": "Song Chuan 871 datasheet p.238 outline (relay-datasheets-picker-songchuan) (the upper row; its offset from centre read off the view)"
-   },
-   "row2": {
-    "mm": 1.0,
-    "source": "Song Chuan 871 datasheet p.238 outline (relay-datasheets-picker-songchuan) (6 below the upper row)"
-   },
-   "row3": {
-    "mm": -7.0,
-    "source": "Song Chuan 871 datasheet p.238 outline (relay-datasheets-picker-songchuan) (8 below 87)"
-   }
-  }
- },
- "P006": {
-  "glb": "devices/socket-micro-iso-panel.glb",
-  "name": "Panel-mount micro relay socket (P006, Waytek 75290)",
-  "kind": "module",
-  "node": "frb",
-  "count": 0,
-  "size_mm": {
-   "x": 27.0,
-   "y": 34.5,
-   "z": 24.6
-  },
-  "bytes": 6956,
-  "origin": "z=0 the wire end, the relay seat at the top (+z)",
-  "standin": true,
-  "cad": null,
-  "confirm": true,
-  "model": "socket-micro-iso-panel",
-  "source": "drawn here (harness_devices.py STANDINS['socket-micro-iso-panel']): Panel-mount micro relay socket (P006, Waytek 75290)",
-  "node_note": "the dash node",
-  "params": {
-   "w": {
-    "mm": 21.0,
-    "source": "estimate: the 871's 15.5 plus 2.75 mm walls - no drawing found"
-   },
-   "d": {
-    "mm": 28.5,
-    "source": "estimate: the 871's 23 plus 2.75 mm walls"
-   },
-   "h": {
-    "mm": 24.0,
-    "source": "estimate: a socket deep enough for 11.2 mm tabs and the crimps"
-   },
-   "wall": {
-    "mm": 2.75,
-    "source": "estimate"
-   },
-   "flange": {
-    "mm": 3.0,
-    "source": "estimate"
-   },
-   "flange_below_top": {
-    "mm": 6.0,
-    "source": "estimate"
-   }
-  }
- },
- "P004": {
-  "glb": "devices/relay-mini-iso-sealed.glb",
-  "name": "Sealed mini ISO relay, Picker PC792E (P004, K9)",
-  "kind": "module",
-  "node": "leg-l1",
-  "count": 0,
-  "size_mm": {
-   "x": 28.0,
-   "y": 28.0,
-   "z": 40.5
-  },
-  "bytes": 9260,
-  "origin": "z=0 the tab face, body +z, tabs -z",
-  "standin": true,
-  "cad": null,
-  "confirm": true,
-  "model": "relay-mini-iso-sealed",
-  "source": "drawn here (harness_devices.py STANDINS['relay-mini-iso-sealed']): Sealed mini ISO relay, Picker PC792E (P004, K9)",
-  "node_note": "K9, on the inner fender (L1)",
-  "params": {
-   "w": {
-    "mm": 28.0,
-    "source": "estimate: the mini ISO (ISO 7588-1) body, 28 x 28; the Picker PC792E drawing not read"
-   },
-   "d": {
-    "mm": 28.0,
-    "source": "estimate: as w"
-   },
-   "h": {
-    "mm": 31.0,
-    "source": "estimate: a sealed mini relay with its tab skirt"
-   },
-   "tab_len": {
-    "mm": 9.5,
-    "source": "estimate: ISO 7588 mini tab length"
-   },
-   "tab_t": {
-    "mm": 0.8,
-    "source": "estimate"
-   },
-   "power_tab_w": {
-    "mm": 9.5,
-    "source": "estimate: ISO 7588 mini power tab"
-   },
-   "coil_tab_w": {
-    "mm": 6.3,
-    "source": "estimate"
-   },
-   "coil_pitch": {
-    "mm": 8.0,
-    "source": "estimate"
-   },
-   "row1": {
-    "mm": 8.0,
-    "source": "estimate"
-   },
-   "row2": {
-    "mm": 0.0,
-    "source": "estimate"
-   },
-   "row3": {
-    "mm": -8.0,
-    "source": "estimate"
-   }
-  }
- },
- "P005": {
-  "glb": "devices/socket-mini-weatherproof.glb",
-  "name": "Chief weatherproof 5-pin mini relay connector (P005, K9's socket)",
-  "kind": "module",
-  "node": "leg-l1",
+  "node": "cargo-bin-passenger",
   "count": 1,
   "size_mm": {
-   "x": 44.0,
-   "y": 44.0,
-   "z": 40.6
+   "x": 90.0,
+   "y": 90.0,
+   "z": 70.0
   },
-  "bytes": 6952,
-  "origin": "z=0 the wire end, the relay seat at the top",
+  "bytes": 10836,
+  "origin": "z=0 the mounting face, centred, the knob +z",
   "standin": true,
   "cad": null,
   "confirm": true,
-  "model": "socket-mini-weatherproof",
-  "source": "drawn here (harness_devices.py STANDINS['socket-mini-weatherproof']): Chief weatherproof 5-pin mini relay connector (P005, K9's socket)",
-  "node_note": "K9's socket",
+  "model": "disconnect",
+  "source": "drawn here (harness_devices.py STANDINS['disconnect']): Master battery disconnect switch (P049, not chosen)",
+  "node_note": "inside the Power Box, on the battery + (D-319, D-787)",
   "params": {
    "w": {
-    "mm": 36.0,
-    "source": "estimate: round the 28 mm mini body with 4 mm walls"
+    "mm": 90.0,
+    "source": "estimate: a rotary 300 A class switch"
    },
    "d": {
-    "mm": 36.0,
+    "mm": 90.0,
     "source": "estimate"
    },
    "h": {
-    "mm": 40.0,
-    "source": "estimate: with its seal skirt"
-   },
-   "wall": {
-    "mm": 4.0,
+    "mm": 45.0,
     "source": "estimate"
    },
-   "flange": {
-    "mm": 4.0,
-    "source": "estimate: the mounting ear"
-   },
-   "flange_below_top": {
-    "mm": 12.0,
-    "source": "estimate"
-   }
-  }
- },
- "P001": {
-  "glb": "devices/atc-block-4.glb",
-  "name": "OptiFuse BLR-504 ATC fuse block, 4-position, bussed input (P001, blocks A and B at the dash node)",
-  "kind": "module",
-  "node": "frb",
-  "count": 2,
-  "size_mm": {
-   "x": 100.08,
-   "y": 49.53,
-   "z": 25.96
-  },
-  "bytes": 1107512,
-  "origin": "base centre: z=0 the mounting face, the fuses and the input stud up",
-  "standin": false,
-  "cad": "optifuse-blr-504-datasheet-optifuse",
-  "confirm": true,
-  "model": "atc-block-4",
-  "source": "OptiFuse BLR-504 ATC fuse block, 4-position, bussed input (P001, blocks A and B at the dash node), optifuse-blr-504-datasheet-optifuse (OptiFuse free manufacturer download (no licence stated)), converted by FreeCAD",
-  "node_note": "blocks A and B at the dash node"
- },
- "P002": {
-  "glb": "devices/inline-atc-sealed.glb",
-  "name": "Sealed inline ATC fuse holder, 14 AWG leads (P002, Waytek 46047)",
-  "kind": "module",
-  "node": "frb",
-  "count": 0,
-  "size_mm": {
-   "x": 168.0,
-   "y": 22.0,
-   "z": 26.0
-  },
-  "bytes": 17224,
-  "origin": "base centre of the body; the leads run along x",
-  "standin": true,
-  "cad": null,
-  "confirm": true,
-  "model": "inline-atc-sealed",
-  "source": "drawn here (harness_devices.py STANDINS['inline-atc-sealed']): Sealed inline ATC fuse holder, 14 AWG leads (P002, Waytek 46047)",
-  "node_note": "the dash node's sealed inline holders",
-  "also": [
-   {
-    "node": "leg-l3",
-    "count": 0,
-    "what": "F24 in the L3 leg"
-   }
-  ],
-  "params": {
-   "w": {
-    "mm": 48.0,
-    "source": "estimate: body length - the Waytek drawing not read"
-   },
-   "d": {
-    "mm": 22.0,
+   "knob_d": {
+    "mm": 55.0,
     "source": "estimate"
    },
-   "h": {
-    "mm": 14.0,
-    "source": "estimate"
-   },
-   "cap_h": {
-    "mm": 12.0,
-    "source": "estimate: the snap cap"
-   },
-   "lead_d": {
-    "mm": 3.4,
-    "source": "14 AWG insulated, about 3.4 mm"
-   },
-   "lead_len": {
-    "mm": 60.0,
-    "source": "estimate: a stub of each lead, not its length"
-   }
-  }
- },
- "P189": {
-  "glb": "devices/inline-maxi-sealed.glb",
-  "name": "Sealed inline MAXI fuse holder, 10 AWG leads (P189)",
-  "kind": "module",
-  "node": "frb",
-  "count": 0,
-  "size_mm": {
-   "x": 190.0,
-   "y": 36.0,
-   "z": 40.0
-  },
-  "bytes": 17172,
-  "origin": "base centre of the body; the leads run along x",
-  "standin": true,
-  "cad": null,
-  "confirm": true,
-  "model": "inline-maxi-sealed",
-  "source": "drawn here (harness_devices.py STANDINS['inline-maxi-sealed']): Sealed inline MAXI fuse holder, 10 AWG leads (P189)",
-  "node_note": "at the busbar stud and K11",
-  "params": {
-   "w": {
-    "mm": 70.0,
-    "source": "estimate: a weatherproof MAXI holder body"
-   },
-   "d": {
-    "mm": 36.0,
-    "source": "estimate"
-   },
-   "h": {
-    "mm": 24.0,
-    "source": "estimate"
-   },
-   "cap_h": {
-    "mm": 16.0,
-    "source": "estimate"
-   },
-   "lead_d": {
-    "mm": 5.0,
-    "source": "10 AWG insulated, about 5 mm"
-   },
-   "lead_len": {
-    "mm": 60.0,
-    "source": "estimate"
-   }
-  }
- },
- "P053": {
-  "glb": "devices/midi-block.glb",
-  "name": "MIDI / AMI fuse block, sealed cover, bolt-down (P053; F17, F18 at the starter)",
-  "kind": "module",
-  "node": "leg-l1",
-  "count": 2,
-  "size_mm": {
-   "x": 60.0,
-   "y": 28.0,
-   "z": 34.0
-  },
-  "bytes": 17188,
-  "origin": "z=0 the mounting face, centred",
-  "standin": true,
-  "cad": null,
-  "confirm": true,
-  "model": "midi-block",
-  "source": "drawn here (harness_devices.py STANDINS['midi-block']): MIDI / AMI fuse block, sealed cover, bolt-down (P053; F17, F18 at the starter)",
-  "node_note": "beside the starter B+ stud",
-  "params": {
-   "w": {
-    "mm": 60.0,
-    "source": "estimate: a single MIDI holder"
-   },
-   "d": {
-    "mm": 28.0,
-    "source": "estimate"
-   },
-   "h": {
-    "mm": 18.0,
-    "source": "estimate"
-   },
-   "cover_h": {
-    "mm": 14.0,
-    "source": "estimate"
-   },
-   "studs": {
-    "mm": 2,
-    "source": "a MIDI fuse's two bolts"
-   },
-   "stud_pitch": {
-    "mm": 36.0,
-    "source": "estimate"
-   },
-   "stud_r": {
-    "mm": 3.0,
-    "source": "M6"
-   },
-   "stud_h": {
-    "mm": 16.0,
+   "knob_h": {
+    "mm": 25.0,
     "source": "estimate"
    }
   }
@@ -400,7 +45,7 @@
   "glb": "devices/mrbf-holder.glb",
   "name": "MRBF terminal fuse holder (P051; Blue Sea 5191 class, on the disconnect's stud)",
   "kind": "module",
-  "node": "leg-l4",
+  "node": "cargo-bin-passenger",
   "count": 1,
   "size_mm": {
    "x": 52.0,
@@ -414,7 +59,7 @@
   "confirm": true,
   "model": "mrbf-holder",
   "source": "drawn here (harness_devices.py STANDINS['mrbf-holder']): MRBF terminal fuse holder (P051; Blue Sea 5191 class, on the disconnect's stud)",
-  "node_note": "the passenger-side cargo bin, on the disconnect's output stud (the scene has no node there yet; leg-l4 stands for it)",
+  "node_note": "inside the Power Box, the 2151 on the disconnect's output stud (D-560, D-796)",
   "params": {
    "w": {
     "mm": 52.0,
@@ -450,153 +95,11 @@
    }
   }
  },
- "P047": {
-  "glb": "devices/class-t-block.glb",
-  "name": "Class-T fuse block with cover, 110-200 A (P047)",
-  "kind": "module",
-  "node": "leg-l4",
-  "count": 1,
-  "size_mm": {
-   "x": 125.0,
-   "y": 42.0,
-   "z": 46.0
-  },
-  "bytes": 17196,
-  "origin": "z=0 the mounting face, centred",
-  "standin": true,
-  "cad": null,
-  "confirm": true,
-  "model": "class-t-block",
-  "source": "drawn here (harness_devices.py STANDINS['class-t-block']): Class-T fuse block with cover, 110-200 A (P047)",
-  "node_note": "the cargo bin, beside the master disconnect",
-  "params": {
-   "w": {
-    "mm": 125.0,
-    "source": "estimate: a Class-T 110-200 A holder with cover"
-   },
-   "d": {
-    "mm": 42.0,
-    "source": "estimate"
-   },
-   "h": {
-    "mm": 16.0,
-    "source": "estimate"
-   },
-   "cover_h": {
-    "mm": 30.0,
-    "source": "estimate"
-   },
-   "studs": {
-    "mm": 2,
-    "source": "line and load studs"
-   },
-   "stud_pitch": {
-    "mm": 95.0,
-    "source": "estimate"
-   },
-   "stud_r": {
-    "mm": 4.8,
-    "source": "3/8 in"
-   },
-   "stud_h": {
-    "mm": 22.0,
-    "source": "estimate"
-   },
-   "cover_mat": {
-    "mm": "red",
-    "source": "the usual red cover"
-   }
-  }
- },
- "P049": {
-  "glb": "devices/disconnect.glb",
-  "name": "Master battery disconnect switch (P049, not chosen)",
-  "kind": "module",
-  "node": "leg-l4",
-  "count": 1,
-  "size_mm": {
-   "x": 90.0,
-   "y": 90.0,
-   "z": 70.0
-  },
-  "bytes": 10836,
-  "origin": "z=0 the mounting face, centred, the knob +z",
-  "standin": true,
-  "cad": null,
-  "confirm": true,
-  "model": "disconnect",
-  "source": "drawn here (harness_devices.py STANDINS['disconnect']): Master battery disconnect switch (P049, not chosen)",
-  "node_note": "the cargo bin, on the battery +",
-  "params": {
-   "w": {
-    "mm": 90.0,
-    "source": "estimate: a rotary 300 A class switch"
-   },
-   "d": {
-    "mm": 90.0,
-    "source": "estimate"
-   },
-   "h": {
-    "mm": 45.0,
-    "source": "estimate"
-   },
-   "knob_d": {
-    "mm": 55.0,
-    "source": "estimate"
-   },
-   "knob_h": {
-    "mm": 25.0,
-    "source": "estimate"
-   }
-  }
- },
- "P007": {
-  "glb": "devices/busbar-10.glb",
-  "name": "Blue Sea 2300 busbar, 10-gang 150 A, with cover (P007)",
-  "kind": "module",
-  "node": "frb",
-  "count": 0,
-  "size_mm": {
-   "x": 190.0,
-   "y": 44.0,
-   "z": 38.0
-  },
-  "bytes": 79228,
-  "origin": "z=0 the mounting face, centred",
-  "standin": true,
-  "cad": null,
-  "confirm": true,
-  "model": "busbar-10",
-  "source": "drawn here (harness_devices.py STANDINS['busbar-10']): Blue Sea 2300 busbar, 10-gang 150 A, with cover (P007)",
-  "node_note": "dropped by D-612: the feed stud and the ground bar are the distribution panel's (D-689)",
-  "params": {
-   "w": {
-    "mm": 190.0,
-    "source": "estimate: 10 screws and two studs; Blue Sea's drawing not read (its page refused the fetch)"
-   },
-   "d": {
-    "mm": 44.0,
-    "source": "estimate"
-   },
-   "h": {
-    "mm": 14.0,
-    "source": "estimate"
-   },
-   "cover_h": {
-    "mm": 24.0,
-    "source": "estimate"
-   },
-   "gangs": {
-    "mm": 10,
-    "source": "P007: 10-gang"
-   }
-  }
- },
  "00-CAR:P-002": {
   "glb": "devices/battery-ionic-s9.glb",
   "name": "Ionic IC-12V40-S9H heated LiFePO4 battery, rear mount (00-CAR planned P-002)",
   "kind": "module",
-  "node": "leg-l4",
+  "node": "cargo-bin-passenger",
   "count": 1,
   "size_mm": {
    "x": 230.0,
@@ -610,7 +113,7 @@
   "confirm": true,
   "model": "battery-ionic-s9",
   "source": "drawn here (harness_devices.py STANDINS['battery-ionic-s9']): Ionic IC-12V40-S9H heated LiFePO4 battery, rear mount (00-CAR planned P-002)",
-  "node_note": "the passenger-side cargo bin (D-002, D-449)",
+  "node_note": "inside the Power Box in the passenger-side cargo bin (D-449, D-787)",
   "params": {
    "w": {
     "mm": 230.0,
@@ -1882,7 +1385,7 @@
   "glb": "devices/relay-mini-iso-sealed.glb",
   "name": "Start relay K9 - New, in the jump box (D-609)",
   "kind": "device",
-  "node": "leg-l1",
+  "node": "frb",
   "count": 1,
   "size_mm": {
    "x": 28.0,
@@ -1896,7 +1399,7 @@
   "confirm": true,
   "model": "relay-mini-iso-sealed",
   "source": "drawn here (harness_devices.py STANDINS['relay-mini-iso-sealed']): Sealed mini ISO relay, Picker PC792E (P004, K9)",
-  "node_note": "K9 in P005's socket",
+  "node_note": "K9, the start relay, on the FRB's board (D-731)",
   "params": {
    "w": {
     "mm": 28.0,
@@ -3120,7 +2623,7 @@
   "glb": "devices/solenoid.glb",
   "name": "Hatch-release solenoid (factory) - Exists and is believed to work — Camden 2026-09-08; the latch switch is broken (K-016)",
   "kind": "device",
-  "node": "hatch",
+  "node": "rear-node",
   "count": 1,
   "size_mm": {
    "x": 27.98,
@@ -3134,6 +2637,7 @@
   "confirm": true,
   "model": "solenoid",
   "source": "drawn here (harness_devices.py STANDINS['solenoid']): A solenoid (hatch and fuel-door releases, the kick-down solenoid; factory)",
+  "node_note": "on the body at the latch below the hatch opening, not on the hatch (D-749)",
   "params": {
    "d": {
     "mm": 28.0,
@@ -3334,7 +2838,7 @@
   "glb": "devices/amplifier.glb",
   "name": "Amplifier / DSP - inside the Power Box, its heatsink one of the box's walls (D-729) - Unchosen (luxury X-012 after 03.13); the wiring is built for the largest class: 4 AWG feed and return, eight speaker pairs, a remote, six pre-amp channels",
   "kind": "device",
-  "node": "leg-l4",
+  "node": "cargo-bin-passenger",
   "count": 1,
   "size_mm": {
    "x": 300.0,
@@ -3348,7 +2852,7 @@
   "confirm": true,
   "model": "amplifier",
   "source": "drawn here (harness_devices.py STANDINS['amplifier']): Amplifier / DSP (DV60, luxury LP57, not chosen - the largest class)",
-  "node_note": "the passenger-side cargo bin beside the battery (D-449); leg-l4 stands for it",
+  "node_note": "inside the Power Box, its heatsink one wall (D-729, D-787)",
   "params": {
    "w": {
     "mm": 300.0,
@@ -3423,7 +2927,7 @@
   "confirm": true,
   "model": "upmix-box",
   "source": "drawn here (harness_devices.py STANDINS['upmix-box']): Upmix box, home-built (DV66, luxury LP56, D-503)",
-  "node_note": "the upmix box beside the amplifier, on L4-UPX (luxury D-503, D-584)",
+  "node_note": "inside the Power Box beside the amplifier's inputs (luxury D-503, D-729)",
   "params": {
    "w": {
     "mm": 120.0,
@@ -3441,7 +2945,7 @@
  },
  "_meta": {
   "version": 1,
-  "built": "2026-10-23T00:45:01-06:00",
+  "built": "2026-10-23T01:06:35-06:00",
   "work": "Y28",
   "ruling": "D-515",
   "frame": "every glb in mm, z up, in the part's own frame (00-design README §13); each entry's origin says where its zero is",
@@ -3461,7 +2965,7 @@
    "DV62": "the left plate is cur-board.glb, being made the CUR (D-514)",
    "DV67": "the driver door's window motor and mirror are inside the door, which is not modelled: the harness's door branch ends at the door (D-584, A12)",
    "DV68": "the passenger door's, as DV67's",
-   "DV71": "the EMU Black is the scene's own part (emu-black, harness_v3.py) beside the distribution panel at its vendor size (D-674)",
+   "DV71": "the EMU Black is the scene's own part (emu-black, harness_v3.py) behind the glovebox beside the PMU-24 at its vendor size (D-727)",
    "DV72": "the Sterling APD12 is drawn inside the jump box by its CAD pass (the jump-box drawing folder's jmp_box.py, D-676, D-795)"
   },
   "models": {
@@ -3481,7 +2985,7 @@
     ],
     "triangles": 856,
     "standin": true,
-    "stamp": "2e072fe4a6e0bb15"
+    "stamp": "90367fd0c383389b"
    },
    "alternator": {
     "bytes": 26684,
@@ -3499,7 +3003,7 @@
     ],
     "triangles": 996,
     "standin": true,
-    "stamp": "ffcf26522d187c68"
+    "stamp": "ad2eb9231fbbe082"
    },
    "amplifier": {
     "bytes": 12268,
@@ -3517,25 +3021,7 @@
     ],
     "triangles": 108,
     "standin": true,
-    "stamp": "2ee5608eae367a64"
-   },
-   "atc-block-4": {
-    "bytes": 1107512,
-    "bbox": [
-     [
-      -50.038,
-      -24.765,
-      0.0
-     ],
-     [
-      50.038,
-      24.765,
-      25.959
-     ]
-    ],
-    "triangles": 53342,
-    "standin": false,
-    "stamp": "23ee8a25646ddabc"
+    "stamp": "02a1d0c281d6ae9b"
    },
    "battery-ionic-s9": {
     "bytes": 25048,
@@ -3553,7 +3039,7 @@
     ],
     "triangles": 1148,
     "standin": true,
-    "stamp": "43d2d253bf124fb6"
+    "stamp": "15c91bd6a46fa98c"
    },
    "blower-motor": {
     "bytes": 40052,
@@ -3571,7 +3057,7 @@
     ],
     "triangles": 1572,
     "standin": true,
-    "stamp": "9b81f6c661ab3394"
+    "stamp": "bd0fac93f4c7d32d"
    },
    "bt817-me817ev": {
     "bytes": 10372,
@@ -3589,43 +3075,7 @@
     ],
     "triangles": 84,
     "standin": true,
-    "stamp": "d81966c395e351c4"
-   },
-   "busbar-10": {
-    "bytes": 79228,
-    "bbox": [
-     [
-      -95.0,
-      -22.0,
-      0.0
-     ],
-     [
-      95.0,
-      22.0,
-      38.0
-     ]
-    ],
-    "triangles": 3000,
-    "standin": true,
-    "stamp": "e2629bdb88b5f6a6"
-   },
-   "class-t-block": {
-    "bytes": 17196,
-    "bbox": [
-     [
-      -62.5,
-      -21.0,
-      0.0
-     ],
-     [
-      62.5,
-      21.0,
-      46.0
-     ]
-    ],
-    "triangles": 520,
-    "standin": true,
-    "stamp": "ad63d1bdeaa26a93"
+    "stamp": "a0be519e17cf3cac"
    },
    "coil-igniter-set": {
     "bytes": 3712,
@@ -3643,7 +3093,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "983b6b46b95de99c"
+    "stamp": "b191e92c11936c02"
    },
    "coil-pack": {
     "bytes": 3700,
@@ -3661,7 +3111,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "cb65716481056dc0"
+    "stamp": "d0160139c920e926"
    },
    "combination-switch": {
     "bytes": 3716,
@@ -3679,7 +3129,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "99baa8d67bc1a3c0"
+    "stamp": "312ee08f41443007"
    },
    "disconnect": {
     "bytes": 10836,
@@ -3697,7 +3147,7 @@
     ],
     "triangles": 304,
     "standin": true,
-    "stamp": "4e48fe06b3198498"
+    "stamp": "b2266a68566fe3de"
    },
    "display-12p3": {
     "bytes": 3607700,
@@ -3715,7 +3165,7 @@
     ],
     "triangles": 148547,
     "standin": false,
-    "stamp": "d0085359bfd4156c"
+    "stamp": "d88422cefef8e330"
    },
    "fuel-pump": {
     "bytes": 16800,
@@ -3733,7 +3183,7 @@
     ],
     "triangles": 580,
     "standin": true,
-    "stamp": "fe17a756f569e8de"
+    "stamp": "10d083488ddeaf9e"
    },
    "fuel-sender": {
     "bytes": 12000,
@@ -3751,7 +3201,7 @@
     ],
     "triangles": 356,
     "standin": true,
-    "stamp": "254d4ed4890acc36"
+    "stamp": "cb7d1a64d8ecb031"
    },
    "head-unit-2din": {
     "bytes": 3712,
@@ -3769,7 +3219,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "edd3681901cb3ff7"
+    "stamp": "be0ddcfd119325c3"
    },
    "headlight-7in": {
     "bytes": 27052,
@@ -3787,7 +3237,7 @@
     ],
     "triangles": 1044,
     "standin": true,
-    "stamp": "a3c36ec9a7383b64"
+    "stamp": "887fc4bcf43c5fee"
    },
    "horn": {
     "bytes": 12688,
@@ -3805,7 +3255,7 @@
     ],
     "triangles": 388,
     "standin": true,
-    "stamp": "43aec6a242a1e6dd"
+    "stamp": "7bdc2e8d52a491b5"
    },
    "ignition-switch": {
     "bytes": 8828,
@@ -3823,7 +3273,7 @@
     ],
     "triangles": 248,
     "standin": true,
-    "stamp": "ae34bd80f4892edf"
+    "stamp": "67036e9b84e1e35d"
    },
    "injector": {
     "bytes": 8808,
@@ -3841,43 +3291,7 @@
     ],
     "triangles": 248,
     "standin": true,
-    "stamp": "a16e7b5d8d54d6c2"
-   },
-   "inline-atc-sealed": {
-    "bytes": 17224,
-    "bbox": [
-     [
-      -84.0,
-      -11.0,
-      0.0
-     ],
-     [
-      84.0,
-      11.0,
-      26.0
-     ]
-    ],
-    "triangles": 520,
-    "standin": true,
-    "stamp": "cb6b74280f5daf99"
-   },
-   "inline-maxi-sealed": {
-    "bytes": 17172,
-    "bbox": [
-     [
-      -95.0,
-      -18.0,
-      0.0
-     ],
-     [
-      95.0,
-      18.0,
-      40.0
-     ]
-    ],
-    "triangles": 520,
-    "standin": true,
-    "stamp": "c848a7839bd805fe"
+    "stamp": "852719f169f9583a"
    },
    "isc-valve": {
     "bytes": 3700,
@@ -3895,7 +3309,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "4071db99a803364d"
+    "stamp": "ebc75b2ef10b0b9b"
    },
    "lamp-front-combo": {
     "bytes": 4780,
@@ -3913,7 +3327,7 @@
     ],
     "triangles": 24,
     "standin": true,
-    "stamp": "552111b16a3784d9"
+    "stamp": "37ea80797ed744e1"
    },
    "lamp-rear-combo": {
     "bytes": 4784,
@@ -3931,7 +3345,7 @@
     ],
     "triangles": 24,
     "standin": true,
-    "stamp": "e9ccd41ecc6a4129"
+    "stamp": "b676327846b2cd24"
    },
    "lamp-small": {
     "bytes": 4768,
@@ -3949,25 +3363,7 @@
     ],
     "triangles": 24,
     "standin": true,
-    "stamp": "c1ff8d8fe6970d45"
-   },
-   "midi-block": {
-    "bytes": 17188,
-    "bbox": [
-     [
-      -30.0,
-      -14.0,
-      0.0
-     ],
-     [
-      30.0,
-      14.0,
-      34.0
-     ]
-    ],
-    "triangles": 520,
-    "standin": true,
-    "stamp": "aedeccf007b52f96"
+    "stamp": "70445f8ac3b76114"
    },
    "motor-gear": {
     "bytes": 11120,
@@ -3985,7 +3381,7 @@
     ],
     "triangles": 316,
     "standin": true,
-    "stamp": "34c4afabe586f049"
+    "stamp": "6ea856e15bc6e87b"
    },
    "mrbf-holder": {
     "bytes": 17196,
@@ -4003,7 +3399,7 @@
     ],
     "triangles": 520,
     "standin": true,
-    "stamp": "e73934240c50345b"
+    "stamp": "81ab2b74fc2739e9"
    },
    "pololu-g2-24v21": {
     "bytes": 434052,
@@ -4021,25 +3417,7 @@
     ],
     "triangles": 18764,
     "standin": false,
-    "stamp": "fc0d5976eb6632ce"
-   },
-   "relay-micro-iso": {
-    "bytes": 9416,
-    "bbox": [
-     [
-      -7.75,
-      -11.5,
-      -11.2
-     ],
-     [
-      7.75,
-      11.5,
-      25.4
-     ]
-    ],
-    "triangles": 72,
-    "standin": true,
-    "stamp": "4421e76799645a3c"
+    "stamp": "1b9b35a0fb0fa049"
    },
    "relay-mini-iso-sealed": {
     "bytes": 9260,
@@ -4057,7 +3435,7 @@
     ],
     "triangles": 72,
     "standin": true,
-    "stamp": "6f182a57defb3fb4"
+    "stamp": "a07af5867c0e4766"
    },
    "seat-module": {
     "bytes": 3704,
@@ -4075,7 +3453,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "1dfc680f5d8c9767"
+    "stamp": "2f7f6611b6ea5695"
    },
    "sender-threaded": {
     "bytes": 10152,
@@ -4093,7 +3471,7 @@
     ],
     "triangles": 268,
     "standin": true,
-    "stamp": "765f5a00bc56af47"
+    "stamp": "8bf255c35b91c3e3"
    },
    "servo-fs5115m": {
     "bytes": 17332,
@@ -4111,43 +3489,7 @@
     ],
     "triangles": 520,
     "standin": true,
-    "stamp": "446119dcd08a1483"
-   },
-   "socket-micro-iso-panel": {
-    "bytes": 6956,
-    "bbox": [
-     [
-      -13.5,
-      -17.25,
-      0.0
-     ],
-     [
-      13.5,
-      17.25,
-      24.6
-     ]
-    ],
-    "triangles": 48,
-    "standin": true,
-    "stamp": "d260be0cca933180"
-   },
-   "socket-mini-weatherproof": {
-    "bytes": 6952,
-    "bbox": [
-     [
-      -22.0,
-      -22.0,
-      0.0
-     ],
-     [
-      22.0,
-      22.0,
-      40.6
-     ]
-    ],
-    "triangles": 48,
-    "standin": true,
-    "stamp": "e8cd684e2ce37a19"
+    "stamp": "e80a421643b99bfa"
    },
    "solenoid": {
     "bytes": 14992,
@@ -4165,7 +3507,7 @@
     ],
     "triangles": 496,
     "standin": true,
-    "stamp": "c3fe783b85755cee"
+    "stamp": "24f8c8bec6e4a6a8"
    },
    "speaker-100": {
     "bytes": 36344,
@@ -4183,7 +3525,7 @@
     ],
     "triangles": 1672,
     "standin": true,
-    "stamp": "cef9f8d573a0aa06"
+    "stamp": "7659dbaa7b893ef4"
    },
    "speaker-165": {
     "bytes": 45344,
@@ -4201,7 +3543,7 @@
     ],
     "triangles": 2158,
     "standin": true,
-    "stamp": "25e1f92383c8a20e"
+    "stamp": "318af108a4102990"
    },
    "starter": {
     "bytes": 12168,
@@ -4219,7 +3561,7 @@
     ],
     "triangles": 364,
     "standin": true,
-    "stamp": "d1a1b50cf48b1339"
+    "stamp": "d46df5a3d97a5554"
    },
    "subwoofer-box": {
     "bytes": 47660,
@@ -4237,7 +3579,7 @@
     ],
     "triangles": 2414,
     "standin": true,
-    "stamp": "a28d22878135eefa"
+    "stamp": "e3e1f1488c9daef1"
    },
    "switch-small": {
     "bytes": 3704,
@@ -4255,7 +3597,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "76d1bb1c2ebe3909"
+    "stamp": "d154847fc6228808"
    },
    "teensy41": {
     "bytes": 2223804,
@@ -4273,7 +3615,7 @@
     ],
     "triangles": 96614,
     "standin": false,
-    "stamp": "4ddf4c366569749a"
+    "stamp": "0e752428cf23858d"
    },
    "upmix-box": {
     "bytes": 3700,
@@ -4291,7 +3633,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "c1ec518227b5eb7d"
+    "stamp": "8567843ccee86e8c"
    },
    "usb-c-module": {
     "bytes": 8820,
@@ -4309,7 +3651,7 @@
     ],
     "triangles": 248,
     "standin": true,
-    "stamp": "92a0f2310f22f682"
+    "stamp": "a9f764732dbdcd5c"
    },
    "washer-pump": {
     "bytes": 8816,
@@ -4327,7 +3669,7 @@
     ],
     "triangles": 248,
     "standin": true,
-    "stamp": "488e8c4743ff4bb0"
+    "stamp": "292f604f1c20edf0"
    },
    "xiao-esp32c3": {
     "bytes": 162420,
@@ -4345,7 +3687,7 @@
     ],
     "triangles": 6940,
     "standin": false,
-    "stamp": "f567ceb6aa437863"
+    "stamp": "378677db6d951267"
    }
   }
  }

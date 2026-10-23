@@ -590,15 +590,6 @@ STANDINS = {
 # ("04-luxury:LP58"). node: the scene's part id it sits at (scene.json). count: how many at that
 # node (`also` adds other nodes); a function of the record where the record says (relays,
 # fuses, parts.qty), else the record's own words.
-def _count_relays(rec, where):
-    return sum(1 for r in rec["relays"] if (r.get("location") or "").startswith(where))
-
-
-def _count_fuses(rec, where, holder):
-    return sum(1 for f in rec["fuses"] if (f.get("location") or "").startswith(where)
-               and holder in (f.get("location") or ""))
-
-
 def _bp_qty(rec, did):
     """How many of a BP device the engine carries (01-engine bp_devices qty); none for one
     the leg does not wire (no conductors: the EMU Black's own MAP sensor)."""
@@ -617,42 +608,16 @@ def _qty(rec, pid):
 
 ENTRIES = {
     # the common parts
-    "P003": {"model": "relay-micro-iso", "kind": "module", "node": "frb",
-             "count": lambda r: _count_relays(r, "Dash node"),
-             "node_note": "the dash node (the PMU stands for it in the scene)"},
-    "P006": {"model": "socket-micro-iso-panel", "kind": "module", "node": "frb",
-             "count": lambda r: _count_relays(r, "Dash node"),
-             "node_note": "the dash node"},
-    "P004": {"model": "relay-mini-iso-sealed", "kind": "module", "node": "leg-l1",
-             "count": lambda r: _count_relays(r, "Inner fender"),
-             "node_note": "K9, on the inner fender (L1)"},
-    "P005": {"model": "socket-mini-weatherproof", "kind": "module", "node": "leg-l1",
-             "count": lambda r: _qty(r, "P005"), "node_note": "K9's socket"},
-    "P001": {"model": "atc-block-4", "kind": "module", "node": "frb",
-             "count": lambda r: _qty(r, "P001"), "node_note": "blocks A and B at the dash node"},
-    "P002": {"model": "inline-atc-sealed", "kind": "module", "node": "frb",
-             "count": lambda r: _count_fuses(r, "Dash node", "inline"),
-             "node_note": "the dash node's sealed inline holders",
-             "also": [("leg-l3", lambda r: _count_fuses(r, "Behind the lower dash", "inline"),
-                       "F24 in the L3 leg")]},
-    "P189": {"model": "inline-maxi-sealed", "kind": "module", "node": "frb",
-             "count": lambda r: _count_fuses(r, "Dash node", "MAXI"),
-             "node_note": "at the busbar stud and K11"},
-    "P053": {"model": "midi-block", "kind": "module", "node": "leg-l1",
-             "count": lambda r: _qty(r, "P053"), "node_note": "beside the starter B+ stud"},
-    "P051": {"model": "mrbf-holder", "kind": "module", "node": "leg-l4",
+    # Parts inside a box are drawn by its CAD pass (Y159): the FRB's relays, sockets and fuse holders
+    # (frb_box.py), the Power Box's battery, disconnect, MRBF block, amplifier and upmix board
+    # (pwr_box.py); harness_v3.py's IN_BOX names them for the scene. K9 is DV03 below.
+    "P049": {"model": "disconnect", "kind": "module", "node": "cargo-bin-passenger",
+             "count": lambda r: _qty(r, "P049"), "node_note": "inside the Power Box, on the battery + (D-319, D-787)"},
+    "P051": {"model": "mrbf-holder", "kind": "module", "node": "cargo-bin-passenger",
              "count": lambda r: _qty(r, "P051"),
-             "node_note": "the passenger-side cargo bin, on the disconnect's output stud (the "
-                          "scene has no node there yet; leg-l4 stands for it)"},
-    "P047": {"model": "class-t-block", "kind": "module", "node": "leg-l4",
-             "count": lambda r: _qty(r, "P047"),
-             "node_note": "the cargo bin, beside the master disconnect"},
-    "P049": {"model": "disconnect", "kind": "module", "node": "leg-l4",
-             "count": lambda r: _qty(r, "P049"), "node_note": "the cargo bin, on the battery +"},
-    "P007": {"model": "busbar-10", "kind": "module", "node": "frb", "count": 0,
-             "node_note": "dropped by D-612: the feed stud and the ground bar are the distribution panel's (D-689)"},
-    "00-CAR:P-002": {"model": "battery-ionic-s9", "kind": "module", "node": "leg-l4",
-                     "count": 1, "node_note": "the passenger-side cargo bin (D-002, D-449)"},
+             "node_note": "inside the Power Box, the 2151 on the disconnect's output stud (D-560, D-796)"},
+    "00-CAR:P-002": {"model": "battery-ionic-s9", "kind": "module", "node": "cargo-bin-passenger",
+                     "count": 1, "node_note": "inside the Power Box in the passenger-side cargo bin (D-449, D-787)"},
     "P142": {"model": "teensy41", "kind": "module", "node": "du-carrier", "count": 1,
              "node_note": "one on each carrier, socketed: du-carrier and cu-carrier (D-259)",
              "also": [("cu-carrier", 1, "the DCU's")]},
@@ -686,8 +651,8 @@ ENTRIES = {
     # the devices
     "DV01": {"model": "coil-igniter-set", "node": "leg-l1"},
     "DV02": {"model": "starter", "node": "leg-l1"},
-    "DV03": {"model": "relay-mini-iso-sealed", "node": "leg-l1",
-             "node_note": "K9 in P005's socket"},
+    "DV03": {"model": "relay-mini-iso-sealed", "node": "frb",
+             "node_note": "K9, the start relay, on the FRB's board (D-731)"},
     "DV04": {"model": "alternator", "node": "leg-l1"},
     "DV07": {"model": "sender-threaded", "node": "leg-l1"},
     "DV08": {"model": "sender-threaded", "node": "leg-l1"},
@@ -738,17 +703,16 @@ ENTRIES = {
     "DV58": {"model": "seat-module", "node": "seat-passenger"},
     "DV59": {"model": "servo-fs5115m", "node": "hvac-case", "count": 3,
              "node_note": "mode, blend, recirculate, each on its door cable (D-073)"},
-    "DV60": {"model": "amplifier", "node": "leg-l4",
-             "node_note": "the passenger-side cargo bin beside the battery (D-449); leg-l4 "
-                          "stands for it"},
+    "DV60": {"model": "amplifier", "node": "cargo-bin-passenger",
+             "node_note": "inside the Power Box, its heatsink one wall (D-729, D-787)"},
     "DV61": {"model": "subwoofer-box", "node": "cargo-bin"},
     "DV66": {"model": "upmix-box", "node": "cargo-bin-passenger",
-             "node_note": "the upmix box beside the amplifier, on L4-UPX (luxury D-503, D-584)"},
+             "node_note": "inside the Power Box beside the amplifier's inputs (luxury D-503, D-729)"},
 }
 
 # Devices with no model of their own, and why. Every devices row is in ENTRIES or here.
 NO_MODEL = {
-    "DV71": "the EMU Black is the scene's own part (emu-black, harness_v3.py) beside the distribution panel at its vendor size (D-674)",
+    "DV71": "the EMU Black is the scene's own part (emu-black, harness_v3.py) behind the glovebox beside the PMU-24 at its vendor size (D-727)",
     "DV72": "the Sterling APD12 is drawn inside the jump box by its CAD pass (the jump-box drawing folder's jmp_box.py, D-676, D-795)",
     "DV09": "a ground strap: a cable, the harness's (routes), not a device",
     "DV17": "the front star node: a stud on the radiator support - the scene's node",

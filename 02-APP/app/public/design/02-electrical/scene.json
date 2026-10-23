@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-23T01:03:19-06:00",
+ "built": "2026-10-23T01:13:22-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -7141,12 +7141,12 @@
     ],
     "inside": []
    },
-   "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
+   "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the jump posts and the booted posts (D-801); the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
    "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and, on the 150 A MRBF block's stud, C03 (2 AWG to the FRB) and C10 (2 AWG to the PMU-24); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, three booted posts in the inboard wall: red C15 to the starter, red C07 from the alternator (F18 inside), black C17 to the engine block - and the engine leg's bay pigtail to one Deutsch DRB (D-795, D-796, D-797, D-798, D-801)"
   },
   {
    "id": "jmp-inboard-wall",
-   "name": "the inboard wall: a 3 mm aluminium angle on the plate, the bay's quick plugs and the leg's gland in it (D-795)",
+   "name": "the inboard wall: a 3 mm aluminium angle on the plate, the bay's booted posts and the leg's gland in it (D-795, D-801)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-INBOARD-WALL.glb",
@@ -11585,7 +11585,7 @@
    "name": "ECUMaster EMU Black (01-engine EC01) - behind the glovebox (D-731)",
    "kind": "module",
    "glb": "boxes/parts/emu-black.glb",
-   "bytes": 6984,
+   "bytes": 5256,
    "parent": null,
    "place": {
     "x": 294.5,
@@ -15741,7 +15741,7 @@
    "name": "Hatch-release solenoid (factory) - Exists and is believed to work — Camden 2026-09-08; the latch switch is broken (K-016)",
    "kind": "module",
    "device": "DV48",
-   "node": "hatch",
+   "node": "rear-node",
    "glb": "devices/solenoid.glb",
    "bytes": 14992,
    "parent": null,
@@ -16110,7 +16110,7 @@
   "No place here is measured: every unit, the PMU, the left plate and every far end is a judgement inside its 00-CAR zone box, confirm until the dash is measured (C4, V-102, V-113).",
   "The boards show every part they draw, DNP ones too - the worst case the mock-ups' fit checks use.",
   "Version 3 (D-672): every conductor drawn - each LIVE and CAPPED cavity and the doors' reserved ones - from its cavity along its leg to the part its lands_on names, in its colour and at its gauge; 3 of them name no part the scene draws and end at their leg's far point, said so on the wire.",
-  "The boxes (the distribution panel, the bin box, the bay junction, the amplifier dock) are drawn by their CAD pass where it is done, else mock-ups from their record rows (harness_boxes.py): every fuse, relay, stud and module the record puts in each, laid out on its floor, its plugs and glands on one wall; inside the distribution panel, each node_conductors row is drawn terminal to terminal. Layouts and places are judgement until each box's CAD pass (Y69, Y73-Y75) - confirm.",
+  "The boxes - the FRB, the Power Box and the jump box - are each drawn by its CAD pass (box_cad.py, the box's script): every fuse, relay, post and module the record puts in it, on its makers' figures where they were read. Their places in the car are judgement until the fits against his measurements (Y176) - confirm.",
   "The engine leg reaches the BP's devices (01-engine bp_devices) on its envelope at the fit study's place; the 12A's and the automatic's own are not drawn (01-engine D-671).",
   "Nothing here is measured (R11): every place, trunk and breakout is a judgement, and a wire's path is where it is meant to run, not its measured length."
  ],
@@ -25555,7 +25555,7 @@
    "name": "Fuse & Relay Box (FRB)",
    "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, two rows of seven; at the inboard end a minis' block of 7 x 4 - the 21 minis in a boxed grid of three rows, under them F30's MAXI lying across five slots and the laptop's USB-C (D-777) lying across two (D-779); under the relays the four blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776)",
    "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair mated in a DRBF-1A flange inboard of the box at the end of a short sealed pigtail out of the box's inboard end face, low (D-768, D-797). The power on two booted 3/8 posts low in its outboard end face: C03's red feed from the jump box and C16's black ground back to it (D-797, D-798, D-801), each on a short lead under the board to J4 / J5 (D-799). The FRB comes out by unplugging its DRB and undoing the two posts' nuts. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)",
-   "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 184 x 79 x 38 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778, D-799). Its power's two quick plugs leave its outboard (passenger) end low, about 75 mm clear needed beside it (confirm with the dash); its wires leave through one flat sealed grommet low in its inboard end, on a pigtail to the DRB pair about 200 mm inboard of it (D-768, D-797)",
+   "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 184 x 79 x 38 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778, D-799). Its power's two booted 3/8 posts leave its outboard (passenger) end low (D-801), room for a wrench beside it (confirm with the dash); its wires leave through one flat sealed grommet low in its inboard end, on a pigtail to the DRB pair about 200 mm inboard of it (D-768, D-797)",
    "items": [
     "frb-face-labels",
     "frb-f19-holder",
@@ -25768,7 +25768,7 @@
    "id": "JMP",
    "part": "jmp",
    "name": "Jump Box (JMP)",
-   "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
+   "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the jump posts and the booted posts (D-801); the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
    "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and, on the 150 A MRBF block's stud, C03 (2 AWG to the FRB) and C10 (2 AWG to the PMU-24); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, three booted posts in the inboard wall: red C15 to the starter, red C07 from the alternator (F18 inside), black C17 to the engine block - and the engine leg's bay pigtail to one Deutsch DRB (D-795, D-796, D-797, D-798, D-801)",
    "where": "the passenger side of the firewall, on its bay face over the engine leg's pass-through, held to and through it as a brake booster is - the box is the harness's grommet (D-795); the spot and the hole a look at the car",
    "items": [
@@ -25871,7 +25871,7 @@
   },
   {
    "device": "DV03",
-   "why": "drawn inside the JMP (harness_boxes.py)"
+   "why": "drawn inside the FRB (harness_boxes.py)"
   },
   {
    "device": "DV04",
@@ -25906,48 +25906,12 @@
    "why": "drawn inside the PWR (harness_boxes.py)"
   },
   {
-   "device": "P001",
-   "why": "drawn inside the FRB (harness_boxes.py)"
-  },
-  {
-   "device": "P002",
-   "why": "drawn inside the FRB (harness_boxes.py)"
-  },
-  {
-   "device": "P003",
-   "why": "drawn inside the FRB (harness_boxes.py)"
-  },
-  {
-   "device": "P004",
-   "why": "drawn inside the JMP (harness_boxes.py)"
-  },
-  {
-   "device": "P005",
-   "why": "drawn inside the JMP (harness_boxes.py)"
-  },
-  {
-   "device": "P006",
-   "why": "drawn inside the FRB (harness_boxes.py)"
-  },
-  {
-   "device": "P007",
-   "why": "drawn inside the FRB (harness_boxes.py)"
-  },
-  {
-   "device": "P047",
-   "why": "drawn inside the PWR (harness_boxes.py)"
-  },
-  {
    "device": "P049",
    "why": "drawn inside the PWR (harness_boxes.py)"
   },
   {
    "device": "P051",
    "why": "drawn inside the PWR (harness_boxes.py)"
-  },
-  {
-   "device": "P053",
-   "why": "drawn inside the JMP (harness_boxes.py)"
   },
   {
    "device": "P116",
@@ -25964,10 +25928,6 @@
   {
    "device": "P142",
    "why": "inside cu-carrier: that part's glb draws it"
-  },
-  {
-   "device": "P189",
-   "why": "drawn inside the FRB (harness_boxes.py)"
   }
  ],
  "manifests": {
@@ -25975,5 +25935,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "3c6a89d10aadcf3e"
+ "record_stamp": "0f007ee4cb094226"
 }

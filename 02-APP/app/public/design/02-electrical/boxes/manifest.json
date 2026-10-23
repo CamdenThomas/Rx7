@@ -35,7 +35,7 @@
   "name": "Fuse & Relay Box (FRB)",
   "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, two rows of seven; at the inboard end a minis' block of 7 x 4 - the 21 minis in a boxed grid of three rows, under them F30's MAXI lying across five slots and the laptop's USB-C (D-777) lying across two (D-779); under the relays the four blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776)",
   "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair mated in a DRBF-1A flange inboard of the box at the end of a short sealed pigtail out of the box's inboard end face, low (D-768, D-797). The power on two booted 3/8 posts low in its outboard end face: C03's red feed from the jump box and C16's black ground back to it (D-797, D-798, D-801), each on a short lead under the board to J4 / J5 (D-799). The FRB comes out by unplugging its DRB and undoing the two posts' nuts. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)",
-  "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 184 x 79 x 38 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778, D-799). Its power's two quick plugs leave its outboard (passenger) end low, about 75 mm clear needed beside it (confirm with the dash); its wires leave through one flat sealed grommet low in its inboard end, on a pigtail to the DRB pair about 200 mm inboard of it (D-768, D-797)",
+  "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 184 x 79 x 38 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778, D-799). Its power's two booted 3/8 posts leave its outboard (passenger) end low (D-801), room for a wrench beside it (confirm with the dash); its wires leave through one flat sealed grommet low in its inboard end, on a pigtail to the DRB pair about 200 mm inboard of it (D-768, D-797)",
   "items": [
    {
     "id": "FACE-LABELS",
@@ -4399,14 +4399,14 @@
    "inside": []
   },
   "name": "Jump Box (JMP)",
-  "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
+  "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the jump posts and the booted posts (D-801); the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
   "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and, on the 150 A MRBF block's stud, C03 (2 AWG to the FRB) and C10 (2 AWG to the PMU-24); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, three booted posts in the inboard wall: red C15 to the starter, red C07 from the alternator (F18 inside), black C17 to the engine block - and the engine leg's bay pigtail to one Deutsch DRB (D-795, D-796, D-797, D-798, D-801)",
   "where": "the passenger side of the firewall, on its bay face over the engine leg's pass-through, held to and through it as a brake booster is - the box is the harness's grommet (D-795); the spot and the hole a look at the car",
   "items": [
    {
     "id": "INBOARD-WALL",
     "ref": "boxes JMP",
-    "name": "the inboard wall: a 3 mm aluminium angle on the plate, the bay's quick plugs and the leg's gland in it (D-795)",
+    "name": "the inboard wall: a 3 mm aluminium angle on the plate, the bay's booted posts and the leg's gland in it (D-795, D-801)",
     "glb": "boxes/parts/JMP-INBOARD-WALL.glb",
     "place": [
      -100.0,
@@ -5093,7 +5093,7 @@
   "drawn": {
    "script": "jmp_box",
    "step": "02-PROJECTS/02-electrical/00-design/jump-box/cad/jmp_box.step",
-   "built": "2026-10-22T23:04:18-06:00"
+   "built": "2026-10-23T01:13:20-06:00"
   },
   "notes": [
    "the cover 224 x 166 x 76 mm off the firewall (2.8 L), the plate 248 x 190; the posts' flip covers 40 above its top (D-795)"
@@ -5101,103 +5101,18 @@
   "source": "jmp_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
  },
  "_meta": {
-  "built": "2026-10-22T23:04:58-06:00",
-  "work": "Y69 Y73 Y74 Y75 - drawn boxes from their CAD pass (box_cad.py), the rest at mock-up level (D-672)",
+  "built": "2026-10-23T01:13:21-06:00",
+  "work": "Y131, Y139, Y177 - each box from its CAD pass (box_cad.py); Y159 removed the mock-up (D-802)",
   "drawn": [
    "FRB",
    "PWR",
    "JMP"
   ],
   "parts": {
-   "blade-fuse-tan": {
-    "glb": "boxes/parts/blade-fuse-tan.glb",
-    "what": "Mini-blade fuse (ATM) in its bank cell",
-    "source": "ISO 8820-3 mini blade 10.9 x 3.8 x 16.3 (a fuse maker's sheet); the cell estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
-   },
-   "blade-fuse-red": {
-    "glb": "boxes/parts/blade-fuse-red.glb",
-    "what": "Mini-blade fuse (ATM) in its bank cell",
-    "source": "as blade-fuse-tan"
-   },
-   "blade-fuse-blue": {
-    "glb": "boxes/parts/blade-fuse-blue.glb",
-    "what": "Mini-blade fuse (ATM) in its bank cell",
-    "source": "as blade-fuse-tan"
-   },
-   "blade-fuse-amber": {
-    "glb": "boxes/parts/blade-fuse-amber.glb",
-    "what": "Mini-blade fuse (ATM) in its bank cell",
-    "source": "as blade-fuse-tan"
-   },
-   "blade-fuse-violet": {
-    "glb": "boxes/parts/blade-fuse-violet.glb",
-    "what": "Mini-blade fuse (ATM) in its bank cell",
-    "source": "as blade-fuse-tan"
-   },
-   "blade-fuse-grey": {
-    "glb": "boxes/parts/blade-fuse-grey.glb",
-    "what": "Mini-blade fuse (ATM) in its bank cell",
-    "source": "as blade-fuse-tan"
-   },
-   "blade-fuse-green": {
-    "glb": "boxes/parts/blade-fuse-green.glb",
-    "what": "Mini-blade fuse (ATM) in its bank cell",
-    "source": "as blade-fuse-tan"
-   },
-   "maxi-fuse-amber": {
-    "glb": "boxes/parts/maxi-fuse-amber.glb",
-    "what": "MAXI fuse in its holder (the big-fuse bank)",
-    "source": "MAXI fuse 29.2 x 8.5 x 34 (ISO 8820-3); the holder estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
-   },
-   "maxi-fuse-grey": {
-    "glb": "boxes/parts/maxi-fuse-grey.glb",
-    "what": "MAXI fuse in its holder (the big-fuse bank)",
-    "source": "as maxi-fuse-amber"
-   },
-   "smart-switch": {
-    "glb": "boxes/parts/smart-switch.glb",
-    "what": "Smart high-side switch, PROFET class, on its carrier",
-    "source": "a TO-263 class package on a 18 x 14 carrier - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
-   },
-   "h-bridge": {
-    "glb": "boxes/parts/h-bridge.glb",
-    "what": "Half H-bridge, BTN8982 class, on its carrier",
-    "source": "a TO-263-7 class package (BTN8982TA, 10.2 x 9.9) on a 20 x 16 carrier - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
-   },
-   "stud": {
-    "glb": "boxes/parts/stud.glb",
-    "what": "Bolted stud on an insulated base",
-    "source": "an M8 class stud on a 22 mm base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
-   },
-   "jump-post": {
-    "glb": "boxes/parts/jump-post.glb",
-    "what": "Covered positive jump post",
-    "source": "a remote jump post with a red cover - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
-   },
-   "gnd-bus": {
-    "glb": "boxes/parts/gnd-bus.glb",
-    "what": "Ground bus bar",
-    "source": "a 5-way ground bus - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
-   },
-   "gland": {
-    "glb": "boxes/parts/gland.glb",
-    "what": "Cable gland: a hard-wired bundle's way out of the box",
-    "source": "an M25 class gland - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
-   },
    "emu-black": {
     "glb": "boxes/parts/emu-black.glb",
-    "what": "ECUMaster EMU Black (01-engine parts EC01) - beside the distribution panel (D-674)",
-    "source": "a 91 x 150 x 32 case (its vendor IGES's size, 00-CAR cad ecumaster-emu-black-cad-ecumaster) with its two plugs on one end - the plugs' places estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
-   },
-   "battery-tray": {
-    "glb": "boxes/parts/battery-tray.glb",
-    "what": "Battery tray with its hold-down lip",
-    "source": "a tray 4 mm round the Ionic S9's 230 x 170 base - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
-   },
-   "strip": {
-    "glb": "boxes/parts/strip.glb",
-    "what": "Terminal strip (the wake circuit and the pull-ups)",
-    "source": "a 6-way strip - estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
+    "what": "ECUMaster EMU Black (01-engine parts EC01) - behind the glovebox beside the PMU-24 (D-727)",
+    "source": "a 91 x 150 x 32 case (its vendor IGES's size, 00-CAR cad ecumaster-emu-black-cad-ecumaster) with its two plugs on one end - the plugs' places estimate (harness_boxes.py) - no drawing read; confirm with the unit's mount (Y163)"
    }
   }
  }

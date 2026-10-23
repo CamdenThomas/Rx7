@@ -102,7 +102,7 @@ for j, size, what in (("J1", "16", "size-16 leads, 14-20 AWG"), ("J2", "12", "si
         "the DRB12-102PAE-L018 receptacle (P286) on the end of the pigtail (D-768): each wire crimped in its cavity and "
         "lap-soldered to its pad under the board, pad n = DP-FRB n (D-764), the pad beside the part it serves "
         "(frb_board_layout.py); a plugged spare has none", "1 Plug", bom=False)
-# the size-4 pair is spare since D-765: the feed and the ground come in on the DRBM-3A's studs
+# the size-4 pair is spare since D-765: the feed and the ground come in on the FRB's two booted posts (D-801)
 # the soldered links under the board (D-782): what the board's copper cannot carry at a 20 C rise, each an insulated wire
 # lap-soldered like the pigtail's, the feed's two on J4's stud at their other end (frb_board_layout.links())
 add("J8", "Conn_01x02", "the links' board ends - 1 the always-hot bus's (three), 2 the feed's (two)",
@@ -113,15 +113,15 @@ add("J8", "Conn_01x02", "the links' board ends - 1 the always-hot bus's (three),
     "blade fuses' feed strip (60 A, two 10 AWG side by side), their J4 ends on a lug stacked under the pigtail's - the "
     "copper between the minis' pins and past J7 and J5 carries less at a 20 C rise; all from P018", "1 Plug", bom=False)
 add("J4", "Conn_01x01", "FEED - the pigtail's 2 AWG from the DRBM-3A's M8 stud", "frb-board:REDCUBE_Wurth_7461097_M6",
-    {"1": "FEED"}, "the FRB's 2 AWG feed (C03) on the DRBM-3A's M8 positive post (D-765); the pigtail's 2 AWG from its "
-    "inner end, its M6 lug bolted from below to this Würth 7461097 REDCUBE pressed into the board's underside (D-775, "
+    {"1": "FEED"}, "the FRB's 2 AWG feed (C03) on the red booted 3/8 post in the box's outboard end (D-801); a short 2 AWG lead "
+    "from the post's inner end, its M6 lug bolted from below to this Würth 7461097 REDCUBE pressed into the board's underside (D-775, "
     "P303 / P304) - the copper's width and weight are plan 5's (Y128), 2 oz outer (D-775)", "1 Plug")
 add("J5", "Conn_01x01", "GND - the pigtail's 4 AWG from the DRBM-3A's M10 stud", "frb-board:REDCUBE_Wurth_7461097_M6",
-    {"1": "GND"}, "the ground star (D-764): the pigtail's 4 AWG from the DRBM-3A's M10 ground post (C16 outside, D-765), "
+    {"1": "GND"}, "the ground star (D-764): a short 4 AWG lead from the black booted 3/8 post in the box's outboard end (C16 outside, D-801), "
     "its M6 lug bolted from below to this REDCUBE (D-775)", "1 Plug")
 add("D1", "D_TVS_Uni", "5.0SMDJ20A", "Diode_SMD:D_SMC", {"1": "FEED", "2": "GND"},
     "P136, the load-dump backstop across the FRB's feed (D-764): 5 kW, 20 V standoff, clamping about 32 V - the "
-    "alternator-side clamp at the jump post is the one sized for the dump (D-731); the part confirm on Littelfuse's sheet",
+    "alternator-side clamp in the jump box is the one sized for the dump (D-731); the part confirm on Littelfuse's sheet",
     "1 Plug")
 
 # ---- the fuses (fuses, box FRB): every holder takes its fuse from the record; the net either side is this board's

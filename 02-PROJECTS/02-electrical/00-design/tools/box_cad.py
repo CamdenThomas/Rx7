@@ -1,5 +1,5 @@
-"""box_cad.py - the CAD pass's plate boxes: one builder that the distribution panel (Y69), the bin
-box (Y73) and the bay junction (Y74) share. Run by each box's own script under FreeCAD's headless
+"""box_cad.py - the CAD pass's boxes: one builder that the FRB (frb_box.py), the Power Box
+(pwr_box.py) and the jump box (jmp_box.py) share. Run by each box's own script under FreeCAD's headless
 interpreter, never on its own:
 
     /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd <box>/cad/<script>.py [--out DIR]
@@ -75,7 +75,7 @@ COLOURS = {
     "maxi-green": ((0.15, 0.62, 0.25, 0.85), 0.0, 0.3), "amber-clear": ((0.95, 0.62, 0.10, 0.85), 0.0, 0.3),
     "clear": ((0.92, 0.92, 0.92, 0.45), 0.0, 0.15),
     # the Power Box drawn whole (D-794): its printed ASA's layer lines, brushed aluminium, the braided sleeve's weave, the
-    # amplifier's anodised shell, the Ionic's label, the quick plugs' red and black - a 4th element is a texture (textures.py)
+    # amplifier's anodised shell, the Ionic's label, the posts' boots' red and black - a 4th element is a texture (textures.py)
     "asa": ((0.035, 0.035, 0.04, 1.0), 0.0, 0.75, {"name": "layers", "mm": 3.0, "strength": 0.6}),
     "alu-brushed": ((0.80, 0.81, 0.83, 1.0), 0.75, 0.35, {"name": "brushed", "mm": 24.0}),
     "braid": ((0.03, 0.03, 0.035, 1.0), 0.0, 0.8, {"name": "braid", "mm": 6.0, "strength": 1.2}),

@@ -25,11 +25,15 @@ If a drawing and a row ever disagree, the row is right.
 
 | Folder | `A-pin-ladder.svg` | `B-route-map.svg` |
 |---|---|---|
-| `L1-engine/` | L1-P, L1-S1, L1-S2 | Dash post → firewall grommet → engine-bay junction → RT02–RT05 |
-| `L2-front/` | L2-P, L2-M, L2-S, L2-OAT | Dash post → nose splice → RT07–RT09 |
-| `L3-dash/` | L3-COL, L3-DASH, L3-HU (hard-wired), the tails DP-ICU, DP-DCU, DP-DCU-P, DP-CUR, DP-DIAG, L3-SD, L3-SP, L3-BLW, L3-MOD | Distribution panel → RT10–RT14 |
-| `L4-rear/` | L4-R1, L4-RDR, L4-HRD, D1, D2 | Distribution panel → rear node / the A-pillar boots / tunnel → RT15–RT21 |
-| `Drop/` | DP-ICU-A, DP-ICU-B, DP-DCU, DP-DCU-B, DP-DCU-C, DP-DIAG — the module enclosure walls and the diagnostic port | no route map: these housings sit at the modules (plan P49, 2026-09-26) |
+| `L1-engine/` | L1-E1, L1-E2, L1-E3 | FRB → the jump box on the firewall (the leg's bulkhead, D-795) → engine-bay breakout → RT02–RT05, RT26 |
+| `L2-front/` | L2-F1, L2-OAT | FRB → nose splice → RT07–RT09 |
+| `L3-dash/` | L3-COL, L3-DASH, L3-HU (hard-wired), L3-SD, L3-SP, L3-BLW, L3-MOD and the audio's L3-SPF / L3-TW / L3-CTR | FRB → RT10–RT14 |
+| `L4-rear/` | L4-R1, L4-AMP, L4-SUB, L4-SPR, D1, D2 | FRB → rear node / the A-pillar boots / tunnel → RT15–RT21 |
+| `Drop/` | DP-ICU-B, DP-ICU-C, DP-DCU-A, DP-DCU-B, DP-CUR, DP-DIAG, DP-FRB — the units' pigtails, the FRB's DRB and the diagnostic port | no route map: these housings sit at the units and the boxes (plan P49, 2026-09-26) |
+
+The legs' plugs and breaks are the old panel's until the harness is drawn whole (Y161, D-803): the
+harness runs unbroken from each box to every device's own plug, its only connectors at the boxes and
+the units.
 
 **A · Pin ladder** is for the bench: pinning, crimping and metering. There is one block per
 housing and one row per cavity, in pin order, including sealing plugs and reserved
@@ -63,7 +67,7 @@ Print from Firefox (Save as PDF) for the bench copy; that embeds the font.
 
 | Drawn | From |
 |---|---|
-| housings in a leg | `housings.leg`; sheet B starts only from housings `where` = Dash post |
+| housings in a leg | `housings.leg`; sheet B starts only from housings at the box (`where` = FRB) |
 | cavity rows, colour, gauge, state, far end | `cavities` |
 | which device a cavity feeds | `devices.terminals` — `<terminal> → <housing> <cav>` |
 | which branch a wire takes | `devices.route`; `cavities.route` only where no device is at the far end |
@@ -105,6 +109,6 @@ ignores pin positions, D-276), are in
 
 ## Not yet drawn
 
-The distribution panel itself (the PMU, the blocks, the relays, and the tails to the DU and the CU) and the
-ground tree are not legs, so neither has a sheet. If one is wanted, option C is the
+The boxes themselves (the FRB's board, the Power Box, the jump box) have their plan sheets in their own
+folders (`rx7.py diagrams`, D-613); the ground tree is not a leg, so it has no sheet (Y164 writes it). If one is wanted, option C is the
 candidate.

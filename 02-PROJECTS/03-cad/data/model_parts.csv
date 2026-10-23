@@ -323,7 +323,7 @@ PT911,PT911,,02-APP/app/public/design/00-CAR/trim/PT911.glb,guess,trim/params.py
 PT913,PT913,,,catalogue,5840A-2 BI-073-21 BI-073-22,planned,PT911,all,"body · doors · 04-luxury I12 / I13 door cards off, regulators out",328,measure when off
 PT587,PT587,,,found,fb-rx7-1983-modified-3dwarehouse-zxt,planned,PT704,all,lighting · front · stays on - measured in place,389,found model fits - check 3 sizes in place
 PT589,PT589,,,catalogue,5100A-1 BI-032-03 BI-032-04,planned,PT587,all,lighting · front · stays on - measured in place,391,measure in place
-PT035,PT035,,,found,sealed-beam-par46-par56-grabcad-nicholas; SP-595,planned,PT589,all,lighting · front · 04-luxury I15 lighting second pass,331,found model fits - check 3 sizes when off
+PT035,PT035,,,found,sealed-beam-par46-par56-grabcad-nicholas; SP-595,planned,PT589,all,"lighting · front · 04-luxury I15 lighting second pass · · · 2026-10-23 (electrical Y159): fitted today are round 7 in LED combo units in the factory housing (his word, 2026-10-22); electrical's scene draws them at DV10 - this placeholder stays for the lighting pass",331,found model fits - check 3 sizes when off
 PT604,PT604,,,catalogue,5110A-1 BI-035-06 BI-035-07,planned,PT601-R,all,lighting · rear · 04-luxury I15 lighting second pass,332,measure when off
 PT664,PT664,,,factory,SP-500 SP-501,planned,PT704,all,electrical · no zone · 02-electrical E41 audio (rear trim off),334,nothing - factory dimension page; check when off
 PT739,PT739,,02-APP/app/public/design/00-CAR/hardware/PT739.glb,guess,hardware/params.py,rough,PT704,the anchors are other assemblies' points; every fitting's size and place is a guess (R11),Cowl grille; STEP in model/out/hardware.step. ,335,measure in place

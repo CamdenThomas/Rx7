@@ -16,16 +16,15 @@ stages · 12. The bench mule · 13. The design in 3D for the app
 ## 1 · The folders (D-496, D-497, D-611)
 
 One folder per part, each holding the same four kinds of thing, and four shared folders. The parts
-are the boxes of the record's `boxes` table (D-612) - the distribution panel (the PMU box until
-D-689), the DU, the CU (the CUR is a part of the CU and sits inside it), the bin box, the bay
-junction and the amplifier dock - and the harness. Paths in this README are from this folder.
+are the boxes of the record's `boxes` table (D-612): the FRB (the Fuse & Relay Box, D-727), the DU,
+the CU (the CUR is a part of the CU and sits inside it), the Power Box (D-787) and the jump box
+(D-795) - and the harness. Paths in this README are from this folder.
 
-> **The CAD is outdated by the overhaul (D-612).** The record now holds the boxes, their plugs and
-> cavities and the PMU box's connections; every board, mock-up and enclosure below is the last drawn
-> state from before it, kept until its CAD-pass row redraws it (Y69 to Y75, the 3D Y77). The pass's
-> brief is `diagrams/overhaul-plan.html`. Each part's `diagrams/` holds its **plan sheet**, `<box>-plan.svg`,
-> drawn from the record by `rx7.py diagrams` (D-613): that is the current plan; a CAD drawing still
-> carries an orange OUTDATED banner (`tools/stamp_outdated.py`).
+> **The boxes are drawn (D-785, D-794, D-795, D-801).** The FRB, the Power Box and the jump box are
+> drawn by their own scripts on `tools/box_cad.py`; the DU and the CU by their mock-ups. Each part's
+> `diagrams/` holds its **plan sheet**, `<box>-plan.svg`, drawn from the record by `rx7.py diagrams`
+> (D-613). A drawing older than the record carries an orange OUTDATED banner (`tools/stamp_outdated.py`).
+> The plan that perfects them all before anything is bought is D-802 (work Y157-Y183).
 
 ```
 00-design/
@@ -45,18 +44,20 @@ junction and the amplifier dock - and the harness. Paths in this README are from
 │   ├── diagrams/                 as the CU's
 │   └── firmware/                 du, du_radio, du_sim, tach_simulator
 │                                 (Bridgetek's ME817EV datasheet, S-500, was read into the record and deleted, D-661)
-├── fuse-relay-box/               THE FUSE & RELAY BOX (box FRB, D-727; the distribution panel, D-689; the PMU box,
-│   │                             D-596 to D-610): a sealed box at the top of the passenger dash under a flush hatch,
-│   │                             one low-profile board of plug-in fuses and relays, the service point, one DRB plug;
+├── fuse-relay-box/               THE FUSE & RELAY BOX (box FRB, D-727): a sealed box at the top of the passenger
+│   │                             dash, one low-profile board of plug-in fuses and relays with the service point's
+│   │                             hub, its power on two booted posts, one DRB plug on a pigtail (D-764, D-797, D-801);
 │   │                             the PMU-24 and the EMU Black behind the glovebox. Its own README; plan Y124-Y131
-│   ├── cad/                      (Y69's plate, superseded - kept as the app's stand-in until plan 8, Y131)
-│   ├── data/                     (the plate's parameter table, Y69)
+│   ├── cad/                      frb_box.py (the box, on box_cad.py) and frb-board/ (KiCad)
+│   ├── data/                     the box's and the board's tables (frb_box_params.py, frb_board_parts.py,
+│   │                             frb_board_layout.py), the box's manifest and report
 │   ├── diagrams/                 frb-plan.svg, drawn by rx7.py diagrams, and its drawings
 │   ├── firmware/                 pmu_sim (the bench stand-in for the PMU), ladder_decode_test
 │   └── vendor/                   ECUMaster's PMU-24 STEP (S-029), the one vendor model in git; the manual and
 │                                 pinout (S-027, S-028) were read into the record and deleted (D-661)
-├── power-box/                    THE POWER BOX round the battery and the amplifier (D-729, D-787): cad, data, diagrams - Y133-Y139
-├── jump-box/                     THE JUMP BOX, the jump post, F18 and the clamp on the passenger side (D-731, D-792): cad, data, diagrams - Y74, Y142
+├── power-box/                    THE POWER BOX round the battery and the amplifier (D-729, D-787): cad (pwr_box.py), data, diagrams - Y133-Y139
+├── jump-box/                     THE JUMP BOX on the passenger firewall over the engine leg's hole - the jump posts, F18, the
+│                                 clamp, the cabin and bay posts (D-795, D-801): cad (jmp_box.py), data, diagrams - Y151-Y156
 ├── harness/
 │   ├── cad/connectors/, devices/ what the harness's connectors and devices are drawn from (READMEs; §13)
 │   ├── data/                     (reserved)
@@ -418,15 +419,15 @@ outputs at the last count; the simulator prints the number at boot.
 
 ## 13 · The design in 3D for the app (`tools/export_glb.py`, D-505, Y23)
 
-> **The boxes since the CAD pass (D-698, 2026-10-19).** The FRB (D-785) and the jump box are drawn by their own
-> scripts on `tools/box_cad.py` - `fuse-relay-box/cad/frb_box.py`, `power-box/cad/pwr_box.py` (D-794) and
-> `jump-box/cad/jmp_box.py` (the firewall bulkhead, D-795), each from the parameter table in its part's
-> `data/` (every figure with how it is known; all confirm, nothing measured). A script writes the STEP
-> beside itself (git-ignored, rebuilt by running it under `freecadcmd`), a report and a manifest entry
-> in `data/`, and the app's `boxes/<BOX>.glb` with one glb per part; `tools/harness_boxes.py` takes that
-> entry (its `DRAWN` table) over its own mock-up layout, and `--draw` runs the scripts first. The
-> amplifier dock stays a mock-up layout until the amplifier is picked (luxury X-012, Y75). The Display
-> Unit and the Control Unit are their FreeCAD mock-ups as before (`tools/mockup.py`), redrawn at Y72 / Y70.
+> **The boxes (D-785, D-794, D-795, D-801).** The FRB, the Power Box and the jump box are each drawn by its own
+> script on `tools/box_cad.py` - `fuse-relay-box/cad/frb_box.py`, `power-box/cad/pwr_box.py` and
+> `jump-box/cad/jmp_box.py` - each from the parameter table in its part's `data/` (every figure with how
+> it is known; all confirm, nothing measured). A script writes the STEP beside itself (git-ignored,
+> rebuilt by running it under `freecadcmd`), a report and a manifest entry in `data/`, and the app's
+> `boxes/<BOX>.glb` with one glb per part; `tools/harness_boxes.py` gathers the three entries into
+> `boxes/manifest.json` (`--draw` runs the scripts first) and builds the EMU Black's stand-in - a box
+> with no drawing is an error, the mock-up layout went at Y159. The Display Unit and the Control Unit
+> are their FreeCAD mock-ups (`tools/mockup.py`).
 
 The app's Design page (02-APP M3D1) shows this folder in 3D: every unit, every board, the PMU and
 one labelled line per housing. It draws nothing itself; one command exports what is drawn here:
@@ -521,8 +522,8 @@ whole - every field above, the links unchanged - and version 2 only adds:
 - `parts[]` of `kind: "module"` for every device and common part in devices/manifest.json, one
   per piece (`count`, and each place in `also`): `id` `dev-<key>[-n]`, `device` (the manifest's
   key, DVxx or Pxxx), `node` (the node it sits at), `glb`, `standin`, `cad`, the rest as any part.
-- three more nodes: `cargo-bin-passenger` (D-449: the battery, disconnect, Class-T, MRBF holders
-  and amplifier, moved there from leg-l4 by `MOVE_DEVICES`), `door-driver`, `door-passenger`.
+- three more nodes: `cargo-bin-passenger` (the Power Box, D-449, D-787), `door-driver`,
+  `door-passenger`.
 - `legs[]`: `id` (`L1`-`L4`, `Audio`), `name`, `path[]` (x y z, car frame, from the dash post
   outward: the trunk's main run), `branches[]` (`kind` `trunk` - a sub-trunk, `to` empty - or
   `breakout` - `to` the part it ends on: a housing's plug, a device, a door's node; `path[]`
@@ -566,11 +567,10 @@ the harness wire by wire. `tools/harness_v3.py` takes version 1's units and boar
 everything after them - the dash post and its PMU are gone, the boxes stand in their place:
 
 - `parts[]` of `kind: "unit"` with `box` (FRB, PWR, JMP; the units carry
-  CU, DU, CUR) for each box `tools/harness_boxes.py` draws (`boxes/<BOX>.glb`, nodes
+  CU, DU, CUR) for each box its CAD script draws (`boxes/<BOX>.glb`, nodes
   `case:walls` and `case:lid`), placed by `TOP_BOX` (judgement in its zone and `boxes.where`);
   its insides as `kind: "module"` children (`ref`: the record row - `fuses F1`, `relays K13`,
-  `boxes PMU-BOX` for what `holds` names), its receptacles as connectors parented to it on its
-  plug wall, and a gland part (`gland`: the bundle's code) for each hard-wired bundle.
+  `boxes FRB` for what `holds` names) and its posts and plugs as connectors parented to it.
 - the engine leg's far ends are the BP's devices (01-engine `bp_devices`, keys `01-engine:DVnn`)
   at `BP_SPOTS` on the envelope at the fit study's place; the 12A's and the automatic's own
   (`RETIRED`) are listed in `unplaced`, as is every manifest entry now drawn inside a box.
@@ -580,7 +580,7 @@ everything after them - the dash post and its PMU are gone, the boxes stand in t
   `awg`, `colour` (the record's word) and `hex` (its display colour), `state`, `leg`, `path[]`
   (car frame, or the parent's), `radius_mm` (half `AWG_OD`), `from` / `to` (`part` - a part id
   or null - and `label`), `lands_on`, `src`, `resolved` (how its far end was read). Its far end
-  is read from `lands_on` by `resolve()`: a drop's tail ends at the PMU box's drops gland; an
+  is read from `lands_on` by `resolve()`: a drop's tail ends at the FRB (hard-wired); an
   engine leg's DVnn is the BP's; a factory code (E-03) is the device whose ident or plug names
   it; K9 or F17 a box's inside; a housing code that housing's plug; else the device whose name
   its circuit or lands_on uses; else nothing, and it ends at its leg's far point and says so.

@@ -210,8 +210,8 @@ def redcube_fp():
 # ============================================================================================
 GROUPS = [
     ("1 Plug", "The plug - DP-FRB's leads, the feed and ground studs (D-764, D-765)", [
-        "J1-J3 the DRB 102-way's leads by contact size, pad n = DP-FRB n; J4 / J5 the DRBM-3A's M8 feed and M10 ground",
-        "studs' leads; D1 the load-dump backstop across the feed."]),
+        "J1-J3 the DRB 102-way's leads by contact size, pad n = DP-FRB n; J4 / J5 the leads from the two booted",
+        "posts, the feed and the ground (D-801); D1 the load-dump backstop across the feed."]),
     ("2 Feed", "On the feed - the big fuses (MAXI 3555-2, ATO 3557-2)", [
         "F30 the always-hot bus, F17 the start relay, F39 / F40 the windows, F41 the comfort relay."]),
     ("3 Always-hot bus", "On the always-hot bus - the mini fuses (Keystone 3568)", [

@@ -5,13 +5,13 @@
 One small sealed box on the bay face of the passenger-side firewall, over the engine leg's hole, held to and through the
 firewall as a brake booster is (D-795). Every figure is ../data/jump_box_params.py's, which says where each came from:
   - the 3 mm aluminium plate on its gasket, four pressed-in M6 studs through the firewall with their nuts in the cabin;
-    an aluminium angle along its inboard edge as the inboard wall (the quick plugs and the leg's gland in it), a second
+    an aluminium angle along its inboard edge as the inboard wall (the bay's three booted posts and the leg's gland in it, D-801), a second
     under the cover's top carrying the jump terminals;
   - the printed satin-black ASA cover (D-794) over it on four M5 screws, open on its inboard side where the angle is,
     notched under each post so it lifts off over them; the posts' boots close the notches;
   - the + and - jump terminals (Cole Hersee 46210-02 / -03 class) up through its top, each under a hinged flip cover in
     its colour, labelled on the cover;
-  - inside, nothing hangs: tinned copper bars from the posts' studs to the quick plugs' studs - the + bar on C04 (in from
+  - inside, nothing hangs: tinned copper bars from the jump posts' studs to the booted posts' studs - the + bar on C04 (in from
     the cabin), C15 (out to the starter) and F18's input; F18's output on a short bar to C07 (in from the alternator);
     the - bar on C11 (in from the cabin) and C17 (out to the block); the APD12 clamp (D-676) on the plate, its leads to
     C04's and C11's studs; the EMU Black's three power grounds (D-681) out of the leg's bundle onto the - post;
@@ -153,7 +153,7 @@ def main():
     bx0, bx1 = post_x[0] - 24.0, post_x[1] + 22.0
     brk = cub(bx0, bx1, iy0, iy0 + bt, pz - 22.0, pz + 22.0).fuse(cub(bx0, bx1, iy0, iy0 + 26.0, pt, pt + bt))
     brk = brk.cut(Part.makeCompound([cyl(5.0, (x, iy0 - 1.0, pz), bt + 2.0, (0, 1, 0)) for x in post_x]))
-    box.add("INBOARD-WALL", "the inboard wall: a 3 mm aluminium angle on the plate, the bay's quick plugs and the leg's gland in it (D-795)",
+    box.add("INBOARD-WALL", "the inboard wall: a 3 mm aluminium angle on the plate, the bay's booted posts and the leg's gland in it (D-795, D-801)",
             wall, "alu-brushed", what="the wall toward the car's centre: C15, C17 and C07's receptacles and the leg's gland",
             source="a choice - D-795's metal at the firewall; its holes to the parts", on="plate")
     box.add("POST-ANGLE", "the posts' angle: 4 mm aluminium under the cover's top, screwed to the plate - a clamp's pull goes into it",

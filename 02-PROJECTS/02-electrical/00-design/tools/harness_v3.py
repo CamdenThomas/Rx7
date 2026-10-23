@@ -1,6 +1,6 @@
 """The scene at version 3 (02-electrical D-672, work rows Y77, Y91, Y92, Y93): the harness wire by
-wire. export_glb.py's assemble() builds the units and their boards (version 1); this replaces the
-dash post and its PMU with the boxes, places every housing's two halves, the devices (the BP's on
+wire. export_glb.py's assemble() builds the units and their boards (version 1); this adds the
+boxes (the FRB, the Power Box, the jump box) and the PMU-24 and EMU Black behind the glovebox, places every housing's two halves, the devices (the BP's on
 its envelope), the legs as taped bundles, and then traces every conductor - each LIVE and CAPPED
 cavity, and the doors' reserved ones - from its cavity, along its leg's trunk and breakout, to the
 part it lands on; and inside each box, each node_conductors row from its terminal to its terminal.
@@ -84,10 +84,8 @@ RETIRED = {"DV01": "the 12A's coils and igniters", "DV02": "the 12A's starter",
            "DV06": "the 12A's water temperature sender", "DV07": "the 12A's oil pressure sender",
            "DV50": "the automatic's kick-down switch", "DV51": "the automatic's kick-down solenoid"}
 # devices manifest entries drawn inside a box now (harness_boxes.py), not at a node
-IN_BOX = {"P003": "FRB", "P006": "FRB", "P001": "FRB", "P002": "FRB",
-          "P189": "FRB", "P007": "FRB", "P004": "JMP", "P005": "JMP",
-          "P053": "JMP", "DV03": "JMP", "P051": "PWR", "P047": "PWR",
-          "P049": "PWR", "00-CAR:P-002": "PWR", "DV60": "PWR", "DV66": "PWR"}
+IN_BOX = {"DV03": "FRB", "P051": "PWR", "P049": "PWR", "00-CAR:P-002": "PWR", "DV60": "PWR",
+          "DV66": "PWR"}
 
 # ------------------------------------------------------------------- the trunks (judgement) ---
 # As export_glb.py's TRUNKS (D-583), redrawn from the boxes (D-672): each leg's trunk starts at
@@ -427,29 +425,13 @@ def harness_v3(rec, scene, metas, out):
         parts[p["id"]] = p
     new = []
 
-    # ---- the PMU-24 and the EMU Black beside the distribution panel, on their own leads (D-674):
-    #      where the panel's drawing puts them (its manifest's `beside`, panel.py) when it is drawn,
-    #      else the old judgement against the box's outboard wall
-    pb = parts["frb"]
-    bxyz = _v(pb["place"])
-    dm = bman["FRB"]
-    bW, bD = dm["size_mm"]["x"], dm["size_mm"]["y"]
+    # ---- the PMU-24 and the EMU Black behind the glovebox, near the FRB, on their own mounts
+    #      (D-727, D-731): a judgement in the dash zone until Y163 draws their mounts
     lo, hi = metas["pmu"]["bbox"]
-    beside = {b["id"]: b for b in dm.get("beside", [])}
-    rz_box = float(pb["place"].get("rz", 0.0)) if isinstance(pb["place"], dict) else 0.0
-
-    def box_world(local):
-        return _add(G._rot(list(local), pb["place"]), bxyz)
-    if "PMU" in beside:
-        c = box_world(beside["PMU"]["place"])
-        pmu_place = G._place(c[0] - (lo[0] + hi[0]) / 2.0, c[1] - (lo[1] + hi[1]) / 2.0, c[2] - lo[2], rz=rz_box)
-        pmu_note = "on its own bracket beside the panel, where the panel's drawing puts it (panel.py, confirm)"
-        pmu_from = "the distribution panel's drawing (panel-manifest.json beside)"
-    else:
-        gb = G._in_zone(rec, "dash", (0.75, 0.6, 0.35))          # behind the glovebox, near the FRB (D-727, D-731)
-        pmu_place = G._place(gb[0] - (lo[0] + hi[0]) / 2.0, gb[1] - (lo[1] + hi[1]) / 2.0, gb[2] - lo[2], rz=0.0)
-        pmu_note = "behind the glovebox on its own mount, near the FRB (D-731) - a judgement until the harness is drawn"
-        pmu_from = "provisional"
+    gb = G._in_zone(rec, "dash", (0.75, 0.6, 0.35))
+    pmu_place = G._place(gb[0] - (lo[0] + hi[0]) / 2.0, gb[1] - (lo[1] + hi[1]) / 2.0, gb[2] - lo[2], rz=0.0)
+    pmu_note = "behind the glovebox on its own mount, near the FRB (D-731) - a judgement until the harness is drawn"
+    pmu_from = "provisional"
     parts["pmu"] = {
         "id": "pmu", "name": "ECUMaster PMU-24 DL - behind the glovebox (D-731)", "kind": "module",
         "glb": "pmu.glb", "bytes": metas["pmu"]["bytes"], "parent": None,
@@ -457,16 +439,9 @@ def harness_v3(rec, scene, metas, out):
         "size_mm": G._size(metas["pmu"]), "origin": "the vendor STEP's own origin (ECUMaster's frame)",
         "connectors": [], "children": [], "source": metas["pmu"]["source"], "nodes": metas["pmu"].get("nodes", {})}
     eg = "boxes/parts/emu-black.glb"
-    if "ECU" in beside:
-        c = box_world(beside["ECU"]["place"])
-        ecu_place = G._place(c[0], c[1], c[2], rz=rz_box)
-        ecu_note = "on its own bracket beside the panel at the engine receptacles' end, where the panel's drawing puts it (panel.py, confirm)"
-        ecu_from = "the distribution panel's drawing (panel-manifest.json beside)"
-    else:
-        ge = G._in_zone(rec, "dash", (0.75, 0.6, 0.35))
-        ecu_place = G._place(ge[0] - 120.0, ge[1], ge[2], rz=90.0)
-        ecu_note = "behind the glovebox on its own mount beside the PMU-24 (D-731) - a judgement until the harness is drawn"
-        ecu_from = "provisional"
+    ecu_place = G._place(gb[0] - 120.0, gb[1], gb[2], rz=90.0)
+    ecu_note = "behind the glovebox on its own mount beside the PMU-24 (D-731) - a judgement until the harness is drawn"
+    ecu_from = "provisional"
     parts["emu-black"] = {
         "id": "emu-black", "name": "ECUMaster EMU Black (01-engine EC01) - behind the glovebox (D-731)",
         "kind": "module", "glb": eg, "bytes": os.path.getsize(os.path.join(out, eg)), "parent": None,
@@ -645,7 +620,7 @@ def harness_v3(rec, scene, metas, out):
 
     def resolve(h, cv):
         """The parts a conductor lands on, from its cavity's words: (targets, how). In order:
-        a drop's tail ends at the distribution panel's drops gland; an engine leg's DVnn is the BP's
+        a drop's tail ends at the FRB (hard-wired until the harness is drawn whole); an engine leg's DVnn is the BP's
         (01-engine bp_devices); 'bp_devices DVnn' anywhere is the BP's; DVnn is 02-electrical's
         device; a factory code (E-03) is the device whose ident or plug names it (its instance by
         the order named); K9, F17 ... a box's inside; a housing code, that housing's plug. None
@@ -724,7 +699,7 @@ def harness_v3(rec, scene, metas, out):
                 n = len([c for c in cav_by[code] if (c.get("state") or "") in WIRED])
                 a, f = gland_pt(gid, cav - 1, n)
                 start = [f, a]
-                w["from"] = {"part": gid, "label": "%s %d (hard-wired at the distribution panel)" % (code, cav)}
+                w["from"] = {"part": gid, "label": "%s %d (hard-wired at the FRB)" % (code, cav)}
             elif h.get("box"):
                 a, f = plug_cav(code, cav)
                 start = [f, a]
@@ -742,7 +717,7 @@ def harness_v3(rec, scene, metas, out):
             if h.get("leg") == "Drop":
                 if drops_gland not in parts:        # the FRB has no drops' gland (D-764): drawn with the harness
                     continue
-                # a drop: from its unit's plug to the distribution panel's gland
+                # a drop: from its unit's plug to the FRB
                 w["to"] = {"part": drops_gland, "label": "the FRB (hard-wired until the harness is drawn whole, boxes FRB joins)"}
                 w["resolved"] = "a drop's tail (boxes FRB joins)"
                 raw.append((w, None, "L3", "%s:plug" % code, [start[1], start[0]], drops_gland))
@@ -943,7 +918,7 @@ def harness_v3(rec, scene, metas, out):
         if start is None and root is not None and ends is not None and w["from"]["part"] == "%s:plug" % w["housing"] \
                 and parts[w["housing"] + ":plug"].get("parent") is None:
             # a far housing's conductor: its own cavity is its far end; the box end is the gland
-            w["to"], w["from"] = w["from"], {"part": root, "label": "the distribution panel (hard-wired)"}
+            w["to"], w["from"] = w["from"], {"part": root, "label": "the FRB (hard-wired)"}
         elif "to" not in w:
             w["to"] = {"part": main if not main.startswith("far:") else None,
                        "label": (parts[main]["name"] if main in parts else
@@ -1046,7 +1021,7 @@ def harness_v3(rec, scene, metas, out):
                           "hex": colour_hex(r["colour"]), "radius_mm": round(awg_od(r["awg"]) / 2.0, 2),
                           "leg": "", "resolved": "%s's own lead, hard-wired inside the box (D-674)" % label,
                           "from": {"part": unit_pt and r["unit"], "label": "%s pin %s" % (label, r["pin"])},
-                          "to": {"part": gid, "label": "into the distribution panel: %s" % (r["to"] or "-")},
+                          "to": {"part": gid, "label": "to the harness: %s" % (r["to"] or "-")},
                           "path": [_p(q) for q in path]})
     cb = metas["pmu"].get("connector_box") or [lo, hi]
     pmu_face = world("pmu", (cb[0][0] - 6.0, (cb[0][1] + cb[1][1]) / 2.0, (cb[0][2] + cb[1][2]) / 2.0))
@@ -1130,11 +1105,10 @@ def harness_v3(rec, scene, metas, out):
         "ones - from its cavity along its leg to the part its lands_on names, in its colour and at its "
         "gauge; %d of them name no part the scene draws and end at their leg's far point, said so on "
         "the wire." % ends,
-        "The boxes (the distribution panel, the bin box, the bay junction, the amplifier dock) are drawn by their CAD pass where it is done, else mock-ups from "
-        "their record rows (harness_boxes.py): every fuse, relay, stud and module the record puts in "
-        "each, laid out on its floor, its plugs and glands on one wall; inside the distribution panel, each "
-        "node_conductors row is drawn terminal to terminal. Layouts and places are judgement until "
-        "each box's CAD pass (Y69, Y73-Y75) - confirm.",
+        "The boxes - the FRB, the Power Box and the jump box - are each drawn by its CAD pass "
+        "(box_cad.py, the box's script): every fuse, relay, post and module the record puts in it, "
+        "on its makers' figures where they were read. Their places in the car are judgement until "
+        "the fits against his measurements (Y176) - confirm.",
         "The engine leg reaches the BP's devices (01-engine bp_devices) on its envelope at the fit "
         "study's place; the 12A's and the automatic's own are not drawn (01-engine D-671).",
         "Nothing here is measured (R11): every place, trunk and breakout is a judgement, and a wire's "

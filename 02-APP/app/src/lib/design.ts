@@ -132,7 +132,7 @@ export interface LegRun {
   radius_mm: number | null;
   conductors: number | null;
 }
-/** One harness leg's run (version 2): its main path from the distribution panel outward and its
+/** One harness leg's run (version 2): its main path from the FRB outward and its
  *  branches, each starting on the main path or an earlier branch, in the car frame. Since
  *  D-583 it is drawn as it will be built: `runs` the taped trunk, a breakout per part. */
 export interface Leg {

@@ -31,14 +31,14 @@
   "inside": []
  },
  "name": "Jump Box (JMP)",
- "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
+ "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the jump posts and the booted posts (D-801); the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
  "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and, on the 150 A MRBF block's stud, C03 (2 AWG to the FRB) and C10 (2 AWG to the PMU-24); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, three booted posts in the inboard wall: red C15 to the starter, red C07 from the alternator (F18 inside), black C17 to the engine block - and the engine leg's bay pigtail to one Deutsch DRB (D-795, D-796, D-797, D-798, D-801)",
  "where": "the passenger side of the firewall, on its bay face over the engine leg's pass-through, held to and through it as a brake booster is - the box is the harness's grommet (D-795); the spot and the hole a look at the car",
  "items": [
   {
    "id": "INBOARD-WALL",
    "ref": "boxes JMP",
-   "name": "the inboard wall: a 3 mm aluminium angle on the plate, the bay's quick plugs and the leg's gland in it (D-795)",
+   "name": "the inboard wall: a 3 mm aluminium angle on the plate, the bay's booted posts and the leg's gland in it (D-795, D-801)",
    "glb": "boxes/parts/JMP-INBOARD-WALL.glb",
    "place": [
     -100.0,
@@ -725,7 +725,7 @@
  "drawn": {
   "script": "jmp_box",
   "step": "02-PROJECTS/02-electrical/00-design/jump-box/cad/jmp_box.step",
-  "built": "2026-10-22T23:04:18-06:00"
+  "built": "2026-10-23T01:13:20-06:00"
  },
  "notes": [
   "the cover 224 x 166 x 76 mm off the firewall (2.8 L), the plate 248 x 190; the posts' flip covers 40 above its top (D-795)"
