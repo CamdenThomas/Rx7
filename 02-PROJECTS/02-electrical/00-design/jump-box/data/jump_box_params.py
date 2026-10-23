@@ -46,9 +46,11 @@ TABLE = [
     ("QP_STUD", {"5.7": ("M6", 14.0), "8.0": ("M8", 16.0), "10.3": ("M8", 18.0)}, "mm", "its termination stud and its length", "estimate - confirm with the pick (Y153)"),
     ("QP_RA", {"5.7": (22.6, 55.1, 30.0, 18.0), "8.0": (29.0, 74.5, 38.4, 21.6), "10.3": (41.2, 83.5, 42.5, 28.0)}, "mm",
      "the right-angle plug: sleeve, length, height, cable entry", "Amphenol IC-10 (SP-8353)"),
-    ("QP_CABIN", {"C04": (-62.0, -22.0), "C11": (-4.0, -20.0), "C03": (40.0, -34.0), "C16": (86.0, -54.0)}, "mm",
-     "the cabin-side receptacles through the plate (x, y): the feed and return in, the FRB's feed out and ground in (D-796)", "estimate"),
-    ("QP_CABIN_SIZE", {"C04": "10.3", "C11": "10.3", "C03": "8.0", "C16": "8.0"}, "mm", "their sizes by cable (D-793)", "P306 to P309"),
+    ("CABIN_POST", {"+": (-62.0, -22.0), "-": (-4.0, -20.0)}, "mm", "the two cabin-side posts through the plate (x, y) (D-797)", "estimate"),
+    ("CABIN_FLANGE_R", 15.0, "mm", "a post's insulating flange on the firewall's cabin face", "estimate - the pick's drawing at Y153 (P314)"),
+    ("CABIN_FLANGE_H", 6.0, "mm", "the flange's height", "estimate"),
+    ("CABIN_STUD_L", 26.0, "mm", "a post's 3/8 stud out of its flange: two lugs, the MRBF's end, a washer and a nut", "estimate"),
+    ("BOOT_T", 2.0, "mm", "a post's boot wall", "estimate"),
     ("QP_WALL", {"C15": (-46.0, 30.0), "C17": (0.0, 56.0), "C07": (34.0, 18.0)}, "mm",
      "the inboard wall's receptacles (y, z)", "estimate: the bars' heights"),
     ("STUB", 150.0, "mm", "each run drawn on past its plug", "the Power Box's"),
@@ -62,7 +64,7 @@ TABLE = [
     ("MIDI_PITCH", 40.0, "mm", "its two M6 studs apart", "estimate"),
     ("MIDI_BASE_H", 14.0, "mm", "its insulated base under it", "estimate"),
     ("MIDI_AT", (-42.0, 26.0), "mm", "its centre on the plate (x, y)", "estimate"),
-    # --- the FRB's feed fuse (D-796): a 150 A MRBF bridging the + bar's branch and C03's stud on a spacer
+    # --- the FRB's feed fuse (D-796, D-797): a 150 A MRBF from the + post's cabin end to its single block's stud, beside it
     ("FEED_PITCH", 32.0, "mm", "the MRBF's two 3/8 holes apart", "estimate - the pick's drawing at Y153"),
     ("FEED_W", 19.0, "mm", "the MRBF across", "the 2151's fuses as drawn (00-CAR SP-8351)"),
     ("FEED_T", 6.0, "mm", "the MRBF's body thick", "estimate"),

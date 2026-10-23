@@ -111,8 +111,8 @@ def main():
     # ---- the plate: its holes for the cabin receptacles, the leg's grommet and the four studs
     plate = soften(cub(-PW / 2, PW / 2, -PH / 2, PH / 2, 0.0, pt), 8.0)
     holes = []
-    for cid, (x, y) in P["QP_CABIN"].items():
-        holes.append(cyl(P["QP_BODY_D"][P["QP_CABIN_SIZE"][cid]] / 2 + 0.6, (x, y, -1.0), pt + 2.0))
+    for (x, y) in P["CABIN_POST"].values():
+        holes.append(cyl(10.0, (x, y, -1.0), pt + 2.0))
     lx, ly = P["LEG_PLATE"]
     holes.append(cyl(P["LEG_D"] / 2 + 4.0, (lx, ly, -1.0), pt + 2.0))
     sxy = [(i * (PW / 2 - P["STUD_IN"]), j * (PH / 2 - P["STUD_IN"])) for i in (-1, 1) for j in (-1, 1)]
@@ -226,18 +226,64 @@ def main():
         exit_ = V(*face) + n_ * z_e + e_ * sh_
         return (base.x, base.y, base.z), (end.x, end.y, end.z), (exit_.x, exit_.y, exit_.z)
     qp = {}
-    reach_of = {"C04": P["BAR_Z"]["+"] + 12.0, "C11": P["BAR_Z"]["-"] + 12.0, "C16": P["BAR_Z"]["-"] + 12.0,
-                "C03": P["BAR_Z"]["+"] + P["BAR_T"] + P["FEED_T"] + 9.0}   # C03's through a spacer and the MRBF's end
-    for cid, col, gauge, what in (("C04", "red", "1/0", "the whole car's feed in from the Power Box (D-796)"),
-                                   ("C11", "black", "1/0", "the cranking return in from the Power Box"),
-                                   ("C03", "red", "2", "the FRB's feed out, through the 150 A MRBF (D-796)"),
-                                   ("C16", "black", "4", "the FRB's ground in, onto the - post (D-796)")):
-        x, y = P["QP_CABIN"][cid]
-        size = P["QP_CABIN_SIZE"][cid]
-        stud_size, _sl = P["QP_STUD"][size]
-        inside = fw + pt + 8.0                         # through the firewall, the gasket and the plate, its shoulder on the plate
-        qp[cid] = quick_plug("QP-" + cid, col, cid, gauge, what + " (cabin side)", (x, y, zc), (0, 0, -1), (0, 1, 0), size,
-                             inside, reach_of[cid] - (pt + 8.0 + 6.0), stud_size) + (gauge, col)
+    # ---- the cabin side (D-797): two insulated posts through the plate and the firewall hole, their bay ends on the bars;
+    #      on the + C04's lug, the FRB's 150 A MRBF (its block's stud beside, C03's lug on it); on the - C11's and C16's lugs
+    cab = {}
+    fp, fwid, ft_ = P["FEED_PITCH"], P["FEED_W"], P["FEED_T"]
+    for sign, (x, y) in P["CABIN_POST"].items():
+        col = "plug-red" if sign == "+" else "plug-black"
+        reach = P["BAR_Z"]["+" if sign == "+" else "-"] + 12.0
+        bush = cyl(11.0, (x, y, pt), 8.0)
+        flange = cyl(P["CABIN_FLANGE_R"], (x, y, zc), P["CABIN_FLANGE_H"], (0, 0, -1))
+        z0 = zc - P["CABIN_FLANGE_H"]                 # the flange's outer face: the stack starts here
+        stud = cyl(4.76, (x, y, z0 - P["CABIN_STUD_L"]), reach - (z0 - P["CABIN_STUD_L"]))
+        lugs, shr, hwc, tips = [], [], [], {}
+
+        def lug(cid, gauge, zt, bdir, o=(x, y)):
+            g = {"1/0": (9.0, 2.4, 13.5, 20.0), "2": (7.5, 2.0, 10.5, 18.0), "4": (6.5, 2.0, 8.5, 16.0)}[gauge]
+            L_, S_, tip = ring_lug(THREAD["M10"], g[0], g[1], g[2], g[3])
+            org = (o[0], o[1], zt)
+            lugs.append(orient(L_, org, (0, 0, -1), bdir))
+            shr.append(orient(S_, org, (0, 0, -1), bdir))
+            tips[cid] = (org[0] + bdir[0] * tip[0], org[1] + bdir[1] * tip[0], org[2] - tip[2], bdir, gauge)
+            return zt - g[1]
+
+        def fasten(o, zt, size="M10"):
+            hwc.append(orient(washer(size), (o[0], o[1], zt), (0, 0, -1), (1, 0, 0)))
+            hwc.append(orient(nut(size), (o[0], o[1], zt - WASHER[size][2]), (0, 0, -1), (1, 0, 0)))
+        layers = []
+        if sign == "+":
+            z = lug("C04", "1/0", z0, (0, 1, 0))
+            bx_ = x - fp                              # the MRBF block's stud, inboard of the post (clear of the - post's boot)
+            blk = soften(cub(bx_ - 10.0, bx_ + 10.0, y - 11.0, y + 11.0, z, zc), 2.0)
+            bstud = cyl(4.76, (bx_, y, z - 22.0), 22.0)
+            ends = cub(bx_ - 9.0, x + 9.0, y - fwid / 2 + 2.0, y + fwid / 2 - 2.0, z - 1.6, z)
+            ends = ends.cut(Part.makeCompound([cyl(5.0, (q_, y, z - 3.0), 5.0) for q_ in (x, bx_)]))
+            body = soften(cub(bx_ + 8.0, x - 8.0, y - fwid / 2, y + fwid / 2, z - ft_, z), 1.5)
+            mark = print_on("150A", ((x + bx_) / 2, y, z - ft_), (0, 0, -1), (1, 0, 0), 3.0)
+            fasten((x, y), z - 1.6)
+            z2 = lug("C03", "2", z - 1.6, (0, -1, 0), o=(bx_, y))
+            fasten((bx_, y), z2)
+            layers = [(blk, "black"), (bstud, "brass"), (ends, "tin"), (body, "amber-clear")] + ([(mark, "white")] if mark is not None else [])
+            boot = soften(cub(bx_ - 13.0, x + 18.0, y - 20.0, y + 20.0, zc - 40.0, zc - 0.5), 6.0)
+            boot = boot.cut(soften(cub(bx_ - 11.0, x + 16.0, y - 18.0, y + 18.0, zc - 38.0, zc), 5.0))
+        else:
+            z = lug("C11", "1/0", z0, (0, 1, 0))
+            z = lug("C16", "4", z, (0, -1, 0))
+            fasten((x, y), z)
+            boot = cyl(19.0, (x, y, zc - 0.5), 39.5, (0, 0, -1)).cut(cyl(17.0, (x, y, zc), 38.0, (0, 0, -1)))
+        cab[sign] = ((x, y, pt + 8.0), tips)
+        box.add("CABIN-" + ("POS" if sign == "+" else "NEG"),
+                "the cabin-side %s post: an insulated 3/8 stud through the plate and the firewall (P314)%s (D-797)"
+                % (sign, " with the FRB's 150 A MRBF on it (P313)" if sign == "+" else ""), None, None,
+                layers=[(bush.fuse(flange), col), (stud, "brass"), (Part.makeCompound(lugs), "tin"),
+                        (Part.makeCompound(shr), "shrink-red" if sign == "+" else "shrink"), (Part.makeCompound(hwc), "zinc")] + layers,
+                what="C04 and C03 (through the fuse) on the +; C11 and C16 on the - - each lug under a washer and a nut"
+                     if sign == "+" else "C11's and C16's lugs, the ground star's cabin end",
+                source="estimate (CABIN_*, FEED_*) - the picks' drawings at Y153", on="beside")
+        box.add("BOOT-" + ("POS" if sign == "+" else "NEG"), "the %s post's boot - %s rubber over the whole stack (D-797)"
+                % (sign, "red" if sign == "+" else "black"), boot, col, what="pulled off to reach the nuts and the fuse",
+                source="a choice (BOOT_T)", on="beside")
     for cid, col, gauge, what in (("C15", "red", "1/0", "the starter's lead"), ("C17", "black", "1/0", "the block's lead"),
                                    ("C07", "red", "6", "the alternator's charge wire, through F18")):
         y, z = P["QP_WALL"][cid]
@@ -283,8 +329,7 @@ def main():
     # ---- the bars: the + plane over the - plane's studs, apart; each tab drilled for its stud
     bw, btk = P["BAR_W"], P["BAR_T"]
     zp, zn = P["BAR_Z"]["+"], P["BAR_Z"]["-"]
-    c04b, c04e = qp["C04"][0], qp["C04"][1]
-    c11b, c11e = qp["C11"][0], qp["C11"][1]
+    c04b, c11b = cab["+"][0], cab["-"][0]
     c15b, c15e = qp["C15"][0], qp["C15"][1]
     c17b, c17e = qp["C17"][0], qp["C17"][1]
     c07b, c07e = qp["C07"][0], qp["C07"][1]
@@ -297,11 +342,6 @@ def main():
             tab((c15b[0] + 8.0, c15b[1], (c15b[2] + zp) / 2), "x", bw, abs(c15b[2] - zp) + 14.0, btk)]
     plus_holes = [cyl(5.2, (pp["x"], yt_p - 10.0, pz), 20.0, (0, 1, 0)), cyl(4.4, (c04b[0], c04b[1], 0.0), 80.0),
                   cyl(3.4, (mx - mp / 2, my, 0.0), 80.0), cyl(4.4, (c15b[0] - 20.0, c15b[1], c15b[2]), 60.0, (1, 0, 0))]
-    c03b, c16b = qp["C03"][0], qp["C16"][0]
-    fp, fwid, ft_ = P["FEED_PITCH"], P["FEED_W"], P["FEED_T"]
-    fx_in = c03b[0] - fp                              # the MRBF's input hole, on the + bar's branch
-    plus.append(seg((pp["x"], c03b[1], zp + btk / 2), (fx_in, c03b[1], zp + btk / 2), 14.0, btk, (0, 0, 1)))
-    plus_holes.append(cyl(5.2, (fx_in, c03b[1], 0.0), 80.0))
     bar_p = plus[0].fuse(plus[1:])
     bar_p = bar_p.cut(Part.makeCompound(plus_holes))
     zl = zp + 10.0                                    # F18's output to C07, over the + bar
@@ -314,42 +354,23 @@ def main():
     minus = [tab((pn["x"], yt_n, pz), "y", bw, 2 * abs(zn - pz) + bw, btk),
              seg((pn["x"], yt_n, zn + btk / 2), (pn["x"], c17b[1], zn + btk / 2), bw, btk, (0, 0, 1)),
              seg((pn["x"], c17b[1], zn + btk / 2), (c17b[0] + 10.0, c17b[1], zn + btk / 2), bw, btk, (0, 0, 1)),
-             tab((c17b[0] + 8.0, c17b[1], (c17b[2] + zn) / 2), "x", bw, abs(c17b[2] - zn) + 14.0, btk),
-             seg((pn["x"], c16b[1], zn + btk / 2), (c16b[0], c16b[1], zn + btk / 2), bw, btk, (0, 0, 1))]
+             tab((c17b[0] + 8.0, c17b[1], (c17b[2] + zn) / 2), "x", bw, abs(c17b[2] - zn) + 14.0, btk)]
     bar_n = minus[0].fuse(minus[1:]).cut(Part.makeCompound([cyl(5.2, (pn["x"], yt_n - 10.0, pz), 20.0, (0, 1, 0)),
                                                             cyl(4.4, (c11b[0], c11b[1], 0.0), 80.0),
-                                                            cyl(4.4, (c17b[0] - 20.0, c17b[1], c17b[2]), 60.0, (1, 0, 0)),
-                                                            cyl(4.4, (c16b[0], c16b[1], 0.0), 80.0)]))
-    # the FRB's 150 A MRBF (D-796): its input end on the + bar's branch (an M10 bolt up through both), its output end on C03's
-    # stud, raised to the bar's height on a brass spacer
-    fz0 = zp + btk
-    f_ends = cub(fx_in - 9.0, c03b[0] + 9.0, c03b[1] - fwid / 2 + 2.0, c03b[1] + fwid / 2 - 2.0, fz0, fz0 + 1.6)
-    f_ends = f_ends.cut(Part.makeCompound([cyl(5.0, (x_, c03b[1], fz0 - 1.0), 4.0) for x_ in (fx_in, c03b[0])]))
-    f_body = soften(cub(fx_in + 8.0, c03b[0] - 8.0, c03b[1] - fwid / 2, c03b[1] + fwid / 2, fz0, fz0 + ft_), 1.5)
-    f_win = cub(fx_in + 11.0, c03b[0] - 11.0, c03b[1] - 4.0, c03b[1] + 4.0, fz0 + ft_ - 0.2, fz0 + ft_ + 0.2)
-    f_rating = print_on("150A", ((fx_in + c03b[0]) / 2, c03b[1] + 6.0, fz0 + ft_), (0, 0, 1), (-1, 0, 0), 3.2)
-    spacer = cyl(7.0, (c03b[0], c03b[1], c03b[2]), fz0 - c03b[2]).cut(cyl(4.3, (c03b[0], c03b[1], c03b[2] - 1.0), fz0 - c03b[2] + 2.0))
-    fb_ = orient(bolt("M10", 22.0), (fx_in, c03b[1], zp), (0, 0, 1), (1, 0, 0))
-    box.add("MRBF-FRB", "the FRB's feed fuse - a 150 A MRBF from the + bar's branch to C03's stud (D-796)", None, None,
-            layers=[(f_body, "amber-clear"), (f_ends, "tin"), (f_win, "tin"), (spacer, "brass"), (fb_, "zinc")]
-                   + ([(f_rating, "white")] if f_rating is not None else []),
-            what="the electronics' main fuse: the FRB and the PMU-24 behind it; changed with the cover off",
-            source="estimate (FEED_*) - the pick's drawing at Y153 (P313)", on="beside")
+                                                            cyl(4.4, (c17b[0] - 20.0, c17b[1], c17b[2]), 60.0, (1, 0, 0))]))
     hw = []
     for (at, d, size) in (((pp["x"], yt_p + btk / 2, pz), (0, 1, 0), "M10"), ((pn["x"], yt_n + btk / 2, pz), (0, 1, 0), "M10"),
                           ((c04b[0], c04b[1], zp + btk), (0, 0, 1), "M8"), ((c11b[0], c11b[1], zn + btk), (0, 0, 1), "M8"),
                           ((mx - mp / 2, my, zp + btk), (0, 0, 1), "M6"), ((mx + mp / 2, my, zl + btk / 2), (0, 0, 1), "M6"),
                           ((c15b[0] + 8.0 + btk / 2, c15b[1], c15b[2]), (1, 0, 0), "M8"),
                           ((c17b[0] + 8.0 + btk / 2, c17b[1], c17b[2]), (1, 0, 0), "M8"),
-                          ((c07b[0] + 8.0 + btk / 2, c07b[1], c07b[2]), (1, 0, 0), "M6"),
-                          ((c03b[0], c03b[1], zp + btk + 1.6), (0, 0, 1), "M8"), ((fx_in, c03b[1], zp + btk + 1.6), (0, 0, 1), "M10"),
-                          ((c16b[0], c16b[1], zn + btk), (0, 0, 1), "M8")):
+                          ((c07b[0] + 8.0 + btk / 2, c07b[1], c07b[2]), (1, 0, 0), "M6")):
         w_ = orient(washer(size), at, d, (1, 0, 0) if d != (1, 0, 0) else (0, 1, 0))
         o2 = V(*at) + V(*d) * WASHER[size][2]
         n_ = orient(nut(size), (o2.x, o2.y, o2.z), d, (1, 0, 0) if d != (1, 0, 0) else (0, 1, 0))
         hw += [w_, n_]
-    box.add("BARS", "the copper bars: + from the post to C04, C15, F18 and the FRB's MRBF; F18's output to C07; - from the post to C11, "
-            "C17 and C16 (D-795, D-796)",
+    box.add("BARS", "the copper bars: + from the jump post to the cabin + post, C15 and F18; F18's output to C07; - from the jump post "
+            "to the cabin - post and C17 (D-795, D-797)",
             None, None, layers=[(bar_p, "copper"), (link_b, "copper"), (bar_n, "copper"), (Part.makeCompound(hw), "zinc")],
             what="tinned copper flat on every stud under a washer and a nut - nothing inside hangs on a cable",
             source="a choice (BAR_*); the planes apart so the - bar crosses over the + bar", on="beside")
@@ -422,13 +443,17 @@ def main():
     stubs, sh_r, sh_b = [], [], []
     for cid, (_b, _e, ex, gauge, col) in qp.items():
         od = OD[gauge]
-        if cid in ("C04", "C11", "C03", "C16"):       # the cabin: down behind the dash
-            run = [ex, (ex[0], ex[1] + 20.0, ex[2]), (ex[0], ex[1] + P["STUB"], ex[2] - 10.0)]
-        else:                                         # the bay: forward off the wall, then down
+        if True:                                      # the bay: forward off the wall, then down
             run = [ex, (ex[0], ex[1], ex[2] + 24.0), (ex[0] - 6.0, ex[1] + 30.0, ex[2] + 36.0), (ex[0] - 6.0, ex[1] + P["STUB"], ex[2] + 40.0)]
         stubs.append(sweep(run, od / 2 + 0.6, bend=18.0))
         (sh_r if col == "red" else sh_b).append(sweep(run[:2], od / 2 + 1.4, bend=4.0))
-    box.add("RUNS-OUT", "the heavy runs off their plugs, drawn on %d mm: C04, C11, C03 and C16 down into the cabin, C15, C17 and C07 forward "
+    for sign in ("+", "-"):                           # the cabin: off the posts' lugs, out of the boots, down or up behind the dash
+        for cid, (tx, ty, tz, bd, gauge) in cab[sign][1].items():
+            od = OD[gauge]
+            run = [(tx, ty, tz), (tx + bd[0] * 30.0, ty + bd[1] * 30.0, tz - 4.0), (tx + bd[0] * P["STUB"], ty + bd[1] * P["STUB"], tz - 14.0)]
+            stubs.append(sweep(run, od / 2 + 0.6, bend=18.0))
+            (sh_r if cid in ("C04", "C03") else sh_b).append(sweep(run[:2], od / 2 + 1.4, bend=4.0))
+    box.add("RUNS-OUT", "the heavy runs off their lugs and plugs, drawn on %d mm: C04 and C11 down, C03 and C16 up behind the dash, C15, C17 and C07 forward "
             "and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)" % P["STUB"], None, None,
             layers=[(Part.makeCompound(stubs), "braid"), (Part.makeCompound(sh_r), "shrink-red"), (Part.makeCompound(sh_b), "shrink")],
             what="each run's first 150 mm; the rest is the harness's", source="the Power Box's (D-794)", on="beside")
@@ -457,7 +482,8 @@ def main():
     for sign, x, txt in (("+", post_x[0], "JUMP +"), ("-", post_x[1], "GROUND -")):
         pr.append(print_on(txt, (x, ytop, pz + P["CAP_R"] + 12.0), (0, -1, 0), (-1, 0, 0), 5.0))
     face = [("JUMP BOX  JMP", 0.0, -40.0, 7.0), ("+  C04 IN   C15 STARTER   C07 ALTERNATOR via F18 %s" % (rating or ""), 0.0, -22.0, 3.2),
-            ("-  C11 IN   C17 BLOCK   C16 FRB GROUND", 0.0, -14.0, 3.2), ("C03 FRB FEED via MRBF 150A", 0.0, 2.0, 3.2), ("ENGINE LEG THROUGH  -  DRB EACH SIDE", 0.0, -6.0, 3.2),
+            ("-  C11 IN   C17 BLOCK   C16 FRB GROUND", 0.0, -14.0, 3.2), ("CABIN POSTS: C03 FRB FEED via MRBF 150A", 0.0, 2.0, 3.2),
+            ("ENGINE LEG THROUGH  -  DRB EACH SIDE", 0.0, -6.0, 3.2),
             ("SWITCH OFF AT THE POWER BOX BEFORE OPENING", 0.0, 60.0, 3.6)]
     for txt, x, y, h in face:
         pr.append(print_on(txt, (x + 20.0, y, ztop), (0, 0, 1), (-1, 0, 0), h))
@@ -474,8 +500,8 @@ def main():
             if a_ != b_:
                 box.allow_touch(a_, b_)
     for a_, b_ in (("POST-POS", "POST-ANGLE"), ("POST-NEG", "POST-ANGLE"), ("CAP-POS", "POST-POS"), ("CAP-NEG", "POST-NEG"),
-                   ("QP-C15", "INBOARD-WALL"), ("QP-C17", "INBOARD-WALL"), ("QP-C07", "INBOARD-WALL"), ("GASKET", "QP-C04"),
-                   ("GASKET", "QP-C11"), ("GASKET", "QP-C03"), ("GASKET", "QP-C16"), ("MRBF-FRB", "QP-C03"), ("POST-ANGLE", "INBOARD-WALL"), ("DRB-CABIN-REC", "DRB-CABIN-PLUG"),
+                   ("QP-C15", "INBOARD-WALL"), ("QP-C17", "INBOARD-WALL"), ("QP-C07", "INBOARD-WALL"), ("GASKET", "CABIN-POS"),
+                   ("GASKET", "CABIN-NEG"), ("BOOT-POS", "CABIN-POS"), ("BOOT-NEG", "CABIN-NEG"), ("POST-ANGLE", "INBOARD-WALL"), ("DRB-CABIN-REC", "DRB-CABIN-PLUG"),
                    ("DRB-BAY-REC", "DRB-BAY-PLUG"), ("DRB-CABIN-REC", "DRB-CABIN-FLANGE"), ("DRB-CABIN-PLUG", "DRB-CABIN-FLANGE"),
                    ("DRB-BAY-REC", "DRB-BAY-FLANGE"), ("DRB-BAY-PLUG", "DRB-BAY-FLANGE")):
         box.allow_touch(a_, b_)

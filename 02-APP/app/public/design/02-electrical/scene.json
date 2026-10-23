@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-22T21:03:14-06:00",
+ "built": "2026-10-22T21:20:47-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -7133,7 +7133,7 @@
    "kind": "unit",
    "box": "JMP",
    "glb": "boxes/JMP.glb",
-   "bytes": 130084,
+   "bytes": 121396,
    "parent": null,
    "place": {
     "x": 330.0,
@@ -7148,7 +7148,7 @@
    "place_note": "a judgement: the passenger side of the firewall's bay face (00-CAR PT756's upright part at y -640), over the engine leg's hole, its plate's normal forward (boxes JMP, D-795 - the spot a look at the car, Y156)",
    "size_mm": {
     "x": 501.5,
-    "y": 449.3,
+    "y": 527.9,
     "z": 240.3
    },
    "origin": "the plate's centre on the firewall; z into the engine bay, +x outboard (the inboard wall at -x, toward the car's centre), +y down the firewall (the posts on top, at -y)",
@@ -7160,16 +7160,15 @@
     "jmp-post-neg",
     "jmp-cap-pos",
     "jmp-cap-neg",
-    "jmp-qp-c04",
-    "jmp-qp-c11",
-    "jmp-qp-c03",
-    "jmp-qp-c16",
+    "jmp-cabin-pos",
+    "jmp-boot-pos",
+    "jmp-cabin-neg",
+    "jmp-boot-neg",
     "jmp-qp-c15",
     "jmp-qp-c17",
     "jmp-qp-c07",
     "jmp-f18",
     "jmp-apd12",
-    "jmp-mrbf-frb",
     "jmp-bars",
     "jmp-leads",
     "jmp-leg",
@@ -7192,8 +7191,8 @@
     ],
     "inside": []
    },
-   "holds": "the + and - jump posts up through the cover's top under their flip covers; the junction (D-796): on the + bar F18 (the alternator's charge-wire fuse) and the 150 A MRBF to the FRB (MRBF-FRB) on its block; the APD12 load-dump clamp; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; on the - post the ground star - the EMU Black's three power grounds (D-681) and the FRB's ground (D-795, D-796)",
-   "joins": "cabin side: C04 (red, 10.3) and C11 (black, 10.3) in from the Power Box, C03 (red, 8) out to the FRB's feed and C16 (black, 8) in from the FRB's ground on quick plugs, and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795, D-796)"
+   "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
+   "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and C03 (2 AWG, out to the FRB through the 150 A MRBF on the stud); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795, D-796, D-797)"
   },
   {
    "id": "jmp-inboard-wall",
@@ -7376,17 +7375,17 @@
    "box_item": "CAP-NEG"
   },
   {
-   "id": "jmp-qp-c04",
-   "name": "Quick plug, red: C04 1/0 AWG - the whole car's feed in from the Power Box (D-796) (cabin side) (Amphenol SurLok Plus 10.3 mm, threaded stud, D-793, D-795)",
+   "id": "jmp-cabin-pos",
+   "name": "the cabin-side + post: an insulated 3/8 stud through the plate and the firewall (P314) with the FRB's 150 A MRBF on it (P313) (D-797)",
    "kind": "module",
    "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-QP-C04.glb",
-   "bytes": 31284,
+   "glb": "boxes/parts/JMP-CABIN-POS.glb",
+   "bytes": 109056,
    "parent": "jmp",
    "place": {
-    "x": -62.0,
-    "y": -11.05,
-    "z": -71.8,
+    "x": -75.5,
+    "y": -19.8,
+    "z": -34.9,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -7395,58 +7394,58 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 41.2,
-    "y": 63.1,
-    "z": 113.8
+    "x": 57.0,
+    "y": 84.4,
+    "z": 76.9
    },
-   "origin": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long; the threaded receptacle's depth estimate",
+   "origin": "estimate (CABIN_*, FEED_*) - the picks' drawings at Y153",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "QP-C04"
+   "box_item": "CABIN-POS"
   },
   {
-   "id": "jmp-qp-c11",
-   "name": "Quick plug, black: C11 1/0 AWG - the cranking return in from the Power Box (cabin side) (Amphenol SurLok Plus 10.3 mm, threaded stud, D-793, D-795)",
+   "id": "jmp-boot-pos",
+   "name": "the + post's boot - red rubber over the whole stack (D-797)",
    "kind": "module",
    "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-QP-C11.glb",
-   "bytes": 31292,
+   "glb": "boxes/parts/JMP-BOOT-POS.glb",
+   "bytes": 8804,
+   "parent": "jmp",
+   "place": {
+    "x": -75.5,
+    "y": -22.0,
+    "z": -42.9,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 63.0,
+    "y": 40.0,
+    "z": 39.5
+   },
+   "origin": "a choice (BOOT_T)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "BOOT-POS"
+  },
+  {
+   "id": "jmp-cabin-neg",
+   "name": "the cabin-side - post: an insulated 3/8 stud through the plate and the firewall (P314) (D-797)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-CABIN-NEG.glb",
+   "bytes": 59360,
    "parent": "jmp",
    "place": {
     "x": -4.0,
-    "y": -9.05,
-    "z": -71.8,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 41.2,
-    "y": 63.1,
-    "z": 129.8
-   },
-   "origin": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long; the threaded receptacle's depth estimate",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "QP-C11"
-  },
-  {
-   "id": "jmp-qp-c03",
-   "name": "Quick plug, red: C03 2 AWG - the FRB's feed out, through the 150 A MRBF (D-796) (cabin side) (Amphenol SurLok Plus 8.0 mm, threaded stud, D-793, D-795)",
-   "kind": "module",
-   "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-QP-C03.glb",
-   "bytes": 31476,
-   "parent": "jmp",
-   "place": {
-    "x": 40.0,
-    "y": -22.3,
-    "z": -68.9,
+    "y": -16.0,
+    "z": -34.9,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -7456,27 +7455,27 @@
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
     "x": 30.0,
-    "y": 53.4,
-    "z": 116.9
+    "y": 80.8,
+    "z": 92.9
    },
-   "origin": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 8.0 mm's flange 30.0, body 19.0, plug 74.5 long; the threaded receptacle's depth estimate",
+   "origin": "estimate (CABIN_*, FEED_*) - the picks' drawings at Y153",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "QP-C03"
+   "box_item": "CABIN-NEG"
   },
   {
-   "id": "jmp-qp-c16",
-   "name": "Quick plug, black: C16 4 AWG - the FRB's ground in, onto the - post (D-796) (cabin side) (Amphenol SurLok Plus 8.0 mm, threaded stud, D-793, D-795)",
+   "id": "jmp-boot-neg",
+   "name": "the - post's boot - black rubber over the whole stack (D-797)",
    "kind": "module",
    "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-QP-C16.glb",
-   "bytes": 31488,
+   "glb": "boxes/parts/JMP-BOOT-NEG.glb",
+   "bytes": 7588,
    "parent": "jmp",
    "place": {
-    "x": 86.0,
-    "y": -42.3,
-    "z": -68.9,
+    "x": -4.0,
+    "y": -20.0,
+    "z": -42.9,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -7485,15 +7484,15 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 30.0,
-    "y": 53.4,
-    "z": 126.9
+    "x": 38.0,
+    "y": 38.0,
+    "z": 39.5
    },
-   "origin": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 8.0 mm's flange 30.0, body 19.0, plug 74.5 long; the threaded receptacle's depth estimate",
+   "origin": "a choice (BOOT_T)",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "QP-C16"
+   "box_item": "BOOT-NEG"
   },
   {
    "id": "jmp-qp-c15",
@@ -7646,45 +7645,15 @@
    "box_item": "APD12"
   },
   {
-   "id": "jmp-mrbf-frb",
-   "name": "the FRB's feed fuse - a 150 A MRBF from the + bar's branch to C03's stud (D-796)",
-   "kind": "module",
-   "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-MRBF-FRB.glb",
-   "bytes": 44796,
-   "parent": "jmp",
-   "place": {
-    "x": 24.0,
-    "y": -34.0,
-    "z": 17.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 50.0,
-    "y": 19.0,
-    "z": 35.0
-   },
-   "origin": "estimate (FEED_*) - the pick's drawing at Y153 (P313)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "MRBF-FRB"
-  },
-  {
    "id": "jmp-bars",
-   "name": "the copper bars: + from the post to C04, C15, F18 and the FRB's MRBF; F18's output to C07; - from the post to C11, C17 and C16 (D-795, D-796)",
+   "name": "the copper bars: + from the jump post to the cabin + post, C15 and F18; F18's output to C07; - from the jump post to the cabin - post and C17 (D-795, D-797)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-BARS.glb",
-   "bytes": 174216,
+   "bytes": 135340,
    "parent": "jmp",
    "place": {
-    "x": 6.0,
+    "x": -39.0,
     "y": -17.75,
     "z": 12.0,
     "rx": 0.0,
@@ -7695,7 +7664,7 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 180.0,
+    "x": 90.0,
     "y": 117.5,
     "z": 52.0
    },
@@ -7947,16 +7916,16 @@
   },
   {
    "id": "jmp-runs-out",
-   "name": "the heavy runs off their plugs, drawn on 150 mm: C04, C11, C03 and C16 down into the cabin, C15, C17 and C07 forward and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)",
+   "name": "the heavy runs off their lugs and plugs, drawn on 150 mm: C04 and C11 down, C03 and C16 up behind the dash, C15, C17 and C07 forward and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-RUNS-OUT.glb",
-   "bytes": 130100,
+   "bytes": 131824,
    "parent": "jmp",
    "place": {
-    "x": -48.67,
-    "y": 62.55,
-    "z": -71.63,
+    "x": -92.42,
+    "y": -9.15,
+    "z": -28.73,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -7965,9 +7934,9 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 279.65,
-    "y": 243.14,
-    "z": 218.93
+    "x": 192.15,
+    "y": 386.54,
+    "z": 176.03
    },
    "origin": "the Power Box's (D-794)",
    "connectors": [],
@@ -8011,7 +7980,7 @@
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-GASKET.glb",
-   "bytes": 23080,
+   "bytes": 18348,
    "parent": "jmp",
    "place": {
     "x": 0.0,
@@ -8041,7 +8010,7 @@
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-LID-PRINT.glb",
-   "bytes": 758396,
+   "bytes": 817560,
    "parent": "jmp",
    "place": {
     "x": 3.4,
@@ -24849,7 +24818,7 @@
    "id": "C03",
    "kind": "cable",
    "parent": null,
-   "circuit": "The jump box's + bar -> its 150 A MRBF -> its red cabin-side quick plug -> the FRB's red feed quick plug (D-765, D-796)",
+   "circuit": "The jump box's cabin-side + post -> the 150 A MRBF block on it -> C03's lug on the fuse's stud -> the FRB's red 8 mm quick plug on its passenger end (D-796, D-797)",
    "housing": "",
    "cav": 0,
    "awg": "2",
@@ -24862,68 +24831,68 @@
    "leg": "",
    "resolved": "the cable's run (cables C03); its length 3 ft is the record's, confirm",
    "from": {
-    "part": "jmp-qp-c03",
-    "label": "The jump box's + bar"
+    "part": "jmp-cabin-pos",
+    "label": "The jump box's cabin-side + post"
    },
    "to": {
     "part": "frb-feed-stud",
-    "label": "the FRB's red feed quick plug (D-765, D-796)"
+    "label": "the FRB's red 8 mm quick plug on its passenger end (D-796, D-797)"
    },
    "path": [
     {
-     "x": 370.0,
-     "y": -613.4,
-     "z": 662.3
+     "x": 254.5,
+     "y": -611.4,
+     "z": 659.8
     },
     {
-     "x": 370.0,
+     "x": 254.5,
      "y": -828.0,
-     "z": 662.3
+     "z": 659.8
     },
     {
-     "x": 368.1,
+     "x": 252.6,
      "y": -841.1,
-     "z": 662.3
+     "z": 659.8
     },
     {
-     "x": 362.5,
+     "x": 247.0,
      "y": -850.5,
-     "z": 662.3
+     "z": 659.8
     },
     {
-     "x": 353.1,
+     "x": 237.6,
      "y": -856.1,
-     "z": 662.3
+     "z": 659.8
     },
     {
-     "x": 340.0,
+     "x": 224.5,
      "y": -858.0,
-     "z": 662.3
+     "z": 659.8
     },
     {
      "x": 181.4,
      "y": -858.0,
-     "z": 662.3
+     "z": 659.8
     },
     {
      "x": 168.3,
      "y": -858.0,
-     "z": 664.2
+     "z": 661.7
     },
     {
      "x": 158.9,
      "y": -858.0,
-     "z": 669.8
+     "z": 667.3
     },
     {
      "x": 153.3,
      "y": -858.0,
-     "z": 679.2
+     "z": 676.7
     },
     {
      "x": 151.4,
      "y": -858.0,
-     "z": 692.3
+     "z": 689.8
     },
     {
      "x": 151.4,
@@ -24953,7 +24922,7 @@
     "label": "MRBF"
    },
    "to": {
-    "part": "jmp-qp-c04",
+    "part": "jmp-cabin-pos",
     "label": "the jump post at the jump box, forward along the passenger side, not the tunnel (D-729, D-792)"
    },
    "path": [
@@ -25144,58 +25113,58 @@
     },
     {
      "x": 360.0,
-     "y": -648.8,
+     "y": -641.4,
      "z": 480.0
     },
     {
      "x": 358.1,
-     "y": -635.6,
+     "y": -628.3,
      "z": 480.0
     },
     {
      "x": 352.5,
-     "y": -626.3,
+     "y": -618.9,
      "z": 480.0
     },
     {
      "x": 343.1,
-     "y": -620.6,
+     "y": -613.3,
      "z": 480.0
     },
     {
      "x": 330.0,
-     "y": -618.8,
+     "y": -611.4,
      "z": 480.0
     },
     {
-     "x": 298.0,
-     "y": -618.8,
+     "x": 284.5,
+     "y": -611.4,
      "z": 480.0
     },
     {
-     "x": 284.9,
-     "y": -618.8,
+     "x": 271.4,
+     "y": -611.4,
      "z": 481.9
     },
     {
-     "x": 275.5,
-     "y": -618.8,
+     "x": 262.0,
+     "y": -611.4,
      "z": 487.5
     },
     {
-     "x": 269.9,
-     "y": -618.8,
+     "x": 256.4,
+     "y": -611.4,
      "z": 496.9
     },
     {
-     "x": 268.0,
-     "y": -618.8,
+     "x": 254.5,
+     "y": -611.4,
      "z": 510.0
     },
     {
-     "x": 268.0,
-     "y": -618.8,
-     "z": 651.0
+     "x": 254.5,
+     "y": -611.4,
+     "z": 659.8
     }
    ]
   },
@@ -25568,7 +25537,7 @@
     "label": "The Power Box's negative bus"
    },
    "to": {
-    "part": "jmp-qp-c11",
+    "part": "jmp-cabin-neg",
     "label": "the jump box's black cabin-side quick plug, the - jump post; on to the block as C17 - the dedicated cranking return (D-729, D-795)"
    },
    "path": [
@@ -25759,58 +25728,58 @@
     },
     {
      "x": 320.0,
-     "y": -608.7,
+     "y": -601.3,
      "z": 470.0
     },
     {
      "x": 320.2,
-     "y": -607.5,
+     "y": -600.1,
      "z": 470.0
     },
     {
      "x": 320.7,
-     "y": -606.6,
+     "y": -599.3,
      "z": 470.0
     },
     {
      "x": 321.5,
-     "y": -606.1,
+     "y": -598.7,
      "z": 470.0
     },
     {
      "x": 322.7,
-     "y": -606.0,
+     "y": -598.6,
      "z": 470.0
     },
     {
      "x": 323.3,
-     "y": -606.0,
+     "y": -598.6,
      "z": 470.0
     },
     {
      "x": 324.5,
-     "y": -606.0,
+     "y": -598.6,
      "z": 470.2
     },
     {
      "x": 325.3,
-     "y": -606.0,
+     "y": -598.6,
      "z": 470.7
     },
     {
      "x": 325.8,
-     "y": -606.0,
+     "y": -598.6,
      "z": 471.5
     },
     {
      "x": 326.0,
-     "y": -606.0,
+     "y": -598.6,
      "z": 472.7
     },
     {
      "x": 326.0,
-     "y": -606.0,
-     "z": 649.0
+     "y": -598.6,
+     "z": 656.0
     }
    ]
   },
@@ -25905,7 +25874,7 @@
    "id": "C16",
    "kind": "cable",
    "parent": null,
-   "circuit": "The FRB's ground (its black 8 mm quick plug) -> the jump box's black cabin-side quick plug, its - post - the ground star at the firewall (D-765, D-796)",
+   "circuit": "The FRB's black 8 mm quick plug on its passenger end -> the jump box's cabin-side - post, a 4 AWG lug - the ground star at the firewall (D-796, D-797)",
    "housing": "",
    "cav": 0,
    "awg": "4",
@@ -25919,11 +25888,11 @@
    "resolved": "the cable's run (cables C16); its length 3 ft is the record's, confirm",
    "from": {
     "part": "frb-gnd-bar",
-    "label": "The FRB's ground (its black 8 mm quick plug)"
+    "label": "The FRB's black 8 mm quick plug on its passenger end"
    },
    "to": {
-    "part": "jmp-qp-c16",
-    "label": "the jump box's black cabin-side quick plug, its - post - the ground star at the firewall (D-765, D-796)"
+    "part": "jmp-cabin-neg",
+    "label": "the jump box's cabin-side - post, a 4 AWG lug - the ground star at the firewall (D-796, D-797)"
    },
    "path": [
     {
@@ -25934,57 +25903,57 @@
     {
      "x": 151.4,
      "y": -858.0,
-     "z": 693.9
+     "z": 679.4
     },
     {
      "x": 151.4,
-     "y": -857.3,
-     "z": 688.8
+     "y": -856.5,
+     "z": 669.2
     },
     {
      "x": 151.4,
-     "y": -855.1,
-     "z": 685.2
+     "y": -852.1,
+     "z": 661.9
     },
     {
      "x": 151.4,
-     "y": -851.5,
-     "z": 683.0
+     "y": -844.8,
+     "z": 657.5
     },
     {
      "x": 151.4,
-     "y": -846.4,
-     "z": 682.3
+     "y": -834.6,
+     "z": 656.0
     },
     {
      "x": 151.4,
-     "y": -635.4,
-     "z": 682.3
+     "y": -628.6,
+     "z": 656.0
     },
     {
      "x": 153.3,
-     "y": -622.3,
-     "z": 682.3
+     "y": -615.5,
+     "z": 656.0
     },
     {
      "x": 158.9,
-     "y": -612.9,
-     "z": 682.3
+     "y": -606.1,
+     "z": 656.0
     },
     {
      "x": 168.3,
-     "y": -607.3,
-     "z": 682.3
+     "y": -600.5,
+     "z": 656.0
     },
     {
      "x": 181.4,
-     "y": -605.4,
-     "z": 682.3
+     "y": -598.6,
+     "z": 656.0
     },
     {
-     "x": 416.0,
-     "y": -605.4,
-     "z": 682.3
+     "x": 326.0,
+     "y": -598.6,
+     "z": 656.0
     }
    ]
   },
@@ -26295,8 +26264,8 @@
    "id": "JMP",
    "part": "jmp",
    "name": "Jump Box (JMP)",
-   "holds": "the + and - jump posts up through the cover's top under their flip covers; the junction (D-796): on the + bar F18 (the alternator's charge-wire fuse) and the 150 A MRBF to the FRB (MRBF-FRB) on its block; the APD12 load-dump clamp; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; on the - post the ground star - the EMU Black's three power grounds (D-681) and the FRB's ground (D-795, D-796)",
-   "joins": "cabin side: C04 (red, 10.3) and C11 (black, 10.3) in from the Power Box, C03 (red, 8) out to the FRB's feed and C16 (black, 8) in from the FRB's ground on quick plugs, and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795, D-796)",
+   "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
+   "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and C03 (2 AWG, out to the FRB through the 150 A MRBF on the stud); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795, D-796, D-797)",
    "where": "the passenger side of the firewall, on its bay face over the engine leg's pass-through, held to and through it as a brake booster is - the box is the harness's grommet (D-795); the spot and the hole a look at the car",
    "items": [
     "jmp-inboard-wall",
@@ -26305,16 +26274,15 @@
     "jmp-post-neg",
     "jmp-cap-pos",
     "jmp-cap-neg",
-    "jmp-qp-c04",
-    "jmp-qp-c11",
-    "jmp-qp-c03",
-    "jmp-qp-c16",
+    "jmp-cabin-pos",
+    "jmp-boot-pos",
+    "jmp-cabin-neg",
+    "jmp-boot-neg",
     "jmp-qp-c15",
     "jmp-qp-c17",
     "jmp-qp-c07",
     "jmp-f18",
     "jmp-apd12",
-    "jmp-mrbf-frb",
     "jmp-bars",
     "jmp-leads",
     "jmp-leg",
@@ -26520,5 +26488,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "bd27cbce8aba0356"
+ "record_stamp": "1ddde0f7ff45d12b"
 }
