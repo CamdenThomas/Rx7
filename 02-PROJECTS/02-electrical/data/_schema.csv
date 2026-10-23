@@ -10,6 +10,8 @@ cables,awg,enum(1/0|10|2|4|6),no,,4 added 2026-10-09 (A17): the amplifier's feed
 cables,ft,num,no,,
 cables,colour,enum(BLK|RED),no,,
 cables,note,text,no,,R11 - a length nobody has measured carries confirm (2026-09-21)
+cables,fuse,str,no,fuses.id,"the device that protects this cable from the battery's side (Y165); blank for a return, a bolted 0 ft junction and C12, the one unprotected length"
+cables,ampacity,int,no,,"the cable's own rated current, A, where a decision gives it (105 °C welding cable: D-237, D-321); blank uses the awg table's in-air figure"
 carts,store,key,yes,,
 carts,total_usd,num,no,,
 carts,lines_txt,str,no,,
@@ -364,6 +366,7 @@ housings,box,str,no,boxes.id,"the box the housing's box side sits in, where it i
 cavities,contact,enum(12|16|20|8|4),no,,"the contact size in a mixed-contact (HD) housing, from TE's insert drawing C-0425-014-2400 (D-606, D-612); blank elsewhere; 8 added (D-614): a size-8 contact, 60 A; 4 added 2026-10-20 (D-764): a DRB size-4 contact, 6 AWG, 100 A"
 cavities,mark,str,no,,the marking moulded into the housing at this cavity when it is not the ordinal: the HDP20 24-21 insert is lettered A-X (00-CAR SP-8265); blank = the number itself. Every label and step prints the mark (D-704)
 fuses,box,str,no,boxes.id,the box it sits in (D-612)
+fuses,interrupt_a,int,no,,"the maker's interrupting rating at 14 V, A - checked against the fault current the pack can push to that point (Y165, Y174); blank until read"
 relays,box,str,no,boxes.id,the box it sits in (D-612)
 waves,id,key,yes,,W + number
 waves,name,str,yes,,

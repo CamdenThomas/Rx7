@@ -4275,3 +4275,18 @@ His ruling is D-803: ""Stack on the clamp stud"". The rest is the record put in 
 **For Y182, his to choose (money):** FRONT's and REAR's 10 AWG bonds are thin for their worst moments; an 8 AWG bond each (a few dollars and two lugs) would carry them with margin. The battery's clamp stud as the star (Y164's proposal) is already his ruling (D-803).
 
 **Changed with it.** G02 (K9's coil) to FRB; G03 (the automatic's inhibitor) gone with the automatic; G40's zone L4; G41, C05, C14, B5 and B7 to the clamp stud and the jump box (B7 is C11 then C17 now, not a rear stud); the Power Box's holds and joins; CK05 reads the offset against J5 and says where it now lands. The Power Box's drawing loses the bus at Y138 / Y139."
+D-806,,"The fuse tree as rows: every device and the cable it protects, weighed by check; the FRB on 80 A, the PMU-24 on 150 A (Y165)",2026-10-23,standing,,,,,"**The fuse tree written as rows (Y165): from the battery out, every protective device is a `fuses` row with its maker's interrupt rating, and every heavy cable names the fuse that protects it (`cables.fuse`) and its own rated current where a decision gives one (`cables.ampacity`); check weighs each cable against its fuse (E10, three selftests). His D-803 split the jump box's fuse: the FRB on 80 A, the PMU-24 on 150 A.**
+
+His ruling is D-803 (""Each its own (2151 dual)""), with the FRB's fuse ""sized to its 2 AWG and the board's 60 A copper (80-100 A), set by the fuse tree"". The tree sets it at 80 A.
+
+**The tree.**
+- C12, battery + to the disconnect: the one unprotected length, inches inside the Power Box (D-729).
+- The master disconnect; on its output stud the 2151 dual (P051): MRBF (250 A, MAIN) on C04 and F34 (80 A) on C13, the amplifier.
+- C04 (1/0, 285 A rated, D-321) to the jump box's + bar: C15 (1/0) to the starter behind the same 250 A; C07 from the alternator through F18 (100 A MIDI, 6 AWG at 101 A); and on the cabin + post a second 2151: MRBF-FRB 80 A on C03 (2 AWG, 210 A) and MRBF-PMU 150 A on C10 (2 AWG, 210 A).
+- Behind MRBF-FRB, the FRB's board: F30 40 A (MAXI) to the always-hot bus and its minis, F17 30 A (K9's contact, C09 10 AWG to the starter's S), F39 / F40 20 A (the windows), F41 25 A (the comfort feed). Behind MRBF-PMU, the PMU-24's own channel limits (pins.enable_a) and its 170 A.
+
+**Why 80 A for the FRB.** It sits under C03's 210 A with room, and above the board's realistic 60 A (the windows running, the comfort feed, the minis, K9's contact while cranking) - and close enough above the 60 A the board's feed copper was sized for that the copper is not left behind a fuse it could outlast. 100 A would let that copper run 55 °C over its design rise before the fuse opened; 80 A, about 36 °C.
+
+**Interrupt ratings (makers', read 2026-10-23: 00-CAR SP-8355 to SP-8358).** MRBF 10,000 A at 14 V (MAIN, MRBF-FRB, MRBF-PMU, F34). MIDI 2,000 A at 32 V (F18). MINI and ATO blades 1,000 A at 32 V (the FRB's minis and standards, F38). The MAXI's (F30) was not found. Against them stands the pack's short-circuit current, asked of Ionic (W-330b) and not yet answered: a LiFePO4 pack of this size can push a few thousand amps, so F18 at the jump box and the FRB's blades are the ones Y174 weighs - the blades backed by MRBF-FRB's 10,000 A upstream, F18 by the 250 A MAIN.
+
+**Changed with it.** The `fuses` rows MRBF (now MAIN, in the 2151), MRBF-FRB (80 A), MRBF-PMU (new, 150 A); interrupt_a on 31 fuses; cables C03, C04, C07, C09, C10, C13, C15 their fuse and, for the four welding-cable runs, their rated current; backbone B1 / B2, boxes JMP, C03 / C10's runs, the PMU-24's stud row, RC06 and P313 to the two fuses. P313's two MRBF ratings are picked at Y169."

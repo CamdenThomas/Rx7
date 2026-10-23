@@ -1324,6 +1324,20 @@ def check_electrical(area: Path, rows=None):
             report("node_conductors", nid, n.get("hold"),
                    f"{g} AWG carries {cap:g} A in air but sits behind {basis}")
 
+    # E10 - a heavy cable carries what the fuse protecting it lets through (Y165): its own rated
+    # ampacity where a decision gives one (cables.ampacity), else the awg table's figure in air.
+    frate = {(f.get("id") or "").strip(): _first_num(f.get("rating")) for f in rows["fuses"]}
+    for cb in rows.get("cables", []):
+        cid, fid = (cb.get("id") or "").strip(), (cb.get("fuse") or "").strip()
+        if not fid:
+            continue
+        amps = frate.get(fid)
+        cap = _first_num(cb.get("ampacity")) or e.amps(_gauge(cb.get("awg")), False)
+        if amps is None or cap is None:
+            report("cables", cid, "", f"no rating to weigh: fuse {fid} or awg {cb.get('awg')!r} has no figure")
+        elif amps > cap:
+            report("cables", cid, "", f"{cb.get('awg')} AWG carries {cap:g} A but sits behind {fid} at {amps:g} A")
+
     # E2 - a PMU output is set within its pin, its wire and the unit; E3 - its inrush within the peak.
     total = 0.0
     for p in rows["pins"]:
@@ -4246,6 +4260,13 @@ def cmd_selftest(args):
            efind(harness(cavities=cav(lambda x: dict(x, awg="16") if x["id"] == "L2-P 3" else x)), "L2-P 3")[0])
     pr, wt = efind(harness(cavities=cav(lambda x: dict(x, awg="16", hold="01.23") if x["id"] == "L2-P 1" else x)), "L2-P 1")
     expect("a held finding waits instead of refusing", not pr and wt)
+    # E10 (Y165): a heavy cable against the fuse that protects it
+    expect("a cable within its fuse raises nothing",
+           not efind(harness(cables=[{"id": "C03", "awg": "10", "fuse": "F12"}]), "C03")[0])
+    expect("a cable thinner than its fuse is refused",
+           efind(harness(cables=[{"id": "C03", "awg": "10", "fuse": "Class-T"}]), "C03")[0])
+    expect("a cable's own rated ampacity outranks the awg table",
+           not efind(harness(cables=[{"id": "C03", "awg": "10", "fuse": "Class-T", "ampacity": "160"}]), "C03")[0])
     expect("a soft fuse above the pin's hardware maximum is refused",
            efind(harness(pins=lambda p: [dict(x, enable_a="30") if x["ch"] == "O1" else x for x in p]), "pins:O1")[0])
     expect("inrush past the pin's peak is refused",
