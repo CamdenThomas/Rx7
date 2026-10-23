@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-22T19:39:47-06:00",
+ "built": "2026-10-22T20:19:02-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -7195,61 +7195,467 @@
    "kind": "unit",
    "box": "JMP",
    "glb": "boxes/JMP.glb",
-   "bytes": 2168,
+   "bytes": 121396,
    "parent": null,
    "place": {
-    "x": 470.0,
-    "y": -260.0,
-    "z": 330.0,
-    "rx": 0.0,
+    "x": 330.0,
+    "y": -638.0,
+    "z": 640.0,
+    "rx": -90.0,
     "ry": 0.0,
     "rz": 0.0
    },
    "place_from": "provisional",
    "confirm": true,
-   "place_note": "a judgement: the engine bay's lower right, on the passenger-side inner fender by the starter (boxes JMP, D-731, D-792)",
+   "place_note": "a judgement: the passenger side of the firewall's bay face (00-CAR PT756's upright part at y -640), over the engine leg's hole, its plate's normal forward (boxes JMP, D-795 - the spot a look at the car, Y156)",
    "size_mm": {
-    "x": 450.0,
-    "y": 150.0,
-    "z": 79.1
+    "x": 501.5,
+    "y": 449.3,
+    "z": 240.3
    },
-   "origin": "the plate's centre; x across, +y the edge the heavy cables arrive at, z up (out of the plate)",
+   "origin": "the plate's centre on the firewall; z into the engine bay, +x outboard (the inboard wall at -x, toward the car's centre), +y down the firewall (the posts on top, at -y)",
    "connectors": [],
    "children": [
-    "jmp-apd12",
-    "jmp-jump-post",
-    "jmp-gnd-post",
-    "jmp-f17",
+    "jmp-inboard-wall",
+    "jmp-post-angle",
+    "jmp-post-pos",
+    "jmp-post-neg",
+    "jmp-cap-pos",
+    "jmp-cap-neg",
+    "jmp-qp-c04",
+    "jmp-qp-c11",
+    "jmp-qp-c15",
+    "jmp-qp-c17",
+    "jmp-qp-c07",
     "jmp-f18",
-    "jmp-k9-socket",
-    "jmp-k9",
-    "jmp-c04",
-    "jmp-c15",
-    "jmp-c11",
-    "jmp-c07"
+    "jmp-apd12",
+    "jmp-bars",
+    "jmp-leads",
+    "jmp-leg",
+    "jmp-drb-cabin-rec",
+    "jmp-drb-cabin-plug",
+    "jmp-drb-cabin-flange",
+    "jmp-drb-bay-rec",
+    "jmp-drb-bay-plug",
+    "jmp-drb-bay-flange",
+    "jmp-runs-out",
+    "jmp-fixings",
+    "jmp-gasket",
+    "jmp-lid-print"
    ],
-   "source": "plate (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)",
+   "source": "jmp_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)",
    "nodes": {
     "case": [
-     "case:walls"
+     "case:floor",
+     "case:lid"
     ],
     "inside": []
    },
-   "holds": "the covered positive jump post with F18 (the alternator's charge-wire fuse) and the APD12 load-dump clamp sealed inside its cover; the ground post beside it, bonded to the engine block, with the EMU Black's power grounds (G43) (D-731, D-792)",
-   "joins": "C04 in from the Power Box along the passenger side and C11 back to it; C15 on to the starter's B+ stud; the alternator's B+ through F18 (C07) - each of the four on a touch-safe quick plug at the box (D-793), the starter and alternator ends bolted lugs; the cranking return to the ground post (D-792)"
+   "holds": "the + and - jump posts up through the cover's top under their flip covers; F18 (the alternator's charge-wire fuse) and the APD12 load-dump clamp fixed to the plate; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; the EMU Black's three power grounds on the - post (D-681, D-795)",
+   "joins": "cabin side: C04 (red) and C11 (black) on quick plugs, and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795)"
+  },
+  {
+   "id": "jmp-inboard-wall",
+   "name": "the inboard wall: a 3 mm aluminium angle on the plate, the bay's quick plugs and the leg's gland in it (D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-INBOARD-WALL.glb",
+   "bytes": 57084,
+   "parent": "jmp",
+   "place": {
+    "x": -100.0,
+    "y": 0.0,
+    "z": 3.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 24.0,
+    "y": 166.0,
+    "z": 76.0
+   },
+   "origin": "a choice - D-795's metal at the firewall; its holes to the parts",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "INBOARD-WALL"
+  },
+  {
+   "id": "jmp-post-angle",
+   "name": "the posts' angle: 4 mm aluminium under the cover's top, screwed to the plate - a clamp's pull goes into it",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-POST-ANGLE.glb",
+   "bytes": 48108,
+   "parent": "jmp",
+   "place": {
+    "x": -34.0,
+    "y": -67.0,
+    "z": 3.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 104.0,
+    "y": 26.0,
+    "z": 57.0
+   },
+   "origin": "a choice (BRACKET_T)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "POST-ANGLE"
+  },
+  {
+   "id": "jmp-post-pos",
+   "name": "the red + jump terminal - Cole Hersee 46210-02 class, 3/8 stud, 250 A, through the cover's top (D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-POST-POS.glb",
+   "bytes": 43268,
+   "parent": "jmp",
+   "place": {
+    "x": -62.0,
+    "y": -86.3,
+    "z": 19.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 38.0,
+    "y": 64.6,
+    "z": 38.0
+   },
+   "origin": "the Cole Hersee 46210 listings: 13/16 x 1-1/8 in post, 3/8 stud, 250 A; its insulator estimate",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "POST-POS"
+  },
+  {
+   "id": "jmp-post-neg",
+   "name": "the black - jump terminal - Cole Hersee 46210-03 class, 3/8 stud, 250 A, through the cover's top (D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-POST-NEG.glb",
+   "bytes": 43272,
+   "parent": "jmp",
+   "place": {
+    "x": -4.0,
+    "y": -86.3,
+    "z": 19.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 38.0,
+    "y": 64.6,
+    "z": 38.0
+   },
+   "origin": "the Cole Hersee 46210 listings: 13/16 x 1-1/8 in post, 3/8 stud, 250 A; its insulator estimate",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "POST-NEG"
+  },
+  {
+   "id": "jmp-cap-pos",
+   "name": "the + post's flip cover - printed ASA in its colour, on its pin hinge, closed (D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-CAP-POS.glb",
+   "bytes": 14440,
+   "parent": "jmp",
+   "place": {
+    "x": -62.0,
+    "y": -103.65,
+    "z": 10.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 42.0,
+    "y": 40.3,
+    "z": 56.0
+   },
+   "origin": "a choice (CAP_R x CAP_H)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "CAP-POS"
+  },
+  {
+   "id": "jmp-cap-neg",
+   "name": "the - post's flip cover - printed ASA in its colour, on its pin hinge, closed (D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-CAP-NEG.glb",
+   "bytes": 13480,
+   "parent": "jmp",
+   "place": {
+    "x": -4.0,
+    "y": -103.65,
+    "z": 10.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 42.0,
+    "y": 40.3,
+    "z": 56.0
+   },
+   "origin": "a choice (CAP_R x CAP_H)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "CAP-NEG"
+  },
+  {
+   "id": "jmp-qp-c04",
+   "name": "Quick plug, red: C04 1/0 AWG - the starter feed in from the Power Box (cabin side) (Amphenol SurLok Plus 10.3 mm, threaded stud, D-793, D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-QP-C04.glb",
+   "bytes": 31284,
+   "parent": "jmp",
+   "place": {
+    "x": -62.0,
+    "y": -11.05,
+    "z": -71.8,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 41.2,
+    "y": 63.1,
+    "z": 113.8
+   },
+   "origin": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long; the threaded receptacle's depth estimate",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "QP-C04"
+  },
+  {
+   "id": "jmp-qp-c11",
+   "name": "Quick plug, black: C11 1/0 AWG - the cranking return in from the Power Box (cabin side) (Amphenol SurLok Plus 10.3 mm, threaded stud, D-793, D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-QP-C11.glb",
+   "bytes": 31292,
+   "parent": "jmp",
+   "place": {
+    "x": -4.0,
+    "y": -13.05,
+    "z": -71.8,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 41.2,
+    "y": 63.1,
+    "z": 129.8
+   },
+   "origin": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long; the threaded receptacle's depth estimate",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "QP-C11"
+  },
+  {
+   "id": "jmp-qp-c15",
+   "name": "Quick plug, red: C15 1/0 AWG - the starter's lead (bay side, the inboard wall) (Amphenol SurLok Plus 10.3 mm, threaded stud, D-793, D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-QP-C15.glb",
+   "bytes": 31236,
+   "parent": "jmp",
+   "place": {
+    "x": -119.95,
+    "y": -46.0,
+    "z": 9.4,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 121.9,
+    "y": 41.2,
+    "z": 63.1
+   },
+   "origin": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long; the threaded receptacle's depth estimate",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "QP-C15"
+  },
+  {
+   "id": "jmp-qp-c17",
+   "name": "Quick plug, black: C17 1/0 AWG - the block's lead (bay side, the inboard wall) (Amphenol SurLok Plus 10.3 mm, threaded stud, D-793, D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-QP-C17.glb",
+   "bytes": 31244,
+   "parent": "jmp",
+   "place": {
+    "x": -119.95,
+    "y": 0.0,
+    "z": 35.4,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 121.9,
+    "y": 41.2,
+    "z": 63.1
+   },
+   "origin": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long; the threaded receptacle's depth estimate",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "QP-C17"
+  },
+  {
+   "id": "jmp-qp-c07",
+   "name": "Quick plug, red: C07 6 AWG - the alternator's charge wire, through F18 (bay side, the inboard wall) (Amphenol SurLok Plus 5.7 mm, threaded stud, D-793, D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-QP-C07.glb",
+   "bytes": 31844,
+   "parent": "jmp",
+   "place": {
+    "x": -116.4,
+    "y": 34.0,
+    "z": 4.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 90.8,
+    "y": 27.0,
+    "z": 43.5
+   },
+   "origin": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 5.7 mm's flange 27.0, body 16.5, plug 55.1 long; the threaded receptacle's depth estimate",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "QP-C07"
+  },
+  {
+   "id": "jmp-f18",
+   "name": "F18 - the alternator's 100A MIDI fuse on its insulated base, between C07 and the + bar (D-609, D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-F18.glb",
+   "bytes": 46564,
+   "parent": "jmp",
+   "place": {
+    "x": -42.0,
+    "y": 26.0,
+    "z": 3.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 57.0,
+    "y": 23.0,
+    "z": 45.0
+   },
+   "origin": "estimate (MIDI_*) - the pick's drawing at Y153",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "F18"
   },
   {
    "id": "jmp-apd12",
-   "name": "Sterling APD12 alternator protection device (P260, DV72): + lead to the jump post, - lead to the ground post; carries no main current (D-676)",
+   "name": "the Sterling APD12 load-dump clamp (P260, D-676) on the plate",
    "kind": "module",
-   "ref": "parts P260; devices DV72",
+   "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-APD12.glb",
-   "bytes": 5048,
+   "bytes": 153260,
    "parent": "jmp",
    "place": {
-    "x": -165.0,
-    "y": 0.0,
-    "z": 4.0,
+    "x": 60.0,
+    "y": 20.0,
+    "z": 3.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 90.99,
+    "y": 106.0,
+    "z": 60.05
+   },
+   "origin": "Sterling's listing (00-CAR SP-8262: 90 x 90 x 60)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "APD12"
+  },
+  {
+   "id": "jmp-bars",
+   "name": "the copper bars: + from the post to C04, C15 and F18; F18's output to C07; - from the post to C11 and C17 (D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-BARS.glb",
+   "bytes": 135340,
+   "parent": "jmp",
+   "place": {
+    "x": -39.0,
+    "y": -17.75,
+    "z": 12.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -7259,27 +7665,297 @@
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
     "x": 90.0,
-    "y": 90.0,
-    "z": 60.0
+    "y": 117.5,
+    "z": 52.0
    },
-   "origin": "Sterling's listing (00-CAR SP-8262) - confirm on the datasheet",
+   "origin": "a choice (BAR_*); the planes apart so the - bar crosses over the + bar",
    "connectors": [],
    "children": [],
-   "source": "boxes.holds (D-676): the clamp across the post and the ground post",
-   "box_item": "APD12"
+   "source": "",
+   "box_item": "BARS"
   },
   {
-   "id": "jmp-jump-post",
-   "name": "The covered positive jump post (P050, Blue Sea 2003 PowerPost): C04 in from the bin box, C15 on to the starter's B+ stud, F18's lead, the clamp's + lead",
+   "id": "jmp-leads",
+   "name": "the APD12's two leads to C04's and C11's studs, and the EMU Black's three power grounds onto the - post (D-676, D-681)",
    "kind": "module",
-   "ref": "parts P050; cables C04, C15",
-   "glb": "boxes/parts/JMP-JUMP-POST.glb",
-   "bytes": 5976,
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-LEADS.glb",
+   "bytes": 108636,
    "parent": "jmp",
    "place": {
-    "x": -68.1,
+    "x": -21.22,
+    "y": -0.13,
+    "z": 19.61,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 72.44,
+    "y": 105.9,
+    "z": 38.78
+   },
+   "origin": "D-676 (two light-gauge leads), D-681 (G43)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "LEADS"
+  },
+  {
+   "id": "jmp-leg",
+   "name": "the engine leg straight through (L1, D-795): its bundle clamped inside, its cabin pigtail through the plate's grommet, its bay pigtail out of the inboard wall's gland",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-LEG.glb",
+   "bytes": 90368,
+   "parent": "jmp",
+   "place": {
+    "x": -144.0,
+    "y": 127.38,
+    "z": -67.6,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 256.0,
+    "y": 185.24,
+    "z": 141.6
+   },
+   "origin": "LEG_D from L1-E1 to E3's 91 cavities - its count set by plan 4 (Y154)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "LEG"
+  },
+  {
+   "id": "jmp-drb-cabin-rec",
+   "name": "the engine leg's cabin DRB12-102 receptacle on its pigtail's end (D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-DRB-CABIN-REC.glb",
+   "bytes": 2044156,
+   "parent": "jmp",
+   "place": {
+    "x": -36.0,
+    "y": 251.43,
+    "z": -81.82,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 129.57,
+    "y": 62.85,
+    "z": 77.85
+   },
+   "origin": "TE's model (03-cad deutsch-drb12-102pae-l018-te) - its size set by plan 4 (Y154)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "DRB-CABIN-REC"
+  },
+  {
+   "id": "jmp-drb-cabin-plug",
+   "name": "the engine leg's cabin DRB16-102 plug, mated (D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-DRB-CABIN-PLUG.glb",
+   "bytes": 1911820,
+   "parent": "jmp",
+   "place": {
+    "x": -36.0,
+    "y": 299.5,
+    "z": -81.82,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 129.57,
+    "y": 52.04,
+    "z": 77.85
+   },
+   "origin": "TE's model (03-cad deutsch-drb16-102sae-l018-te)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "DRB-CABIN-PLUG"
+  },
+  {
+   "id": "jmp-drb-cabin-flange",
+   "name": "the cabin pair's DRBF-1A flange - the sleeve the two halves mate in (D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-DRB-CABIN-FLANGE.glb",
+   "bytes": 481092,
+   "parent": "jmp",
+   "place": {
+    "x": -36.0,
+    "y": 276.17,
+    "z": -92.96,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 149.98,
+    "y": 54.33,
+    "z": 100.12
+   },
+   "origin": "TE's model (03-cad deutsch-drbf-1a-te)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "DRB-CABIN-FLANGE"
+  },
+  {
+   "id": "jmp-drb-bay-rec",
+   "name": "the engine leg's bay DRB12-102 receptacle on its pigtail's end (D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-DRB-BAY-REC.glb",
+   "bytes": 2044180,
+   "parent": "jmp",
+   "place": {
+    "x": -303.43,
+    "y": 60.0,
+    "z": -10.78,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 62.85,
+    "y": 77.85,
+    "z": 129.57
+   },
+   "origin": "TE's model (03-cad deutsch-drb12-102pae-l018-te) - its size set by plan 4 (Y154)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "DRB-BAY-REC"
+  },
+  {
+   "id": "jmp-drb-bay-plug",
+   "name": "the engine leg's bay DRB16-102 plug, mated (D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-DRB-BAY-PLUG.glb",
+   "bytes": 1911812,
+   "parent": "jmp",
+   "place": {
+    "x": -351.5,
+    "y": 60.0,
+    "z": -10.78,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 52.04,
+    "y": 77.85,
+    "z": 129.57
+   },
+   "origin": "TE's model (03-cad deutsch-drb16-102sae-l018-te)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "DRB-BAY-PLUG"
+  },
+  {
+   "id": "jmp-drb-bay-flange",
+   "name": "the bay pair's DRBF-1A flange - the sleeve the two halves mate in (D-795)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-DRB-BAY-FLANGE.glb",
+   "bytes": 481080,
+   "parent": "jmp",
+   "place": {
+    "x": -328.17,
+    "y": 60.0,
+    "z": -20.99,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 54.32,
+    "y": 100.12,
+    "z": 149.98
+   },
+   "origin": "TE's model (03-cad deutsch-drbf-1a-te)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "DRB-BAY-FLANGE"
+  },
+  {
+   "id": "jmp-runs-out",
+   "name": "the heavy runs off their plugs, drawn on 150 mm: C04 and C11 down into the cabin, C15, C17 and C07 forward and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-RUNS-OUT.glb",
+   "bytes": 102820,
+   "parent": "jmp",
+   "place": {
+    "x": -92.42,
+    "y": 62.55,
+    "z": -71.63,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 192.15,
+    "y": 243.14,
+    "z": 218.93
+   },
+   "origin": "the Power Box's (D-794)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "RUNS-OUT"
+  },
+  {
+   "id": "jmp-fixings",
+   "name": "the plate's four M6 studs through the firewall with their nuts in the cabin, and the cover's four M5 screws",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-FIXINGS.glb",
+   "bytes": 92512,
+   "parent": "jmp",
+   "place": {
+    "x": 0.0,
     "y": 0.0,
-    "z": 4.0,
+    "z": -25.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -7288,28 +7964,28 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 83.8,
-    "y": 45.0,
-    "z": 68.0
+    "x": 248.0,
+    "y": 190.0,
+    "z": 107.0
    },
-   "origin": "Blue Sea's drawing (00-CAR S-633): base 83.8 x 45, stud 3/8-16 x 7/8; the base's and cover's heights estimates",
+   "origin": "a choice (STUD_*, SCREW_IN)",
    "connectors": [],
    "children": [],
-   "source": "boxes.holds: the covered positive jump post",
-   "box_item": "JUMP-POST"
+   "source": "",
+   "box_item": "FIXINGS"
   },
   {
-   "id": "jmp-gnd-post",
-   "name": "The ground post (P058): C11's cranking return, the block bond, the EMU Black's three power grounds (L1-E1 14-16, G43), the clamp's - lead, K9's 85",
+   "id": "jmp-gasket",
+   "name": "the closed-cell gasket between the plate and the firewall - the seal the grommet makes",
    "kind": "module",
-   "ref": "parts P058; grounds G43",
-   "glb": "boxes/parts/JMP-GND-POST.glb",
-   "bytes": 4940,
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-GASKET.glb",
+   "bytes": 18348,
    "parent": "jmp",
    "place": {
-    "x": -1.2,
+    "x": 0.0,
     "y": 0.0,
-    "z": 4.0,
+    "z": -2.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -7318,28 +7994,28 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 30.0,
-    "y": 30.0,
-    "z": 42.0
+    "x": 244.0,
+    "y": 186.0,
+    "z": 2.0
    },
-   "origin": "estimate (jump_box_params GND_*)",
+   "origin": "a choice (GASKET_T)",
    "connectors": [],
    "children": [],
-   "source": "boxes.holds: the ground post beside it; grounds G43 (D-681)",
-   "box_item": "GND-POST"
+   "source": "",
+   "box_item": "GASKET"
   },
   {
-   "id": "jmp-f17",
-   "name": "F17 30 A START-RLY - a Blue Sea 7720 MIDI block (P053)",
+   "id": "jmp-lid-print",
+   "name": "the cover's prints: JUMP + and GROUND - beside the posts, the box's name and legend on its face",
    "kind": "module",
-   "ref": "fuses F17",
-   "glb": "boxes/parts/JMP-F17.glb",
-   "bytes": 5532,
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-LID-PRINT.glb",
+   "bytes": 582452,
    "parent": "jmp",
    "place": {
-    "x": 86.3,
-    "y": -24.0,
-    "z": 4.0,
+    "x": 3.4,
+    "y": -10.65,
+    "z": 68.08,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -7348,265 +8024,15 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 125.0,
-    "y": 38.0,
-    "z": 35.0
+    "x": 154.03,
+    "y": 144.79,
+    "z": 10.97
    },
-   "origin": "a retailer's 125 x 38; Blue Sea's drawing not read - confirm",
+   "origin": "the record: cables, fuses F18",
    "connectors": [],
    "children": [],
-   "source": "02-electrical fuses F17 (box JMP)",
-   "box_item": "F17"
-  },
-  {
-   "id": "jmp-f18",
-   "name": "F18 100 A ALTERNATOR - a Blue Sea 7720 MIDI block (P053)",
-   "kind": "module",
-   "ref": "fuses F18",
-   "glb": "boxes/parts/JMP-F18.glb",
-   "bytes": 5532,
-   "parent": "jmp",
-   "place": {
-    "x": 86.3,
-    "y": 24.0,
-    "z": 4.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 125.0,
-    "y": 38.0,
-    "z": 35.0
-   },
-   "origin": "a retailer's 125 x 38; Blue Sea's drawing not read - confirm",
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical fuses F18 (box JMP)",
-   "box_item": "F18"
-  },
-  {
-   "id": "jmp-k9-socket",
-   "name": "K9's weatherproof 5-pin mini relay socket (P005, Chief 75340): 30 from F17, 87 to the starter's S, 86 from L1-E1 5, 85 to the ground post",
-   "kind": "module",
-   "ref": "parts P005",
-   "glb": "boxes/parts/JMP-K9-SOCKET.glb",
-   "bytes": 1768,
-   "parent": "jmp",
-   "place": {
-    "x": 180.8,
-    "y": 0.0,
-    "z": 4.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 44.0,
-    "y": 44.0,
-    "z": 40.6
-   },
-   "origin": "harness_devices.py's stand-in; Chief's drawing not read - confirm",
-   "connectors": [],
-   "children": [],
-   "source": "boxes.holds: the start relay K9",
-   "box_item": "K9-SOCKET"
-  },
-  {
-   "id": "jmp-k9",
-   "name": "K9 START-RLY - sealed mini ISO relay (P004) in its socket",
-   "kind": "module",
-   "ref": "relays K9",
-   "glb": "boxes/parts/JMP-K9.glb",
-   "bytes": 5004,
-   "parent": "jmp",
-   "place": {
-    "x": 180.8,
-    "y": 0.0,
-    "z": 38.6,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 28.0,
-    "y": 28.0,
-    "z": 40.5
-   },
-   "origin": "harness_devices.py's stand-in",
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical relays K9 (box JMP)",
-   "box_item": "K9"
-  },
-  {
-   "id": "jmp-c04",
-   "name": "Gland - C04, the 1/0 starter feed in from the bin box",
-   "kind": "module",
-   "glb": "boxes/parts/gland.glb",
-   "bytes": 9352,
-   "parent": "jmp",
-   "place": {
-    "x": -88.1,
-    "y": 75.0,
-    "z": 9.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "on the box's plug wall",
-   "size_mm": {
-    "x": 32,
-    "y": 18,
-    "z": 32
-   },
-   "origin": "the gland's centre, the bundle out along +y",
-   "connectors": [
-    {
-     "code": "C04",
-     "at": {
-      "x": 0,
-      "y": 12,
-      "z": 0
-     },
-     "face": "+y",
-     "note": "C04, the 1/0 starter feed in from the bin box"
-    }
-   ],
-   "children": [],
-   "source": "boxes JMP joins",
-   "gland": "C04"
-  },
-  {
-   "id": "jmp-c15",
-   "name": "Gland - C15, 1/0 on to the starter's B+ stud",
-   "kind": "module",
-   "glb": "boxes/parts/gland.glb",
-   "bytes": 9352,
-   "parent": "jmp",
-   "place": {
-    "x": -48.1,
-    "y": 75.0,
-    "z": 9.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "on the box's plug wall",
-   "size_mm": {
-    "x": 32,
-    "y": 18,
-    "z": 32
-   },
-   "origin": "the gland's centre, the bundle out along +y",
-   "connectors": [
-    {
-     "code": "C15",
-     "at": {
-      "x": 0,
-      "y": 12,
-      "z": 0
-     },
-     "face": "+y",
-     "note": "C15, 1/0 on to the starter's B+ stud"
-    }
-   ],
-   "children": [],
-   "source": "boxes JMP joins",
-   "gland": "C15"
-  },
-  {
-   "id": "jmp-c11",
-   "name": "Gland - C11, the 1/0 cranking return to the ground post, and the block bond",
-   "kind": "module",
-   "glb": "boxes/parts/gland.glb",
-   "bytes": 9352,
-   "parent": "jmp",
-   "place": {
-    "x": -1.2,
-    "y": 75.0,
-    "z": 9.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "on the box's plug wall",
-   "size_mm": {
-    "x": 32,
-    "y": 18,
-    "z": 32
-   },
-   "origin": "the gland's centre, the bundle out along +y",
-   "connectors": [
-    {
-     "code": "C11",
-     "at": {
-      "x": 0,
-      "y": 12,
-      "z": 0
-     },
-     "face": "+y",
-     "note": "C11, the 1/0 cranking return to the ground post, and the block bond"
-    }
-   ],
-   "children": [],
-   "source": "boxes JMP joins",
-   "gland": "C11"
-  },
-  {
-   "id": "jmp-c07",
-   "name": "Gland - C07, the alternator's 6 AWG through F18; C08 / C09, K9's 10 AWG to F17 and the starter's S",
-   "kind": "module",
-   "glb": "boxes/parts/gland.glb",
-   "bytes": 9352,
-   "parent": "jmp",
-   "place": {
-    "x": 86.3,
-    "y": 75.0,
-    "z": 9.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "on the box's plug wall",
-   "size_mm": {
-    "x": 32,
-    "y": 18,
-    "z": 32
-   },
-   "origin": "the gland's centre, the bundle out along +y",
-   "connectors": [
-    {
-     "code": "C07",
-     "at": {
-      "x": 0,
-      "y": 12,
-      "z": 0
-     },
-     "face": "+y",
-     "note": "C07, the alternator's 6 AWG through F18; C08 / C09, K9's 10 AWG to F17 and the starter's S"
-    }
-   ],
-   "children": [],
-   "source": "boxes JMP joins",
-   "gland": "C07"
+   "source": "",
+   "box_item": "LID-PRINT"
   },
   {
    "id": "DP-FRB:receptacle",
@@ -24726,7 +25152,7 @@
     "label": "MRBF"
    },
    "to": {
-    "part": "jmp-jump-post",
+    "part": "jmp-qp-c04",
     "label": "the jump post at the jump box, forward along the passenger side, not the tunnel (D-729, D-792)"
    },
    "path": [
@@ -24837,138 +25263,138 @@
     },
     {
      "x": 660,
-     "y": -700,
+     "y": -900,
      "z": 160
     },
     {
      "x": 660.0,
-     "y": -330.0,
+     "y": -750.0,
      "z": 160.0
     },
     {
      "x": 658.1,
-     "y": -316.9,
+     "y": -736.9,
      "z": 160.0
     },
     {
      "x": 652.5,
-     "y": -307.5,
+     "y": -727.5,
      "z": 160.0
     },
     {
      "x": 643.1,
-     "y": -301.9,
+     "y": -721.9,
      "z": 160.0
     },
     {
      "x": 630.0,
-     "y": -300.0,
+     "y": -720.0,
      "z": 160.0
     },
     {
-     "x": 590.0,
-     "y": -300.0,
+     "x": 390.0,
+     "y": -720.0,
      "z": 160.0
     },
     {
-     "x": 576.9,
-     "y": -300.0,
+     "x": 376.9,
+     "y": -720.0,
      "z": 161.9
     },
     {
-     "x": 567.5,
-     "y": -300.0,
+     "x": 367.5,
+     "y": -720.0,
      "z": 167.5
     },
     {
-     "x": 561.9,
-     "y": -300.0,
+     "x": 361.9,
+     "y": -720.0,
      "z": 176.9
     },
     {
-     "x": 560.0,
-     "y": -300.0,
+     "x": 360.0,
+     "y": -720.0,
      "z": 190.0
     },
     {
-     "x": 560.0,
-     "y": -300.0,
-     "z": 232.0
+     "x": 360.0,
+     "y": -720.0,
+     "z": 450.0
     },
     {
-     "x": 560.0,
-     "y": -298.9,
-     "z": 239.9
+     "x": 360.0,
+     "y": -718.1,
+     "z": 463.1
     },
     {
-     "x": 560.0,
-     "y": -295.5,
-     "z": 245.5
+     "x": 360.0,
+     "y": -712.5,
+     "z": 472.5
     },
     {
-     "x": 560.0,
-     "y": -289.9,
-     "z": 248.9
+     "x": 360.0,
+     "y": -703.1,
+     "z": 478.1
     },
     {
-     "x": 560.0,
-     "y": -282.0,
-     "z": 250.0
+     "x": 360.0,
+     "y": -690.0,
+     "z": 480.0
     },
     {
-     "x": 560.0,
-     "y": -278.0,
-     "z": 250.0
+     "x": 360.0,
+     "y": -648.8,
+     "z": 480.0
     },
     {
-     "x": 558.9,
-     "y": -270.1,
-     "z": 250.0
+     "x": 358.1,
+     "y": -635.6,
+     "z": 480.0
     },
     {
-     "x": 555.5,
-     "y": -264.5,
-     "z": 250.0
+     "x": 352.5,
+     "y": -626.3,
+     "z": 480.0
     },
     {
-     "x": 549.9,
-     "y": -261.1,
-     "z": 250.0
+     "x": 343.1,
+     "y": -620.6,
+     "z": 480.0
     },
     {
-     "x": 542.0,
-     "y": -260.0,
-     "z": 250.0
+     "x": 330.0,
+     "y": -618.8,
+     "z": 480.0
     },
     {
-     "x": 431.9,
-     "y": -260.0,
-     "z": 250.0
+     "x": 298.0,
+     "y": -618.8,
+     "z": 480.0
     },
     {
-     "x": 418.8,
-     "y": -260.0,
-     "z": 251.9
+     "x": 284.9,
+     "y": -618.8,
+     "z": 481.9
     },
     {
-     "x": 409.4,
-     "y": -260.0,
-     "z": 257.5
+     "x": 275.5,
+     "y": -618.8,
+     "z": 487.5
     },
     {
-     "x": 403.8,
-     "y": -260.0,
-     "z": 266.9
+     "x": 269.9,
+     "y": -618.8,
+     "z": 496.9
     },
     {
-     "x": 401.9,
-     "y": -260.0,
-     "z": 280.0
+     "x": 268.0,
+     "y": -618.8,
+     "z": 510.0
     },
     {
-     "x": 401.9,
-     "y": -260.0,
-     "z": 388.4
+     "x": 268.0,
+     "y": -618.8,
+     "z": 651.0
     }
    ]
   },
@@ -25167,7 +25593,7 @@
     "label": "Alternator B+"
    },
    "to": {
-    "part": "jmp-f18",
+    "part": "jmp-qp-c07",
     "label": "the jump post"
    },
    "path": [
@@ -25178,58 +25604,58 @@
     },
     {
      "x": -150.0,
-     "y": -103.0,
-     "z": 392.0
-    },
-    {
-     "x": -150.0,
-     "y": -104.9,
-     "z": 378.9
-    },
-    {
-     "x": -150.0,
-     "y": -110.5,
-     "z": 369.5
-    },
-    {
-     "x": -150.0,
-     "y": -119.9,
-     "z": 363.9
-    },
-    {
-     "x": -150.0,
-     "y": -133.0,
-     "z": 362.0
-    },
-    {
-     "x": -150.0,
-     "y": -206.0,
-     "z": 362.0
+     "y": -568.7,
+     "z": 520.6
     },
     {
      "x": -148.1,
-     "y": -219.1,
-     "z": 362.0
+     "y": -581.8,
+     "z": 520.6
     },
     {
      "x": -142.5,
-     "y": -228.5,
-     "z": 362.0
+     "y": -591.2,
+     "z": 520.6
     },
     {
      "x": -133.1,
-     "y": -234.1,
-     "z": 362.0
+     "y": -596.8,
+     "z": 520.6
     },
     {
      "x": -120.0,
-     "y": -236.0,
-     "z": 362.0
+     "y": -598.7,
+     "z": 520.6
     },
     {
-     "x": 556.3,
-     "y": -236.0,
-     "z": 362.0
+     "x": 183.6,
+     "y": -598.7,
+     "z": 520.6
+    },
+    {
+     "x": 196.7,
+     "y": -598.7,
+     "z": 522.5
+    },
+    {
+     "x": 206.1,
+     "y": -598.7,
+     "z": 528.1
+    },
+    {
+     "x": 211.7,
+     "y": -598.7,
+     "z": 537.5
+    },
+    {
+     "x": 213.6,
+     "y": -598.7,
+     "z": 550.6
+    },
+    {
+     "x": 213.6,
+     "y": -598.7,
+     "z": 606.0
     }
    ]
   },
@@ -25324,7 +25750,7 @@
    "id": "C11",
    "kind": "cable",
    "parent": null,
-   "circuit": "The Power Box's negative bus -> its black return quick plug -> engine block, at the jump box's ground post - the dedicated cranking return (D-729)",
+   "circuit": "The Power Box's negative bus -> its black return quick plug -> the jump box's black cabin-side quick plug, the - jump post; on to the block as C17 - the dedicated cranking return (D-729, D-795)",
    "housing": "",
    "cav": 0,
    "awg": "1/0",
@@ -25341,8 +25767,8 @@
     "label": "The Power Box's negative bus"
    },
    "to": {
-    "part": "jmp-gnd-post",
-    "label": "engine block, at the jump box's ground post - the dedicated cranking return (D-729)"
+    "part": "jmp-qp-c11",
+    "label": "the jump box's black cabin-side quick plug, the - jump post; on to the block as C17 - the dedicated cranking return (D-729, D-795)"
    },
    "path": [
     {
@@ -25427,138 +25853,138 @@
     },
     {
      "x": 645,
-     "y": -700,
+     "y": -900,
      "z": 145
     },
     {
      "x": 645.0,
-     "y": -330.0,
+     "y": -750.0,
      "z": 145.0
     },
     {
      "x": 643.1,
-     "y": -316.9,
+     "y": -736.9,
      "z": 145.0
     },
     {
      "x": 637.5,
-     "y": -307.5,
+     "y": -727.5,
      "z": 145.0
     },
     {
      "x": 628.1,
-     "y": -301.9,
+     "y": -721.9,
      "z": 145.0
     },
     {
      "x": 615.0,
-     "y": -300.0,
+     "y": -720.0,
      "z": 145.0
     },
     {
-     "x": 575.0,
-     "y": -300.0,
+     "x": 350.0,
+     "y": -720.0,
      "z": 145.0
     },
     {
-     "x": 561.9,
-     "y": -300.0,
+     "x": 336.9,
+     "y": -720.0,
      "z": 146.9
     },
     {
-     "x": 552.5,
-     "y": -300.0,
+     "x": 327.5,
+     "y": -720.0,
      "z": 152.5
     },
     {
-     "x": 546.9,
-     "y": -300.0,
+     "x": 321.9,
+     "y": -720.0,
      "z": 161.9
     },
     {
-     "x": 545.0,
-     "y": -300.0,
+     "x": 320.0,
+     "y": -720.0,
      "z": 175.0
     },
     {
-     "x": 545.0,
-     "y": -300.0,
-     "z": 217.0
+     "x": 320.0,
+     "y": -720.0,
+     "z": 440.0
     },
     {
-     "x": 545.0,
-     "y": -298.9,
-     "z": 224.9
+     "x": 320.0,
+     "y": -718.1,
+     "z": 453.1
     },
     {
-     "x": 545.0,
-     "y": -295.5,
-     "z": 230.5
+     "x": 320.0,
+     "y": -712.5,
+     "z": 462.5
     },
     {
-     "x": 545.0,
-     "y": -289.9,
-     "z": 233.9
+     "x": 320.0,
+     "y": -703.1,
+     "z": 468.1
     },
     {
-     "x": 545.0,
-     "y": -282.0,
-     "z": 235.0
+     "x": 320.0,
+     "y": -690.0,
+     "z": 470.0
     },
     {
-     "x": 545.0,
-     "y": -278.0,
-     "z": 235.0
+     "x": 320.0,
+     "y": -608.7,
+     "z": 470.0
     },
     {
-     "x": 543.9,
-     "y": -270.1,
-     "z": 235.0
+     "x": 320.2,
+     "y": -607.5,
+     "z": 470.0
     },
     {
-     "x": 540.5,
-     "y": -264.5,
-     "z": 235.0
+     "x": 320.7,
+     "y": -606.6,
+     "z": 470.0
     },
     {
-     "x": 534.9,
-     "y": -261.1,
-     "z": 235.0
+     "x": 321.5,
+     "y": -606.1,
+     "z": 470.0
     },
     {
-     "x": 527.0,
-     "y": -260.0,
-     "z": 235.0
+     "x": 322.7,
+     "y": -606.0,
+     "z": 470.0
     },
     {
-     "x": 498.8,
-     "y": -260.0,
-     "z": 235.0
+     "x": 323.3,
+     "y": -606.0,
+     "z": 470.0
     },
     {
-     "x": 485.7,
-     "y": -260.0,
-     "z": 236.9
+     "x": 324.5,
+     "y": -606.0,
+     "z": 470.2
     },
     {
-     "x": 476.3,
-     "y": -260.0,
-     "z": 242.5
+     "x": 325.3,
+     "y": -606.0,
+     "z": 470.7
     },
     {
-     "x": 470.7,
-     "y": -260.0,
-     "z": 251.9
+     "x": 325.8,
+     "y": -606.0,
+     "z": 471.5
     },
     {
-     "x": 468.8,
-     "y": -260.0,
-     "z": 265.0
+     "x": 326.0,
+     "y": -606.0,
+     "z": 472.7
     },
     {
-     "x": 468.8,
-     "y": -260.0,
-     "z": 367.6
+     "x": 326.0,
+     "y": -606.0,
+     "z": 653.0
     }
    ]
   },
@@ -25579,7 +26005,7 @@
    "leg": "",
    "resolved": "the cable's run (cables C15); its length 4.2 ft is the record's, confirm",
    "from": {
-    "part": "jmp-jump-post",
+    "part": "jmp-qp-c15",
     "label": "Jump post (jump box)"
    },
    "to": {
@@ -25588,57 +26014,57 @@
    },
    "path": [
     {
-     "x": 401.9,
-     "y": -260.0,
-     "z": 388.4
+     "x": 210.1,
+     "y": -578.1,
+     "z": 686.0
     },
     {
-     "x": 401.9,
-     "y": -260.0,
-     "z": 367.6
+     "x": 210.1,
+     "y": -578.1,
+     "z": 365.5
     },
     {
-     "x": 401.9,
-     "y": -261.1,
-     "z": 360.2
+     "x": 210.1,
+     "y": -577.2,
+     "z": 359.0
     },
     {
-     "x": 401.9,
-     "y": -264.3,
-     "z": 354.9
+     "x": 210.1,
+     "y": -574.4,
+     "z": 354.3
     },
     {
-     "x": 401.9,
-     "y": -269.6,
-     "z": 351.7
+     "x": 210.1,
+     "y": -569.7,
+     "z": 351.5
     },
     {
-     "x": 401.9,
-     "y": -277.0,
+     "x": 210.1,
+     "y": -563.2,
      "z": 350.6
     },
     {
-     "x": 401.9,
-     "y": -515.0,
+     "x": 210.1,
+     "y": -559.9,
      "z": 350.6
     },
     {
-     "x": 400.0,
-     "y": -528.1,
+     "x": 209.1,
+     "y": -553.4,
      "z": 350.6
     },
     {
-     "x": 394.4,
-     "y": -537.5,
+     "x": 206.3,
+     "y": -548.7,
      "z": 350.6
     },
     {
-     "x": 385.0,
-     "y": -543.1,
+     "x": 201.7,
+     "y": -545.9,
      "z": 350.6
     },
     {
-     "x": 371.9,
+     "x": 195.1,
      "y": -545.0,
      "z": 350.6
     },
@@ -25733,6 +26159,93 @@
      "x": 480.0,
      "y": -720.0,
      "z": 640.0
+    }
+   ]
+  },
+  {
+   "id": "C17",
+   "kind": "cable",
+   "parent": null,
+   "circuit": "The jump box's - post -> its black bay-side quick plug -> the engine block (D-795): the bond and cranking return C11 used to make at the ground post",
+   "housing": "",
+   "cav": 0,
+   "awg": "1/0",
+   "colour": "BLK",
+   "state": "LIVE",
+   "lands_on": "",
+   "src": "02-electrical cables C17",
+   "hex": "#1c1c1c",
+   "radius_mm": 6.25,
+   "leg": "",
+   "resolved": "the cable's run (cables C17); its length 3 ft is the record's, confirm",
+   "from": {
+    "part": "jmp-qp-c17",
+    "label": "The jump box's - post"
+   },
+   "to": {
+    "part": null,
+    "label": "the engine block (D-795): the bond and cranking return C11 used to make at the ground post"
+   },
+   "path": [
+    {
+     "x": 210.1,
+     "y": -552.1,
+     "z": 640.0
+    },
+    {
+     "x": 210.1,
+     "y": -552.1,
+     "z": 360.0
+    },
+    {
+     "x": 210.1,
+     "y": -550.2,
+     "z": 346.9
+    },
+    {
+     "x": 210.1,
+     "y": -544.6,
+     "z": 337.5
+    },
+    {
+     "x": 210.1,
+     "y": -535.2,
+     "z": 331.9
+    },
+    {
+     "x": 210.1,
+     "y": -522.1,
+     "z": 330.0
+    },
+    {
+     "x": 210.1,
+     "y": -442.5,
+     "z": 330.0
+    },
+    {
+     "x": 208.6,
+     "y": -432.7,
+     "z": 330.0
+    },
+    {
+     "x": 204.4,
+     "y": -425.6,
+     "z": 330.0
+    },
+    {
+     "x": 197.4,
+     "y": -421.4,
+     "z": 330.0
+    },
+    {
+     "x": 187.5,
+     "y": -420.0,
+     "z": 330.0
+    },
+    {
+     "x": 160.0,
+     "y": -420.0,
+     "z": 330.0
     }
    ]
   }
@@ -25958,24 +26471,38 @@
    "id": "JMP",
    "part": "jmp",
    "name": "Jump Box (JMP)",
-   "holds": "the covered positive jump post with F18 (the alternator's charge-wire fuse) and the APD12 load-dump clamp sealed inside its cover; the ground post beside it, bonded to the engine block, with the EMU Black's power grounds (G43) (D-731, D-792)",
-   "joins": "C04 in from the Power Box along the passenger side and C11 back to it; C15 on to the starter's B+ stud; the alternator's B+ through F18 (C07) - each of the four on a touch-safe quick plug at the box (D-793), the starter and alternator ends bolted lugs; the cranking return to the ground post (D-792)",
-   "where": "the engine bay's lower right, on the passenger-side inner fender by the starter (the BP's intake and starter are on the passenger side, his word) - provisional until the engine is in (D-792)",
+   "holds": "the + and - jump posts up through the cover's top under their flip covers; F18 (the alternator's charge-wire fuse) and the APD12 load-dump clamp fixed to the plate; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; the EMU Black's three power grounds on the - post (D-681, D-795)",
+   "joins": "cabin side: C04 (red) and C11 (black) on quick plugs, and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795)",
+   "where": "the passenger side of the firewall, on its bay face over the engine leg's pass-through, held to and through it as a brake booster is - the box is the harness's grommet (D-795); the spot and the hole a look at the car",
    "items": [
-    "jmp-apd12",
-    "jmp-jump-post",
-    "jmp-gnd-post",
-    "jmp-f17",
+    "jmp-inboard-wall",
+    "jmp-post-angle",
+    "jmp-post-pos",
+    "jmp-post-neg",
+    "jmp-cap-pos",
+    "jmp-cap-neg",
+    "jmp-qp-c04",
+    "jmp-qp-c11",
+    "jmp-qp-c15",
+    "jmp-qp-c17",
+    "jmp-qp-c07",
     "jmp-f18",
-    "jmp-k9-socket",
-    "jmp-k9"
+    "jmp-apd12",
+    "jmp-bars",
+    "jmp-leads",
+    "jmp-leg",
+    "jmp-drb-cabin-rec",
+    "jmp-drb-cabin-plug",
+    "jmp-drb-cabin-flange",
+    "jmp-drb-bay-rec",
+    "jmp-drb-bay-plug",
+    "jmp-drb-bay-flange",
+    "jmp-runs-out",
+    "jmp-fixings",
+    "jmp-gasket",
+    "jmp-lid-print"
    ],
-   "ports": [
-    "C04",
-    "C15",
-    "C11",
-    "C07"
-   ]
+   "ports": []
   },
   {
    "id": "CU",
@@ -26166,5 +26693,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "f88f2bcc70d65fa2"
+ "record_stamp": "23752c9cdd42694f"
 }

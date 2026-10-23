@@ -1,0 +1,624 @@
+{
+ "glb": "boxes/JMP.glb",
+ "bytes": 121396,
+ "bbox_mm": [
+  [
+   -377.52,
+   -123.8,
+   -92.961
+  ],
+  [
+   124.0,
+   325.52,
+   147.297
+  ]
+ ],
+ "size_mm": {
+  "x": 501.5,
+  "y": 449.3,
+  "z": 240.3
+ },
+ "plate_mm": {
+  "x": 248.0,
+  "y": 190.0,
+  "t": 3.0
+ },
+ "nodes": {
+  "case": [
+   "case:floor",
+   "case:lid"
+  ],
+  "inside": []
+ },
+ "name": "Jump Box (JMP)",
+ "holds": "the + and - jump posts up through the cover's top under their flip covers; F18 (the alternator's charge-wire fuse) and the APD12 load-dump clamp fixed to the plate; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; the EMU Black's three power grounds on the - post (D-681, D-795)",
+ "joins": "cabin side: C04 (red) and C11 (black) on quick plugs, and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795)",
+ "where": "the passenger side of the firewall, on its bay face over the engine leg's pass-through, held to and through it as a brake booster is - the box is the harness's grommet (D-795); the spot and the hole a look at the car",
+ "items": [
+  {
+   "id": "INBOARD-WALL",
+   "ref": "boxes JMP",
+   "name": "the inboard wall: a 3 mm aluminium angle on the plate, the bay's quick plugs and the leg's gland in it (D-795)",
+   "glb": "boxes/parts/JMP-INBOARD-WALL.glb",
+   "place": [
+    -100.0,
+    0.0,
+    3.0
+   ],
+   "size_mm": [
+    24.0,
+    166.0,
+    76.0
+   ],
+   "top": 79.0,
+   "what": "the wall toward the car's centre: C15, C17 and C07's receptacles and the leg's gland",
+   "source": "a choice - D-795's metal at the firewall; its holes to the parts",
+   "why": "",
+   "on": "plate",
+   "bytes": 57084
+  },
+  {
+   "id": "POST-ANGLE",
+   "ref": "boxes JMP",
+   "name": "the posts' angle: 4 mm aluminium under the cover's top, screwed to the plate - a clamp's pull goes into it",
+   "glb": "boxes/parts/JMP-POST-ANGLE.glb",
+   "place": [
+    -34.0,
+    -67.0,
+    3.0
+   ],
+   "size_mm": [
+    104.0,
+    26.0,
+    57.0
+   ],
+   "top": 60.0,
+   "what": "the two jump terminals stand on it; the cover only closes round them",
+   "source": "a choice (BRACKET_T)",
+   "why": "",
+   "on": "plate",
+   "bytes": 48108
+  },
+  {
+   "id": "POST-POS",
+   "ref": "boxes JMP",
+   "name": "the red + jump terminal - Cole Hersee 46210-02 class, 3/8 stud, 250 A, through the cover's top (D-795)",
+   "glb": "boxes/parts/JMP-POST-POS.glb",
+   "place": [
+    -62.0,
+    -86.3,
+    19.0
+   ],
+   "size_mm": [
+    38.0,
+    64.6,
+    38.0
+   ],
+   "top": 57.0,
+   "what": "a clamp goes on the brass post from above; its stud below on the bars",
+   "source": "the Cole Hersee 46210 listings: 13/16 x 1-1/8 in post, 3/8 stud, 250 A; its insulator estimate",
+   "why": "",
+   "on": "beside",
+   "bytes": 43268
+  },
+  {
+   "id": "POST-NEG",
+   "ref": "boxes JMP",
+   "name": "the black - jump terminal - Cole Hersee 46210-03 class, 3/8 stud, 250 A, through the cover's top (D-795)",
+   "glb": "boxes/parts/JMP-POST-NEG.glb",
+   "place": [
+    -4.0,
+    -86.3,
+    19.0
+   ],
+   "size_mm": [
+    38.0,
+    64.6,
+    38.0
+   ],
+   "top": 57.0,
+   "what": "a clamp goes on the brass post from above; its stud below on the bars",
+   "source": "the Cole Hersee 46210 listings: 13/16 x 1-1/8 in post, 3/8 stud, 250 A; its insulator estimate",
+   "why": "",
+   "on": "beside",
+   "bytes": 43272
+  },
+  {
+   "id": "CAP-POS",
+   "ref": "boxes JMP",
+   "name": "the + post's flip cover - printed ASA in its colour, on its pin hinge, closed (D-795)",
+   "glb": "boxes/parts/JMP-CAP-POS.glb",
+   "place": [
+    -62.0,
+    -103.65,
+    10.0
+   ],
+   "size_mm": [
+    42.0,
+    40.3,
+    56.0
+   ],
+   "top": 66.0,
+   "what": "flips back toward the firewall to bare the post; snaps shut over it",
+   "source": "a choice (CAP_R x CAP_H)",
+   "why": "",
+   "on": "beside",
+   "bytes": 14440
+  },
+  {
+   "id": "CAP-NEG",
+   "ref": "boxes JMP",
+   "name": "the - post's flip cover - printed ASA in its colour, on its pin hinge, closed (D-795)",
+   "glb": "boxes/parts/JMP-CAP-NEG.glb",
+   "place": [
+    -4.0,
+    -103.65,
+    10.0
+   ],
+   "size_mm": [
+    42.0,
+    40.3,
+    56.0
+   ],
+   "top": 66.0,
+   "what": "flips back toward the firewall to bare the post; snaps shut over it",
+   "source": "a choice (CAP_R x CAP_H)",
+   "why": "",
+   "on": "beside",
+   "bytes": 13480
+  },
+  {
+   "id": "QP-C04",
+   "ref": "boxes JMP",
+   "name": "Quick plug, red: C04 1/0 AWG - the starter feed in from the Power Box (cabin side) (Amphenol SurLok Plus 10.3 mm, threaded stud, D-793, D-795)",
+   "glb": "boxes/parts/JMP-QP-C04.glb",
+   "place": [
+    -62.0,
+    -11.05,
+    -71.8
+   ],
+   "size_mm": [
+    41.2,
+    63.1,
+    113.8
+   ],
+   "top": 42.0,
+   "what": "the panel receptacle on its threaded stud to the bars inside; its keyed right-angle plug mated outside",
+   "source": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long; the threaded receptacle's depth estimate",
+   "why": "",
+   "on": "beside",
+   "bytes": 31284
+  },
+  {
+   "id": "QP-C11",
+   "ref": "boxes JMP",
+   "name": "Quick plug, black: C11 1/0 AWG - the cranking return in from the Power Box (cabin side) (Amphenol SurLok Plus 10.3 mm, threaded stud, D-793, D-795)",
+   "glb": "boxes/parts/JMP-QP-C11.glb",
+   "place": [
+    -4.0,
+    -13.05,
+    -71.8
+   ],
+   "size_mm": [
+    41.2,
+    63.1,
+    129.8
+   ],
+   "top": 58.0,
+   "what": "the panel receptacle on its threaded stud to the bars inside; its keyed right-angle plug mated outside",
+   "source": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long; the threaded receptacle's depth estimate",
+   "why": "",
+   "on": "beside",
+   "bytes": 31292
+  },
+  {
+   "id": "QP-C15",
+   "ref": "boxes JMP",
+   "name": "Quick plug, red: C15 1/0 AWG - the starter's lead (bay side, the inboard wall) (Amphenol SurLok Plus 10.3 mm, threaded stud, D-793, D-795)",
+   "glb": "boxes/parts/JMP-QP-C15.glb",
+   "place": [
+    -119.95,
+    -46.0,
+    9.4
+   ],
+   "size_mm": [
+    121.9,
+    41.2,
+    63.1
+   ],
+   "top": 72.5,
+   "what": "the panel receptacle on its threaded stud to the bars inside; its keyed right-angle plug mated outside",
+   "source": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long; the threaded receptacle's depth estimate",
+   "why": "",
+   "on": "beside",
+   "bytes": 31236
+  },
+  {
+   "id": "QP-C17",
+   "ref": "boxes JMP",
+   "name": "Quick plug, black: C17 1/0 AWG - the block's lead (bay side, the inboard wall) (Amphenol SurLok Plus 10.3 mm, threaded stud, D-793, D-795)",
+   "glb": "boxes/parts/JMP-QP-C17.glb",
+   "place": [
+    -119.95,
+    0.0,
+    35.4
+   ],
+   "size_mm": [
+    121.9,
+    41.2,
+    63.1
+   ],
+   "top": 98.5,
+   "what": "the panel receptacle on its threaded stud to the bars inside; its keyed right-angle plug mated outside",
+   "source": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long; the threaded receptacle's depth estimate",
+   "why": "",
+   "on": "beside",
+   "bytes": 31244
+  },
+  {
+   "id": "QP-C07",
+   "ref": "boxes JMP",
+   "name": "Quick plug, red: C07 6 AWG - the alternator's charge wire, through F18 (bay side, the inboard wall) (Amphenol SurLok Plus 5.7 mm, threaded stud, D-793, D-795)",
+   "glb": "boxes/parts/JMP-QP-C07.glb",
+   "place": [
+    -116.4,
+    34.0,
+    4.5
+   ],
+   "size_mm": [
+    90.8,
+    27.0,
+    43.5
+   ],
+   "top": 48.0,
+   "what": "the panel receptacle on its threaded stud to the bars inside; its keyed right-angle plug mated outside",
+   "source": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 5.7 mm's flange 27.0, body 16.5, plug 55.1 long; the threaded receptacle's depth estimate",
+   "why": "",
+   "on": "beside",
+   "bytes": 31844
+  },
+  {
+   "id": "F18",
+   "ref": "boxes JMP",
+   "name": "F18 - the alternator's 100A MIDI fuse on its insulated base, between C07 and the + bar (D-609, D-795)",
+   "glb": "boxes/parts/JMP-F18.glb",
+   "place": [
+    -42.0,
+    26.0,
+    3.0
+   ],
+   "size_mm": [
+    57.0,
+    23.0,
+    45.0
+   ],
+   "top": 48.0,
+   "what": "the charge wire's fuse, bolted down; changed with the cover off",
+   "source": "estimate (MIDI_*) - the pick's drawing at Y153",
+   "why": "",
+   "on": "plate",
+   "bytes": 46564
+  },
+  {
+   "id": "APD12",
+   "ref": "boxes JMP",
+   "name": "the Sterling APD12 load-dump clamp (P260, D-676) on the plate",
+   "glb": "boxes/parts/JMP-APD12.glb",
+   "place": [
+    60.0,
+    20.0,
+    3.0
+   ],
+   "size_mm": [
+    90.99,
+    106.0,
+    60.05
+   ],
+   "top": 63.05,
+   "what": "clamps the charge line above about 16.5 V; carries no main current",
+   "source": "Sterling's listing (00-CAR SP-8262: 90 x 90 x 60)",
+   "why": "",
+   "on": "plate",
+   "bytes": 153260
+  },
+  {
+   "id": "BARS",
+   "ref": "boxes JMP",
+   "name": "the copper bars: + from the post to C04, C15 and F18; F18's output to C07; - from the post to C11 and C17 (D-795)",
+   "glb": "boxes/parts/JMP-BARS.glb",
+   "place": [
+    -39.0,
+    -17.75,
+    12.0
+   ],
+   "size_mm": [
+    90.0,
+    117.5,
+    52.0
+   ],
+   "top": 64.0,
+   "what": "tinned copper flat on every stud under a washer and a nut - nothing inside hangs on a cable",
+   "source": "a choice (BAR_*); the planes apart so the - bar crosses over the + bar",
+   "why": "",
+   "on": "beside",
+   "bytes": 135340
+  },
+  {
+   "id": "LEADS",
+   "ref": "boxes JMP",
+   "name": "the APD12's two leads to C04's and C11's studs, and the EMU Black's three power grounds onto the - post (D-676, D-681)",
+   "glb": "boxes/parts/JMP-LEADS.glb",
+   "place": [
+    -21.22,
+    -0.13,
+    19.61
+   ],
+   "size_mm": [
+    72.44,
+    105.9,
+    38.78
+   ],
+   "top": 58.39,
+   "what": "the only wires inside: light-gauge, laced to the bars",
+   "source": "D-676 (two light-gauge leads), D-681 (G43)",
+   "why": "",
+   "on": "beside",
+   "bytes": 108636
+  },
+  {
+   "id": "LEG",
+   "ref": "boxes JMP",
+   "name": "the engine leg straight through (L1, D-795): its bundle clamped inside, its cabin pigtail through the plate's grommet, its bay pigtail out of the inboard wall's gland",
+   "glb": "boxes/parts/JMP-LEG.glb",
+   "place": [
+    -144.0,
+    127.38,
+    -67.6
+   ],
+   "size_mm": [
+    256.0,
+    185.24,
+    141.6
+   ],
+   "top": 74.0,
+   "what": "about 90 conductors from pigtail to pigtail, never broken inside the box",
+   "source": "LEG_D from L1-E1 to E3's 91 cavities - its count set by plan 4 (Y154)",
+   "why": "",
+   "on": "beside",
+   "bytes": 90368
+  },
+  {
+   "id": "DRB-CABIN-REC",
+   "ref": "boxes JMP",
+   "name": "the engine leg's cabin DRB12-102 receptacle on its pigtail's end (D-795)",
+   "glb": "boxes/parts/JMP-DRB-CABIN-REC.glb",
+   "place": [
+    -36.0,
+    251.43,
+    -81.82
+   ],
+   "size_mm": [
+    129.57,
+    62.85,
+    77.85
+   ],
+   "top": -3.98,
+   "what": "the pigtail's receptacle; the main harness's plug mates on it",
+   "source": "TE's model (03-cad deutsch-drb12-102pae-l018-te) - its size set by plan 4 (Y154)",
+   "why": "",
+   "on": "beside",
+   "bytes": 2044156
+  },
+  {
+   "id": "DRB-CABIN-PLUG",
+   "ref": "boxes JMP",
+   "name": "the engine leg's cabin DRB16-102 plug, mated (D-795)",
+   "glb": "boxes/parts/JMP-DRB-CABIN-PLUG.glb",
+   "place": [
+    -36.0,
+    299.5,
+    -81.82
+   ],
+   "size_mm": [
+    129.57,
+    52.04,
+    77.85
+   ],
+   "top": -3.98,
+   "what": "the harness's plug on its jackscrew",
+   "source": "TE's model (03-cad deutsch-drb16-102sae-l018-te)",
+   "why": "",
+   "on": "beside",
+   "bytes": 1911820
+  },
+  {
+   "id": "DRB-CABIN-FLANGE",
+   "ref": "boxes JMP",
+   "name": "the cabin pair's DRBF-1A flange - the sleeve the two halves mate in (D-795)",
+   "glb": "boxes/parts/JMP-DRB-CABIN-FLANGE.glb",
+   "place": [
+    -36.0,
+    276.17,
+    -92.96
+   ],
+   "size_mm": [
+    149.98,
+    54.33,
+    100.12
+   ],
+   "top": 7.16,
+   "what": "the coupling sleeve and its ears, free on the pigtail or screwed to the body beside",
+   "source": "TE's model (03-cad deutsch-drbf-1a-te)",
+   "why": "",
+   "on": "beside",
+   "bytes": 481092
+  },
+  {
+   "id": "DRB-BAY-REC",
+   "ref": "boxes JMP",
+   "name": "the engine leg's bay DRB12-102 receptacle on its pigtail's end (D-795)",
+   "glb": "boxes/parts/JMP-DRB-BAY-REC.glb",
+   "place": [
+    -303.43,
+    60.0,
+    -10.78
+   ],
+   "size_mm": [
+    62.85,
+    77.85,
+    129.57
+   ],
+   "top": 118.78,
+   "what": "the pigtail's receptacle; the engine harness's plug mates on it",
+   "source": "TE's model (03-cad deutsch-drb12-102pae-l018-te) - its size set by plan 4 (Y154)",
+   "why": "",
+   "on": "beside",
+   "bytes": 2044180
+  },
+  {
+   "id": "DRB-BAY-PLUG",
+   "ref": "boxes JMP",
+   "name": "the engine leg's bay DRB16-102 plug, mated (D-795)",
+   "glb": "boxes/parts/JMP-DRB-BAY-PLUG.glb",
+   "place": [
+    -351.5,
+    60.0,
+    -10.78
+   ],
+   "size_mm": [
+    52.04,
+    77.85,
+    129.57
+   ],
+   "top": 118.78,
+   "what": "the harness's plug on its jackscrew",
+   "source": "TE's model (03-cad deutsch-drb16-102sae-l018-te)",
+   "why": "",
+   "on": "beside",
+   "bytes": 1911812
+  },
+  {
+   "id": "DRB-BAY-FLANGE",
+   "ref": "boxes JMP",
+   "name": "the bay pair's DRBF-1A flange - the sleeve the two halves mate in (D-795)",
+   "glb": "boxes/parts/JMP-DRB-BAY-FLANGE.glb",
+   "place": [
+    -328.17,
+    60.0,
+    -20.99
+   ],
+   "size_mm": [
+    54.32,
+    100.12,
+    149.98
+   ],
+   "top": 128.99,
+   "what": "the coupling sleeve and its ears, free on the pigtail or screwed to the body beside",
+   "source": "TE's model (03-cad deutsch-drbf-1a-te)",
+   "why": "",
+   "on": "beside",
+   "bytes": 481080
+  },
+  {
+   "id": "RUNS-OUT",
+   "ref": "boxes JMP",
+   "name": "the heavy runs off their plugs, drawn on 150 mm: C04 and C11 down into the cabin, C15, C17 and C07 forward and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)",
+   "glb": "boxes/parts/JMP-RUNS-OUT.glb",
+   "place": [
+    -92.42,
+    62.55,
+    -71.63
+   ],
+   "size_mm": [
+    192.15,
+    243.14,
+    218.93
+   ],
+   "top": 147.3,
+   "what": "each run's first 150 mm; the rest is the harness's",
+   "source": "the Power Box's (D-794)",
+   "why": "",
+   "on": "beside",
+   "bytes": 102820
+  },
+  {
+   "id": "FIXINGS",
+   "ref": "boxes JMP",
+   "name": "the plate's four M6 studs through the firewall with their nuts in the cabin, and the cover's four M5 screws",
+   "glb": "boxes/parts/JMP-FIXINGS.glb",
+   "place": [
+    0.0,
+    0.0,
+    -25.0
+   ],
+   "size_mm": [
+    248.0,
+    190.0,
+    107.0
+   ],
+   "top": 82.0,
+   "what": "held to and through the firewall as a brake booster is (D-795)",
+   "source": "a choice (STUD_*, SCREW_IN)",
+   "why": "",
+   "on": "beside",
+   "bytes": 92512
+  },
+  {
+   "id": "GASKET",
+   "ref": "boxes JMP",
+   "name": "the closed-cell gasket between the plate and the firewall - the seal the grommet makes",
+   "glb": "boxes/parts/JMP-GASKET.glb",
+   "place": [
+    0.0,
+    0.0,
+    -2.0
+   ],
+   "size_mm": [
+    244.0,
+    186.0,
+    2.0
+   ],
+   "top": 0.0,
+   "what": "keeps water and fumes out of the cabin round the hole",
+   "source": "a choice (GASKET_T)",
+   "why": "",
+   "on": "beside",
+   "bytes": 18348
+  },
+  {
+   "id": "LID-PRINT",
+   "ref": "boxes JMP",
+   "name": "the cover's prints: JUMP + and GROUND - beside the posts, the box's name and legend on its face",
+   "glb": "boxes/parts/JMP-LID-PRINT.glb",
+   "place": [
+    3.4,
+    -10.65,
+    68.08
+   ],
+   "size_mm": [
+    154.03,
+    144.79,
+    10.97
+   ],
+   "top": 79.05,
+   "what": "printed in the cover's top layers",
+   "source": "the record: cables, fuses F18",
+   "why": "",
+   "on": "beside",
+   "bytes": 582452
+  }
+ ],
+ "ports": [],
+ "beside": [],
+ "origin": "the plate's centre on the firewall; z into the engine bay, +x outboard (the inboard wall at -x, toward the car's centre), +y down the firewall (the posts on top, at -y)",
+ "confirm": true,
+ "drawn": {
+  "script": "jmp_box",
+  "step": "02-PROJECTS/02-electrical/00-design/jump-box/cad/jmp_box.step",
+  "built": "2026-10-22T20:16:55-06:00"
+ },
+ "notes": [
+  "the cover 224 x 166 x 76 mm off the firewall (2.8 L), the plate 248 x 190; the posts' flip covers 40 above its top (D-795)"
+ ],
+ "source": "jmp_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
+}

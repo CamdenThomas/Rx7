@@ -35,9 +35,9 @@ TOP_BOX = {
             "nothing measured)"),
     "PWR": ((450.0, -2560.0, 430.0), 0.0,
             "the passenger-side cargo bin, one box round the battery and the amplifier (boxes PWR, D-729)"),
-    "JMP": ((470.0, -260.0, 330.0), 0.0,
-            "the engine bay's lower right, on the passenger-side inner fender by the starter (boxes JMP, "
-            "D-731, D-792)"),
+    "JMP": ((330.0, -638.0, 640.0), 0.0,
+            "the passenger side of the firewall's bay face (00-CAR PT756's upright part at y -640), over the "
+            "engine leg's hole, its plate's normal forward (boxes JMP, D-795 - the spot a look at the car, Y156)", -90.0),
 }
 UNIT_BOX = {"CU": "control-unit", "DU": "display-unit", "CUR": "cur"}
 
@@ -49,16 +49,17 @@ CABLE_ENDS = {
     # C12, C01, C13, C14: inside the Power Box, drawn by its own script (power-box/cad/pwr_box.py, Y138)
     "C03": (("PWR", "QP-C03"), ("FRB", "FEED-STUD"),
             [(660, -2400, 230), (660, -1100, 230), (600, -900, 500), (480, -800, 650)]),   # the passenger side, up to the FRB (D-765, D-792)
-    "C04": (("PWR", "QP-C04"), ("JMP", "JUMP-POST"),
-            [(660, -2400, 185), (660, -700, 160), (560, -300, 250)]),                        # the passenger side, not the tunnel (D-792)
+    "C04": (("PWR", "QP-C04"), ("JMP", "QP-C04"),
+            [(660, -2400, 185), (660, -900, 160), (360, -720, 480)]),                        # the passenger side, not the tunnel (D-792); in through the firewall (D-795)
     "C05": (("PWR", "QP-C05"), ("part", "rear-node"), []),
     "C06": (("at", (-110.0, -150.0, 300.0)), ("at", (-300.0, -300.0, 250.0)), []),
-    "C07": (("dev", "01-engine:DV16"), ("JMP", "F18"), []),
+    "C07": (("dev", "01-engine:DV16"), ("JMP", "QP-C07"), []),
     "C09": (("FRB", "DRB-PLUG"), ("dev", "01-engine:DV17"), []),  # K9 in the FRB, out on DP-FRB 48 (D-731); C08 went with it
     "C10": (("FRB", "FEED-STUD"), ("part", "pmu"), []),
-    "C11": (("PWR", "QP-C11"), ("JMP", "GND-POST"),
-            [(645, -2400, 170), (645, -700, 145), (545, -300, 235)]),
-    "C15": (("JMP", "JUMP-POST"), ("dev", "01-engine:DV17"), []),
+    "C11": (("PWR", "QP-C11"), ("JMP", "QP-C11"),
+            [(645, -2400, 170), (645, -900, 145), (320, -720, 470)]),
+    "C15": (("JMP", "QP-C15"), ("dev", "01-engine:DV17"), []),
+    "C17": (("JMP", "QP-C17"), ("at", (160.0, -420.0, 330.0)), []),   # the block's boss by the starter (D-795) - a judgement
     "C16": (("FRB", "GND-BAR"), ("at", (480.0, -720.0, 640.0)), []),   # the FRB's ground stud to the chassis (D-765)
 }
 
@@ -311,12 +312,14 @@ def harness_v3(rec, scene, metas, out):
 
     # ---- the boxes: the enclosure, its insides, its ports
     boxes_out = []
-    for bid, (at, rz, why) in TOP_BOX.items():
+    for bid, spec in TOP_BOX.items():
+        at, rz, why = spec[:3]
+        rx = spec[3] if len(spec) > 3 else 0.0     # a box stood up off the floor (the jump box on the firewall)
         bm = bman[bid]
         pid = bid.lower()
         parts[pid] = {
             "id": pid, "name": bm["name"], "kind": "unit", "box": bid, "glb": bm["glb"],
-            "bytes": bm["bytes"], "parent": None, "place": G._place(*at, rz=rz),
+            "bytes": bm["bytes"], "parent": None, "place": G._place(*at, rx=rx, rz=rz),
             "place_from": "provisional", "confirm": True,
             "place_note": "a judgement: %s" % why, "size_mm": bm["size_mm"], "origin": bm["origin"],
             "connectors": [], "children": [], "source": bm["source"], "nodes": bm["nodes"],

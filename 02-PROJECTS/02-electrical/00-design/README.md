@@ -419,8 +419,8 @@ outputs at the last count; the simulator prints the number at boot.
 ## 13 · The design in 3D for the app (`tools/export_glb.py`, D-505, Y23)
 
 > **The boxes since the CAD pass (D-698, 2026-10-19).** The FRB (D-785) and the jump box are drawn by their own
-> scripts on `tools/box_cad.py` - `fuse-relay-box/cad/frb_box.py`, `jump-box/cad/plate.py` (the Power Box is a
-> mock-up from its row until Y139 draws it, D-787), each from the parameter table in its part's
+> scripts on `tools/box_cad.py` - `fuse-relay-box/cad/frb_box.py`, `power-box/cad/pwr_box.py` (D-794) and
+> `jump-box/cad/jmp_box.py` (the firewall bulkhead, D-795), each from the parameter table in its part's
 > `data/` (every figure with how it is known; all confirm, nothing measured). A script writes the STEP
 > beside itself (git-ignored, rebuilt by running it under `freecadcmd`), a report and a manifest entry
 > in `data/`, and the app's `boxes/<BOX>.glb` with one glb per part; `tools/harness_boxes.py` takes that
