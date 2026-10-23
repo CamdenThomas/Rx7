@@ -235,7 +235,7 @@ int main()
             offsetof(log_thin_t, clim_mode), offsetof(log_thin_t, blower), offsetof(log_thin_t, target_c),
             offsetof(log_thin_t, cabin_c), offsetof(log_thin_t, ac_request), offsetof(log_thin_t, outside_c),
             offsetof(log_thin_t, seat_heat), offsetof(log_thin_t, seat_cool), offsetof(log_thin_t, mirror_heat),
-            offsetof(log_thin_t, comfort_ca), offsetof(log_thin_t, radar), offsetof(log_thin_t, keys_down),
+            offsetof(log_thin_t, comfort_ca), offsetof(log_thin_t, reserved47), offsetof(log_thin_t, keys_down),
             offsetof(log_thin_t, keys_held), offsetof(log_thin_t, acc_mean), offsetof(log_thin_t, acc_peak),
             offsetof(log_thin_t, illum_pct), offsetof(log_thin_t, page) };
         size_t at = 0; int bad = 0;
@@ -398,8 +398,6 @@ int main()
         a.on_frame(ID_PANEL_KEYS, false, (const uint8_t *)&pk, 8, t + 600);
         pmu_channel_t ch = { 4, 1234, 2000, CH_ON, 0, 0 };
         a.on_frame(ID_PMU_CHANNEL, false, (const uint8_t *)&ch, 8, t + 200);
-        dcu_radar_t rd = { 3, BAND_K, 1, { 0, 0, 0, 0 }, 0 };
-        a.on_frame(ID_DCU_RADAR, false, (const uint8_t *)&rd, 8, t + 200);
         a.on_imu(50, 30, 100); a.on_imu(-80, -60, 100);
         log_thin_t r; a.finish(t + 1000, 55555, 40, 2, &r);
         CHECK(r.time_ms == t + 1000 && r.odo_x10 == 55555 && r.illum_pct == 40 && r.page == 2, "time, odometer, illumination and page as given");
@@ -411,7 +409,7 @@ int main()
         CHECK(r.outputs[0] == 1 && r.outputs[2] == 3, "LC13 the outputs as the frame");
         CHECK(r.keys_down == (PK_DEFOG | PK_FUEL_DOOR) && r.keys_held == PK_FUEL_DOOR, "LC48, LC49: OR of the second");
         CHECK(r.ch_ca[4] == 1234 && r.ch_ca[0] == 0, "LC15: per-channel current by the multiplex index");
-        CHECK(r.radar[0] == 3 && r.radar[1] == BAND_K, "LC47: the radar frame");
+        CHECK(r.reserved47[0] == 0 && r.reserved47[1] == 0 && r.reserved47[2] == 0, "LC47: reserved, always 0");
         CHECK(r.acc_mean[0] == -15 && r.acc_mean[1] == -15 && r.acc_peak[0] == 80 && r.acc_peak[1] == 30 && r.acc_peak[2] == 60,
               "LC50, LC51: IMU means and the peak lateral, acceleration, braking");
         CHECK(r.key_pos == 0 && r.pack_mv == 0 && r.cabin_c == TEMP_INVALID && r.batt_da == 0 && r.soc == 0,
@@ -420,16 +418,9 @@ int main()
         a.finish(t + 1900, 55556, 40, 2, &r);   /* nothing arrived in this (short) second */
         CHECK(r.rpm == 0 && r.rpm_peak == 0 && r.batt_mv == 0 && r.keys_down == 0 && r.acc_peak[0] == 0, "a second with no samples: means and ORs are 0, not held");
         CHECK(r.water_c == 99 && r.outputs[0] == 0, "a state is held while its message is within max(timeout, 1 s) - 0x200 at 950 ms - and 0x120 at 1400 ms is not");
-        CHECK(r.radar[0] == 3, "the radar is on change: its state is held");
         a.finish(t + 3500, 55557, 40, 2, &r);
         CHECK(r.water_c == TEMP_INVALID && r.outputs[0] == 0 && r.trip_status == 0 && r.ch_ca[4] == 0 && r.wb_flags == 2,
               "past its timeout a message's fields blank - never a held value (D-153); LC17 says 0x603 is lost");
-        rd.alert_level = 5; a.on_frame(ID_DCU_RADAR, false, (const uint8_t *)&rd, 8, t + 3600);
-        rd.alert_level = 1; a.on_frame(ID_DCU_RADAR, false, (const uint8_t *)&rd, 8, t + 3700);
-        a.finish(t + 4500, 0, 0, 0, &r);
-        CHECK(r.radar[0] == 5, "LC47: the highest alert in the second");
-        a.finish(t + 5500, 0, 0, 0, &r);
-        CHECK(r.radar[0] == 1, "and the state it ended on after that");
     }
 
     /* ---------- 7. the card: no card, a drive, the header ---------- */

@@ -16,7 +16,7 @@
  *   dcu_channels   SN17 (DRV8962 on P00-P10, INT 12, RESET 13), SN22 / SN16 (DEN,
  *                  DSEL on P11-P14), SN26 (STB on P15), SN24 (power-good on P16),
  *                  SN28 (P17, held low); on U13 (0x75, Y11): SN16 SEAT_STATUS P00,
- *                  SN30 radar P01, SN21 wake P02, SN31 dash STATUS P03
+ *                  SN30 spare P01, SN21 wake P02, SN31 dash STATUS P03
  * Rulings: D-360, D-379, D-452, D-577.
  *
  * TCA9539 registers (TI datasheet): input 0x00 / 0x01, output 0x02 / 0x03,

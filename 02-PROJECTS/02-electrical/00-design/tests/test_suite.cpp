@@ -242,7 +242,6 @@ static void testStructs() {
     check(SENS_FUEL == 0x20 && CANH_ECU == 0x08, "0x210 fuel-valid b5 and ECU-seen b3 (was AFR-seen, engine D-723)");
     check(sizeof(dcu_climate_t) == 8, "dcu_climate_t is 8 bytes");
     check(sizeof(dcu_comfort_t) == 8, "dcu_comfort_t is 8 bytes");
-    check(sizeof(dcu_radar_t)   == 8, "dcu_radar_t is 8 bytes");
     check(sizeof(panel_keys_t)  == 8, "panel_keys_t is 8 bytes");
     check(offsetof(panel_keys_t, held) == 2 && PK_WIN_PASS_DN == 0x100 && PK_COUNT == 15, "0x400: fifteen key bits in bytes 0-1 (F-018, D-492, D-580), held in 2-3");
 

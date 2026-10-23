@@ -121,7 +121,7 @@ typedef struct __attribute__((packed)) {
     uint8_t  seat_cool;      /* LC44 0x310/1                                  */
     uint8_t  mirror_heat;    /* LC45 0x310/2                                  */
     uint16_t comfort_ca;     /* LC46 0x310/4-5, 0.01 A, 1 s mean              */
-    uint8_t  radar[3];       /* LC47 0x320/0-2, the highest alert in the second */
+    uint8_t  reserved47[3];  /* LC47 reserved, always 0 (the radar's, removed) */
     uint16_t keys_down;      /* LC48 0x400/0-1, OR of the second              */
     uint16_t keys_held;      /* LC49 0x400/2-3, OR of the second              */
     int16_t  acc_mean[3];    /* LC50 IC23, 0.01 g lateral, longitudinal, vertical */
@@ -264,16 +264,16 @@ static inline uint32_t log_parse_seq(const char *name)
  * LogThinAccum - one second of CAN frames and IMU samples into one log_thin_t
  * (log_channels: means for the analog channels, the peak RPM beside the mean, the
  * latest for states and bitfields, the per-channel currents as last seen, ORs for the
- * keys, the highest radar alert).
+ * keys).
  *
  * A message that has not arrived for max(its timeout, 1 s) is blank in the record -
  * 0, or TEMP_INVALID for a temperature - never a held value (D-153); a mean with no
- * sample in the second is 0. The radar is on change and is held. LC34-LC36 stay 0
+ * sample in the second is 0. LC47 is reserved and stays 0. LC34-LC36 stay 0
  * until 0x222 has a source (D-330, D-345).
  * ====================================================================== */
 class LogThinAccum {
 public:
-    enum { M100, M110, M120, M130, M603, M200, M210, M218, M220, M221, M222, M300, M310, M320, M400, M604, MCOUNT };
+    enum { M100, M110, M120, M130, M603, M200, M210, M218, M220, M221, M222, M300, M310, M400, M604, MCOUNT };
 
     LogThinAccum() { reset_all(); }
 
@@ -305,7 +305,6 @@ public:
             case ID_ICU_BATT_EXT:m = M222; break;
             case ID_DCU_CLIMATE: m = M300; break;
             case ID_DCU_COMFORT: m = M310; break;
-            case ID_DCU_RADAR:   m = M320; break;
             case ID_PANEL_KEYS:  m = M400; break;
         }
         if (m < 0) return;
@@ -336,10 +335,6 @@ public:
         case M300: memcpy(&held.clim_mode, d, 6); break;                     /* LC37-LC42 */
         case M310: held.seat_heat = d[0]; held.seat_cool = d[1]; held.mirror_heat = d[2];
                    sum_comfort += u16(d + 4); n310++; break;
-        case M320:
-            if (!radar_this_s || d[0] >= radar_best[0]) memcpy(radar_best, d, 3);
-            radar_this_s = true; memcpy(held.radar, d, 3);
-            break;
         case M400: keys_down |= u16(d); keys_held |= u16(d + 2); break;
         }
     }
@@ -358,11 +353,11 @@ public:
         static const uint16_t TMO[MCOUNT] = {
             TMO_PMU_STATE, TMO_PMU_POWER, TMO_PMU_OUTPUTS, TMO_PMU_OUTPUTS, TMO_ECU_STREAM3, TMO_ICU_SENSORS,
             1000, TMO_ICU_BODY, TMO_ICU_BATT, TMO_ICU_BATT, TMO_ICU_BATT, TMO_DCU_CLIMATE,
-            TMO_DCU_COMFORT, 0, TMO_PANEL_KEYS, TMO_ECU_STREAM4 };
+            TMO_DCU_COMFORT, TMO_PANEL_KEYS, TMO_ECU_STREAM4 };
         bool live[MCOUNT];
         for (int m = 0; m < MCOUNT; m++) {
             uint32_t t = TMO[m] > 1000 ? TMO[m] : 1000;
-            live[m] = ever[m] && (m == M320 || (uint32_t)(now_ms - seen_ms[m]) <= t);
+            live[m] = ever[m] && (uint32_t)(now_ms - seen_ms[m]) <= t;
         }
         log_thin_t r = held;
         r.time_ms = now_ms; r.odo_x10 = odo_x10;
@@ -388,7 +383,6 @@ public:
         if (!live[M300]) { memset(&r.clim_mode, 0, 6); r.cabin_c = TEMP_INVALID; r.outside_c = TEMP_INVALID; }
         r.comfort_ca = n310 ? (uint16_t)(sum_comfort / n310) : 0;
         if (!live[M310]) { r.seat_heat = r.seat_cool = r.mirror_heat = 0; }
-        if (radar_this_s) memcpy(r.radar, radar_best, 3);
         r.keys_down = keys_down; r.keys_held = keys_held;
         for (int a = 0; a < 3; a++) r.acc_mean[a] = n_imu ? (int16_t)(sum_acc[a] / (int32_t)n_imu) : 0;
         r.acc_peak[0] = peak_lat; r.acc_peak[1] = peak_acc; r.acc_peak[2] = peak_brk;
@@ -404,8 +398,7 @@ private:
     uint32_t sum_batt, sum_total, sum_lambda, sum_rpm, sum_oil, sum_speed, sum_fuel, sum_comfort;
     uint16_t n110, n603, n200, n218, n310, n_imu;
     uint16_t rpm_peak;
-    bool     trip_nonok, radar_this_s;
-    uint8_t  radar_best[3];
+    bool     trip_nonok;
     uint8_t  wbo_err;                   /* 0x604's ERR_WBO, held (LC17 b0) */
     uint16_t keys_down, keys_held;
     int32_t  sum_acc[3];
@@ -417,8 +410,6 @@ private:
         sum_batt = sum_total = sum_lambda = sum_rpm = sum_oil = sum_speed = sum_fuel = sum_comfort = 0;
         n110 = n603 = n200 = n218 = n310 = n_imu = 0;
         rpm_peak = 0; trip_nonok = false;
-        /* the radar is on change: the state held now is in the next second too */
-        radar_this_s = ever[M320]; memcpy(radar_best, held.radar, 3);
         keys_down = keys_held = 0;
         sum_acc[0] = sum_acc[1] = sum_acc[2] = 0;
         peak_lat = peak_acc = peak_brk = 0;

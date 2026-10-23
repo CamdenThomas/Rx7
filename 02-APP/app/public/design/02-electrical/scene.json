@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-22T23:05:00-06:00",
+ "built": "2026-10-23T00:45:05-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -744,34 +744,6 @@
    "source": "02-electrical housings.where / leg"
   },
   {
-   "id": "hatch",
-   "name": "Hatch, behind the trim",
-   "kind": "node",
-   "glb": null,
-   "bytes": 0,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": -2933.1,
-    "z": 1025.5,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "inside 00-CAR zones cargo",
-   "size_mm": {
-    "x": 0,
-    "y": 0,
-    "z": 0
-   },
-   "origin": "the place itself",
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical housings.where / leg"
-  },
-  {
    "id": "hvac-case",
    "name": "HVAC case",
    "kind": "node",
@@ -996,34 +968,6 @@
    "source": "02-electrical housings.where / leg"
   },
   {
-   "id": "nose-bumper",
-   "name": "Nose, behind the front bumper",
-   "kind": "node",
-   "glb": null,
-   "bytes": 0,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 909.0,
-    "z": 301.7,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "inside 00-CAR zones front",
-   "size_mm": {
-    "x": 0,
-    "y": 0,
-    "z": 0
-   },
-   "origin": "the place itself",
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical housings.where / leg"
-  },
-  {
    "id": "pillar-driver",
    "name": "Driver A-pillar base",
    "kind": "node",
@@ -1118,34 +1062,6 @@
     "x": 762.7,
     "y": -2370.2,
     "z": 678.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "inside 00-CAR zones cargo",
-   "size_mm": {
-    "x": 0,
-    "y": 0,
-    "z": 0
-   },
-   "origin": "the place itself",
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical housings.where / leg"
-  },
-  {
-   "id": "rear-node",
-   "name": "Rear node",
-   "kind": "node",
-   "glb": null,
-   "bytes": 0,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": -2543.4,
-    "z": 539.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -11693,6 +11609,34 @@
    "source": "harness_boxes.py GENERIC emu-black (its vendor IGES's size, 00-CAR cad)"
   },
   {
+   "id": "nose-bumper",
+   "name": "Nose, behind the front bumper",
+   "kind": "node",
+   "glb": null,
+   "bytes": 0,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 909.0,
+    "z": 301.7,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "provisional",
+   "confirm": true,
+   "place_note": "inside 00-CAR zones front",
+   "size_mm": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "origin": "the place itself",
+   "connectors": [],
+   "children": [],
+   "source": "02-electrical housings.where / leg"
+  },
+  {
    "id": "centre-stack",
    "name": "Centre stack, behind it",
    "kind": "node",
@@ -11710,6 +11654,62 @@
    "place_from": "provisional",
    "confirm": true,
    "place_note": "inside 00-CAR zones dash",
+   "size_mm": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "origin": "the place itself",
+   "connectors": [],
+   "children": [],
+   "source": "02-electrical housings.where / leg"
+  },
+  {
+   "id": "rear-node",
+   "name": "Rear node",
+   "kind": "node",
+   "glb": null,
+   "bytes": 0,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2543.4,
+    "z": 539.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "provisional",
+   "confirm": true,
+   "place_note": "inside 00-CAR zones cargo",
+   "size_mm": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "origin": "the place itself",
+   "connectors": [],
+   "children": [],
+   "source": "02-electrical housings.where / leg"
+  },
+  {
+   "id": "hatch",
+   "name": "Hatch, behind the trim",
+   "kind": "node",
+   "glb": null,
+   "bytes": 0,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2933.1,
+    "z": 1025.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "provisional",
+   "confirm": true,
+   "place_note": "inside 00-CAR zones cargo",
    "size_mm": {
     "x": 0,
     "y": 0,
@@ -12561,132 +12561,6 @@
    "source": "02-electrical housings L3-MOD; connectors/manifest.json DT06-2S (stand-in)"
   },
   {
-   "id": "L4-RDR:receptacle",
-   "kind": "connector",
-   "name": "L4-RDR receptacle · DT04-4P",
-   "family": "DT04-4P",
-   "half": "receptacle",
-   "housing": "L4-RDR",
-   "leg": "L4 Rear",
-   "glb": "connectors/DT04-4P.glb",
-   "bytes": 44436,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": -2542.95,
-    "z": 548.5,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "at its far end, beside the others there (a judgement)",
-   "size_mm": {
-    "x": 20.0,
-    "y": 46.0,
-    "z": 21.0
-   },
-   "origin": "mating face centre; mate along +Y; wires along -Y",
-   "mate": "L4-RDR:plug",
-   "cavities": [
-    {
-     "cav": 1,
-     "circuit": "Radar pass-through A",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 2,
-     "circuit": "Radar pass-through B",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 3,
-     "circuit": "Radar pass-through C",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 4,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    }
-   ],
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical housings L4-RDR; connectors/manifest.json DT04-4P (stand-in)"
-  },
-  {
-   "id": "L4-RDR:plug",
-   "kind": "connector",
-   "name": "L4-RDR plug · DT06-4S",
-   "family": "DT06-4S",
-   "half": "plug",
-   "housing": "L4-RDR",
-   "leg": "L4 Rear",
-   "glb": "connectors/DT06-4S.glb",
-   "bytes": 52244,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": -2542.95,
-    "z": 548.5,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": -180.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "at its far end, beside the others there (a judgement)",
-   "size_mm": {
-    "x": 19.0,
-    "y": 31.0,
-    "z": 20.0
-   },
-   "origin": "mating face centre; mate along +Y; wires along -Y",
-   "mate": "L4-RDR:receptacle",
-   "cavities": [
-    {
-     "cav": 1,
-     "circuit": "Radar pass-through A",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 2,
-     "circuit": "Radar pass-through B",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 3,
-     "circuit": "Radar pass-through C",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 4,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    }
-   ],
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical housings L4-RDR; connectors/manifest.json DT06-4S (stand-in)"
-  },
-  {
    "id": "L3-SD:receptacle",
    "kind": "connector",
    "name": "L3-SD receptacle · DT04-4P",
@@ -12937,258 +12811,6 @@
    "connectors": [],
    "children": [],
    "source": "02-electrical housings L3-SP; connectors/manifest.json DT06-4S (stand-in)"
-  },
-  {
-   "id": "L4-HRD:receptacle",
-   "kind": "connector",
-   "name": "L4-HRD receptacle · DT04-4P",
-   "family": "DT04-4P",
-   "half": "receptacle",
-   "housing": "L4-HRD",
-   "leg": "L4 Rear",
-   "glb": "connectors/DT04-4P.glb",
-   "bytes": 44436,
-   "parent": null,
-   "place": {
-    "x": 90.0,
-    "y": -2950.0,
-    "z": 975.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "beside the device that takes it (devices.plug), a judgement",
-   "size_mm": {
-    "x": 20.0,
-    "y": 46.0,
-    "z": 21.0
-   },
-   "origin": "mating face centre; mate along +Y; wires along -Y",
-   "mate": "L4-HRD:plug",
-   "cavities": [
-    {
-     "cav": 1,
-     "circuit": "Radar pass-through A, hatch end",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 2,
-     "circuit": "Radar pass-through B, hatch end",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 3,
-     "circuit": "Radar pass-through C, hatch end",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 4,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    }
-   ],
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical housings L4-HRD; connectors/manifest.json DT04-4P (stand-in)"
-  },
-  {
-   "id": "L4-HRD:plug",
-   "kind": "connector",
-   "name": "L4-HRD plug · DT06-4S",
-   "family": "DT06-4S",
-   "half": "plug",
-   "housing": "L4-HRD",
-   "leg": "L4 Rear",
-   "glb": "connectors/DT06-4S.glb",
-   "bytes": 52244,
-   "parent": null,
-   "place": {
-    "x": 90.0,
-    "y": -2950.0,
-    "z": 975.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": -180.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "beside the device that takes it (devices.plug), a judgement",
-   "size_mm": {
-    "x": 19.0,
-    "y": 31.0,
-    "z": 20.0
-   },
-   "origin": "mating face centre; mate along +Y; wires along -Y",
-   "mate": "L4-HRD:receptacle",
-   "cavities": [
-    {
-     "cav": 1,
-     "circuit": "Radar pass-through A, hatch end",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 2,
-     "circuit": "Radar pass-through B, hatch end",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 3,
-     "circuit": "Radar pass-through C, hatch end",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 4,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    }
-   ],
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical housings L4-HRD; connectors/manifest.json DT06-4S (stand-in)"
-  },
-  {
-   "id": "L2-RDR:receptacle",
-   "kind": "connector",
-   "name": "L2-RDR receptacle · DT04-4P",
-   "family": "DT04-4P",
-   "half": "receptacle",
-   "housing": "L2-RDR",
-   "leg": "L2 Front",
-   "glb": "connectors/DT04-4P.glb",
-   "bytes": 44436,
-   "parent": null,
-   "place": {
-    "x": 90.0,
-    "y": 900.0,
-    "z": 355.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "beside the device that takes it (devices.plug), a judgement",
-   "size_mm": {
-    "x": 20.0,
-    "y": 46.0,
-    "z": 21.0
-   },
-   "origin": "mating face centre; mate along +Y; wires along -Y",
-   "mate": "L2-RDR:plug",
-   "cavities": [
-    {
-     "cav": 1,
-     "circuit": "Radar front sensor A, nose end",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 2,
-     "circuit": "Radar front sensor B, nose end",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 3,
-     "circuit": "Radar front sensor C, nose end",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 4,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    }
-   ],
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical housings L2-RDR; connectors/manifest.json DT04-4P (stand-in)"
-  },
-  {
-   "id": "L2-RDR:plug",
-   "kind": "connector",
-   "name": "L2-RDR plug · DT06-4S",
-   "family": "DT06-4S",
-   "half": "plug",
-   "housing": "L2-RDR",
-   "leg": "L2 Front",
-   "glb": "connectors/DT06-4S.glb",
-   "bytes": 52244,
-   "parent": null,
-   "place": {
-    "x": 90.0,
-    "y": 900.0,
-    "z": 355.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": -180.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "beside the device that takes it (devices.plug), a judgement",
-   "size_mm": {
-    "x": 19.0,
-    "y": 31.0,
-    "z": 20.0
-   },
-   "origin": "mating face centre; mate along +Y; wires along -Y",
-   "mate": "L2-RDR:receptacle",
-   "cavities": [
-    {
-     "cav": 1,
-     "circuit": "Radar front sensor A, nose end",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 2,
-     "circuit": "Radar front sensor B, nose end",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 3,
-     "circuit": "Radar front sensor C, nose end",
-     "awg": "16",
-     "colour": "GRY",
-     "state": "CAPPED"
-    },
-    {
-     "cav": 4,
-     "circuit": "",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
-    }
-   ],
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical housings L2-RDR; connectors/manifest.json DT06-4S (stand-in)"
   },
   {
    "id": "L3-SPF-L:receptacle",
@@ -16401,102 +16023,6 @@
    "standin": true,
    "cad": null,
    "source": "devices/manifest.json DV61 (drawn here (harness_devices.py STANDINS['subwoofer-box']): Subwoofer enclosure in the driver-side cargo bin (DV61, luxury LP62, made))"
-  },
-  {
-   "id": "dev-dv63",
-   "name": "Radar receiver (luxury LP44, Z-002) - inside the CU once picked small enough (D-597) - Unchosen - the Escort MAX Ci 360c class (luxury D-502); built for both options of 03.12 (A16)",
-   "kind": "module",
-   "device": "DV63",
-   "node": "behind-dash",
-   "glb": "devices/radar-receiver.glb",
-   "bytes": 3708,
-   "parent": null,
-   "place": {
-    "x": 260,
-    "y": -900,
-    "z": 780,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "where it is fitted, a judgement (SPOTS, D-583)",
-   "size_mm": {
-    "x": 110.0,
-    "y": 80.0,
-    "z": 40.0
-   },
-   "origin": "z=0 the base, centred; the horn faces +y",
-   "connectors": [],
-   "children": [],
-   "standin": true,
-   "cad": null,
-   "source": "devices/manifest.json DV63 (drawn here (harness_devices.py STANDINS['radar-receiver']): Radar receiver, concealed (luxury LP44, Escort MAX Ci 360c class, D-502))"
-  },
-  {
-   "id": "dev-dv64",
-   "name": "Radar front sensor (luxury LP44) behind the front bumper - Unchosen (Z-002); where the bumper puts it is 04-luxury's (04.13)",
-   "kind": "module",
-   "device": "DV64",
-   "node": "nose-bumper",
-   "glb": "devices/radar-sensor.glb",
-   "bytes": 3704,
-   "parent": null,
-   "place": {
-    "x": 0,
-    "y": 900,
-    "z": 340,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "where it is fitted, a judgement (SPOTS, D-583)",
-   "size_mm": {
-    "x": 90.0,
-    "y": 60.0,
-    "z": 45.0
-   },
-   "origin": "z=0 the base, centred; the horn faces +y",
-   "connectors": [],
-   "children": [],
-   "standin": true,
-   "cad": null,
-   "source": "devices/manifest.json DV64 (drawn here (harness_devices.py STANDINS['radar-sensor']): Radar sensor head, concealed (DV64 / DV65, luxury LP44 class, D-502))"
-  },
-  {
-   "id": "dev-dv65",
-   "name": "Radar rear sensor (luxury LP44) in the hatch - Unchosen (Z-002)",
-   "kind": "module",
-   "device": "DV65",
-   "node": "hatch",
-   "glb": "devices/radar-sensor.glb",
-   "bytes": 3704,
-   "parent": null,
-   "place": {
-    "x": 0,
-    "y": -2950,
-    "z": 960,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "where it is fitted, a judgement (SPOTS, D-583)",
-   "size_mm": {
-    "x": 90.0,
-    "y": 60.0,
-    "z": 45.0
-   },
-   "origin": "z=0 the base, centred; the horn faces +y",
-   "connectors": [],
-   "children": [],
-   "standin": true,
-   "cad": null,
-   "source": "devices/manifest.json DV65 (drawn here (harness_devices.py STANDINS['radar-sensor']): Radar sensor head, concealed (DV64 / DV65, luxury LP44 class, D-502))"
   },
   {
    "id": "dev-dv69",
@@ -26336,10 +25862,6 @@
    "why": "count 0: on the BP's envelope (01-engine bp_devices DV07; a judgement, confirm)"
   },
   {
-   "device": "04-luxury:LP44",
-   "why": "count 0: drawn as its three devices since D-584: the receiver DV63 behind the dash, the sensors DV64 (nose) and DV65 (hatch)"
-  },
-  {
    "device": "DV01",
    "why": "the 12A's coils and igniters: out with the 12A and the automatic (01-engine D-671); the BP's own take its place"
   },
@@ -26453,5 +25975,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "ef94115da6f7b2c6"
+ "record_stamp": "cee46318efe96eb9"
 }

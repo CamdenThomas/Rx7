@@ -9,7 +9,7 @@
 // the six opcodes and every payload the app reads or writes, LL01-LL10, LL18's err 7),
 // log_files (the 32-byte header LF02 and the record sizes LF03-LF05) and params
 // (log_thin_bytes_per_s). The summary's and the full record's layout strings are the
-// firmware's (icu/log_store.h, LOG_SUMMARY_LAYOUT and LOG_FULL_LAYOUT): LF03 names that file as
+// firmware's (du/log_store.h, LOG_SUMMARY_LAYOUT and LOG_FULL_LAYOUT): LF03 names that file as
 // the summary's home "until it is rows", and the header's layout CRC is the CRC-32 of exactly
 // those strings. Writes src/lib/logs/layout.generated.ts, checked in, so the app builds without
 // Python; tests/logs.test.ts holds the decoder to it. The firmware's tests/gen_log_vectors.py
@@ -26,7 +26,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 const app = join(here, '..');
 const tree = join(app, '..', '..');
 const OUT = join(app, 'src', 'lib', 'logs', 'layout.generated.ts');
-const STORE_H = join(tree, '02-PROJECTS', '02-electrical', '00-design', 'display-unit', 'firmware', 'icu', 'log_store.h');
+const STORE_H = join(tree, '02-PROJECTS', '02-electrical', '00-design', 'display-unit', 'firmware', 'du', 'log_store.h');
 
 const args = process.argv.slice(2);
 const check = args.includes('--check');

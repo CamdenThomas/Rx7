@@ -45,12 +45,6 @@ PV80,relay,K7,FT24,"window relay K7, fitted (electrical D-680)",LIVE,
 PV81,relay,K8,FT24,"window relay K8, fitted (electrical D-680)",LIVE,
 PV82,fuse,F8,FT24,"the driver window's fuse F39, 20 A, in the distribution panel's big-fuse bank (electrical D-685)",LIVE,
 PV83,fuse,F9,FT24,"the passenger window's fuse F40, 20 A, in the big-fuse bank (electrical D-685)",LIVE,
-PV84,cavity,"the radar's former DP-DCU 52 (removed, D-731)",FT28,dash ↔ hatch pass-through — ends in the L3-RDR receptacle (electrical D-274),CAPPED,
-PV85,cavity,"the radar's former DP-DCU 53 (removed, D-731)",FT28,dash ↔ hatch pass-through — ends in the L3-RDR receptacle (electrical D-274),CAPPED,
-PV86,cavity,"the radar's former DP-DCU 54 (removed, D-731)",FT28,dash ↔ hatch pass-through — ends in the L3-RDR receptacle (electrical D-274),CAPPED,
-PV87,cavity,"the radar's former DP-DCU 52 (removed, D-731)",FT28,dash ↔ hatch pass-through — ends in the L4-RDR receptacle (electrical D-274),CAPPED,
-PV88,cavity,"the radar's former DP-DCU 53 (removed, D-731)",FT28,dash ↔ hatch pass-through — ends in the L4-RDR receptacle (electrical D-274),CAPPED,
-PV89,cavity,"the radar's former DP-DCU 54 (removed, D-731)",FT28,dash ↔ hatch pass-through — ends in the L4-RDR receptacle (electrical D-274),CAPPED,
 PV90,cavity,L3-MOD 1,FT32,future module +12 V switched — ends in the L3-MOD receptacle (electrical D-274),CAPPED,
 PV91,cavity,L3-MOD 2,FT32,future module ground — ends in the L3-MOD receptacle (electrical D-274),CAPPED,
 PV92,cavity,L3-HU 1,FT29,head unit ACC + USB-C,LIVE,
@@ -63,23 +57,10 @@ PV99,cavity,L2-OAT 1,FT15,Outside-air thermistor — signal — the branch-end r
 PV100,cavity,DP-DCU-A 1 / 3,FT31,"The comfort feed into the control unit (electrical D-612, D-694); no comfort fuse block (electrical D-597)",CAPPED,
 PV106,cavity,L3-MOD 1,FT32,Future module +12 V switched — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
 PV107,cavity,L3-MOD 2,FT32,Future module ground — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
-PV108,cavity,"the radar's former DP-DCU 52 (removed, D-731)",FT28,Radar pass-through A — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
-PV109,cavity,"the radar's former DP-DCU 53 (removed, D-731)",FT28,Radar pass-through B — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
-PV110,cavity,"the radar's former DP-DCU 54 (removed, D-731)",FT28,Radar pass-through C — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
-PV111,cavity,L4-RDR 1,FT28,Radar pass-through A — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
-PV112,cavity,L4-RDR 2,FT28,Radar pass-through B — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
-PV113,cavity,L4-RDR 3,FT28,Radar pass-through C — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,
 PV123,cavity,DP-DCU-A 10,FT23,"Mirror motor common, both mirrors - the DCU tail from the distribution panel to DP-DCU-A 10 (electrical D-472; it no longer passes L3-S3)",LIVE,"D-359, electrical D-360 / D-472"
 PV124,cavity,DP-DCU-A 11,FT23,Mirror LEFT motor - the DCU tail to DP-DCU-A 11 (electrical D-472),LIVE,"D-359, electrical D-360 / D-472"
 PV125,cavity,DP-DCU-A 12,FT23,Mirror RIGHT motor - the DCU tail to DP-DCU-A 12 (electrical D-472),LIVE,"D-359, electrical D-360 / D-472"
 PV126,cavity,DP-DCU-A 13,FT23,"Mirror clutch coils, both mirrors - the DCU tail, spliced in the distribution panel to DP-DCU-A 13 and DP-DCU-A 13 (electrical D-472)",LIVE,"D-359, electrical D-360 / D-472"
-PV127,housing,DP-DCU,FT28,"the radar receiver inside the CU (electrical D-597): its front and rear sensor runs on the radar's former DP-DCU 49-54 (removed, D-731)",,electrical D-584 → D-597
-PV128,cavity,DP-DCU-A 18,FT28,"radar receiver power - from the CU's carrier, inside the CU (electrical D-597)",CAPPED,electrical D-584 → D-597
-PV129,cavity,DP-DCU-A 19,FT28,radar receiver ground - the CU's carrier,CAPPED,electrical D-584 → D-597
-PV130,cavity,DP-DCU-A / -B,FT28,radar alert - inside the CU to SN30 (electrical D-597),CAPPED,electrical D-584 → D-597
-PV131,cavity,"the radar's former DP-DCU 49 (removed, D-731)",FT28,radar front sensor A - L2-RDR 1 to the CU direct,CAPPED,electrical D-584 → D-597
-PV132,cavity,"the radar's former DP-DCU 50 (removed, D-731)",FT28,radar front sensor B - L2-RDR 2 to the CU direct,CAPPED,electrical D-584 → D-597
-PV133,cavity,"the radar's former DP-DCU 51 (removed, D-731)",FT28,radar front sensor C - L2-RDR 3 to the CU direct,CAPPED,electrical D-584 → D-597
 PV136,housing,L4-AMP,FT29,"the Power Box's one multi-pin plug in the passenger-side bin; the upmix board inside the box beside the amplifier (D-503, electrical D-729)",,electrical D-584 → D-609
 PV137,housing,L4-AMP,FT29,"upmix box +12 V through F38, 3 A, at a tap of the amplifier's feed",CAPPED,electrical D-584 → D-609
 PV138,housing,L4-AMP,FT29,upmix box ground to the rear star G41,CAPPED,electrical D-584 → D-609

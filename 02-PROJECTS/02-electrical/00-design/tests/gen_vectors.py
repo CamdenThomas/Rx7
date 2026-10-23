@@ -26,7 +26,7 @@ MSG = {
     "0x100": "PMU_STATE", "0x110": "PMU_POWER", "0x120": "PMU_OUTPUTS", "0x130": "PMU_CHANNEL",
     "0x200": "ICU_SENSORS", "0x210": "ICU_HEALTH", "0x218": "ICU_BODY", "0x220": "ICU_BATT",
     "0x221": "ICU_CELLS", "0x222": "ICU_BATT_EXT", "0x300": "DCU_CLIMATE", "0x310": "DCU_COMFORT",
-    "0x320": "DCU_RADAR", "0x400": "PANEL_KEYS",
+    "0x400": "PANEL_KEYS",
     # the EMU Black's stream (engine D-650): the DU reads 0x600-0x604 (Y117, Y120)
     "0x600": "ECU_STREAM0", "0x601": "ECU_STREAM1", "0x602": "ECU_STREAM2", "0x603": "ECU_STREAM3",
     "0x604": "ECU_STREAM4", "0x605": "ECU_STREAM5", "0x606": "ECU_STREAM6", "0x607": "ECU_STREAM7",
@@ -56,7 +56,6 @@ BITS = {
     ("0x220", "6"): {"advertisement fresh": "BATT_ADV_FRESH", "gatt connected": "BATT_GATT_CONN",
                      "cell frame fresh": "BATT_CELLS_FRESH", "checksum failed": "BATT_CSUM_FAILED",
                      "radio link lost": "BATT_RADIO_LOST"},
-    ("0x320", "1"): {"x": "BAND_X", "k": "BAND_K", "ka": "BAND_KA", "laser": "BAND_LASER"},
     ("0x400", "0"): {"defog": "PK_DEFOG", "hatch release": "PK_HATCH", "fuel-door release": "PK_FUEL_DOOR",
                      "hvac mode": "PK_HVAC_MODE", "fan mode": "PK_HVAC_MODE", "rear defog": "PK_DEFOG",
                      "recirculate": "PK_RECIRC", "window drv up": "PK_WIN_DRV_UP",

@@ -463,11 +463,6 @@ STANDINS = {
         "params": {"w": (120.0, EST + ": a small processor board in a box"), "d": (90.0, EST),
                    "h": (35.0, EST)},
         "make": r_box, "origin": "z=0 the base, centred"},
-    "radar-sensor": {
-        "what": "Radar sensor head, concealed (DV64 / DV65, luxury LP44 class, D-502)",
-        "params": {"w": (90.0, EST + ": a concealed radar head"), "d": (60.0, EST),
-                   "h": (45.0, EST), "mat": ("dark", "")},
-        "make": r_box, "origin": "z=0 the base, centred; the horn faces +y"},
     "usb-c-module": {
         "what": "USB-C charging module, aftermarket (DV29)",
         "params": {"d": (29.0, EST + ": the common 1 1/8 in round socket"), "h": (40.0, EST),
@@ -587,11 +582,6 @@ STANDINS = {
                 "01-engine bp_devices)",
         "params": {"w": (70.0, EST), "d": (45.0, EST), "h": (40.0, EST), "mat": ("dark", "")},
         "make": r_box, "origin": "z=0 the mounting face, centred"},
-    "radar-receiver": {
-        "what": "Radar receiver, concealed (luxury LP44, Escort MAX Ci 360c class, D-502)",
-        "params": {"w": (110.0, EST + ": a concealed radar receiver"), "d": (80.0, EST),
-                   "h": (40.0, EST)},
-        "make": r_box, "origin": "z=0 the base, centred; the horn faces +y"},
 }
 
 
@@ -678,9 +668,6 @@ ENTRIES = {
                        "also": [("quarter-passenger", 1, "the right surround")]},
     "04-luxury:LP60": {"model": "speaker-100", "kind": "device", "node": "console", "count": 1,
                        "node_note": "the centre, between the seats (L3-CTR)"},
-    "04-luxury:LP44": {"model": "radar-receiver", "kind": "device", "node": "behind-dash",
-                       "count": 0, "node_note": "drawn as its three devices since D-584: the "
-                       "receiver DV63 behind the dash, the sensors DV64 (nose) and DV65 (hatch)"},
     # the BP's devices (01-engine bp_devices, D-629, D-672): the engine leg's far ends now
     **{"01-engine:%s" % k: {"model": m, "kind": "device", "node": "leg-l1",
                             "count": (lambda r, k=k: _bp_qty(r, k)),
@@ -754,12 +741,6 @@ ENTRIES = {
              "node_note": "the passenger-side cargo bin beside the battery (D-449); leg-l4 "
                           "stands for it"},
     "DV61": {"model": "subwoofer-box", "node": "cargo-bin"},
-    "DV63": {"model": "radar-receiver", "node": "behind-dash",
-             "node_note": "the receiver at L3-RCV / L3-RDR behind the dash (D-584)"},
-    "DV64": {"model": "radar-sensor", "node": "nose-bumper",
-             "node_note": "the front sensor at L2-RDR (A16)"},
-    "DV65": {"model": "radar-sensor", "node": "hatch",
-             "node_note": "the rear sensor at L4-HRD in the hatch (A16)"},
     "DV66": {"model": "upmix-box", "node": "cargo-bin-passenger",
              "node_note": "the upmix box beside the amplifier, on L4-UPX (luxury D-503, D-584)"},
 }

@@ -40,7 +40,6 @@
 #define ID_ICU_BATT_EXT    0x222   /*  NEVER SENT until W-330b: no source        */
 #define ID_DCU_CLIMATE     0x300   /*  5 Hz */
 #define ID_DCU_COMFORT     0x310   /*  2 Hz */
-#define ID_DCU_RADAR       0x320   /* on change */
 #define ID_PANEL_KEYS      0x400   /* on change + 2 Hz, sent by the DCU */
 /* The EMU Black's standard stream (engine D-650, D-666): base 0x600, little-endian, its rate the ECU's setting.
  * ECUMaster's layout, read from its manual (00-CAR S-626 p.10-11) - not ours, and not proven on the bus (TU08). */
@@ -134,12 +133,6 @@ typedef enum { CLIM_OFF = 0, CLIM_VENT, CLIM_HEAT, CLIM_DEFROST, CLIM_AC } clima
 #define TT_TURN_L          (1u << 2)
 #define TT_TURN_R          (1u << 3)
 #define TT_HIGH_BEAM       (1u << 4)
-
-/* radar band, 0x320 byte 1 (can_fields 0x320/1) */
-#define BAND_X             (1u << 0)
-#define BAND_K             (1u << 1)
-#define BAND_KA            (1u << 2)
-#define BAND_LASER         (1u << 3)
 
 /* panel keys, 0x400 - bit n of `down` / `held` (F-016, F-018). Held = down
  * for >= 1 s. Bytes 0-1 down, 2-3 held (same bits), 4 the screen knob's
@@ -305,14 +298,6 @@ typedef struct __attribute__((packed)) {
     uint8_t  _rsv;
     uint8_t  counter;
 } dcu_comfort_t;
-
-typedef struct __attribute__((packed)) {
-    uint8_t alert_level;    /* 0 none, 1..5                  */
-    uint8_t band;           /* b0 X, b1 K, b2 Ka, b3 laser   */
-    uint8_t direction;      /* 0 unknown, 1 front, 2 rear    */
-    uint8_t _rsv[4];
-    uint8_t counter;
-} dcu_radar_t;
 
 typedef struct __attribute__((packed)) {
     uint16_t down;          /* PK_* bitfield, little-endian  */

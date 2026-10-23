@@ -908,40 +908,6 @@
    }
   }
  },
- "04-luxury:LP44": {
-  "glb": "devices/radar-receiver.glb",
-  "name": "Radar receiver, concealed (luxury LP44, Escort MAX Ci 360c class, D-502)",
-  "kind": "device",
-  "node": "behind-dash",
-  "count": 0,
-  "size_mm": {
-   "x": 110.0,
-   "y": 80.0,
-   "z": 40.0
-  },
-  "bytes": 3708,
-  "origin": "z=0 the base, centred; the horn faces +y",
-  "standin": true,
-  "cad": null,
-  "confirm": true,
-  "model": "radar-receiver",
-  "source": "drawn here (harness_devices.py STANDINS['radar-receiver']): Radar receiver, concealed (luxury LP44, Escort MAX Ci 360c class, D-502)",
-  "node_note": "drawn as its three devices since D-584: the receiver DV63 behind the dash, the sensors DV64 (nose) and DV65 (hatch)",
-  "params": {
-   "w": {
-    "mm": 110.0,
-    "source": "estimate: a concealed radar receiver"
-   },
-   "d": {
-    "mm": 80.0,
-    "source": "estimate"
-   },
-   "h": {
-    "mm": 40.0,
-    "source": "estimate"
-   }
-  }
- },
  "01-engine:DV01": {
   "glb": "devices/injector.glb",
   "name": "BP DV01 - Fuel injectors",
@@ -3439,108 +3405,6 @@
    }
   }
  },
- "DV63": {
-  "glb": "devices/radar-receiver.glb",
-  "name": "Radar receiver (luxury LP44, Z-002) - inside the CU once picked small enough (D-597) - Unchosen - the Escort MAX Ci 360c class (luxury D-502); built for both options of 03.12 (A16)",
-  "kind": "device",
-  "node": "behind-dash",
-  "count": 1,
-  "size_mm": {
-   "x": 110.0,
-   "y": 80.0,
-   "z": 40.0
-  },
-  "bytes": 3708,
-  "origin": "z=0 the base, centred; the horn faces +y",
-  "standin": true,
-  "cad": null,
-  "confirm": true,
-  "model": "radar-receiver",
-  "source": "drawn here (harness_devices.py STANDINS['radar-receiver']): Radar receiver, concealed (luxury LP44, Escort MAX Ci 360c class, D-502)",
-  "node_note": "the receiver at L3-RCV / L3-RDR behind the dash (D-584)",
-  "params": {
-   "w": {
-    "mm": 110.0,
-    "source": "estimate: a concealed radar receiver"
-   },
-   "d": {
-    "mm": 80.0,
-    "source": "estimate"
-   },
-   "h": {
-    "mm": 40.0,
-    "source": "estimate"
-   }
-  }
- },
- "DV64": {
-  "glb": "devices/radar-sensor.glb",
-  "name": "Radar front sensor (luxury LP44) behind the front bumper - Unchosen (Z-002); where the bumper puts it is 04-luxury's (04.13)",
-  "kind": "device",
-  "node": "nose-bumper",
-  "count": 1,
-  "size_mm": {
-   "x": 90.0,
-   "y": 60.0,
-   "z": 45.0
-  },
-  "bytes": 3704,
-  "origin": "z=0 the base, centred; the horn faces +y",
-  "standin": true,
-  "cad": null,
-  "confirm": true,
-  "model": "radar-sensor",
-  "source": "drawn here (harness_devices.py STANDINS['radar-sensor']): Radar sensor head, concealed (DV64 / DV65, luxury LP44 class, D-502)",
-  "node_note": "the front sensor at L2-RDR (A16)",
-  "params": {
-   "w": {
-    "mm": 90.0,
-    "source": "estimate: a concealed radar head"
-   },
-   "d": {
-    "mm": 60.0,
-    "source": "estimate"
-   },
-   "h": {
-    "mm": 45.0,
-    "source": "estimate"
-   }
-  }
- },
- "DV65": {
-  "glb": "devices/radar-sensor.glb",
-  "name": "Radar rear sensor (luxury LP44) in the hatch - Unchosen (Z-002)",
-  "kind": "device",
-  "node": "hatch",
-  "count": 1,
-  "size_mm": {
-   "x": 90.0,
-   "y": 60.0,
-   "z": 45.0
-  },
-  "bytes": 3704,
-  "origin": "z=0 the base, centred; the horn faces +y",
-  "standin": true,
-  "cad": null,
-  "confirm": true,
-  "model": "radar-sensor",
-  "source": "drawn here (harness_devices.py STANDINS['radar-sensor']): Radar sensor head, concealed (DV64 / DV65, luxury LP44 class, D-502)",
-  "node_note": "the rear sensor at L4-HRD in the hatch (A16)",
-  "params": {
-   "w": {
-    "mm": 90.0,
-    "source": "estimate: a concealed radar head"
-   },
-   "d": {
-    "mm": 60.0,
-    "source": "estimate"
-   },
-   "h": {
-    "mm": 45.0,
-    "source": "estimate"
-   }
-  }
- },
  "DV66": {
   "glb": "devices/upmix-box.glb",
   "name": "Upmix box - inside the Power Box beside the amplifier's inputs (D-729, D-787) - Home-built: a board or small computer, about $60-200 (luxury D-503) - not built yet",
@@ -3577,7 +3441,7 @@
  },
  "_meta": {
   "version": 1,
-  "built": "2026-10-22T23:03:23-06:00",
+  "built": "2026-10-23T00:45:01-06:00",
   "work": "Y28",
   "ruling": "D-515",
   "frame": "every glb in mm, z up, in the part's own frame (00-design README §13); each entry's origin says where its zero is",
@@ -3617,7 +3481,7 @@
     ],
     "triangles": 856,
     "standin": true,
-    "stamp": "3a7385e13a0fd321"
+    "stamp": "2e072fe4a6e0bb15"
    },
    "alternator": {
     "bytes": 26684,
@@ -3635,7 +3499,7 @@
     ],
     "triangles": 996,
     "standin": true,
-    "stamp": "e74b17b718b00e5d"
+    "stamp": "ffcf26522d187c68"
    },
    "amplifier": {
     "bytes": 12268,
@@ -3653,7 +3517,7 @@
     ],
     "triangles": 108,
     "standin": true,
-    "stamp": "e3a4167bc4825bc6"
+    "stamp": "2ee5608eae367a64"
    },
    "atc-block-4": {
     "bytes": 1107512,
@@ -3671,7 +3535,7 @@
     ],
     "triangles": 53342,
     "standin": false,
-    "stamp": "68812cbe92b78b2d"
+    "stamp": "23ee8a25646ddabc"
    },
    "battery-ionic-s9": {
     "bytes": 25048,
@@ -3689,7 +3553,7 @@
     ],
     "triangles": 1148,
     "standin": true,
-    "stamp": "f0ed6511451c772b"
+    "stamp": "43d2d253bf124fb6"
    },
    "blower-motor": {
     "bytes": 40052,
@@ -3707,7 +3571,7 @@
     ],
     "triangles": 1572,
     "standin": true,
-    "stamp": "a98865fe28c4319e"
+    "stamp": "9b81f6c661ab3394"
    },
    "bt817-me817ev": {
     "bytes": 10372,
@@ -3725,7 +3589,7 @@
     ],
     "triangles": 84,
     "standin": true,
-    "stamp": "143ea6473f2dd499"
+    "stamp": "d81966c395e351c4"
    },
    "busbar-10": {
     "bytes": 79228,
@@ -3743,7 +3607,7 @@
     ],
     "triangles": 3000,
     "standin": true,
-    "stamp": "5700ce04ec0645fe"
+    "stamp": "e2629bdb88b5f6a6"
    },
    "class-t-block": {
     "bytes": 17196,
@@ -3761,7 +3625,7 @@
     ],
     "triangles": 520,
     "standin": true,
-    "stamp": "10837d3555ff85a8"
+    "stamp": "ad63d1bdeaa26a93"
    },
    "coil-igniter-set": {
     "bytes": 3712,
@@ -3779,7 +3643,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "e7e63516ab71c275"
+    "stamp": "983b6b46b95de99c"
    },
    "coil-pack": {
     "bytes": 3700,
@@ -3797,7 +3661,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "00efe505025a877c"
+    "stamp": "cb65716481056dc0"
    },
    "combination-switch": {
     "bytes": 3716,
@@ -3815,7 +3679,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "1b6fb670f6ba17d3"
+    "stamp": "99baa8d67bc1a3c0"
    },
    "disconnect": {
     "bytes": 10836,
@@ -3833,7 +3697,7 @@
     ],
     "triangles": 304,
     "standin": true,
-    "stamp": "89a4541f4456a620"
+    "stamp": "4e48fe06b3198498"
    },
    "display-12p3": {
     "bytes": 3607700,
@@ -3851,7 +3715,7 @@
     ],
     "triangles": 148547,
     "standin": false,
-    "stamp": "c04dc78bc9c7d752"
+    "stamp": "d0085359bfd4156c"
    },
    "fuel-pump": {
     "bytes": 16800,
@@ -3869,7 +3733,7 @@
     ],
     "triangles": 580,
     "standin": true,
-    "stamp": "4e37fe05843f9f12"
+    "stamp": "fe17a756f569e8de"
    },
    "fuel-sender": {
     "bytes": 12000,
@@ -3887,7 +3751,7 @@
     ],
     "triangles": 356,
     "standin": true,
-    "stamp": "55f0748f45a91fc9"
+    "stamp": "254d4ed4890acc36"
    },
    "head-unit-2din": {
     "bytes": 3712,
@@ -3905,7 +3769,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "e73c96f6915025a0"
+    "stamp": "edd3681901cb3ff7"
    },
    "headlight-7in": {
     "bytes": 27052,
@@ -3923,7 +3787,7 @@
     ],
     "triangles": 1044,
     "standin": true,
-    "stamp": "80bbacadeda09667"
+    "stamp": "a3c36ec9a7383b64"
    },
    "horn": {
     "bytes": 12688,
@@ -3941,7 +3805,7 @@
     ],
     "triangles": 388,
     "standin": true,
-    "stamp": "e412c8e5ad92f412"
+    "stamp": "43aec6a242a1e6dd"
    },
    "ignition-switch": {
     "bytes": 8828,
@@ -3959,7 +3823,7 @@
     ],
     "triangles": 248,
     "standin": true,
-    "stamp": "852c25ed38b67f76"
+    "stamp": "ae34bd80f4892edf"
    },
    "injector": {
     "bytes": 8808,
@@ -3977,7 +3841,7 @@
     ],
     "triangles": 248,
     "standin": true,
-    "stamp": "3af8887b3a49c564"
+    "stamp": "a16e7b5d8d54d6c2"
    },
    "inline-atc-sealed": {
     "bytes": 17224,
@@ -3995,7 +3859,7 @@
     ],
     "triangles": 520,
     "standin": true,
-    "stamp": "3a2e0ad731f6b43a"
+    "stamp": "cb6b74280f5daf99"
    },
    "inline-maxi-sealed": {
     "bytes": 17172,
@@ -4013,7 +3877,7 @@
     ],
     "triangles": 520,
     "standin": true,
-    "stamp": "a5045268291ff326"
+    "stamp": "c848a7839bd805fe"
    },
    "isc-valve": {
     "bytes": 3700,
@@ -4031,7 +3895,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "1a65d24a70e4894b"
+    "stamp": "4071db99a803364d"
    },
    "lamp-front-combo": {
     "bytes": 4780,
@@ -4049,7 +3913,7 @@
     ],
     "triangles": 24,
     "standin": true,
-    "stamp": "390174b2ada9a6d0"
+    "stamp": "552111b16a3784d9"
    },
    "lamp-rear-combo": {
     "bytes": 4784,
@@ -4067,7 +3931,7 @@
     ],
     "triangles": 24,
     "standin": true,
-    "stamp": "ebe27b7d1c6e798c"
+    "stamp": "e9ccd41ecc6a4129"
    },
    "lamp-small": {
     "bytes": 4768,
@@ -4085,7 +3949,7 @@
     ],
     "triangles": 24,
     "standin": true,
-    "stamp": "b07f03ca211f0066"
+    "stamp": "c1ff8d8fe6970d45"
    },
    "midi-block": {
     "bytes": 17188,
@@ -4103,7 +3967,7 @@
     ],
     "triangles": 520,
     "standin": true,
-    "stamp": "e9ff105cc6db757c"
+    "stamp": "aedeccf007b52f96"
    },
    "motor-gear": {
     "bytes": 11120,
@@ -4121,7 +3985,7 @@
     ],
     "triangles": 316,
     "standin": true,
-    "stamp": "810e2a06ca398912"
+    "stamp": "34c4afabe586f049"
    },
    "mrbf-holder": {
     "bytes": 17196,
@@ -4139,7 +4003,7 @@
     ],
     "triangles": 520,
     "standin": true,
-    "stamp": "d208450999164a59"
+    "stamp": "e73934240c50345b"
    },
    "pololu-g2-24v21": {
     "bytes": 434052,
@@ -4157,43 +4021,7 @@
     ],
     "triangles": 18764,
     "standin": false,
-    "stamp": "b43f5ed2b19fe9e7"
-   },
-   "radar-receiver": {
-    "bytes": 3708,
-    "bbox": [
-     [
-      -55.0,
-      -40.0,
-      0.0
-     ],
-     [
-      55.0,
-      40.0,
-      40.0
-     ]
-    ],
-    "triangles": 12,
-    "standin": true,
-    "stamp": "b094534461f7da53"
-   },
-   "radar-sensor": {
-    "bytes": 3704,
-    "bbox": [
-     [
-      -45.0,
-      -30.0,
-      0.0
-     ],
-     [
-      45.0,
-      30.0,
-      45.0
-     ]
-    ],
-    "triangles": 12,
-    "standin": true,
-    "stamp": "01b78fcab6318185"
+    "stamp": "fc0d5976eb6632ce"
    },
    "relay-micro-iso": {
     "bytes": 9416,
@@ -4211,7 +4039,7 @@
     ],
     "triangles": 72,
     "standin": true,
-    "stamp": "4f2ee17970391f6b"
+    "stamp": "4421e76799645a3c"
    },
    "relay-mini-iso-sealed": {
     "bytes": 9260,
@@ -4229,7 +4057,7 @@
     ],
     "triangles": 72,
     "standin": true,
-    "stamp": "8cb06395c7da210e"
+    "stamp": "6f182a57defb3fb4"
    },
    "seat-module": {
     "bytes": 3704,
@@ -4247,7 +4075,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "c7745d30fe475dab"
+    "stamp": "1dfc680f5d8c9767"
    },
    "sender-threaded": {
     "bytes": 10152,
@@ -4265,7 +4093,7 @@
     ],
     "triangles": 268,
     "standin": true,
-    "stamp": "1d9f5ff5e5180107"
+    "stamp": "765f5a00bc56af47"
    },
    "servo-fs5115m": {
     "bytes": 17332,
@@ -4283,7 +4111,7 @@
     ],
     "triangles": 520,
     "standin": true,
-    "stamp": "204ac8101d93aa7c"
+    "stamp": "446119dcd08a1483"
    },
    "socket-micro-iso-panel": {
     "bytes": 6956,
@@ -4301,7 +4129,7 @@
     ],
     "triangles": 48,
     "standin": true,
-    "stamp": "fe1a4899b4268df9"
+    "stamp": "d260be0cca933180"
    },
    "socket-mini-weatherproof": {
     "bytes": 6952,
@@ -4319,7 +4147,7 @@
     ],
     "triangles": 48,
     "standin": true,
-    "stamp": "edaa0e6a3e53eb4b"
+    "stamp": "e8cd684e2ce37a19"
    },
    "solenoid": {
     "bytes": 14992,
@@ -4337,7 +4165,7 @@
     ],
     "triangles": 496,
     "standin": true,
-    "stamp": "ee944e2ee1922bda"
+    "stamp": "c3fe783b85755cee"
    },
    "speaker-100": {
     "bytes": 36344,
@@ -4355,7 +4183,7 @@
     ],
     "triangles": 1672,
     "standin": true,
-    "stamp": "612e2f442cdd328c"
+    "stamp": "cef9f8d573a0aa06"
    },
    "speaker-165": {
     "bytes": 45344,
@@ -4373,7 +4201,7 @@
     ],
     "triangles": 2158,
     "standin": true,
-    "stamp": "b06e648dd868511b"
+    "stamp": "25e1f92383c8a20e"
    },
    "starter": {
     "bytes": 12168,
@@ -4391,7 +4219,7 @@
     ],
     "triangles": 364,
     "standin": true,
-    "stamp": "563168e89762e5bd"
+    "stamp": "d1a1b50cf48b1339"
    },
    "subwoofer-box": {
     "bytes": 47660,
@@ -4409,7 +4237,7 @@
     ],
     "triangles": 2414,
     "standin": true,
-    "stamp": "fe43f91fb4f2ca7c"
+    "stamp": "a28d22878135eefa"
    },
    "switch-small": {
     "bytes": 3704,
@@ -4427,7 +4255,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "7b2a383c982df37b"
+    "stamp": "76d1bb1c2ebe3909"
    },
    "teensy41": {
     "bytes": 2223804,
@@ -4445,7 +4273,7 @@
     ],
     "triangles": 96614,
     "standin": false,
-    "stamp": "96398b3fcfb68261"
+    "stamp": "4ddf4c366569749a"
    },
    "upmix-box": {
     "bytes": 3700,
@@ -4463,7 +4291,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "a9a3d94f3dee5b7b"
+    "stamp": "c1ec518227b5eb7d"
    },
    "usb-c-module": {
     "bytes": 8820,
@@ -4481,7 +4309,7 @@
     ],
     "triangles": 248,
     "standin": true,
-    "stamp": "0c64028ff76e2ab0"
+    "stamp": "92a0f2310f22f682"
    },
    "washer-pump": {
     "bytes": 8816,
@@ -4499,7 +4327,7 @@
     ],
     "triangles": 248,
     "standin": true,
-    "stamp": "49514ab27df05d58"
+    "stamp": "488e8c4743ff4bb0"
    },
    "xiao-esp32c3": {
     "bytes": 162420,
@@ -4517,7 +4345,7 @@
     ],
     "triangles": 6940,
     "standin": false,
-    "stamp": "110571741652f143"
+    "stamp": "f567ceb6aa437863"
    }
   }
  }
