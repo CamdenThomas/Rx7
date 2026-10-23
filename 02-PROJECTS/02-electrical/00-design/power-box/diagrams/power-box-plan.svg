@@ -16,12 +16,12 @@
 <text x="670.0" y="208.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the bay shrinks · · 355 x 235 x 221 mm outside (18.4 L), the bay 100 mm</text>
 <text x="30.0" y="236.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">WHAT IT HOLDS</text>
 <text x="30.0" y="254.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the LiFePO4 battery (00-CAR planned P-002, the Ionic S9) held down within the box; the master disconnect, its knob through the lid (D-319); the 2151 dual MRBF block with the starter's 250 A - since D-796 the whole car's</text>
-<text x="30.0" y="272.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">feed - and the amplifier's F34 on the disconnect's output stud (D-560); F38; the negative bus, the box's star; the DSP amplifier (DV60, luxury LP57 - picked at Y135), its heatsink one of the box's walls; the upmix board</text>
-<text x="30.0" y="290.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(DV66, luxury LP56) beside the amplifier's inputs (D-729, D-787, D-796)</text>
+<text x="30.0" y="272.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">feed - and the amplifier's F34 on the disconnect's output stud (D-560); F38; the battery's negative clamp stud as the car's one star - C11, C05 and C14 stacked on it, no bus (D-803); the DSP amplifier (DV60, luxury LP57 -</text>
+<text x="30.0" y="290.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">picked at Y135), its heatsink one of the box's walls; the upmix board (DV66, luxury LP56) beside the amplifier's inputs (D-729, D-787, D-796)</text>
 <text x="30.0" y="318.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">HOW IT JOINS THE HARNESS</text>
-<text x="30.0" y="336.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">two booted 3/8 posts in the passenger-facing wall: red + for C04 (the 1/0 feed forward to the jump box) and black - for C11 (the 1/0 cranking return); the body bond inside, the negative bus to a ground stud through the</text>
-<text x="30.0" y="354.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">floor (C05); one multi-pin plug, L4-AMP, on the amplifier's side: every speaker output, the head unit's line-level pair with its drain, the remote. Inside: the battery's two booted leads (C12, C05), the amplifier's feed and</text>
-<text x="30.0" y="372.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">return (C13, C14). The lid lifts on two flush quarter-turn fasteners, its legend underneath (D-729, D-796, D-801)</text>
+<text x="30.0" y="336.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">two booted 3/8 posts in the passenger-facing wall: red + for C04 (the 1/0 feed forward to the jump box) and black - for C11 (the 1/0 cranking return); the body bond inside, C05 from the battery's negative clamp stud to a</text>
+<text x="30.0" y="354.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">ground stud through the floor; one multi-pin plug, L4-AMP, on the amplifier's side: every speaker output, the head unit's line-level pair with its drain, the remote. Inside: the battery's two booted leads (C12, C05), the</text>
+<text x="30.0" y="372.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">amplifier's feed and return (C13, C14). The lid lifts on two flush quarter-turn fasteners, its legend underneath (D-729, D-796, D-801)</text>
 <text x="30.0" y="400.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">FUSES IN THE BOX</text>
 <rect x="30.0" y="412.0" width="1150.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
 <text x="38.0" y="429.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Fuse</text>
@@ -68,8 +68,8 @@
 <text x="938.0" y="783.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's cabin + post</text>
 <line x1="30" y1="941.0" x2="1280" y2="941.0" stroke="#d0d7de"/>
 <text x="38.0" y="810.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C05</text>
-<text x="108.0" y="810.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The battery's - post -&gt; the Power Box's negative bus -&gt; a short 1/0 strap to the body ground stud through the box's floor, inside the box</text>
-<text x="108.0" y="827.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-801)</text>
+<text x="108.0" y="810.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The battery's negative clamp stud -&gt; a short 1/0 strap to the body ground stud through the Power Box's floor (FLOOR), inside the box</text>
+<text x="108.0" y="827.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-801, D-803)</text>
 <text x="868.0" y="810.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
 <text x="938.0" y="810.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The only home for</text>
 <text x="938.0" y="827.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">this conductor: the heavy battery and bond cables live here</text>
@@ -115,7 +115,7 @@
 <text x="938.0" y="1299.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">its length is the box's, about 1 ft, confirm at Y138</text>
 <line x1="30" y1="1389.0" x2="1280" y2="1389.0" stroke="#d0d7de"/>
 <text x="38.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C14</text>
-<text x="108.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Amplifier - : the amplifier's - terminal -&gt; the Power Box's negative bus, inside it (D-729)</text>
+<text x="108.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Amplifier - : the amplifier's - terminal -&gt; the battery's negative clamp stud, inside the Power Box (D-729, D-803)</text>
 <text x="868.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4</text>
 <text x="938.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Its own return to the star, never the body panel (D-274,</text>
 <text x="938.0" y="1343.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">K-008). confirm — hand estimate (A17) · · D-729 (Y133): inside</text>

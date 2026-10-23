@@ -4258,3 +4258,20 @@ His ruling is D-803 (""Only at the boxes and units""; ""Sealed splices in the lo
 - The leg route maps draw every wire from the FRB and the PMU-24 out to the leg it ends on (tools/diagrams.py); the 3D scene's legs root at the FRB (harness_v3.py), and draws the whole harness at Y178.
 - P228 and P229 (the HDP24-21 receptacles and plugs of L2-F1 and L4-R1) dropped. The other HD parts wait on Y162 (the engine leg) and Y163 (L4-AMP).
 - The build rows that pin the old plugs (E20-E22, E24, E54) are Y183's rewrite. The wire colours' bands are Y173's."
+D-805,,"The grounding as one view: nine stars, every return named to one; the battery's clamp stud the car's star (Y164)",2026-10-23,standing,,,,,"**The grounding written as one view (Y164): nine stars in a new `stars` table, each with where it is, how it reaches the battery's negative and through which cable, and what it carries; every `grounds` row names its star, and check refuses a return with none or with a star that does not exist. The Power Box has no negative bus: its star is the battery's negative clamp stud (his D-803).**
+
+His ruling is D-803: ""Stack on the clamp stud"". The rest is the record put in one place; nothing is bought or cut by it.
+
+**The tree, from the battery out.**
+- BATT, the battery's negative clamp stud inside the Power Box: C11 (1/0) to the jump box, C05 (1/0) to the floor bond, C14 (4 AWG) the amplifier's return - stacked on the clamp's 3/8 stud with the battery's lead, each torqued and marked. The car's one star.
+- FLOOR, the Power Box's floor bond stud: the body's only bond to the battery (D-801), through C05.
+- JMP, the jump box's negative bar: C11 back to BATT; C17 (1/0) out to the block, the cranking return (D-246); C16 (4 AWG) in from the FRB; the EMU Black's three power grounds (G43); the APD12's negative.
+- BLOCK, the engine block: C17 to JMP, and C06 (2 AWG) to the body so a starter current never finds a throttle cable.
+- FRB, the FRB's ground bar J5: every dash return (the blower, the comfort return, the windows, the units, the switches; about 70 A realistic) out on C16 to JMP. No dash return goes to the body (D-603, D-677). K9 now grounds here too: it moved onto the FRB (D-731).
+- FRONT and REAR, the two body studs: the nose's loads and the rear's loads, each by a 10 AWG lead to the body, the body to FLOOR. ROOF (the interior lamp's switch) and SEAT (a floor stud under each seat for the pads) are the body's own points.
+
+**What each carries, at worst (design figures from `loads`, not measured).** FRONT about 25 A steady and near 60 A at the worst moment - the pop-ups stalling with the beams, the horns, the wipers and, at the swap, the fan's own 20 A. REAR about 38 A - the defog grid, the pump's own 12 AWG, the rear lamps with stop and reverse. FRB about 70 A on a 4 AWG. JMP and BATT the cranking surge on 1/0.
+
+**For Y182, his to choose (money):** FRONT's and REAR's 10 AWG bonds are thin for their worst moments; an 8 AWG bond each (a few dollars and two lugs) would carry them with margin. The battery's clamp stud as the star (Y164's proposal) is already his ruling (D-803).
+
+**Changed with it.** G02 (K9's coil) to FRB; G03 (the automatic's inhibitor) gone with the automatic; G40's zone L4; G41, C05, C14, B5 and B7 to the clamp stud and the jump box (B7 is C11 then C17 now, not a rear stud); the Power Box's holds and joins; CK05 reads the offset against J5 and says where it now lands. The Power Box's drawing loses the bus at Y138 / Y139."

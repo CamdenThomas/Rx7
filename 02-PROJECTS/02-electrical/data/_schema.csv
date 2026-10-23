@@ -297,6 +297,7 @@ node_conductors,hold,str,no,blocks.id,as pins.hold
 node_conductors,box,enum(FRB|DU|CU|CUR|PWR|JMP|PMU-LEAD|ECU-LEAD|HARNESS),no,,"where this connection is made: a box it is inside (boxes.id, D-764), PMU-LEAD or ECU-LEAD for a wire of the PMU-24's or the EMU Black's own lead to its load, HARNESS for a run the old panel made that the harness now makes (D-727); widened 2026-10-23 at Y157 from a ref to boxes, so no row is left without a home - a new box joins the enum"
 grounds,kind,enum(stud|return),no,,"stud: the one conductor from a star stud to the chassis, sized for the leg's whole return; return: a device's own return to the star"
 grounds,hold,str,no,blocks.id,as pins.hold
+grounds,star,str,yes,stars.id,the star this return is gathered to (Y164); a stud row names the star it is
 fuses,hold,str,no,blocks.id,as pins.hold
 relays,hold,str,no,blocks.id,as pins.hold
 loads,hold,str,no,blocks.id,as pins.hold
@@ -410,3 +411,10 @@ cur_io,part,str,no,parts.id,the parts row the LED or switch comes with
 cur_io,firmware,str,no,,"the macro that names it: cur.h CUR_*, lights.h LQ_*"
 cur_io,follows,text,no,,"a light's level and when (D-721's tags 7-8, lights.h's rules); an input's pull and what it closes to"
 cur_io,note,text,no,,
+stars,id,key,yes,,
+stars,name,str,yes,,
+stars,where,str,no,,its place in the car; confirm until he has looked (R11)
+stars,bond,text,yes,,how it reaches the battery's negative: the next star and the conductor between
+stars,cables,str,no,,"the cables rows that leave it toward the battery, space-separated"
+stars,carries,text,no,,"what returns through it at worst, summed from loads (design figures, not measured)"
+stars,note,text,no,,
