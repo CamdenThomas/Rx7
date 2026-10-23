@@ -53,7 +53,7 @@
 <text x="938.0" y="606.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
 <line x1="30" y1="795.0" x2="1280" y2="795.0" stroke="#d0d7de"/>
 <text x="38.0" y="630.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04</text>
-<text x="108.0" y="630.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF -&gt; the Power Box's red starter quick plug -&gt; the jump post at the jump box, forward along the passenger side, not the tunnel</text>
+<text x="108.0" y="630.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF -&gt; the Power Box's red booted post -&gt; the jump box's cabin-side + post (D-801), forward along the passenger side, not the tunnel</text>
 <text x="108.0" y="647.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-729, D-792)</text>
 <text x="868.0" y="630.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
 <text x="938.0" y="630.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured · · 2026-10-22 (D-793):</text>
@@ -81,8 +81,8 @@
 <text x="938.0" y="929.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">external run, no quick plug</text>
 <line x1="30" y1="1121.0" x2="1280" y2="1121.0" stroke="#d0d7de"/>
 <text x="38.0" y="956.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C11</text>
-<text x="108.0" y="956.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The Power Box's negative bus -&gt; its black return quick plug -&gt; the jump box's black cabin-side quick plug, the - jump post; on to the block</text>
-<text x="108.0" y="973.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">as C17 - the dedicated cranking return (D-729, D-795)</text>
+<text x="108.0" y="956.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The Power Box's black booted post (inside, to the battery's - clamp stud, D-803) -&gt; the jump box's cabin-side - post and its - bar (D-801); on</text>
+<text x="108.0" y="973.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">to the block as C17 - the dedicated cranking return (D-729, D-795)</text>
 <text x="868.0" y="956.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
 <text x="938.0" y="956.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The only home for</text>
 <text x="938.0" y="973.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">this conductor: the heavy battery and bond cables live here</text>

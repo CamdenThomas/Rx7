@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-23T00:54:31-06:00",
+ "built": "2026-10-23T01:03:19-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -24408,7 +24408,7 @@
    "id": "C03",
    "kind": "cable",
    "parent": null,
-   "circuit": "The jump box's cabin-side + post -> the 150 A MRBF block on it -> C03's lug on the fuse's stud -> the FRB's red 8 mm quick plug on its passenger end (D-796, D-797)",
+   "circuit": "The jump box's cabin-side + post -> the 150 A MRBF block on it -> C03's lug on the fuse's stud -> the FRB's red booted 3/8 post on its passenger end (D-801) (D-796, D-797)",
    "housing": "",
    "cav": 0,
    "awg": "2",
@@ -24426,7 +24426,7 @@
    },
    "to": {
     "part": "frb-post-c03",
-    "label": "the FRB's red 8 mm quick plug on its passenger end (D-796, D-797)"
+    "label": "the FRB's red booted 3/8 post on its passenger end (D-801) (D-796, D-797)"
    },
    "path": [
     {
@@ -24495,7 +24495,7 @@
    "id": "C04",
    "kind": "cable",
    "parent": null,
-   "circuit": "MRBF -> the Power Box's red starter quick plug -> the jump post at the jump box, forward along the passenger side, not the tunnel (D-729, D-792)",
+   "circuit": "MRBF -> the Power Box's red booted post -> the jump box's cabin-side + post (D-801), forward along the passenger side, not the tunnel (D-729, D-792)",
    "housing": "",
    "cav": 0,
    "awg": "1/0",
@@ -24513,7 +24513,7 @@
    },
    "to": {
     "part": "jmp-cabin-pos",
-    "label": "the jump post at the jump box, forward along the passenger side, not the tunnel (D-729, D-792)"
+    "label": "the jump box's cabin-side + post (D-801), forward along the passenger side, not the tunnel (D-729, D-792)"
    },
    "path": [
     {
@@ -24849,7 +24849,7 @@
    "id": "C07",
    "kind": "cable",
    "parent": null,
-   "circuit": "Alternator B+ -> F18 (jump box) -> the jump post",
+   "circuit": "Alternator B+ -> the jump box's red bay-side booted post -> F18 -> its + bar (D-795, D-801)",
    "housing": "",
    "cav": 0,
    "awg": "6",
@@ -24867,7 +24867,7 @@
    },
    "to": {
     "part": "jmp-post-c07",
-    "label": "the jump post"
+    "label": "its + bar (D-795, D-801)"
    },
    "path": [
     {
@@ -24936,7 +24936,7 @@
    "id": "C10",
    "kind": "cable",
    "parent": null,
-   "circuit": "The jump box's cabin-side + post -> the 150 A MRBF block's stud (beside C03's lug) -> the PMU-24's stud behind the glovebox, its red 8 mm quick plug there (D-731, D-798)",
+   "circuit": "The jump box's cabin-side + post -> the 150 A MRBF block's stud (beside C03's lug) -> the PMU-24's stud behind the glovebox, a lug on its stud (D-801) (D-731, D-798)",
    "housing": "",
    "cav": 0,
    "awg": "2",
@@ -24954,7 +24954,7 @@
    },
    "to": {
     "part": "pmu",
-    "label": "the PMU-24's stud behind the glovebox, its red 8 mm quick plug there (D-731, D-798)"
+    "label": "the PMU-24's stud behind the glovebox, a lug on its stud (D-801) (D-731, D-798)"
    },
    "path": [
     {
@@ -25023,7 +25023,7 @@
    "id": "C11",
    "kind": "cable",
    "parent": null,
-   "circuit": "The Power Box's negative bus -> its black return quick plug -> the jump box's black cabin-side quick plug, the - jump post; on to the block as C17 - the dedicated cranking return (D-729, D-795)",
+   "circuit": "The Power Box's black booted post (inside, to the battery's - clamp stud, D-803) -> the jump box's cabin-side - post and its - bar (D-801); on to the block as C17 - the dedicated cranking return (D-729, D-795)",
    "housing": "",
    "cav": 0,
    "awg": "1/0",
@@ -25037,11 +25037,11 @@
    "resolved": "the cable's run (cables C11); its length 18 ft is the record's, confirm",
    "from": {
     "part": "pwr-post-c11",
-    "label": "The Power Box's negative bus"
+    "label": "The Power Box's black booted post (inside, to the battery's - clamp stud, D-803)"
    },
    "to": {
     "part": "jmp-cabin-neg",
-    "label": "the jump box's black cabin-side quick plug, the - jump post; on to the block as C17 - the dedicated cranking return (D-729, D-795)"
+    "label": "the jump box's cabin-side - post and its - bar (D-801); on to the block as C17 - the dedicated cranking return (D-729, D-795)"
    },
    "path": [
     {
@@ -25290,7 +25290,7 @@
    "id": "C15",
    "kind": "cable",
    "parent": null,
-   "circuit": "Jump post (jump box) -> starter B+ stud, a short lead (D-609); at the swap only this lead changes",
+   "circuit": "The jump box's + bar, its red bay-side booted post (D-801) -> starter B+ stud, a short lead (D-609); at the swap only this lead changes",
    "housing": "",
    "cav": 0,
    "awg": "1/0",
@@ -25304,7 +25304,7 @@
    "resolved": "the cable's run (cables C15); its length 4.2 ft is the record's, confirm",
    "from": {
     "part": "jmp-post-c15",
-    "label": "Jump post (jump box)"
+    "label": "The jump box's + bar, its red bay-side booted post (D-801)"
    },
    "to": {
     "part": "dev-01-engine-dv17",
@@ -25377,7 +25377,7 @@
    "id": "C16",
    "kind": "cable",
    "parent": null,
-   "circuit": "The FRB's black 8 mm quick plug on its passenger end -> the jump box's cabin-side - post, a 4 AWG lug - the ground star at the firewall (D-796, D-797)",
+   "circuit": "The FRB's black booted 3/8 post on its passenger end (D-801) -> the jump box's cabin-side - post, a 4 AWG lug - the ground star at the firewall (D-796, D-797)",
    "housing": "",
    "cav": 0,
    "awg": "4",
@@ -25391,7 +25391,7 @@
    "resolved": "the cable's run (cables C16); its length 3 ft is the record's, confirm",
    "from": {
     "part": "frb-post-c16",
-    "label": "The FRB's black 8 mm quick plug on its passenger end"
+    "label": "The FRB's black booted 3/8 post on its passenger end (D-801)"
    },
    "to": {
     "part": "jmp-cabin-neg",
@@ -25464,7 +25464,7 @@
    "id": "C17",
    "kind": "cable",
    "parent": null,
-   "circuit": "The jump box's - post -> its black bay-side quick plug -> the engine block (D-795): the bond and cranking return C11 used to make at the ground post",
+   "circuit": "The jump box's - post -> its black bay-side booted post (D-801) -> the engine block (D-795): the bond and cranking return C11 used to make at the ground post",
    "housing": "",
    "cav": 0,
    "awg": "1/0",
@@ -25975,5 +25975,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "ce7c48b8e07d1f10"
+ "record_stamp": "3c6a89d10aadcf3e"
 }

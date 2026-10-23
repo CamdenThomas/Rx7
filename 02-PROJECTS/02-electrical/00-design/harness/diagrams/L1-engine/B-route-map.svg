@@ -52,10 +52,10 @@
 <text x="1286.0" y="184.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">L1-E1 3 · The radiator fan relay's coil - O14 FAN_RLY (engine HO02, DS04)</text>
 <text x="900.0" y="202.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">EMU Black - the engine computer · B27 / G17 / G24</text>
 <text x="1193.2" y="202.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">L1-E1 14 · EMU Black power ground - black 39 pin 27 (B27) (D-681)</text>
-<text x="900.0" y="220.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The jump box's ground post (G43). Was the tach pulse (gone)</text>
-<text x="1257.1" y="220.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">L1-E1 15 · EMU Black power ground - grey 24 pin 17 (G17) (D-681)</text>
-<text x="900.0" y="238.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The jump box's ground post (G43). Was the tach shield's drain …</text>
-<text x="1274.6" y="238.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">L1-E1 16 · EMU Black power ground - grey 24 pin 24 (G24) (D-681)</text>
+<text x="900.0" y="220.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The jump box's - bar (G43). Was the tach pulse (gone)</text>
+<text x="1213.8" y="220.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">L1-E1 15 · EMU Black power ground - grey 24 pin 17 (G17) (D-681)</text>
+<text x="900.0" y="238.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The jump box's - bar (G43). Was the tach shield's drain (gone)</text>
+<text x="1259.2" y="238.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">L1-E1 16 · EMU Black power ground - grey 24 pin 24 (G24) (D-681)</text>
 <rect x="880.0" y="340.0" width="8.0" height="42.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
 <text x="900.0" y="334.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT02 · The coil pack, the injectors, the idle and purge valves</text>
 <text x="900.0" y="356.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Coil pack · +12 V</text>

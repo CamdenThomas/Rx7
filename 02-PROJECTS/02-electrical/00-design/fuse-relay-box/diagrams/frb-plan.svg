@@ -8,23 +8,23 @@
 <text x="30.0" y="136.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">points up, seen through an opening in the dash under the dash's own cover, its long side across the car</text>
 <text x="30.0" y="154.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(D-768). The box is 184 x 79 x 38 mm (length across the car x width fore and aft x depth under the face</text>
 <text x="30.0" y="172.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">plate), the fuse tops 5 mm and the relays 29 mm proud of the face</text>
-<text x="30.0" y="190.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778, D-799). Its power's two quick plugs</text>
-<text x="30.0" y="208.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">leave its outboard (passenger) end low, about 75 mm clear needed beside it (confirm with the dash); its</text>
-<text x="30.0" y="226.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">wires leave through one flat sealed grommet low in its inboard end, on a pigtail to the DRB pair about 200</text>
-<text x="30.0" y="244.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">mm inboard of it (D-768, D-797)</text>
+<text x="30.0" y="190.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778, D-799). Its power's two booted 3/8</text>
+<text x="30.0" y="208.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">posts leave its outboard (passenger) end low (D-801), room for a wrench beside it (confirm with the dash);</text>
+<text x="30.0" y="226.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">its wires leave through one flat sealed grommet low in its inboard end, on a pigtail to the DRB pair about</text>
+<text x="30.0" y="244.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">200 mm inboard of it (D-768, D-797)</text>
 <text x="670.0" y="100.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">NOTE</text>
 <text x="670.0" y="118.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Was DIST, the distribution panel (renamed by D-727 at Y124), and before that the PMU box (D-689). Y69's</text>
 <text x="670.0" y="136.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">drawn plate and E50-E55's build are superseded by the FRB plan (Y124-Y131); the plate's drawing stays</text>
-<text x="670.0" y="154.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">only until plan 8 (Y131) redraws the box, and the build is rewritten at Y104. The blocks' terminals (P263,</text>
-<text x="670.0" y="172.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">P264) were D-689's; the FRB's parts are plan 2's (Y125). Every harness connector stays Deutsch · · ·</text>
-<text x="670.0" y="190.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22 (D-796): its feed (C03) comes from the jump box's 150 A MRBF through the firewall, about 3 ft,</text>
-<text x="670.0" y="208.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">and its ground (C16) goes back to the jump box's - post - both on 8 mm quick plugs (D-793); Y150 places</text>
-<text x="670.0" y="226.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">them · · · 2026-10-22 (D-797): C03's red and C16's black 8 mm quick plugs side by side low on the</text>
-<text x="670.0" y="244.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">passenger (outboard) end face, their bodies under the board; the pigtail out low through the driver</text>
-<text x="670.0" y="262.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(inboard) end face to its DRB - Y150 re-lays the board and redraws the box · · · 2026-10-22 (D-798): the</text>
-<text x="670.0" y="280.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">PMU-24's C10 leaves from the jump box, not the FRB - the FRB's passenger end carries C03 and C16 only ·</text>
-<text x="670.0" y="298.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">· · 2026-10-22 (D-799): drawn - 184 x 79 x 38 mm, the power's plugs on its outboard end, the pigtail out of</text>
-<text x="670.0" y="316.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">its inboard end; the rev A board kept</text>
+<text x="670.0" y="154.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">only until plan 8 (Y131) redraws the box, and the build is rewritten at Y104. The old blocks' terminals were</text>
+<text x="670.0" y="172.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">D-689's and left with them (D-727); the FRB's parts are plan 2's (Y125). Every harness connector stays</text>
+<text x="670.0" y="190.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Deutsch · · · 2026-10-22 (D-796): its feed (C03) comes from the jump box's 150 A MRBF through the</text>
+<text x="670.0" y="208.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">firewall, about 3 ft, and its ground (C16) goes back to the jump box's - post - both on 8 mm quick plugs</text>
+<text x="670.0" y="226.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(D-793); Y150 places them · · · 2026-10-22 (D-797): C03's red and C16's black 8 mm quick plugs side by</text>
+<text x="670.0" y="244.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">side low on the passenger (outboard) end face, their bodies under the board; the pigtail out low through</text>
+<text x="670.0" y="262.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the driver (inboard) end face to its DRB - Y150 re-lays the board and redraws the box · · · 2026-10-22</text>
+<text x="670.0" y="280.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(D-798): the PMU-24's C10 leaves from the jump box, not the FRB - the FRB's passenger end carries C03</text>
+<text x="670.0" y="298.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">and C16 only · · · 2026-10-22 (D-799): drawn - 184 x 79 x 38 mm, the power's plugs on its outboard end, the</text>
+<text x="670.0" y="316.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">pigtail out of its inboard end; the rev A board kept</text>
 <text x="30.0" y="344.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">WHAT IT HOLDS</text>
 <text x="30.0" y="362.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from</text>
 <text x="30.0" y="380.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays.</text>
@@ -70,7 +70,7 @@
 <text x="128.0" y="775.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">—</text>
 <text x="218.0" y="775.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Two held consumers, no fuse this build: L3-MOD 1, the future module (D-274, kept by D-350) - the TPMS receiver of</text>
 <text x="218.0" y="792.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-318 is one such consumer; and L2-F1 12, a self-parking wiper motor's park feed (D-317). Fed always-hot by a</text>
-<text x="218.0" y="809.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">jumper from block A's bus</text>
+<text x="218.0" y="809.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">jumper from the board's always-hot bus</text>
 <text x="858.0" y="775.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The board's always-hot bus, by a jumper (no fuse this</text>
 <text x="858.0" y="792.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">build)</text>
 <line x1="30" y1="848.0" x2="1180" y2="848.0" stroke="#d0d7de"/>
@@ -112,7 +112,7 @@
 <line x1="30" y1="1054.0" x2="1180" y2="1054.0" stroke="#d0d7de"/>
 <text x="38.0" y="1042.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F30</text>
 <text x="128.0" y="1042.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">40 A</text>
-<text x="218.0" y="1042.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Block A's fuse bus (N03)</text>
+<text x="218.0" y="1042.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The board's always-hot bus (N03) - D-689's block A bus, now copper on the FRB's board (D-764)</text>
 <text x="858.0" y="1042.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The FRB's feed bus (DP-FRB 43)</text>
 <line x1="30" y1="1098.0" x2="1180" y2="1098.0" stroke="#d0d7de"/>
 <text x="38.0" y="1069.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F33</text>
@@ -389,8 +389,8 @@
 <text x="938.0" y="2867.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
 <line x1="30" y1="3039.0" x2="1280" y2="3039.0" stroke="#d0d7de"/>
 <text x="38.0" y="2891.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C03</text>
-<text x="108.0" y="2891.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's cabin-side + post -&gt; the 150 A MRBF block on it -&gt; C03's lug on the fuse's stud -&gt; the FRB's red 8 mm quick plug on its</text>
-<text x="108.0" y="2908.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">passenger end (D-796, D-797)</text>
+<text x="108.0" y="2891.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's cabin-side + post -&gt; the 150 A MRBF block on it -&gt; C03's lug on the fuse's stud -&gt; the FRB's red booted 3/8 post on its</text>
+<text x="108.0" y="2908.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">passenger end (D-801) (D-796, D-797)</text>
 <text x="868.0" y="2891.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2</text>
 <text x="938.0" y="2891.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured; 2 ft more than the</text>
 <text x="938.0" y="2908.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">old footwell panel's run for the climb to the dash top (D-727).</text>
@@ -403,8 +403,8 @@
 <text x="938.0" y="3027.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">its FRB end a lug on the FRB's red post (D-801)</text>
 <line x1="30" y1="3168.0" x2="1280" y2="3168.0" stroke="#d0d7de"/>
 <text x="38.0" y="3054.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C16</text>
-<text x="108.0" y="3054.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The FRB's black 8 mm quick plug on its passenger end -&gt; the jump box's cabin-side - post, a 4 AWG lug - the ground star at the firewall</text>
-<text x="108.0" y="3071.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-796, D-797)</text>
+<text x="108.0" y="3054.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The FRB's black booted 3/8 post on its passenger end (D-801) -&gt; the jump box's cabin-side - post, a 4 AWG lug - the ground star at the</text>
+<text x="108.0" y="3071.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">firewall (D-796, D-797)</text>
 <text x="868.0" y="3054.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4</text>
 <text x="938.0" y="3054.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured: 4 AWG as D-677's</text>
 <text x="938.0" y="3071.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground bar lead; lugs 4 AWG M10 (P298), 20 N-m at most on</text>
@@ -551,8 +551,8 @@
 <path d="M390.0,3868.0 L720.0,3868.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="3858.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-14  ·  16 AWG BLK  ·  RT01</text>
 <rect x="720.0" y="3847.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3864.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's ground post, bonded to the engine block (G43). Was the water-temperature sender's</text>
-<text x="730.0" y="3880.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(gone with the 12A)</text>
+<text x="730.0" y="3864.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's - bar, bonded to the engine block (G43). Was the water-temperature sender's (gone</text>
+<text x="730.0" y="3880.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">with the 12A)</text>
 <line x1="30" y1="3892.0" x2="390" y2="3892.0" stroke="#d0d7de"/>
 <circle cx="50" cy="3916.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="3920.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">15</text>
@@ -562,7 +562,7 @@
 <path d="M390.0,3916.0 L720.0,3916.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="3906.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-15  ·  16 AWG BLK  ·  RT01</text>
 <rect x="720.0" y="3895.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3920.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's ground post (G43). Was the tach pulse (gone)</text>
+<text x="730.0" y="3920.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's - bar (G43). Was the tach pulse (gone)</text>
 <line x1="30" y1="3940.0" x2="390" y2="3940.0" stroke="#d0d7de"/>
 <circle cx="50" cy="3964.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="3968.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">16</text>
@@ -572,7 +572,7 @@
 <path d="M390.0,3964.0 L720.0,3964.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="3954.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">L1-E1-16  ·  16 AWG BLK  ·  RT01</text>
 <rect x="720.0" y="3943.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3968.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's ground post (G43). Was the tach shield's drain (gone)</text>
+<text x="730.0" y="3968.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's - bar (G43). Was the tach shield's drain (gone)</text>
 <line x1="30" y1="3988.0" x2="390" y2="3988.0" stroke="#d0d7de"/>
 <circle cx="50" cy="4012.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="4016.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">17</text>
@@ -2207,7 +2207,7 @@
 <text x="380.0" y="11911.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 1 VBUS</text>
 <path d="M390.0,11907.0 L720.0,11907.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,11907.0 L720.0,11907.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="11897.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-71  ·  20 AWG</text>
+<text x="406.0" y="11897.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-71  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="11886.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="11903.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="11919.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -2219,7 +2219,7 @@
 <text x="380.0" y="11959.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 1 D+</text>
 <path d="M390.0,11955.0 L720.0,11955.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,11955.0 L720.0,11955.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="11945.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-72  ·  20 AWG</text>
+<text x="406.0" y="11945.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-72  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="11934.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="11951.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="11967.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -2231,7 +2231,7 @@
 <text x="380.0" y="12007.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 1 D-</text>
 <path d="M390.0,12003.0 L720.0,12003.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,12003.0 L720.0,12003.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="11993.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-73  ·  20 AWG</text>
+<text x="406.0" y="11993.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-73  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="11982.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="11999.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="12015.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -2243,7 +2243,7 @@
 <text x="380.0" y="12055.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 1 GND</text>
 <path d="M390.0,12051.0 L720.0,12051.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,12051.0 L720.0,12051.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="12041.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-74  ·  20 AWG</text>
+<text x="406.0" y="12041.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-74  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="12030.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="12047.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="12063.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -2255,7 +2255,7 @@
 <text x="380.0" y="12103.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 2 VBUS</text>
 <path d="M390.0,12099.0 L720.0,12099.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,12099.0 L720.0,12099.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="12089.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-75  ·  20 AWG</text>
+<text x="406.0" y="12089.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-75  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="12078.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="12095.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="12111.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -2267,7 +2267,7 @@
 <text x="380.0" y="12151.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 2 D+</text>
 <path d="M390.0,12147.0 L720.0,12147.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,12147.0 L720.0,12147.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="12137.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-76  ·  20 AWG</text>
+<text x="406.0" y="12137.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-76  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="12126.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="12143.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="12159.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -2279,7 +2279,7 @@
 <text x="380.0" y="12199.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 2 D-</text>
 <path d="M390.0,12195.0 L720.0,12195.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,12195.0 L720.0,12195.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="12185.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-77  ·  20 AWG</text>
+<text x="406.0" y="12185.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-77  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="12174.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="12191.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="12207.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -2291,7 +2291,7 @@
 <text x="380.0" y="12247.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 2 GND</text>
 <path d="M390.0,12243.0 L720.0,12243.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,12243.0 L720.0,12243.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="12233.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-78  ·  20 AWG</text>
+<text x="406.0" y="12233.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-78  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="12222.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="12239.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="12255.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -2303,7 +2303,7 @@
 <text x="380.0" y="12295.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 3 VBUS</text>
 <path d="M390.0,12291.0 L720.0,12291.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,12291.0 L720.0,12291.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="12281.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-79  ·  20 AWG</text>
+<text x="406.0" y="12281.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-79  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="12270.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="12287.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far end's form with the harness, the</text>
 <text x="730.0" y="12303.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pairs checked at plan 5 (D-764)</text>
@@ -2315,7 +2315,7 @@
 <text x="380.0" y="12343.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 3 D+</text>
 <path d="M390.0,12339.0 L720.0,12339.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,12339.0 L720.0,12339.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="12329.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-80  ·  20 AWG</text>
+<text x="406.0" y="12329.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-80  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="12318.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="12335.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far end's form with the harness, the</text>
 <text x="730.0" y="12351.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pairs checked at plan 5 (D-764)</text>
@@ -2327,7 +2327,7 @@
 <text x="380.0" y="12391.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 3 D-</text>
 <path d="M390.0,12387.0 L720.0,12387.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,12387.0 L720.0,12387.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="12377.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-81  ·  20 AWG</text>
+<text x="406.0" y="12377.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-81  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="12366.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="12383.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far end's form with the harness, the</text>
 <text x="730.0" y="12399.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pairs checked at plan 5 (D-764)</text>
@@ -2339,7 +2339,7 @@
 <text x="380.0" y="12439.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 3 GND</text>
 <path d="M390.0,12435.0 L720.0,12435.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,12435.0 L720.0,12435.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="12425.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-82  ·  20 AWG</text>
+<text x="406.0" y="12425.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-82  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="12414.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="12431.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far end's form with the harness, the</text>
 <text x="730.0" y="12447.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pairs checked at plan 5 (D-764)</text>
@@ -2422,7 +2422,7 @@
 <path d="M390.0,12749.0 L720.0,12749.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="12739.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-90  ·  16 AWG</text>
 <rect x="720.0" y="12728.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="12753.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The EMU Black's black 39 pin 28 (B28) (D-681, N132); its power grounds stay at the ground post</text>
+<text x="730.0" y="12753.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The EMU Black's black 39 pin 28 (B28) (D-681, N132); its power grounds stay at the jump box's - bar</text>
 <line x1="30" y1="12773.0" x2="390" y2="12773.0" stroke="#d0d7de"/>
 <circle cx="50" cy="12790.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="12794.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">91</text>
@@ -2560,7 +2560,7 @@
 <line x1="30" y1="13424.0" x2="1280" y2="13424.0" stroke="#d0d7de"/>
 <text x="38.0" y="13412.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N148</text>
 <text x="98.0" y="13412.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F2 (2 A) out</text>
-<text x="528.0" y="13412.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DIAG 3 under the hatch, and the service hub board P285's supply</text>
+<text x="528.0" y="13412.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DIAG 3 under the hatch, and the FRB board's hub supply (P299, D-766)</text>
 <text x="998.0" y="13412.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">board</text>
 <text x="1068.0" y="13412.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">—</text>
 <text x="1148.0" y="13412.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DIAG lives under …</text>
@@ -2739,9 +2739,9 @@
 <text x="1148.0" y="14312.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N56; the 120 ohm …</text>
 <line x1="30" y1="14368.0" x2="1280" y2="14368.0" stroke="#d0d7de"/>
 <text x="38.0" y="14339.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N171</text>
-<text x="98.0" y="14339.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The service socket P266 (USB-C, under the hatch)</text>
-<text x="528.0" y="14339.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The hub P285's upstream port; its ports 1-3 → DP-FRB 71-82 (VBUS, D+, D-, GND</text>
-<text x="528.0" y="14356.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">each), port 4 spare under the hatch</text>
+<text x="98.0" y="14339.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The service socket - the GCT USB4115 on the FRB's board (P299, D-766, D-777)</text>
+<text x="528.0" y="14339.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The board's FE1.1 hub's upstream port (P299, D-766); its ports 1-3 → DP-FRB 71-82</text>
+<text x="528.0" y="14356.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(VBUS, D+, D-, GND each), port 4 spare under the hatch</text>
 <text x="998.0" y="14339.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">board</text>
 <text x="1068.0" y="14339.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">—</text>
 <text x="1148.0" y="14339.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-725, D-742, D-764</text>

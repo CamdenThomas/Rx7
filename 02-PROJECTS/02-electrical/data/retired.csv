@@ -46,3 +46,10 @@ bin box,D-787,the Power Box (PWR)
 amplifier dock,D-787,the Power Box's amplifier side; its plug L4-AMP
 bay junction,D-792,the jump box (JMP) on the passenger firewall
 engine-bay junction,D-792,the jump box (JMP)
+RTMR,D-727,the FRB's board carries the fuses and relays (P290-P292); block A's bus is copper on it (D-764)
+DRBM-3A,D-793,the FRB's DRB is in a stud-less DRBF-1A flange; its power is on two booted posts (D-801)
+SurLok,D-801,no quick plugs: every heavy end is a lug on a booted 3/8 post
+quick plug,D-801,no quick plugs: every heavy end is a lug on a booted 3/8 post
+Class-T,D-796,gone: the Power Box's 250 A MRBF feeds C04; the FRB and the PMU-24 are fused at the jump box
+7720,D-764,"no MIDI block: F17 is a blade fuse on the FRB's board, F18 a compact MIDI base in the jump box (P317)"
+5028,D-727,no comfort blade block: the comfort feeds are on the FRB's board

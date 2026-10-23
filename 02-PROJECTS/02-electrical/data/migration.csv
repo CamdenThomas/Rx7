@@ -22,6 +22,6 @@ MG21,20,"Ignition: the BP coil pack on O12, the injectors and valves on O13 (BP_
 MG22,21,"The display's own senders and lines → DP-ICU-B / -C: the fuel level and the road speed direct, the charge line (and its A7 tap), the brake warning; rpm, water temperature and oil pressure arrive from the ECU's stream (D-604, D-683) - the ICU and the display go live - GATED on the display proven on the bench (F3, D-268)",DP-ICU-B / -C,,,
 MG23,22,Start,O21 / K9,,,
 MG25,20,"The wideband gauge retires (01-engine D-723): out with the old harness; the LSU 4.9 moves to the EMU Black's own controller (01-engine CP59), lambda on the ECU's stream",-,,,
-MG26,2,K11 head-unit constant bus (O22 → K11 → block B → F1); with MG02 - the head unit's memory feed (R10),O22 / K11 / F1,,,
+MG26,2,K11 head-unit constant bus (O22 → K11 → F1 on the FRB's board); with MG02 - the head unit's memory feed (R10),O22 / K11 / F1,,,
 MG27,18,"Rear defog grid, as it is (K-026, CK21) - the panel's defog key drives it (D-374, D-442); with MG18 (R10)",O4,,,
 MG28,2,"The engine computer's own power: F44 (constant, B13) and the key's IG wire (G18); its ground to the bar and its power grounds to the block through L1-E1 14-16; its CAN pair at the splice with its terminator off - the EMU Black client on the glovebox USB shows it alive and the bus OK (CK29) (D-681, D-682)",F44 / N131 / N133 / N140,,,

@@ -1607,7 +1607,7 @@
 <text x="380.0" y="7285.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 1 VBUS</text>
 <path d="M390.0,7281.0 L720.0,7281.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7281.0 L720.0,7281.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7271.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-71  ·  20 AWG</text>
+<text x="406.0" y="7271.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-71  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="7260.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7277.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="7293.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -1619,7 +1619,7 @@
 <text x="380.0" y="7333.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 1 D+</text>
 <path d="M390.0,7329.0 L720.0,7329.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7329.0 L720.0,7329.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7319.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-72  ·  20 AWG</text>
+<text x="406.0" y="7319.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-72  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="7308.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7325.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="7341.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -1631,7 +1631,7 @@
 <text x="380.0" y="7381.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 1 D-</text>
 <path d="M390.0,7377.0 L720.0,7377.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7377.0 L720.0,7377.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7367.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-73  ·  20 AWG</text>
+<text x="406.0" y="7367.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-73  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="7356.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7373.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="7389.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -1643,7 +1643,7 @@
 <text x="380.0" y="7429.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 1 GND</text>
 <path d="M390.0,7425.0 L720.0,7425.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7425.0 L720.0,7425.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7415.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-74  ·  20 AWG</text>
+<text x="406.0" y="7415.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-74  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="7404.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7421.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="7437.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -1655,7 +1655,7 @@
 <text x="380.0" y="7477.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 2 VBUS</text>
 <path d="M390.0,7473.0 L720.0,7473.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7473.0 L720.0,7473.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7463.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-75  ·  20 AWG</text>
+<text x="406.0" y="7463.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-75  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="7452.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7469.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="7485.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -1667,7 +1667,7 @@
 <text x="380.0" y="7525.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 2 D+</text>
 <path d="M390.0,7521.0 L720.0,7521.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7521.0 L720.0,7521.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7511.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-76  ·  20 AWG</text>
+<text x="406.0" y="7511.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-76  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="7500.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7517.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="7533.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -1679,7 +1679,7 @@
 <text x="380.0" y="7573.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 2 D-</text>
 <path d="M390.0,7569.0 L720.0,7569.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7569.0 L720.0,7569.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7559.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-77  ·  20 AWG</text>
+<text x="406.0" y="7559.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-77  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="7548.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7565.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="7581.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -1691,7 +1691,7 @@
 <text x="380.0" y="7621.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 2 GND</text>
 <path d="M390.0,7617.0 L720.0,7617.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7617.0 L720.0,7617.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7607.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-78  ·  20 AWG</text>
+<text x="406.0" y="7607.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-78  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="7596.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7613.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's form with the harness, the pairs</text>
 <text x="730.0" y="7629.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">checked at plan 5 (D-764)</text>
@@ -1703,7 +1703,7 @@
 <text x="380.0" y="7669.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 3 VBUS</text>
 <path d="M390.0,7665.0 L720.0,7665.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7665.0 L720.0,7665.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7655.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-79  ·  20 AWG</text>
+<text x="406.0" y="7655.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-79  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="7644.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7661.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far end's form with the harness, the</text>
 <text x="730.0" y="7677.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pairs checked at plan 5 (D-764)</text>
@@ -1715,7 +1715,7 @@
 <text x="380.0" y="7717.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 3 D+</text>
 <path d="M390.0,7713.0 L720.0,7713.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7713.0 L720.0,7713.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7703.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-80  ·  20 AWG</text>
+<text x="406.0" y="7703.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-80  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="7692.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7709.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far end's form with the harness, the</text>
 <text x="730.0" y="7725.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pairs checked at plan 5 (D-764)</text>
@@ -1727,7 +1727,7 @@
 <text x="380.0" y="7765.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 3 D-</text>
 <path d="M390.0,7761.0 L720.0,7761.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7761.0 L720.0,7761.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7751.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-81  ·  20 AWG</text>
+<text x="406.0" y="7751.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-81  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="7740.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7757.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far end's form with the harness, the</text>
 <text x="730.0" y="7773.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pairs checked at plan 5 (D-764)</text>
@@ -1739,7 +1739,7 @@
 <text x="380.0" y="7813.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">HUB 3 GND</text>
 <path d="M390.0,7809.0 L720.0,7809.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,7809.0 L720.0,7809.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="7799.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-82  ·  20 AWG</text>
+<text x="406.0" y="7799.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-82  ·  20 AWG  ·  RT01</text>
 <rect x="720.0" y="7788.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7805.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far end's form with the harness, the</text>
 <text x="730.0" y="7821.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pairs checked at plan 5 (D-764)</text>
@@ -1822,7 +1822,7 @@
 <path d="M390.0,8123.0 L720.0,8123.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="8113.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-90  ·  16 AWG</text>
 <rect x="720.0" y="8102.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="8127.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The EMU Black's black 39 pin 28 (B28) (D-681, N132); its power grounds stay at the ground post</text>
+<text x="730.0" y="8127.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The EMU Black's black 39 pin 28 (B28) (D-681, N132); its power grounds stay at the jump box's - bar</text>
 <line x1="30" y1="8147.0" x2="390" y2="8147.0" stroke="#d0d7de"/>
 <circle cx="50" cy="8164.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="8168.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">91</text>

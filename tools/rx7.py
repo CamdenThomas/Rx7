@@ -1698,6 +1698,9 @@ def run_check(sel=None):
     problems = []
     for a in sel or areas():
         problems += check_area(a, keyidx)
+        for t, i, key, pid in area_dropped_cites(a)[0]:
+            problems.append(f"{rel(a)}:{t}:{key}: cites {pid}, a dropped part (line {i}) - "
+                            "rewrite it to what stands, or say it is history")
     problems += check_supersedes()
     seen_prefix = {}
     for a in areas():
@@ -1841,6 +1844,72 @@ def retired_pattern(term):
     return re.compile(r"(?<![\w.])" + re.escape(term) + r"(?!\w|\.[^\s)\]}\"'\u201d\u2019])", re.I)
 
 
+DROPPED_PAST = re.compile(r"\b(was|were|replaces?|replaced|old|in place of|before that|formerly|retired|"
+                          r"superseded|renamed|dropped|drops|not)\b[^.;\u00b7]{0,40}$", re.I)
+DROPPED_AFTER = re.compile(r"^[^.;\u00b7]{0,25}\b(dropped|gone|withdrawn|removed|retired|superseded|"
+                           r"not bought|left)\b", re.I)
+
+
+def dropped_part_cites(tables, closed, ready):
+    """A live row that names a dropped part is stale (Y158, D-802). `tables` is {name: (header,
+    rows)} for one area, `closed` its done / dropped work ids, `ready` its READY work ids.
+    Returns (refused, listed), each [(table, line, key, part)].
+
+    History is not live: decisions, the log, retired terms, the inbox, his ideas, the carts as
+    last reviewed; a closed work row and its briefs and steps; a dropped part's own row; a pick
+    withdrawn, unused or vetoed; every work row's item and note (the task and its log); and a
+    mention that says it is history ("was P047", "P053, dropped"). A brief or step of an open
+    row that is not READY yet is listed, not refused: it is rewritten when it is taken (the
+    build track's at Y183). Everything else that cites a dropped part is refused."""
+    _, prow = tables.get("parts", ([], []))
+    ph = tables.get("parts", ([], []))[0]
+    if not ph or "status" not in ph:
+        return [], []
+    ki, si = 0, ph.index("status")
+    dropped = {r[ki].strip() for r in prow if len(r) > si and r[si].strip() == "dropped"}
+    if not dropped:
+        return [], []
+    idre = re.compile(r"(?<![\w:-])(" + "|".join(sorted(map(re.escape, dropped), key=len, reverse=True)) + r")(?![\w])")
+    refused, listed = [], []
+    for t, (hdr, body) in sorted(tables.items()):
+        if t.startswith("_") or t in ("decisions", "log", "retired", "inbox", "ideas", "carts", "work"):
+            continue
+        col = {h: j for j, h in enumerate(hdr)}
+        for i, row in enumerate(body, start=2):
+            cell = lambda name: (row[col[name]] if name in col and col[name] < len(row) else "").strip()
+            key = row[0].strip() if row else ""
+            wid = cell("work") if t == "steps" else (key if t == "briefs" else "")
+            if wid and wid in closed:
+                continue
+            if t == "parts" and key in dropped:
+                continue
+            if t == "picks" and cell("verdict") in ("withdrawn", "unused", "vetoed"):
+                continue
+            for v in row:
+                for m in idre.finditer(v or ""):
+                    if DROPPED_PAST.search(v[max(0, m.start() - 50):m.start()]) or DROPPED_AFTER.search(v[m.end():m.end() + 30]):
+                        continue
+                    hit = (t, i, key, m.group(1))
+                    (listed if wid and wid not in ready else refused).append(hit)
+    return sorted(set(refused)), sorted(set(listed))
+
+
+def area_dropped_cites(area: Path, idx=None):
+    """dropped_part_cites on one area's own files (R6: reads every table but the history ones)."""
+    if not (area / "data" / "parts.csv").exists():
+        return [], []
+    idx = idx or tree_index()
+    tables = {}
+    for f in sorted((area / "data").glob("*.csv")):
+        if f.stem in FOLDER_TABLES:
+            continue
+        tables[f.stem] = read_csv_rows(f)
+    _, wrows = read_table(area, "work")
+    closed = {(r.get("id") or "").strip() for r in wrows if (r.get("state") or "").strip() in ("done", "dropped")}
+    ready = {wid for wid, _, _ in ready_report(area.name, idx)[0]}
+    return dropped_part_cites(tables, closed, ready)
+
+
 def unresolved_cites():
     """ADVISORY ONLY. Ids written inside prose cells are documentation, not structure:
     a cite that no longer resolves is worth knowing about and must never refuse a commit.
@@ -1877,8 +1946,9 @@ def unresolved_cites():
             pats = [(t, retired_pattern(t)) for t in terms]
             for i, row in enumerate(body, start=2):
                 cell_of = lambda name: (row[col[name]] if name in col and col[name] < len(row) else "").strip()
-                wid = cell_of("work") if f.stem in ("briefs", "steps") else (cell_of("id") if f.stem == "work" else "")
-                if wid in closed or (f.stem == "parts" and cell_of("status") == "dropped"):
+                wid = cell_of("work") if f.stem == "steps" else (cell_of("id") if f.stem in ("work", "briefs") else "")
+                if wid in closed or (f.stem == "parts" and cell_of("status") == "dropped") \
+                        or (f.stem == "picks" and cell_of("verdict") in ("withdrawn", "unused", "vetoed")):
                     continue
                 for j, cell in enumerate(row):
                     if f.stem == "ideas" and j == col.get("idea"):
@@ -1895,6 +1965,9 @@ def unresolved_cites():
                     for ident in CITE_RE.findall(cell or ""):
                         if ident not in known:
                             out.append(f"{rel(a)}:{f.stem} line {i} cites {ident}, which resolves to nothing")
+    for a in areas():
+        for t, i, key, pid in area_dropped_cites(a)[1]:
+            out.append(f"{rel(a)}:{t} line {i} cites the dropped part {pid} (its row is rewritten when taken)")
     return sorted(set(out))
 
 
@@ -3668,8 +3741,8 @@ def cmd_cites(args):
     else:
         groups = {}
         for x in out:
-            m = re.search(r"(cites (D-\d{3})|retired term ('[^']*'))", x)
-            key = (m.group(2) or m.group(3)) if m else x
+            m = re.search(r"(cites (D-\d{3})|retired term ('[^']*')|cites the dropped part (\S+))", x)
+            key = (m.group(2) or m.group(3) or m.group(4)) if m else x
             groups.setdefault(key, []).append(x.split(" line ")[0])
         for key, where in sorted(groups.items(), key=lambda kv: (-len(kv[1]), kv[0])):
             places = sorted(set(where))
@@ -4062,6 +4135,24 @@ def cmd_selftest(args):
             _use_tree(root)
             expect("the next block id is one past every closes and retired id", next_block_id("01") == "01.06")
             rp = retired_pattern("01.11")
+            # Y158: a live row citing a dropped part refuses; history and rows not yet taken do not
+            dt = {"parts": (["id", "item", "status"], [["P001", "a", "dropped"], ["P002", "b", "cart"]]),
+                  "cables": (["id", "note"], [["C1", "fed by P001 here"], ["C2", "was P001 before"],
+                                              ["C3", "on P001, dropped since"], ["C4", "P002 only"], ["C5", "P0012"]]),
+                  "briefs": (["id", "know"], [["E1", "needs P001"], ["R1", "needs P001"], ["X1", "needs P001"]]),
+                  "work": (["id", "item", "note"], [["E1", "remove P001", "P001"]]),
+                  "picks": (["id", "part", "verdict"], [["PK1", "P001", "withdrawn"], ["PK2", "P001", "accepted"]])}
+            dref, dlist = dropped_part_cites(dt, closed={"X1"}, ready={"R1"})
+            dkeys = {(t, k) for t, _, k, _ in dref}
+            expect("a live row citing a dropped part is refused", ("cables", "C1") in dkeys)
+            expect("an accepted pick of a dropped part is refused", ("picks", "PK2") in dkeys)
+            expect("a READY row's brief citing a dropped part is refused", ("briefs", "R1") in dkeys)
+            expect("history ('was', ', dropped') and other ids are not refused",
+                   not dkeys & {("cables", "C2"), ("cables", "C3"), ("cables", "C4"), ("cables", "C5")})
+            expect("a closed row's brief, a withdrawn pick and work's item / note are not refused",
+                   not dkeys & {("briefs", "X1"), ("picks", "PK1"), ("work", "E1")})
+            expect("a brief of a row not yet READY is listed, not refused",
+                   [(t, k) for t, _, k, _ in dlist] == [("briefs", "E1")])
             expect("a retired term that ends a sentence is caught", bool(rp.search("see block 01.11.")) and bool(rp.search("(see 01.11.) x")) and bool(rp.search("closed by 01.11. Next")))
             expect("a retired term inside a longer dotted number or word stays silent",
                    not any(rp.search(x) for x in ("01.11.3", "01.110", "201.11", "x.01.11", "01.11x")))
