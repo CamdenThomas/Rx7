@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="1070" viewBox="0 0 1310 1070" font-family="Noto Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="1441" viewBox="0 0 1310 1441" font-family="Noto Sans, sans-serif">
 <title>Jump Box (JMP) - plan sheet</title>
 <rect width="100%" height="100%" fill="#fff"/>
 <text x="30.0" y="40.0" font-size="20" text-anchor="start" font-weight="700" fill="#1f2328">JUMP BOX (JMP) · PLAN SHEET</text>
-<text x="30.0" y="64.0" font-size="12" text-anchor="start" font-weight="400" fill="#57606a">State: planned.  Rulings: D-609 D-731 D-792 D-795.  Part folder: 00-design/jump-box/</text>
+<text x="30.0" y="64.0" font-size="12" text-anchor="start" font-weight="400" fill="#57606a">State: planned.  Rulings: D-609 D-731 D-792 D-795 D-796.  Part folder: 00-design/jump-box/</text>
 <text x="30.0" y="100.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">WHERE IT SITS</text>
 <text x="30.0" y="118.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the passenger side of the firewall, on its bay face over the engine leg's pass-through, held to and through it</text>
 <text x="30.0" y="136.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">as a brake booster is - the box is the harness's grommet (D-795); the spot and the hole a look at the car</text>
@@ -13,79 +13,112 @@
 <text x="670.0" y="172.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">jump post as a part) · · · 2026-10-22 (D-795): the firewall bulkhead - an aluminium plate against the firewall,</text>
 <text x="670.0" y="190.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">a printed ASA cover over it, the jump posts through its top</text>
 <text x="30.0" y="218.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">WHAT IT HOLDS</text>
-<text x="30.0" y="236.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the + and - jump posts up through the cover's top under their flip covers; F18 (the alternator's charge-wire fuse) and the APD12 load-dump clamp fixed to the plate; copper bars between the posts' and the quick plugs'</text>
-<text x="30.0" y="254.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">studs; the engine leg's wires straight through, clamped; the EMU Black's three power grounds on the - post (D-681, D-795)</text>
-<text x="30.0" y="282.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">HOW IT JOINS THE HARNESS</text>
-<text x="30.0" y="300.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">cabin side: C04 (red) and C11 (black) on quick plugs, and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine</text>
-<text x="30.0" y="318.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795)</text>
-<text x="30.0" y="346.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">FUSES IN THE BOX</text>
-<rect x="30.0" y="358.0" width="1150.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-<text x="38.0" y="375.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Fuse</text>
-<text x="128.0" y="375.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rating</text>
-<text x="218.0" y="375.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Feeds</text>
-<text x="858.0" y="375.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Fed from</text>
-<line x1="30" y1="445.0" x2="1180" y2="445.0" stroke="#d0d7de"/>
-<text x="38.0" y="399.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F18</text>
-<text x="128.0" y="399.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">100 A</text>
-<text x="218.0" y="399.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Alternator B+ cable (6 AWG). Swap-time work (D-468): the 160 A alternator (engine D-457) gets a new 2</text>
-<text x="218.0" y="416.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">AWG-or-larger cable and a 200-250 A fuse in place of this 100 A and C07, in the bay that is rebuilt anyway - nothing</text>
-<text x="218.0" y="433.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bought now changes</text>
-<text x="858.0" y="399.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Starter B+ stud ← alternator</text>
-<text x="30.0" y="469.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ITS HEAVY CABLES</text>
-<rect x="30.0" y="481.0" width="1250.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-<text x="38.0" y="498.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Cable</text>
-<text x="108.0" y="498.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Run</text>
-<text x="868.0" y="498.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">AWG</text>
-<text x="938.0" y="498.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
-<line x1="30" y1="585.0" x2="1280" y2="585.0" stroke="#d0d7de"/>
-<text x="38.0" y="522.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04</text>
-<text x="108.0" y="522.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF -&gt; the Power Box's red starter quick plug -&gt; the jump post at the jump box, forward along the passenger side, not the tunnel</text>
-<text x="108.0" y="539.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-729, D-792)</text>
-<text x="868.0" y="522.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="522.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured · · 2026-10-22 (D-793):</text>
-<text x="938.0" y="539.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">quick plugs at both ends: the Power Box's red and the jump</text>
-<text x="938.0" y="556.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's (10.3 mm) · · · 2026-10-22 (D-795): its jump box end is the</text>
-<text x="938.0" y="573.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">cabin-side red quick plug, through the firewall</text>
-<line x1="30" y1="714.0" x2="1280" y2="714.0" stroke="#d0d7de"/>
-<text x="38.0" y="600.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07</text>
-<text x="108.0" y="600.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Alternator B+ -&gt; F18 (jump box) -&gt; the jump post</text>
-<text x="868.0" y="600.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">6</text>
-<text x="938.0" y="600.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The BP's 65 A</text>
-<text x="938.0" y="617.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">alternator for W1 (engine AC02); swap-time work at W2</text>
-<text x="938.0" y="634.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-468, D-701): replaced by a 2 AWG-or-larger cable on a</text>
-<text x="938.0" y="651.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">200-250 A fuse for the 160 A alternator · · 2026-10-22 (D-793): a</text>
-<text x="938.0" y="668.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">quick plug at the jump box; the alternator's B+ stud stays a</text>
-<text x="938.0" y="685.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bolted lug · · · 2026-10-22 (D-795): into the jump box's inboard</text>
-<text x="938.0" y="702.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wall on the firewall, a 5.7 mm quick plug, F18 inside</text>
-<line x1="30" y1="843.0" x2="1280" y2="843.0" stroke="#d0d7de"/>
-<text x="38.0" y="729.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C11</text>
-<text x="108.0" y="729.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The Power Box's negative bus -&gt; its black return quick plug -&gt; the jump box's black cabin-side quick plug, the - jump post; on to the block</text>
-<text x="108.0" y="746.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">as C17 - the dedicated cranking return (D-729, D-795)</text>
-<text x="868.0" y="729.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="729.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The only home for</text>
-<text x="938.0" y="746.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">this conductor: the heavy battery and bond cables live here</text>
-<text x="938.0" y="763.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">and are bought from here (P062 / P097); grounds holds the</text>
-<text x="938.0" y="780.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">zone returns (A9, 2026-09-21) · · 2026-10-22 (D-793): quick</text>
-<text x="938.0" y="797.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plugs at both ends: the Power Box's black and the jump box's</text>
-<text x="938.0" y="814.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground post (10.3 mm) · · · 2026-10-22 (D-795): it ends at the</text>
-<text x="938.0" y="831.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">jump box on the firewall, through its cabin side</text>
-<line x1="30" y1="955.0" x2="1280" y2="955.0" stroke="#d0d7de"/>
-<text x="38.0" y="858.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C15</text>
-<text x="108.0" y="858.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Jump post (jump box) -&gt; starter B+ stud, a short lead (D-609); at the swap only this lead changes</text>
-<text x="868.0" y="858.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="858.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm - not measured; the jump post's place is the CAD</text>
-<text x="938.0" y="875.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pass's (Y74) · D-675: 2.74 ft along the Design page's route to</text>
-<text x="938.0" y="892.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the BP's starter, x1.5 - confirm · · 2026-10-22 (D-793): a quick</text>
-<text x="938.0" y="909.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plug at the jump box; the starter's B+ stud stays a bolted lug</text>
-<text x="938.0" y="926.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(10.3 mm) · · · 2026-10-22 (D-795): from the jump box's inboard</text>
-<text x="938.0" y="943.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wall on the firewall, a quick plug, to the starter</text>
-<line x1="30" y1="1016.0" x2="1280" y2="1016.0" stroke="#d0d7de"/>
-<text x="38.0" y="970.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C17</text>
-<text x="108.0" y="970.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's - post -&gt; its black bay-side quick plug -&gt; the engine block (D-795): the bond and cranking return C11 used to make at the</text>
-<text x="108.0" y="987.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground post</text>
-<text x="868.0" y="970.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="970.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm - not measured: the block's end a bolted lug on a</text>
-<text x="938.0" y="987.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">block boss by the starter, the box's a 10.3 mm quick plug</text>
-<text x="938.0" y="1004.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-793, D-795)</text>
-<text x="30.0" y="1040.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
+<text x="30.0" y="236.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the + and - jump posts up through the cover's top under their flip covers; the junction (D-796): on the + bar F18 (the alternator's charge-wire fuse) and the 150 A MRBF to the FRB (MRBF-FRB) on its block; the APD12</text>
+<text x="30.0" y="254.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">load-dump clamp; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; on the - post the ground star - the EMU Black's three power grounds (D-681) and the FRB's</text>
+<text x="30.0" y="272.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">ground (D-795, D-796)</text>
+<text x="30.0" y="300.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">HOW IT JOINS THE HARNESS</text>
+<text x="30.0" y="318.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">cabin side: C04 (red, 10.3) and C11 (black, 10.3) in from the Power Box, C03 (red, 8) out to the FRB's feed and C16 (black, 8) in from the FRB's ground on quick plugs, and the engine leg's cabin pigtail to one Deutsch DRB;</text>
+<text x="30.0" y="336.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795, D-796)</text>
+<text x="30.0" y="364.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">FUSES IN THE BOX</text>
+<rect x="30.0" y="376.0" width="1150.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="38.0" y="393.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Fuse</text>
+<text x="128.0" y="393.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rating</text>
+<text x="218.0" y="393.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Feeds</text>
+<text x="858.0" y="393.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Fed from</text>
+<line x1="30" y1="463.0" x2="1180" y2="463.0" stroke="#d0d7de"/>
+<text x="38.0" y="417.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F18</text>
+<text x="128.0" y="417.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">100 A</text>
+<text x="218.0" y="417.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Alternator B+ cable (6 AWG). Swap-time work (D-468): the 160 A alternator (engine D-457) gets a new 2</text>
+<text x="218.0" y="434.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">AWG-or-larger cable and a 200-250 A fuse in place of this 100 A and C07, in the bay that is rebuilt anyway - nothing</text>
+<text x="218.0" y="451.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bought now changes</text>
+<text x="858.0" y="417.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Starter B+ stud ← alternator</text>
+<line x1="30" y1="507.0" x2="1180" y2="507.0" stroke="#d0d7de"/>
+<text x="38.0" y="478.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF-FRB</text>
+<text x="128.0" y="478.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">150 A</text>
+<text x="218.0" y="478.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The FRB and through it the PMU-24 (C03, C10) - the whole electronics' feed</text>
+<text x="858.0" y="478.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's + bar, from C04 (the Power Box's 250 A</text>
+<text x="858.0" y="495.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF)</text>
+<text x="30.0" y="531.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ITS HEAVY CABLES</text>
+<rect x="30.0" y="543.0" width="1250.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="38.0" y="560.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Cable</text>
+<text x="108.0" y="560.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Run</text>
+<text x="868.0" y="560.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">AWG</text>
+<text x="938.0" y="560.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
+<line x1="30" y1="715.0" x2="1280" y2="715.0" stroke="#d0d7de"/>
+<text x="38.0" y="584.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C03</text>
+<text x="108.0" y="584.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's + bar -&gt; its 150 A MRBF -&gt; its red cabin-side quick plug -&gt; the FRB's red feed quick plug (D-765, D-796)</text>
+<text x="868.0" y="584.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2</text>
+<text x="938.0" y="584.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured; 2 ft more than the</text>
+<text x="938.0" y="601.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">old footwell panel's run for the climb to the dash top (D-727).</text>
+<text x="938.0" y="618.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Its lugs 2 AWG 5/16 (M8) at the FRB (P064), 11 N-m at most on</text>
+<text x="938.0" y="635.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the post (00-CAR SP-8329) · · 2026-10-22 (D-793): quick plugs at</text>
+<text x="938.0" y="652.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">both ends: the Power Box's red and the FRB's feed (8 mm) · · ·</text>
+<text x="938.0" y="669.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22 (D-796): no longer from the Power Box's Class-T - a</text>
+<text x="938.0" y="686.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">short 2 AWG from the jump box through the firewall to the</text>
+<text x="938.0" y="703.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB; confirm the length with the boxes' places</text>
+<line x1="30" y1="844.0" x2="1280" y2="844.0" stroke="#d0d7de"/>
+<text x="38.0" y="730.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04</text>
+<text x="108.0" y="730.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF -&gt; the Power Box's red starter quick plug -&gt; the jump post at the jump box, forward along the passenger side, not the tunnel</text>
+<text x="108.0" y="747.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-729, D-792)</text>
+<text x="868.0" y="730.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="730.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured · · 2026-10-22 (D-793):</text>
+<text x="938.0" y="747.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">quick plugs at both ends: the Power Box's red and the jump</text>
+<text x="938.0" y="764.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's (10.3 mm) · · · 2026-10-22 (D-795): its jump box end is the</text>
+<text x="938.0" y="781.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">cabin-side red quick plug, through the firewall · · · 2026-10-22</text>
+<text x="938.0" y="798.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-796): the car's one feed forward - the starter, the</text>
+<text x="938.0" y="815.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">alternator's charge and the electronics all on it, its 250 A</text>
+<text x="938.0" y="832.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF at the disconnect</text>
+<line x1="30" y1="973.0" x2="1280" y2="973.0" stroke="#d0d7de"/>
+<text x="38.0" y="859.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07</text>
+<text x="108.0" y="859.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Alternator B+ -&gt; F18 (jump box) -&gt; the jump post</text>
+<text x="868.0" y="859.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">6</text>
+<text x="938.0" y="859.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The BP's 65 A</text>
+<text x="938.0" y="876.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">alternator for W1 (engine AC02); swap-time work at W2</text>
+<text x="938.0" y="893.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-468, D-701): replaced by a 2 AWG-or-larger cable on a</text>
+<text x="938.0" y="910.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">200-250 A fuse for the 160 A alternator · · 2026-10-22 (D-793): a</text>
+<text x="938.0" y="927.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">quick plug at the jump box; the alternator's B+ stud stays a</text>
+<text x="938.0" y="944.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bolted lug · · · 2026-10-22 (D-795): into the jump box's inboard</text>
+<text x="938.0" y="961.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wall on the firewall, a 5.7 mm quick plug, F18 inside</text>
+<line x1="30" y1="1102.0" x2="1280" y2="1102.0" stroke="#d0d7de"/>
+<text x="38.0" y="988.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C11</text>
+<text x="108.0" y="988.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The Power Box's negative bus -&gt; its black return quick plug -&gt; the jump box's black cabin-side quick plug, the - jump post; on to the block</text>
+<text x="108.0" y="1005.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">as C17 - the dedicated cranking return (D-729, D-795)</text>
+<text x="868.0" y="988.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="988.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The only home for</text>
+<text x="938.0" y="1005.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">this conductor: the heavy battery and bond cables live here</text>
+<text x="938.0" y="1022.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">and are bought from here (P062 / P097); grounds holds the</text>
+<text x="938.0" y="1039.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">zone returns (A9, 2026-09-21) · · 2026-10-22 (D-793): quick</text>
+<text x="938.0" y="1056.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plugs at both ends: the Power Box's black and the jump box's</text>
+<text x="938.0" y="1073.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground post (10.3 mm) · · · 2026-10-22 (D-795): it ends at the</text>
+<text x="938.0" y="1090.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">jump box on the firewall, through its cabin side</text>
+<line x1="30" y1="1214.0" x2="1280" y2="1214.0" stroke="#d0d7de"/>
+<text x="38.0" y="1117.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C15</text>
+<text x="108.0" y="1117.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Jump post (jump box) -&gt; starter B+ stud, a short lead (D-609); at the swap only this lead changes</text>
+<text x="868.0" y="1117.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="1117.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm - not measured; the jump post's place is the CAD</text>
+<text x="938.0" y="1134.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pass's (Y74) · D-675: 2.74 ft along the Design page's route to</text>
+<text x="938.0" y="1151.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the BP's starter, x1.5 - confirm · · 2026-10-22 (D-793): a quick</text>
+<text x="938.0" y="1168.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plug at the jump box; the starter's B+ stud stays a bolted lug</text>
+<text x="938.0" y="1185.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(10.3 mm) · · · 2026-10-22 (D-795): from the jump box's inboard</text>
+<text x="938.0" y="1202.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wall on the firewall, a quick plug, to the starter</text>
+<line x1="30" y1="1326.0" x2="1280" y2="1326.0" stroke="#d0d7de"/>
+<text x="38.0" y="1229.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C16</text>
+<text x="108.0" y="1229.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The FRB's ground (its black 8 mm quick plug) -&gt; the jump box's black cabin-side quick plug, its - post - the ground star at the firewall</text>
+<text x="108.0" y="1246.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-765, D-796)</text>
+<text x="868.0" y="1229.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4</text>
+<text x="938.0" y="1229.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured: 4 AWG as D-677's</text>
+<text x="938.0" y="1246.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground bar lead; lugs 4 AWG M10 (P298), 20 N-m at most on</text>
+<text x="938.0" y="1263.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the post (00-CAR SP-8329) · · 2026-10-22 (D-793): quick plugs at</text>
+<text x="938.0" y="1280.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">both ends: the FRB's ground and the chassis ground point (8</text>
+<text x="938.0" y="1297.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">mm) · · · 2026-10-22 (D-796): to the jump box's - post, not a</text>
+<text x="938.0" y="1314.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">chassis point</text>
+<line x1="30" y1="1387.0" x2="1280" y2="1387.0" stroke="#d0d7de"/>
+<text x="38.0" y="1341.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C17</text>
+<text x="108.0" y="1341.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's - post -&gt; its black bay-side quick plug -&gt; the engine block (D-795): the bond and cranking return C11 used to make at the</text>
+<text x="108.0" y="1358.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground post</text>
+<text x="868.0" y="1341.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="1341.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm - not measured: the block's end a bolted lug on a</text>
+<text x="938.0" y="1358.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">block boss by the starter, the box's a 10.3 mm quick plug</text>
+<text x="938.0" y="1375.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-793, D-795)</text>
+<text x="30.0" y="1411.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
 </svg>

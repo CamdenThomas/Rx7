@@ -1,25 +1,25 @@
 {
  "glb": "boxes/PWR.glb",
- "bytes": 63140,
+ "bytes": 58796,
  "bbox_mm": [
   [
-   -186.0,
+   -177.5,
    -117.5,
    -13.8
   ],
   [
-   313.634,
+   305.134,
    240.5,
    247.0
   ]
  ],
  "size_mm": {
-  "x": 499.6,
+  "x": 482.6,
   "y": 358.0,
   "z": 260.8
  },
  "plate_mm": {
-  "x": 372.0,
+  "x": 355.0,
   "y": 235.0,
   "t": 3.0
  },
@@ -32,8 +32,8 @@
   "inside": []
  },
  "name": "Power Box (PWR)",
- "holds": "the LiFePO4 battery (00-CAR planned P-002, the Ionic S9) held down within the box; the master disconnect, its knob through the lid (D-319); the Class-T 150 A; the 2151 dual MRBF block with the starter's 250 A and the amplifier's F34 on the disconnect's output stud (D-560); F38; the negative bus, the box's star; the DSP amplifier (DV60, luxury LP57 - picked at Y135), its heatsink one of the box's walls; the upmix board (DV66, luxury LP56) beside the amplifier's inputs (D-729, D-787)",
- "joins": "four sealed, touch-safe single-pole quick plugs in the wall, keyed red and black (Amphenol SurLok Plus class, picked at Y134): the 2 AWG feed to the FRB (C03), the 1/0 starter feed (C04), the 1/0 cranking return (C11), the 1/0 chassis bond to the rear ground stud (C05); one multi-pin plug, L4-AMP, on the amplifier's side apart from them: every speaker output, the head unit's line-level pair with its drain, the remote (an HDP20 24-29 until Y134 / Y136 pick it). Inside: the battery's two booted leads (C12, C05), the amplifier's feed and return (C13, C14). The lid lifts on two flush quarter-turn fasteners, its legend underneath (D-729)",
+ "holds": "the LiFePO4 battery (00-CAR planned P-002, the Ionic S9) held down within the box; the master disconnect, its knob through the lid (D-319); the 2151 dual MRBF block with the starter's 250 A - since D-796 the whole car's feed - and the amplifier's F34 on the disconnect's output stud (D-560); F38; the negative bus, the box's star; the DSP amplifier (DV60, luxury LP57 - picked at Y135), its heatsink one of the box's walls; the upmix board (DV66, luxury LP56) beside the amplifier's inputs (D-729, D-787, D-796)",
+ "joins": "three sealed, touch-safe single-pole quick plugs in the wall, keyed red and black (Amphenol SurLok Plus class, picked at Y134): the 1/0 feed forward to the jump box - the whole car's since D-796 (C04), the 1/0 cranking return (C11), the 1/0 chassis bond to the rear ground stud (C05); one multi-pin plug, L4-AMP, on the amplifier's side apart from them: every speaker output, the head unit's line-level pair with its drain, the remote (an HDP20 24-29 until Y134 / Y136 pick it). Inside: the battery's two booted leads (C12, C05), the amplifier's feed and return (C13, C14). The lid lifts on two flush quarter-turn fasteners, its legend underneath (D-729, D-796)",
  "where": "the passenger-side cargo bin, where the battery sits (D-063, D-729); one sealed enclosure round the battery and everything that serves it; its size the packing's (Y138) from his bin measurement (01-engine M28) - nothing measured yet (R11)",
  "items": [
   {
@@ -42,13 +42,13 @@
    "name": "the lid's prints: the warning on top, the legend underneath from the record (D-729, D-793)",
    "glb": "boxes/parts/PWR-LID-PRINT.glb",
    "place": [
-    19.1,
-    11.65,
+    28.63,
+    15.65,
     216.95
    ],
    "size_mm": [
-    250.9,
-    118.37,
+    214.84,
+    110.37,
     4.1
    ],
    "top": 221.05,
@@ -56,7 +56,7 @@
    "source": "fuses (box PWR), D-793",
    "why": "",
    "on": "beside",
-   "bytes": 1165928
+   "bytes": 965048
   },
   {
    "id": "SEAL",
@@ -64,7 +64,7 @@
    "name": "the gasket round the amplifier's shell where it is the box's wall (D-729)",
    "glb": "boxes/parts/PWR-SEAL.glb",
    "place": [
-    -19.5,
+    -11.0,
     116.0,
     5.5
    ],
@@ -86,7 +86,7 @@
    "name": "Ionic IC-12V40-S9H LiFePO4 battery (00-CAR planned P-002)",
    "glb": "boxes/parts/PWR-BATTERY.glb",
    "place": [
-    -48.5,
+    -40.0,
     -28.0,
     3.0
    ],
@@ -108,7 +108,7 @@
    "name": "the battery's SAE post clamps, each with its 3/8 take-off stud (P095)",
    "glb": "boxes/parts/PWR-POST-CLAMPS.glb",
    "place": [
-    -48.5,
+    -40.0,
     -82.5,
     191.0
    ],
@@ -130,7 +130,7 @@
    "name": "the posts' red and black boots (P094) - on whenever nobody is working on a post (D-235)",
    "glb": "boxes/parts/PWR-POST-BOOTS.glb",
    "place": [
-    -48.5,
+    -40.0,
     -82.5,
     190.0
    ],
@@ -144,7 +144,7 @@
    "source": "P094",
    "why": "",
    "on": "BATTERY",
-   "bytes": 25816
+   "bytes": 25704
   },
   {
    "id": "HOLD-DOWN",
@@ -152,7 +152,7 @@
    "name": "the battery's clamp: a steel bar across its top on two M8 grade-8 bolts up from the backing plate (D-063, P057)",
    "glb": "boxes/parts/PWR-HOLD-DOWN.glb",
    "place": [
-    -49.0,
+    -40.5,
     -18.0,
     -9.8
    ],
@@ -174,7 +174,7 @@
    "name": "the spine: 3 mm aluminium between the battery and the amplifier, its foot under the amplifier and bolted down",
    "glb": "boxes/parts/PWR-SPINE.glb",
    "place": [
-    -5.5,
+    3.0,
     86.75,
     3.0
    ],
@@ -196,7 +196,7 @@
    "name": "the box's three M8 grade-8 floor bolts into the backing plate, and the amplifier's four M5 corner screws",
    "glb": "boxes/parts/PWR-FLOOR-BOLTS.glb",
    "place": [
-    -16.0,
+    -7.5,
     3.75,
     -13.8
    ],
@@ -223,7 +223,7 @@
     -3.8
    ],
    "size_mm": [
-    366.0,
+    349.0,
     222.0,
     3.0
    ],
@@ -240,7 +240,7 @@
    "name": "JL Audio VX800/8i 8-channel DSP amplifier (DV60, luxury LP57), its shell the +y wall",
    "glb": "boxes/parts/PWR-AMP.glb",
    "place": [
-    -19.5,
+    -11.0,
     90.5,
     6.0
    ],
@@ -262,7 +262,7 @@
    "name": "Blue Sea 9003e master disconnect (P049), rear-mounted through the lid, its red knob above it (D-319)",
    "glb": "boxes/parts/PWR-DISCONNECT.glb",
    "place": [
-    118.0,
+    126.5,
     -64.5,
     154.39
    ],
@@ -284,7 +284,7 @@
    "name": "Blue Sea 2151 dual MRBF block (P051) on the switch's output stud (D-560)",
    "glb": "boxes/parts/PWR-MRBF-HOLDER.glb",
    "place": [
-    118.0,
+    126.5,
     -9.75,
     118.11
    ],
@@ -306,7 +306,7 @@
    "name": "MRBF - the 250A MRBF terminal fuse on the 2151 (the starter)",
    "glb": "boxes/parts/PWR-MRBF.glb",
    "place": [
-    118.0,
+    126.5,
     -32.0,
     156.41
    ],
@@ -328,7 +328,7 @@
    "name": "F34 - the 80A MRBF terminal fuse on the 2151 (the amplifier)",
    "glb": "boxes/parts/PWR-F34.glb",
    "place": [
-    118.0,
+    126.5,
     24.5,
     156.41
    ],
@@ -345,34 +345,12 @@
    "bytes": 34260
   },
   {
-   "id": "Class-T",
-   "ref": "boxes PWR",
-   "name": "Blue Sea 5007100 Class-T block with its cover, the 150 A fuse in it (P047) - the PMU system's main fuse",
-   "glb": "boxes/parts/PWR-Class-T.glb",
-   "place": [
-    155.4,
-    -25.6,
-    3.0
-   ],
-   "size_mm": [
-    50.8,
-    177.8,
-    58.45
-   ],
-   "top": 61.45,
-   "what": "C01 in from the switch at its far end, C03 out to its red plug at its near end",
-   "source": "Blue Sea 5007100 drawing (00-CAR S-696): 177.8 x 50.8 x 58.4",
-   "why": "",
-   "on": "plate",
-   "bytes": 184224
-  },
-  {
    "id": "NEG-BUS",
    "ref": "boxes PWR",
    "name": "Blue Sea 2127 MaxiBus, 250 A - the negative bus, the box's star: the battery's -, C14, the bond and return plugs (D-274)",
    "glb": "boxes/parts/PWR-NEG-BUS.glb",
    "place": [
-    101.0,
+    109.5,
     -36.0,
     3.0
    ],
@@ -389,34 +367,12 @@
    "bytes": 36800
   },
   {
-   "id": "QP-C03",
-   "ref": "boxes PWR",
-   "name": "Quick plug, red: C03 2 AWG - the FRB's feed (Amphenol SurLok Plus 8.0 mm, D-793)",
-   "glb": "boxes/parts/PWR-QP-C03.glb",
-   "place": [
-    197.65,
-    -92.5,
-    42.6
-   ],
-   "size_mm": [
-    108.7,
-    30.0,
-    53.4
-   ],
-   "top": 96.0,
-   "what": "the panel receptacle, crimped on its inside lead, and its keyed right-angle plug mated outside",
-   "source": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697): the 8.0 mm's flange 30.0, body 19.0, plug 74.5 long",
-   "why": "",
-   "on": "beside",
-   "bytes": 20472
-  },
-  {
    "id": "QP-C04",
    "ref": "boxes PWR",
-   "name": "Quick plug, red: C04 1/0 AWG - the starter feed (Amphenol SurLok Plus 10.3 mm, D-793)",
+   "name": "Quick plug, red: C04 1/0 AWG - the feed forward to the jump box (D-796) (Amphenol SurLok Plus 10.3 mm, D-793)",
    "glb": "boxes/parts/PWR-QP-C04.glb",
    "place": [
-    192.55,
+    184.05,
     -50.5,
     38.5
    ],
@@ -438,7 +394,7 @@
    "name": "Quick plug, black: C11 1/0 AWG - the cranking return (Amphenol SurLok Plus 10.3 mm, D-793)",
    "glb": "boxes/parts/PWR-QP-C11.glb",
    "place": [
-    192.55,
+    184.05,
     -6.5,
     38.5
    ],
@@ -460,7 +416,7 @@
    "name": "Quick plug, black: C05 1/0 AWG - the chassis bond (Amphenol SurLok Plus 10.3 mm, D-793)",
    "glb": "boxes/parts/PWR-QP-C05.glb",
    "place": [
-    192.55,
+    184.05,
     37.5,
     38.5
    ],
@@ -482,13 +438,13 @@
    "name": "the runs leaving the box, drawn on 150 mm: the four heavy cables in black braided sleeve with their colour's heat-shrink and label bands, and L4-AMP's harness (D-792, D-794)",
    "glb": "boxes/parts/PWR-HARNESS-OUT.glb",
    "place": [
-    266.35,
-    68.68,
+    257.85,
+    88.49,
     -10.96
    ],
    "size_mm": [
     94.57,
-    343.64,
+    304.02,
     214.16
    ],
    "top": 203.2,
@@ -496,7 +452,7 @@
    "source": "D-792, D-794; a choice",
    "why": "",
    "on": "beside",
-   "bytes": 366368
+   "bytes": 294724
   },
   {
    "id": "UPMIX",
@@ -504,7 +460,7 @@
    "name": "the upmix board (DV66, luxury LP56) - its six channels out to the amplifier's analog inputs (D-788)",
    "glb": "boxes/parts/PWR-UPMIX.glb",
    "place": [
-    174.0,
+    165.5,
     88.5,
     6.0
    ],
@@ -526,7 +482,7 @@
    "name": "F38 - the upmix board's 3 A sealed inline fuse (P002)",
    "glb": "boxes/parts/PWR-F38.glb",
    "place": [
-    134.0,
+    142.5,
     76.5,
     36.0
    ],
@@ -545,16 +501,16 @@
   {
    "id": "CONDUCTORS",
    "ref": "boxes PWR",
-   "name": "the heavy conductors inside on their lugs: C12 and the battery's - from the post clamps, C01 to the Class-T, C03 and C04 out to their plugs, C13 and C14 to the amplifier, the bus to the black plugs (D-729)",
+   "name": "the heavy conductors inside on their lugs: C12 and the battery's - from the post clamps, C04 out to its plug, C13 and C14 to the amplifier, the bus to the black plugs (D-729, D-796)",
    "glb": "boxes/parts/PWR-CONDUCTORS.glb",
    "place": [
-    23.55,
-    -15.69,
+    32.05,
+    -14.41,
     20.45
    ],
    "size_mm": [
     303.47,
-    174.38,
+    171.81,
     195.17
    ],
    "top": 215.63,
@@ -562,7 +518,7 @@
    "source": "the packing; the lugs P064 / P098 class figures - lengths confirm at the build",
    "why": "",
    "on": "beside",
-   "bytes": 1008632
+   "bytes": 862540
   },
   {
    "id": "SIGNAL",
@@ -570,21 +526,21 @@
    "name": "the signal leads: L4-AMP to the upmix, the upmix's six channels to the amplifier's harness, the speaker harnesses to L4-AMP, F38's feed (D-787, D-788)",
    "glb": "boxes/parts/PWR-SIGNAL.glb",
    "place": [
-    7.95,
+    8.01,
     66.78,
-    25.57
+    25.75
    ],
    "size_mm": [
-    343.33,
+    326.44,
     72.05,
-    182.93
+    182.75
    ],
    "top": 208.5,
    "what": "the line-level pair and the six channels shielded and sleeved, apart from the heavy runs",
    "source": "the packing",
    "why": "",
    "on": "beside",
-   "bytes": 140824
+   "bytes": 144532
   },
   {
    "id": "QUARTER-TURNS",
@@ -597,7 +553,7 @@
     203.0
    ],
    "size_mm": [
-    352.0,
+    335.0,
     96.0,
     18.0
    ],
@@ -619,7 +575,7 @@
    "carries": "",
    "glb": "",
    "place": [
-    351.54,
+    334.54,
     90.5,
     188.0,
     0.0,
@@ -635,7 +591,7 @@
    "id": "L4-AMP-BODY",
    "name": "L4-AMP's receptacle body and jam nut inside the +x wall (the scene draws the pair)",
    "place": [
-    170.0,
+    161.5,
     90.5,
     166.6
    ],
@@ -654,10 +610,10 @@
  "drawn": {
   "script": "pwr_box",
   "step": "02-PROJECTS/02-electrical/00-design/power-box/cad/pwr_box.step",
-  "built": "2026-10-22T19:38:13-06:00"
+  "built": "2026-10-22T20:59:43-06:00"
  },
  "notes": [
-  "the box 372 x 235 x 221 mm outside (19.3 L), the knob 26 above the lid; packed round the battery (229 x 173 x 188) and the amplifier (287 x 168 x 54) as the +y wall, the bay sized by the Class-T's 177.8 x 50.8 (Y138, D-794)"
+  "the box 355 x 235 x 221 mm outside (18.4 L), the knob 26 above the lid; packed round the battery (229 x 173 x 188) and the amplifier (287 x 168 x 54) as the +y wall, the bay sized by the disconnect's flange (Y138, D-794, D-796)"
  ],
  "source": "pwr_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
 }

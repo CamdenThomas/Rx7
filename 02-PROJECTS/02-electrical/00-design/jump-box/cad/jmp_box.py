@@ -37,7 +37,7 @@ sys.path.insert(0, os.path.join(DESIGN, "tools"))
 sys.path.insert(0, os.path.join(ROOT, "02-PROJECTS", "03-cad", "model"))
 import box_cad as B  # noqa: E402
 import frame  # noqa: E402
-from cad_shapes import (NUT, WASHER, matrix, nut, orient, ring_lug, soften, sweep, text_solid, vendor, washer)  # noqa: E402
+from cad_shapes import (NUT, WASHER, bolt, matrix, nut, orient, ring_lug, soften, sweep, text_solid, vendor, washer)  # noqa: E402
 
 import Part  # noqa: E402
 from FreeCAD import Vector as V  # noqa: E402
@@ -45,7 +45,7 @@ from FreeCAD import Vector as V  # noqa: E402
 PART_DIR = os.path.join(DESIGN, "jump-box")
 LIB = os.path.join(ROOT, "02-PROJECTS", "03-cad", "model", "library", "electrical")
 RECEPT_COLLAR, PLUG_FRONT = 33.7, 37.1             # the DRB pair's mate in TE's frames (frb_box_params.py's)
-OD = {"1/0": 12.5, "6": 6.0, "10": 3.6, "16": 2.4}  # the conductors' outsides
+OD = {"1/0": 12.5, "2": 9.0, "4": 7.5, "6": 6.0, "10": 3.6, "16": 2.4}  # the conductors' outsides
 THREAD = {"M10": 5.0, "M8": 4.2, "M6": 3.3}
 
 
@@ -112,7 +112,7 @@ def main():
     plate = soften(cub(-PW / 2, PW / 2, -PH / 2, PH / 2, 0.0, pt), 8.0)
     holes = []
     for cid, (x, y) in P["QP_CABIN"].items():
-        holes.append(cyl(P["QP_BODY_D"]["10.3"] / 2 + 0.6, (x, y, -1.0), pt + 2.0))
+        holes.append(cyl(P["QP_BODY_D"][P["QP_CABIN_SIZE"][cid]] / 2 + 0.6, (x, y, -1.0), pt + 2.0))
     lx, ly = P["LEG_PLATE"]
     holes.append(cyl(P["LEG_D"] / 2 + 4.0, (lx, ly, -1.0), pt + 2.0))
     sxy = [(i * (PW / 2 - P["STUD_IN"]), j * (PH / 2 - P["STUD_IN"])) for i in (-1, 1) for j in (-1, 1)]
@@ -226,14 +226,18 @@ def main():
         exit_ = V(*face) + n_ * z_e + e_ * sh_
         return (base.x, base.y, base.z), (end.x, end.y, end.z), (exit_.x, exit_.y, exit_.z)
     qp = {}
-    for cid, col, gauge, what in (("C04", "red", "1/0", "the starter feed in from the Power Box"),
-                                   ("C11", "black", "1/0", "the cranking return in from the Power Box")):
+    reach_of = {"C04": P["BAR_Z"]["+"] + 12.0, "C11": P["BAR_Z"]["-"] + 12.0, "C16": P["BAR_Z"]["-"] + 12.0,
+                "C03": P["BAR_Z"]["+"] + P["BAR_T"] + P["FEED_T"] + 9.0}   # C03's through a spacer and the MRBF's end
+    for cid, col, gauge, what in (("C04", "red", "1/0", "the whole car's feed in from the Power Box (D-796)"),
+                                   ("C11", "black", "1/0", "the cranking return in from the Power Box"),
+                                   ("C03", "red", "2", "the FRB's feed out, through the 150 A MRBF (D-796)"),
+                                   ("C16", "black", "4", "the FRB's ground in, onto the - post (D-796)")):
         x, y = P["QP_CABIN"][cid]
-        stud_size, _sl = P["QP_STUD"]["10.3"]
-        reach = P["BAR_Z"]["+" if cid == "C04" else "-"] + 12.0
+        size = P["QP_CABIN_SIZE"][cid]
+        stud_size, _sl = P["QP_STUD"][size]
         inside = fw + pt + 8.0                         # through the firewall, the gasket and the plate, its shoulder on the plate
-        qp[cid] = quick_plug("QP-" + cid, col, cid, gauge, what + " (cabin side)", (x, y, zc), (0, 0, -1), (0, 1, 0), "10.3",
-                             inside, reach - (pt + 8.0 + 6.0), stud_size) + (gauge, col)
+        qp[cid] = quick_plug("QP-" + cid, col, cid, gauge, what + " (cabin side)", (x, y, zc), (0, 0, -1), (0, 1, 0), size,
+                             inside, reach_of[cid] - (pt + 8.0 + 6.0), stud_size) + (gauge, col)
     for cid, col, gauge, what in (("C15", "red", "1/0", "the starter's lead"), ("C17", "black", "1/0", "the block's lead"),
                                    ("C07", "red", "6", "the alternator's charge wire, through F18")):
         y, z = P["QP_WALL"][cid]
@@ -268,7 +272,7 @@ def main():
                                   ay_ + ad / 2 - 8.0, pt + ah - 1.0, pt + ah) for k in range(8)])
     apd = apd.cut(ribs)
     ear = Part.makeCompound([cub(ax_ + s_ * 25.0 - 8.0, ax_ + s_ * 25.0 + 8.0, ay_ + e_ * (ad / 2 + 4.0) - 4.0, ay_ + e_ * (ad / 2 + 4.0) + 4.0,
-                                 pt, pt + 3.0) for s_ in (-1, 1) for e_ in (-1, 1)])
+                                 pt, pt + 3.0) for s_, e_ in ((-1, 1), (1, 1), (1, -1))])   # three ears, clear of C03's receptacle
     ap_print = [print_on("STERLING", (ax_, ay_ - 12.0, pt + ah), (0, 0, 1), (-1, 0, 0), 7.0),
                 print_on("APD12  ALTERNATOR PROTECTION", (ax_, ay_ + 6.0, pt + ah), (0, 0, 1), (-1, 0, 0), 3.4)]
     box.add("APD12", "the Sterling APD12 load-dump clamp (P260, D-676) on the plate", None, None,
@@ -293,6 +297,11 @@ def main():
             tab((c15b[0] + 8.0, c15b[1], (c15b[2] + zp) / 2), "x", bw, abs(c15b[2] - zp) + 14.0, btk)]
     plus_holes = [cyl(5.2, (pp["x"], yt_p - 10.0, pz), 20.0, (0, 1, 0)), cyl(4.4, (c04b[0], c04b[1], 0.0), 80.0),
                   cyl(3.4, (mx - mp / 2, my, 0.0), 80.0), cyl(4.4, (c15b[0] - 20.0, c15b[1], c15b[2]), 60.0, (1, 0, 0))]
+    c03b, c16b = qp["C03"][0], qp["C16"][0]
+    fp, fwid, ft_ = P["FEED_PITCH"], P["FEED_W"], P["FEED_T"]
+    fx_in = c03b[0] - fp                              # the MRBF's input hole, on the + bar's branch
+    plus.append(seg((pp["x"], c03b[1], zp + btk / 2), (fx_in, c03b[1], zp + btk / 2), 14.0, btk, (0, 0, 1)))
+    plus_holes.append(cyl(5.2, (fx_in, c03b[1], 0.0), 80.0))
     bar_p = plus[0].fuse(plus[1:])
     bar_p = bar_p.cut(Part.makeCompound(plus_holes))
     zl = zp + 10.0                                    # F18's output to C07, over the + bar
@@ -305,22 +314,42 @@ def main():
     minus = [tab((pn["x"], yt_n, pz), "y", bw, 2 * abs(zn - pz) + bw, btk),
              seg((pn["x"], yt_n, zn + btk / 2), (pn["x"], c17b[1], zn + btk / 2), bw, btk, (0, 0, 1)),
              seg((pn["x"], c17b[1], zn + btk / 2), (c17b[0] + 10.0, c17b[1], zn + btk / 2), bw, btk, (0, 0, 1)),
-             tab((c17b[0] + 8.0, c17b[1], (c17b[2] + zn) / 2), "x", bw, abs(c17b[2] - zn) + 14.0, btk)]
+             tab((c17b[0] + 8.0, c17b[1], (c17b[2] + zn) / 2), "x", bw, abs(c17b[2] - zn) + 14.0, btk),
+             seg((pn["x"], c16b[1], zn + btk / 2), (c16b[0], c16b[1], zn + btk / 2), bw, btk, (0, 0, 1))]
     bar_n = minus[0].fuse(minus[1:]).cut(Part.makeCompound([cyl(5.2, (pn["x"], yt_n - 10.0, pz), 20.0, (0, 1, 0)),
                                                             cyl(4.4, (c11b[0], c11b[1], 0.0), 80.0),
-                                                            cyl(4.4, (c17b[0] - 20.0, c17b[1], c17b[2]), 60.0, (1, 0, 0))]))
+                                                            cyl(4.4, (c17b[0] - 20.0, c17b[1], c17b[2]), 60.0, (1, 0, 0)),
+                                                            cyl(4.4, (c16b[0], c16b[1], 0.0), 80.0)]))
+    # the FRB's 150 A MRBF (D-796): its input end on the + bar's branch (an M10 bolt up through both), its output end on C03's
+    # stud, raised to the bar's height on a brass spacer
+    fz0 = zp + btk
+    f_ends = cub(fx_in - 9.0, c03b[0] + 9.0, c03b[1] - fwid / 2 + 2.0, c03b[1] + fwid / 2 - 2.0, fz0, fz0 + 1.6)
+    f_ends = f_ends.cut(Part.makeCompound([cyl(5.0, (x_, c03b[1], fz0 - 1.0), 4.0) for x_ in (fx_in, c03b[0])]))
+    f_body = soften(cub(fx_in + 8.0, c03b[0] - 8.0, c03b[1] - fwid / 2, c03b[1] + fwid / 2, fz0, fz0 + ft_), 1.5)
+    f_win = cub(fx_in + 11.0, c03b[0] - 11.0, c03b[1] - 4.0, c03b[1] + 4.0, fz0 + ft_ - 0.2, fz0 + ft_ + 0.2)
+    f_rating = print_on("150A", ((fx_in + c03b[0]) / 2, c03b[1] + 6.0, fz0 + ft_), (0, 0, 1), (-1, 0, 0), 3.2)
+    spacer = cyl(7.0, (c03b[0], c03b[1], c03b[2]), fz0 - c03b[2]).cut(cyl(4.3, (c03b[0], c03b[1], c03b[2] - 1.0), fz0 - c03b[2] + 2.0))
+    fb_ = orient(bolt("M10", 22.0), (fx_in, c03b[1], zp), (0, 0, 1), (1, 0, 0))
+    box.add("MRBF-FRB", "the FRB's feed fuse - a 150 A MRBF from the + bar's branch to C03's stud (D-796)", None, None,
+            layers=[(f_body, "amber-clear"), (f_ends, "tin"), (f_win, "tin"), (spacer, "brass"), (fb_, "zinc")]
+                   + ([(f_rating, "white")] if f_rating is not None else []),
+            what="the electronics' main fuse: the FRB and the PMU-24 behind it; changed with the cover off",
+            source="estimate (FEED_*) - the pick's drawing at Y153 (P313)", on="beside")
     hw = []
     for (at, d, size) in (((pp["x"], yt_p + btk / 2, pz), (0, 1, 0), "M10"), ((pn["x"], yt_n + btk / 2, pz), (0, 1, 0), "M10"),
                           ((c04b[0], c04b[1], zp + btk), (0, 0, 1), "M8"), ((c11b[0], c11b[1], zn + btk), (0, 0, 1), "M8"),
                           ((mx - mp / 2, my, zp + btk), (0, 0, 1), "M6"), ((mx + mp / 2, my, zl + btk / 2), (0, 0, 1), "M6"),
                           ((c15b[0] + 8.0 + btk / 2, c15b[1], c15b[2]), (1, 0, 0), "M8"),
                           ((c17b[0] + 8.0 + btk / 2, c17b[1], c17b[2]), (1, 0, 0), "M8"),
-                          ((c07b[0] + 8.0 + btk / 2, c07b[1], c07b[2]), (1, 0, 0), "M6")):
+                          ((c07b[0] + 8.0 + btk / 2, c07b[1], c07b[2]), (1, 0, 0), "M6"),
+                          ((c03b[0], c03b[1], zp + btk + 1.6), (0, 0, 1), "M8"), ((fx_in, c03b[1], zp + btk + 1.6), (0, 0, 1), "M10"),
+                          ((c16b[0], c16b[1], zn + btk), (0, 0, 1), "M8")):
         w_ = orient(washer(size), at, d, (1, 0, 0) if d != (1, 0, 0) else (0, 1, 0))
         o2 = V(*at) + V(*d) * WASHER[size][2]
         n_ = orient(nut(size), (o2.x, o2.y, o2.z), d, (1, 0, 0) if d != (1, 0, 0) else (0, 1, 0))
         hw += [w_, n_]
-    box.add("BARS", "the copper bars: + from the post to C04, C15 and F18; F18's output to C07; - from the post to C11 and C17 (D-795)",
+    box.add("BARS", "the copper bars: + from the post to C04, C15, F18 and the FRB's MRBF; F18's output to C07; - from the post to C11, "
+            "C17 and C16 (D-795, D-796)",
             None, None, layers=[(bar_p, "copper"), (link_b, "copper"), (bar_n, "copper"), (Part.makeCompound(hw), "zinc")],
             what="tinned copper flat on every stud under a washer and a nut - nothing inside hangs on a cable",
             source="a choice (BAR_*); the planes apart so the - bar crosses over the + bar", on="beside")
@@ -393,13 +422,13 @@ def main():
     stubs, sh_r, sh_b = [], [], []
     for cid, (_b, _e, ex, gauge, col) in qp.items():
         od = OD[gauge]
-        if cid in ("C04", "C11"):                     # the cabin: down behind the dash
+        if cid in ("C04", "C11", "C03", "C16"):       # the cabin: down behind the dash
             run = [ex, (ex[0], ex[1] + 20.0, ex[2]), (ex[0], ex[1] + P["STUB"], ex[2] - 10.0)]
         else:                                         # the bay: forward off the wall, then down
             run = [ex, (ex[0], ex[1], ex[2] + 24.0), (ex[0] - 6.0, ex[1] + 30.0, ex[2] + 36.0), (ex[0] - 6.0, ex[1] + P["STUB"], ex[2] + 40.0)]
         stubs.append(sweep(run, od / 2 + 0.6, bend=18.0))
         (sh_r if col == "red" else sh_b).append(sweep(run[:2], od / 2 + 1.4, bend=4.0))
-    box.add("RUNS-OUT", "the heavy runs off their plugs, drawn on %d mm: C04 and C11 down into the cabin, C15, C17 and C07 forward "
+    box.add("RUNS-OUT", "the heavy runs off their plugs, drawn on %d mm: C04, C11, C03 and C16 down into the cabin, C15, C17 and C07 forward "
             "and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)" % P["STUB"], None, None,
             layers=[(Part.makeCompound(stubs), "braid"), (Part.makeCompound(sh_r), "shrink-red"), (Part.makeCompound(sh_b), "shrink")],
             what="each run's first 150 mm; the rest is the harness's", source="the Power Box's (D-794)", on="beside")
@@ -428,7 +457,7 @@ def main():
     for sign, x, txt in (("+", post_x[0], "JUMP +"), ("-", post_x[1], "GROUND -")):
         pr.append(print_on(txt, (x, ytop, pz + P["CAP_R"] + 12.0), (0, -1, 0), (-1, 0, 0), 5.0))
     face = [("JUMP BOX  JMP", 0.0, -40.0, 7.0), ("+  C04 IN   C15 STARTER   C07 ALTERNATOR via F18 %s" % (rating or ""), 0.0, -22.0, 3.2),
-            ("-  C11 IN   C17 BLOCK", 0.0, -14.0, 3.2), ("ENGINE LEG THROUGH  -  DRB EACH SIDE", 0.0, -6.0, 3.2),
+            ("-  C11 IN   C17 BLOCK   C16 FRB GROUND", 0.0, -14.0, 3.2), ("C03 FRB FEED via MRBF 150A", 0.0, 2.0, 3.2), ("ENGINE LEG THROUGH  -  DRB EACH SIDE", 0.0, -6.0, 3.2),
             ("SWITCH OFF AT THE POWER BOX BEFORE OPENING", 0.0, 60.0, 3.6)]
     for txt, x, y, h in face:
         pr.append(print_on(txt, (x + 20.0, y, ztop), (0, 0, 1), (-1, 0, 0), h))
@@ -446,7 +475,7 @@ def main():
                 box.allow_touch(a_, b_)
     for a_, b_ in (("POST-POS", "POST-ANGLE"), ("POST-NEG", "POST-ANGLE"), ("CAP-POS", "POST-POS"), ("CAP-NEG", "POST-NEG"),
                    ("QP-C15", "INBOARD-WALL"), ("QP-C17", "INBOARD-WALL"), ("QP-C07", "INBOARD-WALL"), ("GASKET", "QP-C04"),
-                   ("GASKET", "QP-C11"), ("POST-ANGLE", "INBOARD-WALL"), ("DRB-CABIN-REC", "DRB-CABIN-PLUG"),
+                   ("GASKET", "QP-C11"), ("GASKET", "QP-C03"), ("GASKET", "QP-C16"), ("MRBF-FRB", "QP-C03"), ("POST-ANGLE", "INBOARD-WALL"), ("DRB-CABIN-REC", "DRB-CABIN-PLUG"),
                    ("DRB-BAY-REC", "DRB-BAY-PLUG"), ("DRB-CABIN-REC", "DRB-CABIN-FLANGE"), ("DRB-CABIN-PLUG", "DRB-CABIN-FLANGE"),
                    ("DRB-BAY-REC", "DRB-BAY-FLANGE"), ("DRB-BAY-PLUG", "DRB-BAY-FLANGE")):
         box.allow_touch(a_, b_)

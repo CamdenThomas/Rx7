@@ -46,9 +46,8 @@ UNIT_BOX = {"CU": "control-unit", "DU": "display-unit", "CUR": "cur"}
 # ("part", id) a scene part; ("at", (x, y, z)) a point. Inside one box: drawn in its frame.
 CABLE_OD = {"1/0": 12.5, "2": 9.0, "4": 7.5, "6": 6.0, "10": 3.6}
 CABLE_ENDS = {
-    # C12, C01, C13, C14: inside the Power Box, drawn by its own script (power-box/cad/pwr_box.py, Y138)
-    "C03": (("PWR", "QP-C03"), ("FRB", "FEED-STUD"),
-            [(660, -2400, 230), (660, -1100, 230), (600, -900, 500), (480, -800, 650)]),   # the passenger side, up to the FRB (D-765, D-792)
+    # C12, C13, C14: inside the Power Box, drawn by its own script (power-box/cad/pwr_box.py, Y138); C01 gone (D-796)
+    "C03": (("JMP", "QP-C03"), ("FRB", "FEED-STUD"), []),   # the jump box's 150 A MRBF branch through the firewall (D-796)
     "C04": (("PWR", "QP-C04"), ("JMP", "QP-C04"),
             [(660, -2400, 185), (660, -900, 160), (360, -720, 480)]),                        # the passenger side, not the tunnel (D-792); in through the firewall (D-795)
     "C05": (("PWR", "QP-C05"), ("part", "rear-node"), []),
@@ -60,7 +59,7 @@ CABLE_ENDS = {
             [(645, -2400, 170), (645, -900, 145), (320, -720, 470)]),
     "C15": (("JMP", "QP-C15"), ("dev", "01-engine:DV17"), []),
     "C17": (("JMP", "QP-C17"), ("at", (160.0, -420.0, 330.0)), []),   # the block's boss by the starter (D-795) - a judgement
-    "C16": (("FRB", "GND-BAR"), ("at", (480.0, -720.0, 640.0)), []),   # the FRB's ground stud to the chassis (D-765)
+    "C16": (("FRB", "GND-BAR"), ("JMP", "QP-C16"), []),   # the FRB's ground to the jump box's - post (D-796)
 }
 
 # The BP's devices on its envelope: the engine frame (01-engine swap_scene.py: the bellhousing

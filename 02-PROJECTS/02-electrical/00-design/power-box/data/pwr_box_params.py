@@ -14,8 +14,8 @@ from the floor's top; the interior from x = -SIGNAL to BATTERY_L + BAY, y 0 to t
   - the amplifier standing on its connection edge-up as the +y wall, its shell (its heatsink) the box's outside there,
     its power end at the bay, its speaker end at the signal end;
   - the fuse bay at +x: the disconnect hanging from the lid with its knob through it, the 2151 MRBF block on its output
-    stud, the Class-T and the negative bus on the floor, the four quick plugs in the +x wall;
-  - every connector on the +x wall, the one facing the passenger side (D-792): the four quick plugs low, L4-AMP in the
+    stud, the negative bus on the floor, the three quick plugs in the +x wall (the Class-T gone, D-796);
+  - every connector on the +x wall, the one facing the passenger side (D-792): the three quick plugs low, L4-AMP in the
     top corner on the amplifier's side above and beyond them, the upmix board and F38 in that corner beside it - the
     line-level run a few centimetres, the speaker and input leads along the amplifier's inner side under its plugs;
   - the -x end only the clamp's bolt and a floor bolt;
@@ -50,7 +50,7 @@ TABLE = [
     ("FLOOR_T", 3.0, "mm", "the floor", "estimate"),
     ("LID_T", 4.0, "mm", "the lid", "estimate"),
     ("TOP_CLEAR", 26.0, "mm", "the battery's top to the lid's underside: a post, its lug and boot", "POST_H and a 1/0 lug under its boot"),
-    ("BAY", 117.0, "mm", "the fuse bay along x past the battery's +x end", "the Class-T along the far wall past the spine (its 50.8) and the 2151 beside it (D-794's figures)"),
+    ("BAY", 100.0, "mm", "the fuse bay along x past the battery's +x end", "the disconnect's 94 mm flange beside the + post, the bus under it; the Class-T gone (D-796)"),
     ("SIGNAL", 20.0, "mm", "the -x end past the battery: the clamp's bolt and a floor bolt only", "an M8 hex's 15 across its corners and the rim (D-792)"),
     ("SEAL_T", 3.0, "mm", "the gasket round the amplifier's shell where it is the wall", "a choice"),
     ("QT_R", 7.0, "mm", "a quarter-turn fastener's head on the lid (two)", "estimate - a flush quarter-turn, Y134 picks it"),
@@ -76,12 +76,6 @@ TABLE = [
     ("MRBF_STUD_H", 44.5, "mm", "its two fuse studs' length", "Blue Sea 2151: 1.75 in"),
     ("MRBF_STUD_PITCH", 56.5, "mm", "between them", "Blue Sea 2151: 2.22 in"),
     ("MRBF_STUD_R", 3.97, "mm", "a fuse stud (5/16)", "Blue Sea: 5/16 ring terminals on its studs"),
-    # --- the Class-T block (P047, Blue Sea 5007100), its dimensioned drawing (S-696)
-    ("CLASST_L", 177.8, "mm", "the Class-T block along", "Blue Sea 5007100: 7.00 in"),
-    ("CLASST_W", 50.8, "mm", "across", "Blue Sea 5007100: 2.00 in"),
-    ("CLASST_H", 58.4, "mm", "high with its cover", "Blue Sea 5007100: 2.3 in"),
-    ("CLASST_STUD_Z", 29.6, "mm", "its studs' base above the floor", "Blue Sea 5007100: 1.17 in"),
-    ("CLASST_HOLES", (158.8, 33.5), "mm", "its four 1/4 mounting holes", "Blue Sea 5007100: 6.25 x 1.32 in"),
     # --- the negative bus: C05's battery lead, the C05 bond and C11 return plugs' leads, C14
     ("NEGBUS_L", 149.0, "mm", "the bus along (four 5/16 studs)", "Blue Sea 2127 drawing: 5.875 in"),
     ("NEGBUS_W", 38.0, "mm", "across", "Blue Sea 2127 drawing: 1.5 in"),
@@ -91,14 +85,14 @@ TABLE = [
     ("NEGBUS_HOLES", 133.0, "mm", "its two #10 mounting holes apart", "Blue Sea 2127 drawing: 5.25 in"),
     # --- the quick plugs (Amphenol SurLok Plus, D-729, D-793), their catalogue IC-10 (S-697): per size (8.0 mm, 10.3 mm) the
     #     receptacle's square flange, body and crimp length, and the right-angle plug's sleeve, length, height and cable entry
-    ("QP_SIZE", {"C03": "8.0", "C04": "10.3", "C11": "10.3", "C05": "10.3"}, "-", "each plug's size by its cable", "D-793"),
+    ("QP_SIZE", {"C04": "10.3", "C11": "10.3", "C05": "10.3"}, "-", "each plug's size by its cable", "D-793"),
     ("QP_FLANGE", {"8.0": 30.0, "10.3": 35.0}, "mm", "the receptacle's flange", "Amphenol IC-10: D"),
     ("QP_BODY_D", {"8.0": 19.0, "10.3": 25.8}, "mm", "its body", "Amphenol IC-10: A"),
     ("QP_LEN", {"8.0": 52.7, "10.3": 65.8}, "mm", "its crimp receptacle's length, 35 / 50 mm2", "Amphenol IC-10: B"),
     ("QP_RA", {"8.0": (29.0, 74.5, 38.4, 21.6), "10.3": (41.2, 83.5, 42.5, 28.0)}, "mm",
      "the right-angle plug: its sleeve, length, height and cable entry", "Amphenol IC-10: A, B, C, D"),
-    ("QP_Z", 78.0, "mm", "the plugs' centre height on the +x wall, over the Class-T", "the Class-T's 58.4 and the 10.3's 25.8 body"),
-    ("QP_Y", {"C03": 22.0, "C04": 64.0, "C11": 108.0, "C05": 152.0}, "mm", "each plug's place along the wall", "the plugs' 41.2 sleeves and a gloved hand"),
+    ("QP_Z", 78.0, "mm", "the plugs' centre height on the +x wall, over the bus", "the bus's 43 and the 10.3's 25.8 body"),
+    ("QP_Y", {"C04": 64.0, "C11": 108.0, "C05": 152.0}, "mm", "each plug's place along the wall", "the plugs' 41.2 sleeves and a gloved hand"),
     ("STUB", 150.0, "mm", "the heavy cables drawn on outside, then left to the backbone (D-792)", "a choice"),
     # --- the signal end: the upmix board (LP56, DV66; home-built, so we size it) and F38
     ("UPMIX_L", 48.0, "mm", "the upmix board along y, in the bay's corner by the amplifier", "a choice: the board is ours (D-503, D-788), sized to the corner (D-792)"),

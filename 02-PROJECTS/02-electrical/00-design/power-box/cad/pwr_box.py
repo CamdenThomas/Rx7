@@ -9,9 +9,9 @@ maker's dimensioned drawing where one was found (../data/pwr_box_params.py says 
   - the JL VX800/8i (luxury LP57) standing on its connection edge as the +y wall, its anodised shell the outside, sealed
     round, screwed through its corner holes into the aluminium spine whose foot is bolted down;
   - the fuse bay at +x: the Blue Sea 9003e rear-mounted through the lid with its knob above, the 2151 on its output stud
-    with the starter's MRBF and the amplifier's F34, the 5007100 Class-T along the far wall, the negative bus;
+    with the MRBF on C04 - the whole car's feed since D-796 - and the amplifier's F34, the negative bus;
   - every connector on the +x wall, the one facing the passenger side (D-792): the four SurLok Plus receptacles with their
-    right-angle plugs mated (red C03, C04; black C11, C05), L4-AMP in the top corner above the upmix board and F38;
+    right-angle plugs mated (red C04; black C11, C05), L4-AMP in the top corner above the upmix board and F38;
   - every heavy conductor on its lugs, washers and nuts; the line-level and speaker leads along the amplifier's inner
     side, under its plugs; outside, each heavy run drawn on in black braided sleeve with its colour's heat-shrink and a
     label band (D-794), then left to the backbone;
@@ -139,7 +139,7 @@ def main():
         shell = shell.fuse(w_)
     disc_c = (BL + 52.0, 50.0)                        # the switch by the + post, clear of the clamp bar's end
     qp_z = P["QP_Z"]
-    QPS = [("QP-C03", "red", "C03", "2", "the FRB's feed"), ("QP-C04", "red", "C04", "1/0", "the starter feed"),
+    QPS = [("QP-C04", "red", "C04", "1/0", "the feed forward to the jump box (D-796)"),
            ("QP-C11", "black", "C11", "1/0", "the cranking return"), ("QP-C05", "black", "C05", "1/0", "the chassis bond")]
     for _id, _c, cid, _g, _w in QPS:                  # the receptacles' holes in the +x wall
         sz = P["QP_SIZE"][cid]
@@ -158,11 +158,11 @@ def main():
                  print_on("SWITCH OFF BEFORE ANY PLUG", (x1 - 40.0, 150.0, HI + lt), (0, 0, 1), (0, 1, 0), 3.2)]
     fz = {f["id"]: f for f in fuses}
     legend = ["POWER BOX - PWR"]
-    for fid, what in (("Class-T", "C03 to the FRB"), ("MRBF", "C04 to the starter"), ("F34", "C13 to the amplifier"),
+    for fid, what in (("MRBF", "C04 to the jump box"), ("F34", "C13 to the amplifier"),
                       ("F38", "the upmix board")):
         if fid in fz:
             legend.append("%s  %s  %s" % (fid, (fz[fid]["rating"] or "").replace(" ", ""), what))
-    legend += ["PLUGS: C03 FEED  C04 STARTER  C11 RETURN  C05 BOND", "L4-AMP: SPEAKERS, LINE-LEVEL, REMOTE",
+    legend += ["PLUGS: C04 FEED  C11 RETURN  C05 BOND", "L4-AMP: SPEAKERS, LINE-LEVEL, REMOTE",
                "SWITCH OFF BEFORE ANY PLUG IS PULLED"]
     under = []
     for i, line in enumerate(legend):                 # read from below: the text mirrored, facing down
@@ -238,7 +238,7 @@ def main():
     sp_y0 = BW + 1.0                                  # the spine: 1 mm off the battery, the amplifier screwed to it
     spine = cub(-2.0, P["AMP_L"] + 2.0, sp_y0, sp_y0 + st, 0.0, P["SPINE_H"])
     spine = spine.fuse(cub(-2.0, P["AMP_L"] + 2.0, sp_y0, y1 - wt - 0.5, 0.0, st))
-    spine = spine.fuse(cub(P["AMP_L"] + 2.0, P["AMP_L"] + 30.0, ya, y1 - wt - 0.5, 0.0, st))   # past the Class-T's end
+    spine = spine.fuse(cub(P["AMP_L"] + 2.0, P["AMP_L"] + 30.0, ya, y1 - wt - 0.5, 0.0, st))   # past the amplifier's end
     amp_holes = [(amp_x0 + (P["AMP_L"] - P["AMP_HOLES"][0]) / 2 + i * P["AMP_HOLES"][0],
                   st + (aw - P["AMP_HOLES"][1]) / 2 + j * P["AMP_HOLES"][1]) for i in (0, 1) for j in (0, 1)]
     fb = [(40.0, (ya + y1) / 2.0, "csk"), (P["AMP_L"] + 18.0, (ya + y1) / 2.0, "hex"), (x0 + 9.0, 12.0, "hex")]
@@ -348,30 +348,7 @@ def main():
                 None, None, layers=[(body_f, "amber-clear"), (window, "tin")] + ([(tp, "white")] if tp is not None else []),
                 what="a terminal fuse on its stud, its element seen in its window", source="fuses %s; the MRBF class's size" % fid,
                 on="MRBF-HOLDER")
-    # the Class-T along the far wall past the spine, its studs under its cover; the negative bus beside the clamp's bolt
-    ctx0, ctx1 = x1 - 2.2 - P["CLASST_W"], x1 - 2.2
-    ccx = (ctx0 + ctx1) / 2.0
-    cl = P["CLASST_L"]
-    base = soften(cub(ctx0, ctx1, 0.0, cl, 0.0, 6.0), 6.0)
-    for i in (-1, 1):
-        for j in (-1, 1):
-            base = base.cut(cyl(3.3, ccx + j * P["CLASST_HOLES"][1] / 2, cl / 2 + i * P["CLASST_HOLES"][0] / 2, -1.0, 8.0))
-    core = cub(ctx0 + 6.0, ctx1 - 6.0, 22.0, cl - 22.0, 6.0, P["CLASST_STUD_Z"])
-    ct_y = {"out": 36.0, "fa": 70.0, "fb": cl - 70.0, "in": cl - 36.0}           # its cable and fuse studs along it
-    ct_studs = [cyl(3.17, ccx, y_, P["CLASST_STUD_Z"], 14.0) for y_ in ct_y.values()]
-    fuse_t = cyl(13.0, ccx, ct_y["fa"] - 4.0, P["CLASST_STUD_Z"] + 4.0, ct_y["fb"] - ct_y["fa"] + 8.0, (0, 1, 0))
-    cover = soften(cub(ctx0 + 1.0, ctx1 - 1.0, 12.0, cl - 12.0, P["CLASST_STUD_Z"], P["CLASST_H"]), 4.0, 6.0).cut(
-        cub(ctx0 + 3.0, ctx1 - 3.0, 14.0, cl - 14.0, P["CLASST_STUD_Z"] - 1.0, P["CLASST_H"] - 2.5))
-    for y_ in (ct_y["out"], ct_y["in"]):              # the cover's cable notches over the cable studs, on the bay's side
-        cover = cover.cut(cub(ctx0 - 1.0, ctx0 + 6.0, y_ - 9.0, y_ + 9.0, P["CLASST_STUD_Z"], P["CLASST_STUD_Z"] + 20.0))
-    cprint = [print_on("FOR CLASS T FUSE", (ccx, cl / 2 + 10.0, P["CLASST_H"]), (0, 0, 1), (0, 1, 0), 3.2),
-              print_on("110A-200A", (ccx, cl / 2 - 6.0, P["CLASST_H"]), (0, 0, 1), (0, 1, 0), 3.2),
-              print_on("BLUE SEA", (ccx, cl / 2 - 40.0, P["CLASST_H"]), (0, 0, 1), (0, 1, 0), 3.0)]
-    box.add("Class-T", "Blue Sea 5007100 Class-T block with its cover, the 150 A fuse in it (P047) - the PMU system's main fuse",
-            None, None, layers=[(base.fuse(core), "black"), (Part.makeCompound(ct_studs), "tin"), (fuse_t, "tin"), (cover, "black"),
-                                (Part.makeCompound([t for t in cprint if t is not None]), "white")],
-            what="C01 in from the switch at its far end, C03 out to its red plug at its near end",
-            source="Blue Sea 5007100 drawing (00-CAR S-696): 177.8 x 50.8 x 58.4", on="plate")
+    # the negative bus beside the clamp's bolt (the Class-T gone, D-796)
     nb_x0 = BL + 16.0
     nbw = P["NEGBUS_W"]
     nbl, nby0 = P["NEGBUS_L"], 4.0
@@ -454,7 +431,7 @@ def main():
              housing="L4-AMP", variant=hs["box_side"], plug=hs["leg_side"])
 
     # ---- the heavy conductors inside, each on its lugs, washers and nuts: C12 and the battery's - from the clamps' studs,
-    #      C01 from the switch to the Class-T, the Class-T and the MRBF out to their plugs, C13 / C14, the bus to the black plugs
+    #      the MRBF out to C04's plug, C13 / C14, the bus to the black plugs (D-796: no Class-T, no C01)
     lugs, shrinks_r, shrinks_b, hardw, reds, blacks = [], [], [], [], [], []
 
     def lead(a_tip, a_dir, b_tip, b_dir, via, gauge, colour):
@@ -469,20 +446,14 @@ def main():
         (shrinks_r if colour == "red" else shrinks_b).extend(Sh)
         hardw.extend(Hw)
         return tips
-    # the switch's studs point down from its face: C12 on the input; on the output the 2151's plate, then C01's lug
+    # the switch's studs point down from its face: C12 on the input; on the output the 2151's plate (D-796: no C01)
     t_c12 = put(stack(s_in, zf, -1, [("1/0", (-1, 0))], "M10"), "red")[0]
-    t_c01 = put(stack(s_out, zp1 - P["MRBF_PLATE"] - 0.1, -1, [("2", (1, 0))], "M10", nut_after=True), "red")[0]
+    put(stack(s_out, zp1 - P["MRBF_PLATE"] - 0.1, -1, [], "M10", nut_after=True), "red")
     # the clamps' studs point up: C12 from the + clamp, the battery's - lead from the - clamp
     t_bp = put(stack(clamp_studs["+"], BH + 6.0, 1, [("1/0", (0, 1))], "M10"), "red")[0]
     t_bm = put(stack(clamp_studs["-"], BH + 6.0, 1, [("1/0", (0, 1))], "M10"), "black")[0]
     lead(t_bp, (0, 1, 0), t_c12, (-1, 0, 0), [(clamp_studs["+"][0], 60.0, BH + 12.0), (s_in[0] - 40.0, s_in[1], zf - 14.0)],
          "1/0", "red")
-    # the Class-T: C01 in on its far stud, C03 out on its near stud (studs up, their lugs toward the bay)
-    t_ctin = put(stack((ccx, ct_y["in"]), P["CLASST_STUD_Z"] + 2.0, 1, [("2", (-1, 0))], "M6"), "red")[0]
-    t_ctout = put(stack((ccx, ct_y["out"]), P["CLASST_STUD_Z"] + 2.0, 1, [("2", (-1, 0))], "M6"), "red")[0]
-    lead(t_c01, (1, 0, 0), t_ctin, (-1, 0, 0), [(dcx + 26.0, s_out[1] + 70.0, zi - 20.0), (ctx0 - 14.0, ct_y["in"], 70.0)], "2", "red")
-    t_q03 = qp_in["QP-C03"]
-    lead(t_ctout, (-1, 0, 0), t_q03, (-1, 0, 0), [(ctx0 - 14.0, ct_y["out"], 64.0), (x1 - 70.0, P["QP_Y"]["C03"], qp_z)], "2", "red")
     # the 2151's studs point down: C04 (to its red plug) on the MRBF's, C13 (to the amplifier) on F34's
     t_c04 = put(stack((dcx, fsy[0]), zfz, -1, [("1/0", (1, 0))], "M8"), "red")[0]
     t_c13 = put(stack((dcx, fsy[1]), zfz, -1, [("4", (0, 1))], "M8"), "red")[0]
@@ -502,8 +473,8 @@ def main():
         lead(t_nb[k], (1, 0, 0), qp_in[qid], (-1, 0, 0), [(nb_pts[k][0] + 22.0, nb_pts[k][1], 100.0),
                                                           (x1 - 80.0, P["QP_Y"][qid[3:]], qp_z + 4.0)],
              "1/0", "black")
-    box.add("CONDUCTORS", "the heavy conductors inside on their lugs: C12 and the battery's - from the post clamps, C01 to the Class-T, "
-            "C03 and C04 out to their plugs, C13 and C14 to the amplifier, the bus to the black plugs (D-729)", None, None,
+    box.add("CONDUCTORS", "the heavy conductors inside on their lugs: C12 and the battery's - from the post clamps, "
+            "C04 out to its plug, C13 and C14 to the amplifier, the bus to the black plugs (D-729, D-796)", None, None,
             layers=[(Part.makeCompound(reds), "wire-red"), (Part.makeCompound(blacks), "wire-black"), (Part.makeCompound(lugs), "tin"),
                     (Part.makeCompound(shrinks_r), "shrink-red"), (Part.makeCompound(shrinks_b), "shrink"),
                     (Part.makeCompound(hardw), "zinc")],
@@ -558,7 +529,7 @@ def main():
     box.ceiling(lo_[2], lo_[0], hi_[0], lo_[1], hi_[1], through=("DISCONNECT", "QUARTER-TURNS", "LID-PRINT"))
     vol = W * D * (HI + ft + lt) / 1e6
     box.note("the box %.0f x %.0f x %.0f mm outside (%.1f L), the knob %.0f above the lid; packed round the battery (%.0f x %.0f x %.0f) "
-             "and the amplifier (%.0f x %.0f x %.0f) as the +y wall, the bay sized by the Class-T's 177.8 x 50.8 (Y138, D-794)"
+             "and the amplifier (%.0f x %.0f x %.0f) as the +y wall, the bay sized by the disconnect's flange (Y138, D-794, D-796)"
              % (W, D, HI + ft + lt, vol, P["KNOB_H"], BL, BW, BH, P["AMP_L"], aw, P["AMP_T"]))
     return B.run(box, B.out_dir_from_argv())
 
