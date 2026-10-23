@@ -4026,7 +4026,7 @@ His words (chat, 2026-10-21): ""remmber i do not have the BP engine yet, but the
 - D-787's apart-from-the-heavy for the speaker and line-level plug becomes the far corner of the same wall, above and beyond the quick plugs. The line-level run stays short and away from the heavy runs inside.
 - The FRB's feed and ground move to its right (outboard) end: the REDCUBEs, the pigtail's power and the studs (a work row). The DRBM-3A carries both the DRB and the studs, so if the signal plug ends up on the left the studs need their own entry, which is a part change and a block then.
 - The PMU-24 and the EMU Black mount with their power stud and power pins to the right (Y142)."
-D-793,,"Quick plugs at every body and box end of the heavy cables - 14 pairs; not on the battery's leads, inside the boxes, the engine's studs or the block strap",2026-10-22,standing,,,02.40,D-729 D-792,"**Every body and box end of the heavy power and ground cables gets a touch-safe quick plug (SurLok Plus class): 14 mated pairs in all. They are left off only where a plug adds risk or buys nothing.**
+D-793,,"Quick plugs at every body and box end of the heavy cables - 14 pairs; not on the battery's leads, inside the boxes, the engine's studs or the block strap",2026-10-22,superseded,,D-801,02.40,D-729 D-792,"**Every body and box end of the heavy power and ground cables gets a touch-safe quick plug (SurLok Plus class): 14 mated pairs in all. They are left off only where a plug adds risk or buys nothing.**
 
 His answer to block 02.40 (chat, 2026-10-22): ""a if that is everything but the spots they shouldnt go"".
 
@@ -4145,3 +4145,16 @@ His answers (chat, 2026-10-22), asked part by part with what to like and dislike
 - P317: ""Littelfuse MIDI 498 (Recommended)"".
 
 **What follows.** Each pick is accepted and its runner-up unused. Each parts row is chosen and its spec names the product. The codes still marked confirm (the right-angle plugs' and the threaded receptacles' configurator codes and keyway digits, the NY-N6's grip variant, the prices not found) are read at the cart (A1) and checked against the paper checks (Y137, Y155) before money is spent. A failed check comes back as a block."
+D-801,electrical,No quick plugs: every heavy cable end a ring lug on a booted 3/8 through-wall post; the Power Box's body bond inside it through its floor; 3/8 wherever the project chooses,2026-10-22,standing,D-793,,,D-729 D-795 D-797 D-798 D-799 D-800,"**No quick plugs anywhere. Every heavy cable end is a ring lug wrenched onto a 3/8 stud. Each box meets its cables on insulated through-wall posts, nut and lug outside under a red or black boot. The Power Box carries one + post (C04) and one - post (C11). Its body bond moves inside: a 3/8 ground stud through the box's floor and the bin's floor to bare metal, a short 1/0 strap to it from the negative bus. C05 no longer leaves the box. 3/8 wherever the project chooses; the makers fix the rest (the MRBF blocks' and the 2127 bus's 5/16, the PMU-24's and the FRB board's M6).**
+
+His words (chat, 2026-10-22): ""ive decides the quick connects are to big and expensive to put everywhere, could the batery box negatives be stacked to one post is it was a normal nut post? the pmu and ecy are alreeady prefectly set up to be nut post anyways might as well embrace it, harness comes out easy power back bone is more fixed and that is okay. lets save a bit of evtra money here all are back to the wrench on (ideally one size fits all) also can the battery ground star be inside the box?"". Asked here: ""Yes, all bolted (Recommended)""; ""Booted posts outside (Recommended)""; ""Bond through the floor (Recommended)""; ""3/8 where we pick (Recommended)"".
+
+**What follows.**
+- Supersedes D-793 (quick plugs at every body and box end) and the quick-plug points of D-729, D-795, D-797, D-798 and D-799. Their other points stand.
+- D-800's quick-plug picks are withdrawn before anything is bought: PK069, PK071, PK073, PK075, PK077 (P306 to P310 dropped, about $430). Their runners-up are unused.
+- The posts: the Littelfuse JBPT pass-thru studs D-800 chose for the jump box's cabin side (P314), now nine. Red: the Power Box's +, the jump box's C15 and C07, the FRB's C03, and the jump box's cabin +. Black: the Power Box's -, the jump box's C17, the FRB's C16, and the jump box's cabin -.
+- The jump box's bay side: C15 and C07 on red posts (C07's on to F18), C17 on a black post, in the inboard wall.
+- The FRB's passenger end: C03 and C16 on a red and a black post, low, their inner studs on D-799's short leads to J4 / J5.
+- The PMU-24: C10's lug on its own M6 stud.
+- The rear star stud (G23) stays the rear loads' ground (G25 to G35), bonded to the body. The battery bonds to the body through the Power Box's floor a few hundred mm from it.
+- The boxes come out with a wrench; the harness's legs still unplug. Steps that quoted quick plugs are rewritten with the builds (Y104, Y156)."

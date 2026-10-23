@@ -20,7 +20,7 @@ G19,L3,Glove box lamp switch → the distribution panel's ground star,16,1,3,"co
 G20,L3,Wink switch commons → the distribution panel's ground star,16,2,3,"confirm — hand estimate, not measured D-603: every dash return comes back to the distribution panel's star.",return,
 G21,L3,Brake pedal switch → the distribution panel's ground star,16,1,3,"confirm — hand estimate, not measured D-603: every dash return comes back to the distribution panel's star.",return,
 G22,L3,Turn / hazard / wiper stalk returns → the distribution panel's ground star,16,3,2,"confirm — hand estimate, not measured. The A1 / A2 / A8 ladders' 47 kΩ baselines and their stalk contacts all return here, at the column (D-368; R8) D-603: every dash return comes back to the distribution panel's star.",return,
-G23,L4,Rear star stud → chassis,10,1,2,"confirm — hand estimate, not measured",stud,
+G23,L4,Rear star stud → chassis,10,1,2,"confirm — hand estimate, not measured · · · 2026-10-22 (D-801): the rear loads' star only - the battery's bond is now inside the Power Box, through its floor",stud,
 G25,L4,Defog grid B → rear star,12,1,6,"confirm — hand estimate, not measured",return,
 G26,L4,Fuel pump − → rear star (dedicated),12,1,4,"confirm — hand estimate, not measured",return,
 G28,L4,Fuel sender B → rear star,16,1,5,"confirm — hand estimate, not measured",return,
