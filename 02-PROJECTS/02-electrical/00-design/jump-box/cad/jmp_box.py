@@ -263,6 +263,7 @@ def main():
             mark = print_on("150A", ((x + bx_) / 2, y, z - ft_), (0, 0, -1), (1, 0, 0), 3.0)
             fasten((x, y), z - 1.6)
             z2 = lug("C03", "2", z - 1.6, (0, -1, 0), o=(bx_, y))
+            z2 = lug("C10", "2", z2, (-0.6, -0.8, 0), o=(bx_, y))     # the PMU-24's feed beside it (D-798)
             fasten((bx_, y), z2)
             layers = [(blk, "black"), (bstud, "brass"), (ends, "tin"), (body, "amber-clear")] + ([(mark, "white")] if mark is not None else [])
             boot = soften(cub(bx_ - 13.0, x + 18.0, y - 20.0, y + 20.0, zc - 40.0, zc - 0.5), 6.0)
@@ -278,7 +279,7 @@ def main():
                 % (sign, " with the FRB's 150 A MRBF on it (P313)" if sign == "+" else ""), None, None,
                 layers=[(bush.fuse(flange), col), (stud, "brass"), (Part.makeCompound(lugs), "tin"),
                         (Part.makeCompound(shr), "shrink-red" if sign == "+" else "shrink"), (Part.makeCompound(hwc), "zinc")] + layers,
-                what="C04 and C03 (through the fuse) on the +; C11 and C16 on the - - each lug under a washer and a nut"
+                what="C04 on the +, C03 and C10 (through the fuse) on its block's stud - each lug under a washer and a nut (D-798)"
                      if sign == "+" else "C11's and C16's lugs, the ground star's cabin end",
                 source="estimate (CABIN_*, FEED_*) - the picks' drawings at Y153", on="beside")
         box.add("BOOT-" + ("POS" if sign == "+" else "NEG"), "the %s post's boot - %s rubber over the whole stack (D-797)"
@@ -452,7 +453,7 @@ def main():
             od = OD[gauge]
             run = [(tx, ty, tz), (tx + bd[0] * 30.0, ty + bd[1] * 30.0, tz - 4.0), (tx + bd[0] * P["STUB"], ty + bd[1] * P["STUB"], tz - 14.0)]
             stubs.append(sweep(run, od / 2 + 0.6, bend=18.0))
-            (sh_r if cid in ("C04", "C03") else sh_b).append(sweep(run[:2], od / 2 + 1.4, bend=4.0))
+            (sh_r if cid in ("C04", "C03", "C10") else sh_b).append(sweep(run[:2], od / 2 + 1.4, bend=4.0))
     box.add("RUNS-OUT", "the heavy runs off their lugs and plugs, drawn on %d mm: C04 and C11 down, C03 and C16 up behind the dash, C15, C17 and C07 forward "
             "and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)" % P["STUB"], None, None,
             layers=[(Part.makeCompound(stubs), "braid"), (Part.makeCompound(sh_r), "shrink-red"), (Part.makeCompound(sh_b), "shrink")],
@@ -482,7 +483,7 @@ def main():
     for sign, x, txt in (("+", post_x[0], "JUMP +"), ("-", post_x[1], "GROUND -")):
         pr.append(print_on(txt, (x, ytop, pz + P["CAP_R"] + 12.0), (0, -1, 0), (-1, 0, 0), 5.0))
     face = [("JUMP BOX  JMP", 0.0, -40.0, 7.0), ("+  C04 IN   C15 STARTER   C07 ALTERNATOR via F18 %s" % (rating or ""), 0.0, -22.0, 3.2),
-            ("-  C11 IN   C17 BLOCK   C16 FRB GROUND", 0.0, -14.0, 3.2), ("CABIN POSTS: C03 FRB FEED via MRBF 150A", 0.0, 2.0, 3.2),
+            ("-  C11 IN   C17 BLOCK   C16 FRB GROUND", 0.0, -14.0, 3.2), ("CABIN POSTS: C03 FRB + C10 PMU via MRBF 150A", 0.0, 2.0, 3.2),
             ("ENGINE LEG THROUGH  -  DRB EACH SIDE", 0.0, -6.0, 3.2),
             ("SWITCH OFF AT THE POWER BOX BEFORE OPENING", 0.0, 60.0, 3.6)]
     for txt, x, y, h in face:

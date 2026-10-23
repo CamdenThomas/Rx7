@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-22T21:20:47-06:00",
+ "built": "2026-10-22T21:33:51-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -7192,7 +7192,7 @@
     "inside": []
    },
    "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
-   "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and C03 (2 AWG, out to the FRB through the 150 A MRBF on the stud); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795, D-796, D-797)"
+   "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and, on the 150 A MRBF block's stud, C03 (2 AWG to the FRB) and C10 (2 AWG to the PMU-24); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795, D-796, D-797, D-798)"
   },
   {
    "id": "jmp-inboard-wall",
@@ -7380,10 +7380,10 @@
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-CABIN-POS.glb",
-   "bytes": 109056,
+   "bytes": 126380,
    "parent": "jmp",
    "place": {
-    "x": -75.5,
+    "x": -84.84,
     "y": -19.8,
     "z": -34.9,
     "rx": 0.0,
@@ -7394,7 +7394,7 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 57.0,
+    "x": 75.68,
     "y": 84.4,
     "z": 76.9
    },
@@ -7920,12 +7920,12 @@
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-RUNS-OUT.glb",
-   "bytes": 131824,
+   "bytes": 146728,
    "parent": "jmp",
    "place": {
-    "x": -92.42,
+    "x": -101.22,
     "y": -9.15,
-    "z": -28.73,
+    "z": -30.73,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -7934,9 +7934,9 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 192.15,
+    "x": 209.74,
     "y": 386.54,
-    "z": 176.03
+    "z": 178.03
    },
    "origin": "the Power Box's (D-794)",
    "connectors": [],
@@ -8010,7 +8010,7 @@
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-LID-PRINT.glb",
-   "bytes": 817560,
+   "bytes": 838984,
    "parent": "jmp",
    "place": {
     "x": 3.4,
@@ -24840,32 +24840,32 @@
    },
    "path": [
     {
-     "x": 254.5,
+     "x": 245.2,
      "y": -611.4,
      "z": 659.8
     },
     {
-     "x": 254.5,
+     "x": 245.2,
      "y": -828.0,
      "z": 659.8
     },
     {
-     "x": 252.6,
+     "x": 243.3,
      "y": -841.1,
      "z": 659.8
     },
     {
-     "x": 247.0,
+     "x": 237.7,
      "y": -850.5,
      "z": 659.8
     },
     {
-     "x": 237.6,
+     "x": 228.3,
      "y": -856.1,
      "z": 659.8
     },
     {
-     "x": 224.5,
+     "x": 215.2,
      "y": -858.0,
      "z": 659.8
     },
@@ -25137,32 +25137,32 @@
      "z": 480.0
     },
     {
-     "x": 284.5,
+     "x": 275.2,
      "y": -611.4,
      "z": 480.0
     },
     {
-     "x": 271.4,
+     "x": 262.0,
      "y": -611.4,
      "z": 481.9
     },
     {
-     "x": 262.0,
+     "x": 252.7,
      "y": -611.4,
      "z": 487.5
     },
     {
-     "x": 256.4,
+     "x": 247.0,
      "y": -611.4,
      "z": 496.9
     },
     {
-     "x": 254.5,
+     "x": 245.2,
      "y": -611.4,
      "z": 510.0
     },
     {
-     "x": 254.5,
+     "x": 245.2,
      "y": -611.4,
      "z": 659.8
     }
@@ -25433,7 +25433,7 @@
    "id": "C10",
    "kind": "cable",
    "parent": null,
-   "circuit": "The FRB's feed post (the DRBM-3A's M8 stud) -> the PMU-24's stud behind the glovebox (D-731, D-765)",
+   "circuit": "The jump box's cabin-side + post -> the 150 A MRBF block's stud (beside C03's lug) -> the PMU-24's stud behind the glovebox, its red 8 mm quick plug there (D-731, D-798)",
    "housing": "",
    "cav": 0,
    "awg": "2",
@@ -25444,68 +25444,68 @@
    "hex": "#c62828",
    "radius_mm": 4.5,
    "leg": "",
-   "resolved": "the cable's run (cables C10); its length 2 ft is the record's, confirm",
+   "resolved": "the cable's run (cables C10); its length 3 ft is the record's, confirm",
    "from": {
-    "part": "frb-feed-stud",
-    "label": "The FRB's feed post (the DRBM-3A's M8 stud)"
+    "part": "jmp-cabin-pos",
+    "label": "The jump box's cabin-side + post"
    },
    "to": {
     "part": "pmu",
-    "label": "the PMU-24's stud behind the glovebox (D-731, D-765)"
+    "label": "the PMU-24's stud behind the glovebox, its red 8 mm quick plug there (D-731, D-798)"
    },
    "path": [
     {
-     "x": 151.4,
-     "y": -858.0,
-     "z": 745.8
+     "x": 245.2,
+     "y": -611.4,
+     "z": 659.8
     },
     {
-     "x": 151.4,
-     "y": -858.0,
-     "z": 661.6
+     "x": 245.2,
+     "y": -611.4,
+     "z": 651.9
     },
     {
-     "x": 151.4,
-     "y": -857.0,
-     "z": 654.5
+     "x": 245.2,
+     "y": -611.8,
+     "z": 649.0
     },
     {
-     "x": 151.4,
-     "y": -854.0,
-     "z": 649.5
+     "x": 245.2,
+     "y": -613.0,
+     "z": 647.0
     },
     {
-     "x": 151.4,
-     "y": -848.9,
-     "z": 646.4
+     "x": 245.2,
+     "y": -615.0,
+     "z": 645.8
     },
     {
-     "x": 151.4,
-     "y": -841.8,
+     "x": 245.2,
+     "y": -617.9,
      "z": 645.4
     },
     {
-     "x": 151.4,
-     "y": -838.2,
+     "x": 245.2,
+     "y": -792.0,
      "z": 645.4
     },
     {
-     "x": 152.4,
-     "y": -831.1,
+     "x": 247.0,
+     "y": -805.1,
      "z": 645.4
     },
     {
-     "x": 155.4,
-     "y": -826.0,
+     "x": 252.7,
+     "y": -814.5,
      "z": 645.4
     },
     {
-     "x": 160.5,
-     "y": -823.0,
+     "x": 262.0,
+     "y": -820.1,
      "z": 645.4
     },
     {
-     "x": 167.6,
+     "x": 275.2,
      "y": -822.0,
      "z": 645.4
     },
@@ -26265,7 +26265,7 @@
    "part": "jmp",
    "name": "Jump Box (JMP)",
    "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
-   "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and C03 (2 AWG, out to the FRB through the 150 A MRBF on the stud); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795, D-796, D-797)",
+   "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and, on the 150 A MRBF block's stud, C03 (2 AWG to the FRB) and C10 (2 AWG to the PMU-24); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795, D-796, D-797, D-798)",
    "where": "the passenger side of the firewall, on its bay face over the engine leg's pass-through, held to and through it as a brake booster is - the box is the harness's grommet (D-795); the spot and the hole a look at the car",
    "items": [
     "jmp-inboard-wall",
@@ -26488,5 +26488,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "1ddde0f7ff45d12b"
+ "record_stamp": "576640528b5e036f"
 }

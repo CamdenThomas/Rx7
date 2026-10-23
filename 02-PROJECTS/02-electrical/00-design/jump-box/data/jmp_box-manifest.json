@@ -32,7 +32,7 @@
  },
  "name": "Jump Box (JMP)",
  "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
- "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and C03 (2 AWG, out to the FRB through the 150 A MRBF on the stud); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795, D-796, D-797)",
+ "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and, on the 150 A MRBF block's stud, C03 (2 AWG to the FRB) and C10 (2 AWG to the PMU-24); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795, D-796, D-797, D-798)",
  "where": "the passenger side of the firewall, on its bay face over the engine leg's pass-through, held to and through it as a brake booster is - the box is the harness's grommet (D-795); the spot and the hole a look at the car",
  "items": [
   {
@@ -173,21 +173,21 @@
    "name": "the cabin-side + post: an insulated 3/8 stud through the plate and the firewall (P314) with the FRB's 150 A MRBF on it (P313) (D-797)",
    "glb": "boxes/parts/JMP-CABIN-POS.glb",
    "place": [
-    -75.5,
+    -84.84,
     -19.8,
     -34.9
    ],
    "size_mm": [
-    57.0,
+    75.68,
     84.4,
     76.9
    ],
    "top": 42.0,
-   "what": "C04 and C03 (through the fuse) on the +; C11 and C16 on the - - each lug under a washer and a nut",
+   "what": "C04 on the +, C03 and C10 (through the fuse) on its block's stud - each lug under a washer and a nut (D-798)",
    "source": "estimate (CABIN_*, FEED_*) - the picks' drawings at Y153",
    "why": "",
    "on": "beside",
-   "bytes": 109056
+   "bytes": 126380
   },
   {
    "id": "BOOT-POS",
@@ -569,21 +569,21 @@
    "name": "the heavy runs off their lugs and plugs, drawn on 150 mm: C04 and C11 down, C03 and C16 up behind the dash, C15, C17 and C07 forward and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)",
    "glb": "boxes/parts/JMP-RUNS-OUT.glb",
    "place": [
-    -92.42,
+    -101.22,
     -9.15,
-    -28.73
+    -30.73
    ],
    "size_mm": [
-    192.15,
+    209.74,
     386.54,
-    176.03
+    178.03
    ],
    "top": 147.3,
    "what": "each run's first 150 mm; the rest is the harness's",
    "source": "the Power Box's (D-794)",
    "why": "",
    "on": "beside",
-   "bytes": 131824
+   "bytes": 146728
   },
   {
    "id": "FIXINGS",
@@ -649,7 +649,7 @@
    "source": "the record: cables, fuses F18",
    "why": "",
    "on": "beside",
-   "bytes": 817560
+   "bytes": 838984
   }
  ],
  "ports": [],
@@ -659,7 +659,7 @@
  "drawn": {
   "script": "jmp_box",
   "step": "02-PROJECTS/02-electrical/00-design/jump-box/cad/jmp_box.step",
-  "built": "2026-10-22T21:20:23-06:00"
+  "built": "2026-10-22T21:33:47-06:00"
  },
  "notes": [
   "the cover 224 x 166 x 76 mm off the firewall (2.8 L), the plate 248 x 190; the posts' flip covers 40 above its top (D-795)"

@@ -1,5 +1,5 @@
 pin,cav_size,ch,name,type,awg,colour,circuit,goes_to_fixed,est_a,enable_a,enable_basis,baseline_a,inrush_x,inrush_ms,state,note,hw_max_a,peak_a,hold
-STUD,stud,,+12V BATT,MAIN,2,RED,"Main supply from the jump box's 150 A MRBF (MRBF-FRB) through the FRB's feed, 150 A max (D-796)",Always-hot bus → PMU stud,,,,,,,LIVE,"S-028 p.8: 170 A continuous for the PMU 24 - the outputs' est_a sum is checked against it (params pmu_total_a, Y1)",,,
+STUD,stud,,+12V BATT,MAIN,2,RED,"Main supply on its own 2 AWG (C10) from the jump box's 150 A MRBF (MRBF-FRB), 150 A max shared with the FRB (D-798)",Always-hot bus → PMU stud,,,,,,,LIVE,"S-028 p.8: 170 A continuous for the PMU 24 - the outputs' est_a sum is checked against it (params pmu_total_a, Y1)",,,
 25,L,,GND,GND,10,BLK,Device ground and flyback return for every inductive load,"GND bus, ≤ 6 in",,,,,,,LIVE,,,,
 7,S,,+12V SW,WAKE,16,BLU,Wake input - diode-OR strip of five: ACC · RUN · the A8 stage (hazard and winks) · O22 latch · the CU's wake request (D-350). The door stage (D-686) and the brake plunger (D-679) are gone,Wake strip common rail (N38),,,,,,,LIVE,,,,
 15,M,,+5V OUT,REF,16,PNK,+5 V reference - the small board only: the two 100 kOhm bias resistors for A15 / A16 (N39). The oil-node pull-up is gone (D-683),Bias resistors on the small board,,,,,,,LIVE,,,,

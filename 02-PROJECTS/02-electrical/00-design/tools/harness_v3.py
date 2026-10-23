@@ -54,7 +54,7 @@ CABLE_ENDS = {
     "C06": (("at", (-110.0, -150.0, 300.0)), ("at", (-300.0, -300.0, 250.0)), []),
     "C07": (("dev", "01-engine:DV16"), ("JMP", "QP-C07"), []),
     "C09": (("FRB", "DRB-PLUG"), ("dev", "01-engine:DV17"), []),  # K9 in the FRB, out on DP-FRB 48 (D-731); C08 went with it
-    "C10": (("FRB", "FEED-STUD"), ("part", "pmu"), []),
+    "C10": (("JMP", "CABIN-POS"), ("part", "pmu"), []),   # from the jump box's 150 A MRBF beside C03 (D-798)
     "C11": (("PWR", "QP-C11"), ("JMP", "CABIN-NEG"),
             [(645, -2400, 170), (645, -900, 145), (320, -720, 470)]),
     "C15": (("JMP", "QP-C15"), ("dev", "01-engine:DV17"), []),
