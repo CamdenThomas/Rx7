@@ -4096,24 +4096,24 @@
    {
     "id": "NEG-BUS",
     "ref": "boxes PWR",
-    "name": "the negative bus - the box's star: the battery's -, C14, the bond and return plugs (D-274)",
+    "name": "Blue Sea 2127 MaxiBus, 250 A - the negative bus, the box's star: the battery's -, C14, the bond and return plugs (D-274)",
     "glb": "boxes/parts/PWR-NEG-BUS.glb",
     "place": [
-     93.0,
-     -65.5,
+     101.0,
+     -36.0,
      3.0
     ],
     "size_mm": [
-     22.0,
-     90.0,
-     50.0
+     38.0,
+     149.0,
+     43.0
     ],
-    "top": 53.0,
-    "what": "four 3/8 studs on a tinned bar on its insulators",
-    "source": "estimate",
+    "top": 46.0,
+    "what": "four 5/16 studs on a tinned bar in its black base, two #10 screws into the floor",
+    "source": "Blue Sea 2127 drawing (00-CAR S-698): 149 x 38, studs at 30",
     "why": "",
     "on": "plate",
-    "bytes": 16172
+    "bytes": 36800
    },
    {
     "id": "QP-C03",
@@ -4276,20 +4276,20 @@
     "glb": "boxes/parts/PWR-CONDUCTORS.glb",
     "place": [
      23.55,
-     -21.21,
-     20.18
+     -15.69,
+     20.45
     ],
     "size_mm": [
      303.47,
-     185.41,
-     195.44
+     174.38,
+     195.17
     ],
     "top": 215.63,
     "what": "1/0, 2 and 4 AWG on tinned ring lugs under heat-shrink, each torqued under a washer and a nut; C12 the one unfused length",
     "source": "the packing; the lugs P064 / P098 class figures - lengths confirm at the build",
     "why": "",
     "on": "beside",
-    "bytes": 1002252
+    "bytes": 1008632
    },
    {
     "id": "SIGNAL",
@@ -4381,7 +4381,7 @@
   "drawn": {
    "script": "pwr_box",
    "step": "02-PROJECTS/02-electrical/00-design/power-box/cad/pwr_box.step",
-   "built": "2026-10-22T19:22:10-06:00"
+   "built": "2026-10-22T19:38:13-06:00"
   },
   "notes": [
    "the box 372 x 235 x 221 mm outside (19.3 L), the knob 26 above the lid; packed round the battery (229 x 173 x 188) and the amplifier (287 x 168 x 54) as the +y wall, the bay sized by the Class-T's 177.8 x 50.8 (Y138, D-794)"
@@ -4659,7 +4659,7 @@
   "source": "plate (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
  },
  "_meta": {
-  "built": "2026-10-22T19:22:59-06:00",
+  "built": "2026-10-22T19:39:45-06:00",
   "work": "Y69 Y73 Y74 Y75 - drawn boxes from their CAD pass (box_cad.py), the rest at mock-up level (D-672)",
   "drawn": [
    "FRB",

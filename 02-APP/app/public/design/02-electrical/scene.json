@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-22T19:23:00-06:00",
+ "built": "2026-10-22T19:39:47-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -6861,15 +6861,15 @@
   },
   {
    "id": "pwr-neg-bus",
-   "name": "the negative bus - the box's star: the battery's -, C14, the bond and return plugs (D-274)",
+   "name": "Blue Sea 2127 MaxiBus, 250 A - the negative bus, the box's star: the battery's -, C14, the bond and return plugs (D-274)",
    "kind": "module",
    "ref": "boxes PWR",
    "glb": "boxes/parts/PWR-NEG-BUS.glb",
-   "bytes": 16172,
+   "bytes": 36800,
    "parent": "pwr",
    "place": {
-    "x": 93.0,
-    "y": -65.5,
+    "x": 101.0,
+    "y": -36.0,
     "z": 3.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -6879,11 +6879,11 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 22.0,
-    "y": 90.0,
-    "z": 50.0
+    "x": 38.0,
+    "y": 149.0,
+    "z": 43.0
    },
-   "origin": "estimate",
+   "origin": "Blue Sea 2127 drawing (00-CAR S-698): 149 x 38, studs at 30",
    "connectors": [],
    "children": [],
    "source": "",
@@ -7105,12 +7105,12 @@
    "kind": "module",
    "ref": "boxes PWR",
    "glb": "boxes/parts/PWR-CONDUCTORS.glb",
-   "bytes": 1002252,
+   "bytes": 1008632,
    "parent": "pwr",
    "place": {
     "x": 23.55,
-    "y": -21.21,
-    "z": 20.18,
+    "y": -15.69,
+    "z": 20.45,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -7120,8 +7120,8 @@
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
     "x": 303.47,
-    "y": 185.41,
-    "z": 195.44
+    "y": 174.38,
+    "z": 195.17
    },
    "origin": "the packing; the lugs P064 / P098 class figures - lengths confirm at the build",
    "connectors": [],
@@ -26166,5 +26166,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "222bfd221149f25f"
+ "record_stamp": "f88f2bcc70d65fa2"
 }

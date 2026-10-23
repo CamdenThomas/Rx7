@@ -374,13 +374,20 @@ def main():
             source="Blue Sea 5007100 drawing (00-CAR S-696): 177.8 x 50.8 x 58.4", on="plate")
     nb_x0 = BL + 16.0
     nbw = P["NEGBUS_W"]
-    nb = cub(nb_x0, nb_x0 + nbw, 4.0, 4.0 + P["NEGBUS_L"], 0.0, P["NEGBUS_H"])
-    nb_pts = [(nb_x0 + nbw / 2, 16.0 + k * (P["NEGBUS_L"] - 24.0) / 3.0) for k in range(4)]
-    nb_studs = [cyl(4.76, x_, y_, P["NEGBUS_H"], 26.0) for x_, y_ in nb_pts]
-    box.add("NEG-BUS", "the negative bus - the box's star: the battery's -, C14, the bond and return plugs (D-274)", None, None,
-            layers=[(nb, "black"), (cub(nb_x0 + 2, nb_x0 + nbw - 2, 5.0, 3.0 + P["NEGBUS_L"], P["NEGBUS_H"] - 4, P["NEGBUS_H"]), "tin"),
-                    (Part.makeCompound(nb_studs), "tin")],
-            what="four 3/8 studs on a tinned bar on its insulators", source="estimate", on="plate")
+    nbl, nby0 = P["NEGBUS_L"], 4.0
+    nb = soften(cub(nb_x0, nb_x0 + nbw, nby0, nby0 + nbl, 0.0, 4.0), 6.0)          # its flanged base, the holes in its ends
+    nb = nb.fuse(soften(cub(nb_x0 + 3.0, nb_x0 + nbw - 3.0, nby0 + 14.0, nby0 + nbl - 14.0, 4.0, P["NEGBUS_H"] - 4.0), 3.0))
+    for j in (-1, 1):
+        nb = nb.cut(cyl(2.6, nb_x0 + nbw / 2, nby0 + nbl / 2 + j * P["NEGBUS_HOLES"] / 2, -1.0, 6.0))
+    nb_pts = [(nb_x0 + nbw / 2, nby0 + nbl / 2 + (k - 1.5) * P["NEGBUS_PITCH"]) for k in range(4)]
+    nb_studs = [cyl(3.97, x_, y_, P["NEGBUS_H"], P["NEGBUS_STUD_H"]) for x_, y_ in nb_pts]
+    nb_screws = [cyl(4.5, nb_x0 + nbw / 2, nby0 + nbl / 2 + j * P["NEGBUS_HOLES"] / 2, 4.0, 2.5) for j in (-1, 1)]
+    box.add("NEG-BUS", "Blue Sea 2127 MaxiBus, 250 A - the negative bus, the box's star: the battery's -, C14, the bond and return plugs (D-274)",
+            None, None,
+            layers=[(nb, "black"), (cub(nb_x0 + 5, nb_x0 + nbw - 5, nby0 + 16.0, nby0 + nbl - 16.0, P["NEGBUS_H"] - 4, P["NEGBUS_H"]), "tin"),
+                    (Part.makeCompound(nb_studs), "tin"), (Part.makeCompound(nb_screws), "zinc")],
+            what="four 5/16 studs on a tinned bar in its black base, two #10 screws into the floor",
+            source="Blue Sea 2127 drawing (00-CAR S-698): 149 x 38, studs at 30", on="plate")
 
     # ---- the quick plugs in the +x wall (SurLok Plus, Amphenol's IC-10 figures), their right-angle plugs mated outside, and
     #      each heavy run drawn on in black braid with its colour's heat-shrink and a label band (D-793, D-794)
@@ -484,7 +491,7 @@ def main():
     amp_pw = q(xp - 12.0, ya + 8.0, st + aw + pw - 10.0)                # into the power plug's inner side, under the lid
     lead(t_c13, (0, 1, 0), amp_pw, (0, -1, 0), [(dcx, ya - 14.0, zfz - 18.0), (xp - 12.0, ya - 22.0, st + aw + pw - 10.0)], "4", "red")
     # the negative bus's studs point up: the battery's -, C14, and the leads to the black plugs
-    t_nb = [put(stack(nb_pts[k], P["NEGBUS_H"], 1, [(gg, d_)], "M10"), "black")[0]
+    t_nb = [put(stack(nb_pts[k], P["NEGBUS_H"], 1, [(gg, d_)], "M8"), "black")[0]
             for k, gg, d_ in ((0, "1/0", (-1, 0)), (1, "1/0", (1, 0)), (2, "1/0", (1, 0)), (3, "4", (0, 1)))]
     lead(t_bm, (0, 1, 0), t_nb[0], (-1, 0, 0), [(posts["-"][0] + 20.0, 60.0, BH + 12.0), (BL - 30.0, 60.0, BH + 12.0),
                                                  (BL + 6.0, 30.0, 120.0), (nb_pts[0][0] - 30.0, nb_pts[0][1], 60.0)], "1/0", "black")

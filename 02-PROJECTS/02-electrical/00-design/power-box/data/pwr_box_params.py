@@ -83,9 +83,12 @@ TABLE = [
     ("CLASST_STUD_Z", 29.6, "mm", "its studs' base above the floor", "Blue Sea 5007100: 1.17 in"),
     ("CLASST_HOLES", (158.8, 33.5), "mm", "its four 1/4 mounting holes", "Blue Sea 5007100: 6.25 x 1.32 in"),
     # --- the negative bus: C05's battery lead, the C05 bond and C11 return plugs' leads, C14
-    ("NEGBUS_L", 90.0, "mm", "the bus along (four 3/8 studs)", "estimate"),
-    ("NEGBUS_W", 22.0, "mm", "across", "estimate"),
-    ("NEGBUS_H", 24.0, "mm", "high on its insulators, studs excluded", "estimate"),
+    ("NEGBUS_L", 149.0, "mm", "the bus along (four 5/16 studs)", "Blue Sea 2127 drawing: 5.875 in"),
+    ("NEGBUS_W", 38.0, "mm", "across", "Blue Sea 2127 drawing: 1.5 in"),
+    ("NEGBUS_H", 24.0, "mm", "its base high, studs excluded", "Blue Sea 2127 drawing: 0.94 in"),
+    ("NEGBUS_STUD_H", 19.0, "mm", "its studs above the base", "Blue Sea 2127 drawing: 1.7 in overall"),
+    ("NEGBUS_PITCH", 30.0, "mm", "its studs' pitch", "Blue Sea 2127 drawing: 1.2 in"),
+    ("NEGBUS_HOLES", 133.0, "mm", "its two #10 mounting holes apart", "Blue Sea 2127 drawing: 5.25 in"),
     # --- the quick plugs (Amphenol SurLok Plus, D-729, D-793), their catalogue IC-10 (S-697): per size (8.0 mm, 10.3 mm) the
     #     receptacle's square flange, body and crimp length, and the right-angle plug's sleeve, length, height and cable entry
     ("QP_SIZE", {"C03": "8.0", "C04": "10.3", "C11": "10.3", "C05": "10.3"}, "-", "each plug's size by its cable", "D-793"),
