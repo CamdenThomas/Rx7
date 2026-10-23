@@ -1851,3 +1851,8 @@ Y149.05,Y149,5,Measure the clear height under the top,"From below, through the g
 Y149.06,Y149,6,Find the defrost duct and the glovebox's top,"Where the defrost duct runs under the dash top: its distance from the windscreen edge and its width; and how far below the dash top the glovebox's top comes (measure with it held in place, or from its screw holes)",Their positions in mm,
 Y149.07,Y149,7,Photograph it,"Square on from above, the taped area with the tape measure laid across it; from below, the underside through the glovebox opening with the tape in the shot; the duct",Three or more clear photos,
 Y149.08,Y149,8,Enter the numbers and refit the glovebox,"In the app: this row's value as width x depth x least height in mm, the duct and the glovebox's top in words, the photos added. Then refit the glovebox with every screw from the bag","The value entered, the glovebox back and shutting as before",
+Y184.01,Y184,1,Open the Littelfuse pages,"The 46210, JBPT0001Z and 04980902ZXT pages in the brief; sign in if asked; download the 3D model (STEP) and the 2D drawing each offers","Up to six files, or a note that the page offers none",
+Y184.02,Y184,2,Open the Blue Sea pages,The 2151 and the 9003e: the 'Specifications' or 'Downloads' tab,"A STEP and a drawing PDF each, or none",
+Y184.03,Y184,3,Open the Sterling and Southco pages,The APD12; Southco's NY-N6 CAD download,Whatever each offers,
+Y184.04,Y184,4,Save them where the agent reads them,"One folder per part under 02-PROJECTS/03-cad/model/library/electrical/, named maker-part (littelfuse-46210-02, bluesea-2151 ...)",Each file in its folder,Do not rename the files inside
+Y184.05,Y184,5,Note what was not offered and tick,In the row's note: which parts had no model,The row ticked,
