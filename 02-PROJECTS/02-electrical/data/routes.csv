@@ -1,5 +1,5 @@
 id,leg,from_node,to_node,via,ft,model_ft,note
-RT01,L1 Engine,distribution panel,Engine-bay breakout,"Firewall grommet, passenger side",,,"the engine's plugs L1-E1 to L1-E3 leave the distribution panel together (D-606, D-607)"
+RT01,L1 Engine,distribution panel,Engine-bay breakout,"The jump box on the firewall, passenger side - the leg's bulkhead (D-795)",,,"the engine's plugs L1-E1 to L1-E3 leave the distribution panel together (D-606, D-607) · · · 2026-10-22 (D-795): the leg crosses the firewall through the jump box, a DRB pigtail on each side"
 RT02,L1 Engine,Engine-bay breakout,"The coil pack, the injectors, the idle and purge valves",along the upper rear housing,,,"carries the coil pack's +12 V and triggers and the injectors' feed and drivers (L1-E1 1, L1-E1 2, L1-E2); the 12A's shielded tach core is gone - rules emc-routing governs the trigger shields"
 RT03,L1 Engine,Engine-bay breakout,Alternator A-08,down the front of the block,,,excitation and lamp sense; the 6 AWG B+ is C07 and is measured separately
 RT04,L1 Engine,Engine-bay breakout,The oil pressure transducer and the coolant sensors,"rear housing, gauge ports",,,"the BP's oil pressure transducer on its tee (L1-E1 8, 20, 21) and the ECU's coolant sensor (L1-E1 23); the 12A's two senders are gone (Y83)"
