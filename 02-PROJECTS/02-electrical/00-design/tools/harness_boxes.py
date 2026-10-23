@@ -48,12 +48,12 @@ sys.path.insert(0, HERE)
 import export_glb as G  # noqa: E402
 
 EST = "estimate (harness_boxes.py) - no drawing read; confirm at the box's CAD pass"
-PLATE = ("BAY-JCT",)                     # Y74: the bay junction is one plate, no enclosure
+PLATE = ("JMP",)                     # Y74: the jump box is one plate, no enclosure
 THROUGH_LID = {"DISCONNECT": 22.0}       # its knob's height above the lid (D-319): it stands on a riser
-BOXES = ("FRB", "PWR", "BAY-JCT")
+BOXES = ("FRB", "PWR", "JMP")
 # a box the CAD pass has drawn (tools/box_cad.py): its script under the part's cad/ and the manifest
 # entry it writes beside its parameter table; when the entry exists it replaces the layout below
-DRAWN = {"FRB": ("fuse-relay-box", "frb_box"), "PWR": ("power-box", "pwr_box"), "BAY-JCT": ("bay-junction", "plate")}
+DRAWN = {"FRB": ("fuse-relay-box", "frb_box"), "PWR": ("power-box", "pwr_box"), "JMP": ("jump-box", "plate")}
 FREECADCMD = os.environ.get("FREECADCMD") or "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd"
 WALL, FLOOR, LID, MARGIN, GAP, HEADROOM = 3.0, 3.0, 4.0, 14.0, 10.0, 18.0
 
@@ -250,7 +250,7 @@ BOX_EXTRAS = {
         ("AMP", "DSP amplifier (DV60, luxury LP57 - picked at Y135), its heatsink a wall", "devices/amplifier", "boxes.holds: the DSP amplifier"),
         ("UPMIX", "Upmix board (DV66, luxury LP56) beside the amplifier's inputs", "devices/upmix-box", "boxes.holds: the upmix board"),
     ],
-    "BAY-JCT": [
+    "JMP": [
         ("JUMP-POST", "The covered positive jump post", "jump-post", "boxes.holds: the covered positive jump post"),
         ("GND-POST", "The ground post, bonded to the engine block", "stud", "boxes.holds: the ground post beside it"),
         ("K9-SOCKET", "K9's weatherproof socket (P005)", "devices/socket-mini-weatherproof", "boxes.holds: the start relay K9"),
@@ -442,7 +442,7 @@ def build(out_dir, draw=False):
                           "carries": "the PMU-24's 39-way lead (D-674)", "wall": "-x"})
             ports.append({"code": "ECU-LEAD", "kind": "gland", "model": "gland", "housing": "",
                           "carries": "the EMU Black's two leads (D-674)", "wall": "-y"})
-        if bid == "BAY-JCT":
+        if bid == "JMP":
             ports.append({"code": "%s-CABLES" % bid, "kind": "gland", "model": "gland", "housing": "",
                           "carries": "the heavy cables (boxes.joins)"})
 

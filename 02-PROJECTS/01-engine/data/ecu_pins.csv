@@ -25,7 +25,7 @@ B23,black39,23,Switch #2 In,Neutral switch,DV18,W1,The idle strategy; reverse is
 B24,black39,24,RS232 RXD,,,W1,Unused
 B25,black39,25,CAN L,CAN2,,,With B12
 B26,black39,26,+5V supply,"Sensor supply: TPS, oil pressure",,W1,
-B27,black39,27,Power Ground,"Power ground to the engine block through electrical L1-E1 14 to the bay junction's ground post (D-681, N133)",,W1,"16 AWG; the coil and injector current returns through B27, G17 and G24 together"
+B27,black39,27,Power Ground,"Power ground to the engine block through electrical L1-E1 14 to the jump box's ground post (D-681, N133)",,W1,"16 AWG; the coil and injector current returns through B27, G17 and G24 together"
 B28,black39,28,Ecu Ground,"ECU ground to the distribution panel's ground bar (D-681, N132)",,W1,
 B29,black39,29,Sensor Ground,"Sensor ground: TPS, oil pressure",,W1,
 B30,black39,30,Analog In #4,Downstream O2 sensor signal (a 1996-97 engine),DV12,W2,Free on a 1994-95 engine

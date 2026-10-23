@@ -1,14 +1,14 @@
-"""plate.py - the bay junction drawn (work row Y74; D-609, D-676, D-681; 03-cad cad_plan CX19): one
+"""plate.py - the jump box (was the bay junction, D-792) drawn (work row Y74; D-609, D-676, D-681; 03-cad cad_plan CX19): one
 plate with a 10 mm lip on the engine bay's body where the starter feed arrives - the covered
 positive jump post, the ground post beside it (also the EMU Black's three power grounds' landing,
 G43), F17 and F18 in their MIDI blocks, K9 in its weatherproof socket, and the Sterling APD12 clamp
 across the post and the ground post.
 
-    /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/bay-junction/cad/plate.py [--out DIR]
+    /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/jump-box/cad/plate.py [--out DIR]
 
-Reads: ../data/bay_junction_params.py (every number); 02-electrical boxes BAY-JCT (its words), fuses
+Reads: ../data/jump_box_params.py (every number); 02-electrical boxes JMP (its words), fuses
 F17 / F18 and relays K9 through rx7.py sql. Writes (tools/box_cad.py): plate.step beside this file,
-../data/plate-manifest.json and plate-report.json, the app's boxes/BAY-JCT.glb with one glb per
+../data/plate-manifest.json and plate-report.json, the app's boxes/JMP.glb with one glb per
 part. Owns no fact. Its place on the car waits on the photo of the bay's lower left (01-engine
 M03); C15's length waits on that place.
 """
@@ -23,17 +23,17 @@ sys.path.insert(0, os.path.join(ROOT, "02-PROJECTS", "03-cad", "model"))
 import box_cad as B  # noqa: E402
 import frame  # noqa: E402
 
-PART_DIR = os.path.join(DESIGN, "bay-junction")
+PART_DIR = os.path.join(DESIGN, "jump-box")
 
 
 def main():
-    P, rows, _ = B.load_params(os.path.join(PART_DIR, "data", "bay_junction_params.py"))
-    bx = frame.sql("02-PROJECTS/02-electrical", "select id, name, holds, joins, \"where\" from boxes where id='BAY-JCT'")
+    P, rows, _ = B.load_params(os.path.join(PART_DIR, "data", "jump_box_params.py"))
+    bx = frame.sql("02-PROJECTS/02-electrical", "select id, name, holds, joins, \"where\" from boxes where id='JMP'")
     fs = {r["id"]: r for r in frame.sql("02-PROJECTS/02-electrical", "select id, rating, label from fuses where id in ('F17','F18')")}
     if not bx:
-        raise SystemExit("02-electrical boxes has no row BAY-JCT")
+        raise SystemExit("02-electrical boxes has no row JMP")
     bx = bx[0]
-    box = B.Box("BAY-JCT", bx["name"], PART_DIR, "plate", P, rows, holds=bx["holds"], joins=bx["joins"], where=bx["where"],
+    box = B.Box("JMP", bx["name"], PART_DIR, "plate", P, rows, holds=bx["holds"], joins=bx["joins"], where=bx["where"],
                 origin_note="the plate's centre; x across, +y the edge the heavy cables arrive at, z up (out of the plate)")
     W, D, T, M, G = P["PLATE_W"], P["PLATE_D"], P["PLATE_T"], P["MARGIN"], P["GAP"]
     box.plate(W, D, T, lip=P["LIP"], lip_t=P["LIP_T"])
@@ -64,7 +64,7 @@ def main():
     gbase, gst = B.stud(cx, cy, T, P["GND_BASE"], P["GND_BASE"], P["GND_BASE_H"], P["GND_STUD_R"], P["GND_STUD_H"])
     box.add("GND-POST", "The ground post (P058): C11's cranking return, the block bond, the EMU Black's three power grounds (L1-E1 14-16, G43), the clamp's - lead, K9's 85",
             gbase.fuse(gst), "metal", what="a 3/8 in stainless stud on bare metal, the plate bonded to the engine block",
-            source="estimate (bay_junction_params GND_*)", why="boxes.holds: the ground post beside it; grounds G43 (D-681)", ref="parts P058; grounds G43")
+            source="estimate (jump_box_params GND_*)", why="boxes.holds: the ground post beside it; grounds G43 (D-681)", ref="parts P058; grounds G43")
     x = cx + P["GND_BASE"] / 2.0 + G
 
     # F17 and F18, two MIDI blocks side by side along y
@@ -76,7 +76,7 @@ def main():
         cap = B.rounded_box(cx, cyk, T + P["MIDI_H"] - 8.0, P["MIDI_W"] - 6.0, P["MIDI_D"] - 4.0, 8.0, 3.0)
         box.add(fid, "%s %s %s - a Blue Sea 7720 MIDI block (P053)" % (fid, f["rating"], f["label"]), body.fuse(cap), "black",
                 what="a sealed bolt-down MIDI / AMI fuse block, M8 studs", source="a retailer's 125 x 38; Blue Sea's drawing not read - confirm",
-                why="02-electrical fuses %s (box BAY-JCT)" % fid, ref="fuses %s" % fid)
+                why="02-electrical fuses %s (box JMP)" % fid, ref="fuses %s" % fid)
     x = cx + P["MIDI_W"] / 2.0 + G
 
     # K9's weatherproof socket and the relay in it
@@ -85,7 +85,7 @@ def main():
             B.cuboid(cx, cy, T, P["SOCKET_W"], P["SOCKET_D"], P["SOCKET_H"]), "grey", what="a sealed mini ISO relay socket",
             source="harness_devices.py's stand-in; Chief's drawing not read - confirm", why="boxes.holds: the start relay K9", ref="parts P005")
     box.add("K9", "K9 START-RLY - sealed mini ISO relay (P004) in its socket", B.rounded_box(cx, cy, T + P["SOCKET_H"] - 6.0, P["RELAY_W"], P["RELAY_W"], P["RELAY_H"], 2.0), "black",
-            what="Picker PC792E sealed mini ISO relay", source="harness_devices.py's stand-in", why="02-electrical relays K9 (box BAY-JCT)", ref="relays K9", on="K9-SOCKET")
+            what="Picker PC792E sealed mini ISO relay", source="harness_devices.py's stand-in", why="02-electrical relays K9 (box JMP)", ref="relays K9", on="K9-SOCKET")
     x = cx + P["SOCKET_W"] / 2.0 + M + P["LIP_T"]
     if x > hx + 0.5:
         box.note("the parts need %.0f mm across; PLATE_W is %.0f" % (x + hx, W))

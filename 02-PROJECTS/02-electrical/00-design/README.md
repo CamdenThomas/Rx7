@@ -56,7 +56,7 @@ junction and the amplifier dock - and the harness. Paths in this README are from
 │   └── vendor/                   ECUMaster's PMU-24 STEP (S-029), the one vendor model in git; the manual and
 │                                 pinout (S-027, S-028) were read into the record and deleted (D-661)
 ├── power-box/                    THE POWER BOX round the battery and the amplifier (D-729, D-787): cad, data, diagrams - Y133-Y139
-├── bay-junction/                 THE BAY JUNCTION, the jump post and power junction (D-609): cad, data, diagrams - Y74
+├── jump-box/                     THE JUMP BOX, the jump post, F18 and the clamp on the passenger side (D-731, D-792): cad, data, diagrams - Y74, Y142
 ├── harness/
 │   ├── cad/connectors/, devices/ what the harness's connectors and devices are drawn from (READMEs; §13)
 │   ├── data/                     (reserved)
@@ -418,8 +418,8 @@ outputs at the last count; the simulator prints the number at boot.
 
 ## 13 · The design in 3D for the app (`tools/export_glb.py`, D-505, Y23)
 
-> **The boxes since the CAD pass (D-698, 2026-10-19).** The FRB (D-785) and the bay junction are drawn by their own
-> scripts on `tools/box_cad.py` - `fuse-relay-box/cad/frb_box.py`, `bay-junction/cad/plate.py` (the Power Box is a
+> **The boxes since the CAD pass (D-698, 2026-10-19).** The FRB (D-785) and the jump box are drawn by their own
+> scripts on `tools/box_cad.py` - `fuse-relay-box/cad/frb_box.py`, `jump-box/cad/plate.py` (the Power Box is a
 > mock-up from its row until Y139 draws it, D-787), each from the parameter table in its part's
 > `data/` (every figure with how it is known; all confirm, nothing measured). A script writes the STEP
 > beside itself (git-ignored, rebuilt by running it under `freecadcmd`), a report and a manifest entry
@@ -565,7 +565,7 @@ or in `unplaced`.
 the harness wire by wire. `tools/harness_v3.py` takes version 1's units and boards and replaces
 everything after them - the dash post and its PMU are gone, the boxes stand in their place:
 
-- `parts[]` of `kind: "unit"` with `box` (FRB, PWR, BAY-JCT; the units carry
+- `parts[]` of `kind: "unit"` with `box` (FRB, PWR, JMP; the units carry
   CU, DU, CUR) for each box `tools/harness_boxes.py` draws (`boxes/<BOX>.glb`, nodes
   `case:walls` and `case:lid`), placed by `TOP_BOX` (judgement in its zone and `boxes.where`);
   its insides as `kind: "module"` children (`ref`: the record row - `fuses F1`, `relays K13`,

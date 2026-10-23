@@ -99,8 +99,8 @@ def main():
            ("QP-C11", "black", 114.0, "C11 1/0 - the cranking return"), ("QP-C05", "black", 154.0, "C05 1/0 - the chassis bond")]
     for _id, _c, y, _w in qps:                        # the receptacles' holes in the +x wall
         shell = shell.cut(cyl(P["QP_BODY_R"] + 0.5, x1 - 1.0, y, qp_z, wt + 2.0, (1, 0, 0)))
-    hdp_c = (-1.0, 190.0, 184.0)                      # L4-AMP in the -x wall, above the amplifier's speaker end
-    shell = shell.cut(cyl(P["HDP_BODY_R"] + 0.6, x0 + 1.0, hdp_c[1], hdp_c[2], wt + 2.0, (-1, 0, 0)))
+    hdp_c = (x1, y1 - wt - 24.0, 185.0)               # L4-AMP in the +x wall's top corner on the amplifier's side (D-792)
+    shell = shell.cut(cyl(P["HDP_BODY_R"] + 0.6, x1 - 1.0, hdp_c[1], hdp_c[2], wt + 2.0, (1, 0, 0)))
     box.case.append(("case:walls", shell.removeSplitter(), "face"))
     lid = soften(cub(ox0, ox1, oy0, oy1, HI, HI + lt), 3.0, 1.0)
     lid = lid.cut(cyl(P["DISC_R"] * 0.62, disc_c[0], disc_c[1], HI - 1.0, lt + 2.0))
@@ -134,7 +134,7 @@ def main():
     bd = P["BOLT_D"]
     zb = -ft - P["BIN_SHEET"] - P["BACKING_T"]        # the backing plate's underside, in the packing's frame
     hy = BW / 2.0 + 10.0
-    hb = [(-8.0, hy), (BL + 8.0, hy)]                 # the clamp's bolts: in the signal end and in the bay, clear of the rim
+    hb = [(-9.0, hy), (BL + 8.0, hy)]                 # the clamp's bolts: in the -x end and in the bay, clear of the rim
     bar = soften(cub(-13.0, BL + 13.0, hy - P["HOLD_W"] / 2, hy + P["HOLD_W"] / 2, BH, BH + P["HOLD_T"]), 0.0, 1.0)
     for (bxh, _) in hb:
         bar = bar.cut(cyl(bd / 2 + 0.3, bxh, hy, BH - 1.0, P["HOLD_T"] + 2.0))
@@ -159,7 +159,7 @@ def main():
     spine = spine.fuse(cub(-2.0, P["AMP_L"] + 30.0, sp_y0, y1 - wt - 0.5, 0.0, st))
     amp_holes = [(amp_x0 + (P["AMP_L"] - P["AMP_HOLES"][0]) / 2 + i * P["AMP_HOLES"][0],
                   st + (aw - P["AMP_HOLES"][1]) / 2 + j * P["AMP_HOLES"][1]) for i in (0, 1) for j in (0, 1)]
-    fb = [(40.0, (sp_y0 + y1) / 2.0, "csk"), (P["AMP_L"] + 18.0, (sp_y0 + y1) / 2.0, "hex"), (x0 + 10.0, 12.0, "hex")]
+    fb = [(40.0, (sp_y0 + y1) / 2.0, "csk"), (P["AMP_L"] + 18.0, (sp_y0 + y1) / 2.0, "hex"), (x0 + 9.0, 12.0, "hex")]
     for (fx_, fy_, _k) in fb[:2]:
         spine = spine.cut(cyl(bd / 2 + 0.3, fx_, fy_, -1.0, st + 2.0))
     box.add("SPINE", "the spine: 3 mm aluminium between the battery and the amplifier, its foot under the amplifier and bolted down",
@@ -275,24 +275,28 @@ def main():
                 on="beside")
         qp_in[qid] = q(x1 - P["QP_DEPTH"], y, qp_z)
 
-    # ---- the signal end: the upmix board standing at the battery's -x end, F38 beside it, L4-AMP's body in the -x wall
-    ux = x0 + 4.0
-    uy0 = y1 - wt - 2.0 - P["UPMIX_L"]               # past the hold-down's J-bolt, into the amplifier's end of the strip
-    board = cub(ux, ux + 1.6, uy0, uy0 + P["UPMIX_L"], 14.0, 14.0 + P["UPMIX_H"])
-    comps = [cub(ux + 1.6, ux + 8.0, uy0 + 12.0, uy0 + 34.0, 30.0, 52.0), cub(ux + 1.6, ux + 5.0, uy0 + 46.0, uy0 + 74.0, 24.0, 40.0),
-             cub(ux + 1.6, ux + 12.0, uy0 + 82.0, uy0 + 106.0, 70.0, 88.0), cub(ux + 1.6, ux + P["UPMIX_T"], uy0 + 6.0, uy0 + 30.0, 80.0, 92.0)]
-    feet = [cub(ux - 4.0, ux + 6.0, y_ - 4.0, y_ + 4.0, 0.0, 14.0) for y_ in (uy0 + 6.0, uy0 + P["UPMIX_L"] - 6.0)]
+    # ---- the signal corner (D-792): the upmix board against the +x wall in the bay's corner by the amplifier, F38 beside it,
+    #      L4-AMP's body above them - the line-level run a few centimetres
+    ux = x1 - 1.6                                     # the board's back against the wall, its parts toward -x
+    uy0 = y1 - wt - 2.0 - P["UPMIX_L"]
+    uz0 = st + 20.0
+    board = cub(ux, x1, uy0, uy0 + P["UPMIX_L"], uz0, uz0 + P["UPMIX_H"])
+    comps = [cub(ux - 8.0, ux, uy0 + 6.0, uy0 + 28.0, uz0 + 14.0, uz0 + 36.0), cub(ux - 5.0, ux, uy0 + 30.0, uy0 + 44.0, uz0 + 10.0, uz0 + 40.0),
+             cub(ux - 12.0, ux, uy0 + 8.0, uy0 + 40.0, uz0 + 60.0, uz0 + 78.0), cub(ux - P["UPMIX_T"] + 1.6, ux, uy0 + 10.0, uy0 + 38.0,
+                                                                                  uz0 + 100.0, uz0 + 112.0)]
+    feet = [cub(x1 - 10.0, x1, y_ - 4.0, y_ + 4.0, st, uz0) for y_ in (uy0 + 5.0, uy0 + P["UPMIX_L"] - 5.0)]
     box.add("UPMIX", "the upmix board (DV66, luxury LP56) - its six channels out to the amplifier's analog inputs (D-788)", None, None,
             layers=[(board, "pcb"), (Part.makeCompound(comps), "black"), (Part.makeCompound(feet), "plastic")],
-            what="home-built, sized to the signal end: the head unit's pair in balanced, six channels out (D-700, D-788)",
-            source="a choice (UPMIX_*) - the board is ours", on="plate")
-    f38 = cyl(P["F38_R"], ux + 12.0, 20.0, 124.0, P["F38_L"], (0, 1, 0))      # above the J-bolt's nut, at the -y side
+            what="home-built, sized to the corner by L4-AMP: the head unit's pair in balanced, six channels out (D-700, D-788, D-792)",
+            source="a choice (UPMIX_*) - the board is ours", on="SPINE")
+    f38x = P["AMP_L"] + 1.0 + P["F38_R"]
+    f38 = cyl(P["F38_R"], f38x, uy0 + 12.0, st + 30.0, P["F38_L"])
     box.add("F38", "F38 - the upmix board's 3 A sealed inline fuse (P002)", f38, "black", what="tapped off C13 at the amplifier's feed",
             source="estimate", on="beside")
-    hdp = cyl(P["HDP_BODY_R"], x0, hdp_c[1], hdp_c[2], P["HDP_DEPTH"] - 4.0, (1, 0, 0))
-    box.add("L4-AMP-BODY", "L4-AMP's receptacle body and jam nut inside the -x wall (the scene draws the pair)", hdp, "black",
+    hdp = cyl(P["HDP_BODY_R"], x1, hdp_c[1], hdp_c[2], P["HDP_DEPTH"] - 4.0, (-1, 0, 0))
+    box.add("L4-AMP-BODY", "L4-AMP's receptacle body and jam nut inside the +x wall (the scene draws the pair)", hdp, "black",
             what="the multi-pin plug's body behind the wall", source="00-CAR SP-8270", on="beside", scene=False)
-    box.port("L4-AMP", "receptacle", [ox0 - 2.54, hdp_c[1] - cyo, hdp_c[2] + ft, 0.0, 0.0, 90.0], "-x",
+    box.port("L4-AMP", "receptacle", [ox1 + 2.54, hdp_c[1] - cyo, hdp_c[2] + ft, 0.0, 0.0, -90.0], "+x",
              housing="L4-AMP", variant=hs["box_side"], plug=hs["leg_side"])
 
     # ---- the conductors inside: heavy at the bay, the signal at its own end (D-787)
@@ -342,18 +346,22 @@ def main():
             what="1/0, 2 and 4 AWG, the shortest the packing allows; C12 the one unprotected length (D-062)",
             source="the packing - lengths confirm at the build", on="beside")
     sig = []
-    hdp_in = q(x0 + P["HDP_DEPTH"] - 4.0, hdp_c[1], hdp_c[2])
-    sig.append(sweep([hdp_in, (hdp_in[0] + 6.0, hdp_in[1], hdp_in[2]), q(ux + 8.0, uy0 + 60.0, 120.0), q(ux + 8.0, uy0 + 60.0, 96.0)], 3.0, bend=8.0))
+    hdp_in = q(x1 - P["HDP_DEPTH"] + 4.0, hdp_c[1], hdp_c[2])
+    ytrk = ya + 3.0                                   # the leads' track: along the amplifier's inner side, under its plugs
+    ztrk = st + aw + 11.0
+    sig.append(sweep([hdp_in, (hdp_in[0] - 6.0, hdp_in[1], hdp_in[2]), q(ux - 14.0, uy0 + 30.0, uz0 + P["UPMIX_H"] - 10.0),
+                      q(ux - 4.0, uy0 + 30.0, uz0 + P["UPMIX_H"] - 10.0)], 3.0, bend=6.0))          # L4-AMP's line-level pair to the board
     xd_top = q(xd, (ya + y1) / 2.0, st + aw + pw - 6.0)
-    sig.append(sweep([q(ux + 8.0, uy0 + 20.0, 96.0), q(ux + 8.0, uy0 + 20.0, HI - 14.0), q(xd - 30.0, ya - 8.0, HI - 14.0),
-                      (xd_top[0], xd_top[1], xd_top[2] + 8.0), xd_top], 4.0, bend=10.0))
+    sig.append(sweep([q(ux - 4.0, uy0 + 10.0, uz0 + 90.0), q(ux - 16.0, uy0 + 10.0, uz0 + 90.0), q(ux - 16.0, ytrk, ztrk),
+                      q(xd + 34.0, ytrk, ztrk), (xd_top[0] + 30.0, xd_top[1], xd_top[2] + 2.0), xd_top], 4.0, bend=8.0))   # six channels
     xs_top = q(xs, (ya + y1) / 2.0, st + aw + pw - 4.0)
-    sig.append(sweep([xs_top, (xs_top[0], xs_top[1], xs_top[2] + 8.0), q(x0 + 34.0, hdp_c[1], HI - 10.0),
-                      (hdp_in[0] + 4.0, hdp_in[1], hdp_in[2] + 10.0), hdp_in], 4.5, bend=10.0))
-    sig.append(sweep([q(ux + 12.0, 20.0, 124.0), q(ux + 12.0, 12.0, 124.0), q(ux + 12.0, 12.0, HI - 8.0),
-                      q(BL - 60.0, 140.0, HI - 8.0), q(xp - 12.0, ya - 30.0, HI - 8.0)], 1.0, bend=6.0))       # F38's feed, off C13
-    sig.append(sweep([q(ux + 12.0, 20.0 + P["F38_L"], 124.0), q(ux + 12.0, uy0 + 10.0, 124.0), q(ux + 4.0, uy0 + 10.0, 94.0)], 1.0,
-                     bend=6.0))                                                                       # F38 to the board
+    sig.append(sweep([xs_top, (xs_top[0] - 34.0, xs_top[1], xs_top[2]), q(xs - 34.0, ytrk + 2.0, ztrk + 4.0),
+                      q(x1 - P["HDP_DEPTH"] - 12.0, ytrk + 2.0, ztrk + 4.0), (hdp_in[0] - 8.0, hdp_in[1], hdp_in[2] - 6.0),
+                      hdp_in], 4.5, bend=10.0))                                                         # the speaker harnesses
+    sig.append(sweep([q(xp - 12.0, ya - 30.0, st + aw - 10.0), q(f38x, ya - 30.0, st + aw - 10.0),
+                      q(f38x, uy0 + 12.0, st + 30.0 + P["F38_L"] + 2.0)], 1.0, bend=6.0))              # F38's feed, off C13
+    sig.append(sweep([q(f38x, uy0 + 12.0, st + 28.0), q(f38x, uy0 + 12.0, st + 22.0), q(ux - 2.0, uy0 + 20.0, uz0 + 8.0)], 1.0,
+                     bend=4.0))                                                                          # F38 to the board
     box.add("SIGNAL", "the signal end's leads: L4-AMP to the upmix, the upmix's six channels to the amplifier's harness, the "
             "speaker harnesses to L4-AMP, F38's feed (D-787, D-788)", Part.makeCompound(sig), "shrink",
             what="the line-level pair and the six channels shielded, at the far end from the heavy currents",
@@ -361,7 +369,7 @@ def main():
 
     # ---- the lid's two quarter-turn fasteners
     qt = []
-    for qx, qy in ((x0 + 18.0, 40.0), (x1 - 18.0, y1 - 30.0)):   # diagonal corners, clear of the knob and L4-AMP
+    for qx, qy in ((x0 + 10.0, y1 - 30.0), (x1 - 18.0, 120.0)):   # diagonal corners, clear of the knob, its flange and L4-AMP
         h_ = cyl(P["QT_R"], qx, qy, HI + lt, 1.6)
         h_ = h_.cut(cub(qx - 4.5, qx + 4.5, qy - 0.6, qy + 0.6, HI + lt + 0.8, HI + lt + 2.0))
         qt.append(h_.fuse(cyl(3.0, qx, qy, HI - 12.0, 12.0)))

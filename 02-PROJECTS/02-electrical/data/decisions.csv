@@ -4009,3 +4009,20 @@ The disconnect moves 8 mm toward the - side to clear the clamp bar, and the Clas
 What lies under the bin's floor is still to be seen before drilling (E8). The bolt positions come from the drawing, so his E8 cuts the plate to the box's footprint and its five holes, not to a cardboard mock-up, and waits on the box's final drawing (Y139).
 
 A small ruling, mine: a drawing, nothing bought. The hardware is P057's and the plate is P092's stock."
+D-792,,"Power from the passenger side: the BP's starter on the passenger side, the bay junction renamed the jump box and put there, the backbone along the passenger side not the tunnel, every box's main power and ground on its passenger-facing side",2026-10-22,standing,,,,D-729 D-731 D-768 D-787,"**Power comes in from the passenger side.** The BP's intake, and so its starter, is on the passenger side. The bay junction is now the jump box (JMP), placed provisionally in the engine bay on the passenger side. The power backbone runs along the passenger side, not over the tunnel. Every box takes its main power and ground on its passenger-facing side: the Power Box has all its connectors on its passenger-facing wall, and the PMU-24, the EMU Black and the FRB take power and ground from their right.
+
+His words (chat, 2026-10-21): ""remmber i do not have the BP engine yet, but the intake manifold sits on the passenger side of the 1984 miata with a BP, we will provisionally put the bay junction box (now to be named jump box) on the passenger side, and run the power back bone along the far passenger wall/floor not over the tunnel. that means for this batterty box, pmu, ecu, FRB all should have main power (and ground if relevant on the passenger facing side of the box. the battery box should have all connectors on the passenger facing wall / the pmu and ecu and FRB should have power (ground) from the right (and maybe all the rest of the fused out/inputs point to driver tbd when we accuratly map and place all parts)"".
+
+**Readings** (mine, each keeping the most open):
+- ""1984 miata"" is read as a 1994 Miata, the BP's first Miata year; there was no 1984 Miata.
+- The BP is not in hand, so the sides are his word, not a look at the engine (R11). The starter sits low at the bellhousing on the intake side (01-engine BD22), so it is on the passenger side too.
+- ""Along the far passenger wall/floor"" is read as along the passenger side of the car: the sill and the floor's outer edge. Whether inside the cabin or under the floor pan is settled when the runs are routed.
+- ""The rest of the fused outputs and inputs toward the driver"" stays open until the parts are mapped and placed, as he says.
+
+**What follows.**
+- BAY-JCT becomes JMP, ""Jump Box"", and its folder jump-box. It is D-731's covered jump post, with F18 and the APD12 inside its cover, and the ground post beside it. Its place moves to the passenger side of the engine bay by the starter, a judgement until the engine is in.
+- C03 (the FRB's feed), C04 (the starter feed) and C11 (the cranking return) leave the tunnel. They run forward along the passenger side as a new route, and RT15 keeps only its bundle.
+- In the Power Box, L4-AMP joins the quick plugs on the +x wall, the wall that faces the passenger side. The upmix board and F38 move beside it into the bay's corner by the amplifier. The signal end shrinks to the clamp's bolt and a floor bolt.
+- D-787's apart-from-the-heavy for the speaker and line-level plug becomes the far corner of the same wall, above and beyond the quick plugs. The line-level run stays short and away from the heavy runs inside.
+- The FRB's feed and ground move to its right (outboard) end: the REDCUBEs, the pigtail's power and the studs (a work row). The DRBM-3A carries both the DRB and the studs, so if the signal plug ends up on the left the studs need their own entry, which is a part change and a block then.
+- The PMU-24 and the EMU Black mount with their power stud and power pins to the right (Y142)."

@@ -15,9 +15,10 @@ from the floor's top; the interior from x = -SIGNAL to BATTERY_L + BAY, y 0 to t
     its power end at the bay, its speaker end at the signal end;
   - the fuse bay at +x: the disconnect hanging from the lid with its knob through it, the 2151 MRBF block on its output
     stud, the Class-T and the negative bus on the floor, the four quick plugs in the +x wall;
-  - the signal end at -x: the upmix board standing beside the battery's end, F38, and L4-AMP in the -x wall, the
-    amplifier's speaker and input harnesses dropping into it - every line-level conductor at the far end from the
-    heavy currents (D-787);
+  - every connector on the +x wall, the one facing the passenger side (D-792): the four quick plugs low, L4-AMP in the
+    top corner on the amplifier's side above and beyond them, the upmix board and F38 in that corner beside it - the
+    line-level run a few centimetres, the speaker and input leads along the amplifier's inner side under its plugs;
+  - the -x end only the clamp's bolt and a floor bolt;
   - held to the floor as D-063 holds a battery: one steel backing plate under the bin's floor takes every bolt - the
     battery's clamp bar on two M8 grade-8 bolts up from it (one in the signal end, one in the bay), the box's floor on
     three more, two of them through the foot of the aluminium spine that stands between the battery and the amplifier;
@@ -50,7 +51,7 @@ TABLE = [
     ("LID_T", 4.0, "mm", "the lid", "estimate"),
     ("TOP_CLEAR", 26.0, "mm", "the battery's top to the lid's underside: a post, its lug and boot", "POST_H and a 1/0 lug under its boot"),
     ("BAY", 96.0, "mm", "the fuse bay along x past the battery's +x end", "the disconnect's round body (2 x DISC_R) and 2 mm each side"),
-    ("SIGNAL", 30.0, "mm", "the signal end along x past the battery's -x end", "the HDP24's body behind the wall (HDP_DEPTH)"),
+    ("SIGNAL", 20.0, "mm", "the -x end past the battery: the clamp's bolt and a floor bolt only", "an M8 hex's 15 across its corners and the rim (D-792)"),
     ("SEAL_T", 3.0, "mm", "the gasket round the amplifier's shell where it is the wall", "a choice"),
     ("QT_R", 7.0, "mm", "a quarter-turn fastener's head on the lid (two)", "estimate - a flush quarter-turn, Y134 picks it"),
     # --- the master disconnect (P049, Blue Sea 9003e), hanging from the lid, its knob through it (D-319)
@@ -81,8 +82,8 @@ TABLE = [
     ("QP_PLUG", 62.0, "mm", "the mated right-angle plug's length out of the wall", "estimate"),
     ("QP_PITCH", 40.0, "mm", "between two receptacles", "a choice: a gloved hand on a plug"),
     # --- the signal end: the upmix board (LP56, DV66; home-built, so we size it) and F38
-    ("UPMIX_L", 110.0, "mm", "the upmix board along y", "a choice: the board is ours (D-503, D-788)"),
-    ("UPMIX_H", 80.0, "mm", "its height standing", "a choice"),
+    ("UPMIX_L", 48.0, "mm", "the upmix board along y, in the bay's corner by the amplifier", "a choice: the board is ours (D-503, D-788), sized to the corner (D-792)"),
+    ("UPMIX_H", 120.0, "mm", "its height standing", "a choice"),
     ("UPMIX_T", 18.0, "mm", "its thickness with its parts", "a choice"),
     ("F38_L", 60.0, "mm", "F38's sealed inline holder (P002)", "estimate"),
     ("F38_R", 9.0, "mm", "its radius", "estimate"),

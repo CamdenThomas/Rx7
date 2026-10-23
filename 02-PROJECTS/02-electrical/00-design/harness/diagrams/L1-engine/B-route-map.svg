@@ -87,10 +87,10 @@
 <text x="1476.4" y="946.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">L1-E1 2 · The BP's injectors', idle valve's and purge solenoid's +12 V (bp_devices DV01, DV09, DV10) - O13 BP_ECU</text>
 <text x="1110.0" y="964.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The fan relay's coil in the bay; the fan itself on its own relay and …</text>
 <text x="1496.0" y="964.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">L1-E1 3 · The radiator fan relay's coil - O14 FAN_RLY (engine HO02, DS04)</text>
-<text x="1110.0" y="982.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The bay junction's ground post (G43). Was the tach pulse (gone)</text>
-<text x="1484.6" y="982.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">L1-E1 15 · EMU Black power ground - grey 24 pin 17 (G17) (D-681)</text>
-<text x="1110.0" y="1000.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The bay junction's ground post (G43). Was the tach shield's …</text>
-<text x="1469.2" y="1000.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">L1-E1 16 · EMU Black power ground - grey 24 pin 24 (G24) (D-681)</text>
+<text x="1110.0" y="982.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The jump box's ground post (G43). Was the tach pulse (gone)</text>
+<text x="1467.1" y="982.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">L1-E1 15 · EMU Black power ground - grey 24 pin 17 (G17) (D-681)</text>
+<text x="1110.0" y="1000.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The jump box's ground post (G43). Was the tach shield's drain …</text>
+<text x="1484.6" y="1000.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">L1-E1 16 · EMU Black power ground - grey 24 pin 24 (G24) (D-681)</text>
 <text x="1110.0" y="1020.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">neither devices.route nor cavities.route says - lands_on names the far end</text>
 <text x="30.0" y="1094.0" font-size="11" text-anchor="start" font-weight="700" fill="#57606a">ROUTES</text>
 <text x="30.0" y="1114.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT01</text>

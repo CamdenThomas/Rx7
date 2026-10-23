@@ -1,13 +1,13 @@
-"""Every number of the bay junction's drawing (D-609, D-676, D-681; work row Y74; 03-cad cad_plan
+"""Every number of the jump box's drawing (was the bay junction's, D-792) (D-609, D-676, D-681; work row Y74; 03-cad cad_plan
 CX19). The ONE place numbers live: `cad/plate.py` and `tools/box_cad.py` hold no dimension of their
 own. Each row of TABLE is (NAME, value, unit, what it is, confirm).
 
 Nothing here has been measured (R11): the PowerPost's base and stud are Blue Sea's (00-CAR S-633),
 the APD12's size is Sterling's listing (00-CAR SP-8262), the MIDI block a retailer's figure, the
-rest estimates; where the plate goes on the body waits on the photo of the bay's lower left
+rest estimates; where the plate goes on the body waits on the photo of the bay's lower right (the passenger side, D-792)
 (01-engine M03). Change a value, run
 
-    /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/bay-junction/cad/plate.py
+    /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd 02-PROJECTS/02-electrical/00-design/jump-box/cad/plate.py
 
 Frame: box_cad.py's - mm, z up out of the plate, x across, +y the edge the heavy cables arrive at
 (C04 in, C15 out to the starter, C11 to the ground post), the plate's centre at the origin. The
