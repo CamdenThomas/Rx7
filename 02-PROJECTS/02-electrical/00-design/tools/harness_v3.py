@@ -662,7 +662,7 @@ def harness_v3(rec, scene, metas, out):
             if ph in low and iid in box_item:
                 out.append(box_item[iid])
         for c in code_re.findall(cv.get("lands_on") or ""):
-            if c != h["code"] and "%s:plug" % c in parts and not by_code[c].get("box"):
+            if c != h["code"] and "%s:plug" % c in parts and by_code[c].get("box") not in ("FRB", "PWR", "JMP"):
                 out.append("%s:plug" % c)
         out = list(dict.fromkeys(out))
         if out:
@@ -685,6 +685,10 @@ def harness_v3(rec, scene, metas, out):
         if t:
             return t, how
         words = " ".join([cv.get("lands_on") or "", cv.get("circuit") or "", cv.get("src") or ""])
+        for ph, pid in (("the CU's Teensy", "control-unit"), ("the DU's Teensy", "display-unit"), ("the DU's", "display-unit"),
+                        ("the CUR's", "cur"), ("the CU grounds", "control-unit"), ("the CU's", "control-unit")):
+            if ph.lower() in words.lower() and pid in parts:
+                return [pid], "the unit named in its words (%s)" % ph
         if re.search(r"EMU Black|\bECU\b", words) and "emu-black" in parts:
             return ["emu-black"], "the EMU Black, named in its words"
         if re.search(r"PMU|\bO\d+ in\b|\bA\d+ out\b|CAN1|WAKE RAIL", words) and "pmu" in parts:
