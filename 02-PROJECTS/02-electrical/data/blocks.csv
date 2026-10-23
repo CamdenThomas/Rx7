@@ -1,14 +1,1 @@
 id,title,opened,ask,why,options,recommend,stops
-02.40,"Quick plugs at every end of the heavy cables, for easy servicing",2026-10-22,"Should every body and box end of the heavy power and ground cables get a touch-safe quick plug (a), only the Power Box and the engine's two leads at the jump box (b), or only the Power Box as now (c)?","You asked whether the touch-safe quick plugs can go at every end of the big power and ground cables, for easy servicing. They can at most ends. Amphenol's SurLok Plus class is single-pole, keyed and colour-coded, and touch-safe (IP2X) unmated. It is IP67 mated and rated -40 to 125 C: the 8 mm size to 200 A and the 10.3 mm to 350 A, which covers the starter's cranking burst.
-
-A plug never goes:
-- on the battery's own leads (C12 is the one unfused length and must stay a short bolted run);
-- inside the boxes;
-- on the engine's own studs (the starter's and the alternator's B+), where heat and vibration are worst. Their short leads (C15, C07) unplug at the jump box instead, so the engine comes out by unplugging there;
-- on the block strap (C06).
-
-Rules either way: the master disconnect OFF before any heavy plug is pulled (they are not for breaking load); every plug keyed so the same-size feed and return cannot swap; red positive, black ground.
-
-The answer decides what Y134 buys and what the jump box, the rear ground stud, the FRB's power end (Y150) and the PMU's lead are drawn with. Prices are not listed online; estimated at $50-90 a mated pair, confirm at Y134.","(a) Quick plugs at every body and box end of the heavy cables. The Power Box's 4 (already planned). The jump box's 4: C04 the starter feed and C11 the return in, C15 to the starter and C07 from the alternator out. The rear ground stud's 1 (C05). The FRB's 2 (C03 the feed, C16 its ground, in place of the DRBM-3A's studs, on Y150's power end). The PMU-24's lead's 1 (C10). About 12 pairs, roughly $600-1,100 in all. Every heavy cable unplugs by hand; the engine, the FRB, the PMU and the Power Box each come out without a spanner on a live stud.
-(b) Plugs only where a part comes out: the Power Box's 4 and the jump box's 2 engine leads (C15, C07), so the engine comes out by unplugging. About 6 pairs, roughly $300-550. The FRB, the PMU and the ground studs stay bolted lugs.
-(c) As now: only the Power Box's 4. The cheapest; everything else is nuts on studs.","(a), unless the price at Y134 comes in well above about $1,100 - then (b)","Y134's quick-plug pick (how many pairs, which sizes), the jump box's drawing (Y142), the FRB's power end (Y150)"

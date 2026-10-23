@@ -4026,3 +4026,28 @@ His words (chat, 2026-10-21): ""remmber i do not have the BP engine yet, but the
 - D-787's apart-from-the-heavy for the speaker and line-level plug becomes the far corner of the same wall, above and beyond the quick plugs. The line-level run stays short and away from the heavy runs inside.
 - The FRB's feed and ground move to its right (outboard) end: the REDCUBEs, the pigtail's power and the studs (a work row). The DRBM-3A carries both the DRB and the studs, so if the signal plug ends up on the left the studs need their own entry, which is a part change and a block then.
 - The PMU-24 and the EMU Black mount with their power stud and power pins to the right (Y142)."
+D-793,,"Quick plugs at every body and box end of the heavy cables - 14 pairs; not on the battery's leads, inside the boxes, the engine's studs or the block strap",2026-10-22,standing,,,02.40,D-729 D-792,"**Every body and box end of the heavy power and ground cables gets a touch-safe quick plug (SurLok Plus class): 14 mated pairs in all. They are left off only where a plug adds risk or buys nothing.**
+
+His answer to block 02.40 (chat, 2026-10-22): ""a if that is everything but the spots they shouldnt go"".
+
+**His condition, checked against all 15 cables in the record.** Option (a) as offered listed about 12 pairs. It missed two ends that are neither excluded nor inside a box: the FRB's end of C10 (the feed on to the PMU-24) and the chassis end of C16 (the FRB's ground). Both are added, so (a) is every end but the excluded ones.
+
+The ends that get a plug:
+- **The Power Box (4):** C03, C04 red; C11, C05 black.
+- **The jump box (4):** C04 and C11 in; C15 to the starter and C07 from the alternator.
+- **The FRB (3):** C03 in, C10 out to the PMU, C16 its ground. These replace the DRBM-3A's two studs, so the DRB's flange becomes the stud-less DRBF-1A (P286), drawn at Y150's power end.
+- **The PMU-24 (1):** C10.
+- **The rear ground stud (1):** C05.
+- **The chassis ground point by the FRB (1):** C16.
+
+The ends that stay bolted lugs:
+- the battery's own leads (C12, the one unfused length, and C05 at the post), and everything inside the Power Box (C01, C02, C13, C14);
+- the engine's own studs, the starter's (C15) and the alternator's B+ (C07), where heat and vibration are worst. Their other ends unplug at the jump box, so the engine comes out by unplugging there;
+- the block strap (C06, both ends);
+- C09, the starter's S wire, which is a harness wire on the DRB.
+
+**Sizes** (Amphenol's figures; confirmed at Y134's pick): 1/0 (C04, C05, C11, C15) on 10.3 mm, 350 A; 2 and 4 AWG (C03, C10, C16) on 8 mm, 200 A; 6 AWG (C07) on the smallest size that carries F18's 100 A. Each is keyed so the same-size feed and return cannot swap, red positive and black ground. Mated they are IP67, unmated touch-safe (IP2X), rated -40 to 125 C.
+
+**The rule:** the master disconnect is OFF before any heavy plug is pulled; they are not made to break load.
+
+Prices were not found listed; estimated at $50-90 a mated pair, so about $700-1,260 for the 14. Bought at Y134."
