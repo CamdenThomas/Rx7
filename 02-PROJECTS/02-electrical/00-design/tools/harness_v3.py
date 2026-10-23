@@ -47,7 +47,7 @@ UNIT_BOX = {"CU": "control-unit", "DU": "display-unit", "CUR": "cur"}
 CABLE_OD = {"1/0": 12.5, "2": 9.0, "4": 7.5, "6": 6.0, "10": 3.6}
 CABLE_ENDS = {
     # C12, C13, C14: inside the Power Box, drawn by its own script (power-box/cad/pwr_box.py, Y138); C01 gone (D-796)
-    "C03": (("JMP", "CABIN-POS"), ("FRB", "FEED-STUD"), []),   # the jump box's 150 A MRBF branch through the firewall (D-796)
+    "C03": (("JMP", "CABIN-POS"), ("FRB", "QP-C03"), []),   # the jump box's 150 A MRBF branch through the firewall (D-796)
     "C04": (("PWR", "QP-C04"), ("JMP", "CABIN-POS"),
             [(660, -2400, 185), (660, -900, 160), (360, -720, 480)]),                        # the passenger side, not the tunnel (D-792); in through the firewall (D-795)
     "C05": (("PWR", "QP-C05"), ("part", "rear-node"), []),
@@ -59,7 +59,7 @@ CABLE_ENDS = {
             [(645, -2400, 170), (645, -900, 145), (320, -720, 470)]),
     "C15": (("JMP", "QP-C15"), ("dev", "01-engine:DV17"), []),
     "C17": (("JMP", "QP-C17"), ("at", (160.0, -420.0, 330.0)), []),   # the block's boss by the starter (D-795) - a judgement
-    "C16": (("FRB", "GND-BAR"), ("JMP", "CABIN-NEG"), []),   # the FRB's ground to the jump box's - post (D-796)
+    "C16": (("FRB", "QP-C16"), ("JMP", "CABIN-NEG"), []),   # the FRB's ground to the jump box's - post (D-796)
 }
 
 # The BP's devices on its envelope: the engine frame (01-engine swap_scene.py: the bellhousing

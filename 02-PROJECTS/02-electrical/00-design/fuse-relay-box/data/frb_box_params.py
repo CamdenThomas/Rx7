@@ -30,9 +30,10 @@ P = {
     "BRACKET_T": 3.0,          # the bracket's plate (a choice: 3 mm aluminium)
     # ---- the pigtail through the forward wall (D-768, D-776): about 100 conductors, 16 to 2 AWG, about 500 mm2 of wire
     "PIGTAIL_D": 28.0,         # the bundle in its sleeve, round, between the box and the receptacle
-    "SLOT_W": 40.0,            # the flat grommet's slot in the forward wall, in line with J4 / J5, along X (D-776)
+    "SLOT_W": 40.0,            # the flat grommet's slot low in the inboard end wall, along Y (D-776 -> D-797)
     "SLOT_H": 20.0,            # and along Z: 800 mm2, the bundle at about 60 % fill
-    "LOOM": 20.0,              # the space under the board for the wires to gather to the slot (= SLOT_H)
+    "LOOM": 22.5,              # the space under the board: the wires to the slot, and the power plugs' 30 mm flanges within
+                               # the end wall's height (D-797)
     # ---- the face's grid (D-778)
     "GAP": 1.4,                # between every two openings, a relay's rib (its 15.5 body at 17.5)
     "LABEL": 3.6,              # every part's label strip, two lines of 1.8 text: its code, its rating or job (D-767)
@@ -106,6 +107,14 @@ P = {
     "RECEPT_COLLAR": 33.7,     # the DRB12's collar face, from its own origin (TE's model)
     "PLUG_FRONT": 37.1,        # the DRB16's front, from the sleeve's back end, its collar on the sleeve's front end
     "STUD_BOSS_R": 11.2,       # the studs' bosses through the panel's 22.99 holes
+    # the power's two quick plugs low in the outboard end wall (D-797, D-798): Amphenol SurLok Plus 8 mm, threaded-stud
+    # panel receptacles (00-CAR SP-8353), C03's red toward the forward side, C16's black; short leads under the board to J4 / J5
+    "QP_FLANGE": 30.0,         # the receptacle's square flange (Amphenol IC-10)
+    "QP_BODY_D": 19.0,         # its body
+    "QP_INSIDE": 20.0,         # its body inside the wall to the stud's shoulder (estimate - the threaded version's drawing)
+    "QP_STUD": 16.0,           # its M8 termination stud (estimate)
+    "QP_RA": (29.0, 74.5, 38.4, 21.6),   # the right-angle plug: sleeve, length, height, cable entry (SP-8353)
+    "QP_Y": 18.5,              # each plug's centre either side of the box's centre line
     "HARNESS_STUB": 150.0,     # the harness drawn on from the plug and the studs, then left to the harness (D-727)
 }
 

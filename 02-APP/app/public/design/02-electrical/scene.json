@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-22T21:33:51-06:00",
+ "built": "2026-10-22T21:40:54-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -1225,7 +1225,7 @@
    "kind": "unit",
    "box": "FRB",
    "glb": "boxes/FRB.glb",
-   "bytes": 1053264,
+   "bytes": 1059676,
    "parent": null,
    "place": {
     "x": 420.0,
@@ -1239,9 +1239,9 @@
    "confirm": true,
    "place_note": "a judgement: the top of the passenger dash, mounted first with the dash over it, its face up, its long side across the car and its plug on a pigtail inboard (boxes FRB where, D-767, D-768 - nothing measured)",
    "size_mm": {
-    "x": 533.2,
-    "y": 241.5,
-    "z": 218.8
+    "x": 597.2,
+    "y": 150.0,
+    "z": 242.2
    },
    "origin": "the board's centre; x along the box outboard (-x the inboard end), +y forward, z up",
    "connectors": [],
@@ -1396,18 +1396,15 @@
     "frb-pigtail-inside",
     "frb-links",
     "frb-pigtail-grommet",
-    "frb-drbm-3a",
-    "frb-drb-bracket",
-    "frb-bracket-fixings",
-    "frb-feed-stud",
-    "frb-gnd-bar",
+    "frb-drbf-1a",
     "frb-frb-pigtail",
-    "frb-j4-cable",
-    "frb-j5-cable",
-    "frb-harness-at-plug",
+    "frb-qp-c03",
+    "frb-feed-lead",
+    "frb-qp-c16",
+    "frb-gnd-lead",
     "frb-harness-c03",
-    "frb-harness-c10",
     "frb-harness-c16",
+    "frb-harness-at-plug",
     "frb-box-fixings",
     "frb-board"
    ],
@@ -5839,12 +5836,12 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-PIGTAIL-INSIDE.glb",
-   "bytes": 2377716,
+   "bytes": 3053172,
    "parent": "frb",
    "place": {
-    "x": -0.13,
-    "y": 6.11,
-    "z": -28.64,
+    "x": -3.77,
+    "y": 5.86,
+    "z": -31.14,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -5853,9 +5850,9 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 174.62,
-    "y": 67.96,
-    "z": 29.79
+    "x": 181.91,
+    "y": 67.47,
+    "z": 32.29
    },
    "origin": "frb_board_layout.lap_pads(), 02-electrical cavities DP-FRB (awg); the route a judgement",
    "connectors": [],
@@ -5869,11 +5866,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-LINKS.glb",
-   "bytes": 125876,
+   "bytes": 124920,
    "parent": "frb",
    "place": {
     "x": -5.46,
-    "y": -2.85,
+    "y": -2.87,
     "z": -20.4,
     "rx": 0.0,
     "ry": 0.0,
@@ -5884,7 +5881,7 @@
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
     "x": 164.09,
-    "y": 66.16,
+    "y": 66.21,
     "z": 22.82
    },
    "origin": "frb_board_layout.links()",
@@ -5895,15 +5892,15 @@
   },
   {
    "id": "frb-pigtail-grommet",
-   "name": "the pigtail's flat sealed grommet in the forward wall and its moulded boot (D-768, D-776)",
+   "name": "the pigtail's flat sealed grommet low in the inboard end wall and its moulded boot (D-776, D-797)",
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-PIGTAIL-GROMMET.glb",
-   "bytes": 9608,
+   "bytes": 9348,
    "parent": "frb",
    "place": {
-    "x": -19.34,
-    "y": 49.25,
+    "x": -101.58,
+    "y": 0.0,
     "z": -25.78,
     "rx": 0.0,
     "ry": 0.0,
@@ -5913,9 +5910,9 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 46.0,
-    "y": 28.5,
-    "z": 31.56
+    "x": 28.5,
+    "y": 46.0,
+    "z": 30.78
    },
    "origin": "a choice - frb_box_params.py SLOT_W x SLOT_H",
    "connectors": [],
@@ -5924,16 +5921,16 @@
    "box_item": "PIGTAIL-GROMMET"
   },
   {
-   "id": "frb-drbm-3a",
-   "name": "the DRBM-3A interface flange with its two 125 A studs, on the bracket (D-765, D-768)",
+   "id": "frb-drbf-1a",
+   "name": "the DRB pair's DRBF-1A flange - the sleeve the receptacle and the plug mate in (D-768, D-793)",
    "kind": "module",
    "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-DRBM-3A.glb",
-   "bytes": 419240,
+   "glb": "boxes/parts/FRB-DRBF-1A.glb",
+   "bytes": 481056,
    "parent": "frb",
    "place": {
     "x": -272.43,
-    "y": 0.07,
+    "y": 0.0,
     "z": -88.57,
     "rx": 0.0,
     "ry": 0.0,
@@ -5944,146 +5941,26 @@
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
     "x": 54.32,
-    "y": 181.84,
+    "y": 149.98,
     "z": 100.12
    },
-   "origin": "TE's DRBF-1A model (03-cad deutsch-drbf-1a-te), drawn on to 00-CAR SP-8327 to SP-8330 for the DRBM-3A's studs",
+   "origin": "TE's DRBF-1A model (03-cad deutsch-drbf-1a-te)",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "DRBM-3A"
-  },
-  {
-   "id": "frb-drb-bracket",
-   "name": "the plug's bracket, fixed to the dash frame inboard of the box (D-768)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-DRB-BRACKET.glb",
-   "bytes": 28572,
-   "parent": "frb",
-   "place": {
-    "x": -243.57,
-    "y": -0.32,
-    "z": -93.78,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 42.0,
-    "y": 193.05,
-    "z": 110.55
-   },
-   "origin": "a choice - its place confirm with the dash (R11)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "DRB-BRACKET"
-  },
-  {
-   "id": "frb-bracket-fixings",
-   "name": "the flange's four screws and the bracket's two bolts to the dash frame (SP-8329)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-BRACKET-FIXINGS.glb",
-   "bytes": 91912,
-   "parent": "frb",
-   "place": {
-    "x": -255.07,
-    "y": -0.67,
-    "z": -83.4,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 41.0,
-    "y": 172.28,
-    "z": 105.67
-   },
-   "origin": "00-CAR SP-8329; the bolts a choice",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "BRACKET-FIXINGS"
-  },
-  {
-   "id": "frb-feed-stud",
-   "name": "the M8 feed stud (+) - C03's 2 AWG in, C10 on to the PMU-24 (D-765)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-FEED-STUD.glb",
-   "bytes": 85892,
-   "parent": "frb",
-   "place": {
-    "x": -268.61,
-    "y": -68.0,
-    "z": -27.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 78.7,
-    "y": 16.0,
-    "z": 16.0
-   },
-   "origin": "00-CAR SP-8328 (M8 x 1.25 +, M10 x 1.50; washer, two nuts and an O-ring each)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "FEED-STUD"
-  },
-  {
-   "id": "frb-gnd-bar",
-   "name": "the M10 ground stud - C16 to the chassis (D-765)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-GND-BAR.glb",
-   "bytes": 85860,
-   "parent": "frb",
-   "place": {
-    "x": -268.61,
-    "y": -68.0,
-    "z": -68.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 78.7,
-    "y": 20.0,
-    "z": 20.0
-   },
-   "origin": "00-CAR SP-8328 (M8 x 1.25 +, M10 x 1.50; washer, two nuts and an O-ring each)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "GND-BAR"
+   "box_item": "DRBF-1A"
   },
   {
    "id": "frb-frb-pigtail",
-   "name": "the FRB's pigtail - about 100 conductors in a braided sleeve, its boots at both ends (D-768, D-776)",
+   "name": "the FRB's pigtail - about 100 conductors in a braided sleeve, its boots at both ends (D-768, D-797)",
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-FRB-PIGTAIL.glb",
-   "bytes": 83988,
+   "bytes": 65444,
    "parent": "frb",
    "place": {
-    "x": -111.31,
-    "y": 28.25,
+    "x": -166.05,
+    "y": 0.0,
     "z": -71.5,
     "rx": 0.0,
     "ry": 0.0,
@@ -6093,8 +5970,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 211.93,
-    "y": 142.5,
+    "x": 102.44,
+    "y": 118.0,
     "z": 88.11
    },
    "origin": "a choice - its length confirm (R11)",
@@ -6104,17 +5981,17 @@
    "box_item": "FRB-PIGTAIL"
   },
   {
-   "id": "frb-j4-cable",
-   "name": "the pigtail's 2 AWG feed, J4's lug to the feed stud on its ring lug (D-775, D-776)",
+   "id": "frb-qp-c03",
+   "name": "Quick plug, red: C03 - the FRB's feed in from the jump box (Amphenol SurLok Plus 8 mm, threaded stud; D-793, D-797)",
    "kind": "module",
    "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-J4-CABLE.glb",
-   "bytes": 69624,
+   "glb": "boxes/parts/FRB-QP-C03.glb",
+   "bytes": 27652,
    "parent": "frb",
    "place": {
-    "x": -142.21,
-    "y": -29.54,
-    "z": -103.3,
+    "x": 102.58,
+    "y": -18.5,
+    "z": -49.65,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6123,28 +6000,28 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 242.93,
-    "y": 224.52,
-    "z": 96.33
+    "x": 110.5,
+    "y": 30.0,
+    "z": 53.4
    },
-   "origin": "a choice - its route confirm (R11)",
+   "origin": "Amphenol SurLok Plus IC-10 (00-CAR S-697, SP-8353); the threaded version's depth estimate (QP_INSIDE, QP_STUD)",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "J4-CABLE"
+   "box_item": "QP-C03"
   },
   {
-   "id": "frb-j5-cable",
-   "name": "the pigtail's 4 AWG ground, J5's lug to the gnd stud on its ring lug (D-775, D-776)",
+   "id": "frb-feed-lead",
+   "name": "the FRB's 2 AWG feed lead: from C03's stud on a flag lug to J4's lug under the board (D-797)",
    "kind": "module",
    "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-J5-CABLE.glb",
-   "bytes": 75164,
+   "glb": "boxes/parts/FRB-FEED-LEAD.glb",
+   "bytes": 64216,
    "parent": "frb",
    "place": {
-    "x": -134.07,
-    "y": -30.72,
-    "z": -118.53,
+    "x": 13.67,
+    "y": -2.82,
+    "z": -30.48,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6153,15 +6030,135 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 251.25,
-    "y": 222.5,
-    "z": 110.65
+    "x": 99.33,
+    "y": 47.36,
+    "z": 27.23
    },
-   "origin": "a choice - its route confirm (R11)",
+   "origin": "a choice - frb_box_params.py QP_*; its route confirm (R11)",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "J5-CABLE"
+   "box_item": "FEED-LEAD"
+  },
+  {
+   "id": "frb-qp-c16",
+   "name": "Quick plug, black: C16 - the FRB's ground back to the jump box's - post (Amphenol SurLok Plus 8 mm, threaded stud; D-793, D-797)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-QP-C16.glb",
+   "bytes": 28496,
+   "parent": "frb",
+   "place": {
+    "x": 102.58,
+    "y": 18.5,
+    "z": -49.65,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 110.5,
+    "y": 30.0,
+    "z": 53.4
+   },
+   "origin": "Amphenol SurLok Plus IC-10 (00-CAR S-697, SP-8353); the threaded version's depth estimate (QP_INSIDE, QP_STUD)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "QP-C16"
+  },
+  {
+   "id": "frb-gnd-lead",
+   "name": "the FRB's 4 AWG ground lead: from C16's stud on a flag lug to J5's lug under the board (D-797)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-GND-LEAD.glb",
+   "bytes": 46348,
+   "parent": "frb",
+   "place": {
+    "x": 21.39,
+    "y": 13.21,
+    "z": -27.32,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 83.88,
+    "y": 26.59,
+    "z": 24.07
+   },
+   "origin": "a choice - frb_box_params.py QP_*; its route confirm (R11)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "GND-LEAD"
+  },
+  {
+   "id": "frb-harness-c03",
+   "name": "the harness's C03 off its quick plug, down into the dash (D-727, D-797)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-HARNESS-C03.glb",
+   "bytes": 13856,
+   "parent": "frb",
+   "place": {
+    "x": 148.88,
+    "y": -18.5,
+    "z": -200.61,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 41.85,
+    "y": 22.23,
+    "z": 151.96
+   },
+   "origin": "02-electrical cables C03 (its gauge)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "HARNESS-C03"
+  },
+  {
+   "id": "frb-harness-c16",
+   "name": "the harness's C16 off its quick plug, down into the dash (D-727, D-797)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-HARNESS-C16.glb",
+   "bytes": 14168,
+   "parent": "frb",
+   "place": {
+    "x": 149.76,
+    "y": 18.5,
+    "z": -200.45,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 38.12,
+    "y": 18.43,
+    "z": 151.8
+   },
+   "origin": "02-electrical cables C16 (its gauge)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "HARNESS-C16"
   },
   {
    "id": "frb-harness-at-plug",
@@ -6169,11 +6166,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-HARNESS-AT-PLUG.glb",
-   "bytes": 21316,
+   "bytes": 21484,
    "parent": "frb",
    "place": {
     "x": -374.1,
-    "y": 16.0,
+    "y": 0.0,
     "z": -131.98,
     "rx": 0.0,
     "ry": 0.0,
@@ -6194,96 +6191,6 @@
    "box_item": "HARNESS-AT-PLUG"
   },
   {
-   "id": "frb-harness-c03",
-   "name": "the harness's C03 on its stud's outer end, its ring lug and boot (D-765)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-HARNESS-C03.glb",
-   "bytes": 31940,
-   "parent": "frb",
-   "place": {
-    "x": -310.85,
-    "y": -54.97,
-    "z": -133.57,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 69.99,
-    "y": 41.06,
-    "z": 122.07
-   },
-   "origin": "02-electrical cables C03 (its gauge and colour); the lug P064 / P298",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "HARNESS-C03"
-  },
-  {
-   "id": "frb-harness-c10",
-   "name": "the harness's C10 on its stud's outer end, its ring lug and boot (D-765)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-HARNESS-C10.glb",
-   "bytes": 31712,
-   "parent": "frb",
-   "place": {
-    "x": -320.24,
-    "y": -81.06,
-    "z": -133.78,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 83.58,
-    "y": 41.11,
-    "z": 122.27
-   },
-   "origin": "02-electrical cables C10 (its gauge and colour); the lug P064 / P298",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "HARNESS-C10"
-  },
-  {
-   "id": "frb-harness-c16",
-   "name": "the harness's C16 on its stud's outer end, its ring lug and boot (D-765)",
-   "kind": "module",
-   "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-HARNESS-C16.glb",
-   "bytes": 31632,
-   "parent": "frb",
-   "place": {
-    "x": -312.5,
-    "y": -68.0,
-    "z": -177.28,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 68.33,
-    "y": 17.0,
-    "z": 127.77
-   },
-   "origin": "02-electrical cables C16 (its gauge and colour); the lug P064 / P298",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "HARNESS-C16"
-  },
-  {
    "id": "frb-box-fixings",
    "name": "the board's four M3 screws, the cover's four and the tabs' two M5 bolts to the dash's frame",
    "kind": "module",
@@ -6294,7 +6201,7 @@
    "place": {
     "x": 0.0,
     "y": 0.0,
-    "z": -24.3,
+    "z": -26.8,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6305,7 +6212,7 @@
    "size_mm": {
     "x": 210.95,
     "y": 73.17,
-    "z": 38.57
+    "z": 41.07
    },
    "origin": "a choice (Y131)",
    "connectors": [],
@@ -8044,7 +7951,7 @@
    "parent": "frb",
    "place": {
     "x": -247.69,
-    "y": 16.0,
+    "y": 0.0,
     "z": -77.43,
     "rx": 0.0,
     "ry": 0.0,
@@ -8796,7 +8703,7 @@
    "parent": "frb",
    "place": {
     "x": -295.77,
-    "y": 16.0,
+    "y": 0.0,
     "z": -77.43,
     "rx": 0.0,
     "ry": 0.0,
@@ -24835,7 +24742,7 @@
     "label": "The jump box's cabin-side + post"
    },
    "to": {
-    "part": "frb-feed-stud",
+    "part": "frb-qp-c03",
     "label": "the FRB's red 8 mm quick plug on its passenger end (D-796, D-797)"
    },
    "path": [
@@ -24846,58 +24753,58 @@
     },
     {
      "x": 245.2,
-     "y": -828.0,
+     "y": -778.5,
      "z": 659.8
     },
     {
-     "x": 243.3,
-     "y": -841.1,
+     "x": 247.0,
+     "y": -791.6,
      "z": 659.8
     },
     {
-     "x": 237.7,
-     "y": -850.5,
+     "x": 252.7,
+     "y": -801.0,
      "z": 659.8
     },
     {
-     "x": 228.3,
-     "y": -856.1,
+     "x": 262.0,
+     "y": -806.6,
      "z": 659.8
     },
     {
-     "x": 215.2,
-     "y": -858.0,
+     "x": 275.2,
+     "y": -808.5,
      "z": 659.8
     },
     {
-     "x": 181.4,
-     "y": -858.0,
+     "x": 492.6,
+     "y": -808.5,
      "z": 659.8
     },
     {
-     "x": 168.3,
-     "y": -858.0,
+     "x": 505.7,
+     "y": -808.5,
      "z": 661.7
     },
     {
-     "x": 158.9,
-     "y": -858.0,
+     "x": 515.1,
+     "y": -808.5,
      "z": 667.3
     },
     {
-     "x": 153.3,
-     "y": -858.0,
+     "x": 520.7,
+     "y": -808.5,
      "z": 676.7
     },
     {
-     "x": 151.4,
-     "y": -858.0,
+     "x": 522.6,
+     "y": -808.5,
      "z": 689.8
     },
     {
-     "x": 151.4,
-     "y": -858.0,
-     "z": 745.8
+     "x": 522.6,
+     "y": -808.5,
+     "z": 753.1
     }
    ]
   },
@@ -25887,7 +25794,7 @@
    "leg": "",
    "resolved": "the cable's run (cables C16); its length 3 ft is the record's, confirm",
    "from": {
-    "part": "frb-gnd-bar",
+    "part": "frb-qp-c16",
     "label": "The FRB's black 8 mm quick plug on its passenger end"
    },
    "to": {
@@ -25896,57 +25803,57 @@
    },
    "path": [
     {
-     "x": 151.4,
-     "y": -858.0,
-     "z": 708.0
+     "x": 522.6,
+     "y": -771.5,
+     "z": 753.1
     },
     {
-     "x": 151.4,
-     "y": -858.0,
-     "z": 679.4
+     "x": 522.6,
+     "y": -771.5,
+     "z": 686.0
     },
     {
-     "x": 151.4,
-     "y": -856.5,
-     "z": 669.2
+     "x": 522.6,
+     "y": -769.6,
+     "z": 672.9
     },
     {
-     "x": 151.4,
-     "y": -852.1,
-     "z": 661.9
+     "x": 522.6,
+     "y": -764.0,
+     "z": 663.5
     },
     {
-     "x": 151.4,
-     "y": -844.8,
-     "z": 657.5
+     "x": 522.6,
+     "y": -754.6,
+     "z": 657.9
     },
     {
-     "x": 151.4,
-     "y": -834.6,
+     "x": 522.6,
+     "y": -741.5,
      "z": 656.0
     },
     {
-     "x": 151.4,
+     "x": 522.6,
      "y": -628.6,
      "z": 656.0
     },
     {
-     "x": 153.3,
+     "x": 520.7,
      "y": -615.5,
      "z": 656.0
     },
     {
-     "x": 158.9,
+     "x": 515.1,
      "y": -606.1,
      "z": 656.0
     },
     {
-     "x": 168.3,
+     "x": 505.7,
      "y": -600.5,
      "z": 656.0
     },
     {
-     "x": 181.4,
+     "x": 492.6,
      "y": -598.6,
      "z": 656.0
     },
@@ -26204,18 +26111,15 @@
     "frb-pigtail-inside",
     "frb-links",
     "frb-pigtail-grommet",
-    "frb-drbm-3a",
-    "frb-drb-bracket",
-    "frb-bracket-fixings",
-    "frb-feed-stud",
-    "frb-gnd-bar",
+    "frb-drbf-1a",
     "frb-frb-pigtail",
-    "frb-j4-cable",
-    "frb-j5-cable",
-    "frb-harness-at-plug",
+    "frb-qp-c03",
+    "frb-feed-lead",
+    "frb-qp-c16",
+    "frb-gnd-lead",
     "frb-harness-c03",
-    "frb-harness-c10",
     "frb-harness-c16",
+    "frb-harness-at-plug",
     "frb-box-fixings",
     "frb-board"
    ],
@@ -26488,5 +26392,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "576640528b5e036f"
+ "record_stamp": "0cce4c4731f9281e"
 }

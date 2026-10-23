@@ -1,22 +1,22 @@
 {
  "glb": "boxes/FRB.glb",
- "bytes": 1053264,
+ "bytes": 1059676,
  "bbox_mm": [
   [
    -427.407,
-   -141.977,
-   -177.276
+   -74.991,
+   -200.612
   ],
   [
-   105.833,
-   99.5,
+   169.803,
+   74.991,
    41.55
   ]
  ],
  "size_mm": {
-  "x": 533.2,
-  "y": 241.5,
-  "z": 218.8
+  "x": 597.2,
+  "y": 150.0,
+  "z": 242.2
  },
  "plate_mm": {
   "x": 177.66500000000002,
@@ -3276,21 +3276,21 @@
    "name": "the pigtail's wires inside: each from its lap pad to its band's bundle, tied, to the grommet (D-768, D-776)",
    "glb": "boxes/parts/FRB-PIGTAIL-INSIDE.glb",
    "place": [
-    -0.13,
-    6.11,
-    -28.64
+    -3.77,
+    5.86,
+    -31.14
    ],
    "size_mm": [
-    174.62,
-    67.96,
-    29.79
+    181.91,
+    67.47,
+    32.29
    ],
    "top": 1.15,
    "what": "91 wires, each its cavity's gauge (TXL), white - the record gives no colours",
    "source": "frb_board_layout.lap_pads(), 02-electrical cavities DP-FRB (awg); the route a judgement",
    "why": "",
    "on": "beside",
-   "bytes": 2377716
+   "bytes": 3053172
   },
   {
    "id": "LINKS",
@@ -3299,12 +3299,12 @@
    "glb": "boxes/parts/FRB-LINKS.glb",
    "place": [
     -5.46,
-    -2.85,
+    -2.87,
     -20.4
    ],
    "size_mm": [
     164.09,
-    66.16,
+    66.21,
     22.82
    ],
    "top": 2.42,
@@ -3312,95 +3312,51 @@
    "source": "frb_board_layout.links()",
    "why": "",
    "on": "beside",
-   "bytes": 125876
+   "bytes": 124920
   },
   {
    "id": "PIGTAIL-GROMMET",
    "ref": "boxes FRB",
-   "name": "the pigtail's flat sealed grommet in the forward wall and its moulded boot (D-768, D-776)",
+   "name": "the pigtail's flat sealed grommet low in the inboard end wall and its moulded boot (D-776, D-797)",
    "glb": "boxes/parts/FRB-PIGTAIL-GROMMET.glb",
    "place": [
-    -19.34,
-    49.25,
+    -101.58,
+    0.0,
     -25.78
    ],
    "size_mm": [
-    46.0,
     28.5,
-    31.56
+    46.0,
+    30.78
    ],
-   "top": 5.78,
+   "top": 5.0,
    "what": "the wires' one way out of the box, sealed, the bundle round out of it",
    "source": "a choice - frb_box_params.py SLOT_W x SLOT_H",
    "why": "",
    "on": "beside",
-   "bytes": 9608
+   "bytes": 9348
   },
   {
-   "id": "DRBM-3A",
+   "id": "DRBF-1A",
    "ref": "boxes FRB",
-   "name": "the DRBM-3A interface flange with its two 125 A studs, on the bracket (D-765, D-768)",
-   "glb": "boxes/parts/FRB-DRBM-3A.glb",
+   "name": "the DRB pair's DRBF-1A flange - the sleeve the receptacle and the plug mate in (D-768, D-793)",
+   "glb": "boxes/parts/FRB-DRBF-1A.glb",
    "place": [
     -272.43,
-    0.07,
+    0.0,
     -88.57
    ],
    "size_mm": [
     54.32,
-    181.84,
+    149.98,
     100.12
    ],
    "top": 11.56,
-   "what": "the flange on its bracket: the DRB pair mated in its sleeve, its studs beside",
-   "source": "TE's DRBF-1A model (03-cad deutsch-drbf-1a-te), drawn on to 00-CAR SP-8327 to SP-8330 for the DRBM-3A's studs",
+   "what": "the flange on the pigtail inboard of the box, its ears to the dash's frame",
+   "source": "TE's DRBF-1A model (03-cad deutsch-drbf-1a-te)",
    "why": "",
    "on": "beside",
-   "bytes": 419240
-  },
-  {
-   "id": "DRB-BRACKET",
-   "ref": "boxes FRB",
-   "name": "the plug's bracket, fixed to the dash frame inboard of the box (D-768)",
-   "glb": "boxes/parts/FRB-DRB-BRACKET.glb",
-   "place": [
-    -243.57,
-    -0.32,
-    -93.78
-   ],
-   "size_mm": [
-    42.0,
-    193.05,
-    110.55
-   ],
-   "top": 16.77,
-   "what": "3 mm aluminium, the DRB's cutout and the studs' holes to SP-8330, its leg to the dash's frame",
-   "source": "a choice - its place confirm with the dash (R11)",
-   "why": "",
-   "on": "beside",
-   "bytes": 28572
-  },
-  {
-   "id": "BRACKET-FIXINGS",
-   "ref": "boxes FRB",
-   "name": "the flange's four screws and the bracket's two bolts to the dash frame (SP-8329)",
-   "glb": "boxes/parts/FRB-BRACKET-FIXINGS.glb",
-   "place": [
-    -255.07,
-    -0.67,
-    -83.4
-   ],
-   "size_mm": [
-    41.0,
-    172.28,
-    105.67
-   ],
-   "top": 22.27,
-   "what": "10-14 thread-forming screws at 2.26 N-m; M6 flange bolts",
-   "source": "00-CAR SP-8329; the bolts a choice",
-   "why": "",
-   "on": "beside",
-   "bytes": 91912
+   "bytes": 481056
   },
   {
    "id": "DRB-RECEPTACLE",
@@ -3409,7 +3365,7 @@
    "glb": "boxes/parts/FRB-DRB-RECEPTACLE.glb",
    "place": [
     -247.69,
-    16.0,
+    0.0,
     -77.43
    ],
    "size_mm": [
@@ -3431,7 +3387,7 @@
    "glb": "boxes/parts/FRB-DRB-PLUG.glb",
    "place": [
     -295.77,
-    16.0,
+    0.0,
     -77.43
    ],
    "size_mm": [
@@ -3447,114 +3403,158 @@
    "bytes": 1911824
   },
   {
-   "id": "FEED-STUD",
-   "ref": "boxes FRB",
-   "name": "the M8 feed stud (+) - C03's 2 AWG in, C10 on to the PMU-24 (D-765)",
-   "glb": "boxes/parts/FRB-FEED-STUD.glb",
-   "place": [
-    -268.61,
-    -68.0,
-    -27.0
-   ],
-   "size_mm": [
-    78.7,
-    16.0,
-    16.0
-   ],
-   "top": -11.01,
-   "what": "a 125 A power stud through the flange, its nuts and washers",
-   "source": "00-CAR SP-8328 (M8 x 1.25 +, M10 x 1.50; washer, two nuts and an O-ring each)",
-   "why": "",
-   "on": "beside",
-   "bytes": 85892
-  },
-  {
-   "id": "GND-BAR",
-   "ref": "boxes FRB",
-   "name": "the M10 ground stud - C16 to the chassis (D-765)",
-   "glb": "boxes/parts/FRB-GND-BAR.glb",
-   "place": [
-    -268.61,
-    -68.0,
-    -68.0
-   ],
-   "size_mm": [
-    78.7,
-    20.0,
-    20.0
-   ],
-   "top": -48.01,
-   "what": "a 125 A power stud through the flange, its nuts and washers",
-   "source": "00-CAR SP-8328 (M8 x 1.25 +, M10 x 1.50; washer, two nuts and an O-ring each)",
-   "why": "",
-   "on": "beside",
-   "bytes": 85860
-  },
-  {
    "id": "FRB-PIGTAIL",
    "ref": "boxes FRB",
-   "name": "the FRB's pigtail - about 100 conductors in a braided sleeve, its boots at both ends (D-768, D-776)",
+   "name": "the FRB's pigtail - about 100 conductors in a braided sleeve, its boots at both ends (D-768, D-797)",
    "glb": "boxes/parts/FRB-FRB-PIGTAIL.glb",
    "place": [
-    -111.31,
-    28.25,
+    -166.05,
+    0.0,
     -71.5
    ],
    "size_mm": [
-    211.93,
-    142.5,
+    102.44,
+    118.0,
     88.11
    ],
    "top": 16.6,
-   "what": "the box's wires out to the receptacle",
+   "what": "the box's wires out of its driver end to the receptacle",
    "source": "a choice - its length confirm (R11)",
    "why": "",
    "on": "PIGTAIL-GROMMET",
-   "bytes": 83988
+   "bytes": 65444
   },
   {
-   "id": "J4-CABLE",
+   "id": "QP-C03",
    "ref": "boxes FRB",
-   "name": "the pigtail's 2 AWG feed, J4's lug to the feed stud on its ring lug (D-775, D-776)",
-   "glb": "boxes/parts/FRB-J4-CABLE.glb",
+   "name": "Quick plug, red: C03 - the FRB's feed in from the jump box (Amphenol SurLok Plus 8 mm, threaded stud; D-793, D-797)",
+   "glb": "boxes/parts/FRB-QP-C03.glb",
    "place": [
-    -142.21,
-    -29.54,
-    -103.3
+    102.58,
+    -18.5,
+    -49.65
    ],
    "size_mm": [
-    242.93,
-    224.52,
-    96.33
+    110.5,
+    30.0,
+    53.4
    ],
-   "top": -6.97,
-   "what": "under the board to the grommet, out with the pigtail and round under it to the bracket",
-   "source": "a choice - its route confirm (R11)",
+   "top": 3.75,
+   "what": "the panel receptacle in the outboard end wall, low, its stud inside under the board; its keyed right-angle plug mated outside, turned down",
+   "source": "Amphenol SurLok Plus IC-10 (00-CAR S-697, SP-8353); the threaded version's depth estimate (QP_INSIDE, QP_STUD)",
    "why": "",
    "on": "beside",
-   "bytes": 69624
+   "bytes": 27652
   },
   {
-   "id": "J5-CABLE",
+   "id": "FEED-LEAD",
    "ref": "boxes FRB",
-   "name": "the pigtail's 4 AWG ground, J5's lug to the gnd stud on its ring lug (D-775, D-776)",
-   "glb": "boxes/parts/FRB-J5-CABLE.glb",
+   "name": "the FRB's 2 AWG feed lead: from C03's stud on a flag lug to J4's lug under the board (D-797)",
+   "glb": "boxes/parts/FRB-FEED-LEAD.glb",
    "place": [
-    -134.07,
-    -30.72,
-    -118.53
+    13.67,
+    -2.82,
+    -30.48
    ],
    "size_mm": [
-    251.25,
-    222.5,
-    110.65
+    99.33,
+    47.36,
+    27.23
    ],
-   "top": -7.88,
-   "what": "under the board to the grommet, out with the pigtail and round under it to the bracket",
-   "source": "a choice - its route confirm (R11)",
+   "top": -3.25,
+   "what": "a short lead inside, tied down on the cover; the board keeps J4 / J5 where they are (rev A)",
+   "source": "a choice - frb_box_params.py QP_*; its route confirm (R11)",
    "why": "",
    "on": "beside",
-   "bytes": 75164
+   "bytes": 64216
+  },
+  {
+   "id": "QP-C16",
+   "ref": "boxes FRB",
+   "name": "Quick plug, black: C16 - the FRB's ground back to the jump box's - post (Amphenol SurLok Plus 8 mm, threaded stud; D-793, D-797)",
+   "glb": "boxes/parts/FRB-QP-C16.glb",
+   "place": [
+    102.58,
+    18.5,
+    -49.65
+   ],
+   "size_mm": [
+    110.5,
+    30.0,
+    53.4
+   ],
+   "top": 3.75,
+   "what": "the panel receptacle in the outboard end wall, low, its stud inside under the board; its keyed right-angle plug mated outside, turned down",
+   "source": "Amphenol SurLok Plus IC-10 (00-CAR S-697, SP-8353); the threaded version's depth estimate (QP_INSIDE, QP_STUD)",
+   "why": "",
+   "on": "beside",
+   "bytes": 28496
+  },
+  {
+   "id": "GND-LEAD",
+   "ref": "boxes FRB",
+   "name": "the FRB's 4 AWG ground lead: from C16's stud on a flag lug to J5's lug under the board (D-797)",
+   "glb": "boxes/parts/FRB-GND-LEAD.glb",
+   "place": [
+    21.39,
+    13.21,
+    -27.32
+   ],
+   "size_mm": [
+    83.88,
+    26.59,
+    24.07
+   ],
+   "top": -3.25,
+   "what": "a short lead inside, tied down on the cover; the board keeps J4 / J5 where they are (rev A)",
+   "source": "a choice - frb_box_params.py QP_*; its route confirm (R11)",
+   "why": "",
+   "on": "beside",
+   "bytes": 46348
+  },
+  {
+   "id": "HARNESS-C03",
+   "ref": "boxes FRB",
+   "name": "the harness's C03 off its quick plug, down into the dash (D-727, D-797)",
+   "glb": "boxes/parts/FRB-HARNESS-C03.glb",
+   "place": [
+    148.88,
+    -18.5,
+    -200.61
+   ],
+   "size_mm": [
+    41.85,
+    22.23,
+    151.96
+   ],
+   "top": -48.65,
+   "what": "the cable's first 150 mm; its run on to the jump box is the harness's",
+   "source": "02-electrical cables C03 (its gauge)",
+   "why": "",
+   "on": "beside",
+   "bytes": 13856
+  },
+  {
+   "id": "HARNESS-C16",
+   "ref": "boxes FRB",
+   "name": "the harness's C16 off its quick plug, down into the dash (D-727, D-797)",
+   "glb": "boxes/parts/FRB-HARNESS-C16.glb",
+   "place": [
+    149.76,
+    18.5,
+    -200.45
+   ],
+   "size_mm": [
+    38.12,
+    18.43,
+    151.8
+   ],
+   "top": -48.65,
+   "what": "the cable's first 150 mm; its run on to the jump box is the harness's",
+   "source": "02-electrical cables C16 (its gauge)",
+   "why": "",
+   "on": "beside",
+   "bytes": 14168
   },
   {
    "id": "HARNESS-AT-PLUG",
@@ -3563,7 +3563,7 @@
    "glb": "boxes/parts/FRB-HARNESS-AT-PLUG.glb",
    "place": [
     -374.1,
-    16.0,
+    0.0,
     -131.98
    ],
    "size_mm": [
@@ -3576,73 +3576,7 @@
    "source": "a choice - the legs set aside until the harness is drawn whole (D-727)",
    "why": "",
    "on": "DRB-PLUG",
-   "bytes": 21316
-  },
-  {
-   "id": "HARNESS-C03",
-   "ref": "boxes FRB",
-   "name": "the harness's C03 on its stud's outer end, its ring lug and boot (D-765)",
-   "glb": "boxes/parts/FRB-HARNESS-C03.glb",
-   "place": [
-    -310.85,
-    -54.97,
-    -133.57
-   ],
-   "size_mm": [
-    69.99,
-    41.06,
-    122.07
-   ],
-   "top": -11.51,
-   "what": "the cable's lug on the stud; its run on is the harness's (D-727)",
-   "source": "02-electrical cables C03 (its gauge and colour); the lug P064 / P298",
-   "why": "",
-   "on": "beside",
-   "bytes": 31940
-  },
-  {
-   "id": "HARNESS-C10",
-   "ref": "boxes FRB",
-   "name": "the harness's C10 on its stud's outer end, its ring lug and boot (D-765)",
-   "glb": "boxes/parts/FRB-HARNESS-C10.glb",
-   "place": [
-    -320.24,
-    -81.06,
-    -133.78
-   ],
-   "size_mm": [
-    83.58,
-    41.11,
-    122.27
-   ],
-   "top": -11.51,
-   "what": "the cable's lug on the stud; its run on is the harness's (D-727)",
-   "source": "02-electrical cables C10 (its gauge and colour); the lug P064 / P298",
-   "why": "",
-   "on": "beside",
-   "bytes": 31712
-  },
-  {
-   "id": "HARNESS-C16",
-   "ref": "boxes FRB",
-   "name": "the harness's C16 on its stud's outer end, its ring lug and boot (D-765)",
-   "glb": "boxes/parts/FRB-HARNESS-C16.glb",
-   "place": [
-    -312.5,
-    -68.0,
-    -177.28
-   ],
-   "size_mm": [
-    68.33,
-    17.0,
-    127.77
-   ],
-   "top": -49.51,
-   "what": "the cable's lug on the stud; its run on is the harness's (D-727)",
-   "source": "02-electrical cables C16 (its gauge and colour); the lug P064 / P298",
-   "why": "",
-   "on": "beside",
-   "bytes": 31632
+   "bytes": 21484
   },
   {
    "id": "BOX-FIXINGS",
@@ -3652,12 +3586,12 @@
    "place": [
     0.0,
     0.0,
-    -24.3
+    -26.8
    ],
    "size_mm": [
     210.95,
     73.17,
-    38.57
+    41.07
    ],
    "top": 14.27,
    "what": "pan heads, the board's into M3 heat-set inserts in the plate's standoffs",
@@ -3700,7 +3634,7 @@
    "glb": "",
    "place": [
     -247.69,
-    16.0,
+    0.0,
     -38.5
    ],
    "face": "-x",
@@ -3716,11 +3650,11 @@
  "drawn": {
   "script": "frb_box",
   "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.step",
-  "built": "2026-10-21T22:23:46-06:00"
+  "built": "2026-10-22T21:39:41-06:00"
  },
  "notes": [
-  "the box 184 x 79 x 35 mm, the relays 28.7 mm proud of the face; the plug's bracket 200 mm inboard (Y129, D-768)",
-  "the board is kicad-cli's (frb-board.kicad_pcb, board only, with its copper, mask and silkscreen); its parts are their KiCad models; the DRBM-3A is TE's DRBF-1A drawn on to SP-8327's 181.05 for its studs"
+  "the box 184 x 79 x 38 mm, the relays 28.7 mm proud of the face; the power's two quick plugs low on its outboard end, its pigtail low out of its inboard end to the DRB 200 mm inboard (Y129, D-768, D-797)",
+  "the board is kicad-cli's (frb-board.kicad_pcb, board only, with its copper, mask and silkscreen); its parts are their KiCad models; the DRB pair mates in TE's DRBF-1A"
  ],
  "source": "frb_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
 }

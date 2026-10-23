@@ -4107,3 +4107,11 @@ Asked here (chat, 2026-10-22), after D-797 had told him two plugs fit the FRB's 
 - The FRB's feed (J4) carries the FRB's own loads only. The PMU-24's current no longer passes through it.
 - MRBF-FRB (150 A) protects C03 and C10 together, as the Class-T did (D-765). The paper check (Y155) takes their sum.
 - Y150 draws the FRB with two plugs on its passenger end."
+D-799,electrical,The FRB's power by two short leads under the board from its passenger-end quick plugs to J4 / J5 - the rev A board kept; the loom 22.5 mm (the box 38 deep); the pigtail's grommet low in the inboard end; the DRB pair in a DRBF-1A,2026-10-22,standing,,,,D-775 D-776 D-781 D-793 D-797 D-798,"**The FRB's power reaches its board through two short leads under the board, not a re-laid board. C03's and C16's 8 mm receptacles sit low in the outboard end wall (D-797). Their threaded studs inside take a 2 AWG and a 4 AWG lead on right-angle (flag) lugs, about 120 mm under the board to J4's and J5's lugs where the board already has them. The board, DRC clean with parity at rev A (D-781 to D-784), is kept as it is, with its fab package. The space under the board grows from 20 to 22.5 mm (the box 38 mm deep instead of 35) so the 30 mm flanges sit within the end wall's height. The pigtail's flat grommet moves to low in the inboard end wall. The DRB pair mates in a plain DRBF-1A on the pigtail; the DRBM-3A's studs are gone with the power (D-793).**
+
+A small decision (CLAUDE.md §3): it costs no money, nothing is bought or cut differently, and undoing it means editing rows. Y150 had planned to move J4 / J5 to the board's outboard end and re-lay and re-route the board, which would have undone D-781 to D-784's work for what two short leads do.
+
+**What follows.**
+- Y150 is done in the drawing. The board's sheet text still names the DRBM-3A's studs for J4 / J5 (frb_board_sch.py), and is corrected with its next revision.
+- The leads are about 120 mm each, 2 AWG red and 4 AWG black, with a flag lug at the receptacle and the M6 lug at J4 / J5 (P304 gains two flag lugs). The pigtail's bundles pass between the two receptacles' bodies (confirm at the build).
+- P286's flange is the DRBF-1A (D-793). P302's bracket carries the DRBF-1A. P301's pigtail no longer carries the power."
