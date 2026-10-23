@@ -5,18 +5,18 @@
   [
    -427.407,
    -74.991,
-   -200.612
+   -192.212
   ],
   [
-   169.803,
+   126.833,
    74.991,
    41.55
   ]
  ],
  "size_mm": {
-  "x": 597.2,
+  "x": 554.2,
   "y": 150.0,
-  "z": 242.2
+  "z": 233.8
  },
  "plate_mm": {
   "x": 177.66500000000002,
@@ -33,8 +33,8 @@
  },
  "name": "Fuse & Relay Box (FRB)",
  "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, two rows of seven; at the inboard end a minis' block of 7 x 4 - the 21 minis in a boxed grid of three rows, under them F30's MAXI lying across five slots and the laptop's USB-C (D-777) lying across two (D-779); under the relays the four blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776)",
- "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair in a DRBM-3A flange whose M8 and M10 studs take the 2 AWG feed and the ground (D-765), on a bracket inboard of the box at the end of a short sealed pigtail from the box's inboard end (D-768). The FRB comes out by unplugging that one plug and undoing the studs' two cable nuts. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)",
- "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 184 x 79 x 35 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778). Its wires leave through one flat sealed grommet in the forward wall by the inboard corner (D-776), on a pigtail that turns inboard along the box to the DRB plug and the two power studs on a bracket about 200 mm inboard of it (D-768), the pigtail's length confirm with the dash. The space in the dash is the dash's to make round it (D-767); nothing measured (R11). The sun on the dash top is its heat case (D-720, Y128: 85 C)",
+ "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair mated in a DRBF-1A flange inboard of the box at the end of a short sealed pigtail out of the box's inboard end face, low (D-768, D-797). The power on two booted 3/8 posts low in its outboard end face: C03's red feed from the jump box and C16's black ground back to it (D-797, D-798, D-801), each on a short lead under the board to J4 / J5 (D-799). The FRB comes out by unplugging its DRB and undoing the two posts' nuts. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)",
+ "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 184 x 79 x 38 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778, D-799). Its power's two quick plugs leave its outboard (passenger) end low, about 75 mm clear needed beside it (confirm with the dash); its wires leave through one flat sealed grommet low in its inboard end, on a pigtail to the DRB pair about 200 mm inboard of it (D-768, D-797)",
  "items": [
   {
    "id": "FACE-LABELS",
@@ -3425,136 +3425,180 @@
    "bytes": 65444
   },
   {
-   "id": "QP-C03",
+   "id": "POST-C03",
    "ref": "boxes FRB",
-   "name": "Quick plug, red: C03 - the FRB's feed in from the jump box (Amphenol SurLok Plus 8 mm, threaded stud; D-793, D-797)",
-   "glb": "boxes/parts/FRB-QP-C03.glb",
+   "name": "the red post: C03 - the FRB's feed in from the jump box, an insulated 3/8 pass-thru stud (P314; D-797, D-801)",
+   "glb": "boxes/parts/FRB-POST-C03.glb",
    "place": [
-    102.58,
+    94.58,
     -18.5,
-    -49.65
+    -51.25
    ],
    "size_mm": [
-    110.5,
-    30.0,
-    53.4
+    54.5,
+    22.0,
+    51.0
    ],
-   "top": 3.75,
-   "what": "the panel receptacle in the outboard end wall, low, its stud inside under the board; its keyed right-angle plug mated outside, turned down",
-   "source": "Amphenol SurLok Plus IC-10 (00-CAR S-697, SP-8353); the threaded version's depth estimate (QP_INSIDE, QP_STUD)",
+   "top": -0.25,
+   "what": "low in the outboard end wall, its locknut inside under the board; the cable's ring lug outside, turned down",
+   "source": "Littelfuse JBPT class (D-800 / D-801) - a smaller post's figures, estimate",
    "why": "",
    "on": "beside",
-   "bytes": 27652
+   "bytes": 41696
+  },
+  {
+   "id": "BOOT-C03",
+   "ref": "boxes FRB",
+   "name": "the C03 post's red boot (D-801)",
+   "glb": "boxes/parts/FRB-BOOT-C03.glb",
+   "place": [
+    109.83,
+    -18.5,
+    -24.75
+   ],
+   "size_mm": [
+    34.0,
+    27.0,
+    27.0
+   ],
+   "top": 2.25,
+   "what": "pulled off to reach the nut",
+   "source": "a choice",
+   "why": "",
+   "on": "POST-C03",
+   "bytes": 7592
   },
   {
    "id": "FEED-LEAD",
    "ref": "boxes FRB",
-   "name": "the FRB's 2 AWG feed lead: from C03's stud on a flag lug to J4's lug under the board (D-797)",
+   "name": "the FRB's 2 AWG feed lead: from C03's post on a flag lug to J4's lug under the board (D-799)",
    "glb": "boxes/parts/FRB-FEED-LEAD.glb",
    "place": [
-    13.67,
-    -2.82,
+    22.67,
+    -3.82,
     -30.48
    ],
    "size_mm": [
-    99.33,
-    47.36,
-    27.23
+    117.33,
+    49.36,
+    29.23
    ],
-   "top": -3.25,
+   "top": -1.25,
    "what": "a short lead inside, tied down on the cover; the board keeps J4 / J5 where they are (rev A)",
-   "source": "a choice - frb_box_params.py QP_*; its route confirm (R11)",
+   "source": "a choice; its route confirm (R11)",
    "why": "",
    "on": "beside",
-   "bytes": 64216
+   "bytes": 64192
   },
   {
-   "id": "QP-C16",
+   "id": "POST-C16",
    "ref": "boxes FRB",
-   "name": "Quick plug, black: C16 - the FRB's ground back to the jump box's - post (Amphenol SurLok Plus 8 mm, threaded stud; D-793, D-797)",
-   "glb": "boxes/parts/FRB-QP-C16.glb",
+   "name": "the black post: C16 - the FRB's ground back to the jump box's - post, an insulated 3/8 pass-thru stud (P314; D-797, D-801)",
+   "glb": "boxes/parts/FRB-POST-C16.glb",
    "place": [
-    102.58,
+    94.58,
     18.5,
-    -49.65
+    -47.65
    ],
    "size_mm": [
-    110.5,
-    30.0,
-    53.4
+    54.5,
+    22.0,
+    47.4
    ],
-   "top": 3.75,
-   "what": "the panel receptacle in the outboard end wall, low, its stud inside under the board; its keyed right-angle plug mated outside, turned down",
-   "source": "Amphenol SurLok Plus IC-10 (00-CAR S-697, SP-8353); the threaded version's depth estimate (QP_INSIDE, QP_STUD)",
+   "top": -0.25,
+   "what": "low in the outboard end wall, its locknut inside under the board; the cable's ring lug outside, turned down",
+   "source": "Littelfuse JBPT class (D-800 / D-801) - a smaller post's figures, estimate",
    "why": "",
    "on": "beside",
-   "bytes": 28496
+   "bytes": 41736
+  },
+  {
+   "id": "BOOT-C16",
+   "ref": "boxes FRB",
+   "name": "the C16 post's black boot (D-801)",
+   "glb": "boxes/parts/FRB-BOOT-C16.glb",
+   "place": [
+    109.83,
+    18.5,
+    -24.75
+   ],
+   "size_mm": [
+    34.0,
+    27.0,
+    27.0
+   ],
+   "top": 2.25,
+   "what": "pulled off to reach the nut",
+   "source": "a choice",
+   "why": "",
+   "on": "POST-C16",
+   "bytes": 7596
   },
   {
    "id": "GND-LEAD",
    "ref": "boxes FRB",
-   "name": "the FRB's 4 AWG ground lead: from C16's stud on a flag lug to J5's lug under the board (D-797)",
+   "name": "the FRB's 4 AWG ground lead: from C16's post on a flag lug to J5's lug under the board (D-799)",
    "glb": "boxes/parts/FRB-GND-LEAD.glb",
    "place": [
-    21.39,
-    13.21,
+    30.39,
+    14.21,
     -27.32
    ],
    "size_mm": [
-    83.88,
-    26.59,
-    24.07
+    101.88,
+    28.59,
+    26.07
    ],
-   "top": -3.25,
+   "top": -1.25,
    "what": "a short lead inside, tied down on the cover; the board keeps J4 / J5 where they are (rev A)",
-   "source": "a choice - frb_box_params.py QP_*; its route confirm (R11)",
+   "source": "a choice; its route confirm (R11)",
    "why": "",
    "on": "beside",
-   "bytes": 46348
+   "bytes": 47076
   },
   {
    "id": "HARNESS-C03",
    "ref": "boxes FRB",
-   "name": "the harness's C03 off its quick plug, down into the dash (D-727, D-797)",
+   "name": "the harness's C03 off its post, down into the dash (D-727, D-801)",
    "glb": "boxes/parts/FRB-HARNESS-C03.glb",
    "place": [
-    148.88,
+    103.43,
     -18.5,
-    -200.61
+    -192.21
    ],
    "size_mm": [
     41.85,
     22.23,
-    151.96
+    150.96
    ],
-   "top": -48.65,
+   "top": -41.25,
    "what": "the cable's first 150 mm; its run on to the jump box is the harness's",
    "source": "02-electrical cables C03 (its gauge)",
    "why": "",
    "on": "beside",
-   "bytes": 13856
+   "bytes": 13712
   },
   {
    "id": "HARNESS-C16",
    "ref": "boxes FRB",
-   "name": "the harness's C16 off its quick plug, down into the dash (D-727, D-797)",
+   "name": "the harness's C16 off its post, down into the dash (D-727, D-801)",
    "glb": "boxes/parts/FRB-HARNESS-C16.glb",
    "place": [
-    149.76,
+    105.31,
     18.5,
-    -200.45
+    -188.45
    ],
    "size_mm": [
     38.12,
     18.43,
-    151.8
+    150.8
    ],
-   "top": -48.65,
+   "top": -37.65,
    "what": "the cable's first 150 mm; its run on to the jump box is the harness's",
    "source": "02-electrical cables C16 (its gauge)",
    "why": "",
    "on": "beside",
-   "bytes": 14168
+   "bytes": 14240
   },
   {
    "id": "HARNESS-AT-PLUG",
@@ -3650,10 +3694,10 @@
  "drawn": {
   "script": "frb_box",
   "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.step",
-  "built": "2026-10-22T21:39:41-06:00"
+  "built": "2026-10-22T22:24:21-06:00"
  },
  "notes": [
-  "the box 184 x 79 x 38 mm, the relays 28.7 mm proud of the face; the power's two quick plugs low on its outboard end, its pigtail low out of its inboard end to the DRB 200 mm inboard (Y129, D-768, D-797)",
+  "the box 184 x 79 x 38 mm, the relays 28.7 mm proud of the face; the power's two booted posts low on its outboard end, its pigtail low out of its inboard end to the DRB 200 mm inboard (Y129, D-768, D-797)",
   "the board is kicad-cli's (frb-board.kicad_pcb, board only, with its copper, mask and silkscreen); its parts are their KiCad models; the DRB pair mates in TE's DRBF-1A"
  ],
  "source": "frb_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"

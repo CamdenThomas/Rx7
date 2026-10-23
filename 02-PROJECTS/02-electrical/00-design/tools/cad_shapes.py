@@ -253,4 +253,54 @@ def ring_lug(hole_r, palm_r, t, barrel_od, barrel_len):
     return lug, shrink, (x0 + barrel_len, 0.0, zc)
 
 
+# a heavy conductor's ring lug by its gauge: (palm radius, palm thickness, barrel outside, barrel length) - class figures
+LUG = {"1/0": (9.0, 2.4, 13.5, 20.0), "2": (7.5, 2.0, 10.5, 18.0), "4": (6.5, 2.0, 8.5, 16.0), "6": (5.5, 1.6, 7.0, 14.0)}
+POST = {"collar_r": 14.0, "collar_h": 10.0, "stud_r": 4.76, "out": 26.0, "locknut_r": 15.0, "locknut_h": 8.0,
+        "boot_r": 18.0, "boot_h": 40.0}          # an insulated 3/8 pass-thru post (Littelfuse JBPT class) - estimates (D-801)
+
+
+def booted_post(face, nrm, lateral, lugs, wall, inside, dims=None):
+    """An insulated 3/8 through-wall post (D-801) at `face` (the wall's outer face), looking out along `nrm`: its collar
+    outside, its locknut inside the wall (`wall` thick), its stud `inside` past the locknut; on the stud outside the ring lugs
+    [(gauge, barrel direction in the face's plane)] stacked from the collar, a washer and a nut; a boot over the stack.
+    Returns {"insulator", "stud", "lugs", "shrinks", "hardware", "boot", "inner": the stud's inner end, "tips": [(point,
+    direction)] each lug's barrel end}. `dims` overrides POST's figures (a smaller post where a wall is short)."""
+    n = V(*nrm)
+    n.normalize()
+    o = V(*face)
+    loc = lambda s: orient(s, face, nrm, lateral)    # noqa: E731
+    p = dict(POST, **(dims or {}))
+    collar = Part.makeCylinder(p["collar_r"], p["collar_h"])
+    locknut = Part.makeCylinder(p["locknut_r"], p["locknut_h"], V(0, 0, -wall - p["locknut_h"]))
+    z_in = -wall - p["locknut_h"] - inside
+    stud = Part.makeCylinder(p["stud_r"], p["collar_h"] + p["out"] - z_in, V(0, 0, z_in))
+    out = {"insulator": loc(collar.fuse(locknut)), "stud": loc(stud), "lugs": [], "shrinks": [], "hardware": [], "tips": []}
+    z = p["collar_h"]
+    lat = V(*lateral)
+    lat = lat - n * lat.dot(n)
+    lat.normalize()
+    side = n.cross(lat)
+    for gauge, bdir in lugs:
+        pr, t, bod, bl = LUG[gauge]
+        lug, shrink, tip = ring_lug(5.0, pr, t, bod, bl)
+        d = lat * bdir[0] + side * bdir[1]
+        d.normalize()
+        at = o + n * z
+        out["lugs"].append(orient(lug, (at.x, at.y, at.z), nrm, (d.x, d.y, d.z)))
+        out["shrinks"].append(orient(shrink, (at.x, at.y, at.z), nrm, (d.x, d.y, d.z)))
+        e = at + d * tip[0] + n * tip[2]
+        out["tips"].append(((e.x, e.y, e.z), (d.x, d.y, d.z)))
+        z += t
+    w_ = washer("M10")
+    w_.translate(V(0, 0, z))
+    n_ = nut("M10")
+    n_.translate(V(0, 0, z + WASHER["M10"][2]))
+    out["hardware"] = [loc(w_), loc(n_)]
+    boot = Part.makeCylinder(p["boot_r"], p["boot_h"], V(0, 0, 1.0)).cut(Part.makeCylinder(p["boot_r"] - 2.0, p["boot_h"] - 2.0, V(0, 0, 0.5)))
+    out["boot"] = loc(boot)
+    e = o + n * z_in
+    out["inner"] = (e.x, e.y, e.z)
+    return out
+
+
 # ========================================================================================= main ==

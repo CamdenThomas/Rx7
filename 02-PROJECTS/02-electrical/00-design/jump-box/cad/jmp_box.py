@@ -37,7 +37,7 @@ sys.path.insert(0, os.path.join(DESIGN, "tools"))
 sys.path.insert(0, os.path.join(ROOT, "02-PROJECTS", "03-cad", "model"))
 import box_cad as B  # noqa: E402
 import frame  # noqa: E402
-from cad_shapes import (NUT, WASHER, bolt, matrix, nut, orient, ring_lug, soften, sweep, text_solid, vendor, washer)  # noqa: E402
+from cad_shapes import (NUT, WASHER, bolt, booted_post, matrix, nut, orient, ring_lug, soften, sweep, text_solid, vendor, washer)  # noqa: E402
 
 import Part  # noqa: E402
 from FreeCAD import Vector as V  # noqa: E402
@@ -145,7 +145,7 @@ def main():
     wall_holes = []
     for cid, (y, z) in P["QP_WALL"].items():
         sz = "5.7" if cid == "C07" else "10.3"
-        wall_holes.append(cyl(P["QP_BODY_D"][sz] / 2 + 0.6, (wx0 - 1.0, y, z), ct + 2.0, (1, 0, 0)))
+        wall_holes.append(cyl(10.0, (wx0 - 1.0, y, z), ct + 2.0, (1, 0, 0)))          # a post's hole (D-801)
     gy, gz = P["LEG_WALL"]
     wall_holes.append(cyl(P["LEG_D"] / 2 + 4.0, (wx0 - 1.0, gy, gz), ct + 2.0, (1, 0, 0)))
     wall = wall.cut(Part.makeCompound(wall_holes))
@@ -197,34 +197,7 @@ def main():
                 what="flips back toward the firewall to bare the post; snaps shut over it",
                 source="a choice (CAP_R x CAP_H)", on="beside")
 
-    # ---- the quick plugs (SurLok Plus, D-793): the cabin's two through the firewall, the bay's three in the inboard wall
-    def quick_plug(qid, colour, cid, gauge, what, face, nrm, elbow, size, inside, stud_len, stud_size):
-        """A panel receptacle with its face at `face`, looking out along `nrm`, its body `inside` behind the face and its
-        termination stud on from there; its keyed right-angle plug mated, its elbow turned to `elbow`. Returns the stud's
-        base and end (in the box) and the plug's cable exit and direction."""
-        f, bdia = P["QP_FLANGE"][size], P["QP_BODY_D"][size]
-        sa, sl, sh_, sd = P["QP_RA"][size]
-        rec = soften(Part.makeBox(f, f, 3.0, V(-f / 2, -f / 2, 0.0)), 3.0)
-        rec = rec.fuse(Part.makeCylinder(bdia / 2, inside, V(0, 0, -inside)))
-        shoulder = Part.makeCylinder(bdia / 2 + 1.5, 6.0, V(0, 0, -inside - 6.0))
-        stud = Part.makeCylinder(float(stud_size[1:]) / 2, stud_len, V(0, 0, -inside - 6.0 - stud_len))
-        ring = Part.makeCylinder(bdia / 2 + 2.5, 5.0, V(0, 0, 3.0)).cut(Part.makeCylinder(bdia / 2 - 2.0, 7.0, V(0, 0, 2.0)))
-        z_e = 6.0 + sl - sa / 2 - sd / 2 - 3.0
-        sleeve = Part.makeCylinder(sa / 2, sl - sa / 2, V(0, 0, 6.0))
-        elb = Part.makeCylinder(sd / 2 + 3.0, sh_, V(0, 0, z_e), V(1, 0, 0))
-        rc = "plug-red" if colour == "red" else "plug-black"
-        o = lambda s: orient(s, face, nrm, elbow)    # noqa: E731
-        box.add(qid, "Quick plug, %s: %s %s AWG - %s (Amphenol SurLok Plus %s mm, threaded stud, D-793, D-795)"
-                % (colour, cid, gauge, what, size), None, None,
-                layers=[(o(rec), "black"), (o(shoulder), "black"), (o(stud), "tin"), (o(ring), rc), (o(sleeve.fuse(elb)), rc)],
-                what="the panel receptacle on its threaded stud to the bars inside; its keyed right-angle plug mated outside",
-                source="Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the %s mm's flange %s, body %s, plug %s long; "
-                       "the threaded receptacle's depth estimate" % (size, f, bdia, sl), on="beside")
-        n_, e_ = V(*nrm), V(*elbow)
-        base = V(*face) - n_ * (inside + 6.0)
-        end = V(*face) - n_ * (inside + 6.0 + stud_len)
-        exit_ = V(*face) + n_ * z_e + e_ * sh_
-        return (base.x, base.y, base.z), (end.x, end.y, end.z), (exit_.x, exit_.y, exit_.z)
+    # ---- the heavy cables' posts (D-801)
     qp = {}
     # ---- the cabin side (D-797): two insulated posts through the plate and the firewall hole, their bay ends on the bars;
     #      on the + C04's lug, the FRB's 150 A MRBF (its block's stud beside, C03's lug on it); on the - C11's and C16's lugs
@@ -285,13 +258,25 @@ def main():
         box.add("BOOT-" + ("POS" if sign == "+" else "NEG"), "the %s post's boot - %s rubber over the whole stack (D-797)"
                 % (sign, "red" if sign == "+" else "black"), boot, col, what="pulled off to reach the nuts and the fuse",
                 source="a choice (BOOT_T)", on="beside")
-    for cid, col, gauge, what in (("C15", "red", "1/0", "the starter's lead"), ("C17", "black", "1/0", "the block's lead"),
-                                   ("C07", "red", "6", "the alternator's charge wire, through F18")):
+    # the bay side (D-801): three booted 3/8 posts in the inboard wall, each cable's lug turned forward; their inner studs reach
+    # the bars where the plugs' studs did (their base 18 mm in from the end, C07's 14)
+    for cid, col, gauge, what, reach in (("C15", "red", "1/0", "the starter's lead", 18.0), ("C17", "black", "1/0", "the block's lead", 18.0),
+                                          ("C07", "red", "6", "the alternator's charge wire, on to F18", 14.0)):
         y, z = P["QP_WALL"][cid]
         size = "5.7" if cid == "C07" else "10.3"
-        stud_size, sl_ = P["QP_STUD"][size]
-        qp[cid] = quick_plug("QP-" + cid, col, cid, gauge, what + " (bay side, the inboard wall)", (wx0, y, z), (-1, 0, 0), (0, 0, 1),
-                             size, ct + P["QP_INSIDE"][size], sl_, stud_size) + (gauge, col)
+        end_x = wx0 + ct + P["QP_INSIDE"][size] + 6.0 + reach                # the inner stud's end, as the plug's was
+        pst = booted_post((wx0, y, z), (-1, 0, 0), (0, 0, 1), [(gauge, (1, 0))], ct, end_x - (wx1 + 8.0))
+        rc = "plug-red" if col == "red" else "plug-black"
+        box.add("POST-" + cid, "the %s post: %s %s AWG - %s (bay side, the inboard wall; P314, D-801)" % (col, cid, gauge, what), None, None,
+                layers=[(pst["insulator"], rc), (pst["stud"], "brass"), (Part.makeCompound(pst["lugs"]), "tin"),
+                        (Part.makeCompound(pst["shrinks"]), "shrink-red" if col == "red" else "shrink"),
+                        (Part.makeCompound(pst["hardware"]), "zinc")],
+                what="an insulated 3/8 pass-thru stud, the cable's ring lug outside under a washer and a nut, its inner stud on the bars",
+                source="Littelfuse JBPT class (D-800 / D-801) - its figures estimate (cad_shapes.POST)", on="beside")
+        box.add("BOOT-" + cid, "the %s post's %s boot (D-801)" % (cid, col), pst["boot"], rc, what="pulled off to reach the nut",
+                source="a choice", on="POST-" + cid)
+        tip, _d = pst["tips"][0]
+        qp[cid] = ((end_x - reach, y, z), (end_x, y, z), tip, gauge, col)
 
     # ---- F18 on its insulated base, the APD12 on the plate
     mx, my = P["MIDI_AT"]
@@ -454,7 +439,7 @@ def main():
             run = [(tx, ty, tz), (tx + bd[0] * 30.0, ty + bd[1] * 30.0, tz - 4.0), (tx + bd[0] * P["STUB"], ty + bd[1] * P["STUB"], tz - 14.0)]
             stubs.append(sweep(run, od / 2 + 0.6, bend=18.0))
             (sh_r if cid in ("C04", "C03", "C10") else sh_b).append(sweep(run[:2], od / 2 + 1.4, bend=4.0))
-    box.add("RUNS-OUT", "the heavy runs off their lugs and plugs, drawn on %d mm: C04 and C11 down, C03 and C16 up behind the dash, C15, C17 and C07 forward "
+    box.add("RUNS-OUT", "the heavy runs off their lugs, drawn on %d mm: C04 and C11 down, C03 and C16 up behind the dash, C15, C17 and C07 forward "
             "and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)" % P["STUB"], None, None,
             layers=[(Part.makeCompound(stubs), "braid"), (Part.makeCompound(sh_r), "shrink-red"), (Part.makeCompound(sh_b), "shrink")],
             what="each run's first 150 mm; the rest is the harness's", source="the Power Box's (D-794)", on="beside")
@@ -501,7 +486,7 @@ def main():
             if a_ != b_:
                 box.allow_touch(a_, b_)
     for a_, b_ in (("POST-POS", "POST-ANGLE"), ("POST-NEG", "POST-ANGLE"), ("CAP-POS", "POST-POS"), ("CAP-NEG", "POST-NEG"),
-                   ("QP-C15", "INBOARD-WALL"), ("QP-C17", "INBOARD-WALL"), ("QP-C07", "INBOARD-WALL"), ("GASKET", "CABIN-POS"),
+                   ("POST-C15", "INBOARD-WALL"), ("POST-C17", "INBOARD-WALL"), ("POST-C07", "INBOARD-WALL"), ("GASKET", "CABIN-POS"),
                    ("GASKET", "CABIN-NEG"), ("BOOT-POS", "CABIN-POS"), ("BOOT-NEG", "CABIN-NEG"), ("POST-ANGLE", "INBOARD-WALL"), ("DRB-CABIN-REC", "DRB-CABIN-PLUG"),
                    ("DRB-BAY-REC", "DRB-BAY-PLUG"), ("DRB-CABIN-REC", "DRB-CABIN-FLANGE"), ("DRB-CABIN-PLUG", "DRB-CABIN-FLANGE"),
                    ("DRB-BAY-REC", "DRB-BAY-FLANGE"), ("DRB-BAY-PLUG", "DRB-BAY-FLANGE")):

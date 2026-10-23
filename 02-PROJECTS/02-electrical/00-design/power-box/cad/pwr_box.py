@@ -35,7 +35,7 @@ sys.path.insert(0, os.path.join(DESIGN, "tools"))
 sys.path.insert(0, os.path.join(ROOT, "02-PROJECTS", "03-cad", "model"))
 import box_cad as B  # noqa: E402
 import frame  # noqa: E402
-from cad_shapes import (NUT, WASHER, hex_prism, nut, orient, ring_lug, soften, sweep, text_solid, washer)  # noqa: E402
+from cad_shapes import (NUT, WASHER, booted_post, hex_prism, nut, orient, ring_lug, soften, sweep, text_solid, washer)  # noqa: E402
 
 import Part  # noqa: E402
 from FreeCAD import Vector as V  # noqa: E402
@@ -139,11 +139,10 @@ def main():
         shell = shell.fuse(w_)
     disc_c = (BL + 52.0, 50.0)                        # the switch by the + post, clear of the clamp bar's end
     qp_z = P["QP_Z"]
-    QPS = [("QP-C04", "red", "C04", "1/0", "the feed forward to the jump box (D-796)"),
-           ("QP-C11", "black", "C11", "1/0", "the cranking return"), ("QP-C05", "black", "C05", "1/0", "the chassis bond")]
-    for _id, _c, cid, _g, _w in QPS:                  # the receptacles' holes in the +x wall
-        sz = P["QP_SIZE"][cid]
-        shell = shell.cut(cyl(P["QP_BODY_D"][sz] / 2 + 0.5, x1 - 1.0, P["QP_Y"][cid], qp_z, wt + 2.0, (1, 0, 0)))
+    QPS = [("POST-C04", "red", "C04", "1/0", "the feed forward to the jump box (D-796)"),
+           ("POST-C11", "black", "C11", "1/0", "the cranking return")]          # D-801: booted posts, the bond inside
+    for _id, _c, cid, _g, _w in QPS:                  # the posts' holes in the +x wall
+        shell = shell.cut(cyl(10.0, x1 - 1.0, P["QP_Y"][cid], qp_z, wt + 2.0, (1, 0, 0)))
     hdp_c = (x1, y1 - wt - 24.0, 185.0)               # L4-AMP in the +x wall's top corner on the amplifier's side (D-792)
     shell = shell.cut(cyl(P["HDP_BODY_R"] + 0.6, x1 - 1.0, hdp_c[1], hdp_c[2], wt + 2.0, (1, 0, 0)))
     box.case.append(("case:walls", shell.removeSplitter(), "asa"))
@@ -162,7 +161,7 @@ def main():
                       ("F38", "the upmix board")):
         if fid in fz:
             legend.append("%s  %s  %s" % (fid, (fz[fid]["rating"] or "").replace(" ", ""), what))
-    legend += ["PLUGS: C04 FEED  C11 RETURN  C05 BOND", "L4-AMP: SPEAKERS, LINE-LEVEL, REMOTE",
+    legend += ["POSTS: + C04 FEED   - C11 RETURN   BOND INSIDE (C05)", "L4-AMP: SPEAKERS, LINE-LEVEL, REMOTE",
                "SWITCH OFF BEFORE ANY PLUG IS PULLED"]
     under = []
     for i, line in enumerate(legend):                 # read from below: the text mirrored, facing down
@@ -366,41 +365,37 @@ def main():
             what="four 5/16 studs on a tinned bar in its black base, two #10 screws into the floor",
             source="Blue Sea 2127 drawing (00-CAR S-698): 149 x 38, studs at 30", on="plate")
 
-    # ---- the quick plugs in the +x wall (SurLok Plus, Amphenol's IC-10 figures), their right-angle plugs mated outside, and
-    #      each heavy run drawn on in black braid with its colour's heat-shrink and a label band (D-793, D-794)
+    # ---- the two booted 3/8 posts in the +x wall (D-801): C04's red, C11's black, each lug turned down, a boot over it; each heavy
+    #      run drawn on in black braid with its colour's heat-shrink and a label band (D-794)
     qp_in, stubs, sh_red, sh_blk, bands = {}, [], [], [], []
     for qid, col, cid, gauge, what in QPS:
-        sz = P["QP_SIZE"][cid]
         y = P["QP_Y"][cid]
-        f, bdia, blen = P["QP_FLANGE"][sz], P["QP_BODY_D"][sz], P["QP_LEN"][sz]
-        sa, sl, sh_, sd = P["QP_RA"][sz]
         xo = x1 + wt                                   # the wall's outer face
-        rec = soften(cub(xo, xo + 3.0, y - f / 2, y + f / 2, qp_z - f / 2, qp_z + f / 2), 3.0)
-        rec = rec.fuse(cyl(bdia / 2, xo, y, qp_z, blen - 10.0, (-1, 0, 0)))
-        ring = cyl(bdia / 2 + 2.5, xo + 3.0, y, qp_z, 5.0, (1, 0, 0)).cut(cyl(bdia / 2 - 2.0, xo + 2.0, y, qp_z, 8.0, (1, 0, 0)))
-        sleeve = cyl(sa / 2, xo + 6.0, y, qp_z, sl - sa / 2, (1, 0, 0))
-        elbow = cyl(sd / 2 + 3.0, xo + 6.0 + sl - sa / 2 - sd / 2 - 3.0, y, qp_z - sh_, sh_, (0, 0, 1))
+        pst = booted_post(q(xo, y, qp_z), (1, 0, 0), (0, 0, -1), [(gauge, (1, 0))], wt, 20.0)
         rc = "plug-red" if col == "red" else "plug-black"
-        box.add(qid, "Quick plug, %s: %s %s AWG - %s (Amphenol SurLok Plus %s mm, D-793)" % (col, cid, gauge, what, sz), None, None,
-                layers=[(rec, "black"), (ring, rc), (sleeve.fuse(elbow), rc)],
-                what="the panel receptacle, crimped on its inside lead, and its keyed right-angle plug mated outside",
-                source="Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697): the %s mm's flange %s, body %s, plug %s long" % (sz, f, bdia, sl),
-                on="beside")
-        qp_in[qid] = q(xo - blen + 10.0, y, qp_z)
+        box.add(qid, "the %s post: %s %s AWG - %s, an insulated 3/8 pass-thru stud (P314, D-801)" % (col, cid, gauge, what), None, None,
+                layers=[(pst["insulator"], rc), (pst["stud"], "brass"), (Part.makeCompound(pst["lugs"]), "tin"),
+                        (Part.makeCompound(pst["shrinks"]), "shrink-red" if col == "red" else "shrink"),
+                        (Part.makeCompound(pst["hardware"]), "zinc")],
+                what="its locknut inside the wall, the cable's ring lug outside under a washer and a nut, turned down",
+                source="Littelfuse JBPT class (D-800 / D-801) - its figures estimate (cad_shapes.POST)", on="beside")
+        box.add("BOOT-" + cid, "the %s post's %s boot (D-801)" % (cid, col), pst["boot"], rc,
+                what="pulled off to reach the nut", source="a choice", on=qid)
+        qp_in[qid] = pst["inner"]
         g = GAUGE[gauge]
-        ex = xo + 6.0 + sl - sa / 2 - sd / 2 - 3.0     # the plug's cable exit, below its elbow
-        z_exit = qp_z - sh_
-        run = [(ex, y, z_exit), (ex, y, z_exit - 30.0), (ex + 6.0, y, 8.0), (ex + 10.0, y + 60.0, 6.0),
-               (ex + 10.0, y + P["STUB"] + 40.0, 6.0)]
+        (tx, ty, tz), _d = pst["tips"][0]
+        ex, ey, z_exit = tx + cxo, ty + cyo, tz - ft  # back to the packing's frame
+        run = [(ex, ey, z_exit), (ex, ey, z_exit - 20.0), (ex + 6.0, ey, 8.0), (ex + 10.0, ey + 60.0, 6.0),
+               (ex + 10.0, ey + P["STUB"] + 40.0, 6.0)]
         stubs.append(sweep([q(*p) for p in run], g["od"] / 2 + 0.6, bend=20.0))
         sh = sweep([q(*p) for p in run[:2]], g["od"] / 2 + 1.4, bend=4.0)
         (sh_red if col == "red" else sh_blk).append(sh)
-        bands.append(cyl(g["od"] / 2 + 1.6, ex + 10.0, y + 70.0, 6.0, 22.0, (0, 1, 0)))
+        bands.append(cyl(g["od"] / 2 + 1.6, ex + 10.0, ey + 70.0, 6.0, 22.0, (0, 1, 0)))
     hb_y = hdp_c[1]                                   # the speaker / line-level harness off L4-AMP's plug, drawn on as the others
     h_run = [(x1 + wt + 78.0, hb_y, hdp_c[2]), (x1 + wt + 100.0, hb_y, hdp_c[2]), (x1 + wt + 112.0, hb_y, 30.0),
              (x1 + wt + 112.0, hb_y + 60.0, 8.0), (x1 + wt + 112.0, hb_y + P["STUB"], 8.0)]
     stubs.append(sweep([q(*p) for p in h_run], 8.0, bend=24.0))
-    box.add("HARNESS-OUT", "the runs leaving the box, drawn on %d mm: the four heavy cables in black braided sleeve with their "
+    box.add("HARNESS-OUT", "the runs leaving the box, drawn on %d mm: the two heavy cables in black braided sleeve with their "
             "colour's heat-shrink and label bands, and L4-AMP's harness (D-792, D-794)" % P["STUB"], None, None,
             layers=[(Part.makeCompound(stubs), "braid"), (Part.makeCompound(sh_red), "shrink-red"), (Part.makeCompound(sh_blk), "shrink"),
                     (Part.makeCompound(bands), "label")],
@@ -457,7 +452,7 @@ def main():
     # the 2151's studs point down: C04 (to its red plug) on the MRBF's, C13 (to the amplifier) on F34's
     t_c04 = put(stack((dcx, fsy[0]), zfz, -1, [("1/0", (1, 0))], "M8"), "red")[0]
     t_c13 = put(stack((dcx, fsy[1]), zfz, -1, [("4", (0, 1))], "M8"), "red")[0]
-    lead(t_c04, (1, 0, 0), qp_in["QP-C04"], (-1, 0, 0), [(dcx + 40.0, fsy[0], zfz - 30.0), (x1 - 80.0, P["QP_Y"]["C04"], qp_z + 6.0)],
+    lead(t_c04, (1, 0, 0), qp_in["POST-C04"], (-1, 0, 0), [(dcx + 40.0, fsy[0], zfz - 30.0), (x1 - 80.0, P["QP_Y"]["C04"], qp_z + 6.0)],
          "1/0", "red")
     amp_pw = q(xp - 12.0, ya + 8.0, st + aw + pw - 10.0)                # into the power plug's inner side, under the lid
     lead(t_c13, (0, 1, 0), amp_pw, (0, -1, 0), [(dcx, ya - 14.0, zfz - 18.0), (xp - 12.0, ya - 22.0, st + aw + pw - 10.0)], "4", "red")
@@ -469,12 +464,23 @@ def main():
     amp_gd = q(xp + 6.0, ya + 8.0, st + aw + pw - 10.0)
     lead(amp_gd, (0, -1, 0), t_nb[3], (0, 1, 0), [(xp + 6.0, ya - 30.0, st + aw + pw - 14.0), (nb_pts[3][0], nb_pts[3][1] + 40.0, 90.0)],
          "4", "black")
-    for k, qid in ((1, "QP-C11"), (2, "QP-C05")):
-        lead(t_nb[k], (1, 0, 0), qp_in[qid], (-1, 0, 0), [(nb_pts[k][0] + 22.0, nb_pts[k][1], 100.0),
-                                                          (x1 - 80.0, P["QP_Y"][qid[3:]], qp_z + 4.0)],
-             "1/0", "black")
+    lead(t_nb[1], (1, 0, 0), qp_in["POST-C11"], (-1, 0, 0), [(nb_pts[1][0] + 22.0, nb_pts[1][1], 100.0),
+                                                             (x1 - 80.0, P["QP_Y"]["C11"], qp_z + 4.0)], "1/0", "black")
+    # the body bond inside (D-801): a 3/8 stainless stud up through the floor, the bin's sheet and the backing plate - bare
+    # metal under the bin, a star washer, sealed - C05's short strap from the bus's third stud to it
+    gx_, gy_ = BL + 76.0, nb_pts[2][1]
+    t_bond = put(stack((gx_, gy_), 2.0, 1, [("1/0", (-1, 0))], "M10"), "black")[0]
+    lead(t_nb[2], (1, 0, 0), t_bond, (-1, 0, 0), [(nb_pts[2][0] + 24.0, nb_pts[2][1], 40.0), (gx_ - 22.0, gy_, 14.0)], "1/0", "black")
+    bstud = cyl(4.76, gx_, gy_, zb - 10.0, 2.0 + 30.0 - (zb - 10.0))
+    bnut = nut("M10")
+    bnut.translate(V(*q(gx_, gy_, zb - 8.0)))
+    bcol = cyl(9.0, gx_, gy_, 0.0, 2.0)
+    box.add("BOND-STUD", "the battery's body bond inside the box: a 3/8 stainless stud through the floor to bare metal under the bin "
+            "(P058, D-801)", None, None, layers=[(bstud, "nickel"), (bnut, "zinc"), (bcol, "zinc")],
+            what="C05's strap from the negative bus; under the bin, bare metal, a star washer and its nut on the backing plate",
+            source="D-801; P058 (3/8 stainless); its place a choice", on="BACKING-PLATE")
     box.add("CONDUCTORS", "the heavy conductors inside on their lugs: C12 and the battery's - from the post clamps, "
-            "C04 out to its plug, C13 and C14 to the amplifier, the bus to the black plugs (D-729, D-796)", None, None,
+            "C04 out to its post, C13 and C14 to the amplifier, the bus to C11's post and the body bond (D-729, D-796, D-801)", None, None,
             layers=[(Part.makeCompound(reds), "wire-red"), (Part.makeCompound(blacks), "wire-black"), (Part.makeCompound(lugs), "tin"),
                     (Part.makeCompound(shrinks_r), "shrink-red"), (Part.makeCompound(shrinks_b), "shrink"),
                     (Part.makeCompound(hardw), "zinc")],

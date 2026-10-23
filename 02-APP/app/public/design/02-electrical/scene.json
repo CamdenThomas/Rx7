@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-22T21:40:54-06:00",
+ "built": "2026-10-22T22:24:24-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -1239,9 +1239,9 @@
    "confirm": true,
    "place_note": "a judgement: the top of the passenger dash, mounted first with the dash over it, its face up, its long side across the car and its plug on a pigtail inboard (boxes FRB where, D-767, D-768 - nothing measured)",
    "size_mm": {
-    "x": 597.2,
+    "x": 554.2,
     "y": 150.0,
-    "z": 242.2
+    "z": 233.8
    },
    "origin": "the board's centre; x along the box outboard (-x the inboard end), +y forward, z up",
    "connectors": [],
@@ -1398,9 +1398,11 @@
     "frb-pigtail-grommet",
     "frb-drbf-1a",
     "frb-frb-pigtail",
-    "frb-qp-c03",
+    "frb-post-c03",
+    "frb-boot-c03",
     "frb-feed-lead",
-    "frb-qp-c16",
+    "frb-post-c16",
+    "frb-boot-c16",
     "frb-gnd-lead",
     "frb-harness-c03",
     "frb-harness-c16",
@@ -1418,7 +1420,7 @@
     "inside": []
    },
    "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, two rows of seven; at the inboard end a minis' block of 7 x 4 - the 21 minis in a boxed grid of three rows, under them F30's MAXI lying across five slots and the laptop's USB-C (D-777) lying across two (D-779); under the relays the four blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776)",
-   "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair in a DRBM-3A flange whose M8 and M10 studs take the 2 AWG feed and the ground (D-765), on a bracket inboard of the box at the end of a short sealed pigtail from the box's inboard end (D-768). The FRB comes out by unplugging that one plug and undoing the studs' two cable nuts. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)"
+   "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair mated in a DRBF-1A flange inboard of the box at the end of a short sealed pigtail out of the box's inboard end face, low (D-768, D-797). The power on two booted 3/8 posts low in its outboard end face: C03's red feed from the jump box and C16's black ground back to it (D-797, D-798, D-801), each on a short lead under the board to J4 / J5 (D-799). The FRB comes out by unplugging its DRB and undoing the two posts' nuts. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)"
   },
   {
    "id": "frb-face-labels",
@@ -5981,17 +5983,17 @@
    "box_item": "FRB-PIGTAIL"
   },
   {
-   "id": "frb-qp-c03",
-   "name": "Quick plug, red: C03 - the FRB's feed in from the jump box (Amphenol SurLok Plus 8 mm, threaded stud; D-793, D-797)",
+   "id": "frb-post-c03",
+   "name": "the red post: C03 - the FRB's feed in from the jump box, an insulated 3/8 pass-thru stud (P314; D-797, D-801)",
    "kind": "module",
    "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-QP-C03.glb",
-   "bytes": 27652,
+   "glb": "boxes/parts/FRB-POST-C03.glb",
+   "bytes": 41696,
    "parent": "frb",
    "place": {
-    "x": 102.58,
+    "x": 94.58,
     "y": -18.5,
-    "z": -49.65,
+    "z": -51.25,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6000,27 +6002,57 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 110.5,
-    "y": 30.0,
-    "z": 53.4
+    "x": 54.5,
+    "y": 22.0,
+    "z": 51.0
    },
-   "origin": "Amphenol SurLok Plus IC-10 (00-CAR S-697, SP-8353); the threaded version's depth estimate (QP_INSIDE, QP_STUD)",
+   "origin": "Littelfuse JBPT class (D-800 / D-801) - a smaller post's figures, estimate",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "QP-C03"
+   "box_item": "POST-C03"
+  },
+  {
+   "id": "frb-boot-c03",
+   "name": "the C03 post's red boot (D-801)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-BOOT-C03.glb",
+   "bytes": 7592,
+   "parent": "frb",
+   "place": {
+    "x": 109.83,
+    "y": -18.5,
+    "z": -24.75,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 34.0,
+    "y": 27.0,
+    "z": 27.0
+   },
+   "origin": "a choice",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "BOOT-C03"
   },
   {
    "id": "frb-feed-lead",
-   "name": "the FRB's 2 AWG feed lead: from C03's stud on a flag lug to J4's lug under the board (D-797)",
+   "name": "the FRB's 2 AWG feed lead: from C03's post on a flag lug to J4's lug under the board (D-799)",
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-FEED-LEAD.glb",
-   "bytes": 64216,
+   "bytes": 64192,
    "parent": "frb",
    "place": {
-    "x": 13.67,
-    "y": -2.82,
+    "x": 22.67,
+    "y": -3.82,
     "z": -30.48,
     "rx": 0.0,
     "ry": 0.0,
@@ -6030,28 +6062,28 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 99.33,
-    "y": 47.36,
-    "z": 27.23
+    "x": 117.33,
+    "y": 49.36,
+    "z": 29.23
    },
-   "origin": "a choice - frb_box_params.py QP_*; its route confirm (R11)",
+   "origin": "a choice; its route confirm (R11)",
    "connectors": [],
    "children": [],
    "source": "",
    "box_item": "FEED-LEAD"
   },
   {
-   "id": "frb-qp-c16",
-   "name": "Quick plug, black: C16 - the FRB's ground back to the jump box's - post (Amphenol SurLok Plus 8 mm, threaded stud; D-793, D-797)",
+   "id": "frb-post-c16",
+   "name": "the black post: C16 - the FRB's ground back to the jump box's - post, an insulated 3/8 pass-thru stud (P314; D-797, D-801)",
    "kind": "module",
    "ref": "boxes FRB",
-   "glb": "boxes/parts/FRB-QP-C16.glb",
-   "bytes": 28496,
+   "glb": "boxes/parts/FRB-POST-C16.glb",
+   "bytes": 41736,
    "parent": "frb",
    "place": {
-    "x": 102.58,
+    "x": 94.58,
     "y": 18.5,
-    "z": -49.65,
+    "z": -47.65,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6060,27 +6092,57 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 110.5,
-    "y": 30.0,
-    "z": 53.4
+    "x": 54.5,
+    "y": 22.0,
+    "z": 47.4
    },
-   "origin": "Amphenol SurLok Plus IC-10 (00-CAR S-697, SP-8353); the threaded version's depth estimate (QP_INSIDE, QP_STUD)",
+   "origin": "Littelfuse JBPT class (D-800 / D-801) - a smaller post's figures, estimate",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "QP-C16"
+   "box_item": "POST-C16"
+  },
+  {
+   "id": "frb-boot-c16",
+   "name": "the C16 post's black boot (D-801)",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-BOOT-C16.glb",
+   "bytes": 7596,
+   "parent": "frb",
+   "place": {
+    "x": 109.83,
+    "y": 18.5,
+    "z": -24.75,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 34.0,
+    "y": 27.0,
+    "z": 27.0
+   },
+   "origin": "a choice",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "BOOT-C16"
   },
   {
    "id": "frb-gnd-lead",
-   "name": "the FRB's 4 AWG ground lead: from C16's stud on a flag lug to J5's lug under the board (D-797)",
+   "name": "the FRB's 4 AWG ground lead: from C16's post on a flag lug to J5's lug under the board (D-799)",
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-GND-LEAD.glb",
-   "bytes": 46348,
+   "bytes": 47076,
    "parent": "frb",
    "place": {
-    "x": 21.39,
-    "y": 13.21,
+    "x": 30.39,
+    "y": 14.21,
     "z": -27.32,
     "rx": 0.0,
     "ry": 0.0,
@@ -6090,11 +6152,11 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 83.88,
-    "y": 26.59,
-    "z": 24.07
+    "x": 101.88,
+    "y": 28.59,
+    "z": 26.07
    },
-   "origin": "a choice - frb_box_params.py QP_*; its route confirm (R11)",
+   "origin": "a choice; its route confirm (R11)",
    "connectors": [],
    "children": [],
    "source": "",
@@ -6102,16 +6164,16 @@
   },
   {
    "id": "frb-harness-c03",
-   "name": "the harness's C03 off its quick plug, down into the dash (D-727, D-797)",
+   "name": "the harness's C03 off its post, down into the dash (D-727, D-801)",
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-HARNESS-C03.glb",
-   "bytes": 13856,
+   "bytes": 13712,
    "parent": "frb",
    "place": {
-    "x": 148.88,
+    "x": 103.43,
     "y": -18.5,
-    "z": -200.61,
+    "z": -192.21,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6122,7 +6184,7 @@
    "size_mm": {
     "x": 41.85,
     "y": 22.23,
-    "z": 151.96
+    "z": 150.96
    },
    "origin": "02-electrical cables C03 (its gauge)",
    "connectors": [],
@@ -6132,16 +6194,16 @@
   },
   {
    "id": "frb-harness-c16",
-   "name": "the harness's C16 off its quick plug, down into the dash (D-727, D-797)",
+   "name": "the harness's C16 off its post, down into the dash (D-727, D-801)",
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-HARNESS-C16.glb",
-   "bytes": 14168,
+   "bytes": 14240,
    "parent": "frb",
    "place": {
-    "x": 149.76,
+    "x": 105.31,
     "y": 18.5,
-    "z": -200.45,
+    "z": -188.45,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6152,7 +6214,7 @@
    "size_mm": {
     "x": 38.12,
     "y": 18.43,
-    "z": 151.8
+    "z": 150.8
    },
    "origin": "02-electrical cables C16 (its gauge)",
    "connectors": [],
@@ -6256,7 +6318,7 @@
    "kind": "unit",
    "box": "PWR",
    "glb": "boxes/PWR.glb",
-   "bytes": 58796,
+   "bytes": 54452,
    "parent": null,
    "place": {
     "x": 450.0,
@@ -6292,12 +6354,14 @@
     "pwr-mrbf",
     "pwr-f34",
     "pwr-neg-bus",
-    "pwr-qp-c04",
-    "pwr-qp-c11",
-    "pwr-qp-c05",
+    "pwr-post-c04",
+    "pwr-boot-c04",
+    "pwr-post-c11",
+    "pwr-boot-c11",
     "pwr-harness-out",
     "pwr-upmix",
     "pwr-f38",
+    "pwr-bond-stud",
     "pwr-conductors",
     "pwr-signal",
     "pwr-quarter-turns"
@@ -6312,7 +6376,7 @@
     "inside": []
    },
    "holds": "the LiFePO4 battery (00-CAR planned P-002, the Ionic S9) held down within the box; the master disconnect, its knob through the lid (D-319); the 2151 dual MRBF block with the starter's 250 A - since D-796 the whole car's feed - and the amplifier's F34 on the disconnect's output stud (D-560); F38; the negative bus, the box's star; the DSP amplifier (DV60, luxury LP57 - picked at Y135), its heatsink one of the box's walls; the upmix board (DV66, luxury LP56) beside the amplifier's inputs (D-729, D-787, D-796)",
-   "joins": "three sealed, touch-safe single-pole quick plugs in the wall, keyed red and black (Amphenol SurLok Plus class, picked at Y134): the 1/0 feed forward to the jump box - the whole car's since D-796 (C04), the 1/0 cranking return (C11), the 1/0 chassis bond to the rear ground stud (C05); one multi-pin plug, L4-AMP, on the amplifier's side apart from them: every speaker output, the head unit's line-level pair with its drain, the remote (an HDP20 24-29 until Y134 / Y136 pick it). Inside: the battery's two booted leads (C12, C05), the amplifier's feed and return (C13, C14). The lid lifts on two flush quarter-turn fasteners, its legend underneath (D-729, D-796)"
+   "joins": "two booted 3/8 posts in the passenger-facing wall: red + for C04 (the 1/0 feed forward to the jump box) and black - for C11 (the 1/0 cranking return); the body bond inside, the negative bus to a ground stud through the floor (C05); one multi-pin plug, L4-AMP, on the amplifier's side: every speaker output, the head unit's line-level pair with its drain, the remote. Inside: the battery's two booted leads (C12, C05), the amplifier's feed and return (C13, C14). The lid lifts on two flush quarter-turn fasteners, its legend underneath (D-729, D-796, D-801)"
   },
   {
    "id": "pwr-lid-print",
@@ -6320,10 +6384,10 @@
    "kind": "module",
    "ref": "boxes PWR",
    "glb": "boxes/parts/PWR-LID-PRINT.glb",
-   "bytes": 965048,
+   "bytes": 1000840,
    "parent": "pwr",
    "place": {
-    "x": 28.63,
+    "x": 20.57,
     "y": 15.65,
     "z": 216.95,
     "rx": 0.0,
@@ -6334,7 +6398,7 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 214.84,
+    "x": 230.96,
     "y": 110.37,
     "z": 4.1
    },
@@ -6765,17 +6829,17 @@
    "box_item": "NEG-BUS"
   },
   {
-   "id": "pwr-qp-c04",
-   "name": "Quick plug, red: C04 1/0 AWG - the feed forward to the jump box (D-796) (Amphenol SurLok Plus 10.3 mm, D-793)",
+   "id": "pwr-post-c04",
+   "name": "the red post: C04 1/0 AWG - the feed forward to the jump box (D-796), an insulated 3/8 pass-thru stud (P314, D-801)",
    "kind": "module",
    "ref": "boxes PWR",
-   "glb": "boxes/parts/PWR-QP-C04.glb",
-   "bytes": 20192,
+   "glb": "boxes/parts/PWR-POST-C04.glb",
+   "bytes": 42028,
    "parent": "pwr",
    "place": {
-    "x": 184.05,
+    "x": 180.0,
     "y": -50.5,
-    "z": 38.5,
+    "z": 36.6,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6784,28 +6848,58 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 124.7,
-    "y": 41.2,
-    "z": 63.1
+    "x": 67.0,
+    "y": 30.0,
+    "z": 59.4
    },
-   "origin": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long",
+   "origin": "Littelfuse JBPT class (D-800 / D-801) - its figures estimate (cad_shapes.POST)",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "QP-C04"
+   "box_item": "POST-C04"
   },
   {
-   "id": "pwr-qp-c11",
-   "name": "Quick plug, black: C11 1/0 AWG - the cranking return (Amphenol SurLok Plus 10.3 mm, D-793)",
+   "id": "pwr-boot-c04",
+   "name": "the C04 post's red boot (D-801)",
    "kind": "module",
    "ref": "boxes PWR",
-   "glb": "boxes/parts/PWR-QP-C11.glb",
-   "bytes": 20204,
+   "glb": "boxes/parts/PWR-BOOT-C04.glb",
+   "bytes": 7564,
    "parent": "pwr",
    "place": {
-    "x": 184.05,
+    "x": 198.5,
+    "y": -50.5,
+    "z": 63.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 40.0,
+    "y": 36.0,
+    "z": 36.0
+   },
+   "origin": "a choice",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "BOOT-C04"
+  },
+  {
+   "id": "pwr-post-c11",
+   "name": "the black post: C11 1/0 AWG - the cranking return, an insulated 3/8 pass-thru stud (P314, D-801)",
+   "kind": "module",
+   "ref": "boxes PWR",
+   "glb": "boxes/parts/PWR-POST-C11.glb",
+   "bytes": 42020,
+   "parent": "pwr",
+   "place": {
+    "x": 180.0,
     "y": -6.5,
-    "z": 38.5,
+    "z": 36.6,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6814,28 +6908,28 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 124.7,
-    "y": 41.2,
-    "z": 63.1
+    "x": 67.0,
+    "y": 30.0,
+    "z": 59.4
    },
-   "origin": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long",
+   "origin": "Littelfuse JBPT class (D-800 / D-801) - its figures estimate (cad_shapes.POST)",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "QP-C11"
+   "box_item": "POST-C11"
   },
   {
-   "id": "pwr-qp-c05",
-   "name": "Quick plug, black: C05 1/0 AWG - the chassis bond (Amphenol SurLok Plus 10.3 mm, D-793)",
+   "id": "pwr-boot-c11",
+   "name": "the C11 post's black boot (D-801)",
    "kind": "module",
    "ref": "boxes PWR",
-   "glb": "boxes/parts/PWR-QP-C05.glb",
-   "bytes": 20204,
+   "glb": "boxes/parts/PWR-BOOT-C11.glb",
+   "bytes": 7568,
    "parent": "pwr",
    "place": {
-    "x": 184.05,
-    "y": 37.5,
-    "z": 38.5,
+    "x": 198.5,
+    "y": -6.5,
+    "z": 63.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6844,26 +6938,26 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 124.7,
-    "y": 41.2,
-    "z": 63.1
+    "x": 40.0,
+    "y": 36.0,
+    "z": 36.0
    },
-   "origin": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long",
+   "origin": "a choice",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "QP-C05"
+   "box_item": "BOOT-C11"
   },
   {
    "id": "pwr-harness-out",
-   "name": "the runs leaving the box, drawn on 150 mm: the four heavy cables in black braided sleeve with their colour's heat-shrink and label bands, and L4-AMP's harness (D-792, D-794)",
+   "name": "the runs leaving the box, drawn on 150 mm: the two heavy cables in black braided sleeve with their colour's heat-shrink and label bands, and L4-AMP's harness (D-792, D-794)",
    "kind": "module",
    "ref": "boxes PWR",
    "glb": "boxes/parts/PWR-HARNESS-OUT.glb",
-   "bytes": 294724,
+   "bytes": 135056,
    "parent": "pwr",
    "place": {
-    "x": 257.85,
+    "x": 234.73,
     "y": 88.49,
     "z": -10.96,
     "rx": 0.0,
@@ -6874,7 +6968,7 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 94.57,
+    "x": 140.82,
     "y": 304.02,
     "z": 214.16
    },
@@ -6945,17 +7039,47 @@
    "box_item": "F38"
   },
   {
+   "id": "pwr-bond-stud",
+   "name": "the battery's body bond inside the box: a 3/8 stainless stud through the floor to bare metal under the bin (P058, D-801)",
+   "kind": "module",
+   "ref": "boxes PWR",
+   "glb": "boxes/parts/PWR-BOND-STUD.glb",
+   "bytes": 13060,
+   "parent": "pwr",
+   "place": {
+    "x": 150.5,
+    "y": -21.0,
+    "z": -13.8,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 18.0,
+    "y": 18.48,
+    "z": 48.8
+   },
+   "origin": "D-801; P058 (3/8 stainless); its place a choice",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "BOND-STUD"
+  },
+  {
    "id": "pwr-conductors",
-   "name": "the heavy conductors inside on their lugs: C12 and the battery's - from the post clamps, C04 out to its plug, C13 and C14 to the amplifier, the bus to the black plugs (D-729, D-796)",
+   "name": "the heavy conductors inside on their lugs: C12 and the battery's - from the post clamps, C04 out to its post, C13 and C14 to the amplifier, the bus to C11's post and the body bond (D-729, D-796, D-801)",
    "kind": "module",
    "ref": "boxes PWR",
    "glb": "boxes/parts/PWR-CONDUCTORS.glb",
-   "bytes": 862540,
+   "bytes": 925704,
    "parent": "pwr",
    "place": {
     "x": 32.05,
     "y": -14.41,
-    "z": 20.45,
+    "z": -0.13,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6966,7 +7090,7 @@
    "size_mm": {
     "x": 303.47,
     "y": 171.81,
-    "z": 195.17
+    "z": 215.75
    },
    "origin": "the packing; the lugs P064 / P098 class figures - lengths confirm at the build",
    "connectors": [],
@@ -7056,7 +7180,7 @@
    "size_mm": {
     "x": 501.5,
     "y": 527.9,
-    "z": 240.3
+    "z": 232.2
    },
    "origin": "the plate's centre on the firewall; z into the engine bay, +x outboard (the inboard wall at -x, toward the car's centre), +y down the firewall (the posts on top, at -y)",
    "connectors": [],
@@ -7071,9 +7195,12 @@
     "jmp-boot-pos",
     "jmp-cabin-neg",
     "jmp-boot-neg",
-    "jmp-qp-c15",
-    "jmp-qp-c17",
-    "jmp-qp-c07",
+    "jmp-post-c15",
+    "jmp-boot-c15",
+    "jmp-post-c17",
+    "jmp-boot-c17",
+    "jmp-post-c07",
+    "jmp-boot-c07",
     "jmp-f18",
     "jmp-apd12",
     "jmp-bars",
@@ -7099,7 +7226,7 @@
     "inside": []
    },
    "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
-   "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and, on the 150 A MRBF block's stud, C03 (2 AWG to the FRB) and C10 (2 AWG to the PMU-24); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795, D-796, D-797, D-798)"
+   "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and, on the 150 A MRBF block's stud, C03 (2 AWG to the FRB) and C10 (2 AWG to the PMU-24); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, three booted posts in the inboard wall: red C15 to the starter, red C07 from the alternator (F18 inside), black C17 to the engine block - and the engine leg's bay pigtail to one Deutsch DRB (D-795, D-796, D-797, D-798, D-801)"
   },
   {
    "id": "jmp-inboard-wall",
@@ -7402,17 +7529,17 @@
    "box_item": "BOOT-NEG"
   },
   {
-   "id": "jmp-qp-c15",
-   "name": "Quick plug, red: C15 1/0 AWG - the starter's lead (bay side, the inboard wall) (Amphenol SurLok Plus 10.3 mm, threaded stud, D-793, D-795)",
+   "id": "jmp-post-c15",
+   "name": "the red post: C15 1/0 AWG - the starter's lead (bay side, the inboard wall; P314, D-801)",
    "kind": "module",
    "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-QP-C15.glb",
-   "bytes": 31236,
+   "glb": "boxes/parts/JMP-POST-C15.glb",
+   "bytes": 42012,
    "parent": "jmp",
    "place": {
-    "x": -119.95,
+    "x": -103.5,
     "y": -46.0,
-    "z": 9.4,
+    "z": 15.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -7421,28 +7548,58 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 121.9,
-    "y": 41.2,
-    "z": 63.1
+    "x": 89.0,
+    "y": 30.0,
+    "z": 59.4
    },
-   "origin": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long; the threaded receptacle's depth estimate",
+   "origin": "Littelfuse JBPT class (D-800 / D-801) - its figures estimate (cad_shapes.POST)",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "QP-C15"
+   "box_item": "POST-C15"
   },
   {
-   "id": "jmp-qp-c17",
-   "name": "Quick plug, black: C17 1/0 AWG - the block's lead (bay side, the inboard wall) (Amphenol SurLok Plus 10.3 mm, threaded stud, D-793, D-795)",
+   "id": "jmp-boot-c15",
+   "name": "the C15 post's red boot (D-801)",
    "kind": "module",
    "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-QP-C17.glb",
-   "bytes": 31244,
+   "glb": "boxes/parts/JMP-BOOT-C15.glb",
+   "bytes": 7564,
    "parent": "jmp",
    "place": {
-    "x": -119.95,
+    "x": -133.0,
+    "y": -46.0,
+    "z": 12.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 40.0,
+    "y": 36.0,
+    "z": 36.0
+   },
+   "origin": "a choice",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "BOOT-C15"
+  },
+  {
+   "id": "jmp-post-c17",
+   "name": "the black post: C17 1/0 AWG - the block's lead (bay side, the inboard wall; P314, D-801)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-POST-C17.glb",
+   "bytes": 42004,
+   "parent": "jmp",
+   "place": {
+    "x": -103.5,
     "y": 0.0,
-    "z": 35.4,
+    "z": 41.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -7451,28 +7608,28 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 121.9,
-    "y": 41.2,
-    "z": 63.1
+    "x": 89.0,
+    "y": 30.0,
+    "z": 59.4
    },
-   "origin": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long; the threaded receptacle's depth estimate",
+   "origin": "Littelfuse JBPT class (D-800 / D-801) - its figures estimate (cad_shapes.POST)",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "QP-C17"
+   "box_item": "POST-C17"
   },
   {
-   "id": "jmp-qp-c07",
-   "name": "Quick plug, red: C07 6 AWG - the alternator's charge wire, through F18 (bay side, the inboard wall) (Amphenol SurLok Plus 5.7 mm, threaded stud, D-793, D-795)",
+   "id": "jmp-boot-c17",
+   "name": "the C17 post's black boot (D-801)",
    "kind": "module",
    "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-QP-C07.glb",
-   "bytes": 31844,
+   "glb": "boxes/parts/JMP-BOOT-C17.glb",
+   "bytes": 7568,
    "parent": "jmp",
    "place": {
-    "x": -116.4,
-    "y": 34.0,
-    "z": 4.5,
+    "x": -133.0,
+    "y": 0.0,
+    "z": 38.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -7481,15 +7638,75 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 90.8,
-    "y": 27.0,
-    "z": 43.5
+    "x": 40.0,
+    "y": 36.0,
+    "z": 36.0
    },
-   "origin": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 5.7 mm's flange 27.0, body 16.5, plug 55.1 long; the threaded receptacle's depth estimate",
+   "origin": "a choice",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "QP-C07"
+   "box_item": "BOOT-C17"
+  },
+  {
+   "id": "jmp-post-c07",
+   "name": "the red post: C07 6 AWG - the alternator's charge wire, on to F18 (bay side, the inboard wall; P314, D-801)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-POST-C07.glb",
+   "bytes": 41468,
+   "parent": "jmp",
+   "place": {
+    "x": -109.5,
+    "y": 34.0,
+    "z": 3.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 77.0,
+    "y": 30.0,
+    "z": 47.8
+   },
+   "origin": "Littelfuse JBPT class (D-800 / D-801) - its figures estimate (cad_shapes.POST)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "POST-C07"
+  },
+  {
+   "id": "jmp-boot-c07",
+   "name": "the C07 post's red boot (D-801)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-BOOT-C07.glb",
+   "bytes": 7564,
+   "parent": "jmp",
+   "place": {
+    "x": -133.0,
+    "y": 34.0,
+    "z": 0.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 40.0,
+    "y": 36.0,
+    "z": 36.0
+   },
+   "origin": "a choice",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "BOOT-C07"
   },
   {
    "id": "jmp-f18",
@@ -7823,11 +8040,11 @@
   },
   {
    "id": "jmp-runs-out",
-   "name": "the heavy runs off their lugs and plugs, drawn on 150 mm: C04 and C11 down, C03 and C16 up behind the dash, C15, C17 and C07 forward and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)",
+   "name": "the heavy runs off their lugs, drawn on 150 mm: C04 and C11 down, C03 and C16 up behind the dash, C15, C17 and C07 forward and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-RUNS-OUT.glb",
-   "bytes": 146728,
+   "bytes": 147268,
    "parent": "jmp",
    "place": {
     "x": -101.22,
@@ -7843,7 +8060,7 @@
    "size_mm": {
     "x": 209.74,
     "y": 386.54,
-    "z": 178.03
+    "z": 169.93
    },
    "origin": "the Power Box's (D-794)",
    "connectors": [],
@@ -24742,7 +24959,7 @@
     "label": "The jump box's cabin-side + post"
    },
    "to": {
-    "part": "frb-qp-c03",
+    "part": "frb-post-c03",
     "label": "the FRB's red 8 mm quick plug on its passenger end (D-796, D-797)"
    },
    "path": [
@@ -24777,34 +24994,34 @@
      "z": 659.8
     },
     {
-     "x": 492.6,
+     "x": 484.6,
      "y": -808.5,
      "z": 659.8
     },
     {
-     "x": 505.7,
+     "x": 497.7,
      "y": -808.5,
      "z": 661.7
     },
     {
-     "x": 515.1,
+     "x": 507.1,
      "y": -808.5,
      "z": 667.3
     },
     {
-     "x": 520.7,
+     "x": 512.7,
      "y": -808.5,
      "z": 676.7
     },
     {
-     "x": 522.6,
+     "x": 514.6,
      "y": -808.5,
      "z": 689.8
     },
     {
-     "x": 522.6,
+     "x": 514.6,
      "y": -808.5,
-     "z": 753.1
+     "z": 749.5
     }
    ]
   },
@@ -24825,7 +25042,7 @@
    "leg": "",
    "resolved": "the cable's run (cables C04); its length 18 ft is the record's, confirm",
    "from": {
-    "part": "pwr-qp-c04",
+    "part": "pwr-post-c04",
     "label": "MRBF"
    },
    "to": {
@@ -24834,57 +25051,57 @@
    },
    "path": [
     {
-     "x": 634.0,
+     "x": 630.0,
      "y": -2610.5,
-     "z": 519.0
+     "z": 514.1
     },
     {
-     "x": 634.0,
+     "x": 630.0,
      "y": -2610.5,
      "z": 215.0
     },
     {
-     "x": 634.0,
+     "x": 630.0,
      "y": -2608.6,
      "z": 201.9
     },
     {
-     "x": 634.0,
+     "x": 630.0,
      "y": -2603.0,
      "z": 192.5
     },
     {
-     "x": 634.0,
+     "x": 630.0,
      "y": -2593.6,
      "z": 186.9
     },
     {
-     "x": 634.0,
+     "x": 630.0,
      "y": -2580.5,
      "z": 185.0
     },
     {
-     "x": 634.0,
-     "y": -2411.7,
+     "x": 630.0,
+     "y": -2413.5,
      "z": 185.0
     },
     {
-     "x": 634.8,
-     "y": -2406.6,
+     "x": 630.8,
+     "y": -2407.6,
      "z": 185.0
     },
     {
-     "x": 637.0,
-     "y": -2402.9,
+     "x": 633.4,
+     "y": -2403.4,
      "z": 185.0
     },
     {
-     "x": 640.6,
-     "y": -2400.7,
+     "x": 637.6,
+     "y": -2400.8,
      "z": 185.0
     },
     {
-     "x": 645.7,
+     "x": 643.5,
      "y": -2400.0,
      "z": 185.0
     },
@@ -25076,93 +25293,6 @@
    ]
   },
   {
-   "id": "C05",
-   "kind": "cable",
-   "parent": null,
-   "circuit": "Battery - post -> the Power Box's negative bus -> its black bond quick plug -> the rear ground stud (D-729)",
-   "housing": "",
-   "cav": 0,
-   "awg": "1/0",
-   "colour": "BLK",
-   "state": "LIVE",
-   "lands_on": "",
-   "src": "02-electrical cables C05",
-   "hex": "#1c1c1c",
-   "radius_mm": 6.25,
-   "leg": "",
-   "resolved": "the cable's run (cables C05); its length 3 ft is the record's, confirm",
-   "from": {
-    "part": "pwr-qp-c05",
-    "label": "Battery - post"
-   },
-   "to": {
-    "part": "rear-node",
-    "label": "the rear ground stud (D-729)"
-   },
-   "path": [
-    {
-     "x": 634.0,
-     "y": -2522.5,
-     "z": 519.0
-    },
-    {
-     "x": 634.0,
-     "y": -2534.0,
-     "z": 519.0
-    },
-    {
-     "x": 633.5,
-     "y": -2538.1,
-     "z": 519.0
-    },
-    {
-     "x": 631.7,
-     "y": -2541.0,
-     "z": 519.0
-    },
-    {
-     "x": 628.8,
-     "y": -2542.8,
-     "z": 519.0
-    },
-    {
-     "x": 624.6,
-     "y": -2543.4,
-     "z": 519.0
-    },
-    {
-     "x": 15.8,
-     "y": -2543.4,
-     "z": 519.0
-    },
-    {
-     "x": 8.9,
-     "y": -2543.4,
-     "z": 520.0
-    },
-    {
-     "x": 3.9,
-     "y": -2543.4,
-     "z": 522.9
-    },
-    {
-     "x": 1.0,
-     "y": -2543.4,
-     "z": 527.8
-    },
-    {
-     "x": 0.0,
-     "y": -2543.4,
-     "z": 534.7
-    },
-    {
-     "x": 0.0,
-     "y": -2543.4,
-     "z": 554.0
-    }
-   ]
-  },
-  {
    "id": "C06",
    "kind": "cable",
    "parent": null,
@@ -25270,7 +25400,7 @@
     "label": "Alternator B+"
    },
    "to": {
-    "part": "jmp-qp-c07",
+    "part": "jmp-post-c07",
     "label": "the jump post"
    },
    "path": [
@@ -25281,57 +25411,57 @@
     },
     {
      "x": -150.0,
-     "y": -568.7,
+     "y": -566.8,
      "z": 520.6
     },
     {
      "x": -148.1,
-     "y": -581.8,
+     "y": -579.9,
      "z": 520.6
     },
     {
      "x": -142.5,
-     "y": -591.2,
+     "y": -589.3,
      "z": 520.6
     },
     {
      "x": -133.1,
-     "y": -596.8,
+     "y": -594.9,
      "z": 520.6
     },
     {
      "x": -120.0,
-     "y": -598.7,
+     "y": -596.8,
      "z": 520.6
     },
     {
-     "x": 183.6,
-     "y": -598.7,
+     "x": 190.5,
+     "y": -596.8,
      "z": 520.6
     },
     {
-     "x": 196.7,
-     "y": -598.7,
+     "x": 203.6,
+     "y": -596.8,
      "z": 522.5
     },
     {
-     "x": 206.1,
-     "y": -598.7,
+     "x": 213.0,
+     "y": -596.8,
      "z": 528.1
     },
     {
-     "x": 211.7,
-     "y": -598.7,
+     "x": 218.6,
+     "y": -596.8,
      "z": 537.5
     },
     {
-     "x": 213.6,
-     "y": -598.7,
+     "x": 220.5,
+     "y": -596.8,
      "z": 550.6
     },
     {
-     "x": 213.6,
-     "y": -598.7,
+     "x": 220.5,
+     "y": -596.8,
      "z": 606.0
     }
    ]
@@ -25440,7 +25570,7 @@
    "leg": "",
    "resolved": "the cable's run (cables C11); its length 18 ft is the record's, confirm",
    "from": {
-    "part": "pwr-qp-c11",
+    "part": "pwr-post-c11",
     "label": "The Power Box's negative bus"
    },
    "to": {
@@ -25449,84 +25579,84 @@
    },
    "path": [
     {
-     "x": 634.0,
+     "x": 630.0,
      "y": -2566.5,
-     "z": 519.0
+     "z": 514.1
     },
     {
-     "x": 634.0,
+     "x": 630.0,
      "y": -2566.5,
      "z": 200.0
     },
     {
-     "x": 634.0,
+     "x": 630.0,
      "y": -2564.6,
      "z": 186.9
     },
     {
-     "x": 634.0,
+     "x": 630.0,
      "y": -2559.0,
      "z": 177.5
     },
     {
-     "x": 634.0,
+     "x": 630.0,
      "y": -2549.6,
      "z": 171.9
     },
     {
-     "x": 634.0,
+     "x": 630.0,
      "y": -2536.5,
      "z": 170.0
     },
     {
-     "x": 634.0,
-     "y": -2404.9,
+     "x": 630.0,
+     "y": -2406.8,
      "z": 170.0
     },
     {
-     "x": 634.4,
-     "y": -2402.8,
+     "x": 630.4,
+     "y": -2403.8,
      "z": 170.0
     },
     {
-     "x": 635.3,
-     "y": -2401.2,
+     "x": 631.7,
+     "y": -2401.7,
+     "z": 170.0
+    },
+    {
+     "x": 633.8,
+     "y": -2400.4,
      "z": 170.0
     },
     {
      "x": 636.8,
-     "y": -2400.3,
-     "z": 170.0
-    },
-    {
-     "x": 639.0,
      "y": -2400.0,
      "z": 170.0
     },
     {
-     "x": 640.1,
+     "x": 638.2,
      "y": -2400.0,
      "z": 170.0
     },
     {
-     "x": 642.2,
+     "x": 641.2,
      "y": -2400.0,
-     "z": 169.7
+     "z": 169.6
     },
     {
-     "x": 643.8,
+     "x": 643.3,
      "y": -2400.0,
-     "z": 168.8
+     "z": 168.3
     },
     {
-     "x": 644.7,
+     "x": 644.6,
      "y": -2400.0,
-     "z": 167.2
+     "z": 166.2
     },
     {
      "x": 645.0,
      "y": -2400.0,
-     "z": 165.1
+     "z": 163.2
     },
     {
      "x": 645.0,
@@ -25707,7 +25837,7 @@
    "leg": "",
    "resolved": "the cable's run (cables C15); its length 4.2 ft is the record's, confirm",
    "from": {
-    "part": "jmp-qp-c15",
+    "part": "jmp-post-c15",
     "label": "Jump post (jump box)"
    },
    "to": {
@@ -25716,57 +25846,57 @@
    },
    "path": [
     {
-     "x": 210.1,
-     "y": -578.1,
+     "x": 226.5,
+     "y": -575.5,
      "z": 686.0
     },
     {
-     "x": 210.1,
-     "y": -578.1,
-     "z": 365.5
+     "x": 226.5,
+     "y": -575.5,
+     "z": 364.3
     },
     {
-     "x": 210.1,
-     "y": -577.2,
-     "z": 359.0
+     "x": 226.5,
+     "y": -574.6,
+     "z": 358.3
     },
     {
-     "x": 210.1,
-     "y": -574.4,
-     "z": 354.3
+     "x": 226.5,
+     "y": -572.1,
+     "z": 354.0
     },
     {
-     "x": 210.1,
-     "y": -569.7,
+     "x": 226.5,
+     "y": -567.8,
      "z": 351.5
     },
     {
-     "x": 210.1,
-     "y": -563.2,
+     "x": 226.5,
+     "y": -561.8,
      "z": 350.6
     },
     {
-     "x": 210.1,
-     "y": -559.9,
+     "x": 226.5,
+     "y": -558.7,
      "z": 350.6
     },
     {
-     "x": 209.1,
-     "y": -553.4,
+     "x": 225.6,
+     "y": -552.7,
      "z": 350.6
     },
     {
-     "x": 206.3,
-     "y": -548.7,
+     "x": 223.1,
+     "y": -548.4,
      "z": 350.6
     },
     {
-     "x": 201.7,
+     "x": 218.8,
      "y": -545.9,
      "z": 350.6
     },
     {
-     "x": 195.1,
+     "x": 212.8,
      "y": -545.0,
      "z": 350.6
     },
@@ -25794,7 +25924,7 @@
    "leg": "",
    "resolved": "the cable's run (cables C16); its length 3 ft is the record's, confirm",
    "from": {
-    "part": "frb-qp-c16",
+    "part": "frb-post-c16",
     "label": "The FRB's black 8 mm quick plug on its passenger end"
    },
    "to": {
@@ -25803,57 +25933,57 @@
    },
    "path": [
     {
-     "x": 522.6,
+     "x": 514.6,
      "y": -771.5,
-     "z": 753.1
+     "z": 750.3
     },
     {
-     "x": 522.6,
+     "x": 514.6,
      "y": -771.5,
      "z": 686.0
     },
     {
-     "x": 522.6,
+     "x": 514.6,
      "y": -769.6,
      "z": 672.9
     },
     {
-     "x": 522.6,
+     "x": 514.6,
      "y": -764.0,
      "z": 663.5
     },
     {
-     "x": 522.6,
+     "x": 514.6,
      "y": -754.6,
      "z": 657.9
     },
     {
-     "x": 522.6,
+     "x": 514.6,
      "y": -741.5,
      "z": 656.0
     },
     {
-     "x": 522.6,
+     "x": 514.6,
      "y": -628.6,
      "z": 656.0
     },
     {
-     "x": 520.7,
+     "x": 512.7,
      "y": -615.5,
      "z": 656.0
     },
     {
-     "x": 515.1,
+     "x": 507.1,
      "y": -606.1,
      "z": 656.0
     },
     {
-     "x": 505.7,
+     "x": 497.7,
      "y": -600.5,
      "z": 656.0
     },
     {
-     "x": 492.6,
+     "x": 484.6,
      "y": -598.6,
      "z": 656.0
     },
@@ -25881,7 +26011,7 @@
    "leg": "",
    "resolved": "the cable's run (cables C17); its length 3 ft is the record's, confirm",
    "from": {
-    "part": "jmp-qp-c17",
+    "part": "jmp-post-c17",
     "label": "The jump box's - post"
    },
    "to": {
@@ -25890,57 +26020,57 @@
    },
    "path": [
     {
-     "x": 210.1,
-     "y": -552.1,
+     "x": 226.5,
+     "y": -549.5,
      "z": 640.0
     },
     {
-     "x": 210.1,
-     "y": -552.1,
+     "x": 226.5,
+     "y": -549.5,
      "z": 360.0
     },
     {
-     "x": 210.1,
-     "y": -550.2,
+     "x": 226.5,
+     "y": -547.6,
      "z": 346.9
     },
     {
-     "x": 210.1,
-     "y": -544.6,
+     "x": 226.5,
+     "y": -542.0,
      "z": 337.5
     },
     {
-     "x": 210.1,
-     "y": -535.2,
+     "x": 226.5,
+     "y": -532.6,
      "z": 331.9
     },
     {
-     "x": 210.1,
-     "y": -522.1,
+     "x": 226.5,
+     "y": -519.5,
      "z": 330.0
     },
     {
-     "x": 210.1,
-     "y": -442.5,
+     "x": 226.5,
+     "y": -449.9,
      "z": 330.0
     },
     {
-     "x": 208.6,
-     "y": -432.7,
+     "x": 224.6,
+     "y": -436.8,
      "z": 330.0
     },
     {
-     "x": 204.4,
-     "y": -425.6,
+     "x": 219.0,
+     "y": -427.5,
      "z": 330.0
     },
     {
-     "x": 197.4,
-     "y": -421.4,
+     "x": 209.7,
+     "y": -421.9,
      "z": 330.0
     },
     {
-     "x": 187.5,
+     "x": 196.6,
      "y": -420.0,
      "z": 330.0
     },
@@ -25958,8 +26088,8 @@
    "part": "frb",
    "name": "Fuse & Relay Box (FRB)",
    "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, two rows of seven; at the inboard end a minis' block of 7 x 4 - the 21 minis in a boxed grid of three rows, under them F30's MAXI lying across five slots and the laptop's USB-C (D-777) lying across two (D-779); under the relays the four blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776)",
-   "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair in a DRBM-3A flange whose M8 and M10 studs take the 2 AWG feed and the ground (D-765), on a bracket inboard of the box at the end of a short sealed pigtail from the box's inboard end (D-768). The FRB comes out by unplugging that one plug and undoing the studs' two cable nuts. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)",
-   "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 184 x 79 x 35 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778). Its wires leave through one flat sealed grommet in the forward wall by the inboard corner (D-776), on a pigtail that turns inboard along the box to the DRB plug and the two power studs on a bracket about 200 mm inboard of it (D-768), the pigtail's length confirm with the dash. The space in the dash is the dash's to make round it (D-767); nothing measured (R11). The sun on the dash top is its heat case (D-720, Y128: 85 C)",
+   "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair mated in a DRBF-1A flange inboard of the box at the end of a short sealed pigtail out of the box's inboard end face, low (D-768, D-797). The power on two booted 3/8 posts low in its outboard end face: C03's red feed from the jump box and C16's black ground back to it (D-797, D-798, D-801), each on a short lead under the board to J4 / J5 (D-799). The FRB comes out by unplugging its DRB and undoing the two posts' nuts. The legs' plugs (L1-E1, L1-E2, L1-E3, L2-F1, L4-R1) and the hard-wired dash bundles (L3-COL, L3-DASH, L3-HU) are set aside until the harness is drawn whole, its breaks placed then (D-727); their housings rows keep box FRB meanwhile. The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)",
+   "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 184 x 79 x 38 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778, D-799). Its power's two quick plugs leave its outboard (passenger) end low, about 75 mm clear needed beside it (confirm with the dash); its wires leave through one flat sealed grommet low in its inboard end, on a pigtail to the DRB pair about 200 mm inboard of it (D-768, D-797)",
    "items": [
     "frb-face-labels",
     "frb-f19-holder",
@@ -26113,9 +26243,11 @@
     "frb-pigtail-grommet",
     "frb-drbf-1a",
     "frb-frb-pigtail",
-    "frb-qp-c03",
+    "frb-post-c03",
+    "frb-boot-c03",
     "frb-feed-lead",
-    "frb-qp-c16",
+    "frb-post-c16",
+    "frb-boot-c16",
     "frb-gnd-lead",
     "frb-harness-c03",
     "frb-harness-c16",
@@ -26132,7 +26264,7 @@
    "part": "pwr",
    "name": "Power Box (PWR)",
    "holds": "the LiFePO4 battery (00-CAR planned P-002, the Ionic S9) held down within the box; the master disconnect, its knob through the lid (D-319); the 2151 dual MRBF block with the starter's 250 A - since D-796 the whole car's feed - and the amplifier's F34 on the disconnect's output stud (D-560); F38; the negative bus, the box's star; the DSP amplifier (DV60, luxury LP57 - picked at Y135), its heatsink one of the box's walls; the upmix board (DV66, luxury LP56) beside the amplifier's inputs (D-729, D-787, D-796)",
-   "joins": "three sealed, touch-safe single-pole quick plugs in the wall, keyed red and black (Amphenol SurLok Plus class, picked at Y134): the 1/0 feed forward to the jump box - the whole car's since D-796 (C04), the 1/0 cranking return (C11), the 1/0 chassis bond to the rear ground stud (C05); one multi-pin plug, L4-AMP, on the amplifier's side apart from them: every speaker output, the head unit's line-level pair with its drain, the remote (an HDP20 24-29 until Y134 / Y136 pick it). Inside: the battery's two booted leads (C12, C05), the amplifier's feed and return (C13, C14). The lid lifts on two flush quarter-turn fasteners, its legend underneath (D-729, D-796)",
+   "joins": "two booted 3/8 posts in the passenger-facing wall: red + for C04 (the 1/0 feed forward to the jump box) and black - for C11 (the 1/0 cranking return); the body bond inside, the negative bus to a ground stud through the floor (C05); one multi-pin plug, L4-AMP, on the amplifier's side: every speaker output, the head unit's line-level pair with its drain, the remote. Inside: the battery's two booted leads (C12, C05), the amplifier's feed and return (C13, C14). The lid lifts on two flush quarter-turn fasteners, its legend underneath (D-729, D-796, D-801)",
    "where": "the passenger-side cargo bin, where the battery sits (D-063, D-729); one sealed enclosure round the battery and everything that serves it; its size the packing's (Y138) from his bin measurement (01-engine M28) - nothing measured yet (R11)",
    "items": [
     "pwr-lid-print",
@@ -26150,12 +26282,14 @@
     "pwr-mrbf",
     "pwr-f34",
     "pwr-neg-bus",
-    "pwr-qp-c04",
-    "pwr-qp-c11",
-    "pwr-qp-c05",
+    "pwr-post-c04",
+    "pwr-boot-c04",
+    "pwr-post-c11",
+    "pwr-boot-c11",
     "pwr-harness-out",
     "pwr-upmix",
     "pwr-f38",
+    "pwr-bond-stud",
     "pwr-conductors",
     "pwr-signal",
     "pwr-quarter-turns"
@@ -26169,7 +26303,7 @@
    "part": "jmp",
    "name": "Jump Box (JMP)",
    "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
-   "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and, on the 150 A MRBF block's stud, C03 (2 AWG to the FRB) and C10 (2 AWG to the PMU-24); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795, D-796, D-797, D-798)",
+   "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and, on the 150 A MRBF block's stud, C03 (2 AWG to the FRB) and C10 (2 AWG to the PMU-24); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, three booted posts in the inboard wall: red C15 to the starter, red C07 from the alternator (F18 inside), black C17 to the engine block - and the engine leg's bay pigtail to one Deutsch DRB (D-795, D-796, D-797, D-798, D-801)",
    "where": "the passenger side of the firewall, on its bay face over the engine leg's pass-through, held to and through it as a brake booster is - the box is the harness's grommet (D-795); the spot and the hole a look at the car",
    "items": [
     "jmp-inboard-wall",
@@ -26182,9 +26316,12 @@
     "jmp-boot-pos",
     "jmp-cabin-neg",
     "jmp-boot-neg",
-    "jmp-qp-c15",
-    "jmp-qp-c17",
-    "jmp-qp-c07",
+    "jmp-post-c15",
+    "jmp-boot-c15",
+    "jmp-post-c17",
+    "jmp-boot-c17",
+    "jmp-post-c07",
+    "jmp-boot-c07",
     "jmp-f18",
     "jmp-apd12",
     "jmp-bars",
@@ -26392,5 +26529,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "0cce4c4731f9281e"
+ "record_stamp": "ef94115da6f7b2c6"
 }

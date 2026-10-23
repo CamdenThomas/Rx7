@@ -10,13 +10,13 @@
   [
    124.0,
    325.52,
-   147.297
+   139.197
   ]
  ],
  "size_mm": {
   "x": 501.5,
   "y": 527.9,
-  "z": 240.3
+  "z": 232.2
  },
  "plate_mm": {
   "x": 248.0,
@@ -32,7 +32,7 @@
  },
  "name": "Jump Box (JMP)",
  "holds": "the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the posts' and the quick plugs' studs; the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with the FRB's 150 A MRBF on it (D-795, D-796, D-797)",
- "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and, on the 150 A MRBF block's stud, C03 (2 AWG to the FRB) and C10 (2 AWG to the PMU-24); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, on the inboard wall: C15 (red) to the starter, C07 (red) from the alternator, C17 (black) to the engine block on quick plugs, and the engine leg's bay pigtail to one Deutsch DRB (D-793, D-795, D-796, D-797, D-798)",
+ "joins": "cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and, on the 150 A MRBF block's stud, C03 (2 AWG to the FRB) and C10 (2 AWG to the PMU-24); on the - C11 (1/0) and C16 (4 AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, three booted posts in the inboard wall: red C15 to the starter, red C07 from the alternator (F18 inside), black C17 to the engine block - and the engine leg's bay pigtail to one Deutsch DRB (D-795, D-796, D-797, D-798, D-801)",
  "where": "the passenger side of the firewall, on its bay face over the engine leg's pass-through, held to and through it as a brake booster is - the box is the harness's grommet (D-795); the spot and the hole a look at the car",
  "items": [
   {
@@ -256,70 +256,136 @@
    "bytes": 7588
   },
   {
-   "id": "QP-C15",
+   "id": "POST-C15",
    "ref": "boxes JMP",
-   "name": "Quick plug, red: C15 1/0 AWG - the starter's lead (bay side, the inboard wall) (Amphenol SurLok Plus 10.3 mm, threaded stud, D-793, D-795)",
-   "glb": "boxes/parts/JMP-QP-C15.glb",
+   "name": "the red post: C15 1/0 AWG - the starter's lead (bay side, the inboard wall; P314, D-801)",
+   "glb": "boxes/parts/JMP-POST-C15.glb",
    "place": [
-    -119.95,
+    -103.5,
     -46.0,
-    9.4
+    15.0
    ],
    "size_mm": [
-    121.9,
-    41.2,
-    63.1
+    89.0,
+    30.0,
+    59.4
    ],
-   "top": 72.5,
-   "what": "the panel receptacle on its threaded stud to the bars inside; its keyed right-angle plug mated outside",
-   "source": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long; the threaded receptacle's depth estimate",
+   "top": 74.4,
+   "what": "an insulated 3/8 pass-thru stud, the cable's ring lug outside under a washer and a nut, its inner stud on the bars",
+   "source": "Littelfuse JBPT class (D-800 / D-801) - its figures estimate (cad_shapes.POST)",
    "why": "",
    "on": "beside",
-   "bytes": 31236
+   "bytes": 42012
   },
   {
-   "id": "QP-C17",
+   "id": "BOOT-C15",
    "ref": "boxes JMP",
-   "name": "Quick plug, black: C17 1/0 AWG - the block's lead (bay side, the inboard wall) (Amphenol SurLok Plus 10.3 mm, threaded stud, D-793, D-795)",
-   "glb": "boxes/parts/JMP-QP-C17.glb",
+   "name": "the C15 post's red boot (D-801)",
+   "glb": "boxes/parts/JMP-BOOT-C15.glb",
    "place": [
-    -119.95,
-    0.0,
-    35.4
+    -133.0,
+    -46.0,
+    12.0
    ],
    "size_mm": [
-    121.9,
-    41.2,
-    63.1
-   ],
-   "top": 98.5,
-   "what": "the panel receptacle on its threaded stud to the bars inside; its keyed right-angle plug mated outside",
-   "source": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 10.3 mm's flange 35.0, body 25.8, plug 83.5 long; the threaded receptacle's depth estimate",
-   "why": "",
-   "on": "beside",
-   "bytes": 31244
-  },
-  {
-   "id": "QP-C07",
-   "ref": "boxes JMP",
-   "name": "Quick plug, red: C07 6 AWG - the alternator's charge wire, through F18 (bay side, the inboard wall) (Amphenol SurLok Plus 5.7 mm, threaded stud, D-793, D-795)",
-   "glb": "boxes/parts/JMP-QP-C07.glb",
-   "place": [
-    -116.4,
-    34.0,
-    4.5
-   ],
-   "size_mm": [
-    90.8,
-    27.0,
-    43.5
+    40.0,
+    36.0,
+    36.0
    ],
    "top": 48.0,
-   "what": "the panel receptacle on its threaded stud to the bars inside; its keyed right-angle plug mated outside",
-   "source": "Amphenol SurLok Plus catalogue IC-10 (00-CAR S-697, SP-8353): the 5.7 mm's flange 27.0, body 16.5, plug 55.1 long; the threaded receptacle's depth estimate",
+   "what": "pulled off to reach the nut",
+   "source": "a choice",
+   "why": "",
+   "on": "POST-C15",
+   "bytes": 7564
+  },
+  {
+   "id": "POST-C17",
+   "ref": "boxes JMP",
+   "name": "the black post: C17 1/0 AWG - the block's lead (bay side, the inboard wall; P314, D-801)",
+   "glb": "boxes/parts/JMP-POST-C17.glb",
+   "place": [
+    -103.5,
+    0.0,
+    41.0
+   ],
+   "size_mm": [
+    89.0,
+    30.0,
+    59.4
+   ],
+   "top": 100.4,
+   "what": "an insulated 3/8 pass-thru stud, the cable's ring lug outside under a washer and a nut, its inner stud on the bars",
+   "source": "Littelfuse JBPT class (D-800 / D-801) - its figures estimate (cad_shapes.POST)",
    "why": "",
    "on": "beside",
-   "bytes": 31844
+   "bytes": 42004
+  },
+  {
+   "id": "BOOT-C17",
+   "ref": "boxes JMP",
+   "name": "the C17 post's black boot (D-801)",
+   "glb": "boxes/parts/JMP-BOOT-C17.glb",
+   "place": [
+    -133.0,
+    0.0,
+    38.0
+   ],
+   "size_mm": [
+    40.0,
+    36.0,
+    36.0
+   ],
+   "top": 74.0,
+   "what": "pulled off to reach the nut",
+   "source": "a choice",
+   "why": "",
+   "on": "POST-C17",
+   "bytes": 7568
+  },
+  {
+   "id": "POST-C07",
+   "ref": "boxes JMP",
+   "name": "the red post: C07 6 AWG - the alternator's charge wire, on to F18 (bay side, the inboard wall; P314, D-801)",
+   "glb": "boxes/parts/JMP-POST-C07.glb",
+   "place": [
+    -109.5,
+    34.0,
+    3.0
+   ],
+   "size_mm": [
+    77.0,
+    30.0,
+    47.8
+   ],
+   "top": 50.8,
+   "what": "an insulated 3/8 pass-thru stud, the cable's ring lug outside under a washer and a nut, its inner stud on the bars",
+   "source": "Littelfuse JBPT class (D-800 / D-801) - its figures estimate (cad_shapes.POST)",
+   "why": "",
+   "on": "beside",
+   "bytes": 41468
+  },
+  {
+   "id": "BOOT-C07",
+   "ref": "boxes JMP",
+   "name": "the C07 post's red boot (D-801)",
+   "glb": "boxes/parts/JMP-BOOT-C07.glb",
+   "place": [
+    -133.0,
+    34.0,
+    0.0
+   ],
+   "size_mm": [
+    40.0,
+    36.0,
+    36.0
+   ],
+   "top": 36.0,
+   "what": "pulled off to reach the nut",
+   "source": "a choice",
+   "why": "",
+   "on": "POST-C07",
+   "bytes": 7564
   },
   {
    "id": "F18",
@@ -566,7 +632,7 @@
   {
    "id": "RUNS-OUT",
    "ref": "boxes JMP",
-   "name": "the heavy runs off their lugs and plugs, drawn on 150 mm: C04 and C11 down, C03 and C16 up behind the dash, C15, C17 and C07 forward and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)",
+   "name": "the heavy runs off their lugs, drawn on 150 mm: C04 and C11 down, C03 and C16 up behind the dash, C15, C17 and C07 forward and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)",
    "glb": "boxes/parts/JMP-RUNS-OUT.glb",
    "place": [
     -101.22,
@@ -576,14 +642,14 @@
    "size_mm": [
     209.74,
     386.54,
-    178.03
+    169.93
    ],
-   "top": 147.3,
+   "top": 139.2,
    "what": "each run's first 150 mm; the rest is the harness's",
    "source": "the Power Box's (D-794)",
    "why": "",
    "on": "beside",
-   "bytes": 146728
+   "bytes": 147268
   },
   {
    "id": "FIXINGS",
@@ -659,7 +725,7 @@
  "drawn": {
   "script": "jmp_box",
   "step": "02-PROJECTS/02-electrical/00-design/jump-box/cad/jmp_box.step",
-  "built": "2026-10-22T21:33:47-06:00"
+  "built": "2026-10-22T22:22:59-06:00"
  },
  "notes": [
   "the cover 224 x 166 x 76 mm off the firewall (2.8 L), the plate 248 x 190; the posts' flip covers 40 above its top (D-795)"

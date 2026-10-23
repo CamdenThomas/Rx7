@@ -18,8 +18,8 @@ record's) to its band's bundle, tied, to the flat sealed grommet low in the inbo
 links (D-782); the REDCUBE terminals with their press-fit pins, the feed's and ground's lugs, washers and bolts (D-775), and
 the short 2 AWG and 4 AWG leads from them to the power's quick plugs.
 
-The power (D-797, D-798): C03's red and C16's black SurLok Plus 8 mm receptacles low in the outboard end wall, their
-right-angle plugs mated and turned down, the harness's cables drawn on for HARNESS_STUB. Outside, on the pigtail: the
+The power (D-797, D-798, D-801): C03's red and C16's black booted 3/8 posts low in the outboard end wall, the cables'
+ring lugs turned down, the harness's cables drawn on for HARNESS_STUB. Outside, on the pigtail: the
 sleeved bundle and its boots to the DRB pair inboard of the box (D-768), the DRB12 receptacle and the DRB16 plug mated in
 TE's DRBF-1A (TE's models, their collars on the sleeve's two ends), the Drop leg drawn on from the plug and left to the
 harness (D-727).
@@ -44,7 +44,7 @@ ROOT = os.path.abspath(os.path.join(DESIGN, "..", "..", ".."))
 sys.path.insert(0, os.path.join(DESIGN, "tools"))
 sys.path.insert(0, os.path.join(ROOT, "02-PROJECTS", "03-cad", "model"))
 import box_cad as B  # noqa: E402
-from cad_shapes import (NUT, WASHER, bolt, boot, hex_prism, matrix, nut, orient, ring_lug, round_corners,  # noqa: E402
+from cad_shapes import (NUT, WASHER, bolt, boot, booted_post, hex_prism, matrix, nut, orient, ring_lug, round_corners,  # noqa: E402
                         rrect_wire, soften, stadium, sweep, text_solid, to_bbox, tube, vendor, washer)
 import frame  # noqa: E402
 
@@ -120,8 +120,8 @@ def main():
     gy = 0.0                                         # the slot low in the inboard end wall (-x), on the box's centre line (D-797)
     shell = shell.cut(B.cuboid(-BX / 2, gy, slot_z0, 3 * wt, P["SLOT_W"], P["SLOT_H"]))
     zq = (bottom + wt) / 2.0                         # the power plugs' axis: the middle of the space under the board (D-797)
-    for ys in (-1.0, 1.0):                           # their receptacles' holes in the outboard end wall
-        shell = shell.cut(Part.makeCylinder(P["QP_BODY_D"] / 2 + 0.5, 3 * wt, V(BX / 2 - 2 * wt, ys * P["QP_Y"], zq), V(1, 0, 0)))
+    for ys in (-1.0, 1.0):                           # their posts' holes in the outboard end wall (D-801)
+        shell = shell.cut(Part.makeCylinder(5.5, 3 * wt, V(BX / 2 - 2 * wt, ys * P["QP_Y"], zq), V(1, 0, 0)))
     boss, boss_h = 7.0, -1.0 - (bottom + wt)         # the corner bosses, up from the cover to 1 mm under the board
     corners = [(kx * (BX / 2 - wt - boss / 2), ky * (BY / 2 - wt - boss / 2)) for kx in (-1, 1) for ky in (-1, 1)]
     for (cx_, cy_) in corners:
@@ -422,65 +422,55 @@ def main():
             source="a choice - its length confirm (R11)", on="PIGTAIL-GROMMET")
     outside = ["FRB-PIGTAIL", "PIGTAIL-GROMMET", "DRB-RECEPTACLE", "DRB-PLUG", "DRBF-1A"]
 
-    # ---- the power (D-797, D-798): C03's red and C16's black 8 mm quick plugs low in the outboard end wall, their threaded
-    #      receptacles' studs inside under the board, each a short lead on a right-angle (flag) lug to J4 / J5's lug
+    # ---- the power (D-797, D-798, D-801): C03's red and C16's black booted 3/8 posts low in the outboard end wall - a smaller
+    #      post than the boxes' (its locknut under the board); inside, each stud a short lead on a right-angle (flag) lug to
+    #      J4 / J5's lug
     xo = BX / 2                                      # the end wall's outer face
-    f_, bd_, ins = P["QP_FLANGE"], P["QP_BODY_D"], wt + P["QP_INSIDE"]
-    sa, sl, sh_, sd = P["QP_RA"]
+    small = {"collar_r": 11.0, "locknut_r": 10.5, "boot_r": 13.5, "boot_h": 34.0, "out": 20.0}
     hcab = []
-    for cid, col, ysign, ref, od, colour in (("C03", "red", -1.0, "J4", P["AWG2_OD"], "wire-red"),
-                                             ("C16", "black", 1.0, "J5", P["AWG4_OD"], "wire-black")):
+    for cid, col, ysign, ref, od, colour, gauge in (("C03", "red", -1.0, "J4", P["AWG2_OD"], "wire-red", "2"),
+                                                    ("C16", "black", 1.0, "J5", P["AWG4_OD"], "wire-black", "4")):
         yq = ysign * P["QP_Y"]
         rc = "plug-red" if col == "red" else "plug-black"
-        rec_ = soften(B.cuboid(xo + 1.5, yq, zq - f_ / 2, 3.0, f_, f_), 3.0)
-        rec_ = rec_.fuse(Part.makeCylinder(bd_ / 2, ins, V(xo, yq, zq), V(-1, 0, 0)))
-        shoulder = Part.makeCylinder(bd_ / 2 + 1.5, 6.0, V(xo - ins, yq, zq), V(-1, 0, 0))
-        st_x0 = xo - ins - 6.0
-        stud = Part.makeCylinder(4.0, P["QP_STUD"], V(st_x0, yq, zq), V(-1, 0, 0))
-        ring = Part.makeCylinder(bd_ / 2 + 2.5, 5.0, V(xo + 3.0, yq, zq), V(1, 0, 0)).cut(
-            Part.makeCylinder(bd_ / 2 - 2.0, 7.0, V(xo + 2.0, yq, zq), V(1, 0, 0)))
-        sleeve = Part.makeCylinder(sa / 2, sl - sa / 2, V(xo + 6.0, yq, zq), V(1, 0, 0))
-        ex = xo + 6.0 + sl - sa / 2 - sd / 2 - 3.0     # the elbow turned down
-        elbow = Part.makeCylinder(sd / 2 + 3.0, sh_, V(ex, yq, zq), V(0, 0, -1))
-        # the lead's flag lug on the stud: its palm square to the stud, its tongue toward the box's centre line, its barrel
-        # along the box toward J4 / J5; a washer and a nut
-        zl_ = st_x0 - 2.5                            # the palm against the shoulder's face
+        pst = booted_post((xo, yq, zq), (1, 0, 0), (0, 0, -1), [(gauge, (1, 0))], wt, 14.0, dims=small)
+        st_x0 = xo - wt - 8.0                         # the locknut's inner face: the lead's lug against it
         palm_r = 7.5 if cid == "C03" else 6.5
-        palm = Part.makeCylinder(palm_r, 2.4, V(st_x0, yq, zq), V(-1, 0, 0)).cut(Part.makeCylinder(4.3, 4.0, V(st_x0 + 1, yq, zq), V(-1, 0, 0)))
+        palm = Part.makeCylinder(palm_r, 2.4, V(st_x0, yq, zq), V(-1, 0, 0)).cut(Part.makeCylinder(5.0, 4.0, V(st_x0 + 1, yq, zq), V(-1, 0, 0)))
         yb = yq - ysign * (palm_r + 3.0)             # the barrel's line, toward the centre
         tongue = B.cuboid(st_x0 - 1.2, (yq + yb) / 2, zq - 2.5, 2.4, abs(yb - yq), 5.0)
         bl, br = 18.0, od / 2 + 1.2
         barrel = Part.makeCylinder(br, bl, V(st_x0 - 2.4, yb, zq), V(-1, 0, 0))
-        hw_ = [orient(washer("M8"), (st_x0 - 2.4, yq, zq), (-1, 0, 0), (0, 1, 0)),
-               orient(nut("M8"), (st_x0 - 2.4 - WASHER["M8"][2], yq, zq), (-1, 0, 0), (0, 1, 0))]
-        box.add("QP-%s" % cid, "Quick plug, %s: %s - the FRB's %s (Amphenol SurLok Plus 8 mm, threaded stud; D-793, D-797)"
+        hw_ = [orient(washer("M10"), (st_x0 - 2.4, yq, zq), (-1, 0, 0), (0, 1, 0)),
+               orient(nut("M10"), (st_x0 - 2.4 - WASHER["M10"][2], yq, zq), (-1, 0, 0), (0, 1, 0))]
+        box.add("POST-%s" % cid, "the %s post: %s - the FRB's %s, an insulated 3/8 pass-thru stud (P314; D-797, D-801)"
                 % (col, cid, "feed in from the jump box" if cid == "C03" else "ground back to the jump box's - post"), None, None,
-                layers=[(rec_.fuse(shoulder), "black"), (stud, "tin"), (ring, rc), (sleeve.fuse(elbow), rc)],
-                what="the panel receptacle in the outboard end wall, low, its stud inside under the board; its keyed right-angle "
-                     "plug mated outside, turned down", source="Amphenol SurLok Plus IC-10 (00-CAR S-697, SP-8353); the threaded "
-                     "version's depth estimate (QP_INSIDE, QP_STUD)", on="beside")
-        # the lead under the board: from the barrel, along the box at the loom's middle, to J4 / J5's lug's barrel
+                layers=[(pst["insulator"], rc), (pst["stud"], "brass"), (Part.makeCompound(pst["lugs"]), "tin"),
+                        (Part.makeCompound(pst["shrinks"]), "shrink-red" if col == "red" else "shrink"),
+                        (Part.makeCompound(pst["hardware"]), "zinc")],
+                what="low in the outboard end wall, its locknut inside under the board; the cable's ring lug outside, turned down",
+                source="Littelfuse JBPT class (D-800 / D-801) - a smaller post's figures, estimate", on="beside")
+        box.add("BOOT-%s" % cid, "the %s post's %s boot (D-801)" % (cid, col), pst["boot"], rc, what="pulled off to reach the nut",
+                source="a choice", on="POST-%s" % cid)
         sx0, sy0, sz0, _sr = leads[ref]["start"]
         bx_end = st_x0 - 2.4 - bl
         path = [(bx_end + 1.0, yb, zq), (bx_end - 20.0, yb, zq), (sx0 + 22.0, yb, zq), (sx0, sy0 + 14.0, sz0), (sx0, sy0, sz0)]
         lead = sweep(path, od / 2.0, bend=12.0)
         box.add("%s-LEAD" % ("FEED" if cid == "C03" else "GND"),
-                "the FRB's %s lead: from %s's stud on a flag lug to %s's lug under the board (D-797)"
+                "the FRB's %s lead: from %s's post on a flag lug to %s's lug under the board (D-799)"
                 % ("2 AWG feed" if cid == "C03" else "4 AWG ground", cid, ref), None, None,
                 layers=[(lead, colour), (palm.fuse(tongue).fuse(barrel), "tin"), (Part.makeCompound(hw_), "zinc")],
                 what="a short lead inside, tied down on the cover; the board keeps J4 / J5 where they are (rev A)",
-                source="a choice - frb_box_params.py QP_*; its route confirm (R11)", on="beside")
-        # the harness's cable off the plug's elbow, down into the dash, drawn on for HARNESS_STUB (D-727)
-        zx = zq - sh_
-        run = sweep([(ex, yq, zx + 1.0), (ex, yq, zx - 30.0), (ex + 20.0, yq, zx - P["HARNESS_STUB"])], od / 2.0 + 0.6, bend=20.0)
+                source="a choice; its route confirm (R11)", on="beside")
+        (tx, ty, tz), _d = pst["tips"][0]
+        run = sweep([(tx, ty, tz), (tx, ty, tz - 30.0), (tx + 20.0, ty, tz - P["HARNESS_STUB"])], od / 2.0 + 0.6, bend=20.0)
         hcab.append((cid, run, colour))
     for cid, run, colour in hcab:
-        box.add("HARNESS-%s" % cid, "the harness's %s off its quick plug, down into the dash (D-727, D-797)" % cid,
+        box.add("HARNESS-%s" % cid, "the harness's %s off its post, down into the dash (D-727, D-801)" % cid,
                 None, None, layers=[(run, "braid")],
                 what="the cable's first %d mm; its run on to the jump box is the harness's" % P["HARNESS_STUB"],
                 source="02-electrical cables %s (its gauge)" % cid, on="beside")
         outside.append("HARNESS-%s" % cid)
-    outside += ["QP-C03", "QP-C16"]
+    outside += ["POST-C03", "POST-C16", "BOOT-C03", "BOOT-C16"]
 
     # ---- the harness at the plug, drawn on for HARNESS_STUB and left to the harness (D-727): the Drop leg's bundle off the
     #      plug's wire seal
@@ -526,13 +516,13 @@ def main():
             if a_ != b_:
                 box.allow_touch(a_, b_)
     # the pigtail's bundles pass the power plugs' bodies in the 18 mm between them, drawn as lying among them (confirm)
-    for a_, b_ in (("J5-LUG", "J4-REDCUBE"), ("J5-LUG", "J4-LUG"), ("FEED-LEAD", "QP-C03"), ("GND-LEAD", "QP-C16"),
-                   ("PIGTAIL-INSIDE", "QP-C03"), ("PIGTAIL-INSIDE", "QP-C16"), ("LINKS", "QP-C03"), ("LINKS", "QP-C16")):
+    for a_, b_ in (("J5-LUG", "J4-REDCUBE"), ("J5-LUG", "J4-LUG"), ("FEED-LEAD", "POST-C03"), ("GND-LEAD", "POST-C16"),
+                   ("PIGTAIL-INSIDE", "POST-C03"), ("PIGTAIL-INSIDE", "POST-C16"), ("LINKS", "POST-C03"), ("LINKS", "POST-C16")):
         box.allow_touch(a_, b_)
     for p_ in box.parts:                             # the face's inlay spans the face; the screws stand in every part's box
         box.allow_touch("FACE-LABELS", p_["id"])
         box.allow_touch("SOLDER-JOINTS", p_["id"])
-    box.note("the box %.0f x %.0f x %.0f mm, the relays %.1f mm proud of the face; the power's two quick plugs low on its outboard "
+    box.note("the box %.0f x %.0f x %.0f mm, the relays %.1f mm proud of the face; the power's two booted posts low on its outboard "
              "end, its pigtail low out of its inboard end to the DRB %.0f mm inboard (Y129, D-768, D-797)"
              % (BX, BY, d["box_z"], d["relay_top"], P["PIGTAIL_LEN"]))
     box.note("the board is kicad-cli's (frb-board.kicad_pcb, board only, with its copper, mask and silkscreen); its parts "
