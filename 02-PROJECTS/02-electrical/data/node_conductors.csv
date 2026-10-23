@@ -65,3 +65,12 @@ N181,The upmix board's ground (DV66),"The battery's negative clamp stud (star BA
 N182,"L4-AMP 19-22, the line level from the head unit","The upmix board's balanced inputs, then the amplifier's inputs",20,GRY,"Inside the Power Box, crossing a heavy conductor only at a right angle (D-787)",,PWR
 N183,"L4-AMP 23, the remote turn-on",The amplifier's REM terminal,20,BLU,Inside the Power Box,,PWR
 N184,"L4-AMP 1-18, the speaker pairs","The amplifier's speaker outputs, pair for pair (DV60's terminals when luxury LP57 is picked)",14 / 16,per pair,"The subs on #12 at 14 AWG, the rest 16 AWG; inside the Power Box",,PWR
+N185,The cabin + post's inner end (C04 in from the Power Box on its outer end),"The + bar, 20 x 3 mm tinned copper (P318)",bar,RED,"The post's stud through the bar, its nut torqued and marked (D-795, D-801)",,JMP
+N186,The cabin + post's cabin end: the 2151 dual MRBF block on its stud (P313),"MRBF-FRB 80 A -> C03 to the FRB; MRBF-PMU 150 A -> C10 to the PMU-24 (D-803, D-806)",2,RED,"The 2151 bolted on the post, each cable's lug on its own fuse stud (M8)",,JMP
+N187,The + bar,The bay's red booted post -> C15 to the starter's B+,bar,RED,The cranking current's path (D-795),,JMP
+N188,The + bar,"F18's MIDI base (P317, 04980902ZXT class) input; F18 100 A",bar,RED,"The alternator's charge path, the fuse at the box's end of C07",,JMP
+N189,F18's output,The bay's second red booted post -> C07 from the alternator's B+,bar,RED,"C07 6 AWG (D-795, D-801)",,JMP
+N190,The + bar,"The + jump terminal's stud (P315, Cole Hersee 46210-02 class) up through the cover's top",bar,RED,Under its red flip cover (D-795),,JMP
+N191,The cabin - post's inner end (C11 from the battery's clamp stud and C16 from the FRB on its cabin end),The - bar,bar,BLK,"The firewall's star (stars JMP, D-805)",,JMP
+N192,The - bar,The bay's black booted post -> C17 to the engine block; the - jump terminal's stud (46210-03 class); the EMU Black's three power grounds (N133); the APD12's -,bar,BLK,The cranking return and every ground the jump box gathers (D-805),,JMP
+N193,The APD12 + lead (P260),"The + bar, a light lead (it carries no current until a load dump)",16,RED,Sterling's: light wiring only (00-CAR SP-8262),,JMP
