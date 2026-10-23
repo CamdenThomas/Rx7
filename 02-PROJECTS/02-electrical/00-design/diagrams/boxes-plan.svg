@@ -35,14 +35,14 @@
 <text x="434.0" y="456.0" font-size="16" text-anchor="start" font-weight="700" fill="#1f2328">Fuse &amp; Relay Box (FRB)</text>
 <text x="434.0" y="478.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-FRB · DRB16-102SAE-L018 · 88 of 102 in use</text>
 <text x="434.0" y="494.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L1-E1 · circular · 13 of 29 in use</text>
-<text x="434.0" y="510.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L2-F1 · circular · 19 of 21 in use</text>
-<text x="434.0" y="526.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-COL · hard-wired bundle · 14 of 14 in use</text>
-<text x="434.0" y="542.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-DASH · hard-wired bundle · 2 of 2 in use</text>
-<text x="434.0" y="558.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L3-HU · hard-wired bundle · 3 of 3 in use</text>
-<text x="434.0" y="574.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">L4-R1 · circular · 15 of 21 in use</text>
-<text x="434.0" y="594.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">One board under a printed face plate (D-727, D-767):</text>
-<text x="434.0" y="610.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the 26 fuses in Keystone holders, their tops 5 mm</text>
-<text x="434.0" y="626.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">proud of the plate, and the 14 relays in Durakool</text>
+<text x="434.0" y="514.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">One board under a printed face plate (D-727, D-767):</text>
+<text x="434.0" y="530.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the 26 fuses in Keystone holders, their tops 5 mm</text>
+<text x="434.0" y="546.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">proud of the plate, and the 14 relays in Durakool</text>
+<text x="434.0" y="562.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">sockets standing up out of it - all plug-in, pulled by</text>
+<text x="434.0" y="578.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">hand from above (D-771) (fuses and relays with box</text>
+<text x="434.0" y="594.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">FRB, K9 and F17 among them since D-731); each</text>
+<text x="434.0" y="610.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">position's code and rating moulded on the face, the full</text>
+<text x="434.0" y="626.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">legend on the back of the dash's cover, generated from</text>
 <rect x="860.0" y="470.0" width="290.0" height="170.0" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
 <text x="874.0" y="496.0" font-size="16" text-anchor="start" font-weight="700" fill="#1f2328">Control Unit</text>
 <text x="874.0" y="518.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DCU-A · DRC16-24SA · 22 of 24 in use</text>

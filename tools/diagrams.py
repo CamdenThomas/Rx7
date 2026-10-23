@@ -211,7 +211,32 @@ def device_ends():
             for h, c, c2 in pat.findall(line):
                 for n in range(int(c), int(c2 or c) + 1):
                     ends.setdefault((h, n), []).append((d, term, inline))
+            # the harness drawn whole (D-803, Y161): a run of the PMU-24's own lead or of the loom is a
+            # node_conductors row (N51), a pin with no row of its own the PMU-24's pin (pins.goes_to_fixed)
+            for nid in re.findall(r"(?<![\w-])(N\d+)\b", line):
+                ends.setdefault(("NC", nid), []).append((d, term, inline))
+            for pin in re.findall(r"PMU-24's pin (\d+)", line):
+                ends.setdefault(("PMU", pin), []).append((d, term, inline))
     return ends
+
+
+def lead_runs():
+    """The harness's runs that start at no housing's cavity: each node_conductors row of the PMU-24's
+    lead or the loom (box PMU-LEAD / HARNESS) and each PMU pin whose run is its goes_to_fixed, as
+    cavity-like rows (housing 'NC' or 'PMU', cav the row's id) so the route map draws them like any."""
+    out = []
+    for n in table("node_conductors"):
+        if (n.get("box") or "") in ("PMU-LEAD", "HARNESS"):
+            dst = n.get("dst") or ""
+            out.append({"housing": "NC", "cav": n["id"], "mark": n["id"], "circuit": shorten(n.get("src") or "", 300, 11),
+                        "colour": (n.get("colour") or "").split()[0] if n.get("colour") else "",
+                        "state": "CAPPED" if re.search(r"\b(SPARE|capped)\b", dst) and "Spare" in (n.get("src") or "") else "LIVE",
+                        "lands_on": dst, "route": (re.search(r"\broute (RT\d+)", dst) or [None, ""])[1]})
+    for p in table("pins"):
+        if (p.get("goes_to_fixed") or "").strip() and re.search(r"\(was ", p.get("goes_to_fixed") or ""):
+            out.append({"housing": "PMU", "cav": p["pin"], "mark": f"pin {p['pin']}", "circuit": f"{p.get('ch')} {p.get('name')}",
+                        "colour": p.get("colour") or "", "state": "LIVE", "lands_on": p["goes_to_fixed"], "route": ""})
+    return out
 
 
 def load_leg(leg):
@@ -345,6 +370,15 @@ def pin_ladder(leg, folder):
 
 # ---------------------------------------------------------------- B: route map
 
+def start_label(c):
+    """Where a wire starts, as the sheet names it: DP-FRB 4, PMU pin 39, N51."""
+    if c["housing"] == "NC":
+        return c["cav"]
+    if c["housing"] == "PMU":
+        return f"PMU pin {c['cav']}"
+    return f"{c['housing']} {c.get('mark') or c['cav']}"
+
+
 def route_map(leg, folder):
     housings, cavs = load_leg(leg)
     ends = device_ends()
@@ -357,14 +391,21 @@ def route_map(leg, folder):
 
     # every wire that leaves the PMU box: which route does it end on? The device's route when the far
     # end is a device, else the cavity's own (a node, a receptacle, a socket).
-    at_post = {h["code"] for h in housings if at_box(h)}
+    # since the harness is drawn whole (D-803, Y161) a leg's wires start at the boxes - the FRB's DRB,
+    # the PMU-24's lead, a splice in the loom - and belong to the leg whose routes they end on
+    mine = {h["code"] for h in housings if at_box(h)}
+    at_post = mine | {h["code"] for h in table("housings") if at_box(h)}
+    every = [c for c in table("cavities") if c["housing"] in at_post] + lead_runs()
     wires = {}
-    for c in cavs:
-        if c["state"] not in ("LIVE", "CAPPED") or c["housing"] not in at_post:
+    for c in every:
+        if c["state"] not in ("LIVE", "CAPPED"):
             continue
-        devs = ends.get((c["housing"], int(c["cav"])), [])
+        key = (c["housing"], c["cav"]) if c["housing"] in ("NC", "PMU") else (c["housing"], int(c["cav"]))
+        devs = ends.get(key, [])
         placed = [(d, t) for d, t, _ in devs if route_of.get(d["id"]) in rmap]
         own = (c.get("route") or "").strip()
+        if not placed and own not in rmap and c["housing"] not in mine:
+            continue                                # another leg's wire
         leaf = route_of[placed[0][0]["id"]] if placed else (own if own in rmap else "UNROUTED")
         also = sorted({route_of[d["id"]] for d, _ in placed} - {leaf})
         if placed:
@@ -475,10 +516,10 @@ def route_map(leg, folder):
 
     # the PMU box (the dash post before D-596): one box, each wire named by housing and cavity where it starts
     s.rect(X0 - 150, sy0 - 34, 150, total + 50)
-    s.text(X0 - 75, sy0 - 14, "PMU box", 13, anchor="middle", weight=700)
+    s.text(X0 - 75, sy0 - 14, "FRB · PMU-24", 13, anchor="middle", weight=700)
     for (l, i) in stack:
         c = wires[l][i][0]
-        s.text(X0 - 10, start_y[(l, i)] + 4, f"{c['housing']} {c.get('mark') or c['cav']}", 10, anchor="end", weight=700, pad=0)
+        s.text(X0 - 10, start_y[(l, i)] + 4, start_label(c), 10, anchor="end", weight=700, pad=0)
 
     # internal routes: a marker where the bundle splits, tagged on its left, above the bundle
     # (the wires only diverge to its right); via and length go in the route table below
@@ -501,7 +542,7 @@ def route_map(leg, folder):
         s.text(XE + 20, ys[0] - 18, head, 12, weight=700, fill="#0b5cad")
         for (c, end, also), yy in zip(wires[l], ys):
             w = s.text(XE + 20, yy + 4, end, 11, weight=700)
-            tail = f"{c['housing']} {c.get('mark') or c['cav']} · {c['circuit']}"
+            tail = f"{start_label(c)} · {shorten(c['circuit'] or '', 420, 11)}"
             if also:
                 tail += f" · also on {'/'.join(also)}"
             if c["state"] == "CAPPED":
@@ -523,7 +564,8 @@ def route_map(leg, folder):
     s.w = max(b[2] for b in s.boxes) + 30
     s.h = H + 60
     s.legend(30, H + 10, [c for c in INK if c in used])
-    s.text(30, H + 40, "Solid: live. Dashed: run and capped. Only wires that leave the PMU box are drawn; "
+    s.text(30, H + 40, "Solid: live. Dashed: run and capped. Every wire starts at a box: DP-FRB n the FRB's DRB, PMU pin n "
+                       "the PMU-24's own lead, Nnn a run of that lead or a splice in the loom (D-803); "
                        "sealing plugs and reserved cavities are on sheet A. Generated by rx7.py diagrams - do not edit.",
            10, fill=MUTED)
     return s

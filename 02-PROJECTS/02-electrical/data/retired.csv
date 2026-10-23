@@ -53,3 +53,8 @@ quick plug,D-801,no quick plugs: every heavy end is a lug on a booted 3/8 post
 Class-T,D-796,gone: the Power Box's 250 A MRBF feeds C04; the FRB and the PMU-24 are fused at the jump box
 7720,D-764,"no MIDI block: F17 is a blade fuse on the FRB's board, F18 a compact MIDI base in the jump box (P317)"
 5028,D-727,no comfort blade block: the comfort feeds are on the FRB's board
+L2-F1,D-804,the front leg's old plug: its conductors start at DP-FRB or the PMU-24's lead
+L4-R1,D-804,the rear leg's old plug: its conductors start at DP-FRB or the PMU-24's lead
+L3-COL,D-804,the column's old bundle: its conductors start at DP-FRB or the PMU-24's lead
+L3-DASH,D-804,the dash lamps' old bundle: N22 and DP-FRB 47
+L3-HU,D-804,"the head unit's old bundle: N23, DP-FRB 39 and N104"

@@ -9,9 +9,9 @@ PV43,pin,O15,FT31,"comfort enable: O15 drives K16's coil (electrical D-614, D-69
 PV44,cavity,DP-DCU-A 9,FT23,"the CU's mirror-heat high side, DP-DCU-A 9, run straight to the doors' D1 7 / D2 7 (electrical D-369, D-610)",CAPPED,electrical D-254 → D-369 → D-610
 PV45,fuse,F14,FT23,"mirror-heat fuse at the sill - a sealed inline holder; electrical fits the fuse too (D-450, 02-electrical D-451), rating confirm - sized after V-101",,"electrical D-283; rated 5 A by electrical D-382 (fuses F14), R11"
 PV46,pin,O4,FT16,"defog output — wired to the grid, configured, live from electrical MG27 (D-374, D-442; R10)",LIVE,
-PV47,cavity,L4-R1 1,FT16,the grid feed,LIVE,
-PV48,cavity,L4-R1 7,FT17,"hatch solenoid — the conductor reaches the existing factory solenoid; the post end is electrical's trigger now (02-electrical A11, D-450) (D-180, electrical D-274)",CAPPED,
-PV49,cavity,L4-R1 8,FT18,"fuel-door solenoid — the conductor reaches the existing factory solenoid; the post end is electrical's trigger now (02-electrical A11, D-450) (D-180, electrical D-274)",CAPPED,
+PV47,cavity,the PMU-24's pin 13 (O4),FT16,the grid feed,LIVE,
+PV48,cavity,DP-FRB 63,FT17,"hatch solenoid — the conductor reaches the existing factory solenoid; the post end is electrical's trigger now (02-electrical A11, D-450) (D-180, electrical D-274)",CAPPED,
+PV49,cavity,DP-FRB 64,FT18,"fuel-door solenoid — the conductor reaches the existing factory solenoid; the post end is electrical's trigger now (02-electrical A11, D-450) (D-180, electrical D-274)",CAPPED,
 PV51,cavity,D1 4,FT23,"mirror motor common, shared by both mirrors (spliced at the sill to DP-DCU-A 10) - RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274). Pin function inside the door is confirm - W-332",RESERVED,"D-359, electrical D-360"
 PV52,cavity,D1 5,FT23,"LEFT mirror motor (DP-DCU-A 11) - RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274). Pin function inside the door is confirm - W-332",RESERVED,"D-359, electrical D-360"
 PV53,cavity,D1 6,FT23,"LEFT mirror clutch coil (DP-DCU-A 13) - RESERVED at the sill: pinned on the node side, the door harness is electrical's (02-electrical A12, D-450) (electrical D-274). Pin function inside the door is confirm - W-332",RESERVED,"D-359, electrical D-360"
@@ -47,10 +47,10 @@ PV82,fuse,F8,FT24,"the driver window's fuse F39, 20 A, on the FRB's board (elect
 PV83,fuse,F9,FT24,"the passenger window's fuse F40, 20 A, in the big-fuse bank (electrical D-685)",LIVE,
 PV90,cavity,L3-MOD 1,FT32,future module +12 V switched — ends in the L3-MOD receptacle (electrical D-274),CAPPED,
 PV91,cavity,L3-MOD 2,FT32,future module ground — ends in the L3-MOD receptacle (electrical D-274),CAPPED,
-PV92,cavity,L3-HU 1,FT29,head unit ACC + USB-C,LIVE,
-PV93,cavity,L3-HU 2,FT29,head unit memory constant (F1),LIVE,
-PV94,cavity,L3-DASH 1,FT29,illumination bus — the head unit's dimmer wire,LIVE,
-PV95,cavity,L3-COL 13,FT30,parking-brake switch → the brake-warning node,LIVE,
+PV92,cavity,"N23 (the PMU-24's pin 4, O10)",FT29,head unit ACC + USB-C,LIVE,
+PV93,cavity,DP-FRB 39,FT29,head unit memory constant (F1),LIVE,
+PV94,cavity,"N22 (the PMU-24's pin 11, O6)",FT29,illumination bus — the head unit's dimmer wire,LIVE,
+PV95,cavity,N50,FT30,parking-brake switch → the brake-warning node,LIVE,
 PV96,pin,CAN2H,FT31,"the vehicle bus, 500 kbps — software termination at the PMU, 120 Ω at both physical ends inside the dash (D-318: CAN never leaves the dashboard); the DCU is its next node, and the panel is not a node (D-355)",LIVE,
 PV97,pin,CAN2L,FT31,the vehicle bus,LIVE,
 PV99,cavity,L2-OAT 1,FT15,Outside-air thermistor — signal — the branch-end receptacle this project plugs into (electrical D-274),CAPPED,

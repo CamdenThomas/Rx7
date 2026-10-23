@@ -4239,3 +4239,22 @@ His words (chat, 2026-10-22 / 23): ""please as before as me all quesions and any
 - Y166: the FRB's face gets a gasketed printed flip cover under the dash's own cover (D-767's no-hatch kept for the dash, the face sealed). The jump box gets a grounded aluminium divider between the bars and the leg's path. The Power Box gets filtered vents on a hidden face if Y175 finds it hot, then a small thermostatic fan if the vents are not enough.
 - Y163: the PMU-24's and EMU Black's mounts are 3 mm aluminium plates, the PMU's a heat path.
 - Y167 / Y170: the spare HDP20 shells, plugs and caps (P229 to P233, P237, P238) are dropped if Y161 leaves no HDP in the harness."
+D-804,,The harness drawn whole: every conductor unbroken from a box or a unit to its device; the old panel's five leg plugs struck (Y161),2026-10-23,standing,,,,,"**The harness drawn whole (Y161, under D-803): every conductor runs unbroken from a box or a unit to the device's own plug. The old panel's five leg circulars and dash bundles - L2-F1, L4-R1, L3-COL, L3-DASH, L3-HU, 61 cavities - are struck, each conductor carried to where it now starts. The engine leg's L1-E1 to L1-E3 wait for the jump box's connector (Y162).**
+
+His ruling is D-803 (""Only at the boxes and units""; ""Sealed splices in the loom""). This decision writes it into the rows; it changes nothing he would buy or cut beyond dropping the two leg plugs' HDP parts it makes unused.
+
+**Where a conductor starts.**
+- The FRB's DRB, DP-FRB (102 ways): everything fused or switched on the FRB's board. 24 of the struck cavities were already DP-FRB's - each DP-FRB cavity now carries its run to the device; its gauge is the heavier of the two (a 14 AWG leg on a 16 AWG lead becomes 14 - a size-16 contact takes it) and its colour the leg's, which fills 22 of DP-FRB's empty colours.
+- The PMU-24's own 39-way lead (the pins table and node_conductors box PMU-LEAD): every PMU output and input with no fuse of the FRB's between - 18 of the struck cavities: N22, N23, N42, N51-N54, N73, N96, N97, N105, and pins 39, 9, 5 and 13 by their goes_to_fixed (N60).
+- A run spliced in the loom (node_conductors box HARNESS): the stop lamps behind the pedal switch (N129), the reverse lamps behind their switch (N138), the brake warning (N50) and the head unit's parking-brake tap (N104).
+- The spares of D-692: five loom runs capped at both ends (N173-N177) - two to the nose splice, two to the rear node, one to the hatch opening.
+- And as before: the units' pigtails (DP-ICU-B / C, DP-DCU-A / B, DP-CUR), DP-DIAG, the Power Box's L4-AMP, the EMU Black's leads (ecu_pins, ECU-LEAD).
+
+**The splices, sealed in the loom (D-803).** The nose (RT06): the low and high beams, the park and marker lamps, the horns, the pop-ups' WR feed. Behind the dash: each turn signal front and rear, the tail circuit front and rear, the stop lamps, the two courtesy lamps on F19, the parking-brake line. The rear node (RT15): the tail, licence and marker lamps; two spares end there. Heat-shrink butt splices (P078), each in its own sleeve - no board, no connector.
+
+**What unplugs to take a part out (serviceability).** The FRB: its DRB and two posts. The PMU-24: its 39-way, its stud and its ground. The EMU Black: its two plugs. The DU, the CU and the CUR: their pigtails' plugs. The Power Box: its two posts and L4-AMP. The jump box: its posts and its engine connectors (Y162). The engine: the jump box's bay connector (Y162). A door: its factory plug or D1 / D2 - read when the doors' plugs are seen (Y172). The hatch: the defog grid's two spades; the release solenoid and the luggage lamp are on the body (D-749). Every device: its own plug.
+
+**What follows.**
+- The leg route maps draw every wire from the FRB and the PMU-24 out to the leg it ends on (tools/diagrams.py); the 3D scene's legs root at the FRB (harness_v3.py), and draws the whole harness at Y178.
+- P228 and P229 (the HDP24-21 receptacles and plugs of L2-F1 and L4-R1) dropped. The other HD parts wait on Y162 (the engine leg) and Y163 (L4-AMP).
+- The build rows that pin the old plugs (E20-E22, E24, E54) are Y183's rewrite. The wire colours' bands are Y173's."

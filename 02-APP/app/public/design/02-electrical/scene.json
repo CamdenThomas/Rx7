@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-23T01:13:22-06:00",
+ "built": "2026-10-23T01:26:22-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -845,90 +845,6 @@
    "place_from": "provisional",
    "confirm": true,
    "place_note": "inside 00-CAR zones engine_bay",
-   "size_mm": {
-    "x": 0,
-    "y": 0,
-    "z": 0
-   },
-   "origin": "the place itself",
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical housings.where / leg"
-  },
-  {
-   "id": "leg-l2",
-   "name": "L2 Front - the leg's far end",
-   "kind": "node",
-   "glb": null,
-   "bytes": 0,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": 738.0,
-    "z": 431.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "inside 00-CAR zones front",
-   "size_mm": {
-    "x": 0,
-    "y": 0,
-    "z": 0
-   },
-   "origin": "the place itself",
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical housings.where / leg"
-  },
-  {
-   "id": "leg-l3",
-   "name": "L3 Dash - the leg's devices",
-   "kind": "node",
-   "glb": null,
-   "bytes": 0,
-   "parent": null,
-   "place": {
-    "x": -248.7,
-    "y": -889.5,
-    "z": 657.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "inside 00-CAR zones dash",
-   "size_mm": {
-    "x": 0,
-    "y": 0,
-    "z": 0
-   },
-   "origin": "the place itself",
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical housings.where / leg"
-  },
-  {
-   "id": "leg-l4",
-   "name": "L4 Rear - the leg's far end",
-   "kind": "node",
-   "glb": null,
-   "bytes": 0,
-   "parent": null,
-   "place": {
-    "x": 0.0,
-    "y": -2630.0,
-    "z": 608.5,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "inside 00-CAR zones cargo",
    "size_mm": {
     "x": 0,
     "y": 0,
@@ -8134,7 +8050,7 @@
      "cav": 4,
      "circuit": "Fuel pump + - K13 87",
      "awg": "12",
-     "colour": "",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
@@ -8218,14 +8134,14 @@
      "cav": 16,
      "circuit": "IG in - K13 86, the wake strip's input 2, the EMU Black's ignition out",
      "awg": "16",
-     "colour": "",
+     "colour": "BLU",
      "state": "LIVE"
     },
     {
      "cav": 17,
      "circuit": "ACC in - the wake strip's input 1",
      "awg": "16",
-     "colour": "",
+     "colour": "BLU",
      "state": "LIVE"
     },
     {
@@ -8316,14 +8232,14 @@
      "cav": 30,
      "circuit": "Washer - K12 85",
      "awg": "16",
-     "colour": "",
+     "colour": "BLU",
      "state": "LIVE"
     },
     {
      "cav": 31,
      "circuit": "Horn pad - K17 85",
      "awg": "16",
-     "colour": "",
+     "colour": "BLU",
      "state": "LIVE"
     },
     {
@@ -8337,21 +8253,21 @@
      "cav": 33,
      "circuit": "Headlight switch ladder in",
      "awg": "16",
-     "colour": "",
+     "colour": "GRY",
      "state": "LIVE"
     },
     {
      "cav": 34,
      "circuit": "Key ladder in",
      "awg": "16",
-     "colour": "",
+     "colour": "GRY",
      "state": "LIVE"
     },
     {
      "cav": 35,
      "circuit": "Clutch pedal switch in - its 8.2 k on the board",
      "awg": "16",
-     "colour": "",
+     "colour": "GRY",
      "state": "LIVE"
     },
     {
@@ -8378,29 +8294,29 @@
     {
      "cav": 39,
      "circuit": "Head unit memory - K11 87 (F1)",
-     "awg": "16",
-     "colour": "",
+     "awg": "14",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
      "cav": 40,
      "circuit": "Key supply - F3",
      "awg": "16",
-     "colour": "",
+     "colour": "PNK",
      "state": "LIVE"
     },
     {
      "cav": 41,
      "circuit": "Light switch common - F24",
      "awg": "16",
-     "colour": "",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
      "cav": 42,
      "circuit": "Interior / spot lamp - F12",
      "awg": "16",
-     "colour": "",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
@@ -8414,7 +8330,7 @@
      "cav": 44,
      "circuit": "Held feed for a future module - F13 (no fuse this build)",
      "awg": "16",
-     "colour": "",
+     "colour": "RED",
      "state": "RESERVED"
     },
     {
@@ -8435,7 +8351,7 @@
      "cav": 47,
      "circuit": "Courtesy lamps - F19",
      "awg": "16",
-     "colour": "",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
@@ -8469,8 +8385,8 @@
     {
      "cav": 52,
      "circuit": "Brake lamps - the pedal switch's feed - F43",
-     "awg": "16",
-     "colour": "",
+     "awg": "14",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
@@ -8511,15 +8427,15 @@
     {
      "cav": 58,
      "circuit": "Pop-up LH up (R) - K1 87",
-     "awg": "16",
-     "colour": "",
+     "awg": "14",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
      "cav": 59,
      "circuit": "Pop-up LH down (RY) - K1 87a",
-     "awg": "16",
-     "colour": "",
+     "awg": "14",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
@@ -8532,36 +8448,36 @@
     {
      "cav": 61,
      "circuit": "Pop-up RH up (R) - K2 87",
-     "awg": "16",
-     "colour": "",
+     "awg": "14",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
      "cav": 62,
      "circuit": "Pop-up RH down (RY) - K2 87a",
-     "awg": "16",
-     "colour": "",
+     "awg": "14",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
      "cav": 63,
      "circuit": "Hatch release solenoid - K3 87",
-     "awg": "16",
-     "colour": "",
-     "state": "LIVE"
+     "awg": "14",
+     "colour": "ORN",
+     "state": "CAPPED"
     },
     {
      "cav": 64,
      "circuit": "Fuel-door release solenoid - K4 87",
-     "awg": "16",
-     "colour": "",
-     "state": "LIVE"
+     "awg": "14",
+     "colour": "ORN",
+     "state": "CAPPED"
     },
     {
      "cav": 65,
      "circuit": "Washer pump - K12 87",
-     "awg": "16",
-     "colour": "",
+     "awg": "14",
+     "colour": "ORN",
      "state": "LIVE"
     },
     {
@@ -8771,7 +8687,7 @@
      "cav": 95,
      "circuit": "Horns - K17 87",
      "awg": "14",
-     "colour": "",
+     "colour": "ORN",
      "state": "LIVE"
     },
     {
@@ -8886,7 +8802,7 @@
      "cav": 4,
      "circuit": "Fuel pump + - K13 87",
      "awg": "12",
-     "colour": "",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
@@ -8970,14 +8886,14 @@
      "cav": 16,
      "circuit": "IG in - K13 86, the wake strip's input 2, the EMU Black's ignition out",
      "awg": "16",
-     "colour": "",
+     "colour": "BLU",
      "state": "LIVE"
     },
     {
      "cav": 17,
      "circuit": "ACC in - the wake strip's input 1",
      "awg": "16",
-     "colour": "",
+     "colour": "BLU",
      "state": "LIVE"
     },
     {
@@ -9068,14 +8984,14 @@
      "cav": 30,
      "circuit": "Washer - K12 85",
      "awg": "16",
-     "colour": "",
+     "colour": "BLU",
      "state": "LIVE"
     },
     {
      "cav": 31,
      "circuit": "Horn pad - K17 85",
      "awg": "16",
-     "colour": "",
+     "colour": "BLU",
      "state": "LIVE"
     },
     {
@@ -9089,21 +9005,21 @@
      "cav": 33,
      "circuit": "Headlight switch ladder in",
      "awg": "16",
-     "colour": "",
+     "colour": "GRY",
      "state": "LIVE"
     },
     {
      "cav": 34,
      "circuit": "Key ladder in",
      "awg": "16",
-     "colour": "",
+     "colour": "GRY",
      "state": "LIVE"
     },
     {
      "cav": 35,
      "circuit": "Clutch pedal switch in - its 8.2 k on the board",
      "awg": "16",
-     "colour": "",
+     "colour": "GRY",
      "state": "LIVE"
     },
     {
@@ -9130,29 +9046,29 @@
     {
      "cav": 39,
      "circuit": "Head unit memory - K11 87 (F1)",
-     "awg": "16",
-     "colour": "",
+     "awg": "14",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
      "cav": 40,
      "circuit": "Key supply - F3",
      "awg": "16",
-     "colour": "",
+     "colour": "PNK",
      "state": "LIVE"
     },
     {
      "cav": 41,
      "circuit": "Light switch common - F24",
      "awg": "16",
-     "colour": "",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
      "cav": 42,
      "circuit": "Interior / spot lamp - F12",
      "awg": "16",
-     "colour": "",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
@@ -9166,7 +9082,7 @@
      "cav": 44,
      "circuit": "Held feed for a future module - F13 (no fuse this build)",
      "awg": "16",
-     "colour": "",
+     "colour": "RED",
      "state": "RESERVED"
     },
     {
@@ -9187,7 +9103,7 @@
      "cav": 47,
      "circuit": "Courtesy lamps - F19",
      "awg": "16",
-     "colour": "",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
@@ -9221,8 +9137,8 @@
     {
      "cav": 52,
      "circuit": "Brake lamps - the pedal switch's feed - F43",
-     "awg": "16",
-     "colour": "",
+     "awg": "14",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
@@ -9263,15 +9179,15 @@
     {
      "cav": 58,
      "circuit": "Pop-up LH up (R) - K1 87",
-     "awg": "16",
-     "colour": "",
+     "awg": "14",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
      "cav": 59,
      "circuit": "Pop-up LH down (RY) - K1 87a",
-     "awg": "16",
-     "colour": "",
+     "awg": "14",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
@@ -9284,36 +9200,36 @@
     {
      "cav": 61,
      "circuit": "Pop-up RH up (R) - K2 87",
-     "awg": "16",
-     "colour": "",
+     "awg": "14",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
      "cav": 62,
      "circuit": "Pop-up RH down (RY) - K2 87a",
-     "awg": "16",
-     "colour": "",
+     "awg": "14",
+     "colour": "RED",
      "state": "LIVE"
     },
     {
      "cav": 63,
      "circuit": "Hatch release solenoid - K3 87",
-     "awg": "16",
-     "colour": "",
-     "state": "LIVE"
+     "awg": "14",
+     "colour": "ORN",
+     "state": "CAPPED"
     },
     {
      "cav": 64,
      "circuit": "Fuel-door release solenoid - K4 87",
-     "awg": "16",
-     "colour": "",
-     "state": "LIVE"
+     "awg": "14",
+     "colour": "ORN",
+     "state": "CAPPED"
     },
     {
      "cav": 65,
      "circuit": "Washer pump - K12 87",
-     "awg": "16",
-     "colour": "",
+     "awg": "14",
+     "colour": "ORN",
      "state": "LIVE"
     },
     {
@@ -9523,7 +9439,7 @@
      "cav": 95,
      "circuit": "Horns - K17 87",
      "awg": "14",
-     "colour": "",
+     "colour": "ORN",
      "state": "LIVE"
     },
     {
@@ -11607,6 +11523,90 @@
    "connectors": [],
    "children": [],
    "source": "harness_boxes.py GENERIC emu-black (its vendor IGES's size, 00-CAR cad)"
+  },
+  {
+   "id": "leg-l2",
+   "name": "L2 Front - the leg's far end",
+   "kind": "node",
+   "glb": null,
+   "bytes": 0,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": 738.0,
+    "z": 431.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "provisional",
+   "confirm": true,
+   "place_note": "inside 00-CAR zones front",
+   "size_mm": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "origin": "the place itself",
+   "connectors": [],
+   "children": [],
+   "source": "02-electrical housings.where / leg"
+  },
+  {
+   "id": "leg-l3",
+   "name": "L3 Dash - the leg's devices",
+   "kind": "node",
+   "glb": null,
+   "bytes": 0,
+   "parent": null,
+   "place": {
+    "x": -248.7,
+    "y": -889.5,
+    "z": 657.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "provisional",
+   "confirm": true,
+   "place_note": "inside 00-CAR zones dash",
+   "size_mm": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "origin": "the place itself",
+   "connectors": [],
+   "children": [],
+   "source": "02-electrical housings.where / leg"
+  },
+  {
+   "id": "leg-l4",
+   "name": "L4 Rear - the leg's far end",
+   "kind": "node",
+   "glb": null,
+   "bytes": 0,
+   "parent": null,
+   "place": {
+    "x": 0.0,
+    "y": -2630.0,
+    "z": 608.5,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "provisional",
+   "confirm": true,
+   "place_note": "inside 00-CAR zones cargo",
+   "size_mm": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "origin": "the place itself",
+   "connectors": [],
+   "children": [],
+   "source": "02-electrical housings.where / leg"
   },
   {
    "id": "nose-bumper",
@@ -25935,5 +25935,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "0f007ee4cb094226"
+ "record_stamp": "be7bed3d742752ce"
 }

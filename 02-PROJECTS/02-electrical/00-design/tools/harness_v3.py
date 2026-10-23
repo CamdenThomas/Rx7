@@ -126,9 +126,10 @@ TRUNKS = {
                        (("main", 2), [(-600, -2250, 600), (-700, -2700, 650)])]},
 }
 LEG_NAMES = {"L1": "L1 Engine", "L2": "L2 Front", "L3": "L3 Dash", "L4": "L4 Rear", "Audio": "Audio"}
-LEG_ROOT = {"L1": ("FRB", ["L1-E1", "L1-E2", "L1-E3"]), "L2": ("FRB", ["L2-F1"]),
-            "L3": ("FRB", ["L3-COL", "L3-DASH", "L3-HU", "FRB-DROPS"]),
-            "L4": ("FRB", ["L4-R1"]), "Audio": ("PWR", ["L4-AMP"])}
+# each leg's root and the plugs at it; the old panel's leg plugs went at Y161 (D-803) - the legs run
+# unbroken from the FRB's DRB and the PMU-24's lead, the engine leg's three until the jump box's connector
+LEG_ROOT = {"L1": ("FRB", ["L1-E1", "L1-E2", "L1-E3"]), "L2": ("FRB", []),
+            "L3": ("FRB", ["FRB-DROPS"]), "L4": ("FRB", []), "Audio": ("PWR", ["L4-AMP"])}
 HOUSING_LEG = {"L1 Engine": "L1", "L2 Front": "L2", "L3 Dash": "L3", "L4 Rear": "L4",
                "L4 Rear (sill)": "L4", "Drop": "L3"}
 ROUTE_LEG = {"L1 Engine": "L1", "L2 Front": "L2", "L3 Dash": "L3", "L4 Rear": "L4", "Sill": "L4",
