@@ -1299,7 +1299,7 @@
 <path d="M390.0,8047.0 L720.0,8047.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="8037.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-36  ·  20 AWG</text>
 <rect x="720.0" y="8033.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="8051.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The PMU-24's CAN1 H (pin 23), twisted with CAN1 L, to DP-DIAG under the hatch (N56)</text>
+<text x="730.0" y="8051.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The PMU-24's CAN1 H (pin 23), twisted with CAN1 L, to DP-DIAG beside the FRB (D-777) (N56)</text>
 <line x1="30" y1="8064.0" x2="390" y2="8064.0" stroke="#d0d7de"/>
 <circle cx="50" cy="8081.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="8085.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">37</text>
@@ -2006,7 +2006,7 @@
 <line x1="30" y1="11139.0" x2="1280" y2="11139.0" stroke="#d0d7de"/>
 <text x="38.0" y="11127.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N148</text>
 <text x="98.0" y="11127.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F2 (2 A) out</text>
-<text x="528.0" y="11127.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DIAG 3 under the hatch, and the FRB board's hub supply (P299, D-766)</text>
+<text x="528.0" y="11127.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DIAG 3 beside the FRB (D-777), and the FRB board's hub supply (P299, D-766)</text>
 <text x="998.0" y="11127.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">board</text>
 <text x="1068.0" y="11127.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">—</text>
 <text x="1148.0" y="11127.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DIAG lives under …</text>
@@ -2179,7 +2179,7 @@
 <line x1="30" y1="12039.0" x2="1280" y2="12039.0" stroke="#d0d7de"/>
 <text x="38.0" y="12027.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N170</text>
 <text x="98.0" y="12027.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-FRB 36 / 37 - CAN1 H / L, twisted</text>
-<text x="528.0" y="12027.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DIAG 1 / 2 under the hatch, where the USB-to-CAN adapter P138 plugs in</text>
+<text x="528.0" y="12027.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">DP-DIAG 1 / 2 beside the FRB (D-777), where the USB-to-CAN adapter P138 plugs in</text>
 <text x="998.0" y="12027.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">board</text>
 <text x="1068.0" y="12027.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">—</text>
 <text x="1148.0" y="12027.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N56; the 120 ohm …</text>
@@ -2187,7 +2187,7 @@
 <text x="38.0" y="12054.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N171</text>
 <text x="98.0" y="12054.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The service socket - the GCT USB4115 on the FRB's board (P299, D-766, D-777)</text>
 <text x="528.0" y="12054.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The board's FE1.1 hub's upstream port (P299, D-766); its ports 1-3 → DP-FRB 71-82</text>
-<text x="528.0" y="12071.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(VBUS, D+, D-, GND each), port 4 spare under the hatch</text>
+<text x="528.0" y="12071.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(VBUS, D+, D-, GND each), port 4 spare on the board</text>
 <text x="998.0" y="12054.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">board</text>
 <text x="1068.0" y="12054.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">—</text>
 <text x="1148.0" y="12054.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-725, D-742, D-764</text>

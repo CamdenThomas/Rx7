@@ -1297,7 +1297,7 @@
 <path d="M390.0,6184.0 L720.0,6184.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="6174.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-36  ·  20 AWG</text>
 <rect x="720.0" y="6170.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="6188.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The PMU-24's CAN1 H (pin 23), twisted with CAN1 L, to DP-DIAG under the hatch (N56)</text>
+<text x="730.0" y="6188.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The PMU-24's CAN1 H (pin 23), twisted with CAN1 L, to DP-DIAG beside the FRB (D-777) (N56)</text>
 <line x1="30" y1="6201.0" x2="390" y2="6201.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6218.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="6222.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">37</text>
