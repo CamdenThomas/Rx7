@@ -389,16 +389,6 @@ STANDINS = {
         "params": {"w": (90.0, EST + ": a rotary 300 A class switch"), "d": (90.0, EST),
                    "h": (45.0, EST), "knob_d": (55.0, EST), "knob_h": (25.0, EST)},
         "make": r_box, "origin": "z=0 the mounting face, centred, the knob +z"},
-    "comfort-block-st6": {
-        "what": "Blue Sea 5028 ST blade fuse block, 6 circuits with cover (P164, O15 comfort "
-                "block C)",
-        "params": {"w": (123.8, "retailer listing: 4 7/8 in long (Blue Sea's page refused the "
-                                "fetch)"),
-                   "d": (84.1, "retailer listing: 3 5/16 in wide"),
-                   "h": (18.0, EST + ": the base; 38.1 overall with the cover (1 1/2 in, "
-                                     "retailer listing)"),
-                   "cover_h": (20.1, "38.1 overall less the base")},
-        "make": r_fuse_block_st, "origin": "z=0 the mounting face, centred, the cover +z"},
     "battery-ionic-s9": {
         "what": "Ionic IC-12V40-S9H heated LiFePO4 battery, rear mount (00-CAR planned P-002)",
         "params": {"w": (230.0, "D-239: 230 L"), "d": (170.0, "D-239: 170 W"),
@@ -541,7 +531,8 @@ STANDINS = {
                    "box_d": (8.0, EST), "box_h": (30.0, EST)},
         "make": r_can, "origin": "z=0 the bracket's foot, the horn +z"},
     "headlight-7in": {
-        "what": "Headlight, 7 in round sealed beam class (DV10, E-08 / E-09)",
+        "what": "Headlight - the 7 in round LED high / low units fitted now, in the factory buckets (DV10, E-08 / E-09; "
+                "00-CAR PT035); luxury LP41's 4x6 LED on its plate is the later plan",
         "params": {"d": (178.0, "7 in round"), "depth": (100.0, EST)},
         "make": r_round_lamp, "origin": "z=0 the bucket's back, the lens +z"},
     "lamp-front-combo": {
@@ -638,13 +629,10 @@ ENTRIES = {
     # the common parts
     "P003": {"model": "relay-micro-iso", "kind": "module", "node": "frb",
              "count": lambda r: _count_relays(r, "Dash node"),
-             "node_note": "the dash node (the PMU stands for it in the scene)",
-             "also": [("sill-node", lambda r: _count_relays(r, "Sill node"), "K5-K8")]},
+             "node_note": "the dash node (the PMU stands for it in the scene)"},
     "P006": {"model": "socket-micro-iso-panel", "kind": "module", "node": "frb",
              "count": lambda r: _count_relays(r, "Dash node"),
-             "node_note": "the dash node", "also": [("sill-node",
-                                                     lambda r: _count_relays(r, "Sill node"),
-                                                     "under K5-K8")]},
+             "node_note": "the dash node"},
     "P004": {"model": "relay-mini-iso-sealed", "kind": "module", "node": "leg-l1",
              "count": lambda r: _count_relays(r, "Inner fender"),
              "node_note": "K9, on the inner fender (L1)"},
@@ -655,9 +643,7 @@ ENTRIES = {
     "P002": {"model": "inline-atc-sealed", "kind": "module", "node": "frb",
              "count": lambda r: _count_fuses(r, "Dash node", "inline"),
              "node_note": "the dash node's sealed inline holders",
-             "also": [("sill-node", lambda r: _count_fuses(r, "Sill node", "inline"),
-                       "the sill's inline holders"),
-                      ("leg-l3", lambda r: _count_fuses(r, "Behind the lower dash", "inline"),
+             "also": [("leg-l3", lambda r: _count_fuses(r, "Behind the lower dash", "inline"),
                        "F24 in the L3 leg")]},
     "P189": {"model": "inline-maxi-sealed", "kind": "module", "node": "frb",
              "count": lambda r: _count_fuses(r, "Dash node", "MAXI"),
@@ -716,8 +702,6 @@ ENTRIES = {
     "DV03": {"model": "relay-mini-iso-sealed", "node": "leg-l1",
              "node_note": "K9 in P005's socket"},
     "DV04": {"model": "alternator", "node": "leg-l1"},
-    "DV05": {"model": "switch-small", "node": "leg-l1"},
-    "DV06": {"model": "sender-threaded", "node": "leg-l1"},
     "DV07": {"model": "sender-threaded", "node": "leg-l1"},
     "DV08": {"model": "sender-threaded", "node": "leg-l1"},
     "DV10": {"model": "headlight-7in", "node": "leg-l2", "count": 2},
@@ -760,12 +744,8 @@ ENTRIES = {
     "DV47": {"model": "sender-threaded", "node": "leg-l4"},
     "DV48": {"model": "solenoid", "node": "hatch"},
     "DV49": {"model": "solenoid", "node": "leg-l4"},
-    "DV50": {"model": "switch-small", "node": "leg-l3"},
-    "DV51": {"model": "solenoid", "node": "leg-l4",
-             "node_note": "on the transmission; its lead is in L4"},
     "DV55": {"model": "pololu-g2-24v21", "node": "hvac-case",
              "node_note": "in the old resistor pack's hole (D-308)"},
-    "DV56": {"model": "comfort-block-st6", "node": "centre-stack"},
     "DV57": {"model": "seat-module", "node": "seat-driver"},
     "DV58": {"model": "seat-module", "node": "seat-passenger"},
     "DV59": {"model": "servo-fs5115m", "node": "hvac-case", "count": 3,

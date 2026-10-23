@@ -374,6 +374,11 @@ class Box:
                           "size_mm": [round(hi_[k] - lo_[k], 2) for k in range(3)], "top": round(hi_[2], 2),
                           "what": e["what"], "source": e["source"], "why": e["why"], "on": e["on"],
                           "bytes": os.path.getsize(os.path.join(pdir, gname + ".glb"))})
+        # a part this drawing no longer has leaves no glb behind for the app to ship (the quick plugs, the old studs)
+        written = {os.path.basename(it["glb"]) for it in items}
+        for f in os.listdir(pdir):
+            if f.startswith(self.bid + "-") and f.endswith(".glb") and f not in written:
+                os.remove(os.path.join(pdir, f))
         lo, hi = self.envelope()
         entry = {"glb": "boxes/%s.glb" % self.bid, "bytes": info["bytes"], "bbox_mm": [lo, hi],
                  "size_mm": {"x": round(hi[0] - lo[0], 1), "y": round(hi[1] - lo[1], 1), "z": round(hi[2] - lo[2], 1)},

@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-22T22:24:24-06:00",
+ "built": "2026-10-22T23:05:00-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -11693,34 +11693,6 @@
    "source": "harness_boxes.py GENERIC emu-black (its vendor IGES's size, 00-CAR cad)"
   },
   {
-   "id": "sill-node",
-   "name": "Sill node (driver kick panel)",
-   "kind": "node",
-   "glb": null,
-   "bytes": 0,
-   "parent": null,
-   "place": {
-    "x": -746.1,
-    "y": -1147.2,
-    "z": 316.5,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "inside 00-CAR zones cabin",
-   "size_mm": {
-    "x": 0,
-    "y": 0,
-    "z": 0
-   },
-   "origin": "the place itself",
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical housings.where / leg"
-  },
-  {
    "id": "centre-stack",
    "name": "Centre stack, behind it",
    "kind": "node",
@@ -15064,10 +15036,10 @@
    "bytes": 27052,
    "parent": null,
    "place": {
-    "x": -560,
-    "y": 640,
-    "z": 600,
-    "rx": 0.0,
+    "x": -549,
+    "y": 581,
+    "z": 633,
+    "rx": -90.0,
     "ry": 0.0,
     "rz": 0.0
    },
@@ -15084,7 +15056,7 @@
    "children": [],
    "standin": true,
    "cad": null,
-   "source": "devices/manifest.json DV10 (drawn here (harness_devices.py STANDINS['headlight-7in']): Headlight, 7 in round sealed beam class (DV10, E-08 / E-09))"
+   "source": "devices/manifest.json DV10 (drawn here (harness_devices.py STANDINS['headlight-7in']): Headlight - the 7 in round LED high / low units fitted now, in the factory buckets (DV10, E-08 / E-09; 00-CAR PT035); luxury LP41's 4x6 LED on its plate is the later plan)"
   },
   {
    "id": "dev-dv10-2",
@@ -15096,10 +15068,10 @@
    "bytes": 27052,
    "parent": null,
    "place": {
-    "x": 560,
-    "y": 640,
-    "z": 600,
-    "rx": 0.0,
+    "x": 549,
+    "y": 581,
+    "z": 633,
+    "rx": -90.0,
     "ry": 0.0,
     "rz": 0.0
    },
@@ -15116,7 +15088,7 @@
    "children": [],
    "standin": true,
    "cad": null,
-   "source": "devices/manifest.json DV10 (drawn here (harness_devices.py STANDINS['headlight-7in']): Headlight, 7 in round sealed beam class (DV10, E-08 / E-09))"
+   "source": "devices/manifest.json DV10 (drawn here (harness_devices.py STANDINS['headlight-7in']): Headlight - the 7 in round LED high / low units fitted now, in the factory buckets (DV10, E-08 / E-09; 00-CAR PT035); luxury LP41's 4x6 LED on its plate is the later plan)"
   },
   {
    "id": "dev-dv11-1",
@@ -16237,38 +16209,6 @@
    "standin": false,
    "cad": "pololu-g2-md31b-step-pololu",
    "source": "devices/manifest.json DV55 (Pololu G2 High-Power Motor Driver 24v21 (#2995) - the blower final stage (luxury LP18, DV55); the md31b board the 18v25 and 24v21 share, pololu-g2-md31b-step-pololu (Pololu free download (no licence stated)), converted by FreeCAD)"
-  },
-  {
-   "id": "dev-dv56",
-   "name": "Blue Sea 5028 ST blade fuse block, 6 circuits with cover (P164, O15 comfort block C)",
-   "kind": "module",
-   "device": "DV56",
-   "node": "centre-stack",
-   "glb": "devices/comfort-block-st6.glb",
-   "bytes": 17556,
-   "parent": null,
-   "place": {
-    "x": 150,
-    "y": -900,
-    "z": 470,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "where it is fitted, a judgement (SPOTS, D-583)",
-   "size_mm": {
-    "x": 123.8,
-    "y": 84.1,
-    "z": 38.1
-   },
-   "origin": "z=0 the mounting face, centred, the cover +z",
-   "connectors": [],
-   "children": [],
-   "standin": true,
-   "cad": null,
-   "source": "devices/manifest.json DV56 (drawn here (harness_devices.py STANDINS['comfort-block-st6']): Blue Sea 5028 ST blade fuse block, 6 circuits with cover (P164, O15 comfort block C))"
   },
   {
    "id": "dev-dv57",
@@ -26416,14 +26356,6 @@
    "why": "the 12A's alternator: out with the 12A and the automatic (01-engine D-671); the BP's own take its place"
   },
   {
-   "device": "DV05",
-   "why": "the automatic's inhibitor switch: out with the 12A and the automatic (01-engine D-671); the BP's own take its place"
-  },
-  {
-   "device": "DV06",
-   "why": "the 12A's water temperature sender: out with the 12A and the automatic (01-engine D-671); the BP's own take its place"
-  },
-  {
    "device": "DV07",
    "why": "the 12A's oil pressure sender: out with the 12A and the automatic (01-engine D-671); the BP's own take its place"
   },
@@ -26442,14 +26374,6 @@
   {
    "device": "DV46",
    "why": "inside display-unit: that part's glb draws it"
-  },
-  {
-   "device": "DV50",
-   "why": "the automatic's kick-down switch: out with the 12A and the automatic (01-engine D-671); the BP's own take its place"
-  },
-  {
-   "device": "DV51",
-   "why": "the automatic's kick-down solenoid: out with the 12A and the automatic (01-engine D-671); the BP's own take its place"
   },
   {
    "device": "DV60",
