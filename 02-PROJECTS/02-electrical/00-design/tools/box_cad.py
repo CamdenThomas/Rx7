@@ -74,6 +74,15 @@ COLOURS = {
     "plastic": ((0.10, 0.10, 0.11, 1.0), 0.0, 0.55), "drb": ((0.16, 0.17, 0.18, 1.0), 0.0, 0.55),
     "maxi-green": ((0.15, 0.62, 0.25, 0.85), 0.0, 0.3), "amber-clear": ((0.95, 0.62, 0.10, 0.85), 0.0, 0.3),
     "clear": ((0.92, 0.92, 0.92, 0.45), 0.0, 0.15),
+    # the Power Box drawn whole (D-794): its printed ASA's layer lines, brushed aluminium, the braided sleeve's weave, the
+    # amplifier's anodised shell, the Ionic's label, the quick plugs' red and black - a 4th element is a texture (textures.py)
+    "asa": ((0.035, 0.035, 0.04, 1.0), 0.0, 0.75, {"name": "layers", "mm": 3.0, "strength": 0.6}),
+    "alu-brushed": ((0.80, 0.81, 0.83, 1.0), 0.75, 0.35, {"name": "brushed", "mm": 24.0}),
+    "braid": ((0.03, 0.03, 0.035, 1.0), 0.0, 0.8, {"name": "braid", "mm": 6.0, "strength": 1.2}),
+    "anodised": ((0.05, 0.05, 0.055, 1.0), 0.5, 0.45),
+    "ionic-blue": ((0.02, 0.22, 0.62, 1.0), 0.0, 0.5), "plug-red": ((0.72, 0.05, 0.04, 1.0), 0.0, 0.45),
+    "plug-black": ((0.05, 0.05, 0.055, 1.0), 0.0, 0.45), "knob-red": ((0.78, 0.07, 0.05, 1.0), 0.0, 0.4),
+    "label": ((0.95, 0.95, 0.93, 1.0), 0.0, 0.6),
 }
 LINEAR = 0.6          # tessellation deflection, mm
 CONTACT = 0.05        # an overlap thinner than this is two faces touching
@@ -162,6 +171,7 @@ class Box:
         self.notes = []
         self.extra = []         # items drawn by another tool: dicts id, name, src (a glb), place, size, what, source, on
         self.glb_skip = set()   # case nodes kept in the STEP but left out of the case glb (an item draws them)
+        self.lid_top = None     # (z, x0, x1, y0, y1, ids allowed through): nothing else inside the box may rise above its lid
 
     # --- declaring ---------------------------------------------------------------------------
     def plate(self, w, d, t, colour="plate", lip=0.0, lip_t=3.0, name="case:walls"):
@@ -230,6 +240,11 @@ class Box:
         self.extra.append({"id": pid, "name": name, "src": src, "lo": list(lo), "hi": list(hi), "what": what,
                            "source": source, "why": why, "ref": ref, "on": on})
 
+    def ceiling(self, z, x0, x1, y0, y1, through=()):
+        """The lid's top at z over the footprint x0..x1, y0..y1: a part inside it that rises above z is a problem unless
+        `through` names it (a knob, a fastener's head, a print on the lid)."""
+        self.lid_top = (z, x0, x1, y0, y1, set(through))
+
     def allow_touch(self, a, b):
         self.allow.add(frozenset((a, b)))
 
@@ -283,6 +298,13 @@ class Box:
                                  % (p["id"], x0, x1, y0, y1, self.plate_w, self.plate_d))
                 if p["on"] == "plate" and abs(z0 - self.plate_t) > CONTACT and z0 > self.plate_t:
                     probs.append("%s floats %.1f mm above the plate: put it on something" % (p["id"], z0 - self.plate_t))
+        if self.lid_top:
+            z, lx0, lx1, ly0, ly1, through = self.lid_top
+            for p in self.parts:
+                (a0, b0, _), (a1, b1, c1) = bb[p["id"]]
+                inside = a0 > lx0 - CONTACT and a1 < lx1 + CONTACT and b0 > ly0 - CONTACT and b1 < ly1 + CONTACT
+                if inside and c1 > z + CONTACT and p["id"] not in through:
+                    probs.append("%s rises %.1f mm above the lid: lower it or route it under" % (p["id"], c1 - z))
         self.problems = probs
         return probs
 
