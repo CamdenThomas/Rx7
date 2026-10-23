@@ -227,7 +227,7 @@
     -5.25
    ]
   ],
-  "stamp": "f2db6242c78b25ca"
+  "stamp": "f7d8be94637bcd9e"
  },
  "CMC48-64320-1311": {
   "glb": "connectors/CMC48-64320-1311.glb",
@@ -457,7 +457,7 @@
     -5.25
    ]
   ],
-  "stamp": "671ae414ed59edac"
+  "stamp": "a8725aae22e743fc"
  },
  "DRC13-24PA": {
   "glb": "connectors/DRC13-24PA.glb",
@@ -590,7 +590,7 @@
     -7.71
    ]
   ],
-  "stamp": "48d8ed2c5c458244"
+  "stamp": "c616bd4a873745f3"
  },
  "DRC14-24PA": {
   "glb": "connectors/DRC14-24PA.glb",
@@ -723,7 +723,7 @@
     -7.71
    ]
   ],
-  "stamp": "113d6038b60431ba"
+  "stamp": "e5f5af7044509d34"
  },
  "DRC14-24PB": {
   "glb": "connectors/DRC14-24PB.glb",
@@ -856,7 +856,7 @@
     -7.71
    ]
   ],
-  "stamp": "36819c0576164ca5"
+  "stamp": "f36246de51b49ce0"
  },
  "DRC16-24SA": {
   "glb": "connectors/DRC16-24SA.glb",
@@ -990,7 +990,7 @@
     -7.71
    ]
   ],
-  "stamp": "0a93f7e7e6776f17"
+  "stamp": "a1c3b8de5669f1c9"
  },
  "DRC16-24SB": {
   "glb": "connectors/DRC16-24SB.glb",
@@ -1124,7 +1124,7 @@
     -7.71
    ]
   ],
-  "stamp": "3ee5d83c8fe9d459"
+  "stamp": "502c6051ec0c8294"
  },
  "DRC23-64 right-angle header": {
   "glb": "connectors/DRC23-64-right-angle-header.glb",
@@ -1418,7 +1418,7 @@
     -7.71
    ]
   ],
-  "stamp": "19747d83dbd5d553"
+  "stamp": "1ffd54eacc396494"
  },
  "DRC26-24SA+DRC26-40SA": {
   "glb": "connectors/DRC26-24SA-DRC26-40SA.glb",
@@ -1712,7 +1712,7 @@
     -7.71
    ]
   ],
-  "stamp": "3c4b0d33c7901a5b"
+  "stamp": "d0a7d87c0cbc1a74"
  },
  "DT04-12P": {
   "glb": "connectors/DT04-12P.glb",
@@ -1720,33 +1720,32 @@
   "half": "receptacle",
   "ways": 12,
   "size_mm": {
-   "x": 41.0,
-   "y": 46.0,
-   "z": 23.0
+   "x": 40.56,
+   "y": 45.92,
+   "z": 22.76
   },
   "bbox_mm": [
    [
-    -20.5,
-    -31.8,
-    -10.5
+    -20.282,
+    -31.723,
+    -11.637
    ],
    [
-    20.5,
+    20.282,
     14.2,
-    12.5
+    11.125
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dt04-12pa-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w12p-te",
-  "standin": true,
+  "source": "deutsch-dt04-12pa-te",
+  "standin": false,
   "cad": "deutsch-dt04-12pa-te",
-  "bytes": 89512,
+  "bytes": 483548,
   "nodes": [
    "body",
    "shroud",
-   "cavities",
-   "wedgelock"
+   "flange"
   ],
   "cavities": [
    [
@@ -1798,8 +1797,7 @@
     -4.56
    ]
   ],
-  "stamp": "f0213e97a4e5a175",
-  "note": "deutsch-dt04-12pa-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "ba651a690a914195"
  },
  "DT04-12PB": {
   "glb": "connectors/DT04-12PB.glb",
@@ -1807,33 +1805,32 @@
   "half": "receptacle",
   "ways": 12,
   "size_mm": {
-   "x": 41.0,
-   "y": 46.0,
-   "z": 23.0
+   "x": 40.56,
+   "y": 45.92,
+   "z": 22.76
   },
   "bbox_mm": [
    [
-    -20.5,
-    -31.8,
-    -10.5
+    -20.282,
+    -31.723,
+    -11.637
    ],
    [
-    20.5,
+    20.282,
     14.2,
-    12.5
+    11.125
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dt04-12pa-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w12p-te",
-  "standin": true,
+  "source": "deutsch-dt04-12pa-te",
+  "standin": false,
   "cad": "deutsch-dt04-12pa-te",
-  "bytes": 89512,
+  "bytes": 483552,
   "nodes": [
    "body",
    "shroud",
-   "cavities",
-   "wedgelock"
+   "flange"
   ],
   "cavities": [
    [
@@ -1885,8 +1882,7 @@
     -4.56
    ]
   ],
-  "stamp": "20581660dcd07b91",
-  "note": "deutsch-dt04-12pa-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "645089587c23e34d"
  },
  "DT04-12PC": {
   "glb": "connectors/DT04-12PC.glb",
@@ -1894,33 +1890,32 @@
   "half": "receptacle",
   "ways": 12,
   "size_mm": {
-   "x": 41.0,
-   "y": 46.0,
-   "z": 23.0
+   "x": 40.56,
+   "y": 45.92,
+   "z": 22.76
   },
   "bbox_mm": [
    [
-    -20.5,
-    -31.8,
-    -10.5
+    -20.282,
+    -31.723,
+    -11.637
    ],
    [
-    20.5,
+    20.282,
     14.2,
-    12.5
+    11.125
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dt04-12pa-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w12p-te",
-  "standin": true,
+  "source": "deutsch-dt04-12pa-te",
+  "standin": false,
   "cad": "deutsch-dt04-12pa-te",
-  "bytes": 89512,
+  "bytes": 483552,
   "nodes": [
    "body",
    "shroud",
-   "cavities",
-   "wedgelock"
+   "flange"
   ],
   "cavities": [
    [
@@ -1972,8 +1967,7 @@
     -4.56
    ]
   ],
-  "stamp": "b9db781750222fd8",
-  "note": "deutsch-dt04-12pa-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "b4d269aae9b59621"
  },
  "DT04-2P": {
   "glb": "connectors/DT04-2P.glb",
@@ -1981,33 +1975,32 @@
   "half": "receptacle",
   "ways": 2,
   "size_mm": {
-   "x": 18.0,
-   "y": 43.0,
-   "z": 17.0
+   "x": 17.15,
+   "y": 43.38,
+   "z": 17.54
   },
   "bbox_mm": [
    [
-    -9.0,
-    -28.8,
-    -7.65
+    -8.573,
+    -29.18,
+    -9.027
    ],
    [
-    9.0,
+    8.573,
     14.2,
-    9.35
+    8.509
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dt04-2p-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w2p-te",
-  "standin": true,
+  "source": "deutsch-dt04-2p-te",
+  "standin": false,
   "cad": "deutsch-dt04-2p-te",
-  "bytes": 33224,
+  "bytes": 380996,
   "nodes": [
    "body",
    "shroud",
-   "cavities",
-   "wedgelock"
+   "flange"
   ],
   "cavities": [
    [
@@ -2019,8 +2012,7 @@
     0.0
    ]
   ],
-  "stamp": "2a3e77c5400148d7",
-  "note": "deutsch-dt04-2p-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "f76b9af91d3081cf"
  },
  "DT04-4P": {
   "glb": "connectors/DT04-4P.glb",
@@ -2028,33 +2020,32 @@
   "half": "receptacle",
   "ways": 4,
   "size_mm": {
-   "x": 20.0,
-   "y": 46.0,
-   "z": 21.0
+   "x": 20.83,
+   "y": 45.92,
+   "z": 20.22
   },
   "bbox_mm": [
    [
-    -10.0,
-    -31.9,
-    -9.5
+    -10.414,
+    -31.823,
+    -10.367
    ],
    [
-    10.0,
+    10.414,
     14.1,
-    11.5
+    9.855
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dt04-4p-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w4p-te",
-  "standin": true,
+  "source": "deutsch-dt04-4p-te",
+  "standin": false,
   "cad": "deutsch-dt04-4p-te",
-  "bytes": 44436,
+  "bytes": 261836,
   "nodes": [
    "body",
    "shroud",
-   "cavities",
-   "wedgelock"
+   "flange"
   ],
   "cavities": [
    [
@@ -2074,8 +2065,7 @@
     -4.56
    ]
   ],
-  "stamp": "d23c6d5a64267d70",
-  "note": "deutsch-dt04-4p-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "3ed206584692312e"
  },
  "DT04-6P": {
   "glb": "connectors/DT04-6P.glb",
@@ -2083,33 +2073,32 @@
   "half": "receptacle",
   "ways": 6,
   "size_mm": {
-   "x": 25.0,
-   "y": 46.0,
-   "z": 21.0
+   "x": 24.67,
+   "y": 46.05,
+   "z": 20.83
   },
   "bbox_mm": [
    [
-    -12.5,
-    -31.7,
-    -9.5
+    -12.589,
+    -31.75,
+    -10.414
    ],
    [
-    12.5,
+    12.078,
     14.3,
-    11.5
+    10.414
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dt04-6p-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w6p-te",
-  "standin": true,
+  "source": "deutsch-dt04-6p-te",
+  "standin": false,
   "cad": "deutsch-dt04-6p-te",
-  "bytes": 55680,
+  "bytes": 295780,
   "nodes": [
    "body",
    "shroud",
-   "cavities",
-   "wedgelock"
+   "flange"
   ],
   "cavities": [
    [
@@ -2137,8 +2126,7 @@
     -4.56
    ]
   ],
-  "stamp": "c814899976c6fb52",
-  "note": "deutsch-dt04-6p-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "59c300aa963881b8"
  },
  "DT04-8P": {
   "glb": "connectors/DT04-8P.glb",
@@ -2146,33 +2134,32 @@
   "half": "receptacle",
   "ways": 8,
   "size_mm": {
-   "x": 36.0,
-   "y": 46.0,
-   "z": 26.0
+   "x": 36.45,
+   "y": 45.67,
+   "z": 25.91
   },
   "bbox_mm": [
    [
-    -18.0,
-    -31.6,
-    -12.0
+    -18.225,
+    -31.269,
+    -12.7
    ],
    [
-    18.0,
+    18.225,
     14.4,
-    14.0
+    13.211
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dt04-08pa-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w8p-te",
-  "standin": true,
+  "source": "deutsch-dt04-08pa-te",
+  "standin": false,
   "cad": "deutsch-dt04-08pa-te",
-  "bytes": 66976,
+  "bytes": 332464,
   "nodes": [
    "body",
    "shroud",
-   "cavities",
-   "wedgelock"
+   "flange"
   ],
   "cavities": [
    [
@@ -2208,8 +2195,7 @@
     -4.56
    ]
   ],
-  "stamp": "a20d902dffc67ff7",
-  "note": "deutsch-dt04-08pa-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "6ab5a605d9d45ceb"
  },
  "DT06-12S": {
   "glb": "connectors/DT06-12S.glb",
@@ -2217,33 +2203,32 @@
   "half": "plug",
   "ways": 12,
   "size_mm": {
-   "x": 41.0,
-   "y": 31.0,
-   "z": 19.0
+   "x": 40.56,
+   "y": 30.94,
+   "z": 18.89
   },
   "bbox_mm": [
    [
-    -20.5,
-    -31.0,
-    -8.0
+    -20.282,
+    -30.937,
+    -9.093
    ],
    [
-    20.5,
+    20.282,
     0.0,
-    11.0
+    9.797
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dt06-12sa-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w12s-te",
-  "standin": true,
+  "source": "deutsch-dt06-12sa-te",
+  "standin": false,
   "cad": "deutsch-dt06-12sa-te",
-  "bytes": 119824,
+  "bytes": 568212,
   "nodes": [
    "body",
-   "latch",
-   "cavities",
-   "wedgelock"
+   "shroud",
+   "flange"
   ],
   "cavities": [
    [
@@ -2295,8 +2280,7 @@
     -4.56
    ]
   ],
-  "stamp": "9750a0a187c8285b",
-  "note": "deutsch-dt06-12sa-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "35a713f5bdeeb4d2"
  },
  "DT06-12SB": {
   "glb": "connectors/DT06-12SB.glb",
@@ -2304,33 +2288,32 @@
   "half": "plug",
   "ways": 12,
   "size_mm": {
-   "x": 41.0,
-   "y": 31.0,
-   "z": 19.0
+   "x": 40.56,
+   "y": 30.94,
+   "z": 18.89
   },
   "bbox_mm": [
    [
-    -20.5,
-    -31.0,
-    -8.0
+    -20.282,
+    -30.937,
+    -9.093
    ],
    [
-    20.5,
+    20.282,
     0.0,
-    11.0
+    9.797
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dt06-12sa-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w12s-te",
-  "standin": true,
+  "source": "deutsch-dt06-12sa-te",
+  "standin": false,
   "cad": "deutsch-dt06-12sa-te",
-  "bytes": 119824,
+  "bytes": 568216,
   "nodes": [
    "body",
-   "latch",
-   "cavities",
-   "wedgelock"
+   "shroud",
+   "flange"
   ],
   "cavities": [
    [
@@ -2382,8 +2365,7 @@
     -4.56
    ]
   ],
-  "stamp": "6df1647af6f2bd29",
-  "note": "deutsch-dt06-12sa-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "046a45a99c6fc347"
  },
  "DT06-12SC": {
   "glb": "connectors/DT06-12SC.glb",
@@ -2391,33 +2373,32 @@
   "half": "plug",
   "ways": 12,
   "size_mm": {
-   "x": 41.0,
-   "y": 31.0,
-   "z": 19.0
+   "x": 40.56,
+   "y": 30.94,
+   "z": 18.89
   },
   "bbox_mm": [
    [
-    -20.5,
-    -31.0,
-    -8.0
+    -20.282,
+    -30.937,
+    -9.093
    ],
    [
-    20.5,
+    20.282,
     0.0,
-    11.0
+    9.797
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dt06-12sa-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w12s-te",
-  "standin": true,
+  "source": "deutsch-dt06-12sa-te",
+  "standin": false,
   "cad": "deutsch-dt06-12sa-te",
-  "bytes": 119824,
+  "bytes": 568216,
   "nodes": [
    "body",
-   "latch",
-   "cavities",
-   "wedgelock"
+   "shroud",
+   "flange"
   ],
   "cavities": [
    [
@@ -2469,8 +2450,7 @@
     -4.56
    ]
   ],
-  "stamp": "9cf8bec87d504fda",
-  "note": "deutsch-dt06-12sa-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "fb46e7e2a7245024"
  },
  "DT06-2S": {
   "glb": "connectors/DT06-2S.glb",
@@ -2478,33 +2458,32 @@
   "half": "plug",
   "ways": 2,
   "size_mm": {
-   "x": 17.0,
-   "y": 28.0,
-   "z": 17.0
+   "x": 16.5,
+   "y": 28.4,
+   "z": 17.11
   },
   "bbox_mm": [
    [
-    -8.5,
-    -28.0,
-    -7.0
+    -8.251,
+    -28.4,
+    -6.521
    ],
    [
-    8.5,
+    8.251,
     0.0,
-    10.0
+    10.588
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dt06-2s-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w2s-te",
-  "standin": true,
+  "source": "deutsch-dt06-2s-te",
+  "standin": false,
   "cad": "deutsch-dt06-2s-te",
-  "bytes": 35348,
+  "bytes": 326508,
   "nodes": [
    "body",
-   "latch",
-   "cavities",
-   "wedgelock"
+   "shroud",
+   "flange"
   ],
   "cavities": [
    [
@@ -2516,8 +2495,7 @@
     0.0
    ]
   ],
-  "stamp": "99f21f937153619d",
-  "note": "deutsch-dt06-2s-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "76fbb4bc187a50b6"
  },
  "DT06-4S": {
   "glb": "connectors/DT06-4S.glb",
@@ -2525,33 +2503,32 @@
   "half": "plug",
   "ways": 4,
   "size_mm": {
-   "x": 19.0,
-   "y": 31.0,
-   "z": 20.0
+   "x": 19.56,
+   "y": 31.04,
+   "z": 19.07
   },
   "bbox_mm": [
    [
-    -9.5,
-    -31.0,
-    -8.5
+    -9.779,
+    -31.037,
+    -7.683
    ],
    [
-    9.5,
+    9.779,
     0.0,
-    11.5
+    11.392
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dt06-4s-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w4s-p012-te (the W4S model would not download; the P012 variant is the same wedge)",
-  "standin": true,
+  "source": "deutsch-dt06-4s-te",
+  "standin": false,
   "cad": "deutsch-dt06-4s-te",
-  "bytes": 52244,
+  "bytes": 285548,
   "nodes": [
    "body",
-   "latch",
-   "cavities",
-   "wedgelock"
+   "shroud",
+   "flange"
   ],
   "cavities": [
    [
@@ -2571,8 +2548,7 @@
     -4.56
    ]
   ],
-  "stamp": "ba68fe638886c8ff",
-  "note": "deutsch-dt06-4s-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "a5477175793078f3"
  },
  "DT06-6S": {
   "glb": "connectors/DT06-6S.glb",
@@ -2580,33 +2556,32 @@
   "half": "plug",
   "ways": 6,
   "size_mm": {
-   "x": 24.0,
-   "y": 31.0,
-   "z": 20.0
+   "x": 23.72,
+   "y": 30.94,
+   "z": 19.66
   },
   "bbox_mm": [
    [
-    -12.0,
-    -31.0,
-    -8.5
+    -9.957,
+    -30.937,
+    -9.83
    ],
    [
-    12.0,
+    13.767,
     0.0,
-    11.5
+    9.83
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dt06-6s-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w6s-te",
-  "standin": true,
+  "source": "deutsch-dt06-6s-te",
+  "standin": false,
   "cad": "deutsch-dt06-6s-te",
-  "bytes": 69120,
+  "bytes": 413676,
   "nodes": [
    "body",
-   "latch",
-   "cavities",
-   "wedgelock"
+   "shroud",
+   "flange"
   ],
   "cavities": [
    [
@@ -2634,8 +2609,7 @@
     -4.56
    ]
   ],
-  "stamp": "266fdaca44379bf2",
-  "note": "deutsch-dt06-6s-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "57260e9345633471"
  },
  "DT06-8S": {
   "glb": "connectors/DT06-8S.glb",
@@ -2643,33 +2617,32 @@
   "half": "plug",
   "ways": 8,
   "size_mm": {
-   "x": 37.0,
-   "y": 31.0,
-   "z": 21.0
+   "x": 37.21,
+   "y": 30.91,
+   "z": 21.18
   },
   "bbox_mm": [
    [
-    -18.5,
-    -31.0,
-    -9.0
+    -18.605,
+    -30.912,
+    -10.592
    ],
    [
-    18.5,
+    18.605,
     0.0,
-    12.0
+    10.592
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dt06-08sa-te (TE customer-view model, bounding box); TE 114-151046 Rev A (DEUTSCH DT Header application spec) p.6, the DT15 straight headers' pin layouts (the mating face's pattern); wedgelock: cad deutsch-w8s-te",
-  "standin": true,
+  "source": "deutsch-dt06-08sa-te",
+  "standin": false,
   "cad": "deutsch-dt06-08sa-te",
-  "bytes": 86020,
+  "bytes": 426288,
   "nodes": [
    "body",
-   "latch",
-   "cavities",
-   "wedgelock"
+   "shroud",
+   "flange"
   ],
   "cavities": [
    [
@@ -2705,8 +2678,7 @@
     -4.56
    ]
   ],
-  "stamp": "64e3151c776eecf6",
-  "note": "deutsch-dt06-08sa-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "909a0a01ffaf1742"
  },
  "DT13-06PA": {
   "glb": "connectors/DT13-06PA.glb",
@@ -2767,7 +2739,7 @@
     -4.56
    ]
   ],
-  "stamp": "54512ebd80d7a4aa"
+  "stamp": "dc1e3cd404fdefd1"
  },
  "DT13-08PA": {
   "glb": "connectors/DT13-08PA.glb",
@@ -2836,7 +2808,7 @@
     -4.56
    ]
   ],
-  "stamp": "0528905ac095a372"
+  "stamp": "1c73316536548587"
  },
  "DT13-12PA": {
   "glb": "connectors/DT13-12PA.glb",
@@ -2921,7 +2893,7 @@
     -4.56
    ]
   ],
-  "stamp": "3462d63aa705c699"
+  "stamp": "c0d23dba5eaa5d74"
  },
  "DTP04-2P": {
   "glb": "connectors/DTP04-2P.glb",
@@ -2929,33 +2901,31 @@
   "half": "receptacle",
   "ways": 2,
   "size_mm": {
-   "x": 22.0,
-   "y": 47.0,
-   "z": 22.0
+   "x": 22.15,
+   "y": 47.27,
+   "z": 22.06
   },
   "bbox_mm": [
    [
-    -11.0,
-    -31.0,
-    -10.0
+    -11.075,
+    -31.269,
+    -11.288
    ],
    [
-    11.0,
+    11.075,
     16.0,
-    12.0
+    10.769
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dtp04-2p-te (TE customer-view model, bounding box); no TE layout read for the contact pattern; wedgelock: cad deutsch-wp-2p-te",
-  "standin": true,
+  "source": "deutsch-dtp04-2p-te",
+  "standin": false,
   "cad": "deutsch-dtp04-2p-te",
-  "bytes": 33152,
+  "bytes": 272756,
   "nodes": [
    "body",
-   "shroud",
-   "cavities",
-   "wedgelock"
+   "flange"
   ],
   "cavities": [
    [
@@ -2967,8 +2937,7 @@
     0.0
    ]
   ],
-  "stamp": "c7447406a6965562",
-  "note": "deutsch-dtp04-2p-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "267ae42c7c32d114"
  },
  "DTP04-4P": {
   "glb": "connectors/DTP04-4P.glb",
@@ -2976,33 +2945,31 @@
   "half": "receptacle",
   "ways": 4,
   "size_mm": {
-   "x": 27.0,
-   "y": 47.0,
-   "z": 27.0
+   "x": 26.92,
+   "y": 47.27,
+   "z": 27.14
   },
   "bbox_mm": [
    [
-    -13.5,
-    -31.0,
-    -12.5
+    -13.462,
+    -31.269,
+    -13.828
    ],
    [
-    13.5,
+    13.462,
     16.0,
-    14.5
+    13.31
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dtp04-4p-te (TE customer-view model, bounding box); no TE layout read for the contact pattern; wedgelock: cad deutsch-wp-4p-te",
-  "standin": true,
+  "source": "deutsch-dtp04-4p-te",
+  "standin": false,
   "cad": "deutsch-dtp04-4p-te",
-  "bytes": 44420,
+  "bytes": 365208,
   "nodes": [
    "body",
-   "shroud",
-   "cavities",
-   "wedgelock"
+   "flange"
   ],
   "cavities": [
    [
@@ -3022,8 +2989,7 @@
     -4.25
    ]
   ],
-  "stamp": "18a8725725824299",
-  "note": "deutsch-dtp04-4p-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "a2e34fc936d9ec0e"
  },
  "DTP06-2S": {
   "glb": "connectors/DTP06-2S.glb",
@@ -3031,33 +2997,32 @@
   "half": "plug",
   "ways": 2,
   "size_mm": {
-   "x": 18.0,
-   "y": 35.0,
-   "z": 19.0
+   "x": 18.59,
+   "y": 34.65,
+   "z": 18.06
   },
   "bbox_mm": [
    [
-    -9.0,
-    -35.0,
-    -8.0
+    -9.296,
+    -34.646,
+    -5.867
    ],
    [
-    9.0,
+    9.296,
     0.0,
-    11.0
+    12.192
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dtp06-2s-te (TE customer-view model, bounding box); no TE layout read for the contact pattern; wedgelock: cad deutsch-wp-2s-te",
-  "standin": true,
+  "source": "deutsch-dtp06-2s-te",
+  "standin": false,
   "cad": "deutsch-dtp06-2s-te",
-  "bytes": 35340,
+  "bytes": 181536,
   "nodes": [
    "body",
-   "latch",
-   "cavities",
-   "wedgelock"
+   "shroud",
+   "flange"
   ],
   "cavities": [
    [
@@ -3069,8 +3034,7 @@
     0.0
    ]
   ],
-  "stamp": "4500e186341b8c6d",
-  "note": "deutsch-dtp06-2s-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "64f8668790e7845a"
  },
  "DTP06-4S": {
   "glb": "connectors/DTP06-4S.glb",
@@ -3078,33 +3042,32 @@
   "half": "plug",
   "ways": 4,
   "size_mm": {
-   "x": 24.0,
-   "y": 35.0,
-   "z": 22.0
+   "x": 24.38,
+   "y": 34.65,
+   "z": 22.05
   },
   "bbox_mm": [
    [
-    -12.0,
-    -35.0,
-    -9.5
+    -9.652,
+    -34.646,
+    -11.024
    ],
    [
-    12.0,
+    14.732,
     0.0,
-    12.5
+    11.024
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "cad deutsch-dtp06-4s-te (TE customer-view model, bounding box); no TE layout read for the contact pattern; wedgelock: cad deutsch-wp-4s-te",
-  "standin": true,
+  "source": "deutsch-dtp06-4s-te",
+  "standin": false,
   "cad": "deutsch-dtp06-4s-te",
-  "bytes": 52208,
+  "bytes": 133528,
   "nodes": [
    "body",
-   "latch",
-   "cavities",
-   "wedgelock"
+   "shroud",
+   "flange"
   ],
   "cavities": [
    [
@@ -3124,8 +3087,7 @@
     -4.25
    ]
   ],
-  "stamp": "5fc8419c2c860bb7",
-  "note": "deutsch-dtp06-4s-te's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
+  "stamp": "ff9fce6f32cd3321"
  },
  "HDP24-24-21PE": {
   "glb": "connectors/HDP24-24-21PE.glb",
@@ -3248,7 +3210,7 @@
     0.0
    ]
   ],
-  "stamp": "7f4cf623cb3b8f7c"
+  "stamp": "86cdbe9e062e4a3b"
  },
  "HDP24-24-29PE": {
   "glb": "connectors/HDP24-24-29PE.glb",
@@ -3403,7 +3365,7 @@
     0.0
    ]
   ],
-  "stamp": "d7a9ee38252e05b0"
+  "stamp": "2c56d226b73837b7"
  },
  "HDP24-24-31PE": {
   "glb": "connectors/HDP24-24-31PE.glb",
@@ -3566,7 +3528,7 @@
     0.0
    ]
   ],
-  "stamp": "ba689ecbc6cda3a8"
+  "stamp": "ffa056cbbf212e52"
  },
  "HDP24-24-91PE": {
   "glb": "connectors/HDP24-24-91PE.glb",
@@ -3641,7 +3603,7 @@
     -2.3
    ]
   ],
-  "stamp": "dfe3db274003d629"
+  "stamp": "28f9ca09e963297b"
  },
  "HDP26-24-21SE": {
   "glb": "connectors/HDP26-24-21SE.glb",
@@ -3763,7 +3725,7 @@
     0.0
    ]
   ],
-  "stamp": "88aa140b6328c51f"
+  "stamp": "61171627f87ffbb2"
  },
  "HDP26-24-29SE": {
   "glb": "connectors/HDP26-24-29SE.glb",
@@ -3917,7 +3879,7 @@
     0.0
    ]
   ],
-  "stamp": "07204a27f9db4354"
+  "stamp": "5171883df0bec2f0"
  },
  "HDP26-24-31SE": {
   "glb": "connectors/HDP26-24-31SE.glb",
@@ -4079,7 +4041,7 @@
     0.0
    ]
   ],
-  "stamp": "20b51342e1afc6d8"
+  "stamp": "a263b80442f16362"
  },
  "HDP26-24-91SE": {
   "glb": "connectors/HDP26-24-91SE.glb",
@@ -4153,7 +4115,7 @@
     -2.3
    ]
   ],
-  "stamp": "c889abe789c15fcd"
+  "stamp": "40867067fa0c9764"
  },
  "inline DRC 24 receptacle, pin contacts, on the CUR's pigtail - part number confirm (P249)": {
   "glb": "connectors/inline-DRC-24-receptacle-pin-contacts-on-the-CUR-s-pigtail---part-number-confirm.glb",
@@ -4287,6 +4249,6 @@
     -7.71
    ]
   ],
-  "stamp": "a99dbcc5c5074dd4"
+  "stamp": "b0e7d2992cf61246"
  }
 }

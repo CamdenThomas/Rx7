@@ -71,7 +71,10 @@ NUMS = {"length_mm", "width_mm", "height_mm", "flange_w_mm", "flange_h_mm", "hol
 # against the file goes here; a DT or DTP model (obtained on the PC, never opened on the Mac) is
 # drawn as a stand-in until its frame is read (Y27).
 # TE's DRC models share the frame (DRC13-24PA read 2026-10-14, Y63: its tails land on the footprint so).
-FRAMES = {"DT13": [[-1, 0, 0], [0, 0, 1], [0, 1, 0]], "DRC": [[-1, 0, 0], [0, 0, 1], [0, 1, 0]]}
+# TE's DT and DTP customer-view models share it too (read 2026-10-23, Y178: c-dt04-4p-a, c-dt06-4s-a and
+# c-dtp04-2p-99 run their length along -z from the mating face at z = 0, the latch toward +y).
+FRAMES = {"DT13": [[-1, 0, 0], [0, 0, 1], [0, 1, 0]], "DRC": [[-1, 0, 0], [0, 0, 1], [0, 1, 0]],
+          "DT": [[-1, 0, 0], [0, 0, 1], [0, 1, 0]], "DTP": [[-1, 0, 0], [0, 0, 1], [0, 1, 0]]}
 
 COLOURS = {   # name: rgba, metallic, roughness - display colours, not TE's
     "DT": ((0.62, 0.63, 0.64, 1.0), 0.0, 0.65),
@@ -193,7 +196,9 @@ def read_rows(only=None):
 def housing_variants():
     """Every variant the 02-electrical housings name, either half."""
     out = set()
-    for h in rx7_sql("02-electrical", "select leg_side, box_side from housings"):
+    for h in rx7_sql("02-electrical", "select leg_side, box_side, series from housings"):
+        if h["series"] == "DRB":
+            continue          # the FRB's DRB pair is drawn by its box from TE's own models (frb_box.py, Y131)
         out |= {h["leg_side"], h["box_side"]}
     # a hard-wired bundle has no connector: it enters its box through a gland (D-612, D-672)
     return sorted(v for v in out if v and v != "hard-wired")
@@ -362,7 +367,9 @@ def selftest(out_dir=OUT_DEFAULT):
         flanged = bool((rows.get(v) or {}).get("flange_w_mm"))
         need = {"body"} | ({"flange"} if e["family"] in ("DT13", "DRC", "HDP") and e["half"] == "receptacle" and flanged else set()) | \
             ({"shroud"} if e["half"] == "receptacle" else {"latch"})
-        if e["standin"]:
+        if not e["standin"]:
+            need = {"body"}          # a vendor model is split only where its faces sit (model())
+        else:
             need |= {"cavities"} | (set() if e["family"] in ("DT13", "CMC", "DRC") and e["half"] == "receptacle"
                                     and flanged else {"wedgelock"})
         if need - names:
@@ -605,6 +612,11 @@ def _fc_main(job):
                            m[2][0], m[2][1], m[2][2], 0, 0, 0, 0, 1)
         s = s.copy()
         s.transformShape(M, True)
+        b0 = s.optimalBoundingBox()              # a model turned a quarter about the mate (DT06-6S, DTP06-4S):
+        if r.get("width_mm") and r.get("height_mm") and \
+                abs(b0.XLength - r["height_mm"]) + abs(b0.ZLength - r["width_mm"]) < \
+                abs(b0.XLength - r["width_mm"]) + abs(b0.ZLength - r["height_mm"]) - 2.0:
+            s.rotate(V(0, 0, 0), V(0, 1, 0), 90)  # its width back across x, its height up z
         tip = s.optimalBoundingBox().YMax        # BoundBox is loose on curved faces
         sec = s.slice(V(0, 1, 0), tip - 3.0)
         nb = None
@@ -612,7 +624,7 @@ def _fc_main(job):
             nb = FreeCAD.BoundBox(w.BoundBox) if nb is None else (nb.add(w.BoundBox) or nb)
         if nb is None:
             raise RuntimeError("%s: no section 3 mm in from the tip" % r["id"])
-        s.translate(V(-nb.Center.x, -(tip - r["shroud_mm"]), -nb.Center.z))
+        s.translate(V(-nb.Center.x, -(tip - (r["shroud_mm"] or 0.0)), -nb.Center.z))   # a plug: its front face
         b = s.BoundBox
         # the flange: the slab whose section is (nearly) the widest
         ys, widths = [], []
