@@ -4290,3 +4290,20 @@ His ruling is D-803 (""Each its own (2151 dual)""), with the FRB's fuse ""sized 
 **Interrupt ratings (makers', read 2026-10-23: 00-CAR SP-8355 to SP-8358).** MRBF 10,000 A at 14 V (MAIN, MRBF-FRB, MRBF-PMU, F34). MIDI 2,000 A at 32 V (F18). MINI and ATO blades 1,000 A at 32 V (the FRB's minis and standards, F38). The MAXI's (F30) was not found. Against them stands the pack's short-circuit current, asked of Ionic (W-330b) and not yet answered: a LiFePO4 pack of this size can push a few thousand amps, so F18 at the jump box and the FRB's blades are the ones Y174 weighs - the blades backed by MRBF-FRB's 10,000 A upstream, F18 by the 250 A MAIN.
 
 **Changed with it.** The `fuses` rows MRBF (now MAIN, in the 2151), MRBF-FRB (80 A), MRBF-PMU (new, 150 A); interrupt_a on 31 fuses; cables C03, C04, C07, C09, C10, C13, C15 their fuse and, for the four welding-cable runs, their rated current; backbone B1 / B2, boxes JMP, C03 / C10's runs, the PMU-24's stud row, RC06 and P313 to the two fuses. P313's two MRBF ratings are picked at Y169."
+D-807,,"The environment rulings: the FRB's face gasketed, the jump box's divider, the Power Box's heat check, each box's parts against its place (Y166)",2026-10-23,standing,,,,,"**The environment rulings (Y166): water, heat, vibration and interference written into the boxes, from his answers in D-803 and the makers' limits already in 00-CAR.**
+
+His words, asked before the plan ran (D-803): the FRB's water - ""Gasketed flip cover on the FRB""; EMC - ""A divider inside the jump box""; the Power Box's heat - ""Hidden vents first, then a fan"".
+
+**Water.** The FRB sits under the cowl seam and the windscreen, where the FB leaks (rules water-ingress). Its fuse and relay face is closed by a printed ASA flip cover on a closed-cell gasket, hinged at the windscreen edge and latched at its rear (P321), inside the dash's own cover (D-767); its pigtail and posts leave low. The PMU-24's and the EMU Black's plugs face down or sideways. Where the water actually goes when the cowl drains block is CK04, looked at on the car day (Y171).
+
+**Heat - each box's parts against its place.**
+- The Power Box: the Ionic pack charges between -20 and 45 °C and discharges up to 60 °C, its BMS cutting above (00-CAR SP-8304), sealed in with the amplifier, whose shell is a wall. Y175 computes the pack's temperature with the amplifier at full; above 40 °C, filtered vents on a hidden face; if not enough, a small thermostatic fan.
+- The FRB: under the dash top, which the sun heats; its blades, sockets and DRB are rated to 125 °C, the board's copper sized for a 20 °C rise (Y128); the touch latch's 105 °C against the dash top is Y128's check.
+- The jump box on the firewall: the DRB is rated -55 to 125 °C (P286), the MRBFs and the APD12 are engine-bay parts; its ASA cover's heat-deflection limit is read at Y169 and weighed against its spot, by the brake booster, at the fit (Y156) - the turbo stage's heat comes later.
+- The units behind the dash: the PMU-24 -40 to 125 °C (SP-6773), the EMU Black -40 to 105 °C (SP-5885), kept away from heat sources (SP-4184).
+
+**Vibration.** The jump box's posts are booted 3/8 studs with nylon-insert nuts, torqued and marked; the EMU Black sits on rubber isolators (P320, its maker's rule SP-4187); the FRB's relays stand in Durakool PCB sockets on a board screwed to the box.
+
+**Interference.** Inside the jump box a grounded 3 mm aluminium divider, bonded to the - bar, keeps the engine leg's sensor wires away from the 1/0 bars (P318); the crank, cam, knock and road-speed signals keep their shields with a drain at one end (L1-E3's drains, Y162's pinout). CAN2 is terminated once at each end - the PMU-24's software terminator and the 120 ohm inside the CU (N74) - and CK29 proves two ends.
+
+**What follows.** The cover is drawn at Y131, the divider at Y177, the vents or the fan only if Y175 calls for them; CK04 is on the car day."
