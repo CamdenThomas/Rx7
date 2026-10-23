@@ -4208,3 +4208,34 @@ Verification that exists and that does not: the units' boards pass DRC with pari
 - The rx7.py checks that make these errors impossible to repeat: a live row citing a dropped part; every heavy cable's ampacity against its fuse; every ground's star a row that exists.
 
 **What follows.** The rows Y157 to Y183 exist with these gates; Y78, Y142, Y41 and Y86 fold into Y161, Y163 and Y170; Y136, Y154 and Y168 wait on the stale sweeps; Y137 / Y155 on the fuse tree and the environment rulings; the CAD rows on the fits; Y104 on the CAD and the optimizations; Z2 on Y105 and Y183. The one-part-at-a-time rule (his, 2026-10-19) holds inside phase 4: one box to his acceptance before the next."
+D-803,electrical,"His answers to the plan's questions: run through and stop for blocks and acceptances; the bench kit may be bought before the freeze; a measurement day soon; breaks only at boxes and units, splices at the nose and rear node; the engine project builds the bay side; negatives stacked on the clamp stud; a 2151 dual for the FRB and PMU; the FRB's flip cover, the jump box's divider, vents then a fan; aluminium mounts",2026-10-23,standing,,,,D-727 D-730 D-767 D-795 D-796 D-800 D-801 D-802,"**His answers to the plan's questions, asked before it runs (D-802). The plan runs through and stops only for blocks and for each box's acceptance in the app. The freeze holds the car-side buying; the units' bench kit may be bought. A measurement day comes soon with the dash top off. He fetches the makers' STEP files behind logins when given the links. The harness breaks only at the boxes and the units, the nose and the rear node are sealed splices in the loom, and the engine project builds the bay side of the engine leg up to the jump box. The jump box's engine connector is decided after the count. The Power Box's negatives stack on the battery's - clamp stud, with no bus. The FRB and the PMU-24 get their own fuses on a 2151 dual at the jump box's cabin + post. The FRB gets a gasketed flip cover. The jump box gets a divider between the bars and the leg. The Power Box gets hidden vents first, then a fan, if it runs hot. The PMU-24's and EMU Black's mounts are 3 mm aluminium. The spare HDP20 parts are dropped unless the harness plan still uses them.**
+
+His words (chat, 2026-10-22 / 23): ""please as before as me all quesions and anything that you can antisipate that will need my input before finishing each plan"". Asked here, with what to like and dislike in each option:
+- run mode: ""Run through, stop only for blocks (Recommended)"";
+- early buys: ""Car-side only; the bench kit may be bought (Recommended)"";
+- the car day: ""A measurement day soon, dash top off (Recommended)"";
+- STEP logins: ""Yes, I'll fetch them (Recommended)"";
+- the breaks: ""Only at the boxes and units"";
+- the jump box's DRB: ""Decide after the count (Recommended)"";
+- the leg's owner: ""Engine builds bay side to the jump box (Recommended)"";
+- the nodes: ""Sealed splices in the loom (Recommended)"";
+- the negative bus: ""Stack on the clamp stud"";
+- the FRB / PMU fuse: ""Each its own (2151 dual) (Recommended)"";
+- the FRB's water: ""Gasketed flip cover on the FRB (Recommended)"";
+- EMC: ""A divider inside the jump box (Recommended)"";
+- the Power Box's heat: ""Hidden vents first, then a fan (Recommended)"";
+- the mounts: ""3 mm aluminium plates (Recommended)"";
+- the HDP spares: ""Drop unless the harness plan still uses them (Recommended)"";
+- acceptance: ""In the app's Design page, one box at a time (Recommended)"".
+
+**What follows.**
+- The plan (D-802) runs row after row without asking, and stops only where a choice costs money, needs the car, is taste or is safety (a block), and at each box's acceptance (Y180). He reviews each box in the app's Design page.
+- Z2 holds the car-side carts. The units' bench kit and boards (Y16, Y18, Y48) are not held by it.
+- Y171 plans the measurement day soon, the dash top and the glovebox out. Y169 lists the STEP files he fetches from the makers' logins, with each link.
+- Y161: the harness runs unbroken from each box to every device's own plug. The only connectors are at the boxes and the units: the FRB's DRB, the jump box's engine connector, the Power Box's posts and L4-AMP, and the units' pigtails. The nose and the rear node are sealed splices in the loom. The doors and the hatch keep their factory plugs or the devices' own. The old circulars L1-E1 to E3, L2-F1, L4-R1 and L3-COL / DASH / HU go: their circuits run through the FRB's DRB.
+- Y162: the leg's count first, then one bulkhead pair or two pigtail pairs put to him with sizes and prices. 01-engine builds the bay side from the BP's devices to the jump box's bay connector; electrical owns the jump box and everything on the cabin side. The connector's pinout is written once, on electrical's housings, and 01-engine's K5 / CP51-CP53 read it.
+- Y164: the Power Box loses the 2127 bus (P311 dropped, D-800's PK079 withdrawn). C11, C05's strap to the floor bond and C14 stack on the battery's - clamp stud with the battery's lead, each torqued; the bay re-packed (Y138).
+- Y165: P313 becomes a Blue Sea 2151 dual MRBF block on the jump box's cabin + post, one fuse per run. The FRB's C03 goes on a fuse sized to its 2 AWG and the board's 60 A copper (80-100 A, set by the fuse tree). The PMU-24's C10 goes on 150 A. D-800's PK089 (the 5191) is withdrawn, the 2151 and the second fuse to be picked at Y169.
+- Y166: the FRB's face gets a gasketed printed flip cover under the dash's own cover (D-767's no-hatch kept for the dash, the face sealed). The jump box gets a grounded aluminium divider between the bars and the leg's path. The Power Box gets filtered vents on a hidden face if Y175 finds it hot, then a small thermostatic fan if the vents are not enough.
+- Y163: the PMU-24's and EMU Black's mounts are 3 mm aluminium plates, the PMU's a heat path.
+- Y167 / Y170: the spare HDP20 shells, plugs and caps (P229 to P233, P237, P238) are dropped if Y161 leaves no HDP in the harness."
