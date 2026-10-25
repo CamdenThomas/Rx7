@@ -25,7 +25,7 @@
   "confirm": true,
   "source": "Molex 500762-0481 (CMC 48-circuit right-angle PCB header) by distributor listings read 2026-10-14: Fusion Worldwide 69.9 long, 27 high, 49 deep; RS 2.5 mm pitch, 4 rows; Molex's family sheet: 8 x 1.50 mm and 40 x 0.635 mm terminals. Molex's sales drawing 5007620481_sd.pdf not read",
   "standin": true,
-  "cad": null,
+  "cad": "molex-cmc-500762-0481",
   "bytes": 158080,
   "nodes": [
    "body",
@@ -227,7 +227,8 @@
     -5.25
    ]
   ],
-  "stamp": "9d4a337ec86024a8"
+  "stamp": "e0b4b987285a65d2",
+  "note": "molex-cmc-500762-0481's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
  },
  "CMC48-64320-1311": {
   "glb": "connectors/CMC48-64320-1311.glb",
@@ -255,7 +256,7 @@
   "confirm": true,
   "source": "Molex 64320-1311 (CMC 48-circuit wire-side receptacle, mat-sealed, left wire output) by Waytek's listing read 2026-10-14: 48 circuits, 8 x 1.50 mm and 40 x 0.635 mm terminals; no dimension read",
   "standin": true,
-  "cad": null,
+  "cad": "molex-cmc-64320-1311",
   "bytes": 423928,
   "nodes": [
    "body",
@@ -457,7 +458,8 @@
     -5.25
    ]
   ],
-  "stamp": "ab591bd62890f1ed"
+  "stamp": "30243ac7fa3b00f8",
+  "note": "molex-cmc-64320-1311's model is on this machine but its frame has not been read (FRAMES): drawn as a stand-in"
  },
  "DRC13-24PA": {
   "glb": "connectors/DRC13-24PA.glb",
@@ -590,7 +592,7 @@
     -7.71
    ]
   ],
-  "stamp": "3b383cfabd0b1af5"
+  "stamp": "264bac76031ea75c"
  },
  "DRC14-24PA": {
   "glb": "connectors/DRC14-24PA.glb",
@@ -723,7 +725,7 @@
     -7.71
    ]
   ],
-  "stamp": "f3721127d51c87cf"
+  "stamp": "bf307244e91b7fef"
  },
  "DRC14-24PB": {
   "glb": "connectors/DRC14-24PB.glb",
@@ -856,7 +858,7 @@
     -7.71
    ]
   ],
-  "stamp": "20c07baf530366a7"
+  "stamp": "d110b6058b5dc11d"
  },
  "DRC16-24SA": {
   "glb": "connectors/DRC16-24SA.glb",
@@ -989,7 +991,7 @@
     -7.71
    ]
   ],
-  "stamp": "d67b86e66740d511"
+  "stamp": "befa9f05695f4747"
  },
  "DRC16-24SB": {
   "glb": "connectors/DRC16-24SB.glb",
@@ -1122,7 +1124,7 @@
     -7.71
    ]
   ],
-  "stamp": "ddeb9f12ae3e157a"
+  "stamp": "930859e2018467d8"
  },
  "DRC23-64 right-angle header": {
   "glb": "connectors/DRC23-64-right-angle-header.glb",
@@ -1415,7 +1417,7 @@
     -7.71
    ]
   ],
-  "stamp": "d853dcb938d84ded"
+  "stamp": "93b0671cffc99bab"
  },
  "DRC26-24SA+DRC26-40SA": {
   "glb": "connectors/DRC26-24SA-DRC26-40SA.glb",
@@ -1709,7 +1711,7 @@
     -7.71
    ]
   ],
-  "stamp": "964ea1c6dff183e4"
+  "stamp": "e006a4217ae4498b"
  },
  "DT04-12P": {
   "glb": "connectors/DT04-12P.glb",
@@ -1794,7 +1796,7 @@
     -4.56
    ]
   ],
-  "stamp": "cf234acd123efd03"
+  "stamp": "e69253f085a393ac"
  },
  "DT04-12PB": {
   "glb": "connectors/DT04-12PB.glb",
@@ -1879,7 +1881,7 @@
     -4.56
    ]
   ],
-  "stamp": "522a9e5f47ad8cac"
+  "stamp": "49741e60464ae2dd"
  },
  "DT04-12PC": {
   "glb": "connectors/DT04-12PC.glb",
@@ -1964,7 +1966,7 @@
     -4.56
    ]
   ],
-  "stamp": "d8b3f9b81143546e"
+  "stamp": "c6ce52ed82f30dba"
  },
  "DT04-2P": {
   "glb": "connectors/DT04-2P.glb",
@@ -2009,7 +2011,7 @@
     0.0
    ]
   ],
-  "stamp": "762cd89ff4b159c0"
+  "stamp": "81e9b0f7297d1c9c"
  },
  "DT04-4P": {
   "glb": "connectors/DT04-4P.glb",
@@ -2062,7 +2064,7 @@
     -4.56
    ]
   ],
-  "stamp": "2c0e1d5b5c18c743"
+  "stamp": "6e78ada9456497b1"
  },
  "DT04-6P": {
   "glb": "connectors/DT04-6P.glb",
@@ -2123,7 +2125,7 @@
     -4.56
    ]
   ],
-  "stamp": "b5e80319545e6582"
+  "stamp": "18bd0b30751d1280"
  },
  "DT04-8P": {
   "glb": "connectors/DT04-8P.glb",
@@ -2192,7 +2194,7 @@
     -4.56
    ]
   ],
-  "stamp": "c3f7f9e4786a0e9d"
+  "stamp": "e008c4240d15a3cf"
  },
  "DT06-12S": {
   "glb": "connectors/DT06-12S.glb",
@@ -2277,7 +2279,7 @@
     -4.56
    ]
   ],
-  "stamp": "a8e00ad7bbd952f3"
+  "stamp": "1e15c6b43d6f9d4b"
  },
  "DT06-12SB": {
   "glb": "connectors/DT06-12SB.glb",
@@ -2362,7 +2364,7 @@
     -4.56
    ]
   ],
-  "stamp": "459f1ebbf72dcdbc"
+  "stamp": "4aac5f960090f801"
  },
  "DT06-12SC": {
   "glb": "connectors/DT06-12SC.glb",
@@ -2447,7 +2449,7 @@
     -4.56
    ]
   ],
-  "stamp": "ebea932750c1d1d2"
+  "stamp": "d6dae95d386c515c"
  },
  "DT06-2S": {
   "glb": "connectors/DT06-2S.glb",
@@ -2492,7 +2494,7 @@
     0.0
    ]
   ],
-  "stamp": "0bbf88862e48b507"
+  "stamp": "dc87c1e9196b9ae0"
  },
  "DT06-4S": {
   "glb": "connectors/DT06-4S.glb",
@@ -2545,7 +2547,7 @@
     -4.56
    ]
   ],
-  "stamp": "ce03594a8354e4cc"
+  "stamp": "33ccada833e37fe0"
  },
  "DT06-6S": {
   "glb": "connectors/DT06-6S.glb",
@@ -2606,7 +2608,7 @@
     -4.56
    ]
   ],
-  "stamp": "2b404f29a88e2e0a"
+  "stamp": "21319838f0511484"
  },
  "DT06-8S": {
   "glb": "connectors/DT06-8S.glb",
@@ -2675,7 +2677,7 @@
     -4.56
    ]
   ],
-  "stamp": "1ba1b0929fb6f5f0"
+  "stamp": "4c70c86a8a7d6973"
  },
  "DT13-06PA": {
   "glb": "connectors/DT13-06PA.glb",
@@ -2736,7 +2738,7 @@
     -4.56
    ]
   ],
-  "stamp": "d3da6d2d1c327613"
+  "stamp": "dc4fd5cf3579f31f"
  },
  "DT13-08PA": {
   "glb": "connectors/DT13-08PA.glb",
@@ -2805,7 +2807,7 @@
     -4.56
    ]
   ],
-  "stamp": "20dab7d7e7f78c89"
+  "stamp": "f5857d51ecfce229"
  },
  "DT13-12PA": {
   "glb": "connectors/DT13-12PA.glb",
@@ -2890,7 +2892,7 @@
     -4.56
    ]
   ],
-  "stamp": "7a783080305418b1"
+  "stamp": "98deaf352ff278f8"
  },
  "DTP04-2P": {
   "glb": "connectors/DTP04-2P.glb",
@@ -2934,7 +2936,7 @@
     0.0
    ]
   ],
-  "stamp": "dda9f30be5a1a661"
+  "stamp": "f29fe1dbed1ede2a"
  },
  "DTP04-4P": {
   "glb": "connectors/DTP04-4P.glb",
@@ -2986,7 +2988,7 @@
     -4.25
    ]
   ],
-  "stamp": "8499b2ebb2ba9286"
+  "stamp": "f58735ab3e17df4d"
  },
  "DTP06-2S": {
   "glb": "connectors/DTP06-2S.glb",
@@ -3031,7 +3033,7 @@
     0.0
    ]
   ],
-  "stamp": "815d97ac7cf37499"
+  "stamp": "99fe47faa7212be5"
  },
  "DTP06-4S": {
   "glb": "connectors/DTP06-4S.glb",
@@ -3084,7 +3086,7 @@
     -4.25
    ]
   ],
-  "stamp": "177cacf93ab2bd64"
+  "stamp": "86fb19934c6d72d0"
  },
  "HDP24-24-21PE": {
   "glb": "connectors/HDP24-24-21PE.glb",
@@ -3092,34 +3094,32 @@
   "half": "receptacle",
   "ways": 21,
   "size_mm": {
-   "x": 44.0,
-   "y": 46.0,
-   "z": 44.0
+   "x": 50.8,
+   "y": 41.86,
+   "z": 47.62
   },
   "bbox_mm": [
    [
-    -22.0,
-    -28.0,
-    -22.0
+    -25.4,
+    -23.859,
+    -22.86
    ],
    [
-    22.0,
+    25.4,
     18.0,
-    22.0
+    24.765
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "estimate (2026-10-18): the HDP20 shell-24 proportions, drawn round - TE's HDP20 drawings are not read yet (02-electrical Y79)",
-  "standin": true,
-  "cad": null,
-  "bytes": 141968,
+  "source": "deutsch-hdp24-24-21pe-te",
+  "standin": false,
+  "cad": "deutsch-hdp24-24-21pe-te",
+  "bytes": 822812,
   "nodes": [
    "body",
    "shroud",
-   "flange",
-   "cavities",
-   "wedgelock"
+   "flange"
   ],
   "cavities": [
    [
@@ -3207,7 +3207,7 @@
     0.0
    ]
   ],
-  "stamp": "83387c6442dc17be"
+  "stamp": "9a80b1761a49d68a"
  },
  "HDP24-24-29PE": {
   "glb": "connectors/HDP24-24-29PE.glb",
@@ -3215,34 +3215,32 @@
   "half": "receptacle",
   "ways": 29,
   "size_mm": {
-   "x": 44.0,
-   "y": 46.0,
-   "z": 44.0
+   "x": 50.8,
+   "y": 41.86,
+   "z": 47.62
   },
   "bbox_mm": [
    [
-    -22.0,
-    -28.0,
-    -22.0
+    -25.4,
+    -23.859,
+    -22.898
    ],
    [
-    22.0,
+    25.4,
     18.0,
-    22.0
+    24.727
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "estimate (2026-10-18): the HDP20 shell-24 proportions, drawn round - TE's HDP20 drawings are not read yet (02-electrical Y79)",
-  "standin": true,
-  "cad": null,
-  "bytes": 185908,
+  "source": "deutsch-hdp24-24-29pe-te",
+  "standin": false,
+  "cad": "deutsch-hdp24-24-29pe-te",
+  "bytes": 968352,
   "nodes": [
    "body",
    "shroud",
-   "flange",
-   "cavities",
-   "wedgelock"
+   "flange"
   ],
   "cavities": [
    [
@@ -3362,7 +3360,7 @@
     0.0
    ]
   ],
-  "stamp": "20acc6057c4f66a1"
+  "stamp": "f471bd0ce1c54d55"
  },
  "HDP24-24-31PE": {
   "glb": "connectors/HDP24-24-31PE.glb",
@@ -3370,34 +3368,32 @@
   "half": "receptacle",
   "ways": 31,
   "size_mm": {
-   "x": 44.0,
-   "y": 46.0,
-   "z": 44.0
+   "x": 50.8,
+   "y": 41.86,
+   "z": 47.62
   },
   "bbox_mm": [
    [
-    -22.0,
-    -28.0,
-    -22.0
+    -25.4,
+    -23.859,
+    -22.86
    ],
    [
-    22.0,
+    25.4,
     18.0,
-    22.0
+    24.765
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "estimate (2026-10-18): the HDP20 shell-24 proportions, drawn round - TE's HDP20 drawings are not read yet (02-electrical Y79)",
-  "standin": true,
-  "cad": null,
-  "bytes": 196740,
+  "source": "deutsch-hdp24-24-31pe-te",
+  "standin": false,
+  "cad": "deutsch-hdp24-24-31pe-te",
+  "bytes": 1065120,
   "nodes": [
    "body",
    "shroud",
-   "flange",
-   "cavities",
-   "wedgelock"
+   "flange"
   ],
   "cavities": [
    [
@@ -3525,7 +3521,7 @@
     0.0
    ]
   ],
-  "stamp": "ef226a51b95dc458"
+  "stamp": "ec11f505a609a62c"
  },
  "HDP24-24-91PE": {
   "glb": "connectors/HDP24-24-91PE.glb",
@@ -3533,28 +3529,28 @@
   "half": "receptacle",
   "ways": 9,
   "size_mm": {
-   "x": 44.0,
-   "y": 46.0,
-   "z": 44.0
+   "x": 50.8,
+   "y": 41.9,
+   "z": 47.6
   },
   "bbox_mm": [
    [
-    -22.0,
-    -28.0,
-    -22.0
+    -25.4,
+    -23.9,
+    -23.8
    ],
    [
-    22.0,
+    25.4,
     18.0,
-    22.0
+    23.8
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "estimate (2026-10-18): the HDP20 shell-24 proportions, drawn round - TE's HDP20 drawings are not read yet (02-electrical Y79)",
+  "source": "The shell-24 receptacle's box from TE's -21 / -29 / -31 models (read 2026-10-25); TE publishes no model of the 91 insert, so its face stays drawn",
   "standin": true,
   "cad": null,
-  "bytes": 76856,
+  "bytes": 77188,
   "nodes": [
    "body",
    "shroud",
@@ -3600,7 +3596,7 @@
     -2.3
    ]
   ],
-  "stamp": "bca431f8a62aee81"
+  "stamp": "2039b05c6a965977"
  },
  "HDP26-24-21SE": {
   "glb": "connectors/HDP26-24-21SE.glb",
@@ -3608,33 +3604,32 @@
   "half": "plug",
   "ways": 21,
   "size_mm": {
-   "x": 40.98,
-   "y": 62.0,
-   "z": 40.95
+   "x": 49.53,
+   "y": 38.63,
+   "z": 49.53
   },
   "bbox_mm": [
    [
-    -20.488,
-    -62.0,
-    -20.45
+    -24.765,
+    -38.633,
+    -24.765
    ],
    [
-    20.488,
+    24.765,
     0.0,
-    20.5
+    24.765
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "estimate (2026-10-18): the HDP20 shell-24 proportions, drawn round - TE's HDP20 drawings are not read yet (02-electrical Y79)",
-  "standin": true,
-  "cad": null,
-  "bytes": 140920,
+  "source": "deutsch-hdp26-24-21se-te",
+  "standin": false,
+  "cad": "deutsch-hdp26-24-21se-te",
+  "bytes": 568204,
   "nodes": [
    "body",
-   "latch",
-   "cavities",
-   "wedgelock"
+   "shroud",
+   "flange"
   ],
   "cavities": [
    [
@@ -3722,7 +3717,7 @@
     0.0
    ]
   ],
-  "stamp": "73b89f75fcd208ad"
+  "stamp": "335238843aef82ec"
  },
  "HDP26-24-29SE": {
   "glb": "connectors/HDP26-24-29SE.glb",
@@ -3730,33 +3725,32 @@
   "half": "plug",
   "ways": 29,
   "size_mm": {
-   "x": 40.98,
-   "y": 62.0,
-   "z": 40.95
+   "x": 49.53,
+   "y": 38.63,
+   "z": 49.53
   },
   "bbox_mm": [
    [
-    -20.488,
-    -62.0,
-    -20.45
+    -24.765,
+    -38.633,
+    -24.765
    ],
    [
-    20.488,
+    24.765,
     0.0,
-    20.5
+    24.765
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "estimate (2026-10-18): the HDP20 shell-24 proportions, drawn round - TE's HDP20 drawings are not read yet (02-electrical Y79)",
-  "standin": true,
-  "cad": null,
-  "bytes": 185980,
+  "source": "deutsch-hdp26-24-29se-te",
+  "standin": false,
+  "cad": "deutsch-hdp26-24-29se-te",
+  "bytes": 731420,
   "nodes": [
    "body",
-   "latch",
-   "cavities",
-   "wedgelock"
+   "shroud",
+   "flange"
   ],
   "cavities": [
    [
@@ -3876,7 +3870,7 @@
     0.0
    ]
   ],
-  "stamp": "3d261f51566ac0d0"
+  "stamp": "2ab9fcf26263c6ae"
  },
  "HDP26-24-31SE": {
   "glb": "connectors/HDP26-24-31SE.glb",
@@ -3884,33 +3878,32 @@
   "half": "plug",
   "ways": 31,
   "size_mm": {
-   "x": 40.98,
-   "y": 62.0,
-   "z": 40.95
+   "x": 49.53,
+   "y": 38.63,
+   "z": 49.53
   },
   "bbox_mm": [
    [
-    -20.488,
-    -62.0,
-    -20.45
+    -24.765,
+    -38.633,
+    -24.765
    ],
    [
-    20.488,
+    24.765,
     0.0,
-    20.5
+    24.765
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "estimate (2026-10-18): the HDP20 shell-24 proportions, drawn round - TE's HDP20 drawings are not read yet (02-electrical Y79)",
-  "standin": true,
-  "cad": null,
-  "bytes": 197260,
+  "source": "deutsch-hdp26-24-31se-te",
+  "standin": false,
+  "cad": "deutsch-hdp26-24-31se-te",
+  "bytes": 897572,
   "nodes": [
    "body",
-   "latch",
-   "cavities",
-   "wedgelock"
+   "shroud",
+   "flange"
   ],
   "cavities": [
    [
@@ -4038,7 +4031,7 @@
     0.0
    ]
   ],
-  "stamp": "49f78cc15e5488a3"
+  "stamp": "ffd4d18c3634285c"
  },
  "HDP26-24-91SE": {
   "glb": "connectors/HDP26-24-91SE.glb",
@@ -4046,28 +4039,28 @@
   "half": "plug",
   "ways": 9,
   "size_mm": {
-   "x": 40.98,
-   "y": 62.0,
-   "z": 40.95
+   "x": 49.4,
+   "y": 38.6,
+   "z": 49.5
   },
   "bbox_mm": [
    [
-    -20.488,
-    -62.0,
-    -20.45
+    -24.701,
+    -38.6,
+    -24.75
    ],
    [
-    20.488,
+    24.701,
     0.0,
-    20.5
+    24.75
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "estimate (2026-10-18): the HDP20 shell-24 proportions, drawn round - TE's HDP20 drawings are not read yet (02-electrical Y79)",
+  "source": "The shell-24 plug's box from TE's -21 / -29 / -31 models (read 2026-10-25); TE publishes no model of the 91 insert, so its face stays drawn",
   "standin": true,
   "cad": null,
-  "bytes": 73328,
+  "bytes": 75176,
   "nodes": [
    "body",
    "latch",
@@ -4112,7 +4105,7 @@
     -2.3
    ]
   ],
-  "stamp": "0f95dce82652ffa6"
+  "stamp": "ecf1b4317e7dd926"
  },
  "inline DRC 24 receptacle, pin contacts, on the CUR's pigtail - part number confirm (P249)": {
   "glb": "connectors/inline-DRC-24-receptacle-pin-contacts-on-the-CUR-s-pigtail---part-number-confirm.glb",
@@ -4246,6 +4239,6 @@
     -7.71
    ]
   ],
-  "stamp": "617a618cdcc8e6a8"
+  "stamp": "0d0ae7e7554930b7"
  }
 }

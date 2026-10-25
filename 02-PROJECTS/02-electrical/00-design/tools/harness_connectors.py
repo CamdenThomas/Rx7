@@ -73,8 +73,11 @@ NUMS = {"length_mm", "width_mm", "height_mm", "flange_w_mm", "flange_h_mm", "hol
 # TE's DRC models share the frame (DRC13-24PA read 2026-10-14, Y63: its tails land on the footprint so).
 # TE's DT and DTP customer-view models share it too (read 2026-10-23, Y178: c-dt04-4p-a, c-dt06-4s-a and
 # c-dtp04-2p-99 run their length along -z from the mating face at z = 0, the latch toward +y).
+# TE's HDP20 models share it as well (read 2026-10-25, Y178: c-hdp24-24-21pe-d and c-hdp26-24-21se-b run their length
+# along -z from the mating face at z = 0, centred on the shell's axis). Molex's CMC models do not: their frame is unread.
 FRAMES = {"DT13": [[-1, 0, 0], [0, 0, 1], [0, 1, 0]], "DRC": [[-1, 0, 0], [0, 0, 1], [0, 1, 0]],
-          "DT": [[-1, 0, 0], [0, 0, 1], [0, 1, 0]], "DTP": [[-1, 0, 0], [0, 0, 1], [0, 1, 0]]}
+          "DT": [[-1, 0, 0], [0, 0, 1], [0, 1, 0]], "DTP": [[-1, 0, 0], [0, 0, 1], [0, 1, 0]],
+          "HDP": [[-1, 0, 0], [0, 0, 1], [0, 1, 0]]}
 
 COLOURS = {   # name: rgba, metallic, roughness - display colours, not TE's
     "DT": ((0.62, 0.63, 0.64, 1.0), 0.0, 0.65),
