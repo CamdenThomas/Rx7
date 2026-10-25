@@ -17,7 +17,14 @@ STEP without colour, so each solid's colour is written into the file afterwards 
   eswitch-tl2230     E-Switch TL2230 DPDT pushbutton in its colours: the CUR's winks and hazard (P204, P226)
   alps-skrhabe010    ALPS SKRHABE010 4-way with push in its colours: the CUR's mirror control (P156)
   alps-ec09e1524417  ALPS EC09E1524417 9 mm vertical encoder with push, its shaft cut to EC09E_CUT: the CUR's screen knob (P219, D-759, D-761)
-Owns no fact of the record.
+  ti-tqfp48-ep       TQFP-48 7 x 7 with its exposed pad: the CU face board's U2 (Y181)
+  htssop44-ep        HTSSOP-44 6.1 x 14 with its exposed pad: the CU carrier's U11 (Y181)
+  molex-43045-2400   Micro-Fit 3.0 right angle header, 2 x 12: the CU carrier's J1 / J2 (Y181)
+  molex-5569-04a1    Mini-Fit Jr right angle header, 2 x 2: the CU carrier's J3 (Y181)
+  gct-usb4115-03-c   GCT USB4115-03-C vertical USB-C receptacle: the FRB's service port (Y181)
+  fuse-1812          an 1812 polyfuse: the FRB's (Y181)
+  keystone-3555-2    Keystone 3555-2 MAXI fuse holder for the board: the FRB's F30 (Y181)
+board_gen.DRAWN points the footprints at them. Owns no fact of the record.
 """
 import os
 import re
@@ -36,6 +43,7 @@ GOLD = (0.83, 0.68, 0.31)           # the contacts' gold flash
 TIN = (0.80, 0.80, 0.78)            # the tails and leads, tin
 MOLD = (0.10, 0.10, 0.11)           # an IC's epoxy
 PAD = (0.75, 0.75, 0.73)            # an exposed pad
+PTC = (0.62, 0.52, 0.30)            # a polyfuse's tan body
 
 
 def box(x0, y0, z0, x1, y1, z1):
@@ -131,22 +139,145 @@ def colour_step(path, parts):
     open(path, "w", encoding="utf-8").write(txt[:i] + "\n".join(ents) + "\n" + txt[i:])
 
 
-def tqfp64():
-    """TI PAP: a 10 x 10 x 1.0 body standing 0.1 off the board, sixteen gull-wing leads a side at 0.5 (0.22 wide,
-    12.0 tip to tip), the exposed pad under it - centred on the origin, as KiCad's footprint."""
-    body = box(-5.0, -5.0, 0.1, 5.0, 5.0, 1.1)
+def gull(n, pitch, bx, by, tip, ep, sides):
+    """A gull-wing package centred on the origin, as KiCad's footprints: a body 2bx x 2by x 1.0 standing 0.1 off the
+    board, n leads a side at pitch (0.22 wide, tip/2 out from the centre) on the left and right sides (sides 2) or all
+    four (sides 4), its exposed pad (ep, w x l) under it, a dimple at pin 1 (top left, KiCad's -x -y = model -x +y)."""
+    body = box(-bx, -by, 0.1, bx, by, 1.1)
+    body = body.cut(Part.makeCylinder(0.3, 0.1, V(-bx + 0.7, by - 0.7, 1.05), V(0, 0, 1)))
+    t = tip / 2.0
     leads = []
-
-    for i in range(16):
-        u = -3.75 + i * 0.5
+    for i in range(n):
+        u = -(n - 1) * pitch / 2.0 + i * pitch
         for sgn in (-1, 1):
-            # along x: the foot from 5.4 to 6.0 out, the riser at 5.25-5.4, the shoulder 5.0-5.4 at the body's middle
-            for (a0, a1, z0, z1) in ((5.4, 6.0, 0.0, 0.15), (5.25, 5.4, 0.0, 0.6), (5.0, 5.4, 0.45, 0.6)):
-                lo, hi = sorted((sgn * a0, sgn * a1))
+            # outward: the foot its last 0.6, the riser 0.15 inside it, the shoulder from the body at its middle
+            for (a0, a1, z0, z1, b) in ((t - 0.6, t, 0.0, 0.15, None), (t - 0.75, t - 0.6, 0.0, 0.6, None),
+                                        (None, t - 0.6, 0.45, 0.6, True)):
+                lo, hi = sorted((sgn * (bx if b else a0), sgn * a1))
                 leads.append(box(lo, u - 0.11, z0, hi, u + 0.11, z1))   # the left / right sides
-                leads.append(box(u - 0.11, lo, z0, u + 0.11, hi, z1))   # the top / bottom sides
-    leads.append(box(-4.0, -4.0, 0.0, 4.0, 4.0, 0.1))                    # the exposed pad
+                if sides == 4:
+                    lo, hi = sorted((sgn * (by if b else a0), sgn * a1))
+                    leads.append(box(u - 0.11, lo, z0, u + 0.11, hi, z1))   # the top / bottom sides
+    leads.append(box(-ep[0] / 2.0, -ep[1] / 2.0, 0.0, ep[0] / 2.0, ep[1] / 2.0, 0.1))
     return [(body, MOLD), (Part.makeCompound(leads), TIN)]
+
+
+def tqfp64():
+    """TI PAP: a 10 x 10 x 1.0 body, sixteen leads a side at 0.5, 12.0 tip to tip, its 8 x 8 exposed pad."""
+    return gull(16, 0.5, 5.0, 5.0, 12.0, (8.0, 8.0), 4)
+
+
+def tqfp48ep():
+    """TQFP-48-1EP 7 x 7 (KiCad's TQFP-48-1EP_7x7mm_P0.5mm_EP4.11x4.11mm, JEDEC MS-026 ABC-HD): twelve leads a side
+    at 0.5, 9.0 tip to tip, its 4.11 square exposed pad - the CU face board's U2."""
+    return gull(12, 0.5, 3.5, 3.5, 9.0, (4.11, 4.11), 4)
+
+
+def htssop44ep():
+    """HTSSOP-44-1EP 6.1 x 14 (KiCad's HTSSOP-44-1EP_6.1x14mm_P0.635mm_EP5.2x14mm, JEDEC MO-153): the body 6.1
+    across and 14.0 along y, twenty-two leads each side at 0.635, 8.1 tip to tip, the 5.2 x 14 pad - the CU
+    carrier's U11."""
+    return gull(22, 0.635, 3.05, 7.0, 8.1, (5.2, 14.0), 2)
+
+
+def microfit_right_angle(cols):
+    """Molex 43045-xx00, right angle, two rows at 3.0 (KiCad's Molex_Micro-Fit_3.0_43045-2400_2x12 Horizontal): pin 1
+    at the origin, the first row at KiCad y 0 and the second at y +3 (model -3), cols columns at 3.0 along x. The
+    housing on the footprint's fab outline (x -3.575 to the last column + 3.575, KiCad y -8.92 to +0.99, the mating
+    face at -8.92), 9.9 tall with its latch ramp to 10.29 (Heilind's mated height for 43045-2400; the housing's own
+    height confirm against Molex SD-43045); the cavities' rows at 3.6 and 6.6 up; each contact a tail up from its pad
+    and a leg into its cavity (the first row's under the housing, the second's bent behind it); the two pegs into
+    the NPTH at KiCad (2.16, -4.32) and the last column - 2.16."""
+    span = (cols - 1) * 3.0
+    x0, x1, y0, y1, h = -3.575, span + 3.575, -0.99, 8.92, 9.9
+    housing = box(x0, y0, 0.0, x1, y1, h)
+    rows = (3.6, 6.6)
+    gold, tin = [], []
+    for c in range(cols):
+        x = c * 3.0
+        for r, z in enumerate(rows):
+            housing = housing.cut(box(x - 1.3, 2.0, z - 1.3, x + 1.3, y1 + 0.1, z + 1.3))
+            gold.append(box(x - 0.32, 2.0, z - 0.32, x + 0.32, 7.5, z + 0.32))
+            yt = -3.0 * r
+            tin.append(box(x - 0.32, yt - 0.32, -3.0, x + 0.32, yt + 0.32, z + 0.32))     # the tail, up from the pad
+            tin.append(box(x - 0.32, yt - 0.32, z - 0.32, x + 0.32, 2.0, z + 0.32))       # the leg, into the housing
+    xm = span / 2.0
+    ramp = Part.makePolygon([V(xm - 1.6, 4.0, h), V(xm - 1.6, 7.4, h), V(xm - 1.6, 6.4, 10.29), V(xm - 1.6, 4.0, h)])
+    housing = housing.fuse(Part.Face(ramp).extrude(V(3.2, 0, 0)))
+    for px in (2.16, span - 2.16):
+        housing = housing.fuse(Part.makeCylinder(1.4, 3.0, V(px, 4.32, -2.9), V(0, 0, 1)))
+    return [(housing, NYLON), (Part.makeCompound(gold), GOLD), (Part.makeCompound(tin), TIN)]
+
+
+def minifit_right_angle_2x2():
+    """Molex 5569-04A1, Mini-Fit Jr right angle, 2 x 2 at 4.2 (KiCad's Molex_Mini-Fit_Jr_5569-04A1_2x02 Horizontal):
+    pin 1 at the origin, the first row at KiCad y 0 and the second at y +5.5 (model -5.5), the columns at x 0 and
+    4.2. The housing on the footprint's fab outline (x -2.7 to 6.9, KiCad y -13.9 to -1.1, the mating face at -13.9)
+    with its two ears (x -7.7 to -2.7 and 6.9 to 11.9, y -7.3 to -1.1) and their pegs at (-4.5, -4.2), (8.7, -4.2);
+    9.9 tall with the latch ramp on top to 11.3, the ears 3.0, the cavities' rows at 2.9 and 7.1 up - heights
+    confirm against Molex SD-5569."""
+    h = 9.9
+    housing = box(-2.7, 1.1, 0.0, 6.9, 13.9, h)
+    for (a, b) in ((-7.7, -2.7), (6.9, 11.9)):
+        housing = housing.fuse(box(a, 1.1, 0.0, b, 7.3, 3.0))
+    rows = (2.9, 7.1)
+    gold, tin = [], []
+    for x in (0.0, 4.2):
+        for r, z in enumerate(rows):
+            housing = housing.cut(box(x - 1.6, 4.0, z - 1.6, x + 1.6, 14.0, z + 1.6))
+            gold.append(box(x - 0.5, 4.0, z - 0.5, x + 0.5, 12.0, z + 0.5))
+            yt = -5.5 * r
+            tin.append(box(x - 0.5, yt - 0.5, -3.0, x + 0.5, yt + 0.5, z + 0.5))
+            tin.append(box(x - 0.5, yt - 0.5, z - 0.5, x + 0.5, 4.0, z + 0.5))
+    ramp = Part.makePolygon([V(0.0, 8.0, h), V(0.0, 12.5, h), V(0.0, 11.0, 11.3), V(0.0, 8.0, h)])
+    housing = housing.fuse(Part.Face(ramp).extrude(V(4.2, 0, 0)))
+    for px in (-4.5, 8.7):
+        housing = housing.fuse(Part.makeCylinder(1.5, 3.0, V(px, 4.2, -2.9), V(0, 0, 1)))
+    return [(housing, NYLON), (Part.makeCompound(gold), GOLD), (Part.makeCompound(tin), TIN)]
+
+
+def usb4115():
+    """GCT USB4115-03-C, a vertical USB-C receptacle (KiCad's USB_C_Receptacle_GCT_USB4115-03-C, its two rows of
+    twelve pads at y -/+0.835): the steel shell the standard 8.94 x 3.26 obround round an 8.34 x 2.56 opening, the
+    black tongue 6.69 x 0.7 up its middle, standing 6.5 off the board (the height confirm against GCT's drawing) -
+    the FRB's service port J7."""
+    def obround(w, d, z0, z1):
+        r = d / 2.0
+        s = box(-w / 2.0 + r, -r, z0, w / 2.0 - r, r, z1)
+        for cx in (-w / 2.0 + r, w / 2.0 - r):
+            s = s.fuse(Part.makeCylinder(r, z1 - z0, V(cx, 0, z0), V(0, 0, 1)))
+        return s
+    shell = obround(8.94, 3.26, 0.0, 6.5).cut(obround(8.34, 2.56, 0.8, 6.6))
+    tongue = box(-3.345, -0.35, 0.8, 3.345, 0.35, 5.6)
+    pads = []
+    for i in range(12):
+        x = -2.75 + i * 0.5
+        for y in (-0.835, 0.835):
+            pads.append(box(x - 0.12, y - 0.3, 0.0, x + 0.12, y + 0.3, 0.1))
+    return [(shell, STEEL), (tongue, MOLD), (Part.makeCompound(pads), TIN)]
+
+
+def fuse1812():
+    """An 1812 (4532 metric) resettable fuse: 4.5 x 3.2, 1.4 tall (a typical PTC's, confirm on its maker's sheet),
+    its tinned ends 0.6 each - the FRB's polyfuses."""
+    body = box(-1.65, -1.6, 0.0, 1.65, 1.6, 1.4)
+    ends = Part.makeCompound([box(-2.25, -1.6, 0.0, -1.65, 1.6, 1.4), box(1.65, -1.6, 0.0, 2.25, 1.6, 1.4)])
+    return [(body, PTC), (ends, TIN)]
+
+
+def keystone3555():
+    """Keystone 3555-2, a MAXI fuse holder for the board (KiCad's Fuseholder_Keystone_3555-2): the black nylon body
+    on the footprint's fab outline (x -3.15 to 32.65, y -/+2.95), 13.0 tall (confirm against Keystone's drawing),
+    the MAXI blade's two slots over the clips (at x 4.2 and 25.3, each clip's two legs at its pads 8.4 apart), the
+    tinned clips showing in them and their legs through the board."""
+    body = box(-3.15, -2.95, 0.0, 32.65, 2.95, 13.0)
+    clips, legs = [], []
+    for cx in (4.2, 25.3):
+        body = body.cut(box(cx - 3.3, -0.8, 4.0, cx + 3.3, 0.8, 13.1))
+        clips.append(box(cx - 3.0, -0.6, 4.0, cx + 3.0, 0.6, 11.0).cut(box(cx - 3.1, -0.3, 6.0, cx + 3.1, 0.3, 11.1)))
+        for px in (cx - 4.2, cx + 4.2):
+            legs.append(box(px - 0.6, -0.4, -3.0, px + 0.6, 0.4, 0.5))
+    return [(body, NYLON), (Part.makeCompound(clips + legs), TIN)]
 
 
 def lp_socket(n):
@@ -250,6 +381,13 @@ MODELS = {
     "eswitch-tl2230": tl2230,
     "alps-skrhabe010": skrh,
     "alps-ec09e1524417": ec09e,
+    "ti-tqfp48-ep": tqfp48ep,
+    "htssop44-ep": htssop44ep,
+    "molex-43045-2400": lambda: microfit_right_angle(12),
+    "molex-5569-04a1": minifit_right_angle_2x2,
+    "gct-usb4115-03-c": usb4115,
+    "fuse-1812": fuse1812,
+    "keystone-3555-2": keystone3555,
 }
 
 for name, make in MODELS.items():

@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-23T03:00:30-06:00",
+ "built": "2026-10-25T08:52:54-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -17,7 +17,7 @@
    "name": "Control Unit (CU)",
    "kind": "unit",
    "glb": "control-unit.glb",
-   "bytes": 4401016,
+   "bytes": 4401004,
    "parent": null,
    "place": {
     "x": -85.5,
@@ -428,7 +428,7 @@
    "name": "DCU carrier PCB H-002",
    "kind": "pcb",
    "glb": "cu-carrier.glb",
-   "bytes": 12408332,
+   "bytes": 12594140,
    "parent": "control-unit",
    "place": {
     "x": 170.5,
@@ -443,7 +443,7 @@
    "size_mm": {
     "x": 170.0,
     "y": 82.37,
-    "z": 13.4
+    "z": 14.7
    },
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
    "connectors": [],
@@ -463,7 +463,7 @@
    "name": "Control panel",
    "kind": "pcb",
    "glb": "cu-face-board.glb",
-   "bytes": 3729468,
+   "bytes": 3798952,
    "parent": "control-unit",
    "place": {
     "x": 0.5,
@@ -16090,18 +16090,7 @@
   }
  ],
  "links": [],
- "missing": [
-  {
-   "part": "cu-carrier",
-   "what": "3D models of J1, J2, J3, U1, U11",
-   "why": "kicad-cli found no file for them on this machine (HTSSOP-44-1EP_6.1x14mm_P0.635mm_EP5.2x14mm_Mask4.31x8.26mm.step, Molex_Micro-Fit_3.0_43045-2400_2x12_P3.00mm_Horizontal.step, Molex_Mini-Fit_Jr_5569-04A1_2x02_P4.20mm_Horizontal.step, Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm.step); the boards show their pads"
-  },
-  {
-   "part": "cu-face-board",
-   "what": "3D models of U2",
-   "why": "kicad-cli found no file for them on this machine (TQFP-48-1EP_7x7mm_P0.5mm_EP4.11x4.11mm.step); the boards show their pads"
-  }
- ],
+ "missing": [],
  "notes": [
   "control-unit: seat knob left: bushing 4.9 proud of the face, its nut in a 2.5 counterbore; shaft cut by 7.6 to end 1.7 inside the knob's front (block 02.33)",
   "control-unit: centre knob: bushing 0.4 proud of the face, its nut in a 2.5 counterbore; shaft cut by 8.1 to end 1.7 inside the knob's front (block 02.33)",
@@ -16120,7 +16109,7 @@
    "id": "cu-carrier",
    "kind": "pcb",
    "glb": "cu-carrier.glb",
-   "bytes": 12408332,
+   "bytes": 12594140,
    "bbox": [
     [
      0.0,
@@ -16130,11 +16119,11 @@
     [
      170.0,
      0.0,
-     11.595
+     12.895
     ]
    ],
-   "vertices": 568934,
-   "triangles": 547392,
+   "vertices": 578338,
+   "triangles": 552644,
    "nodes": {
     "board": [
      "pcb:board"
@@ -16150,27 +16139,16 @@
     -0.0
    ],
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/cad/cu-carrier/cu-carrier.kicad_pcb",
-   "missing_models": [
-    "J1",
-    "J2",
-    "J3",
-    "U1",
-    "U11"
-   ],
-   "missing_files": [
-    "HTSSOP-44-1EP_6.1x14mm_P0.635mm_EP5.2x14mm_Mask4.31x8.26mm.step",
-    "Molex_Micro-Fit_3.0_43045-2400_2x12_P3.00mm_Horizontal.step",
-    "Molex_Mini-Fit_Jr_5569-04A1_2x02_P4.20mm_Horizontal.step",
-    "Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm.step"
-   ],
+   "missing_models": [],
+   "missing_files": [],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "f6e2e87778617b46"
+   "stamp": "7dcaa9667daac333"
   },
   "cu-face-board": {
    "id": "cu-face-board",
    "kind": "pcb",
    "glb": "cu-face-board.glb",
-   "bytes": 3729468,
+   "bytes": 3798952,
    "bbox": [
     [
      0.0,
@@ -16183,8 +16161,8 @@
      8.595
     ]
    ],
-   "vertices": 170683,
-   "triangles": 163591,
+   "vertices": 174285,
+   "triangles": 165439,
    "nodes": {
     "board": [
      "pcb:board"
@@ -16200,14 +16178,10 @@
     -0.0
    ],
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/cad/cu-face-board/cu-face-board.kicad_pcb",
-   "missing_models": [
-    "U2"
-   ],
-   "missing_files": [
-    "TQFP-48-1EP_7x7mm_P0.5mm_EP4.11x4.11mm.step"
-   ],
+   "missing_models": [],
+   "missing_files": [],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "4c8a5b24c4319860"
+   "stamp": "636af04c1db22ff7"
   },
   "cur-board": {
    "id": "cur-board",
@@ -16297,7 +16271,7 @@
     "seat knob left: bushing 4.9 proud of the face, its nut in a 2.5 counterbore; shaft cut by 7.6 to end 1.7 inside the knob's front (block 02.33)",
     "centre knob: bushing 0.4 proud of the face, its nut in a 2.5 counterbore; shaft cut by 8.1 to end 1.7 inside the knob's front (block 02.33)"
    ],
-   "bytes": 4401016,
+   "bytes": 4401004,
    "bbox": [
     [
      -23.3,
@@ -16478,7 +16452,7 @@
    "kind": "unit",
    "glb": "control-unit.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/cad/cu-assembly (02-PROJECTS/02-electrical/00-design/control-unit/data/cu_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cu_assembly.py)",
-   "stamp": "ef6c1df6788c74a2"
+   "stamp": "a8521c7a4fce8905"
   },
   "display-unit": {
    "problems": [],
@@ -79759,5 +79733,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "f45a4c8b3fbe5bfb"
+ "record_stamp": "076c057f8a9facec"
 }

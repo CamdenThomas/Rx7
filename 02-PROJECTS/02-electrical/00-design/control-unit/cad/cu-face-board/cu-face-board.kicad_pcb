@@ -9146,7 +9146,7 @@
 			(uuid "e271807f-a819-4107-a097-b4e10dfa1df3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/TQFP-48-1EP_7x7mm_P0.5mm_EP4.11x4.11mm.step"
+		(model "${RX7_MODELS}/rx7-drawn/ti-tqfp48-ep.step"
 			(offset
 				(xyz 0 0 0)
 			)

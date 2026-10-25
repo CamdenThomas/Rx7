@@ -88,6 +88,20 @@ def tht_boxes(fp):
 
 
 # ------------------------------------------------------------------ the board
+_K = "${KICAD10_3DMODEL_DIR}/"
+_D = "${RX7_MODELS}/rx7-drawn/"
+DRAWN = {   # KiCad's model a footprint names, absent from this machine's library -> the one models_gen.py draws (Y181)
+    _K + "Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-2400_2x12_P3.00mm_Horizontal.step": _D + "molex-43045-2400.step",
+    _K + "Connector_Molex.3dshapes/Molex_Mini-Fit_Jr_5569-04A1_2x02_P4.20mm_Horizontal.step": _D + "molex-5569-04a1.step",
+    _K + "Package_DFN_QFN.3dshapes/Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm.step": _D + "ti-rnx-vqfn14.step",
+    _K + "Package_SO.3dshapes/HTSSOP-44-1EP_6.1x14mm_P0.635mm_EP5.2x14mm_Mask4.31x8.26mm.step": _D + "htssop44-ep.step",
+    _K + "Package_QFP.3dshapes/TQFP-48-1EP_7x7mm_P0.5mm_EP4.11x4.11mm.step": _D + "ti-tqfp48-ep.step",
+    _K + "Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4115-03-C.step": _D + "gct-usb4115-03-c.step",
+    _K + "Fuse.3dshapes/Fuse_1812_4532Metric.step": _D + "fuse-1812.step",
+    _K + "Fuse.3dshapes/Fuseholder_Keystone_3555-2.step": _D + "keystone-3555-2.step",
+}
+
+
 def use_models(path, mapping):
     """Point footprints whose KiCad 3D model is missing on this machine at the ones tools/models_gen.py draws
     (mapping: the model path as the footprint names it -> the drawn one)."""
@@ -730,6 +744,8 @@ def build(cfg):
             raise SystemExit("no footprint %s for %s" % (c["footprint"], ref))
         fp.SetFPIDAsString(c["footprint"]); fp.SetReference(ref); fp.SetValue(c["value"])
         fp.SetPath(pcbnew.KIID_PATH("/" + c["tstamp"]))
+        for m in fp.Models():                               # a model this machine lacks -> the drawn one (DRAWN)
+            m.m_Filename = DRAWN.get(m.m_Filename, m.m_Filename)
         for f in fp.GetFields():
             if f.GetName() == "Datasheet":
                 f.SetText(c["datasheet"])

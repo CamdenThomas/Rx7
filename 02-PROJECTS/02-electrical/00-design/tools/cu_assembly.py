@@ -496,8 +496,13 @@ def wiring(P, D, src):
     # the driver's cable: J5 on the face board's back, down, under the carrier to the boot, out with the trunk
     j5f = fp_at(parts.board_file("cu-face-board", "kicad_pcb"), "J5")
     x5f = D.fb_x0 + (j5f[0] if j5f else 3.2)
+    # it leaves from under the carrier between J1's and J2's tails (each header's 2 x 12 run 33 back from its pin 1,
+    # turned 180), which stand 1.4 below the board and leave no room for it under them (Y181)
+    cp = parts.board_file("cu-carrier", "kicad_pcb")
+    j1, j2 = fp_at(cp, "J1"), fp_at(cp, "J2")
+    xg = D.c_x0 + P["CARRIER_W"] - (j1[0] + j2[0] - 33.0) / 2.0 if j1 and j2 else xb - 12.0
     pts = [V(x5f, D.fb_y1 + 0.2, D.fb_z1 - 9.7), V(x5f, gap_y, D.fb_z1 - 9.7), V(x5f + 2.0, gap_y, zu),
-           V(xb - 12.0, D.c_y1 - 8.0, zu), V(xb - 12.0, D.c_y1 + 11.5, zu), V(xb - 4.0, band + 3.5, zb - 2.5),
+           V(xg, D.c_y1 - 8.0, zu), V(xg, D.c_y1 + 11.5, zu), V(xb - 4.0, band + 3.5, zb - 2.5),
            V(xb - 3.0, D.y_rear_in - 0.5, zb - 2.5)]
     out.append(_item("driver pocket cable to the stereo (P267), soldered at the face board's J5 (D-740)", tube(pts, ru), "cable", "cable"))
     return out

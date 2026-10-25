@@ -7737,7 +7737,7 @@
 			(uuid "d45da213-adf7-4315-8aa9-573e69a8e000")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-2400_2x12_P3.00mm_Horizontal.step"
+		(model "${RX7_MODELS}/rx7-drawn/molex-43045-2400.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8777,7 +8777,7 @@
 			(uuid "19cbb0cb-e65e-46dc-bb9f-d37b08e9fe16")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Mini-Fit_Jr_5569-04A1_2x02_P4.20mm_Horizontal.step"
+		(model "${RX7_MODELS}/rx7-drawn/molex-5569-04a1.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9647,7 +9647,7 @@
 			(uuid "37638b8a-2d39-46be-aa57-1ee0323fb486")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-2400_2x12_P3.00mm_Horizontal.step"
+		(model "${RX7_MODELS}/rx7-drawn/molex-43045-2400.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15424,7 +15424,7 @@
 			(uuid "8867d01c-358d-457d-b8e8-315496c1556b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_RNX0012C_VQFN-14-11-1EP_2x3mm_P0.5mm_EP0.25x1.825mm.step"
+		(model "${RX7_MODELS}/rx7-drawn/ti-rnx-vqfn14.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -37867,7 +37867,7 @@
 			(uuid "a8ed3bac-07b9-4b29-9ff1-fbd7f0199edb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/HTSSOP-44-1EP_6.1x14mm_P0.635mm_EP5.2x14mm_Mask4.31x8.26mm.step"
+		(model "${RX7_MODELS}/rx7-drawn/htssop44-ep.step"
 			(offset
 				(xyz 0 0 0)
 			)

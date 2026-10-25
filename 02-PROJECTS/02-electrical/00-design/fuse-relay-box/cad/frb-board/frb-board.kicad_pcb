@@ -4797,7 +4797,7 @@
 			(uuid "0f1f6541-9ab7-427d-90d5-ea5bd8f4ef86")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuseholder_Keystone_3555-2.step"
+		(model "${RX7_MODELS}/rx7-drawn/keystone-3555-2.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7988,7 +7988,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4115-03-C.step"
+		(model "${RX7_MODELS}/rx7-drawn/gct-usb4115-03-c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14026,7 +14026,7 @@
 			(uuid "7bc9e042-9037-4c7e-860f-bdb301bee297")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${RX7_MODELS}/rx7-drawn/fuse-1812.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16403,7 +16403,7 @@
 			(uuid "b7098783-6539-4398-84c5-275e4686c766")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${RX7_MODELS}/rx7-drawn/fuse-1812.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21552,7 +21552,7 @@
 			(uuid "d5903411-b39b-467c-8537-620602b6b3e8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${RX7_MODELS}/rx7-drawn/fuse-1812.step"
 			(offset
 				(xyz 0 0 0)
 			)
