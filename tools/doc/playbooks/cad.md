@@ -14,7 +14,7 @@ python3 tools/rx7.py sql 01-engine "select * from clearances"
 python3 tools/rx7.py sql 01-engine "select id,zone,dimension,value_mm,confidence,source from dims"
 ```
 
-Take the lowest `seq` whose `state` is `ready` or `partial`. Read its `needs` rows (`get` each)
+Take the lowest `seq` whose `state` is `ready` or `partial` in the plan the run is named for (`cad_plan.plan`: `swap`, the BP's and the boxes' jobs, or `car`, the car's own model from the car itself, CX24 on; a run that names neither takes `swap` first, as before). Read its `needs` rows (`get` each)
 before drawing anything. A `blocked` job is skipped; say what blocks it in the report.
 
 ## 2. The frame and the tools

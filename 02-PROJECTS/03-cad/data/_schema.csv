@@ -123,3 +123,4 @@ steps,do,str,yes,,"the action, one short imperative line"
 steps,how,text,no,,"exactly how: the place, the housing and cavity, the colour and gauge, the torque, the order"
 steps,expect,text,no,,what he should see or measure when the step went right
 steps,caution,text,no,,"the one thing that hurts him or the car at this step, if any"
+cad_plan,plan,enum(swap|car),no,,"which plan the job belongs to: swap - the BP swap and the electrical boxes (CX01-CX23, D-657); car - the car's own model from the car itself (CX24 on, 2026-10-25). A cad run named for one plan takes that plan's rows; unnamed, swap first as before"

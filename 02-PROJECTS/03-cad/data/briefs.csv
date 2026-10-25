@@ -7,3 +7,59 @@ A flat background - a sheet of card",,A05 planned and block 05.03 ruled [D-525],
 The parts plan lists every part to model, grouped by system and zone, in build order, with what each needs from you [A05, D-517, D-518]
 An unmeasured size stays confirm until it is measured [R11]
 Your photos have a home: the photos table, named date_zone_subject under 00-CAR/photos [00-CAR photos]","For each part: overall length, width and thickness or diameter, every mounting hole's centre and size, in mm, and two photos with the ruler - in place, then on the card.","A curved part the calipers cannot describe (a panel, a trim piece): photograph it square-on from each side with the ruler and say it needs photo-to-3D later [D-525].","The numbers per part in your words, with the part's 00-CAR id where the plan shows it; the photo names. The agent writes the datums and marks the model's sizes measured.",Every model size that says confirm waits on this; B01's first pass is built on the guesses it replaces.,"The model stays at factory figures and found models; every size marked confirm stays so, and a bracket made from the model may not fit."
+SC01,"Every outside surface of the closed car is in at least six sharp photos from different angles, with tape targets on the plain panels and a tape measure in the scale shots, copied unedited to the Mac","outside, on flat ground with 2 m clear all round the car","1.5 h, plus 20 min to copy the photos","your phone (main camera, no zoom)
+a roll of painter's tape, 25 mm
+a step stool
+a tape measure
+two cardboard boxes (for SC04, SC05)",,"an overcast day or full shade, not direct sun
+hood, hatch, doors, sunroof and windows closed; wheels straight; wipers parked
+nothing loose on or in the car that could move between photos
+the phone's lens wiped","the car is Sunbeam Silver, paint code K3 read off the plate [00-CAR vehicle colour]
+silver paint mirrors the sky: direct sun makes highlights that move between photos and the matching fails; overcast or shade is right [D02's method, COLMAP]
+plain silver has nothing to match on: the tape crosses give the software points to lock to and come off after; they will show in the scan's texture and are painted out later [CX25]
+the factory wheelbase is 2420 and the overall length 4320.5; your tape readings replace them, they do not have to agree [03-cad DT03, DT04; R11]
+the photo of the rear three quarter already in the record is PX-070; the scan needs about 300 more, each overlapping the last by two thirds [00-CAR PX-070]","280 to 350 photos are in 00-CAR/scan/<date>/outside on the Mac, every panel, lamp, wheel and seam among them, none cropped or edited; the tape readings SC02 to SC08 are typed in the app","too few photos of a panel: go back and add an orbit of that side; sun came out: wait, or shoot the shaded side and come back; a photo is blurred: take it again, the software drops nothing on its own",tick the row; type the date folder's name in the note,D02 reconstructs the body from these; D03 cuts it into the real panels; every exterior job (E01 to E04) and the truth render wait on it,"the body stays the quality-2 artist's model; no exterior part can be made true, and the plan stops at E05, E06 and E12's first pass"
+SC02,"One tape reading of the left wheelbase in millimetres, with a photo of the tape in place","beside the car, same day as SC01",5 min,"a tape measure
+your phone
+a spirit level or a plumb line",,"the car on flat, level ground; tyres at their usual pressure","the factory figure is in the record as DT03 and is only a check: your reading wins where they differ [03-cad DT03; R11]
+millimetres, a whole number [CLAUDE.md units]",the number is typed in the app and the photo is in the scan folder,"read it twice; if the two readings differ by more than 5 mm, read a third time and type the middle one",the value in mm; the photo's name in the note,D02 scales and aligns the scan with these seven readings; the datums DT02 to DT08 lose their confirm,the scan is scaled by the factory wheelbase instead and carries a 1 percent doubt everywhere
+SC03,"One tape reading of the right wheelbase in millimetres, with a photo of the tape in place","beside the car, same day as SC01",5 min,"a tape measure
+your phone
+a spirit level or a plumb line",,"the car on flat, level ground; tyres at their usual pressure","the factory figure is in the record as DT03 and is only a check: your reading wins where they differ [03-cad DT03; R11]
+millimetres, a whole number [CLAUDE.md units]",the number is typed in the app and the photo is in the scan folder,"read it twice; if the two readings differ by more than 5 mm, read a third time and type the middle one",the value in mm; the photo's name in the note,D02 scales and aligns the scan with these seven readings; the datums DT02 to DT08 lose their confirm,the scan is scaled by the factory wheelbase instead and carries a 1 percent doubt everywhere
+SC04,"One tape reading of the overall length in millimetres, with a photo of the tape in place","beside the car, same day as SC01",5 min,"a tape measure
+your phone
+two cardboard boxes",,"the car on flat, level ground; tyres at their usual pressure","the factory figure is in the record as DT04 and is only a check: your reading wins where they differ [03-cad DT04; R11]
+millimetres, a whole number [CLAUDE.md units]",the number is typed in the app and the photo is in the scan folder,"read it twice; if the two readings differ by more than 5 mm, read a third time and type the middle one",the value in mm; the photo's name in the note,D02 scales and aligns the scan with these seven readings; the datums DT02 to DT08 lose their confirm,the scan is scaled by the factory wheelbase instead and carries a 1 percent doubt everywhere
+SC05,"One tape reading of the width across the doors in millimetres, with a photo of the tape in place","beside the car, same day as SC01",5 min,"a tape measure
+your phone
+two cardboard boxes",,"the car on flat, level ground; tyres at their usual pressure","the factory figure is in the record as DT05 and is only a check: your reading wins where they differ [03-cad DT05; R11]
+millimetres, a whole number [CLAUDE.md units]",the number is typed in the app and the photo is in the scan folder,"read it twice; if the two readings differ by more than 5 mm, read a third time and type the middle one",the value in mm; the photo's name in the note,D02 scales and aligns the scan with these seven readings; the datums DT02 to DT08 lose their confirm,the scan is scaled by the factory wheelbase instead and carries a 1 percent doubt everywhere
+SC06,"One tape reading of the roof height in millimetres, with a photo of the tape in place","beside the car, same day as SC01",5 min,"a tape measure
+your phone
+a straightedge",,"the car on flat, level ground; tyres at their usual pressure","the factory figure is in the record as DT06 and is only a check: your reading wins where they differ [03-cad DT06; R11]
+millimetres, a whole number [CLAUDE.md units]",the number is typed in the app and the photo is in the scan folder,"read it twice; if the two readings differ by more than 5 mm, read a third time and type the middle one",the value in mm; the photo's name in the note,D02 scales and aligns the scan with these seven readings; the datums DT02 to DT08 lose their confirm,the scan is scaled by the factory wheelbase instead and carries a 1 percent doubt everywhere
+SC07,"One tape reading of the front ride height in millimetres, with a photo of the tape in place","beside the car, same day as SC01",5 min,"a tape measure
+your phone
+a spirit level or a plumb line",,"the car on flat, level ground; tyres at their usual pressure","the factory figure is in the record as DT08 and is only a check: your reading wins where they differ [03-cad DT08; R11]
+millimetres, a whole number [CLAUDE.md units]",the number is typed in the app and the photo is in the scan folder,"read it twice; if the two readings differ by more than 5 mm, read a third time and type the middle one",the value in mm; the photo's name in the note,D02 scales and aligns the scan with these seven readings; the datums DT02 to DT08 lose their confirm,the scan is scaled by the factory wheelbase instead and carries a 1 percent doubt everywhere
+SC08,"One tape reading of the rear ride height in millimetres, with a photo of the tape in place","beside the car, same day as SC01",5 min,"a tape measure
+your phone
+a spirit level or a plumb line",,"the car on flat, level ground; tyres at their usual pressure","the factory figure is in the record as DT08 and is only a check: your reading wins where they differ [03-cad DT08; R11]
+millimetres, a whole number [CLAUDE.md units]",the number is typed in the app and the photo is in the scan folder,"read it twice; if the two readings differ by more than 5 mm, read a third time and type the middle one",the value in mm; the photo's name in the note,D02 scales and aligns the scan with these seven readings; the datums DT02 to DT08 lose their confirm,the scan is scaled by the factory wheelbase instead and carries a 1 percent doubt everywhere
+SC09,"The make, size and DOT week of all four tyres are in the note, each with its corner",at each wheel,10 min,your phone (a photo of each sidewall),PT530,,"the record does not say what tyre is fitted; the factory size was 185/70HR13 on a 5-J x 13 wheel [00-CAR PT530; SP-128, SP-1513]
+PX-069 shows a Westlake on the front left [00-CAR PX-069]
+the DOT week is the last four digits of the DOT code (week and year) [tyre sidewall]","four lines in the note: corner, make, size, DOT",a sidewall is unreadable: photograph it and say so,tick the row; the four lines in the note,E03 draws the tyre the car wears; the ride height readings depend on it,E03 draws the factory 185/70HR13 and the model stands at a different height
+SC10,"The cabin, the cargo area and the bay's walls are in about 200 overlapping photos with the doors open, the hatch and the hood up",in and around the car,1 h,"your phone
+painter's tape
+a step stool",,"SC01 done
+seats slid fully back, belts clipped out of the way, nothing loose
+the hood and hatch held open; the doors open to their stops","the inside scan joins the outside one through the door apertures: shoot across each opening from outside and inside [CX36]
+the 12A and the automatic stay in the frame; nothing of them is modelled now [his word, 2026-10-25]
+dark cloth and carpet need more light than the paint: open shade, not dusk [CX25's method]","about 200 photos in 00-CAR/scan/<date>/inside, the dash, both seats, the consoles, the door cards, the headliner, the cargo floor and bins, the firewall, both aprons and both strut towers among them","a dark corner shows nothing: a torch held off to the side, not on the phone",tick the row; the folder's name in the note,D05 takes it in; E07 (the cabin) and E08 (the bay) wait on it,the cabin and bay stay drawn from the catalogue figures at a 20 mm guess
+SC11,The underbody is in about 150 overlapping photos the day the car is on stands,"under the car, on stands",45 min,"your phone
+a work light
+four stands rated for the car",,"SC01 done
+the car on four stands on level concrete, wheels chocked; never under a car on a jack alone
+the work light placed, not held","this is the day the engine project lifts the car for the strip; nothing before it [01-engine M02, CD09]
+the floor pans, rails, cross members, suspension arms, axle, tank and exhaust are the parts D06 cuts out [CX39]","about 150 photos in 00-CAR/scan/<date>/under, both rails and both sills end to end among them",a part is hidden by the exhaust or the tank: photograph what is visible and say so in the note,tick the row; the folder's name in the note,D06 takes it in; E09 and E10 wait on it,the chassis and lines stay at the catalogue's 20 mm guess until each part comes off (B02)
