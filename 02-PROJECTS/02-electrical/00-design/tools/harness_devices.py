@@ -123,6 +123,50 @@ FOUND = {
         "licence": "OptiFuse free manufacturer download (no licence stated)",
         "rot": [90, 0, 0], "linear": 0.05, "angular": 0.3, "mat": "black",
         "origin": "base centre: z=0 the mounting face, the fuses and the input stud up"},
+    # GrabCAD community models (fetched 2026-10-25 with his sign-in, Y178); each file's frame read by its box and
+    # by how much of it sits at either end of each axis, then turned so its working face is up
+    "mrbf-holder": {
+        "what": "MRBF terminal fuse block, 300 A (P051, the Blue Sea 5191 class), with its nut and washers",
+        "file": "terminal-fuse-block-grabcad/TERMINAL FUSE BLOCK ASSEMBLY.STEP",
+        "cad": "terminal-fuse-block-grabcad", "fits": "exact",
+        "licence": "GrabCAD community terms (no licence stated by the uploader)",
+        "rot": [90, 0, 0], "linear": 0.05, "angular": 0.3, "mat": "black",
+        "origin": "base centre: z=0 the face that sits on the stud, the cover up"},
+    "relay-mini-iso-sealed": {
+        "what": "Mini ISO relay, Bosch style 30 A (the start relay K9's class, DV03) - dimensionally accurate",
+        "file": "bosch-style-30a-automotive-relay-dimensionally-accurate-grabcad/Bosch Relay.STEP",
+        "cad": "bosch-style-30a-automotive-relay-dimensionally-accurate-grabcad", "fits": "close",
+        "licence": "GrabCAD community terms (no licence stated by the uploader)",
+        "rot": [90, 0, 0], "linear": 0.05, "angular": 0.3, "mat": "black",
+        "origin": "base centre: z=0 the tabs' tips, the body +z"},
+    "aem-gauge-52": {
+        "what": "52 mm gauge (DV44, the AEM 30-0300 X-Series' size class)",
+        "file": "52-mm-gauge-grabcad/52mm gauge.stp",
+        "cad": "52-mm-gauge-grabcad", "fits": "close",
+        "licence": "GrabCAD community terms (no licence stated by the uploader)",
+        "rot": [90, 0, 0], "linear": 0.05, "angular": 0.3, "mat": "dark",
+        "origin": "base centre: z=0 the can's back, the face +z"},
+    "fuel-pump": {
+        "what": "Walbro GSS340 in-tank pump, 255 lph (DV34, 01-engine FP01)",
+        "file": "walbro-in-tank-fuel-pump-gss340-grabcad/GSS340_Fuel Pump_255lph.stp",
+        "cad": "walbro-in-tank-fuel-pump-gss340-grabcad", "fits": "exact",
+        "licence": "GrabCAD community terms (no licence stated by the uploader)",
+        "rot": [0, 0, 0], "linear": 0.05, "angular": 0.3, "mat": "dark",
+        "origin": "base centre: z=0 one end, the pump along +z (which end is the inlet not read - confirm)"},
+    "headlight-7in": {
+        "what": "7 in round headlight, universal (DV10, E-08 / E-09)",
+        "file": "7-inch-universal-headlight-grabcad/7inch head light.step",
+        "cad": "7-inch-universal-headlight-grabcad", "fits": "close",
+        "licence": "GrabCAD community terms (no licence stated by the uploader)",
+        "rot": [0, -90, 0], "linear": 0.2, "angular": 0.4, "mat": "dark",
+        "origin": "base centre: z=0 the back, the lens +z"},
+    "servo-fs5115m": {
+        "what": "FEETECH FS5109M standard servo - the FS5115M's case (DV59, luxury LP19)",
+        "file": "feetech-fs5109m-servo-grabcad/FS5109M_Ensemble servo.STEP",
+        "cad": "feetech-fs5109m-servo-grabcad", "fits": "close",
+        "licence": "GrabCAD community terms (no licence stated by the uploader)",
+        "rot": [90, 0, 0], "linear": 0.05, "angular": 0.3, "mat": "black",
+        "origin": "base centre: z=0 the case bottom, the output horn +z"},
 }
 
 
@@ -996,14 +1040,16 @@ def selftest(out_dir):
     t = json.loads(json.dumps(man))
     del t[next(k for k in t if k.startswith("DV"))]
     cases.append(("a device with no entry", t))
+    part = next(k for k in t if k.startswith("P"))                  # any common part's entry
+    found = next(k for k in t if not k.startswith("_") and t[k].get("standin") is False)
     t = json.loads(json.dumps(man))
-    t["P003"]["node"] = "no-such-node"
+    t[part]["node"] = "no-such-node"
     cases.append(("a node the scene lacks", t))
     t = json.loads(json.dumps(man))
-    t["P003"]["confirm"] = False
+    t[part]["confirm"] = False
     cases.append(("an entry not confirm", t))
     t = json.loads(json.dumps(man))
-    t["DV46"]["cad"] = "no-such-cad-row"
+    t[found]["cad"] = "no-such-cad-row"
     cases.append(("a found model with no cad row", t))
     rc = 0
     for what, t in cases:

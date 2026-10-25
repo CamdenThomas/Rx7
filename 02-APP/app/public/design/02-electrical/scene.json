@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-25T10:10:45-06:00",
+ "built": "2026-10-25T11:35:43-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -14655,7 +14655,7 @@
    "device": "DV10",
    "node": "leg-l2",
    "glb": "devices/headlight-7in.glb",
-   "bytes": 27052,
+   "bytes": 2332728,
    "parent": null,
    "place": {
     "x": -549,
@@ -14669,16 +14669,16 @@
    "confirm": true,
    "place_note": "where it is fitted, a judgement (SPOTS, D-583)",
    "size_mm": {
-    "x": 177.97,
-    "y": 177.99,
-    "z": 106.0
+    "x": 177.28,
+    "y": 177.3,
+    "z": 115.03
    },
-   "origin": "z=0 the bucket's back, the lens +z",
+   "origin": "base centre: z=0 the back, the lens +z",
    "connectors": [],
    "children": [],
-   "standin": true,
-   "cad": null,
-   "source": "devices/manifest.json DV10 (drawn here (harness_devices.py STANDINS['headlight-7in']): Headlight - the 7 in round LED high / low units fitted now, in the factory buckets (DV10, E-08 / E-09; 00-CAR PT035); luxury LP41's 4x6 LED on its plate is the later plan)"
+   "standin": false,
+   "cad": "7-inch-universal-headlight-grabcad",
+   "source": "devices/manifest.json DV10 (7 in round headlight, universal (DV10, E-08 / E-09), 7-inch-universal-headlight-grabcad (GrabCAD community terms (no licence stated by the uploader)), converted by FreeCAD)"
   },
   {
    "id": "dev-dv10-2",
@@ -14687,7 +14687,7 @@
    "device": "DV10",
    "node": "leg-l2",
    "glb": "devices/headlight-7in.glb",
-   "bytes": 27052,
+   "bytes": 2332728,
    "parent": null,
    "place": {
     "x": 549,
@@ -14701,16 +14701,16 @@
    "confirm": true,
    "place_note": "where it is fitted, a judgement (SPOTS, D-583)",
    "size_mm": {
-    "x": 177.97,
-    "y": 177.99,
-    "z": 106.0
+    "x": 177.28,
+    "y": 177.3,
+    "z": 115.03
    },
-   "origin": "z=0 the bucket's back, the lens +z",
+   "origin": "base centre: z=0 the back, the lens +z",
    "connectors": [],
    "children": [],
-   "standin": true,
-   "cad": null,
-   "source": "devices/manifest.json DV10 (drawn here (harness_devices.py STANDINS['headlight-7in']): Headlight - the 7 in round LED high / low units fitted now, in the factory buckets (DV10, E-08 / E-09; 00-CAR PT035); luxury LP41's 4x6 LED on its plate is the later plan)"
+   "standin": false,
+   "cad": "7-inch-universal-headlight-grabcad",
+   "source": "devices/manifest.json DV10 (7 in round headlight, universal (DV10, E-08 / E-09), 7-inch-universal-headlight-grabcad (GrabCAD community terms (no licence stated by the uploader)), converted by FreeCAD)"
   },
   {
    "id": "dev-dv11-1",
@@ -15295,7 +15295,7 @@
    "device": "DV34",
    "node": "leg-l4",
    "glb": "devices/fuel-pump.glb",
-   "bytes": 16800,
+   "bytes": 137752,
    "parent": null,
    "place": {
     "x": -120,
@@ -15309,16 +15309,16 @@
    "confirm": true,
    "place_note": "where it is fitted, a judgement (SPOTS, D-583)",
    "size_mm": {
-    "x": 70.0,
-    "y": 70.0,
-    "z": 150.0
+    "x": 39.5,
+    "y": 39.5,
+    "z": 127.1
    },
-   "origin": "z=0 the inlet end, the pump along +z",
+   "origin": "base centre: z=0 one end, the pump along +z (which end is the inlet not read - confirm)",
    "connectors": [],
    "children": [],
-   "standin": true,
-   "cad": null,
-   "source": "devices/manifest.json DV34 (drawn here (harness_devices.py STANDINS['fuel-pump']): Fuel pump, Carter P4070 (DV34))"
+   "standin": false,
+   "cad": "walbro-in-tank-fuel-pump-gss340-grabcad",
+   "source": "devices/manifest.json DV34 (Walbro GSS340 in-tank pump, 255 lph (DV34, 01-engine FP01), walbro-in-tank-fuel-pump-gss340-grabcad (GrabCAD community terms (no licence stated by the uploader)), converted by FreeCAD)"
   },
   {
    "id": "dev-dv36",
@@ -15679,7 +15679,7 @@
    "device": "DV44",
    "node": "leg-l3",
    "glb": "devices/aem-gauge-52.glb",
-   "bytes": 23676,
+   "bytes": 67396,
    "parent": null,
    "place": {
     "x": -200,
@@ -15693,16 +15693,16 @@
    "confirm": true,
    "place_note": "where it is fitted, a judgement (SPOTS, D-583)",
    "size_mm": {
-    "x": 59.98,
-    "y": 59.99,
-    "z": 46.5
+    "x": 56.67,
+    "y": 56.69,
+    "z": 61.4
    },
-   "origin": "z=0 the bezel's back (the panel face), the face +z",
+   "origin": "base centre: z=0 the can's back, the face +z",
    "connectors": [],
    "children": [],
-   "standin": true,
-   "cad": null,
-   "source": "devices/manifest.json DV44 (drawn here (harness_devices.py STANDINS['aem-gauge-52']): AEM 30-0300 X-Series wideband gauge, 52 mm (DV44))"
+   "standin": false,
+   "cad": "52-mm-gauge-grabcad",
+   "source": "devices/manifest.json DV44 (52 mm gauge (DV44, the AEM 30-0300 X-Series' size class), 52-mm-gauge-grabcad (GrabCAD community terms (no licence stated by the uploader)), converted by FreeCAD)"
   },
   {
    "id": "dev-dv47",
@@ -15903,7 +15903,7 @@
    "device": "DV59",
    "node": "hvac-case",
    "glb": "devices/servo-fs5115m.glb",
-   "bytes": 17332,
+   "bytes": 1602728,
    "parent": null,
    "place": {
     "x": 180,
@@ -15917,16 +15917,16 @@
    "confirm": true,
    "place_note": "where it is fitted, a judgement (SPOTS, D-583)",
    "size_mm": {
-    "x": 54.0,
-    "y": 20.1,
-    "z": 44.9
+    "x": 59.02,
+    "y": 41.86,
+    "z": 48.5
    },
-   "origin": "z=0 the case bottom, centred, the output spline +z at +x",
+   "origin": "base centre: z=0 the case bottom, the output horn +z",
    "connectors": [],
    "children": [],
-   "standin": true,
-   "cad": null,
-   "source": "devices/manifest.json DV59 (drawn here (harness_devices.py STANDINS['servo-fs5115m']): FEETECH FS5115M servo (luxury LP19; the three HVAC door servos, DV59))"
+   "standin": false,
+   "cad": "feetech-fs5109m-servo-grabcad",
+   "source": "devices/manifest.json DV59 (FEETECH FS5109M standard servo - the FS5115M's case (DV59, luxury LP19), feetech-fs5109m-servo-grabcad (GrabCAD community terms (no licence stated by the uploader)), converted by FreeCAD)"
   },
   {
    "id": "dev-dv59-2",
@@ -15935,7 +15935,7 @@
    "device": "DV59",
    "node": "hvac-case",
    "glb": "devices/servo-fs5115m.glb",
-   "bytes": 17332,
+   "bytes": 1602728,
    "parent": null,
    "place": {
     "x": 260,
@@ -15949,16 +15949,16 @@
    "confirm": true,
    "place_note": "where it is fitted, a judgement (SPOTS, D-583)",
    "size_mm": {
-    "x": 54.0,
-    "y": 20.1,
-    "z": 44.9
+    "x": 59.02,
+    "y": 41.86,
+    "z": 48.5
    },
-   "origin": "z=0 the case bottom, centred, the output spline +z at +x",
+   "origin": "base centre: z=0 the case bottom, the output horn +z",
    "connectors": [],
    "children": [],
-   "standin": true,
-   "cad": null,
-   "source": "devices/manifest.json DV59 (drawn here (harness_devices.py STANDINS['servo-fs5115m']): FEETECH FS5115M servo (luxury LP19; the three HVAC door servos, DV59))"
+   "standin": false,
+   "cad": "feetech-fs5109m-servo-grabcad",
+   "source": "devices/manifest.json DV59 (FEETECH FS5109M standard servo - the FS5115M's case (DV59, luxury LP19), feetech-fs5109m-servo-grabcad (GrabCAD community terms (no licence stated by the uploader)), converted by FreeCAD)"
   },
   {
    "id": "dev-dv59-3",
@@ -15967,7 +15967,7 @@
    "device": "DV59",
    "node": "hvac-case",
    "glb": "devices/servo-fs5115m.glb",
-   "bytes": 17332,
+   "bytes": 1602728,
    "parent": null,
    "place": {
     "x": 340,
@@ -15981,16 +15981,16 @@
    "confirm": true,
    "place_note": "where it is fitted, a judgement (SPOTS, D-583)",
    "size_mm": {
-    "x": 54.0,
-    "y": 20.1,
-    "z": 44.9
+    "x": 59.02,
+    "y": 41.86,
+    "z": 48.5
    },
-   "origin": "z=0 the case bottom, centred, the output spline +z at +x",
+   "origin": "base centre: z=0 the case bottom, the output horn +z",
    "connectors": [],
    "children": [],
-   "standin": true,
-   "cad": null,
-   "source": "devices/manifest.json DV59 (drawn here (harness_devices.py STANDINS['servo-fs5115m']): FEETECH FS5115M servo (luxury LP19; the three HVAC door servos, DV59))"
+   "standin": false,
+   "cad": "feetech-fs5109m-servo-grabcad",
+   "source": "devices/manifest.json DV59 (FEETECH FS5109M standard servo - the FS5115M's case (DV59, luxury LP19), feetech-fs5109m-servo-grabcad (GrabCAD community terms (no licence stated by the uploader)), converted by FreeCAD)"
   },
   {
    "id": "dev-dv61",

@@ -43,57 +43,23 @@
  },
  "P051": {
   "glb": "devices/mrbf-holder.glb",
-  "name": "MRBF terminal fuse holder (P051; Blue Sea 5191 class, on the disconnect's stud)",
+  "name": "MRBF terminal fuse block, 300 A (P051, the Blue Sea 5191 class), with its nut and washers",
   "kind": "module",
   "node": "cargo-bin-passenger",
   "count": 1,
   "size_mm": {
-   "x": 52.0,
-   "y": 38.0,
-   "z": 32.0
+   "x": 61.9,
+   "y": 30.25,
+   "z": 52.07
   },
-  "bytes": 17196,
-  "origin": "z=0 the face that sits on the stud, centred",
-  "standin": true,
-  "cad": null,
+  "bytes": 614000,
+  "origin": "base centre: z=0 the face that sits on the stud, the cover up",
+  "standin": false,
+  "cad": "terminal-fuse-block-grabcad",
   "confirm": true,
   "model": "mrbf-holder",
-  "source": "drawn here (harness_devices.py STANDINS['mrbf-holder']): MRBF terminal fuse holder (P051; Blue Sea 5191 class, on the disconnect's stud)",
-  "node_note": "inside the Power Box, the 2151 on the disconnect's output stud (D-560, D-796)",
-  "params": {
-   "w": {
-    "mm": 52.0,
-    "source": "estimate: a 5191 class terminal fuse block - no drawing read"
-   },
-   "d": {
-    "mm": 38.0,
-    "source": "estimate"
-   },
-   "h": {
-    "mm": 12.0,
-    "source": "estimate"
-   },
-   "cover_h": {
-    "mm": 16.0,
-    "source": "estimate"
-   },
-   "studs": {
-    "mm": 2,
-    "source": "the terminal stud and the output stud"
-   },
-   "stud_pitch": {
-    "mm": 30.0,
-    "source": "estimate"
-   },
-   "stud_r": {
-    "mm": 4.0,
-    "source": "3/8 in class"
-   },
-   "stud_h": {
-    "mm": 20.0,
-    "source": "estimate"
-   }
-  }
+  "source": "MRBF terminal fuse block, 300 A (P051, the Blue Sea 5191 class), with its nut and washers, terminal-fuse-block-grabcad (GrabCAD community terms (no licence stated by the uploader)), converted by FreeCAD",
+  "node_note": "inside the Power Box, the 2151 on the disconnect's output stud (D-560, D-796)"
  },
  "00-CAR:P-002": {
   "glb": "devices/battery-ionic-s9.glb",
@@ -1390,62 +1356,16 @@
   "size_mm": {
    "x": 28.0,
    "y": 28.0,
-   "z": 40.5
+   "z": 36.5
   },
-  "bytes": 9260,
-  "origin": "z=0 the tab face, body +z, tabs -z",
-  "standin": true,
-  "cad": null,
+  "bytes": 41828,
+  "origin": "base centre: z=0 the tabs' tips, the body +z",
+  "standin": false,
+  "cad": "bosch-style-30a-automotive-relay-dimensionally-accurate-grabcad",
   "confirm": true,
   "model": "relay-mini-iso-sealed",
-  "source": "drawn here (harness_devices.py STANDINS['relay-mini-iso-sealed']): Sealed mini ISO relay, Picker PC792E (P004, K9)",
-  "node_note": "K9, the start relay, on the FRB's board (D-731)",
-  "params": {
-   "w": {
-    "mm": 28.0,
-    "source": "estimate: the mini ISO (ISO 7588-1) body, 28 x 28; the Picker PC792E drawing not read"
-   },
-   "d": {
-    "mm": 28.0,
-    "source": "estimate: as w"
-   },
-   "h": {
-    "mm": 31.0,
-    "source": "estimate: a sealed mini relay with its tab skirt"
-   },
-   "tab_len": {
-    "mm": 9.5,
-    "source": "estimate: ISO 7588 mini tab length"
-   },
-   "tab_t": {
-    "mm": 0.8,
-    "source": "estimate"
-   },
-   "power_tab_w": {
-    "mm": 9.5,
-    "source": "estimate: ISO 7588 mini power tab"
-   },
-   "coil_tab_w": {
-    "mm": 6.3,
-    "source": "estimate"
-   },
-   "coil_pitch": {
-    "mm": 8.0,
-    "source": "estimate"
-   },
-   "row1": {
-    "mm": 8.0,
-    "source": "estimate"
-   },
-   "row2": {
-    "mm": 0.0,
-    "source": "estimate"
-   },
-   "row3": {
-    "mm": -8.0,
-    "source": "estimate"
-   }
-  }
+  "source": "Mini ISO relay, Bosch style 30 A (the start relay K9's class, DV03) - dimensionally accurate, bosch-style-30a-automotive-relay-dimensionally-accurate-grabcad (GrabCAD community terms (no licence stated by the uploader)), converted by FreeCAD",
+  "node_note": "K9, the start relay, on the FRB's board (D-731)"
  },
  "DV04": {
   "glb": "devices/alternator.glb",
@@ -1573,27 +1493,17 @@
   "node": "leg-l2",
   "count": 2,
   "size_mm": {
-   "x": 177.97,
-   "y": 177.99,
-   "z": 106.0
+   "x": 177.28,
+   "y": 177.3,
+   "z": 115.03
   },
-  "bytes": 27052,
-  "origin": "z=0 the bucket's back, the lens +z",
-  "standin": true,
-  "cad": null,
+  "bytes": 2332728,
+  "origin": "base centre: z=0 the back, the lens +z",
+  "standin": false,
+  "cad": "7-inch-universal-headlight-grabcad",
   "confirm": true,
   "model": "headlight-7in",
-  "source": "drawn here (harness_devices.py STANDINS['headlight-7in']): Headlight - the 7 in round LED high / low units fitted now, in the factory buckets (DV10, E-08 / E-09; 00-CAR PT035); luxury LP41's 4x6 LED on its plate is the later plan",
-  "params": {
-   "d": {
-    "mm": 178.0,
-    "source": "7 in round"
-   },
-   "depth": {
-    "mm": 100.0,
-    "source": "estimate"
-   }
-  }
+  "source": "7 in round headlight, universal (DV10, E-08 / E-09), 7-inch-universal-headlight-grabcad (GrabCAD community terms (no licence stated by the uploader)), converted by FreeCAD"
  },
  "DV11": {
   "glb": "devices/motor-gear.glb",
@@ -2284,35 +2194,17 @@
   "node": "leg-l4",
   "count": 1,
   "size_mm": {
-   "x": 70.0,
-   "y": 70.0,
-   "z": 150.0
+   "x": 39.5,
+   "y": 39.5,
+   "z": 127.1
   },
-  "bytes": 16800,
-  "origin": "z=0 the inlet end, the pump along +z",
-  "standin": true,
-  "cad": null,
+  "bytes": 137752,
+  "origin": "base centre: z=0 one end, the pump along +z (which end is the inlet not read - confirm)",
+  "standin": false,
+  "cad": "walbro-in-tank-fuel-pump-gss340-grabcad",
   "confirm": true,
   "model": "fuel-pump",
-  "source": "drawn here (harness_devices.py STANDINS['fuel-pump']): Fuel pump, Carter P4070 (DV34)",
-  "params": {
-   "d": {
-    "mm": 70.0,
-    "source": "estimate: the Carter drawing not read"
-   },
-   "h": {
-    "mm": 130.0,
-    "source": "estimate"
-   },
-   "shaft_d": {
-    "mm": 10.0,
-    "source": "estimate: the outlet"
-   },
-   "shaft_len": {
-    "mm": 20.0,
-    "source": "estimate"
-   }
-  }
+  "source": "Walbro GSS340 in-tank pump, 255 lph (DV34, 01-engine FP01), walbro-in-tank-fuel-pump-gss340-grabcad (GrabCAD community terms (no licence stated by the uploader)), converted by FreeCAD"
  },
  "DV36": {
   "glb": "devices/fuel-sender.glb",
@@ -2531,36 +2423,18 @@
   "node": "leg-l3",
   "count": 1,
   "size_mm": {
-   "x": 59.98,
-   "y": 59.99,
-   "z": 46.5
+   "x": 56.67,
+   "y": 56.69,
+   "z": 61.4
   },
-  "bytes": 23676,
-  "origin": "z=0 the bezel's back (the panel face), the face +z",
-  "standin": true,
-  "cad": null,
+  "bytes": 67396,
+  "origin": "base centre: z=0 the can's back, the face +z",
+  "standin": false,
+  "cad": "52-mm-gauge-grabcad",
   "confirm": true,
   "model": "aem-gauge-52",
-  "source": "drawn here (harness_devices.py STANDINS['aem-gauge-52']): AEM 30-0300 X-Series wideband gauge, 52 mm (DV44)",
-  "node_note": "hidden behind the dash (modules WBO)",
-  "params": {
-   "d": {
-    "mm": 52.4,
-    "source": "52 mm gauge class (AEM 30-0300)"
-   },
-   "depth": {
-    "mm": 40.0,
-    "source": "estimate: the install drawing not on this machine"
-   },
-   "bezel_d": {
-    "mm": 60.0,
-    "source": "estimate"
-   },
-   "bezel_t": {
-    "mm": 6.0,
-    "source": "estimate"
-   }
-  }
+  "source": "52 mm gauge (DV44, the AEM 30-0300 X-Series' size class), 52-mm-gauge-grabcad (GrabCAD community terms (no licence stated by the uploader)), converted by FreeCAD",
+  "node_note": "hidden behind the dash (modules WBO)"
  },
  "DV46": {
   "glb": "devices/display-12p3.glb",
@@ -2787,52 +2661,18 @@
   "node": "hvac-case",
   "count": 3,
   "size_mm": {
-   "x": 54.0,
-   "y": 20.1,
-   "z": 44.9
+   "x": 59.02,
+   "y": 41.86,
+   "z": 48.5
   },
-  "bytes": 17332,
-  "origin": "z=0 the case bottom, centred, the output spline +z at +x",
-  "standin": true,
-  "cad": null,
+  "bytes": 1602728,
+  "origin": "base centre: z=0 the case bottom, the output horn +z",
+  "standin": false,
+  "cad": "feetech-fs5109m-servo-grabcad",
   "confirm": true,
   "model": "servo-fs5115m",
-  "source": "drawn here (harness_devices.py STANDINS['servo-fs5115m']): FEETECH FS5115M servo (luxury LP19; the three HVAC door servos, DV59)",
-  "node_note": "mode, blend, recirculate, each on its door cable (D-073)",
-  "params": {
-   "w": {
-    "mm": 40.1,
-    "source": "FS5115M spec sheet 6-1 (feetech-fs5115m-datasheet-pololu)"
-   },
-   "d": {
-    "mm": 20.1,
-    "source": "FS5115M spec sheet 6-1"
-   },
-   "h": {
-    "mm": 38.9,
-    "source": "FS5115M spec sheet 6-1"
-   },
-   "ears_w": {
-    "mm": 54.0,
-    "source": "estimate: a standard servo's mounting ears"
-   },
-   "ears_t": {
-    "mm": 2.5,
-    "source": "estimate"
-   },
-   "ears_z": {
-    "mm": 27.0,
-    "source": "estimate"
-   },
-   "spline_off": {
-    "mm": 10.0,
-    "source": "estimate: the output's distance from the case end"
-   },
-   "spline_d": {
-    "mm": 5.9,
-    "source": "FS5115M spec sheet 6-9: 25T / 5.9 mm"
-   }
-  }
+  "source": "FEETECH FS5109M standard servo - the FS5115M's case (DV59, luxury LP19), feetech-fs5109m-servo-grabcad (GrabCAD community terms (no licence stated by the uploader)), converted by FreeCAD",
+  "node_note": "mode, blend, recirculate, each on its door cable (D-073)"
  },
  "DV60": {
   "glb": "devices/amplifier.glb",
@@ -2945,7 +2785,7 @@
  },
  "_meta": {
   "version": 1,
-  "built": "2026-10-23T01:06:35-06:00",
+  "built": "2026-10-25T11:35:33-06:00",
   "work": "Y28",
   "ruling": "D-515",
   "frame": "every glb in mm, z up, in the part's own frame (00-design README §13); each entry's origin says where its zero is",
@@ -2970,22 +2810,22 @@
   },
   "models": {
    "aem-gauge-52": {
-    "bytes": 23676,
+    "bytes": 67396,
     "bbox": [
      [
-      -29.975,
-      -29.994,
-      -40.0
+      -28.35,
+      -28.344,
+      0.0
      ],
      [
-      30.0,
-      29.994,
-      6.5
+      28.325,
+      28.344,
+      61.4
      ]
     ],
-    "triangles": 856,
-    "standin": true,
-    "stamp": "90367fd0c383389b"
+    "triangles": 2778,
+    "standin": false,
+    "stamp": "d372088ff6ede3a3"
    },
    "alternator": {
     "bytes": 26684,
@@ -3003,7 +2843,7 @@
     ],
     "triangles": 996,
     "standin": true,
-    "stamp": "ad2eb9231fbbe082"
+    "stamp": "17a8da96c4cc9235"
    },
    "amplifier": {
     "bytes": 12268,
@@ -3021,7 +2861,7 @@
     ],
     "triangles": 108,
     "standin": true,
-    "stamp": "02a1d0c281d6ae9b"
+    "stamp": "4ec8c61e87d72ab6"
    },
    "battery-ionic-s9": {
     "bytes": 25048,
@@ -3039,7 +2879,7 @@
     ],
     "triangles": 1148,
     "standin": true,
-    "stamp": "15c91bd6a46fa98c"
+    "stamp": "df18a2938b2788c9"
    },
    "blower-motor": {
     "bytes": 40052,
@@ -3057,7 +2897,7 @@
     ],
     "triangles": 1572,
     "standin": true,
-    "stamp": "bd0fac93f4c7d32d"
+    "stamp": "4ac97dbcfebbd9e1"
    },
    "bt817-me817ev": {
     "bytes": 10372,
@@ -3075,7 +2915,7 @@
     ],
     "triangles": 84,
     "standin": true,
-    "stamp": "a0be519e17cf3cac"
+    "stamp": "23b3f614a0bf69c3"
    },
    "coil-igniter-set": {
     "bytes": 3712,
@@ -3093,7 +2933,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "b191e92c11936c02"
+    "stamp": "97e05b78ce26432a"
    },
    "coil-pack": {
     "bytes": 3700,
@@ -3111,7 +2951,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "d0160139c920e926"
+    "stamp": "1525125e7736e7a4"
    },
    "combination-switch": {
     "bytes": 3716,
@@ -3129,7 +2969,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "312ee08f41443007"
+    "stamp": "6a8fca9c7ca55eaa"
    },
    "disconnect": {
     "bytes": 10836,
@@ -3147,7 +2987,7 @@
     ],
     "triangles": 304,
     "standin": true,
-    "stamp": "b2266a68566fe3de"
+    "stamp": "b7b3209ced8dcc9c"
    },
    "display-12p3": {
     "bytes": 3607700,
@@ -3165,25 +3005,25 @@
     ],
     "triangles": 148547,
     "standin": false,
-    "stamp": "d88422cefef8e330"
+    "stamp": "cadd73c8e6574c4f"
    },
    "fuel-pump": {
-    "bytes": 16800,
+    "bytes": 137752,
     "bbox": [
      [
-      -35.0,
-      -35.0,
-      -20.0
+      -19.75,
+      -19.75,
+      0.0
      ],
      [
-      35.0,
-      35.0,
-      130.0
+      19.75,
+      19.75,
+      127.1
      ]
     ],
-    "triangles": 580,
-    "standin": true,
-    "stamp": "10d083488ddeaf9e"
+    "triangles": 7282,
+    "standin": false,
+    "stamp": "08c25acf30c1ce0e"
    },
    "fuel-sender": {
     "bytes": 12000,
@@ -3201,7 +3041,7 @@
     ],
     "triangles": 356,
     "standin": true,
-    "stamp": "cb7d1a64d8ecb031"
+    "stamp": "60d51877612a34f3"
    },
    "head-unit-2din": {
     "bytes": 3712,
@@ -3219,25 +3059,25 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "be0ddcfd119325c3"
+    "stamp": "6177bad4b2b01ea5"
    },
    "headlight-7in": {
-    "bytes": 27052,
+    "bytes": 2332728,
     "bbox": [
      [
-      -88.975,
-      -88.994,
-      0.0
+      -88.663,
+      -88.663,
+      0.355
      ],
      [
-      89.0,
-      88.994,
-      106.0
+      88.619,
+      88.638,
+      115.381
      ]
     ],
-    "triangles": 1044,
-    "standin": true,
-    "stamp": "887fc4bcf43c5fee"
+    "triangles": 119481,
+    "standin": false,
+    "stamp": "1243dc863f3c7ee7"
    },
    "horn": {
     "bytes": 12688,
@@ -3255,7 +3095,7 @@
     ],
     "triangles": 388,
     "standin": true,
-    "stamp": "7bdc2e8d52a491b5"
+    "stamp": "a55300b259013197"
    },
    "ignition-switch": {
     "bytes": 8828,
@@ -3273,7 +3113,7 @@
     ],
     "triangles": 248,
     "standin": true,
-    "stamp": "67036e9b84e1e35d"
+    "stamp": "fa9c08630dda1576"
    },
    "injector": {
     "bytes": 8808,
@@ -3291,7 +3131,7 @@
     ],
     "triangles": 248,
     "standin": true,
-    "stamp": "852719f169f9583a"
+    "stamp": "5149778291be8593"
    },
    "isc-valve": {
     "bytes": 3700,
@@ -3309,7 +3149,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "ebc75b2ef10b0b9b"
+    "stamp": "27e14c033aa976e7"
    },
    "lamp-front-combo": {
     "bytes": 4780,
@@ -3327,7 +3167,7 @@
     ],
     "triangles": 24,
     "standin": true,
-    "stamp": "37ea80797ed744e1"
+    "stamp": "fa5225f64f01e367"
    },
    "lamp-rear-combo": {
     "bytes": 4784,
@@ -3345,7 +3185,7 @@
     ],
     "triangles": 24,
     "standin": true,
-    "stamp": "b676327846b2cd24"
+    "stamp": "f8e695f901511417"
    },
    "lamp-small": {
     "bytes": 4768,
@@ -3363,7 +3203,7 @@
     ],
     "triangles": 24,
     "standin": true,
-    "stamp": "70445f8ac3b76114"
+    "stamp": "6cc6861ef860f883"
    },
    "motor-gear": {
     "bytes": 11120,
@@ -3381,25 +3221,25 @@
     ],
     "triangles": 316,
     "standin": true,
-    "stamp": "6ea856e15bc6e87b"
+    "stamp": "113b44613f0c1638"
    },
    "mrbf-holder": {
-    "bytes": 17196,
+    "bytes": 614000,
     "bbox": [
      [
-      -26.0,
-      -19.0,
+      -30.95,
+      -15.125,
       0.0
      ],
      [
-      26.0,
-      19.0,
-      32.0
+      30.95,
+      15.125,
+      52.07
      ]
     ],
-    "triangles": 520,
-    "standin": true,
-    "stamp": "81ab2b74fc2739e9"
+    "triangles": 31190,
+    "standin": false,
+    "stamp": "f4927bf445fe3560"
    },
    "pololu-g2-24v21": {
     "bytes": 434052,
@@ -3417,25 +3257,25 @@
     ],
     "triangles": 18764,
     "standin": false,
-    "stamp": "1b9b35a0fb0fa049"
+    "stamp": "c04942366e867a39"
    },
    "relay-mini-iso-sealed": {
-    "bytes": 9260,
+    "bytes": 41828,
     "bbox": [
      [
       -14.0,
       -14.0,
-      -9.5
+      0.0
      ],
      [
       14.0,
       14.0,
-      31.0
+      36.5
      ]
     ],
-    "triangles": 72,
-    "standin": true,
-    "stamp": "a07af5867c0e4766"
+    "triangles": 1816,
+    "standin": false,
+    "stamp": "a9ba2b2cbf398646"
    },
    "seat-module": {
     "bytes": 3704,
@@ -3453,7 +3293,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "2f7f6611b6ea5695"
+    "stamp": "288c292c398de7a7"
    },
    "sender-threaded": {
     "bytes": 10152,
@@ -3471,25 +3311,25 @@
     ],
     "triangles": 268,
     "standin": true,
-    "stamp": "8bf255c35b91c3e3"
+    "stamp": "df7bf844b1204f11"
    },
    "servo-fs5115m": {
-    "bytes": 17332,
+    "bytes": 1602728,
     "bbox": [
      [
-      -27.0,
-      -10.05,
+      -29.376,
+      -20.931,
       0.0
      ],
      [
-      27.0,
-      10.05,
-      44.9
+      29.647,
+      20.931,
+      48.5
      ]
     ],
-    "triangles": 520,
-    "standin": true,
-    "stamp": "e80a421643b99bfa"
+    "triangles": 79164,
+    "standin": false,
+    "stamp": "4ad800726952a746"
    },
    "solenoid": {
     "bytes": 14992,
@@ -3507,7 +3347,7 @@
     ],
     "triangles": 496,
     "standin": true,
-    "stamp": "24f8c8bec6e4a6a8"
+    "stamp": "1d8d612f5037f8b8"
    },
    "speaker-100": {
     "bytes": 36344,
@@ -3525,7 +3365,7 @@
     ],
     "triangles": 1672,
     "standin": true,
-    "stamp": "7659dbaa7b893ef4"
+    "stamp": "6d970eecb1b88414"
    },
    "speaker-165": {
     "bytes": 45344,
@@ -3543,7 +3383,7 @@
     ],
     "triangles": 2158,
     "standin": true,
-    "stamp": "318af108a4102990"
+    "stamp": "edf99bac28fd0e17"
    },
    "starter": {
     "bytes": 12168,
@@ -3561,7 +3401,7 @@
     ],
     "triangles": 364,
     "standin": true,
-    "stamp": "d46df5a3d97a5554"
+    "stamp": "d414496ca3529f77"
    },
    "subwoofer-box": {
     "bytes": 47660,
@@ -3579,7 +3419,7 @@
     ],
     "triangles": 2414,
     "standin": true,
-    "stamp": "e3e1f1488c9daef1"
+    "stamp": "cc6f47478011be19"
    },
    "switch-small": {
     "bytes": 3704,
@@ -3597,7 +3437,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "d154847fc6228808"
+    "stamp": "b8e7216f75b28dc0"
    },
    "teensy41": {
     "bytes": 2223804,
@@ -3615,7 +3455,7 @@
     ],
     "triangles": 96614,
     "standin": false,
-    "stamp": "0e752428cf23858d"
+    "stamp": "afe005c4844c5ab0"
    },
    "upmix-box": {
     "bytes": 3700,
@@ -3633,7 +3473,7 @@
     ],
     "triangles": 12,
     "standin": true,
-    "stamp": "8567843ccee86e8c"
+    "stamp": "505e3d6bbea5fd3f"
    },
    "usb-c-module": {
     "bytes": 8820,
@@ -3651,7 +3491,7 @@
     ],
     "triangles": 248,
     "standin": true,
-    "stamp": "a9f764732dbdcd5c"
+    "stamp": "cc22dd877176f11a"
    },
    "washer-pump": {
     "bytes": 8816,
@@ -3669,7 +3509,7 @@
     ],
     "triangles": 248,
     "standin": true,
-    "stamp": "292f604f1c20edf0"
+    "stamp": "df1572434ee526db"
    },
    "xiao-esp32c3": {
     "bytes": 162420,
@@ -3687,7 +3527,7 @@
     ],
     "triangles": 6940,
     "standin": false,
-    "stamp": "378677db6d951267"
+    "stamp": "9be82a5eee2c6d63"
    }
   }
  }
