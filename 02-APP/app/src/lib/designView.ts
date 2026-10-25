@@ -717,9 +717,9 @@ export class DesignView {
     }
     if (asm) {
       for (const [id, m] of this.wireObjs) {
-        m.visible = wireShown(t, f, id);
-        const mat = m.material as THREE.MeshStandardMaterial;
         const faded = !!f && !f.wires.has(id);
+        m.visible = wireShown(t, f, id) && !faded;        // a wire outside what is isolated is not drawn at all
+        const mat = m.material as THREE.MeshStandardMaterial;
         const picked = this.sel?.kind === 'wire' && this.sel.id === id;
         mat.transparent = faded;
         mat.opacity = faded ? 0.06 : 1;

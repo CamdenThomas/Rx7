@@ -567,7 +567,9 @@ export function focusOf(s: Scene, sel: Selection): Focus | null {
     const inside = family(s, sel.id);
     const links = s.links.filter((l) => inside.has(l.from.part) || inside.has(l.to.part)).map((l) => l.id);
     const own = s.car ? [] : [...family(s, rootOf(s, sel.id))].filter((id) => isConnector(partById(s, id)));
-    const wires = wiresTouching(s, new Set([...inside, ...own])).map((w) => w.id);
+    // a part isolated is the part alone (02-electrical D-813): its own wiring inside it, never the harness's or the
+    // heavy cables that reach it - those belong to the harness and the backbone
+    const wires = s.wires.filter((w) => !!w.parent && inside.has(w.parent)).map((w) => w.id);
     return { parts: new Set([drawnId(s, sel.id), ...own]), links: new Set(links), legs: new Set(), wires: new Set(wires) };
   }
   if (sel.kind === 'wire') {

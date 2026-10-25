@@ -315,6 +315,25 @@ def harness_v3(rec, scene, metas, out):
         v = _add(v, _v(p["place"]))
         return world(p["parent"], v) if p.get("parent") else v
 
+    def harness_half(q):
+        """A plug is the harness's half, not its box's or unit's (D-813): out of their family, in the car's frame -
+        where nothing above it is turned (else it stays in its parent's frame)."""
+        chain, pp = [], q.get("parent")
+        while pp:
+            if pp not in parts:
+                return q
+            chain.append(parts[pp])
+            pp = parts[pp].get("parent")
+        if any(any(c["place"].get(k) for k in ("rx", "ry", "rz")) for c in chain):
+            return q
+        pl = dict(q["place"])
+        for c in chain:
+            for k in ("x", "y", "z"):
+                pl[k] = round(pl[k] + c["place"][k], 2)
+        q["place"], q["parent"] = pl, None
+        q["place_note"] = q.get("place_note", "") + " - the harness's half (D-813)"
+        return q
+
     # ---- the boxes: the enclosure, its insides, its ports
     boxes_out = []
     for bid, spec in TOP_BOX.items():
@@ -394,7 +413,7 @@ def harness_v3(rec, scene, metas, out):
                              h.get("leg", ""), cavs, "on %s's plug wall (a judgement)" % bm["name"])
             p = G._conn_part(code, "plug", po["plug"], cman, G._mated(pl), pid, "harness_boxes.py layout",
                              h.get("leg", ""), cavs, "mated to its receptacle on %s" % bm["name"])
-            new += [r, p]
+            new += [r, harness_half(p)]
             ports.append(code)
         boxes_out.append({"id": bid, "part": pid, "name": bm["name"], "holds": bm["holds"],
                           "joins": bm["joins"], "where": bm["where"], "items": items, "ports": ports})
@@ -434,8 +453,8 @@ def harness_v3(rec, scene, metas, out):
             cavs = G._cavity_rows(cav_by.get(code, []))
             new.append(G._conn_part(code, "receptacle", h["box_side"], cman, pl, uid, "mock-up report",
                                     h.get("leg", ""), cavs, "the unit's rear face (%s)" % (c or {}).get("note", "on its pigtail")))
-            new.append(G._conn_part(code, "plug", h["leg_side"], cman, G._mated(pl), uid, "mock-up report",
-                                    h.get("leg", ""), cavs, "mated at the unit's rear face"))
+            new.append(harness_half(G._conn_part(code, "plug", h["leg_side"], cman, G._mated(pl), uid, "mock-up report",
+                                                 h.get("leg", ""), cavs, "mated at the unit's rear face")))
     for p in new:
         parts[p["id"]] = p
     new = []
