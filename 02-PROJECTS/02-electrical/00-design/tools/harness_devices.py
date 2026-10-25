@@ -575,8 +575,11 @@ STANDINS = {
         "params": {"d": (178.0, "7 in round"), "depth": (100.0, EST)},
         "make": r_round_lamp, "origin": "z=0 the bucket's back, the lens +z"},
     "lamp-front-combo": {
-        "what": "Front combination lamp (DV12, F-05 / F-06, factory)",
-        "params": {"w": (200.0, EST), "d": (60.0, EST), "h": (70.0, EST),
+        "what": "Front combination lamp (DV12, F-05 / F-06, factory) - the bumper's slim turn and parking lamp, not a headlamp",
+        "params": {"w": (150.0, EST + ": the car model's PT595 (03-cad lighting/params.py), the lens across"),
+                   "d": (60.0, EST + ": PT595's depth, the 1157 housing (125 x 36 x 29, cad "
+                                     "fb-rx7-1157-side-marker-housing-thingiverse-notapenguin) behind the lens"),
+                   "h": (45.0, EST + ": a slim lens in the bumper face - confirm on the car"),
                    "lens": ("amber", "")},
         "make": r_lamp, "origin": "z=0 the housing's base, centred, the lens at +y"},
     "lamp-rear-combo": {

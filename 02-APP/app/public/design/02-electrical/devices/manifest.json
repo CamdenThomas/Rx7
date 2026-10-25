@@ -1557,9 +1557,9 @@
   "node": "leg-l2",
   "count": 2,
   "size_mm": {
-   "x": 200.0,
+   "x": 150.0,
    "y": 63.0,
-   "z": 70.0
+   "z": 45.0
   },
   "bytes": 4780,
   "origin": "z=0 the housing's base, centred, the lens at +y",
@@ -1567,19 +1567,19 @@
   "cad": null,
   "confirm": true,
   "model": "lamp-front-combo",
-  "source": "drawn here (harness_devices.py STANDINS['lamp-front-combo']): Front combination lamp (DV12, F-05 / F-06, factory)",
+  "source": "drawn here (harness_devices.py STANDINS['lamp-front-combo']): Front combination lamp (DV12, F-05 / F-06, factory) - the bumper's slim turn and parking lamp, not a headlamp",
   "params": {
    "w": {
-    "mm": 200.0,
-    "source": "estimate"
+    "mm": 150.0,
+    "source": "estimate: the car model's PT595 (03-cad lighting/params.py), the lens across"
    },
    "d": {
     "mm": 60.0,
-    "source": "estimate"
+    "source": "estimate: PT595's depth, the 1157 housing (125 x 36 x 29, cad fb-rx7-1157-side-marker-housing-thingiverse-notapenguin) behind the lens"
    },
    "h": {
-    "mm": 70.0,
-    "source": "estimate"
+    "mm": 45.0,
+    "source": "estimate: a slim lens in the bumper face - confirm on the car"
    }
   }
  },
@@ -2785,7 +2785,7 @@
  },
  "_meta": {
   "version": 1,
-  "built": "2026-10-25T11:35:33-06:00",
+  "built": "2026-10-25T12:57:10-06:00",
   "work": "Y28",
   "ruling": "D-515",
   "frame": "every glb in mm, z up, in the part's own frame (00-design README §13); each entry's origin says where its zero is",
@@ -3155,19 +3155,19 @@
     "bytes": 4780,
     "bbox": [
      [
-      -100.0,
+      -75.0,
       -30.0,
       0.0
      ],
      [
-      100.0,
+      75.0,
       33.0,
-      70.0
+      45.0
      ]
     ],
     "triangles": 24,
     "standin": true,
-    "stamp": "fa5225f64f01e367"
+    "stamp": "b3e7272b17dece6f"
    },
    "lamp-rear-combo": {
     "bytes": 4784,
