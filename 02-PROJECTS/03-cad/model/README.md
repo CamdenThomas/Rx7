@@ -45,6 +45,7 @@ model, and every dimension nobody measured carries `confirm` (R11). Today that i
 | `export_scene.py` | `scene.json` for the app; the selftest; the record drafts (`--drafts`) | 00-CAR `parts`, `systems` |
 | `found/` | The found models' scripts (moved from the reference, 06-intake T2): `build.py` and `blend.py` (Blender), `catalog.py`, `locate.py`, `estimate.py`, and `paths.py`, the one place the library's and the bought SA model's folders are named. Their own README is `found/README.md` | 00-CAR `cad`, `zones`, `parts`; 03-cad `blend`; 02-electrical `routes.model_ft` |
 | `render_check.mjs` | Loads the scene and every glb with the app's three.js and rasterises five views (one exploded) to PNG - no WebGL | - |
+| `collide.py` | D01 (2026-10-25): the clash scan - every interpenetrating pair in the car's scene by class (unrelated, mated, parent-child, placeholder), open meshes, floating parts; FreeCAD's python, Mesh.section and ray parity; a JSON report. Becomes a refusal in `build.py --selftest` when E12 brings the unrelated count to zero (R7) | reads the scene only |
 
 ## 2 · Building it
 
@@ -59,6 +60,8 @@ python3 02-PROJECTS/03-cad/model/build.py --selftest        hold scene.json to t
 python3 02-PROJECTS/03-cad/model/build.py --drafts DIR      also write model_parts / model_dims / model_mates
                                                             and 00-CAR parts drafts (CSV, exact columns) to DIR
 node 02-PROJECTS/03-cad/model/render_check.mjs [DIR]        does it load in three.js; PNG views into DIR
+/Applications/FreeCAD.app/Contents/Resources/bin/python 02-PROJECTS/03-cad/model/collide.py OUT.json [--skip ID ...]
+                                                            the clash scan (D01): crossing pairs by class, open meshes, floating parts
 python3 02-PROJECTS/03-cad/model/unibody/silhouette.py      the found shell's stations, re-derived
 python3 02-PROJECTS/03-cad/model/skin/stations.py           the home-page model's stations
 python3 02-PROJECTS/03-cad/model/skin/fit_check.py          panels standing outside the skin
