@@ -8,13 +8,16 @@ part it lands on; and inside each box, each node_conductors row from its termina
 Owns no fact. Reads, through export_glb.read_record (rx7.py export): 02-electrical housings,
 cavities, routes, devices, boxes, node_conductors; 01-engine bp_devices; 00-CAR zones. Reads the
 builders' manifests (connectors, devices, boxes). Every place and path is a judgement (TOP_BOX,
-TRUNKS, SPOTS, BP_SPOTS below and export_glb.py's), confirm until the car is measured (R11); a
+TREE, ENGINE, SPOTS, BP_SPOTS below and export_glb.py's), confirm until the car is measured (R11); a
 conductor's far end is read from its cavity's `lands_on` words (resolve(), the rules in its
-docstring) and, where the words name no part, it ends at its leg's far point and says so.
+docstring) and, where the words name no part, it ends at the trunk's tail and says so. Since D-812
+the harness is one wrap with a connector pair at every end: each conductor's path runs through the
+wrap, and only its `tails` - the loose stretch at each end into its connector's harness half - are
+drawn as wire.
 
 The scene's new fields (00-design README §13, version 3):
   boxes   [{id, part, name, holds, joins, where, items: [part ids], ports: [codes]}]
-  wires   [{id, circuit, housing, cav, awg, colour, state, leg, parent, path, radius_mm,
+  wires   [{id, circuit, housing, cav, awg, colour, state, leg, parent, path, tails, radius_mm,
             from, to, lands_on, src, resolved, kind}]  - `parent` null: the path is in the car's
             frame; a box's id: in that box's frame (its own wiring)
 """
@@ -87,53 +90,47 @@ RETIRED = {"DV01": "the 12A's coils and igniters", "DV02": "the 12A's starter",
 IN_BOX = {"DV03": "FRB", "P051": "PWR", "P049": "PWR", "00-CAR:P-002": "PWR", "DV60": "PWR",
           "DV66": "PWR"}
 
-# ------------------------------------------------------------------- the trunks (judgement) ---
-# As export_glb.py's TRUNKS (D-583), redrawn from the boxes (D-672): each leg's trunk starts at
-# its plugs (or its gland) on its box; a sub leaves an earlier trunk at (trunk, index), the index
-# counting the start as 0 on the main trunk (as version 2's). Car frame,
-# mm; nothing measured.
-TRUNKS = {
-    "L1": {"main": [(-330, -700, 560), (-330, -610, 560), (-330, -600, 780), (0, -600, 800),
-                    (250, -600, 800)],
-           "subs": [(("main", 4), [(200, -420, 820), (200, 60, 800), (200, 300, 700)]),
-                    (("main", 3), [(-450, -320, 720), (-450, 300, 650)]),
-                    (("main", 2), [(-150, -610, 260), (-150, -1250, 230)])]},
-    "L2": {"main": [(-250, -700, 560), (-250, -620, 560), (-250, -600, 760), (-520, -580, 760),
-                    (-520, 450, 720), (-520, 590, 600), (0, 590, 600), (520, 590, 600)],
-           "subs": [(("main", 3), [(-330, -650, 820)]),
-                    (("main", 7), [(0, 860, 360)])]},
-    "L3": {"main": [(0, -800, 690), (-370, -800, 690), (-640, -800, 690)],
-           "subs": [(("main", 1), [(330, -800, 690), (640, -800, 690)]),
-                    (("main", 1), [(0, -880, 430), (0, -1120, 430), (-145, -1150, 235),
-                                   (-145, -1750, 235)]),
-                    ((1, 2), [(145, -1150, 235), (145, -1750, 235)])]},
-    "L4": {"main": [(-60, -760, 420), (-190, -1100, 240), (-190, -2050, 240), (-190, -2220, 470),
-                    (0, -2540, 520), (0, -3030, 560)],
-           "subs": [(("main", 6), [(-560, -3030, 600)]),
-                    (("main", 6), [(560, -3030, 600)]),
-                    (("main", 5), [(-650, -2540, 600), (-680, -2300, 1000), (-350, -2240, 1140),
-                                   (0, -2600, 1060), (0, -2900, 1020)]),
-                    (("main", 0), [(-300, -760, 400), (-640, -800, 300), (-700, -1100, 300)]),
-                    ((3, 3), [(-760, -800, 430), (-770, -1080, 516)]),
-                    ((3, 3), [(-600, -1150, 220), (600, -1150, 220), (760, -800, 430),
-                              (770, -1080, 516)])]},
-    "Audio": {"main": [(200, -2330, 480), (150, -2250, 470), (150, -2050, 230), (150, -1150, 230),
-                       (150, -1000, 430), (0, -1000, 640)],
-              "subs": [(("main", 2), [(-500, -2300, 480), (-500, -2450, 480)]),
-                       (("main", 4), [(660, -1150, 230)]),
-                       (("main", 4), [(-660, -1150, 230)]),
-                       (("main", 2), [(600, -2250, 600), (700, -2700, 650)]),
-                       (("main", 2), [(-600, -2250, 600), (-700, -2700, 650)])]},
+# ------------------------------------------------------------- the one harness (D-812, judgement) ---
+# ONE wrap in one colour: a trunk down the passenger side (+x) from the nose to the tail, and the
+# crossings toward the driver's side - across the nose behind the bumper, behind the dash, under the floor
+# carpet, behind the seats and across the tail - each a sub that leaves the trunk (or an earlier sub) at
+# (poly, vertex). The front runs inside the passenger front fender above the wheel, never through the bay;
+# only the engine leg enters the bay, from the jump box's DRB (D-808): ENGINE is its own wrap past that
+# pair. Car frame, mm (+x the passenger side, +y the nose, z up); nothing measured (R11).
+TREE = {
+    "main": [(600, 880, 430),      # 0 the nose, the passenger corner behind the bumper
+             (720, 560, 720),      # 1 up behind the headlight into the fender, above the wheel
+             (720, -560, 720),     # 2 the fender's rear, at the cowl side
+             (720, -740, 720),     # 3 through the passenger kick panel's top into the cabin
+             (720, -780, 300),     # 4 down the kick panel to the sill
+             (700, -1150, 260),    # 5 along the passenger sill under its trim
+             (700, -1750, 260),    # 6
+             (700, -2150, 260),    # 7 the sill's end
+             (700, -2250, 480),    # 8 up into the passenger cargo bin, past the Power Box
+             (700, -2950, 520),    # 9
+             (650, -3150, 600)],   # 10 the tail, the passenger corner
+    "subs": [((0, 0), [(-600, 880, 430)]),                                   # 1 across the nose, hidden
+             ((0, 3), [(420, -880, 700), (-640, -880, 700)]),                # 2 behind the dash rail
+             ((2, 2), [(-720, -800, 560), (-780, -880, 520)]),               # 3 the driver's door boot
+             ((0, 4), [(790, -860, 520)]),                                   # 4 the passenger door boot
+             ((0, 5), [(-640, -1150, 220)]),                                 # 5 under the carpet, the seats and the tunnel
+             ((0, 7), [(0, -2150, 230), (0, -2700, 260)]),                   # 6 under the carpet to the tank
+             ((0, 8), [(-650, -2250, 480)]),                                 # 7 behind the seats, the driver's cargo bin
+             ((0, 10), [(-650, -3150, 600)]),                                # 8 across the tail panel
+             ((0, 8), [(720, -2300, 1000), (350, -2240, 1140), (0, -2600, 1060), (0, -2900, 1020)])],   # 9 up the C-pillar, the roof rail, the hatch
 }
-LEG_NAMES = {"L1": "L1 Engine", "L2": "L2 Front", "L3": "L3 Dash", "L4": "L4 Rear", "Audio": "Audio"}
-# each leg's root and the plugs at it; the old panel's leg plugs went at Y161 (D-803) - the legs run
-# unbroken from the FRB's DRB and the PMU-24's lead, the engine leg's three until the jump box's connector
-LEG_ROOT = {"L1": ("FRB", ["DP-FRB"]), "L2": ("FRB", ["DP-FRB"]),
-            "L3": ("FRB", ["DP-FRB"]), "L4": ("FRB", ["DP-FRB"]), "Audio": ("PWR", ["L4-AMP"])}
-HOUSING_LEG = {"L1 Engine": "L1", "L2 Front": "L2", "L3 Dash": "L3", "L4 Rear": "L4",
-               "L4 Rear (sill)": "L4", "Drop": "L3"}
-ROUTE_LEG = {"L1 Engine": "L1", "L2 Front": "L2", "L3 Dash": "L3", "L4 Rear": "L4", "Sill": "L4",
-             "Audio": "Audio"}
+ENGINE = {
+    "main": [(330, -560, 700), (250, -560, 800), (0, -560, 800), (-330, -560, 780)],
+    "subs": [((0, 1), [(200, -420, 820), (200, 60, 800), (200, 300, 700)]),     # the intake side to the front
+             ((0, 3), [(-450, -320, 720), (-450, 300, 650)]),                    # the exhaust side
+             ((0, 2), [(-150, -560, 260), (-150, -1250, 230)])],                 # down behind the block to the gearbox
+}
+TAIL = 100.0            # mm of loose coloured wire from the wrap's end into each harness-owned half (D-812)
+HARNESS = ("H", "The harness - one wrap (D-812)")
+# what a box's own items answer to: the box's port, the half the harness owns there
+BOX_PORT = {"frb": "DP-FRB:plug", "pwr": "L4-AMP:plug", "jmp": "DP-JMP:receptacle"}
+UNIT_PORT = {"control-unit": ["DP-DCU-A:plug", "DP-DCU-B:plug"], "display-unit": ["DP-ICU-B:plug", "DP-ICU-C:plug"],
+             "cur": ["DP-CUR:plug"], "pmu": ["PMU-H:plug"], "emu-black": ["ECU-H:plug"]}
 AWG_OD = dict(G.AWG_OD, **{"8": 4.4, "6": 5.6, "4": 7.0, "2": 8.6})
 WIRED = ("LIVE", "CAPPED")
 # a wire's colour on screen (the record's colour word -> RGB); the record's word is shown beside it
@@ -695,36 +692,50 @@ def harness_v3(rec, scene, metas, out):
             return ["pmu"], "the PMU-24, named in its words"
         return [], how
 
-    def leg_for(targets, cv):
-        """The leg a run follows: its first device's route's leg, else its own route's, else the dash's."""
-        for t in targets:
-            key = (dev_parts.get(t) or [None])[0]
-            rt = (devrows.get(key or "", {}).get("route") or "").strip()
-            lg = ROUTE_LEG.get((routes.get(rt, {}).get("leg") or "").strip())
-            if lg:
-                return lg
-            if t.endswith(":plug") and t[:-5] in by_code:
-                lg = leg_of(by_code[t[:-5]])
-                if lg:
-                    return lg
-        lg = ROUTE_LEG.get((routes.get((cv.get("route") or "").strip(), {}).get("leg") or "").strip())
-        return lg or "L3"
+    # ---- the PMU-24's and the EMU Black's own plugs: the harness's halves at their faces (D-812) - their
+    #      makers' connectors, drawn as stand-ins of 24 ways until they are read
+    def face_pair(code, at, turn, note):
+        r = G._place(*at, rz=turn)
+        new_p = [G._conn_part(code, "receptacle", "DRC14-24PA", cman, r, None, "provisional", "", [],
+                              "the unit's own receptacle - %s (a stand-in of its maker's)" % note),
+                 G._conn_part(code, "plug", "DRC16-24SA", cman, G._mated(r), None, "provisional", "", [],
+                              "the harness's half, mated - %s (a stand-in)" % note)]
+        for q in new_p:
+            parts[q["id"]] = q
 
-    def leg_of(h):
-        for c in cav_by.get(h["code"], []):
-            lg = ROUTE_LEG.get((routes.get((c.get("route") or "").strip(), {}).get("leg") or "").strip())
-            if lg:
-                return lg
-        return HOUSING_LEG.get((h.get("leg") or "").strip())
+    def facing(d):
+        """The turn about z that points a plug's wire side (its local -y) along d (x, y)."""
+        return math.degrees(math.atan2(-d[0], d[1])) + 180.0
 
-    drops_gland = "frb-frb-drops"
-    raw = []          # (wire dict, start points [cav face, rear], leg, target part or None, end pts)
+    cbx = metas["pmu"].get("connector_box") or [lo, hi]
+    face_pair("PMU-H", world("pmu", (cbx[0][0] - 30.0, (cbx[0][1] + cbx[1][1]) / 2.0, (cbx[0][2] + cbx[1][2]) / 2.0)),
+              facing((-1.0, 0.0)) - 180.0, "the PMU-24's connectors")
+    face_pair("ECU-H", world("emu-black", (80.0, 0.0, 16.0)), facing((1.0, 0.0)) - 180.0, "the EMU Black's connectors")
+
+    # ---- every conductor's two ends (D-812): where it starts - the harness's half at a box, a unit or a
+    #      connector pair - and the parts it reaches, each through the harness's half at that part
+    def src_port(words):
+        """The harness's half a run starts at, from its source's words."""
+        w = words or ""
+        if re.search(r"\bEMU\b|\bECU\b", w):
+            return "ECU-H:plug"
+        if re.search(r"PMU|\b[OA]\d+\b|WAKE", w):
+            return "PMU-H:plug"
+        if re.search(r"amplifier|upmix|\bamp\b", w, re.I):
+            return "L4-AMP:plug"
+        return "DP-FRB:plug"
+
+    # the engine leg's DRB at the jump box (D-808): its record pair, else the halves the box's drawing carries
+    # until Y177 redraws it (its cabin pair's plug the cabin harness's, its bay pair's plug the engine leg's)
+    JMP_CAB = "DP-JMP:receptacle" if "DP-JMP:receptacle" in parts else "jmp-drb-cabin-plug"
+    JMP_BAY = "DP-JMP:plug" if "DP-JMP:plug" in parts else "jmp-drb-bay-plug"
+    BOX_PORT["jmp"] = JMP_CAB
+    jobs = []          # {"w", "src" (part id), "cav", "targets": [part ids]}
+    covered = set()
     for h in housings:
         code = h["code"]
-        if h.get("box") and h.get("box_side") != "hard-wired" and "%s:plug" % code not in parts:
-            continue                  # a box's plug its drawing does not carry yet
-        drb = bool(parts.get("%s:plug" % code, {}).get("drawn_by"))   # the FRB's DRB, drawn by the box: the
-        #                                     harness drawn whole starts here (D-804, Y178)
+        drb = bool(parts.get("%s:plug" % code, {}).get("drawn_by")) or (code == "DP-JMP" and JMP_BAY in parts)
+        start = JMP_BAY if code == "DP-JMP" else "%s:plug" % code
         for cv in cav_by.get(code, []):
             st = (cv.get("state") or "").strip()
             door = h.get("class") == "Door" and st == "RESERVED"
@@ -736,121 +747,97 @@ def harness_v3(rec, scene, metas, out):
                  "lands_on": cv.get("lands_on") or "", "src": cv.get("src") or "",
                  "hex": colour_hex(cv.get("colour")), "radius_mm": round(awg_od(cv.get("awg")) / 2.0, 2),
                  "parent": None, "kind": "harness"}
-            if drb:
-                p0 = world("%s:plug" % code, (0.0, 0.0, 0.0))
-                w["from"] = {"part": "%s:plug" % code, "label": "%s cavity %d" % (code, cav)}
-                targets, how = run_targets(cv)
+            if drb:                       # a box's DRB: the run starts at the harness's half there
+                targets, how = resolve(h, cv) if code == "DP-JMP" else run_targets(cv)
+                if code != "DP-JMP" and "DP-JMP" in (cv.get("lands_on") or ""):
+                    targets = [JMP_CAB]
+                    how = "to the engine leg's DRB at the jump box (D-808)"
                 w["resolved"] = how
-                raw.append((w, [p0, p0], leg_for(targets, cv), targets, None, None))
+                w["from"] = {"part": start, "label": "%s cavity %d" % (code, cav)}
+                jobs.append({"w": w, "src": start, "cav": cav, "targets": targets, "cv": cv})
                 continue
-            if h.get("box") and h.get("box_side") == "hard-wired":
-                gid = "frb-%s" % G._slug(code)
-                if gid not in parts:                # the old panel's glands: none on the FRB (D-764, D-767)
-                    continue
-                n = len([c for c in cav_by[code] if (c.get("state") or "") in WIRED])
-                a, f = gland_pt(gid, cav - 1, n)
-                start = [f, a]
-                w["from"] = {"part": gid, "label": "%s %d (hard-wired at the FRB)" % (code, cav)}
-            elif h.get("box"):
-                a, f = plug_cav(code, cav)
-                start = [f, a]
-                w["from"] = {"part": "%s:plug" % code, "label": "%s cavity %d" % (code, cav)}
-            else:
-                # a far housing: its conductor starts at the box that feeds it
-                lg = leg_of(h)
-                root = drops_gland if drops_gland in parts and lg in ("L3", "L4") and \
-                    code in parts[drops_gland]["connectors"][0]["note"] else None
-                a, f = plug_cav(code, cav)
-                w["from"] = {"part": "%s:plug" % code, "label": "%s cavity %d" % (code, cav)}
-                raw.append((w, None, lg, "%s:plug" % code, [a, f], root))
-                continue
-            lg = leg_of(h) if h.get("leg") != "Drop" else "L3"
-            if h.get("leg") == "Drop":
-                if drops_gland not in parts:        # the FRB has no drops' gland (D-764): drawn with the harness
-                    continue
-                # a drop: from its unit's plug to the FRB
-                w["to"] = {"part": drops_gland, "label": "the FRB (hard-wired until the harness is drawn whole, boxes FRB joins)"}
-                w["resolved"] = "a drop's tail (boxes FRB joins)"
-                raw.append((w, None, "L3", "%s:plug" % code, [start[1], start[0]], drops_gland))
-                continue
-            targets, how = resolve(h, cv)
-            w["resolved"] = how
-            raw.append((w, start, lg, targets, None, None))
+            if h.get("box") or h.get("leg") == "Drop":
+                continue                  # a unit's own plug: reached by the runs that end at it
+            # a far housing: its run starts at the harness's half its source names
+            w["resolved"] = "a far housing's run, from %s (its src)" % (cv.get("src") or "the FRB")
+            w["from"] = {"part": src_port(cv.get("src")), "label": cv.get("src") or "the FRB"}
+            jobs.append({"w": w, "src": src_port(cv.get("src")), "cav": cav, "targets": ["%s:plug" % code],
+                         "far_housing": code})
 
-    # ---- the PMU-24's own lead (D-804): each node_conductors row of box PMU-LEAD or HARNESS, and each pin
-    #      whose run is its goes_to_fixed, from the PMU's connector to what it reaches
     if "pmu" in parts:
-        p0 = world("pmu", (0.0, 0.0, 0.0))
         leads = [(n["id"], n.get("src") or "", n.get("dst") or "", n.get("awg") or "", (n.get("colour") or "").split(" ")[0])
                  for n in rec[("02-electrical", "node_conductors")] if (n.get("box") or "") in ("PMU-LEAD", "HARNESS")]
         leads += [("PMU-%s" % p["pin"], "PMU pin %s (%s)" % (p["pin"], p.get("ch")), p.get("goes_to_fixed") or "",
                    p.get("awg") or "", p.get("colour") or "")
                   for p in rec[("02-electrical", "pins")] if re.search(r"\(was ", p.get("goes_to_fixed") or "")]
-        for nid, src, dst, awg, col in leads:
+        for k, (nid, src, dst, awg, col) in enumerate(leads):
             cv = {"lands_on": dst, "circuit": src, "src": src, "route": (re.search(r"\broute (RT\d+)", dst) or [None, ""])[1]}
             targets, how = run_targets(cv)
             targets = [t for t in targets if t != "pmu"]
+            if "DP-JMP" in dst:
+                targets, how = [JMP_CAB], "to the engine leg's DRB at the jump box (D-808)"
             if not targets and "Spare" not in src:
                 continue
             w = {"id": nid, "circuit": src, "housing": "", "cav": 0, "awg": _gauge_txt(awg), "colour": col,
                  "state": "CAPPED" if "Spare" in src else "LIVE", "lands_on": dst, "src": src,
                  "hex": colour_hex(col), "radius_mm": round(awg_od(_gauge_txt(awg)) / 2.0, 2), "parent": None,
-                 "kind": "harness", "resolved": how, "from": {"part": "pmu", "label": "%s on the PMU-24's lead" % nid}}
-            raw.append((w, [p0, p0], leg_for(targets, cv), targets, None, None))
+                 "kind": "harness", "resolved": how, "from": {"part": "PMU-H:plug", "label": "%s on the PMU-24's plug" % nid}}
+            jobs.append({"w": w, "src": "PMU-H:plug", "cav": k + 1, "targets": targets, "cv": cv})
 
-    # ---- the legs' trunks from their roots, and each target an item on them
-    def root_point(lid):
-        bid, ports = LEG_ROOT[lid]
-        pts = []
-        for code in ports:
-            if "%s:plug" % code in parts:
-                p = parts["%s:plug" % code]
-                lo = cman[p["family"]]["bbox_mm"][0] if p.get("family") in cman else [0.0, 0.0, 0.0]
-                pts.append(world(p["id"], (0.0, lo[1] - 8.0, 0.0)))
-            else:
-                gid = "%s-%s" % (bid.lower(), G._slug(code))
-                if gid in parts:
-                    pts.append(world(gid, (0.0, 30.0, 0.0)))
-        return [sum(q[k] for q in pts) / len(pts) for k in range(3)] if pts else None
+    # a far housing's own cavities duplicate a run that already ends at it: drawn once
+    reach = set()
+    for j in jobs:
+        if "far_housing" not in j:
+            reach.update(j["targets"])
+    jobs = [j for j in jobs if "far_housing" not in j or "%s:plug" % j["far_housing"] not in reach]
 
-    items = {lid: {} for lid in TRUNKS}       # target id -> {"pt", "awgs"}
+    # what each target answers to: a box's item -> the box's port; a unit -> its plug; a device that has a
+    # housing beside it -> that housing's plug; any other device -> its own pair, made below
+    dev_housing = {pid: code for code, (_pt, pid) in beside.items()}
 
-    def target_pt(t):
-        if t.endswith(":plug"):
-            p = parts[t]
-            lo = cman[p["family"]]["bbox_mm"][0]
-            return world(t, (0.0, lo[1] - 8.0, 0.0))
-        if t in parts and parts[t].get("gland"):
-            return world(t, (0.0, 30.0, 0.0))
-        return dev_point(t)
+    def answer(t, src):
+        if t in parts and parts[t].get("parent") in BOX_PORT and parts[t].get("kind") == "module":
+            t = BOX_PORT[parts[t]["parent"]]
+        if t in UNIT_PORT:
+            t = next((u for u in UNIT_PORT[t] if u in parts), None)
+        if t in dev_housing and "%s:plug" % dev_housing[t] in parts:
+            t = "%s:plug" % dev_housing[t]
+        if t is None or t == src or t not in parts and not t.startswith("dev-"):
+            return None
+        return t
 
-    far_point = {}
-    for lid, tr in TRUNKS.items():
-        q = tr["main"][-1]
-        far_point[lid] = list(q)
-    for w, start, lg, targets, ends, root in raw:
-        if lg not in TRUNKS:
-            lg = "L3"
-        tl = targets if isinstance(targets, list) else [targets]
-        if not tl:
-            tl = ["far:%s" % lg]
-        for t in tl:
-            it = items[lg].setdefault(t, {"pt": far_point[lg] if t.startswith("far:") else target_pt(t),
-                                          "awgs": []})
-            it["awgs"].append(w["awg"])
+    def by_words(cv, src):
+        """A run whose named parts all fold back into its own box: the device its words name, else the unit,
+        else - from the cabin - the engine leg's DRB for an engine part."""
+        text = " %s %s " % (cv.get("lands_on") or "", cv.get("circuit") or "")
+        low = text.lower()
+        for ph, key in names:
+            if re.search(r"(?<![a-z])%s" % re.escape(ph), low) and dev_by_key.get(key):
+                return list(dev_by_key[key])
+        for ph, pid in (("the CU's", "control-unit"), ("the DU's", "display-unit"), ("the CUR's", "cur")):
+            if ph.lower() in low and pid in parts:
+                return [pid]
+        if src != JMP_BAY and re.search(r"\bBP\b|bp_devices|5-speed|starter|alternator|in the bay|engine leg", text):
+            return [JMP_CAB]
+        if re.search(r"PMU-24|\bPMU\b", text) and src != "PMU-H:plug":
+            return ["pmu"]
+        return []
 
-    legs, centre = [], {}       # centre[(lid, target)] = (centreline points, index where the trunk ends)
-    for lid, tr in TRUNKS.items():
-        start = root_point(lid)
-        if start is None:
-            continue
-        polys = [[start] + [list(q) for q in tr["main"]]]
+    for j in jobs:
+        got = [a for a in dict.fromkeys(answer(t, j["src"]) for t in j["targets"]) if a]
+        if not got and j.get("cv"):
+            got = [a for a in dict.fromkeys(answer(t, j["src"]) for t in by_words(j["cv"], j["src"])) if a]
+            if got:
+                j["w"]["resolved"] = "by the words of its run (its named parts fold into its own box)"
+        j["targets"] = got
+
+    # ---- the trees: the cabin's one wrap (TREE) and the engine leg's past the DRB (ENGINE)
+    def squared(spec):
+        polys = [[list(q) for q in spec["main"]]]
         parent = [None]
-        for (frm, at), pts in tr["subs"]:
-            k = 0 if frm == "main" else int(frm) + 1
-            polys.append([list(polys[k][at])] + [list(q) for q in pts])
-            parent.append((k, at))
-        # square each run off along the car's axes; keep where each original point went
+        for (pk, at), pts in spec["subs"]:
+            polys.append([list(polys[pk][at])] + [list(q) for q in pts])
+            parent.append((pk, at))
         sq, smap = [], []
         for poly in polys:
             o, m = [list(poly[0])], {0: 0}
@@ -859,157 +846,260 @@ def harness_v3(rec, scene, metas, out):
                 m[j] = len(o) - 1
             sq.append(o)
             smap.append(m)
-        parent = [None] + [(pk, smap[pk][pat]) for (pk, pat) in parent[1:]]
-        # each item attaches at the nearest point of any trunk
-        att = {}
-        for t, it in items[lid].items():
-            best = None
-            for k, poly in enumerate(sq):
-                for j in range(len(poly) - 1):
-                    a, b = poly[j], poly[j + 1]
-                    d = _sub(b, a)
-                    dd = _dot(d, d)
-                    u = 0.0 if dd == 0 else max(0.0, min(1.0, _dot(_sub(it["pt"], a), d) / dd))
-                    q = _add(a, _mul(d, u))
-                    c = sum(abs(it["pt"][x] - q[x]) for x in range(3))
-                    if best is None or c < best[0] - 1e-6:
-                        best = (c, k, j, u, q)
-            att[t] = best
-        # insert the attach points into their trunks
+        return sq, [None] + [(pk, smap[pk][pat]) for (pk, pat) in parent[1:]]
+
+    trees = {"cab": squared(TREE), "eng": squared(ENGINE)}
+
+    def engine_dev(pid):
+        """A device in the bay: the BP's own, or one on an engine-leg route (the brake-fluid switch, RT26)."""
+        key = dev_parts.get(pid, [""])[0]
+        rt = (devrows.get(key, {}).get("route") or "").strip()
+        return key.startswith("01-engine:") or (routes.get(rt, {}).get("leg") or "").startswith("L1")
+
+    def side_of(t):
+        """Which tree a part is reached on: the engine leg's for the BP's devices and the DRB's bay half."""
+        if t == JMP_BAY:
+            return "eng"
+        if t.startswith("dev-"):
+            return "eng" if engine_dev(t) else "cab"
+        if t.startswith("FP-") and t.endswith(":plug"):
+            return pair_side.get(t[:-5], "cab")
+        return "cab"
+
+    def nearest(tree, pt):
+        sq = trees[tree][0]
+        best = None
+        for k, poly in enumerate(sq):
+            for j in range(len(poly) - 1):
+                a, b = poly[j], poly[j + 1]
+                d = _sub(b, a)
+                dd = _dot(d, d)
+                u = 0.0 if dd == 0 else max(0.0, min(1.0, _dot(_sub(pt, a), d) / dd))
+                q = _add(a, _mul(d, u))
+                c = sum(abs(pt[x] - q[x]) for x in range(3))
+                if best is None or c < best[0] - 1e-6:
+                    best = (c, k, j, u, q)
+        return best
+
+    # a device's own pair: the part's half on it, the harness's half mated, its ways from the conductors
+    # that reach it - a retained factory part's plug reused from the old harness (D-812), drawn as a
+    # stand-in of its ways
+    WAYS = [2, 4, 6, 8, 12]
+    need = {}
+    for j in jobs:
+        for t in j["targets"]:
+            if t.startswith("dev-"):
+                need[t] = need.get(t, 0) + 1
+    pair_side = {}
+    for pid, n in need.items():
+        ways = next((x for x in WAYS if x >= n), 12)
+        code = "FP-%s" % pid[4:]
+        d0 = dev_point(pid)
+        tree = "eng" if engine_dev(pid) else "cab"
+        q = nearest(tree, d0)[4]
+        dxy = _sub(q, d0)
+        ln = math.hypot(dxy[0], dxy[1]) or 1.0
+        at = _add(d0, [dxy[0] / ln * 45.0, dxy[1] / ln * 45.0, 0.0])
+        r = G._place(*at, rz=facing((dxy[0] / ln, dxy[1] / ln)) - 180.0)
+        name = parts[pid]["name"]
+        for qp in (G._conn_part(code, "receptacle", "DT04-%dP" % ways, cman, r, None, "provisional", "", [],
+                                "%s's own plug (a stand-in of %d ways)" % (name, ways)),
+                   G._conn_part(code, "plug", "DT06-%dS" % ways, cman, G._mated(r), None, "provisional", "", [],
+                                "the harness's half for %s - the factory mating plug reused from the old harness, "
+                                "or the part's own pick (D-812); a stand-in of %d ways" % (name, ways))):
+            parts[qp["id"]] = qp
+        pair_side[code] = tree
+    for j in jobs:
+        j["targets"] = [("FP-%s:plug" % t[4:]) if t.startswith("dev-") else t for t in j["targets"]]
+
+    # each end's point: the rear of its cavity on the harness's half
+    def end_pt(t, k):
+        p = parts.get(t)
+        if p is None:
+            return None
+        e = cman.get(p.get("family") or "")
+        if e is None:                         # a box's drawn DRB: its cavities spread over its face
+            a, b = slot_at(k, 102, 22.0)
+            return world(t, (a, -20.0, b))
+        lay = e.get("cavities") or []
+        x, z = lay[(k - 1) % len(lay)] if lay else (0.0, 0.0)
+        y = e["bbox_mm"][0][1] - 6.0 if p.get("half") == "plug" else e["bbox_mm"][0][1] - 6.0
+        return world(t, (x, y, z))
+
+    def mouth(t):
+        """Where the wires leave a harness's half: behind its rear, along its wire side."""
+        p = parts[t]
+        e = cman.get(p.get("family") or "")
+        y0 = e["bbox_mm"][0][1] if e else -20.0
+        return world(t, (0.0, y0 - 10.0, 0.0))
+
+    # every end on its tree, as a vertex
+    ends = {}
+    for j in jobs:
+        for t in [j["src"]] + j["targets"]:
+            if t in parts and t not in ends:
+                ends[t] = side_of(t)
+    if JMP_CAB in parts:
+        ends.setdefault(JMP_CAB, "cab")
+    graph = {}
+    for tree, (sq, sub_at) in trees.items():
+        att = {t: nearest(tree, mouth(t)) for t, s in ends.items() if s == tree}
         ins = {}
         for t, (c, k, j, u, q) in att.items():
             ins.setdefault((k, j), []).append((u, t, q))
-        new_polys, vmap, at_ix = [], [], {}
+        polys, vmap, at_v = [], [], {}
         for k, poly in enumerate(sq):
             o, m = [], {}
             for j, v in enumerate(poly):
                 m[j] = len(o)
                 o.append(v)
-                for u, t, q in sorted(ins.get((k, j), [])):
+                for u, t, q in sorted(ins.get((k, j), []), key=lambda r: r[0]):
                     if u <= 1e-6:
-                        at_ix[t] = (k, len(o) - 1)
+                        at_v[t] = (k, len(o) - 1)
                     elif u >= 1 - 1e-6 and j + 1 < len(poly):
-                        at_ix[t] = (k, ("next", j + 1))
+                        at_v[t] = (k, ("next", j + 1))
                     else:
-                        at_ix[t] = (k, len(o))
+                        at_v[t] = (k, len(o))
                         o.append(q)
-            new_polys.append(o)
+            polys.append(o)
             vmap.append(m)
-        for t, (k, ix) in list(at_ix.items()):
+        for t, (k, ix) in list(at_v.items()):
             if isinstance(ix, tuple):
-                at_ix[t] = (k, vmap[k][ix[1]])
-        sub_at = [None] + [(pk, vmap[pk][pat]) for (pk, pat) in parent[1:]]
+                at_v[t] = (k, vmap[k][ix[1]])
+        adj = {}
 
-        def path_to(k, ix):
-            """The trunk's points from the root to point ix of trunk k."""
-            if k == 0:
-                return new_polys[0][:ix + 1]
-            pk, pix = sub_at[k]
-            return path_to(pk, pix) + new_polys[k][1:ix + 1]
-        # what each trunk point carries: the awgs of every item past it
-        carried = []
-        for k in range(len(new_polys)):
-            carried.append([[] for _ in new_polys[k]])
-        for t, (k, ix) in at_ix.items():
-            aw = items[lid][t]["awgs"]
-            kk, ii = k, ix
-            while True:
-                for j in range(0, ii + 1):
-                    carried[kk][j] = carried[kk][j] + aw
-                if kk == 0:
-                    break
-                kk, ii = sub_at[kk]
-        runs, branches = [], []
-        for k, poly in enumerate(new_polys):
-            if k:                               # a sub-trunk, listed so a breakout may leave it
-                branches.append({"to": "", "kind": "trunk", "path": [_p(q) for q in poly],
-                                 "radius_mm": bundle_r(carried[k][0]), "conductors": len(carried[k][0])})
-            for j in range(len(poly) - 1):
-                aw = carried[k][j + 1]          # a run carries every item attached beyond it
-                if not aw:
-                    continue
-                runs.append({"path": [_p(poly[j]), _p(poly[j + 1])], "radius_mm": bundle_r(aw),
-                             "conductors": len(aw)})
-        for t, (k, ix) in at_ix.items():
-            trunk = path_to(k, ix)
-            bpath = fillet(ortho(trunk[-1], items[lid][t]["pt"]))
-            cl = dedupe(fillet(trunk) + bpath[1:])
-            centre[(lid, t)] = (cl, len(dedupe(fillet(trunk))) - 1)
-            if not t.startswith("far:"):
-                branches.append({"to": t, "kind": "breakout",
-                                 "housing": t[:-5] if t.endswith(":plug") else "",
-                                 "path": [_p(q) for q in bpath], "radius_mm": bundle_r(items[lid][t]["awgs"]),
-                                 "conductors": len(items[lid][t]["awgs"])})
-        root_aw = carried[0][0] if carried and carried[0] else []
-        legs.append({
-            "id": lid, "name": LEG_NAMES[lid], "path": [_p(q) for q in new_polys[0]],
-            "branches": branches, "runs": runs, "radius_mm": bundle_r(root_aw),
-            "conductors": len(root_aw),
-            "housings": sorted({t[:-5] for t in items[lid] if t.endswith(":plug")} |
-                               set(p for p in LEG_ROOT[lid][1] if "%s:plug" % p in parts)),
-            "routes": [r for r, row in routes.items() if ROUTE_LEG.get((row.get("leg") or "").strip()) == lid],
-            "wrap": G.TAPE, "place_from": "provisional", "confirm": True, "root": LEG_ROOT[lid][0],
-            "note": "the trunk is a judgement along the body from its box (TRUNKS in harness_v3.py); each "
-                    "breakout a run along the car's axes to its part; thickness from the conductors in it "
-                    "(AWG_OD, confirm)"})
+        def link(a, b):
+            adj.setdefault(a, set()).add(b)
+            adj.setdefault(b, set()).add(a)
+        for k, o in enumerate(polys):
+            for j in range(len(o) - 1):
+                link((k, j), (k, j + 1))
+            if k:
+                pk, pat = sub_at[k]
+                link((k, 0), (pk, vmap[pk][pat]))
+        graph[tree] = {"polys": polys, "adj": adj, "at": at_v}
 
-    # ---- each wire along its item's centreline, at its own place in the bundle
-    groups = {}
-    for w, start, lg, targets, ends, root in raw:
-        lg = lg if lg in TRUNKS else "L3"
-        tl = targets if isinstance(targets, list) else [targets]
-        groups.setdefault((lg, tl[0] if tl else "far:%s" % lg), []).append(w["id"])
-    per_leg = {}
-    for (lg, t) in groups:
-        per_leg.setdefault(lg, []).append(t)
+    def tree_path(tree, a, b):
+        """The vertices from end a's attach to end b's, along the wrap (a tree: one path)."""
+        g = graph[tree]
+        s, e = g["at"][a], g["at"][b]
+        prev, seen, todo = {s: None}, {s}, [s]
+        while todo:
+            v = todo.pop(0)
+            if v == e:
+                break
+            for n in g["adj"].get(v, ()):
+                if n not in seen:
+                    seen.add(n)
+                    prev[n] = v
+                    todo.append(n)
+        out, v = [], e
+        while v is not None:
+            out.append(v)
+            v = prev.get(v)
+        return out[::-1]
+
+    def breakout(tree, t):
+        """From the trunk to the harness's half: (the wrap's part, the loose part), along the car's axes."""
+        g = graph[tree]
+        k, ix = g["at"][t]
+        a = g["polys"][k][ix]
+        full = fillet(ortho(a, mouth(t)), 15.0) + [end_pt(t, 1)]
+        return split_at(full, TAIL)
+
+    def split_at(pts, tail):
+        """A path cut `tail` mm before its end: (to the cut, from the cut)."""
+        run, j = 0.0, len(pts) - 1
+        while j > 0:
+            seg = _dist(pts[j], pts[j - 1])
+            if run + seg >= tail:
+                f = (tail - run) / seg if seg else 0.0
+                cut = _add(pts[j], _mul(_sub(pts[j - 1], pts[j]), f))
+                return pts[:j] + [cut], [cut] + pts[j:]
+            run += seg
+            j -= 1
+        return pts[:1], pts
+
+    # ---- each conductor's path: its harness half, the loose stretch, the wrap, the loose stretch, its far half
+    use = {tree: {} for tree in trees}        # edge -> awgs
+    at_end = {}                                # end -> awgs (its breakout's thickness)
     wires = []
-    for w, start, lg, targets, ends, root in raw:
-        lg = lg if lg in TRUNKS else "L3"
-        tl = targets if isinstance(targets, list) else [targets]
-        if not tl:
-            tl = ["far:%s" % lg]
-        main = tl[0]
-        cl, tend = centre.get((lg, main), ([], 0))
-        if not cl:
+    tail_end = {"cab": graph["cab"]["polys"][0][-1], "eng": graph["eng"]["polys"][0][-1]}
+    for j in jobs:
+        w, src = j["w"], j["src"]
+        if src not in parts:
             continue
-        g = per_leg[lg].index(main)
-        trunk_r = max(3.0, next((l["radius_mm"] for l in legs if l["id"] == lg), 6.0) - 2.0)
-        grp = slot_at(g, len(per_leg[lg]), trunk_r * 0.75)
-        members = groups[(lg, main)]
-        own = slot_at(members.index(w["id"]), len(members), max(0.0, bundle_r([w["awg"]] * len(members)) - w["radius_mm"]))
-        body = offset_path(cl, (grp, own), tend)
-        if start is not None:                # from a box: cavity face, its rear, then into the trunk
-            path = [start[0], start[1]] + ortho(start[1], body[0])[1:-1] + body
-        elif root is not None:               # a far housing or a drop fed from the drops gland
-            gstart = world(root, (0.0, 14.0, 0.0))
-            path = [gstart] + ortho(gstart, body[0])[1:-1] + body
-        else:
-            path = body
-        if ends is not None:                 # into a far plug's cavity
-            path = path + [ends[0], ends[1]]
-        if start is None and root is not None and ends is not None and w["from"]["part"] == "%s:plug" % w["housing"] \
-                and parts[w["housing"] + ":plug"].get("parent") is None:
-            # a far housing's conductor: its own cavity is its far end; the box end is the gland
-            w["to"], w["from"] = w["from"], {"part": root, "label": "the FRB (hard-wired)"}
-        elif "to" not in w:
-            w["to"] = {"part": main if not main.startswith("far:") else None,
-                       "label": (parts[main]["name"] if main in parts else
-                                 "where its lands_on says (no part drawn): %s" % (w["lands_on"][:120] or "-"))}
-        if start is None and root is None and ends is not None:
-            w["to"] = {"part": w["from"]["part"], "label": w["from"]["label"]}
-            w["from"] = {"part": None, "label": "its leg's root (%s)" % LEG_ROOT[lg][0]}
-        w["leg"] = lg
-        w["path"] = [_p(q) for q in dedupe(path)]
-        # a splice: each further target its own branch from where the bundle reaches the first
-        wires.append(w)
-        for k, t in enumerate(tl[1:], 2):
-            cl2, tend2 = centre.get((lg, t), ([], 0))
-            if not cl2:
+        tree = ends.get(src, "cab")
+        # a cabin run that names an engine part reaches it through the jump box's DRB (D-808); the engine
+        # leg's own runs stay in the bay
+        tl = [t if ends.get(t) == tree else (JMP_CAB if tree == "cab" else None) for t in j["targets"]]
+        tl = [t for t in dict.fromkeys(tl) if t and t in ends] or [None]
+        for n, t in enumerate(tl):
+            ww = dict(w) if n == 0 else dict(w, id="%s-%d" % (w["id"], n + 1), kind="splice")
+            vs = tree_path(tree, src, t) if t else tree_path(tree, src, src)
+            for a, b in zip(vs, vs[1:]):
+                use[tree].setdefault(tuple(sorted((a, b))), []).append(w["awg"])
+            for e in (src, t):
+                if e:
+                    at_end.setdefault(e, []).append(w["awg"])
+            s_wrap, s_loose = breakout(tree, src)
+            spt = end_pt(src, j["cav"])
+            s_loose = s_loose[:-1] + [spt]
+            mid = [graph[tree]["polys"][k][ix] for (k, ix) in vs]
+            if t:
+                t_wrap, t_loose = breakout(tree, t)
+                k2 = sum(1 for x in jobs if t in x["targets"] and jobs.index(x) <= jobs.index(j))
+                t_loose = t_loose[:-1] + [end_pt(t, k2)]
+                path = s_loose[::-1] + s_wrap[::-1][1:] + mid[1:] + t_wrap[1:] + t_loose[1:]
+                ww["tails"] = [[_p(q) for q in s_loose], [_p(q) for q in t_loose]]
+                ww["to"] = {"part": t, "label": parts[t]["name"]}
+            else:
+                path = s_loose[::-1] + s_wrap[::-1][1:] + mid[1:] + [tail_end[tree]]
+                ww["tails"] = [[_p(q) for q in s_loose]]
+                ww["to"] = {"part": None, "label": "where its lands_on says (no part drawn): %s" % (w["lands_on"][:120] or "-")}
+            if n:
+                ww["tails"] = ww["tails"][1:]
+            ww["leg"] = HARNESS[0] if tree == "cab" else "E"
+            ww["path"] = [_p(q) for q in dedupe(path)]
+            wires.append(ww)
+
+    # ---- the wrap: the trees' runs a conductor uses, at their thickness, and each end's breakout - the cabin's
+    #      one wrap and the engine leg's past the DRB, one tape and one colour (D-812)
+    legs = []
+    for tree, (lid, lname, root) in (("cab", (HARNESS[0], HARNESS[1], "the passenger-side trunk")),
+                                     ("eng", ("E", "The engine leg - the same wrap, past the jump box's DRB (D-808)",
+                                              "the jump box's DRB, bay side"))):
+        g = graph[tree]
+        runs, branches = [], []
+        for k, o in enumerate(g["polys"]):
+            for jx in range(len(o) - 1):
+                aw = use[tree].get(tuple(sorted(((k, jx), (k, jx + 1)))))
+                if aw:
+                    runs.append({"path": [_p(o[jx]), _p(o[jx + 1])], "radius_mm": bundle_r(aw), "conductors": len(aw)})
+            if k:
+                branches.append({"to": "", "kind": "trunk", "path": [_p(q) for q in o], "radius_mm": 3.0, "conductors": 0})
+        for t2, aw in at_end.items():
+            if ends.get(t2) != tree:
                 continue
-            b = dict(w, id="%s-%d" % (w["id"], k), kind="splice",
-                     to={"part": t, "label": parts[t]["name"] if t in parts else t},
-                     path=[_p(q) for q in dedupe(offset_path(cl2, (grp, own), tend2))])
-            wires.append(b)
+            wrap, _loose = breakout(tree, t2)
+            if len(wrap) >= 2:
+                branches.append({"to": t2, "kind": "breakout", "housing": parts[t2].get("housing", ""),
+                                 "path": [_p(q) for q in dedupe(wrap)], "radius_mm": bundle_r(aw),
+                                 "conductors": len(aw)})
+        every = [a2 for v in use[tree].values() for a2 in v]
+        legs.append({
+            "id": lid, "name": lname, "path": [_p(q) for q in g["polys"][0]],
+            "branches": branches, "runs": runs, "radius_mm": bundle_r(every) if every else 6.0,
+            "conductors": sum(1 for w in wires if w["leg"] == lid),
+            "housings": sorted({parts[e].get("housing", "") for e, s in ends.items()
+                                if s == tree and parts.get(e, {}).get("housing")}),
+            "routes": sorted(r for r, row in routes.items() if (tree == "eng") == (row.get("leg") or "").startswith("L1")),
+            "wrap": "one wrap in one colour (D-812)", "tint": "#1f1f22", "place_from": "provisional", "confirm": True,
+            "root": root,
+            "note": "ONE wrap (D-812): the trunk down the passenger side nose to tail (TREE in harness_v3.py), the "
+                    "crossings toward the driver's side, the engine leg past the jump box's DRB (ENGINE); each breakout "
+                    "ends %d mm short of its connector's harness half, the loose coloured wires the rest; thickness "
+                    "from the conductors in it (AWG_OD, confirm)" % TAIL})
 
     # ---- inside the boxes: node_conductors, terminal to terminal (Y93)
     def inside_point(bid, words):
@@ -1190,10 +1280,12 @@ def harness_v3(rec, scene, metas, out):
                           "boxes": "boxes/manifest.json"}
     ends = sum(1 for w in wires if w["kind"] == "harness" and not (w.get("to") or {}).get("part"))
     notes += [
-        "Version 3 (D-672): every conductor drawn - each LIVE and CAPPED cavity and the doors' reserved "
-        "ones - from its cavity along its leg to the part its lands_on names, in its colour and at its "
-        "gauge; %d of them name no part the scene draws and end at their leg's far point, said so on "
-        "the wire." % ends,
+        "One harness (D-812): one wrap in one colour - the trunk down the passenger side nose to tail, the crossings "
+        "toward the driver's side, the engine leg past the jump box's DRB - and a connector pair at every end, the "
+        "harness owning one half; each conductor drawn only where it leaves the wrap, %d mm into its connector's "
+        "harness half at each end. %d of them name no part the scene draws and end at the trunk's tail, said so on "
+        "the wire. A retained factory part's plug and the PMU-24's and the EMU Black's are drawn as stand-ins of "
+        "their ways." % (int(TAIL), ends),
         "The boxes - the FRB, the Power Box and the jump box - are each drawn by its CAD pass "
         "(box_cad.py, the box's script): every fuse, relay, post and module the record puts in it, "
         "on its makers' figures where they were read. Their places in the car are judgement until "

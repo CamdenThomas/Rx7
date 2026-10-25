@@ -702,27 +702,43 @@
 <line x1="30" y1="5057.0" x2="390" y2="5057.0" stroke="#d0d7de"/>
 <circle cx="50" cy="5074.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="5078.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">80</text>
-<text x="70.0" y="5078.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
-<text x="406.0" y="5078.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5078.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<text x="70.0" y="5078.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Washer pump - K12 87</text>
+<text x="380.0" y="5078.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K12 87</text>
+<path d="M390.0,5074.0 L720.0,5074.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,5074.0 L720.0,5074.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="5064.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-80  ·  14 AWG ORN  ·  RT09</text>
+<rect x="720.0" y="5060.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="5078.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Washer motor D-01, terminal LB - the engine leg from the jump box's DRB, along the cowl (D-812)</text>
 <line x1="30" y1="5091.0" x2="390" y2="5091.0" stroke="#d0d7de"/>
 <circle cx="50" cy="5108.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="5112.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">81</text>
-<text x="70.0" y="5112.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
-<text x="406.0" y="5112.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5112.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<text x="70.0" y="5112.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wiper low - O8</text>
+<text x="380.0" y="5112.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O8</text>
+<path d="M390.0,5108.0 L720.0,5108.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,5108.0 L720.0,5108.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="5098.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-81  ·  14 AWG ORN  ·  RT09</text>
+<rect x="720.0" y="5094.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="5112.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Wiper motor D-02, terminal LW (D-812)</text>
 <line x1="30" y1="5125.0" x2="390" y2="5125.0" stroke="#d0d7de"/>
 <circle cx="50" cy="5142.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="5146.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">82</text>
-<text x="70.0" y="5146.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
-<text x="406.0" y="5146.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5146.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<text x="70.0" y="5146.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wiper high - O9</text>
+<text x="380.0" y="5146.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O9</text>
+<path d="M390.0,5142.0 L720.0,5142.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,5142.0 L720.0,5142.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="5132.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-82  ·  14 AWG ORN  ·  RT09</text>
+<rect x="720.0" y="5128.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="5146.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Wiper motor D-02, terminal LR (D-812)</text>
 <line x1="30" y1="5159.0" x2="390" y2="5159.0" stroke="#d0d7de"/>
 <circle cx="50" cy="5176.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="5180.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">83</text>
-<text x="70.0" y="5180.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
-<text x="406.0" y="5180.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5180.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<text x="70.0" y="5180.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wiper park - A3</text>
+<text x="380.0" y="5180.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">A3</text>
+<path d="M390.0,5176.0 L720.0,5176.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,5176.0 L720.0,5176.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="5166.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-83  ·  16 AWG GRY  ·  RT09</text>
+<rect x="720.0" y="5162.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="5180.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Wiper motor D-02, its park contact (D-812)</text>
 <line x1="30" y1="5193.0" x2="390" y2="5193.0" stroke="#d0d7de"/>
 <circle cx="50" cy="5210.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="5214.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">84</text>
@@ -918,5 +934,8 @@
 <path d="M123.6,6248.0 L159.6,6248.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M123.6,6248.0 L159.6,6248.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
 <text x="169.6" y="6252.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
+<path d="M217.3,6248.0 L253.3,6248.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M217.3,6248.0 L253.3,6248.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<text x="263.3" y="6252.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ORN</text>
 <text x="30.0" y="6278.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
 </svg>

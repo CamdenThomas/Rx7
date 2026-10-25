@@ -13,6 +13,7 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { CSS2DObject, CSS2DRenderer } from 'three/examples/jsm/renderers/CSS2DRenderer.js';
+import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { CAR_TO_THREE, corners, fitView, glbMatrix, linkEnds, matrixUnder, placeMatrix, worldMatrix } from './designMath';
 import {
   CAR_BASE,
@@ -409,7 +410,7 @@ export class DesignView {
       const tubes = legTubes(leg);
       if (!tubes.length) continue;
       const colour = legColour(this.s, leg.id);
-      const tint = new THREE.Color(0x1f1f22).lerp(new THREE.Color(colour), 0.22);
+      const tint = leg.tint ? new THREE.Color(leg.tint) : new THREE.Color(0x1f1f22).lerp(new THREE.Color(colour), 0.22);
       const meshes = tubes.map(({ path, radius }) => {
         // straight runs with the bends the export already rounded: a polyline, not a spline,
         // so a bundle never swings out through the air between its points
@@ -469,7 +470,8 @@ export class DesignView {
         pts = clip(pts, STUB);
         m = inv;
       }
-      const mesh = wireTube(pts, w);
+      // in the assembly a wrapped wire shows only its loose ends, out of the wrap into its connectors (D-812)
+      const mesh = asm && w.tails.length ? tailTubes(w) : wireTube(pts, w);
       if (!mesh) continue;
       mesh.matrixAutoUpdate = false;
       mesh.matrix.copy(m);
@@ -691,7 +693,7 @@ export class DesignView {
       if (e.inside) this.fade(e.inside, faded);
     }
     // with the wires drawn the tape goes see-through, so each wire shows inside its bundle
-    const thin = asm && t.wires && this.wireObjs.size > 0;
+    const thin = asm && t.wires && this.wireObjs.size > 0 && !this.s.wires.some((w) => w.tails.length);
     for (const [id, meshes] of this.legObjs) {
       const on = legShown(t, f, id);
       const faded = !!f && !f.legs.has(id);
@@ -1032,6 +1034,25 @@ function clip(pts: THREE.Vector3[], len: number): THREE.Vector3[] {
     run += d;
   }
   return out;
+}
+
+/** A wrapped conductor's loose ends (D-812): one tube per stretch, merged into one mesh so it picks and
+ *  highlights as one wire. */
+function tailTubes(w: Wire): THREE.Mesh | null {
+  const geos: THREE.BufferGeometry[] = [];
+  for (const tail of w.tails) {
+    const m = wireTube(tail.map((q) => new THREE.Vector3(q.x, q.y, q.z)), w);
+    if (m) {
+      geos.push(m.geometry);
+      (m.material as THREE.Material).dispose();
+    }
+  }
+  if (!geos.length) return null;
+  const geo = geos.length === 1 ? geos[0] : mergeGeometries(geos);
+  if (!geo) return null;
+  const mesh = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: new THREE.Color(w.hex), roughness: 0.45, metalness: 0.0 }));
+  mesh.userData.wireId = w.id;
+  return mesh;
 }
 
 /** One conductor's tube: straight runs between its points (the export rounded its bends), a

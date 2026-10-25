@@ -1,63 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1546" height="1036" viewBox="0 0 1546 1036" font-family="Noto Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1546" height="844" viewBox="0 0 1546 844" font-family="Noto Sans, sans-serif">
 <title>L2 Front - route map</title>
 <rect width="100%" height="100%" fill="#fff"/>
 <text x="30.0" y="40.0" font-size="20" text-anchor="start" font-weight="700" fill="#1f2328">L2 FRONT · B · ROUTE MAP</text>
 <text x="30.0" y="64.0" font-size="12" text-anchor="start" font-weight="400" fill="#57606a">Where every wire physically runs. Bundle order is branch order, so each wire peels off the outside of the bundle and nothing crosses. Lengths come from routes.ft once measured (M-2).</text>
-<path d="M200.0,275.0 L240.0,275.0 L295.0,330.0 L490.0,330.0 L640.0,180.0 L760.0,180.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M200.0,275.0 L240.0,275.0 L295.0,330.0 L490.0,330.0 L640.0,180.0 L760.0,180.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M200.0,293.0 L240.0,293.0 L295.0,348.0 L490.0,348.0 L640.0,198.0 L760.0,198.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M200.0,293.0 L240.0,293.0 L295.0,348.0 L490.0,348.0 L640.0,198.0 L760.0,198.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M200.0,311.0 L240.0,311.0 L295.0,366.0 L490.0,366.0 L540.0,316.0 L760.0,316.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,311.0 L240.0,311.0 L295.0,366.0 L490.0,366.0 L540.0,316.0 L760.0,316.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,329.0 L240.0,329.0 L295.0,384.0 L490.0,384.0 L540.0,334.0 L760.0,334.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,329.0 L240.0,329.0 L295.0,384.0 L490.0,384.0 L540.0,334.0 L760.0,334.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,347.0 L240.0,347.0 L295.0,402.0 L490.0,402.0 L540.0,352.0 L760.0,352.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,347.0 L240.0,347.0 L295.0,402.0 L490.0,402.0 L540.0,352.0 L760.0,352.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,365.0 L240.0,365.0 L295.0,420.0 L490.0,420.0 L540.0,370.0 L760.0,370.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,365.0 L240.0,365.0 L295.0,420.0 L490.0,420.0 L540.0,370.0 L760.0,370.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,383.0 L240.0,383.0 L295.0,438.0 L490.0,438.0 L540.0,388.0 L760.0,388.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,383.0 L240.0,383.0 L295.0,438.0 L490.0,438.0 L540.0,388.0 L760.0,388.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,401.0 L240.0,401.0 L295.0,456.0 L490.0,456.0 L540.0,406.0 L760.0,406.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,401.0 L240.0,401.0 L295.0,456.0 L490.0,456.0 L540.0,406.0 L760.0,406.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,419.0 L240.0,419.0 L295.0,474.0 L490.0,474.0 L540.0,424.0 L760.0,424.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,419.0 L240.0,419.0 L295.0,474.0 L490.0,474.0 L540.0,424.0 L760.0,424.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,437.0 L240.0,437.0 L295.0,492.0 L490.0,492.0 L540.0,542.0 L760.0,542.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,437.0 L240.0,437.0 L295.0,492.0 L490.0,492.0 L540.0,542.0 L760.0,542.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,455.0 L240.0,455.0 L295.0,510.0 L490.0,510.0 L540.0,560.0 L760.0,560.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,455.0 L240.0,455.0 L295.0,510.0 L490.0,510.0 L540.0,560.0 L760.0,560.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,473.0 L240.0,473.0 L295.0,528.0 L490.0,528.0 L540.0,578.0 L760.0,578.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,473.0 L240.0,473.0 L295.0,528.0 L490.0,528.0 L540.0,578.0 L760.0,578.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,491.0 L240.0,491.0 L295.0,546.0 L490.0,546.0 L540.0,596.0 L760.0,596.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,491.0 L240.0,491.0 L295.0,546.0 L490.0,546.0 L540.0,596.0 L760.0,596.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,509.0 L240.0,509.0 L295.0,564.0 L490.0,564.0 L640.0,714.0 L760.0,714.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,509.0 L240.0,509.0 L295.0,564.0 L490.0,564.0 L640.0,714.0 L760.0,714.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,527.0 L240.0,527.0 L295.0,582.0 L490.0,582.0 L640.0,732.0 L760.0,732.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,527.0 L240.0,527.0 L295.0,582.0 L490.0,582.0 L640.0,732.0 L760.0,732.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,545.0 L240.0,545.0 L295.0,600.0 L490.0,600.0 L640.0,750.0 L760.0,750.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,545.0 L240.0,545.0 L295.0,600.0 L490.0,600.0 L640.0,750.0 L760.0,750.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,563.0 L240.0,563.0 L295.0,618.0 L490.0,618.0 L640.0,768.0 L760.0,768.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,563.0 L240.0,563.0 L295.0,618.0 L490.0,618.0 L640.0,768.0 L760.0,768.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<rect x="50.0" y="241.0" width="150.0" height="356.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="125.0" y="261.0" font-size="13" text-anchor="middle" font-weight="700" fill="#1f2328">FRB · PMU-24</text>
-<text x="190.0" y="279.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N173</text>
-<text x="190.0" y="297.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N174</text>
-<text x="190.0" y="315.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 58</text>
-<text x="190.0" y="333.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 59</text>
-<text x="190.0" y="351.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 61</text>
-<text x="190.0" y="369.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 62</text>
-<text x="190.0" y="387.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N53</text>
-<text x="190.0" y="405.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N105</text>
-<text x="190.0" y="423.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">PMU pin 39</text>
-<text x="190.0" y="441.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 95</text>
-<text x="190.0" y="459.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N51</text>
-<text x="190.0" y="477.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N52</text>
-<text x="190.0" y="495.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N54</text>
-<text x="190.0" y="513.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 65</text>
-<text x="190.0" y="531.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N42</text>
-<text x="190.0" y="549.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">PMU pin 9</text>
-<text x="190.0" y="567.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">PMU pin 5</text>
-<rect x="464.0" y="321.0" width="12.0" height="306.0" rx="6" fill="none" stroke="#1f2328" stroke-width="2.5"/>
-<text x="456.0" y="314.0" font-size="11" text-anchor="end" font-weight="600" fill="#1f2328">RT06 → Nose splice</text>
+<path d="M200.0,225.0 L240.0,225.0 L295.0,280.0 L490.0,280.0 L590.0,180.0 L760.0,180.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M200.0,225.0 L240.0,225.0 L295.0,280.0 L490.0,280.0 L590.0,180.0 L760.0,180.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M200.0,243.0 L240.0,243.0 L295.0,298.0 L490.0,298.0 L590.0,198.0 L760.0,198.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M200.0,243.0 L240.0,243.0 L295.0,298.0 L490.0,298.0 L590.0,198.0 L760.0,198.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M200.0,261.0 L240.0,261.0 L295.0,316.0 L490.0,316.0 L490.0,316.0 L760.0,316.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,261.0 L240.0,261.0 L295.0,316.0 L490.0,316.0 L490.0,316.0 L760.0,316.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,279.0 L240.0,279.0 L295.0,334.0 L490.0,334.0 L490.0,334.0 L760.0,334.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,279.0 L240.0,279.0 L295.0,334.0 L490.0,334.0 L490.0,334.0 L760.0,334.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,297.0 L240.0,297.0 L295.0,352.0 L490.0,352.0 L490.0,352.0 L760.0,352.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,297.0 L240.0,297.0 L295.0,352.0 L490.0,352.0 L490.0,352.0 L760.0,352.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,315.0 L240.0,315.0 L295.0,370.0 L490.0,370.0 L490.0,370.0 L760.0,370.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,315.0 L240.0,315.0 L295.0,370.0 L490.0,370.0 L490.0,370.0 L760.0,370.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,333.0 L240.0,333.0 L295.0,388.0 L490.0,388.0 L490.0,388.0 L760.0,388.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,333.0 L240.0,333.0 L295.0,388.0 L490.0,388.0 L490.0,388.0 L760.0,388.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,351.0 L240.0,351.0 L295.0,406.0 L490.0,406.0 L490.0,406.0 L760.0,406.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,351.0 L240.0,351.0 L295.0,406.0 L490.0,406.0 L490.0,406.0 L760.0,406.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,369.0 L240.0,369.0 L295.0,424.0 L490.0,424.0 L490.0,424.0 L760.0,424.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,369.0 L240.0,369.0 L295.0,424.0 L490.0,424.0 L490.0,424.0 L760.0,424.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,387.0 L240.0,387.0 L295.0,442.0 L490.0,442.0 L590.0,542.0 L760.0,542.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,387.0 L240.0,387.0 L295.0,442.0 L490.0,442.0 L590.0,542.0 L760.0,542.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,405.0 L240.0,405.0 L295.0,460.0 L490.0,460.0 L590.0,560.0 L760.0,560.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,405.0 L240.0,405.0 L295.0,460.0 L490.0,460.0 L590.0,560.0 L760.0,560.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,423.0 L240.0,423.0 L295.0,478.0 L490.0,478.0 L590.0,578.0 L760.0,578.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,423.0 L240.0,423.0 L295.0,478.0 L490.0,478.0 L590.0,578.0 L760.0,578.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,441.0 L240.0,441.0 L295.0,496.0 L490.0,496.0 L590.0,596.0 L760.0,596.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,441.0 L240.0,441.0 L295.0,496.0 L490.0,496.0 L590.0,596.0 L760.0,596.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<rect x="50.0" y="191.0" width="150.0" height="284.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="125.0" y="211.0" font-size="13" text-anchor="middle" font-weight="700" fill="#1f2328">FRB · PMU-24</text>
+<text x="190.0" y="229.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N173</text>
+<text x="190.0" y="247.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N174</text>
+<text x="190.0" y="265.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 58</text>
+<text x="190.0" y="283.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 59</text>
+<text x="190.0" y="301.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 61</text>
+<text x="190.0" y="319.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 62</text>
+<text x="190.0" y="337.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N53</text>
+<text x="190.0" y="355.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N105</text>
+<text x="190.0" y="373.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">PMU pin 39</text>
+<text x="190.0" y="391.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 95</text>
+<text x="190.0" y="409.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N51</text>
+<text x="190.0" y="427.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N52</text>
+<text x="190.0" y="445.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N54</text>
+<rect x="464.0" y="271.0" width="12.0" height="234.0" rx="6" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<text x="456.0" y="264.0" font-size="11" text-anchor="end" font-weight="600" fill="#1f2328">RT06 → Nose splice</text>
 <rect x="760.0" y="168.0" width="8.0" height="42.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
 <text x="780.0" y="162.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT06 · ends at Nose splice</text>
 <text x="780.0" y="184.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Capped and labelled SPARE at the nose splice (RT06), for …</text>
@@ -80,7 +68,7 @@
 <text x="903.3" y="410.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N105 · PMU pin 38 (O1)</text>
 <text x="780.0" y="428.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Headlights · RY (low)</text>
 <text x="906.4" y="428.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">PMU pin 39 · O2 HEAD_LOW</text>
-<text x="780.0" y="448.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">across the radiator support · length at M-2</text>
+<text x="780.0" y="448.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Across the nose behind the bumper, hidden, to each headlight bucket and pop-up motor (D-812) · length at M-2</text>
 <rect x="760.0" y="530.0" width="8.0" height="78.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
 <text x="780.0" y="524.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT08 · Front combo lamps, side markers, horns</text>
 <text x="780.0" y="546.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Horns · GY</text>
@@ -91,35 +79,22 @@
 <text x="990.9" y="582.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N52 · PMU pin 33 (O18)</text>
 <text x="780.0" y="600.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Front combo lamps · RG (park)</text>
 <text x="964.1" y="600.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N54 · PMU pin 11 (O6)</text>
-<text x="780.0" y="620.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">radiator support and both inner wings · length at M-2</text>
-<rect x="760.0" y="702.0" width="8.0" height="78.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
-<text x="780.0" y="696.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT09 · Wiper motor D-02 and washer pump D-01</text>
-<text x="780.0" y="718.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Washer pump · LB (+)</text>
-<text x="910.5" y="718.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 65 · Washer pump - K12 87</text>
-<text x="780.0" y="736.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Wiper motor · L (park contact out)</text>
-<text x="986.7" y="736.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N42 · PMU pin 30 (A3)</text>
-<text x="780.0" y="754.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Wiper motor · LW (low brush)</text>
-<text x="956.9" y="754.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">PMU pin 9 · O8 WIPE_LOW</text>
-<text x="780.0" y="772.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Wiper motor · LR (high brush)</text>
-<text x="957.9" y="772.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">PMU pin 5 · O9 WIPE_HIGH</text>
-<text x="780.0" y="792.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">back along the cowl · length at M-2</text>
-<text x="30.0" y="866.0" font-size="11" text-anchor="start" font-weight="700" fill="#57606a">ROUTES</text>
-<text x="30.0" y="886.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT06</text>
-<text x="80.0" y="886.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB → Nose splice  ·  via Cowl grommet, then along the inner wing  ·  length: measure at M-2</text>
-<text x="30.0" y="906.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT07</text>
-<text x="80.0" y="906.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Nose splice → Each headlight bucket and pop-up motor  ·  via across the radiator support  ·  length: measure at M-2</text>
-<text x="30.0" y="926.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT08</text>
-<text x="80.0" y="926.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Nose splice → Front combo lamps, side markers, horns  ·  via radiator support and both inner wings  ·  length: measure at M-2</text>
-<text x="30.0" y="946.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT09</text>
-<text x="80.0" y="946.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Nose splice → Wiper motor D-02 and washer pump D-01  ·  via back along the cowl  ·  length: measure at M-2</text>
-<path d="M30.0,986.0 L66.0,986.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M30.0,986.0 L66.0,986.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="76.0" y="990.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<path d="M123.6,986.0 L159.6,986.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M123.6,986.0 L159.6,986.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="169.6" y="990.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
-<path d="M217.3,986.0 L253.3,986.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M217.3,986.0 L253.3,986.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="263.3" y="990.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ORN</text>
-<text x="30.0" y="1016.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid: live. Dashed: run and capped. Every wire starts at a box: DP-FRB n the FRB's DRB, PMU pin n the PMU-24's own lead, Nnn a run of that lead or a splice in the loom (D-803); sealing plugs and reserved cavities are on sheet A. Generated by rx7.py diagrams - do not edit.</text>
+<text x="780.0" y="620.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Across the nose behind the bumper, hidden, to both corners (D-812) · length at M-2</text>
+<text x="30.0" y="694.0" font-size="11" text-anchor="start" font-weight="700" fill="#57606a">ROUTES</text>
+<text x="30.0" y="714.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT06</text>
+<text x="80.0" y="714.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB → Nose splice  ·  via The trunk forward inside the passenger front fender, above the wheel between the inner wing and the outer skin - never through the engine bay - to the nose's passenger corner (D-812)  ·  length: measure at M-2</text>
+<text x="30.0" y="734.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT07</text>
+<text x="80.0" y="734.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Nose splice → Each headlight bucket and pop-up motor  ·  via Across the nose behind the bumper, hidden, to each headlight bucket and pop-up motor (D-812)  ·  length: measure at M-2</text>
+<text x="30.0" y="754.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT08</text>
+<text x="80.0" y="754.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Nose splice → Front combo lamps, side markers, horns  ·  via Across the nose behind the bumper, hidden, to both corners (D-812)  ·  length: measure at M-2</text>
+<path d="M30.0,794.0 L66.0,794.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M30.0,794.0 L66.0,794.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="76.0" y="798.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<path d="M123.6,794.0 L159.6,794.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M123.6,794.0 L159.6,794.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="169.6" y="798.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
+<path d="M217.3,794.0 L253.3,794.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M217.3,794.0 L253.3,794.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<text x="263.3" y="798.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ORN</text>
+<text x="30.0" y="824.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid: live. Dashed: run and capped. Every wire starts at a box: DP-FRB n the FRB's DRB, PMU pin n the PMU-24's own lead, Nnn a run of that lead or a splice in the loom (D-803); sealing plugs and reserved cavities are on sheet A. Generated by rx7.py diagrams - do not edit.</text>
 </svg>

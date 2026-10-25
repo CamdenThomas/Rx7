@@ -88,6 +88,9 @@ export interface Wire {
   lands_on: string;
   src: string;
   resolved: string;
+  /** The loose stretches drawn (D-812): each end's run from the wrap into its connector's harness half;
+   *  empty for a wire drawn along its whole path. */
+  tails: Xyz[][];
 }
 /** A box (version 3): its part, what the record says it holds and joins, its insides and ports. */
 export interface BoxInfo {
@@ -142,6 +145,8 @@ export interface Leg {
   branches: LegBranch[];
   runs: LegRun[];
   wrap: string;
+  /** The wrap's own colour (D-812: one colour), else the leg's tint by its place in the list. */
+  tint: string;
   radius_mm: number | null;
   conductors: number | null;
   housings: string[];
@@ -360,6 +365,7 @@ export function parseScene(raw: unknown): Parsed {
         }))
         .filter((r) => r.path.length >= 2),
       wrap: str(l.wrap),
+      tint: /^#[0-9a-f]{6}$/i.test(str(l.tint)) ? str(l.tint) : '',
       radius_mm: typeof l.radius_mm === 'number' && l.radius_mm > 0 ? l.radius_mm : null,
       conductors: typeof l.conductors === 'number' && Number.isFinite(l.conductors) ? l.conductors : null,
       housings: strs(l.housings),
@@ -420,6 +426,7 @@ export function parseScene(raw: unknown): Parsed {
       lands_on: str(w.lands_on),
       src: str(w.src),
       resolved: str(w.resolved),
+      tails: arr(w.tails).map(pts).filter((q) => q.length >= 2),
     };
     if (wire.path.length < 2) problems.push(`wire ${id}: its path has fewer than two points; not drawn`);
     if (wire.parent && !byId.has(wire.parent)) {
