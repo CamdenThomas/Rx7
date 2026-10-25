@@ -23,6 +23,7 @@ const THREE = await import(pathToFileURL(path.join(APP, "node_modules", "three",
 const { GLTFLoader } = await import(pathToFileURL(path.join(APP, "node_modules", "three", "examples", "jsm", "loaders", "GLTFLoader.js")).href);
 const DIR = path.join(APP, "public", "design", process.env.RX7_DESIGN || "00-CAR");   // RX7_DESIGN=01-engine draws that project's scene
 const OUT = process.argv[2] || os.tmpdir();
+const CLIP = process.env.RX7_CLIP ? process.env.RX7_CLIP.split(",").map(Number) : null;   // RX7_CLIP=ymin,ymax draws only that slice of the car
 const scene = JSON.parse(fs.readFileSync(path.join(DIR, "scene.json"), "utf8"));
 if (process.argv[3]) {
   const only = new Set(process.argv[3].split(","));
@@ -90,6 +91,7 @@ function render(file, view, offsets = {}) {
     for (let i = 0; i < n; i += 3) {
       const t = [];
       for (let k = 0; k < 3; k++) { v.fromBufferAttribute(pos, idx ? idx.getX(i + k) : i + k).applyMatrix4(M); t.push([v.x + off[0], v.y + off[1], v.z + off[2]]); }
+      if (CLIP && t.every((p) => p[1] < CLIP[0] || p[1] > CLIP[1])) continue;
       tri.push([t, col]);
     }
   });
@@ -132,7 +134,10 @@ const top = ([x, y, z]) => [-y, -x, z];                  // from above, front to
 const front = ([x, y, z]) => [x, z, y];                  // from ahead
 const c = Math.SQRT1_2, el = 0.5;
 const iso = ([x, y, z]) => { const u = c * (-y) + c * (-x), w = c * (-x) - c * (-y); return [u, z * Math.cos(el) + w * Math.sin(el), -w * Math.cos(el) + z * Math.sin(el)]; };
-const shots = [render("car-side.png", side), render("car-top.png", top), render("car-front.png", front), render("car-iso.png", iso)];
+const under = ([x, y, z]) => [-y, x, -z];                // from below, front to the left
+const isoUnder = ([x, y, z]) => iso([-x, y, -z]);       // three-quarter from below (the car rolled over, not mirrored)
+const shots = [render("car-side.png", side), render("car-top.png", top), render("car-front.png", front), render("car-iso.png", iso),
+               render("car-under.png", under), render("car-iso-under.png", isoUnder)];
 // exploded: each part moved by its chain of mate.apart
 const by = Object.fromEntries(scene.parts.map((p) => [p.id, p]));
 const chain = (id, seen = new Set()) => { const p = by[id]; if (!p || !p.mate || seen.has(id)) return [0, 0, 0]; seen.add(id);
