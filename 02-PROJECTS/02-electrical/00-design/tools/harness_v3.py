@@ -357,6 +357,12 @@ def harness_v3(rec, scene, metas, out):
                     parts[pid]["children"].remove(iid)
                     items.remove(iid)
                     cid = "%s:%s" % (code, half)
+                    if half == "plug" and not any(parts[pid]["place"][k] for k in ("rx", "ry", "rz")):
+                        # the plug is the harness's half, not the box's (D-812): out of the box, in the car's frame
+                        pl0 = parts[pid]["place"]
+                        q["place"] = dict(q["place"], x=round(q["place"]["x"] + pl0["x"], 2),
+                                          y=round(q["place"]["y"] + pl0["y"], 2), z=round(q["place"]["z"] + pl0["z"], 2))
+                        q["parent"] = None
                     q.update({"id": cid, "kind": "connector", "family": variant, "half": half, "housing": code,
                               "leg": h.get("leg", ""), "mate": "%s:%s" % (code, "plug" if half == "receptacle" else "receptacle"),
                               "cavities": cavs, "drawn_by": "boxes %s (%s)" % (bid, bm.get("drawn", {}).get("script", "")),

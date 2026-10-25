@@ -3558,72 +3558,6 @@
     "bytes": 47076
    },
    {
-    "id": "HARNESS-C03",
-    "ref": "boxes FRB",
-    "name": "the harness's C03 off its post, down into the dash (D-727, D-801)",
-    "glb": "boxes/parts/FRB-HARNESS-C03.glb",
-    "place": [
-     103.43,
-     -18.5,
-     -192.21
-    ],
-    "size_mm": [
-     41.85,
-     22.23,
-     150.96
-    ],
-    "top": -41.25,
-    "what": "the cable's first 150 mm; its run on to the jump box is the harness's",
-    "source": "02-electrical cables C03 (its gauge)",
-    "why": "",
-    "on": "beside",
-    "bytes": 13712
-   },
-   {
-    "id": "HARNESS-C16",
-    "ref": "boxes FRB",
-    "name": "the harness's C16 off its post, down into the dash (D-727, D-801)",
-    "glb": "boxes/parts/FRB-HARNESS-C16.glb",
-    "place": [
-     105.31,
-     18.5,
-     -188.45
-    ],
-    "size_mm": [
-     38.12,
-     18.43,
-     150.8
-    ],
-    "top": -37.65,
-    "what": "the cable's first 150 mm; its run on to the jump box is the harness's",
-    "source": "02-electrical cables C16 (its gauge)",
-    "why": "",
-    "on": "beside",
-    "bytes": 14240
-   },
-   {
-    "id": "HARNESS-AT-PLUG",
-    "ref": "boxes FRB",
-    "name": "the harness at DP-FRB: the Drop leg's bundle off the plug, taped (drawn 150 mm, D-727)",
-    "glb": "boxes/parts/FRB-HARNESS-AT-PLUG.glb",
-    "place": [
-     -374.1,
-     0.0,
-     -131.98
-    ],
-    "size_mm": [
-     106.62,
-     118.0,
-     126.47
-    ],
-    "top": -5.5,
-    "what": "the harness side of the plug, the rest the harness's",
-    "source": "a choice - the legs set aside until the harness is drawn whole (D-727)",
-    "why": "",
-    "on": "DRB-PLUG",
-    "bytes": 21484
-   },
-   {
     "id": "BOX-FIXINGS",
     "ref": "boxes FRB",
     "name": "the board's four M3 screws, the cover's four and the tabs' two M5 bolts to the dash's frame",
@@ -3689,13 +3623,65 @@
     ]
    }
   ],
-  "beside": [],
+  "beside": [
+   {
+    "id": "HARNESS-C03",
+    "name": "the harness's C03 off its post, down into the dash (D-727, D-801)",
+    "place": [
+     103.43,
+     -18.5,
+     -192.21
+    ],
+    "size_mm": [
+     41.85,
+     22.23,
+     150.96
+    ],
+    "what": "the cable's first 150 mm; its run on to the jump box is the harness's",
+    "source": "02-electrical cables C03 (its gauge)",
+    "why": ""
+   },
+   {
+    "id": "HARNESS-C16",
+    "name": "the harness's C16 off its post, down into the dash (D-727, D-801)",
+    "place": [
+     105.31,
+     18.5,
+     -188.45
+    ],
+    "size_mm": [
+     38.12,
+     18.43,
+     150.8
+    ],
+    "what": "the cable's first 150 mm; its run on to the jump box is the harness's",
+    "source": "02-electrical cables C16 (its gauge)",
+    "why": ""
+   },
+   {
+    "id": "HARNESS-AT-PLUG",
+    "name": "the harness at DP-FRB: the Drop leg's bundle off the plug, taped (drawn 150 mm, D-727)",
+    "place": [
+     -374.1,
+     0.0,
+     -131.98
+    ],
+    "size_mm": [
+     106.62,
+     118.0,
+     126.47
+    ],
+    "what": "the harness side of the plug, the rest the harness's",
+    "source": "a choice - the legs set aside until the harness is drawn whole (D-727)",
+    "why": ""
+   }
+  ],
   "origin": "the board's centre; x along the box outboard (-x the inboard end), +y forward, z up",
   "confirm": true,
   "drawn": {
    "script": "frb_box",
    "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.step",
-   "built": "2026-10-25T13:01:20-06:00"
+   "built": "2026-10-25T13:08:38-06:00"
   },
   "notes": [
    "the box 184 x 79 x 38 mm, the relays 28.7 mm proud of the face; the power's two booted posts low on its outboard end, its pigtail low out of its inboard end to the DRB 200 mm inboard (Y129, D-768, D-797)",
@@ -4160,28 +4146,6 @@
     "bytes": 7568
    },
    {
-    "id": "HARNESS-OUT",
-    "ref": "boxes PWR",
-    "name": "the runs leaving the box, drawn on 150 mm: the two heavy cables in black braided sleeve with their colour's heat-shrink and label bands, and L4-AMP's harness (D-792, D-794)",
-    "glb": "boxes/parts/PWR-HARNESS-OUT.glb",
-    "place": [
-     234.73,
-     88.49,
-     -10.96
-    ],
-    "size_mm": [
-     140.82,
-     304.02,
-     214.16
-    ],
-    "top": 203.2,
-    "what": "the backbone's ends along the passenger side; their run on is RT33's",
-    "source": "D-792, D-794; a choice",
-    "why": "",
-    "on": "beside",
-    "bytes": 135056
-   },
-   {
     "id": "UPMIX",
     "ref": "boxes PWR",
     "name": "the upmix board (DV66, luxury LP56) - its six channels out to the amplifier's analog inputs (D-788)",
@@ -4337,6 +4301,23 @@
   ],
   "beside": [
    {
+    "id": "HARNESS-OUT",
+    "name": "the runs leaving the box, drawn on 150 mm: the two heavy cables in black braided sleeve with their colour's heat-shrink and label bands, and L4-AMP's harness (D-792, D-794)",
+    "place": [
+     234.73,
+     88.49,
+     -10.96
+    ],
+    "size_mm": [
+     140.82,
+     304.02,
+     214.16
+    ],
+    "what": "the backbone's ends along the passenger side; their run on is RT33's",
+    "source": "D-792, D-794; a choice",
+    "why": ""
+   },
+   {
     "id": "L4-AMP-BODY",
     "name": "L4-AMP's receptacle body and jam nut inside the +x wall (the scene draws the pair)",
     "place": [
@@ -4359,7 +4340,7 @@
   "drawn": {
    "script": "pwr_box",
    "step": "02-PROJECTS/02-electrical/00-design/power-box/cad/pwr_box.step",
-   "built": "2026-10-25T13:01:26-06:00"
+   "built": "2026-10-25T13:08:44-06:00"
   },
   "notes": [
    "the box 355 x 235 x 221 mm outside (18.4 L), the knob 26 above the lid; packed round the battery (229 x 173 x 188) and the amplifier (287 x 168 x 54) as the +y wall, the bay sized by the disconnect's flange (Y138, D-794, D-796)"
@@ -4844,28 +4825,6 @@
     "bytes": 116016
    },
    {
-    "id": "LEG",
-    "ref": "boxes JMP",
-    "name": "the engine leg straight through (L1, D-795): its bundle clamped inside, its cabin pigtail through the plate's grommet, its bay pigtail out of the inboard wall's gland",
-    "glb": "boxes/parts/JMP-LEG.glb",
-    "place": [
-     -144.0,
-     127.38,
-     -67.6
-    ],
-    "size_mm": [
-     256.0,
-     185.24,
-     141.6
-    ],
-    "top": 74.0,
-    "what": "about 90 conductors from pigtail to pigtail, never broken inside the box",
-    "source": "LEG_D from L1-E1 to E3's 91 cavities - its count set by plan 4 (Y154)",
-    "why": "",
-    "on": "beside",
-    "bytes": 90368
-   },
-   {
     "id": "DRB-CABIN-REC",
     "ref": "boxes JMP",
     "name": "the engine leg's cabin DRB12-102 receptacle on its pigtail's end (D-795)",
@@ -4998,28 +4957,6 @@
     "bytes": 481080
    },
    {
-    "id": "RUNS-OUT",
-    "ref": "boxes JMP",
-    "name": "the heavy runs off their lugs, drawn on 150 mm: C04 and C11 down, C03 and C16 up behind the dash, C15, C17 and C07 forward and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)",
-    "glb": "boxes/parts/JMP-RUNS-OUT.glb",
-    "place": [
-     -101.22,
-     -9.15,
-     -30.73
-    ],
-    "size_mm": [
-     209.74,
-     386.54,
-     169.93
-    ],
-    "top": 139.2,
-    "what": "each run's first 150 mm; the rest is the harness's",
-    "source": "the Power Box's (D-794)",
-    "why": "",
-    "on": "beside",
-    "bytes": 147268
-   },
-   {
     "id": "FIXINGS",
     "ref": "boxes JMP",
     "name": "the plate's four M6 studs through the firewall with their nuts in the cabin, and the cover's four M5 screws",
@@ -5087,13 +5024,48 @@
    }
   ],
   "ports": [],
-  "beside": [],
+  "beside": [
+   {
+    "id": "LEG",
+    "name": "the engine leg straight through (L1, D-795): its bundle clamped inside, its cabin pigtail through the plate's grommet, its bay pigtail out of the inboard wall's gland",
+    "place": [
+     -144.0,
+     127.38,
+     -67.6
+    ],
+    "size_mm": [
+     256.0,
+     185.24,
+     141.6
+    ],
+    "what": "about 90 conductors from pigtail to pigtail, never broken inside the box",
+    "source": "LEG_D from L1-E1 to E3's 91 cavities - its count set by plan 4 (Y154)",
+    "why": ""
+   },
+   {
+    "id": "RUNS-OUT",
+    "name": "the heavy runs off their lugs, drawn on 150 mm: C04 and C11 down, C03 and C16 up behind the dash, C15, C17 and C07 forward and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)",
+    "place": [
+     -101.22,
+     -9.15,
+     -30.73
+    ],
+    "size_mm": [
+     209.74,
+     386.54,
+     169.93
+    ],
+    "what": "each run's first 150 mm; the rest is the harness's",
+    "source": "the Power Box's (D-794)",
+    "why": ""
+   }
+  ],
   "origin": "the plate's centre on the firewall; z into the engine bay, +x outboard (the inboard wall at -x, toward the car's centre), +y down the firewall (the posts on top, at -y)",
   "confirm": true,
   "drawn": {
    "script": "jmp_box",
    "step": "02-PROJECTS/02-electrical/00-design/jump-box/cad/jmp_box.step",
-   "built": "2026-10-25T13:01:36-06:00"
+   "built": "2026-10-25T13:08:53-06:00"
   },
   "notes": [
    "the cover 224 x 166 x 76 mm off the firewall (2.8 L), the plate 248 x 190; the posts' flip covers 40 above its top (D-795)"
@@ -5101,7 +5073,7 @@
   "source": "jmp_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
  },
  "_meta": {
-  "built": "2026-10-25T13:01:36-06:00",
+  "built": "2026-10-25T13:08:53-06:00",
   "work": "Y131, Y139, Y177 - each box from its CAD pass (box_cad.py); Y159 removed the mock-up (D-802)",
   "drawn": [
    "FRB",

@@ -399,7 +399,8 @@ def main():
             "colour's heat-shrink and label bands, and L4-AMP's harness (D-792, D-794)" % P["STUB"], None, None,
             layers=[(Part.makeCompound(stubs), "braid"), (Part.makeCompound(sh_red), "shrink-red"), (Part.makeCompound(sh_blk), "shrink"),
                     (Part.makeCompound(bands), "label")],
-            what="the backbone's ends along the passenger side; their run on is RT33's", source="D-792, D-794; a choice", on="beside")
+            what="the backbone's ends along the passenger side; their run on is RT33's", source="D-792, D-794; a choice", on="beside",
+            scene=False)   # wires past the box are the harness's, not the box's (D-812)
 
     # ---- the signal corner (D-792): the upmix board against the +x wall in the bay's corner by the amplifier, F38 beside it,
     #      L4-AMP's body above them - the line-level run a few centimetres

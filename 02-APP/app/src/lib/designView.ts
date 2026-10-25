@@ -464,10 +464,19 @@ export class DesignView {
         const atFrom = !!w.from.part && fam!.has(w.from.part);
         const atTo = !!w.to.part && fam!.has(w.to.part);
         if ((!atFrom && !atTo) || w.parent || !inv) continue;
-        // the stub starts at the end of the path that lies at this part - a path need not run from -> to
+        // a part shows only what is its own: a heavy cable outside it is the backbone's, and a wrapped wire
+        // shows just its loose end into the part's connector, the rest is the harness's (D-812)
+        if (w.kind === 'cable') continue;
         const here = new THREE.Vector3().setFromMatrixPosition(worldMatrix(this.s, (atFrom ? w.from.part : w.to.part)!));
-        if (pts[pts.length - 1].distanceTo(here) < pts[0].distanceTo(here)) pts = pts.reverse();
-        pts = clip(pts, STUB);
+        if (w.tails.length) {
+          const near = (t: { x: number; y: number; z: number }[]) => Math.min(...t.map((q) => new THREE.Vector3(q.x, q.y, q.z).distanceTo(here)));
+          const tail = [...w.tails].sort((a, b) => near(a) - near(b))[0];
+          pts = tail.map((q) => new THREE.Vector3(q.x, q.y, q.z));
+        } else {
+          // the stub starts at the end of the path that lies at this part - a path need not run from -> to
+          if (pts[pts.length - 1].distanceTo(here) < pts[0].distanceTo(here)) pts = pts.reverse();
+          pts = clip(pts, STUB);
+        }
         m = inv;
       }
       // in the assembly a wrapped wire shows only its loose ends, out of the wrap into its connectors (D-812)

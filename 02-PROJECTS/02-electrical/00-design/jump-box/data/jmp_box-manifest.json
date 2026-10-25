@@ -476,28 +476,6 @@
    "bytes": 116016
   },
   {
-   "id": "LEG",
-   "ref": "boxes JMP",
-   "name": "the engine leg straight through (L1, D-795): its bundle clamped inside, its cabin pigtail through the plate's grommet, its bay pigtail out of the inboard wall's gland",
-   "glb": "boxes/parts/JMP-LEG.glb",
-   "place": [
-    -144.0,
-    127.38,
-    -67.6
-   ],
-   "size_mm": [
-    256.0,
-    185.24,
-    141.6
-   ],
-   "top": 74.0,
-   "what": "about 90 conductors from pigtail to pigtail, never broken inside the box",
-   "source": "LEG_D from L1-E1 to E3's 91 cavities - its count set by plan 4 (Y154)",
-   "why": "",
-   "on": "beside",
-   "bytes": 90368
-  },
-  {
    "id": "DRB-CABIN-REC",
    "ref": "boxes JMP",
    "name": "the engine leg's cabin DRB12-102 receptacle on its pigtail's end (D-795)",
@@ -630,28 +608,6 @@
    "bytes": 481080
   },
   {
-   "id": "RUNS-OUT",
-   "ref": "boxes JMP",
-   "name": "the heavy runs off their lugs, drawn on 150 mm: C04 and C11 down, C03 and C16 up behind the dash, C15, C17 and C07 forward and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)",
-   "glb": "boxes/parts/JMP-RUNS-OUT.glb",
-   "place": [
-    -101.22,
-    -9.15,
-    -30.73
-   ],
-   "size_mm": [
-    209.74,
-    386.54,
-    169.93
-   ],
-   "top": 139.2,
-   "what": "each run's first 150 mm; the rest is the harness's",
-   "source": "the Power Box's (D-794)",
-   "why": "",
-   "on": "beside",
-   "bytes": 147268
-  },
-  {
    "id": "FIXINGS",
    "ref": "boxes JMP",
    "name": "the plate's four M6 studs through the firewall with their nuts in the cabin, and the cover's four M5 screws",
@@ -719,13 +675,48 @@
   }
  ],
  "ports": [],
- "beside": [],
+ "beside": [
+  {
+   "id": "LEG",
+   "name": "the engine leg straight through (L1, D-795): its bundle clamped inside, its cabin pigtail through the plate's grommet, its bay pigtail out of the inboard wall's gland",
+   "place": [
+    -144.0,
+    127.38,
+    -67.6
+   ],
+   "size_mm": [
+    256.0,
+    185.24,
+    141.6
+   ],
+   "what": "about 90 conductors from pigtail to pigtail, never broken inside the box",
+   "source": "LEG_D from L1-E1 to E3's 91 cavities - its count set by plan 4 (Y154)",
+   "why": ""
+  },
+  {
+   "id": "RUNS-OUT",
+   "name": "the heavy runs off their lugs, drawn on 150 mm: C04 and C11 down, C03 and C16 up behind the dash, C15, C17 and C07 forward and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)",
+   "place": [
+    -101.22,
+    -9.15,
+    -30.73
+   ],
+   "size_mm": [
+    209.74,
+    386.54,
+    169.93
+   ],
+   "what": "each run's first 150 mm; the rest is the harness's",
+   "source": "the Power Box's (D-794)",
+   "why": ""
+  }
+ ],
  "origin": "the plate's centre on the firewall; z into the engine bay, +x outboard (the inboard wall at -x, toward the car's centre), +y down the firewall (the posts on top, at -y)",
  "confirm": true,
  "drawn": {
   "script": "jmp_box",
   "step": "02-PROJECTS/02-electrical/00-design/jump-box/cad/jmp_box.step",
-  "built": "2026-10-25T13:01:36-06:00"
+  "built": "2026-10-25T13:08:53-06:00"
  },
  "notes": [
   "the cover 224 x 166 x 76 mm off the firewall (2.8 L), the plate 248 x 190; the posts' flip covers 40 above its top (D-795)"

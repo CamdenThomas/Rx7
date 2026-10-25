@@ -3557,72 +3557,6 @@
    "bytes": 47076
   },
   {
-   "id": "HARNESS-C03",
-   "ref": "boxes FRB",
-   "name": "the harness's C03 off its post, down into the dash (D-727, D-801)",
-   "glb": "boxes/parts/FRB-HARNESS-C03.glb",
-   "place": [
-    103.43,
-    -18.5,
-    -192.21
-   ],
-   "size_mm": [
-    41.85,
-    22.23,
-    150.96
-   ],
-   "top": -41.25,
-   "what": "the cable's first 150 mm; its run on to the jump box is the harness's",
-   "source": "02-electrical cables C03 (its gauge)",
-   "why": "",
-   "on": "beside",
-   "bytes": 13712
-  },
-  {
-   "id": "HARNESS-C16",
-   "ref": "boxes FRB",
-   "name": "the harness's C16 off its post, down into the dash (D-727, D-801)",
-   "glb": "boxes/parts/FRB-HARNESS-C16.glb",
-   "place": [
-    105.31,
-    18.5,
-    -188.45
-   ],
-   "size_mm": [
-    38.12,
-    18.43,
-    150.8
-   ],
-   "top": -37.65,
-   "what": "the cable's first 150 mm; its run on to the jump box is the harness's",
-   "source": "02-electrical cables C16 (its gauge)",
-   "why": "",
-   "on": "beside",
-   "bytes": 14240
-  },
-  {
-   "id": "HARNESS-AT-PLUG",
-   "ref": "boxes FRB",
-   "name": "the harness at DP-FRB: the Drop leg's bundle off the plug, taped (drawn 150 mm, D-727)",
-   "glb": "boxes/parts/FRB-HARNESS-AT-PLUG.glb",
-   "place": [
-    -374.1,
-    0.0,
-    -131.98
-   ],
-   "size_mm": [
-    106.62,
-    118.0,
-    126.47
-   ],
-   "top": -5.5,
-   "what": "the harness side of the plug, the rest the harness's",
-   "source": "a choice - the legs set aside until the harness is drawn whole (D-727)",
-   "why": "",
-   "on": "DRB-PLUG",
-   "bytes": 21484
-  },
-  {
    "id": "BOX-FIXINGS",
    "ref": "boxes FRB",
    "name": "the board's four M3 screws, the cover's four and the tabs' two M5 bolts to the dash's frame",
@@ -3688,13 +3622,65 @@
    ]
   }
  ],
- "beside": [],
+ "beside": [
+  {
+   "id": "HARNESS-C03",
+   "name": "the harness's C03 off its post, down into the dash (D-727, D-801)",
+   "place": [
+    103.43,
+    -18.5,
+    -192.21
+   ],
+   "size_mm": [
+    41.85,
+    22.23,
+    150.96
+   ],
+   "what": "the cable's first 150 mm; its run on to the jump box is the harness's",
+   "source": "02-electrical cables C03 (its gauge)",
+   "why": ""
+  },
+  {
+   "id": "HARNESS-C16",
+   "name": "the harness's C16 off its post, down into the dash (D-727, D-801)",
+   "place": [
+    105.31,
+    18.5,
+    -188.45
+   ],
+   "size_mm": [
+    38.12,
+    18.43,
+    150.8
+   ],
+   "what": "the cable's first 150 mm; its run on to the jump box is the harness's",
+   "source": "02-electrical cables C16 (its gauge)",
+   "why": ""
+  },
+  {
+   "id": "HARNESS-AT-PLUG",
+   "name": "the harness at DP-FRB: the Drop leg's bundle off the plug, taped (drawn 150 mm, D-727)",
+   "place": [
+    -374.1,
+    0.0,
+    -131.98
+   ],
+   "size_mm": [
+    106.62,
+    118.0,
+    126.47
+   ],
+   "what": "the harness side of the plug, the rest the harness's",
+   "source": "a choice - the legs set aside until the harness is drawn whole (D-727)",
+   "why": ""
+  }
+ ],
  "origin": "the board's centre; x along the box outboard (-x the inboard end), +y forward, z up",
  "confirm": true,
  "drawn": {
   "script": "frb_box",
   "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.step",
-  "built": "2026-10-25T13:01:20-06:00"
+  "built": "2026-10-25T13:08:38-06:00"
  },
  "notes": [
   "the box 184 x 79 x 38 mm, the relays 28.7 mm proud of the face; the power's two booted posts low on its outboard end, its pigtail low out of its inboard end to the DRB 200 mm inboard (Y129, D-768, D-797)",

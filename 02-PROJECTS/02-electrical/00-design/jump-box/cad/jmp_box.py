@@ -395,7 +395,8 @@ def main():
             "its bay pigtail out of the inboard wall's gland", None, None,
             layers=[(bundle, "braid"), (Part.makeCompound(tails), "braid"), (grommet, "seal"), (gland, "black")],
             what="about 90 conductors from pigtail to pigtail, never broken inside the box",
-            source="LEG_D from L1-E1 to E3's 91 cavities - its count set by plan 4 (Y154)", on="beside")
+            source="LEG_D from L1-E1 to E3's 91 cavities - its count set by plan 4 (Y154)", on="beside",
+            scene=False)   # wires past the box are the harness's, not the box's (D-812)
     rec = vendor(os.path.join(LIB, "deutsch-drb12-102pae-l018-te", "c-drb12-102pae-l018-99-3d.stp"))
     plug = vendor(os.path.join(LIB, "deutsch-drb16-102sae-l018-te", "c-drb16-102sae-l018-99-3d.stp"))
     sleeve = B.vendor_shape(os.path.join(LIB, "deutsch-drbf-1a-te", "c-drbf-1a-99-3d.stp"))
@@ -442,7 +443,8 @@ def main():
     box.add("RUNS-OUT", "the heavy runs off their lugs, drawn on %d mm: C04 and C11 down, C03 and C16 up behind the dash, C15, C17 and C07 forward "
             "and down in the bay, in black braided sleeve under their colour's heat-shrink (D-794)" % P["STUB"], None, None,
             layers=[(Part.makeCompound(stubs), "braid"), (Part.makeCompound(sh_r), "shrink-red"), (Part.makeCompound(sh_b), "shrink")],
-            what="each run's first 150 mm; the rest is the harness's", source="the Power Box's (D-794)", on="beside")
+            what="each run's first 150 mm; the rest is the harness's", source="the Power Box's (D-794)", on="beside",
+            scene=False)   # wires past the box are the harness's, not the box's (D-812)
 
     # ---- holding it: the plate's four pressed-in M6 studs through the gasket and the firewall, their nuts in the cabin;
     #      the cover's four M5 screws into the plate's PEM nuts; the gasket

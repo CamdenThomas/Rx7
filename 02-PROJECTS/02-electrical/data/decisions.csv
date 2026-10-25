@@ -4342,3 +4342,14 @@ What follows:
 - The routes keep their ids; their `via` is rewritten to these corridors (the front leg RT06 through the passenger fender, the rear RT15 along the passenger sill, not the tunnel).
 - The design page (harness_v3.py) draws one wrap - the trunk, the crossings and the breakouts, one tape colour - and every conductor hidden inside it except about 100 mm at each end, into its harness-owned half. A retained factory part's plug is drawn as a stand-in pair of its ways until the reused plugs are catalogued; the PMU-24's and the EMU Black's own plugs likewise.
 - The wiring itself - which cavity goes where - does not change. Every place and path stays a judgement until the car day measures the routes (Y185, C1; R11)."
+D-813,,"A box is its case, its insides, its bolts and the connector half it owns: the FRB keeps its pigtail to its receptacle, nothing past it",2026-10-25,standing,,,,,"**A box is its case, what is inside it, its bolts and posts, and the connector half it owns - nothing past that. The FRB keeps its pigtail (D-768) as part of the box: the box, the pigtail and the DRB receptacle the pigtail ends in are the FRB; the DRB plug that mates it is the harness's. No box draws wiring or sleeving outside itself: the harness (D-812) is the only thing that connects the parts, and the heavy cables (the backbone) are their own.**
+
+His words (chat, 2026-10-25): ""next the FRB part has so much wrie and sheilding that is not its job, it is a part box, the harness is the only thng that connects the parts, this FRB should only be to it connectors and bolts not wires past, ll the wires live in harness""
+
+Asked where the FRB's DRB should go, his answer: ""keep the pigtail cad in the part through the pigtale to the half of the connector it owns pigtale and hald focnector is the part nothing else no external wiring or sheinging past the pigtale ang hald connector""
+
+What follows:
+- The boxes' drawings keep their outside runs in their CAD files but leave them off the design page: the FRB's C03 / C16 stubs and the harness at its plug, the Power Box's heavy-cable stubs, the jump box's heavy runs and the engine leg drawn through it.
+- The FRB's DRB plug is drawn as the harness's half, in the car's frame, not the box's.
+- A part's own page shows only the part and, of each harness wire that reaches it, the loose stretch into its connector; outside heavy cables are not drawn on it.
+- The jump box still carries two DRB pairs on pigtails from before D-808; its redraw (Y177) brings it to the one pair in its inboard wall, the same rule."

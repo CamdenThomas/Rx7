@@ -455,28 +455,6 @@
    "bytes": 7568
   },
   {
-   "id": "HARNESS-OUT",
-   "ref": "boxes PWR",
-   "name": "the runs leaving the box, drawn on 150 mm: the two heavy cables in black braided sleeve with their colour's heat-shrink and label bands, and L4-AMP's harness (D-792, D-794)",
-   "glb": "boxes/parts/PWR-HARNESS-OUT.glb",
-   "place": [
-    234.73,
-    88.49,
-    -10.96
-   ],
-   "size_mm": [
-    140.82,
-    304.02,
-    214.16
-   ],
-   "top": 203.2,
-   "what": "the backbone's ends along the passenger side; their run on is RT33's",
-   "source": "D-792, D-794; a choice",
-   "why": "",
-   "on": "beside",
-   "bytes": 135056
-  },
-  {
    "id": "UPMIX",
    "ref": "boxes PWR",
    "name": "the upmix board (DV66, luxury LP56) - its six channels out to the amplifier's analog inputs (D-788)",
@@ -632,6 +610,23 @@
  ],
  "beside": [
   {
+   "id": "HARNESS-OUT",
+   "name": "the runs leaving the box, drawn on 150 mm: the two heavy cables in black braided sleeve with their colour's heat-shrink and label bands, and L4-AMP's harness (D-792, D-794)",
+   "place": [
+    234.73,
+    88.49,
+    -10.96
+   ],
+   "size_mm": [
+    140.82,
+    304.02,
+    214.16
+   ],
+   "what": "the backbone's ends along the passenger side; their run on is RT33's",
+   "source": "D-792, D-794; a choice",
+   "why": ""
+  },
+  {
    "id": "L4-AMP-BODY",
    "name": "L4-AMP's receptacle body and jam nut inside the +x wall (the scene draws the pair)",
    "place": [
@@ -654,7 +649,7 @@
  "drawn": {
   "script": "pwr_box",
   "step": "02-PROJECTS/02-electrical/00-design/power-box/cad/pwr_box.step",
-  "built": "2026-10-25T13:01:26-06:00"
+  "built": "2026-10-25T13:08:44-06:00"
  },
  "notes": [
   "the box 355 x 235 x 221 mm outside (18.4 L), the knob 26 above the lid; packed round the battery (229 x 173 x 188) and the amplifier (287 x 168 x 54) as the +y wall, the bay sized by the disconnect's flange (Y138, D-794, D-796)"

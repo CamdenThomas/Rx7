@@ -476,7 +476,8 @@ def main():
         box.add("HARNESS-%s" % cid, "the harness's %s off its post, down into the dash (D-727, D-801)" % cid,
                 None, None, layers=[(run, "braid")],
                 what="the cable's first %d mm; its run on to the jump box is the harness's" % P["HARNESS_STUB"],
-                source="02-electrical cables %s (its gauge)" % cid, on="beside")
+                source="02-electrical cables %s (its gauge)" % cid, on="beside",
+            scene=False)   # wires past the box are the harness's, not the box's (D-812)
         outside.append("HARNESS-%s" % cid)
     outside += ["POST-C03", "POST-C16", "BOOT-C03", "BOOT-C16"]
 
@@ -488,7 +489,8 @@ def main():
                  16.0, bend=40.0)
     box.add("HARNESS-AT-PLUG", "the harness at DP-FRB: the Drop leg's bundle off the plug, taped (drawn %d mm, D-727)" % P["HARNESS_STUB"],
             None, None, layers=[(hrun, "shrink"), (hboot, "shrink")], what="the harness side of the plug, the rest the harness's",
-            source="a choice - the legs set aside until the harness is drawn whole (D-727)", on="DRB-PLUG")
+            source="a choice - the legs set aside until the harness is drawn whole (D-727)", on="DRB-PLUG",
+            scene=False)   # wires past the box are the harness's, not the box's (D-812)
     outside.append("HARNESS-AT-PLUG")
 
     # ---- the box's own fixings: the board's four M3 screws from below into the standoffs, the cover's four into the bosses,
