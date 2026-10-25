@@ -227,7 +227,7 @@
     -5.25
    ]
   ],
-  "stamp": "f7d8be94637bcd9e"
+  "stamp": "9d4a337ec86024a8"
  },
  "CMC48-64320-1311": {
   "glb": "connectors/CMC48-64320-1311.glb",
@@ -457,7 +457,7 @@
     -5.25
    ]
   ],
-  "stamp": "a8725aae22e743fc"
+  "stamp": "ab591bd62890f1ed"
  },
  "DRC13-24PA": {
   "glb": "connectors/DRC13-24PA.glb",
@@ -590,7 +590,7 @@
     -7.71
    ]
   ],
-  "stamp": "c616bd4a873745f3"
+  "stamp": "3b383cfabd0b1af5"
  },
  "DRC14-24PA": {
   "glb": "connectors/DRC14-24PA.glb",
@@ -723,7 +723,7 @@
     -7.71
    ]
   ],
-  "stamp": "e5f5af7044509d34"
+  "stamp": "f3721127d51c87cf"
  },
  "DRC14-24PB": {
   "glb": "connectors/DRC14-24PB.glb",
@@ -856,7 +856,7 @@
     -7.71
    ]
   ],
-  "stamp": "f36246de51b49ce0"
+  "stamp": "20c07baf530366a7"
  },
  "DRC16-24SA": {
   "glb": "connectors/DRC16-24SA.glb",
@@ -864,33 +864,32 @@
   "half": "plug",
   "ways": 24,
   "size_mm": {
-   "x": 53.34,
-   "y": 40.64,
-   "z": 29.16
+   "x": 56.64,
+   "y": 44.32,
+   "z": 32.46
   },
   "bbox_mm": [
    [
-    -26.67,
-    -40.64,
-    -13.08
+    -28.321,
+    -44.323,
+    -16.231
    ],
    [
-    26.67,
+    28.321,
     0.0,
-    16.08
+    16.231
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "TE DRC Series catalogue p.39: plug 24 (sz. 16) 1.600 x 1.148 x 2.100 in (40.64 x 29.16 x 53.34); the face's pattern as the header it mates (DRC13-24P* rev D)",
-  "standin": true,
-  "cad": null,
-  "bytes": 221364,
+  "source": "deutsch-drc16-24sa-te",
+  "standin": false,
+  "cad": "deutsch-drc16-24sa-te",
+  "bytes": 754676,
   "nodes": [
    "body",
-   "latch",
-   "cavities",
-   "wedgelock"
+   "shroud",
+   "flange"
   ],
   "cavities": [
    [
@@ -990,7 +989,7 @@
     -7.71
    ]
   ],
-  "stamp": "a1c3b8de5669f1c9"
+  "stamp": "d67b86e66740d511"
  },
  "DRC16-24SB": {
   "glb": "connectors/DRC16-24SB.glb",
@@ -998,33 +997,32 @@
   "half": "plug",
   "ways": 24,
   "size_mm": {
-   "x": 53.34,
-   "y": 40.64,
-   "z": 29.16
+   "x": 56.64,
+   "y": 44.32,
+   "z": 32.46
   },
   "bbox_mm": [
    [
-    -26.67,
-    -40.64,
-    -13.08
+    -28.321,
+    -44.323,
+    -16.231
    ],
    [
-    26.67,
+    28.321,
     0.0,
-    16.08
+    16.231
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "TE DRC Series catalogue p.39: plug 24 (sz. 16) 1.600 x 1.148 x 2.100 in (40.64 x 29.16 x 53.34), the same body as DRC16-24SA",
-  "standin": true,
-  "cad": null,
-  "bytes": 221364,
+  "source": "deutsch-drc16-24sa-te",
+  "standin": false,
+  "cad": "deutsch-drc16-24sa-te",
+  "bytes": 754676,
   "nodes": [
    "body",
-   "latch",
-   "cavities",
-   "wedgelock"
+   "shroud",
+   "flange"
   ],
   "cavities": [
    [
@@ -1124,7 +1122,7 @@
     -7.71
    ]
   ],
-  "stamp": "502c6051ec0c8294"
+  "stamp": "ddeb9f12ae3e157a"
  },
  "DRC23-64 right-angle header": {
   "glb": "connectors/DRC23-64-right-angle-header.glb",
@@ -1133,32 +1131,31 @@
   "ways": 64,
   "size_mm": {
    "x": 149.0,
-   "y": 40.0,
-   "z": 50.0
+   "y": 45.34,
+   "z": 39.62
   },
   "bbox_mm": [
    [
-    -74.5,
-    -26.0,
-    -27.5
+    -74.498,
+    -31.339,
+    -20.574
    ],
    [
-    74.5,
+    74.498,
     14.0,
-    22.5
+    19.05
    ]
   ],
   "origin": "mating face centre; mate +Y; wires -Y",
   "confirm": true,
-  "source": "02-electrical Y54: the DRC 64-way right-angle header, 149 mm wide, mated by a 24-way and a 40-way plug; the rest scaled from DRC13-24PA (TE drawing rev D) - an estimate",
-  "standin": true,
-  "cad": null,
-  "bytes": 202864,
+  "source": "deutsch-drc23-64paa-te",
+  "standin": false,
+  "cad": "deutsch-drc23-64paa-te",
+  "bytes": 1260200,
   "nodes": [
    "body",
    "shroud",
-   "flange",
-   "cavities"
+   "flange"
   ],
   "cavities": [
    [
@@ -1418,7 +1415,7 @@
     -7.71
    ]
   ],
-  "stamp": "1ffd54eacc396494"
+  "stamp": "d853dcb938d84ded"
  },
  "DRC26-24SA+DRC26-40SA": {
   "glb": "connectors/DRC26-24SA-DRC26-40SA.glb",
@@ -1712,7 +1709,7 @@
     -7.71
    ]
   ],
-  "stamp": "d0a7d87c0cbc1a74"
+  "stamp": "964ea1c6dff183e4"
  },
  "DT04-12P": {
   "glb": "connectors/DT04-12P.glb",
@@ -1797,7 +1794,7 @@
     -4.56
    ]
   ],
-  "stamp": "ba651a690a914195"
+  "stamp": "cf234acd123efd03"
  },
  "DT04-12PB": {
   "glb": "connectors/DT04-12PB.glb",
@@ -1882,7 +1879,7 @@
     -4.56
    ]
   ],
-  "stamp": "645089587c23e34d"
+  "stamp": "522a9e5f47ad8cac"
  },
  "DT04-12PC": {
   "glb": "connectors/DT04-12PC.glb",
@@ -1967,7 +1964,7 @@
     -4.56
    ]
   ],
-  "stamp": "b4d269aae9b59621"
+  "stamp": "d8b3f9b81143546e"
  },
  "DT04-2P": {
   "glb": "connectors/DT04-2P.glb",
@@ -2012,7 +2009,7 @@
     0.0
    ]
   ],
-  "stamp": "f76b9af91d3081cf"
+  "stamp": "762cd89ff4b159c0"
  },
  "DT04-4P": {
   "glb": "connectors/DT04-4P.glb",
@@ -2065,7 +2062,7 @@
     -4.56
    ]
   ],
-  "stamp": "3ed206584692312e"
+  "stamp": "2c0e1d5b5c18c743"
  },
  "DT04-6P": {
   "glb": "connectors/DT04-6P.glb",
@@ -2126,7 +2123,7 @@
     -4.56
    ]
   ],
-  "stamp": "59c300aa963881b8"
+  "stamp": "b5e80319545e6582"
  },
  "DT04-8P": {
   "glb": "connectors/DT04-8P.glb",
@@ -2195,7 +2192,7 @@
     -4.56
    ]
   ],
-  "stamp": "6ab5a605d9d45ceb"
+  "stamp": "c3f7f9e4786a0e9d"
  },
  "DT06-12S": {
   "glb": "connectors/DT06-12S.glb",
@@ -2280,7 +2277,7 @@
     -4.56
    ]
   ],
-  "stamp": "35a713f5bdeeb4d2"
+  "stamp": "a8e00ad7bbd952f3"
  },
  "DT06-12SB": {
   "glb": "connectors/DT06-12SB.glb",
@@ -2365,7 +2362,7 @@
     -4.56
    ]
   ],
-  "stamp": "046a45a99c6fc347"
+  "stamp": "459f1ebbf72dcdbc"
  },
  "DT06-12SC": {
   "glb": "connectors/DT06-12SC.glb",
@@ -2450,7 +2447,7 @@
     -4.56
    ]
   ],
-  "stamp": "fb46e7e2a7245024"
+  "stamp": "ebea932750c1d1d2"
  },
  "DT06-2S": {
   "glb": "connectors/DT06-2S.glb",
@@ -2495,7 +2492,7 @@
     0.0
    ]
   ],
-  "stamp": "76fbb4bc187a50b6"
+  "stamp": "0bbf88862e48b507"
  },
  "DT06-4S": {
   "glb": "connectors/DT06-4S.glb",
@@ -2548,7 +2545,7 @@
     -4.56
    ]
   ],
-  "stamp": "a5477175793078f3"
+  "stamp": "ce03594a8354e4cc"
  },
  "DT06-6S": {
   "glb": "connectors/DT06-6S.glb",
@@ -2609,7 +2606,7 @@
     -4.56
    ]
   ],
-  "stamp": "57260e9345633471"
+  "stamp": "2b404f29a88e2e0a"
  },
  "DT06-8S": {
   "glb": "connectors/DT06-8S.glb",
@@ -2678,7 +2675,7 @@
     -4.56
    ]
   ],
-  "stamp": "909a0a01ffaf1742"
+  "stamp": "1ba1b0929fb6f5f0"
  },
  "DT13-06PA": {
   "glb": "connectors/DT13-06PA.glb",
@@ -2739,7 +2736,7 @@
     -4.56
    ]
   ],
-  "stamp": "dc1e3cd404fdefd1"
+  "stamp": "d3da6d2d1c327613"
  },
  "DT13-08PA": {
   "glb": "connectors/DT13-08PA.glb",
@@ -2808,7 +2805,7 @@
     -4.56
    ]
   ],
-  "stamp": "1c73316536548587"
+  "stamp": "20dab7d7e7f78c89"
  },
  "DT13-12PA": {
   "glb": "connectors/DT13-12PA.glb",
@@ -2893,7 +2890,7 @@
     -4.56
    ]
   ],
-  "stamp": "c0d23dba5eaa5d74"
+  "stamp": "7a783080305418b1"
  },
  "DTP04-2P": {
   "glb": "connectors/DTP04-2P.glb",
@@ -2937,7 +2934,7 @@
     0.0
    ]
   ],
-  "stamp": "267ae42c7c32d114"
+  "stamp": "dda9f30be5a1a661"
  },
  "DTP04-4P": {
   "glb": "connectors/DTP04-4P.glb",
@@ -2989,7 +2986,7 @@
     -4.25
    ]
   ],
-  "stamp": "a2e34fc936d9ec0e"
+  "stamp": "8499b2ebb2ba9286"
  },
  "DTP06-2S": {
   "glb": "connectors/DTP06-2S.glb",
@@ -3034,7 +3031,7 @@
     0.0
    ]
   ],
-  "stamp": "64f8668790e7845a"
+  "stamp": "815d97ac7cf37499"
  },
  "DTP06-4S": {
   "glb": "connectors/DTP06-4S.glb",
@@ -3087,7 +3084,7 @@
     -4.25
    ]
   ],
-  "stamp": "ff9fce6f32cd3321"
+  "stamp": "177cacf93ab2bd64"
  },
  "HDP24-24-21PE": {
   "glb": "connectors/HDP24-24-21PE.glb",
@@ -3210,7 +3207,7 @@
     0.0
    ]
   ],
-  "stamp": "86cdbe9e062e4a3b"
+  "stamp": "83387c6442dc17be"
  },
  "HDP24-24-29PE": {
   "glb": "connectors/HDP24-24-29PE.glb",
@@ -3365,7 +3362,7 @@
     0.0
    ]
   ],
-  "stamp": "2c56d226b73837b7"
+  "stamp": "20acc6057c4f66a1"
  },
  "HDP24-24-31PE": {
   "glb": "connectors/HDP24-24-31PE.glb",
@@ -3528,7 +3525,7 @@
     0.0
    ]
   ],
-  "stamp": "ffa056cbbf212e52"
+  "stamp": "ef226a51b95dc458"
  },
  "HDP24-24-91PE": {
   "glb": "connectors/HDP24-24-91PE.glb",
@@ -3603,7 +3600,7 @@
     -2.3
    ]
   ],
-  "stamp": "28f9ca09e963297b"
+  "stamp": "bca431f8a62aee81"
  },
  "HDP26-24-21SE": {
   "glb": "connectors/HDP26-24-21SE.glb",
@@ -3725,7 +3722,7 @@
     0.0
    ]
   ],
-  "stamp": "61171627f87ffbb2"
+  "stamp": "73b89f75fcd208ad"
  },
  "HDP26-24-29SE": {
   "glb": "connectors/HDP26-24-29SE.glb",
@@ -3879,7 +3876,7 @@
     0.0
    ]
   ],
-  "stamp": "5171883df0bec2f0"
+  "stamp": "3d261f51566ac0d0"
  },
  "HDP26-24-31SE": {
   "glb": "connectors/HDP26-24-31SE.glb",
@@ -4041,7 +4038,7 @@
     0.0
    ]
   ],
-  "stamp": "a263b80442f16362"
+  "stamp": "49f78cc15e5488a3"
  },
  "HDP26-24-91SE": {
   "glb": "connectors/HDP26-24-91SE.glb",
@@ -4115,7 +4112,7 @@
     -2.3
    ]
   ],
-  "stamp": "40867067fa0c9764"
+  "stamp": "0f95dce82652ffa6"
  },
  "inline DRC 24 receptacle, pin contacts, on the CUR's pigtail - part number confirm (P249)": {
   "glb": "connectors/inline-DRC-24-receptacle-pin-contacts-on-the-CUR-s-pigtail---part-number-confirm.glb",
@@ -4249,6 +4246,6 @@
     -7.71
    ]
   ],
-  "stamp": "b0e7d2992cf61246"
+  "stamp": "617a618cdcc8e6a8"
  }
 }
