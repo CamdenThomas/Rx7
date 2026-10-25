@@ -132,6 +132,17 @@ def params(dt):
     d("tunnel_base", 380.0, "guess", "", "", ["PT778"], "tunnel width at the floor")
     d("tunnel_top", 240.0, "guess", "", "", ["PT778"], "tunnel width at the top")
     d("tunnel_h", 250.0, "guess", "", "", ["PT778"], "tunnel height")
+    # the tunnel at the firewall (the 12A automatic's bellhousing hump), at the toe board's foot and
+    # at the kick-up: tunnel_base / tunnel_top / tunnel_h above stand at the seats (y -1300)
+    d("tunnel_fw_base", 600.0, "guess", "", "clears a 12A bellhousing about 330 across with the crank near 370 (01-engine fit_study)", ["PT778", "PT756"], "tunnel width at the floor, at the firewall")
+    d("tunnel_fw_top", 380.0, "guess", "", "", ["PT778", "PT756"], "tunnel width at the top, at the firewall")
+    d("tunnel_fw_z", 600.0, "guess", "", "the hump's top where it meets the firewall", ["PT778", "PT756"], "tunnel top height, at the firewall")
+    d("tunnel_ff_base", 540.0, "guess", "", "", ["PT778"], "tunnel width at the floor, at the toe board's foot")
+    d("tunnel_ff_top", 340.0, "guess", "", "", ["PT778"], "tunnel width at the top, at the toe board's foot")
+    d("tunnel_ff_z", 540.0, "guess", "", "", ["PT778"], "tunnel top height, at the toe board's foot")
+    d("tunnel_k_base", 340.0, "guess", "", "", ["PT778", "PT781"], "tunnel width at the floor, at the kick-up")
+    d("tunnel_k_top", 230.0, "guess", "", "", ["PT778", "PT781"], "tunnel width at the top, at the kick-up")
+    d("tunnel_k_z", 450.0, "guess", "", "", ["PT778", "PT781"], "tunnel top height, at the kick-up")
     d("frail_w", 75.0, "guess", "", "", ["PT755"], "front rail width")
     d("frail_h", 107.0, "factory", FSM + " detail K, b = 107", "reading: b is the rail's depth at hole A - confirm", ["PT755"], "front rail depth")
     d("rrail_w", 70.0, "guess", "", "", ["PT780"], "rear rail width")
@@ -268,13 +279,14 @@ def parts(P):
                         origin_note="a point on the panel; the glb is drawn about it"))
 
     body("PT778", "PT778", "Front floor pan, with the transmission tunnel", (0, (P.v("firewall_foot_y") + P.v("kick_y")) / 2, fz),
-         ["floor_rel", "z_datum", "sill_in", "tunnel_base", "tunnel_top", "tunnel_h", "firewall_foot_y", "kick_y"],
+         ["floor_rel", "z_datum", "sill_in", "tunnel_base", "tunnel_top", "tunnel_h", "firewall_foot_y", "kick_y",
+          "tunnel_fw_base", "tunnel_fw_top", "tunnel_fw_z", "tunnel_ff_base", "tunnel_ff_top", "tunnel_ff_z", "tunnel_k_base", "tunnel_k_top", "tunnel_k_z"],
          None, colour="floor", made="guess", note="the shell's root: everything welds to it, directly or through a neighbour")
     body("PT779", "PT779", "Rear floor pan", (0, (P.v("kick_y") + P.v("rear_panel_y")) / 2, P.v("rear_floor_z")),
          ["rear_floor_z", "kick_y", "rear_panel_y", "wh_in"], _mate("PT778", (0, -180, 60)), colour="floor", made="guess")
     body("PT781", "PT781", "Floor cross members (three)", (0, -1300.0, fz - 20),
-         ["kick_y", "sill_in", "c_half"], _mate("PT778", (0, 0, -120)), colour="rail", made="guess",
-         note="three of the catalogue's four: under the seats, at the kick-up, at the rear panel")
+         ["kick_y", "sill_in", "c_half", "tunnel_base", "tunnel_k_base", "tunnel_k_top", "tunnel_k_z"], _mate("PT778", (0, 0, -120)), colour="rail", made="guess",
+         note="three of the catalogue's four: on the floor under the seats (sill to tunnel, each side), at the kick-up (bridging the tunnel), at the rear panel")
     for s, k in SIDES:
         body("PT755-" + s, "PT755", "Front side frame (rail), " + ("right" if k > 0 else "left"),
              (k * P.v("a_half"), D["y_a"], D["z_a"]), ["a_half", "a_z_rel", "y_a", "a_to_b", "frail_w", "frail_h", "rail_tip", "under_h", "t_rail"],
@@ -332,7 +344,7 @@ def parts(P):
              _mate("PT768-" + s, (k * 80, -40, 100)), made="found", src=BP, side=s, zone="cargo", place_from="blueprint",
              note="reading: the rain rails are the hatch opening's side gutters; with the rear roof header and the rear end panel's top they make the hatch aperture")
     body("PT756", "PT756", "Dash panel, lower (firewall and toe board)", (0, P.v("firewall_y"), 520.0),
-         ["firewall_y", "firewall_foot_y", "sill_in", "floor_rel"], _mate("PT778", (0, 200, 0)), made="guess", place_from="00-CAR zones (D-421)")
+         ["firewall_y", "firewall_foot_y", "sill_in", "floor_rel", "tunnel_fw_base", "tunnel_fw_top", "tunnel_fw_z"], _mate("PT778", (0, 200, 0)), made="guess", place_from="00-CAR zones (D-421)")
     body("PT757", "PT757", "Dash panel, upper", (0, P.v("firewall_y"), 700.0), ["firewall_y", "ws_base_z"],
          _mate("PT756", (0, 120, 80)), made="guess", place_from="00-CAR zones (D-421)")
     body("PT762", "PT762", "Upper cowling panel (plenum front)", (0, -560.0, 770.0), ["firewall_y", "hood_z0"],

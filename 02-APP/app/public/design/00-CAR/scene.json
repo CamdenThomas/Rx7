@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-17T18:51:55",
+ "built": "2026-10-25T13:29:40",
  "project": "00-CAR",
  "car": true,
  "frame": {
@@ -45063,7 +45063,7 @@
    "system": "body",
    "zone": "underbody",
    "glb": "unibody/PT778.glb",
-   "bytes": 2604,
+   "bytes": 9368,
    "parent": "PT704",
    "place": {
     "x": 0,
@@ -45085,8 +45085,8 @@
    "confirm": true,
    "size_mm": {
     "x": 1380.0,
-    "y": 1100.0,
-    "z": 251.0
+    "y": 1310.0,
+    "z": 390.3
    },
    "origin": "a point on the panel; the glb is drawn about it",
    "made_from": "guess",
@@ -45147,6 +45147,60 @@
     {
      "dim": "floor kick-up, lengthwise",
      "value_mm": -1950.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel width at the floor, at the firewall",
+     "value_mm": 600.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel width at the top, at the firewall",
+     "value_mm": 380.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel top height, at the firewall",
+     "value_mm": 600.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel width at the floor, at the toe board's foot",
+     "value_mm": 540.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel width at the top, at the toe board's foot",
+     "value_mm": 340.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel top height, at the toe board's foot",
+     "value_mm": 540.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel width at the floor, at the kick-up",
+     "value_mm": 340.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel width at the top, at the kick-up",
+     "value_mm": 230.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel top height, at the kick-up",
+     "value_mm": 450.0,
      "how": "guess",
      "source": ""
     }
@@ -45242,7 +45296,7 @@
    "system": "body",
    "zone": "underbody",
    "glb": "unibody/PT781.glb",
-   "bytes": 2560,
+   "bytes": 4940,
    "parent": "PT704",
    "place": {
     "x": 0,
@@ -45265,7 +45319,7 @@
    "size_mm": {
     "x": 1380.0,
     "y": 1850.0,
-    "z": 345.0
+    "z": 304.0
    },
    "origin": "a point on the panel; the glb is drawn about it",
    "made_from": "guess",
@@ -45307,9 +45361,33 @@
      "value_mm": 445.0,
      "how": "factory",
      "source": "DT12 (SP-237, FSM)"
+    },
+    {
+     "dim": "tunnel width at the floor",
+     "value_mm": 380.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel width at the floor, at the kick-up",
+     "value_mm": 340.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel width at the top, at the kick-up",
+     "value_mm": 230.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel top height, at the kick-up",
+     "value_mm": 450.0,
+     "how": "guess",
+     "source": ""
     }
    ],
-   "note": "three of the catalogue's four: under the seats, at the kick-up, at the rear panel"
+   "note": "three of the catalogue's four: on the floor under the seats (sill to tunnel, each side), at the kick-up (bridging the tunnel), at the rear panel"
   },
   {
    "id": "PT755-R",
@@ -48206,7 +48284,7 @@
    "system": "body",
    "zone": "engine_bay",
    "glb": "unibody/PT756.glb",
-   "bytes": 2136,
+   "bytes": 3608,
    "parent": "PT704",
    "place": {
     "x": 0,
@@ -48277,6 +48355,24 @@
      "value_mm": 150.0,
      "how": "guess",
      "source": "S-002 p.14-24 (FSM body checking dimensions) side view (the floor runs 120-150 above the datum)"
+    },
+    {
+     "dim": "tunnel width at the floor, at the firewall",
+     "value_mm": 600.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel width at the top, at the firewall",
+     "value_mm": 380.0,
+     "how": "guess",
+     "source": ""
+    },
+    {
+     "dim": "tunnel top height, at the firewall",
+     "value_mm": 600.0,
+     "how": "guess",
+     "source": ""
     }
    ],
    "note": ""

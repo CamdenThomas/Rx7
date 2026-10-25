@@ -873,3 +873,18 @@ MD-0923,PT503-R,front insert compressed length,381.0,catalogue,SP-1468,,params c
 MD-0924,PT988,"steering box, across",-370.0,guess,chassis box_x (),,params cabin/box_x. on the left rail's inner face (left-hand drive)
 MD-0925,PT988,"steering box, lengthwise",120.0,guess,chassis box_y (S-002 10A-2),,"params cabin/box_y. on the left rail ahead of the crossmember, its pitman arm down to the centre link (was -150)"
 MD-0926,PT988,steering box height,330.0,guess,chassis box_z (),,params cabin/box_z.
+MD-0927,PT778,"tunnel width at the floor, at the firewall",600.0,guess,,,params unibody/tunnel_fw_base. clears a 12A bellhousing about 330 across with the crank near 370 (01-engine fit_study)
+MD-0928,PT756,"tunnel width at the floor, at the firewall",600.0,guess,,,params unibody/tunnel_fw_base. clears a 12A bellhousing about 330 across with the crank near 370 (01-engine fit_study)
+MD-0929,PT778,"tunnel width at the top, at the firewall",380.0,guess,,,params unibody/tunnel_fw_top.
+MD-0930,PT756,"tunnel width at the top, at the firewall",380.0,guess,,,params unibody/tunnel_fw_top.
+MD-0931,PT778,"tunnel top height, at the firewall",600.0,guess,,,params unibody/tunnel_fw_z. the hump's top where it meets the firewall
+MD-0932,PT756,"tunnel top height, at the firewall",600.0,guess,,,params unibody/tunnel_fw_z. the hump's top where it meets the firewall
+MD-0933,PT778,"tunnel width at the floor, at the toe board's foot",540.0,guess,,,params unibody/tunnel_ff_base.
+MD-0934,PT778,"tunnel width at the top, at the toe board's foot",340.0,guess,,,params unibody/tunnel_ff_top.
+MD-0935,PT778,"tunnel top height, at the toe board's foot",540.0,guess,,,params unibody/tunnel_ff_z.
+MD-0936,PT778,"tunnel width at the floor, at the kick-up",340.0,guess,,,params unibody/tunnel_k_base.
+MD-0937,PT781,"tunnel width at the floor, at the kick-up",340.0,guess,,,params unibody/tunnel_k_base.
+MD-0938,PT778,"tunnel width at the top, at the kick-up",230.0,guess,,,params unibody/tunnel_k_top.
+MD-0939,PT781,"tunnel width at the top, at the kick-up",230.0,guess,,,params unibody/tunnel_k_top.
+MD-0940,PT778,"tunnel top height, at the kick-up",450.0,guess,,,params unibody/tunnel_k_z.
+MD-0941,PT781,"tunnel top height, at the kick-up",450.0,guess,,,params unibody/tunnel_k_z.

@@ -35,13 +35,43 @@ def build(P):
         out[pid] = [("body:" + pid, shape, colour)]
 
     # ---- floors ------------------------------------------------------------------------------
-    tb, tt, th = P.v("tunnel_base") / 2, P.v("tunnel_top") / 2, P.v("tunnel_h")
-    prof = [(-si, fz), (-tb, fz), (-tt, fz + th), (tt, fz + th), (tb, fz), (si, fz)]
-    put("PT778", L.strip_xz(prof, P.v("kick_y"), P.v("firewall_foot_y"), t), "floor")
-    rz, ky, wh = P.v("rear_floor_z"), P.v("kick_y"), P.v("wh_in")
+    # The tunnel runs from the firewall (the bellhousing's hump, up the toe board) back to the
+    # kick-up, one loft through four stations; the floor and the toe board are cut where it
+    # opens below, so the underside is a channel the length of the cabin.
+    fy, ffy, ky = P.v("firewall_y"), P.v("firewall_foot_y"), P.v("kick_y")
+    rz, wh = P.v("rear_floor_z"), P.v("wh_in")
+    stations = [(fy + 30, P.v("tunnel_fw_base"), P.v("tunnel_fw_top"), P.v("tunnel_fw_z")),
+                (fy, P.v("tunnel_fw_base"), P.v("tunnel_fw_top"), P.v("tunnel_fw_z")),
+                (ffy, P.v("tunnel_ff_base"), P.v("tunnel_ff_top"), P.v("tunnel_ff_z")),
+                (-1300.0, P.v("tunnel_base"), P.v("tunnel_top"), fz + P.v("tunnel_h")),
+                (ky, P.v("tunnel_k_base"), P.v("tunnel_k_top"), P.v("tunnel_k_z"))]
+
+    def floor_z(y):
+        """The floor's or the toe board's top at y (PT756's profile below)."""
+        if y <= ffy - 40:
+            return fz
+        if y <= ffy:
+            return fz + 40 * (y - ffy + 40) / 40
+        return min(520.0, fz + 40 + (520 - fz - 40) * (y - ffy) / (fy - ffy))
+
+    inside = L.loft([[(-b / 2, y, fz - 5), (-tp / 2, y, z), (tp / 2, y, z), (b / 2, y, fz - 5)]
+                     for y, b, tp, z in stations], ruled=True)
+    shell = L.loft([L.section_xz(y, [(-b / 2, floor_z(y)), (-tp / 2, z), (tp / 2, z), (b / 2, floor_z(y))], -t)
+                    for y, b, tp, z in stations[1:]], ruled=True)
+    floor = L.strip_xz([(-si, fz), (si, fz)], ky, ffy, t).cut(inside).fuse(shell)
+    put("PT778", floor, "floor")
     put("PT779", L.strip_yz([(ky, fz), (ky - 70, rz), (P.v("rear_panel_y"), rz)], -wh, wh, t), "floor")
-    xm = L.beam((-si, -1300, fz - 20), (si, -1300, fz - 20), 60, 40)          # SHAPE 60 x 40
-    xm = xm.fuse(L.beam((-si, ky - 30, (fz + rz) / 2), (si, ky - 30, (fz + rz) / 2), 50, 60))
+    # the seat cross members sit on the floor, sill to tunnel; the kick-up member bridges the
+    # tunnel's end, so nothing crosses under the floor where the exhaust and driveshaft run
+    ts = stations[3]
+    xm = None
+    for k in (1, -1):
+        m = L.beam((k * si, -1300, fz + t + 20), (k * (ts[1] / 2 + 10), -1300, fz + t + 20), 60, 40)   # SHAPE 60 x 40
+        xm = m if xm is None else xm.fuse(m)
+    kb, kt, kz = P.v("tunnel_k_base") / 2, P.v("tunnel_k_top") / 2, P.v("tunnel_k_z")
+    zm = (fz + rz) / 2
+    xm = xm.fuse(L.tube([(-si, ky - 30, zm), (-kb - 25, ky - 30, zm), (-kt - 25, ky - 30, kz + 35),
+                         (kt + 25, ky - 30, kz + 35), (kb + 25, ky - 30, zm), (si, ky - 30, zm)], 60, 50, up=(0, 1, 0)))
     xm = xm.fuse(L.beam((-P.v("c_half"), P.v("rear_panel_y") + 60, rz - 25),
                         (P.v("c_half"), P.v("rear_panel_y") + 60, rz - 25), 60, 40))
     put("PT781", xm, "rail")
@@ -175,8 +205,7 @@ def build(P):
         put("PT772-" + s, L.mirror_x(gt) if k < 0 else gt)
 
     # ---- across the car ----------------------------------------------------------------------
-    fy, ffy = P.v("firewall_y"), P.v("firewall_foot_y")
-    put("PT756", L.strip_yz([(ffy - 40, fz), (ffy, fz + 40), (fy, 520), (fy, 620)], -si, si, t))
+    put("PT756", L.strip_yz([(ffy - 40, fz), (ffy, fz + 40), (fy, 520), (fy, 620)], -si, si, t).cut(inside))
     put("PT757", L.strip_yz([(fy, 620), (fy, 780), (fy - 20, 795)], -si, si, t))
     put("PT762", L.strip_yz([(-545, 830), (-565, 770), (fy, 762)], -si, si, t))
     put("PT764", L.strip_yz([(fy - 20, 795), (P.v("ws_base_y"), P.v("ws_base_z"))], -si, si, t))
