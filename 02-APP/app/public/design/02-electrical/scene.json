@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-25T12:57:14-06:00",
+ "built": "2026-10-25T13:03:36-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -1252,7 +1252,7 @@
     "inside": []
    },
    "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, two rows of seven; at the inboard end a minis' block of 7 x 4 - the 21 minis in a boxed grid of three rows, under them F30's MAXI lying across five slots and the laptop's USB-C (D-777) lying across two (D-779); under the relays the four blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776) · · · · 2026-10-23 (D-803, Y166): the face under a gasketed printed flip cover (P321), hinged at its windscreen edge, latched at its rear, inside the dash's own cover - the water from the cowl seam stops at the gasket",
-   "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair mated in a DRBF-1A flange inboard of the box at the end of a short sealed pigtail out of the box's inboard end face, low (D-768, D-797). The power on two booted 3/8 posts low in its outboard end face: C03's red feed from the jump box and C16's black ground back to it (D-797, D-798, D-801), each on a short lead under the board to J4 / J5 (D-799). The FRB comes out by unplugging its DRB and undoing the two posts' nuts. The harness runs unbroken from the DRB to every device's own plug (D-803, Y161): the old panel's leg plugs and dash bundles are struck; the engine leg's L1-E1 to L1-E3 wait on the jump box's connector (Y162). The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)"
+   "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair mated in a DRBF-1A flange inboard of the box at the end of a short sealed pigtail out of the box's inboard end face, low (D-768, D-797). The power on two booted 3/8 posts low in its outboard end face: C03's red feed from the jump box and C16's black ground back to it (D-797, D-798, D-801), each on a short lead under the board to J4 / J5 (D-799). The FRB comes out by unplugging its DRB and undoing the two posts' nuts. The harness runs unbroken from the DRB to every device's own plug (D-803, Y161): the old panel's leg plugs and dash bundles are struck; the engine leg crosses the firewall on the jump box's DP-JMP (D-808). The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)"
   },
   {
    "id": "frb-face-labels",
@@ -6120,7 +6120,7 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-BOARD.glb",
-   "bytes": 8096824,
+   "bytes": 8096804,
    "parent": "frb",
    "place": {
     "x": -0.0,
@@ -9506,7 +9506,7 @@
    "bytes": 968352,
    "parent": "pwr",
    "place": {
-    "x": 334.54,
+    "x": 180.04,
     "y": 90.5,
     "z": 188.0,
     "rx": 0.0,
@@ -9744,7 +9744,7 @@
    "bytes": 731420,
    "parent": "pwr",
    "place": {
-    "x": 334.54,
+    "x": 180.04,
     "y": 90.5,
     "z": 188.0,
     "rx": 0.0,
@@ -14655,7 +14655,7 @@
    "device": "DV10",
    "node": "leg-l2",
    "glb": "devices/headlight-7in.glb",
-   "bytes": 2332728,
+   "bytes": 2333464,
    "parent": null,
    "place": {
     "x": -549,
@@ -14687,7 +14687,7 @@
    "device": "DV10",
    "node": "leg-l2",
    "glb": "devices/headlight-7in.glb",
-   "bytes": 2332728,
+   "bytes": 2333464,
    "parent": null,
    "place": {
     "x": 549,
@@ -14850,16 +14850,16 @@
    "bytes": 4768,
    "parent": null,
    "place": {
-    "x": -55.0,
-    "y": 736.5,
-    "z": 431.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
+    "x": -800,
+    "y": 800,
+    "z": 380,
+    "rx": 0,
+    "ry": 0,
+    "rz": 90
    },
    "place_from": "provisional",
    "confirm": true,
-   "place_note": "at node leg-l2, on a shelf (a judgement)",
+   "place_note": "where it is fitted, a judgement (SPOTS, D-583)",
    "size_mm": {
     "x": 100.0,
     "y": 38.0,
@@ -14882,16 +14882,16 @@
    "bytes": 4768,
    "parent": null,
    "place": {
-    "x": 55.0,
-    "y": 736.5,
-    "z": 431.0,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
+    "x": 800,
+    "y": 800,
+    "z": 380,
+    "rx": 0,
+    "ry": 0,
+    "rz": -90
    },
    "place_from": "provisional",
    "confirm": true,
-   "place_note": "at node leg-l2, on a shelf (a judgement)",
+   "place_note": "where it is fitted, a judgement (SPOTS, D-583)",
    "size_mm": {
     "x": 100.0,
     "y": 38.0,
@@ -15365,9 +15365,9 @@
     "x": -560,
     "y": -3080,
     "z": 640,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
+    "rx": 0,
+    "ry": 0,
+    "rz": 180
    },
    "place_from": "provisional",
    "confirm": true,
@@ -15397,9 +15397,9 @@
     "x": 560,
     "y": -3080,
     "z": 640,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
+    "rx": 0,
+    "ry": 0,
+    "rz": 180
    },
    "place_from": "provisional",
    "confirm": true,
@@ -15429,9 +15429,9 @@
     "x": -90,
     "y": -3150,
     "z": 560,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
+    "rx": 0,
+    "ry": 0,
+    "rz": 180
    },
    "place_from": "provisional",
    "confirm": true,
@@ -15461,9 +15461,9 @@
     "x": 90,
     "y": -3150,
     "z": 560,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
+    "rx": 0,
+    "ry": 0,
+    "rz": 180
    },
    "place_from": "provisional",
    "confirm": true,
@@ -15493,9 +15493,9 @@
     "x": -820,
     "y": -2950,
     "z": 600,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
+    "rx": 0,
+    "ry": 0,
+    "rz": 90
    },
    "place_from": "provisional",
    "confirm": true,
@@ -15525,9 +15525,9 @@
     "x": 820,
     "y": -2950,
     "z": 600,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
+    "rx": 0,
+    "ry": 0,
+    "rz": -90
    },
    "place_from": "provisional",
    "confirm": true,
@@ -15557,9 +15557,9 @@
     "x": 0,
     "y": -1950,
     "z": 1170,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
+    "rx": -90,
+    "ry": 0,
+    "rz": 0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -15589,9 +15589,9 @@
     "x": -620,
     "y": -2750,
     "z": 760,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
+    "rx": 0,
+    "ry": 0,
+    "rz": -90
    },
    "place_from": "provisional",
    "confirm": true,
@@ -15685,9 +15685,9 @@
     "x": -200,
     "y": -900,
     "z": 560,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
+    "rx": 90,
+    "ry": 0,
+    "rz": 0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -16780,12 +16780,12 @@
    "bytes": 380996,
    "parent": null,
    "place": {
-    "x": 34.651,
-    "y": -1978.711,
-    "z": 1185.0,
+    "x": 0.0,
+    "y": -1935.0,
+    "z": 1214.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": -129.64417495714483
+    "rz": -131.06982445427454
    },
    "place_from": "provisional",
    "confirm": true,
@@ -16814,12 +16814,12 @@
    "bytes": 326508,
    "parent": null,
    "place": {
-    "x": 34.651,
-    "y": -1978.711,
-    "z": 1185.0,
+    "x": 0.0,
+    "y": -1935.0,
+    "z": 1214.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": 50.35582504285517
+    "rz": 48.93017554572546
    },
    "place_from": "provisional",
    "confirm": true,
@@ -16849,11 +16849,11 @@
    "parent": null,
    "place": {
     "x": 399.086,
-    "y": -970.93,
+    "y": -1059.93,
     "z": 626.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": 0.0
+    "rz": -180.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -16883,11 +16883,11 @@
    "parent": null,
    "place": {
     "x": 399.086,
-    "y": -970.93,
+    "y": -1059.93,
     "z": 626.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": -180.0
+    "rz": 0.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -16916,12 +16916,12 @@
    "bytes": 380996,
    "parent": null,
    "place": {
-    "x": -620.0,
-    "y": -2795.0,
+    "x": -664.0,
+    "y": -2750.0,
     "z": 775.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": -180.0
+    "rz": 90.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -16950,12 +16950,12 @@
    "bytes": 326508,
    "parent": null,
    "place": {
-    "x": -620.0,
-    "y": -2795.0,
+    "x": -664.0,
+    "y": -2750.0,
     "z": 775.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": 0.0
+    "rz": -90.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -18073,11 +18073,11 @@
    "parent": null,
    "place": {
     "x": -560.0,
-    "y": 913.0,
+    "y": 811.5,
     "z": 380.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": 0.0
+    "rz": -180.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -18107,11 +18107,11 @@
    "parent": null,
    "place": {
     "x": -560.0,
-    "y": 913.0,
+    "y": 811.5,
     "z": 380.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": -180.0
+    "rz": 0.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -18141,11 +18141,11 @@
    "parent": null,
    "place": {
     "x": -560.0,
-    "y": -3125.0,
-    "z": 680.0,
+    "y": -3003.5,
+    "z": 715.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": -180.0
+    "rz": 0.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -18175,11 +18175,11 @@
    "parent": null,
    "place": {
     "x": -560.0,
-    "y": -3125.0,
-    "z": 680.0,
+    "y": -3003.5,
+    "z": 715.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": 0.0
+    "rz": -180.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -18209,11 +18209,11 @@
    "parent": null,
    "place": {
     "x": 560.0,
-    "y": 913.0,
+    "y": 811.5,
     "z": 380.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": 0.0
+    "rz": -180.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -18243,11 +18243,11 @@
    "parent": null,
    "place": {
     "x": 560.0,
-    "y": 913.0,
+    "y": 811.5,
     "z": 380.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": -180.0
+    "rz": 0.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -18277,11 +18277,11 @@
    "parent": null,
    "place": {
     "x": 560.0,
-    "y": -3125.0,
-    "z": 680.0,
+    "y": -3003.5,
+    "z": 715.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": -180.0
+    "rz": 0.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -18311,11 +18311,11 @@
    "parent": null,
    "place": {
     "x": 560.0,
-    "y": -3125.0,
-    "z": 680.0,
+    "y": -3003.5,
+    "z": 715.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": 0.0
+    "rz": -180.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -18333,6 +18333,142 @@
    "source": "02-electrical housings FP-dv37-2; connectors/manifest.json DT06-4S (vendor model)"
   },
   {
+   "id": "FP-dv10-1:receptacle",
+   "kind": "connector",
+   "name": "FP-dv10-1 receptacle · DT04-2P",
+   "family": "DT04-2P",
+   "half": "receptacle",
+   "housing": "FP-dv10-1",
+   "leg": "",
+   "glb": "connectors/DT04-2P.glb",
+   "bytes": 380996,
+   "parent": null,
+   "place": {
+    "x": -549.0,
+    "y": 556.0,
+    "z": 633.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": -180.0
+   },
+   "place_from": "provisional",
+   "confirm": true,
+   "place_note": "Headlights - E-08 LH, E-09 RH (1 of 2)'s own plug (a stand-in of 2 ways)",
+   "size_mm": {
+    "x": 17.15,
+    "y": 43.38,
+    "z": 17.54
+   },
+   "origin": "mating face centre; mate along +Y; wires along -Y",
+   "mate": "FP-dv10-1:plug",
+   "cavities": [],
+   "connectors": [],
+   "children": [],
+   "source": "02-electrical housings FP-dv10-1; connectors/manifest.json DT04-2P (vendor model)"
+  },
+  {
+   "id": "FP-dv10-1:plug",
+   "kind": "connector",
+   "name": "FP-dv10-1 plug · DT06-2S",
+   "family": "DT06-2S",
+   "half": "plug",
+   "housing": "FP-dv10-1",
+   "leg": "",
+   "glb": "connectors/DT06-2S.glb",
+   "bytes": 326508,
+   "parent": null,
+   "place": {
+    "x": -549.0,
+    "y": 556.0,
+    "z": 633.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "provisional",
+   "confirm": true,
+   "place_note": "the harness's half for Headlights - E-08 LH, E-09 RH (1 of 2) - the factory mating plug reused from the old harness, or the part's own pick (D-812); a stand-in of 2 ways",
+   "size_mm": {
+    "x": 16.5,
+    "y": 28.4,
+    "z": 17.11
+   },
+   "origin": "mating face centre; mate along +Y; wires along -Y",
+   "mate": "FP-dv10-1:receptacle",
+   "cavities": [],
+   "connectors": [],
+   "children": [],
+   "source": "02-electrical housings FP-dv10-1; connectors/manifest.json DT06-2S (vendor model)"
+  },
+  {
+   "id": "FP-dv10-2:receptacle",
+   "kind": "connector",
+   "name": "FP-dv10-2 receptacle · DT04-2P",
+   "family": "DT04-2P",
+   "half": "receptacle",
+   "housing": "FP-dv10-2",
+   "leg": "",
+   "glb": "connectors/DT04-2P.glb",
+   "bytes": 380996,
+   "parent": null,
+   "place": {
+    "x": 549.0,
+    "y": 556.0,
+    "z": 633.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": -180.0
+   },
+   "place_from": "provisional",
+   "confirm": true,
+   "place_note": "Headlights - E-08 LH, E-09 RH (2 of 2)'s own plug (a stand-in of 2 ways)",
+   "size_mm": {
+    "x": 17.15,
+    "y": 43.38,
+    "z": 17.54
+   },
+   "origin": "mating face centre; mate along +Y; wires along -Y",
+   "mate": "FP-dv10-2:plug",
+   "cavities": [],
+   "connectors": [],
+   "children": [],
+   "source": "02-electrical housings FP-dv10-2; connectors/manifest.json DT04-2P (vendor model)"
+  },
+  {
+   "id": "FP-dv10-2:plug",
+   "kind": "connector",
+   "name": "FP-dv10-2 plug · DT06-2S",
+   "family": "DT06-2S",
+   "half": "plug",
+   "housing": "FP-dv10-2",
+   "leg": "",
+   "glb": "connectors/DT06-2S.glb",
+   "bytes": 326508,
+   "parent": null,
+   "place": {
+    "x": 549.0,
+    "y": 556.0,
+    "z": 633.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "provisional",
+   "confirm": true,
+   "place_note": "the harness's half for Headlights - E-08 LH, E-09 RH (2 of 2) - the factory mating plug reused from the old harness, or the part's own pick (D-812); a stand-in of 2 ways",
+   "size_mm": {
+    "x": 16.5,
+    "y": 28.4,
+    "z": 17.11
+   },
+   "origin": "mating face centre; mate along +Y; wires along -Y",
+   "mate": "FP-dv10-2:receptacle",
+   "cavities": [],
+   "connectors": [],
+   "children": [],
+   "source": "02-electrical housings FP-dv10-2; connectors/manifest.json DT06-2S (vendor model)"
+  },
+  {
    "id": "FP-dv13-1:receptacle",
    "kind": "connector",
    "name": "FP-dv13-1 receptacle · DT04-2P",
@@ -18344,12 +18480,12 @@
    "bytes": 380996,
    "parent": null,
    "place": {
-    "x": -55.0,
-    "y": 781.5,
-    "z": 446.0,
+    "x": -756.0,
+    "y": 800.0,
+    "z": 395.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": -5.684341886080802e-14
+    "rz": -90.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -18378,12 +18514,12 @@
    "bytes": 326508,
    "parent": null,
    "place": {
-    "x": -55.0,
-    "y": 781.5,
-    "z": 446.0,
+    "x": -756.0,
+    "y": 800.0,
+    "z": 395.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": 179.99999999999994
+    "rz": 90.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -18412,12 +18548,12 @@
    "bytes": 380996,
    "parent": null,
    "place": {
-    "x": 55.0,
-    "y": 781.5,
-    "z": 446.0,
+    "x": 756.0,
+    "y": 800.0,
+    "z": 395.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": 0.0
+    "rz": 90.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -18446,12 +18582,12 @@
    "bytes": 326508,
    "parent": null,
    "place": {
-    "x": 55.0,
-    "y": 781.5,
-    "z": 446.0,
+    "x": 756.0,
+    "y": 800.0,
+    "z": 395.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": -180.0
+    "rz": -90.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -18481,7 +18617,7 @@
    "parent": null,
    "place": {
     "x": -90.0,
-    "y": -3150.0,
+    "y": -3106.0,
     "z": 575.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -18515,7 +18651,7 @@
    "parent": null,
    "place": {
     "x": -90.0,
-    "y": -3150.0,
+    "y": -3106.0,
     "z": 575.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -18549,7 +18685,7 @@
    "parent": null,
    "place": {
     "x": 90.0,
-    "y": -3150.0,
+    "y": -3106.0,
     "z": 575.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -18583,7 +18719,7 @@
    "parent": null,
    "place": {
     "x": 90.0,
-    "y": -3150.0,
+    "y": -3106.0,
     "z": 575.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -18616,12 +18752,12 @@
    "bytes": 380996,
    "parent": null,
    "place": {
-    "x": -790.856,
-    "y": -2984.287,
+    "x": -776.0,
+    "y": -2950.0,
     "z": 615.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": -139.63546342690265
+    "rz": -90.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -18650,12 +18786,12 @@
    "bytes": 326508,
    "parent": null,
    "place": {
-    "x": -790.856,
-    "y": -2984.287,
+    "x": -776.0,
+    "y": -2950.0,
     "z": 615.0,
     "rx": 0.0,
     "ry": 0.0,
-    "rz": 40.364536573097354
+    "rz": 90.0
    },
    "place_from": "provisional",
    "confirm": true,
@@ -19452,6 +19588,16 @@
      "z": 430
     },
     {
+     "x": 600.0,
+     "y": 800.0,
+     "z": 430.0
+    },
+    {
+     "x": 600.0,
+     "y": 773.1,
+     "z": 430.0
+    },
+    {
      "x": 600,
      "y": 560,
      "z": 430
@@ -19465,6 +19611,11 @@
      "x": 720.0,
      "y": 560.0,
      "z": 510.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
+     "z": 633.0
     },
     {
      "x": 720,
@@ -19588,17 +19739,7 @@
        "z": 430
       },
       {
-       "x": 560.0,
-       "y": 880.0,
-       "z": 430.0
-      },
-      {
        "x": 380.0,
-       "y": 880.0,
-       "z": 430.0
-      },
-      {
-       "x": 55.0,
        "y": 880.0,
        "z": 430.0
       },
@@ -19608,12 +19749,12 @@
        "z": 430.0
       },
       {
-       "x": -55.0,
+       "x": -380.0,
        "y": 880.0,
        "z": 430.0
       },
       {
-       "x": -380.0,
+       "x": -549.0,
        "y": 880.0,
        "z": 430.0
       },
@@ -19959,11 +20100,6 @@
        "z": 600.0
       },
       {
-       "x": -620.0,
-       "y": -3150.0,
-       "z": 600.0
-      },
-      {
        "x": -650,
        "y": -3150,
        "z": 600
@@ -20138,32 +20274,32 @@
        "z": 480.0
       },
       {
-       "x": 818.2,
+       "x": 688.3,
        "y": -2469.5,
        "z": 480.0
       },
       {
-       "x": 824.7,
+       "x": 684.1,
        "y": -2469.5,
-       "z": 480.9
+       "z": 480.6
       },
       {
-       "x": 829.4,
+       "x": 681.1,
        "y": -2469.5,
-       "z": 483.8
+       "z": 482.4
       },
       {
-       "x": 832.2,
+       "x": 679.3,
        "y": -2469.5,
-       "z": 488.4
+       "z": 485.4
       },
       {
-       "x": 833.2,
+       "x": 678.7,
        "y": -2469.5,
-       "z": 495.0
+       "z": 489.6
       },
       {
-       "x": 833.2,
+       "x": 678.7,
        "y": -2469.5,
        "z": 532.4
       }
@@ -20730,8 +20866,8 @@
        "z": 651.0
       }
      ],
-     "radius_mm": 10.6,
-     "conductors": 63
+     "radius_mm": 11.1,
+     "conductors": 67
     },
     {
      "to": "ECU-H:plug",
@@ -20972,32 +21108,32 @@
       },
       {
        "x": 350.0,
-       "y": -2018.2,
+       "y": -1975.2,
        "z": 1140.0
       },
       {
        "x": 349.1,
-       "y": -2011.6,
+       "y": -1968.7,
        "z": 1140.0
       },
       {
        "x": 346.2,
-       "y": -2007.0,
+       "y": -1964.0,
        "z": 1140.0
       },
       {
        "x": 341.6,
-       "y": -2004.1,
+       "y": -1961.2,
        "z": 1140.0
       },
       {
        "x": 335.0,
-       "y": -2003.2,
+       "y": -1960.2,
        "z": 1140.0
       },
       {
-       "x": 120.2,
-       "y": -2003.2,
+       "x": 55.9,
+       "y": -1960.2,
        "z": 1140.0
       }
      ],
@@ -21017,7 +21153,32 @@
       {
        "x": 399.1,
        "y": -880.0,
-       "z": 674.4
+       "z": 641.0
+      },
+      {
+       "x": 399.1,
+       "y": -880.9,
+       "z": 634.4
+      },
+      {
+       "x": 399.1,
+       "y": -883.8,
+       "z": 629.8
+      },
+      {
+       "x": 399.1,
+       "y": -888.4,
+       "z": 626.9
+      },
+      {
+       "x": 399.1,
+       "y": -895.0,
+       "z": 626.0
+      },
+      {
+       "x": 399.1,
+       "y": -1003.2,
+       "z": 626.0
       }
      ],
      "radius_mm": 3.0,
@@ -21029,38 +21190,63 @@
      "housing": "FP-dv40",
      "path": [
       {
-       "x": -620.0,
-       "y": -3150.0,
+       "x": -650,
+       "y": -3150,
+       "z": 600
+      },
+      {
+       "x": -650.0,
+       "y": -2765.0,
        "z": 600.0
       },
       {
-       "x": -620.0,
-       "y": -2848.4,
+       "x": -650.9,
+       "y": -2758.4,
        "z": 600.0
       },
       {
-       "x": -620.0,
-       "y": -2841.8,
+       "x": -653.8,
+       "y": -2753.8,
+       "z": 600.0
+      },
+      {
+       "x": -658.4,
+       "y": -2750.9,
+       "z": 600.0
+      },
+      {
+       "x": -665.0,
+       "y": -2750.0,
+       "z": 600.0
+      },
+      {
+       "x": -687.4,
+       "y": -2750.0,
+       "z": 600.0
+      },
+      {
+       "x": -694.0,
+       "y": -2750.0,
        "z": 600.9
       },
       {
-       "x": -620.0,
-       "y": -2837.2,
+       "x": -698.6,
+       "y": -2750.0,
        "z": 603.8
       },
       {
-       "x": -620.0,
-       "y": -2834.3,
+       "x": -701.5,
+       "y": -2750.0,
        "z": 608.4
       },
       {
-       "x": -620.0,
-       "y": -2833.4,
+       "x": -702.4,
+       "y": -2750.0,
        "z": 615.0
       },
       {
-       "x": -620.0,
-       "y": -2833.4,
+       "x": -702.4,
+       "y": -2750.0,
        "z": 679.8
       }
      ],
@@ -21358,30 +21544,358 @@
       {
        "x": -560.0,
        "y": 880.0,
-       "z": 409.6
+       "z": 395.0
+      },
+      {
+       "x": -560.0,
+       "y": 879.1,
+       "z": 388.4
+      },
+      {
+       "x": -560.0,
+       "y": 876.2,
+       "z": 383.8
+      },
+      {
+       "x": -560.0,
+       "y": 871.6,
+       "z": 380.9
+      },
+      {
+       "x": -560.0,
+       "y": 868.2,
+       "z": 380.5
       }
      ],
      "radius_mm": 3.0,
      "conductors": 2
     },
     {
-     "to": "FP-dv12-2:plug",
+     "to": "FP-dv37-1:plug",
      "kind": "breakout",
-     "housing": "FP-dv12-2",
+     "housing": "FP-dv37-1",
+     "path": [
+      {
+       "x": -560.0,
+       "y": -3150.0,
+       "z": 600.0
+      },
+      {
+       "x": -560.0,
+       "y": -2977.5,
+       "z": 600.0
+      },
+      {
+       "x": -560.0,
+       "y": -2970.9,
+       "z": 600.9
+      },
+      {
+       "x": -560.0,
+       "y": -2966.2,
+       "z": 603.8
+      },
+      {
+       "x": -560.0,
+       "y": -2963.4,
+       "z": 608.4
+      },
+      {
+       "x": -560.0,
+       "y": -2962.5,
+       "z": 615.0
+      },
+      {
+       "x": -560.0,
+       "y": -2962.5,
+       "z": 621.5
+      }
+     ],
+     "radius_mm": 3.0,
+     "conductors": 3
+    },
+    {
+     "to": "FP-dv37-2:plug",
+     "kind": "breakout",
+     "housing": "FP-dv37-2",
      "path": [
       {
        "x": 560.0,
+       "y": -3150.0,
+       "z": 600.0
+      },
+      {
+       "x": 560.0,
+       "y": -2977.5,
+       "z": 600.0
+      },
+      {
+       "x": 560.0,
+       "y": -2970.9,
+       "z": 600.9
+      },
+      {
+       "x": 560.0,
+       "y": -2966.2,
+       "z": 603.8
+      },
+      {
+       "x": 560.0,
+       "y": -2963.4,
+       "z": 608.4
+      },
+      {
+       "x": 560.0,
+       "y": -2962.5,
+       "z": 615.0
+      },
+      {
+       "x": 560.0,
+       "y": -2962.5,
+       "z": 621.5
+      }
+     ],
+     "radius_mm": 3.0,
+     "conductors": 3
+    },
+    {
+     "to": "FP-dv10-1:plug",
+     "kind": "breakout",
+     "housing": "FP-dv10-1",
+     "path": [
+      {
+       "x": -549.0,
        "y": 880.0,
        "z": 430.0
       },
       {
-       "x": 560.0,
-       "y": 880.0,
-       "z": 409.6
+       "x": -549.0,
+       "y": 532.6,
+       "z": 430.0
+      },
+      {
+       "x": -549.0,
+       "y": 526.0,
+       "z": 430.9
+      },
+      {
+       "x": -549.0,
+       "y": 521.4,
+       "z": 433.8
+      },
+      {
+       "x": -549.0,
+       "y": 518.5,
+       "z": 438.4
+      },
+      {
+       "x": -549.0,
+       "y": 517.6,
+       "z": 445.0
+      },
+      {
+       "x": -549.0,
+       "y": 517.6,
+       "z": 537.8
       }
      ],
      "radius_mm": 3.0,
      "conductors": 2
+    },
+    {
+     "to": "FP-dv10-2:plug",
+     "kind": "breakout",
+     "housing": "FP-dv10-2",
+     "path": [
+      {
+       "x": 720.0,
+       "y": 560.0,
+       "z": 633.0
+      },
+      {
+       "x": 720.0,
+       "y": 532.6,
+       "z": 633.0
+      },
+      {
+       "x": 719.1,
+       "y": 526.0,
+       "z": 633.0
+      },
+      {
+       "x": 716.2,
+       "y": 521.4,
+       "z": 633.0
+      },
+      {
+       "x": 711.6,
+       "y": 518.5,
+       "z": 633.0
+      },
+      {
+       "x": 705.0,
+       "y": 517.6,
+       "z": 633.0
+      },
+      {
+       "x": 644.2,
+       "y": 517.6,
+       "z": 633.0
+      }
+     ],
+     "radius_mm": 3.0,
+     "conductors": 2
+    },
+    {
+     "to": "FP-dv13-1:plug",
+     "kind": "breakout",
+     "housing": "FP-dv13-1",
+     "path": [
+      {
+       "x": -600,
+       "y": 880,
+       "z": 430
+      },
+      {
+       "x": -600.0,
+       "y": 880.0,
+       "z": 410.0
+      },
+      {
+       "x": -600.0,
+       "y": 879.1,
+       "z": 403.4
+      },
+      {
+       "x": -600.0,
+       "y": 876.2,
+       "z": 398.8
+      },
+      {
+       "x": -600.0,
+       "y": 871.6,
+       "z": 395.9
+      },
+      {
+       "x": -600.0,
+       "y": 865.0,
+       "z": 395.0
+      },
+      {
+       "x": -600.0,
+       "y": 815.0,
+       "z": 395.0
+      },
+      {
+       "x": -600.9,
+       "y": 808.4,
+       "z": 395.0
+      },
+      {
+       "x": -603.8,
+       "y": 803.8,
+       "z": 395.0
+      },
+      {
+       "x": -608.4,
+       "y": 800.9,
+       "z": 395.0
+      },
+      {
+       "x": -615.0,
+       "y": 800.0,
+       "z": 395.0
+      },
+      {
+       "x": -622.4,
+       "y": 800.0,
+       "z": 395.0
+      }
+     ],
+     "radius_mm": 3.0,
+     "conductors": 1
+    },
+    {
+     "to": "FP-dv13-2:plug",
+     "kind": "breakout",
+     "housing": "FP-dv13-2",
+     "path": [
+      {
+       "x": 600.0,
+       "y": 800.0,
+       "z": 430.0
+      },
+      {
+       "x": 600.0,
+       "y": 800.0,
+       "z": 410.0
+      },
+      {
+       "x": 600.9,
+       "y": 800.0,
+       "z": 403.4
+      },
+      {
+       "x": 603.8,
+       "y": 800.0,
+       "z": 398.8
+      },
+      {
+       "x": 608.4,
+       "y": 800.0,
+       "z": 395.9
+      },
+      {
+       "x": 615.0,
+       "y": 800.0,
+       "z": 395.0
+      },
+      {
+       "x": 622.4,
+       "y": 800.0,
+       "z": 395.0
+      }
+     ],
+     "radius_mm": 3.0,
+     "conductors": 1
+    },
+    {
+     "to": "FP-dv38-1:plug",
+     "kind": "breakout",
+     "housing": "FP-dv38-1",
+     "path": [
+      {
+       "x": -90.0,
+       "y": -3150.0,
+       "z": 600.0
+      },
+      {
+       "x": -90.0,
+       "y": -3150.0,
+       "z": 592.1
+      }
+     ],
+     "radius_mm": 3.0,
+     "conductors": 1
+    },
+    {
+     "to": "FP-dv38-2:plug",
+     "kind": "breakout",
+     "housing": "FP-dv38-2",
+     "path": [
+      {
+       "x": 90.0,
+       "y": -3150.0,
+       "z": 600.0
+      },
+      {
+       "x": 90.0,
+       "y": -3150.0,
+       "z": 592.1
+      }
+     ],
+     "radius_mm": 3.0,
+     "conductors": 1
     },
     {
      "to": "FP-dv38-3:plug",
@@ -21395,32 +21909,22 @@
       },
       {
        "x": -650.0,
-       "y": -3028.5,
+       "y": -2965.0,
        "z": 600.0
       },
       {
        "x": -650.9,
-       "y": -3022.0,
+       "y": -2958.4,
        "z": 600.0
       },
       {
        "x": -653.8,
-       "y": -3017.3,
+       "y": -2953.8,
        "z": 600.0
       },
       {
-       "x": -658.4,
-       "y": -3014.5,
-       "z": 600.0
-      },
-      {
-       "x": -665.0,
-       "y": -3013.5,
-       "z": 600.0
-      },
-      {
-       "x": -683.2,
-       "y": -3013.5,
+       "x": -655.4,
+       "y": -2952.8,
        "z": 600.0
       }
      ],
@@ -21481,13 +21985,45 @@
        "z": 430
       },
       {
+       "x": 600.0,
+       "y": 800.0,
+       "z": 430.0
+      }
+     ],
+     "radius_mm": 5.2,
+     "conductors": 13
+    },
+    {
+     "path": [
+      {
+       "x": 600.0,
+       "y": 800.0,
+       "z": 430.0
+      },
+      {
+       "x": 600.0,
+       "y": 773.1,
+       "z": 430.0
+      }
+     ],
+     "radius_mm": 5.4,
+     "conductors": 14
+    },
+    {
+     "path": [
+      {
+       "x": 600.0,
+       "y": 773.1,
+       "z": 430.0
+      },
+      {
        "x": 600,
        "y": 560,
        "z": 430
       }
      ],
-     "radius_mm": 5.2,
-     "conductors": 14
+     "radius_mm": 5.7,
+     "conductors": 16
     },
     {
      "path": [
@@ -21502,8 +22038,8 @@
        "z": 430
       }
      ],
-     "radius_mm": 5.2,
-     "conductors": 14
+     "radius_mm": 5.7,
+     "conductors": 16
     },
     {
      "path": [
@@ -21518,8 +22054,8 @@
        "z": 510.0
       }
      ],
-     "radius_mm": 5.2,
-     "conductors": 14
+     "radius_mm": 5.7,
+     "conductors": 16
     },
     {
      "path": [
@@ -21527,6 +22063,22 @@
        "x": 720.0,
        "y": 560.0,
        "z": 510.0
+      },
+      {
+       "x": 720.0,
+       "y": 560.0,
+       "z": 633.0
+      }
+     ],
+     "radius_mm": 6.3,
+     "conductors": 19
+    },
+    {
+     "path": [
+      {
+       "x": 720.0,
+       "y": 560.0,
+       "z": 633.0
       },
       {
        "x": 720,
@@ -21534,8 +22086,8 @@
        "z": 720
       }
      ],
-     "radius_mm": 5.8,
-     "conductors": 17
+     "radius_mm": 6.8,
+     "conductors": 21
     },
     {
      "path": [
@@ -21550,8 +22102,8 @@
        "z": 720
       }
      ],
-     "radius_mm": 5.8,
-     "conductors": 17
+     "radius_mm": 6.8,
+     "conductors": 21
     },
     {
      "path": [
@@ -21566,8 +22118,8 @@
        "z": 720
       }
      ],
-     "radius_mm": 5.8,
-     "conductors": 17
+     "radius_mm": 6.8,
+     "conductors": 21
     },
     {
      "path": [
@@ -21881,29 +22433,13 @@
        "z": 430
       },
       {
-       "x": 560.0,
+       "x": 380.0,
        "y": 880.0,
        "z": 430.0
       }
      ],
      "radius_mm": 5.2,
-     "conductors": 14
-    },
-    {
-     "path": [
-      {
-       "x": 560.0,
-       "y": 880.0,
-       "z": 430.0
-      },
-      {
-       "x": 380.0,
-       "y": 880.0,
-       "z": 430.0
-      }
-     ],
-     "radius_mm": 4.8,
-     "conductors": 12
+     "conductors": 13
     },
     {
      "path": [
@@ -21913,66 +22449,50 @@
        "z": 430.0
       },
       {
-       "x": 55.0,
+       "x": 0.0,
        "y": 880.0,
        "z": 430.0
       }
      ],
-     "radius_mm": 4.4,
+     "radius_mm": 4.9,
+     "conductors": 11
+    },
+    {
+     "path": [
+      {
+       "x": 0.0,
+       "y": 880.0,
+       "z": 430.0
+      },
+      {
+       "x": -380.0,
+       "y": 880.0,
+       "z": 430.0
+      }
+     ],
+     "radius_mm": 4.7,
      "conductors": 10
     },
     {
      "path": [
       {
-       "x": 55.0,
+       "x": -380.0,
        "y": 880.0,
        "z": 430.0
       },
       {
-       "x": 0.0,
+       "x": -549.0,
        "y": 880.0,
        "z": 430.0
       }
      ],
-     "radius_mm": 4.2,
-     "conductors": 9
-    },
-    {
-     "path": [
-      {
-       "x": 0.0,
-       "y": 880.0,
-       "z": 430.0
-      },
-      {
-       "x": -55.0,
-       "y": 880.0,
-       "z": 430.0
-      }
-     ],
-     "radius_mm": 4.0,
+     "radius_mm": 4.3,
      "conductors": 8
     },
     {
      "path": [
       {
-       "x": -55.0,
-       "y": 880.0,
-       "z": 430.0
-      },
-      {
-       "x": -380.0,
-       "y": 880.0,
-       "z": 430.0
-      }
-     ],
-     "radius_mm": 3.8,
-     "conductors": 7
-    },
-    {
-     "path": [
-      {
-       "x": -380.0,
+       "x": -549.0,
        "y": 880.0,
        "z": 430.0
       },
@@ -21982,8 +22502,8 @@
        "z": 430.0
       }
      ],
-     "radius_mm": 3.3,
-     "conductors": 5
+     "radius_mm": 3.6,
+     "conductors": 6
     },
     {
      "path": [
@@ -21999,7 +22519,23 @@
       }
      ],
      "radius_mm": 3.0,
-     "conductors": 2
+     "conductors": 3
+    },
+    {
+     "path": [
+      {
+       "x": -560.0,
+       "y": 880.0,
+       "z": 430.0
+      },
+      {
+       "x": -600,
+       "y": 880,
+       "z": 430
+      }
+     ],
+     "radius_mm": 3.0,
+     "conductors": 1
     },
     {
      "path": [
@@ -22014,8 +22550,8 @@
        "z": 700
       }
      ],
-     "radius_mm": 10.3,
-     "conductors": 54
+     "radius_mm": 10.9,
+     "conductors": 58
     },
     {
      "path": [
@@ -22030,8 +22566,8 @@
        "z": 700
       }
      ],
-     "radius_mm": 10.3,
-     "conductors": 54
+     "radius_mm": 10.9,
+     "conductors": 58
     },
     {
      "path": [
@@ -22046,8 +22582,8 @@
        "z": 700.0
       }
      ],
-     "radius_mm": 10.2,
-     "conductors": 52
+     "radius_mm": 10.8,
+     "conductors": 56
     },
     {
      "path": [
@@ -22062,8 +22598,8 @@
        "z": 700
       }
      ],
-     "radius_mm": 10.3,
-     "conductors": 54
+     "radius_mm": 10.9,
+     "conductors": 58
     },
     {
      "path": [
@@ -22078,8 +22614,8 @@
        "z": 700.0
       }
      ],
-     "radius_mm": 10.3,
-     "conductors": 54
+     "radius_mm": 10.9,
+     "conductors": 58
     },
     {
      "path": [
@@ -22094,8 +22630,8 @@
        "z": 700.0
       }
      ],
-     "radius_mm": 10.4,
-     "conductors": 55
+     "radius_mm": 11.0,
+     "conductors": 59
     },
     {
      "path": [
@@ -22110,8 +22646,8 @@
        "z": 700.0
       }
      ],
-     "radius_mm": 10.8,
-     "conductors": 63
+     "radius_mm": 11.4,
+     "conductors": 67
     },
     {
      "path": [
@@ -22126,8 +22662,8 @@
        "z": 700.0
       }
      ],
-     "radius_mm": 10.9,
-     "conductors": 64
+     "radius_mm": 11.5,
+     "conductors": 68
     },
     {
      "path": [
@@ -22601,29 +23137,13 @@
        "z": 600.0
       },
       {
-       "x": -620.0,
-       "y": -3150.0,
-       "z": 600.0
-      }
-     ],
-     "radius_mm": 3.0,
-     "conductors": 3
-    },
-    {
-     "path": [
-      {
-       "x": -620.0,
-       "y": -3150.0,
-       "z": 600.0
-      },
-      {
        "x": -650,
        "y": -3150,
        "z": 600
       }
      ],
      "radius_mm": 3.0,
-     "conductors": 2
+     "conductors": 3
     },
     {
      "path": [
@@ -22738,8 +23258,8 @@
      "conductors": 1
     }
    ],
-   "radius_mm": 55.9,
-   "conductors": 169,
+   "radius_mm": 58.0,
+   "conductors": 173,
    "housings": [
     "D1",
     "D2",
@@ -22751,6 +23271,8 @@
     "DP-ICU-B",
     "DP-ICU-C",
     "ECU-H",
+    "FP-dv10-1",
+    "FP-dv10-2",
     "FP-dv11-1",
     "FP-dv11-2",
     "FP-dv12-1",
@@ -23897,6 +24419,11 @@
     {
      "x": 720.0,
      "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
      "z": 510.0
     },
     {
@@ -23910,22 +24437,22 @@
      "z": 430
     },
     {
+     "x": 600.0,
+     "y": 773.1,
+     "z": 430.0
+    },
+    {
+     "x": 600.0,
+     "y": 800.0,
+     "z": 430.0
+    },
+    {
      "x": 600,
      "y": 880,
      "z": 430
     },
     {
-     "x": 560.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
      "x": 380.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
-     "x": 55.0,
      "y": 880.0,
      "z": 430.0
     },
@@ -26086,17 +26613,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2469.5,
       "z": 631.8
      }
@@ -26176,42 +26703,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2469.5,
      "z": 631.8
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -26336,7 +26863,7 @@
      "z": 292.2
     }
    ],
-   "length_mm": 3289.6
+   "length_mm": 3179.9
   },
   {
    "id": "L3-SPF-L-2",
@@ -26360,17 +26887,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2463.5,
       "z": 630.4
      }
@@ -26450,42 +26977,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2463.5,
      "z": 630.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -26610,7 +27137,7 @@
      "z": 292.2
     }
    ],
-   "length_mm": 3289.7
+   "length_mm": 3179.9
   },
   {
    "id": "L3-SPF-R-1",
@@ -26634,17 +27161,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2469.5,
       "z": 631.8
      }
@@ -26699,42 +27226,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2469.5,
      "z": 631.8
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -26824,7 +27351,7 @@
      "z": 292.2
     }
    ],
-   "length_mm": 1981.0
+   "length_mm": 1871.2
   },
   {
    "id": "L3-SPF-R-2",
@@ -26848,17 +27375,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2463.5,
       "z": 630.4
      }
@@ -26913,42 +27440,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2463.5,
      "z": 630.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -27038,7 +27565,7 @@
      "z": 292.2
     }
    ],
-   "length_mm": 1980.9
+   "length_mm": 1871.2
   },
   {
    "id": "L3-TW-L-1",
@@ -27062,17 +27589,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2469.5,
       "z": 631.8
      }
@@ -27102,42 +27629,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2469.5,
      "z": 631.8
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -27387,7 +27914,7 @@
      "z": 896.0
     }
    ],
-   "length_mm": 4622.5
+   "length_mm": 4512.7
   },
   {
    "id": "L3-TW-L-2",
@@ -27411,17 +27938,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2463.5,
       "z": 630.4
      }
@@ -27451,42 +27978,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2463.5,
      "z": 630.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -27736,7 +28263,7 @@
      "z": 896.0
     }
    ],
-   "length_mm": 4622.5
+   "length_mm": 4512.7
   },
   {
    "id": "L3-TW-R-1",
@@ -27760,17 +28287,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2469.5,
       "z": 631.8
      }
@@ -27800,42 +28327,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2469.5,
      "z": 631.8
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -27990,7 +28517,7 @@
      "z": 896.0
     }
    ],
-   "length_mm": 3223.5
+   "length_mm": 3113.7
   },
   {
    "id": "L3-TW-R-2",
@@ -28014,17 +28541,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2463.5,
       "z": 630.4
      }
@@ -28054,42 +28581,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2463.5,
      "z": 630.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -28244,7 +28771,7 @@
      "z": 896.0
     }
    ],
-   "length_mm": 3223.4
+   "length_mm": 3113.7
   },
   {
    "id": "L3-CTR-1",
@@ -28268,17 +28795,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2469.5,
       "z": 631.8
      }
@@ -28308,42 +28835,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2469.5,
      "z": 631.8
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -28438,7 +28965,7 @@
      "z": 492.0
     }
    ],
-   "length_mm": 2975.9
+   "length_mm": 2866.1
   },
   {
    "id": "L3-CTR-2",
@@ -28462,17 +28989,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2463.5,
       "z": 630.4
      }
@@ -28502,42 +29029,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2463.5,
      "z": 630.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -28632,7 +29159,7 @@
      "z": 492.0
     }
    ],
-   "length_mm": 2975.8
+   "length_mm": 2866.1
   },
   {
    "id": "L4-SPR-L-1",
@@ -28656,17 +29183,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2469.5,
       "z": 631.8
      }
@@ -28696,42 +29223,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2469.5,
      "z": 631.8
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -28796,7 +29323,7 @@
      "z": 687.0
     }
    ],
-   "length_mm": 2185.8
+   "length_mm": 2076.0
   },
   {
    "id": "L4-SPR-L-2",
@@ -28820,17 +29347,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2463.5,
       "z": 630.4
      }
@@ -28860,42 +29387,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2463.5,
      "z": 630.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -28960,7 +29487,7 @@
      "z": 687.0
     }
    ],
-   "length_mm": 2185.8
+   "length_mm": 2076.0
   },
   {
    "id": "L4-SPR-R-1",
@@ -28984,17 +29511,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2469.5,
       "z": 631.8
      }
@@ -29034,42 +29561,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2469.5,
      "z": 631.8
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -29139,7 +29666,7 @@
      "z": 687.0
     }
    ],
-   "length_mm": 960.8
+   "length_mm": 851.1
   },
   {
    "id": "L4-SPR-R-2",
@@ -29163,17 +29690,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2463.5,
       "z": 630.4
      }
@@ -29213,42 +29740,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2463.5,
      "z": 630.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -29318,7 +29845,7 @@
      "z": 687.0
     }
    ],
-   "length_mm": 960.7
+   "length_mm": 851.0
   },
   {
    "id": "L4-SUB-1",
@@ -29342,17 +29869,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2469.5,
       "z": 631.8
      }
@@ -29407,42 +29934,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2469.5,
      "z": 631.8
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -29502,7 +30029,7 @@
      "z": 499.6
     }
    ],
-   "length_mm": 1802.1
+   "length_mm": 1692.3
   },
   {
    "id": "L4-SUB-2",
@@ -29526,17 +30053,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2463.5,
       "z": 630.4
      }
@@ -29591,42 +30118,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2463.5,
      "z": 630.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -29686,7 +30213,7 @@
      "z": 499.6
     }
    ],
-   "length_mm": 1802.0
+   "length_mm": 1692.3
   },
   {
    "id": "L4-SUB-3",
@@ -29710,17 +30237,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2458.7,
       "z": 626.6
      }
@@ -29775,42 +30302,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2458.7,
      "z": 626.6
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -29870,7 +30397,7 @@
      "z": 490.4
     }
    ],
-   "length_mm": 1802.1
+   "length_mm": 1692.3
   },
   {
    "id": "L4-SUB-4",
@@ -29894,17 +30421,17 @@
    "tails": [
     [
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 532.4
      },
      {
-      "x": 833.2,
+      "x": 678.7,
       "y": -2469.5,
       "z": 618.0
      },
      {
-      "x": 829.2,
+      "x": 674.7,
       "y": -2456.0,
       "z": 621.1
      }
@@ -29959,42 +30486,42 @@
    "leg": "H",
    "path": [
     {
-     "x": 829.2,
+     "x": 674.7,
      "y": -2456.0,
      "z": 621.1
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 618.0
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
      "z": 532.4
     },
     {
-     "x": 833.2,
+     "x": 678.7,
      "y": -2469.5,
-     "z": 495.0
+     "z": 489.6
     },
     {
-     "x": 832.2,
+     "x": 679.3,
      "y": -2469.5,
-     "z": 488.4
+     "z": 485.4
     },
     {
-     "x": 829.4,
+     "x": 681.1,
      "y": -2469.5,
-     "z": 483.8
+     "z": 482.4
     },
     {
-     "x": 824.7,
+     "x": 684.1,
      "y": -2469.5,
-     "z": 480.9
+     "z": 480.6
     },
     {
-     "x": 818.2,
+     "x": 688.3,
      "y": -2469.5,
      "z": 480.0
     },
@@ -30054,7 +30581,7 @@
      "z": 490.4
     }
    ],
-   "length_mm": 1802.1
+   "length_mm": 1692.3
   },
   {
    "id": "DP-FRB-1",
@@ -36531,6 +37058,11 @@
     {
      "x": 720.0,
      "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
      "z": 510.0
     },
     {
@@ -36544,14 +37076,19 @@
      "z": 430
     },
     {
+     "x": 600.0,
+     "y": 773.1,
+     "z": 430.0
+    },
+    {
+     "x": 600.0,
+     "y": 800.0,
+     "z": 430.0
+    },
+    {
      "x": 600,
      "y": 880,
      "z": 430
-    },
-    {
-     "x": 560.0,
-     "y": 880.0,
-     "z": 430.0
     },
     {
      "x": 380.0,
@@ -36559,17 +37096,7 @@
      "z": 430.0
     },
     {
-     "x": 55.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
      "x": 0.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
-     "x": -55.0,
      "y": 880.0,
      "z": 430.0
     },
@@ -36788,6 +37315,11 @@
     {
      "x": 720.0,
      "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
      "z": 510.0
     },
     {
@@ -36801,14 +37333,19 @@
      "z": 430
     },
     {
+     "x": 600.0,
+     "y": 773.1,
+     "z": 430.0
+    },
+    {
+     "x": 600.0,
+     "y": 800.0,
+     "z": 430.0
+    },
+    {
      "x": 600,
      "y": 880,
      "z": 430
-    },
-    {
-     "x": 560.0,
-     "y": 880.0,
-     "z": 430.0
     },
     {
      "x": 380.0,
@@ -39339,44 +39876,44 @@
     ],
     [
      {
-      "x": 120.2,
-      "y": -2003.2,
+      "x": 55.9,
+      "y": -1960.2,
       "z": 1140.0
      },
      {
-      "x": 79.2,
-      "y": -2003.2,
+      "x": 44.0,
+      "y": -1960.2,
       "z": 1140.0
      },
      {
-      "x": 72.7,
-      "y": -2003.2,
+      "x": 37.4,
+      "y": -1960.2,
       "z": 1140.9
      },
      {
-      "x": 68.0,
-      "y": -2003.2,
+      "x": 32.7,
+      "y": -1960.2,
       "z": 1143.8
      },
      {
-      "x": 65.2,
-      "y": -2003.2,
+      "x": 29.9,
+      "y": -1960.2,
       "z": 1148.4
      },
      {
-      "x": 64.2,
-      "y": -2003.2,
+      "x": 29.0,
+      "y": -1960.2,
       "z": 1155.0
      },
      {
-      "x": 64.2,
-      "y": -2003.2,
-      "z": 1185.0
+      "x": 29.0,
+      "y": -1960.2,
+      "z": 1214.0
      },
      {
-      "x": 59.4,
-      "y": -2002.8,
-      "z": 1185.0
+      "x": 24.1,
+      "y": -1959.7,
+      "z": 1214.0
      }
     ]
    ],
@@ -39573,71 +40110,71 @@
     },
     {
      "x": 350.0,
-     "y": -2018.2,
+     "y": -1975.2,
      "z": 1140.0
     },
     {
      "x": 349.1,
-     "y": -2011.6,
+     "y": -1968.7,
      "z": 1140.0
     },
     {
      "x": 346.2,
-     "y": -2007.0,
+     "y": -1964.0,
      "z": 1140.0
     },
     {
      "x": 341.6,
-     "y": -2004.1,
+     "y": -1961.2,
      "z": 1140.0
     },
     {
      "x": 335.0,
-     "y": -2003.2,
+     "y": -1960.2,
      "z": 1140.0
     },
     {
-     "x": 120.2,
-     "y": -2003.2,
+     "x": 55.9,
+     "y": -1960.2,
      "z": 1140.0
     },
     {
-     "x": 79.2,
-     "y": -2003.2,
+     "x": 44.0,
+     "y": -1960.2,
      "z": 1140.0
     },
     {
-     "x": 72.7,
-     "y": -2003.2,
+     "x": 37.4,
+     "y": -1960.2,
      "z": 1140.9
     },
     {
-     "x": 68.0,
-     "y": -2003.2,
+     "x": 32.7,
+     "y": -1960.2,
      "z": 1143.8
     },
     {
-     "x": 65.2,
-     "y": -2003.2,
+     "x": 29.9,
+     "y": -1960.2,
      "z": 1148.4
     },
     {
-     "x": 64.2,
-     "y": -2003.2,
+     "x": 29.0,
+     "y": -1960.2,
      "z": 1155.0
     },
     {
-     "x": 64.2,
-     "y": -2003.2,
-     "z": 1185.0
+     "x": 29.0,
+     "y": -1960.2,
+     "z": 1214.0
     },
     {
-     "x": 59.4,
-     "y": -2002.8,
-     "z": 1185.0
+     "x": 24.1,
+     "y": -1959.7,
+     "z": 1214.0
     }
    ],
-   "length_mm": 4778.3
+   "length_mm": 4885.6
   },
   {
    "id": "DP-FRB-45",
@@ -40157,42 +40694,17 @@
     [
      {
       "x": 399.1,
-      "y": -880.0,
-      "z": 674.4
-     },
-     {
-      "x": 399.1,
-      "y": -880.0,
-      "z": 641.0
-     },
-     {
-      "x": 399.1,
-      "y": -880.9,
-      "z": 634.4
-     },
-     {
-      "x": 399.1,
-      "y": -883.8,
-      "z": 629.8
-     },
-     {
-      "x": 399.1,
-      "y": -888.4,
-      "z": 626.9
-     },
-     {
-      "x": 399.1,
-      "y": -895.0,
+      "y": -1003.2,
       "z": 626.0
      },
      {
       "x": 399.1,
-      "y": -932.5,
+      "y": -1098.3,
       "z": 626.0
      },
      {
-      "x": 401.8,
-      "y": -936.5,
+      "x": 396.4,
+      "y": -1094.3,
       "z": 626.0
      }
     ]
@@ -40266,11 +40778,6 @@
     {
      "x": 399.1,
      "y": -880.0,
-     "z": 674.4
-    },
-    {
-     "x": 399.1,
-     "y": -880.0,
      "z": 641.0
     },
     {
@@ -40295,16 +40802,21 @@
     },
     {
      "x": 399.1,
-     "y": -932.5,
+     "y": -1003.2,
      "z": 626.0
     },
     {
-     "x": 401.8,
-     "y": -936.5,
+     "x": 399.1,
+     "y": -1098.3,
+     "z": 626.0
+    },
+    {
+     "x": 396.4,
+     "y": -1094.3,
      "z": 626.0
     }
    ],
-   "length_mm": 492.9
+   "length_mm": 658.7
   },
   {
    "id": "DP-FRB-47-2",
@@ -40328,18 +40840,18 @@
    "tails": [
     [
      {
-      "x": -620.0,
-      "y": -2833.4,
+      "x": -702.4,
+      "y": -2750.0,
       "z": 679.8
      },
      {
-      "x": -620.0,
-      "y": -2833.4,
+      "x": -702.4,
+      "y": -2750.0,
       "z": 775.0
      },
      {
-      "x": -622.7,
-      "y": -2829.4,
+      "x": -698.4,
+      "y": -2747.3,
       "z": 775.0
      }
     ]
@@ -40556,52 +41068,77 @@
      "z": 600.0
     },
     {
-     "x": -620.0,
-     "y": -3150.0,
+     "x": -650,
+     "y": -3150,
+     "z": 600
+    },
+    {
+     "x": -650.0,
+     "y": -2765.0,
      "z": 600.0
     },
     {
-     "x": -620.0,
-     "y": -2848.4,
+     "x": -650.9,
+     "y": -2758.4,
      "z": 600.0
     },
     {
-     "x": -620.0,
-     "y": -2841.8,
+     "x": -653.8,
+     "y": -2753.8,
+     "z": 600.0
+    },
+    {
+     "x": -658.4,
+     "y": -2750.9,
+     "z": 600.0
+    },
+    {
+     "x": -665.0,
+     "y": -2750.0,
+     "z": 600.0
+    },
+    {
+     "x": -687.4,
+     "y": -2750.0,
+     "z": 600.0
+    },
+    {
+     "x": -694.0,
+     "y": -2750.0,
      "z": 600.9
     },
     {
-     "x": -620.0,
-     "y": -2837.2,
+     "x": -698.6,
+     "y": -2750.0,
      "z": 603.8
     },
     {
-     "x": -620.0,
-     "y": -2834.3,
+     "x": -701.5,
+     "y": -2750.0,
      "z": 608.4
     },
     {
-     "x": -620.0,
-     "y": -2833.4,
+     "x": -702.4,
+     "y": -2750.0,
      "z": 615.0
     },
     {
-     "x": -620.0,
-     "y": -2833.4,
+     "x": -702.4,
+     "y": -2750.0,
      "z": 679.8
     },
     {
-     "x": -620.0,
-     "y": -2833.4,
+     "x": -702.4,
+     "y": -2750.0,
      "z": 775.0
     },
     {
-     "x": -622.7,
-     "y": -2829.4,
+     "x": -698.4,
+     "y": -2747.3,
      "z": 775.0
     }
    ],
-   "length_mm": 5888.9
+   "length_mm": 6048.9
   },
   {
    "id": "DP-FRB-48",
@@ -42051,6 +42588,11 @@
     {
      "x": 720.0,
      "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
      "z": 510.0
     },
     {
@@ -42064,22 +42606,22 @@
      "z": 430
     },
     {
+     "x": 600.0,
+     "y": 773.1,
+     "z": 430.0
+    },
+    {
+     "x": 600.0,
+     "y": 800.0,
+     "z": 430.0
+    },
+    {
      "x": 600,
      "y": 880,
      "z": 430
     },
     {
-     "x": 560.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
      "x": 380.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
-     "x": 55.0,
      "y": 880.0,
      "z": 430.0
     },
@@ -42089,12 +42631,12 @@
      "z": 430.0
     },
     {
-     "x": -55.0,
+     "x": -380.0,
      "y": 880.0,
      "z": 430.0
     },
     {
-     "x": -380.0,
+     "x": -549.0,
      "y": 880.0,
      "z": 430.0
     },
@@ -42355,6 +42897,11 @@
     {
      "x": 720.0,
      "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
      "z": 510.0
     },
     {
@@ -42368,22 +42915,22 @@
      "z": 430
     },
     {
+     "x": 600.0,
+     "y": 773.1,
+     "z": 430.0
+    },
+    {
+     "x": 600.0,
+     "y": 800.0,
+     "z": 430.0
+    },
+    {
      "x": 600,
      "y": 880,
      "z": 430
     },
     {
-     "x": 560.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
      "x": 380.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
-     "x": 55.0,
      "y": 880.0,
      "z": 430.0
     },
@@ -42393,12 +42940,12 @@
      "z": 430.0
     },
     {
-     "x": -55.0,
+     "x": -380.0,
      "y": 880.0,
      "z": 430.0
     },
     {
-     "x": -380.0,
+     "x": -549.0,
      "y": 880.0,
      "z": 430.0
     },
@@ -42634,6 +43181,11 @@
     {
      "x": 720.0,
      "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
      "z": 510.0
     },
     {
@@ -42829,6 +43381,11 @@
      "x": 720,
      "y": 560,
      "z": 720
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
+     "z": 633.0
     },
     {
      "x": 720.0,
@@ -43460,11 +44017,6 @@
     },
     {
      "x": -560.0,
-     "y": -3150.0,
-     "z": 600.0
-    },
-    {
-     "x": -620.0,
      "y": -3150.0,
      "z": 600.0
     },
@@ -48850,6 +49402,11 @@
     {
      "x": 720.0,
      "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
      "z": 510.0
     },
     {
@@ -48863,14 +49420,19 @@
      "z": 430
     },
     {
+     "x": 600.0,
+     "y": 773.1,
+     "z": 430.0
+    },
+    {
+     "x": 600.0,
+     "y": 800.0,
+     "z": 430.0
+    },
+    {
      "x": 600,
      "y": 880,
      "z": 430
-    },
-    {
-     "x": 560.0,
-     "y": 880.0,
-     "z": 430.0
     },
     {
      "x": 380.0,
@@ -48878,17 +49440,7 @@
      "z": 430.0
     },
     {
-     "x": 55.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
      "x": 0.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
-     "x": -55.0,
      "y": 880.0,
      "z": 430.0
     },
@@ -49107,6 +49659,11 @@
     {
      "x": 720.0,
      "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
      "z": 510.0
     },
     {
@@ -49120,14 +49677,19 @@
      "z": 430
     },
     {
+     "x": 600.0,
+     "y": 773.1,
+     "z": 430.0
+    },
+    {
+     "x": 600.0,
+     "y": 800.0,
+     "z": 430.0
+    },
+    {
      "x": 600,
      "y": 880,
      "z": 430
-    },
-    {
-     "x": 560.0,
-     "y": 880.0,
-     "z": 430.0
     },
     {
      "x": 380.0,
@@ -55606,42 +56168,22 @@
     [
      {
       "x": -560.0,
-      "y": 880.0,
-      "z": 409.6
+      "y": 868.2,
+      "z": 380.5
      },
      {
       "x": -560.0,
-      "y": 880.0,
-      "z": 395.0
-     },
-     {
-      "x": -560.0,
-      "y": 880.9,
-      "z": 388.4
-     },
-     {
-      "x": -560.0,
-      "y": 883.8,
-      "z": 383.8
-     },
-     {
-      "x": -560.0,
-      "y": 888.4,
-      "z": 380.9
-     },
-     {
-      "x": -560.0,
-      "y": 895.0,
+      "y": 865.0,
       "z": 380.0
      },
      {
       "x": -560.0,
-      "y": 951.4,
+      "y": 773.1,
       "z": 380.0
      },
      {
-      "x": -557.3,
-      "y": 947.4,
+      "x": -562.7,
+      "y": 777.1,
       "z": 380.0
      }
     ]
@@ -55750,6 +56292,11 @@
     {
      "x": 720.0,
      "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
      "z": 510.0
     },
     {
@@ -55763,22 +56310,22 @@
      "z": 430
     },
     {
+     "x": 600.0,
+     "y": 773.1,
+     "z": 430.0
+    },
+    {
+     "x": 600.0,
+     "y": 800.0,
+     "z": 430.0
+    },
+    {
      "x": 600,
      "y": 880,
      "z": 430
     },
     {
-     "x": 560.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
      "x": 380.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
-     "x": 55.0,
      "y": 880.0,
      "z": 430.0
     },
@@ -55788,24 +56335,19 @@
      "z": 430.0
     },
     {
-     "x": -55.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
      "x": -380.0,
      "y": 880.0,
      "z": 430.0
     },
     {
-     "x": -560.0,
+     "x": -549.0,
      "y": 880.0,
      "z": 430.0
     },
     {
      "x": -560.0,
      "y": 880.0,
-     "z": 409.6
+     "z": 430.0
     },
     {
      "x": -560.0,
@@ -55814,36 +56356,41 @@
     },
     {
      "x": -560.0,
-     "y": 880.9,
+     "y": 879.1,
      "z": 388.4
     },
     {
      "x": -560.0,
-     "y": 883.8,
+     "y": 876.2,
      "z": 383.8
     },
     {
      "x": -560.0,
-     "y": 888.4,
+     "y": 871.6,
      "z": 380.9
     },
     {
      "x": -560.0,
-     "y": 895.0,
+     "y": 868.2,
+     "z": 380.5
+    },
+    {
+     "x": -560.0,
+     "y": 865.0,
      "z": 380.0
     },
     {
      "x": -560.0,
-     "y": 951.4,
+     "y": 773.1,
      "z": 380.0
     },
     {
-     "x": -557.3,
-     "y": 947.4,
+     "x": -562.7,
+     "y": 777.1,
      "z": 380.0
     }
    ],
-   "length_mm": 4058.6
+   "length_mm": 4094.1
   },
   {
    "id": "N51-2",
@@ -55868,43 +56415,18 @@
     [
      {
       "x": -560.0,
-      "y": -3150.0,
-      "z": 600.0
+      "y": -2962.5,
+      "z": 621.5
      },
      {
       "x": -560.0,
-      "y": -3158.8,
-      "z": 600.0
+      "y": -2962.5,
+      "z": 715.0
      },
      {
-      "x": -560.0,
-      "y": -3162.0,
-      "z": 600.5
-     },
-     {
-      "x": -560.0,
-      "y": -3164.2,
-      "z": 601.8
-     },
-     {
-      "x": -560.0,
-      "y": -3165.6,
-      "z": 604.1
-     },
-     {
-      "x": -560.0,
-      "y": -3166.0,
-      "z": 607.2
-     },
-     {
-      "x": -560.0,
-      "y": -3166.0,
-      "z": 680.0
-     },
-     {
-      "x": -562.2,
-      "y": -3162.0,
-      "z": 684.6
+      "x": -557.8,
+      "y": -2966.5,
+      "z": 719.6
      }
     ]
    ],
@@ -56121,41 +56643,46 @@
     },
     {
      "x": -560.0,
-     "y": -3158.8,
+     "y": -2977.5,
      "z": 600.0
     },
     {
      "x": -560.0,
-     "y": -3162.0,
-     "z": 600.5
+     "y": -2970.9,
+     "z": 600.9
     },
     {
      "x": -560.0,
-     "y": -3164.2,
-     "z": 601.8
+     "y": -2966.2,
+     "z": 603.8
     },
     {
      "x": -560.0,
-     "y": -3165.6,
-     "z": 604.1
+     "y": -2963.4,
+     "z": 608.4
     },
     {
      "x": -560.0,
-     "y": -3166.0,
-     "z": 607.2
+     "y": -2962.5,
+     "z": 615.0
     },
     {
      "x": -560.0,
-     "y": -3166.0,
-     "z": 680.0
+     "y": -2962.5,
+     "z": 621.5
     },
     {
-     "x": -562.2,
-     "y": -3162.0,
-     "z": 684.6
+     "x": -560.0,
+     "y": -2962.5,
+     "z": 715.0
+    },
+    {
+     "x": -557.8,
+     "y": -2966.5,
+     "z": 719.6
     }
    ],
-   "length_mm": 5337.9
+   "length_mm": 5541.4
   },
   {
    "id": "N51-3",
@@ -56570,43 +57097,43 @@
     ],
     [
      {
-      "x": 560.0,
-      "y": 880.0,
-      "z": 409.6
+      "x": 600.0,
+      "y": 773.1,
+      "z": 430.0
      },
      {
-      "x": 560.0,
-      "y": 880.0,
+      "x": 600.0,
+      "y": 773.1,
       "z": 395.0
      },
      {
-      "x": 560.0,
-      "y": 880.9,
+      "x": 599.1,
+      "y": 773.1,
       "z": 388.4
      },
      {
-      "x": 560.0,
-      "y": 883.8,
+      "x": 596.2,
+      "y": 773.1,
       "z": 383.8
      },
      {
-      "x": 560.0,
-      "y": 888.4,
+      "x": 591.6,
+      "y": 773.1,
       "z": 380.9
      },
      {
-      "x": 560.0,
-      "y": 895.0,
+      "x": 585.0,
+      "y": 773.1,
       "z": 380.0
      },
      {
       "x": 560.0,
-      "y": 951.4,
+      "y": 773.1,
       "z": 380.0
      },
      {
-      "x": 562.7,
-      "y": 947.4,
+      "x": 557.3,
+      "y": 777.1,
       "z": 380.0
      }
     ]
@@ -56715,6 +57242,11 @@
     {
      "x": 720.0,
      "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
      "z": 510.0
     },
     {
@@ -56728,57 +57260,47 @@
      "z": 430
     },
     {
-     "x": 600,
-     "y": 880,
-     "z": 430
-    },
-    {
-     "x": 560.0,
-     "y": 880.0,
+     "x": 600.0,
+     "y": 773.1,
      "z": 430.0
     },
     {
-     "x": 560.0,
-     "y": 880.0,
-     "z": 409.6
-    },
-    {
-     "x": 560.0,
-     "y": 880.0,
+     "x": 600.0,
+     "y": 773.1,
      "z": 395.0
     },
     {
-     "x": 560.0,
-     "y": 880.9,
+     "x": 599.1,
+     "y": 773.1,
      "z": 388.4
     },
     {
-     "x": 560.0,
-     "y": 883.8,
+     "x": 596.2,
+     "y": 773.1,
      "z": 383.8
     },
     {
-     "x": 560.0,
-     "y": 888.4,
+     "x": 591.6,
+     "y": 773.1,
      "z": 380.9
     },
     {
-     "x": 560.0,
-     "y": 895.0,
+     "x": 585.0,
+     "y": 773.1,
      "z": 380.0
     },
     {
      "x": 560.0,
-     "y": 951.4,
+     "y": 773.1,
      "z": 380.0
     },
     {
-     "x": 562.7,
-     "y": 947.4,
+     "x": 557.3,
+     "y": 777.1,
      "z": 380.0
     }
    ],
-   "length_mm": 2933.5
+   "length_mm": 2755.2
   },
   {
    "id": "N52-2",
@@ -56803,43 +57325,18 @@
     [
      {
       "x": 560.0,
-      "y": -3150.0,
-      "z": 600.0
+      "y": -2962.5,
+      "z": 621.5
      },
      {
       "x": 560.0,
-      "y": -3158.8,
-      "z": 600.0
+      "y": -2962.5,
+      "z": 715.0
      },
      {
-      "x": 560.0,
-      "y": -3162.0,
-      "z": 600.5
-     },
-     {
-      "x": 560.0,
-      "y": -3164.2,
-      "z": 601.8
-     },
-     {
-      "x": 560.0,
-      "y": -3165.6,
-      "z": 604.1
-     },
-     {
-      "x": 560.0,
-      "y": -3166.0,
-      "z": 607.2
-     },
-     {
-      "x": 560.0,
-      "y": -3166.0,
-      "z": 680.0
-     },
-     {
-      "x": 557.8,
-      "y": -3162.0,
-      "z": 684.6
+      "x": 562.2,
+      "y": -2966.5,
+      "z": 719.6
      }
     ]
    ],
@@ -57036,41 +57533,46 @@
     },
     {
      "x": 560.0,
-     "y": -3158.8,
+     "y": -2977.5,
      "z": 600.0
     },
     {
      "x": 560.0,
-     "y": -3162.0,
-     "z": 600.5
+     "y": -2970.9,
+     "z": 600.9
     },
     {
      "x": 560.0,
-     "y": -3164.2,
-     "z": 601.8
+     "y": -2966.2,
+     "z": 603.8
     },
     {
      "x": 560.0,
-     "y": -3165.6,
-     "z": 604.1
+     "y": -2963.4,
+     "z": 608.4
     },
     {
      "x": 560.0,
-     "y": -3166.0,
-     "z": 607.2
+     "y": -2962.5,
+     "z": 615.0
     },
     {
      "x": 560.0,
-     "y": -3166.0,
-     "z": 680.0
+     "y": -2962.5,
+     "z": 621.5
     },
     {
-     "x": 557.8,
-     "y": -3162.0,
-     "z": 684.6
+     "x": 560.0,
+     "y": -2962.5,
+     "z": 715.0
+    },
+    {
+     "x": 562.2,
+     "y": -2966.5,
+     "z": 719.6
     }
    ],
-   "length_mm": 4212.8
+   "length_mm": 4416.3
   },
   {
    "id": "N52-3",
@@ -57813,6 +58315,430 @@
    "length_mm": 801.6
   },
   {
+   "id": "N53-3",
+   "circuit": "PMU pin 26 (O3)",
+   "housing": "",
+   "cav": 0,
+   "awg": "12",
+   "colour": "RED",
+   "state": "LIVE",
+   "lands_on": "The high beams - Splice at the nose → 14 AWG branch to each lamp plug, terminal RL (12 AWG, was L2-F1 2) - and a 16 AWG tap to DP-ICU-C 8",
+   "src": "PMU pin 26 (O3)",
+   "hex": "#c62828",
+   "radius_mm": 1.45,
+   "parent": null,
+   "kind": "splice",
+   "resolved": "read from the cavity's lands_on",
+   "from": {
+    "part": "PMU-H:plug",
+    "label": "N53 on the PMU-24's plug"
+   },
+   "tails": [
+    [
+     {
+      "x": -549.0,
+      "y": 517.6,
+      "z": 537.8
+     },
+     {
+      "x": -549.0,
+      "y": 517.6,
+      "z": 633.0
+     },
+     {
+      "x": -551.7,
+      "y": 521.6,
+      "z": 633.0
+     }
+    ]
+   ],
+   "to": {
+    "part": "FP-dv10-1:plug",
+    "label": "FP-dv10-1 plug · DT06-2S"
+   },
+   "leg": "H",
+   "path": [
+    {
+     "x": 278.3,
+     "y": -831.6,
+     "z": 627.8
+    },
+    {
+     "x": 274.3,
+     "y": -822.1,
+     "z": 625.2
+    },
+    {
+     "x": 274.3,
+     "y": -865.0,
+     "z": 625.2
+    },
+    {
+     "x": 274.3,
+     "y": -871.6,
+     "z": 626.2
+    },
+    {
+     "x": 274.3,
+     "y": -876.2,
+     "z": 629.0
+    },
+    {
+     "x": 274.3,
+     "y": -879.1,
+     "z": 633.7
+    },
+    {
+     "x": 274.3,
+     "y": -880.0,
+     "z": 640.2
+    },
+    {
+     "x": 274.3,
+     "y": -880.0,
+     "z": 651.0
+    },
+    {
+     "x": 274.3,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 315.0,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 348.8,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 399.1,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 420,
+     "y": -880,
+     "z": 700
+    },
+    {
+     "x": 469.5,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 720,
+     "y": -880,
+     "z": 700
+    },
+    {
+     "x": 720,
+     "y": -740,
+     "z": 700
+    },
+    {
+     "x": 720,
+     "y": -740,
+     "z": 720
+    },
+    {
+     "x": 720,
+     "y": -560,
+     "z": 720
+    },
+    {
+     "x": 720,
+     "y": 560,
+     "z": 720
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
+     "z": 510.0
+    },
+    {
+     "x": 720,
+     "y": 560,
+     "z": 430
+    },
+    {
+     "x": 600,
+     "y": 560,
+     "z": 430
+    },
+    {
+     "x": 600.0,
+     "y": 773.1,
+     "z": 430.0
+    },
+    {
+     "x": 600.0,
+     "y": 800.0,
+     "z": 430.0
+    },
+    {
+     "x": 600,
+     "y": 880,
+     "z": 430
+    },
+    {
+     "x": 380.0,
+     "y": 880.0,
+     "z": 430.0
+    },
+    {
+     "x": 0.0,
+     "y": 880.0,
+     "z": 430.0
+    },
+    {
+     "x": -380.0,
+     "y": 880.0,
+     "z": 430.0
+    },
+    {
+     "x": -549.0,
+     "y": 880.0,
+     "z": 430.0
+    },
+    {
+     "x": -549.0,
+     "y": 532.6,
+     "z": 430.0
+    },
+    {
+     "x": -549.0,
+     "y": 526.0,
+     "z": 430.9
+    },
+    {
+     "x": -549.0,
+     "y": 521.4,
+     "z": 433.8
+    },
+    {
+     "x": -549.0,
+     "y": 518.5,
+     "z": 438.4
+    },
+    {
+     "x": -549.0,
+     "y": 517.6,
+     "z": 445.0
+    },
+    {
+     "x": -549.0,
+     "y": 517.6,
+     "z": 537.8
+    },
+    {
+     "x": -549.0,
+     "y": 517.6,
+     "z": 633.0
+    },
+    {
+     "x": -551.7,
+     "y": 521.6,
+     "z": 633.0
+    }
+   ],
+   "length_mm": 4486.6
+  },
+  {
+   "id": "N53-4",
+   "circuit": "PMU pin 26 (O3)",
+   "housing": "",
+   "cav": 0,
+   "awg": "12",
+   "colour": "RED",
+   "state": "LIVE",
+   "lands_on": "The high beams - Splice at the nose → 14 AWG branch to each lamp plug, terminal RL (12 AWG, was L2-F1 2) - and a 16 AWG tap to DP-ICU-C 8",
+   "src": "PMU pin 26 (O3)",
+   "hex": "#c62828",
+   "radius_mm": 1.45,
+   "parent": null,
+   "kind": "splice",
+   "resolved": "read from the cavity's lands_on",
+   "from": {
+    "part": "PMU-H:plug",
+    "label": "N53 on the PMU-24's plug"
+   },
+   "tails": [
+    [
+     {
+      "x": 644.2,
+      "y": 517.6,
+      "z": 633.0
+     },
+     {
+      "x": 549.0,
+      "y": 517.6,
+      "z": 633.0
+     },
+     {
+      "x": 546.3,
+      "y": 521.6,
+      "z": 633.0
+     }
+    ]
+   ],
+   "to": {
+    "part": "FP-dv10-2:plug",
+    "label": "FP-dv10-2 plug · DT06-2S"
+   },
+   "leg": "H",
+   "path": [
+    {
+     "x": 278.3,
+     "y": -831.6,
+     "z": 627.8
+    },
+    {
+     "x": 274.3,
+     "y": -822.1,
+     "z": 625.2
+    },
+    {
+     "x": 274.3,
+     "y": -865.0,
+     "z": 625.2
+    },
+    {
+     "x": 274.3,
+     "y": -871.6,
+     "z": 626.2
+    },
+    {
+     "x": 274.3,
+     "y": -876.2,
+     "z": 629.0
+    },
+    {
+     "x": 274.3,
+     "y": -879.1,
+     "z": 633.7
+    },
+    {
+     "x": 274.3,
+     "y": -880.0,
+     "z": 640.2
+    },
+    {
+     "x": 274.3,
+     "y": -880.0,
+     "z": 651.0
+    },
+    {
+     "x": 274.3,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 315.0,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 348.8,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 399.1,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 420,
+     "y": -880,
+     "z": 700
+    },
+    {
+     "x": 469.5,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 720,
+     "y": -880,
+     "z": 700
+    },
+    {
+     "x": 720,
+     "y": -740,
+     "z": 700
+    },
+    {
+     "x": 720,
+     "y": -740,
+     "z": 720
+    },
+    {
+     "x": 720,
+     "y": -560,
+     "z": 720
+    },
+    {
+     "x": 720,
+     "y": 560,
+     "z": 720
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 532.6,
+     "z": 633.0
+    },
+    {
+     "x": 719.1,
+     "y": 526.0,
+     "z": 633.0
+    },
+    {
+     "x": 716.2,
+     "y": 521.4,
+     "z": 633.0
+    },
+    {
+     "x": 711.6,
+     "y": 518.5,
+     "z": 633.0
+    },
+    {
+     "x": 705.0,
+     "y": 517.6,
+     "z": 633.0
+    },
+    {
+     "x": 644.2,
+     "y": 517.6,
+     "z": 633.0
+    },
+    {
+     "x": 549.0,
+     "y": 517.6,
+     "z": 633.0
+    },
+    {
+     "x": 546.3,
+     "y": 521.6,
+     "z": 633.0
+    }
+   ],
+   "length_mm": 2342.6
+  },
+  {
    "id": "N54",
    "circuit": "PMU pin 11 (O6)",
    "housing": "",
@@ -57877,42 +58803,22 @@
     [
      {
       "x": -560.0,
-      "y": 880.0,
-      "z": 409.6
+      "y": 868.2,
+      "z": 380.5
      },
      {
       "x": -560.0,
-      "y": 880.0,
-      "z": 395.0
-     },
-     {
-      "x": -560.0,
-      "y": 880.9,
-      "z": 388.4
-     },
-     {
-      "x": -560.0,
-      "y": 883.8,
-      "z": 383.8
-     },
-     {
-      "x": -560.0,
-      "y": 888.4,
-      "z": 380.9
-     },
-     {
-      "x": -560.0,
-      "y": 895.0,
+      "y": 865.0,
       "z": 380.0
      },
      {
       "x": -560.0,
-      "y": 951.4,
+      "y": 773.1,
       "z": 380.0
      },
      {
-      "x": -562.7,
-      "y": 947.4,
+      "x": -557.3,
+      "y": 777.1,
       "z": 380.0
      }
     ]
@@ -58021,6 +58927,11 @@
     {
      "x": 720.0,
      "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
      "z": 510.0
     },
     {
@@ -58034,22 +58945,22 @@
      "z": 430
     },
     {
+     "x": 600.0,
+     "y": 773.1,
+     "z": 430.0
+    },
+    {
+     "x": 600.0,
+     "y": 800.0,
+     "z": 430.0
+    },
+    {
      "x": 600,
      "y": 880,
      "z": 430
     },
     {
-     "x": 560.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
      "x": 380.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
-     "x": 55.0,
      "y": 880.0,
      "z": 430.0
     },
@@ -58059,24 +58970,19 @@
      "z": 430.0
     },
     {
-     "x": -55.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
      "x": -380.0,
      "y": 880.0,
      "z": 430.0
     },
     {
-     "x": -560.0,
+     "x": -549.0,
      "y": 880.0,
      "z": 430.0
     },
     {
      "x": -560.0,
      "y": 880.0,
-     "z": 409.6
+     "z": 430.0
     },
     {
      "x": -560.0,
@@ -58085,36 +58991,41 @@
     },
     {
      "x": -560.0,
-     "y": 880.9,
+     "y": 879.1,
      "z": 388.4
     },
     {
      "x": -560.0,
-     "y": 883.8,
+     "y": 876.2,
      "z": 383.8
     },
     {
      "x": -560.0,
-     "y": 888.4,
+     "y": 871.6,
      "z": 380.9
     },
     {
      "x": -560.0,
-     "y": 895.0,
+     "y": 868.2,
+     "z": 380.5
+    },
+    {
+     "x": -560.0,
+     "y": 865.0,
      "z": 380.0
     },
     {
      "x": -560.0,
-     "y": 951.4,
+     "y": 773.1,
      "z": 380.0
     },
     {
-     "x": -562.7,
-     "y": 947.4,
+     "x": -557.3,
+     "y": 777.1,
      "z": 380.0
     }
    ],
-   "length_mm": 4058.7
+   "length_mm": 4094.2
   },
   {
    "id": "N54-2",
@@ -58138,43 +59049,43 @@
    "tails": [
     [
      {
-      "x": 560.0,
-      "y": 880.0,
-      "z": 409.6
+      "x": 600.0,
+      "y": 773.1,
+      "z": 430.0
      },
      {
-      "x": 560.0,
-      "y": 880.0,
+      "x": 600.0,
+      "y": 773.1,
       "z": 395.0
      },
      {
-      "x": 560.0,
-      "y": 880.9,
+      "x": 599.1,
+      "y": 773.1,
       "z": 388.4
      },
      {
-      "x": 560.0,
-      "y": 883.8,
+      "x": 596.2,
+      "y": 773.1,
       "z": 383.8
      },
      {
-      "x": 560.0,
-      "y": 888.4,
+      "x": 591.6,
+      "y": 773.1,
       "z": 380.9
      },
      {
-      "x": 560.0,
-      "y": 895.0,
+      "x": 585.0,
+      "y": 773.1,
       "z": 380.0
      },
      {
       "x": 560.0,
-      "y": 951.4,
+      "y": 773.1,
       "z": 380.0
      },
      {
-      "x": 557.3,
-      "y": 947.4,
+      "x": 562.7,
+      "y": 777.1,
       "z": 380.0
      }
     ]
@@ -58283,6 +59194,11 @@
     {
      "x": 720.0,
      "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
      "z": 510.0
     },
     {
@@ -58296,57 +59212,47 @@
      "z": 430
     },
     {
-     "x": 600,
-     "y": 880,
-     "z": 430
-    },
-    {
-     "x": 560.0,
-     "y": 880.0,
+     "x": 600.0,
+     "y": 773.1,
      "z": 430.0
     },
     {
-     "x": 560.0,
-     "y": 880.0,
-     "z": 409.6
-    },
-    {
-     "x": 560.0,
-     "y": 880.0,
+     "x": 600.0,
+     "y": 773.1,
      "z": 395.0
     },
     {
-     "x": 560.0,
-     "y": 880.9,
+     "x": 599.1,
+     "y": 773.1,
      "z": 388.4
     },
     {
-     "x": 560.0,
-     "y": 883.8,
+     "x": 596.2,
+     "y": 773.1,
      "z": 383.8
     },
     {
-     "x": 560.0,
-     "y": 888.4,
+     "x": 591.6,
+     "y": 773.1,
      "z": 380.9
     },
     {
-     "x": 560.0,
-     "y": 895.0,
+     "x": 585.0,
+     "y": 773.1,
      "z": 380.0
     },
     {
      "x": 560.0,
-     "y": 951.4,
+     "y": 773.1,
      "z": 380.0
     },
     {
-     "x": 557.3,
-     "y": 947.4,
+     "x": 562.7,
+     "y": 777.1,
      "z": 380.0
     }
    ],
-   "length_mm": 2938.7
+   "length_mm": 2760.4
   },
   {
    "id": "N54-3",
@@ -58370,44 +59276,19 @@
    "tails": [
     [
      {
-      "x": -55.0,
-      "y": 880.0,
-      "z": 430.0
+      "x": -622.4,
+      "y": 800.0,
+      "z": 395.0
      },
      {
-      "x": -55.0,
-      "y": 827.1,
-      "z": 430.0
+      "x": -717.6,
+      "y": 800.0,
+      "z": 395.0
      },
      {
-      "x": -55.0,
-      "y": 823.9,
-      "z": 430.4
-     },
-     {
-      "x": -55.0,
-      "y": 821.7,
-      "z": 431.8
-     },
-     {
-      "x": -55.0,
-      "y": 820.3,
-      "z": 434.0
-     },
-     {
-      "x": -55.0,
-      "y": 819.9,
-      "z": 437.2
-     },
-     {
-      "x": -55.0,
-      "y": 819.9,
-      "z": 446.0
-     },
-     {
-      "x": -52.3,
-      "y": 815.9,
-      "z": 446.0
+      "x": -721.6,
+      "y": 797.3,
+      "z": 395.0
      }
     ]
    ],
@@ -58515,6 +59396,11 @@
     {
      "x": 720.0,
      "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
      "z": 510.0
     },
     {
@@ -58528,22 +59414,22 @@
      "z": 430
     },
     {
+     "x": 600.0,
+     "y": 773.1,
+     "z": 430.0
+    },
+    {
+     "x": 600.0,
+     "y": 800.0,
+     "z": 430.0
+    },
+    {
      "x": 600,
      "y": 880,
      "z": 430
     },
     {
-     "x": 560.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
      "x": 380.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
-     "x": 55.0,
      "y": 880.0,
      "z": 430.0
     },
@@ -58553,47 +59439,92 @@
      "z": 430.0
     },
     {
-     "x": -55.0,
+     "x": -380.0,
      "y": 880.0,
      "z": 430.0
     },
     {
-     "x": -55.0,
-     "y": 827.1,
+     "x": -549.0,
+     "y": 880.0,
      "z": 430.0
     },
     {
-     "x": -55.0,
-     "y": 823.9,
-     "z": 430.4
+     "x": -560.0,
+     "y": 880.0,
+     "z": 430.0
     },
     {
-     "x": -55.0,
-     "y": 821.7,
-     "z": 431.8
+     "x": -600,
+     "y": 880,
+     "z": 430
     },
     {
-     "x": -55.0,
-     "y": 820.3,
-     "z": 434.0
+     "x": -600.0,
+     "y": 880.0,
+     "z": 410.0
     },
     {
-     "x": -55.0,
-     "y": 819.9,
-     "z": 437.2
+     "x": -600.0,
+     "y": 879.1,
+     "z": 403.4
     },
     {
-     "x": -55.0,
-     "y": 819.9,
-     "z": 446.0
+     "x": -600.0,
+     "y": 876.2,
+     "z": 398.8
     },
     {
-     "x": -52.3,
-     "y": 815.9,
-     "z": 446.0
+     "x": -600.0,
+     "y": 871.6,
+     "z": 395.9
+    },
+    {
+     "x": -600.0,
+     "y": 865.0,
+     "z": 395.0
+    },
+    {
+     "x": -600.0,
+     "y": 815.0,
+     "z": 395.0
+    },
+    {
+     "x": -600.9,
+     "y": 808.4,
+     "z": 395.0
+    },
+    {
+     "x": -603.8,
+     "y": 803.8,
+     "z": 395.0
+    },
+    {
+     "x": -608.4,
+     "y": 800.9,
+     "z": 395.0
+    },
+    {
+     "x": -615.0,
+     "y": 800.0,
+     "z": 395.0
+    },
+    {
+     "x": -622.4,
+     "y": 800.0,
+     "z": 395.0
+    },
+    {
+     "x": -717.6,
+     "y": 800.0,
+     "z": 395.0
+    },
+    {
+     "x": -721.6,
+     "y": 797.3,
+     "z": 395.0
     }
    ],
-   "length_mm": 3511.5
+   "length_mm": 4204.1
   },
   {
    "id": "N54-4",
@@ -58617,44 +59548,19 @@
    "tails": [
     [
      {
-      "x": 55.0,
-      "y": 880.0,
-      "z": 430.0
+      "x": 622.4,
+      "y": 800.0,
+      "z": 395.0
      },
      {
-      "x": 55.0,
-      "y": 827.1,
-      "z": 430.0
+      "x": 717.6,
+      "y": 800.0,
+      "z": 395.0
      },
      {
-      "x": 55.0,
-      "y": 823.9,
-      "z": 430.4
-     },
-     {
-      "x": 55.0,
-      "y": 821.7,
-      "z": 431.8
-     },
-     {
-      "x": 55.0,
-      "y": 820.3,
-      "z": 434.0
-     },
-     {
-      "x": 55.0,
-      "y": 819.9,
-      "z": 437.2
-     },
-     {
-      "x": 55.0,
-      "y": 819.9,
-      "z": 446.0
-     },
-     {
-      "x": 57.7,
-      "y": 815.9,
-      "z": 446.0
+      "x": 721.6,
+      "y": 802.7,
+      "z": 395.0
      }
     ]
    ],
@@ -58762,6 +59668,11 @@
     {
      "x": 720.0,
      "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
      "z": 510.0
     },
     {
@@ -58775,62 +59686,57 @@
      "z": 430
     },
     {
-     "x": 600,
-     "y": 880,
-     "z": 430
-    },
-    {
-     "x": 560.0,
-     "y": 880.0,
+     "x": 600.0,
+     "y": 773.1,
      "z": 430.0
     },
     {
-     "x": 380.0,
-     "y": 880.0,
+     "x": 600.0,
+     "y": 800.0,
      "z": 430.0
     },
     {
-     "x": 55.0,
-     "y": 880.0,
-     "z": 430.0
+     "x": 600.0,
+     "y": 800.0,
+     "z": 410.0
     },
     {
-     "x": 55.0,
-     "y": 827.1,
-     "z": 430.0
+     "x": 600.9,
+     "y": 800.0,
+     "z": 403.4
     },
     {
-     "x": 55.0,
-     "y": 823.9,
-     "z": 430.4
+     "x": 603.8,
+     "y": 800.0,
+     "z": 398.8
     },
     {
-     "x": 55.0,
-     "y": 821.7,
-     "z": 431.8
+     "x": 608.4,
+     "y": 800.0,
+     "z": 395.9
     },
     {
-     "x": 55.0,
-     "y": 820.3,
-     "z": 434.0
+     "x": 615.0,
+     "y": 800.0,
+     "z": 395.0
     },
     {
-     "x": 55.0,
-     "y": 819.9,
-     "z": 437.2
+     "x": 622.4,
+     "y": 800.0,
+     "z": 395.0
     },
     {
-     "x": 55.0,
-     "y": 819.9,
-     "z": 446.0
+     "x": 717.6,
+     "y": 800.0,
+     "z": 395.0
     },
     {
-     "x": 57.7,
-     "y": 815.9,
-     "z": 446.0
+     "x": 721.6,
+     "y": 802.7,
+     "z": 395.0
     }
    ],
-   "length_mm": 3401.5
+   "length_mm": 2849.9
   },
   {
    "id": "N54-5",
@@ -58855,43 +59761,18 @@
     [
      {
       "x": -560.0,
-      "y": -3150.0,
-      "z": 600.0
+      "y": -2962.5,
+      "z": 621.5
      },
      {
       "x": -560.0,
-      "y": -3158.8,
-      "z": 600.0
+      "y": -2962.5,
+      "z": 715.0
      },
      {
-      "x": -560.0,
-      "y": -3162.0,
-      "z": 600.5
-     },
-     {
-      "x": -560.0,
-      "y": -3164.2,
-      "z": 601.8
-     },
-     {
-      "x": -560.0,
-      "y": -3165.6,
-      "z": 604.1
-     },
-     {
-      "x": -560.0,
-      "y": -3166.0,
-      "z": 607.2
-     },
-     {
-      "x": -560.0,
-      "y": -3166.0,
-      "z": 680.0
-     },
-     {
-      "x": -557.8,
-      "y": -3162.0,
-      "z": 684.6
+      "x": -562.2,
+      "y": -2966.5,
+      "z": 719.6
      }
     ]
    ],
@@ -59108,41 +59989,46 @@
     },
     {
      "x": -560.0,
-     "y": -3158.8,
+     "y": -2977.5,
      "z": 600.0
     },
     {
      "x": -560.0,
-     "y": -3162.0,
-     "z": 600.5
+     "y": -2970.9,
+     "z": 600.9
     },
     {
      "x": -560.0,
-     "y": -3164.2,
-     "z": 601.8
+     "y": -2966.2,
+     "z": 603.8
     },
     {
      "x": -560.0,
-     "y": -3165.6,
-     "z": 604.1
+     "y": -2963.4,
+     "z": 608.4
     },
     {
      "x": -560.0,
-     "y": -3166.0,
-     "z": 607.2
+     "y": -2962.5,
+     "z": 615.0
     },
     {
      "x": -560.0,
-     "y": -3166.0,
-     "z": 680.0
+     "y": -2962.5,
+     "z": 621.5
     },
     {
-     "x": -557.8,
-     "y": -3162.0,
-     "z": 684.6
+     "x": -560.0,
+     "y": -2962.5,
+     "z": 715.0
+    },
+    {
+     "x": -562.2,
+     "y": -2966.5,
+     "z": 719.6
     }
    ],
-   "length_mm": 5338.0
+   "length_mm": 5541.5
   },
   {
    "id": "N54-6",
@@ -59167,43 +60053,18 @@
     [
      {
       "x": 560.0,
-      "y": -3150.0,
-      "z": 600.0
+      "y": -2962.5,
+      "z": 621.5
      },
      {
       "x": 560.0,
-      "y": -3158.8,
-      "z": 600.0
+      "y": -2962.5,
+      "z": 715.0
      },
      {
-      "x": 560.0,
-      "y": -3162.0,
-      "z": 600.5
-     },
-     {
-      "x": 560.0,
-      "y": -3164.2,
-      "z": 601.8
-     },
-     {
-      "x": 560.0,
-      "y": -3165.6,
-      "z": 604.1
-     },
-     {
-      "x": 560.0,
-      "y": -3166.0,
-      "z": 607.2
-     },
-     {
-      "x": 560.0,
-      "y": -3166.0,
-      "z": 680.0
-     },
-     {
-      "x": 562.2,
-      "y": -3162.0,
-      "z": 684.6
+      "x": 557.8,
+      "y": -2966.5,
+      "z": 719.6
      }
     ]
    ],
@@ -59400,41 +60261,46 @@
     },
     {
      "x": 560.0,
-     "y": -3158.8,
+     "y": -2977.5,
      "z": 600.0
     },
     {
      "x": 560.0,
-     "y": -3162.0,
-     "z": 600.5
+     "y": -2970.9,
+     "z": 600.9
     },
     {
      "x": 560.0,
-     "y": -3164.2,
-     "z": 601.8
+     "y": -2966.2,
+     "z": 603.8
     },
     {
      "x": 560.0,
-     "y": -3165.6,
-     "z": 604.1
+     "y": -2963.4,
+     "z": 608.4
     },
     {
      "x": 560.0,
-     "y": -3166.0,
-     "z": 607.2
+     "y": -2962.5,
+     "z": 615.0
     },
     {
      "x": 560.0,
-     "y": -3166.0,
-     "z": 680.0
+     "y": -2962.5,
+     "z": 621.5
     },
     {
-     "x": 562.2,
-     "y": -3162.0,
-     "z": 684.6
+     "x": 560.0,
+     "y": -2962.5,
+     "z": 715.0
+    },
+    {
+     "x": 557.8,
+     "y": -2966.5,
+     "z": 719.6
     }
    ],
-   "length_mm": 4218.0
+   "length_mm": 4421.5
   },
   {
    "id": "N54-7",
@@ -59460,7 +60326,7 @@
      {
       "x": -90.0,
       "y": -3150.0,
-      "z": 600.0
+      "z": 592.1
      },
      {
       "x": -90.0,
@@ -59489,12 +60355,12 @@
      },
      {
       "x": -90.0,
-      "y": -3111.6,
+      "y": -3067.6,
       "z": 575.0
      },
      {
       "x": -87.3,
-      "y": -3115.6,
+      "y": -3071.6,
       "z": 575.0
      }
     ]
@@ -59708,6 +60574,11 @@
     {
      "x": -90.0,
      "y": -3150.0,
+     "z": 592.1
+    },
+    {
+     "x": -90.0,
+     "y": -3150.0,
      "z": 586.2
     },
     {
@@ -59732,16 +60603,16 @@
     },
     {
      "x": -90.0,
-     "y": -3111.6,
+     "y": -3067.6,
      "z": 575.0
     },
     {
      "x": -87.3,
-     "y": -3115.6,
+     "y": -3071.6,
      "z": 575.0
     }
    ],
-   "length_mm": 4832.2
+   "length_mm": 4876.2
   },
   {
    "id": "N54-8",
@@ -59767,7 +60638,7 @@
      {
       "x": 90.0,
       "y": -3150.0,
-      "z": 600.0
+      "z": 592.1
      },
      {
       "x": 90.0,
@@ -59796,12 +60667,12 @@
      },
      {
       "x": 90.0,
-      "y": -3111.6,
+      "y": -3067.6,
       "z": 575.0
      },
      {
       "x": 92.7,
-      "y": -3115.6,
+      "y": -3071.6,
       "z": 575.0
      }
     ]
@@ -60005,6 +60876,11 @@
     {
      "x": 90.0,
      "y": -3150.0,
+     "z": 592.1
+    },
+    {
+     "x": 90.0,
+     "y": -3150.0,
      "z": 586.2
     },
     {
@@ -60029,16 +60905,16 @@
     },
     {
      "x": 90.0,
-     "y": -3111.6,
+     "y": -3067.6,
      "z": 575.0
     },
     {
      "x": 92.7,
-     "y": -3115.6,
+     "y": -3071.6,
      "z": 575.0
     }
    ],
-   "length_mm": 4652.2
+   "length_mm": 4696.2
   },
   {
    "id": "N54-9",
@@ -60062,43 +60938,53 @@
    "tails": [
     [
      {
-      "x": -683.2,
-      "y": -3013.5,
+      "x": -655.4,
+      "y": -2952.8,
       "z": 600.0
      },
      {
-      "x": -759.2,
-      "y": -3013.5,
+      "x": -658.4,
+      "y": -2950.9,
       "z": 600.0
      },
      {
-      "x": -762.2,
-      "y": -3013.5,
+      "x": -665.0,
+      "y": -2950.0,
+      "z": 600.0
+     },
+     {
+      "x": -730.9,
+      "y": -2950.0,
+      "z": 600.0
+     },
+     {
+      "x": -733.8,
+      "y": -2950.0,
       "z": 600.4
      },
      {
-      "x": -764.3,
-      "y": -3013.5,
+      "x": -735.9,
+      "y": -2950.0,
       "z": 601.7
      },
      {
-      "x": -765.6,
-      "y": -3013.5,
+      "x": -737.2,
+      "y": -2950.0,
       "z": 603.8
      },
      {
-      "x": -766.0,
-      "y": -3013.5,
+      "x": -737.6,
+      "y": -2950.0,
       "z": 606.8
      },
      {
-      "x": -766.0,
-      "y": -3013.5,
+      "x": -737.6,
+      "y": -2950.0,
       "z": 615.0
      },
      {
-      "x": -770.7,
-      "y": -3012.3,
+      "x": -741.6,
+      "y": -2952.7,
       "z": 615.0
      }
     ]
@@ -60315,82 +61201,77 @@
      "z": 600.0
     },
     {
-     "x": -620.0,
-     "y": -3150.0,
-     "z": 600.0
-    },
-    {
      "x": -650,
      "y": -3150,
      "z": 600
     },
     {
      "x": -650.0,
-     "y": -3028.5,
+     "y": -2965.0,
      "z": 600.0
     },
     {
      "x": -650.9,
-     "y": -3022.0,
+     "y": -2958.4,
      "z": 600.0
     },
     {
      "x": -653.8,
-     "y": -3017.3,
+     "y": -2953.8,
+     "z": 600.0
+    },
+    {
+     "x": -655.4,
+     "y": -2952.8,
      "z": 600.0
     },
     {
      "x": -658.4,
-     "y": -3014.5,
+     "y": -2950.9,
      "z": 600.0
     },
     {
      "x": -665.0,
-     "y": -3013.5,
+     "y": -2950.0,
      "z": 600.0
     },
     {
-     "x": -683.2,
-     "y": -3013.5,
+     "x": -730.9,
+     "y": -2950.0,
      "z": 600.0
     },
     {
-     "x": -759.2,
-     "y": -3013.5,
-     "z": 600.0
-    },
-    {
-     "x": -762.2,
-     "y": -3013.5,
+     "x": -733.8,
+     "y": -2950.0,
      "z": 600.4
     },
     {
-     "x": -764.3,
-     "y": -3013.5,
+     "x": -735.9,
+     "y": -2950.0,
      "z": 601.7
     },
     {
-     "x": -765.6,
-     "y": -3013.5,
+     "x": -737.2,
+     "y": -2950.0,
      "z": 603.8
     },
     {
-     "x": -766.0,
-     "y": -3013.5,
+     "x": -737.6,
+     "y": -2950.0,
      "z": 606.8
     },
     {
-     "x": -766.0,
-     "y": -3013.5,
+     "x": -737.6,
+     "y": -2950.0,
      "z": 615.0
     },
     {
-     "x": -770.7,
-     "y": -3012.3,
+     "x": -741.6,
+     "y": -2952.7,
      "z": 615.0
     }
    ],
-   "length_mm": 5592.2
+   "length_mm": 5627.3
   },
   {
    "id": "N54-10",
@@ -62140,6 +63021,11 @@
     {
      "x": 720.0,
      "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
      "z": 510.0
     },
     {
@@ -62153,22 +63039,22 @@
      "z": 430
     },
     {
+     "x": 600.0,
+     "y": 773.1,
+     "z": 430.0
+    },
+    {
+     "x": 600.0,
+     "y": 800.0,
+     "z": 430.0
+    },
+    {
      "x": 600,
      "y": 880,
      "z": 430
     },
     {
-     "x": 560.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
      "x": 380.0,
-     "y": 880.0,
-     "z": 430.0
-    },
-    {
-     "x": 55.0,
      "y": 880.0,
      "z": 430.0
     },
@@ -62178,12 +63064,12 @@
      "z": 430.0
     },
     {
-     "x": -55.0,
+     "x": -380.0,
      "y": 880.0,
      "z": 430.0
     },
     {
-     "x": -380.0,
+     "x": -549.0,
      "y": 880.0,
      "z": 430.0
     },
@@ -62373,6 +63259,11 @@
      "x": 720,
      "y": 560,
      "z": 720
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
+     "z": 633.0
     },
     {
      "x": 720.0,
@@ -62614,43 +63505,18 @@
     [
      {
       "x": -560.0,
-      "y": -3150.0,
-      "z": 600.0
+      "y": -2962.5,
+      "z": 621.5
      },
      {
       "x": -560.0,
-      "y": -3158.8,
-      "z": 600.0
+      "y": -2962.5,
+      "z": 715.0
      },
      {
-      "x": -560.0,
-      "y": -3162.0,
-      "z": 600.5
-     },
-     {
-      "x": -560.0,
-      "y": -3164.2,
-      "z": 601.8
-     },
-     {
-      "x": -560.0,
-      "y": -3165.6,
-      "z": 604.1
-     },
-     {
-      "x": -560.0,
-      "y": -3166.0,
-      "z": 607.2
-     },
-     {
-      "x": -560.0,
-      "y": -3166.0,
-      "z": 680.0
-     },
-     {
-      "x": -562.2,
-      "y": -3162.0,
-      "z": 675.4
+      "x": -557.8,
+      "y": -2966.5,
+      "z": 710.4
      }
     ]
    ],
@@ -62867,41 +63733,46 @@
     },
     {
      "x": -560.0,
-     "y": -3158.8,
+     "y": -2977.5,
      "z": 600.0
     },
     {
      "x": -560.0,
-     "y": -3162.0,
-     "z": 600.5
+     "y": -2970.9,
+     "z": 600.9
     },
     {
      "x": -560.0,
-     "y": -3164.2,
-     "z": 601.8
+     "y": -2966.2,
+     "z": 603.8
     },
     {
      "x": -560.0,
-     "y": -3165.6,
-     "z": 604.1
+     "y": -2963.4,
+     "z": 608.4
     },
     {
      "x": -560.0,
-     "y": -3166.0,
-     "z": 607.2
+     "y": -2962.5,
+     "z": 615.0
     },
     {
      "x": -560.0,
-     "y": -3166.0,
-     "z": 680.0
+     "y": -2962.5,
+     "z": 621.5
     },
     {
-     "x": -562.2,
-     "y": -3162.0,
-     "z": 675.4
+     "x": -560.0,
+     "y": -2962.5,
+     "z": 715.0
+    },
+    {
+     "x": -557.8,
+     "y": -2966.5,
+     "z": 710.4
     }
    ],
-   "length_mm": 5335.0
+   "length_mm": 5538.5
   },
   {
    "id": "N129-2",
@@ -62926,43 +63797,18 @@
     [
      {
       "x": 560.0,
-      "y": -3150.0,
-      "z": 600.0
+      "y": -2962.5,
+      "z": 621.5
      },
      {
       "x": 560.0,
-      "y": -3158.8,
-      "z": 600.0
+      "y": -2962.5,
+      "z": 715.0
      },
      {
-      "x": 560.0,
-      "y": -3162.0,
-      "z": 600.5
-     },
-     {
-      "x": 560.0,
-      "y": -3164.2,
-      "z": 601.8
-     },
-     {
-      "x": 560.0,
-      "y": -3165.6,
-      "z": 604.1
-     },
-     {
-      "x": 560.0,
-      "y": -3166.0,
-      "z": 607.2
-     },
-     {
-      "x": 560.0,
-      "y": -3166.0,
-      "z": 680.0
-     },
-     {
-      "x": 557.8,
-      "y": -3162.0,
-      "z": 675.4
+      "x": 562.2,
+      "y": -2966.5,
+      "z": 710.4
      }
     ]
    ],
@@ -63159,41 +64005,46 @@
     },
     {
      "x": 560.0,
-     "y": -3158.8,
+     "y": -2977.5,
      "z": 600.0
     },
     {
      "x": 560.0,
-     "y": -3162.0,
-     "z": 600.5
+     "y": -2970.9,
+     "z": 600.9
     },
     {
      "x": 560.0,
-     "y": -3164.2,
-     "z": 601.8
+     "y": -2966.2,
+     "z": 603.8
     },
     {
      "x": 560.0,
-     "y": -3165.6,
-     "z": 604.1
+     "y": -2963.4,
+     "z": 608.4
     },
     {
      "x": 560.0,
-     "y": -3166.0,
-     "z": 607.2
+     "y": -2962.5,
+     "z": 615.0
     },
     {
      "x": 560.0,
-     "y": -3166.0,
-     "z": 680.0
+     "y": -2962.5,
+     "z": 621.5
     },
     {
-     "x": 557.8,
-     "y": -3162.0,
-     "z": 675.4
+     "x": 560.0,
+     "y": -2962.5,
+     "z": 715.0
+    },
+    {
+     "x": 562.2,
+     "y": -2966.5,
+     "z": 710.4
     }
    ],
-   "length_mm": 4215.0
+   "length_mm": 4418.5
   },
   {
    "id": "N129-3",
@@ -64538,6 +65389,430 @@
     }
    ],
    "length_mm": 376.2
+  },
+  {
+   "id": "PMU-39-2",
+   "circuit": "PMU pin 39 (O2)",
+   "housing": "",
+   "cav": 0,
+   "awg": "12",
+   "colour": "RED",
+   "state": "LIVE",
+   "lands_on": "Splice at the nose → 14 AWG branch to each lamp plug, terminal RY (was L2-F1 1)",
+   "src": "PMU pin 39 (O2)",
+   "hex": "#c62828",
+   "radius_mm": 1.45,
+   "parent": null,
+   "kind": "splice",
+   "resolved": "read from the cavity's lands_on",
+   "from": {
+    "part": "PMU-H:plug",
+    "label": "PMU-39 on the PMU-24's plug"
+   },
+   "tails": [
+    [
+     {
+      "x": -549.0,
+      "y": 517.6,
+      "z": 537.8
+     },
+     {
+      "x": -549.0,
+      "y": 517.6,
+      "z": 633.0
+     },
+     {
+      "x": -546.3,
+      "y": 521.6,
+      "z": 633.0
+     }
+    ]
+   ],
+   "to": {
+    "part": "FP-dv10-1:plug",
+    "label": "FP-dv10-1 plug · DT06-2S"
+   },
+   "leg": "H",
+   "path": [
+    {
+     "x": 278.3,
+     "y": -831.6,
+     "z": 632.9
+    },
+    {
+     "x": 274.3,
+     "y": -822.1,
+     "z": 625.2
+    },
+    {
+     "x": 274.3,
+     "y": -865.0,
+     "z": 625.2
+    },
+    {
+     "x": 274.3,
+     "y": -871.6,
+     "z": 626.2
+    },
+    {
+     "x": 274.3,
+     "y": -876.2,
+     "z": 629.0
+    },
+    {
+     "x": 274.3,
+     "y": -879.1,
+     "z": 633.7
+    },
+    {
+     "x": 274.3,
+     "y": -880.0,
+     "z": 640.2
+    },
+    {
+     "x": 274.3,
+     "y": -880.0,
+     "z": 651.0
+    },
+    {
+     "x": 274.3,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 315.0,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 348.8,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 399.1,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 420,
+     "y": -880,
+     "z": 700
+    },
+    {
+     "x": 469.5,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 720,
+     "y": -880,
+     "z": 700
+    },
+    {
+     "x": 720,
+     "y": -740,
+     "z": 700
+    },
+    {
+     "x": 720,
+     "y": -740,
+     "z": 720
+    },
+    {
+     "x": 720,
+     "y": -560,
+     "z": 720
+    },
+    {
+     "x": 720,
+     "y": 560,
+     "z": 720
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
+     "z": 510.0
+    },
+    {
+     "x": 720,
+     "y": 560,
+     "z": 430
+    },
+    {
+     "x": 600,
+     "y": 560,
+     "z": 430
+    },
+    {
+     "x": 600.0,
+     "y": 773.1,
+     "z": 430.0
+    },
+    {
+     "x": 600.0,
+     "y": 800.0,
+     "z": 430.0
+    },
+    {
+     "x": 600,
+     "y": 880,
+     "z": 430
+    },
+    {
+     "x": 380.0,
+     "y": 880.0,
+     "z": 430.0
+    },
+    {
+     "x": 0.0,
+     "y": 880.0,
+     "z": 430.0
+    },
+    {
+     "x": -380.0,
+     "y": 880.0,
+     "z": 430.0
+    },
+    {
+     "x": -549.0,
+     "y": 880.0,
+     "z": 430.0
+    },
+    {
+     "x": -549.0,
+     "y": 532.6,
+     "z": 430.0
+    },
+    {
+     "x": -549.0,
+     "y": 526.0,
+     "z": 430.9
+    },
+    {
+     "x": -549.0,
+     "y": 521.4,
+     "z": 433.8
+    },
+    {
+     "x": -549.0,
+     "y": 518.5,
+     "z": 438.4
+    },
+    {
+     "x": -549.0,
+     "y": 517.6,
+     "z": 445.0
+    },
+    {
+     "x": -549.0,
+     "y": 517.6,
+     "z": 537.8
+    },
+    {
+     "x": -549.0,
+     "y": 517.6,
+     "z": 633.0
+    },
+    {
+     "x": -546.3,
+     "y": 521.6,
+     "z": 633.0
+    }
+   ],
+   "length_mm": 4488.8
+  },
+  {
+   "id": "PMU-39-3",
+   "circuit": "PMU pin 39 (O2)",
+   "housing": "",
+   "cav": 0,
+   "awg": "12",
+   "colour": "RED",
+   "state": "LIVE",
+   "lands_on": "Splice at the nose → 14 AWG branch to each lamp plug, terminal RY (was L2-F1 1)",
+   "src": "PMU pin 39 (O2)",
+   "hex": "#c62828",
+   "radius_mm": 1.45,
+   "parent": null,
+   "kind": "splice",
+   "resolved": "read from the cavity's lands_on",
+   "from": {
+    "part": "PMU-H:plug",
+    "label": "PMU-39 on the PMU-24's plug"
+   },
+   "tails": [
+    [
+     {
+      "x": 644.2,
+      "y": 517.6,
+      "z": 633.0
+     },
+     {
+      "x": 549.0,
+      "y": 517.6,
+      "z": 633.0
+     },
+     {
+      "x": 551.7,
+      "y": 521.6,
+      "z": 633.0
+     }
+    ]
+   ],
+   "to": {
+    "part": "FP-dv10-2:plug",
+    "label": "FP-dv10-2 plug · DT06-2S"
+   },
+   "leg": "H",
+   "path": [
+    {
+     "x": 278.3,
+     "y": -831.6,
+     "z": 632.9
+    },
+    {
+     "x": 274.3,
+     "y": -822.1,
+     "z": 625.2
+    },
+    {
+     "x": 274.3,
+     "y": -865.0,
+     "z": 625.2
+    },
+    {
+     "x": 274.3,
+     "y": -871.6,
+     "z": 626.2
+    },
+    {
+     "x": 274.3,
+     "y": -876.2,
+     "z": 629.0
+    },
+    {
+     "x": 274.3,
+     "y": -879.1,
+     "z": 633.7
+    },
+    {
+     "x": 274.3,
+     "y": -880.0,
+     "z": 640.2
+    },
+    {
+     "x": 274.3,
+     "y": -880.0,
+     "z": 651.0
+    },
+    {
+     "x": 274.3,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 315.0,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 348.8,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 399.1,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 420,
+     "y": -880,
+     "z": 700
+    },
+    {
+     "x": 469.5,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 720,
+     "y": -880,
+     "z": 700
+    },
+    {
+     "x": 720,
+     "y": -740,
+     "z": 700
+    },
+    {
+     "x": 720,
+     "y": -740,
+     "z": 720
+    },
+    {
+     "x": 720,
+     "y": -560,
+     "z": 720
+    },
+    {
+     "x": 720,
+     "y": 560,
+     "z": 720
+    },
+    {
+     "x": 720.0,
+     "y": 560.0,
+     "z": 633.0
+    },
+    {
+     "x": 720.0,
+     "y": 532.6,
+     "z": 633.0
+    },
+    {
+     "x": 719.1,
+     "y": 526.0,
+     "z": 633.0
+    },
+    {
+     "x": 716.2,
+     "y": 521.4,
+     "z": 633.0
+    },
+    {
+     "x": 711.6,
+     "y": 518.5,
+     "z": 633.0
+    },
+    {
+     "x": 705.0,
+     "y": 517.6,
+     "z": 633.0
+    },
+    {
+     "x": 644.2,
+     "y": 517.6,
+     "z": 633.0
+    },
+    {
+     "x": 549.0,
+     "y": 517.6,
+     "z": 633.0
+    },
+    {
+     "x": 551.7,
+     "y": 521.6,
+     "z": 633.0
+    }
+   ],
+   "length_mm": 2344.8
   },
   {
    "id": "PMU-9",
@@ -66146,7 +67421,7 @@
    "part": "frb",
    "name": "Fuse & Relay Box (FRB)",
    "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, two rows of seven; at the inboard end a minis' block of 7 x 4 - the 21 minis in a boxed grid of three rows, under them F30's MAXI lying across five slots and the laptop's USB-C (D-777) lying across two (D-779); under the relays the four blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776) · · · · 2026-10-23 (D-803, Y166): the face under a gasketed printed flip cover (P321), hinged at its windscreen edge, latched at its rear, inside the dash's own cover - the water from the cowl seam stops at the gasket",
-   "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair mated in a DRBF-1A flange inboard of the box at the end of a short sealed pigtail out of the box's inboard end face, low (D-768, D-797). The power on two booted 3/8 posts low in its outboard end face: C03's red feed from the jump box and C16's black ground back to it (D-797, D-798, D-801), each on a short lead under the board to J4 / J5 (D-799). The FRB comes out by unplugging its DRB and undoing the two posts' nuts. The harness runs unbroken from the DRB to every device's own plug (D-803, Y161): the old panel's leg plugs and dash bundles are struck; the engine leg's L1-E1 to L1-E3 wait on the jump box's connector (Y162). The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)",
+   "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair mated in a DRBF-1A flange inboard of the box at the end of a short sealed pigtail out of the box's inboard end face, low (D-768, D-797). The power on two booted 3/8 posts low in its outboard end face: C03's red feed from the jump box and C16's black ground back to it (D-797, D-798, D-801), each on a short lead under the board to J4 / J5 (D-799). The FRB comes out by unplugging its DRB and undoing the two posts' nuts. The harness runs unbroken from the DRB to every device's own plug (D-803, Y161): the old panel's leg plugs and dash bundles are struck; the engine leg crosses the firewall on the jump box's DP-JMP (D-808). The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731)",
    "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 184 x 79 x 38 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778, D-799). Its power's two booted 3/8 posts leave its outboard (passenger) end low (D-801), room for a wrench beside it (confirm with the dash); its wires leave through one flat sealed grommet low in its inboard end, on a pigtail to the DRB pair about 200 mm inboard of it (D-768, D-797)",
    "items": [
     "frb-face-labels",

@@ -422,7 +422,7 @@ def main():
     hdp = cyl(P["HDP_BODY_R"], x1, hdp_c[1], hdp_c[2], P["HDP_DEPTH"] - 4.0, (-1, 0, 0))
     box.add("L4-AMP-BODY", "L4-AMP's receptacle body and jam nut inside the +x wall (the scene draws the pair)", hdp, "black",
             what="the multi-pin plug's body behind the wall", source="00-CAR SP-8270", on="beside", scene=False)
-    box.port("L4-AMP", "receptacle", [ox1 + 2.54, hdp_c[1] - cyo, hdp_c[2] + ft, 0.0, 0.0, -90.0], "+x",
+    box.port("L4-AMP", "receptacle", [ox1 - cxo + 2.54, hdp_c[1] - cyo, hdp_c[2] + ft, 0.0, 0.0, -90.0], "+x",   # centred on the box as y is
              housing="L4-AMP", variant=hs["box_side"], plug=hs["leg_side"])
 
     # ---- the heavy conductors inside, each on its lugs, washers and nuts: C12 and the battery's - from the clamps' studs,

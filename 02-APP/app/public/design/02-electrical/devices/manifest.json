@@ -1497,7 +1497,7 @@
    "y": 177.3,
    "z": 115.03
   },
-  "bytes": 2332728,
+  "bytes": 2333464,
   "origin": "base centre: z=0 the back, the lens +z",
   "standin": false,
   "cad": "7-inch-universal-headlight-grabcad",
@@ -2785,7 +2785,7 @@
  },
  "_meta": {
   "version": 1,
-  "built": "2026-10-25T12:57:10-06:00",
+  "built": "2026-10-25T13:02:49-06:00",
   "work": "Y28",
   "ruling": "D-515",
   "frame": "every glb in mm, z up, in the part's own frame (00-design README §13); each entry's origin says where its zero is",
@@ -3062,22 +3062,22 @@
     "stamp": "6177bad4b2b01ea5"
    },
    "headlight-7in": {
-    "bytes": 2332728,
+    "bytes": 2333464,
     "bbox": [
      [
+      -88.619,
       -88.663,
-      -88.663,
-      0.355
+      0.002
      ],
      [
-      88.619,
+      88.663,
       88.638,
-      115.381
+      115.028
      ]
     ],
-    "triangles": 119481,
+    "triangles": 119533,
     "standin": false,
-    "stamp": "1243dc863f3c7ee7"
+    "stamp": "e660a34dc60ec8e9"
    },
    "horn": {
     "bytes": 12688,

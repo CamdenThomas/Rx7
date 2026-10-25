@@ -730,6 +730,13 @@ def harness_v3(rec, scene, metas, out):
     JMP_CAB = "DP-JMP:receptacle" if "DP-JMP:receptacle" in parts else "jmp-drb-cabin-plug"
     JMP_BAY = "DP-JMP:plug" if "DP-JMP:plug" in parts else "jmp-drb-bay-plug"
     BOX_PORT["jmp"] = JMP_CAB
+    # words a run uses for a device without naming it: the beams are the headlamps' (DV10)
+    SAYS = [(re.compile(r"high beam|low beam|HEAD_(?:LOW|HIGH)|lamp plug, terminal R[LY]", re.I), "DV10")]
+
+    def said(*words):
+        text = " ".join(x or "" for x in words)
+        return [pid for rx_, key in SAYS if rx_.search(text) for pid in dev_by_key.get(key, [])]
+
     jobs = []          # {"w", "src" (part id), "cav", "targets": [part ids]}
     covered = set()
     for h in housings:
@@ -749,6 +756,7 @@ def harness_v3(rec, scene, metas, out):
                  "parent": None, "kind": "harness"}
             if drb:                       # a box's DRB: the run starts at the harness's half there
                 targets, how = resolve(h, cv) if code == "DP-JMP" else run_targets(cv)
+                targets = list(dict.fromkeys(targets + said(cv.get("lands_on"), cv.get("circuit"))))
                 if code != "DP-JMP" and "DP-JMP" in (cv.get("lands_on") or ""):
                     targets = [JMP_CAB]
                     how = "to the engine leg's DRB at the jump box (D-808)"
@@ -773,7 +781,7 @@ def harness_v3(rec, scene, metas, out):
         for k, (nid, src, dst, awg, col) in enumerate(leads):
             cv = {"lands_on": dst, "circuit": src, "src": src, "route": (re.search(r"\broute (RT\d+)", dst) or [None, ""])[1]}
             targets, how = run_targets(cv)
-            targets = [t for t in targets if t != "pmu"]
+            targets = [t for t in targets if t != "pmu"] + said(dst, src)
             if "DP-JMP" in dst:
                 targets, how = [JMP_CAB], "to the engine leg's DRB at the jump box (D-808)"
             if not targets and "Spare" not in src:
@@ -896,10 +904,25 @@ def harness_v3(rec, scene, metas, out):
         code = "FP-%s" % pid[4:]
         d0 = dev_point(pid)
         tree = "eng" if engine_dev(pid) else "cab"
-        q = nearest(tree, d0)[4]
-        dxy = _sub(q, d0)
+        org = parts[pid].get("origin") or ""
+        sz = parts[pid].get("size_mm") or {}
+        back = None                    # a lamp or a gauge plugs in at its back, never at its lens (D-812)
+        if "lens at +y" in org:
+            back = (0.0, -(sz.get("y") or 40.0) / 2.0 - 25.0, (sz.get("z") or 40.0) / 2.0)
+        elif re.search(r"z=0 the (back|can's back)", org):
+            back = (0.0, 0.0, -25.0)
+        if back is not None:
+            at = world(pid, back)
+            mid = world(pid, (0.0, 0.0, (sz.get("z") or 40.0) / 2.0) if "lens at +y" in org else (0.0, 0.0, 30.0))
+            dxy = _sub(at, mid)
+            if math.hypot(dxy[0], dxy[1]) < 1.0:          # straight down or up: away toward the harness instead
+                dxy = _sub(nearest(tree, at)[4], at)
+        else:
+            q = nearest(tree, d0)[4]
+            dxy = _sub(q, d0)
         ln = math.hypot(dxy[0], dxy[1]) or 1.0
-        at = _add(d0, [dxy[0] / ln * 45.0, dxy[1] / ln * 45.0, 0.0])
+        if back is None:
+            at = _add(d0, [dxy[0] / ln * 45.0, dxy[1] / ln * 45.0, 0.0])
         r = G._place(*at, rz=facing((dxy[0] / ln, dxy[1] / ln)) - 180.0)
         name = parts[pid]["name"]
         for qp in (G._conn_part(code, "receptacle", "DT04-%dP" % ways, cman, r, None, "provisional", "", [],

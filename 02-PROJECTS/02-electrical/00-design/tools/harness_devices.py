@@ -158,7 +158,7 @@ FOUND = {
         "file": "7-inch-universal-headlight-grabcad/7inch head light.step",
         "cad": "7-inch-universal-headlight-grabcad", "fits": "close",
         "licence": "GrabCAD community terms (no licence stated by the uploader)",
-        "rot": [0, -90, 0], "linear": 0.2, "angular": 0.4, "mat": "dark",
+        "rot": [0, 90, 0], "linear": 0.2, "angular": 0.4, "mat": "dark",       # the lens is at the file's -x (it faced the driver)
         "origin": "base centre: z=0 the back, the lens +z"},
     "servo-fs5115m": {
         "what": "FEETECH FS5109M standard servo - the FS5115M's case (DV59, luxury LP19)",
