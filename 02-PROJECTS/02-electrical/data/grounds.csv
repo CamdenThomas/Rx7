@@ -1,5 +1,4 @@
 id,zone,return,awg,qty,ft,note,star,kind,hold
-G02,L3,"K9 85 → the FRB's ground bar J5, on its board (K9 moved onto the FRB, D-731)",16,1,3,"confirm — hand estimate, not measured",FRB,return,
 G04,L1,Brake fluid switch B → block,16,1,3,"confirm — hand estimate, not measured",BLOCK,return,
 G05,L2,Front star stud → chassis,8,1,2,"confirm — hand estimate, not measured · · 2026-10-23 (D-810): 8 AWG, was 10",FRONT,stud,
 G06,L2,"Headlight B → front star, each",14,2,4,"confirm — hand estimate, not measured",FRONT,return,

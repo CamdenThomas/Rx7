@@ -24,3 +24,5 @@ A16 RUN,A16,RUN,33k + 15k
 A16 START,A16,START,33k + 15k + 6.8k
 A3 IDLE,A3,IDLE,47k
 A8 IDLE,A8,IDLE,47k
+A5 PUMP_CMD,A5,PUMP_CMD,0 (the ECU's low-side output on) ∥ 47k
+A5 IDLE,A5,IDLE,47k - the ECU's output off

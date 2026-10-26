@@ -3,7 +3,7 @@ A1,Turn stalk,ground,55,< 50 = short · > 990 = open,window,up
 A2,Wiper stalk,ground,45,< 50 = short · > 990 = open,window,up
 A3,Wiper park,ground,30,< 50 = short · > 990 = open,upward,up
 A4,Clutch pedal switch (crank interlock),ground,20,< 50 = short · > 990 = open,window,up
-A5,"Spare (was the reverse contact, D-690)",ground,,spare - nothing read,window,off
+A5,Fuel pump command - the EMU Black's AUX 4 low-side output (D-815),ground,30,"> 990 = open (the wire, or the ECU's driver gone): the pump stays off, fail-safe; the ON state reads near 0 and is not a short",window,up
 A6,"Spare (was the door jambs, D-686)",ground,,spare - nothing read,window,off
 A8,Hazard · wink,ground,35,< 50 = short · > 990 = open,window,up
 A15,Headlight switch,12v,75,0 = disconnected,conductance,up
