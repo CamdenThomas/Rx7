@@ -423,3 +423,12 @@ stars,carries,text,no,,"what returns through it at worst, summed from loads (des
 stars,note,text,no,,
 awg,lb_per_kft,num,no,,"the bare conductor's weight per thousand feet, lb - the standard copper wire table's figure (D-817, 2026-10-25); the insulated wire weighs about 1.3-1.5x; the cut list times this is the harness's copper"
 parts,mass_g,num,no,,"the part's mass in grams, from a maker's sheet or a scale; blank until read (D-817, 2026-10-25) - the weight the plan optimises had no home"
+splices,id,key,yes,,"SJnn, in reading order along the car"
+splices,where,str,no,,"the place in the loom: the nose splice, the rear node, behind the dash, the column, the HVAC case, a plug"
+splices,route,str,no,routes.id,the route the joint sits on
+splices,conductor,str,no,,"the conductor that feeds the joint: a PMU pin, a DRB cavity, a run - by the record's ids"
+splices,joins,text,no,,"what leaves the joint, by the record's ids (cavities, devices, node_conductors)"
+splices,ways,str,no,,"how many conductors meet, the feed counted"
+splices,awg,str,no,,"the gauges that meet, the feed first"
+splices,how,str,no,,"the splice part and form: sealed heat-shrink crimp (P078 butt, P326 multi-way), or a part's own terminals"
+splices,note,text,no,,the rulings behind it; confirm where a joint's place is a judgement (R11)
