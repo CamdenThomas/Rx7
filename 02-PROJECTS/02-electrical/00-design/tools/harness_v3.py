@@ -18,13 +18,16 @@ drawn as wire.
 The scene's new fields (00-design README §13, version 3):
   boxes   [{id, part, name, holds, joins, where, items: [part ids], ports: [codes]}]
   wires   [{id, circuit, housing, cav, awg, colour, state, leg, parent, path, tails, radius_mm,
-            from, to, lands_on, src, resolved, kind}]  - `parent` null: the path is in the car's
-            frame; a box's id: in that box's frame (its own wiring)
+            from, to, lands_on, src, resolved, kind, route}]  - `parent` null: the path is in the car's
+            frame; a box's id: in that box's frame (its own wiring); `route` the routes id the
+            conductor's row carries, blank where none (its drawn length is held to the route's
+            figure in the scene's notes, Y178)
 """
 import json
 import math
 import os
 import re
+import sys
 
 import export_glb as G
 
@@ -798,24 +801,39 @@ def harness_v3(rec, scene, metas, out):
                          "far_housing": code})
 
     if "pmu" in parts:
-        leads = [(n["id"], n.get("src") or "", n.get("dst") or "", n.get("awg") or "", (n.get("colour") or "").split(" ")[0])
+        # the units' own leads (node_conductors PMU-LEAD, HARNESS; ECU-LEAD since D-818 / Y178 part 8): each from the
+        # harness's half at its unit's plug to what its words name
+        PMU_P, ECU_P = "PMU-H:plug", "ECU-H:plug"
+        leads = [(n["id"], n.get("src") or "", n.get("dst") or "", n.get("awg") or "", (n.get("colour") or "").split(" ")[0],
+                  PMU_P, "the PMU-24's plug", "pmu")
                  for n in rec[("02-electrical", "node_conductors")] if (n.get("box") or "") in ("PMU-LEAD", "HARNESS")]
         leads += [("PMU-%s" % p["pin"], "PMU pin %s (%s)" % (p["pin"], p.get("ch")), p.get("goes_to_fixed") or "",
-                   p.get("awg") or "", p.get("colour") or "")
+                   p.get("awg") or "", p.get("colour") or "", PMU_P, "the PMU-24's plug", "pmu")
                   for p in rec[("02-electrical", "pins")] if re.search(r"\(was ", p.get("goes_to_fixed") or "")]
-        for k, (nid, src, dst, awg, col) in enumerate(leads):
-            cv = {"lands_on": dst, "circuit": src, "src": src, "route": (re.search(r"\broute (RT\d+)", dst) or [None, ""])[1]}
+        if ECU_P in parts:
+            leads += [(n["id"], n.get("src") or "", n.get("dst") or "", n.get("awg") or "", (n.get("colour") or "").split(" ")[0],
+                       ECU_P, "the EMU Black's plug", "emu-black")
+                      for n in rec[("02-electrical", "node_conductors")] if (n.get("box") or "") == "ECU-LEAD"]
+        own_words = {"emu-black": re.compile(r"(?:the )?EMU Black(?:'s)?|\bECU(?:'s)?\b")}   # a lead's own unit, named in its words, is never its far end
+        for k, (nid, src, dst, awg, col, port, plabel, own) in enumerate(leads):
+            rx_own = own_words.get(own)
+            cv = {"lands_on": rx_own.sub("", dst) if rx_own else dst, "circuit": rx_own.sub("", src) if rx_own else src,
+                  "src": rx_own.sub("", src) if rx_own else src, "route": (re.search(r"\broute (RT\d+)", dst) or [None, ""])[1]}
             targets, how = run_targets(cv)
-            targets = [t for t in targets if t != "pmu"] + said(dst, src)
-            if "DP-JMP" in dst:
+            targets = [t for t in targets if t != own] + said(dst, src)
+            if re.search(r"jump box'?s? (?:-|negative|minus) (?:bar|post)", dst) and "CABIN-NEG" in box_item:
+                targets, how = [box_item["CABIN-NEG"]], "the jump box's - post, named in its words"   # the EMU's power grounds (N133)
+            elif "DP-JMP" in dst or "DP-JMP" in src:
                 targets, how = [JMP_CAB], "to the engine leg's DRB at the jump box (D-808)"
+            if os.environ.get("H3_DEBUG"):
+                print("lead %s: targets %s - %s" % (nid, targets, how), file=sys.stderr)
             if not targets and "Spare" not in src:
                 continue
             w = {"id": nid, "circuit": src, "housing": "", "cav": 0, "awg": _gauge_txt(awg), "colour": col,
                  "state": "CAPPED" if "Spare" in src else "LIVE", "lands_on": dst, "src": src,
                  "hex": colour_hex(col), "radius_mm": round(awg_od(_gauge_txt(awg)) / 2.0, 2), "parent": None,
-                 "kind": "harness", "resolved": how, "from": {"part": "PMU-H:plug", "label": "%s on the PMU-24's plug" % nid}}
-            jobs.append({"w": w, "src": "PMU-H:plug", "cav": k + 1, "targets": targets, "cv": cv})
+                 "kind": "harness", "resolved": how, "from": {"part": port, "label": "%s on %s" % (nid, plabel)}}
+            jobs.append({"w": w, "src": port, "cav": k + 1, "targets": targets, "cv": cv})
 
     # a far housing's own cavities duplicate a run that already ends at it: drawn once
     reach = set()
@@ -1082,16 +1100,36 @@ def harness_v3(rec, scene, metas, out):
         # leg's own runs stay in the bay
         tl = [t if ends.get(t) == tree else (JMP_CAB if tree == "cab" else None) for t in j["targets"]]
         tl = [t for t in dict.fromkeys(tl) if t and t in ends] or [None]
+        # a conductor whose words say "on to" is one line through its ends, each further branch leaving the
+        # splice at the end before it (D-818: the CAN2 pair through the DU's plug to the CU); every other
+        # spliced conductor is a star from its source
+        chain = bool(re.search(r"\bon to\b", w.get("lands_on") or ""))
         for n, t in enumerate(tl):
+            s = tl[n - 1] if (chain and n and tl[n - 1]) else src
             ww = dict(w) if n == 0 else dict(w, id="%s-%d" % (w["id"], n + 1), kind="splice")
-            vs = tree_path(tree, src, t) if t else tree_path(tree, src, src)
+            # the run's route (Y178's check): its row's, else its far device's (devices.route), else the far
+            # housing's cavities' - blank where none of them says
+            rt_id = ((j.get("cv") or {}).get("route") or "").strip()           # a far housing's job carries no row
+            if not rt_id and t:
+                if t.startswith("FP-") and t.endswith(":plug"):
+                    key = (dev_parts.get("dev-" + t[3:-5]) or (None,))[0]
+                    rt_id = ((devrows.get(key) or {}).get("route") or "").strip()
+                elif t.endswith(":plug") and t[:-5] in cav_by:
+                    rt_id = next((c.get("route") for c in cav_by[t[:-5]] if (c.get("route") or "").strip()), "") or ""
+            ww["route"] = rt_id.strip()
+            vs = tree_path(tree, s, t) if t else tree_path(tree, s, s)
             for a, b in zip(vs, vs[1:]):
                 use[tree].setdefault(tuple(sorted((a, b))), []).append(w["awg"])
-            for e in (src, t):
+            for e in (s, t):
                 if e:
                     at_end.setdefault(e, []).append(w["awg"])
-            s_wrap, s_loose = breakout(tree, src)
-            spt = end_pt(src, j["cav"])
+            s_wrap, s_loose = breakout(tree, s)
+            if s == src:
+                spt = end_pt(src, j["cav"])
+            else:
+                ks = sum(1 for x in jobs if s in x["targets"] and jobs.index(x) <= jobs.index(j))
+                spt = end_pt(s, ks)
+                ww["from"] = {"part": s, "label": "the splice in the loom at %s, one line on (D-818)" % parts[s]["name"]}
             s_loose = s_loose[:-1] + [spt]
             mid = [graph[tree]["polys"][k][ix] for (k, ix) in vs]
             if t:
@@ -1314,6 +1352,50 @@ def harness_v3(rec, scene, metas, out):
     if off:
         notes.append("The heavy cables drawn longer or shorter than cables.ft by over a quarter (both judgement "
                      "until the routes are measured, R11): " + "; ".join(off) + ".")
+    # ---- the runs against routes (Y178): every wire that carries a route id, its drawn length against the route's
+    #      measured ft (M-2) or, until then, the 3D body's model_ft; the difference said per route
+    rt = {r["id"]: r for r in rec[("02-electrical", "routes")]}
+
+    def chain(rid):
+        """The routes a run on `rid` passes from its root: rid and, while its from_node is some other route's
+        to_node (RT07's 'Nose splice' is RT06's), that route before it - the figure to hold a drawn run to is
+        the chain's sum; None where any link has none yet."""
+        out, seen = [rid], {rid}
+        while True:
+            frm = ((rt.get(out[0]) or {}).get("from_node") or "").strip().lower()
+            prev = next((k for k, r in rt.items() if k not in seen and frm and frm in (r.get("to_node") or "").lower()
+                         and (r.get("leg") or "") not in ("Backbone", "Drop")), None)   # the harness roots at its boxes: never through the battery's run or the units' leads
+            if not prev:
+                return out
+            out.insert(0, prev)
+            seen.add(prev)
+
+    by_route = {}
+    for w in wires:
+        if (w.get("route") and w["kind"] in ("harness", "splice") and w.get("length_mm") and (w.get("to") or {}).get("part")
+                and "Spare" not in (w.get("circuit") or "")):
+            by_route.setdefault(w["route"], []).append(w["length_mm"] / 304.8)
+    said_rt = []
+    for rid in sorted(by_route):
+        links = chain(rid)
+        figs = [(_num((rt.get(k) or {}).get("ft")), _num((rt.get(k) or {}).get("model_ft"))) for k in links]
+        fig = sum((ft or mft or 0.0) for ft, mft in figs) if all(ft or mft for ft, mft in figs) else None
+        measured = all(ft for ft, _m in figs)
+        lens = sorted(by_route[rid])
+        mid = lens[len(lens) // 2]
+        via = "+".join(links)
+        if fig:
+            tag = "measured" if measured else "the 3D body's model_ft"
+            flag = " - OFF by over a quarter" if abs(mid - fig) > 0.25 * fig else ""
+            said_rt.append("%s (%s): %d wires drawn %.1f-%.1f ft (median %.1f) against %.1f ft %s%s" % (
+                rid, via, len(lens), lens[0], lens[-1], mid, fig, tag, flag))
+        else:
+            said_rt.append("%s (%s): %d wires drawn %.1f-%.1f ft, no figure for every link yet" % (rid, via, len(lens), lens[0], lens[-1]))
+    if said_rt:
+        notes.append("The runs against routes (Y178): each drawn run from its box to its far part against the sum of the "
+                     "routes it passes - a route's ft is M-2's measurement, until then the 3D body's model_ft (R11); the "
+                     "drawn length includes each end's loose tail; the spares and the runs that end at no part are left "
+                     "out: " + "; ".join(said_rt) + ".")
 
     order = [p["id"] for p in scene["parts"] if p["id"] in parts]
     rest = [k for k in parts if k not in order]
