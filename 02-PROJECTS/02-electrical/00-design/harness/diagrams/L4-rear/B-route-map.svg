@@ -1,135 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2001" height="1480" viewBox="0 0 2001 1480" font-family="Noto Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1801" height="1186" viewBox="0 0 1801 1186" font-family="Noto Sans, sans-serif">
 <title>L4 Rear - route map</title>
 <rect width="100%" height="100%" fill="#fff"/>
 <text x="30.0" y="40.0" font-size="20" text-anchor="start" font-weight="700" fill="#1f2328">L4 REAR · B · ROUTE MAP</text>
 <text x="30.0" y="64.0" font-size="12" text-anchor="start" font-weight="400" fill="#57606a">Where every wire physically runs. Bundle order is branch order, so each wire peels off the outside of the bundle and nothing crosses. Lengths come from routes.ft once measured (M-2).</text>
-<path d="M200.0,475.0 L240.0,475.0 L245.0,480.0 L705.0,480.0 L1005.0,180.0 L1190.0,180.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M200.0,475.0 L240.0,475.0 L245.0,480.0 L705.0,480.0 L1005.0,180.0 L1190.0,180.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M200.0,493.0 L240.0,493.0 L245.0,498.0 L705.0,498.0 L1005.0,198.0 L1190.0,198.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M200.0,493.0 L240.0,493.0 L245.0,498.0 L705.0,498.0 L1005.0,198.0 L1190.0,198.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M200.0,511.0 L240.0,511.0 L245.0,516.0 L705.0,516.0 L905.0,316.0 L1190.0,316.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,511.0 L240.0,511.0 L245.0,516.0 L705.0,516.0 L905.0,316.0 L1190.0,316.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,529.0 L240.0,529.0 L245.0,534.0 L705.0,534.0 L905.0,334.0 L1190.0,334.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,529.0 L240.0,529.0 L245.0,534.0 L705.0,534.0 L905.0,334.0 L1190.0,334.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,547.0 L240.0,547.0 L245.0,552.0 L705.0,552.0 L905.0,352.0 L1190.0,352.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,547.0 L240.0,547.0 L245.0,552.0 L705.0,552.0 L905.0,352.0 L1190.0,352.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,565.0 L240.0,565.0 L245.0,570.0 L705.0,570.0 L905.0,370.0 L1190.0,370.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,565.0 L240.0,565.0 L245.0,570.0 L705.0,570.0 L905.0,370.0 L1190.0,370.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,583.0 L240.0,583.0 L245.0,588.0 L705.0,588.0 L905.0,388.0 L1190.0,388.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,583.0 L240.0,583.0 L245.0,588.0 L705.0,588.0 L905.0,388.0 L1190.0,388.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,601.0 L240.0,601.0 L245.0,606.0 L705.0,606.0 L805.0,506.0 L1190.0,506.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,601.0 L240.0,601.0 L245.0,606.0 L705.0,606.0 L805.0,506.0 L1190.0,506.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,619.0 L240.0,619.0 L245.0,624.0 L705.0,624.0 L705.0,624.0 L1190.0,624.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,619.0 L240.0,619.0 L245.0,624.0 L705.0,624.0 L705.0,624.0 L1190.0,624.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,637.0 L240.0,637.0 L245.0,642.0 L705.0,642.0 L705.0,642.0 L1190.0,642.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M200.0,637.0 L240.0,637.0 L245.0,642.0 L705.0,642.0 L705.0,642.0 L1190.0,642.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M200.0,655.0 L240.0,655.0 L245.0,660.0 L705.0,660.0 L705.0,660.0 L1190.0,660.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M200.0,655.0 L240.0,655.0 L245.0,660.0 L705.0,660.0 L705.0,660.0 L1190.0,660.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M200.0,673.0 L240.0,673.0 L245.0,678.0 L705.0,678.0 L805.0,778.0 L1190.0,778.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,673.0 L240.0,673.0 L245.0,678.0 L705.0,678.0 L805.0,778.0 L1190.0,778.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,691.0 L240.0,691.0 L245.0,696.0 L705.0,696.0 L905.0,896.0 L1190.0,896.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,691.0 L240.0,691.0 L245.0,696.0 L705.0,696.0 L905.0,896.0 L1190.0,896.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,709.0 L240.0,709.0 L245.0,714.0 L705.0,714.0 L1005.0,1014.0 L1190.0,1014.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M200.0,709.0 L240.0,709.0 L245.0,714.0 L705.0,714.0 L1005.0,1014.0 L1190.0,1014.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M200.0,727.0 L240.0,727.0 L645.0,1132.0 L1190.0,1132.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,727.0 L240.0,727.0 L645.0,1132.0 L1190.0,1132.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<rect x="50.0" y="441.0" width="150.0" height="320.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="125.0" y="461.0" font-size="13" text-anchor="middle" font-weight="700" fill="#1f2328">FRB · PMU-24</text>
-<text x="190.0" y="479.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N175</text>
-<text x="190.0" y="497.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N176</text>
-<text x="190.0" y="515.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N51</text>
-<text x="190.0" y="533.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N52</text>
-<text x="190.0" y="551.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N54</text>
-<text x="190.0" y="569.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N129</text>
-<text x="190.0" y="587.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N138</text>
-<text x="190.0" y="605.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 4</text>
-<text x="190.0" y="623.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 47</text>
-<text x="190.0" y="641.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 63</text>
-<text x="190.0" y="659.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N177</text>
-<text x="190.0" y="677.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 42</text>
-<text x="190.0" y="695.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">PMU pin 13</text>
-<text x="190.0" y="713.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 64</text>
-<text x="190.0" y="731.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N73</text>
-<rect x="679.0" y="471.0" width="12.0" height="252.0" rx="6" fill="none" stroke="#1f2328" stroke-width="2.5"/>
-<text x="671.0" y="464.0" font-size="11" text-anchor="end" font-weight="600" fill="#1f2328">RT15 → Rear node</text>
-<rect x="1190.0" y="168.0" width="8.0" height="42.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
-<text x="1210.0" y="162.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT15 · ends at Rear node</text>
-<text x="1210.0" y="184.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Capped and labelled SPARE at the rear node in the cargo bin …</text>
-<text x="1577.4" y="184.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N175 · Spare conductor (D-692), capped behind the dash at … · capped</text>
-<text x="1210.0" y="202.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Capped and labelled SPARE at the rear node (RT15) (route RT15; …</text>
-<text x="1592.9" y="202.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N176 · Spare conductor (D-692), capped behind the dash at … · capped</text>
-<rect x="1190.0" y="304.0" width="8.0" height="96.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
-<text x="1210.0" y="298.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT16 · Tail lamps, licence lamps, rear markers</text>
-<text x="1210.0" y="320.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rear combo lamps · GR / GO (turn)</text>
-<text x="1416.7" y="320.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N51 · PMU pin 6 (O17)</text>
-<text x="1210.0" y="338.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rear combo lamps · GR / GO (turn)</text>
-<text x="1416.7" y="338.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N52 · PMU pin 33 (O18)</text>
-<text x="1210.0" y="356.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rear combo lamps · RG (tail)</text>
-<text x="1381.7" y="356.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N54 · PMU pin 11 (O6)</text>
-<text x="1210.0" y="374.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rear combo lamps · G (stop)</text>
-<text x="1381.7" y="374.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N129 · The brake pedal switch F-11's other terminal - The …</text>
-<text x="1210.0" y="392.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rear combo lamps · RW (reverse)</text>
-<text x="1410.5" y="392.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N138 · The reverse switch's other terminal, on the engine …</text>
-<text x="1210.0" y="412.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">The trunk to the passenger tail corner, then across the tail panel to the driver's side (D-812) · length at M-2</text>
-<rect x="1190.0" y="494.0" width="8.0" height="24.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
-<text x="1210.0" y="488.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT17 · Fuel pump and tank sender</text>
-<text x="1210.0" y="510.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Fuel pump · +</text>
-<text x="1295.2" y="510.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 4 · Fuel pump + - K13 87</text>
-<text x="1210.0" y="530.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">A crossing under the floor carpet from the passenger sill's end to the tank (D-812) · length at M-2</text>
-<rect x="1190.0" y="612.0" width="8.0" height="60.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
-<text x="1210.0" y="606.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT18 · Hatch release, luggage lamp</text>
-<text x="1210.0" y="628.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Luggage lamp · +</text>
-<text x="1316.8" y="628.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 47 · Courtesy lamps - F19</text>
-<text x="1210.0" y="646.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Hatch-release solenoid (factory) · +</text>
-<text x="1420.8" y="646.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 63 · Hatch release solenoid - K3 87 · capped</text>
-<text x="1210.0" y="664.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Capped and labelled SPARE behind the rear trim at the hatch …</text>
-<text x="1581.5" y="664.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N177 · Spare conductor (D-692), capped behind the dash at … · capped</text>
-<text x="1210.0" y="684.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">From the tail crossing along the body to the hatch opening, not across the hinge (D-749, D-812) · length at M-2</text>
-<rect x="1190.0" y="766.0" width="8.0" height="24.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
-<text x="1210.0" y="760.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT23 · Roof rail, interior lamp</text>
-<text x="1210.0" y="782.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Interior / spot lamp · + (LY)</text>
-<text x="1373.5" y="782.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 42 · Interior / spot lamp - F12</text>
-<text x="1210.0" y="802.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Up the passenger C-pillar trim from the trunk in the cargo bin, along the roof rail (D-812) · length at M-2</text>
-<rect x="1190.0" y="884.0" width="8.0" height="24.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
-<text x="1210.0" y="878.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT24 · Hatch glass, defog grid</text>
-<text x="1210.0" y="900.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rear defog grid · LG</text>
-<text x="1332.3" y="900.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">PMU pin 13 · O4 DEFOG</text>
-<text x="1210.0" y="920.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">From the roof rail run through the hatch hinge loop, the defog grid's two conductors only (D-749, D-812) · length at M-2</text>
-<rect x="1190.0" y="1002.0" width="8.0" height="24.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
-<text x="1210.0" y="996.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT25 · Fuel-door solenoid, quarter trim</text>
-<text x="1210.0" y="1018.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Fuel-door release solenoid (factory) · +</text>
-<text x="1440.4" y="1018.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 64 · Fuel-door release solenoid - K4 87 · capped</text>
-<text x="1210.0" y="1038.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Across the tail panel, then behind the driver-side quarter trim (D-812) · length at M-2</text>
-<rect x="1190.0" y="1120.0" width="8.0" height="24.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
-<text x="1210.0" y="1114.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT21 · Transmission speedometer boss</text>
-<text x="1210.0" y="1136.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Road-speed pulse generator · +12 V</text>
-<text x="1421.9" y="1136.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N73 · PMU pin 4 (O10) tap</text>
-<text x="1210.0" y="1156.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">A crossing under the floor carpet to the tunnel, out through its grommet to the speedometer boss (D-812) · length at M-2</text>
-<text x="30.0" y="1230.0" font-size="11" text-anchor="start" font-weight="700" fill="#57606a">ROUTES</text>
-<text x="30.0" y="1250.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT15</text>
-<text x="80.0" y="1250.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB → Rear node, cargo bin  ·  via The trunk along the passenger sill under its trim, not the tunnel (D-812)  ·  length: measure at M-2</text>
-<text x="30.0" y="1270.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT16</text>
-<text x="80.0" y="1270.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Rear node → Tail lamps, licence lamps, rear markers  ·  via The trunk to the passenger tail corner, then across the tail panel to the driver's side (D-812)  ·  length: measure at M-2</text>
-<text x="30.0" y="1290.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT17</text>
-<text x="80.0" y="1290.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Rear node → Fuel pump and tank sender  ·  via A crossing under the floor carpet from the passenger sill's end to the tank (D-812)  ·  length: measure at M-2</text>
-<text x="30.0" y="1310.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT18</text>
-<text x="80.0" y="1310.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Rear node → Hatch release, luggage lamp  ·  via From the tail crossing along the body to the hatch opening, not across the hinge (D-749, D-812)  ·  length: measure at M-2</text>
-<text x="30.0" y="1330.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT21</text>
-<text x="80.0" y="1330.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB → Transmission speedometer boss  ·  via A crossing under the floor carpet to the tunnel, out through its grommet to the speedometer boss (D-812)  ·  length: measure at M-2</text>
-<text x="30.0" y="1350.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT23</text>
-<text x="80.0" y="1350.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Rear node → Roof rail, interior lamp  ·  via Up the passenger C-pillar trim from the trunk in the cargo bin, along the roof rail (D-812)  ·  length: measure at M-2</text>
-<text x="30.0" y="1370.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT24</text>
-<text x="80.0" y="1370.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Rear node → Hatch glass, defog grid  ·  via From the roof rail run through the hatch hinge loop, the defog grid's two conductors only (D-749, D-812)  ·  length: measure at M-2</text>
-<text x="30.0" y="1390.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT25</text>
-<text x="80.0" y="1390.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Rear node → Fuel-door solenoid, quarter trim  ·  via Across the tail panel, then behind the driver-side quarter trim (D-812)  ·  length: measure at M-2</text>
-<path d="M30.0,1430.0 L66.0,1430.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M30.0,1430.0 L66.0,1430.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="76.0" y="1434.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<path d="M123.6,1430.0 L159.6,1430.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M123.6,1430.0 L159.6,1430.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="169.6" y="1434.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
-<path d="M217.3,1430.0 L253.3,1430.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M217.3,1430.0 L253.3,1430.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="263.3" y="1434.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ORN</text>
-<text x="30.0" y="1460.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid: live. Dashed: run and capped. Every wire starts at a box: DP-FRB n the FRB's DRB, PMU pin n the PMU-24's own lead, Nnn a run of that lead or a splice in the loom (D-803); sealing plugs and reserved cavities are on sheet A. Generated by rx7.py diagrams - do not edit.</text>
+<path d="M200.0,375.0 L240.0,375.0 L245.0,380.0 L605.0,380.0 L805.0,180.0 L990.0,180.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M200.0,375.0 L240.0,375.0 L245.0,380.0 L605.0,380.0 L805.0,180.0 L990.0,180.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M200.0,393.0 L240.0,393.0 L245.0,398.0 L605.0,398.0 L805.0,198.0 L990.0,198.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M200.0,393.0 L240.0,393.0 L245.0,398.0 L605.0,398.0 L805.0,198.0 L990.0,198.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M200.0,411.0 L240.0,411.0 L245.0,416.0 L605.0,416.0 L705.0,316.0 L990.0,316.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,411.0 L240.0,411.0 L245.0,416.0 L605.0,416.0 L705.0,316.0 L990.0,316.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,429.0 L240.0,429.0 L245.0,434.0 L605.0,434.0 L705.0,334.0 L990.0,334.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,429.0 L240.0,429.0 L245.0,434.0 L605.0,434.0 L705.0,334.0 L990.0,334.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,447.0 L240.0,447.0 L245.0,452.0 L605.0,452.0 L705.0,352.0 L990.0,352.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,447.0 L240.0,447.0 L245.0,452.0 L605.0,452.0 L705.0,352.0 L990.0,352.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,465.0 L240.0,465.0 L245.0,470.0 L605.0,470.0 L705.0,370.0 L990.0,370.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,465.0 L240.0,465.0 L245.0,470.0 L605.0,470.0 L705.0,370.0 L990.0,370.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,483.0 L240.0,483.0 L245.0,488.0 L605.0,488.0 L705.0,388.0 L990.0,388.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,483.0 L240.0,483.0 L245.0,488.0 L605.0,488.0 L705.0,388.0 L990.0,388.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,501.0 L240.0,501.0 L245.0,506.0 L605.0,506.0 L605.0,506.0 L990.0,506.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,501.0 L240.0,501.0 L245.0,506.0 L605.0,506.0 L605.0,506.0 L990.0,506.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,519.0 L240.0,519.0 L245.0,524.0 L605.0,524.0 L605.0,524.0 L990.0,524.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M200.0,519.0 L240.0,519.0 L245.0,524.0 L605.0,524.0 L605.0,524.0 L990.0,524.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<path d="M200.0,537.0 L240.0,537.0 L245.0,542.0 L605.0,542.0 L705.0,642.0 L990.0,642.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,537.0 L240.0,537.0 L245.0,542.0 L605.0,542.0 L705.0,642.0 L990.0,642.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,555.0 L240.0,555.0 L245.0,560.0 L605.0,560.0 L805.0,760.0 L990.0,760.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,555.0 L240.0,555.0 L245.0,560.0 L605.0,560.0 L805.0,760.0 L990.0,760.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,573.0 L240.0,573.0 L545.0,878.0 L990.0,878.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,573.0 L240.0,573.0 L545.0,878.0 L990.0,878.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<rect x="50.0" y="341.0" width="150.0" height="266.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="125.0" y="361.0" font-size="13" text-anchor="middle" font-weight="700" fill="#1f2328">FRB · PMU-24</text>
+<text x="190.0" y="379.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N175</text>
+<text x="190.0" y="397.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N176</text>
+<text x="190.0" y="415.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N51</text>
+<text x="190.0" y="433.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N52</text>
+<text x="190.0" y="451.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N54</text>
+<text x="190.0" y="469.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N129</text>
+<text x="190.0" y="487.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N138</text>
+<text x="190.0" y="505.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 47</text>
+<text x="190.0" y="523.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N177</text>
+<text x="190.0" y="541.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 42</text>
+<text x="190.0" y="559.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">PMU pin 13</text>
+<text x="190.0" y="577.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N73</text>
+<rect x="579.0" y="371.0" width="12.0" height="198.0" rx="6" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<text x="571.0" y="364.0" font-size="11" text-anchor="end" font-weight="600" fill="#1f2328">RT15 → Rear node</text>
+<rect x="990.0" y="168.0" width="8.0" height="42.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="1010.0" y="162.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT15 · ends at Rear node</text>
+<text x="1010.0" y="184.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Capped and labelled SPARE at the rear node in the cargo bin …</text>
+<text x="1377.4" y="184.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N175 · Spare conductor (D-692), capped behind the dash at … · capped</text>
+<text x="1010.0" y="202.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Capped and labelled SPARE at the rear node (RT15) (route RT15; …</text>
+<text x="1392.9" y="202.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N176 · Spare conductor (D-692), capped behind the dash at … · capped</text>
+<rect x="990.0" y="304.0" width="8.0" height="96.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="1010.0" y="298.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT16 · Tail lamps, licence lamps, rear markers</text>
+<text x="1010.0" y="320.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rear combo lamps · GR / GO (turn)</text>
+<text x="1216.7" y="320.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N51 · PMU pin 6 (O17)</text>
+<text x="1010.0" y="338.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rear combo lamps · GR / GO (turn)</text>
+<text x="1216.7" y="338.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N52 · PMU pin 33 (O18)</text>
+<text x="1010.0" y="356.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rear combo lamps · RG (tail)</text>
+<text x="1181.7" y="356.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N54 · PMU pin 11 (O6)</text>
+<text x="1010.0" y="374.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rear combo lamps · G (stop)</text>
+<text x="1181.7" y="374.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N129 · The brake pedal switch F-11's other terminal - The …</text>
+<text x="1010.0" y="392.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rear combo lamps · RW (reverse)</text>
+<text x="1210.5" y="392.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N138 · The reverse switch's other terminal, on the engine …</text>
+<text x="1010.0" y="412.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">The trunk to the passenger tail corner, then across the tail panel to the driver's side (D-812) · length at M-2</text>
+<rect x="990.0" y="494.0" width="8.0" height="42.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="1010.0" y="488.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT18 · Hatch release, luggage lamp</text>
+<text x="1010.0" y="510.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Luggage lamp · +</text>
+<text x="1116.8" y="510.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 47 · Courtesy lamps - F19</text>
+<text x="1010.0" y="528.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Capped and labelled SPARE behind the rear trim at the hatch …</text>
+<text x="1381.5" y="528.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N177 · Spare conductor (D-692), capped behind the dash at … · capped</text>
+<text x="1010.0" y="548.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">From the tail crossing along the body to the hatch opening, not across the hinge (D-749, D-812) · length at M-2</text>
+<rect x="990.0" y="630.0" width="8.0" height="24.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="1010.0" y="624.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT23 · Roof rail, interior lamp</text>
+<text x="1010.0" y="646.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Interior / spot lamp · + (LY)</text>
+<text x="1173.5" y="646.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 42 · Interior / spot lamp - F12</text>
+<text x="1010.0" y="666.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Up the passenger C-pillar trim from the trunk in the cargo bin, along the roof rail (D-812) · length at M-2</text>
+<rect x="990.0" y="748.0" width="8.0" height="24.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="1010.0" y="742.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT24 · Hatch glass, defog grid</text>
+<text x="1010.0" y="764.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rear defog grid · LG</text>
+<text x="1132.3" y="764.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">PMU pin 13 · O4 DEFOG</text>
+<text x="1010.0" y="784.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">From the roof rail run through the hatch hinge loop, the defog grid's two conductors only (D-749, D-812) · length at M-2</text>
+<rect x="990.0" y="866.0" width="8.0" height="24.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="1010.0" y="860.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT21 · Transmission speedometer boss</text>
+<text x="1010.0" y="882.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Road-speed pulse generator · +12 V</text>
+<text x="1221.9" y="882.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N73 · PMU pin 4 (O10) tap</text>
+<text x="1010.0" y="902.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">A crossing under the floor carpet to the tunnel, out through its grommet to the speedometer boss (D-812) · length at M-2</text>
+<text x="30.0" y="976.0" font-size="11" text-anchor="start" font-weight="700" fill="#57606a">ROUTES</text>
+<text x="30.0" y="996.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT15</text>
+<text x="80.0" y="996.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB → Rear node, cargo bin  ·  via The trunk along the passenger sill under its trim, not the tunnel (D-812)  ·  length: measure at M-2</text>
+<text x="30.0" y="1016.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT16</text>
+<text x="80.0" y="1016.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Rear node → Tail lamps, licence lamps, rear markers  ·  via The trunk to the passenger tail corner, then across the tail panel to the driver's side (D-812)  ·  length: measure at M-2</text>
+<text x="30.0" y="1036.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT18</text>
+<text x="80.0" y="1036.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Rear node → Hatch release, luggage lamp  ·  via From the tail crossing along the body to the hatch opening, not across the hinge (D-749, D-812)  ·  length: measure at M-2</text>
+<text x="30.0" y="1056.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT21</text>
+<text x="80.0" y="1056.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB → Transmission speedometer boss  ·  via A crossing under the floor carpet to the tunnel, out through its grommet to the speedometer boss (D-812)  ·  length: measure at M-2</text>
+<text x="30.0" y="1076.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT23</text>
+<text x="80.0" y="1076.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Rear node → Roof rail, interior lamp  ·  via Up the passenger C-pillar trim from the trunk in the cargo bin, along the roof rail (D-812)  ·  length: measure at M-2</text>
+<text x="30.0" y="1096.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT24</text>
+<text x="80.0" y="1096.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Rear node → Hatch glass, defog grid  ·  via From the roof rail run through the hatch hinge loop, the defog grid's two conductors only (D-749, D-812)  ·  length: measure at M-2</text>
+<path d="M30.0,1136.0 L66.0,1136.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M30.0,1136.0 L66.0,1136.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="76.0" y="1140.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<path d="M123.6,1136.0 L159.6,1136.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M123.6,1136.0 L159.6,1136.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="169.6" y="1140.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
+<path d="M217.3,1136.0 L253.3,1136.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M217.3,1136.0 L253.3,1136.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<text x="263.3" y="1140.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ORN</text>
+<text x="30.0" y="1166.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid: live. Dashed: run and capped. Every wire starts at a box: DP-FRB n the FRB's DRB, PMU pin n the PMU-24's own lead, Nnn a run of that lead or a splice in the loom (D-803); sealing plugs and reserved cavities are on sheet A. Generated by rx7.py diagrams - do not edit.</text>
 </svg>
