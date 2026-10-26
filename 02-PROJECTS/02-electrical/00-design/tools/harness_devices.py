@@ -490,6 +490,11 @@ STANDINS = {
         "params": {"w": (300.0, EST + ": a 6-8 channel DSP amplifier"), "d": (200.0, EST),
                    "h": (55.0, EST), "heatsink": (8, EST + ": fins for the look")},
         "make": r_box, "origin": "z=0 the base, centred"},
+    "usb-can-adapter": {
+        "what": "USB-to-CAN adapter, permanently on DP-DIAG behind the glovebox (DV73, P138; D-725, D-777 - the model not picked)",
+        "params": {"w": (75.0, EST + ": a PCAN-USB class dongle's 75 x 43 x 22 (PEAK's published size); the Ecumaster part is smaller"),
+                   "d": (43.0, EST), "h": (22.0, EST), "mat": ("dark", "")},
+        "make": r_box, "origin": "z=0 the base, centred; its CAN lead to DP-DIAG, its USB plug toward the FRB (block 02.45)"},
     "subwoofer-box": {
         "what": "Subwoofer enclosure in the driver-side cargo bin (DV61, luxury LP62, made)",
         "params": {"w": (400.0, EST + ": volume from V-107 / V-108, not measured"),
@@ -729,6 +734,8 @@ ENTRIES = {
              "node_note": "the double-DIN head unit above the Control Unit (luxury LP55)"},
     "DV29": {"model": "usb-c-module", "node": "leg-l3"},
     "DV31": {"model": "lamp-small", "node": "glovebox"},
+    "DV73": {"model": "usb-can-adapter", "node": "glovebox",
+             "node_note": "behind the glovebox beside DP-DIAG's plug and the PMU-24, on a mount Y140 picks (D-725, D-777, Y123)"},
     "DV34": {"model": "fuel-pump", "node": "leg-l4"},
     "DV36": {"model": "fuel-sender", "node": "leg-l4"},
     "DV37": {"model": "lamp-rear-combo", "node": "leg-l4", "count": 2},

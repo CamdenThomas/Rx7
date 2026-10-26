@@ -271,6 +271,8 @@ SPOTS = {
     "DV13": [(-800, 800, 380, 0, 0, 90), (800, 800, 380, 0, 0, -90)],    # the side markers, outward
     "DV14": [(-380, 830, 280), (380, 830, 280)], "DV15": [(-330, -600, 790)],
     "DV16": [(480, 420, 450)],
+    # the USB-to-CAN adapter behind the glovebox, between DP-DIAG's plug and the PMU-24 (DV73, D-725, D-777; Y123) - judgement
+    "DV73": [(440, -930, 590)],
     # the review's devices (D-690, D-653): the 5-speed's reverse switch on the gearbox's side at the
     # tunnel's front; the clutch pedal switch beside the brake pedal switch in the pedal box
     "DV69": [(60, -620, 300)], "DV70": [(-340, -775, 515)],
