@@ -650,15 +650,16 @@ static void testVehicleModel() {
     check(sawTripLatched,            "tripped channel latched before retrying");
     check(v.voltsX10 > 135,          "alternator charging");
 
-    /* D-485 (block 01.33 (a)): a sender wire shorted to the body is a fault, not oil pressure.
-     * It cannot latch oil_ok and clears it after the 5 s, as an open one does (D-461), so the
-     * pump stops and the engine starves. */
-    check(v.engineRuns, "running before the sender short");
-    v.a7Inject = 10;                                    /* below A7_SHORT: a dead short */
+    /* The ECU's rule since D-683 (was the PMU's D-485): its sender wire shorted to the body is
+     * a fault, not oil pressure. It cannot latch the ECU's gate and clears it after the 5 s, as
+     * an open one does, so the ECU releases A5, O5 stops, the engine starves and the alternator's
+     * L line on A7 drops - engine_running false. */
+    check(v.engineRuns, "running before the sender short - A7 reads the alternator charging");
+    v.oilInject = 10;                                   /* below OIL_SHORT: a dead short on the ECU's sender */
     for (int i = 0; i < 400; i++) { t += 10; v.update(t, 10); }
     check(v.engineRuns, "a short under 5 s does not stop the engine (the 5 s clear)");
-    for (int i = 0; i < 200; i++) { t += 10; v.update(t, 10); }
-    check(!v.oilOk && !v.engineRuns, "a sender short for 5 s clears oil_ok: the pump stops (D-485)");
+    for (int i = 0; i < 400; i++) { t += 10; v.update(t, 10); }
+    check(!v.oilOk && !v.running && !v.engineRuns, "a sender short for 5 s clears the ECU's gate: A5 released, the pump stops, the engine starves, A7 drops");
     check(v.chState[O5_FUEL] == 0,   "O5 fuel pump off after the short");
 }
 
@@ -842,9 +843,12 @@ static void testFrameCost() {
 struct LvPending {
     int key = K_OFF, head = H_OFF, a1 = T_OFF, wipe = W_OFF;
     bool hazard = false, brake = false, horn = false, reverse = false, door = false, defog = false;
+    bool clutch = true, hatch = false, fueldoor = false, fan = false, fanTimeout = false;
     bool headSet = false;
+    int pump = -1;                                 /* A5: 1 = PUMP_CMD (the ECU's output low), 0 = IDLE */
     int wantPhase = -1, wantPopup = -1;            /* read back from the model */
     int wantIgn = -1, wantOil = -1;                /* ignition_on / oil_ok, reached by driving the model */
+    int wantRun = -1, wantStopped = -1;            /* engine_running (A7) / vehicle_stopped, reached by driving */
 };
 static const char *const LV_UNKNOWN = "?";
 
@@ -870,10 +874,10 @@ static const char *lvState(const char *in, const char *st, LvPending &p) {
     if (is("A2", "WASH")) return "no washer in the model";
     if (is("A3", "IDLE") || is("A3", "PARKED"))             { p.brake = false; return nullptr; }
     if (is("A3", "BRAKE") || is("A3", "BRAKE+PARKED"))      { p.brake = true;  return nullptr; }
-    if (is("A4", "CRANK_OK") || is("A4", "TRANSIT+PN"))     return nullptr;   /* the model's car is in P/N */
-    if (is("A4", "IDLE") || is("A4", "TRANSIT"))            return "the model has no gear - it is always in P/N";
-    if (is("A5", "IDLE") || is("A5", "TRANSIT"))            { p.reverse = false; return nullptr; }
-    if (is("A5", "REVERSE") || is("A5", "TRANSIT+R"))       { p.reverse = true;  return nullptr; }
+    if (is("A4", "CRANK_OK") || is("A4", "TRANSIT+PN"))     { p.clutch = true;  return nullptr; }   /* the clutch pedal down (D-653) */
+    if (is("A4", "IDLE") || is("A4", "TRANSIT"))            { p.clutch = false; return nullptr; }
+    if (is("A5", "PUMP_CMD"))                               { p.pump = 1; return nullptr; }   /* the ECU's fuel-pump output low (D-815) */
+    if (is("A5", "IDLE"))                                   { p.pump = 0; return nullptr; }
     if (is("A6", "CLOSED"))                                 { p.door = false; return nullptr; }
     if (is("A6", "DRV") || is("A6", "PASS") || is("A6", "BOTH")) { p.door = true; return nullptr; }
     if (is("A8", "IDLE"))     return nullptr;
@@ -894,6 +898,12 @@ static const char *lvTerm(const char *t, int val, LvPending &p) {
     if (!strcmp(t, "release_pulse")) return val ? "no release pulse in the model" : nullptr;
     if (!strcmp(t, "ignition_on"))   { p.wantIgn = val; return nullptr; }
     if (!strcmp(t, "oil_ok"))        { p.wantOil = val; return nullptr; }
+    if (!strcmp(t, "engine_running")) { p.wantRun = val; return nullptr; }       /* A7, the alternator's L line (D-683) */
+    if (!strcmp(t, "vehicle_stopped")) { p.wantStopped = val; return nullptr; }  /* the ECU's speed on 0x602 (D-465) */
+    if (!strcmp(t, "hatch_key"))     { p.hatch = val != 0; return nullptr; }     /* the CU's 0x400 b1 */
+    if (!strcmp(t, "fueldoor_key"))  { p.fueldoor = val != 0; return nullptr; }  /* the CU's 0x400 b2 */
+    if (!strcmp(t, "ecu_fan_request")) { p.fan = val != 0; return nullptr; }     /* the EMU Black's 0x606 */
+    if (!strcmp(t, "ecu_stream_timeout")) { p.fanTimeout = val != 0; return nullptr; }
     return LV_UNKNOWN;
 }
 
@@ -907,23 +917,42 @@ static int lvChannel(const char *name) {
 }
 
 /* Drive one vector; returns nullptr and sets *on, or a reason it could not be reached.
- * ignition_on and oil_ok are the model's own states, reached as the car reaches them: oil_ok
- * by a count put on A7 (600 = a live sender at pressure, 1023 = open); ignition_on with the
- * key below RUN inside IGNITION's 200 ms off-delay after RUN; ignition_on false with the key
- * in RUN by a tripped O12. oil_ok with ignition_on false cannot be: it clears with ignition. */
+ * ignition_on, oil_ok and engine_running are the model's own states, reached as the car reaches
+ * them: oil_ok by a count on the ECU's sender (600 = pressure, 1023 = open); engine_running by
+ * starting the engine the way the car does (ACC, START, RUN - the alternator's L line then reads
+ * live on A7); ignition_on with the key below RUN inside IGNITION's 200 ms off-delay after RUN;
+ * ignition_on false with the key in RUN by a tripped O12. vehicle_stopped false by driving.
+ * A5 is injected as the ECU's output would hold it; the CU's keys are pressed after the car is
+ * where the vector wants it, so the one-shot's edge is fresh. */
 static const char *lvRun(const LvPending &p, int ch, bool *on) {
-    if (p.wantOil == 1 && p.wantIgn == 0) return "oil_ok clears with ignition_on (logic FUEL_PUMP) - never both";
+    if (p.wantOil == 1 && p.wantIgn == 0) return "oil_ok clears with ignition_on - never both";
+    if (p.wantRun == 1 && p.wantIgn == 0 && p.key >= K_RUN) return "engine_running with ignition_on false and the key in RUN: a tripped O12 stops the engine";
     Vehicle v;
-    v.key = (KeyPos)p.key; v.head = (HeadPos)p.head; v.wipe = (WipePos)p.wipe;
+    v.head = (HeadPos)p.head; v.wipe = (WipePos)p.wipe;
     v.turn = p.hazard ? T_HAZARD : (TurnPos)p.a1;      /* hazard overrides the stalk (rules flasher) */
     v.brake = p.brake; v.horn = p.horn; v.reverse = p.reverse; v.door = p.door; v.defog = p.defog;
-    if (p.wantOil >= 0) v.a7Inject = p.wantOil ? 600 : 1023;
-    bool offDelay = p.wantIgn == 1 && p.key < K_RUN;
-    if (offDelay) v.key = K_RUN;
+    v.clutch = p.clutch; v.ecuFanRequest = p.fan; v.ecuStreamTimeout = p.fanTimeout;
+    if (p.wantOil >= 0) v.oilInject = p.wantOil ? 600 : 1023;
+    if (p.pump >= 0)    v.a5Inject  = p.pump ? 0 : 850;
     uint32_t t = 0;
-    for (int i = 0; i < 100; i++) { t += 10; v.update(t, 10); }        /* settle 1 s */
+    bool drive = (p.wantRun == 1) || (p.wantStopped == 0);
+    if (drive) {                                       /* the engine started the way the car starts it */
+        v.key = K_ACC;   for (int i = 0; i < 50; i++)  { t += 10; v.update(t, 10); }
+        v.key = K_START; for (int i = 0; i < 150; i++) { t += 10; v.update(t, 10); }
+        v.key = K_RUN;   for (int i = 0; i < 100; i++) { t += 10; v.update(t, 10); }
+        if (!v.running) return "the model's engine did not start";
+        if (p.wantStopped == 0) {
+            v.throttle = 50;
+            for (int i = 0; i < 600; i++) { t += 10; v.update(t, 10); }
+            if (v.speedMph == 0) return "the model never moved";
+        }
+    }
+    bool offDelay = (p.wantIgn == 1 || p.wantRun == 1) && p.key < K_RUN;
+    v.key = offDelay ? K_RUN : (KeyPos)p.key;
+    if (!drive) for (int i = 0; i < 100; i++) { t += 10; v.update(t, 10); }        /* settle 1 s */
     if (offDelay) v.key = (KeyPos)p.key;                                /* inside the 200 ms */
     if (p.wantIgn == 0 && p.key >= K_RUN) v.tripChannel(O12_IGN);
+    v.hatchKey = p.hatch; v.fueldoorKey = p.fueldoor;                   /* the key's edge, the car as it is */
     if (p.wantPopup == 1) {
         if (p.headSet) return "a pop-up cycle with A15 held";
         v.head = H_HEAD;                                                /* start a cycle */
@@ -934,7 +963,9 @@ static const char *lvRun(const LvPending &p, int ch, bool *on) {
         if ((p.wantPhase < 0 || (int)v.turnPhase == p.wantPhase) &&
             (p.wantPopup < 0 || (int)transit == p.wantPopup) &&
             (p.wantIgn < 0 || (int)v.ignitionOn == p.wantIgn) &&
-            (p.wantOil < 0 || (int)v.oilOk == p.wantOil)) {
+            (p.wantOil < 0 || (int)v.oilOk == p.wantOil) &&
+            (p.wantRun < 0 || (int)v.engineRuns == p.wantRun) &&
+            (p.wantStopped < 0 || (int)v.vehicleStopped() == p.wantStopped)) {
             *on = v.chOn[ch];
             return nullptr;
         }
@@ -1023,82 +1054,96 @@ static void testLogicVectors() {
 }
 
 /* ================= 15. the PMU's timed rules on the simulator =================
- * What section 14 prints as `hand`: the clauses of logic FUEL_PUMP, IGNITION, INTERIOR and
- * KEEP_ALIVE and of rules voltage / sleep that the generator cannot turn into vectors,
- * because they are timers or holds. Each is driven through vehicle_model.h at 10 ms ticks,
- * as pmu_sim runs it, and checked just inside and just past its edge. OIL_MIN is the
- * model's placeholder (the real one is read in the car, D-249); the counts below are
- * relative to it. */
+ * What section 14 prints as `hand`: the clauses of logic FUEL_PUMP, IGNITION, KEEP_ALIVE,
+ * HATCH_REL / FUELDOOR_REL and of rules voltage / sleep that the generator cannot turn into
+ * vectors, because they are timers or holds. Each is driven through vehicle_model.h at 10 ms
+ * ticks, as pmu_sim runs it, and checked just inside and just past its edge. The ECU's prime
+ * and oil gate (D-683) are the model's ECU, read by the PMU on A5 (D-815); OIL_MIN is the
+ * model's placeholder (the real threshold is the ECU's), the counts below are relative to it. */
 static Vehicle g_v;
 static uint32_t g_t;
 static void pmuFresh() { g_v = Vehicle(); g_t = 0; }
 static void pmuRun(uint32_t ms) { for (uint32_t i = 0; i < ms / 10; i++) { g_t += 10; g_v.update(g_t, 10); } }
 static bool pmuOn(int ch) { return g_v.chState[ch] == 1; }     /* what 0x120 carries */
+static void pmuStart() {                                        /* the car started the way the key does it */
+    g_v.key = K_ACC; pmuRun(500); g_v.key = K_START; pmuRun(1500); g_v.key = K_RUN; pmuRun(1000);
+}
 
 static void testPmuTimers() {
-    group("15  the PMU's timed rules on the simulator (FUEL_PUMP, IGNITION, voltage, sleep)");
+    group("15  the PMU's timed rules on the simulator (FUEL_PUMP on A5, IGNITION, voltage, the releases, sleep)");
     const int kLive = 600, kLowP = Vehicle::OIL_MIN_COUNT + 100, kOpen = 1023, kShort = 10;
 
-    /* ---- FUEL_PUMP: the prime and the oil gate (D-461) ---- */
-    pmuFresh(); g_v.a7Inject = kOpen; g_v.key = K_RUN;
+    /* ---- FUEL_PUMP: ignition_on && A5 == PUMP_CMD (D-815) - the ECU's prime and oil gate on A5 (D-683) ---- */
+    pmuFresh(); g_v.oilInject = kOpen; g_v.key = K_RUN;
     pmuRun(10);
-    check(pmuOn(O5_FUEL), "key to RUN, sender open: the pump primes at once");
+    check(pmuOn(O5_FUEL) && g_v.a5Count() < Vehicle::A5_CMD, "key to RUN, sender open: the ECU primes at once, O5 follows A5");
     pmuRun(2980);
-    check(pmuOn(O5_FUEL) && !g_v.oilOk, "open sender: still priming at 2.99 s, oil_ok false");
+    check(pmuOn(O5_FUEL) && !g_v.oilOk, "open sender: still priming at 2.99 s, the ECU's gate false");
     pmuRun(30);
-    check(!pmuOn(O5_FUEL), "open sender = zero pressure: the pump stops after the 3 s prime (D-461)");
+    check(!pmuOn(O5_FUEL) && g_v.a5Count() >= Vehicle::A5_CMD, "open sender = zero pressure: the ECU releases A5 after the 3 s prime, O5 off");
     pmuRun(10000);
-    check(!pmuOn(O5_FUEL) && pmuOn(O12_IGN), "and stays stopped with the key in RUN");
+    check(!pmuOn(O5_FUEL) && pmuOn(O12_IGN), "and stays off with the key in RUN");
 
-    pmuFresh(); g_v.a7Inject = kLowP; g_v.key = K_RUN;
+    pmuFresh(); g_v.oilInject = kLowP; g_v.key = K_RUN;
     pmuRun(5000);
     check(!pmuOn(O5_FUEL) && !g_v.oilOk, "a count above OIL_MIN is pressure below it: off after the prime");
-    pmuFresh(); g_v.a7Inject = kLive; g_v.key = K_RUN;
+    pmuFresh(); g_v.oilInject = kLive; g_v.key = K_RUN;
     pmuRun(10000);
-    check(pmuOn(O5_FUEL) && g_v.oilOk, "a count below OIL_MIN is pressure above it: the pump holds past the prime");
-    pmuFresh(); g_v.a7Inject = kShort; g_v.key = K_RUN;
+    check(pmuOn(O5_FUEL) && g_v.oilOk, "a count below OIL_MIN is pressure above it: the ECU holds A5 past the prime");
+    pmuFresh(); g_v.oilInject = kShort; g_v.key = K_RUN;
     pmuRun(2990);
-    check(pmuOn(O5_FUEL) && !g_v.oilOk, "shorted sender: still priming at 2.99 s, oil_ok never latched");
+    check(pmuOn(O5_FUEL) && !g_v.oilOk, "shorted sender: still priming at 2.99 s, the gate never latched");
     pmuRun(10000);
-    check(!pmuOn(O5_FUEL) && !g_v.oilOk, "a shorted sender (< 20) is a fault, not pressure: the pump stops after the prime (D-485)");
-    pmuFresh(); g_v.a7Inject = kLive; g_v.key = K_RUN;
+    check(!pmuOn(O5_FUEL) && !g_v.oilOk, "a shorted sender (< 20) is a fault, not pressure: the pump stops after the prime");
+    pmuFresh(); g_v.oilInject = kLive; g_v.key = K_RUN;
     pmuRun(10000);
-    g_v.a7Inject = kShort;
+    g_v.oilInject = kShort;
     pmuRun(4000);
-    check(pmuOn(O5_FUEL) && g_v.oilOk, "a short while running: oil_ok holds through the 5 s clear");
+    check(pmuOn(O5_FUEL) && g_v.oilOk, "a short while running: the gate holds through the 5 s clear");
     pmuRun(1500);
-    check(!pmuOn(O5_FUEL) && !g_v.oilOk, "and clears at 5 s: a running engine stops on a shorted sender (D-485)");
+    check(!pmuOn(O5_FUEL) && !g_v.oilOk, "and clears at 5 s: a running engine stops on a shorted sender");
 
-    pmuFresh(); g_v.a7Inject = kOpen; g_v.key = K_START;
+    pmuFresh(); g_v.oilInject = kOpen; g_v.key = K_START;
     pmuRun(5000);
-    check(pmuOn(O5_FUEL), "A16 == START runs the pump whatever A7 reads, past 3 s");
+    check(pmuOn(O5_FUEL), "A16 == START: the ECU commands the pump while cranking whatever its sender reads, past 3 s");
 
-    /* a real start, then the sender wire breaks */
-    pmuFresh(); g_v.key = K_ACC; pmuRun(500);
-    g_v.key = K_START; pmuRun(1500);
-    g_v.key = K_RUN;   pmuRun(20000);
-    check(g_v.running && pmuOn(O5_FUEL) && g_v.oilOk, "started on the model's sender: the pump holds on oil pressure");
-    g_v.a7Inject = kOpen; pmuRun(4900);
-    check(pmuOn(O5_FUEL) && g_v.oilOk, "wire broken: oil_ok holds through 4.9 s of continuous open");
+    /* the PMU's own term, ignition_on: A5 held low with the key off runs nothing - the key kills the pump (D-815) */
+    pmuFresh(); g_v.a5Inject = 0; g_v.key = K_OFF;
+    pmuRun(1000);
+    check(!pmuOn(O5_FUEL), "A5 commanded with the key OFF: O5 stays off - ignition_on gates it");
+    g_v.key = K_RUN; pmuRun(50);
+    check(pmuOn(O5_FUEL), "key to RUN with A5 commanded: O5 on");
+    g_v.key = K_ACC; pmuRun(190);
+    check(pmuOn(O5_FUEL), "RUN to ACC: still on inside IGNITION's 200 ms");
+    pmuRun(30);
+    check(!pmuOn(O5_FUEL), "and off with ignition_on at 220 ms, A5 still commanded");
+
+    /* a real start, then the ECU's sender wire breaks */
+    pmuFresh(); pmuStart(); pmuRun(19000);
+    check(g_v.running && pmuOn(O5_FUEL) && g_v.oilOk && g_v.engineRuns, "started on the model's sender: the pump holds on oil pressure, A7 reads the alternator charging");
+    g_v.oilInject = kOpen; pmuRun(4900);
+    check(pmuOn(O5_FUEL) && g_v.oilOk, "wire broken: the gate holds through 4.9 s of continuous open");
     pmuRun(200);
     check(!pmuOn(O5_FUEL) && !g_v.oilOk, "and clears at 5 s: the pump stops");
     pmuRun(Vehicle::STARVE_MS + 100);
     check(!g_v.running, "and the engine stops for want of fuel - a broken sender wire stops the engine");
+    pmuRun(100);
+    check(!g_v.engineRuns, "the alternator's L line drops with it: engine_running false (A7)");
 
-    /* oil_ok clears only on 5 s continuous: a flicker does not stop the pump */
-    pmuFresh(); g_v.a7Inject = kLive; g_v.key = K_RUN; pmuRun(4000);
+    /* the gate clears only on 5 s continuous: a flicker does not stop the pump */
+    pmuFresh(); g_v.oilInject = kLive; g_v.key = K_RUN; pmuRun(4000);
     bool held = true;
     for (int k = 0; k < 5; k++) {
-        g_v.a7Inject = kOpen; pmuRun(4000); held = held && pmuOn(O5_FUEL);
-        g_v.a7Inject = kLive; pmuRun(100);  held = held && pmuOn(O5_FUEL);
+        g_v.oilInject = kOpen; pmuRun(4000); held = held && pmuOn(O5_FUEL);
+        g_v.oilInject = kLive; pmuRun(100);  held = held && pmuOn(O5_FUEL);
     }
-    check(held, "4 s open, 0.1 s pressure, five times: oil_ok never clears");
+    check(held, "4 s open, 0.1 s pressure, five times: the gate never clears");
 
-    /* ignition off clears oil_ok; the prime restarts with ignition_on rising */
-    pmuFresh(); g_v.a7Inject = kLive; g_v.key = K_RUN; pmuRun(5000);
+    /* ignition off clears the gate; the prime restarts with ignition_on rising */
+    pmuFresh(); g_v.oilInject = kLive; g_v.key = K_RUN; pmuRun(5000);
     g_v.key = K_ACC; pmuRun(300);
-    check(!pmuOn(O12_IGN) && !g_v.oilOk && !pmuOn(O5_FUEL), "key to ACC: ignition off, oil_ok cleared, the pump stops");
-    g_v.a7Inject = kOpen; pmuRun(1000);
+    check(!pmuOn(O12_IGN) && !g_v.oilOk && !pmuOn(O5_FUEL), "key to ACC: ignition off, the gate cleared, the pump stops");
+    g_v.oilInject = kOpen; pmuRun(1000);
     g_v.key = K_RUN; pmuRun(2900);
     check(pmuOn(O5_FUEL), "back to RUN: a new 3 s prime");
     pmuRun(200);
@@ -1115,23 +1160,39 @@ static void testPmuTimers() {
     for (int k = 0; k < 20; k++) { g_v.key = K_ACC; pmuRun(100); never = never && pmuOn(O12_IGN); g_v.key = K_RUN; pmuRun(50); }
     check(never, "a key bouncing RUN / ACC in 100 ms spells never drops ignition");
 
-    /* ---- the voltage shed (rules voltage, D-463, D-476) ---- */
-    const int shedCh[4] = { O15_COMFORT, O20_INTERIOR, O10_ACC, O4_DEFOG };
+    /* ---- BP_ECU and FAN_RLY (D-666) ---- */
+    pmuFresh(); g_v.key = K_RUN; pmuRun(300);
+    check(pmuOn(O13_BP_ECU) && !pmuOn(O14_FAN_RLY), "ignition_on: BP_ECU feeds the injectors, the fan waits for the ECU");
+    g_v.ecuFanRequest = true; pmuRun(20);
+    check(pmuOn(O14_FAN_RLY), "the ECU asks on 0x606: FAN_RLY on");
+    g_v.ecuFanRequest = false; g_v.ecuStreamTimeout = true; pmuRun(20);
+    check(pmuOn(O14_FAN_RLY), "the stream gone: the timeout reads as a request - fail-on");
+    g_v.ecuStreamTimeout = false; g_v.key = K_ACC; pmuRun(300);
+    check(!pmuOn(O13_BP_ECU) && !pmuOn(O14_FAN_RLY), "ignition off: both off");
+
+    /* ---- STARTER on O15 (D-815): A16 == START && A4 == CRANK_OK ---- */
+    pmuFresh(); g_v.key = K_START; pmuRun(50);
+    check(pmuOn(O15_STARTER) && !pmuOn(O21_SPARE), "START with the clutch down: O15 feeds the S terminal; O21 is spare");
+    pmuFresh(); g_v.clutch = false; g_v.key = K_START; pmuRun(50);
+    check(!pmuOn(O15_STARTER), "START with the clutch up: no crank (D-653)");
+
+    /* ---- the voltage shed (rules voltage, D-463, D-476; the comfort feeds are O7 / O11 since D-815) ---- */
+    const int shedCh[4] = { O7_COMFORT1, O11_COMFORT2, O10_ACC, O4_DEFOG };
     auto allOn  = [&]() { bool r = true;  for (int c : shedCh) r = r && pmuOn(c);  return r; };
     auto allOff = [&]() { bool r = true;  for (int c : shedCh) r = r && !pmuOn(c); return r; };
 
-    pmuFresh(); g_v.a7Inject = kOpen; g_v.key = K_RUN; g_v.head = H_PARK; g_v.defog = true;
+    pmuFresh(); g_v.oilInject = kOpen; g_v.key = K_RUN; g_v.head = H_PARK; g_v.defog = true;
     pmuRun(4000);                                              /* past the prime: engine not running */
     g_v.voltsInjectX10 = 114; pmuRun(9900);
     check(allOn(), "11.4 V, engine off: nothing shed at 9.9 s");
     pmuRun(200);
-    check(allOff() && pmuOn(O6_TAIL) && pmuOn(O12_IGN), "shed at 10 s: COMFORT, INTERIOR, ACCESSORY, DEFOG - and nothing else");
+    check(allOff() && pmuOn(O6_TAIL) && pmuOn(O12_IGN), "shed at 10 s: COMFORT_1, COMFORT_2, ACCESSORY, DEFOG - and nothing else");
     g_v.voltsInjectX10 = 118; pmuRun(20000);
     check(allOff(), "11.8 V: still shed - restore needs above 12.0 V (0.5 V hysteresis)");
     g_v.voltsInjectX10 = 121; pmuRun(20);
     check(allOn(), "12.1 V: restored");
 
-    pmuFresh(); g_v.a7Inject = kOpen; g_v.key = K_RUN; g_v.head = H_PARK; g_v.defog = true; pmuRun(4000);
+    pmuFresh(); g_v.oilInject = kOpen; g_v.key = K_RUN; g_v.head = H_PARK; g_v.defog = true; pmuRun(4000);
     g_v.voltsInjectX10 = 114; pmuRun(9000);
     g_v.voltsInjectX10 = 116; pmuRun(10);
     g_v.voltsInjectX10 = 114; pmuRun(9000);
@@ -1139,66 +1200,69 @@ static void testPmuTimers() {
 
     pmuFresh(); g_v.key = K_START; g_v.head = H_PARK; g_v.defog = true; g_v.voltsInjectX10 = 105;
     pmuRun(12000);
-    check(!g_v.shed && pmuOn(O10_ACC) && pmuOn(O15_COMFORT), "cranking at 10.5 V for 12 s: never shed in START");
-    g_v.key = K_RUN; g_v.a7Inject = kOpen; pmuRun(9900);
+    check(!g_v.shed && pmuOn(O10_ACC) && pmuOn(O7_COMFORT1), "cranking at 10.5 V for 12 s: never shed in START");
+    g_v.key = K_RUN; g_v.oilInject = kOpen; pmuRun(9900);
     check(!g_v.shed, "the 10 s starts when START ends: not shed at 9.9 s");
     pmuRun(200);
-    check(g_v.shed && !pmuOn(O15_COMFORT), "shed at 10 s after START");
+    check(g_v.shed && !pmuOn(O7_COMFORT1), "shed at 10 s after START");
 
-    pmuFresh(); g_v.a7Inject = kLive; g_v.key = K_RUN; g_v.head = H_PARK; g_v.defog = true; pmuRun(4000);
+    pmuFresh(); pmuStart(); g_v.head = H_PARK; g_v.defog = true; pmuRun(2000);
+    check(g_v.engineRuns, "the engine runs: A7 live");
     g_v.voltsInjectX10 = 114; pmuRun(10100);
-    check(g_v.shed && g_v.engineRuns && !pmuOn(O15_COMFORT) && !pmuOn(O4_DEFOG),
-          "engine running, 11.4 V for 10 s: COMFORT and DEFOG still shed");
-    check(pmuOn(O10_ACC) && pmuOn(O20_INTERIOR),
-          "but ACCESSORY (the ICU) and INTERIOR (the dash lamps) stay up while the engine runs (D-463, D-476)");
-    g_v.a7Inject = kOpen; pmuRun(5100);
-    check(!g_v.engineRuns && !pmuOn(O10_ACC) && !pmuOn(O20_INTERIOR), "the engine stops: they shed as before");
+    check(g_v.shed && g_v.engineRuns && !pmuOn(O7_COMFORT1) && !pmuOn(O11_COMFORT2) && !pmuOn(O4_DEFOG),
+          "engine running, 11.4 V for 10 s: the comfort feeds and DEFOG still shed");
+    check(pmuOn(O10_ACC), "but ACCESSORY (the ICU) stays up while the engine runs (D-463, D-476)");
+    g_v.oilInject = kOpen; pmuRun(5100 + Vehicle::STARVE_MS + 300);
+    check(!g_v.running && !g_v.engineRuns && !pmuOn(O10_ACC), "the engine stops: the L line drops and ACCESSORY sheds as before");
 
-    /* ---- INTERIOR is the dash illumination (D-462) ---- */
+    /* ---- the illumination is the O6 tap (D-687): no channel of its own; O20 is the fuel-door release (D-815) ---- */
+    pmuFresh(); g_v.head = H_PARK; pmuRun(500);
+    check(pmuOn(O6_TAIL) && !pmuOn(O20_FUELDOOR), "A15 at PARK lights TAIL_PARK, and nothing on O20");
     pmuFresh(); g_v.door = true; pmuRun(1000);
-    check(!pmuOn(O20_INTERIOR), "a door open lights nothing on O20 - the dome lamp is the factory's again");
-    g_v.head = H_PARK; pmuRun(200);
-    check(pmuOn(O20_INTERIOR), "A15 at PARK: the illumination is on");
-    g_v.dimPct = 100; pmuRun(500); uint16_t full = g_v.chCurrent[O20_INTERIOR];
-    g_v.dimPct = 50;  pmuRun(500); uint16_t half = g_v.chCurrent[O20_INTERIOR];
-    checkf(half * 2 >= full - 2 && half * 2 <= full + 2, "PWM at the dimmer's duty: 50 %% draws half (%u of %u)", half, full);
-    g_v.head = H_HIGH; pmuRun(200); g_v.head = H_PASS; pmuRun(200);
-    check(pmuOn(O20_INTERIOR) && pmuOn(O6_TAIL), "PASS from HEAD_HI holds INTERIOR and TAIL_PARK on");
-    pmuFresh(); g_v.head = H_PASS; pmuRun(500);
-    check(!pmuOn(O20_INTERIOR) && !pmuOn(O6_TAIL), "PASS from OFF holds them off");
+    check(!pmuOn(O20_FUELDOOR) && !pmuOn(O22_KEEPALIVE), "a door open lights nothing and wakes nothing (D-686)");
 
-    /* ---- KEEP_ALIVE (rules sleep, D-248, D-464) ---- */
+    /* ---- the releases: a 1.5 s one-shot, the car stopped (D-465, D-815) ---- */
+    pmuFresh(); g_v.key = K_ACC; pmuRun(500);
+    g_v.hatchKey = true; pmuRun(10);
+    check(pmuOn(O19_HATCH), "hatch key pressed, car stopped: O19 fires");
+    pmuRun(1480);
+    check(pmuOn(O19_HATCH), "still on at 1.49 s");
+    pmuRun(30);
+    check(!pmuOn(O19_HATCH), "and off at 1.5 s with the key still held - a one-shot");
+    g_v.hatchKey = false; pmuRun(100); g_v.hatchKey = true; pmuRun(10);
+    check(pmuOn(O19_HATCH) && !pmuOn(O20_FUELDOOR), "released and pressed again: fires again; the fuel door untouched");
+    pmuFresh(); pmuStart(); g_v.throttle = 50; pmuRun(6000);
+    check(g_v.speedMph > 0, "the car is moving");
+    g_v.fueldoorKey = true; pmuRun(100);
+    check(!pmuOn(O20_FUELDOOR), "fuel-door key while moving: refused (D-465)");
+    g_v.throttle = 0; g_v.key = K_ACC; pmuRun(20000);
+    check(g_v.speedMph == 0 && !g_v.running, "stopped, engine off");
+    g_v.fueldoorKey = false; pmuRun(100); g_v.fueldoorKey = true; pmuRun(10);
+    check(pmuOn(O20_FUELDOOR), "pressed again at rest: fires");
+
+    /* ---- KEEP_ALIVE (rules sleep, D-248, D-464, D-686) ---- */
     pmuFresh(); g_v.key = K_ACC; pmuRun(1000);
     check(pmuOn(O22_KEEPALIVE), "a wake holds KEEP_ALIVE");
     g_v.key = K_OFF; pmuRun(29900);
-    check(pmuOn(O22_KEEPALIVE), "key OFF, doors shut, A8 idle: awake at 29.9 s");
+    check(pmuOn(O22_KEEPALIVE), "key OFF, A8 idle: awake at 29.9 s");
     pmuRun(200);
     check(!pmuOn(O22_KEEPALIVE), "asleep 30 s after the last change");
 
     pmuFresh(); g_v.key = K_ACC; pmuRun(1000); g_v.key = K_OFF; g_v.door = true;
-    pmuRun(29UL * 60 * 1000 + 59000);
-    check(pmuOn(O22_KEEPALIVE), "a door left open holds it awake at 29 min 59 s");
-    pmuRun(2000);
-    check(!pmuOn(O22_KEEPALIVE), "forced off at 30 min whatever A6 reads (D-248)");
-    pmuRun(60000);
-    check(!pmuOn(O22_KEEPALIVE), "and the door still open does not wake it again");
+    pmuRun(31000);
+    check(!pmuOn(O22_KEEPALIVE), "a door left open: asleep at 31 s all the same - no door term (D-686)");
     g_v.door = false; pmuRun(100); g_v.door = true; pmuRun(100);
-    check(pmuOn(O22_KEEPALIVE), "a door opened afresh does");
+    check(!pmuOn(O22_KEEPALIVE), "a door opened afresh wakes nothing");
+    g_v.horn = true; pmuRun(100);
+    check(!pmuOn(O22_KEEPALIVE), "the horn pad wakes nothing: it left the A8 stage for K17 (D-690)");
 
     pmuFresh(); g_v.key = K_ACC; pmuRun(1000); g_v.key = K_OFF; g_v.turn = T_HAZARD;
     pmuRun(2UL * 60 * 60 * 1000);
-    check(pmuOn(O22_KEEPALIVE), "hazards on with the key out: still awake at 2 h, past the 30 min (D-464)");
+    check(pmuOn(O22_KEEPALIVE), "hazards on with the key out: still awake at 2 h - no limit (D-464), no forced sleep (D-686)");
     g_v.turn = T_OFF; pmuRun(29900);
     check(pmuOn(O22_KEEPALIVE), "hazards off: the 30 s starts then");
     pmuRun(200);
     check(!pmuOn(O22_KEEPALIVE), "and it sleeps");
-
-    pmuFresh(); g_v.key = K_ACC; pmuRun(1000); g_v.key = K_OFF; g_v.door = true; g_v.turn = T_HAZARD;
-    pmuRun(60UL * 60 * 1000);
-    g_v.turn = T_OFF; pmuRun(29UL * 60 * 1000);
-    check(pmuOn(O22_KEEPALIVE), "door open, hazards off after an hour: the 30 min restarts - awake 29 min later");
-    pmuRun(61000);
-    check(!pmuOn(O22_KEEPALIVE), "forced off 30 min after the hazards went off");
 }
 
 

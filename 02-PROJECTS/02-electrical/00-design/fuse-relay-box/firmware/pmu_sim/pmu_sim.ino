@@ -119,9 +119,11 @@ static void help() {
       " w0 w1 w2 w3   wiper OFF / INT / LOW / HIGH\n"
       " b             brake toggle        n  horn toggle\n"
       " r             reverse toggle      d  defog toggle\n"
-      " o             door toggle (a wake input - no lamp, D-462)\n"
-      " i <0-100>     dimmer duty on O20 %\n"
-      " p <count>     put a raw count on A7 (1023 = open sender)   p  the model's sender\n"
+      " o             door toggle (the dome lamp's own wire - nothing reaches the PMU, D-686)\n"
+      " y / u         hatch / fuel-door key toggle (the CU's 0x400 bits - O19 / O20, D-815)\n"
+      " e             ECU fan request toggle (0x606 - O14)\n"
+      " p <count>     put a raw count on the ECU's oil sender (1023 = open)   p  the model's sender\n"
+      " l <count>     put a raw count on A7, the alternator's L line          l  the model's alternator\n"
       " v <volts x10> hold the supply (114 = 11.4 V)               v  the model's supply\n"
       " f <0-100>     fuel level %\n"
       " x <1-24>      trip that channel   c  clear all trips\n"
@@ -143,12 +145,13 @@ static void dump() {
     Serial.print(F("%  total ")); Serial.print(car.totalCurrent() / 100.0, 2);
     Serial.println(F("A"));
     Serial.print(F("A7 "));        Serial.print(car.a7Count());
-    Serial.print(F("  oil_ok "));  Serial.print(car.oilOk);
+    Serial.print(F("  A5 "));      Serial.print(car.a5Count());
+    Serial.print(F("  ecu_oil ")); Serial.print(car.oilOk);
     Serial.print(F("  ign "));     Serial.print(car.ignitionOn);
+    Serial.print(F("  running ")); Serial.print(car.engineRuns);
     Serial.print(F("  shed "));    Serial.print(car.shed);
     Serial.print(F("  awake "));   Serial.print(car.awake);
-    Serial.print(F("  dim "));     Serial.print(car.dimPct);
-    Serial.println(F("%"));
+    Serial.println();
 
     for (int i = 0; i < 24; i++) {
         if (!car.chState[i]) continue;
@@ -188,8 +191,11 @@ static void command(char *line) {
         case 'r': car.reverse = !car.reverse; break;
         case 'd': car.defog = !car.defog; break;
         case 'o': car.door = !car.door; break;
-        case 'i': { int v = readInt(line + 1); if (v >= 0) car.dimPct = v > 100 ? 100 : v; } break;
-        case 'p': { int v = readInt(line + 1); car.a7Inject = (v > 1023) ? 1023 : v; } break;   /* -1 = the model */
+        case 'y': car.hatchKey = !car.hatchKey; break;
+        case 'u': car.fueldoorKey = !car.fueldoorKey; break;
+        case 'e': car.ecuFanRequest = !car.ecuFanRequest; break;
+        case 'p': { int v = readInt(line + 1); car.oilInject = (v > 1023) ? 1023 : v; } break;  /* -1 = the model's sender */
+        case 'l': { int v = readInt(line + 1); car.a7Inject = (v > 1023) ? 1023 : v; } break;   /* -1 = the model's alternator */
         case 'v': { int v = readInt(line + 1); car.voltsInjectX10 = (v > 0) ? v : 0; } break;
         case 'f': { int v = readInt(line + 1); if (v >= 0) car.fuelPctX10 = v * 10; } break;
         case 'x': { int v = readInt(line + 1); if (v >= 1 && v <= 24) {

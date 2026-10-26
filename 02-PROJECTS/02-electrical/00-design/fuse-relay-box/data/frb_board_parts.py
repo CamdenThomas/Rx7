@@ -59,16 +59,17 @@ def add(ref, sym, value, fp, nets, note="", group="", dnp=False, ds="", bom=True
 # of each cavity, checked against the cavity's own src in the record so the two cannot part.
 PLUG = {
     # size 12 (J2)
-    1: ("O12", "O12"), 2: ("O10", "O10"), 3: ("O5", "O5"), 4: ("FUEL_PUMP", "K13 87"), 5: ("WIN_D_A", "K5 30"),
+    # D-815 (2026-10-25): 4, 18, 23, 24, 48, 63, 64, 96, 97 are plugged - the fuel pump, the releases, the starter and
+    # the comfort feeds are PMU outputs now; D-816: 3, 13, 14 carry J5 returns (the head unit, the glove box lamp, the column)
+    1: ("O12", "O12"), 2: ("O10", "O10"), 3: ("GND", "GND"), 5: ("WIN_D_A", "K5 30"),
     6: ("WIN_D_B", "K6 30"), 7: ("WIN_P_A", "K7 30"), 8: ("WIN_P_B", "K8 30"), 95: ("HORNS", "K17 87"),
-    96: ("CU_COMF1", "F48"), 97: ("CU_COMF2", "F49"), 98: ("GND", "GND"), 99: ("GND", "GND"), 100: ("GND", "GND"),
+    98: ("GND", "GND"), 99: ("GND", "GND"), 100: ("GND", "GND"),
     101: ("O1", "O1"),
-    # size 8 (J3)
-    48: ("STARTER_S", "K9 87"),
+    # size 8 (J3): 48 plugged since D-815 (the starter's S is O15's own run through DP-JMP 48)
     # size 16 (J1)
-    10: ("O2", "O2"), 11: ("O3", "O3"), 12: ("O8", "O8"), 13: ("O15", "O15"), 14: ("O21", "O21"), 15: ("O22", "O22"),
-    16: ("IG", "WAKE 2"), 17: ("ACC", "WAKE 1"), 18: ("ECU_FP", "K13 85"), 19: ("WINK_R_NC", "K1 85"),
-    20: ("WINK_L_NC", "K2 85"), 21: ("A8", "A8"), 22: ("A8", "A8"), 23: ("K3_SEL", "K3 85"), 24: ("K4_SEL", "K4 85"),
+    10: ("O2", "O2"), 11: ("O3", "O3"), 12: ("O8", "O8"), 13: ("GND", "GND"), 14: ("GND", "GND"), 15: ("O22", "O22"),
+    16: ("IG", "WAKE 2"), 17: ("ACC", "WAKE 1"), 19: ("WINK_R_NC", "K1 85"),
+    20: ("WINK_L_NC", "K2 85"), 21: ("A8", "A8"), 22: ("A8", "A8"),
     25: ("WIN_D_UP", "K5 86"), 26: ("WIN_D_DN", "K6 86"), 27: ("WIN_P_UP", "K7 86"), 28: ("WIN_P_DN", "K8 86"),
     29: ("CU_WAKE", "WAKE 7"), 30: ("WASH_SW", "K12 85"), 31: ("HORN_PAD", "K17 85"), 32: ("PMU_5V", "PMU +5V"),
     33: ("A15", "A15"), 34: ("A16", "A16"), 35: ("A4_SW", "A4"), 36: ("CAN1_H", "CAN1 H"), 37: ("CAN1_L", "CAN1 L"),
@@ -76,8 +77,8 @@ PLUG = {
     42: ("INT_LAMP", "F12"), 44: ("MOD_FEED", "F13"), 45: ("ALT_EXC", "F15"), 46: ("DU_BL", "F16"),
     47: ("COURTESY", "F19"), 50: ("CU_LOGIC", "F22"), 51: ("AC_CLUTCH", "F42"), 52: ("BRAKE_FEED", "F43"),
     53: ("ECU_CONST", "F44"), 56: ("REV_FEED", "F46"), 57: ("CU_USB", "F47"), 58: ("POPUP_L_UP", "K1 87"),
-    59: ("POPUP_L_DN", "K1 87a"), 61: ("POPUP_R_UP", "K2 87"), 62: ("POPUP_R_DN", "K2 87a"), 63: ("HATCH_REL", "K3 87"),
-    64: ("FUEL_REL", "K4 87"), 65: ("WASHER", "K12 87"), 66: ("IG", "WAKE 2"), 67: ("A8", "A8"), 68: ("A15", "A15"),
+    59: ("POPUP_L_DN", "K1 87a"), 61: ("POPUP_R_UP", "K2 87"), 62: ("POPUP_R_DN", "K2 87a"),
+    65: ("WASHER", "K12 87"), 66: ("IG", "WAKE 2"), 67: ("A8", "A8"), 68: ("A15", "A15"),
     69: ("A16", "A16"), 70: ("A4", "A4"),
     71: ("P1_VBUS", "HUB 1 VBUS"), 72: ("P1_DP", "HUB 1 D+"), 73: ("P1_DM", "HUB 1 D-"), 74: ("GND", "HUB 1 GND"),
     75: ("P2_VBUS", "HUB 2 VBUS"), 76: ("P2_DP", "HUB 2 D+"), 77: ("P2_DM", "HUB 2 D-"), 78: ("GND", "HUB 2 GND"),
@@ -126,15 +127,15 @@ add("D1", "D_TVS_Uni", "5.0SMDJ20A", "Diode_SMD:D_SMC", {"1": "FEED", "2": "GND"
 
 # ---- the fuses (fuses, box FRB): every holder takes its fuse from the record; the net either side is this board's
 FUSES = {   # fuse: (in, out, holder)
-    "F30": ("FEED", "BUS_AH", "maxi"), "F17": ("FEED", "K9_30", "ato"),       # F17 in a 3557-2, UL 30 A (Y130)
-    "F39": ("FEED", "WIN_D", "ato"), "F40": ("FEED", "WIN_P", "ato"), "F41": ("FEED", "K16_30", "ato"),
+    "F30": ("FEED", "BUS_AH", "maxi"),                                          # F17 and F41 left with D-815
+    "F39": ("FEED", "WIN_D", "ato"), "F40": ("FEED", "WIN_P", "ato"),
     "F1": ("BUS_AH", "K11_30", "mini"), "F2": ("BUS_AH", "SVC_12V", "mini"), "F3": ("BUS_AH", "KEY_SUP", "mini"),
     "F24": ("KEY_SUP", "LIGHT_COM", "mini"), "F12": ("BUS_AH", "INT_LAMP", "mini"), "F13": ("BUS_AH", "MOD_FEED", "mini"),
     "F19": ("BUS_AH", "COURTESY", "mini"), "F22": ("BUS_AH", "CU_LOGIC", "mini"), "F23": ("BUS_AH", "WAKE_SUP", "mini"),
     "F43": ("BUS_AH", "BRAKE_FEED", "mini"), "F44": ("BUS_AH", "ECU_CONST", "mini"), "F45": ("BUS_AH", "HORN_FEED", "mini"),
     "F15": ("O12", "ALT_EXC", "mini"), "F16": ("O12", "DU_BL", "mini"), "F42": ("O12", "AC_CLUTCH", "mini"),
     "F46": ("O12", "REV_FEED", "mini"), "F33": ("O10", "REL_FEED", "mini"), "F47": ("O10", "CU_USB", "mini"),
-    "F37": ("O1", "POPUP_CMD", "mini"), "F48": ("K16_87", "CU_COMF1", "mini"), "F49": ("K16_87", "CU_COMF2", "mini"),
+    "F37": ("O1", "POPUP_CMD", "mini"),                                        # F48 / F49 left with D-815: O7 / O11 feed the CU
 }
 assert set(FUSES) == set(FUSE), "the board's fuses %s against the record's %s" % (sorted(FUSES), sorted(FUSE))
 HOLDER = {"mini": (FP_MINI, "Keystone 3568 (P290)", DS_3568), "ato": (FP_ATO, "Keystone 3557-2 (P291)", DS_3557),
@@ -152,17 +153,13 @@ for fid, (a, b, kind) in FUSES.items():
 RELAYS = {  # relay: (30, 85, 86, 87, 87a)
     "K1": ("POPUP_CMD", "GND", "K1_COIL", "POPUP_L_UP", "POPUP_L_DN"),
     "K2": ("POPUP_CMD", "GND", "K2_COIL", "POPUP_R_UP", "POPUP_R_DN"),
-    "K3": ("REL_FEED", "K3_SEL", "REL_FEED", "HATCH_REL", None),
-    "K4": ("REL_FEED", "K4_SEL", "REL_FEED", "FUEL_REL", None),
+    # K3, K4, K9, K13 and K16 left the board with D-815: the releases, the starter and the fuel pump are PMU outputs
     "K5": ("WIN_D_A", "GND", "WIN_D_UP", "WIN_D", "GND"),
     "K6": ("WIN_D_B", "GND", "WIN_D_DN", "WIN_D", "GND"),
     "K7": ("WIN_P_A", "GND", "WIN_P_UP", "WIN_P", "GND"),
     "K8": ("WIN_P_B", "GND", "WIN_P_DN", "WIN_P", "GND"),
-    "K9": ("K9_30", "GND", "O21", "STARTER_S", None),
     "K11": ("K11_30", "GND", "O22", "HU_MEM", None),
-    "K12": ("O8", "WASH_SW", "REL_FEED", "WASHER", None),   # its coil on F33 like K3 / K4's (D-784)
-    "K13": ("O5", "ECU_FP", "IG", "FUEL_PUMP", None),
-    "K16": ("K16_30", "GND", "O15", "K16_87", None),
+    "K12": ("O8", "WASH_SW", "REL_FEED", "WASHER", None),   # its coil on F33 (D-784), F33's only consumer since D-815
     "K17": ("HORN_FEED", "HORN_PAD", "HORN_FEED", "HORNS", None),
 }
 assert set(RELAYS) == set(RELAY), "the board's relays %s against the record's %s" % (sorted(RELAYS), sorted(RELAY))

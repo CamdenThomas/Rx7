@@ -31,7 +31,7 @@
 <text x="380.0" y="460.5" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17 (the I2C bus)</text>
 <path d="M390.0,456.5 L720.0,456.5" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,456.5 L720.0,456.5" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="446.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-1  ·  16 AWG GRY</text>
+<text x="406.0" y="446.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-1  ·  16 AWG GRY  ·  RT35</text>
 <rect x="720.0" y="427.0" width="560.0" height="59.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="444.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="460.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 1; one of the four I2C wires from</text>
@@ -44,7 +44,7 @@
 <text x="380.0" y="523.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17 (the I2C bus)</text>
 <path d="M390.0,519.0 L720.0,519.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,519.0 L720.0,519.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="509.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-2  ·  16 AWG GRY</text>
+<text x="406.0" y="509.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-2  ·  16 AWG GRY  ·  RT35</text>
 <rect x="720.0" y="492.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="507.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="523.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 2; from the CU's DP-DCU-B 16</text>
@@ -57,7 +57,7 @@
 <text x="380.0" y="583.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17 (the I2C bus)</text>
 <path d="M390.0,579.0 L720.0,579.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,579.0 L720.0,579.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="569.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-3  ·  16 AWG BLK</text>
+<text x="406.0" y="569.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-3  ·  16 AWG BLK  ·  RT35</text>
 <rect x="720.0" y="552.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="567.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="583.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 3; from the CU's DP-DCU-B 17</text>
@@ -71,7 +71,7 @@
 <text x="380.0" y="645.5" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17 (the I2C bus)</text>
 <path d="M390.0,641.5 L720.0,641.5" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,641.5 L720.0,641.5" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="631.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-4  ·  16 AWG PNK</text>
+<text x="406.0" y="631.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-CUR-4  ·  16 AWG PNK  ·  RT35</text>
 <rect x="720.0" y="612.0" width="560.0" height="59.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="629.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG</text>
 <text x="730.0" y="645.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">conductor through the rear grommet to the CUR board's J1 pin 4; from the CU's DP-DCU-B 18</text>

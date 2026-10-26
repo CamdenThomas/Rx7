@@ -168,7 +168,7 @@ def regions():
     pf, pbf, pbm, pbr = pad("feed_f30"), pad("bus_f30"), pad("bus_row2"), pad("bus_row1")
     c1 = fx + L.PINS["maxi"]["1"][0]
     out.append(("FEED", (c1 - 5.8, min(pf[1], fy - 2.2), c1 + 5.8, max(pf[3], fy + 2.2)), A, 40, True))      # b
-    ya = L.board(0, L.FACE["F17"][2])[1]
+    ya = L.board(0, L.FACE["F39"][2])[1]                     # the blade fuses' row (F17 left with D-815)
     out.append(("FEED", (b["AU"][2], b["AU"][0], L.W - 0.5, L.H - 0.5), A, 40, True))                           # c
     for f in L.BOX.ATOS:
         px = L.board(L.FACE[f][1], 0)[0] - L.PINS["ato"]["1"][0]

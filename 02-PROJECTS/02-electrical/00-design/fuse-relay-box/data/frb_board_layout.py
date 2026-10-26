@@ -99,7 +99,7 @@ def bands():
     mx = max(board(D["mb_x0"], 0)[0], 0.5), board(D["mb_x0"] + P["MINI_COLS"] * P["MINI_PITCH"], 0)[0]
     rx = board(D["rb_x0"], 0)[0] + 1.0, board(D["rb_x1"], 0)[0] - 1.0
     y4 = board(0, FACE["F30"][2])[1]                         # the MAXI and USB-C row
-    ya = board(0, FACE["F17"][2])[1]
+    ya = board(0, FACE["F39"][2])[1]                         # the blade fuses' row (F17 left with D-815)
     ax0 = min(board(FACE[f][1], 0)[0] for f in BOX.ATOS) - P["ATO_LEN"] / 2
     jk = P["REDCUBE_PINS"] / 2 + P["REDCUBE_HOLE"] / 2 + 1.0
     j5x = board(FACE["J5"][1], 0)[0]
@@ -318,7 +318,7 @@ def links():
         "bus_row2": (b["M1"][2] + l10 / 2, r2, l10, w10, "BUS_AH", None),
         "bus_row1": (b["M1"][2] + l10 / 2, r1, l10, w10, "BUS_AH", None),
         "feed_f30": (fx + PINS["maxi"]["1"][0], (b["MB"][0] + b["MB"][1]) / 2, w10, l10, "FEED", "MB"),
-        "feed_strip": ((feeds[2] + feeds[3]) / 2, (b["AU"][0] + b["AU"][1]) / 2, w2, min(l2, b["AU"][1] - b["AU"][0] - 0.2),
+        "feed_strip": ((feeds[-2] + feeds[-1]) / 2, (b["AU"][0] + b["AU"][1]) / 2, w2, min(l2, b["AU"][1] - b["AU"][0] - 0.2),   # between the last two blade fuses, however many (two since D-815)
                        "FEED", "AU"),
     }
 

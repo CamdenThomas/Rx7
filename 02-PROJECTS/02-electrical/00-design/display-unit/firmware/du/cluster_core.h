@@ -860,11 +860,11 @@ enum Page : uint8_t { PAGE_DRIVE = 0, PAGE_DIAG, PAGE_TRIP, PAGE_COUNT };
 /* PMU channel names, indexed 0..23 = O1..O24. Matches SPEC.md. */
 static const char *CH_NAME[PMU_CHANNELS] = {
     "MOTOR BUS", "HEAD LOW",  "HEAD HIGH", "DEFOG",
-    "FUEL PUMP", "TAIL PARK", "BRAKE",     "WIPE LOW",
-    "WIPE HIGH", "ACCESSORY", "HORN",      "IGNITION",
-    "LS ECU",    "LS FAN",    "COMFORT",   "BLOWER",
-    "TURN L",    "TURN R",    "REVERSE",   "INTERIOR",
-    "START RLY", "KEEPALIVE", "SPARE 23",  "SPARE 24"
+    "FUEL PUMP", "TAIL PARK", "COMFORT 1", "WIPE LOW",
+    "WIPE HIGH", "ACCESSORY", "COMFORT 2", "IGNITION",
+    "BP ECU",    "FAN RLY",   "STARTER",   "BLOWER",
+    "TURN L",    "TURN R",    "HATCH REL", "FDOOR REL",
+    "SPARE 21",  "KEEPALIVE", "SPARE 23",  "SPARE 24"   /* pins.csv as of D-815 (Y144) */
 };
 
 /* ================= the cluster ================= */

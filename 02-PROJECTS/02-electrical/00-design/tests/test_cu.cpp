@@ -875,18 +875,20 @@ int main() {
     }
 
     /* ================= 18. the logic rows' DCU terms (Y8, logic_vectors.h) =================
-     * Three PMU logic rows read a term only the DCU's 0x400 frame can raise: MOTOR_BUS's
-     * window_req (any of the four window keys), DEFOG's panel_defog (the defog key, D-350)
-     * and ACCESSORY's release_pulse (raised by the hatch or fuel-door release, D-354). For
+     * Three PMU logic rows read a term only the DCU's 0x400 frame can raise: DEFOG's
+     * panel_defog (the defog key, D-350), HATCH_REL's hatch_key and FUELDOOR_REL's
+     * fueldoor_key (the two release keys, 0x400 byte 0 b1 / b2, which fire the PMU's O19 / O20
+     * since D-815; ACCESSORY's release_pulse and K3 / K4's selects went with it). For
      * every generated vector that assigns one of them, the real key path (debounce, wake,
-     * release select, 0x400 sender) is driven and the frame must carry the term exactly
+     * 0x400 sender) is driven and the frame must carry the term exactly
      * when the vector says - every key of the term raises it, no other key does. The rows
      * themselves are the PMU's: test_suite section 14 holds the simulator to them. */
     {
         struct { const char *term; uint16_t keys; } dcuTerm[] = {
             /* window_req left the record's logic with D-680: the windows are the CU's own relays now */
-            { "panel_defog",   PK_DEFOG },
-            { "release_pulse", PK_HATCH | PK_FUEL_DOOR },
+            { "panel_defog",  PK_DEFOG },
+            { "hatch_key",    PK_HATCH },
+            { "fueldoor_key", PK_FUEL_DOOR },
         };
         const int NT = (int)(sizeof dcuTerm / sizeof dcuTerm[0]);
         auto frame_down = [](uint16_t raw) -> uint16_t {

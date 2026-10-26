@@ -213,11 +213,11 @@ GROUPS = [
         "J1-J3 the DRB 102-way's leads by contact size, pad n = DP-FRB n; J4 / J5 the leads from the two booted",
         "posts, the feed and the ground (D-801); D1 the load-dump backstop across the feed."]),
     ("2 Feed", "On the feed - the big fuses (MAXI 3555-2, ATO 3557-2)", [
-        "F30 the always-hot bus, F17 the start relay, F39 / F40 the windows, F41 the comfort relay."]),
+        "F30 the always-hot bus, F39 / F40 the windows (F17 and F41 left with D-815: the starter and the comfort feeds are PMU outputs)."]),
     ("3 Always-hot bus", "On the always-hot bus - the mini fuses (Keystone 3568)", [
         "One fuse to one circuit; F24 after F3; F13 held empty this build."]),
-    ("4 PMU-fed and comfort", "On the PMU's outputs and the comfort relay", [
-        "O12 feeds F15 / F16 / F42 / F46, O10 F33 / F47, O1 F37; K16's 87 F48 / F49."]),
+    ("4 PMU-fed and comfort", "On the PMU's outputs", [
+        "O12 feeds F15 / F16 / F42 / F46, O10 F33 / F47, O1 F37; F33 feeds K12's coil alone since D-815."]),
     ("5 Relays", "The relays - Song Chuan 871 in Durakool DZ82 sockets; K1 / K2's coil switches (D-758)", [
         "The lamps-up command O2 / O3 through D2 / D3; Q1 / Q2 on while the CUR's wink NC lines hold their gates low."]),
     ("6 Wake strip and A8", "The wake strip and the A8 wake stage (wake_stages, D-056, D-686)", [

@@ -185,13 +185,16 @@ def derive(p=P):
 # fuses under it, each blade fuse's output (turned inboard) under or between what it feeds - K16 at the block's edge by
 # F48 / F49, which its 87 feeds, its 30 from F41 across over J4 / J5; K13 (fed by its own wires alone) over J5; the
 # driver's pair K5 / K6 over F39; K9 straight over F17; the passenger's pair K7 / K8 over F40
-RELAY_ROWS = (("K17", "K11", "K3", "K4", "K12", "K1", "K2"), ("K16", "K13", "K5", "K6", "K9", "K7", "K8"))
+# D-815 (2026-10-25): K3, K4, K9, K13 and K16 left the board with F17, F41, F48 and F49 - the releases, the starter, the
+# fuel pump and the comfort feeds are PMU outputs. PROVISIONAL PACK: their places are left empty in D-778's arrangement
+# (two rows, the first of five, the second of four; the blade fuses F39 / F40 only; the minis' third row five long), the
+# box unchanged, so every drawing drawn from here stays right. Y131 re-packs the face and may shrink the box.
+RELAY_ROWS = (("K17", "K11", "K12", "K1", "K2"), ("K5", "K6", "K7", "K8"))
 # the minis by the net that feeds them, so each group's inputs share one strip of copper (Y127's sheet)
 MINIS = ("F1", "F2", "F3", "F12", "F13", "F19", "F22", "F23", "F43", "F44", "F45",      # the always-hot bus (F30)
          "F24",                                                                        # F3's output
-         "F15", "F16", "F42", "F46", "F33", "F47", "F37",                              # O12, O10, O1
-         "F48", "F49")                                                                 # K16's 87
-ATOS = ("F41", "F39", "F17", "F40")      # inboard to outboard: K16's, the driver's pair's, K9's, the passenger's (D-781)
+         "F15", "F16", "F42", "F46", "F33", "F47", "F37")                              # O12, O10, O1
+ATOS = ("F39", "F40")                    # inboard to outboard: the driver's pair's, the passenger's (D-781; F41 and F17 gone, D-815)
 # the minis' block, row by row (D-778, D-779): the 21 minis in a boxed grid of three rows, under them F30's MAXI lying
 # across five slots and the USB-C lying across the last two ("USB"). Each feed's group together (D-781): the always-hot
 # bus's in the first row and the second's left, F45 and F1 at the first row's right end nearest K17 and K11 (F1's
@@ -201,7 +204,7 @@ ATOS = ("F41", "F39", "F17", "F40")      # inboard to outboard: K16's, the drive
 # K16's F48 / F49 at its right end beside K16
 GRID = (("F19", "F22", "F12", "F13", "F2", "F45", "F1"),
         ("F23", "F43", "F44", "F3", "F24", "F33", "F47"),
-        ("F42", "F46", "F15", "F16", "F37", "F48", "F49"),
+        ("F42", "F46", "F15", "F16", "F37", "", ""),             # F48 / F49's two slots empty since D-815
         ("F30", "F30", "F30", "F30", "F30", "USB", "USB"))
 
 
