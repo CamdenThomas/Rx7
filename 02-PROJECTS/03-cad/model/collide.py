@@ -185,6 +185,22 @@ def main(argv):
                     'touch5': touch[i], 'mate_to': mate_to[i], 'made_from': parts[i].get('made_from'), 'name': parts[i]['name'][:60]})
     json.dump({'cands': len(cands), 'pairs': rows, 'parts': per}, open(out, 'w'), indent=0, default=str)
     by = collections.Counter(r['rel'] for r in rows)
+    # the breakdown a session works from (E12): which assemblies cross, which parts cross most, the deepest overlaps
+    unrelated = [r for r in rows if r['rel'] == 'unrelated']
+    pairs_by_asm = collections.Counter(tuple(sorted((r['asm_a'] or '', r['asm_b'] or ''))) for r in unrelated)
+    print('unrelated crossings by assembly pair:')
+    for k, v in pairs_by_asm.most_common(15):
+        print('  %-26s %d' % ('/'.join(k), v))
+    per_part = collections.Counter()
+    for r in unrelated:
+        per_part[r['a']] += 1; per_part[r['b']] += 1
+    print('parts in the most unrelated crossings:')
+    for k, v in per_part.most_common(15):
+        print('  %-16s %3d  %-10s %s' % (k, v, parts[k].get('assembly'), parts[k]['name'][:50]))
+    print('deepest unrelated overlaps (box, mm):')
+    for r in sorted(unrelated, key=lambda r: -min(r['ov_x'], r['ov_y'], r['ov_z']))[:15]:
+        print('  %-14s %-14s %5.0f %5.0f %5.0f  %s | %s' % (r['a'], r['b'], r['ov_x'], r['ov_y'], r['ov_z'], r['name_a'][:30], r['name_b'][:30]))
+    print('open meshes by assembly:', dict(collections.Counter(q['assembly'] for q in per if q['solid'] is False)))
     print('crossing pairs %d of %d candidates: %s; open meshes %d; floating %d; %.0fs' % (
         len(rows), len(cands), dict(by), sum(1 for q in per if q['solid'] is False), sum(1 for q in per if q['touch5'] == 0), time.time() - t0))
     return 0
