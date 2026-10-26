@@ -57,7 +57,7 @@ G16,grey24,16,Ignition coil #2,"Coil pack, cylinders 2 and 3",DV02,W1,
 G17,grey24,17,Power Ground,"Power ground to the engine block on electrical's jump box - bar, then C17 (D-681, N133)",,W1,
 G18,grey24,18,Ignition +12V,"The key's IG wire (electrical DP-FRB 16 branch, N131) - never a PMU output (D-681)",,W1,"A signal input under 1 mA (SP-8022): the ECU boots whenever the key is on, whatever the PMU does"
 G19,grey24,19,WBO Heater,,,W1,Spare
-G20,grey24,20,AUX 4 / Tacho,"Fuel pump: the AUX 4 output grounds K13's coil in the FRB (electrical D-683, N72) - prime at key-on, run with the engine, cut on low oil pressure (engine protection OILP, 00-CAR SP-8256)",,W1,Was the tacho spare; rpm reaches the Display Unit on CAN (electrical D-604)
+G20,grey24,20,AUX 4 / Tacho,"Fuel pump command: the AUX 4 output pulls the PMU's A5 low (electrical D-815, N198; was K13's coil, D-683) - prime at key-on, run with the engine, cut on low oil pressure (engine protection OILP, 00-CAR SP-8256)",,W1,Was the tacho spare; rpm reaches the Display Unit on CAN (electrical D-604)
 G21,grey24,21,AUX 1 / Injector #7,Upstream O2 heater drive,DV11,W1,
 G22,grey24,22,Injector #6,,,W3,Spare
 G23,grey24,23,Injector #3,Injector cylinder 3,DV01,W1,

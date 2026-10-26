@@ -4,8 +4,8 @@ PV38,cavity,L3-BLW 1,FT12,blower motor + (O16 via L3-BLW 1),CAPPED,
 PV39,cavity,L3-BLW 2,FT12,blower return — the final stage inserts here,CAPPED,
 PV40,housing,L3-BLW,FT12,DTP-2 at the HVAC case,,
 PV41,pin,O16,FT12,"blower feed — configured, DISABLED until the motor exists",LIVE,
-PV42,cavity,DP-DCU-A 1 / 3,FT31,"The comfort feed into the control unit: K16 on F41 from the FRB (electrical D-614) - the seats' heat and cool pads, the servo rail and the mirror heat, about 21 A (electrical D-694)",CAPPED,
-PV43,pin,O15,FT31,"comfort enable: O15 drives K16's coil (electrical D-614, D-694); the comfort current is on F41",LIVE,
+PV42,cavity,DP-DCU-A 1 / 3,FT31,"The comfort feed into the control unit: two PMU outputs, O7 and O11, each soft-fused 10 A, straight to the CU's plug A (electrical D-815; was K16 on F41, D-614) - the seats' heat and cool pads, the servo rail and the mirror heat, about 15.5 A (electrical D-719)",CAPPED,
+PV43,pin,O15,FT31,"comfort enable: gone - O7 / O11 are the feeds themselves (electrical D-815; was O15 driving K16's coil, D-614, D-694)",LIVE,
 PV44,cavity,DP-DCU-A 9,FT23,"the CU's mirror-heat high side, DP-DCU-A 9, run straight to the doors' D1 7 / D2 7 (electrical D-369, D-610)",CAPPED,electrical D-254 → D-369 → D-610
 PV45,fuse,F14,FT23,"mirror-heat fuse at the sill - a sealed inline holder; electrical fits the fuse too (D-450, 02-electrical D-451), rating confirm - sized after V-101",,"electrical D-283; rated 5 A by electrical D-382 (fuses F14), R11"
 PV46,pin,O4,FT16,"defog output — wired to the grid, configured, live from electrical MG27 (D-374, D-442; R10)",LIVE,

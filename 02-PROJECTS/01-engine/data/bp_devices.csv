@@ -12,7 +12,7 @@ DV10,exhaust,Purge solenoid,1,Intake manifold,both,2,ECU,2X,+12 V and a low-side
 DV11,exhaust,Upstream heated O2 sensor,1,Exhaust manifold,both,4,ECU,2N,"Signal, signal ground, heater +12 V and heater drive"
 DV12,exhaust,Downstream heated O2 sensor,1,After the converter,9697,4,ECU,,A 1996-97 BP's OBD-II sensor; on a 1994-95 the bung is added only if the test wants it (BP02)
 DV13,exhaust,EGR vacuum and vent solenoids and the EGR function sensor,1,Intake side,option,7,ECU,2J,"Only if the engine in hand has EGR (bp_items BI32): two solenoids at 2 conductors each, the sensor at 3"
-DV14,bp/oil,"Oil pressure sensor (replacing the switch, on the turbo-feed tee)",1,Oil filter housing,both,3,ECU,,"5 V, signal, ground to the ECU alone (B04, B26, B29); the fuel-pump gate and the Display Unit take it from the ECU - the pump on its AUX output through K13, the display on CAN (electrical D-683)"
+DV14,bp/oil,"Oil pressure sensor (replacing the switch, on the turbo-feed tee)",1,Oil filter housing,both,3,ECU,,"5 V, signal, ground to the ECU alone (B04, B26, B29); the fuel-pump gate and the Display Unit take it from the ECU - the pump through its AUX output into the PMU's A5 (electrical D-815), the display on CAN (electrical D-683)"
 DV15,bp/oil,Oil temperature sensor,1,Sandwich plate or pan,turbo,2,ECU,,Wired and plugged now (HO07)
 DV16,bp,Alternator (FD 100 A),1,"Front of the engine, its bracket",both,2,PMU,,"IG excitation (F15) and the L line (electrical HO11); the regulator replaced by one set at 14.4 V or lower (electrical P259, D-676) and the load-dump clamp P260 at the jump box; the B+ cable is the electrical project's own run (C07)"
 DV17,bp,Starter solenoid,1,Bellhousing,both,1,PMU,,The solenoid wire; the battery cable is the electrical project's
