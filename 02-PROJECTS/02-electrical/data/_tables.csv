@@ -1,5 +1,5 @@
 table,purpose
-backbone,"the heavy runs from the battery to the distribution panel and the starter (D-061, D-319, D-608): each run, the cable rows it is made of, its protection and why - the car's power spine"
+backbone,"the heavy runs from the battery to the jump box, the FRB and the starter (D-061, D-319, D-608, D-796): each run, the cable rows it is made of, its protection and why - the car's power spine"
 bringup_log,"what the firmware bench has done, dated (D-374)"
 cables,"the heavy cable pieces (1/0, 2, 4, 6, 10 AWG) of the backbone and the amplifier feed, one row per piece: gauge, colour and length; a length nobody has measured carries confirm (R11)"
 can_fields,each frame's byte layout (D-374)
@@ -22,18 +22,18 @@ log,"what happened, one row per action"
 logic,"the PMU's output logic (D-166): one row per channel - its expression, inrush window, retry class and retry rule"
 migration,"the order the circuits move from the factory harness onto the PMU (D-023, E28): one row per circuit, its channel, and the readings taken as it moved"
 modules,"the car's CAN nodes - the PMU, the ICU, the DCU, the panel it reads, the wideband (D-374)"
-node_conductors,"every conductor inside the distribution panel, the dash node: from what to what, gauge and colour - the box's internal wiring, one row each"
+node_conductors,"every conductor inside a box or on a unit's own lead (FRB, CU, DU, CUR, PWR, JMP, PMU-LEAD, ECU-LEAD, HARNESS): from what to what, gauge and colour - the boxes' internal wiring and the leads, one row each (D-727, D-764)"
 panel_ribbon,"the 20-way ribbon from the control panel to the DCU, one row per conductor - the panel's whole interface (D-380)"
 params,named numbers the rest of the record derives from
 parts,every part this project buys or fits
 pins,"the PMU-24's 39 pins and its studs: channel, name, type, gauge and colour, the circuit, the expected and enable currents, inrush, state - the module's whole pinout as designed, checked by rx7.py's electrical checks (Y1)"
 recovery,"the roadside procedure for a PMU fault - read in the dark, at the side of a road (D-322)"
-relays,"every relay and smart switch (K1-K13 and the distribution panel's PROFETs): function, type, where it sits, what each terminal carries, its state and label"
+relays,"every relay and smart switch (the FRB's K1-K17 as they stand, D-815): function, type, where it sits, what each terminal carries, its state and label"
 retired,terms that must no longer appear anywhere
 routes,"leg -> grommet -> node run lengths; ft is measured at M-2 and the wire schedule derives from it, never from a hand estimate"
 rules,"the named rules the logic, the checks and the steps refer to (flasher, pop-up cycle, cut-list, retry-class, health-band, torque ...): one row each with its definition"
 series,"the contact series the housings use (DTP, DT, DRC ...): contact size, the wire range it seals, its rating and which housings take it"
-wake_stages,"the two asleep-wake circuits on the dash node, part by part (D-375, D-381) - door on A6, horn/hazard/wink on A8"
+wake_stages,"the asleep-wake circuit on the FRB's board, part by part (D-375, D-381, D-686): hazard and winks on A8 - the door stage is gone"
 work,the work list; owner says who does it
 blocks,"open questions only Camden can answer, one row each; deleted once a decision closes it (§4, D-405)"
 inbox,"his answers waiting to be applied, one file per answer per device (D-405)"

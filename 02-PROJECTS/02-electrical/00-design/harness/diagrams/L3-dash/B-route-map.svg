@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1169" height="1072" viewBox="0 0 1169 1072" font-family="Noto Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1687" height="1126" viewBox="0 0 1687 1126" font-family="Noto Sans, sans-serif">
 <title>L3 Dash - route map</title>
 <rect width="100%" height="100%" fill="#fff"/>
 <text x="30.0" y="40.0" font-size="20" text-anchor="start" font-weight="700" fill="#1f2328">L3 DASH · B · ROUTE MAP</text>
 <text x="30.0" y="64.0" font-size="12" text-anchor="start" font-weight="400" fill="#57606a">Where every wire physically runs. Bundle order is branch order, so each wire peels off the outside of the bundle and nothing crosses. Lengths come from routes.ft once measured (M-2).</text>
 <path d="M200.0,275.0 L240.0,275.0 L335.0,180.0 L525.0,180.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,275.0 L240.0,275.0 L335.0,180.0 L525.0,180.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,275.0 L240.0,275.0 L335.0,180.0 L525.0,180.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
 <path d="M200.0,293.0 L240.0,293.0 L335.0,198.0 L525.0,198.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M200.0,293.0 L240.0,293.0 L335.0,198.0 L525.0,198.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
 <path d="M200.0,311.0 L240.0,311.0 L335.0,216.0 L525.0,216.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
@@ -12,129 +12,147 @@
 <path d="M200.0,329.0 L240.0,329.0 L335.0,234.0 L525.0,234.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M200.0,329.0 L240.0,329.0 L335.0,234.0 L525.0,234.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
 <path d="M200.0,347.0 L240.0,347.0 L335.0,252.0 L525.0,252.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,347.0 L240.0,347.0 L335.0,252.0 L525.0,252.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,347.0 L240.0,347.0 L335.0,252.0 L525.0,252.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
 <path d="M200.0,365.0 L240.0,365.0 L335.0,270.0 L525.0,270.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M200.0,365.0 L240.0,365.0 L335.0,270.0 L525.0,270.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
 <path d="M200.0,383.0 L240.0,383.0 L335.0,288.0 L525.0,288.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M200.0,383.0 L240.0,383.0 L335.0,288.0 L525.0,288.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
 <path d="M200.0,401.0 L240.0,401.0 L335.0,306.0 L525.0,306.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,401.0 L240.0,401.0 L335.0,306.0 L525.0,306.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,401.0 L240.0,401.0 L335.0,306.0 L525.0,306.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
 <path d="M200.0,419.0 L240.0,419.0 L335.0,324.0 L525.0,324.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,419.0 L240.0,419.0 L335.0,324.0 L525.0,324.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,419.0 L240.0,419.0 L335.0,324.0 L525.0,324.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
 <path d="M200.0,437.0 L240.0,437.0 L335.0,342.0 L525.0,342.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,437.0 L240.0,437.0 L335.0,342.0 L525.0,342.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,437.0 L240.0,437.0 L335.0,342.0 L525.0,342.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
 <path d="M200.0,455.0 L240.0,455.0 L335.0,360.0 L525.0,360.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M200.0,455.0 L240.0,455.0 L335.0,360.0 L525.0,360.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,473.0 L240.0,473.0 L245.0,478.0 L525.0,478.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,473.0 L240.0,473.0 L245.0,478.0 L525.0,478.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,473.0 L240.0,473.0 L335.0,378.0 L525.0,378.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,473.0 L240.0,473.0 L335.0,378.0 L525.0,378.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
 <path d="M200.0,491.0 L240.0,491.0 L245.0,496.0 L525.0,496.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,491.0 L240.0,491.0 L245.0,496.0 L525.0,496.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,491.0 L240.0,491.0 L245.0,496.0 L525.0,496.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
 <path d="M200.0,509.0 L240.0,509.0 L245.0,514.0 L525.0,514.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,509.0 L240.0,509.0 L245.0,514.0 L525.0,514.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,509.0 L240.0,509.0 L245.0,514.0 L525.0,514.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
 <path d="M200.0,527.0 L240.0,527.0 L245.0,532.0 L525.0,532.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,527.0 L240.0,527.0 L245.0,532.0 L525.0,532.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,527.0 L240.0,527.0 L245.0,532.0 L525.0,532.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
 <path d="M200.0,545.0 L240.0,545.0 L245.0,550.0 L525.0,550.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,545.0 L240.0,545.0 L245.0,550.0 L525.0,550.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,563.0 L240.0,563.0 L345.0,668.0 L525.0,668.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,563.0 L240.0,563.0 L345.0,668.0 L525.0,668.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,581.0 L240.0,581.0 L445.0,786.0 L525.0,786.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,581.0 L240.0,581.0 L445.0,786.0 L525.0,786.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,599.0 L240.0,599.0 L445.0,804.0 L525.0,804.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,599.0 L240.0,599.0 L445.0,804.0 L525.0,804.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<rect x="50.0" y="241.0" width="150.0" height="392.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M200.0,545.0 L240.0,545.0 L245.0,550.0 L525.0,550.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,563.0 L240.0,563.0 L245.0,568.0 L525.0,568.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,563.0 L240.0,563.0 L245.0,568.0 L525.0,568.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,581.0 L240.0,581.0 L245.0,586.0 L525.0,586.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,581.0 L240.0,581.0 L245.0,586.0 L525.0,586.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,599.0 L240.0,599.0 L345.0,704.0 L525.0,704.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,599.0 L240.0,599.0 L345.0,704.0 L525.0,704.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,617.0 L240.0,617.0 L345.0,722.0 L525.0,722.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,617.0 L240.0,617.0 L345.0,722.0 L525.0,722.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,635.0 L240.0,635.0 L445.0,840.0 L525.0,840.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,635.0 L240.0,635.0 L445.0,840.0 L525.0,840.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,653.0 L240.0,653.0 L445.0,858.0 L525.0,858.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,653.0 L240.0,653.0 L445.0,858.0 L525.0,858.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<rect x="50.0" y="241.0" width="150.0" height="446.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
 <text x="125.0" y="261.0" font-size="13" text-anchor="middle" font-weight="700" fill="#1f2328">FRB · PMU-24</text>
-<text x="190.0" y="279.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 16</text>
-<text x="190.0" y="297.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 17</text>
-<text x="190.0" y="315.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 30</text>
-<text x="190.0" y="333.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 31</text>
-<text x="190.0" y="351.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 33</text>
-<text x="190.0" y="369.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 34</text>
-<text x="190.0" y="387.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 35</text>
-<text x="190.0" y="405.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 40</text>
-<text x="190.0" y="423.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 41</text>
-<text x="190.0" y="441.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N96</text>
-<text x="190.0" y="459.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N97</text>
-<text x="190.0" y="477.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 39</text>
-<text x="190.0" y="495.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N22</text>
-<text x="190.0" y="513.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N23</text>
-<text x="190.0" y="531.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N50</text>
-<text x="190.0" y="549.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N104</text>
-<text x="190.0" y="567.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 47</text>
-<text x="190.0" y="585.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 52</text>
-<text x="190.0" y="603.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N129</text>
-<rect x="525.0" y="168.0" width="8.0" height="204.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="190.0" y="279.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 14</text>
+<text x="190.0" y="297.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 16</text>
+<text x="190.0" y="315.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 17</text>
+<text x="190.0" y="333.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 30</text>
+<text x="190.0" y="351.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 31</text>
+<text x="190.0" y="369.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 33</text>
+<text x="190.0" y="387.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 34</text>
+<text x="190.0" y="405.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 35</text>
+<text x="190.0" y="423.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 40</text>
+<text x="190.0" y="441.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 41</text>
+<text x="190.0" y="459.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N96</text>
+<text x="190.0" y="477.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N97</text>
+<text x="190.0" y="495.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 3</text>
+<text x="190.0" y="513.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 39</text>
+<text x="190.0" y="531.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N22</text>
+<text x="190.0" y="549.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N23</text>
+<text x="190.0" y="567.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N50</text>
+<text x="190.0" y="585.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N104</text>
+<text x="190.0" y="603.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 13</text>
+<text x="190.0" y="621.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 47</text>
+<text x="190.0" y="639.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 52</text>
+<text x="190.0" y="657.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">N129</text>
+<rect x="525.0" y="168.0" width="8.0" height="222.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
 <text x="545.0" y="162.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT10 · Steering column, the pedals</text>
-<text x="545.0" y="184.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Ignition switch · IG</text>
-<text x="661.1" y="184.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 16 · IG in - the wake strip's input 2 and the EMU Black's ignition out on DP-FRB …</text>
-<text x="545.0" y="202.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Ignition switch · ACC</text>
-<text x="671.4" y="202.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 17 · ACC in - the wake strip's input 1</text>
-<text x="545.0" y="220.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Wiper stalk · WASH contact</text>
-<text x="711.6" y="220.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 30 · Washer - K12 85</text>
-<text x="545.0" y="238.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Horn pad · contact</text>
-<text x="661.1" y="238.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 31 · Horn pad - K17 85</text>
-<text x="545.0" y="256.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Light switch · PARK contact</text>
-<text x="710.5" y="256.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 33 · Headlight switch ladder in</text>
-<text x="545.0" y="274.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Ignition switch · ACC</text>
-<text x="671.4" y="274.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 34 · Key ladder in</text>
-<text x="545.0" y="292.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Clutch pedal switch · Terminal 1</text>
-<text x="735.2" y="292.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 35 · Clutch pedal switch in - its 8.2 k on the board</text>
-<text x="545.0" y="310.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Ignition switch · B</text>
-<text x="655.9" y="310.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 40 · Key supply - F3</text>
-<text x="545.0" y="328.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Light switch E-01 common and the brake plunger (DV19, DV25) - …</text>
-<text x="927.9" y="328.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 41 · Light switch common - F24</text>
-<text x="545.0" y="346.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Turn stalk · LEFT</text>
-<text x="646.7" y="346.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N96 · PMU pin 29 (A1)</text>
-<text x="545.0" y="364.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Wiper stalk · HIGH</text>
-<text x="659.0" y="364.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N97 · PMU pin 16 (A2)</text>
-<text x="545.0" y="384.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">The crossing behind the dash rail from the passenger kick panel to the column and the pedals (D-812) · length at M-2</text>
-<rect x="525.0" y="466.0" width="8.0" height="96.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
-<text x="545.0" y="460.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT11 · Centre stack</text>
-<text x="545.0" y="482.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Head unit · Yellow (BATT)</text>
-<text x="696.1" y="482.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 39 · Head unit memory - K11 87 (F1)</text>
-<text x="545.0" y="500.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Head unit · Orange (ILLUM)</text>
-<text x="709.5" y="500.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N22 · PMU pin 11 (O6) tap, 16 AWG</text>
-<text x="545.0" y="518.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Head unit · Red (ACC)</text>
-<text x="675.5" y="518.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N23 · PMU pin 4 (O10)</text>
-<text x="545.0" y="536.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Parking brake switch · BR</text>
-<text x="700.2" y="536.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N50 · The brake-fluid switch (DP-JMP 14, the engine leg - …</text>
-<text x="545.0" y="554.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Head unit · parking-brake input</text>
-<text x="735.2" y="554.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N104 · The parking brake switch's line (N50), a tap in the loom</text>
-<text x="545.0" y="574.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">The crossing behind the dash rail, a breakout down to the centre stack (D-812) · length at M-2</text>
-<rect x="525.0" y="656.0" width="8.0" height="24.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
-<text x="545.0" y="650.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT12 · Glovebox</text>
-<text x="545.0" y="672.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Glove box lamp · +</text>
-<text x="658.0" y="672.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 47 · Courtesy lamps - F19</text>
-<text x="545.0" y="692.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">The crossing behind the dash rail, passenger side (D-812) · length at M-2</text>
-<rect x="525.0" y="774.0" width="8.0" height="42.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
-<text x="545.0" y="768.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT14 · HVAC case and pedal box</text>
-<text x="545.0" y="790.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Brake pedal switch · Terminal 1</text>
-<text x="733.2" y="790.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 52 · Brake lamps - the pedal switch's feed - F43</text>
-<text x="545.0" y="808.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Brake pedal switch · Terminal 2</text>
-<text x="733.2" y="808.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N129 · The brake pedal switch F-11's other terminal - The …</text>
-<text x="545.0" y="828.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">The crossing behind the dash rail, a breakout down the centre (D-812) · length at M-2</text>
-<text x="30.0" y="902.0" font-size="11" text-anchor="start" font-weight="700" fill="#57606a">ROUTES</text>
-<text x="30.0" y="922.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT10</text>
-<text x="80.0" y="922.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB → Steering column, the pedals  ·  via The crossing behind the dash rail from the passenger kick panel to the column and the pedals (D-812)  ·  length: measure at M-2</text>
-<text x="30.0" y="942.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT11</text>
-<text x="80.0" y="942.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB → Centre stack  ·  via The crossing behind the dash rail, a breakout down to the centre stack (D-812)  ·  length: measure at M-2</text>
-<text x="30.0" y="962.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT12</text>
-<text x="80.0" y="962.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB → Glovebox  ·  via The crossing behind the dash rail, passenger side (D-812)  ·  length: measure at M-2</text>
-<text x="30.0" y="982.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT14</text>
-<text x="80.0" y="982.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB → HVAC case and pedal box  ·  via The crossing behind the dash rail, a breakout down the centre (D-812)  ·  length: measure at M-2</text>
-<path d="M30.0,1022.0 L66.0,1022.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M30.0,1022.0 L66.0,1022.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="76.0" y="1026.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<path d="M123.6,1022.0 L159.6,1022.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M123.6,1022.0 L159.6,1022.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="169.6" y="1026.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
-<path d="M217.3,1022.0 L253.3,1022.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M217.3,1022.0 L253.3,1022.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="263.3" y="1026.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLU</text>
-<path d="M310.9,1022.0 L346.9,1022.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M310.9,1022.0 L346.9,1022.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="356.9" y="1026.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ORN</text>
-<path d="M407.6,1022.0 L443.6,1022.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M407.6,1022.0 L443.6,1022.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
-<text x="453.6" y="1026.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PNK</text>
-<text x="30.0" y="1052.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid: live. Dashed: run and capped. Every wire starts at a box: DP-FRB n the FRB's DRB, PMU pin n the PMU-24's own lead, Nnn a run of that lead or a splice in the loom (D-803); sealing plugs and reserved cavities are on sheet A. Generated by rx7.py diagrams - do not edit.</text>
+<text x="545.0" y="184.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Turn stalk · D-816: the column ground is a splice in the column on DP-FRB 14, the DRB's cavity to J5 (G22)</text>
+<text x="1143.1" y="184.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 14 · Column ground - the stalks' commons, the horn pad's return and the clutch …</text>
+<text x="545.0" y="202.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Ignition switch · IG</text>
+<text x="661.1" y="202.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 16 · IG in - the wake strip's input 2 and the EMU Black's ignition out on DP-FRB …</text>
+<text x="545.0" y="220.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Ignition switch · ACC</text>
+<text x="671.4" y="220.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 17 · ACC in - the wake strip's input 1</text>
+<text x="545.0" y="238.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Wiper stalk · WASH contact</text>
+<text x="711.6" y="238.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 30 · Washer - K12 85</text>
+<text x="545.0" y="256.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Horn pad · contact</text>
+<text x="661.1" y="256.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 31 · Horn pad - K17 85</text>
+<text x="545.0" y="274.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Light switch · PARK contact</text>
+<text x="710.5" y="274.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 33 · Headlight switch ladder in</text>
+<text x="545.0" y="292.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Ignition switch · ACC</text>
+<text x="671.4" y="292.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 34 · Key ladder in</text>
+<text x="545.0" y="310.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Clutch pedal switch · Terminal 1</text>
+<text x="735.2" y="310.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 35 · Clutch pedal switch in - its 8.2 k on the board</text>
+<text x="545.0" y="328.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Ignition switch · B</text>
+<text x="655.9" y="328.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 40 · Key supply - F3</text>
+<text x="545.0" y="346.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Light switch E-01 common and the brake plunger (DV19, DV25) - …</text>
+<text x="927.9" y="346.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 41 · Light switch common - F24</text>
+<text x="545.0" y="364.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Turn stalk · LEFT</text>
+<text x="646.7" y="364.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N96 · PMU pin 29 (A1)</text>
+<text x="545.0" y="382.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Wiper stalk · HIGH</text>
+<text x="659.0" y="382.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N97 · PMU pin 16 (A2)</text>
+<text x="545.0" y="402.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">The crossing behind the dash rail from the passenger kick panel to the column and the pedals (D-812) · length at M-2</text>
+<rect x="525.0" y="484.0" width="8.0" height="114.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="545.0" y="478.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT11 · Centre stack</text>
+<text x="545.0" y="500.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Head unit · D-816: the black lands on DP-FRB 3, the DRB's cavity to J5 (G16)</text>
+<text x="973.2" y="500.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 3 · Head unit ground - the head unit's black to J5 (G16)</text>
+<text x="545.0" y="518.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Head unit · Yellow (BATT)</text>
+<text x="696.1" y="518.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 39 · Head unit memory - K11 87 (F1)</text>
+<text x="545.0" y="536.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Head unit · Orange (ILLUM)</text>
+<text x="709.5" y="536.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N22 · PMU pin 11 (O6) tap, 16 AWG</text>
+<text x="545.0" y="554.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Head unit · Red (ACC)</text>
+<text x="675.5" y="554.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N23 · PMU pin 4 (O10)</text>
+<text x="545.0" y="572.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Parking brake switch · BR</text>
+<text x="700.2" y="572.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N50 · The brake-fluid switch (DP-JMP 14, the engine leg - …</text>
+<text x="545.0" y="590.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Head unit · parking-brake input</text>
+<text x="735.2" y="590.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N104 · The parking brake switch's line (N50), a tap in the loom</text>
+<text x="545.0" y="610.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">The crossing behind the dash rail, a breakout down to the centre stack (D-812) · length at M-2</text>
+<rect x="525.0" y="692.0" width="8.0" height="42.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="545.0" y="686.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT12 · Glovebox</text>
+<text x="545.0" y="708.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Glove box lamp · D-816: the − through the lid switch lands on DP-FRB 13, the DRB's cavity to J5 (G19); &quot;dash ground&quot; is that cavity</text>
+<text x="1281.2" y="708.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 13 · Glove box lamp return - through the lid switch to J5 (G19)</text>
+<text x="545.0" y="726.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Glove box lamp · +</text>
+<text x="658.0" y="726.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 47 · Courtesy lamps - F19</text>
+<text x="545.0" y="746.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">The crossing behind the dash rail, passenger side (D-812) · length at M-2</text>
+<rect x="525.0" y="828.0" width="8.0" height="42.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="545.0" y="822.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT14 · HVAC case and pedal box</text>
+<text x="545.0" y="844.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Brake pedal switch · Terminal 1</text>
+<text x="733.2" y="844.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 52 · Brake lamps - the pedal switch's feed - F43</text>
+<text x="545.0" y="862.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Brake pedal switch · Terminal 2</text>
+<text x="733.2" y="862.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">N129 · The brake pedal switch F-11's other terminal - The …</text>
+<text x="545.0" y="882.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">The crossing behind the dash rail, a breakout down the centre (D-812) · length at M-2</text>
+<text x="30.0" y="956.0" font-size="11" text-anchor="start" font-weight="700" fill="#57606a">ROUTES</text>
+<text x="30.0" y="976.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT10</text>
+<text x="80.0" y="976.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB → Steering column, the pedals  ·  via The crossing behind the dash rail from the passenger kick panel to the column and the pedals (D-812)  ·  length: measure at M-2</text>
+<text x="30.0" y="996.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT11</text>
+<text x="80.0" y="996.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB → Centre stack  ·  via The crossing behind the dash rail, a breakout down to the centre stack (D-812)  ·  length: measure at M-2</text>
+<text x="30.0" y="1016.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT12</text>
+<text x="80.0" y="1016.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB → Glovebox  ·  via The crossing behind the dash rail, passenger side (D-812)  ·  length: measure at M-2</text>
+<text x="30.0" y="1036.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT14</text>
+<text x="80.0" y="1036.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB → HVAC case and pedal box  ·  via The crossing behind the dash rail, a breakout down the centre (D-812)  ·  length: measure at M-2</text>
+<path d="M30.0,1076.0 L66.0,1076.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M30.0,1076.0 L66.0,1076.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="76.0" y="1080.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<path d="M123.6,1076.0 L159.6,1076.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M123.6,1076.0 L159.6,1076.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="169.6" y="1080.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
+<path d="M217.3,1076.0 L253.3,1076.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M217.3,1076.0 L253.3,1076.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="263.3" y="1080.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLU</text>
+<path d="M310.9,1076.0 L346.9,1076.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M310.9,1076.0 L346.9,1076.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<text x="356.9" y="1080.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ORN</text>
+<path d="M407.6,1076.0 L443.6,1076.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M407.6,1076.0 L443.6,1076.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="453.6" y="1080.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
+<path d="M500.2,1076.0 L536.2,1076.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M500.2,1076.0 L536.2,1076.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
+<text x="546.2" y="1080.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PNK</text>
+<text x="30.0" y="1106.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid: live. Dashed: run and capped. Every wire starts at a box: DP-FRB n the FRB's DRB, PMU pin n the PMU-24's own lead, Nnn a run of that lead or a splice in the loom (D-803); sealing plugs and reserved cavities are on sheet A. Generated by rx7.py diagrams - do not edit.</text>
 </svg>

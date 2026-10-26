@@ -27,8 +27,8 @@
 <text x="70.0" y="442.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">mirror heat (D-719, D-815)</text>
 <text x="380.0" y="434.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O7</text>
 <path d="M390.0,430.0 L720.0,430.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,430.0 L720.0,430.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="420.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-1  ·  14 AWG ORN</text>
+<path d="M390.0,430.0 L720.0,430.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="420.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-1  ·  16 AWG RED</text>
 <rect x="720.0" y="409.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="434.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug A; inside on the carrier's Mini-Fit Jr pin 1</text>
 <line x1="30" y1="454.0" x2="390" y2="454.0" stroke="#d0d7de"/>
@@ -48,8 +48,8 @@
 <text x="70.0" y="524.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the servo rail (D-719, D-815)</text>
 <text x="380.0" y="516.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O11</text>
 <path d="M390.0,512.0 L720.0,512.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,512.0 L720.0,512.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="502.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-3  ·  14 AWG ORN</text>
+<path d="M390.0,512.0 L720.0,512.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="502.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-A-3  ·  16 AWG RED</text>
 <rect x="720.0" y="491.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="516.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug A; inside on the carrier's Mini-Fit Jr pin 3</text>
 <line x1="30" y1="536.0" x2="390" y2="536.0" stroke="#d0d7de"/>
@@ -379,7 +379,7 @@
 <text x="380.0" y="1936.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN31</text>
 <path d="M390.0,1932.0 L720.0,1932.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,1932.0 L720.0,1932.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1922.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-11  ·  20 AWG BLU</text>
+<text x="406.0" y="1922.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-11  ·  20 AWG BLU  ·  RT11</text>
 <rect x="720.0" y="1897.0" width="560.0" height="70.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="1912.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), its inline DRC 24 plug B; in its HVAC breakout down RT14. The dash</text>
 <text x="730.0" y="1928.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">lamps' grounds (DV30: E-07 select lever, E-10 switch panel; E-06 heater panel while it stays) joined in</text>
@@ -418,7 +418,7 @@
 <text x="380.0" y="2142.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17 (the I2C bus)</text>
 <path d="M390.0,2138.0 L720.0,2138.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,2138.0 L720.0,2138.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2128.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-15  ·  20 AWG GRY</text>
+<text x="406.0" y="2128.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-15  ·  20 AWG GRY  ·  RT35</text>
 <rect x="720.0" y="2117.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="2134.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug B; in its CUR breakout: the cable along the dash to DP-CUR's DT 12</text>
 <text x="730.0" y="2150.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">at the CUR, right of the wheel (D-586, D-721); twisted with DP-DCU-B 17 (D-693)</text>
@@ -429,7 +429,7 @@
 <text x="380.0" y="2188.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17 (the I2C bus)</text>
 <path d="M390.0,2184.0 L720.0,2184.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,2184.0 L720.0,2184.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2174.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-16  ·  20 AWG GRY</text>
+<text x="406.0" y="2174.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-16  ·  20 AWG GRY  ·  RT35</text>
 <rect x="720.0" y="2165.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="2180.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug B; in its CUR breakout: the cable along the dash to DP-CUR's DT 12</text>
 <text x="730.0" y="2196.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">at the CUR, right of the wheel (D-586, D-721).</text>
@@ -441,7 +441,7 @@
 <text x="380.0" y="2240.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17 (the I2C bus)</text>
 <path d="M390.0,2236.0 L720.0,2236.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,2236.0 L720.0,2236.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2226.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-17  ·  20 AWG BLK</text>
+<text x="406.0" y="2226.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-17  ·  20 AWG BLK  ·  RT35</text>
 <rect x="720.0" y="2209.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="2224.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug B; in its CUR breakout: the cable along the dash to DP-CUR's DT 12</text>
 <text x="730.0" y="2240.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">at the CUR, right of the wheel (D-586, D-721). The second ground, as D-458 keeps the lights' current</text>
@@ -454,7 +454,7 @@
 <text x="380.0" y="2300.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">SN17 (the I2C bus)</text>
 <path d="M390.0,2296.0 L720.0,2296.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,2296.0 L720.0,2296.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2286.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-18  ·  20 AWG PNK</text>
+<text x="406.0" y="2286.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DCU-B-18  ·  20 AWG PNK  ·  RT35</text>
 <rect x="720.0" y="2269.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="2284.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the CU's pigtail (D-709), plug B; in its CUR breakout: the cable along the dash to DP-CUR's DT 12</text>
 <text x="730.0" y="2300.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">at the CUR, right of the wheel (D-586, D-721). The CUR board's six LEDs (P274) and its 3.3 V regulator</text>
@@ -512,19 +512,16 @@
 <path d="M217.3,2598.0 L253.3,2598.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
 <text x="263.3" y="2602.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLU</text>
 <path d="M310.9,2598.0 L346.9,2598.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M310.9,2598.0 L346.9,2598.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="356.9" y="2602.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ORN</text>
-<path d="M407.6,2598.0 L443.6,2598.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M407.6,2598.0 L443.6,2598.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="453.6" y="2602.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
-<path d="M500.2,2598.0 L536.2,2598.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M500.2,2598.0 L536.2,2598.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
-<text x="546.2" y="2602.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRN</text>
-<path d="M595.9,2598.0 L631.9,2598.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M595.9,2598.0 L631.9,2598.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
-<text x="641.9" y="2602.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">YEL</text>
-<path d="M686.4,2598.0 L722.4,2598.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M686.4,2598.0 L722.4,2598.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
-<text x="732.4" y="2602.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PNK</text>
+<path d="M310.9,2598.0 L346.9,2598.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="356.9" y="2602.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
+<path d="M403.5,2598.0 L439.5,2598.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M403.5,2598.0 L439.5,2598.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
+<text x="449.5" y="2602.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRN</text>
+<path d="M499.2,2598.0 L535.2,2598.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M499.2,2598.0 L535.2,2598.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
+<text x="545.2" y="2602.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">YEL</text>
+<path d="M589.7,2598.0 L625.7,2598.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M589.7,2598.0 L625.7,2598.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
+<text x="635.7" y="2602.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PNK</text>
 <text x="30.0" y="2628.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
 </svg>
