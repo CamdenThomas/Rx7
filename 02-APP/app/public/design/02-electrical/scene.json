@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-25T22:15:38-06:00",
+ "built": "2026-10-26T10:01:51-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -1170,6 +1170,7 @@
     "frb-f61",
     "frb-f62",
     "frb-f63",
+    "frb-f64",
     "frb-q1",
     "frb-q2",
     "frb-q3",
@@ -1205,6 +1206,7 @@
     "frb-u5",
     "frb-u6",
     "frb-u7",
+    "frb-u8",
     "frb-y1",
     "frb-solder-joints",
     "frb-pigtail-inside",
@@ -3282,8 +3284,8 @@
    "bytes": 6264,
    "parent": "frb",
    "place": {
-    "x": 4.21,
-    "y": -14.82,
+    "x": 0.71,
+    "y": -14.32,
     "z": -1.25,
     "rx": 0.0,
     "ry": 0.0,
@@ -3312,8 +3314,8 @@
    "bytes": 6264,
    "parent": "frb",
    "place": {
-    "x": 0.21,
-    "y": -14.82,
+    "x": -4.51,
+    "y": -10.04,
     "z": -1.25,
     "rx": 0.0,
     "ry": 0.0,
@@ -3323,8 +3325,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 2.0,
-    "y": 1.25,
+    "x": 1.25,
+    "y": 2.0,
     "z": 1.25
    },
    "origin": "KiCad's model (C_0805_2012Metric.step)",
@@ -3343,7 +3345,7 @@
    "parent": "frb",
    "place": {
     "x": 13.49,
-    "y": -5.04,
+    "y": -6.54,
     "z": -1.25,
     "rx": 0.0,
     "ry": 0.0,
@@ -3432,8 +3434,8 @@
    "bytes": 6300,
    "parent": "frb",
    "place": {
-    "x": 14.81,
-    "y": -10.5,
+    "x": 5.31,
+    "y": -14.5,
     "z": -1.6,
     "rx": 0.0,
     "ry": 0.0,
@@ -3462,8 +3464,8 @@
    "bytes": 6260,
    "parent": "frb",
    "place": {
-    "x": 3.71,
-    "y": -17.32,
+    "x": -2.51,
+    "y": -15.05,
     "z": -1.25,
     "rx": 0.0,
     "ry": 0.0,
@@ -3473,8 +3475,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 2.0,
-    "y": 1.25,
+    "x": 1.25,
+    "y": 2.0,
     "z": 1.25
    },
    "origin": "KiCad's model (C_0805_2012Metric.step)",
@@ -3492,7 +3494,7 @@
    "bytes": 6260,
    "parent": "frb",
    "place": {
-    "x": -4.51,
+    "x": -7.01,
     "y": -10.04,
     "z": -1.25,
     "rx": 0.0,
@@ -3522,8 +3524,8 @@
    "bytes": 6260,
    "parent": "frb",
    "place": {
-    "x": -0.29,
-    "y": -17.32,
+    "x": 0.71,
+    "y": -16.82,
     "z": -1.25,
     "rx": 0.0,
     "ry": 0.0,
@@ -3552,8 +3554,8 @@
    "bytes": 6260,
    "parent": "frb",
    "place": {
-    "x": 6.99,
-    "y": -18.05,
+    "x": 4.71,
+    "y": -17.32,
     "z": -1.25,
     "rx": 0.0,
     "ry": 0.0,
@@ -3563,8 +3565,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 1.25,
-    "y": 2.0,
+    "x": 2.0,
+    "y": 1.25,
     "z": 1.25
    },
    "origin": "KiCad's model (C_0805_2012Metric.step)",
@@ -3582,8 +3584,8 @@
    "bytes": 6260,
    "parent": "frb",
    "place": {
-    "x": -3.51,
-    "y": -15.55,
+    "x": 0.71,
+    "y": -19.32,
     "z": -1.25,
     "rx": 0.0,
     "ry": 0.0,
@@ -3593,8 +3595,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 1.25,
-    "y": 2.0,
+    "x": 2.0,
+    "y": 1.25,
     "z": 1.25
    },
    "origin": "KiCad's model (C_0805_2012Metric.step)",
@@ -3792,8 +3794,8 @@
    "bytes": 10296,
    "parent": "frb",
    "place": {
-    "x": 4.36,
-    "y": 14.0,
+    "x": 5.66,
+    "y": 15.3,
     "z": -1.26,
     "rx": 0.0,
     "ry": 0.0,
@@ -3803,8 +3805,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 3.8,
-    "y": 1.6,
+    "x": 1.6,
+    "y": 3.8,
     "z": 1.26
    },
    "origin": "KiCad's model (D_SOD-123.step)",
@@ -3852,7 +3854,7 @@
    "bytes": 10296,
    "parent": "frb",
    "place": {
-    "x": 21.36,
+    "x": 21.86,
     "y": 13.0,
     "z": -1.26,
     "rx": 0.0,
@@ -3992,6 +3994,36 @@
    "children": [],
    "source": "",
    "box_item": "F63"
+  },
+  {
+   "id": "frb-f64",
+   "name": "F64 - 0.5A",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-F64.glb",
+   "bytes": 1752,
+   "parent": "frb",
+   "place": {
+    "x": 15.46,
+    "y": -11.29,
+    "z": -1.0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 5.99,
+    "y": 3.99,
+    "z": 1.0
+   },
+   "origin": "KiCad's model (Fuse_1812_4532Metric.step)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "F64"
   },
   {
    "id": "frb-q1",
@@ -4362,8 +4394,8 @@
    "bytes": 5428,
    "parent": "frb",
    "place": {
-    "x": 4.79,
-    "y": 17.02,
+    "x": 16.64,
+    "y": 13.88,
     "z": -0.55,
     "rx": 0.0,
     "ry": 0.0,
@@ -4373,8 +4405,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 3.2,
-    "y": 1.6,
+    "x": 1.6,
+    "y": 3.2,
     "z": 0.55
    },
    "origin": "KiCad's model (R_1206_3216Metric.step)",
@@ -4479,11 +4511,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-R21.glb",
-   "bytes": 5400,
+   "bytes": 5432,
    "parent": "frb",
    "place": {
-    "x": 13.46,
-    "y": -14.03,
+    "x": 14.19,
+    "y": -3.29,
     "z": -0.45,
     "rx": 0.0,
     "ry": 0.0,
@@ -4493,8 +4525,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 1.2,
-    "y": 2.0,
+    "x": 2.0,
+    "y": 1.2,
     "z": 0.45
    },
    "origin": "KiCad's model (R_0805_2012Metric.step)",
@@ -4512,8 +4544,8 @@
    "bytes": 5432,
    "parent": "frb",
    "place": {
-    "x": 2.69,
-    "y": -19.8,
+    "x": -3.31,
+    "y": -18.3,
     "z": -0.45,
     "rx": 0.0,
     "ry": 0.0,
@@ -4689,11 +4721,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-R5.glb",
-   "bytes": 5396,
+   "bytes": 5428,
    "parent": "frb",
    "place": {
-    "x": 16.46,
-    "y": 13.47,
+    "x": 20.19,
+    "y": 15.71,
     "z": -0.45,
     "rx": 0.0,
     "ry": 0.0,
@@ -4703,8 +4735,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 1.2,
-    "y": 2.0,
+    "x": 2.0,
+    "y": 1.2,
     "z": 0.45
    },
    "origin": "KiCad's model (R_0805_2012Metric.step)",
@@ -4719,11 +4751,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-R6.glb",
-   "bytes": 5428,
+   "bytes": 5396,
    "parent": "frb",
    "place": {
-    "x": 4.19,
-    "y": 19.7,
+    "x": 2.96,
+    "y": 18.48,
     "z": -0.45,
     "rx": 0.0,
     "ry": 0.0,
@@ -4733,8 +4765,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 2.0,
-    "y": 1.2,
+    "x": 1.2,
+    "y": 2.0,
     "z": 0.45
    },
    "origin": "KiCad's model (R_0805_2012Metric.step)",
@@ -4753,7 +4785,7 @@
    "parent": "frb",
    "place": {
     "x": -0.54,
-    "y": 4.47,
+    "y": 3.97,
     "z": -0.45,
     "rx": 0.0,
     "ry": 0.0,
@@ -4809,11 +4841,11 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-R9.glb",
-   "bytes": 5396,
+   "bytes": 5428,
    "parent": "frb",
    "place": {
-    "x": 0.46,
-    "y": 14.47,
+    "x": 14.19,
+    "y": 18.2,
     "z": -0.45,
     "rx": 0.0,
     "ry": 0.0,
@@ -4823,8 +4855,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 1.2,
-    "y": 2.0,
+    "x": 2.0,
+    "y": 1.2,
     "z": 0.45
    },
    "origin": "KiCad's model (R_0805_2012Metric.step)",
@@ -4933,7 +4965,7 @@
    "parent": "frb",
    "place": {
     "x": 2.16,
-    "y": -7.99,
+    "y": -7.49,
     "z": -1.5,
     "rx": 0.0,
     "ry": 0.0,
@@ -5044,6 +5076,36 @@
    "box_item": "U7"
   },
   {
+   "id": "frb-u8",
+   "name": "U8 - USBLC6-2SC6",
+   "kind": "module",
+   "ref": "boxes FRB",
+   "glb": "boxes/parts/FRB-U8.glb",
+   "bytes": 21572,
+   "parent": "frb",
+   "place": {
+    "x": 2.06,
+    "y": 14.46,
+    "z": -1.55,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 2.8,
+    "y": 2.9,
+    "z": 1.55
+   },
+   "origin": "KiCad's model (SOT-23-6.step)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "U8"
+  },
+  {
    "id": "frb-y1",
    "name": "Y1 - 12MHz 18pF 50ohm",
    "kind": "module",
@@ -5053,7 +5115,7 @@
    "parent": "frb",
    "place": {
     "x": 1.11,
-    "y": -0.59,
+    "y": -0.09,
     "z": -0.64,
     "rx": 0.0,
     "ry": 0.0,
@@ -5079,7 +5141,7 @@
    "kind": "module",
    "ref": "boxes FRB",
    "glb": "boxes/parts/FRB-SOLDER-JOINTS.glb",
-   "bytes": 868600,
+   "bytes": 870424,
    "parent": "frb",
    "place": {
     "x": -0.25,
@@ -67404,6 +67466,7 @@
     "frb-f61",
     "frb-f62",
     "frb-f63",
+    "frb-f64",
     "frb-q1",
     "frb-q2",
     "frb-q3",
@@ -67439,6 +67502,7 @@
     "frb-u5",
     "frb-u6",
     "frb-u7",
+    "frb-u8",
     "frb-y1",
     "frb-solder-joints",
     "frb-pigtail-inside",
@@ -67666,5 +67730,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "001ea127bc83bdf8"
+ "record_stamp": "b6e40c70101f328c"
 }

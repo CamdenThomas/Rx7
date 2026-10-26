@@ -1539,8 +1539,8 @@
     "name": "C10 - 100nF",
     "glb": "boxes/parts/FRB-C10.glb",
     "place": [
-     4.21,
-     -14.82,
+     0.71,
+     -14.32,
      -1.25
     ],
     "size_mm": [
@@ -1561,13 +1561,13 @@
     "name": "C11 - 100nF",
     "glb": "boxes/parts/FRB-C11.glb",
     "place": [
-     0.21,
-     -14.82,
+     -4.51,
+     -10.04,
      -1.25
     ],
     "size_mm": [
-     2.0,
      1.25,
+     2.0,
      1.25
     ],
     "top": 0.0,
@@ -1584,7 +1584,7 @@
     "glb": "boxes/parts/FRB-C12.glb",
     "place": [
      13.49,
-     -5.04,
+     -6.54,
      -1.25
     ],
     "size_mm": [
@@ -1649,8 +1649,8 @@
     "name": "C4 - 22uF 10V",
     "glb": "boxes/parts/FRB-C4.glb",
     "place": [
-     14.81,
-     -10.5,
+     5.31,
+     -14.5,
      -1.6
     ],
     "size_mm": [
@@ -1671,13 +1671,13 @@
     "name": "C5 - 10uF 10V",
     "glb": "boxes/parts/FRB-C5.glb",
     "place": [
-     3.71,
-     -17.32,
+     -2.51,
+     -15.05,
      -1.25
     ],
     "size_mm": [
-     2.0,
      1.25,
+     2.0,
      1.25
     ],
     "top": 0.0,
@@ -1693,7 +1693,7 @@
     "name": "C6 - 10uF 10V",
     "glb": "boxes/parts/FRB-C6.glb",
     "place": [
-     -4.51,
+     -7.01,
      -10.04,
      -1.25
     ],
@@ -1715,8 +1715,8 @@
     "name": "C7 - 100nF",
     "glb": "boxes/parts/FRB-C7.glb",
     "place": [
-     -0.29,
-     -17.32,
+     0.71,
+     -16.82,
      -1.25
     ],
     "size_mm": [
@@ -1737,13 +1737,13 @@
     "name": "C8 - 100nF",
     "glb": "boxes/parts/FRB-C8.glb",
     "place": [
-     6.99,
-     -18.05,
+     4.71,
+     -17.32,
      -1.25
     ],
     "size_mm": [
-     1.25,
      2.0,
+     1.25,
      1.25
     ],
     "top": 0.0,
@@ -1759,13 +1759,13 @@
     "name": "C9 - 100nF",
     "glb": "boxes/parts/FRB-C9.glb",
     "place": [
-     -3.51,
-     -15.55,
+     0.71,
+     -19.32,
      -1.25
     ],
     "size_mm": [
-     1.25,
      2.0,
+     1.25,
      1.25
     ],
     "top": 0.0,
@@ -1913,13 +1913,13 @@
     "name": "D6 - 1N5819HW",
     "glb": "boxes/parts/FRB-D6.glb",
     "place": [
-     4.36,
-     14.0,
+     5.66,
+     15.3,
      -1.26
     ],
     "size_mm": [
-     3.8,
      1.6,
+     3.8,
      1.26
     ],
     "top": 0.0,
@@ -1957,7 +1957,7 @@
     "name": "D8 - 1N5819HW",
     "glb": "boxes/parts/FRB-D8.glb",
     "place": [
-     21.36,
+     21.86,
      13.0,
      -1.26
     ],
@@ -2047,6 +2047,28 @@
     "place": [
      17.96,
      -6.79,
+     -1.0
+    ],
+    "size_mm": [
+     5.99,
+     3.99,
+     1.0
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (Fuse_1812_4532Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 1752
+   },
+   {
+    "id": "F64",
+    "ref": "boxes FRB",
+    "name": "F64 - 0.5A",
+    "glb": "boxes/parts/FRB-F64.glb",
+    "place": [
+     15.46,
+     -11.29,
      -1.0
     ],
     "size_mm": [
@@ -2331,13 +2353,13 @@
     "name": "R16 - 8.2k 1%",
     "glb": "boxes/parts/FRB-R16.glb",
     "place": [
-     4.79,
-     17.02,
+     16.64,
+     13.88,
      -0.55
     ],
     "size_mm": [
-     3.2,
      1.6,
+     3.2,
      0.55
     ],
     "top": 0.0,
@@ -2419,13 +2441,13 @@
     "name": "R21 - 2.7k 1%",
     "glb": "boxes/parts/FRB-R21.glb",
     "place": [
-     13.46,
-     -14.03,
+     14.19,
+     -3.29,
      -0.45
     ],
     "size_mm": [
-     1.2,
      2.0,
+     1.2,
      0.45
     ],
     "top": 0.0,
@@ -2433,7 +2455,7 @@
     "source": "KiCad's model (R_0805_2012Metric.step)",
     "why": "",
     "on": "plate",
-    "bytes": 5400
+    "bytes": 5432
    },
    {
     "id": "R22",
@@ -2441,8 +2463,8 @@
     "name": "R22 - 10k",
     "glb": "boxes/parts/FRB-R22.glb",
     "place": [
-     2.69,
-     -19.8,
+     -3.31,
+     -18.3,
      -0.45
     ],
     "size_mm": [
@@ -2573,30 +2595,8 @@
     "name": "R5 - 10k",
     "glb": "boxes/parts/FRB-R5.glb",
     "place": [
-     16.46,
-     13.47,
-     -0.45
-    ],
-    "size_mm": [
-     1.2,
-     2.0,
-     0.45
-    ],
-    "top": 0.0,
-    "what": "on the board's underside",
-    "source": "KiCad's model (R_0805_2012Metric.step)",
-    "why": "",
-    "on": "plate",
-    "bytes": 5396
-   },
-   {
-    "id": "R6",
-    "ref": "boxes FRB",
-    "name": "R6 - 10k",
-    "glb": "boxes/parts/FRB-R6.glb",
-    "place": [
-     4.19,
-     19.7,
+     20.19,
+     15.71,
      -0.45
     ],
     "size_mm": [
@@ -2612,13 +2612,35 @@
     "bytes": 5428
    },
    {
+    "id": "R6",
+    "ref": "boxes FRB",
+    "name": "R6 - 10k",
+    "glb": "boxes/parts/FRB-R6.glb",
+    "place": [
+     2.96,
+     18.48,
+     -0.45
+    ],
+    "size_mm": [
+     1.2,
+     2.0,
+     0.45
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (R_0805_2012Metric.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 5396
+   },
+   {
     "id": "R7",
     "ref": "boxes FRB",
     "name": "R7 - 100k",
     "glb": "boxes/parts/FRB-R7.glb",
     "place": [
      -0.54,
-     4.47,
+     3.97,
      -0.45
     ],
     "size_mm": [
@@ -2661,13 +2683,13 @@
     "name": "R9 - 220k",
     "glb": "boxes/parts/FRB-R9.glb",
     "place": [
-     0.46,
-     14.47,
+     14.19,
+     18.2,
      -0.45
     ],
     "size_mm": [
-     1.2,
      2.0,
+     1.2,
      0.45
     ],
     "top": 0.0,
@@ -2675,7 +2697,7 @@
     "source": "KiCad's model (R_0805_2012Metric.step)",
     "why": "",
     "on": "plate",
-    "bytes": 5396
+    "bytes": 5428
    },
    {
     "id": "U1",
@@ -2750,7 +2772,7 @@
     "glb": "boxes/parts/FRB-U4.glb",
     "place": [
      2.16,
-     -7.99,
+     -7.49,
      -1.5
     ],
     "size_mm": [
@@ -2832,13 +2854,35 @@
     "bytes": 21572
    },
    {
+    "id": "U8",
+    "ref": "boxes FRB",
+    "name": "U8 - USBLC6-2SC6",
+    "glb": "boxes/parts/FRB-U8.glb",
+    "place": [
+     2.06,
+     14.46,
+     -1.55
+    ],
+    "size_mm": [
+     2.8,
+     2.9,
+     1.55
+    ],
+    "top": 0.0,
+    "what": "on the board's underside",
+    "source": "KiCad's model (SOT-23-6.step)",
+    "why": "",
+    "on": "plate",
+    "bytes": 21572
+   },
+   {
     "id": "Y1",
     "ref": "boxes FRB",
     "name": "Y1 - 12MHz 18pF 50ohm",
     "glb": "boxes/parts/FRB-Y1.glb",
     "place": [
      1.11,
-     -0.59,
+     -0.09,
      -0.64
     ],
     "size_mm": [
@@ -2873,7 +2917,7 @@
     "source": "the parts' pin figures (SP-8319, SP-8323 to SP-8325), frb_board_layout.lap_pads()",
     "why": "",
     "on": "plate",
-    "bytes": 868600
+    "bytes": 870424
    },
    {
     "id": "PIGTAIL-INSIDE",
@@ -3285,7 +3329,7 @@
   "drawn": {
    "script": "frb_box",
    "step": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/cad/frb_box.step",
-   "built": "2026-10-25T21:48:02-06:00"
+   "built": "2026-10-26T10:01:47-06:00"
   },
   "notes": [
    "the box 184 x 79 x 38 mm, the relays 28.7 mm proud of the face; the power's two booted posts low on its outboard end, its pigtail low out of its inboard end to the DRB 200 mm inboard (Y129, D-768, D-797)",
@@ -4677,7 +4721,7 @@
   "source": "jmp_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
  },
  "_meta": {
-  "built": "2026-10-25T21:48:34-06:00",
+  "built": "2026-10-26T10:01:48-06:00",
   "work": "Y131, Y139, Y177 - each box from its CAD pass (box_cad.py); Y159 removed the mock-up (D-802)",
   "drawn": [
    "FRB",

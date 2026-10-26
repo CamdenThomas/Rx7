@@ -245,7 +245,7 @@ def main():
             box.add("J7", "J7 - the laptop's USB-C, GCT USB4115-03-C on the board (D-777)", sock, "metal",
                     what="the service socket, its mouth up under the face's circle", source="00-CAR SP-8345 (8.94 x 3.16, 9.30 tall)")
     # ---- the board's other parts, each from its KiCad 3D model where frb_board_pcb.py placed it (its placement file)
-    drawn = set(face) | {"J1", "J2", "J3", "J4", "J5", "J6", "J8"}
+    drawn = set(face) | {"J1", "J2", "J3", "J4", "J5", "J6", "J8", "J9"}     # J9: the fourth port's lap pads (D-819)
     pl = placement()
     for e in (pl or {}).get("parts", []):
         ref = e["ref"]

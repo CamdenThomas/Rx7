@@ -109,7 +109,8 @@ def cfg():
             "R24": (j7[0], j7[1] - 5.5),                  # J7's CC pull-downs on the top beside it, no via in the way:
             "R25": (j7[0], j7[1] + 5.5),                  # CC1 is its A row's (up), CC2 its B row's (down)
             "U3": (j7[0], j7[1]),                         # its ESD clamp under it
-            "J6": (L.board(L.BOX.slot_x(), 0)[0], 3.0)}   # DP-DIAG's lead under the board by the grommet (D-777)
+            "J6": (L.board(L.BOX.slot_x(), 0)[0], 3.0),    # DP-DIAG's lead under the board by the grommet (D-777)
+            "J9": (L.board(L.BOX.slot_x(), 0)[0] + 12.0, 3.0)}   # the fourth port's lead beside it (D-819)
     return dict(name=G.NAME, cad=G.HERE, work=os.path.join(SCRATCH, G.NAME), w=L.W, h=L.H, corner=1.0, layers=4,
                 planes={}, fixed=placement(), auto_side={"R24": "F", "R25": "F"}, auto_default="B", near=near,
                 default_target=L.ELECTRONICS, holes=L.holes(), keepouts=keepouts(), cutouts=L.cutouts(),
@@ -265,7 +266,7 @@ def export_placement(board, path=PLACEMENT):
                                    y=round(pcbnew.ToMM(p.GetPosition().y), 3), w=round(pcbnew.ToMM(p.GetSize().x), 3),
                                    h=round(pcbnew.ToMM(p.GetSize().y), 3), hole=round(pcbnew.ToMM(p.GetDrillSize().x), 3),
                                    b=p.IsOnLayer(pcbnew.B_Cu) and not p.IsOnLayer(pcbnew.F_Cu))
-                              for p in fp.Pads()] if fp.GetReference()[:2] in ("J1", "J2", "J3", "J6", "J8") else []))
+                              for p in fp.Pads()] if fp.GetReference()[:2] in ("J1", "J2", "J3", "J6", "J8", "J9") else []))
     with open(path, "w", encoding="utf-8") as f:
         json.dump(dict(generator="tools/frb_board_pcb.py", board=[round(layout().W, 3), round(layout().H, 3)],
                        holes=[list(h) for h in layout().holes()], parts=out), f, indent=1)

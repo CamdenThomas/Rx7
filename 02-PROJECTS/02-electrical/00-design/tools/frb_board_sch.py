@@ -224,7 +224,8 @@ GROUPS = [
         "Five inputs ORed onto the PMU's +12V SW; the A8 stage excites the ladder asleep and pulses the strip on a press."]),
     ("7 Ladders", "The ladders' parts from the old small board (N39, N40)", ["The A15 / A16 biases, the clutch's 8.2 k."]),
     ("8 Service point", "The service point under the hatch - DP-DIAG, the USB-C socket, the FE1.1 hub (D-725, D-764)", [
-        "The laptop on J7; the hub's ports 1-3 out on DP-FRB 71-82 to the EMU Black, the CU and the DU; DP-DIAG on CAN1."]),
+        "The laptop on J7; the hub's ports 1-3 out on DP-FRB 71-82 to the EMU Black, the CU and the DU; port 4 out on J9's",
+        "four pigtail wires to the USB-to-CAN adapter's socket behind the glovebox (D-819); DP-DIAG on CAN1 (J6)."]),
 ]
 
 

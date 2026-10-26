@@ -261,7 +261,7 @@ add("R19", "R", "10k", FP_R, {"1": "UP_VBUS", "2": "HUB_VBUSM"}, "VBUSM's divide
     "8 Service point")
 add("R20", "R", "20k", FP_R, {"1": "HUB_VBUSM", "2": "GND"}, "VBUSM's divider, bottom", "8 Service point")
 FE = {"1": "GND", "2": None, "3": "HUB_VDC", "4": None, "5": "GND", "6": "GND", "7": "GND", "8": "GND", "9": "HUB_VDC",
-      "10": "GND", "11": "HUB_XOUT", "12": "HUB_XIN", "13": "HUB_3V3", "14": None, "15": None, "16": "GND",
+      "10": "GND", "11": "HUB_XOUT", "12": "HUB_XIN", "13": "HUB_3V3", "14": "P4_DM", "15": "P4_DP", "16": "GND",
       "17": "P3_DM", "18": "P3_DP", "19": "HUB_3V3", "20": "P2_DM", "21": "P2_DP", "22": "GND",
       "23": "P1_DM", "24": "P1_DP", "25": "GND", "26": "HUB_VDC", "27": "HUB_3V3", "28": "HUB_REXT",
       "29": "HUB_VDC", "30": "UP_DM", "31": "UP_DP", "32": "HUB_3V3", "33": "GND", "34": "HUB_3V3",
@@ -269,7 +269,8 @@ FE = {"1": "GND", "2": None, "3": "HUB_VDC", "4": None, "5": "GND", "6": "GND", 
       "41": "HUB_3V3", "42": "GND", "43": None, "44": None, "45": None, "46": None, "47": None, "48": "HUB_OVC"}
 add("U4", "FE1.1_LQFP48", "FE1.1-AQFP48AT", "Package_QFP:LQFP-48_7x7mm_P0.5mm", FE,
     "Terminus FE1.1, USB 2.0 high-speed 4-port hub (00-CAR S-686), the -40 to 85 C part: ganged power, global "
-    "over-current (PWRB4 and OVCB2-4 on ground, OVCB1 pulled high), no port LEDs (DRV on ground), port 4 unused; its own "
+    "over-current (PWRB4 and OVCB2-4 on ground, OVCB1 pulled high), no port LEDs (DRV on ground), port 4 out on J9 to the "
+    "USB-to-CAN adapter's socket (D-819); its own "
     "5 V to 3.3 V and core regulators (VD5_IN on HUB_5V, DIS_REG low); BUS_B and XRSTJ high (self-powered, power-on "
     "reset). In place of the bought hub board P285 (D-766)", "8 Service point", ds=DS_FE11)
 add("R21", "R", "2.7k 1%", FP_R, {"1": "HUB_REXT", "2": "GND"}, "REXT, 2.7 k 1 % to VS_A (S-686 p.9)", "8 Service point")
@@ -284,7 +285,13 @@ add("Y1", "Crystal_GND24", "12MHz 18pF 50ohm", "Crystal:Crystal_SMD_3225-4Pin_3.
     {"1": "HUB_XIN", "3": "HUB_XOUT", "2": "GND", "4": "GND"},
     "12 MHz +/-50 ppm, 16-20 pF load, 50 ohm ESR at most (S-686 note 4); the FE1.1 holds the load capacitance itself",
     "8 Service point")
-for p, port, who in ((1, "P1", "the EMU Black (D-691)"), (2, "P2", "the CU's Teensy"), (3, "P3", "the DU's Teensy (P284)")):
+add("J9", "Conn_01x04", "the fourth port's lead - 1 VBUS, 2 D+, 3 D-, 4 GND", "frb-board:LapPads_DIAG_1x04",
+    {"1": "P4_VBUS", "2": "P4_DP", "3": "P4_DM", "4": "GND"},
+    "the hub's port 4 (D-819): four more pigtail wires lap-soldered to these pads under the board beside J6, out with the "
+    "pigtail through the grommet to a USB-A socket on a short lead behind the glovebox (P324), the USB-to-CAN adapter's "
+    "own plug in it (DV73, P138)", "8 Service point", bom=False)
+for p, port, who in ((1, "P1", "the EMU Black (D-691)"), (2, "P2", "the CU's Teensy"), (3, "P3", "the DU's Teensy (P284)"),
+                     (4, "P4", "the USB-to-CAN adapter's socket behind the glovebox (DV73, D-819)")):
     add("F%d" % (60 + p), "Polyfuse", "0.5A", "Fuse:Fuse_1812_4532Metric", {"1": "HUB_5V", "2": "%s_VBUS" % port},
         "port %d's VBUS to %s, a 0.5 A resettable fuse: the far end's VBUS signals a host; whether that device takes "
         "power from it is plan 5's check (Y128)" % (p, who), "8 Service point")
