@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-26T10:01:51-06:00",
+ "built": "2026-10-26T11:59:13-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -6376,7 +6376,7 @@
    "kind": "unit",
    "box": "JMP",
    "glb": "boxes/JMP.glb",
-   "bytes": 121396,
+   "bytes": 124112,
    "parent": null,
    "place": {
     "x": 330.0,
@@ -6390,9 +6390,9 @@
    "confirm": true,
    "place_note": "a judgement: the passenger side of the firewall's bay face (00-CAR PT756's upright part at y -640), over the engine leg's hole, its plate's normal forward (boxes JMP, D-795 - the spot a look at the car, Y156)",
    "size_mm": {
-    "x": 501.5,
-    "y": 527.9,
-    "z": 232.2
+    "x": 401.9,
+    "y": 525.7,
+    "z": 232.0
    },
    "origin": "the plate's centre on the firewall; z into the engine bay, +x outboard (the inboard wall at -x, toward the car's centre), +y down the firewall (the posts on top, at -y)",
    "connectors": [],
@@ -6403,6 +6403,7 @@
     "jmp-post-neg",
     "jmp-cap-pos",
     "jmp-cap-neg",
+    "jmp-mrbf-block",
     "jmp-cabin-pos",
     "jmp-boot-pos",
     "jmp-cabin-neg",
@@ -6416,13 +6417,10 @@
     "jmp-f18",
     "jmp-apd12",
     "jmp-bars",
+    "jmp-divider",
+    "jmp-drb-flange",
+    "jmp-leg",
     "jmp-leads",
-    "jmp-drb-cabin-rec",
-    "jmp-drb-cabin-plug",
-    "jmp-drb-cabin-flange",
-    "jmp-drb-bay-rec",
-    "jmp-drb-bay-plug",
-    "jmp-drb-bay-flange",
     "jmp-fixings",
     "jmp-gasket",
     "jmp-lid-print"
@@ -6440,11 +6438,11 @@
   },
   {
    "id": "jmp-inboard-wall",
-   "name": "the inboard wall: a 3 mm aluminium angle on the plate, the bay's booted posts and the leg's gland in it (D-795, D-801)",
+   "name": "the inboard wall: a 3 mm aluminium angle on the plate - the DRBF-1A's cutout and four screw holes low in it, C15's and C17's posts stacked above (D-795, D-801, D-808)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-INBOARD-WALL.glb",
-   "bytes": 57084,
+   "bytes": 71016,
    "parent": "jmp",
    "place": {
     "x": -100.0,
@@ -6459,10 +6457,10 @@
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
     "x": 24.0,
-    "y": 166.0,
-    "z": 76.0
+    "y": 208.0,
+    "z": 102.0
    },
-   "origin": "a choice - D-795's metal at the firewall; its holes to the parts",
+   "origin": "a choice - D-795's metal at the firewall; the cutout TE's (SP-8316), the posts' holes estimate",
    "connectors": [],
    "children": [],
    "source": "",
@@ -6470,15 +6468,15 @@
   },
   {
    "id": "jmp-post-angle",
-   "name": "the posts' angle: 4 mm aluminium under the cover's top, screwed to the plate - a clamp's pull goes into it",
+   "name": "the posts' angle: 4 mm aluminium under the cover's top, screwed to the plate - the two jump terminals and C07's post stand in it; a clamp's pull goes into it",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-POST-ANGLE.glb",
-   "bytes": 48108,
+   "bytes": 52500,
    "parent": "jmp",
    "place": {
-    "x": -34.0,
-    "y": -67.0,
+    "x": 5.5,
+    "y": -94.0,
     "z": 3.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -6488,8 +6486,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 104.0,
-    "y": 26.0,
+    "x": 183.0,
+    "y": 14.0,
     "z": 57.0
    },
    "origin": "a choice (BRACKET_T)",
@@ -6500,15 +6498,15 @@
   },
   {
    "id": "jmp-post-pos",
-   "name": "the red + jump terminal - Cole Hersee 46210-02 class, 3/8 stud, 250 A, through the cover's top (D-795)",
+   "name": "the red + jump terminal - Cole Hersee 46210-02, 3/8 stud, 250 A, through the cover's top on a 33.3 mm hole (D-795, P315)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-POST-POS.glb",
-   "bytes": 43268,
+   "bytes": 43344,
    "parent": "jmp",
    "place": {
     "x": -62.0,
-    "y": -86.3,
+    "y": -107.4,
     "z": 19.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -6519,10 +6517,10 @@
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
     "x": 38.0,
-    "y": 64.6,
+    "y": 64.8,
     "z": 38.0
    },
-   "origin": "the Cole Hersee 46210 listings: 13/16 x 1-1/8 in post, 3/8 stud, 250 A; its insulator estimate",
+   "origin": "SP-8360: 13/16 x 1-1/8 in post, 1-5/16 in hole, 3/8-16 studs; its insulator estimate (no maker's drawing)",
    "connectors": [],
    "children": [],
    "source": "",
@@ -6530,15 +6528,15 @@
   },
   {
    "id": "jmp-post-neg",
-   "name": "the black - jump terminal - Cole Hersee 46210-03 class, 3/8 stud, 250 A, through the cover's top (D-795)",
+   "name": "the black - jump terminal - Cole Hersee 46210-03, 3/8 stud, 250 A, through the cover's top on a 33.3 mm hole (D-795, P315)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-POST-NEG.glb",
-   "bytes": 43272,
+   "bytes": 43344,
    "parent": "jmp",
    "place": {
     "x": -4.0,
-    "y": -86.3,
+    "y": -107.4,
     "z": 19.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -6549,10 +6547,10 @@
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
     "x": 38.0,
-    "y": 64.6,
+    "y": 64.8,
     "z": 38.0
    },
-   "origin": "the Cole Hersee 46210 listings: 13/16 x 1-1/8 in post, 3/8 stud, 250 A; its insulator estimate",
+   "origin": "SP-8360: 13/16 x 1-1/8 in post, 1-5/16 in hole, 3/8-16 studs; its insulator estimate (no maker's drawing)",
    "connectors": [],
    "children": [],
    "source": "",
@@ -6568,7 +6566,7 @@
    "parent": "jmp",
    "place": {
     "x": -62.0,
-    "y": -103.65,
+    "y": -124.65,
     "z": 10.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -6598,7 +6596,7 @@
    "parent": "jmp",
    "place": {
     "x": -4.0,
-    "y": -103.65,
+    "y": -124.65,
     "z": 10.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -6619,17 +6617,17 @@
    "box_item": "CAP-NEG"
   },
   {
-   "id": "jmp-cabin-pos",
-   "name": "the cabin-side + post: an insulated 3/8 stud through the plate and the firewall (P314) with the FRB's 150 A MRBF on it (P313) (D-797)",
+   "id": "jmp-mrbf-block",
+   "name": "the Blue Sea 2151 dual MRBF block on the cabin + post: MRBF-FRB 80 A to C03 and MRBF-PMU 150 A to C10, each cable's lug on its fuse's stud (D-803, P313)",
    "kind": "module",
    "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-CABIN-POS.glb",
-   "bytes": 126380,
+   "glb": "boxes/parts/JMP-MRBF-BLOCK.glb",
+   "bytes": 161932,
    "parent": "jmp",
    "place": {
-    "x": -84.84,
-    "y": -19.8,
-    "z": -34.9,
+    "x": -47.0,
+    "y": -84.0,
+    "z": -73.3,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6638,27 +6636,27 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 75.68,
-    "y": 84.4,
-    "z": 76.9
+    "x": 50.0,
+    "y": 158.5,
+    "z": 58.0
    },
-   "origin": "estimate (CABIN_*, FEED_*) - the picks' drawings at Y153",
+   "origin": "SP-8351: base 88.5 x 20, bus 2.5, insulator 11, studs 44.5 long at 56.5, 3/8 hole; the fuses' form estimate",
    "connectors": [],
    "children": [],
    "source": "",
-   "box_item": "CABIN-POS"
+   "box_item": "MRBF-BLOCK"
   },
   {
-   "id": "jmp-boot-pos",
-   "name": "the + post's boot - red rubber over the whole stack (D-797)",
+   "id": "jmp-cabin-pos",
+   "name": "the cabin-side + post: an insulated 3/8 pass-thru stud through the plate and the firewall, its lug outside under the 2151 and a nut (P314, D-797, D-801)",
    "kind": "module",
    "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-BOOT-POS.glb",
-   "bytes": 8804,
+   "glb": "boxes/parts/JMP-CABIN-POS.glb",
+   "bytes": 42092,
    "parent": "jmp",
    "place": {
-    "x": -75.5,
-    "y": -22.0,
+    "x": -62.0,
+    "y": -53.3,
     "z": -42.9,
     "rx": 0.0,
     "ry": 0.0,
@@ -6668,11 +6666,41 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 63.0,
-    "y": 40.0,
-    "z": 39.5
+    "x": 30.0,
+    "y": 59.4,
+    "z": 89.9
    },
-   "origin": "a choice (BOOT_T)",
+   "origin": "Littelfuse JBPT class (SP-8361: 500 A, 54.2 N-m) - its shape estimate (cad_shapes.POST); the stud lengths CABIN_OUT / CABIN_IN confirm",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "CABIN-POS"
+  },
+  {
+   "id": "jmp-boot-pos",
+   "name": "the + post's boot - a printed red boot over the whole 2151 stack (D-797, P314)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-BOOT-POS.glb",
+   "bytes": 8808,
+   "parent": "jmp",
+   "place": {
+    "x": -62.0,
+    "y": -81.0,
+    "z": -74.8,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 40.0,
+    "y": 154.5,
+    "z": 71.4
+   },
+   "origin": "a choice",
    "connectors": [],
    "children": [],
    "source": "",
@@ -6680,16 +6708,16 @@
   },
   {
    "id": "jmp-cabin-neg",
-   "name": "the cabin-side - post: an insulated 3/8 stud through the plate and the firewall (P314) (D-797)",
+   "name": "the cabin-side - post: an insulated 3/8 pass-thru stud through the plate and the firewall, its lugs outside under a washer and a nut (P314, D-797, D-801)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-CABIN-NEG.glb",
-   "bytes": 59360,
+   "bytes": 59448,
    "parent": "jmp",
    "place": {
     "x": -4.0,
-    "y": -16.0,
-    "z": -34.9,
+    "y": -64.0,
+    "z": -38.9,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6700,9 +6728,9 @@
    "size_mm": {
     "x": 30.0,
     "y": 80.8,
-    "z": 92.9
+    "z": 111.9
    },
-   "origin": "estimate (CABIN_*, FEED_*) - the picks' drawings at Y153",
+   "origin": "Littelfuse JBPT class (SP-8361: 500 A, 54.2 N-m) - its shape estimate (cad_shapes.POST); the stud lengths CABIN_OUT / CABIN_IN confirm",
    "connectors": [],
    "children": [],
    "source": "",
@@ -6710,16 +6738,16 @@
   },
   {
    "id": "jmp-boot-neg",
-   "name": "the - post's boot - black rubber over the whole stack (D-797)",
+   "name": "the - post's boot - the black rubber boot over the stack (D-797, P314)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-BOOT-NEG.glb",
-   "bytes": 7588,
+   "bytes": 7580,
    "parent": "jmp",
    "place": {
     "x": -4.0,
-    "y": -20.0,
-    "z": -42.9,
+    "y": -68.0,
+    "z": -43.9,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6728,11 +6756,11 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 38.0,
-    "y": 38.0,
-    "z": 39.5
+    "x": 36.0,
+    "y": 36.0,
+    "z": 40.0
    },
-   "origin": "a choice (BOOT_T)",
+   "origin": "a choice",
    "connectors": [],
    "children": [],
    "source": "",
@@ -6744,12 +6772,12 @@
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-POST-C15.glb",
-   "bytes": 42012,
+   "bytes": 42056,
    "parent": "jmp",
    "place": {
-    "x": -103.5,
-    "y": -46.0,
-    "z": 15.0,
+    "x": -115.5,
+    "y": -86.7,
+    "z": 9.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6758,11 +6786,11 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 89.0,
-    "y": 30.0,
-    "z": 59.4
+    "x": 65.0,
+    "y": 59.4,
+    "z": 30.0
    },
-   "origin": "Littelfuse JBPT class (D-800 / D-801) - its figures estimate (cad_shapes.POST)",
+   "origin": "Littelfuse JBPT class (SP-8361) - its shape estimate (cad_shapes.POST)",
    "connectors": [],
    "children": [],
    "source": "",
@@ -6778,8 +6806,8 @@
    "parent": "jmp",
    "place": {
     "x": -133.0,
-    "y": -46.0,
-    "z": 12.0,
+    "y": -72.0,
+    "z": 6.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6804,12 +6832,12 @@
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-POST-C17.glb",
-   "bytes": 42004,
+   "bytes": 42052,
    "parent": "jmp",
    "place": {
-    "x": -103.5,
-    "y": 0.0,
-    "z": 41.0,
+    "x": -115.5,
+    "y": -72.0,
+    "z": 51.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6818,11 +6846,11 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 89.0,
+    "x": 65.0,
     "y": 30.0,
     "z": 59.4
    },
-   "origin": "Littelfuse JBPT class (D-800 / D-801) - its figures estimate (cad_shapes.POST)",
+   "origin": "Littelfuse JBPT class (SP-8361) - its shape estimate (cad_shapes.POST)",
    "connectors": [],
    "children": [],
    "source": "",
@@ -6838,8 +6866,8 @@
    "parent": "jmp",
    "place": {
     "x": -133.0,
-    "y": 0.0,
-    "z": 38.0,
+    "y": -72.0,
+    "z": 48.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6860,16 +6888,16 @@
   },
   {
    "id": "jmp-post-c07",
-   "name": "the red post: C07 6 AWG - the alternator's charge wire, on to F18 (bay side, the inboard wall; P314, D-801)",
+   "name": "the red post: C07 6 AWG - the alternator's charge wire, on to F18 (the cover's top, in the posts' angle; P314, D-801)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-POST-C07.glb",
-   "bytes": 41468,
+   "bytes": 41456,
    "parent": "jmp",
    "place": {
-    "x": -109.5,
-    "y": 34.0,
-    "z": 3.0,
+    "x": 75.0,
+    "y": -106.5,
+    "z": 25.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6878,11 +6906,11 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 77.0,
-    "y": 30.0,
+    "x": 30.0,
+    "y": 67.0,
     "z": 47.8
    },
-   "origin": "Littelfuse JBPT class (D-800 / D-801) - its figures estimate (cad_shapes.POST)",
+   "origin": "Littelfuse JBPT class (SP-8361) - its shape estimate (cad_shapes.POST); on top so the inboard wall stays 48 mm shorter (Y177)",
    "connectors": [],
    "children": [],
    "source": "",
@@ -6890,16 +6918,16 @@
   },
   {
    "id": "jmp-boot-c07",
-   "name": "the C07 post's red boot (D-801)",
+   "name": "C07's post's red boot (D-801)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-BOOT-C07.glb",
    "bytes": 7564,
    "parent": "jmp",
    "place": {
-    "x": -133.0,
-    "y": 34.0,
-    "z": 0.0,
+    "x": 75.0,
+    "y": -125.0,
+    "z": 22.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6908,8 +6936,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 40.0,
-    "y": 36.0,
+    "x": 36.0,
+    "y": 40.0,
     "z": 36.0
    },
    "origin": "a choice",
@@ -6920,15 +6948,15 @@
   },
   {
    "id": "jmp-f18",
-   "name": "F18 - the alternator's 100A MIDI fuse on its insulated base, between C07 and the + bar (D-609, D-795)",
+   "name": "F18 - the alternator's 100A MIDI fuse in its Littelfuse 498 holder 04980902ZXT on the plate: M5 fuse studs, the bars' feet in at its open ends (D-609, D-795, P317)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-F18.glb",
-   "bytes": 46564,
+   "bytes": 45724,
    "parent": "jmp",
    "place": {
-    "x": -42.0,
-    "y": 26.0,
+    "x": 35.0,
+    "y": -72.22,
     "z": 3.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -6938,11 +6966,11 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 57.0,
-    "y": 23.0,
-    "z": 45.0
+    "x": 45.0,
+    "y": 22.44,
+    "z": 22.05
    },
-   "origin": "estimate (MIDI_*) - the pick's drawing at Y153",
+   "origin": "SP-8362: M5 studs, a tabless base under a cover open at its ends; its outline and mounting not read - MIDI_* estimate",
    "connectors": [],
    "children": [],
    "source": "",
@@ -6950,15 +6978,15 @@
   },
   {
    "id": "jmp-apd12",
-   "name": "the Sterling APD12 load-dump clamp (P260, D-676) on the plate",
+   "name": "the Sterling APD12 load-dump clamp (P260, D-676) on the plate, outboard",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-APD12.glb",
-   "bytes": 152748,
+   "bytes": 153340,
    "parent": "jmp",
    "place": {
-    "x": 60.0,
-    "y": 22.0,
+    "x": 62.0,
+    "y": -6.0,
     "z": 3.0,
     "rx": 0.0,
     "ry": 0.0,
@@ -6972,7 +7000,7 @@
     "y": 106.0,
     "z": 60.05
    },
-   "origin": "Sterling's listing (00-CAR SP-8262: 90 x 90 x 60)",
+   "origin": "Sterling's listing (00-CAR SP-8262: 90 x 90 x 60); its ears estimate",
    "connectors": [],
    "children": [],
    "source": "",
@@ -6980,16 +7008,16 @@
   },
   {
    "id": "jmp-bars",
-   "name": "the copper bars: + from the jump post to the cabin + post, C15 and F18; F18's output to C07; - from the jump post to the cabin - post and C17 (D-795, D-797)",
+   "name": "the copper bars: + from its jump terminal to the cabin + post, and from C15's post across to F18's input; F18's output on a link to C07's post; - from its jump terminal to the cabin - post and across to C17's post (D-795, D-797, D-801)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-BARS.glb",
-   "bytes": 135340,
+   "bytes": 137516,
    "parent": "jmp",
    "place": {
-    "x": -39.0,
-    "y": -17.75,
-    "z": 12.0,
+    "x": -12.25,
+    "y": -77.75,
+    "z": 11.1,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6998,28 +7026,28 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 90.0,
-    "y": 117.5,
-    "z": 52.0
+    "x": 194.5,
+    "y": 39.5,
+    "z": 64.9
    },
-   "origin": "a choice (BAR_*); the planes apart so the - bar crosses over the + bar",
+   "origin": "a choice (BAR_*); the posts' studs set the planes",
    "connectors": [],
    "children": [],
    "source": "",
    "box_item": "BARS"
   },
   {
-   "id": "jmp-leads",
-   "name": "the APD12's two leads to C04's and C11's studs, and the EMU Black's three power grounds onto the - post (D-676, D-681)",
+   "id": "jmp-divider",
+   "name": "the grounded divider: 3 mm 5052 across the box from the inboard wall, the bars' end above it and the DRB's end below, bonded to the - bar at the cabin - post (D-807, P318)",
    "kind": "module",
    "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-LEADS.glb",
-   "bytes": 116016,
+   "glb": "boxes/parts/JMP-DIVIDER.glb",
+   "bytes": 53528,
    "parent": "jmp",
    "place": {
-    "x": -21.22,
-    "y": -0.13,
-    "z": 19.61,
+    "x": -51.5,
+    "y": -58.25,
+    "z": 3.0,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -7028,9 +7056,99 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 72.44,
-    "y": 105.9,
-    "z": 38.79
+    "x": 115.0,
+    "y": 39.5,
+    "z": 98.0
+   },
+   "origin": "a choice (DIVIDER_*) - D-807's divider",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "DIVIDER"
+  },
+  {
+   "id": "jmp-drb-flange",
+   "name": "the DRBF-1A flange in the inboard wall - the sleeve the receptacle and the plug mate in, its four 10-14 screws from inside the box (D-808, P316)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-DRB-FLANGE.glb",
+   "bytes": 481140,
+   "parent": "jmp",
+   "place": {
+    "x": -119.86,
+    "y": 28.0,
+    "z": 3.94,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 54.33,
+    "y": 149.98,
+    "z": 100.12
+   },
+   "origin": "TE's DRBF-1A model (03-cad deutsch-drbf-1a-te); SP-8315 / SP-8316",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "DRB-FLANGE"
+  },
+  {
+   "id": "jmp-leg",
+   "name": "the engine leg inside the box (L1, D-808): the cabin harness's bundle from the plate's grommet up into the receptacle's back, its boot over the wire seal",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-LEG.glb",
+   "bytes": 124364,
+   "parent": "jmp",
+   "place": {
+    "x": -24.17,
+    "y": 33.01,
+    "z": -20.9,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 81.05,
+    "y": 128.02,
+    "z": 107.9
+   },
+   "origin": "LEG_D estimate - L1's count (Y162); the grommet a choice (P318)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "LEG"
+  },
+  {
+   "id": "jmp-leads",
+   "name": "the APD12's two leads - + to F18's input stud, - to the cabin - post - and the EMU Black's three power grounds out of the leg's bundle onto the cabin - post (D-676, D-681)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-LEADS.glb",
+   "bytes": 90852,
+   "parent": "jmp",
+   "place": {
+    "x": 2.96,
+    "y": -4.55,
+    "z": 12.24,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 32.19,
+    "y": 135.13,
+    "z": 67.82
    },
    "origin": "D-676 (two light-gauge leads), D-681 (G43)",
    "connectors": [],
@@ -7039,192 +7157,12 @@
    "box_item": "LEADS"
   },
   {
-   "id": "jmp-drb-cabin-rec",
-   "name": "the engine leg's cabin DRB12-102 receptacle on its pigtail's end (D-795)",
-   "kind": "module",
-   "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-DRB-CABIN-REC.glb",
-   "bytes": 2044156,
-   "parent": "jmp",
-   "place": {
-    "x": -36.0,
-    "y": 251.43,
-    "z": -81.82,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 129.57,
-    "y": 62.85,
-    "z": 77.85
-   },
-   "origin": "TE's model (03-cad deutsch-drb12-102pae-l018-te) - its size set by plan 4 (Y154)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "DRB-CABIN-REC"
-  },
-  {
-   "id": "jmp-drb-cabin-plug",
-   "name": "the engine leg's cabin DRB16-102 plug, mated (D-795)",
-   "kind": "module",
-   "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-DRB-CABIN-PLUG.glb",
-   "bytes": 1911820,
-   "parent": "jmp",
-   "place": {
-    "x": -36.0,
-    "y": 299.5,
-    "z": -81.82,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 129.57,
-    "y": 52.04,
-    "z": 77.85
-   },
-   "origin": "TE's model (03-cad deutsch-drb16-102sae-l018-te)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "DRB-CABIN-PLUG"
-  },
-  {
-   "id": "jmp-drb-cabin-flange",
-   "name": "the cabin pair's DRBF-1A flange - the sleeve the two halves mate in (D-795)",
-   "kind": "module",
-   "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-DRB-CABIN-FLANGE.glb",
-   "bytes": 481092,
-   "parent": "jmp",
-   "place": {
-    "x": -36.0,
-    "y": 276.17,
-    "z": -92.96,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 149.98,
-    "y": 54.33,
-    "z": 100.12
-   },
-   "origin": "TE's model (03-cad deutsch-drbf-1a-te)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "DRB-CABIN-FLANGE"
-  },
-  {
-   "id": "jmp-drb-bay-rec",
-   "name": "the engine leg's bay DRB12-102 receptacle on its pigtail's end (D-795)",
-   "kind": "module",
-   "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-DRB-BAY-REC.glb",
-   "bytes": 2044180,
-   "parent": "jmp",
-   "place": {
-    "x": -303.43,
-    "y": 60.0,
-    "z": -10.78,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 62.85,
-    "y": 77.85,
-    "z": 129.57
-   },
-   "origin": "TE's model (03-cad deutsch-drb12-102pae-l018-te) - its size set by plan 4 (Y154)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "DRB-BAY-REC"
-  },
-  {
-   "id": "jmp-drb-bay-plug",
-   "name": "the engine leg's bay DRB16-102 plug, mated (D-795)",
-   "kind": "module",
-   "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-DRB-BAY-PLUG.glb",
-   "bytes": 1911812,
-   "parent": "jmp",
-   "place": {
-    "x": -351.5,
-    "y": 60.0,
-    "z": -10.78,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 52.04,
-    "y": 77.85,
-    "z": 129.57
-   },
-   "origin": "TE's model (03-cad deutsch-drb16-102sae-l018-te)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "DRB-BAY-PLUG"
-  },
-  {
-   "id": "jmp-drb-bay-flange",
-   "name": "the bay pair's DRBF-1A flange - the sleeve the two halves mate in (D-795)",
-   "kind": "module",
-   "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-DRB-BAY-FLANGE.glb",
-   "bytes": 481080,
-   "parent": "jmp",
-   "place": {
-    "x": -328.17,
-    "y": 60.0,
-    "z": -20.99,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 54.32,
-    "y": 100.12,
-    "z": 149.98
-   },
-   "origin": "TE's model (03-cad deutsch-drbf-1a-te)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "DRB-BAY-FLANGE"
-  },
-  {
    "id": "jmp-fixings",
-   "name": "the plate's four M6 studs through the firewall with their nuts in the cabin, and the cover's four M5 screws",
+   "name": "the plate's four M6 studs through the firewall with their nuts in the cabin, the cover's four M5 screws, the DRBF-1A's four 10-14 screws from inside the wall (2.26 N-m, SP-8315), the divider's two M5",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-FIXINGS.glb",
-   "bytes": 92512,
+   "bytes": 130268,
    "parent": "jmp",
    "place": {
     "x": 0.0,
@@ -7239,10 +7177,10 @@
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
     "x": 248.0,
-    "y": 190.0,
-    "z": 107.0
+    "y": 232.0,
+    "z": 133.0
    },
-   "origin": "a choice (STUD_*, SCREW_IN)",
+   "origin": "a choice (STUD_*, SCREW_IN); the flange's screws TE's",
    "connectors": [],
    "children": [],
    "source": "",
@@ -7269,7 +7207,7 @@
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
     "x": 244.0,
-    "y": 186.0,
+    "y": 228.0,
     "z": 2.0
    },
    "origin": "a choice (GASKET_T)",
@@ -7280,16 +7218,16 @@
   },
   {
    "id": "jmp-lid-print",
-   "name": "the cover's prints: JUMP + and GROUND - beside the posts, the box's name and legend on its face",
+   "name": "the cover's prints: JUMP +, GROUND - and ALT C07 beside the posts, the box's name and legend on its face",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-LID-PRINT.glb",
-   "bytes": 838984,
+   "bytes": 878368,
    "parent": "jmp",
    "place": {
-    "x": 3.4,
-    "y": -10.65,
-    "z": 68.08,
+    "x": 7.56,
+    "y": -16.15,
+    "z": 67.58,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -7298,11 +7236,11 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 154.03,
-    "y": 144.79,
-    "z": 10.97
+    "x": 162.36,
+    "y": 175.79,
+    "z": 37.47
    },
-   "origin": "the record: cables, fuses F18",
+   "origin": "the record: cables, fuses F18, MRBF-FRB, MRBF-PMU",
    "connectors": [],
    "children": [],
    "source": "",
@@ -9287,6 +9225,1510 @@
    "connectors": [],
    "children": [],
    "source": "02-electrical housings L4-AMP; connectors/manifest.json HDP26-24-29SE (vendor model)"
+  },
+  {
+   "id": "DP-JMP:receptacle",
+   "name": "DP-JMP - the DRB12-102PAE-L018 receptacle in the flange, the cabin harness crimped into its back (P316, D-808)",
+   "kind": "connector",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-DRB-RECEPTACLE.glb",
+   "bytes": 2044152,
+   "parent": "jmp",
+   "place": {
+    "x": -95.12,
+    "y": 28.0,
+    "z": 15.08,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "drawn on its bracket by the box's CAD pass, from the vendor's model",
+   "size_mm": {
+    "x": 62.85,
+    "y": 129.57,
+    "z": 77.85
+   },
+   "origin": "TE's model (03-cad deutsch-drb12-102pae-l018-te)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "DRB-RECEPTACLE",
+   "family": "DRB12-102PAE-L018",
+   "half": "receptacle",
+   "housing": "DP-JMP",
+   "leg": "L1 Engine",
+   "mate": "DP-JMP:plug",
+   "cavities": [
+    {
+     "cav": 1,
+     "circuit": "Coil feed, +12 V - the BP coil pack (01-engine bp_devices DV02)",
+     "awg": "12",
+     "colour": "RED",
+     "state": "LIVE"
+    },
+    {
+     "cav": 2,
+     "circuit": "The BP's injectors', idle valve's and purge solenoid's +12 V (bp_devices DV01, DV09, DV10) - O13 BP_ECU",
+     "awg": "12",
+     "colour": "RED",
+     "state": "LIVE"
+    },
+    {
+     "cav": 3,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 4,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 5,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 6,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 7,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 8,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 9,
+     "circuit": "The radiator fan relay's coil - O14 FAN_RLY (engine HO02, DS04)",
+     "awg": "16",
+     "colour": "RED",
+     "state": "LIVE"
+    },
+    {
+     "cav": 10,
+     "circuit": "A/C clutch feed - the luxury stage's A/C (DV21); its source in the box is set then",
+     "awg": "14",
+     "colour": "RED",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 11,
+     "circuit": "Alternator excitation - the BP's alternator (DV16, HO11); the PMU's over-voltage guard switches it (electrical Y89)",
+     "awg": "16",
+     "colour": "RED",
+     "state": "LIVE"
+    },
+    {
+     "cav": 12,
+     "circuit": "Alternator charge-lamp sense - the BP alternator's L terminal (DV16)",
+     "awg": "16",
+     "colour": "GRY",
+     "state": "LIVE"
+    },
+    {
+     "cav": 13,
+     "circuit": "Oil pressure signal - the BP's 0-5 V transducer on its tee (DV14), to the ECU alone (D-683)",
+     "awg": "16",
+     "colour": "GRY",
+     "state": "LIVE"
+    },
+    {
+     "cav": 14,
+     "circuit": "Brake fluid level switch",
+     "awg": "16",
+     "colour": "GRY",
+     "state": "LIVE"
+    },
+    {
+     "cav": 15,
+     "circuit": "Reverse lamps - the feed to the 5-speed's reverse switch (D-690)",
+     "awg": "16",
+     "colour": "RED",
+     "state": "LIVE"
+    },
+    {
+     "cav": 16,
+     "circuit": "Coolant level switch signal (engine D-501, D-507)",
+     "awg": "16",
+     "colour": "GRY",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 17,
+     "circuit": "Reverse lamps - the reverse switch's return (D-690)",
+     "awg": "16",
+     "colour": "RED",
+     "state": "LIVE"
+    },
+    {
+     "cav": 18,
+     "circuit": "Throttle position signal (DV05)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 19,
+     "circuit": "Sensor +5 V - throttle position and oil pressure",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 20,
+     "circuit": "Sensor ground - throttle position and oil pressure",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 21,
+     "circuit": "Intake air temperature (DV06)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 22,
+     "circuit": "Coolant temperature, ECU (DV08)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 23,
+     "circuit": "Oil temperature signal, turbo stage (DV15)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 24,
+     "circuit": "Oil temperature return, turbo stage (DV15)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 25,
+     "circuit": "Alternator set-point - the 160 A unit (D-457, block 01.74)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 26,
+     "circuit": "Neutral switch (DV18)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 27,
+     "circuit": "Neutral switch return (DV18)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 28,
+     "circuit": "Second intake air temperature, after the intercooler (DV23)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 29,
+     "circuit": "Injector 1 driver (DV01)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 30,
+     "circuit": "Injector 2 driver (DV01)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 31,
+     "circuit": "Injector 3 driver (DV01)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 32,
+     "circuit": "Injector 4 driver (DV01)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 33,
+     "circuit": "Coil pack trigger, cylinders 1 and 4 (DV02)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 34,
+     "circuit": "Coil pack trigger, cylinders 2 and 3 (DV02)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 35,
+     "circuit": "Purge solenoid driver (DV10)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 36,
+     "circuit": "Upstream O2 heater driver (DV11)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 37,
+     "circuit": "Downstream O2 heater driver, a 1996-97 engine (DV12)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 38,
+     "circuit": "Idle speed control valve driver (DV09)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 39,
+     "circuit": "Boost control solenoid driver, turbo stage (DV22)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 40,
+     "circuit": "Primary trigger - the cam angle sensor's SGT (1994-95) or the crank sensor (1996-97) (DV03, DV04)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 41,
+     "circuit": "Trigger sensor supply - the cam angle sensor (DV03)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 42,
+     "circuit": "Trigger sensor ground (DV03)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 43,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 44,
+     "circuit": "Trigger shield drain",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 45,
+     "circuit": "Cam angle sensor SGC (DV03)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 46,
+     "circuit": "Crank sensor return, a 1996-97 engine (DV04)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 47,
+     "circuit": "Cam signal shield drain",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 48,
+     "circuit": "Starter solenoid S - O15 (C09)",
+     "awg": "10",
+     "colour": "RED",
+     "state": "LIVE"
+    },
+    {
+     "cav": 49,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 50,
+     "circuit": "Road speed signal (DV20)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 51,
+     "circuit": "Road speed return (DV20)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 52,
+     "circuit": "Road speed shield drain (DV20)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 53,
+     "circuit": "Knock sensor, turbo stage",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 54,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 55,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 56,
+     "circuit": "Knock shield drain, turbo stage",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 57,
+     "circuit": "Upstream O2 signal (DV11)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 58,
+     "circuit": "Downstream O2 signal, a 1996-97 engine (DV12)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 59,
+     "circuit": "Upstream O2 signal ground (DV11)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 60,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 61,
+     "circuit": "Downstream O2 signal ground (DV12)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 62,
+     "circuit": "Sensor +5 V, second supply",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 63,
+     "circuit": "Sensor ground - coolant, IAT, O2",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 64,
+     "circuit": "Sensor ground, second",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 65,
+     "circuit": "Wideband LSU 4.9 - heater +12 V",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 66,
+     "circuit": "Wideband LSU 4.9 - heater drive (low side)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 67,
+     "circuit": "Wideband LSU 4.9 - pump current IP",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 68,
+     "circuit": "Wideband LSU 4.9 - virtual ground VM",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 69,
+     "circuit": "Wideband LSU 4.9 - Nernst cell UN",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 70,
+     "circuit": "Wideband LSU 4.9 - trim IA",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 71,
+     "circuit": "EGR solenoids and function sensor, conductor 1 of 7 - if the engine has EGR (01-engine DV13)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 72,
+     "circuit": "EGR solenoids and function sensor, conductor 2 of 7 - if the engine has EGR (01-engine DV13)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 73,
+     "circuit": "EGR solenoids and function sensor, conductor 3 of 7 - if the engine has EGR (01-engine DV13)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 74,
+     "circuit": "EGR solenoids and function sensor, conductor 4 of 7 - if the engine has EGR (01-engine DV13)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 75,
+     "circuit": "EGR solenoids and function sensor, conductor 5 of 7 - if the engine has EGR (01-engine DV13)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 76,
+     "circuit": "EGR solenoids and function sensor, conductor 6 of 7 - if the engine has EGR (01-engine DV13)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 77,
+     "circuit": "EGR solenoids and function sensor, conductor 7 of 7 - if the engine has EGR (01-engine DV13)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 78,
+     "circuit": "Exhaust temperature (turbo stage), conductor 1 of 2",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 79,
+     "circuit": "Exhaust temperature (turbo stage), conductor 2 of 2",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 80,
+     "circuit": "Washer pump - K12 87",
+     "awg": "14",
+     "colour": "ORN",
+     "state": "LIVE"
+    },
+    {
+     "cav": 81,
+     "circuit": "Wiper low - O8",
+     "awg": "14",
+     "colour": "ORN",
+     "state": "LIVE"
+    },
+    {
+     "cav": 82,
+     "circuit": "Wiper high - O9",
+     "awg": "14",
+     "colour": "ORN",
+     "state": "LIVE"
+    },
+    {
+     "cav": 83,
+     "circuit": "Wiper park - A3",
+     "awg": "16",
+     "colour": "GRY",
+     "state": "LIVE"
+    },
+    {
+     "cav": 84,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 85,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 86,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 87,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 88,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 89,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 90,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 91,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 92,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 93,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 94,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 95,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 96,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 97,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 98,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 99,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 100,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 101,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 102,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    }
+   ],
+   "drawn_by": "boxes JMP (jmp_box)"
+  },
+  {
+   "id": "DP-JMP:plug",
+   "name": "DP-JMP - the DRB16-102SAE-L018 plug on the engine harness, mated from the bay on its jackscrew (P316, D-808)",
+   "kind": "connector",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-DRB-PLUG.glb",
+   "bytes": 1911820,
+   "parent": "jmp",
+   "place": {
+    "x": -143.2,
+    "y": 28.0,
+    "z": 15.08,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "drawn on its bracket by the box's CAD pass, from the vendor's model",
+   "size_mm": {
+    "x": 52.04,
+    "y": 129.57,
+    "z": 77.85
+   },
+   "origin": "TE's model (03-cad deutsch-drb16-102sae-l018-te)",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "DRB-PLUG",
+   "family": "DRB16-102SAE-L018",
+   "half": "plug",
+   "housing": "DP-JMP",
+   "leg": "L1 Engine",
+   "mate": "DP-JMP:receptacle",
+   "cavities": [
+    {
+     "cav": 1,
+     "circuit": "Coil feed, +12 V - the BP coil pack (01-engine bp_devices DV02)",
+     "awg": "12",
+     "colour": "RED",
+     "state": "LIVE"
+    },
+    {
+     "cav": 2,
+     "circuit": "The BP's injectors', idle valve's and purge solenoid's +12 V (bp_devices DV01, DV09, DV10) - O13 BP_ECU",
+     "awg": "12",
+     "colour": "RED",
+     "state": "LIVE"
+    },
+    {
+     "cav": 3,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 4,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 5,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 6,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 7,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 8,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 9,
+     "circuit": "The radiator fan relay's coil - O14 FAN_RLY (engine HO02, DS04)",
+     "awg": "16",
+     "colour": "RED",
+     "state": "LIVE"
+    },
+    {
+     "cav": 10,
+     "circuit": "A/C clutch feed - the luxury stage's A/C (DV21); its source in the box is set then",
+     "awg": "14",
+     "colour": "RED",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 11,
+     "circuit": "Alternator excitation - the BP's alternator (DV16, HO11); the PMU's over-voltage guard switches it (electrical Y89)",
+     "awg": "16",
+     "colour": "RED",
+     "state": "LIVE"
+    },
+    {
+     "cav": 12,
+     "circuit": "Alternator charge-lamp sense - the BP alternator's L terminal (DV16)",
+     "awg": "16",
+     "colour": "GRY",
+     "state": "LIVE"
+    },
+    {
+     "cav": 13,
+     "circuit": "Oil pressure signal - the BP's 0-5 V transducer on its tee (DV14), to the ECU alone (D-683)",
+     "awg": "16",
+     "colour": "GRY",
+     "state": "LIVE"
+    },
+    {
+     "cav": 14,
+     "circuit": "Brake fluid level switch",
+     "awg": "16",
+     "colour": "GRY",
+     "state": "LIVE"
+    },
+    {
+     "cav": 15,
+     "circuit": "Reverse lamps - the feed to the 5-speed's reverse switch (D-690)",
+     "awg": "16",
+     "colour": "RED",
+     "state": "LIVE"
+    },
+    {
+     "cav": 16,
+     "circuit": "Coolant level switch signal (engine D-501, D-507)",
+     "awg": "16",
+     "colour": "GRY",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 17,
+     "circuit": "Reverse lamps - the reverse switch's return (D-690)",
+     "awg": "16",
+     "colour": "RED",
+     "state": "LIVE"
+    },
+    {
+     "cav": 18,
+     "circuit": "Throttle position signal (DV05)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 19,
+     "circuit": "Sensor +5 V - throttle position and oil pressure",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 20,
+     "circuit": "Sensor ground - throttle position and oil pressure",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 21,
+     "circuit": "Intake air temperature (DV06)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 22,
+     "circuit": "Coolant temperature, ECU (DV08)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 23,
+     "circuit": "Oil temperature signal, turbo stage (DV15)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 24,
+     "circuit": "Oil temperature return, turbo stage (DV15)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 25,
+     "circuit": "Alternator set-point - the 160 A unit (D-457, block 01.74)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 26,
+     "circuit": "Neutral switch (DV18)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 27,
+     "circuit": "Neutral switch return (DV18)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 28,
+     "circuit": "Second intake air temperature, after the intercooler (DV23)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 29,
+     "circuit": "Injector 1 driver (DV01)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 30,
+     "circuit": "Injector 2 driver (DV01)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 31,
+     "circuit": "Injector 3 driver (DV01)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 32,
+     "circuit": "Injector 4 driver (DV01)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 33,
+     "circuit": "Coil pack trigger, cylinders 1 and 4 (DV02)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 34,
+     "circuit": "Coil pack trigger, cylinders 2 and 3 (DV02)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 35,
+     "circuit": "Purge solenoid driver (DV10)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 36,
+     "circuit": "Upstream O2 heater driver (DV11)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 37,
+     "circuit": "Downstream O2 heater driver, a 1996-97 engine (DV12)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 38,
+     "circuit": "Idle speed control valve driver (DV09)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 39,
+     "circuit": "Boost control solenoid driver, turbo stage (DV22)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 40,
+     "circuit": "Primary trigger - the cam angle sensor's SGT (1994-95) or the crank sensor (1996-97) (DV03, DV04)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 41,
+     "circuit": "Trigger sensor supply - the cam angle sensor (DV03)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 42,
+     "circuit": "Trigger sensor ground (DV03)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 43,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 44,
+     "circuit": "Trigger shield drain",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 45,
+     "circuit": "Cam angle sensor SGC (DV03)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 46,
+     "circuit": "Crank sensor return, a 1996-97 engine (DV04)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 47,
+     "circuit": "Cam signal shield drain",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 48,
+     "circuit": "Starter solenoid S - O15 (C09)",
+     "awg": "10",
+     "colour": "RED",
+     "state": "LIVE"
+    },
+    {
+     "cav": 49,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 50,
+     "circuit": "Road speed signal (DV20)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 51,
+     "circuit": "Road speed return (DV20)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 52,
+     "circuit": "Road speed shield drain (DV20)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 53,
+     "circuit": "Knock sensor, turbo stage",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 54,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 55,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 56,
+     "circuit": "Knock shield drain, turbo stage",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 57,
+     "circuit": "Upstream O2 signal (DV11)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 58,
+     "circuit": "Downstream O2 signal, a 1996-97 engine (DV12)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 59,
+     "circuit": "Upstream O2 signal ground (DV11)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 60,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 61,
+     "circuit": "Downstream O2 signal ground (DV12)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 62,
+     "circuit": "Sensor +5 V, second supply",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 63,
+     "circuit": "Sensor ground - coolant, IAT, O2",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 64,
+     "circuit": "Sensor ground, second",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 65,
+     "circuit": "Wideband LSU 4.9 - heater +12 V",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 66,
+     "circuit": "Wideband LSU 4.9 - heater drive (low side)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 67,
+     "circuit": "Wideband LSU 4.9 - pump current IP",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 68,
+     "circuit": "Wideband LSU 4.9 - virtual ground VM",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 69,
+     "circuit": "Wideband LSU 4.9 - Nernst cell UN",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 70,
+     "circuit": "Wideband LSU 4.9 - trim IA",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 71,
+     "circuit": "EGR solenoids and function sensor, conductor 1 of 7 - if the engine has EGR (01-engine DV13)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 72,
+     "circuit": "EGR solenoids and function sensor, conductor 2 of 7 - if the engine has EGR (01-engine DV13)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 73,
+     "circuit": "EGR solenoids and function sensor, conductor 3 of 7 - if the engine has EGR (01-engine DV13)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 74,
+     "circuit": "EGR solenoids and function sensor, conductor 4 of 7 - if the engine has EGR (01-engine DV13)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 75,
+     "circuit": "EGR solenoids and function sensor, conductor 5 of 7 - if the engine has EGR (01-engine DV13)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 76,
+     "circuit": "EGR solenoids and function sensor, conductor 6 of 7 - if the engine has EGR (01-engine DV13)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 77,
+     "circuit": "EGR solenoids and function sensor, conductor 7 of 7 - if the engine has EGR (01-engine DV13)",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 78,
+     "circuit": "Exhaust temperature (turbo stage), conductor 1 of 2",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 79,
+     "circuit": "Exhaust temperature (turbo stage), conductor 2 of 2",
+     "awg": "",
+     "colour": "",
+     "state": "RESERVED"
+    },
+    {
+     "cav": 80,
+     "circuit": "Washer pump - K12 87",
+     "awg": "14",
+     "colour": "ORN",
+     "state": "LIVE"
+    },
+    {
+     "cav": 81,
+     "circuit": "Wiper low - O8",
+     "awg": "14",
+     "colour": "ORN",
+     "state": "LIVE"
+    },
+    {
+     "cav": 82,
+     "circuit": "Wiper high - O9",
+     "awg": "14",
+     "colour": "ORN",
+     "state": "LIVE"
+    },
+    {
+     "cav": 83,
+     "circuit": "Wiper park - A3",
+     "awg": "16",
+     "colour": "GRY",
+     "state": "LIVE"
+    },
+    {
+     "cav": 84,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 85,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 86,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 87,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 88,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 89,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 90,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 91,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 92,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 93,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 94,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 95,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 96,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 97,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 98,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 99,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 100,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 101,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    },
+    {
+     "cav": 102,
+     "circuit": "Spare - sealing plug",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
+    }
+   ],
+   "drawn_by": "boxes JMP (jmp_box)"
   },
   {
    "id": "DP-DCU-A:receptacle",
@@ -18236,8 +19678,8 @@
   "Every glb is in mm with z up, in the part's own frame; place it at `place` (three.js Euler XYZ, degrees) under its parent, the car's frame for a top-level part (D-418).",
   "No place here is measured: every unit, the PMU, the left plate and every far end is a judgement inside its 00-CAR zone box, confirm until the dash is measured (C4, V-102, V-113).",
   "The boards show every part they draw, DNP ones too - the worst case the mock-ups' fit checks use.",
-  "The heavy cables drawn longer or shorter than cables.ft by over a quarter (both judgement until the routes are measured, R11): C03 1.7 ft drawn, 3.0 ft in cables; C04 10.5 ft drawn, 18.0 ft in cables; C06 1.2 ft drawn, 2.0 ft in cables; C10 1.1 ft drawn, 3.0 ft in cables; C11 10.3 ft drawn, 18.0 ft in cables; C15 1.5 ft drawn, 4.2 ft in cables; C16 1.4 ft drawn, 3.0 ft in cables; C17 1.6 ft drawn, 3.0 ft in cables.",
-  "The runs against routes (Y178): each drawn run from its box to its far part against the sum of the routes it passes - a route's ft is M-2's measurement, until then the 3D body's model_ft (R11); the drawn length includes each end's loose tail; the spares and the runs that end at no part are left out: RT02 (RT01+RT02): 3 wires drawn 0.9-4.0 ft, no figure for every link yet; RT07 (RT06+RT07): 10 wires drawn 7.7-14.7 ft (median 14.0) against 14.8 ft the 3D body's model_ft; RT08 (RT06+RT08): 10 wires drawn 9.0-13.8 ft (median 13.1) against 17.5 ft the 3D body's model_ft; RT09 (RT01+RT09): 4 wires drawn 2.5-6.9 ft, no figure for every link yet; RT10 (RT10): 14 wires drawn 2.0-2.7 ft, no figure for every link yet; RT11 (RT11): 15 wires drawn 0.9-8.7 ft, no figure for every link yet; RT12 (RT12): 2 wires drawn 2.2-2.2 ft, no figure for every link yet; RT13 (RT13): 4 wires drawn 1.9-1.9 ft, no figure for every link yet; RT14 (RT14): 2 wires drawn 2.3-4.4 ft, no figure for every link yet; RT16 (RT15+RT16): 9 wires drawn 14.5-18.5 ft (median 16.0) against 16.8 ft the 3D body's model_ft; RT17 (RT15+RT17): 1 wires drawn 13.4-13.4 ft, no figure for every link yet; RT18 (RT15+RT18): 2 wires drawn 15.8-19.8 ft (median 19.8) against 15.5 ft the 3D body's model_ft - OFF by over a quarter; RT23 (RT15+RT23): 1 wires drawn 16.0-16.0 ft, no figure for every link yet; RT25 (RT15+RT25): 1 wires drawn 19.6-19.6 ft, no figure for every link yet; RT26 (RT01+RT26): 1 wires drawn 2.3-2.3 ft, no figure for every link yet; RT27 (RT27): 3 wires drawn 10.6-10.6 ft, no figure for every link yet; RT28 (RT28): 3 wires drawn 8.2-8.2 ft, no figure for every link yet; RT34 (RT34): 4 wires drawn 1.4-1.4 ft, no figure for every link yet; RT35 (RT35): 5 wires drawn 2.0-2.1 ft, no figure for every link yet.",
+  "The heavy cables drawn longer or shorter than cables.ft by over a quarter (both judgement until the routes are measured, R11): C03 1.6 ft drawn, 3.0 ft in cables; C04 10.6 ft drawn, 18.0 ft in cables; C06 1.2 ft drawn, 2.0 ft in cables; C10 1.2 ft drawn, 3.0 ft in cables; C11 10.5 ft drawn, 18.0 ft in cables; C15 1.7 ft drawn, 4.2 ft in cables; C16 1.3 ft drawn, 3.0 ft in cables; C17 1.8 ft drawn, 3.0 ft in cables.",
+  "The runs against routes (Y178): each drawn run from its box to its far part against the sum of the routes it passes - a route's ft is M-2's measurement, until then the 3D body's model_ft (R11); the drawn length includes each end's loose tail; the spares and the runs that end at no part are left out: RT02 (RT01+RT02): 3 wires drawn 2.4-3.1 ft, no figure for every link yet; RT07 (RT06+RT07): 10 wires drawn 7.7-14.7 ft (median 14.0) against 14.8 ft the 3D body's model_ft; RT08 (RT06+RT08): 10 wires drawn 9.0-13.8 ft (median 13.1) against 17.5 ft the 3D body's model_ft; RT09 (RT01+RT09): 4 wires drawn 3.3-6.0 ft, no figure for every link yet; RT10 (RT10): 14 wires drawn 2.0-2.7 ft, no figure for every link yet; RT11 (RT11): 15 wires drawn 0.9-8.7 ft, no figure for every link yet; RT12 (RT12): 2 wires drawn 2.2-2.2 ft, no figure for every link yet; RT13 (RT13): 4 wires drawn 1.9-1.9 ft, no figure for every link yet; RT14 (RT14): 2 wires drawn 2.3-4.4 ft, no figure for every link yet; RT16 (RT15+RT16): 9 wires drawn 14.5-18.5 ft (median 16.0) against 16.8 ft the 3D body's model_ft; RT17 (RT15+RT17): 1 wires drawn 13.4-13.4 ft, no figure for every link yet; RT18 (RT15+RT18): 2 wires drawn 15.8-19.8 ft (median 19.8) against 15.5 ft the 3D body's model_ft - OFF by over a quarter; RT23 (RT15+RT23): 1 wires drawn 16.0-16.0 ft, no figure for every link yet; RT25 (RT15+RT25): 1 wires drawn 19.6-19.6 ft, no figure for every link yet; RT26 (RT01+RT26): 1 wires drawn 3.0-3.0 ft, no figure for every link yet; RT27 (RT27): 3 wires drawn 10.6-10.6 ft, no figure for every link yet; RT28 (RT28): 3 wires drawn 8.2-8.2 ft, no figure for every link yet; RT34 (RT34): 4 wires drawn 1.4-1.4 ft, no figure for every link yet; RT35 (RT35): 5 wires drawn 2.0-2.1 ft, no figure for every link yet.",
   "One harness (D-812): one wrap in one colour - the trunk down the passenger side nose to tail, the crossings toward the driver's side, the engine leg past the jump box's DRB - and a connector pair at every end, the harness owning one half; each conductor drawn only where it leaves the wrap, 100 mm into its connector's harness half at each end. 4 of them name no part the scene draws and end at the trunk's tail, said so on the wire. A retained factory part's plug and the PMU-24's and the EMU Black's are drawn as stand-ins of their ways.",
   "The boxes - the FRB, the Power Box and the jump box - are each drawn by its CAD pass (box_cad.py, the box's script): every fuse, relay, post and module the record puts in it, on its makers' figures where they were read. Their places in the car are judgement until the fits against his measurements (Y176) - confirm.",
   "The engine leg reaches the BP's devices (01-engine bp_devices) on its envelope at the fit study's place; the 12A's and the automatic's own are not drawn (01-engine D-671).",
@@ -18989,11 +20431,6 @@
      "z": 475.3
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
      "x": 720,
      "y": -740,
      "z": 300
@@ -19174,6 +20611,11 @@
       },
       {
        "x": 274.3,
+       "y": -880.0,
+       "z": 700.0
+      },
+      {
+       "x": 234.9,
        "y": -880.0,
        "z": 700.0
       },
@@ -19957,44 +21399,44 @@
      "conductors": 4
     },
     {
-     "to": "jmp-drb-cabin-plug",
+     "to": "DP-JMP:receptacle",
      "kind": "breakout",
-     "housing": "",
+     "housing": "DP-JMP",
      "path": [
       {
-       "x": 720.0,
-       "y": -740.0,
-       "z": 370.5
+       "x": 234.9,
+       "y": -880.0,
+       "z": 700.0
       },
       {
-       "x": 720.0,
-       "y": -728.9,
-       "z": 370.5
+       "x": 234.9,
+       "y": -880.0,
+       "z": 657.0
       },
       {
-       "x": 719.4,
-       "y": -724.9,
-       "z": 370.5
+       "x": 234.9,
+       "y": -879.1,
+       "z": 650.4
       },
       {
-       "x": 717.7,
-       "y": -722.1,
-       "z": 370.5
+       "x": 234.9,
+       "y": -876.2,
+       "z": 645.8
       },
       {
-       "x": 714.9,
-       "y": -720.4,
-       "z": 370.5
+       "x": 234.9,
+       "y": -871.6,
+       "z": 642.9
       },
       {
-       "x": 710.9,
-       "y": -719.8,
-       "z": 370.5
+       "x": 234.9,
+       "y": -865.0,
+       "z": 642.0
       },
       {
-       "x": 383.7,
-       "y": -719.8,
-       "z": 370.5
+       "x": 234.9,
+       "y": -712.6,
+       "z": 642.0
       }
      ],
      "radius_mm": 5.4,
@@ -21485,8 +22927,8 @@
        "z": 475.3
       }
      ],
-     "radius_mm": 8.7,
-     "conductors": 41
+     "radius_mm": 6.8,
+     "conductors": 26
     },
     {
      "path": [
@@ -21494,22 +22936,6 @@
        "x": 720.0,
        "y": -740.0,
        "z": 475.3
-      },
-      {
-       "x": 720.0,
-       "y": -740.0,
-       "z": 370.5
-      }
-     ],
-     "radius_mm": 8.5,
-     "conductors": 40
-    },
-    {
-     "path": [
-      {
-       "x": 720.0,
-       "y": -740.0,
-       "z": 370.5
       },
       {
        "x": 720,
@@ -21901,8 +23327,8 @@
        "z": 700
       }
      ],
-     "radius_mm": 11.0,
-     "conductors": 62
+     "radius_mm": 9.6,
+     "conductors": 47
     },
     {
      "path": [
@@ -21917,8 +23343,8 @@
        "z": 700
       }
      ],
-     "radius_mm": 11.0,
-     "conductors": 62
+     "radius_mm": 9.6,
+     "conductors": 47
     },
     {
      "path": [
@@ -21933,8 +23359,8 @@
        "z": 700
       }
      ],
-     "radius_mm": 10.9,
-     "conductors": 60
+     "radius_mm": 9.5,
+     "conductors": 45
     },
     {
      "path": [
@@ -21949,8 +23375,8 @@
        "z": 700.0
       }
      ],
-     "radius_mm": 10.9,
-     "conductors": 60
+     "radius_mm": 9.5,
+     "conductors": 45
     },
     {
      "path": [
@@ -21965,8 +23391,8 @@
        "z": 700.0
       }
      ],
-     "radius_mm": 11.0,
-     "conductors": 62
+     "radius_mm": 9.6,
+     "conductors": 47
     },
     {
      "path": [
@@ -21981,8 +23407,8 @@
        "z": 700.0
       }
      ],
-     "radius_mm": 11.3,
-     "conductors": 68
+     "radius_mm": 9.9,
+     "conductors": 53
     },
     {
      "path": [
@@ -21997,8 +23423,8 @@
        "z": 700.0
       }
      ],
-     "radius_mm": 11.5,
-     "conductors": 71
+     "radius_mm": 10.4,
+     "conductors": 60
     },
     {
      "path": [
@@ -22013,13 +23439,29 @@
        "z": 700.0
       }
      ],
-     "radius_mm": 11.6,
-     "conductors": 72
+     "radius_mm": 10.5,
+     "conductors": 61
     },
     {
      "path": [
       {
        "x": 274.3,
+       "y": -880.0,
+       "z": 700.0
+      },
+      {
+       "x": 234.9,
+       "y": -880.0,
+       "z": 700.0
+      }
+     ],
+     "radius_mm": 11.3,
+     "conductors": 74
+    },
+    {
+     "path": [
+      {
+       "x": 234.9,
        "y": -880.0,
        "z": 700.0
       },
@@ -22609,7 +24051,7 @@
      "conductors": 1
     }
    ],
-   "radius_mm": 57.6,
+   "radius_mm": 55.5,
    "conductors": 175,
    "housings": [
     "D1",
@@ -22621,6 +24063,7 @@
     "DP-FRB",
     "DP-ICU-B",
     "DP-ICU-C",
+    "DP-JMP",
     "ECU-H",
     "FP-dv10-1",
     "FP-dv10-2",
@@ -22865,11 +24308,6 @@
       {
        "x": 0.0,
        "y": -560.0,
-       "z": 610.0
-      },
-      {
-       "x": 0.0,
-       "y": -560.0,
        "z": 359.6
       },
       {
@@ -22907,19 +24345,44 @@
      "conductors": 0
     },
     {
-     "to": "jmp-drb-bay-plug",
+     "to": "DP-JMP:plug",
      "kind": "breakout",
-     "housing": "",
+     "housing": "DP-JMP",
      "path": [
       {
-       "x": 0.0,
-       "y": -560.0,
-       "z": 610.0
+       "x": 250,
+       "y": -560,
+       "z": 700
       },
       {
-       "x": 0.0,
-       "y": -576.9,
-       "z": 610.0
+       "x": 250.0,
+       "y": -560.0,
+       "z": 657.0
+      },
+      {
+       "x": 250.0,
+       "y": -560.9,
+       "z": 650.4
+      },
+      {
+       "x": 250.0,
+       "y": -563.8,
+       "z": 645.8
+      },
+      {
+       "x": 250.0,
+       "y": -568.4,
+       "z": 642.9
+      },
+      {
+       "x": 250.0,
+       "y": -575.0,
+       "z": 642.0
+      },
+      {
+       "x": 250.0,
+       "y": -590.7,
+       "z": 642.0
       }
      ],
      "radius_mm": 5.9,
@@ -23102,6 +24565,22 @@
       {
        "x": 250,
        "y": -560,
+       "z": 700
+      },
+      {
+       "x": 250,
+       "y": -560,
+       "z": 800
+      }
+     ],
+     "radius_mm": 5.7,
+     "conductors": 15
+    },
+    {
+     "path": [
+      {
+       "x": 250,
+       "y": -560,
        "z": 800
       },
       {
@@ -23110,8 +24589,8 @@
        "z": 800
       }
      ],
-     "radius_mm": 3.0,
-     "conductors": 3
+     "radius_mm": 5.0,
+     "conductors": 12
     },
     {
      "path": [
@@ -23414,8 +24893,8 @@
        "z": 650.6
       }
      ],
-     "radius_mm": 4.6,
-     "conductors": 10
+     "radius_mm": 3.4,
+     "conductors": 5
     },
     {
      "path": [
@@ -23423,22 +24902,6 @@
        "x": 0.0,
        "y": -560.0,
        "z": 650.6
-      },
-      {
-       "x": 0.0,
-       "y": -560.0,
-       "z": 610.0
-      }
-     ],
-     "radius_mm": 4.9,
-     "conductors": 11
-    },
-    {
-     "path": [
-      {
-       "x": 0.0,
-       "y": -560.0,
-       "z": 610.0
       },
       {
        "x": 0.0,
@@ -23530,9 +24993,10 @@
      "conductors": 2
     }
    ],
-   "radius_mm": 14.8,
+   "radius_mm": 15.0,
    "conductors": 16,
    "housings": [
+    "DP-JMP",
     "FP-01-engine-dv01-1",
     "FP-01-engine-dv02",
     "FP-01-engine-dv09",
@@ -23712,6 +25176,11 @@
     },
     {
      "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -24426,6 +25895,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -24474,11 +25948,6 @@
      "x": 720.0,
      "y": -740.0,
      "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
     },
     {
      "x": 720,
@@ -24726,6 +26195,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -24774,11 +26248,6 @@
      "x": 720.0,
      "y": -740.0,
      "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
     },
     {
      "x": 720,
@@ -25026,6 +26495,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -25074,11 +26548,6 @@
      "x": 720.0,
      "y": -740.0,
      "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
     },
     {
      "x": 720,
@@ -25301,6 +26770,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -25349,11 +26823,6 @@
      "x": 720.0,
      "y": -740.0,
      "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
     },
     {
      "x": 720,
@@ -25561,6 +27030,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -25609,11 +27083,6 @@
      "x": 720.0,
      "y": -740.0,
      "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
     },
     {
      "x": 720,
@@ -25821,6 +27290,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -25869,11 +27343,6 @@
      "x": 720.0,
      "y": -740.0,
      "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
     },
     {
      "x": 720,
@@ -27098,11 +28567,6 @@
     {
      "x": 720.0,
      "y": -740.0,
-     "z": 370.5
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
      "z": 475.3
     },
     {
@@ -27147,6 +28611,11 @@
     },
     {
      "x": 274.3,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -27448,11 +28917,6 @@
     {
      "x": 720.0,
      "y": -740.0,
-     "z": 370.5
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
      "z": 475.3
     },
     {
@@ -27497,6 +28961,11 @@
     },
     {
      "x": 274.3,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -27798,11 +29267,6 @@
     {
      "x": 720.0,
      "y": -740.0,
-     "z": 370.5
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
      "z": 475.3
     },
     {
@@ -28049,11 +29513,6 @@
      "x": 720,
      "y": -740,
      "z": 300
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
     },
     {
      "x": 720.0,
@@ -30028,25 +31487,25 @@
     ],
     [
      {
-      "x": 383.7,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -712.6,
+      "z": 642.0
      },
      {
-      "x": 294.0,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": 292.0,
-      "y": -718.0,
-      "z": 360.5
+      "x": 232.9,
+      "y": -621.1,
+      "z": 632.0
      }
     ]
    ],
    "to": {
-    "part": "jmp-drb-cabin-plug",
-    "label": "the engine leg's cabin DRB16-102 plug, mated (D-795)"
+    "part": "DP-JMP:receptacle",
+    "label": "DP-JMP - the DRB12-102PAE-L018 receptacle in the flange, the cabin harness crimped into its back (P316, D-808)"
    },
    "leg": "H",
    "path": [
@@ -30091,102 +31550,52 @@
      "z": 700.0
     },
     {
-     "x": 274.3,
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 315.0,
+     "x": 234.9,
      "y": -880.0,
-     "z": 700.0
+     "z": 657.0
     },
     {
-     "x": 348.8,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -879.1,
+     "z": 650.4
     },
     {
-     "x": 357.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -876.2,
+     "z": 645.8
     },
     {
-     "x": 414.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -871.6,
+     "z": 642.9
     },
     {
-     "x": 420,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -865.0,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -712.6,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 700
+     "x": 234.9,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 720
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
-     "x": 720.0,
-     "y": -728.9,
-     "z": 370.5
-    },
-    {
-     "x": 719.4,
-     "y": -724.9,
-     "z": 370.5
-    },
-    {
-     "x": 717.7,
-     "y": -722.1,
-     "z": 370.5
-    },
-    {
-     "x": 714.9,
-     "y": -720.4,
-     "z": 370.5
-    },
-    {
-     "x": 710.9,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 383.7,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 294.0,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 292.0,
-     "y": -718.0,
-     "z": 360.5
+     "x": 232.9,
+     "y": -621.1,
+     "z": 632.0
     }
    ],
-   "length_mm": 1643.0
+   "length_mm": 515.1
   },
   {
    "id": "DP-FRB-2",
@@ -31786,6 +33195,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -31982,6 +33396,11 @@
     },
     {
      "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -32186,6 +33605,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -32357,6 +33781,11 @@
     },
     {
      "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -33025,6 +34454,11 @@
     },
     {
      "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -35179,6 +36613,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -35624,6 +37063,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -35878,6 +37322,11 @@
     },
     {
      "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -36168,6 +37617,11 @@
     },
     {
      "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -37097,6 +38551,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -37312,6 +38771,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -37508,6 +38972,11 @@
     },
     {
      "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -38590,6 +40059,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -38638,11 +40112,6 @@
      "x": 720.0,
      "y": -740.0,
      "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
     },
     {
      "x": 720,
@@ -38867,25 +40336,25 @@
     ],
     [
      {
-      "x": 383.7,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -712.6,
+      "z": 642.0
      },
      {
-      "x": 294.0,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": 294.3,
-      "y": -723.3,
-      "z": 360.5
+      "x": 235.2,
+      "y": -626.4,
+      "z": 632.0
      }
     ]
    ],
    "to": {
-    "part": "jmp-drb-cabin-plug",
-    "label": "the engine leg's cabin DRB16-102 plug, mated (D-795)"
+    "part": "DP-JMP:receptacle",
+    "label": "DP-JMP - the DRB12-102PAE-L018 receptacle in the flange, the cabin harness crimped into its back (P316, D-808)"
    },
    "leg": "H",
    "path": [
@@ -38930,102 +40399,52 @@
      "z": 700.0
     },
     {
-     "x": 274.3,
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 315.0,
+     "x": 234.9,
      "y": -880.0,
-     "z": 700.0
+     "z": 657.0
     },
     {
-     "x": 348.8,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -879.1,
+     "z": 650.4
     },
     {
-     "x": 357.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -876.2,
+     "z": 645.8
     },
     {
-     "x": 414.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -871.6,
+     "z": 642.9
     },
     {
-     "x": 420,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -865.0,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -712.6,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 700
+     "x": 234.9,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 720
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
-     "x": 720.0,
-     "y": -728.9,
-     "z": 370.5
-    },
-    {
-     "x": 719.4,
-     "y": -724.9,
-     "z": 370.5
-    },
-    {
-     "x": 717.7,
-     "y": -722.1,
-     "z": 370.5
-    },
-    {
-     "x": 714.9,
-     "y": -720.4,
-     "z": 370.5
-    },
-    {
-     "x": 710.9,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 383.7,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 294.0,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 294.3,
-     "y": -723.3,
-     "z": 360.5
+     "x": 235.2,
+     "y": -626.4,
+     "z": 632.0
     }
    ],
-   "length_mm": 1650.7
+   "length_mm": 522.7
   },
   {
    "id": "DP-FRB-46",
@@ -39385,6 +40804,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -39538,6 +40962,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -39586,11 +41015,6 @@
      "x": 720.0,
      "y": -740.0,
      "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
     },
     {
      "x": 720,
@@ -40318,6 +41742,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -40440,25 +41869,25 @@
     ],
     [
      {
-      "x": 383.7,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -712.6,
+      "z": 642.0
      },
      {
-      "x": 294.0,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": 296.5,
-      "y": -716.6,
-      "z": 360.5
+      "x": 237.4,
+      "y": -619.7,
+      "z": 632.0
      }
     ]
    ],
    "to": {
-    "part": "jmp-drb-cabin-plug",
-    "label": "the engine leg's cabin DRB16-102 plug, mated (D-795)"
+    "part": "DP-JMP:receptacle",
+    "label": "DP-JMP - the DRB12-102PAE-L018 receptacle in the flange, the cabin harness crimped into its back (P316, D-808)"
    },
    "leg": "H",
    "path": [
@@ -40503,102 +41932,52 @@
      "z": 700.0
     },
     {
-     "x": 274.3,
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 315.0,
+     "x": 234.9,
      "y": -880.0,
-     "z": 700.0
+     "z": 657.0
     },
     {
-     "x": 348.8,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -879.1,
+     "z": 650.4
     },
     {
-     "x": 357.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -876.2,
+     "z": 645.8
     },
     {
-     "x": 414.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -871.6,
+     "z": 642.9
     },
     {
-     "x": 420,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -865.0,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -712.6,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 700
+     "x": 234.9,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 720
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
-     "x": 720.0,
-     "y": -728.9,
-     "z": 370.5
-    },
-    {
-     "x": 719.4,
-     "y": -724.9,
-     "z": 370.5
-    },
-    {
-     "x": 717.7,
-     "y": -722.1,
-     "z": 370.5
-    },
-    {
-     "x": 714.9,
-     "y": -720.4,
-     "z": 370.5
-    },
-    {
-     "x": 710.9,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 383.7,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 294.0,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 296.5,
-     "y": -716.6,
-     "z": 360.5
+     "x": 237.4,
+     "y": -619.7,
+     "z": 632.0
     }
    ],
-   "length_mm": 1652.3
+   "length_mm": 524.3
   },
   {
    "id": "DP-FRB-57",
@@ -40948,6 +42327,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -41258,6 +42642,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -41543,6 +42932,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -41748,6 +43142,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -41890,25 +43289,25 @@
     ],
     [
      {
-      "x": 383.7,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -712.6,
+      "z": 642.0
      },
      {
-      "x": 294.0,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": 289.4,
-      "y": -720.6,
-      "z": 360.5
+      "x": 230.3,
+      "y": -623.7,
+      "z": 632.0
      }
     ]
    ],
    "to": {
-    "part": "jmp-drb-cabin-plug",
-    "label": "the engine leg's cabin DRB16-102 plug, mated (D-795)"
+    "part": "DP-JMP:receptacle",
+    "label": "DP-JMP - the DRB12-102PAE-L018 receptacle in the flange, the cabin harness crimped into its back (P316, D-808)"
    },
    "leg": "H",
    "path": [
@@ -41953,102 +43352,52 @@
      "z": 700.0
     },
     {
-     "x": 274.3,
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 315.0,
+     "x": 234.9,
      "y": -880.0,
-     "z": 700.0
+     "z": 657.0
     },
     {
-     "x": 348.8,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -879.1,
+     "z": 650.4
     },
     {
-     "x": 357.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -876.2,
+     "z": 645.8
     },
     {
-     "x": 414.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -871.6,
+     "z": 642.9
     },
     {
-     "x": 420,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -865.0,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -712.6,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 700
+     "x": 234.9,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 720
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
-     "x": 720.0,
-     "y": -728.9,
-     "z": 370.5
-    },
-    {
-     "x": 719.4,
-     "y": -724.9,
-     "z": 370.5
-    },
-    {
-     "x": 717.7,
-     "y": -722.1,
-     "z": 370.5
-    },
-    {
-     "x": 714.9,
-     "y": -720.4,
-     "z": 370.5
-    },
-    {
-     "x": 710.9,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 383.7,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 294.0,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 289.4,
-     "y": -720.6,
-     "z": 360.5
+     "x": 230.3,
+     "y": -623.7,
+     "z": 632.0
     }
    ],
-   "length_mm": 1653.6
+   "length_mm": 525.7
   },
   {
    "id": "DP-FRB-66",
@@ -42174,6 +43523,11 @@
     },
     {
      "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -42384,6 +43738,11 @@
     },
     {
      "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -42833,6 +44192,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -43033,6 +44397,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -43229,6 +44598,11 @@
     },
     {
      "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -43448,6 +44822,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -43663,6 +45042,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -43874,6 +45258,11 @@
     },
     {
      "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -47013,6 +48402,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -47219,6 +48613,11 @@
     },
     {
      "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -47477,6 +48876,11 @@
     },
     {
      "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -48106,6 +49510,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -48285,6 +49694,11 @@
     },
     {
      "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -48494,6 +49908,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 274.3,
      "y": -880.0,
      "z": 700.0
@@ -48557,51 +49976,51 @@
    "kind": "harness",
    "resolved": "read from the cavity's lands_on",
    "from": {
-    "part": "jmp-drb-bay-plug",
+    "part": "DP-JMP:plug",
     "label": "DP-JMP cavity 1"
    },
    "route": "",
    "tails": [
     [
      {
-      "x": 0.0,
-      "y": -576.9,
-      "z": 610.0
+      "x": 250.0,
+      "y": -590.7,
+      "z": 642.0
      },
      {
-      "x": 0.0,
-      "y": -639.1,
-      "z": 610.0
+      "x": 250.0,
+      "y": -607.9,
+      "z": 642.0
      },
      {
-      "x": -0.6,
-      "y": -643.3,
-      "z": 610.0
+      "x": 249.1,
+      "y": -614.5,
+      "z": 642.0
      },
      {
-      "x": -2.4,
-      "y": -646.4,
-      "z": 610.0
+      "x": 246.2,
+      "y": -619.2,
+      "z": 642.0
      },
      {
-      "x": -5.4,
-      "y": -648.2,
-      "z": 610.0
+      "x": 241.6,
+      "y": -622.0,
+      "z": 642.0
      },
      {
-      "x": -9.7,
-      "y": -648.8,
-      "z": 610.0
+      "x": 235.0,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -21.5,
-      "y": -648.8,
-      "z": 610.0
+      "x": 186.8,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -23.5,
-      "y": -647.0,
-      "z": 600.0
+      "x": 184.8,
+      "y": -621.1,
+      "z": 632.0
      }
     ],
     [
@@ -48629,54 +50048,79 @@
    "leg": "E",
    "path": [
     {
-     "x": -23.5,
-     "y": -647.0,
-     "z": 600.0
+     "x": 184.8,
+     "y": -621.1,
+     "z": 632.0
     },
     {
-     "x": -21.5,
-     "y": -648.8,
-     "z": 610.0
+     "x": 186.8,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -9.7,
-     "y": -648.8,
-     "z": 610.0
+     "x": 235.0,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -5.4,
-     "y": -648.2,
-     "z": 610.0
+     "x": 241.6,
+     "y": -622.0,
+     "z": 642.0
     },
     {
-     "x": -2.4,
-     "y": -646.4,
-     "z": 610.0
+     "x": 246.2,
+     "y": -619.2,
+     "z": 642.0
     },
     {
-     "x": -0.6,
-     "y": -643.3,
-     "z": 610.0
+     "x": 249.1,
+     "y": -614.5,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -639.1,
-     "z": 610.0
+     "x": 250.0,
+     "y": -607.9,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -576.9,
-     "z": 610.0
+     "x": 250.0,
+     "y": -590.7,
+     "z": 642.0
     },
     {
-     "x": 0.0,
+     "x": 250.0,
+     "y": -575.0,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -568.4,
+     "z": 642.9
+    },
+    {
+     "x": 250.0,
+     "y": -563.8,
+     "z": 645.8
+    },
+    {
+     "x": 250.0,
+     "y": -560.9,
+     "z": 650.4
+    },
+    {
+     "x": 250.0,
      "y": -560.0,
-     "z": 610.0
+     "z": 657.0
     },
     {
-     "x": 0.0,
-     "y": -560.0,
-     "z": 650.6
+     "x": 250,
+     "y": -560,
+     "z": 700
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 800
     },
     {
      "x": 0,
@@ -48699,7 +50143,7 @@
      "z": 790.6
     }
    ],
-   "length_mm": 342.7
+   "length_mm": 568.7
   },
   {
    "id": "DP-JMP-2",
@@ -48717,51 +50161,51 @@
    "kind": "harness",
    "resolved": "read from the cavity's lands_on",
    "from": {
-    "part": "jmp-drb-bay-plug",
+    "part": "DP-JMP:plug",
     "label": "DP-JMP cavity 2"
    },
    "route": "RT02",
    "tails": [
     [
      {
-      "x": 0.0,
-      "y": -576.9,
-      "z": 610.0
+      "x": 250.0,
+      "y": -590.7,
+      "z": 642.0
      },
      {
-      "x": 0.0,
-      "y": -639.1,
-      "z": 610.0
+      "x": 250.0,
+      "y": -607.9,
+      "z": 642.0
      },
      {
-      "x": -0.6,
-      "y": -643.3,
-      "z": 610.0
+      "x": 249.1,
+      "y": -614.5,
+      "z": 642.0
      },
      {
-      "x": -2.4,
-      "y": -646.4,
-      "z": 610.0
+      "x": 246.2,
+      "y": -619.2,
+      "z": 642.0
      },
      {
-      "x": -5.4,
-      "y": -648.2,
-      "z": 610.0
+      "x": 241.6,
+      "y": -622.0,
+      "z": 642.0
      },
      {
-      "x": -9.7,
-      "y": -648.8,
-      "z": 610.0
+      "x": 235.0,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -21.5,
-      "y": -648.8,
-      "z": 610.0
+      "x": 186.8,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -21.2,
-      "y": -652.2,
-      "z": 600.0
+      "x": 187.1,
+      "y": -626.4,
+      "z": 632.0
      }
     ],
     [
@@ -48814,49 +50258,84 @@
    "leg": "E",
    "path": [
     {
-     "x": -21.2,
-     "y": -652.2,
-     "z": 600.0
+     "x": 187.1,
+     "y": -626.4,
+     "z": 632.0
     },
     {
-     "x": -21.5,
-     "y": -648.8,
-     "z": 610.0
+     "x": 186.8,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -9.7,
-     "y": -648.8,
-     "z": 610.0
+     "x": 235.0,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -5.4,
-     "y": -648.2,
-     "z": 610.0
+     "x": 241.6,
+     "y": -622.0,
+     "z": 642.0
     },
     {
-     "x": -2.4,
-     "y": -646.4,
-     "z": 610.0
+     "x": 246.2,
+     "y": -619.2,
+     "z": 642.0
     },
     {
-     "x": -0.6,
-     "y": -643.3,
-     "z": 610.0
+     "x": 249.1,
+     "y": -614.5,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -639.1,
-     "z": 610.0
+     "x": 250.0,
+     "y": -607.9,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -576.9,
-     "z": 610.0
+     "x": 250.0,
+     "y": -590.7,
+     "z": 642.0
     },
     {
-     "x": 0.0,
+     "x": 250.0,
+     "y": -575.0,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -568.4,
+     "z": 642.9
+    },
+    {
+     "x": 250.0,
+     "y": -563.8,
+     "z": 645.8
+    },
+    {
+     "x": 250.0,
+     "y": -560.9,
+     "z": 650.4
+    },
+    {
+     "x": 250.0,
      "y": -560.0,
-     "z": 610.0
+     "z": 657.0
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 700
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 800
+    },
+    {
+     "x": 0,
+     "y": -560,
+     "z": 800
     },
     {
      "x": 0.0,
@@ -48904,7 +50383,7 @@
      "z": 650.6
     }
    ],
-   "length_mm": 279.3
+   "length_mm": 804.1
   },
   {
    "id": "DP-JMP-2-2",
@@ -48922,7 +50401,7 @@
    "kind": "splice",
    "resolved": "read from the cavity's lands_on",
    "from": {
-    "part": "jmp-drb-bay-plug",
+    "part": "DP-JMP:plug",
     "label": "DP-JMP cavity 2"
    },
    "route": "RT02",
@@ -48977,59 +50456,74 @@
    "leg": "E",
    "path": [
     {
-     "x": -21.2,
-     "y": -652.2,
-     "z": 600.0
+     "x": 187.1,
+     "y": -626.4,
+     "z": 632.0
     },
     {
-     "x": -21.5,
-     "y": -648.8,
-     "z": 610.0
+     "x": 186.8,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -9.7,
-     "y": -648.8,
-     "z": 610.0
+     "x": 235.0,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -5.4,
-     "y": -648.2,
-     "z": 610.0
+     "x": 241.6,
+     "y": -622.0,
+     "z": 642.0
     },
     {
-     "x": -2.4,
-     "y": -646.4,
-     "z": 610.0
+     "x": 246.2,
+     "y": -619.2,
+     "z": 642.0
     },
     {
-     "x": -0.6,
-     "y": -643.3,
-     "z": 610.0
+     "x": 249.1,
+     "y": -614.5,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -639.1,
-     "z": 610.0
+     "x": 250.0,
+     "y": -607.9,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -576.9,
-     "z": 610.0
+     "x": 250.0,
+     "y": -590.7,
+     "z": 642.0
     },
     {
-     "x": 0.0,
+     "x": 250.0,
+     "y": -575.0,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -568.4,
+     "z": 642.9
+    },
+    {
+     "x": 250.0,
+     "y": -563.8,
+     "z": 645.8
+    },
+    {
+     "x": 250.0,
+     "y": -560.9,
+     "z": 650.4
+    },
+    {
+     "x": 250.0,
      "y": -560.0,
-     "z": 610.0
+     "z": 657.0
     },
     {
-     "x": 0.0,
-     "y": -560.0,
-     "z": 650.6
-    },
-    {
-     "x": 0,
+     "x": 250,
      "y": -560,
-     "z": 800
+     "z": 700
     },
     {
      "x": 250,
@@ -49107,7 +50601,7 @@
      "z": 620.6
     }
    ],
-   "length_mm": 1234.0
+   "length_mm": 960.0
   },
   {
    "id": "DP-JMP-2-3",
@@ -49125,7 +50619,7 @@
    "kind": "splice",
    "resolved": "read from the cavity's lands_on",
    "from": {
-    "part": "jmp-drb-bay-plug",
+    "part": "DP-JMP:plug",
     "label": "DP-JMP cavity 2"
    },
    "route": "RT02",
@@ -49180,59 +50674,74 @@
    "leg": "E",
    "path": [
     {
-     "x": -21.2,
-     "y": -652.2,
-     "z": 600.0
+     "x": 187.1,
+     "y": -626.4,
+     "z": 632.0
     },
     {
-     "x": -21.5,
-     "y": -648.8,
-     "z": 610.0
+     "x": 186.8,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -9.7,
-     "y": -648.8,
-     "z": 610.0
+     "x": 235.0,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -5.4,
-     "y": -648.2,
-     "z": 610.0
+     "x": 241.6,
+     "y": -622.0,
+     "z": 642.0
     },
     {
-     "x": -2.4,
-     "y": -646.4,
-     "z": 610.0
+     "x": 246.2,
+     "y": -619.2,
+     "z": 642.0
     },
     {
-     "x": -0.6,
-     "y": -643.3,
-     "z": 610.0
+     "x": 249.1,
+     "y": -614.5,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -639.1,
-     "z": 610.0
+     "x": 250.0,
+     "y": -607.9,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -576.9,
-     "z": 610.0
+     "x": 250.0,
+     "y": -590.7,
+     "z": 642.0
     },
     {
-     "x": 0.0,
+     "x": 250.0,
+     "y": -575.0,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -568.4,
+     "z": 642.9
+    },
+    {
+     "x": 250.0,
+     "y": -563.8,
+     "z": 645.8
+    },
+    {
+     "x": 250.0,
+     "y": -560.9,
+     "z": 650.4
+    },
+    {
+     "x": 250.0,
      "y": -560.0,
-     "z": 610.0
+     "z": 657.0
     },
     {
-     "x": 0.0,
-     "y": -560.0,
-     "z": 650.6
-    },
-    {
-     "x": 0,
+     "x": 250,
      "y": -560,
-     "z": 800
+     "z": 700
     },
     {
      "x": 250,
@@ -49300,7 +50809,7 @@
      "z": 790.6
     }
    ],
-   "length_mm": 998.1
+   "length_mm": 724.1
   },
   {
    "id": "DP-JMP-9",
@@ -49318,51 +50827,51 @@
    "kind": "harness",
    "resolved": "its lands_on names no part the scene draws",
    "from": {
-    "part": "jmp-drb-bay-plug",
+    "part": "DP-JMP:plug",
     "label": "DP-JMP cavity 9"
    },
    "route": "RT01",
    "tails": [
     [
      {
-      "x": 0.0,
-      "y": -576.9,
-      "z": 610.0
+      "x": 250.0,
+      "y": -590.7,
+      "z": 642.0
      },
      {
-      "x": 0.0,
-      "y": -639.1,
-      "z": 610.0
+      "x": 250.0,
+      "y": -607.9,
+      "z": 642.0
      },
      {
-      "x": -0.6,
-      "y": -643.3,
-      "z": 610.0
+      "x": 249.1,
+      "y": -614.5,
+      "z": 642.0
      },
      {
-      "x": -2.4,
-      "y": -646.4,
-      "z": 610.0
+      "x": 246.2,
+      "y": -619.2,
+      "z": 642.0
      },
      {
-      "x": -5.4,
-      "y": -648.2,
-      "z": 610.0
+      "x": 241.6,
+      "y": -622.0,
+      "z": 642.0
      },
      {
-      "x": -9.7,
-      "y": -648.8,
-      "z": 610.0
+      "x": 235.0,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -21.5,
-      "y": -648.8,
-      "z": 610.0
+      "x": 186.8,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -27.7,
-      "y": -646.2,
-      "z": 600.0
+      "x": 180.6,
+      "y": -620.4,
+      "z": 632.0
      }
     ]
    ],
@@ -49373,49 +50882,74 @@
    "leg": "E",
    "path": [
     {
-     "x": -27.7,
-     "y": -646.2,
-     "z": 600.0
+     "x": 180.6,
+     "y": -620.4,
+     "z": 632.0
     },
     {
-     "x": -21.5,
-     "y": -648.8,
-     "z": 610.0
+     "x": 186.8,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -9.7,
-     "y": -648.8,
-     "z": 610.0
+     "x": 235.0,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -5.4,
-     "y": -648.2,
-     "z": 610.0
+     "x": 241.6,
+     "y": -622.0,
+     "z": 642.0
     },
     {
-     "x": -2.4,
-     "y": -646.4,
-     "z": 610.0
+     "x": 246.2,
+     "y": -619.2,
+     "z": 642.0
     },
     {
-     "x": -0.6,
-     "y": -643.3,
-     "z": 610.0
+     "x": 249.1,
+     "y": -614.5,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -639.1,
-     "z": 610.0
+     "x": 250.0,
+     "y": -607.9,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -576.9,
-     "z": 610.0
+     "x": 250.0,
+     "y": -590.7,
+     "z": 642.0
     },
     {
-     "x": 0.0,
+     "x": 250.0,
+     "y": -575.0,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -568.4,
+     "z": 642.9
+    },
+    {
+     "x": 250.0,
+     "y": -563.8,
+     "z": 645.8
+    },
+    {
+     "x": 250.0,
+     "y": -560.9,
+     "z": 650.4
+    },
+    {
+     "x": 250.0,
      "y": -560.0,
-     "z": 610.0
+     "z": 657.0
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 700
     },
     {
      "x": -330,
@@ -49423,7 +50957,7 @@
      "z": 780
     }
    ],
-   "length_mm": 489.8
+   "length_mm": 770.0
   },
   {
    "id": "DP-JMP-11",
@@ -49441,51 +50975,51 @@
    "kind": "harness",
    "resolved": "read from the cavity's lands_on",
    "from": {
-    "part": "jmp-drb-bay-plug",
+    "part": "DP-JMP:plug",
     "label": "DP-JMP cavity 11"
    },
    "route": "",
    "tails": [
     [
      {
-      "x": 0.0,
-      "y": -576.9,
-      "z": 610.0
+      "x": 250.0,
+      "y": -590.7,
+      "z": 642.0
      },
      {
-      "x": 0.0,
-      "y": -639.1,
-      "z": 610.0
+      "x": 250.0,
+      "y": -607.9,
+      "z": 642.0
      },
      {
-      "x": -0.6,
-      "y": -643.3,
-      "z": 610.0
+      "x": 249.1,
+      "y": -614.5,
+      "z": 642.0
      },
      {
-      "x": -2.4,
-      "y": -646.4,
-      "z": 610.0
+      "x": 246.2,
+      "y": -619.2,
+      "z": 642.0
      },
      {
-      "x": -5.4,
-      "y": -648.2,
-      "z": 610.0
+      "x": 241.6,
+      "y": -622.0,
+      "z": 642.0
      },
      {
-      "x": -9.7,
-      "y": -648.8,
-      "z": 610.0
+      "x": 235.0,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -21.5,
-      "y": -648.8,
-      "z": 610.0
+      "x": 186.8,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -19.3,
-      "y": -641.7,
-      "z": 600.0
+      "x": 189.0,
+      "y": -615.9,
+      "z": 632.0
      }
     ],
     [
@@ -49513,54 +51047,79 @@
    "leg": "E",
    "path": [
     {
-     "x": -19.3,
-     "y": -641.7,
-     "z": 600.0
+     "x": 189.0,
+     "y": -615.9,
+     "z": 632.0
     },
     {
-     "x": -21.5,
-     "y": -648.8,
-     "z": 610.0
+     "x": 186.8,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -9.7,
-     "y": -648.8,
-     "z": 610.0
+     "x": 235.0,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -5.4,
-     "y": -648.2,
-     "z": 610.0
+     "x": 241.6,
+     "y": -622.0,
+     "z": 642.0
     },
     {
-     "x": -2.4,
-     "y": -646.4,
-     "z": 610.0
+     "x": 246.2,
+     "y": -619.2,
+     "z": 642.0
     },
     {
-     "x": -0.6,
-     "y": -643.3,
-     "z": 610.0
+     "x": 249.1,
+     "y": -614.5,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -639.1,
-     "z": 610.0
+     "x": 250.0,
+     "y": -607.9,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -576.9,
-     "z": 610.0
+     "x": 250.0,
+     "y": -590.7,
+     "z": 642.0
     },
     {
-     "x": 0.0,
+     "x": 250.0,
+     "y": -575.0,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -568.4,
+     "z": 642.9
+    },
+    {
+     "x": 250.0,
+     "y": -563.8,
+     "z": 645.8
+    },
+    {
+     "x": 250.0,
+     "y": -560.9,
+     "z": 650.4
+    },
+    {
+     "x": 250.0,
      "y": -560.0,
-     "z": 610.0
+     "z": 657.0
     },
     {
-     "x": 0.0,
-     "y": -560.0,
-     "z": 650.6
+     "x": 250,
+     "y": -560,
+     "z": 700
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 800
     },
     {
      "x": 0,
@@ -49653,7 +51212,7 @@
      "z": 520.6
     }
    ],
-   "length_mm": 1711.1
+   "length_mm": 1937.0
   },
   {
    "id": "DP-JMP-12",
@@ -49671,51 +51230,51 @@
    "kind": "harness",
    "resolved": "read from the cavity's lands_on",
    "from": {
-    "part": "jmp-drb-bay-plug",
+    "part": "DP-JMP:plug",
     "label": "DP-JMP cavity 12"
    },
    "route": "",
    "tails": [
     [
      {
-      "x": 0.0,
-      "y": -576.9,
-      "z": 610.0
+      "x": 250.0,
+      "y": -590.7,
+      "z": 642.0
      },
      {
-      "x": 0.0,
-      "y": -639.1,
-      "z": 610.0
+      "x": 250.0,
+      "y": -607.9,
+      "z": 642.0
      },
      {
-      "x": -0.6,
-      "y": -643.3,
-      "z": 610.0
+      "x": 249.1,
+      "y": -614.5,
+      "z": 642.0
      },
      {
-      "x": -2.4,
-      "y": -646.4,
-      "z": 610.0
+      "x": 246.2,
+      "y": -619.2,
+      "z": 642.0
      },
      {
-      "x": -5.4,
-      "y": -648.2,
-      "z": 610.0
+      "x": 241.6,
+      "y": -622.0,
+      "z": 642.0
      },
      {
-      "x": -9.7,
-      "y": -648.8,
-      "z": 610.0
+      "x": 235.0,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -21.5,
-      "y": -648.8,
-      "z": 610.0
+      "x": 186.8,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -28.2,
-      "y": -652.6,
-      "z": 600.0
+      "x": 180.1,
+      "y": -626.8,
+      "z": 632.0
      }
     ],
     [
@@ -49743,54 +51302,79 @@
    "leg": "E",
    "path": [
     {
-     "x": -28.2,
-     "y": -652.6,
-     "z": 600.0
+     "x": 180.1,
+     "y": -626.8,
+     "z": 632.0
     },
     {
-     "x": -21.5,
-     "y": -648.8,
-     "z": 610.0
+     "x": 186.8,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -9.7,
-     "y": -648.8,
-     "z": 610.0
+     "x": 235.0,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -5.4,
-     "y": -648.2,
-     "z": 610.0
+     "x": 241.6,
+     "y": -622.0,
+     "z": 642.0
     },
     {
-     "x": -2.4,
-     "y": -646.4,
-     "z": 610.0
+     "x": 246.2,
+     "y": -619.2,
+     "z": 642.0
     },
     {
-     "x": -0.6,
-     "y": -643.3,
-     "z": 610.0
+     "x": 249.1,
+     "y": -614.5,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -639.1,
-     "z": 610.0
+     "x": 250.0,
+     "y": -607.9,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -576.9,
-     "z": 610.0
+     "x": 250.0,
+     "y": -590.7,
+     "z": 642.0
     },
     {
-     "x": 0.0,
+     "x": 250.0,
+     "y": -575.0,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -568.4,
+     "z": 642.9
+    },
+    {
+     "x": 250.0,
+     "y": -563.8,
+     "z": 645.8
+    },
+    {
+     "x": 250.0,
+     "y": -560.9,
+     "z": 650.4
+    },
+    {
+     "x": 250.0,
      "y": -560.0,
-     "z": 610.0
+     "z": 657.0
     },
     {
-     "x": 0.0,
-     "y": -560.0,
-     "z": 650.6
+     "x": 250,
+     "y": -560,
+     "z": 700
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 800
     },
     {
      "x": 0,
@@ -49883,7 +51467,7 @@
      "z": 520.6
     }
    ],
-   "length_mm": 1711.2
+   "length_mm": 1937.2
   },
   {
    "id": "DP-JMP-13",
@@ -49901,51 +51485,51 @@
    "kind": "harness",
    "resolved": "read from the cavity's lands_on",
    "from": {
-    "part": "jmp-drb-bay-plug",
+    "part": "DP-JMP:plug",
     "label": "DP-JMP cavity 13"
    },
    "route": "",
    "tails": [
     [
      {
-      "x": 0.0,
-      "y": -576.9,
-      "z": 610.0
+      "x": 250.0,
+      "y": -590.7,
+      "z": 642.0
      },
      {
-      "x": 0.0,
-      "y": -639.1,
-      "z": 610.0
+      "x": 250.0,
+      "y": -607.9,
+      "z": 642.0
      },
      {
-      "x": -0.6,
-      "y": -643.3,
-      "z": 610.0
+      "x": 249.1,
+      "y": -614.5,
+      "z": 642.0
      },
      {
-      "x": -2.4,
-      "y": -646.4,
-      "z": 610.0
+      "x": 246.2,
+      "y": -619.2,
+      "z": 642.0
      },
      {
-      "x": -5.4,
-      "y": -648.2,
-      "z": 610.0
+      "x": 241.6,
+      "y": -622.0,
+      "z": 642.0
      },
      {
-      "x": -9.7,
-      "y": -648.8,
-      "z": 610.0
+      "x": 235.0,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -21.5,
-      "y": -648.8,
-      "z": 610.0
+      "x": 186.8,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -13.7,
-      "y": -650.5,
-      "z": 600.0
+      "x": 194.6,
+      "y": -624.6,
+      "z": 632.0
      }
     ],
     [
@@ -49998,49 +51582,89 @@
    "leg": "E",
    "path": [
     {
-     "x": -13.7,
-     "y": -650.5,
-     "z": 600.0
+     "x": 194.6,
+     "y": -624.6,
+     "z": 632.0
     },
     {
-     "x": -21.5,
-     "y": -648.8,
-     "z": 610.0
+     "x": 186.8,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -9.7,
-     "y": -648.8,
-     "z": 610.0
+     "x": 235.0,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -5.4,
-     "y": -648.2,
-     "z": 610.0
+     "x": 241.6,
+     "y": -622.0,
+     "z": 642.0
     },
     {
-     "x": -2.4,
-     "y": -646.4,
-     "z": 610.0
+     "x": 246.2,
+     "y": -619.2,
+     "z": 642.0
     },
     {
-     "x": -0.6,
-     "y": -643.3,
-     "z": 610.0
+     "x": 249.1,
+     "y": -614.5,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -639.1,
-     "z": 610.0
+     "x": 250.0,
+     "y": -607.9,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -576.9,
-     "z": 610.0
+     "x": 250.0,
+     "y": -590.7,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -575.0,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -568.4,
+     "z": 642.9
+    },
+    {
+     "x": 250.0,
+     "y": -563.8,
+     "z": 645.8
+    },
+    {
+     "x": 250.0,
+     "y": -560.9,
+     "z": 650.4
+    },
+    {
+     "x": 250.0,
+     "y": -560.0,
+     "z": 657.0
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 700
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 800
+    },
+    {
+     "x": 0,
+     "y": -560,
+     "z": 800
     },
     {
      "x": 0.0,
      "y": -560.0,
-     "z": 610.0
+     "z": 650.6
     },
     {
      "x": 0.0,
@@ -50088,7 +51712,7 @@
      "z": 359.6
     }
    ],
-   "length_mm": 698.2
+   "length_mm": 1304.1
   },
   {
    "id": "DP-JMP-14",
@@ -50106,51 +51730,51 @@
    "kind": "harness",
    "resolved": "read from the cavity's lands_on",
    "from": {
-    "part": "jmp-drb-bay-plug",
+    "part": "DP-JMP:plug",
     "label": "DP-JMP cavity 14"
    },
    "route": "RT26",
    "tails": [
     [
      {
-      "x": 0.0,
-      "y": -576.9,
-      "z": 610.0
+      "x": 250.0,
+      "y": -590.7,
+      "z": 642.0
      },
      {
-      "x": 0.0,
-      "y": -639.1,
-      "z": 610.0
+      "x": 250.0,
+      "y": -607.9,
+      "z": 642.0
      },
      {
-      "x": -0.6,
-      "y": -643.3,
-      "z": 610.0
+      "x": 249.1,
+      "y": -614.5,
+      "z": 642.0
      },
      {
-      "x": -2.4,
-      "y": -646.4,
-      "z": 610.0
+      "x": 246.2,
+      "y": -619.2,
+      "z": 642.0
      },
      {
-      "x": -5.4,
-      "y": -648.2,
-      "z": 610.0
+      "x": 241.6,
+      "y": -622.0,
+      "z": 642.0
      },
      {
-      "x": -9.7,
-      "y": -648.8,
-      "z": 610.0
+      "x": 235.0,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -21.5,
-      "y": -648.8,
-      "z": 610.0
+      "x": 186.8,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -26.3,
-      "y": -642.0,
-      "z": 600.0
+      "x": 182.0,
+      "y": -616.1,
+      "z": 632.0
      }
     ],
     [
@@ -50203,54 +51827,79 @@
    "leg": "E",
    "path": [
     {
-     "x": -26.3,
-     "y": -642.0,
-     "z": 600.0
+     "x": 182.0,
+     "y": -616.1,
+     "z": 632.0
     },
     {
-     "x": -21.5,
-     "y": -648.8,
-     "z": 610.0
+     "x": 186.8,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -9.7,
-     "y": -648.8,
-     "z": 610.0
+     "x": 235.0,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -5.4,
-     "y": -648.2,
-     "z": 610.0
+     "x": 241.6,
+     "y": -622.0,
+     "z": 642.0
     },
     {
-     "x": -2.4,
-     "y": -646.4,
-     "z": 610.0
+     "x": 246.2,
+     "y": -619.2,
+     "z": 642.0
     },
     {
-     "x": -0.6,
-     "y": -643.3,
-     "z": 610.0
+     "x": 249.1,
+     "y": -614.5,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -639.1,
-     "z": 610.0
+     "x": 250.0,
+     "y": -607.9,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -576.9,
-     "z": 610.0
+     "x": 250.0,
+     "y": -590.7,
+     "z": 642.0
     },
     {
-     "x": 0.0,
+     "x": 250.0,
+     "y": -575.0,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -568.4,
+     "z": 642.9
+    },
+    {
+     "x": 250.0,
+     "y": -563.8,
+     "z": 645.8
+    },
+    {
+     "x": 250.0,
+     "y": -560.9,
+     "z": 650.4
+    },
+    {
+     "x": 250.0,
      "y": -560.0,
-     "z": 610.0
+     "z": 657.0
     },
     {
-     "x": 0.0,
-     "y": -560.0,
-     "z": 650.6
+     "x": 250,
+     "y": -560,
+     "z": 700
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 800
     },
     {
      "x": 0,
@@ -50313,7 +51962,7 @@
      "z": 779.0
     }
    ],
-   "length_mm": 686.6
+   "length_mm": 912.6
   },
   {
    "id": "DP-JMP-15",
@@ -50331,51 +51980,51 @@
    "kind": "harness",
    "resolved": "read from the cavity's lands_on",
    "from": {
-    "part": "jmp-drb-bay-plug",
+    "part": "DP-JMP:plug",
     "label": "DP-JMP cavity 15"
    },
    "route": "",
    "tails": [
     [
      {
-      "x": 0.0,
-      "y": -576.9,
-      "z": 610.0
+      "x": 250.0,
+      "y": -590.7,
+      "z": 642.0
      },
      {
-      "x": 0.0,
-      "y": -639.1,
-      "z": 610.0
+      "x": 250.0,
+      "y": -607.9,
+      "z": 642.0
      },
      {
-      "x": -0.6,
-      "y": -643.3,
-      "z": 610.0
+      "x": 249.1,
+      "y": -614.5,
+      "z": 642.0
      },
      {
-      "x": -2.4,
-      "y": -646.4,
-      "z": 610.0
+      "x": 246.2,
+      "y": -619.2,
+      "z": 642.0
      },
      {
-      "x": -5.4,
-      "y": -648.2,
-      "z": 610.0
+      "x": 241.6,
+      "y": -622.0,
+      "z": 642.0
      },
      {
-      "x": -9.7,
-      "y": -648.8,
-      "z": 610.0
+      "x": 235.0,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -21.5,
-      "y": -648.8,
-      "z": 610.0
+      "x": 186.8,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -22.6,
-      "y": -657.3,
-      "z": 600.0
+      "x": 185.7,
+      "y": -631.4,
+      "z": 632.0
      }
     ],
     [
@@ -50428,49 +52077,89 @@
    "leg": "E",
    "path": [
     {
-     "x": -22.6,
-     "y": -657.3,
-     "z": 600.0
+     "x": 185.7,
+     "y": -631.4,
+     "z": 632.0
     },
     {
-     "x": -21.5,
-     "y": -648.8,
-     "z": 610.0
+     "x": 186.8,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -9.7,
-     "y": -648.8,
-     "z": 610.0
+     "x": 235.0,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -5.4,
-     "y": -648.2,
-     "z": 610.0
+     "x": 241.6,
+     "y": -622.0,
+     "z": 642.0
     },
     {
-     "x": -2.4,
-     "y": -646.4,
-     "z": 610.0
+     "x": 246.2,
+     "y": -619.2,
+     "z": 642.0
     },
     {
-     "x": -0.6,
-     "y": -643.3,
-     "z": 610.0
+     "x": 249.1,
+     "y": -614.5,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -639.1,
-     "z": 610.0
+     "x": 250.0,
+     "y": -607.9,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -576.9,
-     "z": 610.0
+     "x": 250.0,
+     "y": -590.7,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -575.0,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -568.4,
+     "z": 642.9
+    },
+    {
+     "x": 250.0,
+     "y": -563.8,
+     "z": 645.8
+    },
+    {
+     "x": 250.0,
+     "y": -560.9,
+     "z": 650.4
+    },
+    {
+     "x": 250.0,
+     "y": -560.0,
+     "z": 657.0
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 700
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 800
+    },
+    {
+     "x": 0,
+     "y": -560,
+     "z": 800
     },
     {
      "x": 0.0,
      "y": -560.0,
-     "z": 610.0
+     "z": 650.6
     },
     {
      "x": 0.0,
@@ -50538,7 +52227,7 @@
      "z": 280.6
     }
    ],
-   "length_mm": 955.6
+   "length_mm": 1561.6
   },
   {
    "id": "DP-JMP-17",
@@ -50556,51 +52245,51 @@
    "kind": "harness",
    "resolved": "read from the cavity's lands_on",
    "from": {
-    "part": "jmp-drb-bay-plug",
+    "part": "DP-JMP:plug",
     "label": "DP-JMP cavity 17"
    },
    "route": "",
    "tails": [
     [
      {
-      "x": 0.0,
-      "y": -576.9,
-      "z": 610.0
+      "x": 250.0,
+      "y": -590.7,
+      "z": 642.0
      },
      {
-      "x": 0.0,
-      "y": -639.1,
-      "z": 610.0
+      "x": 250.0,
+      "y": -607.9,
+      "z": 642.0
      },
      {
-      "x": -0.6,
-      "y": -643.3,
-      "z": 610.0
+      "x": 249.1,
+      "y": -614.5,
+      "z": 642.0
      },
      {
-      "x": -2.4,
-      "y": -646.4,
-      "z": 610.0
+      "x": 246.2,
+      "y": -619.2,
+      "z": 642.0
      },
      {
-      "x": -5.4,
-      "y": -648.2,
-      "z": 610.0
+      "x": 241.6,
+      "y": -622.0,
+      "z": 642.0
      },
      {
-      "x": -9.7,
-      "y": -648.8,
-      "z": 610.0
+      "x": 235.0,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -21.5,
-      "y": -648.8,
-      "z": 610.0
+      "x": 186.8,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -30.6,
-      "y": -648.4,
-      "z": 600.0
+      "x": 177.7,
+      "y": -622.5,
+      "z": 632.0
      }
     ],
     [
@@ -50653,49 +52342,89 @@
    "leg": "E",
    "path": [
     {
-     "x": -30.6,
-     "y": -648.4,
-     "z": 600.0
+     "x": 177.7,
+     "y": -622.5,
+     "z": 632.0
     },
     {
-     "x": -21.5,
-     "y": -648.8,
-     "z": 610.0
+     "x": 186.8,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -9.7,
-     "y": -648.8,
-     "z": 610.0
+     "x": 235.0,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -5.4,
-     "y": -648.2,
-     "z": 610.0
+     "x": 241.6,
+     "y": -622.0,
+     "z": 642.0
     },
     {
-     "x": -2.4,
-     "y": -646.4,
-     "z": 610.0
+     "x": 246.2,
+     "y": -619.2,
+     "z": 642.0
     },
     {
-     "x": -0.6,
-     "y": -643.3,
-     "z": 610.0
+     "x": 249.1,
+     "y": -614.5,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -639.1,
-     "z": 610.0
+     "x": 250.0,
+     "y": -607.9,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -576.9,
-     "z": 610.0
+     "x": 250.0,
+     "y": -590.7,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -575.0,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -568.4,
+     "z": 642.9
+    },
+    {
+     "x": 250.0,
+     "y": -563.8,
+     "z": 645.8
+    },
+    {
+     "x": 250.0,
+     "y": -560.9,
+     "z": 650.4
+    },
+    {
+     "x": 250.0,
+     "y": -560.0,
+     "z": 657.0
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 700
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 800
+    },
+    {
+     "x": 0,
+     "y": -560,
+     "z": 800
     },
     {
      "x": 0.0,
      "y": -560.0,
-     "z": 610.0
+     "z": 650.6
     },
     {
      "x": 0.0,
@@ -50763,7 +52492,7 @@
      "z": 280.6
     }
    ],
-   "length_mm": 956.0
+   "length_mm": 1561.9
   },
   {
    "id": "DP-JMP-48",
@@ -50781,51 +52510,51 @@
    "kind": "harness",
    "resolved": "read from the cavity's lands_on",
    "from": {
-    "part": "jmp-drb-bay-plug",
+    "part": "DP-JMP:plug",
     "label": "DP-JMP cavity 48"
    },
    "route": "",
    "tails": [
     [
      {
-      "x": 0.0,
-      "y": -576.9,
-      "z": 610.0
+      "x": 250.0,
+      "y": -590.7,
+      "z": 642.0
      },
      {
-      "x": 0.0,
-      "y": -639.1,
-      "z": 610.0
+      "x": 250.0,
+      "y": -607.9,
+      "z": 642.0
      },
      {
-      "x": -0.6,
-      "y": -643.3,
-      "z": 610.0
+      "x": 249.1,
+      "y": -614.5,
+      "z": 642.0
      },
      {
-      "x": -2.4,
-      "y": -646.4,
-      "z": 610.0
+      "x": 246.2,
+      "y": -619.2,
+      "z": 642.0
      },
      {
-      "x": -5.4,
-      "y": -648.2,
-      "z": 610.0
+      "x": 241.6,
+      "y": -622.0,
+      "z": 642.0
      },
      {
-      "x": -9.7,
-      "y": -648.8,
-      "z": 610.0
+      "x": 235.0,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -21.5,
-      "y": -648.8,
-      "z": 610.0
+      "x": 186.8,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -29.2,
-      "y": -635.7,
-      "z": 600.0
+      "x": 179.1,
+      "y": -609.8,
+      "z": 632.0
      }
     ],
     [
@@ -50878,49 +52607,89 @@
    "leg": "E",
    "path": [
     {
-     "x": -29.2,
-     "y": -635.7,
-     "z": 600.0
+     "x": 179.1,
+     "y": -609.8,
+     "z": 632.0
     },
     {
-     "x": -21.5,
-     "y": -648.8,
-     "z": 610.0
+     "x": 186.8,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -9.7,
-     "y": -648.8,
-     "z": 610.0
+     "x": 235.0,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -5.4,
-     "y": -648.2,
-     "z": 610.0
+     "x": 241.6,
+     "y": -622.0,
+     "z": 642.0
     },
     {
-     "x": -2.4,
-     "y": -646.4,
-     "z": 610.0
+     "x": 246.2,
+     "y": -619.2,
+     "z": 642.0
     },
     {
-     "x": -0.6,
-     "y": -643.3,
-     "z": 610.0
+     "x": 249.1,
+     "y": -614.5,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -639.1,
-     "z": 610.0
+     "x": 250.0,
+     "y": -607.9,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -576.9,
-     "z": 610.0
+     "x": 250.0,
+     "y": -590.7,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -575.0,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -568.4,
+     "z": 642.9
+    },
+    {
+     "x": 250.0,
+     "y": -563.8,
+     "z": 645.8
+    },
+    {
+     "x": 250.0,
+     "y": -560.9,
+     "z": 650.4
+    },
+    {
+     "x": 250.0,
+     "y": -560.0,
+     "z": 657.0
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 700
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 800
+    },
+    {
+     "x": 0,
+     "y": -560,
+     "z": 800
     },
     {
      "x": 0.0,
      "y": -560.0,
-     "z": 610.0
+     "z": 650.6
     },
     {
      "x": 0.0,
@@ -50968,7 +52737,7 @@
      "z": 350.6
     }
    ],
-   "length_mm": 430.1
+   "length_mm": 1036.1
   },
   {
    "id": "DP-JMP-80",
@@ -50986,51 +52755,51 @@
    "kind": "harness",
    "resolved": "read from the cavity's lands_on",
    "from": {
-    "part": "jmp-drb-bay-plug",
+    "part": "DP-JMP:plug",
     "label": "DP-JMP cavity 80"
    },
    "route": "RT09",
    "tails": [
     [
      {
-      "x": 0.0,
-      "y": -576.9,
-      "z": 610.0
+      "x": 250.0,
+      "y": -590.7,
+      "z": 642.0
      },
      {
-      "x": 0.0,
-      "y": -639.1,
-      "z": 610.0
+      "x": 250.0,
+      "y": -607.9,
+      "z": 642.0
      },
      {
-      "x": -0.6,
-      "y": -643.3,
-      "z": 610.0
+      "x": 249.1,
+      "y": -614.5,
+      "z": 642.0
      },
      {
-      "x": -2.4,
-      "y": -646.4,
-      "z": 610.0
+      "x": 246.2,
+      "y": -619.2,
+      "z": 642.0
      },
      {
-      "x": -5.4,
-      "y": -648.2,
-      "z": 610.0
+      "x": 241.6,
+      "y": -622.0,
+      "z": 642.0
      },
      {
-      "x": -9.7,
-      "y": -648.8,
-      "z": 610.0
+      "x": 235.0,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -21.5,
-      "y": -648.8,
-      "z": 610.0
+      "x": 186.8,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -39.8,
-      "y": -655.7,
-      "z": 600.0
+      "x": 168.5,
+      "y": -629.8,
+      "z": 632.0
      }
     ],
     [
@@ -51058,59 +52827,74 @@
    "leg": "E",
    "path": [
     {
-     "x": -39.8,
-     "y": -655.7,
-     "z": 600.0
+     "x": 168.5,
+     "y": -629.8,
+     "z": 632.0
     },
     {
-     "x": -21.5,
-     "y": -648.8,
-     "z": 610.0
+     "x": 186.8,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -9.7,
-     "y": -648.8,
-     "z": 610.0
+     "x": 235.0,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -5.4,
-     "y": -648.2,
-     "z": 610.0
+     "x": 241.6,
+     "y": -622.0,
+     "z": 642.0
     },
     {
-     "x": -2.4,
-     "y": -646.4,
-     "z": 610.0
+     "x": 246.2,
+     "y": -619.2,
+     "z": 642.0
     },
     {
-     "x": -0.6,
-     "y": -643.3,
-     "z": 610.0
+     "x": 249.1,
+     "y": -614.5,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -639.1,
-     "z": 610.0
+     "x": 250.0,
+     "y": -607.9,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -576.9,
-     "z": 610.0
+     "x": 250.0,
+     "y": -590.7,
+     "z": 642.0
     },
     {
-     "x": 0.0,
+     "x": 250.0,
+     "y": -575.0,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -568.4,
+     "z": 642.9
+    },
+    {
+     "x": 250.0,
+     "y": -563.8,
+     "z": 645.8
+    },
+    {
+     "x": 250.0,
+     "y": -560.9,
+     "z": 650.4
+    },
+    {
+     "x": 250.0,
      "y": -560.0,
-     "z": 610.0
+     "z": 657.0
     },
     {
-     "x": 0.0,
-     "y": -560.0,
-     "z": 650.6
-    },
-    {
-     "x": 0,
+     "x": 250,
      "y": -560,
-     "z": 800
+     "z": 700
     },
     {
      "x": 250,
@@ -51228,7 +53012,7 @@
      "z": 485.0
     }
    ],
-   "length_mm": 2117.2
+   "length_mm": 1843.2
   },
   {
    "id": "DP-JMP-81",
@@ -51246,51 +53030,51 @@
    "kind": "harness",
    "resolved": "read from the cavity's lands_on",
    "from": {
-    "part": "jmp-drb-bay-plug",
+    "part": "DP-JMP:plug",
     "label": "DP-JMP cavity 81"
    },
    "route": "RT09",
    "tails": [
     [
      {
-      "x": 0.0,
-      "y": -576.9,
-      "z": 610.0
+      "x": 250.0,
+      "y": -590.7,
+      "z": 642.0
      },
      {
-      "x": 0.0,
-      "y": -639.1,
-      "z": 610.0
+      "x": 250.0,
+      "y": -607.9,
+      "z": 642.0
      },
      {
-      "x": -0.6,
-      "y": -643.3,
-      "z": 610.0
+      "x": 249.1,
+      "y": -614.5,
+      "z": 642.0
      },
      {
-      "x": -2.4,
-      "y": -646.4,
-      "z": 610.0
+      "x": 246.2,
+      "y": -619.2,
+      "z": 642.0
      },
      {
-      "x": -5.4,
-      "y": -648.2,
-      "z": 610.0
+      "x": 241.6,
+      "y": -622.0,
+      "z": 642.0
      },
      {
-      "x": -9.7,
-      "y": -648.8,
-      "z": 610.0
+      "x": 235.0,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -21.5,
-      "y": -648.8,
-      "z": 610.0
+      "x": 186.8,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -3.3,
-      "y": -656.1,
-      "z": 600.0
+      "x": 205.0,
+      "y": -630.2,
+      "z": 632.0
      }
     ],
     [
@@ -51343,54 +53127,79 @@
    "leg": "E",
    "path": [
     {
-     "x": -3.3,
-     "y": -656.1,
-     "z": 600.0
+     "x": 205.0,
+     "y": -630.2,
+     "z": 632.0
     },
     {
-     "x": -21.5,
-     "y": -648.8,
-     "z": 610.0
+     "x": 186.8,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -9.7,
-     "y": -648.8,
-     "z": 610.0
+     "x": 235.0,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -5.4,
-     "y": -648.2,
-     "z": 610.0
+     "x": 241.6,
+     "y": -622.0,
+     "z": 642.0
     },
     {
-     "x": -2.4,
-     "y": -646.4,
-     "z": 610.0
+     "x": 246.2,
+     "y": -619.2,
+     "z": 642.0
     },
     {
-     "x": -0.6,
-     "y": -643.3,
-     "z": 610.0
+     "x": 249.1,
+     "y": -614.5,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -639.1,
-     "z": 610.0
+     "x": 250.0,
+     "y": -607.9,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -576.9,
-     "z": 610.0
+     "x": 250.0,
+     "y": -590.7,
+     "z": 642.0
     },
     {
-     "x": 0.0,
+     "x": 250.0,
+     "y": -575.0,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -568.4,
+     "z": 642.9
+    },
+    {
+     "x": 250.0,
+     "y": -563.8,
+     "z": 645.8
+    },
+    {
+     "x": 250.0,
+     "y": -560.9,
+     "z": 650.4
+    },
+    {
+     "x": 250.0,
      "y": -560.0,
-     "z": 610.0
+     "z": 657.0
     },
     {
-     "x": 0.0,
-     "y": -560.0,
-     "z": 650.6
+     "x": 250,
+     "y": -560,
+     "z": 700
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 800
     },
     {
      "x": 0,
@@ -51448,7 +53257,7 @@
      "z": 834.6
     }
    ],
-   "length_mm": 765.3
+   "length_mm": 991.3
   },
   {
    "id": "DP-JMP-82",
@@ -51466,51 +53275,51 @@
    "kind": "harness",
    "resolved": "read from the cavity's lands_on",
    "from": {
-    "part": "jmp-drb-bay-plug",
+    "part": "DP-JMP:plug",
     "label": "DP-JMP cavity 82"
    },
    "route": "RT09",
    "tails": [
     [
      {
-      "x": 0.0,
-      "y": -576.9,
-      "z": 610.0
+      "x": 250.0,
+      "y": -590.7,
+      "z": 642.0
      },
      {
-      "x": 0.0,
-      "y": -639.1,
-      "z": 610.0
+      "x": 250.0,
+      "y": -607.9,
+      "z": 642.0
      },
      {
-      "x": -0.6,
-      "y": -643.3,
-      "z": 610.0
+      "x": 249.1,
+      "y": -614.5,
+      "z": 642.0
      },
      {
-      "x": -2.4,
-      "y": -646.4,
-      "z": 610.0
+      "x": 246.2,
+      "y": -619.2,
+      "z": 642.0
      },
      {
-      "x": -5.4,
-      "y": -648.2,
-      "z": 610.0
+      "x": 241.6,
+      "y": -622.0,
+      "z": 642.0
      },
      {
-      "x": -9.7,
-      "y": -648.8,
-      "z": 610.0
+      "x": 235.0,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -21.5,
-      "y": -648.8,
-      "z": 610.0
+      "x": 186.8,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -30.1,
-      "y": -630.9,
-      "z": 600.0
+      "x": 178.2,
+      "y": -605.1,
+      "z": 632.0
      }
     ],
     [
@@ -51563,54 +53372,79 @@
    "leg": "E",
    "path": [
     {
-     "x": -30.1,
-     "y": -630.9,
-     "z": 600.0
+     "x": 178.2,
+     "y": -605.1,
+     "z": 632.0
     },
     {
-     "x": -21.5,
-     "y": -648.8,
-     "z": 610.0
+     "x": 186.8,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -9.7,
-     "y": -648.8,
-     "z": 610.0
+     "x": 235.0,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -5.4,
-     "y": -648.2,
-     "z": 610.0
+     "x": 241.6,
+     "y": -622.0,
+     "z": 642.0
     },
     {
-     "x": -2.4,
-     "y": -646.4,
-     "z": 610.0
+     "x": 246.2,
+     "y": -619.2,
+     "z": 642.0
     },
     {
-     "x": -0.6,
-     "y": -643.3,
-     "z": 610.0
+     "x": 249.1,
+     "y": -614.5,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -639.1,
-     "z": 610.0
+     "x": 250.0,
+     "y": -607.9,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -576.9,
-     "z": 610.0
+     "x": 250.0,
+     "y": -590.7,
+     "z": 642.0
     },
     {
-     "x": 0.0,
+     "x": 250.0,
+     "y": -575.0,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -568.4,
+     "z": 642.9
+    },
+    {
+     "x": 250.0,
+     "y": -563.8,
+     "z": 645.8
+    },
+    {
+     "x": 250.0,
+     "y": -560.9,
+     "z": 650.4
+    },
+    {
+     "x": 250.0,
      "y": -560.0,
-     "z": 610.0
+     "z": 657.0
     },
     {
-     "x": 0.0,
-     "y": -560.0,
-     "z": 650.6
+     "x": 250,
+     "y": -560,
+     "z": 700
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 800
     },
     {
      "x": 0,
@@ -51668,7 +53502,7 @@
      "z": 834.6
     }
    ],
-   "length_mm": 765.5
+   "length_mm": 991.4
   },
   {
    "id": "DP-JMP-83",
@@ -51686,51 +53520,51 @@
    "kind": "harness",
    "resolved": "read from the cavity's lands_on",
    "from": {
-    "part": "jmp-drb-bay-plug",
+    "part": "DP-JMP:plug",
     "label": "DP-JMP cavity 83"
    },
    "route": "RT09",
    "tails": [
     [
      {
-      "x": 0.0,
-      "y": -576.9,
-      "z": 610.0
+      "x": 250.0,
+      "y": -590.7,
+      "z": 642.0
      },
      {
-      "x": 0.0,
-      "y": -639.1,
-      "z": 610.0
+      "x": 250.0,
+      "y": -607.9,
+      "z": 642.0
      },
      {
-      "x": -0.6,
-      "y": -643.3,
-      "z": 610.0
+      "x": 249.1,
+      "y": -614.5,
+      "z": 642.0
      },
      {
-      "x": -2.4,
-      "y": -646.4,
-      "z": 610.0
+      "x": 246.2,
+      "y": -619.2,
+      "z": 642.0
      },
      {
-      "x": -5.4,
-      "y": -648.2,
-      "z": 610.0
+      "x": 241.6,
+      "y": -622.0,
+      "z": 642.0
      },
      {
-      "x": -9.7,
-      "y": -648.8,
-      "z": 610.0
+      "x": 235.0,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -21.5,
-      "y": -648.8,
-      "z": 610.0
+      "x": 186.8,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": -27.3,
-      "y": -667.8,
-      "z": 600.0
+      "x": 181.0,
+      "y": -642.0,
+      "z": 632.0
      }
     ],
     [
@@ -51783,54 +53617,79 @@
    "leg": "E",
    "path": [
     {
-     "x": -27.3,
-     "y": -667.8,
-     "z": 600.0
+     "x": 181.0,
+     "y": -642.0,
+     "z": 632.0
     },
     {
-     "x": -21.5,
-     "y": -648.8,
-     "z": 610.0
+     "x": 186.8,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -9.7,
-     "y": -648.8,
-     "z": 610.0
+     "x": 235.0,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": -5.4,
-     "y": -648.2,
-     "z": 610.0
+     "x": 241.6,
+     "y": -622.0,
+     "z": 642.0
     },
     {
-     "x": -2.4,
-     "y": -646.4,
-     "z": 610.0
+     "x": 246.2,
+     "y": -619.2,
+     "z": 642.0
     },
     {
-     "x": -0.6,
-     "y": -643.3,
-     "z": 610.0
+     "x": 249.1,
+     "y": -614.5,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -639.1,
-     "z": 610.0
+     "x": 250.0,
+     "y": -607.9,
+     "z": 642.0
     },
     {
-     "x": 0.0,
-     "y": -576.9,
-     "z": 610.0
+     "x": 250.0,
+     "y": -590.7,
+     "z": 642.0
     },
     {
-     "x": 0.0,
+     "x": 250.0,
+     "y": -575.0,
+     "z": 642.0
+    },
+    {
+     "x": 250.0,
+     "y": -568.4,
+     "z": 642.9
+    },
+    {
+     "x": 250.0,
+     "y": -563.8,
+     "z": 645.8
+    },
+    {
+     "x": 250.0,
+     "y": -560.9,
+     "z": 650.4
+    },
+    {
+     "x": 250.0,
      "y": -560.0,
-     "z": 610.0
+     "z": 657.0
     },
     {
-     "x": 0.0,
-     "y": -560.0,
-     "z": 650.6
+     "x": 250,
+     "y": -560,
+     "z": 700
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 800
     },
     {
      "x": 0,
@@ -51888,7 +53747,7 @@
      "z": 825.4
     }
    ],
-   "length_mm": 765.5
+   "length_mm": 991.6
   },
   {
    "id": "N18",
@@ -51955,25 +53814,25 @@
     ],
     [
      {
-      "x": 383.7,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -712.6,
+      "z": 642.0
      },
      {
-      "x": 294.0,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": 298.3,
-      "y": -722.6,
-      "z": 360.5
+      "x": 239.2,
+      "y": -625.7,
+      "z": 632.0
      }
     ]
    ],
    "to": {
-    "part": "jmp-drb-cabin-plug",
-    "label": "the engine leg's cabin DRB16-102 plug, mated (D-795)"
+    "part": "DP-JMP:receptacle",
+    "label": "DP-JMP - the DRB12-102PAE-L018 receptacle in the flange, the cabin harness crimped into its back (P316, D-808)"
    },
    "leg": "H",
    "path": [
@@ -52023,97 +53882,52 @@
      "z": 700.0
     },
     {
-     "x": 315.0,
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 348.8,
+     "x": 234.9,
      "y": -880.0,
-     "z": 700.0
+     "z": 657.0
     },
     {
-     "x": 357.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -879.1,
+     "z": 650.4
     },
     {
-     "x": 414.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -876.2,
+     "z": 645.8
     },
     {
-     "x": 420,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -871.6,
+     "z": 642.9
     },
     {
-     "x": 720,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -865.0,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 700
+     "x": 234.9,
+     "y": -712.6,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 720
+     "x": 234.9,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
-     "x": 720.0,
-     "y": -728.9,
-     "z": 370.5
-    },
-    {
-     "x": 719.4,
-     "y": -724.9,
-     "z": 370.5
-    },
-    {
-     "x": 717.7,
-     "y": -722.1,
-     "z": 370.5
-    },
-    {
-     "x": 714.9,
-     "y": -720.4,
-     "z": 370.5
-    },
-    {
-     "x": 710.9,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 383.7,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 294.0,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 298.3,
-     "y": -722.6,
-     "z": 360.5
+     "x": 239.2,
+     "y": -625.7,
+     "z": 632.0
     }
    ],
-   "length_mm": 1558.1
+   "length_mm": 509.0
   },
   {
    "id": "N22",
@@ -52244,6 +54058,11 @@
     },
     {
      "x": 274.3,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -52432,6 +54251,11 @@
     },
     {
      "x": 274.3,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -52676,6 +54500,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 124.2,
      "y": -880.0,
      "z": 700.0
@@ -52788,25 +54617,25 @@
     ],
     [
      {
-      "x": 383.7,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -712.6,
+      "z": 642.0
      },
      {
-      "x": 294.0,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": 292.6,
-      "y": -714.5,
-      "z": 360.5
+      "x": 233.4,
+      "y": -617.6,
+      "z": 632.0
      }
     ]
    ],
    "to": {
-    "part": "jmp-drb-cabin-plug",
-    "label": "the engine leg's cabin DRB16-102 plug, mated (D-795)"
+    "part": "DP-JMP:receptacle",
+    "label": "DP-JMP - the DRB12-102PAE-L018 receptacle in the flange, the cabin harness crimped into its back (P316, D-808)"
    },
    "leg": "H",
    "path": [
@@ -52856,97 +54685,52 @@
      "z": 700.0
     },
     {
-     "x": 315.0,
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 348.8,
+     "x": 234.9,
      "y": -880.0,
-     "z": 700.0
+     "z": 657.0
     },
     {
-     "x": 357.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -879.1,
+     "z": 650.4
     },
     {
-     "x": 414.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -876.2,
+     "z": 645.8
     },
     {
-     "x": 420,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -871.6,
+     "z": 642.9
     },
     {
-     "x": 720,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -865.0,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 700
+     "x": 234.9,
+     "y": -712.6,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 720
+     "x": 234.9,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
-     "x": 720.0,
-     "y": -728.9,
-     "z": 370.5
-    },
-    {
-     "x": 719.4,
-     "y": -724.9,
-     "z": 370.5
-    },
-    {
-     "x": 717.7,
-     "y": -722.1,
-     "z": 370.5
-    },
-    {
-     "x": 714.9,
-     "y": -720.4,
-     "z": 370.5
-    },
-    {
-     "x": 710.9,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 383.7,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 294.0,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 292.6,
-     "y": -714.5,
-     "z": 360.5
+     "x": 233.4,
+     "y": -617.6,
+     "z": 632.0
     }
    ],
-   "length_mm": 1549.0
+   "length_mm": 499.8
   },
   {
    "id": "N49",
@@ -53013,25 +54797,25 @@
     ],
     [
      {
-      "x": 383.7,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -712.6,
+      "z": 642.0
      },
      {
-      "x": 294.0,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": 291.3,
-      "y": -725.1,
-      "z": 360.5
+      "x": 232.1,
+      "y": -628.2,
+      "z": 632.0
      }
     ]
    ],
    "to": {
-    "part": "jmp-drb-cabin-plug",
-    "label": "the engine leg's cabin DRB16-102 plug, mated (D-795)"
+    "part": "DP-JMP:receptacle",
+    "label": "DP-JMP - the DRB12-102PAE-L018 receptacle in the flange, the cabin harness crimped into its back (P316, D-808)"
    },
    "leg": "H",
    "path": [
@@ -53081,97 +54865,52 @@
      "z": 700.0
     },
     {
-     "x": 315.0,
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 348.8,
+     "x": 234.9,
      "y": -880.0,
-     "z": 700.0
+     "z": 657.0
     },
     {
-     "x": 357.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -879.1,
+     "z": 650.4
     },
     {
-     "x": 414.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -876.2,
+     "z": 645.8
     },
     {
-     "x": 420,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -871.6,
+     "z": 642.9
     },
     {
-     "x": 720,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -865.0,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 700
+     "x": 234.9,
+     "y": -712.6,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 720
+     "x": 234.9,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
-     "x": 720.0,
-     "y": -728.9,
-     "z": 370.5
-    },
-    {
-     "x": 719.4,
-     "y": -724.9,
-     "z": 370.5
-    },
-    {
-     "x": 717.7,
-     "y": -722.1,
-     "z": 370.5
-    },
-    {
-     "x": 714.9,
-     "y": -720.4,
-     "z": 370.5
-    },
-    {
-     "x": 710.9,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 383.7,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 294.0,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 291.3,
-     "y": -725.1,
-     "z": 360.5
+     "x": 232.1,
+     "y": -628.2,
+     "z": 632.0
     }
    ],
-   "length_mm": 1553.7
+   "length_mm": 504.5
   },
   {
    "id": "N50",
@@ -53238,25 +54977,25 @@
     ],
     [
      {
-      "x": 383.7,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -712.6,
+      "z": 642.0
      },
      {
-      "x": 294.0,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": 300.0,
-      "y": -717.6,
-      "z": 360.5
+      "x": 240.8,
+      "y": -620.7,
+      "z": 632.0
      }
     ]
    ],
    "to": {
-    "part": "jmp-drb-cabin-plug",
-    "label": "the engine leg's cabin DRB16-102 plug, mated (D-795)"
+    "part": "DP-JMP:receptacle",
+    "label": "DP-JMP - the DRB12-102PAE-L018 receptacle in the flange, the cabin harness crimped into its back (P316, D-808)"
    },
    "leg": "H",
    "path": [
@@ -53306,97 +55045,52 @@
      "z": 700.0
     },
     {
-     "x": 315.0,
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 348.8,
+     "x": 234.9,
      "y": -880.0,
-     "z": 700.0
+     "z": 657.0
     },
     {
-     "x": 357.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -879.1,
+     "z": 650.4
     },
     {
-     "x": 414.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -876.2,
+     "z": 645.8
     },
     {
-     "x": 420,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -871.6,
+     "z": 642.9
     },
     {
-     "x": 720,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -865.0,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 700
+     "x": 234.9,
+     "y": -712.6,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 720
+     "x": 234.9,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
-     "x": 720.0,
-     "y": -728.9,
-     "z": 370.5
-    },
-    {
-     "x": 719.4,
-     "y": -724.9,
-     "z": 370.5
-    },
-    {
-     "x": 717.7,
-     "y": -722.1,
-     "z": 370.5
-    },
-    {
-     "x": 714.9,
-     "y": -720.4,
-     "z": 370.5
-    },
-    {
-     "x": 710.9,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 383.7,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 294.0,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 300.0,
-     "y": -717.6,
-     "z": 360.5
+     "x": 240.8,
+     "y": -620.7,
+     "z": 632.0
     }
    ],
-   "length_mm": 1558.8
+   "length_mm": 509.6
   },
   {
    "id": "N67",
@@ -53463,25 +55157,25 @@
     ],
     [
      {
-      "x": 383.7,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -712.6,
+      "z": 642.0
      },
      {
-      "x": 294.0,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": 287.8,
-      "y": -717.3,
-      "z": 360.5
+      "x": 228.7,
+      "y": -620.4,
+      "z": 632.0
      }
     ]
    ],
    "to": {
-    "part": "jmp-drb-cabin-plug",
-    "label": "the engine leg's cabin DRB16-102 plug, mated (D-795)"
+    "part": "DP-JMP:receptacle",
+    "label": "DP-JMP - the DRB12-102PAE-L018 receptacle in the flange, the cabin harness crimped into its back (P316, D-808)"
    },
    "leg": "H",
    "path": [
@@ -53531,97 +55225,52 @@
      "z": 700.0
     },
     {
-     "x": 315.0,
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 348.8,
+     "x": 234.9,
      "y": -880.0,
-     "z": 700.0
+     "z": 657.0
     },
     {
-     "x": 357.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -879.1,
+     "z": 650.4
     },
     {
-     "x": 414.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -876.2,
+     "z": 645.8
     },
     {
-     "x": 420,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -871.6,
+     "z": 642.9
     },
     {
-     "x": 720,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -865.0,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 700
+     "x": 234.9,
+     "y": -712.6,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 720
+     "x": 234.9,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
-     "x": 720.0,
-     "y": -728.9,
-     "z": 370.5
-    },
-    {
-     "x": 719.4,
-     "y": -724.9,
-     "z": 370.5
-    },
-    {
-     "x": 717.7,
-     "y": -722.1,
-     "z": 370.5
-    },
-    {
-     "x": 714.9,
-     "y": -720.4,
-     "z": 370.5
-    },
-    {
-     "x": 710.9,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 383.7,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 294.0,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 287.8,
-     "y": -717.3,
-     "z": 360.5
+     "x": 228.7,
+     "y": -620.4,
+     "z": 632.0
     }
    ],
-   "length_mm": 1557.7
+   "length_mm": 508.5
   },
   {
    "id": "N51",
@@ -54049,11 +55698,6 @@
      "z": 475.3
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
      "x": 720,
      "y": -740,
      "z": 300
@@ -54322,6 +55966,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 124.2,
      "y": -880.0,
      "z": 700.0
@@ -54476,6 +56125,11 @@
     },
     {
      "x": 274.3,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -54963,11 +56617,6 @@
      "z": 475.3
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
      "x": 720,
      "y": -740,
      "z": 300
@@ -55216,6 +56865,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 124.2,
      "y": -880.0,
      "z": 700.0
@@ -55370,6 +57024,11 @@
     },
     {
      "x": 274.3,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -55609,6 +57268,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 124.2,
      "y": -880.0,
      "z": 700.0
@@ -55763,6 +57427,11 @@
     },
     {
      "x": 274.3,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -57410,11 +59079,6 @@
      "z": 475.3
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
      "x": 720,
      "y": -740,
      "z": 300
@@ -57701,11 +59365,6 @@
      "x": 720.0,
      "y": -740.0,
      "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
     },
     {
      "x": 720,
@@ -57999,11 +59658,6 @@
      "x": 720.0,
      "y": -740.0,
      "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
     },
     {
      "x": 720,
@@ -58314,11 +59968,6 @@
      "z": 475.3
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
      "x": 720,
      "y": -740,
      "z": 300
@@ -58627,11 +60276,6 @@
      "z": 475.3
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
      "x": 720,
      "y": -740,
      "z": 300
@@ -58930,6 +60574,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 124.2,
      "y": -880.0,
      "z": 700.0
@@ -59126,6 +60775,11 @@
     },
     {
      "x": 274.3,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -59743,6 +61397,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 124.2,
      "y": -880.0,
      "z": 700.0
@@ -59994,6 +61653,11 @@
     },
     {
      "x": 274.3,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -60271,11 +61935,6 @@
      "x": 720.0,
      "y": -740.0,
      "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
     },
     {
      "x": 720,
@@ -60949,6 +62608,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 124.2,
      "y": -880.0,
      "z": 700.0
@@ -61167,11 +62831,6 @@
      "x": 720.0,
      "y": -740.0,
      "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
     },
     {
      "x": 720,
@@ -61462,11 +63121,6 @@
      "z": 475.3
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
      "x": 720,
      "y": -740,
      "z": 300
@@ -61715,6 +63369,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 124.2,
      "y": -880.0,
      "z": 700.0
@@ -61822,25 +63481,25 @@
     ],
     [
      {
-      "x": 383.7,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -712.6,
+      "z": 642.0
      },
      {
-      "x": 294.0,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": 297.0,
-      "y": -726.2,
-      "z": 360.5
+      "x": 237.9,
+      "y": -629.3,
+      "z": 632.0
      }
     ]
    ],
    "to": {
-    "part": "jmp-drb-cabin-plug",
-    "label": "the engine leg's cabin DRB16-102 plug, mated (D-795)"
+    "part": "DP-JMP:receptacle",
+    "label": "DP-JMP - the DRB12-102PAE-L018 receptacle in the flange, the cabin harness crimped into its back (P316, D-808)"
    },
    "leg": "H",
    "path": [
@@ -61890,97 +63549,52 @@
      "z": 700.0
     },
     {
-     "x": 315.0,
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 348.8,
+     "x": 234.9,
      "y": -880.0,
-     "z": 700.0
+     "z": 657.0
     },
     {
-     "x": 357.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -879.1,
+     "z": 650.4
     },
     {
-     "x": 414.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -876.2,
+     "z": 645.8
     },
     {
-     "x": 420,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -871.6,
+     "z": 642.9
     },
     {
-     "x": 720,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -865.0,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 700
+     "x": 234.9,
+     "y": -712.6,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 720
+     "x": 234.9,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
-     "x": 720.0,
-     "y": -728.9,
-     "z": 370.5
-    },
-    {
-     "x": 719.4,
-     "y": -724.9,
-     "z": 370.5
-    },
-    {
-     "x": 717.7,
-     "y": -722.1,
-     "z": 370.5
-    },
-    {
-     "x": 714.9,
-     "y": -720.4,
-     "z": 370.5
-    },
-    {
-     "x": 710.9,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 383.7,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 294.0,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 297.0,
-     "y": -726.2,
-     "z": 360.5
+     "x": 237.9,
+     "y": -629.3,
+     "z": 632.0
     }
    ],
-   "length_mm": 1549.8
+   "length_mm": 500.7
   },
   {
    "id": "N173",
@@ -62136,6 +63750,11 @@
     },
     {
      "x": 274.3,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -62336,6 +63955,11 @@
     },
     {
      "x": 274.3,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -62954,11 +64578,6 @@
      "z": 475.3
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
      "x": 720,
      "y": -740,
      "z": 300
@@ -63224,6 +64843,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 124.2,
      "y": -880.0,
      "z": 700.0
@@ -63414,6 +65038,11 @@
      "z": 700.0
     },
     {
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
      "x": 124.2,
      "y": -880.0,
      "z": 700.0
@@ -63536,25 +65165,25 @@
     ],
     [
      {
-      "x": 383.7,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -712.6,
+      "z": 642.0
      },
      {
-      "x": 294.0,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": 296.2,
-      "y": -712.8,
-      "z": 360.5
+      "x": 237.1,
+      "y": -615.9,
+      "z": 632.0
      }
     ]
    ],
    "to": {
-    "part": "jmp-drb-cabin-plug",
-    "label": "the engine leg's cabin DRB16-102 plug, mated (D-795)"
+    "part": "DP-JMP:receptacle",
+    "label": "DP-JMP - the DRB12-102PAE-L018 receptacle in the flange, the cabin harness crimped into its back (P316, D-808)"
    },
    "leg": "H",
    "path": [
@@ -63604,97 +65233,52 @@
      "z": 700.0
     },
     {
-     "x": 315.0,
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 348.8,
+     "x": 234.9,
      "y": -880.0,
-     "z": 700.0
+     "z": 657.0
     },
     {
-     "x": 357.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -879.1,
+     "z": 650.4
     },
     {
-     "x": 414.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -876.2,
+     "z": 645.8
     },
     {
-     "x": 420,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -871.6,
+     "z": 642.9
     },
     {
-     "x": 720,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -865.0,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 700
+     "x": 234.9,
+     "y": -712.6,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 720
+     "x": 234.9,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
-     "x": 720.0,
-     "y": -728.9,
-     "z": 370.5
-    },
-    {
-     "x": 719.4,
-     "y": -724.9,
-     "z": 370.5
-    },
-    {
-     "x": 717.7,
-     "y": -722.1,
-     "z": 370.5
-    },
-    {
-     "x": 714.9,
-     "y": -720.4,
-     "z": 370.5
-    },
-    {
-     "x": 710.9,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 383.7,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 294.0,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 296.2,
-     "y": -712.8,
-     "z": 360.5
+     "x": 237.1,
+     "y": -615.9,
+     "z": 632.0
     }
    ],
-   "length_mm": 1558.0
+   "length_mm": 508.9
   },
   {
    "id": "N199",
@@ -63872,11 +65456,6 @@
      "x": 720.0,
      "y": -740.0,
      "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
     },
     {
      "x": 720,
@@ -64197,11 +65776,6 @@
      "x": 720.0,
      "y": -740.0,
      "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
     },
     {
      "x": 720,
@@ -64540,6 +66114,11 @@
     },
     {
      "x": 274.3,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
@@ -65077,25 +66656,25 @@
     ],
     [
      {
-      "x": 383.7,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -712.6,
+      "z": 642.0
      },
      {
-      "x": 294.0,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": 287.3,
-      "y": -723.7,
-      "z": 360.5
+      "x": 228.2,
+      "y": -626.8,
+      "z": 632.0
      }
     ]
    ],
    "to": {
-    "part": "jmp-drb-cabin-plug",
-    "label": "the engine leg's cabin DRB16-102 plug, mated (D-795)"
+    "part": "DP-JMP:receptacle",
+    "label": "DP-JMP - the DRB12-102PAE-L018 receptacle in the flange, the cabin harness crimped into its back (P316, D-808)"
    },
    "leg": "H",
    "path": [
@@ -65145,97 +66724,52 @@
      "z": 700.0
     },
     {
-     "x": 315.0,
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 348.8,
+     "x": 234.9,
      "y": -880.0,
-     "z": 700.0
+     "z": 657.0
     },
     {
-     "x": 357.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -879.1,
+     "z": 650.4
     },
     {
-     "x": 414.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -876.2,
+     "z": 645.8
     },
     {
-     "x": 420,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -871.6,
+     "z": 642.9
     },
     {
-     "x": 720,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -865.0,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 700
+     "x": 234.9,
+     "y": -712.6,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 720
+     "x": 234.9,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
-     "x": 720.0,
-     "y": -728.9,
-     "z": 370.5
-    },
-    {
-     "x": 719.4,
-     "y": -724.9,
-     "z": 370.5
-    },
-    {
-     "x": 717.7,
-     "y": -722.1,
-     "z": 370.5
-    },
-    {
-     "x": 714.9,
-     "y": -720.4,
-     "z": 370.5
-    },
-    {
-     "x": 710.9,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 383.7,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 294.0,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 287.3,
-     "y": -723.7,
-     "z": 360.5
+     "x": 228.2,
+     "y": -626.8,
+     "z": 632.0
     }
    ],
-   "length_mm": 1558.4
+   "length_mm": 509.2
   },
   {
    "id": "PMU-5",
@@ -65302,25 +66836,25 @@
     ],
     [
      {
-      "x": 383.7,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -712.6,
+      "z": 642.0
      },
      {
-      "x": 294.0,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": 301.8,
-      "y": -721.5,
-      "z": 360.5
+      "x": 242.7,
+      "y": -624.6,
+      "z": 632.0
      }
     ]
    ],
    "to": {
-    "part": "jmp-drb-cabin-plug",
-    "label": "the engine leg's cabin DRB16-102 plug, mated (D-795)"
+    "part": "DP-JMP:receptacle",
+    "label": "DP-JMP - the DRB12-102PAE-L018 receptacle in the flange, the cabin harness crimped into its back (P316, D-808)"
    },
    "leg": "H",
    "path": [
@@ -65370,97 +66904,52 @@
      "z": 700.0
     },
     {
-     "x": 315.0,
+     "x": 234.9,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 348.8,
+     "x": 234.9,
      "y": -880.0,
-     "z": 700.0
+     "z": 657.0
     },
     {
-     "x": 357.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -879.1,
+     "z": 650.4
     },
     {
-     "x": 414.5,
-     "y": -880.0,
-     "z": 700.0
+     "x": 234.9,
+     "y": -876.2,
+     "z": 645.8
     },
     {
-     "x": 420,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -871.6,
+     "z": 642.9
     },
     {
-     "x": 720,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -865.0,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 700
+     "x": 234.9,
+     "y": -712.6,
+     "z": 642.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 720
+     "x": 234.9,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 475.3
-    },
-    {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
-    },
-    {
-     "x": 720.0,
-     "y": -728.9,
-     "z": 370.5
-    },
-    {
-     "x": 719.4,
-     "y": -724.9,
-     "z": 370.5
-    },
-    {
-     "x": 717.7,
-     "y": -722.1,
-     "z": 370.5
-    },
-    {
-     "x": 714.9,
-     "y": -720.4,
-     "z": 370.5
-    },
-    {
-     "x": 710.9,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 383.7,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 294.0,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 301.8,
-     "y": -721.5,
-     "z": 360.5
+     "x": 242.7,
+     "y": -624.6,
+     "z": 632.0
     }
    ],
-   "length_mm": 1558.4
+   "length_mm": 509.3
   },
   {
    "id": "N133",
@@ -65502,25 +66991,25 @@
     ],
     [
      {
-      "x": 383.7,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -712.6,
+      "z": 642.0
      },
      {
-      "x": 294.0,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": 289.2,
-      "y": -713.0,
-      "z": 360.5
+      "x": 230.1,
+      "y": -616.1,
+      "z": 632.0
      }
     ]
    ],
    "to": {
-    "part": "jmp-drb-cabin-plug",
-    "label": "the engine leg's cabin DRB16-102 plug, mated (D-795)"
+    "part": "DP-JMP:receptacle",
+    "label": "DP-JMP - the DRB12-102PAE-L018 receptacle in the flange, the cabin harness crimped into its back (P316, D-808)"
    },
    "leg": "H",
    "path": [
@@ -65570,87 +67059,62 @@
      "z": 700.0
     },
     {
-     "x": 357.5,
+     "x": 315.0,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 414.5,
+     "x": 274.3,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 420,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
     },
     {
-     "x": 720,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -880.0,
+     "z": 657.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 700
+     "x": 234.9,
+     "y": -879.1,
+     "z": 650.4
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 720
+     "x": 234.9,
+     "y": -876.2,
+     "z": 645.8
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 475.3
+     "x": 234.9,
+     "y": -871.6,
+     "z": 642.9
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
+     "x": 234.9,
+     "y": -865.0,
+     "z": 642.0
     },
     {
-     "x": 720.0,
-     "y": -728.9,
-     "z": 370.5
+     "x": 234.9,
+     "y": -712.6,
+     "z": 642.0
     },
     {
-     "x": 719.4,
-     "y": -724.9,
-     "z": 370.5
+     "x": 234.9,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": 717.7,
-     "y": -722.1,
-     "z": 370.5
-    },
-    {
-     "x": 714.9,
-     "y": -720.4,
-     "z": 370.5
-    },
-    {
-     "x": 710.9,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 383.7,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 294.0,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 289.2,
-     "y": -713.0,
-     "z": 360.5
+     "x": 230.1,
+     "y": -616.1,
+     "z": 632.0
     }
    ],
-   "length_mm": 1557.2
+   "length_mm": 657.1
   },
   {
    "id": "N140",
@@ -65877,25 +67341,25 @@
     ],
     [
      {
-      "x": 383.7,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -712.6,
+      "z": 642.0
      },
      {
-      "x": 294.0,
-      "y": -719.8,
-      "z": 370.5
+      "x": 234.9,
+      "y": -622.9,
+      "z": 642.0
      },
      {
-      "x": 292.9,
-      "y": -728.3,
-      "z": 360.5
+      "x": 233.8,
+      "y": -631.4,
+      "z": 632.0
      }
     ]
    ],
    "to": {
-    "part": "jmp-drb-cabin-plug",
-    "label": "the engine leg's cabin DRB16-102 plug, mated (D-795)"
+    "part": "DP-JMP:receptacle",
+    "label": "DP-JMP - the DRB12-102PAE-L018 receptacle in the flange, the cabin harness crimped into its back (P316, D-808)"
    },
    "leg": "H",
    "path": [
@@ -65945,87 +67409,62 @@
      "z": 700.0
     },
     {
-     "x": 357.5,
+     "x": 315.0,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 414.5,
+     "x": 274.3,
      "y": -880.0,
      "z": 700.0
     },
     {
-     "x": 420,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -880.0,
+     "z": 700.0
     },
     {
-     "x": 720,
-     "y": -880,
-     "z": 700
+     "x": 234.9,
+     "y": -880.0,
+     "z": 657.0
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 700
+     "x": 234.9,
+     "y": -879.1,
+     "z": 650.4
     },
     {
-     "x": 720,
-     "y": -740,
-     "z": 720
+     "x": 234.9,
+     "y": -876.2,
+     "z": 645.8
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 475.3
+     "x": 234.9,
+     "y": -871.6,
+     "z": 642.9
     },
     {
-     "x": 720.0,
-     "y": -740.0,
-     "z": 370.5
+     "x": 234.9,
+     "y": -865.0,
+     "z": 642.0
     },
     {
-     "x": 720.0,
-     "y": -728.9,
-     "z": 370.5
+     "x": 234.9,
+     "y": -712.6,
+     "z": 642.0
     },
     {
-     "x": 719.4,
-     "y": -724.9,
-     "z": 370.5
+     "x": 234.9,
+     "y": -622.9,
+     "z": 642.0
     },
     {
-     "x": 717.7,
-     "y": -722.1,
-     "z": 370.5
-    },
-    {
-     "x": 714.9,
-     "y": -720.4,
-     "z": 370.5
-    },
-    {
-     "x": 710.9,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 383.7,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 294.0,
-     "y": -719.8,
-     "z": 370.5
-    },
-    {
-     "x": 292.9,
-     "y": -728.3,
-     "z": 360.5
+     "x": 233.8,
+     "y": -631.4,
+     "z": 632.0
     }
    ],
-   "length_mm": 1552.3
+   "length_mm": 652.2
   },
   {
    "id": "N198",
@@ -66238,59 +67677,59 @@
    },
    "path": [
     {
-     "x": 245.2,
-     "y": -611.4,
-     "z": 659.8
+     "x": 268.0,
+     "y": -609.0,
+     "z": 693.3
     },
     {
-     "x": 245.2,
+     "x": 268.0,
      "y": -778.5,
-     "z": 659.8
+     "z": 693.3
     },
     {
-     "x": 247.0,
+     "x": 269.9,
      "y": -791.6,
-     "z": 659.8
+     "z": 693.3
     },
     {
-     "x": 252.7,
+     "x": 275.5,
      "y": -801.0,
-     "z": 659.8
+     "z": 693.3
     },
     {
-     "x": 262.0,
+     "x": 284.9,
      "y": -806.6,
-     "z": 659.8
+     "z": 693.3
     },
     {
-     "x": 275.2,
+     "x": 298.0,
      "y": -808.5,
-     "z": 659.8
+     "z": 693.3
     },
     {
-     "x": 484.6,
+     "x": 489.3,
      "y": -808.5,
-     "z": 659.8
+     "z": 693.3
     },
     {
-     "x": 497.7,
+     "x": 500.3,
      "y": -808.5,
-     "z": 661.7
+     "z": 694.9
     },
     {
-     "x": 507.1,
+     "x": 508.3,
      "y": -808.5,
-     "z": 667.3
+     "z": 699.6
     },
     {
-     "x": 512.7,
+     "x": 513.0,
      "y": -808.5,
-     "z": 676.7
+     "z": 707.5
     },
     {
      "x": 514.6,
      "y": -808.5,
-     "z": 689.8
+     "z": 718.6
     },
     {
      "x": 514.6,
@@ -66298,7 +67737,7 @@
      "z": 749.5
     }
    ],
-   "length_mm": 533.0
+   "length_mm": 480.9
   },
   {
    "id": "C04",
@@ -66512,61 +67951,61 @@
     },
     {
      "x": 360.0,
-     "y": -641.4,
+     "y": -639.0,
      "z": 480.0
     },
     {
      "x": 358.1,
-     "y": -628.3,
+     "y": -625.9,
      "z": 480.0
     },
     {
      "x": 352.5,
-     "y": -618.9,
+     "y": -616.5,
      "z": 480.0
     },
     {
      "x": 343.1,
-     "y": -613.3,
+     "y": -610.9,
      "z": 480.0
     },
     {
      "x": 330.0,
-     "y": -611.4,
+     "y": -609.0,
      "z": 480.0
     },
     {
-     "x": 275.2,
-     "y": -611.4,
+     "x": 298.0,
+     "y": -609.0,
      "z": 480.0
     },
     {
-     "x": 262.0,
-     "y": -611.4,
+     "x": 284.9,
+     "y": -609.0,
      "z": 481.9
     },
     {
-     "x": 252.7,
-     "y": -611.4,
+     "x": 275.5,
+     "y": -609.0,
      "z": 487.5
     },
     {
-     "x": 247.0,
-     "y": -611.4,
+     "x": 269.9,
+     "y": -609.0,
      "z": 496.9
     },
     {
-     "x": 245.2,
-     "y": -611.4,
+     "x": 268.0,
+     "y": -609.0,
      "z": 510.0
     },
     {
-     "x": 245.2,
-     "y": -611.4,
-     "z": 659.8
+     "x": 268.0,
+     "y": -609.0,
+     "z": 693.3
     }
    ],
-   "length_mm": 3214.1
+   "length_mm": 3227.2
   },
   {
    "id": "C06",
@@ -66688,61 +68127,61 @@
     },
     {
      "x": -150.0,
-     "y": -566.8,
+     "y": -544.8,
      "z": 520.6
     },
     {
      "x": -148.1,
-     "y": -579.9,
+     "y": -557.9,
      "z": 520.6
     },
     {
      "x": -142.5,
-     "y": -589.3,
+     "y": -567.3,
      "z": 520.6
     },
     {
      "x": -133.1,
-     "y": -594.9,
+     "y": -572.9,
      "z": 520.6
     },
     {
      "x": -120.0,
-     "y": -596.8,
+     "y": -574.8,
      "z": 520.6
     },
     {
-     "x": 190.5,
-     "y": -596.8,
+     "x": 375.0,
+     "y": -574.8,
      "z": 520.6
     },
     {
-     "x": 203.6,
-     "y": -596.8,
+     "x": 388.1,
+     "y": -574.8,
      "z": 522.5
     },
     {
-     "x": 213.0,
-     "y": -596.8,
+     "x": 397.5,
+     "y": -574.8,
      "z": 528.1
     },
     {
-     "x": 218.6,
-     "y": -596.8,
+     "x": 403.1,
+     "y": -574.8,
      "z": 537.5
     },
     {
-     "x": 220.5,
-     "y": -596.8,
+     "x": 405.0,
+     "y": -574.8,
      "z": 550.6
     },
     {
-     "x": 220.5,
-     "y": -596.8,
-     "z": 606.0
+     "x": 405.0,
+     "y": -574.8,
+     "z": 746.5
     }
    ],
-   "length_mm": 926.4
+   "length_mm": 1229.4
   },
   {
    "id": "C10",
@@ -66770,57 +68209,57 @@
    },
    "path": [
     {
-     "x": 245.2,
-     "y": -611.4,
-     "z": 659.8
+     "x": 268.0,
+     "y": -609.0,
+     "z": 693.3
     },
     {
-     "x": 245.2,
-     "y": -611.4,
-     "z": 651.9
+     "x": 268.0,
+     "y": -609.0,
+     "z": 667.0
     },
     {
-     "x": 245.2,
-     "y": -611.8,
-     "z": 649.0
+     "x": 268.0,
+     "y": -610.3,
+     "z": 657.5
     },
     {
-     "x": 245.2,
-     "y": -613.0,
-     "z": 647.0
+     "x": 268.0,
+     "y": -614.4,
+     "z": 650.8
     },
     {
-     "x": 245.2,
-     "y": -615.0,
-     "z": 645.8
+     "x": 268.0,
+     "y": -621.1,
+     "z": 646.7
     },
     {
-     "x": 245.2,
-     "y": -617.9,
+     "x": 268.0,
+     "y": -630.5,
      "z": 645.4
     },
     {
-     "x": 245.2,
+     "x": 268.0,
      "y": -792.0,
      "z": 645.4
     },
     {
-     "x": 247.0,
+     "x": 269.9,
      "y": -805.1,
      "z": 645.4
     },
     {
-     "x": 252.7,
+     "x": 275.5,
      "y": -814.5,
      "z": 645.4
     },
     {
-     "x": 262.0,
+     "x": 284.9,
      "y": -820.1,
      "z": 645.4
     },
     {
-     "x": 275.2,
+     "x": 298.0,
      "y": -822.0,
      "z": 645.4
     },
@@ -66830,7 +68269,7 @@
      "z": 645.4
     }
    ],
-   "length_mm": 346.1
+   "length_mm": 353.3
   },
   {
    "id": "C11",
@@ -67044,61 +68483,61 @@
     },
     {
      "x": 320.0,
-     "y": -601.3,
+     "y": -590.1,
      "z": 470.0
     },
     {
      "x": 320.2,
-     "y": -600.1,
+     "y": -588.9,
      "z": 470.0
     },
     {
      "x": 320.7,
-     "y": -599.3,
+     "y": -588.1,
      "z": 470.0
     },
     {
      "x": 321.5,
-     "y": -598.7,
+     "y": -587.5,
      "z": 470.0
     },
     {
      "x": 322.7,
-     "y": -598.6,
+     "y": -587.4,
      "z": 470.0
     },
     {
      "x": 323.3,
-     "y": -598.6,
+     "y": -587.4,
      "z": 470.0
     },
     {
      "x": 324.5,
-     "y": -598.6,
+     "y": -587.4,
      "z": 470.2
     },
     {
      "x": 325.3,
-     "y": -598.6,
+     "y": -587.4,
      "z": 470.7
     },
     {
      "x": 325.8,
-     "y": -598.6,
+     "y": -587.4,
      "z": 471.5
     },
     {
      "x": 326.0,
-     "y": -598.6,
+     "y": -587.4,
      "z": 472.7
     },
     {
      "x": 326.0,
-     "y": -598.6,
-     "z": 656.0
+     "y": -587.4,
+     "z": 704.0
     }
    ],
-   "length_mm": 3135.8
+   "length_mm": 3195.0
   },
   {
    "id": "C15",
@@ -67126,57 +68565,57 @@
    },
    "path": [
     {
-     "x": 226.5,
-     "y": -575.5,
-     "z": 686.0
+     "x": 214.5,
+     "y": -605.0,
+     "z": 726.7
     },
     {
-     "x": 226.5,
-     "y": -575.5,
-     "z": 364.3
+     "x": 214.5,
+     "y": -605.0,
+     "z": 377.6
     },
     {
-     "x": 226.5,
-     "y": -574.6,
-     "z": 358.3
+     "x": 214.5,
+     "y": -603.3,
+     "z": 365.8
     },
     {
-     "x": 226.5,
-     "y": -572.1,
-     "z": 354.0
+     "x": 214.5,
+     "y": -598.2,
+     "z": 357.4
     },
     {
-     "x": 226.5,
-     "y": -567.8,
-     "z": 351.5
+     "x": 214.5,
+     "y": -589.8,
+     "z": 352.3
     },
     {
-     "x": 226.5,
-     "y": -561.8,
+     "x": 214.5,
+     "y": -578.0,
      "z": 350.6
     },
     {
-     "x": 226.5,
-     "y": -558.7,
-     "z": 350.6
-    },
-    {
-     "x": 225.6,
-     "y": -552.7,
-     "z": 350.6
-    },
-    {
-     "x": 223.1,
-     "y": -548.4,
-     "z": 350.6
-    },
-    {
-     "x": 218.8,
-     "y": -545.9,
+     "x": 214.5,
+     "y": -572.0,
      "z": 350.6
     },
     {
      "x": 212.8,
+     "y": -560.2,
+     "z": 350.6
+    },
+    {
+     "x": 207.8,
+     "y": -551.8,
+     "z": 350.6
+    },
+    {
+     "x": 199.3,
+     "y": -546.7,
+     "z": 350.6
+    },
+    {
+     "x": 187.5,
      "y": -545.0,
      "z": 350.6
     },
@@ -67186,7 +68625,7 @@
      "z": 350.6
     }
    ],
-   "length_mm": 461.8
+   "length_mm": 509.6
   },
   {
    "id": "C16",
@@ -67221,60 +68660,60 @@
     {
      "x": 514.6,
      "y": -771.5,
-     "z": 686.0
+     "z": 724.8
     },
     {
      "x": 514.6,
-     "y": -769.6,
-     "z": 672.9
+     "y": -770.2,
+     "z": 715.7
     },
     {
      "x": 514.6,
-     "y": -764.0,
-     "z": 663.5
+     "y": -766.3,
+     "z": 709.2
     },
     {
      "x": 514.6,
-     "y": -754.6,
-     "z": 657.9
+     "y": -759.8,
+     "z": 705.3
     },
     {
      "x": 514.6,
-     "y": -741.5,
-     "z": 656.0
+     "y": -750.7,
+     "z": 704.0
     },
     {
      "x": 514.6,
-     "y": -628.6,
-     "z": 656.0
+     "y": -617.4,
+     "z": 704.0
     },
     {
      "x": 512.7,
-     "y": -615.5,
-     "z": 656.0
+     "y": -604.3,
+     "z": 704.0
     },
     {
      "x": 507.1,
-     "y": -606.1,
-     "z": 656.0
+     "y": -594.9,
+     "z": 704.0
     },
     {
      "x": 497.7,
-     "y": -600.5,
-     "z": 656.0
+     "y": -589.3,
+     "z": 704.0
     },
     {
      "x": 484.6,
-     "y": -598.6,
-     "z": 656.0
+     "y": -587.4,
+     "z": 704.0
     },
     {
      "x": 326.0,
-     "y": -598.6,
-     "z": 656.0
+     "y": -587.4,
+     "z": 704.0
     }
    ],
-   "length_mm": 432.5
+   "length_mm": 399.3
   },
   {
    "id": "C17",
@@ -67302,57 +68741,57 @@
    },
    "path": [
     {
-     "x": 226.5,
-     "y": -549.5,
-     "z": 640.0
+     "x": 214.5,
+     "y": -539.5,
+     "z": 712.0
     },
     {
-     "x": 226.5,
-     "y": -549.5,
+     "x": 214.5,
+     "y": -539.5,
      "z": 360.0
     },
     {
-     "x": 226.5,
-     "y": -547.6,
+     "x": 214.5,
+     "y": -537.6,
      "z": 346.9
     },
     {
-     "x": 226.5,
-     "y": -542.0,
+     "x": 214.5,
+     "y": -532.0,
      "z": 337.5
     },
     {
-     "x": 226.5,
-     "y": -532.6,
+     "x": 214.5,
+     "y": -522.6,
      "z": 331.9
     },
     {
-     "x": 226.5,
-     "y": -519.5,
+     "x": 214.5,
+     "y": -509.5,
      "z": 330.0
     },
     {
-     "x": 226.5,
-     "y": -449.9,
+     "x": 214.5,
+     "y": -444.5,
      "z": 330.0
     },
     {
-     "x": 224.6,
-     "y": -436.8,
+     "x": 213.0,
+     "y": -433.8,
      "z": 330.0
     },
     {
-     "x": 219.0,
-     "y": -427.5,
+     "x": 208.4,
+     "y": -426.1,
      "z": 330.0
     },
     {
-     "x": 209.7,
-     "y": -421.9,
+     "x": 200.7,
+     "y": -421.5,
      "z": 330.0
     },
     {
-     "x": 196.6,
+     "x": 190.0,
      "y": -420.0,
      "z": 330.0
     },
@@ -67362,7 +68801,7 @@
      "z": 330.0
     }
    ],
-   "length_mm": 482.7
+   "length_mm": 534.9
   }
  ],
  "boxes": [
@@ -67575,6 +69014,7 @@
     "jmp-post-neg",
     "jmp-cap-pos",
     "jmp-cap-neg",
+    "jmp-mrbf-block",
     "jmp-cabin-pos",
     "jmp-boot-pos",
     "jmp-cabin-neg",
@@ -67588,18 +69028,17 @@
     "jmp-f18",
     "jmp-apd12",
     "jmp-bars",
+    "jmp-divider",
+    "jmp-drb-flange",
+    "jmp-leg",
     "jmp-leads",
-    "jmp-drb-cabin-rec",
-    "jmp-drb-cabin-plug",
-    "jmp-drb-cabin-flange",
-    "jmp-drb-bay-rec",
-    "jmp-drb-bay-plug",
-    "jmp-drb-bay-flange",
     "jmp-fixings",
     "jmp-gasket",
     "jmp-lid-print"
    ],
-   "ports": []
+   "ports": [
+    "DP-JMP"
+   ]
   },
   {
    "id": "CU",
@@ -67730,5 +69169,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "b6e40c70101f328c"
+ "record_stamp": "3decb99ade776b09"
 }
