@@ -240,9 +240,13 @@ int main() {
     {
         dcu_state_t s = fresh();               /* defaults: VENT, 21 C */
         apply_keypad(&s, KP_MODE);
-        CHECK(s.mem.mode == CLIM_HEAT, "VENT -> HEAT");
+        CHECK(s.mem.mode == CLIM_BILEVEL, "VENT -> BI-LEVEL (D-820)");
         apply_keypad(&s, KP_MODE);
-        CHECK(s.mem.mode == CLIM_DEFROST, "HEAT -> DEFROST");
+        CHECK(s.mem.mode == CLIM_HEAT, "BI-LEVEL -> HEAT");
+        apply_keypad(&s, KP_MODE);
+        CHECK(s.mem.mode == CLIM_HEATDEF, "HEAT -> HEAT+DEF");
+        apply_keypad(&s, KP_MODE);
+        CHECK(s.mem.mode == CLIM_DEFROST, "HEAT+DEF -> DEFROST");
         apply_keypad(&s, KP_MODE);
         CHECK(s.mem.mode == CLIM_VENT, "DEFROST wraps to VENT");
         s.mem.mode = CLIM_AC;                  /* out-of-cycle (corrupt/AC) */
@@ -270,8 +274,12 @@ int main() {
         dcu_state_t s = fresh();               /* cal 1000..2000 us */
         s.mem.mode = CLIM_VENT;    mode_to_servos(&s);
         CHECK(s.mem.cal[SRV_MODE].us_now == 1000, "VENT -> mode door min");
+        s.mem.mode = CLIM_BILEVEL; mode_to_servos(&s);
+        CHECK(s.mem.cal[SRV_MODE].us_now == 1250, "BI-LEVEL -> the rack's quarter point (D-820)");
         s.mem.mode = CLIM_HEAT;    mode_to_servos(&s);
         CHECK(s.mem.cal[SRV_MODE].us_now == 1500, "HEAT -> mode door mid");
+        s.mem.mode = CLIM_HEATDEF; mode_to_servos(&s);
+        CHECK(s.mem.cal[SRV_MODE].us_now == 1750, "HEAT+DEF -> three quarters, between HEAT and DEF");
         s.mem.mode = CLIM_DEFROST; mode_to_servos(&s);
         CHECK(s.mem.cal[SRV_MODE].us_now == 2000, "DEFROST -> mode door max");
         uint16_t held = s.mem.cal[SRV_MODE].us_now;
@@ -965,7 +973,9 @@ int main() {
         apply_knobs(&s, &k, PK_FAN_MODE, 0, 0, 0, t += 10);
         CHECK(k.mode == KNOB_MODE && s.mem.mode == CLIM_VENT, "the fan-mode key: the knob sets the mode; the press itself changes nothing");
         apply_knobs(&s, &k, 0, 1, 0, 0, t += 10);
-        CHECK(s.mem.mode == CLIM_HEAT && s.mem.target_c == 23 && s.mem.blower == 3, "one detent: VENT -> HEAT, nothing else moves");
+        CHECK(s.mem.mode == CLIM_BILEVEL && s.mem.target_c == 23 && s.mem.blower == 3, "one detent: VENT -> BI-LEVEL, nothing else moves (D-820)");
+        apply_knobs(&s, &k, 0, 2, 0, 0, t += 10);
+        CHECK(s.mem.mode == CLIM_HEATDEF, "two more: HEAT, then HEAT+DEF");
         apply_knobs(&s, &k, 0, 2, 0, 0, t += 10);
         CHECK(s.mem.mode == CLIM_VENT, "two more: DEFROST and round to VENT - no end stop");
         apply_knobs(&s, &k, 0, -1, 0, 0, t += 10);
@@ -993,8 +1003,9 @@ int main() {
         s.mem.mode = CLIM_OFF;
         apply_knobs(&s, &k, PK_FAN_MODE, -1, 0, 0, t += 10);
         CHECK(s.mem.mode == CLIM_VENT, "from OFF (or a corrupt mode) the first detent lands on VENT");
-        CHECK(mode_turn(CLIM_AC, 1) == CLIM_VENT && mode_turn(CLIM_HEAT, -1) == CLIM_VENT && mode_turn(CLIM_DEFROST, 1) == CLIM_VENT,
-              "mode_turn: A/C never reached, the cycle wraps");
+        CHECK(mode_turn(CLIM_AC, 1) == CLIM_VENT && mode_turn(CLIM_BILEVEL, -1) == CLIM_VENT && mode_turn(CLIM_DEFROST, 1) == CLIM_VENT
+              && mode_turn(CLIM_HEAT, 1) == CLIM_HEATDEF && mode_turn(CLIM_VENT, -1) == CLIM_DEFROST,
+              "mode_turn: A/C never reached, the five-step cycle wraps both ways (D-820)");
 
         /* random presses and turns: the settings stay in range, the knob is never
          * off the temperature once it has rested KNOB_REST_MS */
@@ -1388,7 +1399,10 @@ int main() {
               "the fan-mode key: the mode word alone");
         apply_knobs(&s, &k, 0, 2, 0, 0, t += 10);
         screen_build(&sc, &k, &s.mem, 12);
-        CHECK(!strcmp(sc.mode, "DEFROST"), "turned twice: DEFROST");
+        CHECK(!strcmp(sc.mode, "HEAT"), "turned twice: HEAT (past BI-LEVEL, D-820)");
+        apply_knobs(&s, &k, 0, 2, 0, 0, t += 10);
+        screen_build(&sc, &k, &s.mem, 12);
+        CHECK(!strcmp(sc.mode, "DEFROST"), "twice more: DEFROST, past HEAT+DEF");
         apply_knobs(&s, &k, 0, 0, 0, 0, t += KNOB_REST_MS);
         screen_build(&sc, &k, &s.mem, 12);
         CHECK(sc.page == SCR_REST && !strcmp(sc.mode, "DEFROST") && !strcmp(sc.temp, "22"), "rested: rest, with the new mode");

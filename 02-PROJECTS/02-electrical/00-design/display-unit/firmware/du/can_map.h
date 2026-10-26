@@ -81,7 +81,9 @@ typedef enum { HL_OFF = 0, HL_PARK, HL_HEAD } headlight_pos_t;
 typedef enum { TURN_OFF = 0, TURN_LEFT, TURN_RIGHT, TURN_HAZARD } turn_state_t;
 typedef enum { POP_DOWN = 0, POP_RAISING, POP_UP, POP_LOWERING, POP_FAULT } popup_state_t;
 typedef enum { CH_OFF = 0, CH_ON, CH_TRIPPED, CH_RETRYING } ch_status_t;
-typedef enum { CLIM_OFF = 0, CLIM_VENT, CLIM_HEAT, CLIM_DEFROST, CLIM_AC } climate_mode_t;
+/* the mode rack's stops VENT / BI-LEVEL / HEAT / DEF (00-CAR SP-3905) and heat + defrost, a calibrated position
+ * between HEAT and DEF (D-820); CLIM_AC stays the reserved value (D-211) */
+typedef enum { CLIM_OFF = 0, CLIM_VENT, CLIM_BILEVEL, CLIM_HEAT, CLIM_HEATDEF, CLIM_DEFROST, CLIM_AC } climate_mode_t;
 
 /* wake source bits, 0x100 byte 1 - one bit per wake-strip input (can_fields 0x100/1, R11):
  * the strip cannot tell horn from hazard from a wink, they share input 4 */

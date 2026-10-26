@@ -163,11 +163,15 @@ static inline void mode_to_servos(dcu_state_t *s)
     climate_mem_t *m = &s->mem;
     servo_cal_t   *v = m->cal;
     uint16_t span = (uint16_t)(v[SRV_MODE].us_max - v[SRV_MODE].us_min);
-    switch (m->mode) {
-        case CLIM_VENT:    v[SRV_MODE].us_now = v[SRV_MODE].us_min;                    break;
-        case CLIM_HEAT:    v[SRV_MODE].us_now = (uint16_t)(v[SRV_MODE].us_min + span / 2); break;
-        case CLIM_DEFROST: v[SRV_MODE].us_now = v[SRV_MODE].us_max;                    break;
-        default:           /* OFF / AC: leave the door where it is */                   break;
+    switch (m->mode) {   /* the mode rack's stops VENT / BI-LEVEL / HEAT / DEF (00-CAR SP-3905) at quarter points of the
+                          * calibrated travel; heat + defrost between HEAT and DEF, a position the rack has no stop for -
+                          * commissioning says what air it gives, and the calibration moves it (D-820, Y132) */
+        case CLIM_VENT:    v[SRV_MODE].us_now = v[SRV_MODE].us_min;                                        break;
+        case CLIM_BILEVEL: v[SRV_MODE].us_now = (uint16_t)(v[SRV_MODE].us_min + span / 4);                 break;
+        case CLIM_HEAT:    v[SRV_MODE].us_now = (uint16_t)(v[SRV_MODE].us_min + span / 2);                 break;
+        case CLIM_HEATDEF: v[SRV_MODE].us_now = (uint16_t)(v[SRV_MODE].us_min + (uint32_t)span * 3u / 4u); break;
+        case CLIM_DEFROST: v[SRV_MODE].us_now = v[SRV_MODE].us_max;                                        break;
+        default:           /* OFF / AC: leave the door where it is */                                       break;
     }
     uint8_t t = m->target_c < 16 ? 16 : (m->target_c > 30 ? 30 : m->target_c);
     span = (uint16_t)(v[SRV_BLEND].us_max - v[SRV_BLEND].us_min);
@@ -239,10 +243,10 @@ static inline void thermal_step(dcu_state_t *s, float die_c)
 
 static inline void apply_keypad(dcu_state_t *s, uint8_t pressed_edges)
 {
-    if (pressed_edges & KP_MODE)   /* VENT -> HEAT -> DEFROST -> VENT; any
-                                    * out-of-cycle value (OFF, AC, corrupt)
+    if (pressed_edges & KP_MODE)   /* VENT -> BI-LEVEL -> HEAT -> HEAT+DEF -> DEFROST -> VENT
+                                    * (D-820); any out-of-cycle value (OFF, AC, corrupt)
                                     * lands safely on VENT               */
-        s->mem.mode = (uint8_t)((s->mem.mode == CLIM_VENT || s->mem.mode == CLIM_HEAT)
+        s->mem.mode = (uint8_t)((s->mem.mode >= CLIM_VENT && s->mem.mode < CLIM_DEFROST)
                                 ? s->mem.mode + 1 : CLIM_VENT);
     if ((pressed_edges & KP_TEMP_UP) && s->mem.target_c < 30) s->mem.target_c++;
     if ((pressed_edges & KP_TEMP_DN) && s->mem.target_c > 16) s->mem.target_c--;

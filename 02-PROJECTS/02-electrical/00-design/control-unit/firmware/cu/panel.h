@@ -395,13 +395,14 @@ static inline uint8_t knob_step(knob_t *k, uint8_t click, uint16_t pressed, int 
     return k->mode;
 }
 
-/* VENT -> HEAT -> DEFROST one step either way; OFF, A/C or a corrupt value lands
- * on VENT first (as apply_keypad's KP_MODE does). */
+/* VENT -> BI-LEVEL -> HEAT -> HEAT+DEF -> DEFROST one step either way (D-820); OFF, A/C
+ * or a corrupt value lands on VENT first (as apply_keypad's KP_MODE does). */
+#define MODE_STEPS (CLIM_DEFROST - CLIM_VENT + 1)
 static inline uint8_t mode_turn(uint8_t mode, int dir)
 {
     if (mode < CLIM_VENT || mode > CLIM_DEFROST) return CLIM_VENT;
     int i = (int)mode - CLIM_VENT + (dir > 0 ? 1 : -1);
-    return (uint8_t)(CLIM_VENT + (i + 3) % 3);
+    return (uint8_t)(CLIM_VENT + (i + MODE_STEPS) % MODE_STEPS);
 }
 
 /* The panel's knobs and climate keys onto the climate memory. centre: the detents

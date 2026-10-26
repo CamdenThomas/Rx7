@@ -349,3 +349,4 @@ L-0337,2026-10-25,plan,Y178 D-818,"Y178 done: the harness whole with D-818's CAN
 L-0338,2026-10-25,plan,Y123 02.45 DV73,"Y123: the USB leads' routes (DP-FRB 71-82), the USB-to-CAN adapter as devices DV73 drawn behind the glovebox; the hub's unused fourth port against D-725 - block 02.45 raised, Y123 waits on it"
 L-0339,2026-10-26,apply,D-819,"Block 02.45 applied: (a), FRB board port 4 to the adapter (D-819)"
 L-0340,2026-10-26,plan,Y123 D-819,"Y123 done: the hub's fourth port drawn on the FRB board (J9, F64, U8) to the adapter's USB-A socket P324 (D-819); the sheet, the placement and the box regenerated"
+L-0341,2026-10-26,plan,Y132 D-820 V-120 Y186 02.46,"Y132 done (D-820): the HVAC hole's seven items homed - five modes in the firmware, V-120 his look with brief and steps, Y186 the brackets, SN13 the jam detector, the A/C switches' place, block 02.46 for defrost's A/C"

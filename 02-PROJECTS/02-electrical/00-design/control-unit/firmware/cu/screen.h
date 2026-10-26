@@ -57,7 +57,9 @@ static inline const char *mode_word(uint8_t mode)
     switch (mode) {
     case CLIM_OFF:     return "OFF";
     case CLIM_VENT:    return "VENT";
+    case CLIM_BILEVEL: return "BI-LEVEL";
     case CLIM_HEAT:    return "HEAT";
+    case CLIM_HEATDEF: return "HEAT+DEF";
     case CLIM_DEFROST: return "DEFROST";
     default:           return "";        /* A/C: never shown (I-004), unreachable (D-211) */
     }
