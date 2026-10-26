@@ -8,7 +8,8 @@
  * Scope (D-011, D-073, D-081): HVAC door servos + comfort bus switching.
  * D-728 (supersedes D-012's factory switch): the CU asks for the A/C over CAN
  * (0x300 byte 4) whenever the set temperature is below the outside air, the
- * climate is on and the blower runs - ac_request() - and drives the heater's
+ * climate is on and the blower runs - ac_request() - or, in DEF and heat + defrost, whenever
+ * the outside air is above 2 C (D-821) - and drives the heater's
  * water valve as a fourth servo, closed at full cold and with the A/C.
  * D-714 tag 12: the climate can be switched off from the centre knob (panel.h):
  * the blower and the A/C request stop, the doors stay; seats, defoggers and
@@ -148,11 +149,26 @@ static inline uint8_t comfort_permitted(const dcu_state_t *s)
  * air, the climate on, and the blower running - a compressor with no air over
  * the evaporator ices it. Never with the outside sensor blank. The ECU owns the
  * clutch and may still refuse (engine D-489). */
-static inline uint8_t ac_request(const dcu_state_t *s)
+static inline uint8_t ac_cooling(const dcu_state_t *s)
 {
     const climate_mem_t *m = &s->mem;
     if (m->climate_off || m->blower == 0 || s->outside_c == TEMP_INVALID) return 0;
     return (uint8_t)((int)m->target_c < (int)s->outside_c);
+}
+
+/* Block 02.46, D-821: in DEF and heat + defrost the request is also on whenever the outside
+ * air is above DEF_AC_MIN_C (SN12's reading; the evaporator's icing floor), whatever the set
+ * temperature - the evaporator dries the air the screen is cleared with. Every other mode is
+ * D-728's rule alone (ac_cooling). The water valve follows ac_cooling, not this: the dried air
+ * is still warmed by the heater core. */
+#define DEF_AC_MIN_C 2
+
+static inline uint8_t ac_request(const dcu_state_t *s)
+{
+    const climate_mem_t *m = &s->mem;
+    if (ac_cooling(s)) return 1;
+    if (m->climate_off || m->blower == 0 || s->outside_c == TEMP_INVALID) return 0;
+    return (uint8_t)((m->mode == CLIM_DEFROST || m->mode == CLIM_HEATDEF) && (int)s->outside_c > DEF_AC_MIN_C);
 }
 
 /* Map climate mode to servo targets. Real geometry is calibrated; these
@@ -178,7 +194,7 @@ static inline void mode_to_servos(dcu_state_t *s)
     v[SRV_BLEND].us_now = (uint16_t)(v[SRV_BLEND].us_min + (uint32_t)span * (uint8_t)(t - 16) / 14u);
     v[SRV_RECIRC].us_now = m->recirc ? v[SRV_RECIRC].us_max : v[SRV_RECIRC].us_min;
     span = (uint16_t)(v[SRV_VALVE].us_max - v[SRV_VALVE].us_min);
-    if (t <= 16 || ac_request(s)) v[SRV_VALVE].us_now = v[SRV_VALVE].us_min;     /* closed */
+    if (t <= 16 || ac_cooling(s)) v[SRV_VALVE].us_now = v[SRV_VALVE].us_min;     /* closed */
     else v[SRV_VALVE].us_now = (uint16_t)(v[SRV_VALVE].us_min + (uint32_t)span * (uint8_t)(t - 16) / 14u);
 }
 

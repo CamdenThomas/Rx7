@@ -4424,3 +4424,14 @@ D-820,,"The HVAC hole planned: five modes on the mode rack's four stops plus a c
 Small under §3, every item: the mode positions are calibrated figures, the rows are rows, the current sense is a dollar on a board not yet fabricated, the switches' place is the kit's own; the one thing that would add a control is the block.
 
 Consequences: can_fields 0x300/0; dcu_channels SN13 and SN15; work V-120 (with its brief and nine steps), Y186; the CU firmware's five modes and its suite; block 02.46; Y132 done."
+D-821,,DEF dries the air: the A/C request is on in DEF and heat + defrost above 2 C outside (block 02.46),2026-10-26,standing,,,02.46,,"**In DEF and heat + defrost the A/C request is on whenever the outside air is above about 2 C, whatever the set temperature; every other mode keeps D-728's rule.**
+
+His answer to block 02.46, option (a), no words added: ""(a) DEF dries the air: in DEF (and heat + defrost) the A/C request is on whenever the outside air is above about 2 C (SN12's reading; the evaporator's icing floor), whatever the set temperature; every other mode keeps D-728's rule. Costs nothing - one condition in climate.h; the compressor runs more on wet days in DEF, which is what it is for. Forecloses nothing.""
+
+Reasoning: the evaporator dries the air before the heater core warms it, so the screen clears faster. He read the exception as inside ""no additional controls"" - it is a condition of the mode he already picks, not a control. Nothing is bought.
+
+Reading taken (CLAUDE.md section 3): the water valve keeps D-728's closing rule (closed at full cold and when the set temperature is below the outside), not the new request - closing it in DEF at 4 C outside would send the dried air cold and defeat the defrost. The valve follows ac_cooling(), the request follows ac_cooling() or the DEF exception. The face has no A/C mark (I-004), so there is no tell-tale to change.
+
+Supersedes nothing: it adds one case to D-728's rule and closes the seventh item of D-820.
+
+Consequences: climate.h ac_request() = ac_cooling() or (mode DEF or HEATDEF and outside above DEF_AC_MIN_C 2 and the blower running, the climate on, the outside sensor read); mode_to_servos() closes the valve on ac_cooling(); test_cu.cpp section 30 gains the DEF cases (cu suite not run in this session - the run could not execute it, to be run by the next run); Y132's seventh item done; block 02.46 closed."

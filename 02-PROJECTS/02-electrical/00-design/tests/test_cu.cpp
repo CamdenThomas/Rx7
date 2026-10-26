@@ -1764,9 +1764,29 @@ int main() {
             s.mem.target_c = (uint8_t)t; s.outside_c = (int8_t)o; mode_to_servos(&s);
             uint16_t v = s.mem.cal[SRV_VALVE].us_now;
             if (v < 1000 || v > 2000) ok = false;
-            if (ac_request(&s) && v != s.mem.cal[SRV_VALVE].us_min) ok = false;
+            if (ac_cooling(&s) && v != s.mem.cal[SRV_VALVE].us_min) ok = false;
         }
-        CHECK(ok, "every target and outside air: the valve in its window, closed whenever the A/C is asked for");
+        CHECK(ok, "every target and outside air: the valve in its window, closed whenever the A/C cools");
+        /* block 02.46 (D-821): DEF dries the air above 2 C outside, whatever the set temperature */
+        s.mem.blower = 2; s.mem.climate_off = 0; s.mem.target_c = 24; s.outside_c = 4;
+        s.mem.mode = CLIM_VENT;
+        CHECK(ac_request(&s) == 0, "set 24, outside 4, VENT: D-728's rule, no A/C");
+        s.mem.mode = CLIM_DEFROST;
+        CHECK(ac_request(&s) == 1, "DEF, outside 4 above the icing floor: the A/C dries the air");
+        mode_to_servos(&s);
+        CHECK(s.mem.cal[SRV_VALVE].us_now > s.mem.cal[SRV_VALVE].us_min, "DEF with the A/C: the valve still open, the air warmed");
+        s.mem.mode = CLIM_HEATDEF;
+        CHECK(ac_request(&s) == 1, "heat + defrost, outside 4: the A/C asked for");
+        s.mem.mode = CLIM_HEAT;
+        CHECK(ac_request(&s) == 0, "HEAT alone: no exception");
+        s.mem.mode = CLIM_DEFROST; s.outside_c = 2;
+        CHECK(ac_request(&s) == 0, "DEF at 2 outside: not above the icing floor, no A/C");
+        s.outside_c = 4; s.mem.blower = 0;
+        CHECK(ac_request(&s) == 0, "DEF, the blower off: never the A/C");
+        s.mem.blower = 2; s.mem.climate_off = 1;
+        CHECK(ac_request(&s) == 0, "DEF, the climate off: never the A/C");
+        s.mem.climate_off = 0; s.outside_c = TEMP_INVALID;
+        CHECK(ac_request(&s) == 0, "DEF, the outside sensor blank: never the A/C");
     }
 
     /* ================= 31. the seats' levels as duty, and the die's shed (D-073, D-734) ================= */
