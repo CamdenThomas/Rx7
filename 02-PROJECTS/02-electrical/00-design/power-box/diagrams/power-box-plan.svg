@@ -36,7 +36,7 @@
 <line x1="30" y1="572.0" x2="1180" y2="572.0" stroke="#d0d7de"/>
 <text x="38.0" y="543.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF</text>
 <text x="128.0" y="543.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">250 A</text>
-<text x="218.0" y="543.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04 to the jump box's + bar, so the whole car: the starter on C15, and through the jump box's 2151 the FRB (C03)</text>
+<text x="218.0" y="543.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04 to the jump box's + stud, so the whole car: the starter on C15, and through the jump box's 2151 the FRB (C03)</text>
 <text x="218.0" y="560.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">and the PMU-24 (C10) (D-796) - 250 A sized to the 1/0 cable, not to the load (D-321)</text>
 <text x="858.0" y="543.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Master disconnect output stud (D-319): post → C12 →</text>
 <text x="858.0" y="560.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">switch → holder</text>
@@ -59,8 +59,8 @@
 <text x="938.0" y="696.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
 <line x1="30" y1="885.0" x2="1280" y2="885.0" stroke="#d0d7de"/>
 <text x="38.0" y="720.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04</text>
-<text x="108.0" y="720.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF -&gt; the Power Box's red booted post -&gt; the jump box's cabin-side + post (D-801), forward along the passenger side, not the tunnel</text>
-<text x="108.0" y="737.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-729, D-792)</text>
+<text x="108.0" y="720.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF -&gt; the Power Box's red booted post -&gt; the jump box's + stud's cabin end, a 1/0 lug at its base (D-801, D-824), forward along the</text>
+<text x="108.0" y="737.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">passenger side, not the tunnel (D-729, D-792)</text>
 <text x="868.0" y="720.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
 <text x="938.0" y="720.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured · · 2026-10-22 (D-793):</text>
 <text x="938.0" y="737.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">quick plugs at both ends: the Power Box's red and the jump</text>
@@ -87,8 +87,8 @@
 <text x="938.0" y="1019.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">external run, no quick plug</text>
 <line x1="30" y1="1211.0" x2="1280" y2="1211.0" stroke="#d0d7de"/>
 <text x="38.0" y="1046.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C11</text>
-<text x="108.0" y="1046.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The Power Box's black booted post (inside, to the battery's - clamp stud, D-803) -&gt; the jump box's cabin-side - post and its - bar (D-801); on</text>
-<text x="108.0" y="1063.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">to the block as C17 - the dedicated cranking return (D-729, D-795)</text>
+<text x="108.0" y="1046.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The Power Box's black booted post (inside, to the battery's - clamp stud, D-803) -&gt; the jump box's - stud's cabin end (D-801, D-824);</text>
+<text x="108.0" y="1063.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">through the stud to C17 and the block - the dedicated cranking return (D-729)</text>
 <text x="868.0" y="1046.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
 <text x="938.0" y="1046.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The only home for</text>
 <text x="938.0" y="1063.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">this conductor: the heavy battery and bond cables live here</text>

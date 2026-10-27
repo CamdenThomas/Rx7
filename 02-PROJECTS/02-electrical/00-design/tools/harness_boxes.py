@@ -35,9 +35,10 @@ sys.path.insert(0, HERE)
 import export_glb as G  # noqa: E402
 
 EST = "estimate (harness_boxes.py) - no drawing read; confirm with the unit's mount (Y163)"
-BOXES = ("FRB", "PWR", "JMP")
+BOXES = ("FRB", "PWR", "JMP", "BHD")
 # each box's CAD script under the part's cad/ and the manifest entry it writes beside its table
-DRAWN = {"FRB": ("fuse-relay-box", "frb_box"), "PWR": ("power-box", "pwr_box"), "JMP": ("jump-box", "jmp_box")}
+DRAWN = {"FRB": ("fuse-relay-box", "frb_box"), "PWR": ("power-box", "pwr_box"), "JMP": ("jump-box", "jmp_box"),
+         "BHD": ("engine-bulkhead", "bhd_box")}
 FREECADCMD = os.environ.get("FREECADCMD") or "/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd"
 
 # rgba, metallic, roughness - display colours
@@ -163,7 +164,7 @@ def build(out_dir, draw=False):
         entry["holds"], entry["joins"], entry["where"] = boxes[bid]["holds"], boxes[bid]["joins"], boxes[bid]["where"]
         manifest[bid] = entry
     manifest["_meta"] = {"built": datetime.datetime.now().astimezone().replace(microsecond=0).isoformat(),
-                         "work": "Y131, Y139, Y177 - each box from its CAD pass (box_cad.py); Y159 removed the mock-up (D-802)",
+                         "work": "Y131, Y139, Y187 - each box from its CAD pass (box_cad.py); Y159 removed the mock-up (D-802)",
                          "drawn": list(BOXES),
                          "parts": {k: {"glb": v["glb"], "what": v["what"], "source": v["source"]}
                                    for k, v in built.items()}}

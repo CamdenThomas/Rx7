@@ -24,7 +24,7 @@ from diagrams import FAINT, MUTED, RULE, TEXT, Refused, Sheet, shorten, table, t
 DESIGN = D.AREA / "00-design"
 W = D.DX + D.RW + 30            # every box sheet is as wide as a leg's pin ladder
 SLUG = {"FRB": "frb", "DU": "du", "CU": "cu", "CUR": "cur", "PWR": "power-box",
-        "JMP": "jump-box"}
+        "JMP": "jump-box", "BHD": "engine-bulkhead"}
 
 
 def slug(box):
@@ -213,7 +213,7 @@ def overview():
             clinks.setdefault(tuple(bs), []).append(f"{i} {c['awg']} AWG")
 
     # where each box is drawn: layout only, no fact - the zones follow boxes.where
-    POS = {"JMP": (50, 420, 250, 170), "DU": (420, 130, 330, 150), "CUR": (860, 130, 290, 150),
+    POS = {"BHD": (50, 200, 250, 170), "JMP": (50, 420, 250, 170), "DU": (420, 130, 330, 150), "CUR": (860, 130, 290, 150),
            "FRB": (420, 430, 330, 230), "CU": (860, 470, 290, 170),
            "PWR": (1290, 400, 350, 440)}
     s = Sheet("The boxes - overview")
@@ -264,15 +264,15 @@ def overview():
     # CU - CUR
     s.wire([(1090, 470), (1090, 280)], "", width=4)
     label(1105, 380, [f"{n('CU', 'CUR')} wires", "I²C"])
-    # Power Box - FRB: the feed
-    s.wire([(700, 660), (700, 700), (1220, 700), (1220, 500), (1290, 500)], "RED", width=6)
-    label(960, 726, [" · ".join(cl("PWR", "FRB")) or "C03 2 AWG", "the FRB's feed, on its red quick plug"], anchor="middle")
+    # jump box - FRB: the feed off the 2151 on the + stud's cabin end (D-796, D-824)
+    s.wire([(420, 520), (300, 520)], "RED", width=6)
+    label(335, 542, [" · ".join(cl("JMP", "FRB")) or "C03 2 AWG", "the FRB's feed"])
     # Power Box - jump box: forward along the passenger side (D-792)
     s.wire([(175, 590), (175, 870), (1655, 870), (1655, 485), (1640, 485)], "RED", width=6)
     label(915, 828, [" · ".join(cl("JMP", "PWR")) or "C04 · C11 1/0", "forward along the passenger side: the starter feed and the cranking return"], anchor="middle")
     # out to the car
-    s.wire([(420, 600), (330, 600)], "GRY", width=4)
-    label(345, 625, ["engine", "L1-E1 to E3"])
+    s.wire([(420, 640), (320, 640), (320, 285), (300, 285)], "GRY", width=4)
+    label(335, 664, ["engine leg", "DP-BHD"])
     s.wire([(420, 470), (330, 470)], "GRY", width=4)
     label(345, 455, ["front, rear"])
     s.w, s.h = 1700, 930

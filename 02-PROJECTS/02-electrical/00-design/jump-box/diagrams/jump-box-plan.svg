@@ -1,942 +1,255 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="6318" viewBox="0 0 1310 6318" font-family="Noto Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="2553" viewBox="0 0 1310 2553" font-family="Noto Sans, sans-serif">
 <title>Jump Box (JMP) - plan sheet</title>
 <rect width="100%" height="100%" fill="#fff"/>
 <text x="30.0" y="40.0" font-size="20" text-anchor="start" font-weight="700" fill="#1f2328">JUMP BOX (JMP) · PLAN SHEET</text>
-<text x="30.0" y="64.0" font-size="12" text-anchor="start" font-weight="400" fill="#57606a">State: drawn.  Rulings: D-609 D-731 D-792 D-795 D-796 D-797 D-798 D-801.  Part folder: 00-design/jump-box/</text>
+<text x="30.0" y="64.0" font-size="12" text-anchor="start" font-weight="400" fill="#57606a">State: drawn.  Rulings: D-609 D-731 D-792 D-796 D-797 D-798 D-801 D-803 D-824.  Part folder: 00-design/jump-box/</text>
 <text x="30.0" y="100.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">WHERE IT SITS</text>
-<text x="30.0" y="118.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the passenger side of the firewall, on its bay face over the engine leg's pass-through, held to and through it</text>
-<text x="30.0" y="136.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">as a brake booster is - the box is the harness's grommet (D-795); the spot and the hole a look at the car</text>
+<text x="30.0" y="118.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">The passenger side of the firewall, beside the Engine Bulkhead: two pass-thru studs 75 mm apart through</text>
+<text x="30.0" y="136.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">a 3 mm aluminium doubler (160 x 140) on the firewall's bay face and a backing plate (160 x 210) on its</text>
+<text x="30.0" y="154.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">cabin face, the firewall sandwiched on four M5 screws with a closed-cell gasket on the bay side; a printed</text>
+<text x="30.0" y="172.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">cap over the bay ends (D-824); the spot a look at the car (Y156)</text>
 <text x="670.0" y="100.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">NOTE</text>
 <text x="670.0" y="118.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Was the bay junction (BAY-JCT); renamed and moved to the passenger side by D-792. Being jumped or</text>
 <text x="670.0" y="136.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">charged through the post: the S9's own emergency-start reserve first, 14.6 V at most, never used to jump</text>
 <text x="670.0" y="154.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">another car until Ionic says so, its charge-current limit asked of Ionic (D-609). Its drawing is Y142's (the</text>
 <text x="670.0" y="172.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">jump post as a part) · · · 2026-10-22 (D-795): the firewall bulkhead - an aluminium plate against the firewall,</text>
-<text x="670.0" y="190.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">a printed ASA cover over it, the jump posts through its top</text>
-<text x="30.0" y="218.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">WHAT IT HOLDS</text>
-<text x="30.0" y="236.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the + and - jump posts up through the cover's top under their flip covers; on the + bar F18 (the alternator's charge-wire fuse); the APD12 load-dump clamp; copper bars between the jump posts and the booted posts</text>
-<text x="30.0" y="254.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(D-801); the engine leg's wires straight through, clamped; on the - bar the EMU Black's three power grounds (D-681); through the plate, two insulated cabin-side posts - the + with a 2151 dual MRBF on it - 80 A for the</text>
-<text x="30.0" y="272.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">FRB, 150 A for the PMU-24 (D-803) (D-795, D-796, D-797) · · · · 2026-10-23 (D-803, Y166): a grounded 3 mm aluminium divider between the bars and the engine leg's path, bonded to the - bar, so the sensor wires never</text>
-<text x="30.0" y="290.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">run beside a 1/0 bar</text>
-<text x="30.0" y="318.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">HOW IT JOINS THE HARNESS</text>
-<text x="30.0" y="336.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">cabin side: two booted posts - on the + C04 (1/0, in from the Power Box) and, on the 2151's two fuse studs, C03 (2 AWG to the FRB, 80 A) and C10 (2 AWG to the PMU-24, 150 A) (D-803); on the - C11 (1/0) and C16 (4</text>
-<text x="30.0" y="354.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">AWG) - and the engine leg's cabin pigtail to one Deutsch DRB; bay side, three booted posts in the inboard wall: red C15 to the starter, red C07 from the alternator (F18 inside), black C17 to the engine block - and the</text>
-<text x="30.0" y="372.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">engine leg's bay pigtail to one Deutsch DRB (D-795, D-796, D-797, D-798, D-801)</text>
-<text x="30.0" y="400.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">FUSES IN THE BOX</text>
-<rect x="30.0" y="412.0" width="1150.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-<text x="38.0" y="429.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Fuse</text>
-<text x="128.0" y="429.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rating</text>
-<text x="218.0" y="429.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Feeds</text>
-<text x="858.0" y="429.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Fed from</text>
-<line x1="30" y1="499.0" x2="1180" y2="499.0" stroke="#d0d7de"/>
-<text x="38.0" y="453.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F18</text>
-<text x="128.0" y="453.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">100 A</text>
-<text x="218.0" y="453.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Alternator B+ cable (6 AWG). Swap-time work (D-468): the 160 A alternator (engine D-457) gets a new 2</text>
-<text x="218.0" y="470.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">AWG-or-larger cable and a 200-250 A fuse in place of this 100 A and C07, in the bay that is rebuilt anyway - nothing</text>
-<text x="218.0" y="487.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bought now changes</text>
-<text x="858.0" y="453.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The alternator's B+ on C07, through the jump box's</text>
-<text x="858.0" y="470.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bay-side post</text>
-<line x1="30" y1="543.0" x2="1180" y2="543.0" stroke="#d0d7de"/>
-<text x="38.0" y="514.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF-FRB</text>
-<text x="128.0" y="514.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">80 A</text>
-<text x="218.0" y="514.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The FRB, alone, on C03 (2 AWG): 80 A, under the cable's 210 A and above the board's realistic 60 A, so its copper is</text>
-<text x="218.0" y="531.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">not left behind a fuse it could outlast (D-803, Y165)</text>
-<text x="858.0" y="514.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's + bar, from C04 (the Power Box's 250 A</text>
-<text x="858.0" y="531.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF)</text>
-<line x1="30" y1="587.0" x2="1180" y2="587.0" stroke="#d0d7de"/>
-<text x="38.0" y="558.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF-PMU</text>
-<text x="128.0" y="558.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">150 A</text>
-<text x="218.0" y="558.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The PMU-24 on C10 (2 AWG); the PMU-24's channels are limited by its own soft fuses (pins.enable_a) and the unit's</text>
-<text x="218.0" y="575.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">170 A (00-CAR S-028)</text>
-<text x="858.0" y="558.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's + bar, from C04 (MRBF, 250 A)</text>
-<text x="30.0" y="611.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ITS HEAVY CABLES</text>
-<rect x="30.0" y="623.0" width="1250.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-<text x="38.0" y="640.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Cable</text>
-<text x="108.0" y="640.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Run</text>
-<text x="868.0" y="640.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">AWG</text>
-<text x="938.0" y="640.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
-<line x1="30" y1="812.0" x2="1280" y2="812.0" stroke="#d0d7de"/>
-<text x="38.0" y="664.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C03</text>
-<text x="108.0" y="664.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's cabin-side + post -&gt; the 2151 dual MRBF block on it -&gt; C03's lug on the 80 A fuse's stud (MRBF-FRB, D-803) -&gt; the FRB's red</text>
-<text x="108.0" y="681.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">booted 3/8 post on its passenger end (D-801) (D-796, D-797)</text>
-<text x="868.0" y="664.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2</text>
-<text x="938.0" y="664.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured; 2 ft more than the</text>
-<text x="938.0" y="681.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">old footwell panel's run for the climb to the dash top (D-727).</text>
-<text x="938.0" y="698.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Its lugs 2 AWG 5/16 (M8) at the FRB (P064), 11 N-m at most on</text>
-<text x="938.0" y="715.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the post (00-CAR SP-8329) · · 2026-10-22 (D-793): quick plugs at</text>
-<text x="938.0" y="732.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">both ends: the Power Box's red and the FRB's feed (8 mm) · · ·</text>
-<text x="938.0" y="749.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22 (D-796): no longer from the Power Box's Class-T - a</text>
-<text x="938.0" y="766.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">short 2 AWG from the jump box through the firewall to the</text>
-<text x="938.0" y="783.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB; confirm the length with the boxes' places · · · 2026-10-22:</text>
-<text x="938.0" y="800.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">its FRB end a lug on the FRB's red post (D-801)</text>
-<line x1="30" y1="992.0" x2="1280" y2="992.0" stroke="#d0d7de"/>
-<text x="38.0" y="827.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04</text>
-<text x="108.0" y="827.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF -&gt; the Power Box's red booted post -&gt; the jump box's cabin-side + post (D-801), forward along the passenger side, not the tunnel</text>
-<text x="108.0" y="844.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-729, D-792)</text>
-<text x="868.0" y="827.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="827.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured · · 2026-10-22 (D-793):</text>
-<text x="938.0" y="844.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">quick plugs at both ends: the Power Box's red and the jump</text>
-<text x="938.0" y="861.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's (10.3 mm) · · · 2026-10-22 (D-795): its jump box end is the</text>
-<text x="938.0" y="878.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">cabin-side red quick plug, through the firewall · · · 2026-10-22</text>
-<text x="938.0" y="895.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-796): the car's one feed forward - the starter, the</text>
-<text x="938.0" y="912.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">alternator's charge and the electronics all on it, its 250 A</text>
-<text x="938.0" y="929.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF at the disconnect · · · 2026-10-22 (D-797): its jump box</text>
-<text x="938.0" y="946.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end a 1/0 lug on the cabin-side + post · · · 2026-10-22 (D-801):</text>
-<text x="938.0" y="963.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">both ends ring lugs - the Power Box's red + post, the jump</text>
-<text x="938.0" y="980.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's cabin + post</text>
-<line x1="30" y1="1155.0" x2="1280" y2="1155.0" stroke="#d0d7de"/>
-<text x="38.0" y="1007.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07</text>
-<text x="108.0" y="1007.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Alternator B+ -&gt; the jump box's red bay-side booted post -&gt; F18 -&gt; its + bar (D-795, D-801)</text>
-<text x="868.0" y="1007.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">6</text>
-<text x="938.0" y="1007.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The BP's 65 A</text>
-<text x="938.0" y="1024.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">alternator for W1 (engine AC02); swap-time work at W2</text>
-<text x="938.0" y="1041.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-468, D-701): replaced by a 2 AWG-or-larger cable on a</text>
-<text x="938.0" y="1058.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">200-250 A fuse for the 160 A alternator · · 2026-10-22 (D-793): a</text>
-<text x="938.0" y="1075.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">quick plug at the jump box; the alternator's B+ stud stays a</text>
-<text x="938.0" y="1092.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bolted lug · · · 2026-10-22 (D-795): into the jump box's inboard</text>
-<text x="938.0" y="1109.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wall on the firewall, a 5.7 mm quick plug, F18 inside · · ·</text>
-<text x="938.0" y="1126.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22: its jump box end a lug on the bay side's red post</text>
-<text x="938.0" y="1143.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">to F18 (D-801)</text>
-<line x1="30" y1="1335.0" x2="1280" y2="1335.0" stroke="#d0d7de"/>
-<text x="38.0" y="1170.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C10</text>
-<text x="108.0" y="1170.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's cabin-side + post -&gt; the 2151's 150 A fuse stud (MRBF-PMU, D-803) -&gt; the PMU-24's stud behind the glovebox, a lug on its</text>
-<text x="108.0" y="1187.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">stud (D-801) (D-731, D-798)</text>
-<text x="868.0" y="1170.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2</text>
-<text x="938.0" y="1170.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured: the PMU-24 sits</text>
-<text x="938.0" y="1187.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">near the FRB behind the glovebox, its place set with the</text>
-<text x="938.0" y="1204.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">harness (D-731). Protected, as C03, by the Class-T in the bin</text>
-<text x="938.0" y="1221.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box - one 2 AWG run on (D-765) · · 2026-10-22 (D-793): quick</text>
-<text x="938.0" y="1238.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plugs at both ends: the FRB's feed out and the PMU-24's (8</text>
-<text x="938.0" y="1255.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">mm) · · · 2026-10-22 (D-796): protected, as C03, by the jump</text>
-<text x="938.0" y="1272.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's 150 A MRBF (MRBF-FRB) now the Class-T is gone · · ·</text>
-<text x="938.0" y="1289.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22 (D-798): from the jump box, not the FRB - its jump</text>
-<text x="938.0" y="1306.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box end a lug, its PMU end a quick plug · · · 2026-10-22: its</text>
-<text x="938.0" y="1323.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PMU end a lug on the PMU-24's own M6 stud (D-801)</text>
-<line x1="30" y1="1515.0" x2="1280" y2="1515.0" stroke="#d0d7de"/>
-<text x="38.0" y="1350.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C11</text>
-<text x="108.0" y="1350.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The Power Box's black booted post (inside, to the battery's - clamp stud, D-803) -&gt; the jump box's cabin-side - post and its - bar (D-801); on</text>
-<text x="108.0" y="1367.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">to the block as C17 - the dedicated cranking return (D-729, D-795)</text>
-<text x="868.0" y="1350.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="1350.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The only home for</text>
-<text x="938.0" y="1367.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">this conductor: the heavy battery and bond cables live here</text>
-<text x="938.0" y="1384.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">and are bought from here (P062 / P097); grounds holds the</text>
-<text x="938.0" y="1401.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">zone returns (A9, 2026-09-21) · · 2026-10-22 (D-793): quick</text>
-<text x="938.0" y="1418.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plugs at both ends: the Power Box's black and the jump box's</text>
-<text x="938.0" y="1435.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground post (10.3 mm) · · · 2026-10-22 (D-795): it ends at the</text>
-<text x="938.0" y="1452.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">jump box on the firewall, through its cabin side · · ·</text>
-<text x="938.0" y="1469.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22 (D-797): its jump box end a 1/0 lug on the</text>
-<text x="938.0" y="1486.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">cabin-side - post · · · 2026-10-22 (D-801): both ends ring lugs -</text>
-<text x="938.0" y="1503.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the Power Box's black - post, the jump box's cabin - post</text>
-<line x1="30" y1="1661.0" x2="1280" y2="1661.0" stroke="#d0d7de"/>
-<text x="38.0" y="1530.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C15</text>
-<text x="108.0" y="1530.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's + bar, its red bay-side booted post (D-801) -&gt; starter B+ stud, a short lead (D-609); at the swap only this lead changes</text>
-<text x="868.0" y="1530.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="1530.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm - not measured; the jump post's place is the CAD</text>
-<text x="938.0" y="1547.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pass's (Y74) · D-675: 2.74 ft along the Design page's route to</text>
-<text x="938.0" y="1564.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the BP's starter, x1.5 - confirm · · 2026-10-22 (D-793): a quick</text>
-<text x="938.0" y="1581.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plug at the jump box; the starter's B+ stud stays a bolted lug</text>
-<text x="938.0" y="1598.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(10.3 mm) · · · 2026-10-22 (D-795): from the jump box's inboard</text>
-<text x="938.0" y="1615.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wall on the firewall, a quick plug, to the starter · · ·</text>
-<text x="938.0" y="1632.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22: its jump box end a lug on the bay side's red post</text>
-<text x="938.0" y="1649.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-801)</text>
-<line x1="30" y1="1790.0" x2="1280" y2="1790.0" stroke="#d0d7de"/>
-<text x="38.0" y="1676.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C16</text>
-<text x="108.0" y="1676.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The FRB's black booted 3/8 post on its passenger end (D-801) -&gt; the jump box's cabin-side - post, a 4 AWG lug - the ground star at the</text>
-<text x="108.0" y="1693.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">firewall (D-796, D-797)</text>
-<text x="868.0" y="1676.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4</text>
-<text x="938.0" y="1676.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured: 4 AWG as D-677's</text>
-<text x="938.0" y="1693.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground bar lead; lugs 4 AWG M10 (P298), 20 N-m at most on</text>
-<text x="938.0" y="1710.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the post (00-CAR SP-8329) · · 2026-10-22 (D-793): quick plugs at</text>
-<text x="938.0" y="1727.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">both ends: the FRB's ground and the chassis ground point (8</text>
-<text x="938.0" y="1744.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">mm) · · · 2026-10-22 (D-796): to the jump box's - post, not a</text>
-<text x="938.0" y="1761.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">chassis point · · · 2026-10-22: its FRB end a lug on the FRB's</text>
-<text x="938.0" y="1778.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">black post (D-801)</text>
-<line x1="30" y1="1868.0" x2="1280" y2="1868.0" stroke="#d0d7de"/>
-<text x="38.0" y="1805.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C17</text>
-<text x="108.0" y="1805.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's - post -&gt; its black bay-side booted post (D-801) -&gt; the engine block (D-795): the bond and cranking return C11 used to</text>
-<text x="108.0" y="1822.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">make at the ground post</text>
-<text x="868.0" y="1805.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="1805.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm - not measured: the block's end a bolted lug on a</text>
-<text x="938.0" y="1822.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">block boss by the starter, the box's a 10.3 mm quick plug</text>
-<text x="938.0" y="1839.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-793, D-795) · · · 2026-10-22: its jump box end a lug on the</text>
-<text x="938.0" y="1856.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bay side's black post (D-801)</text>
-<text x="30.0" y="1892.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ITS PLUGS, CAVITY BY CAVITY</text>
-<rect x="30.0" y="1908.0" width="360.0" height="3941.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="42.0" y="1930.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">DP-JMP · DRB16-102SAE-L018 · Through the jump box's inboard wall: the receptacle on a DRBF-1A …</text>
-<line x1="30" y1="1942.0" x2="390" y2="1942.0" stroke="#d0d7de"/>
-<circle cx="50" cy="1966.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="1970.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
-<text x="70.0" y="1961.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Coil feed, +12 V - the BP coil pack</text>
-<text x="70.0" y="1978.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(01-engine bp_devices DV02)</text>
-<text x="380.0" y="1970.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O12</text>
-<path d="M390.0,1966.0 L720.0,1966.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,1966.0 L720.0,1966.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="1956.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-1  ·  12 AWG RED  ·  RT02</text>
-<rect x="720.0" y="1945.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="1970.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The BP coil pack's +12 V (01-engine bp_devices DV02) (was L1-E1 1)</text>
-<line x1="30" y1="1990.0" x2="390" y2="1990.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2022.5" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2026.5" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">2</text>
-<text x="70.0" y="2009.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 The BP's injectors', idle valve's and purge</text>
-<text x="70.0" y="2026.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">solenoid's +12 V (bp_devices DV01, DV09, DV10)</text>
-<text x="70.0" y="2043.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">- O13 BP_ECU</text>
-<text x="380.0" y="2026.5" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O13</text>
-<path d="M390.0,2022.5 L720.0,2022.5" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2022.5 L720.0,2022.5" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2012.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-2  ·  12 AWG RED  ·  RT02</text>
-<rect x="720.0" y="1993.0" width="560.0" height="59.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2018.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">A splice in the engine leg to the four injectors, the idle valve and the purge solenoid; their low sides</text>
-<text x="730.0" y="2034.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">are the ECU's drivers on DP-JMP 33-43 (D-653). LIVE at W1 (D-666) (was L1-E1 2)</text>
-<line x1="30" y1="2055.0" x2="390" y2="2055.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2072.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2076.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">3</text>
-<text x="70.0" y="2076.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
-<text x="406.0" y="2076.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="2076.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="2089.0" x2="390" y2="2089.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2106.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2110.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">4</text>
-<text x="70.0" y="2110.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
-<text x="406.0" y="2110.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="2110.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="2123.0" x2="390" y2="2123.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2140.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2144.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
-<text x="70.0" y="2144.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
-<text x="406.0" y="2144.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="2144.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="2157.0" x2="390" y2="2157.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2174.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2178.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
-<text x="70.0" y="2178.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
-<text x="406.0" y="2178.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="2178.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="2191.0" x2="390" y2="2191.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2208.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2212.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
-<text x="70.0" y="2212.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
-<text x="406.0" y="2212.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="2212.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="2225.0" x2="390" y2="2225.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2242.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2246.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
-<text x="70.0" y="2246.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
-<text x="406.0" y="2246.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="2246.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="2259.0" x2="390" y2="2259.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2283.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2287.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
-<text x="70.0" y="2278.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 The radiator fan relay's coil - O14 FAN_RLY</text>
-<text x="70.0" y="2295.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(engine HO02, DS04)</text>
-<text x="380.0" y="2287.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O14</text>
-<path d="M390.0,2283.0 L720.0,2283.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2283.0 L720.0,2283.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2273.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-9  ·  16 AWG RED  ·  RT01</text>
-<rect x="720.0" y="2262.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2279.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The fan relay's coil in the bay; the fan itself on its own relay and fuse off the battery side (D-468). 12</text>
-<text x="730.0" y="2295.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">AWG only because the cavity is a #12; LIVE at W1 (was L1-E1 3)</text>
-<line x1="30" y1="2307.0" x2="390" y2="2307.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2331.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2335.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">10</text>
-<text x="70.0" y="2326.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 A/C clutch feed - the luxury stage's A/C</text>
-<text x="70.0" y="2343.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">(DV21); its source in the box is set then</text>
-<text x="380.0" y="2335.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F42</text>
-<text x="406.0" y="2335.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="2335.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 4)</text>
-<line x1="30" y1="2355.0" x2="390" y2="2355.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2387.5" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2391.5" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">11</text>
-<text x="70.0" y="2374.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Alternator excitation - the BP's alternator</text>
-<text x="70.0" y="2391.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(DV16, HO11); the PMU's over-voltage guard</text>
-<text x="70.0" y="2408.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">switches it (electrical Y89)</text>
-<text x="380.0" y="2391.5" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F15</text>
-<path d="M390.0,2387.5 L720.0,2387.5" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2387.5 L720.0,2387.5" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2377.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-11  ·  16 AWG RED  ·  RT03</text>
-<rect x="720.0" y="2358.0" width="560.0" height="59.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2391.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The BP alternator's excitation terminal (DV16) (was L1-E1 6)</text>
-<line x1="30" y1="2420.0" x2="390" y2="2420.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2444.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2448.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">12</text>
-<text x="70.0" y="2439.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Alternator charge-lamp sense - the BP</text>
-<text x="70.0" y="2456.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">alternator's L terminal (DV16)</text>
-<path d="M390.0,2444.0 L720.0,2444.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2444.0 L720.0,2444.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2434.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-12  ·  16 AWG GRY  ·  RT03</text>
-<rect x="720.0" y="2423.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2440.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The BP alternator's L terminal (WHT/BLK in the Miata, SP-3632); read by the ICU (IC05) and by the</text>
-<text x="730.0" y="2456.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PMU on A7 as engine_running (was L1-E1 7)</text>
-<line x1="30" y1="2468.0" x2="390" y2="2468.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2492.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2496.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">13</text>
-<text x="70.0" y="2487.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Oil pressure signal - the BP's 0-5 V transducer</text>
-<text x="70.0" y="2504.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">on its tee (DV14), to the ECU alone (D-683)</text>
-<path d="M390.0,2492.0 L720.0,2492.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2492.0 L720.0,2492.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2482.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-13  ·  16 AWG GRY  ·  RT04</text>
-<rect x="720.0" y="2471.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2488.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The BP's oil pressure sensor on its tee (DV14): signal; its 5 V and ground on DP-JMP 19 / DP-JMP 20</text>
-<text x="730.0" y="2504.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(was L1-E1 8)</text>
-<line x1="30" y1="2516.0" x2="390" y2="2516.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2533.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2537.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">14</text>
-<text x="70.0" y="2537.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Brake fluid level switch</text>
-<path d="M390.0,2533.0 L720.0,2533.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2533.0 L720.0,2533.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2523.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-14  ·  16 AWG GRY  ·  RT26</text>
-<rect x="720.0" y="2519.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2537.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Reservoir switch C-05: terminal BR; terminal B → block ground (was L1-E1 9)</text>
-<line x1="30" y1="2550.0" x2="390" y2="2550.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2574.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2578.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">15</text>
-<text x="70.0" y="2569.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Reverse lamps - the feed to the 5-speed's</text>
-<text x="70.0" y="2586.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">reverse switch (D-690)</text>
-<text x="380.0" y="2578.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F46</text>
-<path d="M390.0,2574.0 L720.0,2574.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2574.0 L720.0,2574.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2564.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-15  ·  16 AWG RED  ·  RT05</text>
-<rect x="720.0" y="2553.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2570.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The Miata 5-speed's reverse switch (01-engine DV19), one terminal; hardwired, no PMU in the path.</text>
-<text x="730.0" y="2586.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Was A5's line (was L1-E1 10)</text>
-<line x1="30" y1="2598.0" x2="390" y2="2598.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2622.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2626.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">16</text>
-<text x="70.0" y="2617.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Coolant level switch signal (engine D-501,</text>
-<text x="70.0" y="2634.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">D-507)</text>
-<text x="406.0" y="2626.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="2626.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The expansion tank's level switch (01-engine CL01) (was L1-E1 11)</text>
-<line x1="30" y1="2646.0" x2="390" y2="2646.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2670.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2674.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">17</text>
-<text x="70.0" y="2665.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Reverse lamps - the reverse switch's return</text>
-<text x="70.0" y="2682.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(D-690)</text>
-<path d="M390.0,2670.0 L720.0,2670.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,2670.0 L720.0,2670.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="2660.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-17  ·  16 AWG RED  ·  RT05</text>
-<rect x="720.0" y="2649.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="2674.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The Miata 5-speed's reverse switch (01-engine DV19), the other terminal (was L1-E1 17)</text>
-<line x1="30" y1="2694.0" x2="390" y2="2694.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2711.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2715.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">18</text>
-<text x="70.0" y="2715.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Throttle position signal (DV05)</text>
-<text x="406.0" y="2715.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="2715.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 18)</text>
-<line x1="30" y1="2728.0" x2="390" y2="2728.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2745.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2749.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">19</text>
-<text x="70.0" y="2749.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Sensor +5 V - throttle position and oil pressure</text>
-<text x="406.0" y="2749.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="2749.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 20)</text>
-<line x1="30" y1="2762.0" x2="390" y2="2762.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2786.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2790.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">20</text>
-<text x="70.0" y="2781.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Sensor ground - throttle position and oil</text>
-<text x="70.0" y="2798.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">pressure</text>
-<text x="406.0" y="2790.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="2790.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 21)</text>
-<line x1="30" y1="2810.0" x2="390" y2="2810.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2827.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2831.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">21</text>
-<text x="70.0" y="2831.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Intake air temperature (DV06)</text>
-<text x="406.0" y="2831.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="2831.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 22)</text>
-<line x1="30" y1="2844.0" x2="390" y2="2844.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2861.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2865.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">22</text>
-<text x="70.0" y="2865.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Coolant temperature, ECU (DV08)</text>
-<text x="406.0" y="2865.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="2865.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 23)</text>
-<line x1="30" y1="2878.0" x2="390" y2="2878.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2895.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2899.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">23</text>
-<text x="70.0" y="2899.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Oil temperature signal, turbo stage (DV15)</text>
-<text x="406.0" y="2899.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="2899.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 24)</text>
-<line x1="30" y1="2912.0" x2="390" y2="2912.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2929.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2933.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">24</text>
-<text x="70.0" y="2933.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Oil temperature return, turbo stage (DV15)</text>
-<text x="406.0" y="2933.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="2933.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 25)</text>
-<line x1="30" y1="2946.0" x2="390" y2="2946.0" stroke="#d0d7de"/>
-<circle cx="50" cy="2970.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="2974.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">25</text>
-<text x="70.0" y="2965.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Alternator set-point - the 160 A unit (D-457,</text>
-<text x="70.0" y="2982.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">block 01.74)</text>
-<text x="406.0" y="2974.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="2974.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 26)</text>
-<line x1="30" y1="2994.0" x2="390" y2="2994.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3011.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3015.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">26</text>
-<text x="70.0" y="3015.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Neutral switch (DV18)</text>
-<text x="406.0" y="3015.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3015.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 27)</text>
-<line x1="30" y1="3028.0" x2="390" y2="3028.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3045.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3049.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">27</text>
-<text x="70.0" y="3049.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Neutral switch return (DV18)</text>
-<text x="406.0" y="3049.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3049.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 28)</text>
-<line x1="30" y1="3062.0" x2="390" y2="3062.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3086.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3090.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">28</text>
-<text x="70.0" y="3081.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Second intake air temperature, after the</text>
-<text x="70.0" y="3098.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">intercooler (DV23)</text>
-<text x="406.0" y="3090.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3090.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 29)</text>
-<line x1="30" y1="3110.0" x2="390" y2="3110.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3127.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3131.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">29</text>
-<text x="70.0" y="3131.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Injector 1 driver (DV01)</text>
-<text x="406.0" y="3131.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3131.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 1)</text>
-<line x1="30" y1="3144.0" x2="390" y2="3144.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3161.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3165.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">30</text>
-<text x="70.0" y="3165.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Injector 2 driver (DV01)</text>
-<text x="406.0" y="3165.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3165.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 2)</text>
-<line x1="30" y1="3178.0" x2="390" y2="3178.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3195.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3199.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">31</text>
-<text x="70.0" y="3199.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Injector 3 driver (DV01)</text>
-<text x="406.0" y="3199.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3199.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 3)</text>
-<line x1="30" y1="3212.0" x2="390" y2="3212.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3229.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3233.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">32</text>
-<text x="70.0" y="3233.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Injector 4 driver (DV01)</text>
-<text x="406.0" y="3233.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3233.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 4)</text>
-<line x1="30" y1="3246.0" x2="390" y2="3246.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3263.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3267.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">33</text>
-<text x="70.0" y="3267.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Coil pack trigger, cylinders 1 and 4 (DV02)</text>
-<text x="406.0" y="3267.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3267.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 9)</text>
-<line x1="30" y1="3280.0" x2="390" y2="3280.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3297.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3301.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">34</text>
-<text x="70.0" y="3301.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Coil pack trigger, cylinders 2 and 3 (DV02)</text>
-<text x="406.0" y="3301.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3301.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 10)</text>
-<line x1="30" y1="3314.0" x2="390" y2="3314.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3331.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3335.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">35</text>
-<text x="70.0" y="3335.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Purge solenoid driver (DV10)</text>
-<text x="406.0" y="3335.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3335.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 21)</text>
-<line x1="30" y1="3348.0" x2="390" y2="3348.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3365.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3369.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">36</text>
-<text x="70.0" y="3369.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Upstream O2 heater driver (DV11)</text>
-<text x="406.0" y="3369.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3369.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 22)</text>
-<line x1="30" y1="3382.0" x2="390" y2="3382.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3406.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3410.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">37</text>
-<text x="70.0" y="3401.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Downstream O2 heater driver, a 1996-97</text>
-<text x="70.0" y="3418.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">engine (DV12)</text>
-<text x="406.0" y="3410.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3410.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 23)</text>
-<line x1="30" y1="3430.0" x2="390" y2="3430.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3447.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3451.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">38</text>
-<text x="70.0" y="3451.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Idle speed control valve driver (DV09)</text>
-<text x="406.0" y="3451.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3451.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 24)</text>
-<line x1="30" y1="3464.0" x2="390" y2="3464.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3488.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3492.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">39</text>
-<text x="70.0" y="3483.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Boost control solenoid driver, turbo stage</text>
-<text x="70.0" y="3500.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">(DV22)</text>
-<text x="406.0" y="3492.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3492.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 25)</text>
-<line x1="30" y1="3512.0" x2="390" y2="3512.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3544.5" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3548.5" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">40</text>
-<text x="70.0" y="3531.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Primary trigger - the cam angle sensor's SGT</text>
-<text x="70.0" y="3548.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">(1994-95) or the crank sensor (1996-97) (DV03,</text>
-<text x="70.0" y="3565.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">DV04)</text>
-<text x="406.0" y="3548.5" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3548.5" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 1)</text>
-<line x1="30" y1="3577.0" x2="390" y2="3577.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3601.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3605.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">41</text>
-<text x="70.0" y="3596.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Trigger sensor supply - the cam angle sensor</text>
-<text x="70.0" y="3613.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">(DV03)</text>
-<text x="406.0" y="3605.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3605.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 2)</text>
-<line x1="30" y1="3625.0" x2="390" y2="3625.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3642.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3646.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">42</text>
-<text x="70.0" y="3646.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Trigger sensor ground (DV03)</text>
-<text x="406.0" y="3646.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3646.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 3)</text>
-<line x1="30" y1="3659.0" x2="390" y2="3659.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3676.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3680.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">43</text>
-<text x="70.0" y="3680.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#4 Spare - sealing plug</text>
-<text x="406.0" y="3680.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="3680.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="3693.0" x2="390" y2="3693.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3710.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3714.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">44</text>
-<text x="70.0" y="3714.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Trigger shield drain</text>
-<text x="406.0" y="3714.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3714.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 4)</text>
-<line x1="30" y1="3727.0" x2="390" y2="3727.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3744.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3748.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">45</text>
-<text x="70.0" y="3748.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Cam angle sensor SGC (DV03)</text>
-<text x="406.0" y="3748.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3748.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 5)</text>
-<line x1="30" y1="3761.0" x2="390" y2="3761.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3778.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3782.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">46</text>
-<text x="70.0" y="3782.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Crank sensor return, a 1996-97 engine (DV04)</text>
-<text x="406.0" y="3782.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3782.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 6)</text>
-<line x1="30" y1="3795.0" x2="390" y2="3795.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3812.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3816.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">47</text>
-<text x="70.0" y="3816.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Cam signal shield drain</text>
-<text x="406.0" y="3816.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3816.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 8)</text>
-<line x1="30" y1="3829.0" x2="390" y2="3829.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3851.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3855.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">48</text>
-<text x="70.0" y="3855.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#8 Starter solenoid S - O15 (C09)</text>
-<text x="380.0" y="3855.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O15</text>
-<path d="M390.0,3851.0 L720.0,3851.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,3851.0 L720.0,3851.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="3841.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-48  ·  10 AWG RED  ·  RT05</text>
-<rect x="720.0" y="3832.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="3847.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The BP starter's S terminal (01-engine DV17), 10 AWG (D-731, D-808, D-815); its soft fuse and inrush</text>
-<text x="730.0" y="3863.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">window from CK38</text>
-<line x1="30" y1="3873.0" x2="390" y2="3873.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3890.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3894.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">49</text>
-<text x="70.0" y="3894.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#8 Spare - sealing plug</text>
-<text x="406.0" y="3894.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="3894.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="3907.0" x2="390" y2="3907.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3924.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3928.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">50</text>
-<text x="70.0" y="3928.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Road speed signal (DV20)</text>
-<text x="406.0" y="3928.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3928.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 9)</text>
-<line x1="30" y1="3941.0" x2="390" y2="3941.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3958.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3962.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">51</text>
-<text x="70.0" y="3962.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Road speed return (DV20)</text>
-<text x="406.0" y="3962.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3962.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 10)</text>
-<line x1="30" y1="3975.0" x2="390" y2="3975.0" stroke="#d0d7de"/>
-<circle cx="50" cy="3992.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="3996.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">52</text>
-<text x="70.0" y="3996.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Road speed shield drain (DV20)</text>
-<text x="406.0" y="3996.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="3996.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 11)</text>
-<line x1="30" y1="4009.0" x2="390" y2="4009.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4026.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4030.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">53</text>
-<text x="70.0" y="4030.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Knock sensor, turbo stage</text>
-<text x="406.0" y="4030.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="4030.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 12)</text>
-<line x1="30" y1="4043.0" x2="390" y2="4043.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4060.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4064.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">54</text>
-<text x="70.0" y="4064.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#8 Spare - sealing plug</text>
-<text x="406.0" y="4064.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="4064.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="4077.0" x2="390" y2="4077.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4094.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4098.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">55</text>
-<text x="70.0" y="4098.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#8 Spare - sealing plug</text>
-<text x="406.0" y="4098.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="4098.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="4111.0" x2="390" y2="4111.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4128.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4132.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">56</text>
-<text x="70.0" y="4132.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Knock shield drain, turbo stage</text>
-<text x="406.0" y="4132.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="4132.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 16)</text>
-<line x1="30" y1="4145.0" x2="390" y2="4145.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4162.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4166.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">57</text>
-<text x="70.0" y="4166.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Upstream O2 signal (DV11)</text>
-<text x="406.0" y="4166.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="4166.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 17)</text>
-<line x1="30" y1="4179.0" x2="390" y2="4179.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4203.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4207.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">58</text>
-<text x="70.0" y="4198.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Downstream O2 signal, a 1996-97 engine</text>
-<text x="70.0" y="4215.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">(DV12)</text>
-<text x="406.0" y="4207.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="4207.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 18)</text>
-<line x1="30" y1="4227.0" x2="390" y2="4227.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4244.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4248.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">59</text>
-<text x="70.0" y="4248.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Upstream O2 signal ground (DV11)</text>
-<text x="406.0" y="4248.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="4248.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 19)</text>
-<line x1="30" y1="4261.0" x2="390" y2="4261.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4278.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4282.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">60</text>
-<text x="70.0" y="4282.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#4 Spare - sealing plug</text>
-<text x="406.0" y="4282.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="4282.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="4295.0" x2="390" y2="4295.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4312.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4316.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">61</text>
-<text x="70.0" y="4316.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Downstream O2 signal ground (DV12)</text>
-<text x="406.0" y="4316.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="4316.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 20)</text>
-<line x1="30" y1="4329.0" x2="390" y2="4329.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4346.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4350.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">62</text>
-<text x="70.0" y="4350.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Sensor +5 V, second supply</text>
-<text x="406.0" y="4350.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="4350.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 22)</text>
-<line x1="30" y1="4363.0" x2="390" y2="4363.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4380.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4384.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">63</text>
-<text x="70.0" y="4384.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Sensor ground - coolant, IAT, O2</text>
-<text x="406.0" y="4384.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="4384.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 23)</text>
-<line x1="30" y1="4397.0" x2="390" y2="4397.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4414.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4418.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">64</text>
-<text x="70.0" y="4418.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Sensor ground, second</text>
-<text x="406.0" y="4418.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="4418.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 24)</text>
-<line x1="30" y1="4431.0" x2="390" y2="4431.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4448.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4452.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">65</text>
-<text x="70.0" y="4452.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Wideband LSU 4.9 - heater +12 V</text>
-<text x="406.0" y="4452.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="4452.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The LSU 4.9 sensor's plug (01-engine bp_devices DV24)</text>
-<line x1="30" y1="4465.0" x2="390" y2="4465.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4482.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4486.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">66</text>
-<text x="70.0" y="4486.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Wideband LSU 4.9 - heater drive (low side)</text>
-<text x="406.0" y="4486.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="4486.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The LSU 4.9 sensor's plug (01-engine bp_devices DV24)</text>
-<line x1="30" y1="4499.0" x2="390" y2="4499.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4516.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4520.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">67</text>
-<text x="70.0" y="4520.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Wideband LSU 4.9 - pump current IP</text>
-<text x="406.0" y="4520.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="4520.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The LSU 4.9 sensor's plug (01-engine bp_devices DV24)</text>
-<line x1="30" y1="4533.0" x2="390" y2="4533.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4550.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4554.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">68</text>
-<text x="70.0" y="4554.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Wideband LSU 4.9 - virtual ground VM</text>
-<text x="406.0" y="4554.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="4554.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The LSU 4.9 sensor's plug (01-engine bp_devices DV24)</text>
-<line x1="30" y1="4567.0" x2="390" y2="4567.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4584.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4588.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">69</text>
-<text x="70.0" y="4588.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Wideband LSU 4.9 - Nernst cell UN</text>
-<text x="406.0" y="4588.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="4588.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The LSU 4.9 sensor's plug (01-engine bp_devices DV24)</text>
-<line x1="30" y1="4601.0" x2="390" y2="4601.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4618.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4622.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">70</text>
-<text x="70.0" y="4622.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Wideband LSU 4.9 - trim IA</text>
-<text x="406.0" y="4622.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="4622.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The LSU 4.9 sensor's plug (01-engine bp_devices DV24)</text>
-<line x1="30" y1="4635.0" x2="390" y2="4635.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4659.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4663.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">71</text>
-<text x="70.0" y="4654.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 EGR solenoids and function sensor, conductor</text>
-<text x="70.0" y="4671.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">1 of 7 - if the engine has EGR (01-engine DV13)</text>
-<text x="406.0" y="4663.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<line x1="30" y1="4683.0" x2="390" y2="4683.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4707.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4711.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">72</text>
-<text x="70.0" y="4702.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 EGR solenoids and function sensor, conductor</text>
-<text x="70.0" y="4719.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">2 of 7 - if the engine has EGR (01-engine DV13)</text>
-<text x="406.0" y="4711.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<line x1="30" y1="4731.0" x2="390" y2="4731.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4755.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4759.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">73</text>
-<text x="70.0" y="4750.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 EGR solenoids and function sensor, conductor</text>
-<text x="70.0" y="4767.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">3 of 7 - if the engine has EGR (01-engine DV13)</text>
-<text x="406.0" y="4759.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<line x1="30" y1="4779.0" x2="390" y2="4779.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4803.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4807.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">74</text>
-<text x="70.0" y="4798.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 EGR solenoids and function sensor, conductor</text>
-<text x="70.0" y="4815.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">4 of 7 - if the engine has EGR (01-engine DV13)</text>
-<text x="406.0" y="4807.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<line x1="30" y1="4827.0" x2="390" y2="4827.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4851.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4855.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">75</text>
-<text x="70.0" y="4846.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 EGR solenoids and function sensor, conductor</text>
-<text x="70.0" y="4863.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">5 of 7 - if the engine has EGR (01-engine DV13)</text>
-<text x="406.0" y="4855.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<line x1="30" y1="4875.0" x2="390" y2="4875.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4899.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4903.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">76</text>
-<text x="70.0" y="4894.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 EGR solenoids and function sensor, conductor</text>
-<text x="70.0" y="4911.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">6 of 7 - if the engine has EGR (01-engine DV13)</text>
-<text x="406.0" y="4903.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<line x1="30" y1="4923.0" x2="390" y2="4923.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4947.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4951.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">77</text>
-<text x="70.0" y="4942.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 EGR solenoids and function sensor, conductor</text>
-<text x="70.0" y="4959.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">7 of 7 - if the engine has EGR (01-engine DV13)</text>
-<text x="406.0" y="4951.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<line x1="30" y1="4971.0" x2="390" y2="4971.0" stroke="#d0d7de"/>
-<circle cx="50" cy="4995.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="4999.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">78</text>
-<text x="70.0" y="4990.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Exhaust temperature (turbo stage), conductor</text>
-<text x="70.0" y="5007.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">1 of 2</text>
-<text x="406.0" y="4999.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<line x1="30" y1="5019.0" x2="390" y2="5019.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5043.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5047.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">79</text>
-<text x="70.0" y="5038.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Exhaust temperature (turbo stage), conductor</text>
-<text x="70.0" y="5055.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">2 of 2</text>
-<text x="406.0" y="5047.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<line x1="30" y1="5067.0" x2="390" y2="5067.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5084.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5088.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">80</text>
-<text x="70.0" y="5088.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Washer pump - K12 87</text>
-<text x="380.0" y="5088.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K12 87</text>
-<path d="M390.0,5084.0 L720.0,5084.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,5084.0 L720.0,5084.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="5074.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-80  ·  14 AWG ORN  ·  RT09</text>
-<rect x="720.0" y="5070.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="5088.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Washer motor D-01, terminal LB - the engine leg from the jump box's DRB, along the cowl (D-812)</text>
-<line x1="30" y1="5101.0" x2="390" y2="5101.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5118.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5122.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">81</text>
-<text x="70.0" y="5122.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wiper low - O8</text>
-<text x="380.0" y="5122.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O8</text>
-<path d="M390.0,5118.0 L720.0,5118.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,5118.0 L720.0,5118.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="5108.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-81  ·  14 AWG ORN  ·  RT09</text>
-<rect x="720.0" y="5104.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="5122.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Wiper motor D-02, terminal LW (D-812)</text>
-<line x1="30" y1="5135.0" x2="390" y2="5135.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5152.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5156.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">82</text>
-<text x="70.0" y="5156.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wiper high - O9</text>
-<text x="380.0" y="5156.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O9</text>
-<path d="M390.0,5152.0 L720.0,5152.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,5152.0 L720.0,5152.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="5142.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-82  ·  14 AWG ORN  ·  RT09</text>
-<rect x="720.0" y="5138.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="5156.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Wiper motor D-02, terminal LR (D-812)</text>
-<line x1="30" y1="5169.0" x2="390" y2="5169.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5186.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5190.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">83</text>
-<text x="70.0" y="5190.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wiper park - A3</text>
-<text x="380.0" y="5190.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">A3</text>
-<path d="M390.0,5186.0 L720.0,5186.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M390.0,5186.0 L720.0,5186.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="5176.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-JMP-83  ·  16 AWG GRY  ·  RT09</text>
-<rect x="720.0" y="5172.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="5190.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Wiper motor D-02, its park contact (D-812)</text>
-<line x1="30" y1="5203.0" x2="390" y2="5203.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5220.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5224.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">84</text>
-<text x="70.0" y="5224.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
-<text x="406.0" y="5224.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5224.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5237.0" x2="390" y2="5237.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5254.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5258.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">85</text>
-<text x="70.0" y="5258.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
-<text x="406.0" y="5258.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5258.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5271.0" x2="390" y2="5271.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5288.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5292.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">86</text>
-<text x="70.0" y="5292.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
-<text x="406.0" y="5292.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5292.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5305.0" x2="390" y2="5305.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5322.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5326.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">87</text>
-<text x="70.0" y="5326.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
-<text x="406.0" y="5326.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5326.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5339.0" x2="390" y2="5339.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5356.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5360.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">88</text>
-<text x="70.0" y="5360.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
-<text x="406.0" y="5360.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5360.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5373.0" x2="390" y2="5373.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5390.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5394.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">89</text>
-<text x="70.0" y="5394.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
-<text x="406.0" y="5394.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5394.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5407.0" x2="390" y2="5407.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5424.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5428.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">90</text>
-<text x="70.0" y="5428.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
-<text x="406.0" y="5428.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5428.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5441.0" x2="390" y2="5441.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5458.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5462.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">91</text>
-<text x="70.0" y="5462.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
-<text x="406.0" y="5462.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5462.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5475.0" x2="390" y2="5475.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5492.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5496.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">92</text>
-<text x="70.0" y="5496.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
-<text x="406.0" y="5496.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5496.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5509.0" x2="390" y2="5509.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5526.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5530.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">93</text>
-<text x="70.0" y="5530.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
-<text x="406.0" y="5530.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5530.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5543.0" x2="390" y2="5543.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5560.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5564.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">94</text>
-<text x="70.0" y="5564.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
-<text x="406.0" y="5564.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5564.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5577.0" x2="390" y2="5577.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5594.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5598.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">95</text>
-<text x="70.0" y="5598.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
-<text x="406.0" y="5598.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5598.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5611.0" x2="390" y2="5611.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5628.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5632.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">96</text>
-<text x="70.0" y="5632.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
-<text x="406.0" y="5632.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5632.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5645.0" x2="390" y2="5645.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5662.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5666.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">97</text>
-<text x="70.0" y="5666.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
-<text x="406.0" y="5666.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5666.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5679.0" x2="390" y2="5679.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5696.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5700.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">98</text>
-<text x="70.0" y="5700.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
-<text x="406.0" y="5700.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5700.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5713.0" x2="390" y2="5713.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5730.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5734.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">99</text>
-<text x="70.0" y="5734.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
-<text x="406.0" y="5734.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5734.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5747.0" x2="390" y2="5747.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5764.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5768.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">100</text>
-<text x="70.0" y="5768.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
-<text x="406.0" y="5768.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5768.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5781.0" x2="390" y2="5781.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5798.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5802.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">101</text>
-<text x="70.0" y="5802.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
-<text x="406.0" y="5802.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5802.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<line x1="30" y1="5815.0" x2="390" y2="5815.0" stroke="#d0d7de"/>
-<circle cx="50" cy="5832.0" r="11" fill="#fff" stroke="#1f2328"/>
-<text x="50.0" y="5836.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">102</text>
-<text x="70.0" y="5836.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
-<text x="406.0" y="5836.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="5836.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
-<text x="30.0" y="5885.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">INSIDE THE BOX: EVERY CONNECTION (9, NODE_CONDUCTORS)</text>
-<rect x="30.0" y="5897.0" width="1250.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-<text x="38.0" y="5914.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Id</text>
-<text x="98.0" y="5914.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From</text>
-<text x="528.0" y="5914.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To</text>
-<text x="998.0" y="5914.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">AWG</text>
-<text x="1068.0" y="5914.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Colour</text>
-<text x="1148.0" y="5914.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
-<line x1="30" y1="5950.0" x2="1280" y2="5950.0" stroke="#d0d7de"/>
-<text x="38.0" y="5938.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N185</text>
-<text x="98.0" y="5938.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The cabin + post's inner end (C04 in from the Power Box on its outer end)</text>
-<text x="528.0" y="5938.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + bar, 20 x 3 mm tinned copper (P318)</text>
-<text x="998.0" y="5938.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bar</text>
-<text x="1068.0" y="5938.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<text x="1148.0" y="5938.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The post's stud …</text>
-<line x1="30" y1="5994.0" x2="1280" y2="5994.0" stroke="#d0d7de"/>
-<text x="38.0" y="5965.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N186</text>
-<text x="98.0" y="5965.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The cabin + post's cabin end: the 2151 dual MRBF block on its stud (P313)</text>
-<text x="528.0" y="5965.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF-FRB 80 A -&gt; C03 to the FRB; MRBF-PMU 150 A -&gt; C10 to the PMU-24 (D-803,</text>
-<text x="528.0" y="5982.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-806)</text>
-<text x="998.0" y="5965.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2</text>
-<text x="1068.0" y="5965.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<text x="1148.0" y="5965.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The 2151 bolted on …</text>
-<line x1="30" y1="6021.0" x2="1280" y2="6021.0" stroke="#d0d7de"/>
-<text x="38.0" y="6009.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N187</text>
-<text x="98.0" y="6009.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + bar</text>
-<text x="528.0" y="6009.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The bay's red booted post -&gt; C15 to the starter's B+</text>
-<text x="998.0" y="6009.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bar</text>
-<text x="1068.0" y="6009.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<text x="1148.0" y="6009.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The cranking …</text>
-<line x1="30" y1="6048.0" x2="1280" y2="6048.0" stroke="#d0d7de"/>
-<text x="38.0" y="6036.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N188</text>
-<text x="98.0" y="6036.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + bar</text>
-<text x="528.0" y="6036.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F18's MIDI base (P317, 04980902ZXT class) input; F18 100 A</text>
-<text x="998.0" y="6036.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bar</text>
-<text x="1068.0" y="6036.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<text x="1148.0" y="6036.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The alternator's …</text>
-<line x1="30" y1="6075.0" x2="1280" y2="6075.0" stroke="#d0d7de"/>
-<text x="38.0" y="6063.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N189</text>
-<text x="98.0" y="6063.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F18's output</text>
-<text x="528.0" y="6063.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The bay's second red booted post -&gt; C07 from the alternator's B+</text>
-<text x="998.0" y="6063.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bar</text>
-<text x="1068.0" y="6063.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<text x="1148.0" y="6063.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07 6 AWG (D-795, …</text>
-<line x1="30" y1="6119.0" x2="1280" y2="6119.0" stroke="#d0d7de"/>
-<text x="38.0" y="6090.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N190</text>
-<text x="98.0" y="6090.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + bar</text>
-<text x="528.0" y="6090.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + jump terminal's stud (P315, Cole Hersee 46210-02 class) up through the cover's</text>
-<text x="528.0" y="6107.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">top</text>
-<text x="998.0" y="6090.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bar</text>
-<text x="1068.0" y="6090.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<text x="1148.0" y="6090.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Under its red flip …</text>
-<line x1="30" y1="6163.0" x2="1280" y2="6163.0" stroke="#d0d7de"/>
-<text x="38.0" y="6134.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N191</text>
-<text x="98.0" y="6134.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The cabin - post's inner end (C11 from the battery's clamp stud and C16 from</text>
-<text x="98.0" y="6151.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the FRB on its cabin end)</text>
-<text x="528.0" y="6134.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The - bar</text>
-<text x="998.0" y="6134.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bar</text>
-<text x="1068.0" y="6134.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
-<text x="1148.0" y="6134.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The firewall's star …</text>
-<line x1="30" y1="6207.0" x2="1280" y2="6207.0" stroke="#d0d7de"/>
-<text x="38.0" y="6178.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N192</text>
-<text x="98.0" y="6178.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The - bar</text>
-<text x="528.0" y="6178.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The bay's black booted post -&gt; C17 to the engine block; the - jump terminal's stud</text>
-<text x="528.0" y="6195.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(46210-03 class); the EMU Black's three power grounds (N133); the APD12's -</text>
-<text x="998.0" y="6178.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bar</text>
-<text x="1068.0" y="6178.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
-<text x="1148.0" y="6178.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The cranking return …</text>
-<line x1="30" y1="6234.0" x2="1280" y2="6234.0" stroke="#d0d7de"/>
-<text x="38.0" y="6222.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N193</text>
-<text x="98.0" y="6222.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The APD12 + lead (P260)</text>
-<text x="528.0" y="6222.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + bar, a light lead (it carries no current until a load dump)</text>
-<text x="998.0" y="6222.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">16</text>
-<text x="1068.0" y="6222.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<text x="1148.0" y="6222.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Sterling's: light …</text>
-<path d="M30.0,6258.0 L66.0,6258.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M30.0,6258.0 L66.0,6258.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="76.0" y="6262.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<path d="M123.6,6258.0 L159.6,6258.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M123.6,6258.0 L159.6,6258.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="169.6" y="6262.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
-<path d="M217.3,6258.0 L253.3,6258.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M217.3,6258.0 L253.3,6258.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="263.3" y="6262.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ORN</text>
-<text x="30.0" y="6288.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
+<text x="670.0" y="190.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">a printed ASA cover over it, the jump posts through its top · 2026-10-26 (D-823): redrawn to the makers'</text>
+<text x="670.0" y="208.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">figures - the plate 248 x 232, the cover 102 deep for the DRBF-1A; the spot is Y156's · 2026-10-27 (D-824):</text>
+<text x="670.0" y="226.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">two studs through the firewall under a bay cap - the engine leg's DRB went to its own box (BHD); the bars,</text>
+<text x="670.0" y="244.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the divider, the jump terminals, the MIDI base and the three bay posts went with it</text>
+<text x="30.0" y="272.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">WHAT IT HOLDS</text>
+<text x="30.0" y="290.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Two Littelfuse JBPT pass-thru studs, red + and black - about 75 mm apart, each its own junction - no bars (D-824). The + stud: on its cabin end C04's lug and the Blue Sea 2151 dual MRBF (MRBF-FRB 80 A to C03,</text>
+<text x="30.0" y="308.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">MRBF-PMU 150 A to C10, D-803); on its bay end C15's lug and F18 (100 A MRBF) on a Blue Sea 5191 pointing up the firewall, C07's lug on its stud. The - stud: on its cabin end C11's and C16's lugs and the EMU Black's</text>
+<text x="30.0" y="326.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">three power grounds (D-681); on its bay end C17's lug. The jump points are the two studs' bay ends under the cap's flip lids. The APD12 load-dump clamp on the cabin side's backing plate, outboard below the - stud, its</text>
+<text x="30.0" y="344.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">leads to both studs (D-676). The ground star JMP (D-805)</text>
+<text x="30.0" y="372.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">HOW IT JOINS THE HARNESS</text>
+<text x="30.0" y="390.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Cabin side, under a red and a black boot: C04 (1/0, from the Power Box) and through the 2151 C03 (2 AWG, to the FRB) and C10 (2 AWG, to the PMU-24) on the +; C11 (1/0, from the battery's clamp stud), C16 (4 AWG,</text>
+<text x="30.0" y="408.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">from the FRB) and the EMU Black's grounds on the -. Bay side, under the cap: C15 (1/0, to the starter) and C07 (6 AWG, from the alternator, through F18) on the +; C17 (1/0, to the engine block) on the -, the three out</text>
+<text x="30.0" y="426.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">through grommets in the cap's underside. Every end a ring lug on a stud (D-801, D-824). The engine leg crosses the firewall on its own beside it, through the Engine Bulkhead (DP-BHD)</text>
+<text x="30.0" y="454.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">FUSES IN THE BOX</text>
+<rect x="30.0" y="466.0" width="1150.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="38.0" y="483.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Fuse</text>
+<text x="128.0" y="483.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Rating</text>
+<text x="218.0" y="483.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Feeds</text>
+<text x="858.0" y="483.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Fed from</text>
+<line x1="30" y1="553.0" x2="1180" y2="553.0" stroke="#d0d7de"/>
+<text x="38.0" y="507.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F18</text>
+<text x="128.0" y="507.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">100 A</text>
+<text x="218.0" y="507.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Alternator B+ cable (6 AWG). Swap-time work (D-468): the 160 A alternator (engine D-457) gets a new 2</text>
+<text x="218.0" y="524.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">AWG-or-larger cable and a 200-250 A fuse in place of this 100 A and C07, in the bay that is rebuilt anyway - nothing</text>
+<text x="218.0" y="541.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bought now changes</text>
+<text x="858.0" y="507.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The alternator's B+ on C07 (the fuse protects C07 from the</text>
+<text x="858.0" y="524.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">battery's side: the + stud)</text>
+<line x1="30" y1="597.0" x2="1180" y2="597.0" stroke="#d0d7de"/>
+<text x="38.0" y="568.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF-FRB</text>
+<text x="128.0" y="568.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">80 A</text>
+<text x="218.0" y="568.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The FRB, alone, on C03 (2 AWG): 80 A, under the cable's 210 A and above the board's realistic 60 A, so its copper is</text>
+<text x="218.0" y="585.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">not left behind a fuse it could outlast (D-803, Y165)</text>
+<text x="858.0" y="568.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's + stud, from C04 (the Power Box's 250 A</text>
+<text x="858.0" y="585.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF)</text>
+<line x1="30" y1="641.0" x2="1180" y2="641.0" stroke="#d0d7de"/>
+<text x="38.0" y="612.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF-PMU</text>
+<text x="128.0" y="612.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">150 A</text>
+<text x="218.0" y="612.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The PMU-24 on C10 (2 AWG); the PMU-24's channels are limited by its own soft fuses (pins.enable_a) and the unit's</text>
+<text x="218.0" y="629.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">170 A (00-CAR S-028)</text>
+<text x="858.0" y="612.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's + stud, from C04 (MRBF, 250 A)</text>
+<text x="30.0" y="665.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ITS HEAVY CABLES</text>
+<rect x="30.0" y="677.0" width="1250.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="38.0" y="694.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Cable</text>
+<text x="108.0" y="694.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Run</text>
+<text x="868.0" y="694.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">AWG</text>
+<text x="938.0" y="694.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
+<line x1="30" y1="866.0" x2="1280" y2="866.0" stroke="#d0d7de"/>
+<text x="38.0" y="718.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C03</text>
+<text x="108.0" y="718.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's + stud's cabin end -&gt; the 2151 dual MRBF block on it -&gt; C03's lug on the 80 A fuse's stud (MRBF-FRB, D-803) -&gt; the FRB's red</text>
+<text x="108.0" y="735.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">booted 3/8 post on its passenger end (D-801) (D-796, D-824)</text>
+<text x="868.0" y="718.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2</text>
+<text x="938.0" y="718.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured; 2 ft more than the</text>
+<text x="938.0" y="735.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">old footwell panel's run for the climb to the dash top (D-727).</text>
+<text x="938.0" y="752.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Its lugs 2 AWG 5/16 (M8) at the FRB (P064), 11 N-m at most on</text>
+<text x="938.0" y="769.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the post (00-CAR SP-8329) · · 2026-10-22 (D-793): quick plugs at</text>
+<text x="938.0" y="786.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">both ends: the Power Box's red and the FRB's feed (8 mm) · · ·</text>
+<text x="938.0" y="803.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22 (D-796): no longer from the Power Box's Class-T - a</text>
+<text x="938.0" y="820.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">short 2 AWG from the jump box through the firewall to the</text>
+<text x="938.0" y="837.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB; confirm the length with the boxes' places · · · 2026-10-22:</text>
+<text x="938.0" y="854.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">its FRB end a lug on the FRB's red post (D-801)</text>
+<line x1="30" y1="1046.0" x2="1280" y2="1046.0" stroke="#d0d7de"/>
+<text x="38.0" y="881.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04</text>
+<text x="108.0" y="881.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF -&gt; the Power Box's red booted post -&gt; the jump box's + stud's cabin end, a 1/0 lug at its base (D-801, D-824), forward along the</text>
+<text x="108.0" y="898.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">passenger side, not the tunnel (D-729, D-792)</text>
+<text x="868.0" y="881.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="881.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured · · 2026-10-22 (D-793):</text>
+<text x="938.0" y="898.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">quick plugs at both ends: the Power Box's red and the jump</text>
+<text x="938.0" y="915.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's (10.3 mm) · · · 2026-10-22 (D-795): its jump box end is the</text>
+<text x="938.0" y="932.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">cabin-side red quick plug, through the firewall · · · 2026-10-22</text>
+<text x="938.0" y="949.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-796): the car's one feed forward - the starter, the</text>
+<text x="938.0" y="966.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">alternator's charge and the electronics all on it, its 250 A</text>
+<text x="938.0" y="983.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF at the disconnect · · · 2026-10-22 (D-797): its jump box</text>
+<text x="938.0" y="1000.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end a 1/0 lug on the cabin-side + post · · · 2026-10-22 (D-801):</text>
+<text x="938.0" y="1017.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">both ends ring lugs - the Power Box's red + post, the jump</text>
+<text x="938.0" y="1034.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's cabin + post</text>
+<line x1="30" y1="1294.0" x2="1280" y2="1294.0" stroke="#d0d7de"/>
+<text x="38.0" y="1061.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07</text>
+<text x="108.0" y="1061.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Alternator B+ -&gt; F18's 5191 on the jump box's + stud's bay end, a lug on the 5191's M8 stud (D-801, D-824)</text>
+<text x="868.0" y="1061.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">6</text>
+<text x="938.0" y="1061.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The BP's 65 A</text>
+<text x="938.0" y="1078.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">alternator for W1 (engine AC02); swap-time work at W2</text>
+<text x="938.0" y="1095.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-468, D-701): replaced by a 2 AWG-or-larger cable on a</text>
+<text x="938.0" y="1112.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">200-250 A fuse for the 160 A alternator · · 2026-10-22 (D-793): a</text>
+<text x="938.0" y="1129.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">quick plug at the jump box; the alternator's B+ stud stays a</text>
+<text x="938.0" y="1146.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bolted lug · · · 2026-10-22 (D-795): into the jump box's inboard</text>
+<text x="938.0" y="1163.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wall on the firewall, a 5.7 mm quick plug, F18 inside · · ·</text>
+<text x="938.0" y="1180.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22: its jump box end a lug on the bay side's red post</text>
+<text x="938.0" y="1197.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">to F18 (D-801) · 2026-10-26 (D-823): its post stands in the posts'</text>
+<text x="938.0" y="1214.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">angle on the cover's top, outboard of the - jump terminal, not</text>
+<text x="938.0" y="1231.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">in the inboard wall (the wall holds the DRB flange and the</text>
+<text x="938.0" y="1248.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">two cranking posts); its lug forward, the run down the box's</text>
+<text x="938.0" y="1265.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">front · 2026-10-27 (D-824): its jump box end a 6 AWG M8 lug</text>
+<text x="938.0" y="1282.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">on F18's 5191, under the cap - no post of its own</text>
+<line x1="30" y1="1474.0" x2="1280" y2="1474.0" stroke="#d0d7de"/>
+<text x="38.0" y="1309.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C10</text>
+<text x="108.0" y="1309.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's + stud's cabin end -&gt; the 2151's 150 A fuse stud (MRBF-PMU, D-803) -&gt; the PMU-24's stud behind the glovebox, a lug on its</text>
+<text x="108.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">stud (D-801) (D-731, D-798, D-824)</text>
+<text x="868.0" y="1309.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2</text>
+<text x="938.0" y="1309.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured: the PMU-24 sits</text>
+<text x="938.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">near the FRB behind the glovebox, its place set with the</text>
+<text x="938.0" y="1343.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">harness (D-731). Protected, as C03, by the Class-T in the bin</text>
+<text x="938.0" y="1360.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box - one 2 AWG run on (D-765) · · 2026-10-22 (D-793): quick</text>
+<text x="938.0" y="1377.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plugs at both ends: the FRB's feed out and the PMU-24's (8</text>
+<text x="938.0" y="1394.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">mm) · · · 2026-10-22 (D-796): protected, as C03, by the jump</text>
+<text x="938.0" y="1411.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's 150 A MRBF (MRBF-FRB) now the Class-T is gone · · ·</text>
+<text x="938.0" y="1428.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22 (D-798): from the jump box, not the FRB - its jump</text>
+<text x="938.0" y="1445.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box end a lug, its PMU end a quick plug · · · 2026-10-22: its</text>
+<text x="938.0" y="1462.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PMU end a lug on the PMU-24's own M6 stud (D-801)</text>
+<line x1="30" y1="1654.0" x2="1280" y2="1654.0" stroke="#d0d7de"/>
+<text x="38.0" y="1489.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C11</text>
+<text x="108.0" y="1489.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The Power Box's black booted post (inside, to the battery's - clamp stud, D-803) -&gt; the jump box's - stud's cabin end (D-801, D-824);</text>
+<text x="108.0" y="1506.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">through the stud to C17 and the block - the dedicated cranking return (D-729)</text>
+<text x="868.0" y="1489.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="1489.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The only home for</text>
+<text x="938.0" y="1506.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">this conductor: the heavy battery and bond cables live here</text>
+<text x="938.0" y="1523.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">and are bought from here (P062 / P097); grounds holds the</text>
+<text x="938.0" y="1540.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">zone returns (A9, 2026-09-21) · · 2026-10-22 (D-793): quick</text>
+<text x="938.0" y="1557.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plugs at both ends: the Power Box's black and the jump box's</text>
+<text x="938.0" y="1574.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground post (10.3 mm) · · · 2026-10-22 (D-795): it ends at the</text>
+<text x="938.0" y="1591.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">jump box on the firewall, through its cabin side · · ·</text>
+<text x="938.0" y="1608.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22 (D-797): its jump box end a 1/0 lug on the</text>
+<text x="938.0" y="1625.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">cabin-side - post · · · 2026-10-22 (D-801): both ends ring lugs -</text>
+<text x="938.0" y="1642.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the Power Box's black - post, the jump box's cabin - post</text>
+<line x1="30" y1="1851.0" x2="1280" y2="1851.0" stroke="#d0d7de"/>
+<text x="38.0" y="1669.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C15</text>
+<text x="108.0" y="1669.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's + stud's bay end, a 1/0 lug at its base (D-824) -&gt; starter B+ stud, a short lead (D-609); at the swap only this lead changes</text>
+<text x="868.0" y="1669.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="1669.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm - not measured; the jump post's place is the CAD</text>
+<text x="938.0" y="1686.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pass's (Y74) · D-675: 2.74 ft along the Design page's route to</text>
+<text x="938.0" y="1703.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the BP's starter, x1.5 - confirm · · 2026-10-22 (D-793): a quick</text>
+<text x="938.0" y="1720.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plug at the jump box; the starter's B+ stud stays a bolted lug</text>
+<text x="938.0" y="1737.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(10.3 mm) · · · 2026-10-22 (D-795): from the jump box's inboard</text>
+<text x="938.0" y="1754.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wall on the firewall, a quick plug, to the starter · · ·</text>
+<text x="938.0" y="1771.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22: its jump box end a lug on the bay side's red post</text>
+<text x="938.0" y="1788.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-801) · 2026-10-26 (D-823): its post low in the inboard wall</text>
+<text x="938.0" y="1805.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">above the DRB flange, C17's stacked over it; its lug up the wall</text>
+<text x="938.0" y="1822.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">· 2026-10-27 (D-824): its jump box end a 1/0 lug on the + stud's</text>
+<text x="938.0" y="1839.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bay end, under the cap; the stud's place is Y156's</text>
+<line x1="30" y1="1980.0" x2="1280" y2="1980.0" stroke="#d0d7de"/>
+<text x="38.0" y="1866.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C16</text>
+<text x="108.0" y="1866.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The FRB's black booted 3/8 post on its passenger end (D-801) -&gt; the jump box's - stud's cabin end, a 4 AWG lug - the ground star at the</text>
+<text x="108.0" y="1883.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">firewall (D-796, D-797, D-824)</text>
+<text x="868.0" y="1866.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4</text>
+<text x="938.0" y="1866.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured: 4 AWG as D-677's</text>
+<text x="938.0" y="1883.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground bar lead; lugs 4 AWG M10 (P298), 20 N-m at most on</text>
+<text x="938.0" y="1900.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the post (00-CAR SP-8329) · · 2026-10-22 (D-793): quick plugs at</text>
+<text x="938.0" y="1917.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">both ends: the FRB's ground and the chassis ground point (8</text>
+<text x="938.0" y="1934.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">mm) · · · 2026-10-22 (D-796): to the jump box's - post, not a</text>
+<text x="938.0" y="1951.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">chassis point · · · 2026-10-22: its FRB end a lug on the FRB's</text>
+<text x="938.0" y="1968.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">black post (D-801)</text>
+<line x1="30" y1="2109.0" x2="1280" y2="2109.0" stroke="#d0d7de"/>
+<text x="38.0" y="1995.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C17</text>
+<text x="108.0" y="1995.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's - stud's bay end, a 1/0 lug (D-824) -&gt; the engine block: the bond and cranking return C11 makes through the stud</text>
+<text x="868.0" y="1995.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="1995.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm - not measured: the block's end a bolted lug on a</text>
+<text x="938.0" y="2012.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">block boss by the starter, the box's a 10.3 mm quick plug</text>
+<text x="938.0" y="2029.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-793, D-795) · · · 2026-10-22: its jump box end a lug on the</text>
+<text x="938.0" y="2046.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bay side's black post (D-801) · 2026-10-26 (D-823): its post in</text>
+<text x="938.0" y="2063.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the inboard wall over C15's; its lug forward · 2026-10-27</text>
+<text x="938.0" y="2080.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-824): both ends bolted lugs - the box's on the - stud's bay</text>
+<text x="938.0" y="2097.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end under the cap; no quick plug anywhere (D-801)</text>
+<text x="30.0" y="2133.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">INSIDE THE BOX: EVERY CONNECTION (9, NODE_CONDUCTORS)</text>
+<rect x="30.0" y="2145.0" width="1250.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="38.0" y="2162.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Id</text>
+<text x="98.0" y="2162.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From</text>
+<text x="528.0" y="2162.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To</text>
+<text x="998.0" y="2162.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">AWG</text>
+<text x="1068.0" y="2162.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Colour</text>
+<text x="1148.0" y="2162.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
+<line x1="30" y1="2215.0" x2="1280" y2="2215.0" stroke="#d0d7de"/>
+<text x="38.0" y="2186.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N185</text>
+<text x="98.0" y="2186.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's cabin end (a Littelfuse JBPT pass-thru stud through the firewall,</text>
+<text x="98.0" y="2203.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">P314)</text>
+<text x="528.0" y="2186.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04's 1/0 lug at the stud's base, in from the Power Box</text>
+<text x="998.0" y="2186.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="1068.0" y="2186.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<text x="1148.0" y="2186.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The stud is the …</text>
+<line x1="30" y1="2259.0" x2="1280" y2="2259.0" stroke="#d0d7de"/>
+<text x="38.0" y="2230.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N186</text>
+<text x="98.0" y="2230.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's cabin end, over C04's lug: the Blue Sea 2151 dual MRBF block</text>
+<text x="98.0" y="2247.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(P313)</text>
+<text x="528.0" y="2230.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF-FRB 80 A -&gt; C03 to the FRB; MRBF-PMU 150 A -&gt; C10 to the PMU-24 (D-803,</text>
+<text x="528.0" y="2247.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-806)</text>
+<text x="998.0" y="2230.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2</text>
+<text x="1068.0" y="2230.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<text x="1148.0" y="2230.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The 2151 on the …</text>
+<line x1="30" y1="2286.0" x2="1280" y2="2286.0" stroke="#d0d7de"/>
+<text x="38.0" y="2274.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N187</text>
+<text x="98.0" y="2274.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's bay end</text>
+<text x="528.0" y="2274.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C15's 1/0 lug at the stud's base -&gt; the starter's B+</text>
+<text x="998.0" y="2274.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="1068.0" y="2274.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<text x="1148.0" y="2274.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The cranking …</text>
+<line x1="30" y1="2313.0" x2="1280" y2="2313.0" stroke="#d0d7de"/>
+<text x="38.0" y="2301.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N188</text>
+<text x="98.0" y="2301.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's bay end, over C15's lug</text>
+<text x="528.0" y="2301.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F18's Blue Sea 5191 MRBF block (P317), F18 100 A</text>
+<text x="998.0" y="2301.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">stud</text>
+<text x="1068.0" y="2301.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<text x="1148.0" y="2301.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The alternator's …</text>
+<line x1="30" y1="2340.0" x2="1280" y2="2340.0" stroke="#d0d7de"/>
+<text x="38.0" y="2328.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N189</text>
+<text x="98.0" y="2328.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F18's 5191 terminal stud (M8)</text>
+<text x="528.0" y="2328.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07's 6 AWG lug -&gt; the alternator's B+</text>
+<text x="998.0" y="2328.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">6</text>
+<text x="1068.0" y="2328.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<text x="1148.0" y="2328.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07 6 AWG (D-795, …</text>
+<line x1="30" y1="2367.0" x2="1280" y2="2367.0" stroke="#d0d7de"/>
+<text x="38.0" y="2355.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N190</text>
+<text x="98.0" y="2355.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's bay end</text>
+<text x="528.0" y="2355.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + jump point: a clamp on the stud's top nut, under the cap's red flip lid</text>
+<text x="998.0" y="2355.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">stud</text>
+<text x="1068.0" y="2355.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<text x="1148.0" y="2355.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">No separate jump …</text>
+<line x1="30" y1="2411.0" x2="1280" y2="2411.0" stroke="#d0d7de"/>
+<text x="38.0" y="2382.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N191</text>
+<text x="98.0" y="2382.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The - stud's cabin end (a JBPT pass-thru stud, under a black boot)</text>
+<text x="528.0" y="2382.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C11's 1/0 lug (from the battery's clamp stud) and C16's 4 AWG lug (from the FRB); the</text>
+<text x="528.0" y="2399.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">EMU Black's three power grounds in one ring lug (N133); the APD12's - lead</text>
+<text x="998.0" y="2382.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="1068.0" y="2382.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
+<text x="1148.0" y="2382.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The firewall's star, …</text>
+<line x1="30" y1="2455.0" x2="1280" y2="2455.0" stroke="#d0d7de"/>
+<text x="38.0" y="2426.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N192</text>
+<text x="98.0" y="2426.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The - stud's bay end</text>
+<text x="528.0" y="2426.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C17's 1/0 lug -&gt; the engine block; the - jump point, a clamp on the stud's top nut</text>
+<text x="528.0" y="2443.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">under the cap's black flip lid</text>
+<text x="998.0" y="2426.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="1068.0" y="2426.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
+<text x="1148.0" y="2426.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The cranking return …</text>
+<line x1="30" y1="2499.0" x2="1280" y2="2499.0" stroke="#d0d7de"/>
+<text x="38.0" y="2470.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N193</text>
+<text x="98.0" y="2470.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The APD12's + lead (P260), the APD12 on the cabin side's backing plate</text>
+<text x="528.0" y="2470.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's cabin end, under the post's nut over the 2151 (it carries no current until</text>
+<text x="528.0" y="2487.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">a load dump)</text>
+<text x="998.0" y="2470.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">16</text>
+<text x="1068.0" y="2470.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<text x="1148.0" y="2470.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Sterling's: light …</text>
+<text x="30.0" y="2523.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
 </svg>

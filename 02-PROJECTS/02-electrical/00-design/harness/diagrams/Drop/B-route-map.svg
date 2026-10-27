@@ -1,432 +1,437 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1408" height="1772" viewBox="0 0 1408 1772" font-family="Noto Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="2829" height="1892" viewBox="0 0 2829 1892" font-family="Noto Sans, sans-serif">
 <title>Drop - route map</title>
 <rect width="100%" height="100%" fill="#fff"/>
 <text x="30.0" y="40.0" font-size="20" text-anchor="start" font-weight="700" fill="#1f2328">DROP · B · ROUTE MAP</text>
 <text x="30.0" y="64.0" font-size="12" text-anchor="start" font-weight="400" fill="#57606a">Where every wire physically runs. Bundle order is branch order, so each wire peels off the outside of the bundle and nothing crosses. Lengths come from routes.ft once measured (M-2).</text>
-<path d="M200.0,150.0 L240.0,150.0 L270.0,180.0 L510.0,180.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,150.0 L240.0,150.0 L270.0,180.0 L510.0,180.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,168.0 L240.0,168.0 L270.0,198.0 L510.0,198.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,168.0 L240.0,168.0 L270.0,198.0 L510.0,198.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,186.0 L240.0,186.0 L270.0,216.0 L510.0,216.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,186.0 L240.0,186.0 L270.0,216.0 L510.0,216.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,204.0 L240.0,204.0 L270.0,234.0 L510.0,234.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,204.0 L240.0,204.0 L270.0,234.0 L510.0,234.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,222.0 L240.0,222.0 L270.0,252.0 L510.0,252.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,222.0 L240.0,222.0 L270.0,252.0 L510.0,252.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,240.0 L240.0,240.0 L270.0,270.0 L510.0,270.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,240.0 L240.0,240.0 L270.0,270.0 L510.0,270.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,258.0 L240.0,258.0 L270.0,288.0 L510.0,288.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,258.0 L240.0,258.0 L270.0,288.0 L510.0,288.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,276.0 L240.0,276.0 L270.0,306.0 L510.0,306.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,276.0 L240.0,276.0 L270.0,306.0 L510.0,306.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,294.0 L240.0,294.0 L270.0,324.0 L510.0,324.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,294.0 L240.0,294.0 L270.0,324.0 L510.0,324.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,312.0 L240.0,312.0 L270.0,342.0 L510.0,342.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,312.0 L240.0,312.0 L270.0,342.0 L510.0,342.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,330.0 L240.0,330.0 L270.0,360.0 L510.0,360.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,330.0 L240.0,330.0 L270.0,360.0 L510.0,360.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,348.0 L240.0,348.0 L270.0,378.0 L510.0,378.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,348.0 L240.0,348.0 L270.0,378.0 L510.0,378.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,366.0 L240.0,366.0 L270.0,396.0 L510.0,396.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,366.0 L240.0,366.0 L270.0,396.0 L510.0,396.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,384.0 L240.0,384.0 L270.0,414.0 L510.0,414.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,384.0 L240.0,384.0 L270.0,414.0 L510.0,414.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,402.0 L240.0,402.0 L270.0,432.0 L510.0,432.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,402.0 L240.0,402.0 L270.0,432.0 L510.0,432.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,420.0 L240.0,420.0 L270.0,450.0 L510.0,450.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,420.0 L240.0,420.0 L270.0,450.0 L510.0,450.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,438.0 L240.0,438.0 L270.0,468.0 L510.0,468.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,438.0 L240.0,438.0 L270.0,468.0 L510.0,468.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,456.0 L240.0,456.0 L270.0,486.0 L510.0,486.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,456.0 L240.0,456.0 L270.0,486.0 L510.0,486.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,474.0 L240.0,474.0 L270.0,504.0 L510.0,504.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,474.0 L240.0,474.0 L270.0,504.0 L510.0,504.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,492.0 L240.0,492.0 L270.0,522.0 L510.0,522.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,492.0 L240.0,492.0 L270.0,522.0 L510.0,522.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,510.0 L240.0,510.0 L270.0,540.0 L510.0,540.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,510.0 L240.0,510.0 L270.0,540.0 L510.0,540.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,528.0 L240.0,528.0 L270.0,558.0 L510.0,558.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,528.0 L240.0,528.0 L270.0,558.0 L510.0,558.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,546.0 L240.0,546.0 L270.0,576.0 L510.0,576.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,546.0 L240.0,546.0 L270.0,576.0 L510.0,576.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,564.0 L240.0,564.0 L270.0,594.0 L510.0,594.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,564.0 L240.0,564.0 L270.0,594.0 L510.0,594.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,582.0 L240.0,582.0 L270.0,612.0 L510.0,612.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,582.0 L240.0,582.0 L270.0,612.0 L510.0,612.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,600.0 L240.0,600.0 L270.0,630.0 L510.0,630.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,600.0 L240.0,600.0 L270.0,630.0 L510.0,630.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,618.0 L240.0,618.0 L270.0,648.0 L510.0,648.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,618.0 L240.0,618.0 L270.0,648.0 L510.0,648.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,636.0 L240.0,636.0 L270.0,666.0 L510.0,666.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,636.0 L240.0,636.0 L270.0,666.0 L510.0,666.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,654.0 L240.0,654.0 L270.0,684.0 L510.0,684.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,654.0 L240.0,654.0 L270.0,684.0 L510.0,684.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,672.0 L240.0,672.0 L270.0,702.0 L510.0,702.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,672.0 L240.0,672.0 L270.0,702.0 L510.0,702.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,690.0 L240.0,690.0 L270.0,720.0 L510.0,720.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,690.0 L240.0,690.0 L270.0,720.0 L510.0,720.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,708.0 L240.0,708.0 L270.0,738.0 L510.0,738.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,708.0 L240.0,708.0 L270.0,738.0 L510.0,738.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,726.0 L240.0,726.0 L270.0,756.0 L510.0,756.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,726.0 L240.0,726.0 L270.0,756.0 L510.0,756.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,744.0 L240.0,744.0 L270.0,774.0 L510.0,774.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,744.0 L240.0,744.0 L270.0,774.0 L510.0,774.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,762.0 L240.0,762.0 L270.0,792.0 L510.0,792.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,762.0 L240.0,762.0 L270.0,792.0 L510.0,792.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,780.0 L240.0,780.0 L270.0,810.0 L510.0,810.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,780.0 L240.0,780.0 L270.0,810.0 L510.0,810.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,798.0 L240.0,798.0 L270.0,828.0 L510.0,828.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,798.0 L240.0,798.0 L270.0,828.0 L510.0,828.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,816.0 L240.0,816.0 L270.0,846.0 L510.0,846.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,816.0 L240.0,816.0 L270.0,846.0 L510.0,846.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,834.0 L240.0,834.0 L270.0,864.0 L510.0,864.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,834.0 L240.0,834.0 L270.0,864.0 L510.0,864.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,852.0 L240.0,852.0 L270.0,882.0 L510.0,882.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,852.0 L240.0,852.0 L270.0,882.0 L510.0,882.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,870.0 L240.0,870.0 L270.0,900.0 L510.0,900.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,870.0 L240.0,870.0 L270.0,900.0 L510.0,900.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,888.0 L240.0,888.0 L270.0,918.0 L510.0,918.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,888.0 L240.0,888.0 L270.0,918.0 L510.0,918.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,906.0 L240.0,906.0 L270.0,936.0 L510.0,936.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,906.0 L240.0,906.0 L270.0,936.0 L510.0,936.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,924.0 L240.0,924.0 L270.0,954.0 L510.0,954.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,924.0 L240.0,924.0 L270.0,954.0 L510.0,954.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,942.0 L240.0,942.0 L270.0,972.0 L510.0,972.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,942.0 L240.0,942.0 L270.0,972.0 L510.0,972.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,960.0 L240.0,960.0 L270.0,990.0 L510.0,990.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,960.0 L240.0,960.0 L270.0,990.0 L510.0,990.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,978.0 L240.0,978.0 L270.0,1008.0 L510.0,1008.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,978.0 L240.0,978.0 L270.0,1008.0 L510.0,1008.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,996.0 L240.0,996.0 L270.0,1026.0 L510.0,1026.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,996.0 L240.0,996.0 L270.0,1026.0 L510.0,1026.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1014.0 L240.0,1014.0 L270.0,1044.0 L510.0,1044.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1014.0 L240.0,1014.0 L270.0,1044.0 L510.0,1044.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1032.0 L240.0,1032.0 L270.0,1062.0 L510.0,1062.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1032.0 L240.0,1032.0 L270.0,1062.0 L510.0,1062.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1050.0 L240.0,1050.0 L270.0,1080.0 L510.0,1080.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1050.0 L240.0,1050.0 L270.0,1080.0 L510.0,1080.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1068.0 L240.0,1068.0 L270.0,1098.0 L510.0,1098.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1068.0 L240.0,1068.0 L270.0,1098.0 L510.0,1098.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1086.0 L240.0,1086.0 L270.0,1116.0 L510.0,1116.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1086.0 L240.0,1086.0 L270.0,1116.0 L510.0,1116.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1104.0 L240.0,1104.0 L270.0,1134.0 L510.0,1134.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1104.0 L240.0,1104.0 L270.0,1134.0 L510.0,1134.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1122.0 L240.0,1122.0 L270.0,1152.0 L510.0,1152.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1122.0 L240.0,1122.0 L270.0,1152.0 L510.0,1152.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1140.0 L240.0,1140.0 L270.0,1170.0 L510.0,1170.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1140.0 L240.0,1140.0 L270.0,1170.0 L510.0,1170.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1158.0 L240.0,1158.0 L270.0,1188.0 L510.0,1188.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1158.0 L240.0,1158.0 L270.0,1188.0 L510.0,1188.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1176.0 L240.0,1176.0 L270.0,1206.0 L510.0,1206.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1176.0 L240.0,1176.0 L270.0,1206.0 L510.0,1206.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1194.0 L240.0,1194.0 L270.0,1224.0 L510.0,1224.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1194.0 L240.0,1194.0 L270.0,1224.0 L510.0,1224.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1212.0 L240.0,1212.0 L270.0,1242.0 L510.0,1242.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1212.0 L240.0,1212.0 L270.0,1242.0 L510.0,1242.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1230.0 L240.0,1230.0 L270.0,1260.0 L510.0,1260.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1230.0 L240.0,1230.0 L270.0,1260.0 L510.0,1260.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1248.0 L240.0,1248.0 L270.0,1278.0 L510.0,1278.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1248.0 L240.0,1248.0 L270.0,1278.0 L510.0,1278.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1266.0 L240.0,1266.0 L270.0,1296.0 L510.0,1296.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1266.0 L240.0,1266.0 L270.0,1296.0 L510.0,1296.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1284.0 L240.0,1284.0 L270.0,1314.0 L510.0,1314.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1284.0 L240.0,1284.0 L270.0,1314.0 L510.0,1314.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1302.0 L240.0,1302.0 L270.0,1332.0 L510.0,1332.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1302.0 L240.0,1302.0 L270.0,1332.0 L510.0,1332.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1320.0 L240.0,1320.0 L270.0,1350.0 L510.0,1350.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1320.0 L240.0,1320.0 L270.0,1350.0 L510.0,1350.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1338.0 L240.0,1338.0 L270.0,1368.0 L510.0,1368.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1338.0 L240.0,1338.0 L270.0,1368.0 L510.0,1368.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1356.0 L240.0,1356.0 L270.0,1386.0 L510.0,1386.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1356.0 L240.0,1356.0 L270.0,1386.0 L510.0,1386.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1374.0 L240.0,1374.0 L270.0,1404.0 L510.0,1404.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1374.0 L240.0,1374.0 L270.0,1404.0 L510.0,1404.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1392.0 L240.0,1392.0 L270.0,1422.0 L510.0,1422.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1392.0 L240.0,1392.0 L270.0,1422.0 L510.0,1422.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1410.0 L240.0,1410.0 L270.0,1440.0 L510.0,1440.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1410.0 L240.0,1410.0 L270.0,1440.0 L510.0,1440.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1428.0 L240.0,1428.0 L270.0,1458.0 L510.0,1458.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1428.0 L240.0,1428.0 L270.0,1458.0 L510.0,1458.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1446.0 L240.0,1446.0 L270.0,1476.0 L510.0,1476.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1446.0 L240.0,1446.0 L270.0,1476.0 L510.0,1476.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1464.0 L240.0,1464.0 L270.0,1494.0 L510.0,1494.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1464.0 L240.0,1464.0 L270.0,1494.0 L510.0,1494.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1482.0 L240.0,1482.0 L270.0,1512.0 L510.0,1512.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1482.0 L240.0,1482.0 L270.0,1512.0 L510.0,1512.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1500.0 L240.0,1500.0 L270.0,1530.0 L510.0,1530.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1500.0 L240.0,1500.0 L270.0,1530.0 L510.0,1530.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1518.0 L240.0,1518.0 L270.0,1548.0 L510.0,1548.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1518.0 L240.0,1518.0 L270.0,1548.0 L510.0,1548.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1536.0 L240.0,1536.0 L270.0,1566.0 L510.0,1566.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1536.0 L240.0,1536.0 L270.0,1566.0 L510.0,1566.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<path d="M200.0,1554.0 L240.0,1554.0 L270.0,1584.0 L510.0,1584.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M200.0,1554.0 L240.0,1554.0 L270.0,1584.0 L510.0,1584.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<rect x="50.0" y="116.0" width="150.0" height="1472.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
-<text x="125.0" y="136.0" font-size="13" text-anchor="middle" font-weight="700" fill="#1f2328">FRB · PMU-24</text>
-<text x="190.0" y="154.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 1</text>
-<text x="190.0" y="172.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 2</text>
-<text x="190.0" y="190.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 3</text>
-<text x="190.0" y="208.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 5</text>
-<text x="190.0" y="226.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 6</text>
-<text x="190.0" y="244.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 7</text>
-<text x="190.0" y="262.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 8</text>
-<text x="190.0" y="280.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 10</text>
-<text x="190.0" y="298.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 11</text>
-<text x="190.0" y="316.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 12</text>
-<text x="190.0" y="334.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 13</text>
-<text x="190.0" y="352.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 14</text>
-<text x="190.0" y="370.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 15</text>
-<text x="190.0" y="388.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 16</text>
-<text x="190.0" y="406.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 17</text>
-<text x="190.0" y="424.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 19</text>
-<text x="190.0" y="442.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 20</text>
-<text x="190.0" y="460.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 21</text>
-<text x="190.0" y="478.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 22</text>
-<text x="190.0" y="496.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 25</text>
-<text x="190.0" y="514.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 26</text>
-<text x="190.0" y="532.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 27</text>
-<text x="190.0" y="550.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 28</text>
-<text x="190.0" y="568.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 29</text>
-<text x="190.0" y="586.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 30</text>
-<text x="190.0" y="604.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 31</text>
-<text x="190.0" y="622.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 32</text>
-<text x="190.0" y="640.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 33</text>
-<text x="190.0" y="658.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 34</text>
-<text x="190.0" y="676.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 35</text>
-<text x="190.0" y="694.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 36</text>
-<text x="190.0" y="712.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 37</text>
-<text x="190.0" y="730.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 38</text>
-<text x="190.0" y="748.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 39</text>
-<text x="190.0" y="766.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 40</text>
-<text x="190.0" y="784.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 41</text>
-<text x="190.0" y="802.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 42</text>
-<text x="190.0" y="820.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 45</text>
-<text x="190.0" y="838.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 46</text>
-<text x="190.0" y="856.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 47</text>
-<text x="190.0" y="874.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 50</text>
-<text x="190.0" y="892.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 52</text>
-<text x="190.0" y="910.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 53</text>
-<text x="190.0" y="928.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 56</text>
-<text x="190.0" y="946.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 57</text>
-<text x="190.0" y="964.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 58</text>
-<text x="190.0" y="982.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 59</text>
-<text x="190.0" y="1000.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 61</text>
-<text x="190.0" y="1018.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 62</text>
-<text x="190.0" y="1036.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 65</text>
-<text x="190.0" y="1054.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 66</text>
-<text x="190.0" y="1072.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 67</text>
-<text x="190.0" y="1090.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 68</text>
-<text x="190.0" y="1108.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 69</text>
-<text x="190.0" y="1126.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 70</text>
-<text x="190.0" y="1144.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 71</text>
-<text x="190.0" y="1162.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 72</text>
-<text x="190.0" y="1180.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 73</text>
-<text x="190.0" y="1198.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 74</text>
-<text x="190.0" y="1216.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 75</text>
-<text x="190.0" y="1234.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 76</text>
-<text x="190.0" y="1252.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 77</text>
-<text x="190.0" y="1270.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 78</text>
-<text x="190.0" y="1288.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 79</text>
-<text x="190.0" y="1306.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 80</text>
-<text x="190.0" y="1324.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 81</text>
-<text x="190.0" y="1342.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 82</text>
-<text x="190.0" y="1360.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 83</text>
-<text x="190.0" y="1378.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 84</text>
-<text x="190.0" y="1396.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 85</text>
-<text x="190.0" y="1414.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 86</text>
-<text x="190.0" y="1432.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 87</text>
-<text x="190.0" y="1450.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 88</text>
-<text x="190.0" y="1468.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 90</text>
-<text x="190.0" y="1486.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 95</text>
-<text x="190.0" y="1504.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 98</text>
-<text x="190.0" y="1522.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 99</text>
-<text x="190.0" y="1540.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 100</text>
-<text x="190.0" y="1558.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 101</text>
-<rect x="510.0" y="168.0" width="8.0" height="1428.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text x="530.0" y="162.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">No route in the record yet</text>
-<text x="530.0" y="184.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From the PMU-24's O12 (pin 2); its own run to the coil pack …</text>
-<text x="884.0" y="184.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 1 · O12 in - feeds F15, F16, F42, F46</text>
-<text x="530.0" y="202.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From the PMU-24's O10 (pin 4); its own runs to N23 (the …</text>
-<text x="865.5" y="202.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 2 · O10 in - feeds F33, F47 and K12 86</text>
-<text x="530.0" y="220.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The head unit's black wire (DV28), 14 AWG - one run from the …</text>
-<text x="898.4" y="220.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 3 · Head unit ground - the head unit's black to J5 (G16)</text>
-<text x="530.0" y="238.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The driver window motor, D1 1 (D-680)</text>
-<text x="755.3" y="238.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 5 · Driver window motor leg A - K5 30</text>
-<text x="530.0" y="256.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The driver window motor, D1 2 (D-680)</text>
-<text x="755.3" y="256.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 6 · Driver window motor leg B - K6 30</text>
-<text x="530.0" y="274.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The passenger window motor, D2 1 (D-680)</text>
-<text x="782.0" y="274.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 7 · Passenger window motor leg A - K7 30</text>
-<text x="530.0" y="292.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The passenger window motor, D2 2 (D-680)</text>
-<text x="782.0" y="292.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 8 · Passenger window motor leg B - K8 30</text>
-<text x="530.0" y="310.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From the PMU-24's O2 (pin 39) - a tap of the low-beam output …</text>
-<text x="901.5" y="310.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 10 · O2 in - the lamps-up command to K1 / K2 86 through its diode</text>
-<text x="530.0" y="328.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From the PMU-24's O3 (pin 26) - a tap of the high-beam output …</text>
-<text x="906.7" y="328.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 11 · O3 in - the lamps-up command to K1 / K2 86 through its diode</text>
-<text x="530.0" y="346.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From the PMU-24's O8 (pin 9), the wiper low output (N26)</text>
-<text x="862.4" y="346.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 12 · O8 in - the washer relay K12's contact feed</text>
-<text x="530.0" y="364.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The glove box lamp's − through its lid switch H-02 (DV31) - one …</text>
-<text x="903.6" y="364.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 13 · Glove box lamp return - through the lid switch to J5 (G19)</text>
-<text x="530.0" y="382.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">A splice in the steering column: the turn stalk's common …</text>
-<text x="877.8" y="382.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 14 · Column ground - the stalks' commons, the horn pad's return and the clutch …</text>
-<text x="530.0" y="400.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From the PMU-24's O22 (pin 8) (N06, N37)</text>
-<text x="770.7" y="400.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 15 · O22 in - K11 86 and the wake strip's input 5</text>
-<text x="530.0" y="418.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Ignition switch IG terminal (raw 12 V) - one run from the DRB, …</text>
-<text x="900.5" y="418.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 16 · IG in - the wake strip's input 2 and the EMU Black's ignition out on DP-FRB …</text>
-<text x="530.0" y="436.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Ignition switch ACC terminal (raw 12 V) - one run from the DRB, …</text>
-<text x="910.8" y="436.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 17 · ACC in - the wake strip's input 1</text>
-<text x="530.0" y="454.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CUR's wink R NC, DP-CUR 6 (D-758)</text>
-<text x="755.3" y="454.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 19 · Wink R NC - K1's coil transistor</text>
-<text x="530.0" y="472.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CUR's wink L NC, DP-CUR 5 (D-758)</text>
-<text x="754.2" y="472.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 20 · Wink L NC - K2's coil transistor</text>
-<text x="530.0" y="490.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CUR's WINK_REQ, DP-CUR 7 (N43)</text>
-<text x="749.1" y="490.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 21 · Wink request - joined on A8 and the A8 wake stage</text>
-<text x="530.0" y="508.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CUR's HAZ_LADDER, DP-CUR 9 (N43, D-368)</text>
-<text x="798.5" y="508.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 22 · Hazard ladder - joined on A8 and the A8 wake stage</text>
-<text x="530.0" y="526.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CU's window command, 12 V high-side (SN22, D-680)</text>
-<text x="856.2" y="526.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 25 · Driver window up - K5 86</text>
-<text x="530.0" y="544.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CU's window command (D-680)</text>
-<text x="737.8" y="544.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 26 · Driver window down - K6 86</text>
-<text x="530.0" y="562.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CU's window command (D-680)</text>
-<text x="737.8" y="562.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 27 · Passenger window up - K7 86</text>
-<text x="530.0" y="580.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CU's window command (D-680)</text>
-<text x="737.8" y="580.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 28 · Passenger window down - K8 86</text>
-<text x="530.0" y="598.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CU pulls it to wake the PMU (N76)</text>
-<text x="754.2" y="598.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 29 · CU wake request - the wake strip's input 7</text>
-<text x="530.0" y="616.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Wiper stalk D-03 WASH contact (same terminal as the WASH …</text>
-<text x="898.4" y="616.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 30 · Washer - K12 85</text>
-<text x="530.0" y="634.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The steering-wheel horn pad through the column's slip ring …</text>
-<text x="892.3" y="634.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 31 · Horn pad - K17 85</text>
-<text x="530.0" y="652.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The PMU-24's +5 V (pin 15) for the 100 k biases (N39, D-167)</text>
-<text x="869.6" y="652.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 32 · PMU +5 V in - the A15 / A16 bias</text>
-<text x="530.0" y="670.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Light switch E-01: PARK → 33 kΩ · HEAD → 15 kΩ · DIMMER-HI → 8.2 …</text>
-<text x="909.8" y="670.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 33 · Headlight switch ladder in</text>
-<text x="530.0" y="688.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Ignition switch: ACC → 33 kΩ · IG → 15 kΩ · ST → 6.8 kΩ, all summed …</text>
-<text x="914.9" y="688.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 34 · Key ladder in</text>
-<text x="530.0" y="706.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The clutch pedal switch in the FB pedal box, one terminal; its …</text>
-<text x="898.4" y="706.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 35 · Clutch pedal switch in - its 8.2 k on the board</text>
-<text x="530.0" y="724.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The PMU-24's CAN1 H (pin 23), twisted with CAN1 L, to DP-DIAG …</text>
-<text x="907.7" y="724.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 36 · CAN1 H - DP-DIAG 1</text>
-<text x="530.0" y="742.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The PMU-24's CAN1 L (pin 36) (N56)</text>
-<text x="735.7" y="742.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 37 · CAN1 L - DP-DIAG 2</text>
-<text x="530.0" y="760.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The PMU-24's +12V SW (pin 7) (N38)</text>
-<text x="735.7" y="760.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 38 · Wake strip out - the PMU's +12 V SW</text>
-<text x="530.0" y="778.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Head unit yellow (BATT) wire - one run from the DRB, unbroken …</text>
-<text x="909.8" y="778.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 39 · Head unit memory - K11 87 (F1)</text>
-<text x="530.0" y="796.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Ignition switch B terminal · light switch E-01 common through …</text>
-<text x="903.6" y="796.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 40 · Key supply - F3</text>
-<text x="530.0" y="814.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Light switch E-01 common and the brake plunger (DV19, DV25) - …</text>
-<text x="912.9" y="814.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 41 · Light switch common - F24</text>
-<text x="530.0" y="832.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Interior/spot lamp H-06 LY (00-CAR PT957); the lamp's − through …</text>
-<text x="914.9" y="832.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 42 · Interior / spot lamp - F12</text>
-<text x="530.0" y="850.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The BP alternator's excitation terminal, DP-JMP 11's run (DV16)</text>
-<text x="897.4" y="850.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 45 · Alternator excitation - F15</text>
-<text x="530.0" y="868.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The DU's backlight, DP-ICU-B 2 (D-724)</text>
-<text x="754.2" y="868.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 46 · Display backlight - F16</text>
-<text x="530.0" y="886.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Spliced in the loom behind the dash (D-803): the glove box lamp …</text>
-<text x="913.9" y="886.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 47 · Courtesy lamps - F19</text>
-<text x="530.0" y="904.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">DP-DCU-A 18 (D-350)</text>
-<text x="653.3" y="904.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 50 · CU logic constant - F22</text>
-<text x="530.0" y="922.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The brake pedal switch F-11 (DV25), one terminal; hardwired, no …</text>
-<text x="916.0" y="922.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 52 · Brake lamps - the pedal switch's feed - F43</text>
-<text x="530.0" y="940.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The EMU Black's black 39 pin 13 (B13) (D-681)</text>
-<text x="790.3" y="940.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 53 · The EMU Black's constant +12 V - F44</text>
-<text x="530.0" y="958.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The 5-speed's reverse switch, DP-JMP 15's run (D-690)</text>
-<text x="842.8" y="958.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 56 · Reverse lamps - the switch's feed - F46</text>
-<text x="530.0" y="976.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">DP-DCU-B 19, the CU's passenger-side charger (D-691)</text>
-<text x="845.9" y="976.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 57 · CU USB-C charger - F47</text>
-<text x="530.0" y="994.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Motor E-03 terminal R - the up command into the motor's own …</text>
-<text x="907.7" y="994.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 58 · Pop-up LH up (R) - K1 87</text>
-<text x="530.0" y="1012.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Motor E-03 terminal RY - the down command into the motor's …</text>
-<text x="904.6" y="1012.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 59 · Pop-up LH down (RY) - K1 87a</text>
-<text x="530.0" y="1030.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Motor E-04 terminal R - the up command (SP-584, D-460); N13 at …</text>
-<text x="911.8" y="1030.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 61 · Pop-up RH up (R) - K2 87</text>
-<text x="530.0" y="1048.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Motor E-04 terminal RY - the down command (SP-584, D-460); …</text>
-<text x="895.4" y="1048.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 62 · Pop-up RH down (RY) - K2 87a</text>
-<text x="530.0" y="1066.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Washer motor D-01, terminal LB - one run from the DRB, …</text>
-<text x="872.7" y="1066.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 65 · Washer pump - K12 87</text>
-<text x="530.0" y="1084.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The EMU Black's grey 24 pin 18 (G18), under 1 mA (D-681, N131)</text>
-<text x="892.3" y="1084.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 66 · IG out - the EMU Black's ignition signal</text>
-<text x="530.0" y="1102.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The PMU-24's A8 (pin 19) (N43)</text>
-<text x="710.0" y="1102.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 67 · A8 out - the winks' and hazard's ladder to the PMU</text>
-<text x="530.0" y="1120.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The PMU-24's A15 (pin 35)</text>
-<text x="683.2" y="1120.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 68 · A15 out - the light switch ladder, biased</text>
-<text x="530.0" y="1138.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The PMU-24's A16 (pin 22)</text>
-<text x="683.2" y="1138.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 69 · A16 out - the key ladder, biased</text>
-<text x="530.0" y="1156.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The PMU-24's A4 (pin 17)</text>
-<text x="677.0" y="1156.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 70 · A4 out - the clutch switch through its 8.2 k</text>
-<text x="530.0" y="1174.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's …</text>
-<text x="898.4" y="1174.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 71 · Service hub port 1 VBUS - the EMU Black (D-691)</text>
-<text x="530.0" y="1192.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's …</text>
-<text x="898.4" y="1192.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 72 · Service hub port 1 D+ - the EMU Black (D-691)</text>
-<text x="530.0" y="1210.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's …</text>
-<text x="898.4" y="1210.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 73 · Service hub port 1 D- - the EMU Black (D-691)</text>
-<text x="530.0" y="1228.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's …</text>
-<text x="898.4" y="1228.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 74 · Service hub port 1 GND - the EMU Black (D-691)</text>
-<text x="530.0" y="1246.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's …</text>
-<text x="907.7" y="1246.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 75 · Service hub port 2 VBUS - the CU's Teensy (D-725)</text>
-<text x="530.0" y="1264.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's …</text>
-<text x="907.7" y="1264.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 76 · Service hub port 2 D+ - the CU's Teensy (D-725)</text>
-<text x="530.0" y="1282.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's …</text>
-<text x="907.7" y="1282.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 77 · Service hub port 2 D- - the CU's Teensy (D-725)</text>
-<text x="530.0" y="1300.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's …</text>
-<text x="907.7" y="1300.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 78 · Service hub port 2 GND - the CU's Teensy (D-725)</text>
-<text x="530.0" y="1318.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far …</text>
-<text x="906.7" y="1318.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 79 · Service hub port 3 VBUS - the DU's Teensy (P284, D-742)</text>
-<text x="530.0" y="1336.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far …</text>
-<text x="906.7" y="1336.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 80 · Service hub port 3 D+ - the DU's Teensy (P284, D-742)</text>
-<text x="530.0" y="1354.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far …</text>
-<text x="906.7" y="1354.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 81 · Service hub port 3 D- - the DU's Teensy (P284, D-742)</text>
-<text x="530.0" y="1372.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far …</text>
-<text x="906.7" y="1372.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 82 · Service hub port 3 GND - the DU's Teensy (P284, D-742)</text>
-<text x="530.0" y="1390.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The driver door's D1 8 (N123)</text>
-<text x="702.7" y="1390.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 83 · Driver door ground - to the ground star</text>
-<text x="530.0" y="1408.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The passenger door's D2 8 (N123)</text>
-<text x="729.5" y="1408.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 84 · Passenger door ground - to the ground star</text>
-<text x="530.0" y="1426.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CUR's WINK_COM, DP-CUR 8 - never the CUR board's GND …</text>
-<text x="899.5" y="1426.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 85 · Winks' common - to the ground star</text>
-<text x="530.0" y="1444.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The DU's DP-ICU-B 3 (N59)</text>
-<text x="685.2" y="1444.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 86 · DU ground - to the ground star</text>
-<text x="530.0" y="1462.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CU's DP-DCU-A 19 (N59)</text>
-<text x="695.5" y="1462.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 87 · CU ground - to the ground star</text>
-<text x="530.0" y="1480.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">DP-DCU-B 20 (D-691)</text>
-<text x="652.3" y="1480.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 88 · CU USB charger ground - to the ground star</text>
-<text x="530.0" y="1498.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The EMU Black's black 39 pin 28 (B28) (D-681, N132); its power …</text>
-<text x="896.4" y="1498.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 90 · The EMU Black's logic ground - to the ground star</text>
-<text x="530.0" y="1516.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Splice at the nose - each horn's terminal GY; fed by the horn …</text>
-<text x="896.4" y="1516.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 95 · Horns - K17 87</text>
-<text x="530.0" y="1534.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">DP-DCU-A 2, feed 1's return (D-719)</text>
-<text x="737.8" y="1534.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 98 · CU comfort return 1 - to the ground star</text>
-<text x="530.0" y="1552.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">DP-DCU-A 4, feed 2's return (D-719)</text>
-<text x="737.8" y="1552.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 99 · CU comfort return 2 - to the ground star</text>
-<text x="530.0" y="1570.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The blower driver DV55's return, L3-BLW 2 (D-614, D-731)</text>
-<text x="856.2" y="1570.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 100 · Blower return - to the ground star</text>
-<text x="530.0" y="1588.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From the PMU-24's O1 (pin 38); its own WR run to N105 (the …</text>
-<text x="887.1" y="1588.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 101 · O1 in - feeds F37, the pop-up commands</text>
-<text x="530.0" y="1608.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">neither devices.route nor cavities.route says - lands_on names the far end</text>
-<text x="30.0" y="1682.0" font-size="11" text-anchor="start" font-weight="700" fill="#57606a">ROUTES</text>
-<path d="M30.0,1722.0 L66.0,1722.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M30.0,1722.0 L66.0,1722.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="76.0" y="1726.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<path d="M123.6,1722.0 L159.6,1722.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M123.6,1722.0 L159.6,1722.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
-<text x="169.6" y="1726.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
-<path d="M217.3,1722.0 L253.3,1722.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M217.3,1722.0 L253.3,1722.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
-<text x="263.3" y="1726.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLU</text>
-<path d="M310.9,1722.0 L346.9,1722.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M310.9,1722.0 L346.9,1722.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
-<text x="356.9" y="1726.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ORN</text>
-<path d="M407.6,1722.0 L443.6,1722.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M407.6,1722.0 L443.6,1722.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
-<text x="453.6" y="1726.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
-<path d="M500.2,1722.0 L536.2,1722.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M500.2,1722.0 L536.2,1722.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
-<text x="546.2" y="1726.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRN</text>
-<path d="M595.9,1722.0 L631.9,1722.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M595.9,1722.0 L631.9,1722.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
-<text x="641.9" y="1726.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">YEL</text>
-<path d="M686.4,1722.0 L722.4,1722.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
-<path d="M686.4,1722.0 L722.4,1722.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
-<text x="732.4" y="1726.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PNK</text>
-<text x="30.0" y="1752.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid: live. Dashed: run and capped. Every wire starts at a box: DP-FRB n the FRB's DRB, PMU pin n the PMU-24's own lead, Nnn a run of that lead or a splice in the loom (D-803); sealing plugs and reserved cavities are on sheet A. Generated by rx7.py diagrams - do not edit.</text>
+<path d="M200.0,175.0 L240.0,175.0 L245.0,180.0 L510.0,180.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,175.0 L240.0,175.0 L245.0,180.0 L510.0,180.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,193.0 L240.0,193.0 L245.0,198.0 L510.0,198.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,193.0 L240.0,193.0 L245.0,198.0 L510.0,198.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,211.0 L240.0,211.0 L245.0,216.0 L510.0,216.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,211.0 L240.0,211.0 L245.0,216.0 L510.0,216.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,229.0 L240.0,229.0 L245.0,234.0 L510.0,234.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,229.0 L240.0,229.0 L245.0,234.0 L510.0,234.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,247.0 L240.0,247.0 L345.0,352.0 L510.0,352.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,247.0 L240.0,247.0 L345.0,352.0 L510.0,352.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,265.0 L240.0,265.0 L345.0,370.0 L510.0,370.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,265.0 L240.0,265.0 L345.0,370.0 L510.0,370.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,283.0 L240.0,283.0 L345.0,388.0 L510.0,388.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,283.0 L240.0,283.0 L345.0,388.0 L510.0,388.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,301.0 L240.0,301.0 L345.0,406.0 L510.0,406.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,301.0 L240.0,301.0 L345.0,406.0 L510.0,406.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,319.0 L240.0,319.0 L345.0,424.0 L510.0,424.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,319.0 L240.0,319.0 L345.0,424.0 L510.0,424.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,337.0 L240.0,337.0 L345.0,442.0 L510.0,442.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,337.0 L240.0,337.0 L345.0,442.0 L510.0,442.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,355.0 L240.0,355.0 L345.0,460.0 L510.0,460.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,355.0 L240.0,355.0 L345.0,460.0 L510.0,460.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,373.0 L240.0,373.0 L345.0,478.0 L510.0,478.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,373.0 L240.0,373.0 L345.0,478.0 L510.0,478.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,391.0 L240.0,391.0 L345.0,496.0 L510.0,496.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,391.0 L240.0,391.0 L345.0,496.0 L510.0,496.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,409.0 L240.0,409.0 L345.0,514.0 L510.0,514.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,409.0 L240.0,409.0 L345.0,514.0 L510.0,514.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,427.0 L240.0,427.0 L345.0,532.0 L510.0,532.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,427.0 L240.0,427.0 L345.0,532.0 L510.0,532.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,445.0 L240.0,445.0 L345.0,550.0 L510.0,550.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,445.0 L240.0,445.0 L345.0,550.0 L510.0,550.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,463.0 L240.0,463.0 L345.0,568.0 L510.0,568.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,463.0 L240.0,463.0 L345.0,568.0 L510.0,568.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,481.0 L240.0,481.0 L345.0,586.0 L510.0,586.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,481.0 L240.0,481.0 L345.0,586.0 L510.0,586.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,499.0 L240.0,499.0 L345.0,604.0 L510.0,604.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,499.0 L240.0,499.0 L345.0,604.0 L510.0,604.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,517.0 L240.0,517.0 L345.0,622.0 L510.0,622.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,517.0 L240.0,517.0 L345.0,622.0 L510.0,622.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,535.0 L240.0,535.0 L345.0,640.0 L510.0,640.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,535.0 L240.0,535.0 L345.0,640.0 L510.0,640.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,553.0 L240.0,553.0 L345.0,658.0 L510.0,658.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,553.0 L240.0,553.0 L345.0,658.0 L510.0,658.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,571.0 L240.0,571.0 L345.0,676.0 L510.0,676.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,571.0 L240.0,571.0 L345.0,676.0 L510.0,676.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,589.0 L240.0,589.0 L345.0,694.0 L510.0,694.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,589.0 L240.0,589.0 L345.0,694.0 L510.0,694.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,607.0 L240.0,607.0 L345.0,712.0 L510.0,712.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,607.0 L240.0,607.0 L345.0,712.0 L510.0,712.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,625.0 L240.0,625.0 L345.0,730.0 L510.0,730.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,625.0 L240.0,625.0 L345.0,730.0 L510.0,730.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,643.0 L240.0,643.0 L345.0,748.0 L510.0,748.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,643.0 L240.0,643.0 L345.0,748.0 L510.0,748.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,661.0 L240.0,661.0 L345.0,766.0 L510.0,766.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,661.0 L240.0,661.0 L345.0,766.0 L510.0,766.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,679.0 L240.0,679.0 L345.0,784.0 L510.0,784.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,679.0 L240.0,679.0 L345.0,784.0 L510.0,784.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,697.0 L240.0,697.0 L345.0,802.0 L510.0,802.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,697.0 L240.0,697.0 L345.0,802.0 L510.0,802.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,715.0 L240.0,715.0 L345.0,820.0 L510.0,820.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,715.0 L240.0,715.0 L345.0,820.0 L510.0,820.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,733.0 L240.0,733.0 L345.0,838.0 L510.0,838.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,733.0 L240.0,733.0 L345.0,838.0 L510.0,838.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,751.0 L240.0,751.0 L345.0,856.0 L510.0,856.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,751.0 L240.0,751.0 L345.0,856.0 L510.0,856.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,769.0 L240.0,769.0 L345.0,874.0 L510.0,874.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,769.0 L240.0,769.0 L345.0,874.0 L510.0,874.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,787.0 L240.0,787.0 L345.0,892.0 L510.0,892.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,787.0 L240.0,787.0 L345.0,892.0 L510.0,892.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,805.0 L240.0,805.0 L345.0,910.0 L510.0,910.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,805.0 L240.0,805.0 L345.0,910.0 L510.0,910.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,823.0 L240.0,823.0 L345.0,928.0 L510.0,928.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,823.0 L240.0,823.0 L345.0,928.0 L510.0,928.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,841.0 L240.0,841.0 L345.0,946.0 L510.0,946.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,841.0 L240.0,841.0 L345.0,946.0 L510.0,946.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,859.0 L240.0,859.0 L345.0,964.0 L510.0,964.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,859.0 L240.0,859.0 L345.0,964.0 L510.0,964.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,877.0 L240.0,877.0 L345.0,982.0 L510.0,982.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,877.0 L240.0,877.0 L345.0,982.0 L510.0,982.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,895.0 L240.0,895.0 L345.0,1000.0 L510.0,1000.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,895.0 L240.0,895.0 L345.0,1000.0 L510.0,1000.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,913.0 L240.0,913.0 L345.0,1018.0 L510.0,1018.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,913.0 L240.0,913.0 L345.0,1018.0 L510.0,1018.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,931.0 L240.0,931.0 L345.0,1036.0 L510.0,1036.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,931.0 L240.0,931.0 L345.0,1036.0 L510.0,1036.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,949.0 L240.0,949.0 L345.0,1054.0 L510.0,1054.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,949.0 L240.0,949.0 L345.0,1054.0 L510.0,1054.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,967.0 L240.0,967.0 L345.0,1072.0 L510.0,1072.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,967.0 L240.0,967.0 L345.0,1072.0 L510.0,1072.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,985.0 L240.0,985.0 L345.0,1090.0 L510.0,1090.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,985.0 L240.0,985.0 L345.0,1090.0 L510.0,1090.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1003.0 L240.0,1003.0 L345.0,1108.0 L510.0,1108.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1003.0 L240.0,1003.0 L345.0,1108.0 L510.0,1108.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1021.0 L240.0,1021.0 L345.0,1126.0 L510.0,1126.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1021.0 L240.0,1021.0 L345.0,1126.0 L510.0,1126.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1039.0 L240.0,1039.0 L345.0,1144.0 L510.0,1144.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1039.0 L240.0,1039.0 L345.0,1144.0 L510.0,1144.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1057.0 L240.0,1057.0 L345.0,1162.0 L510.0,1162.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1057.0 L240.0,1057.0 L345.0,1162.0 L510.0,1162.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1075.0 L240.0,1075.0 L345.0,1180.0 L510.0,1180.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1075.0 L240.0,1075.0 L345.0,1180.0 L510.0,1180.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1093.0 L240.0,1093.0 L345.0,1198.0 L510.0,1198.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1093.0 L240.0,1093.0 L345.0,1198.0 L510.0,1198.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1111.0 L240.0,1111.0 L345.0,1216.0 L510.0,1216.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1111.0 L240.0,1111.0 L345.0,1216.0 L510.0,1216.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1129.0 L240.0,1129.0 L345.0,1234.0 L510.0,1234.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1129.0 L240.0,1129.0 L345.0,1234.0 L510.0,1234.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1147.0 L240.0,1147.0 L345.0,1252.0 L510.0,1252.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1147.0 L240.0,1147.0 L345.0,1252.0 L510.0,1252.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1165.0 L240.0,1165.0 L345.0,1270.0 L510.0,1270.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1165.0 L240.0,1165.0 L345.0,1270.0 L510.0,1270.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1183.0 L240.0,1183.0 L345.0,1288.0 L510.0,1288.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1183.0 L240.0,1183.0 L345.0,1288.0 L510.0,1288.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1201.0 L240.0,1201.0 L345.0,1306.0 L510.0,1306.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1201.0 L240.0,1201.0 L345.0,1306.0 L510.0,1306.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1219.0 L240.0,1219.0 L345.0,1324.0 L510.0,1324.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1219.0 L240.0,1219.0 L345.0,1324.0 L510.0,1324.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1237.0 L240.0,1237.0 L345.0,1342.0 L510.0,1342.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1237.0 L240.0,1237.0 L345.0,1342.0 L510.0,1342.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1255.0 L240.0,1255.0 L345.0,1360.0 L510.0,1360.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1255.0 L240.0,1255.0 L345.0,1360.0 L510.0,1360.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1273.0 L240.0,1273.0 L345.0,1378.0 L510.0,1378.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1273.0 L240.0,1273.0 L345.0,1378.0 L510.0,1378.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1291.0 L240.0,1291.0 L345.0,1396.0 L510.0,1396.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1291.0 L240.0,1291.0 L345.0,1396.0 L510.0,1396.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1309.0 L240.0,1309.0 L345.0,1414.0 L510.0,1414.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1309.0 L240.0,1309.0 L345.0,1414.0 L510.0,1414.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1327.0 L240.0,1327.0 L345.0,1432.0 L510.0,1432.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1327.0 L240.0,1327.0 L345.0,1432.0 L510.0,1432.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1345.0 L240.0,1345.0 L345.0,1450.0 L510.0,1450.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1345.0 L240.0,1345.0 L345.0,1450.0 L510.0,1450.0" fill="none" stroke="#b8bec6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1363.0 L240.0,1363.0 L345.0,1468.0 L510.0,1468.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1363.0 L240.0,1363.0 L345.0,1468.0 L510.0,1468.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1381.0 L240.0,1381.0 L345.0,1486.0 L510.0,1486.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1381.0 L240.0,1381.0 L345.0,1486.0 L510.0,1486.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1399.0 L240.0,1399.0 L345.0,1504.0 L510.0,1504.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1399.0 L240.0,1399.0 L345.0,1504.0 L510.0,1504.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1417.0 L240.0,1417.0 L345.0,1522.0 L510.0,1522.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1417.0 L240.0,1417.0 L345.0,1522.0 L510.0,1522.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1435.0 L240.0,1435.0 L345.0,1540.0 L510.0,1540.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1435.0 L240.0,1435.0 L345.0,1540.0 L510.0,1540.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1453.0 L240.0,1453.0 L345.0,1558.0 L510.0,1558.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1453.0 L240.0,1453.0 L345.0,1558.0 L510.0,1558.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1471.0 L240.0,1471.0 L345.0,1576.0 L510.0,1576.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1471.0 L240.0,1471.0 L345.0,1576.0 L510.0,1576.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1489.0 L240.0,1489.0 L345.0,1594.0 L510.0,1594.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1489.0 L240.0,1489.0 L345.0,1594.0 L510.0,1594.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1507.0 L240.0,1507.0 L345.0,1612.0 L510.0,1612.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1507.0 L240.0,1507.0 L345.0,1612.0 L510.0,1612.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1525.0 L240.0,1525.0 L345.0,1630.0 L510.0,1630.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1525.0 L240.0,1525.0 L345.0,1630.0 L510.0,1630.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1543.0 L240.0,1543.0 L345.0,1648.0 L510.0,1648.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1543.0 L240.0,1543.0 L345.0,1648.0 L510.0,1648.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1561.0 L240.0,1561.0 L345.0,1666.0 L510.0,1666.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1561.0 L240.0,1561.0 L345.0,1666.0 L510.0,1666.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,1579.0 L240.0,1579.0 L345.0,1684.0 L510.0,1684.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M200.0,1579.0 L240.0,1579.0 L345.0,1684.0 L510.0,1684.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<rect x="50.0" y="141.0" width="150.0" height="1472.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="125.0" y="161.0" font-size="13" text-anchor="middle" font-weight="700" fill="#1f2328">FRB · PMU-24</text>
+<text x="190.0" y="179.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 71</text>
+<text x="190.0" y="197.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 72</text>
+<text x="190.0" y="215.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 73</text>
+<text x="190.0" y="233.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 74</text>
+<text x="190.0" y="251.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 1</text>
+<text x="190.0" y="269.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 2</text>
+<text x="190.0" y="287.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 3</text>
+<text x="190.0" y="305.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 5</text>
+<text x="190.0" y="323.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 6</text>
+<text x="190.0" y="341.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 7</text>
+<text x="190.0" y="359.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 8</text>
+<text x="190.0" y="377.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 10</text>
+<text x="190.0" y="395.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 11</text>
+<text x="190.0" y="413.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 12</text>
+<text x="190.0" y="431.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 13</text>
+<text x="190.0" y="449.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 14</text>
+<text x="190.0" y="467.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 15</text>
+<text x="190.0" y="485.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 16</text>
+<text x="190.0" y="503.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 17</text>
+<text x="190.0" y="521.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 19</text>
+<text x="190.0" y="539.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 20</text>
+<text x="190.0" y="557.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 21</text>
+<text x="190.0" y="575.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 22</text>
+<text x="190.0" y="593.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 25</text>
+<text x="190.0" y="611.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 26</text>
+<text x="190.0" y="629.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 27</text>
+<text x="190.0" y="647.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 28</text>
+<text x="190.0" y="665.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 29</text>
+<text x="190.0" y="683.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 30</text>
+<text x="190.0" y="701.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 31</text>
+<text x="190.0" y="719.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 32</text>
+<text x="190.0" y="737.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 33</text>
+<text x="190.0" y="755.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 34</text>
+<text x="190.0" y="773.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 35</text>
+<text x="190.0" y="791.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 36</text>
+<text x="190.0" y="809.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 37</text>
+<text x="190.0" y="827.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 38</text>
+<text x="190.0" y="845.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 39</text>
+<text x="190.0" y="863.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 40</text>
+<text x="190.0" y="881.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 41</text>
+<text x="190.0" y="899.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 42</text>
+<text x="190.0" y="917.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 45</text>
+<text x="190.0" y="935.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 46</text>
+<text x="190.0" y="953.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 47</text>
+<text x="190.0" y="971.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 50</text>
+<text x="190.0" y="989.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 52</text>
+<text x="190.0" y="1007.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 53</text>
+<text x="190.0" y="1025.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 56</text>
+<text x="190.0" y="1043.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 57</text>
+<text x="190.0" y="1061.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 58</text>
+<text x="190.0" y="1079.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 59</text>
+<text x="190.0" y="1097.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 61</text>
+<text x="190.0" y="1115.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 62</text>
+<text x="190.0" y="1133.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 65</text>
+<text x="190.0" y="1151.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 66</text>
+<text x="190.0" y="1169.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 67</text>
+<text x="190.0" y="1187.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 68</text>
+<text x="190.0" y="1205.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 69</text>
+<text x="190.0" y="1223.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 70</text>
+<text x="190.0" y="1241.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 75</text>
+<text x="190.0" y="1259.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 76</text>
+<text x="190.0" y="1277.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 77</text>
+<text x="190.0" y="1295.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 78</text>
+<text x="190.0" y="1313.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 79</text>
+<text x="190.0" y="1331.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 80</text>
+<text x="190.0" y="1349.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 81</text>
+<text x="190.0" y="1367.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 82</text>
+<text x="190.0" y="1385.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 83</text>
+<text x="190.0" y="1403.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 84</text>
+<text x="190.0" y="1421.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 85</text>
+<text x="190.0" y="1439.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 86</text>
+<text x="190.0" y="1457.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 87</text>
+<text x="190.0" y="1475.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 88</text>
+<text x="190.0" y="1493.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 90</text>
+<text x="190.0" y="1511.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 95</text>
+<text x="190.0" y="1529.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 98</text>
+<text x="190.0" y="1547.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 99</text>
+<text x="190.0" y="1565.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 100</text>
+<text x="190.0" y="1583.0" font-size="10" text-anchor="end" font-weight="700" fill="#1f2328">DP-FRB 101</text>
+<rect x="510.0" y="168.0" width="8.0" height="78.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="530.0" y="162.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">RT34 · The FRB's DRB flange about 200 mm inboard of the box, the dash crossing to the units and the devices the PMU feeds directly, and the Engine Bulkhead through the passenger kick</text>
+<text x="530.0" y="184.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's …</text>
+<text x="898.4" y="184.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 71 · Service hub port 1 VBUS - the EMU Black (D-691)</text>
+<text x="530.0" y="202.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's …</text>
+<text x="898.4" y="202.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 72 · Service hub port 1 D+ - the EMU Black (D-691)</text>
+<text x="530.0" y="220.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's …</text>
+<text x="898.4" y="220.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 73 · Service hub port 1 D- - the EMU Black (D-691)</text>
+<text x="530.0" y="238.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the EMU Black (D-691); D+ / D- a twisted pair; the far end's …</text>
+<text x="898.4" y="238.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 74 · Service hub port 1 GND - the EMU Black (D-691)</text>
+<text x="530.0" y="258.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">The two units' own leads (PMU-LEAD, ECU-LEAD): behind the glovebox to the DRB flange; with the dash crossing to the DU, the CU, the blower and the taps; forward through the firewall with the engine leg (D-731, D-815, D-817) · length at M-2</text>
+<rect x="510.0" y="340.0" width="8.0" height="1356.0" rx="1" fill="#1f2328" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="530.0" y="334.0" font-size="12" text-anchor="start" font-weight="700" fill="#0b5cad">No route in the record yet</text>
+<text x="530.0" y="356.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From the PMU-24's O12 (pin 2); its own run to the coil pack …</text>
+<text x="884.0" y="356.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 1 · O12 in - feeds F15, F16, F42, F46</text>
+<text x="530.0" y="374.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From the PMU-24's O10 (pin 4); its own runs to N23 (the …</text>
+<text x="865.5" y="374.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 2 · O10 in - feeds F33, F47 and K12 86</text>
+<text x="530.0" y="392.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The head unit's black wire (DV28), 14 AWG - one run from the …</text>
+<text x="898.4" y="392.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 3 · Head unit ground - the head unit's black to J5 (G16)</text>
+<text x="530.0" y="410.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The driver window motor, D1 1 (D-680)</text>
+<text x="755.3" y="410.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 5 · Driver window motor leg A - K5 30</text>
+<text x="530.0" y="428.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The driver window motor, D1 2 (D-680)</text>
+<text x="755.3" y="428.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 6 · Driver window motor leg B - K6 30</text>
+<text x="530.0" y="446.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The passenger window motor, D2 1 (D-680)</text>
+<text x="782.0" y="446.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 7 · Passenger window motor leg A - K7 30</text>
+<text x="530.0" y="464.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The passenger window motor, D2 2 (D-680)</text>
+<text x="782.0" y="464.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 8 · Passenger window motor leg B - K8 30</text>
+<text x="530.0" y="482.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From the PMU-24's O2 (pin 39) - a tap of the low-beam output …</text>
+<text x="901.5" y="482.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 10 · O2 in - the lamps-up command to K1 / K2 86 through its diode</text>
+<text x="530.0" y="500.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From the PMU-24's O3 (pin 26) - a tap of the high-beam output …</text>
+<text x="906.7" y="500.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 11 · O3 in - the lamps-up command to K1 / K2 86 through its diode</text>
+<text x="530.0" y="518.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From the PMU-24's O8 (pin 9), the wiper low output (N26)</text>
+<text x="862.4" y="518.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 12 · O8 in - the washer relay K12's contact feed</text>
+<text x="530.0" y="536.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The glove box lamp's − through its lid switch H-02 (DV31) - one …</text>
+<text x="903.6" y="536.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 13 · Glove box lamp return - through the lid switch to J5 (G19)</text>
+<text x="530.0" y="554.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">A splice in the steering column: the turn stalk's common …</text>
+<text x="877.8" y="554.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 14 · Column ground - the stalks' commons, the horn pad's return and the clutch …</text>
+<text x="530.0" y="572.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From the PMU-24's O22 (pin 8) (N06, N37)</text>
+<text x="770.7" y="572.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 15 · O22 in - K11 86 and the wake strip's input 5</text>
+<text x="530.0" y="590.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Ignition switch IG terminal (raw 12 V) - one run from the DRB, …</text>
+<text x="900.5" y="590.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 16 · IG in - the wake strip's input 2 and the EMU Black's ignition out on DP-FRB …</text>
+<text x="530.0" y="608.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Ignition switch ACC terminal (raw 12 V) - one run from the DRB, …</text>
+<text x="910.8" y="608.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 17 · ACC in - the wake strip's input 1</text>
+<text x="530.0" y="626.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CUR's wink R NC, DP-CUR 6 (D-758)</text>
+<text x="755.3" y="626.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 19 · Wink R NC - K1's coil transistor</text>
+<text x="530.0" y="644.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CUR's wink L NC, DP-CUR 5 (D-758)</text>
+<text x="754.2" y="644.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 20 · Wink L NC - K2's coil transistor</text>
+<text x="530.0" y="662.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CUR's WINK_REQ, DP-CUR 7 (N43)</text>
+<text x="749.1" y="662.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 21 · Wink request - joined on A8 and the A8 wake stage</text>
+<text x="530.0" y="680.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CUR's HAZ_LADDER, DP-CUR 9 (N43, D-368)</text>
+<text x="798.5" y="680.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 22 · Hazard ladder - joined on A8 and the A8 wake stage</text>
+<text x="530.0" y="698.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CU's window command, 12 V high-side (SN22, D-680)</text>
+<text x="856.2" y="698.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 25 · Driver window up - K5 86</text>
+<text x="530.0" y="716.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CU's window command (D-680)</text>
+<text x="737.8" y="716.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 26 · Driver window down - K6 86</text>
+<text x="530.0" y="734.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CU's window command (D-680)</text>
+<text x="737.8" y="734.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 27 · Passenger window up - K7 86</text>
+<text x="530.0" y="752.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CU's window command (D-680)</text>
+<text x="737.8" y="752.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 28 · Passenger window down - K8 86</text>
+<text x="530.0" y="770.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CU pulls it to wake the PMU (N76)</text>
+<text x="754.2" y="770.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 29 · CU wake request - the wake strip's input 7</text>
+<text x="530.0" y="788.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Wiper stalk D-03 WASH contact (same terminal as the WASH …</text>
+<text x="898.4" y="788.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 30 · Washer - K12 85</text>
+<text x="530.0" y="806.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The steering-wheel horn pad through the column's slip ring …</text>
+<text x="892.3" y="806.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 31 · Horn pad - K17 85</text>
+<text x="530.0" y="824.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The PMU-24's +5 V (pin 15) for the 100 k biases (N39, D-167)</text>
+<text x="869.6" y="824.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 32 · PMU +5 V in - the A15 / A16 bias</text>
+<text x="530.0" y="842.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Light switch E-01: PARK → 33 kΩ · HEAD → 15 kΩ · DIMMER-HI → 8.2 …</text>
+<text x="909.8" y="842.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 33 · Headlight switch ladder in</text>
+<text x="530.0" y="860.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Ignition switch: ACC → 33 kΩ · IG → 15 kΩ · ST → 6.8 kΩ, all summed …</text>
+<text x="914.9" y="860.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 34 · Key ladder in</text>
+<text x="530.0" y="878.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The clutch pedal switch in the FB pedal box, one terminal; its …</text>
+<text x="898.4" y="878.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 35 · Clutch pedal switch in - its 8.2 k on the board</text>
+<text x="530.0" y="896.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The PMU-24's CAN1 H (pin 23), twisted with CAN1 L, to DP-DIAG …</text>
+<text x="907.7" y="896.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 36 · CAN1 H - DP-DIAG 1</text>
+<text x="530.0" y="914.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The PMU-24's CAN1 L (pin 36) (N56)</text>
+<text x="735.7" y="914.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 37 · CAN1 L - DP-DIAG 2</text>
+<text x="530.0" y="932.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The PMU-24's +12V SW (pin 7) (N38)</text>
+<text x="735.7" y="932.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 38 · Wake strip out - the PMU's +12 V SW</text>
+<text x="530.0" y="950.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Head unit yellow (BATT) wire - one run from the DRB, unbroken …</text>
+<text x="909.8" y="950.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 39 · Head unit memory - K11 87 (F1)</text>
+<text x="530.0" y="968.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Ignition switch B terminal · light switch E-01 common through …</text>
+<text x="903.6" y="968.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 40 · Key supply - F3</text>
+<text x="530.0" y="986.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Light switch E-01 common and the brake plunger (DV19, DV25) - …</text>
+<text x="912.9" y="986.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 41 · Light switch common - F24</text>
+<text x="530.0" y="1004.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Interior/spot lamp H-06 LY (00-CAR PT957); the lamp's − through …</text>
+<text x="914.9" y="1004.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 42 · Interior / spot lamp - F12</text>
+<text x="530.0" y="1022.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The BP alternator's excitation terminal, DP-BHD 11's run (DV16)</text>
+<text x="899.5" y="1022.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 45 · Alternator excitation - F15</text>
+<text x="530.0" y="1040.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The DU's backlight, DP-ICU-B 2 (D-724)</text>
+<text x="754.2" y="1040.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 46 · Display backlight - F16</text>
+<text x="530.0" y="1058.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Spliced in the loom behind the dash (D-803): the glove box lamp …</text>
+<text x="913.9" y="1058.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 47 · Courtesy lamps - F19</text>
+<text x="530.0" y="1076.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">DP-DCU-A 18 (D-350)</text>
+<text x="653.3" y="1076.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 50 · CU logic constant - F22</text>
+<text x="530.0" y="1094.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The brake pedal switch F-11 (DV25), one terminal; hardwired, no …</text>
+<text x="916.0" y="1094.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 52 · Brake lamps - the pedal switch's feed - F43</text>
+<text x="530.0" y="1112.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The EMU Black's black 39 pin 13 (B13) (D-681)</text>
+<text x="790.3" y="1112.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 53 · The EMU Black's constant +12 V - F44</text>
+<text x="530.0" y="1130.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The 5-speed's reverse switch, DP-BHD 15's run (D-690)</text>
+<text x="844.9" y="1130.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 56 · Reverse lamps - the switch's feed - F46</text>
+<text x="530.0" y="1148.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">DP-DCU-B 19, the CU's passenger-side charger (D-691)</text>
+<text x="845.9" y="1148.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 57 · CU USB-C charger - F47</text>
+<text x="530.0" y="1166.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Motor E-03 terminal R - the up command into the motor's own …</text>
+<text x="907.7" y="1166.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 58 · Pop-up LH up (R) - K1 87</text>
+<text x="530.0" y="1184.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Motor E-03 terminal RY - the down command into the motor's …</text>
+<text x="904.6" y="1184.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 59 · Pop-up LH down (RY) - K1 87a</text>
+<text x="530.0" y="1202.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Motor E-04 terminal R - the up command (SP-584, D-460); N13 at …</text>
+<text x="911.8" y="1202.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 61 · Pop-up RH up (R) - K2 87</text>
+<text x="530.0" y="1220.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Motor E-04 terminal RY - the down command (SP-584, D-460); …</text>
+<text x="895.4" y="1220.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 62 · Pop-up RH down (RY) - K2 87a</text>
+<text x="530.0" y="1238.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Washer motor D-01, terminal LB - one run from the DRB, …</text>
+<text x="872.7" y="1238.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 65 · Washer pump - K12 87</text>
+<text x="530.0" y="1256.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The EMU Black's grey 24 pin 18 (G18), under 1 mA (D-681, N131)</text>
+<text x="892.3" y="1256.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 66 · IG out - the EMU Black's ignition signal</text>
+<text x="530.0" y="1274.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The PMU-24's A8 (pin 19) (N43)</text>
+<text x="710.0" y="1274.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 67 · A8 out - the winks' and hazard's ladder to the PMU</text>
+<text x="530.0" y="1292.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The PMU-24's A15 (pin 35)</text>
+<text x="683.2" y="1292.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 68 · A15 out - the light switch ladder, biased</text>
+<text x="530.0" y="1310.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The PMU-24's A16 (pin 22)</text>
+<text x="683.2" y="1310.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 69 · A16 out - the key ladder, biased</text>
+<text x="530.0" y="1328.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The PMU-24's A4 (pin 17)</text>
+<text x="677.0" y="1328.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 70 · A4 out - the clutch switch through its 8.2 k</text>
+<text x="530.0" y="1346.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's …</text>
+<text x="907.7" y="1346.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 75 · Service hub port 2 VBUS - the CU's Teensy (D-725)</text>
+<text x="530.0" y="1364.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's …</text>
+<text x="907.7" y="1364.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 76 · Service hub port 2 D+ - the CU's Teensy (D-725)</text>
+<text x="530.0" y="1382.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's …</text>
+<text x="907.7" y="1382.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 77 · Service hub port 2 D- - the CU's Teensy (D-725)</text>
+<text x="530.0" y="1400.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the CU's Teensy (D-725); D+ / D- a twisted pair; the far end's …</text>
+<text x="907.7" y="1400.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 78 · Service hub port 2 GND - the CU's Teensy (D-725)</text>
+<text x="530.0" y="1418.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far …</text>
+<text x="906.7" y="1418.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 79 · Service hub port 3 VBUS - the DU's Teensy (P284, D-742)</text>
+<text x="530.0" y="1436.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far …</text>
+<text x="906.7" y="1436.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 80 · Service hub port 3 D+ - the DU's Teensy (P284, D-742)</text>
+<text x="530.0" y="1454.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far …</text>
+<text x="906.7" y="1454.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 81 · Service hub port 3 D- - the DU's Teensy (P284, D-742)</text>
+<text x="530.0" y="1472.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To the DU's Teensy (P284, D-742); D+ / D- a twisted pair; the far …</text>
+<text x="906.7" y="1472.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 82 · Service hub port 3 GND - the DU's Teensy (P284, D-742)</text>
+<text x="530.0" y="1490.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The driver door's D1 8 (N123)</text>
+<text x="702.7" y="1490.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 83 · Driver door ground - to the ground star</text>
+<text x="530.0" y="1508.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The passenger door's D2 8 (N123)</text>
+<text x="729.5" y="1508.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 84 · Passenger door ground - to the ground star</text>
+<text x="530.0" y="1526.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CUR's WINK_COM, DP-CUR 8 - never the CUR board's GND …</text>
+<text x="899.5" y="1526.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 85 · Winks' common - to the ground star</text>
+<text x="530.0" y="1544.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The DU's DP-ICU-B 3 (N59)</text>
+<text x="685.2" y="1544.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 86 · DU ground - to the ground star</text>
+<text x="530.0" y="1562.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The CU's DP-DCU-A 19 (N59)</text>
+<text x="695.5" y="1562.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 87 · CU ground - to the ground star</text>
+<text x="530.0" y="1580.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">DP-DCU-B 20 (D-691)</text>
+<text x="652.3" y="1580.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 88 · CU USB charger ground - to the ground star</text>
+<text x="530.0" y="1598.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The EMU Black's black 39 pin 28 (B28) (D-681, N132); its power …</text>
+<text x="896.4" y="1598.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 90 · The EMU Black's logic ground - to the ground star</text>
+<text x="530.0" y="1616.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Splice at the nose - each horn's terminal GY; fed by the horn …</text>
+<text x="896.4" y="1616.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 95 · Horns - K17 87</text>
+<text x="530.0" y="1634.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">DP-DCU-A 2, feed 1's return (D-719)</text>
+<text x="737.8" y="1634.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 98 · CU comfort return 1 - to the ground star</text>
+<text x="530.0" y="1652.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">DP-DCU-A 4, feed 2's return (D-719)</text>
+<text x="737.8" y="1652.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 99 · CU comfort return 2 - to the ground star</text>
+<text x="530.0" y="1670.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">The blower driver DV55's return, L3-BLW 2 (D-614, D-731)</text>
+<text x="856.2" y="1670.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 100 · Blower return - to the ground star</text>
+<text x="530.0" y="1688.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From the PMU-24's O1 (pin 38); its own WR run to N105 (the …</text>
+<text x="887.1" y="1688.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB 101 · O1 in - feeds F37, the pop-up commands</text>
+<text x="530.0" y="1708.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">neither devices.route nor cavities.route says - lands_on names the far end</text>
+<text x="30.0" y="1782.0" font-size="11" text-anchor="start" font-weight="700" fill="#57606a">ROUTES</text>
+<text x="30.0" y="1802.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">RT34</text>
+<text x="80.0" y="1802.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The PMU-24's and the EMU Black's mounts behind the glovebox → The FRB's DRB flange about 200 mm inboard of the box, the dash crossing to the units and the devices the PMU feeds directly, and the Engine Bulkhead through the passenger kick  ·  via The two units' own leads (PMU-LEAD, ECU-LEAD): behind the glovebox to the DRB flange; with the dash crossing to the DU, the CU, the blower and the taps; forward through the firewall with the engine leg (D-731, D-815, D-817)  ·  length: measure at M-2</text>
+<path d="M30.0,1842.0 L66.0,1842.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M30.0,1842.0 L66.0,1842.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="76.0" y="1846.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<path d="M123.6,1842.0 L159.6,1842.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M123.6,1842.0 L159.6,1842.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="169.6" y="1846.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
+<path d="M217.3,1842.0 L253.3,1842.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M217.3,1842.0 L253.3,1842.0" fill="none" stroke="#1e63c6" stroke-width="5" stroke-linejoin="round"/>
+<text x="263.3" y="1846.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLU</text>
+<path d="M310.9,1842.0 L346.9,1842.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M310.9,1842.0 L346.9,1842.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<text x="356.9" y="1846.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ORN</text>
+<path d="M407.6,1842.0 L443.6,1842.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M407.6,1842.0 L443.6,1842.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+<text x="453.6" y="1846.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
+<path d="M500.2,1842.0 L536.2,1842.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M500.2,1842.0 L536.2,1842.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
+<text x="546.2" y="1846.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRN</text>
+<path d="M595.9,1842.0 L631.9,1842.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M595.9,1842.0 L631.9,1842.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
+<text x="641.9" y="1846.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">YEL</text>
+<path d="M686.4,1842.0 L722.4,1842.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M686.4,1842.0 L722.4,1842.0" fill="none" stroke="#e8559c" stroke-width="5" stroke-linejoin="round"/>
+<text x="732.4" y="1846.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PNK</text>
+<text x="30.0" y="1872.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid: live. Dashed: run and capped. Every wire starts at a box: DP-FRB n the FRB's DRB, PMU pin n the PMU-24's own lead, Nnn a run of that lead or a splice in the loom (D-803); sealing plugs and reserved cavities are on sheet A. Generated by rx7.py diagrams - do not edit.</text>
 </svg>

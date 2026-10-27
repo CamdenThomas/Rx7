@@ -17,10 +17,10 @@ stages · 12. The bench mule · 13. The design in 3D for the app
 
 One folder per part, each holding the same four kinds of thing, and four shared folders. The parts
 are the boxes of the record's `boxes` table (D-612): the FRB (the Fuse & Relay Box, D-727), the DU,
-the CU (the CUR is a part of the CU and sits inside it), the Power Box (D-787) and the jump box
-(D-795) - and the harness. Paths in this README are from this folder.
+the CU (the CUR is a part of the CU and sits inside it), the Power Box (D-787), the jump box and the
+Engine Bulkhead (D-824) - and the harness. Paths in this README are from this folder.
 
-> **The boxes are drawn (D-785, D-794, D-795, D-801).** The FRB, the Power Box and the jump box are
+> **The boxes are drawn (D-785, D-794, D-801, D-824).** The FRB, the Power Box, the jump box and the Engine Bulkhead are
 > drawn by their own scripts on `tools/box_cad.py`; the DU and the CU by their mock-ups. Each part's
 > `diagrams/` holds its **plan sheet**, `<box>-plan.svg`, drawn from the record by `rx7.py diagrams`
 > (D-613). A drawing older than the record carries an orange OUTDATED banner (`tools/stamp_outdated.py`).
@@ -56,8 +56,10 @@ the CU (the CUR is a part of the CU and sits inside it), the Power Box (D-787) a
 │   └── vendor/                   ECUMaster's PMU-24 STEP (S-029), the one vendor model in git; the manual and
 │                                 pinout (S-027, S-028) were read into the record and deleted (D-661)
 ├── power-box/                    THE POWER BOX round the battery and the amplifier (D-729, D-787): cad (pwr_box.py), data, diagrams - Y133-Y139
-├── jump-box/                     THE JUMP BOX on the passenger firewall over the engine leg's hole - the jump posts, F18, the
-│                                 clamp, the cabin and bay posts (D-795, D-801): cad (jmp_box.py), data, diagrams - Y151-Y156
+├── jump-box/                     THE JUMP BOX on the passenger firewall - two pass-thru studs through a doubler, F18 on a 5191,
+│                                 the cap over their bay ends, the APD12 in the cabin (D-824): cad (jmp_box.py), data, diagrams - Y187
+├── engine-bulkhead/              THE ENGINE BULKHEAD beside it - the engine leg's DRB 102-way pair through its own hole (box BHD,
+│                                 DP-BHD, D-824): cad (bhd_box.py), data, diagrams - Y187
 ├── harness/
 │   ├── cad/connectors/, devices/ what the harness's connectors and devices are drawn from (READMEs; §13)
 │   ├── data/                     (reserved)
@@ -419,12 +421,12 @@ outputs at the last count; the simulator prints the number at boot.
 
 ## 13 · The design in 3D for the app (`tools/export_glb.py`, D-505, Y23)
 
-> **The boxes (D-785, D-794, D-795, D-801).** The FRB, the Power Box and the jump box are each drawn by its own
-> script on `tools/box_cad.py` - `fuse-relay-box/cad/frb_box.py`, `power-box/cad/pwr_box.py` and
-> `jump-box/cad/jmp_box.py` - each from the parameter table in its part's `data/` (every figure with how
+> **The boxes (D-785, D-794, D-801, D-824).** The FRB, the Power Box, the jump box and the Engine Bulkhead are each drawn by its own
+> script on `tools/box_cad.py` - `fuse-relay-box/cad/frb_box.py`, `power-box/cad/pwr_box.py`,
+> `jump-box/cad/jmp_box.py` and `engine-bulkhead/cad/bhd_box.py` - each from the parameter table in its part's `data/` (every figure with how
 > it is known; all confirm, nothing measured). A script writes the STEP beside itself (git-ignored,
 > rebuilt by running it under `freecadcmd`), a report and a manifest entry in `data/`, and the app's
-> `boxes/<BOX>.glb` with one glb per part; `tools/harness_boxes.py` gathers the three entries into
+> `boxes/<BOX>.glb` with one glb per part; `tools/harness_boxes.py` gathers the four entries into
 > `boxes/manifest.json` (`--draw` runs the scripts first) and builds the EMU Black's stand-in - a box
 > with no drawing is an error, the mock-up layout went at Y159. The Display Unit and the Control Unit
 > are their FreeCAD mock-ups (`tools/mockup.py`).

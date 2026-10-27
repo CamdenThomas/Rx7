@@ -1,0 +1,243 @@
+{
+ "glb": "boxes/BHD.glb",
+ "bytes": 65892,
+ "bbox_mm": [
+  [
+   -74.991,
+   -50.061,
+   -147.651
+  ],
+  [
+   74.991,
+   151.08,
+   167.16
+  ]
+ ],
+ "size_mm": {
+  "x": 150.0,
+  "y": 201.1,
+  "z": 314.8
+ },
+ "plate_mm": {
+  "x": 148.41,
+  "y": 98.55,
+  "t": 3.0
+ },
+ "nodes": {
+  "case": [
+   "case:ring"
+  ],
+  "inside": []
+ },
+ "name": "Engine Bulkhead (BHD)",
+ "holds": "Nothing inside: it is the engine leg's one connector, DP-BHD - the Deutsch DRB 102-way pair in TE's DRBF-1A flange (P316), its gasket and its backing ring (P318) (D-824)",
+ "joins": "Cabin side: the DRB12-102PAE-L018 receptacle mated into the flange's sleeve from the cabin, the cabin harness crimped into its back; bay side: the engine harness's DRB16-102SAE-L018 plug mated from the bay on its jackscrew. No wire crosses the firewall - each half comes from its own side. The bay side unplugs on the jackscrew; the cabin side comes away by the flange's four screws and stays on the cabin harness (D-824)",
+ "where": "The passenger side of the firewall beside the jump box, clear of it: the DRBF-1A flange on the firewall's bay face over its own 121 x 71 cutout, a 3 mm aluminium backing ring on the cabin face that its four screws thread into (D-824); the spot and the cutout a look at the car (Y156)",
+ "items": [
+  {
+   "id": "GASKET",
+   "ref": "boxes BHD",
+   "name": "the closed-cell gasket between the flange and the firewall's bay face (D-824, P318)",
+   "glb": "boxes/parts/BHD-GASKET.glb",
+   "place": [
+    0.0,
+    0.0,
+    -2.0
+   ],
+   "size_mm": [
+    148.41,
+    98.55,
+    2.0
+   ],
+   "top": 0.0,
+   "what": "seals the cutout round the flange's sleeve; the screws through it",
+   "source": "a choice (GASKET_T)",
+   "why": "",
+   "on": "beside",
+   "bytes": 21664
+  },
+  {
+   "id": "DRB-FLANGE",
+   "ref": "boxes BHD",
+   "name": "the DRBF-1A flange on the firewall's bay face - the sleeve the receptacle and the plug mate in (D-824, P316)",
+   "glb": "boxes/parts/BHD-DRB-FLANGE.glb",
+   "place": [
+    0.0,
+    0.0,
+    -19.3
+   ],
+   "size_mm": [
+    149.98,
+    100.12,
+    54.33
+   ],
+   "top": 35.02,
+   "what": "148 x 99 on the gasket, its sleeve through the firewall's 121 x 71 cutout into the cabin",
+   "source": "TE's DRBF-1A model (03-cad deutsch-drbf-1a-te); SP-8315 / SP-8316",
+   "why": "",
+   "on": "beside",
+   "bytes": 481100
+  },
+  {
+   "id": "DRB-RECEPTACLE",
+   "ref": "boxes BHD",
+   "name": "DP-BHD - the DRB12-102PAE-L018 receptacle mated into the sleeve from the cabin, the cabin harness crimped into its back (P316, D-824)",
+   "glb": "boxes/parts/BHD-DRB-RECEPTACLE.glb",
+   "place": [
+    0.0,
+    0.0,
+    -48.3
+   ],
+   "size_mm": [
+    129.57,
+    77.85,
+    62.85
+   ],
+   "top": 14.55,
+   "what": "the cabin harness's half of the engine leg's one joint",
+   "source": "TE's model (03-cad deutsch-drb12-102pae-l018-te)",
+   "why": "",
+   "on": "beside",
+   "bytes": 2044172
+  },
+  {
+   "id": "DRB-PLUG",
+   "ref": "boxes BHD",
+   "name": "DP-BHD - the DRB16-102SAE-L018 plug on the engine harness, mated from the bay on its jackscrew (P316, D-824)",
+   "glb": "boxes/parts/BHD-DRB-PLUG.glb",
+   "place": [
+    0.0,
+    0.0,
+    5.18
+   ],
+   "size_mm": [
+    129.57,
+    77.85,
+    52.04
+   ],
+   "top": 57.22,
+   "what": "the engine harness's half; 01-engine builds its side onto it",
+   "source": "TE's model (03-cad deutsch-drb16-102sae-l018-te)",
+   "why": "",
+   "on": "beside",
+   "bytes": 1911820
+  },
+  {
+   "id": "FIXINGS",
+   "ref": "boxes BHD",
+   "name": "the flange's four 10-14 thread-forming screws from the cabin through the ring, the firewall and the gasket (2.26 N-m, SP-8315)",
+   "glb": "boxes/parts/BHD-FIXINGS.glb",
+   "place": [
+    0.0,
+    0.0,
+    -9.1
+   ],
+   "size_mm": [
+    138.93,
+    89.78,
+    19.1
+   ],
+   "top": 10.0,
+   "what": "the bulkhead held to the firewall; the ring spreads them over the thin steel (D-824)",
+   "source": "TE's screws; their length SCREW_L estimate",
+   "why": "",
+   "on": "beside",
+   "bytes": 65148
+  },
+  {
+   "id": "BOOT-CABIN",
+   "ref": "boxes BHD",
+   "name": "the receptacle's boot over its wire seal, the cabin harness out of it (D-824)",
+   "glb": "boxes/parts/BHD-BOOT-CABIN.glb",
+   "place": [
+    0.0,
+    0.0,
+    -82.3
+   ],
+   "size_mm": [
+    118.0,
+    66.0,
+    35.0
+   ],
+   "top": -47.3,
+   "what": "the cabin harness's; it comes away with the receptacle",
+   "source": "a choice (BOOT_*)",
+   "why": "",
+   "on": "DRB-RECEPTACLE",
+   "bytes": 9076
+  },
+  {
+   "id": "BOOT-BAY",
+   "ref": "boxes BHD",
+   "name": "the plug's boot over its wire seal, the engine leg out of it (D-824)",
+   "glb": "boxes/parts/BHD-BOOT-BAY.glb",
+   "place": [
+    0.0,
+    0.0,
+    56.22
+   ],
+   "size_mm": [
+    118.0,
+    66.0,
+    35.0
+   ],
+   "top": 91.22,
+   "what": "the engine leg's",
+   "source": "a choice (BOOT_*)",
+   "why": "",
+   "on": "DRB-PLUG",
+   "bytes": 9532
+  }
+ ],
+ "ports": [
+  {
+   "code": "DP-BHD",
+   "kind": "drawn",
+   "housing": "DP-BHD",
+   "variant": "DRB12-102PAE-L018",
+   "plug": "DRB16-102SAE-L018",
+   "carries": "",
+   "glb": "",
+   "place": [
+    0.0,
+    0.0,
+    4.46
+   ],
+   "face": "+z",
+   "parts": [
+    "DRB-RECEPTACLE",
+    "DRB-PLUG"
+   ]
+  }
+ ],
+ "beside": [
+  {
+   "id": "LEG-OUT",
+   "name": "the harness past the bulkhead: the cabin harness down behind the kick panel, the engine leg forward and down into the bay, each drawn on 150 mm (D-812)",
+   "place": [
+    -11.37,
+    63.19,
+    -147.65
+   ],
+   "size_mm": [
+    48.74,
+    175.78,
+    314.81
+   ],
+   "what": "the harness's, not the box's",
+   "source": "LEG_D estimate - L1's count (Y162)",
+   "why": ""
+  }
+ ],
+ "origin": "the flange's panel face on the firewall, its centre; z into the engine bay, +x outboard (toward the jump box), +y down the firewall",
+ "confirm": true,
+ "drawn": {
+  "script": "bhd_box",
+  "step": "02-PROJECTS/02-electrical/00-design/engine-bulkhead/cad/bhd_box.step",
+  "built": "2026-10-27T17:30:21-06:00"
+ },
+ "notes": [
+  "the flange 148 x 99 on the firewall's bay face over a 121 x 71 cutout; the receptacle 48 mm into the cabin, the plug 57 mm into the bay; the backing ring 3 mm on the cabin face (D-824)"
+ ],
+ "source": "bhd_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
+}

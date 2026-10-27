@@ -35,7 +35,8 @@ PARTS = {
     "pmu": "fuse-relay-box",        # the Fuse & Relay Box (D-727; the distribution panel, D-689; the PMU box before)
     "frb": "fuse-relay-box",        # the same folder by the box's own name (D-764)
     "pwr": "power-box",             # the Power Box: the battery, the disconnect, the main fuses, the amplifier (D-729)
-    "jmp": "jump-box",              # the jump box: the engine bay's jump post, F18 and the clamp (D-731, D-792)
+    "jmp": "jump-box",              # the jump box: two studs through the firewall, F18 and the clamp (D-824)
+    "bhd": "engine-bulkhead",       # the Engine Bulkhead: the engine leg's DRB pair through the firewall (D-824)
     "harness": "harness",
 }
 

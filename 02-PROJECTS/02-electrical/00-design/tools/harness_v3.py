@@ -1,6 +1,6 @@
 """The scene at version 3 (02-electrical D-672, work rows Y77, Y91, Y92, Y93): the harness wire by
 wire. export_glb.py's assemble() builds the units and their boards (version 1); this adds the
-boxes (the FRB, the Power Box, the jump box) and the PMU-24 and EMU Black behind the glovebox, places every housing's two halves, the devices (the BP's on
+boxes (the FRB, the Power Box, the jump box, the Engine Bulkhead) and the PMU-24 and EMU Black behind the glovebox, places every housing's two halves, the devices (the BP's on
 its envelope), the legs as taped bundles, and then traces every conductor - each LIVE and CAPPED
 cavity, and the doors' reserved ones - from its cavity, along its leg's trunk and breakout, to the
 part it lands on; and inside each box, each node_conductors row from its terminal to its terminal.
@@ -41,9 +41,12 @@ TOP_BOX = {
             "nothing measured)"),
     "PWR": ((450.0, -2560.0, 430.0), 0.0,
             "the passenger-side cargo bin, one box round the battery and the amplifier (boxes PWR, D-729)"),
-    "JMP": ((330.0, -638.0, 640.0), 0.0,
-            "the passenger side of the firewall's bay face (00-CAR PT756's upright part at y -640), over the "
-            "engine leg's hole, its plate's normal forward (boxes JMP, D-795 - the spot a look at the car, Y156)", -90.0),
+    "JMP": ((370.0, -638.0, 640.0), 0.0,
+            "the passenger side of the firewall's bay face (00-CAR PT756's upright part at y -640), its two studs "
+            "through it, its doubler's normal forward (boxes JMP, D-824 - the spot a look at the car, Y156)", -90.0),
+    "BHD": ((190.0, -638.0, 640.0), 0.0,
+            "the firewall's bay face inboard of the jump box, clear of it: the engine leg's DRB flange over its own "
+            "cutout, its plug forward into the bay (boxes BHD, D-824 - the spot a look at the car, Y156)", -90.0),
 }
 UNIT_BOX = {"CU": "control-unit", "DU": "display-unit", "CUR": "cur"}
 
@@ -53,18 +56,18 @@ UNIT_BOX = {"CU": "control-unit", "DU": "display-unit", "CUR": "cur"}
 CABLE_OD = {"1/0": 12.5, "2": 9.0, "4": 7.5, "6": 6.0, "10": 3.6}
 CABLE_ENDS = {
     # C12, C13, C14 and C05 (the body bond through its floor, D-801): inside the Power Box, drawn by its own script; C01 gone (D-796)
-    "C03": (("JMP", "CABIN-POS"), ("FRB", "POST-C03"), []),   # the jump box's 150 A MRBF branch through the firewall (D-796)
+    "C03": (("JMP", "CABIN-POS"), ("FRB", "POST-C03"), []),   # the 2151's 80 A branch on the + stud's cabin end (D-796, D-824)
     "C04": (("PWR", "POST-C04"), ("JMP", "CABIN-POS"),
-            [(660, -2400, 185), (660, -900, 160), (360, -720, 480)]),                        # the passenger side, not the tunnel (D-792); in through the firewall (D-795)
+            [(660, -2400, 185), (660, -900, 160), (360, -720, 480)]),                        # the passenger side, not the tunnel (D-792); onto the + stud's cabin end (D-824)
     "C06": (("at", (-110.0, -150.0, 300.0)), ("at", (-300.0, -300.0, 250.0)), []),
-    "C07": (("dev", "01-engine:DV16"), ("JMP", "POST-C07"), []),
-    "C09": (("FRB", "DRB-PLUG"), ("dev", "01-engine:DV17"), []),  # K9 in the FRB, out on DP-FRB 48 (D-731); C08 went with it
-    "C10": (("JMP", "CABIN-POS"), ("part", "pmu"), []),   # from the jump box's 150 A MRBF beside C03 (D-798)
+    "C07": (("dev", "01-engine:DV16"), ("JMP", "F18"), []),   # onto F18's 5191 on the + stud's bay end (D-824)
+    "C09": (("BHD", "DRB-PLUG"), ("dev", "01-engine:DV17"), []),  # O15's S wire on DP-BHD 48, the bay side (D-815, D-824)
+    "C10": (("JMP", "CABIN-POS"), ("part", "pmu"), []),   # the 2151's 150 A branch beside C03 (D-798)
     "C11": (("PWR", "POST-C11"), ("JMP", "CABIN-NEG"),
             [(645, -2400, 170), (645, -900, 145), (320, -720, 470)]),
-    "C15": (("JMP", "POST-C15"), ("dev", "01-engine:DV17"), []),
-    "C17": (("JMP", "POST-C17"), ("at", (160.0, -420.0, 330.0)), []),   # the block's boss by the starter (D-795) - a judgement
-    "C16": (("FRB", "POST-C16"), ("JMP", "CABIN-NEG"), []),   # the FRB's ground to the jump box's - post (D-796)
+    "C15": (("JMP", "BAY-POS"), ("dev", "01-engine:DV17"), []),
+    "C17": (("JMP", "BAY-NEG"), ("at", (160.0, -420.0, 330.0)), []),   # the block's boss by the starter (D-795) - a judgement
+    "C16": (("FRB", "POST-C16"), ("JMP", "CABIN-NEG"), []),   # the FRB's ground to the jump box's - stud (D-796, D-824)
 }
 
 # The BP's devices on its envelope: the engine frame (01-engine swap_scene.py: the bellhousing
@@ -98,7 +101,7 @@ IN_BOX = {"DV03": "FRB", "P051": "PWR", "P049": "PWR", "00-CAR:P-002": "PWR", "D
 # crossings toward the driver's side - across the nose behind the bumper, behind the dash, under the floor
 # carpet, behind the seats and across the tail - each a sub that leaves the trunk (or an earlier sub) at
 # (poly, vertex). The front runs inside the passenger front fender above the wheel, never through the bay;
-# only the engine leg enters the bay, from the jump box's DRB (D-808): ENGINE is its own wrap past that
+# only the engine leg enters the bay, from the Engine Bulkhead (D-824): ENGINE is its own wrap past that
 # pair. Car frame, mm (+x the passenger side, +y the nose, z up); nothing measured (R11).
 TREE = {
     "main": [(600, 880, 430),      # 0 the nose, the passenger corner behind the bumper
@@ -131,7 +134,7 @@ ENGINE = {
 TAIL = 100.0            # mm of loose coloured wire from the wrap's end into each harness-owned half (D-812)
 HARNESS = ("H", "The harness - one wrap (D-812)")
 # what a box's own items answer to: the box's port, the half the harness owns there
-BOX_PORT = {"frb": "DP-FRB:plug", "pwr": "L4-AMP:plug", "jmp": "DP-JMP:receptacle"}
+BOX_PORT = {"frb": "DP-FRB:plug", "pwr": "L4-AMP:plug", "bhd": "DP-BHD:receptacle"}   # the jump box has no port: its studs are ends
 UNIT_PORT = {"control-unit": ["DP-DCU-A:plug", "DP-DCU-B:plug"], "display-unit": ["DP-ICU-B:plug", "DP-ICU-C:plug"],
              "cur": ["DP-CUR:plug"], "pmu": ["PMU-H:plug"], "emu-black": ["ECU-H:plug"]}
 AWG_OD = dict(G.AWG_OD, **{"8": 4.4, "6": 5.6, "4": 7.0, "2": 8.6})
@@ -341,7 +344,7 @@ def harness_v3(rec, scene, metas, out):
     boxes_out = []
     for bid, spec in TOP_BOX.items():
         at, rz, why = spec[:3]
-        rx = spec[3] if len(spec) > 3 else 0.0     # a box stood up off the floor (the jump box on the firewall)
+        rx = spec[3] if len(spec) > 3 else 0.0     # a box stood up off the floor (the jump box and the Engine Bulkhead on the firewall)
         bm = bman[bid]
         pid = bid.lower()
         parts[pid] = {
@@ -687,7 +690,7 @@ def harness_v3(rec, scene, metas, out):
             if ph in low and iid in box_item:
                 out.append(box_item[iid])
         for c in code_re.findall(cv.get("lands_on") or ""):
-            if c != h["code"] and "%s:plug" % c in parts and by_code[c].get("box") not in ("FRB", "PWR", "JMP"):
+            if c != h["code"] and "%s:plug" % c in parts and by_code[c].get("box") not in ("FRB", "PWR", "JMP", "BHD"):
                 out.append("%s:plug" % c)
         out = list(dict.fromkeys(out))
         if out:
@@ -753,11 +756,10 @@ def harness_v3(rec, scene, metas, out):
             return "L4-AMP:plug"
         return "DP-FRB:plug"
 
-    # the engine leg's DRB at the jump box (D-808): its record pair, else the halves the box's drawing carries
-    # until Y177 redraws it (its cabin pair's plug the cabin harness's, its bay pair's plug the engine leg's)
-    JMP_CAB = "DP-JMP:receptacle" if "DP-JMP:receptacle" in parts else "jmp-drb-cabin-plug"
-    JMP_BAY = "DP-JMP:plug" if "DP-JMP:plug" in parts else "jmp-drb-bay-plug"
-    BOX_PORT["jmp"] = JMP_CAB
+    # the engine leg's DRB through the firewall, the Engine Bulkhead (D-824): its receptacle the cabin harness's
+    # half, its plug the engine leg's
+    JMP_CAB, JMP_BAY = "DP-BHD:receptacle", "DP-BHD:plug"
+    BOX_PORT["bhd"] = JMP_CAB
     # words a run uses for a device without naming it: the beams are the headlamps' (DV10)
     SAYS = [(re.compile(r"high beam|low beam|HEAD_(?:LOW|HIGH)|lamp plug, terminal R[LY]", re.I), "DV10")]
 
@@ -769,8 +771,8 @@ def harness_v3(rec, scene, metas, out):
     covered = set()
     for h in housings:
         code = h["code"]
-        drb = bool(parts.get("%s:plug" % code, {}).get("drawn_by")) or (code == "DP-JMP" and JMP_BAY in parts)
-        start = JMP_BAY if code == "DP-JMP" else "%s:plug" % code
+        drb = bool(parts.get("%s:plug" % code, {}).get("drawn_by")) or (code == "DP-BHD" and JMP_BAY in parts)
+        start = JMP_BAY if code == "DP-BHD" else "%s:plug" % code
         for cv in cav_by.get(code, []):
             st = (cv.get("state") or "").strip()
             door = h.get("class") == "Door" and st == "RESERVED"
@@ -783,11 +785,11 @@ def harness_v3(rec, scene, metas, out):
                  "hex": colour_hex(cv.get("colour")), "radius_mm": round(awg_od(cv.get("awg")) / 2.0, 2),
                  "parent": None, "kind": "harness"}
             if drb:                       # a box's DRB: the run starts at the harness's half there
-                targets, how = resolve(h, cv) if code == "DP-JMP" else run_targets(cv)
+                targets, how = resolve(h, cv) if code == "DP-BHD" else run_targets(cv)
                 targets = list(dict.fromkeys(targets + said(cv.get("lands_on"), cv.get("circuit"))))
-                if code != "DP-JMP" and "DP-JMP" in (cv.get("lands_on") or ""):
+                if code != "DP-BHD" and "DP-BHD" in (cv.get("lands_on") or ""):
                     targets = [JMP_CAB]
-                    how = "to the engine leg's DRB at the jump box (D-808)"
+                    how = "to the engine leg's DRB, the Engine Bulkhead (D-824)"
                 w["resolved"] = how
                 w["from"] = {"part": start, "label": "%s cavity %d" % (code, cav)}
                 jobs.append({"w": w, "src": start, "cav": cav, "targets": targets, "cv": cv})
@@ -821,10 +823,10 @@ def harness_v3(rec, scene, metas, out):
                   "src": rx_own.sub("", src) if rx_own else src, "route": (re.search(r"\broute (RT\d+)", dst) or [None, ""])[1]}
             targets, how = run_targets(cv)
             targets = [t for t in targets if t != own] + said(dst, src)
-            if re.search(r"jump box'?s? (?:-|negative|minus) (?:bar|post)", dst) and "CABIN-NEG" in box_item:
-                targets, how = [box_item["CABIN-NEG"]], "the jump box's - post, named in its words"   # the EMU's power grounds (N133)
-            elif "DP-JMP" in dst or "DP-JMP" in src:
-                targets, how = [JMP_CAB], "to the engine leg's DRB at the jump box (D-808)"
+            if re.search(r"jump box'?s? (?:-|negative|minus) (?:bar|post|stud)", dst) and "CABIN-NEG" in box_item:
+                targets, how = [box_item["CABIN-NEG"]], "the jump box's - stud, named in its words"   # the EMU's power grounds (N133)
+            elif "DP-BHD" in dst or "DP-BHD" in src:
+                targets, how = [JMP_CAB], "to the engine leg's DRB, the Engine Bulkhead (D-824)"
             if os.environ.get("H3_DEBUG"):
                 print("lead %s: targets %s - %s" % (nid, targets, how), file=sys.stderr)
             if not targets and "Spare" not in src:
@@ -1096,7 +1098,7 @@ def harness_v3(rec, scene, metas, out):
         if src not in parts:
             continue
         tree = ends.get(src, "cab")
-        # a cabin run that names an engine part reaches it through the jump box's DRB (D-808); the engine
+        # a cabin run that names an engine part reaches it through the Engine Bulkhead (D-824); the engine
         # leg's own runs stay in the bay
         tl = [t if ends.get(t) == tree else (JMP_CAB if tree == "cab" else None) for t in j["targets"]]
         tl = [t for t in dict.fromkeys(tl) if t and t in ends] or [None]
@@ -1153,8 +1155,8 @@ def harness_v3(rec, scene, metas, out):
     #      one wrap and the engine leg's past the DRB, one tape and one colour (D-812)
     legs = []
     for tree, (lid, lname, root) in (("cab", (HARNESS[0], HARNESS[1], "the passenger-side trunk")),
-                                     ("eng", ("E", "The engine leg - the same wrap, past the jump box's DRB (D-808)",
-                                              "the jump box's DRB, bay side"))):
+                                     ("eng", ("E", "The engine leg - the same wrap, past the Engine Bulkhead (D-824)",
+                                              "the Engine Bulkhead, bay side"))):
         g = graph[tree]
         runs, branches = [], []
         for k, o in enumerate(g["polys"]):
@@ -1183,7 +1185,7 @@ def harness_v3(rec, scene, metas, out):
             "wrap": "one wrap in one colour (D-812)", "tint": "#1f1f22", "place_from": "provisional", "confirm": True,
             "root": root,
             "note": "ONE wrap (D-812): the trunk down the passenger side nose to tail (TREE in harness_v3.py), the "
-                    "crossings toward the driver's side, the engine leg past the jump box's DRB (ENGINE); each breakout "
+                    "crossings toward the driver's side, the engine leg past the Engine Bulkhead (ENGINE); each breakout "
                     "ends %d mm short of its connector's harness half, the loose coloured wires the rest; thickness "
                     "from the conductors in it (AWG_OD, confirm)" % TAIL})
 
@@ -1411,12 +1413,12 @@ def harness_v3(rec, scene, metas, out):
     ends = sum(1 for w in wires if w["kind"] == "harness" and not (w.get("to") or {}).get("part"))
     notes += [
         "One harness (D-812): one wrap in one colour - the trunk down the passenger side nose to tail, the crossings "
-        "toward the driver's side, the engine leg past the jump box's DRB - and a connector pair at every end, the "
+        "toward the driver's side, the engine leg past the Engine Bulkhead - and a connector pair at every end, the "
         "harness owning one half; each conductor drawn only where it leaves the wrap, %d mm into its connector's "
         "harness half at each end. %d of them name no part the scene draws and end at the trunk's tail, said so on "
         "the wire. A retained factory part's plug and the PMU-24's and the EMU Black's are drawn as stand-ins of "
         "their ways." % (int(TAIL), ends),
-        "The boxes - the FRB, the Power Box and the jump box - are each drawn by its CAD pass "
+        "The boxes - the FRB, the Power Box, the jump box and the Engine Bulkhead - are each drawn by its CAD pass "
         "(box_cad.py, the box's script): every fuse, relay, post and module the record puts in it, "
         "on its makers' figures where they were read. Their places in the car are judgement until "
         "the fits against his measurements (Y176) - confirm.",

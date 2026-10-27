@@ -276,9 +276,9 @@ DX = HX + HW + MID
 
 
 def at_box(h):
-    """A housing whose box side is at a box - the FRB's DRB (D-727) or the jump box's (D-808) - or, before them,
+    """A housing whose box side is at a box - the FRB's DRB (D-727) or the Engine Bulkhead's (D-824) - or, before them,
     at the PMU box (D-596, D-612) or the dash post."""
-    return (h.get("box") or "") in ("FRB", "JMP") or (h.get("where") or "") in ("Dash post", "PMU box", "distribution panel", "FRB")
+    return (h.get("box") or "") in ("FRB", "BHD") or (h.get("where") or "") in ("Dash post", "PMU box", "distribution panel", "FRB")
 
 
 def housing_block(s, h, rows, ends, route_of, used, y):

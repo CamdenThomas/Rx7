@@ -767,7 +767,7 @@ ENTRIES = {
 # Devices with no model of their own, and why. Every devices row is in ENTRIES or here.
 NO_MODEL = {
     "DV71": "the EMU Black is the scene's own part (emu-black, harness_v3.py) behind the glovebox beside the PMU-24 at its vendor size (D-727)",
-    "DV72": "the Sterling APD12 is drawn inside the jump box by its CAD pass (the jump-box drawing folder's jmp_box.py, D-676, D-795)",
+    "DV72": "the Sterling APD12 is drawn on the jump box's cabin-side backing plate by its CAD pass (the jump-box drawing folder's jmp_box.py, D-676, D-824)",
     "DV09": "a ground strap: a cable, the harness's (routes), not a device",
     "DV17": "the front star node: a stud on the radiator support - the scene's node",
     "DV42": "the rear star node: a stud in the cargo bin - the scene's rear-node",

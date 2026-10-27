@@ -1,0 +1,725 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="4381" viewBox="0 0 1310 4381" font-family="Noto Sans, sans-serif">
+<title>Engine Bulkhead (BHD) - plan sheet</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="30.0" y="40.0" font-size="20" text-anchor="start" font-weight="700" fill="#1f2328">ENGINE BULKHEAD (BHD) · PLAN SHEET</text>
+<text x="30.0" y="64.0" font-size="12" text-anchor="start" font-weight="400" fill="#57606a">State: drawn.  Rulings: D-824.  Part folder: 00-design/engine-bulkhead/</text>
+<text x="30.0" y="100.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">WHERE IT SITS</text>
+<text x="30.0" y="118.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">The passenger side of the firewall beside the jump box, clear of it: the DRBF-1A flange on the firewall's bay</text>
+<text x="30.0" y="136.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">face over its own 121 x 71 cutout, a 3 mm aluminium backing ring on the cabin face, the flange's four</text>
+<text x="30.0" y="154.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">thread-forming screws from the cabin through the ring and the firewall into the flange's bosses (D-824;</text>
+<text x="30.0" y="172.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">TE's screws thread into the flange, not the ring); the spot and the cutout a look at the car (Y156)</text>
+<text x="670.0" y="100.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">NOTE</text>
+<text x="670.0" y="118.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Was the jump box's inboard wall (D-808, D-823) until D-824 gave the engine leg's connector a hole of its</text>
+<text x="670.0" y="136.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">own; the pinout is DP-JMP's, renamed DP-BHD</text>
+<text x="30.0" y="200.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">WHAT IT HOLDS</text>
+<text x="30.0" y="218.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Nothing inside: it is the engine leg's one connector, DP-BHD - the Deutsch DRB 102-way pair in TE's DRBF-1A flange (P316), its gasket and its backing ring (P318) (D-824)</text>
+<text x="30.0" y="246.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">HOW IT JOINS THE HARNESS</text>
+<text x="30.0" y="264.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Cabin side: the DRB12-102PAE-L018 receptacle mated into the flange's sleeve from the cabin, the cabin harness crimped into its back; bay side: the engine harness's DRB16-102SAE-L018 plug mated from the bay on its</text>
+<text x="30.0" y="282.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">jackscrew. No wire crosses the firewall - each half comes from its own side. The bay side unplugs on the jackscrew; with the plug off, the receptacle comes back out of the sleeve into the cabin and stays on the cabin</text>
+<text x="30.0" y="300.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">harness - how it is held in the sleeve is TE's drawing's, confirm (Y184) (D-824)</text>
+<text x="30.0" y="328.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">ITS PLUGS, CAVITY BY CAVITY</text>
+<rect x="30.0" y="344.0" width="360.0" height="3941.0" rx="5" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="42.0" y="366.0" font-size="13" text-anchor="start" font-weight="700" fill="#1f2328">DP-BHD · DRB16-102SAE-L018 · Through the passenger firewall on its own, the Engine Bulkhead …</text>
+<line x1="30" y1="378.0" x2="390" y2="378.0" stroke="#d0d7de"/>
+<circle cx="50" cy="402.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="406.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">1</text>
+<text x="70.0" y="397.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 Coil feed, +12 V - the BP coil pack</text>
+<text x="70.0" y="414.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(01-engine bp_devices DV02)</text>
+<text x="380.0" y="406.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O12</text>
+<path d="M390.0,402.0 L720.0,402.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,402.0 L720.0,402.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="392.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-BHD-1  ·  12 AWG RED  ·  RT02</text>
+<rect x="720.0" y="381.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="406.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The BP coil pack's +12 V (01-engine bp_devices DV02) (was L1-E1 1)</text>
+<line x1="30" y1="426.0" x2="390" y2="426.0" stroke="#d0d7de"/>
+<circle cx="50" cy="458.5" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="462.5" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">2</text>
+<text x="70.0" y="445.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#12 The BP's injectors', idle valve's and purge</text>
+<text x="70.0" y="462.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">solenoid's +12 V (bp_devices DV01, DV09, DV10)</text>
+<text x="70.0" y="479.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">- O13 BP_ECU</text>
+<text x="380.0" y="462.5" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O13</text>
+<path d="M390.0,458.5 L720.0,458.5" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,458.5 L720.0,458.5" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="448.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-BHD-2  ·  12 AWG RED  ·  RT02</text>
+<rect x="720.0" y="429.0" width="560.0" height="59.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="454.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">A splice in the engine leg to the four injectors, the idle valve and the purge solenoid; their low sides</text>
+<text x="730.0" y="470.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">are the ECU's drivers on DP-BHD 33-43 (D-653). LIVE at W1 (D-666) (was L1-E1 2)</text>
+<line x1="30" y1="491.0" x2="390" y2="491.0" stroke="#d0d7de"/>
+<circle cx="50" cy="508.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="512.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">3</text>
+<text x="70.0" y="512.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
+<text x="406.0" y="512.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="512.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="525.0" x2="390" y2="525.0" stroke="#d0d7de"/>
+<circle cx="50" cy="542.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="546.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">4</text>
+<text x="70.0" y="546.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
+<text x="406.0" y="546.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="546.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="559.0" x2="390" y2="559.0" stroke="#d0d7de"/>
+<circle cx="50" cy="576.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="580.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
+<text x="70.0" y="580.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
+<text x="406.0" y="580.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="580.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="593.0" x2="390" y2="593.0" stroke="#d0d7de"/>
+<circle cx="50" cy="610.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="614.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
+<text x="70.0" y="614.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
+<text x="406.0" y="614.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="614.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="627.0" x2="390" y2="627.0" stroke="#d0d7de"/>
+<circle cx="50" cy="644.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="648.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">7</text>
+<text x="70.0" y="648.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
+<text x="406.0" y="648.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="648.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="661.0" x2="390" y2="661.0" stroke="#d0d7de"/>
+<circle cx="50" cy="678.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="682.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">8</text>
+<text x="70.0" y="682.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
+<text x="406.0" y="682.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="682.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="695.0" x2="390" y2="695.0" stroke="#d0d7de"/>
+<circle cx="50" cy="719.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="723.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
+<text x="70.0" y="714.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 The radiator fan relay's coil - O14 FAN_RLY</text>
+<text x="70.0" y="731.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(engine HO02, DS04)</text>
+<text x="380.0" y="723.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O14</text>
+<path d="M390.0,719.0 L720.0,719.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,719.0 L720.0,719.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="709.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-BHD-9  ·  16 AWG RED  ·  RT01</text>
+<rect x="720.0" y="698.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="715.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The fan relay's coil in the bay; the fan itself on its own relay and fuse off the battery side (D-468). 12</text>
+<text x="730.0" y="731.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">AWG only because the cavity is a #12; LIVE at W1 (was L1-E1 3)</text>
+<line x1="30" y1="743.0" x2="390" y2="743.0" stroke="#d0d7de"/>
+<circle cx="50" cy="767.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="771.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">10</text>
+<text x="70.0" y="762.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 A/C clutch feed - the luxury stage's A/C</text>
+<text x="70.0" y="779.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">(DV21); its source in the box is set then</text>
+<text x="380.0" y="771.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F42</text>
+<text x="406.0" y="771.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="771.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 4)</text>
+<line x1="30" y1="791.0" x2="390" y2="791.0" stroke="#d0d7de"/>
+<circle cx="50" cy="823.5" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="827.5" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">11</text>
+<text x="70.0" y="810.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Alternator excitation - the BP's alternator</text>
+<text x="70.0" y="827.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(DV16, HO11); the PMU's over-voltage guard</text>
+<text x="70.0" y="844.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">switches it (electrical Y89)</text>
+<text x="380.0" y="827.5" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F15</text>
+<path d="M390.0,823.5 L720.0,823.5" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,823.5 L720.0,823.5" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="813.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-BHD-11  ·  16 AWG RED  ·  RT03</text>
+<rect x="720.0" y="794.0" width="560.0" height="59.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="827.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The BP alternator's excitation terminal (DV16) (was L1-E1 6)</text>
+<line x1="30" y1="856.0" x2="390" y2="856.0" stroke="#d0d7de"/>
+<circle cx="50" cy="880.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="884.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">12</text>
+<text x="70.0" y="875.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Alternator charge-lamp sense - the BP</text>
+<text x="70.0" y="892.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">alternator's L terminal (DV16)</text>
+<path d="M390.0,880.0 L720.0,880.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,880.0 L720.0,880.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="870.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-BHD-12  ·  16 AWG GRY  ·  RT03</text>
+<rect x="720.0" y="859.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="876.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The BP alternator's L terminal (WHT/BLK in the Miata, SP-3632); read by the ICU (IC05) and by the</text>
+<text x="730.0" y="892.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PMU on A7 as engine_running (was L1-E1 7)</text>
+<line x1="30" y1="904.0" x2="390" y2="904.0" stroke="#d0d7de"/>
+<circle cx="50" cy="928.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="932.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">13</text>
+<text x="70.0" y="923.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Oil pressure signal - the BP's 0-5 V transducer</text>
+<text x="70.0" y="940.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">on its tee (DV14), to the ECU alone (D-683)</text>
+<path d="M390.0,928.0 L720.0,928.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,928.0 L720.0,928.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="918.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-BHD-13  ·  16 AWG GRY  ·  RT04</text>
+<rect x="720.0" y="907.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="924.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The BP's oil pressure sensor on its tee (DV14): signal; its 5 V and ground on DP-BHD 19 / DP-BHD 20</text>
+<text x="730.0" y="940.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(was L1-E1 8)</text>
+<line x1="30" y1="952.0" x2="390" y2="952.0" stroke="#d0d7de"/>
+<circle cx="50" cy="969.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="973.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">14</text>
+<text x="70.0" y="973.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Brake fluid level switch</text>
+<path d="M390.0,969.0 L720.0,969.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,969.0 L720.0,969.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="959.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-BHD-14  ·  16 AWG GRY  ·  RT26</text>
+<rect x="720.0" y="955.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="973.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Reservoir switch C-05: terminal BR; terminal B → block ground (was L1-E1 9)</text>
+<line x1="30" y1="986.0" x2="390" y2="986.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1010.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1014.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">15</text>
+<text x="70.0" y="1005.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Reverse lamps - the feed to the 5-speed's</text>
+<text x="70.0" y="1022.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">reverse switch (D-690)</text>
+<text x="380.0" y="1014.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F46</text>
+<path d="M390.0,1010.0 L720.0,1010.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1010.0 L720.0,1010.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1000.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-BHD-15  ·  16 AWG RED  ·  RT05</text>
+<rect x="720.0" y="989.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1006.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The Miata 5-speed's reverse switch (01-engine DV19), one terminal; hardwired, no PMU in the path.</text>
+<text x="730.0" y="1022.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Was A5's line (was L1-E1 10)</text>
+<line x1="30" y1="1034.0" x2="390" y2="1034.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1058.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1062.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">16</text>
+<text x="70.0" y="1053.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Coolant level switch signal (engine D-501,</text>
+<text x="70.0" y="1070.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">D-507)</text>
+<text x="406.0" y="1062.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1062.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The expansion tank's level switch (01-engine CL01) (was L1-E1 11)</text>
+<line x1="30" y1="1082.0" x2="390" y2="1082.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1106.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1110.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">17</text>
+<text x="70.0" y="1101.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Reverse lamps - the reverse switch's return</text>
+<text x="70.0" y="1118.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">(D-690)</text>
+<path d="M390.0,1106.0 L720.0,1106.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,1106.0 L720.0,1106.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="1096.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-BHD-17  ·  16 AWG RED  ·  RT05</text>
+<rect x="720.0" y="1085.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="1110.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The Miata 5-speed's reverse switch (01-engine DV19), the other terminal (was L1-E1 17)</text>
+<line x1="30" y1="1130.0" x2="390" y2="1130.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1147.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1151.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">18</text>
+<text x="70.0" y="1151.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Throttle position signal (DV05)</text>
+<text x="406.0" y="1151.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1151.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 18)</text>
+<line x1="30" y1="1164.0" x2="390" y2="1164.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1181.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1185.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">19</text>
+<text x="70.0" y="1185.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Sensor +5 V - throttle position and oil pressure</text>
+<text x="406.0" y="1185.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1185.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 20)</text>
+<line x1="30" y1="1198.0" x2="390" y2="1198.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1222.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1226.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">20</text>
+<text x="70.0" y="1217.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Sensor ground - throttle position and oil</text>
+<text x="70.0" y="1234.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">pressure</text>
+<text x="406.0" y="1226.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1226.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 21)</text>
+<line x1="30" y1="1246.0" x2="390" y2="1246.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1263.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1267.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">21</text>
+<text x="70.0" y="1267.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Intake air temperature (DV06)</text>
+<text x="406.0" y="1267.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1267.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 22)</text>
+<line x1="30" y1="1280.0" x2="390" y2="1280.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1297.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1301.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">22</text>
+<text x="70.0" y="1301.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Coolant temperature, ECU (DV08)</text>
+<text x="406.0" y="1301.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1301.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 23)</text>
+<line x1="30" y1="1314.0" x2="390" y2="1314.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1331.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1335.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">23</text>
+<text x="70.0" y="1335.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Oil temperature signal, turbo stage (DV15)</text>
+<text x="406.0" y="1335.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1335.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 24)</text>
+<line x1="30" y1="1348.0" x2="390" y2="1348.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1365.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1369.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">24</text>
+<text x="70.0" y="1369.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Oil temperature return, turbo stage (DV15)</text>
+<text x="406.0" y="1369.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1369.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 25)</text>
+<line x1="30" y1="1382.0" x2="390" y2="1382.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1406.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1410.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">25</text>
+<text x="70.0" y="1401.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Alternator set-point - the 160 A unit (D-457,</text>
+<text x="70.0" y="1418.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">block 01.74)</text>
+<text x="406.0" y="1410.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1410.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 26)</text>
+<line x1="30" y1="1430.0" x2="390" y2="1430.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1447.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1451.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">26</text>
+<text x="70.0" y="1451.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Neutral switch (DV18)</text>
+<text x="406.0" y="1451.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1451.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 27)</text>
+<line x1="30" y1="1464.0" x2="390" y2="1464.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1481.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1485.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">27</text>
+<text x="70.0" y="1485.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Neutral switch return (DV18)</text>
+<text x="406.0" y="1485.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1485.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 28)</text>
+<line x1="30" y1="1498.0" x2="390" y2="1498.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1522.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1526.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">28</text>
+<text x="70.0" y="1517.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Second intake air temperature, after the</text>
+<text x="70.0" y="1534.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">intercooler (DV23)</text>
+<text x="406.0" y="1526.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1526.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E1 29)</text>
+<line x1="30" y1="1546.0" x2="390" y2="1546.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1563.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1567.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">29</text>
+<text x="70.0" y="1567.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Injector 1 driver (DV01)</text>
+<text x="406.0" y="1567.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1567.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 1)</text>
+<line x1="30" y1="1580.0" x2="390" y2="1580.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1597.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1601.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">30</text>
+<text x="70.0" y="1601.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Injector 2 driver (DV01)</text>
+<text x="406.0" y="1601.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1601.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 2)</text>
+<line x1="30" y1="1614.0" x2="390" y2="1614.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1631.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1635.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">31</text>
+<text x="70.0" y="1635.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Injector 3 driver (DV01)</text>
+<text x="406.0" y="1635.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1635.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 3)</text>
+<line x1="30" y1="1648.0" x2="390" y2="1648.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1665.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1669.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">32</text>
+<text x="70.0" y="1669.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Injector 4 driver (DV01)</text>
+<text x="406.0" y="1669.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1669.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 4)</text>
+<line x1="30" y1="1682.0" x2="390" y2="1682.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1699.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1703.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">33</text>
+<text x="70.0" y="1703.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Coil pack trigger, cylinders 1 and 4 (DV02)</text>
+<text x="406.0" y="1703.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1703.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 9)</text>
+<line x1="30" y1="1716.0" x2="390" y2="1716.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1733.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1737.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">34</text>
+<text x="70.0" y="1737.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Coil pack trigger, cylinders 2 and 3 (DV02)</text>
+<text x="406.0" y="1737.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1737.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 10)</text>
+<line x1="30" y1="1750.0" x2="390" y2="1750.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1767.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1771.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">35</text>
+<text x="70.0" y="1771.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Purge solenoid driver (DV10)</text>
+<text x="406.0" y="1771.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1771.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 21)</text>
+<line x1="30" y1="1784.0" x2="390" y2="1784.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1801.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1805.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">36</text>
+<text x="70.0" y="1805.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Upstream O2 heater driver (DV11)</text>
+<text x="406.0" y="1805.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1805.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 22)</text>
+<line x1="30" y1="1818.0" x2="390" y2="1818.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1842.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1846.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">37</text>
+<text x="70.0" y="1837.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Downstream O2 heater driver, a 1996-97</text>
+<text x="70.0" y="1854.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">engine (DV12)</text>
+<text x="406.0" y="1846.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1846.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 23)</text>
+<line x1="30" y1="1866.0" x2="390" y2="1866.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1883.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1887.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">38</text>
+<text x="70.0" y="1887.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Idle speed control valve driver (DV09)</text>
+<text x="406.0" y="1887.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1887.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 24)</text>
+<line x1="30" y1="1900.0" x2="390" y2="1900.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1924.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1928.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">39</text>
+<text x="70.0" y="1919.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Boost control solenoid driver, turbo stage</text>
+<text x="70.0" y="1936.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">(DV22)</text>
+<text x="406.0" y="1928.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1928.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E2 25)</text>
+<line x1="30" y1="1948.0" x2="390" y2="1948.0" stroke="#d0d7de"/>
+<circle cx="50" cy="1980.5" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="1984.5" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">40</text>
+<text x="70.0" y="1967.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Primary trigger - the cam angle sensor's SGT</text>
+<text x="70.0" y="1984.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">(1994-95) or the crank sensor (1996-97) (DV03,</text>
+<text x="70.0" y="2001.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">DV04)</text>
+<text x="406.0" y="1984.5" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="1984.5" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 1)</text>
+<line x1="30" y1="2013.0" x2="390" y2="2013.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2037.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2041.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">41</text>
+<text x="70.0" y="2032.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Trigger sensor supply - the cam angle sensor</text>
+<text x="70.0" y="2049.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">(DV03)</text>
+<text x="406.0" y="2041.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2041.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 2)</text>
+<line x1="30" y1="2061.0" x2="390" y2="2061.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2078.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2082.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">42</text>
+<text x="70.0" y="2082.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Trigger sensor ground (DV03)</text>
+<text x="406.0" y="2082.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2082.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 3)</text>
+<line x1="30" y1="2095.0" x2="390" y2="2095.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2112.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2116.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">43</text>
+<text x="70.0" y="2116.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#4 Spare - sealing plug</text>
+<text x="406.0" y="2116.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="2116.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="2129.0" x2="390" y2="2129.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2146.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2150.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">44</text>
+<text x="70.0" y="2150.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Trigger shield drain</text>
+<text x="406.0" y="2150.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2150.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 4)</text>
+<line x1="30" y1="2163.0" x2="390" y2="2163.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2180.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2184.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">45</text>
+<text x="70.0" y="2184.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Cam angle sensor SGC (DV03)</text>
+<text x="406.0" y="2184.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2184.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 5)</text>
+<line x1="30" y1="2197.0" x2="390" y2="2197.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2214.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2218.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">46</text>
+<text x="70.0" y="2218.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Crank sensor return, a 1996-97 engine (DV04)</text>
+<text x="406.0" y="2218.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2218.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 6)</text>
+<line x1="30" y1="2231.0" x2="390" y2="2231.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2248.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2252.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">47</text>
+<text x="70.0" y="2252.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Cam signal shield drain</text>
+<text x="406.0" y="2252.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2252.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 8)</text>
+<line x1="30" y1="2265.0" x2="390" y2="2265.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2287.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2291.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">48</text>
+<text x="70.0" y="2291.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#8 Starter solenoid S - O15 (C09)</text>
+<text x="380.0" y="2291.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O15</text>
+<path d="M390.0,2287.0 L720.0,2287.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,2287.0 L720.0,2287.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="2277.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-BHD-48  ·  10 AWG RED  ·  RT05</text>
+<rect x="720.0" y="2268.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="2283.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The BP starter's S terminal (01-engine DV17), 10 AWG (D-731, D-808, D-815); its soft fuse and inrush</text>
+<text x="730.0" y="2299.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">window from CK38</text>
+<line x1="30" y1="2309.0" x2="390" y2="2309.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2326.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2330.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">49</text>
+<text x="70.0" y="2330.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#8 Spare - sealing plug</text>
+<text x="406.0" y="2330.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="2330.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="2343.0" x2="390" y2="2343.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2360.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2364.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">50</text>
+<text x="70.0" y="2364.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Road speed signal (DV20)</text>
+<text x="406.0" y="2364.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2364.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 9)</text>
+<line x1="30" y1="2377.0" x2="390" y2="2377.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2394.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2398.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">51</text>
+<text x="70.0" y="2398.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Road speed return (DV20)</text>
+<text x="406.0" y="2398.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2398.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 10)</text>
+<line x1="30" y1="2411.0" x2="390" y2="2411.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2428.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2432.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">52</text>
+<text x="70.0" y="2432.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Road speed shield drain (DV20)</text>
+<text x="406.0" y="2432.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2432.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 11)</text>
+<line x1="30" y1="2445.0" x2="390" y2="2445.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2462.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2466.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">53</text>
+<text x="70.0" y="2466.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Knock sensor, turbo stage</text>
+<text x="406.0" y="2466.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2466.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 12)</text>
+<line x1="30" y1="2479.0" x2="390" y2="2479.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2496.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2500.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">54</text>
+<text x="70.0" y="2500.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#8 Spare - sealing plug</text>
+<text x="406.0" y="2500.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="2500.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="2513.0" x2="390" y2="2513.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2530.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2534.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">55</text>
+<text x="70.0" y="2534.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#8 Spare - sealing plug</text>
+<text x="406.0" y="2534.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="2534.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="2547.0" x2="390" y2="2547.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2564.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2568.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">56</text>
+<text x="70.0" y="2568.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Knock shield drain, turbo stage</text>
+<text x="406.0" y="2568.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2568.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 16)</text>
+<line x1="30" y1="2581.0" x2="390" y2="2581.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2598.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2602.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">57</text>
+<text x="70.0" y="2602.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Upstream O2 signal (DV11)</text>
+<text x="406.0" y="2602.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2602.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 17)</text>
+<line x1="30" y1="2615.0" x2="390" y2="2615.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2639.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2643.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">58</text>
+<text x="70.0" y="2634.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Downstream O2 signal, a 1996-97 engine</text>
+<text x="70.0" y="2651.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">(DV12)</text>
+<text x="406.0" y="2643.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2643.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 18)</text>
+<line x1="30" y1="2663.0" x2="390" y2="2663.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2680.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2684.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">59</text>
+<text x="70.0" y="2684.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Upstream O2 signal ground (DV11)</text>
+<text x="406.0" y="2684.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2684.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 19)</text>
+<line x1="30" y1="2697.0" x2="390" y2="2697.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2714.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2718.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">60</text>
+<text x="70.0" y="2718.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#4 Spare - sealing plug</text>
+<text x="406.0" y="2718.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="2718.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="2731.0" x2="390" y2="2731.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2748.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2752.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">61</text>
+<text x="70.0" y="2752.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Downstream O2 signal ground (DV12)</text>
+<text x="406.0" y="2752.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2752.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 20)</text>
+<line x1="30" y1="2765.0" x2="390" y2="2765.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2782.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2786.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">62</text>
+<text x="70.0" y="2786.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Sensor +5 V, second supply</text>
+<text x="406.0" y="2786.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2786.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 22)</text>
+<line x1="30" y1="2799.0" x2="390" y2="2799.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2816.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2820.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">63</text>
+<text x="70.0" y="2820.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Sensor ground - coolant, IAT, O2</text>
+<text x="406.0" y="2820.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2820.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 23)</text>
+<line x1="30" y1="2833.0" x2="390" y2="2833.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2850.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2854.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">64</text>
+<text x="70.0" y="2854.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Sensor ground, second</text>
+<text x="406.0" y="2854.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2854.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">(was L1-E3 24)</text>
+<line x1="30" y1="2867.0" x2="390" y2="2867.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2884.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2888.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">65</text>
+<text x="70.0" y="2888.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Wideband LSU 4.9 - heater +12 V</text>
+<text x="406.0" y="2888.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2888.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The LSU 4.9 sensor's plug (01-engine bp_devices DV24)</text>
+<line x1="30" y1="2901.0" x2="390" y2="2901.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2918.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2922.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">66</text>
+<text x="70.0" y="2922.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Wideband LSU 4.9 - heater drive (low side)</text>
+<text x="406.0" y="2922.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2922.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The LSU 4.9 sensor's plug (01-engine bp_devices DV24)</text>
+<line x1="30" y1="2935.0" x2="390" y2="2935.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2952.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2956.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">67</text>
+<text x="70.0" y="2956.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Wideband LSU 4.9 - pump current IP</text>
+<text x="406.0" y="2956.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2956.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The LSU 4.9 sensor's plug (01-engine bp_devices DV24)</text>
+<line x1="30" y1="2969.0" x2="390" y2="2969.0" stroke="#d0d7de"/>
+<circle cx="50" cy="2986.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="2990.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">68</text>
+<text x="70.0" y="2990.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Wideband LSU 4.9 - virtual ground VM</text>
+<text x="406.0" y="2990.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="2990.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The LSU 4.9 sensor's plug (01-engine bp_devices DV24)</text>
+<line x1="30" y1="3003.0" x2="390" y2="3003.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3020.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3024.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">69</text>
+<text x="70.0" y="3024.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Wideband LSU 4.9 - Nernst cell UN</text>
+<text x="406.0" y="3024.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="3024.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The LSU 4.9 sensor's plug (01-engine bp_devices DV24)</text>
+<line x1="30" y1="3037.0" x2="390" y2="3037.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3054.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3058.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">70</text>
+<text x="70.0" y="3058.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Wideband LSU 4.9 - trim IA</text>
+<text x="406.0" y="3058.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<text x="730.0" y="3058.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The LSU 4.9 sensor's plug (01-engine bp_devices DV24)</text>
+<line x1="30" y1="3071.0" x2="390" y2="3071.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3095.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3099.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">71</text>
+<text x="70.0" y="3090.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 EGR solenoids and function sensor, conductor</text>
+<text x="70.0" y="3107.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">1 of 7 - if the engine has EGR (01-engine DV13)</text>
+<text x="406.0" y="3099.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<line x1="30" y1="3119.0" x2="390" y2="3119.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3143.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3147.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">72</text>
+<text x="70.0" y="3138.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 EGR solenoids and function sensor, conductor</text>
+<text x="70.0" y="3155.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">2 of 7 - if the engine has EGR (01-engine DV13)</text>
+<text x="406.0" y="3147.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<line x1="30" y1="3167.0" x2="390" y2="3167.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3191.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3195.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">73</text>
+<text x="70.0" y="3186.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 EGR solenoids and function sensor, conductor</text>
+<text x="70.0" y="3203.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">3 of 7 - if the engine has EGR (01-engine DV13)</text>
+<text x="406.0" y="3195.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<line x1="30" y1="3215.0" x2="390" y2="3215.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3239.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3243.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">74</text>
+<text x="70.0" y="3234.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 EGR solenoids and function sensor, conductor</text>
+<text x="70.0" y="3251.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">4 of 7 - if the engine has EGR (01-engine DV13)</text>
+<text x="406.0" y="3243.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<line x1="30" y1="3263.0" x2="390" y2="3263.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3287.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3291.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">75</text>
+<text x="70.0" y="3282.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 EGR solenoids and function sensor, conductor</text>
+<text x="70.0" y="3299.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">5 of 7 - if the engine has EGR (01-engine DV13)</text>
+<text x="406.0" y="3291.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<line x1="30" y1="3311.0" x2="390" y2="3311.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3335.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3339.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">76</text>
+<text x="70.0" y="3330.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 EGR solenoids and function sensor, conductor</text>
+<text x="70.0" y="3347.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">6 of 7 - if the engine has EGR (01-engine DV13)</text>
+<text x="406.0" y="3339.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<line x1="30" y1="3359.0" x2="390" y2="3359.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3383.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3387.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">77</text>
+<text x="70.0" y="3378.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 EGR solenoids and function sensor, conductor</text>
+<text x="70.0" y="3395.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">7 of 7 - if the engine has EGR (01-engine DV13)</text>
+<text x="406.0" y="3387.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<line x1="30" y1="3407.0" x2="390" y2="3407.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3431.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3435.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">78</text>
+<text x="70.0" y="3426.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Exhaust temperature (turbo stage), conductor</text>
+<text x="70.0" y="3443.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">1 of 2</text>
+<text x="406.0" y="3435.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<line x1="30" y1="3455.0" x2="390" y2="3455.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3479.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3483.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">79</text>
+<text x="70.0" y="3474.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Exhaust temperature (turbo stage), conductor</text>
+<text x="70.0" y="3491.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">2 of 2</text>
+<text x="406.0" y="3483.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
+<line x1="30" y1="3503.0" x2="390" y2="3503.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3520.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3524.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">80</text>
+<text x="70.0" y="3524.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Washer pump - K12 87</text>
+<text x="380.0" y="3524.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">K12 87</text>
+<path d="M390.0,3520.0 L720.0,3520.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,3520.0 L720.0,3520.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="3510.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-BHD-80  ·  14 AWG ORN  ·  RT09</text>
+<rect x="720.0" y="3506.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="3524.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Washer motor D-01, terminal LB - the engine leg from the Engine Bulkhead, along the cowl (D-812)</text>
+<line x1="30" y1="3537.0" x2="390" y2="3537.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3554.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3558.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">81</text>
+<text x="70.0" y="3558.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wiper low - O8</text>
+<text x="380.0" y="3558.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O8</text>
+<path d="M390.0,3554.0 L720.0,3554.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,3554.0 L720.0,3554.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="3544.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-BHD-81  ·  14 AWG ORN  ·  RT09</text>
+<rect x="720.0" y="3540.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="3558.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Wiper motor D-02, terminal LW (D-812)</text>
+<line x1="30" y1="3571.0" x2="390" y2="3571.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3588.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3592.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">82</text>
+<text x="70.0" y="3592.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wiper high - O9</text>
+<text x="380.0" y="3592.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">O9</text>
+<path d="M390.0,3588.0 L720.0,3588.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,3588.0 L720.0,3588.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="3578.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-BHD-82  ·  14 AWG ORN  ·  RT09</text>
+<rect x="720.0" y="3574.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="3592.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Wiper motor D-02, terminal LR (D-812)</text>
+<line x1="30" y1="3605.0" x2="390" y2="3605.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3622.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3626.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">83</text>
+<text x="70.0" y="3626.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Wiper park - A3</text>
+<text x="380.0" y="3626.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">A3</text>
+<path d="M390.0,3622.0 L720.0,3622.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M390.0,3622.0 L720.0,3622.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="406.0" y="3612.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-BHD-83  ·  16 AWG GRY  ·  RT09</text>
+<rect x="720.0" y="3608.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="730.0" y="3626.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Wiper motor D-02, its park contact (D-812)</text>
+<line x1="30" y1="3639.0" x2="390" y2="3639.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3656.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3660.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">84</text>
+<text x="70.0" y="3660.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
+<text x="406.0" y="3660.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="3660.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="3673.0" x2="390" y2="3673.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3690.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3694.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">85</text>
+<text x="70.0" y="3694.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
+<text x="406.0" y="3694.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="3694.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="3707.0" x2="390" y2="3707.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3724.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3728.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">86</text>
+<text x="70.0" y="3728.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
+<text x="406.0" y="3728.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="3728.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="3741.0" x2="390" y2="3741.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3758.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3762.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">87</text>
+<text x="70.0" y="3762.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
+<text x="406.0" y="3762.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="3762.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="3775.0" x2="390" y2="3775.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3792.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3796.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">88</text>
+<text x="70.0" y="3796.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
+<text x="406.0" y="3796.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="3796.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="3809.0" x2="390" y2="3809.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3826.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3830.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">89</text>
+<text x="70.0" y="3830.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
+<text x="406.0" y="3830.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="3830.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="3843.0" x2="390" y2="3843.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3860.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3864.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">90</text>
+<text x="70.0" y="3864.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
+<text x="406.0" y="3864.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="3864.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="3877.0" x2="390" y2="3877.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3894.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3898.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">91</text>
+<text x="70.0" y="3898.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
+<text x="406.0" y="3898.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="3898.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="3911.0" x2="390" y2="3911.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3928.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3932.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">92</text>
+<text x="70.0" y="3932.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
+<text x="406.0" y="3932.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="3932.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="3945.0" x2="390" y2="3945.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3962.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="3966.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">93</text>
+<text x="70.0" y="3966.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
+<text x="406.0" y="3966.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="3966.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="3979.0" x2="390" y2="3979.0" stroke="#d0d7de"/>
+<circle cx="50" cy="3996.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4000.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">94</text>
+<text x="70.0" y="4000.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Spare - sealing plug</text>
+<text x="406.0" y="4000.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="4000.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="4013.0" x2="390" y2="4013.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4030.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4034.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">95</text>
+<text x="70.0" y="4034.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
+<text x="406.0" y="4034.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="4034.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="4047.0" x2="390" y2="4047.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4064.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4068.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">96</text>
+<text x="70.0" y="4068.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
+<text x="406.0" y="4068.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="4068.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="4081.0" x2="390" y2="4081.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4098.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4102.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">97</text>
+<text x="70.0" y="4102.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
+<text x="406.0" y="4102.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="4102.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="4115.0" x2="390" y2="4115.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4132.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4136.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">98</text>
+<text x="70.0" y="4136.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
+<text x="406.0" y="4136.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="4136.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="4149.0" x2="390" y2="4149.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4166.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4170.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">99</text>
+<text x="70.0" y="4170.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
+<text x="406.0" y="4170.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="4170.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="4183.0" x2="390" y2="4183.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4200.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4204.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">100</text>
+<text x="70.0" y="4204.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
+<text x="406.0" y="4204.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="4204.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="4217.0" x2="390" y2="4217.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4234.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4238.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">101</text>
+<text x="70.0" y="4238.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
+<text x="406.0" y="4238.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="4238.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<line x1="30" y1="4251.0" x2="390" y2="4251.0" stroke="#d0d7de"/>
+<circle cx="50" cy="4268.0" r="11" fill="#fff" stroke="#1f2328"/>
+<text x="50.0" y="4272.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">102</text>
+<text x="70.0" y="4272.0" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#12 Spare - sealing plug</text>
+<text x="406.0" y="4272.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
+<text x="730.0" y="4272.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare, plugged</text>
+<path d="M30.0,4321.0 L66.0,4321.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M30.0,4321.0 L66.0,4321.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="76.0" y="4325.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<path d="M123.6,4321.0 L159.6,4321.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M123.6,4321.0 L159.6,4321.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
+<text x="169.6" y="4325.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">GRY</text>
+<path d="M217.3,4321.0 L253.3,4321.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
+<path d="M217.3,4321.0 L253.3,4321.0" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<text x="263.3" y="4325.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ORN</text>
+<text x="30.0" y="4351.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
+</svg>

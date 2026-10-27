@@ -12,7 +12,7 @@
 <text x="380.0" y="165.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">CAN1H</text>
 <path d="M390.0,161.0 L720.0,161.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,161.0 L720.0,161.0" fill="none" stroke="#f2c318" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="151.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DIAG-1  ·  16 tw AWG YEL</text>
+<text x="406.0" y="151.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DIAG-1  ·  16 tw AWG YEL  ·  RT34</text>
 <rect x="720.0" y="147.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="165.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Laptop port in the glovebox — 120 Ω across 1/2 inside the plug</text>
 <line x1="30" y1="178.0" x2="390" y2="178.0" stroke="#d0d7de"/>
@@ -22,7 +22,7 @@
 <text x="380.0" y="199.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">CAN1L</text>
 <path d="M390.0,195.0 L720.0,195.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,195.0 L720.0,195.0" fill="none" stroke="#2e8b3e" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="185.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DIAG-2  ·  16 tw AWG GRN</text>
+<text x="406.0" y="185.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DIAG-2  ·  16 tw AWG GRN  ·  RT34</text>
 <rect x="720.0" y="181.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="199.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Laptop port</text>
 <line x1="30" y1="212.0" x2="390" y2="212.0" stroke="#d0d7de"/>
@@ -32,7 +32,7 @@
 <text x="380.0" y="233.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F2</text>
 <path d="M390.0,229.0 L720.0,229.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,229.0 L720.0,229.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<text x="406.0" y="219.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DIAG-3  ·  16 AWG RED</text>
+<text x="406.0" y="219.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-DIAG-3  ·  16 AWG RED  ·  RT34</text>
 <rect x="720.0" y="215.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="233.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Laptop port</text>
 <line x1="30" y1="246.0" x2="390" y2="246.0" stroke="#d0d7de"/>
@@ -798,7 +798,7 @@
 <text x="50.0" y="4104.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">2</text>
 <text x="70.0" y="4095.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Brake warning — fluid level +</text>
 <text x="70.0" y="4112.5" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">parking brake</text>
-<text x="380.0" y="4104.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">DP-JMP 14 + N50</text>
+<text x="380.0" y="4104.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">DP-BHD 14 + N50</text>
 <path d="M390.0,4100.0 L720.0,4100.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,4100.0 L720.0,4100.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="4090.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-2  ·  16 AWG GRY</text>
@@ -810,7 +810,7 @@
 <circle cx="50" cy="4160.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="4164.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">3</text>
 <text x="70.0" y="4164.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Charge-lamp line (alternator L)</text>
-<text x="380.0" y="4164.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">DP-JMP 12</text>
+<text x="380.0" y="4164.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">DP-BHD 12</text>
 <path d="M390.0,4160.0 L720.0,4160.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round"/>
 <path d="M390.0,4160.0 L720.0,4160.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="4150.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-3  ·  16 AWG GRY  ·  RT03</text>
@@ -838,14 +838,14 @@
 <circle cx="50" cy="4319.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="4323.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">5</text>
 <text x="70.0" y="4323.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">#16 Phase-2 sensor signal spare</text>
-<text x="380.0" y="4323.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">DP-JMP 16</text>
+<text x="380.0" y="4323.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">DP-BHD 16</text>
 <path d="M390.0,4319.0 L720.0,4319.0" fill="none" stroke="#1f2328" stroke-width="7" stroke-linejoin="round" stroke-dasharray="8 5"/>
 <path d="M390.0,4319.0 L720.0,4319.0" fill="none" stroke="#8d949e" stroke-width="5" stroke-linejoin="round" stroke-dasharray="8 5"/>
 <text x="406.0" y="4309.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-ICU-C-5  ·  16 AWG GRY  ·  capped at the far end</text>
 <rect x="720.0" y="4292.0" width="560.0" height="54.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="4307.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">On the DU's pigtail (D-724), plug C; inside on the carrier's Micro-Fit C pin 5 (43045-1212 vertical,</text>
 <text x="730.0" y="4323.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-743), its pigtail conductor 20 AWG for the 43030 terminal - the carrier's spare input (IC17): nothing</text>
-<text x="730.0" y="4339.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">reads it until the swap brings a sensor; wired to DP-JMP 16 in the FRB (D-271)</text>
+<text x="730.0" y="4339.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">reads it until the swap brings a sensor; wired to DP-BHD 16 in the FRB (D-271)</text>
 <line x1="30" y1="4349.0" x2="390" y2="4349.0" stroke="#d0d7de"/>
 <circle cx="50" cy="4379.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="4383.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">6</text>
@@ -885,7 +885,7 @@
 <text x="50.0" y="4525.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">9</text>
 <text x="70.0" y="4516.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Oil temperature (turbo stage option,</text>
 <text x="70.0" y="4533.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">01-engine DV15)</text>
-<text x="380.0" y="4525.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">DP-JMP 23</text>
+<text x="380.0" y="4525.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">DP-BHD 23</text>
 <text x="406.0" y="4525.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
 <text x="730.0" y="4517.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Sealing plug, size 16 - the DU's oil-temperature input IC07 lands here if the swap's leg brings a</text>
 <text x="730.0" y="4533.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">sender (D-264); oil temperature arrives from the ECU on CAN today</text>
@@ -918,7 +918,7 @@
 <path d="M390.0,4734.0 L720.0,4734.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="4724.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-1  ·  12 AWG RED</text>
 <rect x="720.0" y="4720.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="4738.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">From the PMU-24's O12 (pin 2); its own run to the coil pack DP-JMP 1 stays the PMU's (D-764)</text>
+<text x="730.0" y="4738.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">From the PMU-24's O12 (pin 2); its own run to the coil pack DP-BHD 1 stays the PMU's (D-764)</text>
 <line x1="30" y1="4751.0" x2="390" y2="4751.0" stroke="#d0d7de"/>
 <circle cx="50" cy="4773.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="4777.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">2</text>
@@ -1373,7 +1373,7 @@
 <path d="M390.0,6668.0 L720.0,6668.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="6658.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-45  ·  16 AWG RED</text>
 <rect x="720.0" y="6654.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="6672.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The BP alternator's excitation terminal, DP-JMP 11's run (DV16)</text>
+<text x="730.0" y="6672.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The BP alternator's excitation terminal, DP-BHD 11's run (DV16)</text>
 <line x1="30" y1="6685.0" x2="390" y2="6685.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6702.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="6706.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">46</text>
@@ -1402,7 +1402,7 @@
 <text x="70.0" y="6798.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#8 Spare - sealing plug (was K9 87 to the starter's S</text>
 <text x="70.0" y="6815.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">terminal until D-815)</text>
 <text x="406.0" y="6807.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">sealing plug</text>
-<text x="730.0" y="6807.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare size-8 cavity, plugged: O15 feeds DP-JMP 48 on its own run since D-815 (N197)</text>
+<text x="730.0" y="6807.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">Spare size-8 cavity, plugged: O15 feeds DP-BHD 48 on its own run since D-815 (N197)</text>
 <line x1="30" y1="6827.0" x2="390" y2="6827.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6844.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="6848.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">49</text>
@@ -1426,7 +1426,7 @@
 <text x="70.0" y="6931.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">A/C)</text>
 <text x="380.0" y="6923.0" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">F42</text>
 <text x="406.0" y="6923.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
-<text x="730.0" y="6923.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">DP-JMP 10's run, the A/C clutch relay's contact (D-614)</text>
+<text x="730.0" y="6923.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">DP-BHD 10's run, the A/C clutch relay's contact (D-614)</text>
 <line x1="30" y1="6943.0" x2="390" y2="6943.0" stroke="#d0d7de"/>
 <circle cx="50" cy="6965.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="6969.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">52</text>
@@ -1469,7 +1469,7 @@
 <path d="M390.0,7106.0 L720.0,7106.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="7096.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-56  ·  16 AWG RED</text>
 <rect x="720.0" y="7092.0" width="560.0" height="28.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="7110.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The 5-speed's reverse switch, DP-JMP 15's run (D-690)</text>
+<text x="730.0" y="7110.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The 5-speed's reverse switch, DP-BHD 15's run (D-690)</text>
 <line x1="30" y1="7123.0" x2="390" y2="7123.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7140.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="7144.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">57</text>
@@ -1560,7 +1560,7 @@
 <text x="406.0" y="7565.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-65  ·  14 AWG ORN  ·  RT09</text>
 <rect x="720.0" y="7556.0" width="560.0" height="38.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="7571.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Washer motor D-01, terminal LB - one run from the DRB, unbroken to the device (D-803; was L2-F1</text>
-<text x="730.0" y="7587.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">8) · - through the jump box's DRB, DP-JMP 80 (D-812)</text>
+<text x="730.0" y="7587.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">8) · - through the Engine Bulkhead, DP-BHD 80 (D-812)</text>
 <line x1="30" y1="7597.0" x2="390" y2="7597.0" stroke="#d0d7de"/>
 <circle cx="50" cy="7614.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="7618.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">66</text>
@@ -1835,7 +1835,8 @@
 <path d="M390.0,8647.0 L720.0,8647.0" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
 <text x="406.0" y="8637.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-FRB-90  ·  16 AWG BLK</text>
 <rect x="720.0" y="8626.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
-<text x="730.0" y="8651.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The EMU Black's black 39 pin 28 (B28) (D-681, N132); its power grounds stay at the jump box's - bar</text>
+<text x="730.0" y="8643.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The EMU Black's black 39 pin 28 (B28) (D-681, N132); its power grounds go to the jump box's - stud</text>
+<text x="730.0" y="8659.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(N133)</text>
 <line x1="30" y1="8671.0" x2="390" y2="8671.0" stroke="#d0d7de"/>
 <circle cx="50" cy="8688.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="8692.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">91</text>
