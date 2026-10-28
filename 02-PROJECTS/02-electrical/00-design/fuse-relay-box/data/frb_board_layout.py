@@ -188,6 +188,15 @@ def ipc_amps(width, oz, outer, rise=20.0):
     return (0.048 if outer else 0.024) * rise ** 0.44 * area ** 0.725
 
 
+def single_width(amps):
+    """The width a 2 oz outer track alone needs for `amps` at a 20 C rise - a plan track with no pour under it."""
+    lo, hi = 0.2, 12.0
+    for _ in range(40):
+        w = (lo + hi) / 2
+        lo, hi = (lo, w) if ipc_amps(w, 2.0, True) >= amps else (w, hi)
+    return hi
+
+
 def pair_width(amps):
     """The width (mm) a track on F (2 oz) with its pour on In1 under it (1 oz) needs for `amps` (D-775, D-782)."""
     lo, hi = 0.05, 40.0
@@ -268,6 +277,39 @@ def power_plan(parts=None):
                 pts = [(ax, ato_y), (ax, yj), (xm, yj), (xm, ry)]
             tracks.append((out, pts, w, "F"))
             tracks.append((out, [(xs[k1], ry), (xs[k2], ry)], w, "F"))
+    # a first-row relay whose 30 is a mini's output (K17 on F45, K11 on F1 since Y188's re-pack): on the top, where the
+    # one free lane is the row's 87-30 gap under the sockets' bodies (under the board that lane holds the 87s' wire pads).
+    # One 10 A track fits the lane, so the two share it end to end: the nearest relay's feed leaves the lane just past the
+    # minis' block and runs along the 30s' line into its 30; the next relay's runs along the minis' output line past that
+    # drop, enters the lane past the first relay's drop and runs along it into its own 30. One relay on the net only (a
+    # pair on one mini, K1 / K2 on F37, the router manages). The router left both open.
+    row1 = BOX.RELAY_ROWS[0]
+    ry1 = c(row1[0])[1]
+    ygap = ry1 + (RELAY_87 + RELAY_30) / 2
+    y30 = ry1 + RELAY_30
+    fed = []
+    for k in row1:
+        net30 = m.RELAYS[k][0]
+        feeders = [g for g in BOX.MINIS if m.FUSES[g][1] == net30]
+        if not feeders or any(t[0] == net30 for t in tracks) or sum(1 for k2 in row1 if m.RELAYS[k2][0] == net30) > 1:
+            continue
+        fed.append((c(k)[0], k, net30, feeders[0]))
+    fed.sort()
+    assert len(fed) <= 2, "more first-row relays fed by minis than the lane holds: %s" % [f_[1] for f_ in fed]
+    mini_edge = max(c(g)[0] for g in BOX.MINIS) + MINI_LEG + MINI_PAD / 2 + PLAN_CLEAR   # past the minis' last leg pad
+    for j, (kx, k, net30, g) in enumerate(fed):
+        fx, fy = c(g)[0], c(g)[1] + 4.96                       # the mini's output pin
+        w = single_width(rating[g])
+        if j == 0:                                             # the nearest relay: the lane, then down and along the 30s' line
+            xh = mini_edge + w / 2
+            tracks.append((net30, [(fx, fy), (fx, ygap), (xh, ygap), (xh, y30), (kx, y30)], w, "F"))
+            if m.RELAYS[k][2] == net30:                        # its coil's 86 on the same net (K17): a thin branch under the
+                xb = kx + RELAY_PAD / 2 + 1.4                  # board, up beside its 87's wire pad to the coil row
+                tracks.append((net30, [(kx, y30), (xb, y30), (xb, ry1 + RELAY_COIL), (kx + RELAY_COIL_X, ry1 + RELAY_COIL)], 0.5, "B"))
+        else:                                                  # the next: along the output line, into the lane past the drop
+            xk = mini_edge + w / 2 + w + 2 * PLAN_CLEAR
+            assert xk + w / 2 + PLAN_CLEAR <= fed[0][0] - RELAY_PAD / 2, "no room for %s's drop before %s's 87" % (k, fed[0][1])
+            tracks.append((net30, [(fx, fy), (xk, fy), (xk, ygap), (kx, ygap), (kx, y30)], w, "F"))
     o12 = [g for g in BOX.MINIS if m.FUSES[g][0] == "O12"]   # O12's minis: a bar along their inputs
     if o12:
         mx = sorted(c(g)[0] for g in o12)

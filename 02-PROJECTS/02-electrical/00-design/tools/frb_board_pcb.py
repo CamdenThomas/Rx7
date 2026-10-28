@@ -297,6 +297,11 @@ def finish_links(c, out, cur, table, of):
     pcbnew.SaveBoard(out, board)
     rep = BG.drc(c, out)
     route_w = {name: r for name, _a, r, _f in table}
+    # with the pours lifted the pour-only nets (the feed, the bus, every net wider than ROUTE_MAX) read as open pad to
+    # pad: the grid router must not draw them as tracks - they come back with the pours (Y188)
+    pour = {n for n, _r, _l, _p, _k in regions()} | {n for n, cls in of.items() if route_w[cls] > R.ROUTE_MAX}
+    rep = dict(rep, unconnected_items=[u for u in rep.get("unconnected_items", [])
+                                        if not any("[/%s]" % n in i.get("description", "") for n in pour for i in u.get("items", []))])
     done, failed = BG.finish(c, out, rep, {"/" + n: min(route_w[cls], 1.0) for n, cls in of.items()})
     board = pcbnew.LoadBoard(out)
     thru = [(p.GetPosition(), p.GetNetCode()) for fp in board.GetFootprints() for p in fp.Pads() if p.HasHole()]

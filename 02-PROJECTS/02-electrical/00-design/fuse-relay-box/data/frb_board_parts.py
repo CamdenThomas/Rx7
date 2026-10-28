@@ -59,7 +59,10 @@ def add(ref, sym, value, fp, nets, note="", group="", dnp=False, ds="", bom=True
 # of each cavity, checked against the cavity's own src in the record so the two cannot part.
 PLUG = {
     # size 12 (J2)
-    # D-815 (2026-10-25): 4, 18, 23, 24, 48, 63, 64, 96, 97 are plugged - the fuel pump, the releases, the starter and
+    # D-826 §2 (2026-10-28, Y192): 4 and 96 (size 12) and 9 and 18 (size 16) carry the spare conductors laid in the trunk to the
+    # nose, each capped there and landing here on a lap pad of its own single-pad net - a future circuit jumpers from the pad
+    4: ("SPARE_4", "spare"), 96: ("SPARE_96", "spare"), 9: ("SPARE_9", "spare"), 18: ("SPARE_18", "spare"),
+    # D-815 (2026-10-25): 18, 23, 24, 48, 63, 64, 97 are plugged - the fuel pump, the releases, the starter and
     # the comfort feeds are PMU outputs now; D-816: 3, 13, 14 carry J5 returns (the head unit, the glove box lamp, the column)
     1: ("O12", "O12"), 2: ("O10", "O10"), 3: ("GND", "GND"), 5: ("WIN_D_A", "K5 30"),
     6: ("WIN_D_B", "K6 30"), 7: ("WIN_P_A", "K7 30"), 8: ("WIN_P_B", "K8 30"), 95: ("HORNS", "K17 87"),
