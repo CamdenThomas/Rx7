@@ -188,6 +188,12 @@ def ipc_amps(width, oz, outer, rise=20.0):
     return (0.048 if outer else 0.024) * rise ** 0.44 * area ** 0.725
 
 
+# the links freerouting never closes on this board however it is run (Y188): each drawn as a locked U under the board
+# below both pads before routing - (net, (ref, pad), (ref, pad), how far below the lower pad the U's bottom runs, width).
+# The wake stage's Q4 sits on the minis' row-3 input line with F37's pin between it and the rest of its net.
+HAND_LINKS = [("WAKE_SUP", ("Q4", "3"), ("R8", "1"), 1.7, 0.5)]
+
+
 def single_width(amps):
     """The width a 2 oz outer track alone needs for `amps` at a 20 C rise - a plan track with no pour under it."""
     lo, hi = 0.2, 12.0
@@ -299,15 +305,15 @@ def power_plan(parts=None):
     mini_edge = max(c(g)[0] for g in BOX.MINIS) + MINI_LEG + MINI_PAD / 2 + PLAN_CLEAR   # past the minis' last leg pad
     for j, (kx, k, net30, g) in enumerate(fed):
         fx, fy = c(g)[0], c(g)[1] + 4.96                       # the mini's output pin
-        w = single_width(rating[g])
+        w = single_width(rating[g] * 1.05)                    # a twentieth over: the capacity check's own figure runs a little under
         if j == 0:                                             # the nearest relay: the lane, then down and along the 30s' line
             xh = mini_edge + w / 2
             tracks.append((net30, [(fx, fy), (fx, ygap), (xh, ygap), (xh, y30), (kx, y30)], w, "F"))
             if m.RELAYS[k][2] == net30:                        # its coil's 86 on the same net (K17): a thin branch under the
-                xb = kx + RELAY_PAD / 2 + 1.4                  # board, up beside its 87's wire pad to the coil row
-                tracks.append((net30, [(kx, y30), (xb, y30), (xb, ry1 + RELAY_COIL), (kx + RELAY_COIL_X, ry1 + RELAY_COIL)], 0.5, "B"))
+                xb = kx + RELAY_COIL_X - 0.3                   # board, past its 87's wire pad, up to the coil row; wide enough that
+                tracks.append((net30, [(kx, y30), (xb, y30), (xb, ry1 + RELAY_COIL), (kx + RELAY_COIL_X, ry1 + RELAY_COIL)], 1.6, "B"))   # the net's capacity check, which sums every path, still reads 10 A
         else:                                                  # the next: along the output line, into the lane past the drop
-            xk = mini_edge + w / 2 + w + 2 * PLAN_CLEAR
+            xk = mini_edge + w / 2 + w + PLAN_CLEAR
             assert xk + w / 2 + PLAN_CLEAR <= fed[0][0] - RELAY_PAD / 2, "no room for %s's drop before %s's 87" % (k, fed[0][1])
             tracks.append((net30, [(fx, fy), (xk, fy), (xk, ygap), (kx, ygap), (kx, y30)], w, "F"))
     o12 = [g for g in BOX.MINIS if m.FUSES[g][0] == "O12"]   # O12's minis: a bar along their inputs

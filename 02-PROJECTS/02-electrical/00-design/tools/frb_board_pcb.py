@@ -403,6 +403,31 @@ def draw_plan(board):
     return n
 
 
+def hand_links(board):
+    """The links the router never closes (frb_board_layout.HAND_LINKS), each a locked U under the board below both
+    pads - laid after the power pass, which re-routes the power on a copy that drops locked tracks. Returns how many."""
+    import pcbnew
+    n = 0
+    for net, (ra, pa), (rb, pb), below, w in layout().HAND_LINKS:
+        code = board.FindNet("/" + net)
+        A = next(p for p in board.FindFootprintByReference(ra).Pads() if p.GetNumber() == pa).GetPosition()
+        B = next(p for p in board.FindFootprintByReference(rb).Pads() if p.GetNumber() == pb).GetPosition()
+        ax, ay, bx, by = (pcbnew.ToMM(v) for v in (A.x, A.y, B.x, B.y))
+        yb = max(ay, by) + below
+        pts = [(ax, ay), (ax, yb), (bx, yb), (bx, by)]
+        for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+            t = pcbnew.PCB_TRACK(board)
+            t.SetStart(pcbnew.VECTOR2I(pcbnew.FromMM(x0), pcbnew.FromMM(y0)))
+            t.SetEnd(pcbnew.VECTOR2I(pcbnew.FromMM(x1), pcbnew.FromMM(y1)))
+            t.SetWidth(pcbnew.FromMM(w))
+            t.SetLayer(pcbnew.B_Cu)
+            t.SetNet(code)
+            t.SetLocked(True)
+            board.Add(t)
+            n += 1
+    return n
+
+
 def power_first(board, c, of, table):
     """The power routed first and alone (D-783): a copy of the board with every pad off a power net (a class above P3,
     not the feed's or the bus's, which are pours) cut loose and every track taken up, routed by freerouting on the
@@ -583,6 +608,7 @@ def main():
         print("attempt %d - J7's escape: %d items; the power's plan: %d tracks"
               % (attempt + 1, R.escape_j7(board), draw_plan(board)))
         power_first(board, c, of, table)
+        print("hand links: %d" % hand_links(board))
         route_w = {name: r for name, _a, r, _f in table}
         print("fan-out stubs: %d" % BG.fanout(board, {"/" + n: route_w[cls] for n, cls in of.items()}))
         left = route(board, c, c["passes"], c["timeout"])
