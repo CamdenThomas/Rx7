@@ -9,7 +9,7 @@ plate's top (Z = 0; the box hangs below it, the relays stand above it).
 The face (D-778), packed with one gap (GAP) between every two openings and every label strip under its part:
   - the minis' block at the inboard end, a grid of 8 mm columns and four rows: the 21 minis standing in a boxed grid of
     three rows, under them F30's MAXI lying across five slots and the laptop's USB-C lying across the last two (D-779);
-  - the relays' block beside it, the relays turned so their width runs along X, two rows of seven;
+  - the relays' block beside it, the relays turned so their width runs along X, a row of five and a row of four (D-815, Y188);
   - under the relays, on the seat's side, the four blade fuses lying in a row, and at its inboard end the plain patch
     over the REDCUBE terminals J4 / J5 (D-775), whose pins need clear board above them.
 The fuse tops stand 5 mm proud (D-771), the relays on their sockets. Under the board only its own leads, the REDCUBEs and
@@ -18,14 +18,8 @@ The DRB pair and its studs are on a bracket inboard of the box, on that pigtail 
 """
 
 P = {
-    # ---- the plug on its bracket, inboard of the box (00-CAR SP-8327 to SP-8330, SP-8308; D-768)
-    "FLANGE_L": 181.05,        # the DRBM-3A's outline
-    "FLANGE_H": 98.55,
-    "FLANGE_SCREW_X": 162.00,  # its four screws' centres
-    "FLANGE_SCREW_Z": 79.50,
-    "FLANGE_SCREW_D": 7.00,
-    "RECEPT_H": 75.34,         # the receptacle's height (SP-8308), centred on the flange's cutout
-    "RECEPT_IN": 58.19,        # its length behind the flange, toward the box
+    # ---- the plug on its bracket, inboard of the box: TE's DRBF-1A, stud-less since D-801 (00-CAR SP-8315; D-768)
+    "FLANGE_H": 98.55,         # the flange's outline across its short side
     "PIGTAIL_LEN": 200.0,      # the box's inboard end to the flange's outer face (a choice - confirm with the dash, R11)
     "BRACKET_T": 3.0,          # the bracket's plate (a choice: 3 mm aluminium)
     # ---- the pigtail through the forward wall (D-768, D-776): about 100 conductors, 16 to 2 AWG, about 500 mm2 of wire
@@ -42,8 +36,9 @@ P = {
     "MINI_ROWS": 4,
     "SLOT_OPEN": 12.6,         # a slot's opening along Y: a mini's 11.9, the USB-C plug's overmold (12.35 at most)
     "RELAY_PITCH": 17.5,       # the relays turned: 15.5 wide along X at 17.5, the DZ82s (15.71) 1.8 apart
-    "RELAYS_PER_ROW": 7,       # 14 relays (K9 among them since D-731) in two rows of 7
-    "ATO_PITCH": 21.5,         # the blade fuses lying: a 20.1 opening and the gap
+    "RELAYS_PER_ROW": 5,       # 9 relays in a row of 5 and a row of 4 (D-815; Y188 closed up the five that left)
+    "ATO_PITCH": 21.5,         # the blade fuses lying: a 20.1 opening and the gap - the closest two may stand
+    "ATO_STEP": 35.0,          # one blade fuse under each window pair: two relays' pitch apart (Y188)
     "ATO_LEN": 19.8,           # the 3557-2 (SP-8324)
     "MAXI_LEN": 35.8,          # a 3555-2 (SP-8325), lying along X across five slots
     "MAXI_FOOT": 11.0,         # its width
@@ -91,30 +86,18 @@ P = {
     "MAXI_H": 34.0,            # its height with its blades (class figure)
     "MAXI_HOLDER_H": 11.3,     # the 3555-2 above the board (SP-8325's drawing)
     "ATO_HOLDER_H": 7.4,       # the 3557-2 (SP-8324)
-    "STUD_OUT": 24.69,         # the DRBM-3A's studs out of the flange's outer face, and in (SP-8328)
-    "STUD_IN": 35.31,
-    "STUD_PITCH": 39.0,        # the two studs apart (SP-8327)
-    "STUD_X": 84.0,            # the studs' line from the DRB opening's centre (SP-8327)
-    "FLANGE_T": 46.56,         # the flange's depth (SP-8327)
+    "FLANGE_T": 46.56,         # the flange's depth (SP-8315)
     # ---- the drawing whole (Y131): the wires' outsides by gauge (TXL / GXL class figures, confirm on P018), the ring
-    # lugs (the fasteners' ISO figures are tools/cad_shapes.py's), the DRBF-1A's sections the DRBM-3A is drawn from (TE's
+    # lugs (the fasteners' ISO figures are tools/cad_shapes.py's), TE's DRBF-1A (its
     # model, read 2026-10-21: the plate's panel face 19.3 from the sleeve's back end, the receptacle's collar at 33.7 in
     # its own frame, the plug's front 37.1 from that end - so the collars meet the sleeve's two ends)
     "WIRE_OD": {"20": 1.4, "18": 1.6, "16": 1.8, "14": 2.1, "12": 2.5, "10": 3.0, "8": 4.0, "4": 8.5, "2": 10.5},
     "DRBF_PANEL_Z": -19.3,     # the DRBF-1A's panel face in TE's frame (its sleeve's back end at 0, its front at -46.56)
-    "DRBF_CUT_X": 61.0,        # TE's DRBF-1A kept to here along its length, the DRBM-3A's stud end drawn on from it
-    "DRBF_LEFT": -74.2,        # its end, so the DRBM-3A's 181.05 runs to -74.2 + 181.05
     "RECEPT_COLLAR": 33.7,     # the DRB12's collar face, from its own origin (TE's model)
     "PLUG_FRONT": 37.1,        # the DRB16's front, from the sleeve's back end, its collar on the sleeve's front end
-    "STUD_BOSS_R": 11.2,       # the studs' bosses through the panel's 22.99 holes
-    # the power's two quick plugs low in the outboard end wall (D-797, D-798): Amphenol SurLok Plus 8 mm, threaded-stud
-    # panel receptacles (00-CAR SP-8353), C03's red toward the forward side, C16's black; short leads under the board to J4 / J5
-    "QP_FLANGE": 30.0,         # the receptacle's square flange (Amphenol IC-10)
-    "QP_BODY_D": 19.0,         # its body
-    "QP_INSIDE": 20.0,         # its body inside the wall to the stud's shoulder (estimate - the threaded version's drawing)
-    "QP_STUD": 16.0,           # its M8 termination stud (estimate)
-    "QP_RA": (29.0, 74.5, 38.4, 21.6),   # the right-angle plug: sleeve, length, height, cable entry (SP-8353)
-    "QP_Y": 18.5,              # each plug's centre either side of the box's centre line
+    # the power's two booted posts low in the outboard end wall (D-797, D-801): C03's red toward the forward side, C16's
+    # black; short leads under the board to J4 / J5
+    "POST_Y": 18.5,            # each post's centre either side of the box's centre line
     "HARNESS_STUB": 150.0,     # the harness drawn on from the plug and the studs, then left to the harness (D-727)
 }
 
@@ -179,17 +162,20 @@ def derive(p=P):
     return d
 
 
-# the relays by what feeds them, so each high-current path is short and none crosses another (D-781): the first row's
+# the relays by what feeds them, so each high-current path is short and none crosses another (D-781); as D-778 packed
+# the fourteen before D-815: the first row's
 # from the minis' block on its left - the horn's and the head unit's nearest their fuses at the block's top right, then
 # the releases' K3 / K4 and K12, whose coil is on their F33 (D-784), then the pop-ups'; the second row's from the blade
 # fuses under it, each blade fuse's output (turned inboard) under or between what it feeds - K16 at the block's edge by
 # F48 / F49, which its 87 feeds, its 30 from F41 across over J4 / J5; K13 (fed by its own wires alone) over J5; the
 # driver's pair K5 / K6 over F39; K9 straight over F17; the passenger's pair K7 / K8 over F40
 # D-815 (2026-10-25): K3, K4, K9, K13 and K16 left the board with F17, F41, F48 and F49 - the releases, the starter, the
-# fuel pump and the comfort feeds are PMU outputs. PROVISIONAL PACK: their places are left empty in D-778's arrangement
-# (two rows, the first of five, the second of four; the blade fuses F39 / F40 only; the minis' third row five long), the
-# box unchanged, so every drawing drawn from here stays right. Y131 re-packs the face and may shrink the box.
+# fuel pump and the comfort feeds are PMU outputs. Y188 (2026-10-27) closed the relays up to rows of five and four, the
+# box 35 mm shorter; the blade fuses F39 / F40 under the second row; the minis' third row five long, its last two slots spare.
 RELAY_ROWS = (("K17", "K11", "K12", "K1", "K2"), ("K5", "K6", "K7", "K8"))
+# each row's first slot (Y188): the window pairs one slot outboard, so K5 / K6 stand over F39 and K7 / K8 over F40 as
+# D-781 had them - each blade fuse's output straight up into its own pair, the slot left empty at the row's inboard end
+ROW_START = (0, 1)
 # the minis by the net that feeds them, so each group's inputs share one strip of copper (Y127's sheet)
 MINIS = ("F1", "F2", "F3", "F12", "F13", "F19", "F22", "F23", "F43", "F44", "F45",      # the always-hot bus (F30)
          "F24",                                                                        # F3's output
@@ -227,12 +213,12 @@ def face_layout(p=P):
                 out[ref] = (kind, d["mb_x0"] + (cols[0] + cols[-1] + 1) / 2 * pm, y, 0)
     for k, refs in enumerate(RELAY_ROWS):
         for i, ref in enumerate(refs):
-            out[ref] = ("relay", d["rb_x0"] + (i + 0.5) * p["RELAY_PITCH"], d["relay_y"][k], 90)
+            out[ref] = ("relay", d["rb_x0"] + (ROW_START[k] + i + 0.5) * p["RELAY_PITCH"], d["relay_y"][k], 90)
     # the blade fuses lying, their right end under the relays' (their openings end where the relays' do)
     right = d["rb_x1"] - (p["RELAY_PITCH"] - opening("relay", 90)[0]) / 2
     aw = opening("ato", 0)[0]
     for i, ref in enumerate(reversed(ATOS)):
-        out[ref] = ("ato", right - aw / 2 - i * p["ATO_PITCH"], d["ato_y"], 0)
+        out[ref] = ("ato", right - aw / 2 - i * max(p["ATO_STEP"], p["ATO_PITCH"]), d["ato_y"], 0)
     # J4 / J5 under the plain patch at the strip's inboard end: their pins' 3 mm clear of the minis' last holders, the
     # relays' sockets above and the board's edge; their lugs side by side, pointing forward at the grommet (D-776)
     k = p["REDCUBE_PINS"] / 2 + p["REDCUBE_HOLE"] / 2 + p["REDCUBE_CLEAR"]

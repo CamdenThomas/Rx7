@@ -120,7 +120,8 @@ def bands():
 
 def holes():
     """[(x, y, drill)] - the board's M3 fixings onto the face plate's standoffs, screwed from below, where nothing stands on
-    the board's top: the strip between the relay rows' sockets, and the plain patch beside J5."""
+    the board's top: the strip between the relay rows' sockets, and the second row's empty first slot (Y188; before, the plain
+    patch beside J5)."""
     rr = _rows("relay")
     b = bands()
     rx0, rx1 = b["RM1"][2], b["RM1"][3]
@@ -130,8 +131,12 @@ def holes():
     jk = P["REDCUBE_PINS"] / 2 + P["REDCUBE_HOLE"] / 2 + P["REDCUBE_CLEAR"]
     j5x, j5y = board(FACE["J5"][1], FACE["J5"][2])
     xs = sorted(board(FACE[k][1], 0)[0] for k in BOX.RELAY_ROWS[0])
+    fourth = ((j5x + jk + b["AU"][2]) / 2, j5y)
+    if BOX.ROW_START[1]:                                    # Y188: the second row's empty first slot, nothing on the top
+        d = BOX.derive()
+        fourth = board(d["rb_x0"] + (BOX.ROW_START[1] - 0.5) * P["RELAY_PITCH"], d["relay_y"][1])
     return [(rx0 + POST_KEEP, ym, HOLE_D), ((xs[3] + xs[4]) / 2, ym, HOLE_D), (rx1 - POST_KEEP, ym, HOLE_D),
-            ((j5x + jk + b["AU"][2]) / 2, j5y, HOLE_D)]
+            (fourth[0], fourth[1], HOLE_D)]
 
 
 R78E = (12.2, 9.09)                                         # the R-78E's courtyard (KiCad's footprint), pins along its length

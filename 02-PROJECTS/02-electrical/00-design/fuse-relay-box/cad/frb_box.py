@@ -6,7 +6,7 @@ The box as it mounts under the dash (D-767), its long side across the car (D-768
 face plate and its four walls are one print, open below: the board hangs from four standoffs under the plate on M3
 screws from below, and a cover closes the bottom on four corner bosses, its posts holding up the minis' block; a tab on
 each end wall takes an M5 bolt to the dash's frame. On the face, through fitted openings: the minis' block (21 minis,
-F30's MAXI and the laptop's USB-C), the relays turned in two rows of seven, the blade fuses under them; every fuse's top
+F30's MAXI and the laptop's USB-C), the relays turned in a row of five and a row of four (D-815), the blade fuses under them; every fuse's top
 5 mm proud (D-771), every code and rating moulded under its part and filled white.
 
 The board is KiCad's own (kicad-cli's glb of frb-board.kicad_pcb: the laminate, the copper, the mask and the silkscreen,
@@ -16,7 +16,7 @@ through the board and soldered, the fuses with their clear bodies, test points a
 their print. Under the board: the pigtail's wires, each from its cavity's lap pad (pad n = DP-FRB n, its gauge the
 record's) to its band's bundle, tied, to the flat sealed grommet low in the inboard end wall (D-776, D-797); the soldered
 links (D-782); the REDCUBE terminals with their press-fit pins, the feed's and ground's lugs, washers and bolts (D-775), and
-the short 2 AWG and 4 AWG leads from them to the power's quick plugs.
+the short 2 AWG and 4 AWG leads from them to the power's booted posts (D-801).
 
 The power (D-797, D-798, D-801): C03's red and C16's black booted 3/8 posts low in the outboard end wall, the cables'
 ring lugs turned down, the harness's cables drawn on for HARNESS_STUB. Outside, on the pigtail: the
@@ -124,7 +124,7 @@ def main():
     shell = shell.cut(B.cuboid(-BX / 2, gy, slot_z0, 3 * wt, P["SLOT_W"], P["SLOT_H"]))
     zq = (bottom + wt) / 2.0                         # the power plugs' axis: the middle of the space under the board (D-797)
     for ys in (-1.0, 1.0):                           # their posts' holes in the outboard end wall (D-801)
-        shell = shell.cut(Part.makeCylinder(5.5, 3 * wt, V(BX / 2 - 2 * wt, ys * P["QP_Y"], zq), V(1, 0, 0)))
+        shell = shell.cut(Part.makeCylinder(5.5, 3 * wt, V(BX / 2 - 2 * wt, ys * P["POST_Y"], zq), V(1, 0, 0)))
     boss, boss_h = 7.0, -1.0 - (bottom + wt)         # the corner bosses, up from the cover to 1 mm under the board
     corners = [(kx * (BX / 2 - wt - boss / 2), ky * (BY / 2 - wt - boss / 2)) for kx in (-1, 1) for ky in (-1, 1)]
     for (cx_, cy_) in corners:
@@ -389,7 +389,7 @@ def main():
             source="a choice - frb_box_params.py SLOT_W x SLOT_H", on="beside")
 
     # ---- the plug inboard of the box on the pigtail (D-768): the DRB12 receptacle and the DRB16 plug mated in TE's DRBF-1A
-    #      flange (D-793: the power left its studs for the quick plugs), its long side along y, its top 2 mm under the face's
+    #      flange (no studs: the power is on the box's two booted posts, D-801), its long side along y, its top 2 mm under the face's
     #      top, the plug mated from the inboard side; the flange's ears to the dash's frame (confirm with the dash)
     zp = P["DRBF_PANEL_Z"]
     xf = xe - P["PIGTAIL_LEN"]                       # the flange's outer face (the sleeve's front end)
@@ -438,7 +438,7 @@ def main():
     hcab = []
     for cid, col, ysign, ref, od, colour, gauge in (("C03", "red", -1.0, "J4", P["AWG2_OD"], "wire-red", "2"),
                                                     ("C16", "black", 1.0, "J5", P["AWG4_OD"], "wire-black", "4")):
-        yq = ysign * P["QP_Y"]
+        yq = ysign * P["POST_Y"]
         rc = "plug-red" if col == "red" else "plug-black"
         pst = booted_post((xo, yq, zq), (1, 0, 0), (0, 0, -1), [(gauge, (1, 0))], wt, 14.0, dims=small)
         st_x0 = xo - wt - 8.0                         # the locknut's inner face: the lead's lug against it
