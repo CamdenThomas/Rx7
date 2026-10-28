@@ -854,7 +854,7 @@ def drc(cfg, out):
             if t.GetClass() == "PCB_VIA":
                 q = t.GetPosition()
                 if (round(TOMM(q.x), 3), round(TOMM(q.y), 3)) in dead:
-                    b2.Remove(t)
+                    b2.RemoveNative(t)       # not Remove(): a via freed through Python leaves later boards bare
         pcbnew.SaveBoard(out, b2)
     return rep
 

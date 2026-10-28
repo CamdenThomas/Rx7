@@ -139,6 +139,17 @@ def check_placement(board):
         my = sum(pcbnew.ToMM(p.y) for p in ps) / len(ps)
         if abs(mx - x) > 0.05 or abs(my - y) > 0.05:
             bad.append("%s pads centred at (%.2f, %.2f), the face wants (%.2f, %.2f)" % (ref, mx, my, x, y))
+    # every pad inside the board's edge - the pad-only parts (J1-J3, J6, J8) too, whose footprints frb_board_sch.py writes
+    # from the layout: a footprint left from an older, larger board shows here (Y188)
+    e = board.GetBoardEdgesBoundingBox()
+    for fp in board.GetFootprints():
+        for p in fp.Pads():
+            q = p.GetPosition()
+            if not (e.GetLeft() <= q.x <= e.GetRight() and e.GetTop() <= q.y <= e.GetBottom()):
+                bad.append("%s pad %s at (%.2f, %.2f) is off the board (%.2f x %.2f): regenerate the footprints (frb_board_sch.py sch)"
+                           % (fp.GetReference(), p.GetNumber(), pcbnew.ToMM(q.x), pcbnew.ToMM(q.y),
+                              pcbnew.ToMM(e.GetWidth()), pcbnew.ToMM(e.GetHeight())))
+                break
     return bad
 
 
