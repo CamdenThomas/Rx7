@@ -1,6 +1,6 @@
 {
  "version": 3,
- "built": "2026-10-27T17:44:14-06:00",
+ "built": "2026-10-28T08:32:13-06:00",
  "project": "02-electrical",
  "frame": {
   "units": "mm",
@@ -498,7 +498,7 @@
    "name": "ICU carrier PCB H-001",
    "kind": "pcb",
    "glb": "du-carrier.glb",
-   "bytes": 7443616,
+   "bytes": 7443596,
    "parent": "display-unit",
    "place": {
     "x": 316.5,
@@ -533,7 +533,7 @@
    "name": "CUR board",
    "kind": "pcb",
    "glb": "cur-board.glb",
-   "bytes": 1770412,
+   "bytes": 1770388,
    "parent": "cur",
    "place": {
     "x": 2.0,
@@ -1232,7 +1232,7 @@
     ],
     "inside": []
    },
-   "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, two rows of seven; at the inboard end a minis' block of 7 x 4 - the 21 minis in a boxed grid of three rows, under them F30's MAXI lying across five slots and the laptop's USB-C (D-777) lying across two (D-779); under the relays the four blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776) · · · · 2026-10-23 (D-803, Y166): the face under a gasketed printed flip cover (P321), hinged at its windscreen edge, latched at its rear, inside the dash's own cover - the water from the cowl seam stops at the gasket · · · · · 2026-10-25 (D-815): 9 relays (K1, K2, K5-K8, K11, K12, K17) and 22 fuses - K3, K4, K9, K13, K16 and F17, F41, F48, F49 left for PMU outputs; the face re-packed at Y131",
+   "holds": "One board under a printed face plate (D-727, D-767): the 22 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 9 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, a row of five and a row of four, the second a slot outboard so each window pair stands over its blade fuse (D-825); at the inboard end a minis' block of 7 x 4 - the 19 minis in a boxed grid of three rows, two slots spare, under them F30's MAXI lying across five slots and the laptop's USB-C (D-777) lying across two (D-779); under the relays the two blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776) · · · · 2026-10-23 (D-803, Y166): the face under a gasketed printed flip cover (P321), hinged at its windscreen edge, latched at its rear, inside the dash's own cover - the water from the cowl seam stops at the gasket · · · · · 2026-10-25 (D-815): 9 relays (K1, K2, K5-K8, K11, K12, K17) and 22 fuses - K3, K4, K9, K13, K16 and F17, F41, F48, F49 left for PMU outputs; the face re-packed at Y131 · 2026-10-28 (D-826 §2): the second relay row's empty first slot and the minis' two empty slots are kept free as the spares for a future circuit",
    "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair mated in a DRBF-1A flange inboard of the box at the end of a short sealed pigtail out of the box's inboard end face, low (D-768, D-797). The power on two booted 3/8 posts low in its outboard end face: C03's red feed from the jump box and C16's black ground back to it (D-797, D-798, D-801), each on a short lead under the board to J4 / J5 (D-799). The FRB comes out by unplugging its DRB and undoing the two posts' nuts. The harness runs unbroken from the DRB to every device's own plug (D-803, Y161): the old panel's leg plugs and dash bundles are struck; the engine leg crosses the firewall on the jump box's DP-BHD (D-808). The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731) · · · · · 2026-10-25 (D-815): the PMU outputs on the DRB are O1, O8, O10, O12 and the coil commands O2, O3, O22; twelve cavities freed (3, 4, 13, 14, 18, 23, 24, 48, 63, 64, 96, 97)"
   },
   {
@@ -6376,7 +6376,7 @@
    "kind": "unit",
    "box": "JMP",
    "glb": "boxes/JMP.glb",
-   "bytes": 145836,
+   "bytes": 136416,
    "parent": null,
    "place": {
     "x": 370.0,
@@ -6391,8 +6391,8 @@
    "place_note": "a judgement: the passenger side of the firewall's bay face (00-CAR PT756's upright part at y -640), its two studs through it, its doubler's normal forward (boxes JMP, D-824 - the spot a look at the car, Y156)",
    "size_mm": {
     "x": 444.9,
-    "y": 439.1,
-    "z": 163.0
+    "y": 440.3,
+    "z": 127.5
    },
    "origin": "the doubler's centre on the firewall; z into the engine bay, +x outboard (the + stud inboard, the - outboard), +y down the firewall",
    "connectors": [],
@@ -6406,11 +6406,11 @@
     "jmp-cabin-neg",
     "jmp-boot-neg",
     "jmp-bay-pos",
-    "jmp-f18",
     "jmp-bay-neg",
     "jmp-cap-seals",
     "jmp-lids",
     "jmp-apd12",
+    "jmp-apd-fuse",
     "jmp-leads",
     "jmp-fixings",
     "jmp-lid-print"
@@ -6423,7 +6423,7 @@
     ],
     "inside": []
    },
-   "holds": "Two Littelfuse JBPT pass-thru studs, red + and black - about 75 mm apart, each its own junction - no bars (D-824). The + stud: on its cabin end C04's lug and the Blue Sea 2151 dual MRBF (MRBF-FRB 80 A to C03, MRBF-PMU 150 A to C10, D-803); on its bay end C15's lug and F18 (100 A MRBF) on a Blue Sea 5191 pointing up the firewall, C07's lug on its stud. The - stud: on its cabin end C11's and C16's lugs and the EMU Black's three power grounds (D-681); on its bay end C17's lug. The jump points are the two studs' bay ends under the cap's flip lids. The APD12 load-dump clamp on the cabin side's backing plate, outboard below the - stud, its leads to both studs (D-676). The ground star JMP (D-805)",
+   "holds": "Two Littelfuse JBPT pass-thru studs, red + and black - about 75 mm apart, each its own junction - no bars (D-824). The + stud: on its cabin end C04's lug and the Blue Sea 2151 dual MRBF (MRBF-FRB 80 A to C03, MRBF-PMU 150 A to C10, D-803); on its bay end C15's lug and C07's lug, F18 a 10 AWG fusible-link section crimped into C07 under the cap (D-826 §6). The - stud: on its cabin end C11's and C16's lugs and the EMU Black's three power grounds (D-681); on its bay end C17's lug. The jump points are the two studs' bay ends under the cap's flip lids. The APD12 load-dump clamp on the cabin side's backing plate behind the kick-panel trim, centred under the studs, its + lead through a sealed inline 10 A fuse (P327) and its - lead to the studs' cabin ends (D-676, D-826 §6). The ground star JMP (D-805)",
    "joins": "Cabin side, under a red and a black boot: C04 (1/0, from the Power Box) and through the 2151 C03 (2 AWG, to the FRB) and C10 (2 AWG, to the PMU-24) on the +; C11 (1/0, from the battery's clamp stud), C16 (4 AWG, from the FRB) and the EMU Black's grounds on the -. Bay side, under the cap: C15 (1/0, to the starter) and C07 (6 AWG, from the alternator, through F18) on the +; C17 (1/0, to the engine block) on the -, the three out through grommets in the cap's underside. Every end a ring lug on a stud (D-801, D-824). The engine leg crosses the firewall on its own beside it, through the Engine Bulkhead (DP-BHD)"
   },
   {
@@ -6432,7 +6432,7 @@
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-GASKET.glb",
-   "bytes": 22016,
+   "bytes": 17804,
    "parent": "jmp",
    "place": {
     "x": 0.0,
@@ -6446,8 +6446,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 158.0,
-    "y": 138.0,
+    "x": 129.0,
+    "y": 79.0,
     "z": 2.0
    },
    "origin": "a choice (GASKET_T)",
@@ -6462,11 +6462,11 @@
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-BACKING.glb",
-   "bytes": 69340,
+   "bytes": 60644,
    "parent": "jmp",
    "place": {
     "x": 0.0,
-    "y": 35.0,
+    "y": 59.5,
     "z": -5.9,
     "rx": 0.0,
     "ry": 0.0,
@@ -6476,8 +6476,8 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 160.0,
-    "y": 210.0,
+    "x": 131.0,
+    "y": 200.0,
     "z": 3.0
    },
    "origin": "a choice (BACK_*)",
@@ -6496,7 +6496,7 @@
    "parent": "jmp",
    "place": {
     "x": -37.5,
-    "y": 10.0,
+    "y": -12.7,
     "z": -45.9,
     "rx": 0.0,
     "ry": 0.0,
@@ -6508,7 +6508,7 @@
    "size_mm": {
     "x": 30.0,
     "y": 30.0,
-    "z": 102.9
+    "z": 82.9
    },
    "origin": "Littelfuse JBPT class (SP-8361: 500 A, 54.2 N-m) - its shape estimate (cad_shapes.POST); BAY_OUT / CABIN_OUT confirm",
    "connectors": [],
@@ -6526,7 +6526,7 @@
    "parent": "jmp",
    "place": {
     "x": 37.5,
-    "y": 10.0,
+    "y": -12.7,
     "z": -45.9,
     "rx": 0.0,
     "ry": 0.0,
@@ -6538,7 +6538,7 @@
    "size_mm": {
     "x": 30.0,
     "y": 30.0,
-    "z": 102.9
+    "z": 82.9
    },
    "origin": "Littelfuse JBPT class (SP-8361: 500 A, 54.2 N-m) - its shape estimate (cad_shapes.POST); BAY_OUT / CABIN_OUT confirm",
    "connectors": [],
@@ -6556,7 +6556,7 @@
    "parent": "jmp",
    "place": {
     "x": -39.7,
-    "y": -6.0,
+    "y": -28.7,
     "z": -76.3,
     "rx": 0.0,
     "ry": 0.0,
@@ -6586,7 +6586,7 @@
    "parent": "jmp",
    "place": {
     "x": -37.5,
-    "y": -3.0,
+    "y": -25.7,
     "z": -77.8,
     "rx": 0.0,
     "ry": 0.0,
@@ -6612,11 +6612,11 @@
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-CABIN-NEG.glb",
-   "bytes": 48384,
+   "bytes": 48328,
    "parent": "jmp",
    "place": {
     "x": 54.7,
-    "y": -3.2,
+    "y": 0.5,
     "z": -30.3,
     "rx": 0.0,
     "ry": 0.0,
@@ -6646,7 +6646,7 @@
    "parent": "jmp",
    "place": {
     "x": 37.5,
-    "y": 10.0,
+    "y": -12.7,
     "z": -46.9,
     "rx": 0.0,
     "ry": 0.0,
@@ -6668,16 +6668,16 @@
   },
   {
    "id": "jmp-bay-pos",
-   "name": "the + stud's bay end: C15's 1/0 lug to the starter, under the 5191 and its nut (D-824)",
+   "name": "the + stud's bay end: C15's 1/0 lug to the starter, C07's 6 AWG lug from the alternator over it (F18 the fusible-link section in C07, P328), a washer and a nut; the + jump point on the stud's end (D-824, D-826 §6)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-BAY-POS.glb",
-   "bytes": 30940,
+   "bytes": 49776,
    "parent": "jmp",
    "place": {
-    "x": -37.5,
-    "y": 27.2,
-    "z": 10.22,
+    "x": -26.1,
+    "y": 4.5,
+    "z": -0.88,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6686,9 +6686,9 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 20.0,
+    "x": 42.8,
     "y": 54.4,
-    "z": 26.68
+    "z": 25.88
    },
    "origin": "the lugs class figures (cad_shapes.LUG)",
    "connectors": [],
@@ -6697,47 +6697,17 @@
    "box_item": "BAY-POS"
   },
   {
-   "id": "jmp-f18",
-   "name": "F18 - the alternator's 100A MRBF on a Blue Sea 5191 on the + stud's bay end, C07's 6 AWG lug on its stud (D-824, P317, P055)",
-   "kind": "module",
-   "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-F18.glb",
-   "bytes": 87428,
-   "parent": "jmp",
-   "place": {
-    "x": -43.98,
-    "y": -14.62,
-    "z": 13.4,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 0.0
-   },
-   "place_from": "harness_boxes.py layout",
-   "confirm": true,
-   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
-   "size_mm": {
-    "x": 32.96,
-    "y": 77.25,
-    "z": 47.5
-   },
-   "origin": "Blue Sea 5191 - drawn from the 2151's figures (SP-8351) until its own drawing is read (Y184)",
-   "connectors": [],
-   "children": [],
-   "source": "",
-   "box_item": "F18"
-  },
-  {
    "id": "jmp-bay-neg",
-   "name": "the - stud's bay end: C17's 1/0 lug to the engine block, a washer and a nut (D-824)",
+   "name": "the - stud's bay end: C17's 1/0 lug to the engine block, a washer and a nut; the - jump point on the stud's end (D-824)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-BAY-NEG.glb",
-   "bytes": 30924,
+   "bytes": 30916,
    "parent": "jmp",
    "place": {
     "x": 37.5,
-    "y": 27.2,
-    "z": 10.22,
+    "y": 4.5,
+    "z": -0.88,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6748,7 +6718,7 @@
    "size_mm": {
     "x": 20.0,
     "y": 54.4,
-    "z": 15.07
+    "z": 24.28
    },
    "origin": "the lugs class figures (cad_shapes.LUG)",
    "connectors": [],
@@ -6767,7 +6737,7 @@
    "place": {
     "x": 0.0,
     "y": 0.75,
-    "z": 3.0,
+    "z": 1.5,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6776,9 +6746,9 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 144.0,
-    "y": 125.5,
-    "z": 44.5
+    "x": 131.0,
+    "y": 82.5,
+    "z": 23.0
    },
    "origin": "a choice (GROMMET_R)",
    "connectors": [],
@@ -6792,12 +6762,12 @@
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-LIDS.glb",
-   "bytes": 17220,
+   "bytes": 17200,
    "parent": "jmp",
    "place": {
     "x": 0.0,
-    "y": 9.1,
-    "z": 79.6,
+    "y": -13.6,
+    "z": 41.6,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6818,15 +6788,15 @@
   },
   {
    "id": "jmp-apd12",
-   "name": "the Sterling APD12 load-dump clamp (P260, D-676) on the backing plate in the cabin, outboard below the - stud (D-824)",
+   "name": "the Sterling APD12 load-dump clamp (P260, D-676) on the backing plate in the cabin, centred under the studs behind the kick-panel trim (D-826 §6)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-APD12.glb",
    "bytes": 137548,
    "parent": "jmp",
    "place": {
-    "x": 52.0,
-    "y": 85.0,
+    "x": 0.0,
+    "y": 106.0,
     "z": -65.95,
     "rx": 0.0,
     "ry": 0.0,
@@ -6847,17 +6817,17 @@
    "box_item": "APD12"
   },
   {
-   "id": "jmp-leads",
-   "name": "the APD12's two leads - + to the + stud's cabin end, - to the - stud's - and the EMU Black's three power grounds onto the - stud's cabin end (D-676, D-681, N133)",
+   "id": "jmp-apd-fuse",
+   "name": "the APD12's inline 10 A fuse on its + lead, within 100 mm of the + stud (P327, D-826 §6)",
    "kind": "module",
    "ref": "boxes JMP",
-   "glb": "boxes/parts/JMP-LEADS.glb",
-   "bytes": 56916,
+   "glb": "boxes/parts/JMP-APD-FUSE.glb",
+   "bytes": 5068,
    "parent": "jmp",
    "place": {
-    "x": 29.07,
-    "y": 70.83,
-    "z": -71.55,
+    "x": -54.5,
+    "y": 45.3,
+    "z": -29.9,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6866,9 +6836,39 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 111.18,
-    "y": 118.96,
-    "z": 41.44
+    "x": 8.0,
+    "y": 18.0,
+    "z": 10.0
+   },
+   "origin": "estimate - a sealed ATO inline holder",
+   "connectors": [],
+   "children": [],
+   "source": "",
+   "box_item": "APD-FUSE"
+  },
+  {
+   "id": "jmp-leads",
+   "name": "the APD12's two leads - + to the + stud's cabin end, - to the - stud's - and the EMU Black's three power grounds onto the - stud's cabin end (D-676, D-681, N133)",
+   "kind": "module",
+   "ref": "boxes JMP",
+   "glb": "boxes/parts/JMP-LEADS.glb",
+   "bytes": 63660,
+   "parent": "jmp",
+   "place": {
+    "x": 13.5,
+    "y": 48.0,
+    "z": -66.84,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 0.0
+   },
+   "place_from": "harness_boxes.py layout",
+   "confirm": true,
+   "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
+   "size_mm": {
+    "x": 142.32,
+    "y": 119.22,
+    "z": 44.2
    },
    "origin": "D-676, D-681 (G43)",
    "connectors": [],
@@ -6878,11 +6878,11 @@
   },
   {
    "id": "jmp-fixings",
-   "name": "the four M5 sandwich screws through the doubler, the firewall and the backing plate, nuts in the cabin; the cap's four M5 screws into the doubler's PEM nuts (D-824)",
+   "name": "the two pressed-in M5 studs on the studs' line through the doubler, the firewall and the backing plate, nuts in the cabin; the cap's four M5 screws into the doubler's PEM nuts (D-824, D-826 §6)",
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-FIXINGS.glb",
-   "bytes": 92548,
+   "bytes": 53264,
    "parent": "jmp",
    "place": {
     "x": 0.0,
@@ -6896,9 +6896,9 @@
    "confirm": true,
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
-    "x": 160.0,
-    "y": 140.0,
-    "z": 95.9
+    "x": 127.0,
+    "y": 75.6,
+    "z": 57.9
    },
    "origin": "a choice (SANDWICH_IN, CAP_SCREW_IN)",
    "connectors": [],
@@ -6912,12 +6912,12 @@
    "kind": "module",
    "ref": "boxes JMP",
    "glb": "boxes/parts/JMP-LID-PRINT.glb",
-   "bytes": 343308,
+   "bytes": 296844,
    "parent": "jmp",
    "place": {
     "x": 2.34,
-    "y": 16.97,
-    "z": 80.95,
+    "y": -6.73,
+    "z": 42.95,
     "rx": 0.0,
     "ry": 0.0,
     "rz": 0.0
@@ -6927,7 +6927,7 @@
    "place_note": "laid out on the box's floor - a judgement until the box's CAD pass",
    "size_mm": {
     "x": 102.93,
-    "y": 84.77,
+    "y": 82.77,
     "z": 0.1
    },
    "origin": "the record: fuses F18",
@@ -7187,10 +7187,10 @@
     },
     {
      "cav": 4,
-     "circuit": "Spare - sealing plug (was the fuel pump +, K13 87 until D-815)",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
+     "circuit": "Spare 12 AWG to the nose splice, laid in the trunk and capped at both ends (D-826 §2)",
+     "awg": "12",
+     "colour": "RED",
+     "state": "CAPPED"
     },
     {
      "cav": 5,
@@ -7222,10 +7222,10 @@
     },
     {
      "cav": 9,
-     "circuit": "Spare - sealing plug",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
+     "circuit": "Spare 16 AWG to the nose splice, laid in the trunk and capped at both ends (D-826 §2)",
+     "awg": "16",
+     "colour": "GRY",
+     "state": "CAPPED"
     },
     {
      "cav": 10,
@@ -7285,10 +7285,10 @@
     },
     {
      "cav": 18,
-     "circuit": "Spare - sealing plug (was the EMU Black's fuel-pump output into K13 85 until D-815)",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
+     "circuit": "Spare 16 AWG to the nose splice, laid in the trunk and capped at both ends (D-826 §2)",
+     "awg": "16",
+     "colour": "GRY",
+     "state": "CAPPED"
     },
     {
      "cav": 19,
@@ -7831,10 +7831,10 @@
     },
     {
      "cav": 96,
-     "circuit": "Spare - sealing plug (was the CU comfort feed 1, F48 until D-815)",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
+     "circuit": "Spare 12 AWG to the nose splice, laid in the trunk and capped at both ends (D-826 §2)",
+     "awg": "12",
+     "colour": "RED",
+     "state": "CAPPED"
     },
     {
      "cav": 97,
@@ -7939,10 +7939,10 @@
     },
     {
      "cav": 4,
-     "circuit": "Spare - sealing plug (was the fuel pump +, K13 87 until D-815)",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
+     "circuit": "Spare 12 AWG to the nose splice, laid in the trunk and capped at both ends (D-826 §2)",
+     "awg": "12",
+     "colour": "RED",
+     "state": "CAPPED"
     },
     {
      "cav": 5,
@@ -7974,10 +7974,10 @@
     },
     {
      "cav": 9,
-     "circuit": "Spare - sealing plug",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
+     "circuit": "Spare 16 AWG to the nose splice, laid in the trunk and capped at both ends (D-826 §2)",
+     "awg": "16",
+     "colour": "GRY",
+     "state": "CAPPED"
     },
     {
      "cav": 10,
@@ -8037,10 +8037,10 @@
     },
     {
      "cav": 18,
-     "circuit": "Spare - sealing plug (was the EMU Black's fuel-pump output into K13 85 until D-815)",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
+     "circuit": "Spare 16 AWG to the nose splice, laid in the trunk and capped at both ends (D-826 §2)",
+     "awg": "16",
+     "colour": "GRY",
+     "state": "CAPPED"
     },
     {
      "cav": 19,
@@ -8583,10 +8583,10 @@
     },
     {
      "cav": 96,
-     "circuit": "Spare - sealing plug (was the CU comfort feed 1, F48 until D-815)",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
+     "circuit": "Spare 12 AWG to the nose splice, laid in the trunk and capped at both ends (D-826 §2)",
+     "awg": "12",
+     "colour": "RED",
+     "state": "CAPPED"
     },
     {
      "cav": 97,
@@ -9160,24 +9160,24 @@
     },
     {
      "cav": 3,
-     "circuit": "Spare - sealing plug",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
+     "circuit": "Starter solenoid S - O15 (C09)",
+     "awg": "12",
+     "colour": "RED",
+     "state": "LIVE"
     },
     {
      "cav": 4,
-     "circuit": "Spare - sealing plug",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
+     "circuit": "Spare 12 AWG into the bay, capped at both ends (D-826 §2)",
+     "awg": "12",
+     "colour": "RED",
+     "state": "CAPPED"
     },
     {
      "cav": 5,
-     "circuit": "Spare - sealing plug",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
+     "circuit": "Spare 12 AWG into the bay, capped at both ends (D-826 §2)",
+     "awg": "12",
+     "colour": "RED",
+     "state": "CAPPED"
     },
     {
      "cav": 6,
@@ -9475,10 +9475,10 @@
     },
     {
      "cav": 48,
-     "circuit": "Starter solenoid S - O15 (C09)",
-     "awg": "10",
-     "colour": "RED",
-     "state": "LIVE"
+     "circuit": "Spare size-8 cavity, plugged (was the starter's S wire at 10 AWG until D-826 §5 moved it to DP-BHD 3 at 12 AWG)",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
     },
     {
      "cav": 49,
@@ -9912,24 +9912,24 @@
     },
     {
      "cav": 3,
-     "circuit": "Spare - sealing plug",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
+     "circuit": "Starter solenoid S - O15 (C09)",
+     "awg": "12",
+     "colour": "RED",
+     "state": "LIVE"
     },
     {
      "cav": 4,
-     "circuit": "Spare - sealing plug",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
+     "circuit": "Spare 12 AWG into the bay, capped at both ends (D-826 §2)",
+     "awg": "12",
+     "colour": "RED",
+     "state": "CAPPED"
     },
     {
      "cav": 5,
-     "circuit": "Spare - sealing plug",
-     "awg": "",
-     "colour": "",
-     "state": "PLUG"
+     "circuit": "Spare 12 AWG into the bay, capped at both ends (D-826 §2)",
+     "awg": "12",
+     "colour": "RED",
+     "state": "CAPPED"
     },
     {
      "cav": 6,
@@ -10227,10 +10227,10 @@
     },
     {
      "cav": 48,
-     "circuit": "Starter solenoid S - O15 (C09)",
-     "awg": "10",
-     "colour": "RED",
-     "state": "LIVE"
+     "circuit": "Spare size-8 cavity, plugged (was the starter's S wire at 10 AWG until D-826 §5 moved it to DP-BHD 3 at 12 AWG)",
+     "awg": "",
+     "colour": "",
+     "state": "PLUG"
     },
     {
      "cav": 49,
@@ -18056,6 +18056,74 @@
    "source": "02-electrical housings FP-01-engine-dv10; connectors/manifest.json DT06-2S (vendor model)"
   },
   {
+   "id": "FP-01-engine-dv17:receptacle",
+   "kind": "connector",
+   "name": "FP-01-engine-dv17 receptacle · DT04-2P",
+   "family": "DT04-2P",
+   "half": "receptacle",
+   "housing": "FP-01-engine-dv17",
+   "leg": "",
+   "glb": "connectors/DT04-2P.glb",
+   "bytes": 380996,
+   "parent": null,
+   "place": {
+    "x": 75.347,
+    "y": -550.582,
+    "z": 350.6,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 97.1250163489018
+   },
+   "place_from": "provisional",
+   "confirm": true,
+   "place_note": "BP DV17 - Starter solenoid's own plug (a stand-in of 2 ways)",
+   "size_mm": {
+    "x": 17.15,
+    "y": 43.38,
+    "z": 17.54
+   },
+   "origin": "mating face centre; mate along +Y; wires along -Y",
+   "mate": "FP-01-engine-dv17:plug",
+   "cavities": [],
+   "connectors": [],
+   "children": [],
+   "source": "02-electrical housings FP-01-engine-dv17; connectors/manifest.json DT04-2P (vendor model)"
+  },
+  {
+   "id": "FP-01-engine-dv17:plug",
+   "kind": "connector",
+   "name": "FP-01-engine-dv17 plug · DT06-2S",
+   "family": "DT06-2S",
+   "half": "plug",
+   "housing": "FP-01-engine-dv17",
+   "leg": "",
+   "glb": "connectors/DT06-2S.glb",
+   "bytes": 326508,
+   "parent": null,
+   "place": {
+    "x": 75.347,
+    "y": -550.582,
+    "z": 350.6,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": -82.8749836510982
+   },
+   "place_from": "provisional",
+   "confirm": true,
+   "place_note": "the harness's half for BP DV17 - Starter solenoid - the factory mating plug reused from the old harness, or the part's own pick (D-812); a stand-in of 2 ways",
+   "size_mm": {
+    "x": 16.5,
+    "y": 28.4,
+    "z": 17.11
+   },
+   "origin": "mating face centre; mate along +Y; wires along -Y",
+   "mate": "FP-01-engine-dv17:receptacle",
+   "cavities": [],
+   "connectors": [],
+   "children": [],
+   "source": "02-electrical housings FP-01-engine-dv17; connectors/manifest.json DT06-2S (vendor model)"
+  },
+  {
    "id": "FP-01-engine-dv16:receptacle",
    "kind": "connector",
    "name": "FP-01-engine-dv16 receptacle · DT04-2P",
@@ -18326,74 +18394,6 @@
    "connectors": [],
    "children": [],
    "source": "02-electrical housings FP-01-engine-dv19; connectors/manifest.json DT06-2S (vendor model)"
-  },
-  {
-   "id": "FP-01-engine-dv17:receptacle",
-   "kind": "connector",
-   "name": "FP-01-engine-dv17 receptacle · DT04-2P",
-   "family": "DT04-2P",
-   "half": "receptacle",
-   "housing": "FP-01-engine-dv17",
-   "leg": "",
-   "glb": "connectors/DT04-2P.glb",
-   "bytes": 380996,
-   "parent": null,
-   "place": {
-    "x": 75.347,
-    "y": -550.582,
-    "z": 350.6,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": 97.1250163489018
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "BP DV17 - Starter solenoid's own plug (a stand-in of 2 ways)",
-   "size_mm": {
-    "x": 17.15,
-    "y": 43.38,
-    "z": 17.54
-   },
-   "origin": "mating face centre; mate along +Y; wires along -Y",
-   "mate": "FP-01-engine-dv17:plug",
-   "cavities": [],
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical housings FP-01-engine-dv17; connectors/manifest.json DT04-2P (vendor model)"
-  },
-  {
-   "id": "FP-01-engine-dv17:plug",
-   "kind": "connector",
-   "name": "FP-01-engine-dv17 plug · DT06-2S",
-   "family": "DT06-2S",
-   "half": "plug",
-   "housing": "FP-01-engine-dv17",
-   "leg": "",
-   "glb": "connectors/DT06-2S.glb",
-   "bytes": 326508,
-   "parent": null,
-   "place": {
-    "x": 75.347,
-    "y": -550.582,
-    "z": 350.6,
-    "rx": 0.0,
-    "ry": 0.0,
-    "rz": -82.8749836510982
-   },
-   "place_from": "provisional",
-   "confirm": true,
-   "place_note": "the harness's half for BP DV17 - Starter solenoid - the factory mating plug reused from the old harness, or the part's own pick (D-812); a stand-in of 2 ways",
-   "size_mm": {
-    "x": 16.5,
-    "y": 28.4,
-    "z": 17.11
-   },
-   "origin": "mating face centre; mate along +Y; wires along -Y",
-   "mate": "FP-01-engine-dv17:receptacle",
-   "cavities": [],
-   "connectors": [],
-   "children": [],
-   "source": "02-electrical housings FP-01-engine-dv17; connectors/manifest.json DT06-2S (vendor model)"
   },
   {
    "id": "FP-dv16:receptacle",
@@ -19561,9 +19561,9 @@
   "Every glb is in mm with z up, in the part's own frame; place it at `place` (three.js Euler XYZ, degrees) under its parent, the car's frame for a top-level part (D-418).",
   "No place here is measured: every unit, the PMU, the left plate and every far end is a judgement inside its 00-CAR zone box, confirm until the dash is measured (C4, V-102, V-113).",
   "The boards show every part they draw, DNP ones too - the worst case the mock-ups' fit checks use.",
-  "The heavy cables drawn longer or shorter than cables.ft by over a quarter (both judgement until the routes are measured, R11): C03 1.4 ft drawn, 3.0 ft in cables; C04 10.1 ft drawn, 18.0 ft in cables; C06 1.2 ft drawn, 2.0 ft in cables; C10 0.7 ft drawn, 3.0 ft in cables; C11 10.3 ft drawn, 18.0 ft in cables; C15 1.7 ft drawn, 4.2 ft in cables; C16 1.0 ft drawn, 3.0 ft in cables.",
+  "The heavy cables drawn longer or shorter than cables.ft by over a quarter (both judgement until the routes are measured, R11): C03 1.3 ft drawn, 3.0 ft in cables; C04 10.2 ft drawn, 18.0 ft in cables; C06 1.2 ft drawn, 2.0 ft in cables; C10 0.7 ft drawn, 3.0 ft in cables; C11 10.3 ft drawn, 18.0 ft in cables; C15 1.8 ft drawn, 4.2 ft in cables; C16 1.0 ft drawn, 3.0 ft in cables.",
   "The runs against routes (Y178): each drawn run from its box to its far part against the sum of the routes it passes - a route's ft is M-2's measurement, until then the 3D body's model_ft (R11); the drawn length includes each end's loose tail; the spares and the runs that end at no part are left out: RT02 (RT01+RT02): 3 wires drawn 2.3-3.1 ft, no figure for every link yet; RT07 (RT06+RT07): 10 wires drawn 7.7-14.7 ft (median 14.0) against 14.8 ft the 3D body's model_ft; RT08 (RT06+RT08): 10 wires drawn 9.0-13.8 ft (median 13.1) against 17.5 ft the 3D body's model_ft; RT09 (RT01+RT09): 4 wires drawn 3.2-6.0 ft, no figure for every link yet; RT10 (RT10): 14 wires drawn 2.0-2.7 ft, no figure for every link yet; RT11 (RT11): 15 wires drawn 0.9-8.7 ft, no figure for every link yet; RT12 (RT12): 2 wires drawn 2.2-2.2 ft, no figure for every link yet; RT13 (RT13): 4 wires drawn 1.9-1.9 ft, no figure for every link yet; RT14 (RT14): 2 wires drawn 2.3-4.4 ft, no figure for every link yet; RT16 (RT15+RT16): 9 wires drawn 14.5-18.5 ft (median 16.0) against 16.8 ft the 3D body's model_ft; RT17 (RT15+RT17): 1 wires drawn 13.4-13.4 ft, no figure for every link yet; RT18 (RT15+RT18): 2 wires drawn 15.8-19.8 ft (median 19.8) against 15.5 ft the 3D body's model_ft - OFF by over a quarter; RT23 (RT15+RT23): 1 wires drawn 16.0-16.0 ft, no figure for every link yet; RT25 (RT15+RT25): 1 wires drawn 19.6-19.6 ft, no figure for every link yet; RT26 (RT01+RT26): 1 wires drawn 2.9-2.9 ft, no figure for every link yet; RT27 (RT27): 3 wires drawn 10.6-10.6 ft, no figure for every link yet; RT28 (RT28): 3 wires drawn 8.2-8.2 ft, no figure for every link yet; RT34 (RT34): 4 wires drawn 1.4-1.4 ft, no figure for every link yet; RT35 (RT35): 5 wires drawn 2.0-2.1 ft, no figure for every link yet.",
-  "One harness (D-812): one wrap in one colour - the trunk down the passenger side nose to tail, the crossings toward the driver's side, the engine leg past the Engine Bulkhead - and a connector pair at every end, the harness owning one half; each conductor drawn only where it leaves the wrap, 100 mm into its connector's harness half at each end. 4 of them name no part the scene draws and end at the trunk's tail, said so on the wire. A retained factory part's plug and the PMU-24's and the EMU Black's are drawn as stand-ins of their ways.",
+  "One harness (D-812): one wrap in one colour - the trunk down the passenger side nose to tail, the crossings toward the driver's side, the engine leg past the Engine Bulkhead - and a connector pair at every end, the harness owning one half; each conductor drawn only where it leaves the wrap, 100 mm into its connector's harness half at each end. 10 of them name no part the scene draws and end at the trunk's tail, said so on the wire. A retained factory part's plug and the PMU-24's and the EMU Black's are drawn as stand-ins of their ways.",
   "The boxes - the FRB, the Power Box, the jump box and the Engine Bulkhead - are each drawn by its CAD pass (box_cad.py, the box's script): every fuse, relay, post and module the record puts in it, on its makers' figures where they were read. Their places in the car are judgement until the fits against his measurements (Y176) - confirm.",
   "The engine leg reaches the BP's devices (01-engine bp_devices) on its envelope at the fit study's place; the 12A's and the automatic's own are not drawn (01-engine D-671).",
   "Nothing here is measured (R11): every place, trunk and breakout is a judgement, and a wire's path is where it is meant to run, not its measured length."
@@ -19606,7 +19606,7 @@
    "missing_models": [],
    "missing_files": [],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "7dcaa9667daac333"
+   "stamp": "7e4f82a397b98018"
   },
   "cu-face-board": {
    "id": "cu-face-board",
@@ -19645,13 +19645,13 @@
    "missing_models": [],
    "missing_files": [],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "636af04c1db22ff7"
+   "stamp": "d78b50a0333d0429"
   },
   "cur-board": {
    "id": "cur-board",
    "kind": "pcb",
    "glb": "cur-board.glb",
-   "bytes": 1770412,
+   "bytes": 1770388,
    "bbox": [
     [
      0.0,
@@ -19688,13 +19688,13 @@
     16.6,
     -18.95
    ],
-   "stamp": "f339759833969544"
+   "stamp": "89d71352b2dadbb8"
   },
   "du-carrier": {
    "id": "du-carrier",
    "kind": "pcb",
    "glb": "du-carrier.glb",
-   "bytes": 7443616,
+   "bytes": 7443596,
    "bbox": [
     [
      0.0,
@@ -19727,7 +19727,7 @@
    "missing_models": [],
    "missing_files": [],
    "origin": "KiCad's origin, the board frame of its STEP: x = KiCad x, y = -KiCad y, z = 0 on the board's underside",
-   "stamp": "46e21b3320da4822"
+   "stamp": "2302f79626173ba1"
   },
   "control-unit": {
    "problems": [],
@@ -19916,7 +19916,7 @@
    "kind": "unit",
    "glb": "control-unit.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/cad/cu-assembly (02-PROJECTS/02-electrical/00-design/control-unit/data/cu_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cu_assembly.py)",
-   "stamp": "a8521c7a4fce8905"
+   "stamp": "30eb65f0669d630c"
   },
   "display-unit": {
    "problems": [],
@@ -20094,7 +20094,7 @@
    "kind": "unit",
    "glb": "display-unit.glb",
    "source": "02-PROJECTS/02-electrical/00-design/display-unit/cad/du-assembly (02-PROJECTS/02-electrical/00-design/display-unit/data/du_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/du_assembly.py)",
-   "stamp": "3413b28e9d114fa0"
+   "stamp": "78dd17f6068faeea"
   },
   "cur": {
    "problems": [],
@@ -20196,7 +20196,7 @@
    "kind": "unit",
    "glb": "cur.glb",
    "source": "02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/cad/cur-assembly (02-PROJECTS/02-electrical/00-design/control-unit/control-unit-remote/data/cur_assembly_params.py, 02-PROJECTS/02-electrical/00-design/tools/cur_assembly.py)",
-   "stamp": "654f2c0bc3ea455e"
+   "stamp": "57f6711ed1fb456c"
   },
   "pmu": {
    "problems": [],
@@ -20250,7 +20250,7 @@
    "kind": "module",
    "glb": "pmu.glb",
    "source": "02-PROJECTS/02-electrical/00-design/fuse-relay-box/vendor/PMU CAD info/PMU-24.STEP",
-   "stamp": "2ef193ac84272377"
+   "stamp": "cf5a95d907e89109"
   }
  },
  "legs": [
@@ -21327,7 +21327,7 @@
        "z": 670.0
       }
      ],
-     "radius_mm": 5.3,
+     "radius_mm": 5.2,
      "conductors": 14
     },
     {
@@ -22669,32 +22669,32 @@
       {
        "x": 424.7,
        "y": -880.0,
-       "z": 685.3
+       "z": 683.2
       },
       {
        "x": 424.7,
-       "y": -879.2,
-       "z": 680.0
+       "y": -879.1,
+       "z": 677.2
       },
       {
        "x": 424.7,
-       "y": -877.0,
-       "z": 676.2
+       "y": -876.6,
+       "z": 672.9
       },
       {
        "x": 424.7,
-       "y": -873.2,
-       "z": 674.0
+       "y": -872.3,
+       "z": 670.4
       },
       {
        "x": 424.7,
-       "y": -867.9,
-       "z": 673.2
+       "y": -866.3,
+       "z": 669.5
       },
       {
        "x": 424.7,
        "y": -758.0,
-       "z": 673.2
+       "z": 669.5
       }
      ],
      "radius_mm": 3.0,
@@ -23403,7 +23403,7 @@
        "z": 700.0
       }
      ],
-     "radius_mm": 11.2,
+     "radius_mm": 11.1,
      "conductors": 73
     },
     {
@@ -24000,7 +24000,7 @@
     }
    ],
    "radius_mm": 56.3,
-   "conductors": 175,
+   "conductors": 179,
    "housings": [
     "D1",
     "D2",
@@ -24333,8 +24333,8 @@
        "z": 670.0
       }
      ],
-     "radius_mm": 5.9,
-     "conductors": 16
+     "radius_mm": 6.2,
+     "conductors": 18
     },
     {
      "to": "FP-01-engine-dv01-1:plug",
@@ -24521,7 +24521,7 @@
        "z": 800
       }
      ],
-     "radius_mm": 5.7,
+     "radius_mm": 5.6,
      "conductors": 15
     },
     {
@@ -24537,7 +24537,7 @@
        "z": 800
       }
      ],
-     "radius_mm": 5.0,
+     "radius_mm": 4.8,
      "conductors": 12
     },
     {
@@ -24841,7 +24841,7 @@
        "z": 650.6
       }
      ],
-     "radius_mm": 3.4,
+     "radius_mm": 3.2,
      "conductors": 5
     },
     {
@@ -24941,8 +24941,8 @@
      "conductors": 2
     }
    ],
-   "radius_mm": 15.0,
-   "conductors": 16,
+   "radius_mm": 14.7,
+   "conductors": 18,
    "housings": [
     "DP-BHD",
     "FP-01-engine-dv01-1",
@@ -32016,6 +32016,124 @@
    "length_mm": 261.4
   },
   {
+   "id": "DP-FRB-4",
+   "circuit": "Spare 12 AWG to the nose splice, laid in the trunk and capped at both ends (D-826 §2)",
+   "housing": "DP-FRB",
+   "cav": 4,
+   "awg": "12",
+   "colour": "RED",
+   "state": "CAPPED",
+   "lands_on": "Capped at the nose splice, no device (D-826 §2)",
+   "src": "spare",
+   "hex": "#c62828",
+   "radius_mm": 1.45,
+   "parent": null,
+   "kind": "harness",
+   "resolved": "its lands_on names no part the scene draws",
+   "from": {
+    "part": "DP-FRB:plug",
+    "label": "DP-FRB cavity 4"
+   },
+   "route": "RT06",
+   "tails": [
+    [
+     {
+      "x": 124.2,
+      "y": -880.0,
+      "z": 700.0
+     },
+     {
+      "x": 124.2,
+      "y": -880.0,
+      "z": 690.4
+     },
+     {
+      "x": 124.2,
+      "y": -879.5,
+      "z": 687.0
+     },
+     {
+      "x": 124.2,
+      "y": -878.0,
+      "z": 684.5
+     },
+     {
+      "x": 124.2,
+      "y": -875.6,
+      "z": 683.1
+     },
+     {
+      "x": 124.2,
+      "y": -872.2,
+      "z": 682.6
+     },
+     {
+      "x": 124.2,
+      "y": -820.0,
+      "z": 682.6
+     },
+     {
+      "x": 119.7,
+      "y": -810.0,
+      "z": 681.8
+     }
+    ]
+   ],
+   "to": {
+    "part": null,
+    "label": "where its lands_on says (no part drawn): Capped at the nose splice, no device (D-826 §2)"
+   },
+   "leg": "H",
+   "path": [
+    {
+     "x": 119.7,
+     "y": -810.0,
+     "z": 681.8
+    },
+    {
+     "x": 124.2,
+     "y": -820.0,
+     "z": 682.6
+    },
+    {
+     "x": 124.2,
+     "y": -872.2,
+     "z": 682.6
+    },
+    {
+     "x": 124.2,
+     "y": -875.6,
+     "z": 683.1
+    },
+    {
+     "x": 124.2,
+     "y": -878.0,
+     "z": 684.5
+    },
+    {
+     "x": 124.2,
+     "y": -879.5,
+     "z": 687.0
+    },
+    {
+     "x": 124.2,
+     "y": -880.0,
+     "z": 690.4
+    },
+    {
+     "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 650,
+     "y": -3150,
+     "z": 600
+    }
+   ],
+   "length_mm": 2417.6
+  },
+  {
    "id": "DP-FRB-5",
    "circuit": "Driver window motor leg A - K5 30",
    "housing": "DP-FRB",
@@ -33034,6 +33152,124 @@
     }
    ],
    "length_mm": 1276.8
+  },
+  {
+   "id": "DP-FRB-9",
+   "circuit": "Spare 16 AWG to the nose splice, laid in the trunk and capped at both ends (D-826 §2)",
+   "housing": "DP-FRB",
+   "cav": 9,
+   "awg": "16",
+   "colour": "GRY",
+   "state": "CAPPED",
+   "lands_on": "Capped at the nose splice, no device (D-826 §2)",
+   "src": "spare",
+   "hex": "#8a8f96",
+   "radius_mm": 1.0,
+   "parent": null,
+   "kind": "harness",
+   "resolved": "its lands_on names no part the scene draws",
+   "from": {
+    "part": "DP-FRB:plug",
+    "label": "DP-FRB cavity 9"
+   },
+   "route": "RT06",
+   "tails": [
+    [
+     {
+      "x": 124.2,
+      "y": -880.0,
+      "z": 700.0
+     },
+     {
+      "x": 124.2,
+      "y": -880.0,
+      "z": 690.4
+     },
+     {
+      "x": 124.2,
+      "y": -879.5,
+      "z": 687.0
+     },
+     {
+      "x": 124.2,
+      "y": -878.0,
+      "z": 684.5
+     },
+     {
+      "x": 124.2,
+      "y": -875.6,
+      "z": 683.1
+     },
+     {
+      "x": 124.2,
+      "y": -872.2,
+      "z": 682.6
+     },
+     {
+      "x": 124.2,
+      "y": -820.0,
+      "z": 682.6
+     },
+     {
+      "x": 118.0,
+      "y": -810.0,
+      "z": 685.1
+     }
+    ]
+   ],
+   "to": {
+    "part": null,
+    "label": "where its lands_on says (no part drawn): Capped at the nose splice, no device (D-826 §2)"
+   },
+   "leg": "H",
+   "path": [
+    {
+     "x": 118.0,
+     "y": -810.0,
+     "z": 685.1
+    },
+    {
+     "x": 124.2,
+     "y": -820.0,
+     "z": 682.6
+    },
+    {
+     "x": 124.2,
+     "y": -872.2,
+     "z": 682.6
+    },
+    {
+     "x": 124.2,
+     "y": -875.6,
+     "z": 683.1
+    },
+    {
+     "x": 124.2,
+     "y": -878.0,
+     "z": 684.5
+    },
+    {
+     "x": 124.2,
+     "y": -879.5,
+     "z": 687.0
+    },
+    {
+     "x": 124.2,
+     "y": -880.0,
+     "z": 690.4
+    },
+    {
+     "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 650,
+     "y": -3150,
+     "z": 600
+    }
+   ],
+   "length_mm": 2418.6
   },
   {
    "id": "DP-FRB-10",
@@ -34972,6 +35208,124 @@
     }
    ],
    "length_mm": 618.8
+  },
+  {
+   "id": "DP-FRB-18",
+   "circuit": "Spare 16 AWG to the nose splice, laid in the trunk and capped at both ends (D-826 §2)",
+   "housing": "DP-FRB",
+   "cav": 18,
+   "awg": "16",
+   "colour": "GRY",
+   "state": "CAPPED",
+   "lands_on": "Capped at the nose splice, no device (D-826 §2)",
+   "src": "spare",
+   "hex": "#8a8f96",
+   "radius_mm": 1.0,
+   "parent": null,
+   "kind": "harness",
+   "resolved": "its lands_on names no part the scene draws",
+   "from": {
+    "part": "DP-FRB:plug",
+    "label": "DP-FRB cavity 18"
+   },
+   "route": "RT06",
+   "tails": [
+    [
+     {
+      "x": 124.2,
+      "y": -880.0,
+      "z": 700.0
+     },
+     {
+      "x": 124.2,
+      "y": -880.0,
+      "z": 690.4
+     },
+     {
+      "x": 124.2,
+      "y": -879.5,
+      "z": 687.0
+     },
+     {
+      "x": 124.2,
+      "y": -878.0,
+      "z": 684.5
+     },
+     {
+      "x": 124.2,
+      "y": -875.6,
+      "z": 683.1
+     },
+     {
+      "x": 124.2,
+      "y": -872.2,
+      "z": 682.6
+     },
+     {
+      "x": 124.2,
+      "y": -820.0,
+      "z": 682.6
+     },
+     {
+      "x": 130.9,
+      "y": -810.0,
+      "z": 676.0
+     }
+    ]
+   ],
+   "to": {
+    "part": null,
+    "label": "where its lands_on says (no part drawn): Capped at the nose splice, no device (D-826 §2)"
+   },
+   "leg": "H",
+   "path": [
+    {
+     "x": 130.9,
+     "y": -810.0,
+     "z": 676.0
+    },
+    {
+     "x": 124.2,
+     "y": -820.0,
+     "z": 682.6
+    },
+    {
+     "x": 124.2,
+     "y": -872.2,
+     "z": 682.6
+    },
+    {
+     "x": 124.2,
+     "y": -875.6,
+     "z": 683.1
+    },
+    {
+     "x": 124.2,
+     "y": -878.0,
+     "z": 684.5
+    },
+    {
+     "x": 124.2,
+     "y": -879.5,
+     "z": 687.0
+    },
+    {
+     "x": 124.2,
+     "y": -880.0,
+     "z": 690.4
+    },
+    {
+     "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 650,
+     "y": -3150,
+     "z": 600
+    }
+   ],
+   "length_mm": 2420.3
   },
   {
    "id": "DP-FRB-19",
@@ -49066,6 +49420,124 @@
    "length_mm": 3253.6
   },
   {
+   "id": "DP-FRB-96",
+   "circuit": "Spare 12 AWG to the nose splice, laid in the trunk and capped at both ends (D-826 §2)",
+   "housing": "DP-FRB",
+   "cav": 96,
+   "awg": "12",
+   "colour": "RED",
+   "state": "CAPPED",
+   "lands_on": "Capped at the nose splice, no device (D-826 §2)",
+   "src": "spare",
+   "hex": "#c62828",
+   "radius_mm": 1.45,
+   "parent": null,
+   "kind": "harness",
+   "resolved": "its lands_on names no part the scene draws",
+   "from": {
+    "part": "DP-FRB:plug",
+    "label": "DP-FRB cavity 96"
+   },
+   "route": "RT06",
+   "tails": [
+    [
+     {
+      "x": 124.2,
+      "y": -880.0,
+      "z": 700.0
+     },
+     {
+      "x": 124.2,
+      "y": -880.0,
+      "z": 690.4
+     },
+     {
+      "x": 124.2,
+      "y": -879.5,
+      "z": 687.0
+     },
+     {
+      "x": 124.2,
+      "y": -878.0,
+      "z": 684.5
+     },
+     {
+      "x": 124.2,
+      "y": -875.6,
+      "z": 683.1
+     },
+     {
+      "x": 124.2,
+      "y": -872.2,
+      "z": 682.6
+     },
+     {
+      "x": 124.2,
+      "y": -820.0,
+      "z": 682.6
+     },
+     {
+      "x": 113.8,
+      "y": -810.0,
+      "z": 663.9
+     }
+    ]
+   ],
+   "to": {
+    "part": null,
+    "label": "where its lands_on says (no part drawn): Capped at the nose splice, no device (D-826 §2)"
+   },
+   "leg": "H",
+   "path": [
+    {
+     "x": 113.8,
+     "y": -810.0,
+     "z": 663.9
+    },
+    {
+     "x": 124.2,
+     "y": -820.0,
+     "z": 682.6
+    },
+    {
+     "x": 124.2,
+     "y": -872.2,
+     "z": 682.6
+    },
+    {
+     "x": 124.2,
+     "y": -875.6,
+     "z": 683.1
+    },
+    {
+     "x": 124.2,
+     "y": -878.0,
+     "z": 684.5
+    },
+    {
+     "x": 124.2,
+     "y": -879.5,
+     "z": 687.0
+    },
+    {
+     "x": 124.2,
+     "y": -880.0,
+     "z": 690.4
+    },
+    {
+     "x": 124.2,
+     "y": -880.0,
+     "z": 700.0
+    },
+    {
+     "x": 650,
+     "y": -3150,
+     "z": 600
+    }
+   ],
+   "length_mm": 2430.2
+  },
+  {
    "id": "DP-FRB-98",
    "circuit": "CU comfort return 1 - to the ground star",
    "housing": "DP-FRB",
@@ -50860,6 +51332,547 @@
    "length_mm": 703.3
   },
   {
+   "id": "DP-BHD-3",
+   "circuit": "Starter solenoid S - O15 (C09)",
+   "housing": "DP-BHD",
+   "cav": 3,
+   "awg": "12",
+   "colour": "RED",
+   "state": "LIVE",
+   "lands_on": "The BP starter's S terminal (01-engine DV17), 12 AWG (D-826 §5); its soft fuse and inrush window from CK38",
+   "src": "O15",
+   "hex": "#c62828",
+   "radius_mm": 1.45,
+   "parent": null,
+   "kind": "harness",
+   "resolved": "read from the cavity's lands_on",
+   "from": {
+    "part": "DP-BHD:plug",
+    "label": "DP-BHD cavity 3"
+   },
+   "route": "",
+   "tails": [
+    [
+     {
+      "x": 250.0,
+      "y": -597.4,
+      "z": 670.0
+     },
+     {
+      "x": 250.0,
+      "y": -617.8,
+      "z": 670.0
+     },
+     {
+      "x": 249.1,
+      "y": -624.4,
+      "z": 670.0
+     },
+     {
+      "x": 246.2,
+      "y": -629.1,
+      "z": 670.0
+     },
+     {
+      "x": 241.6,
+      "y": -631.9,
+      "z": 670.0
+     },
+     {
+      "x": 235.0,
+      "y": -632.8,
+      "z": 670.0
+     },
+     {
+      "x": 190.0,
+      "y": -632.8,
+      "z": 670.0
+     },
+     {
+      "x": 192.5,
+      "y": -629.6,
+      "z": 660.0
+     }
+    ],
+    [
+     {
+      "x": 0.0,
+      "y": -560.0,
+      "z": 350.6
+     },
+     {
+      "x": 0.0,
+      "y": -557.4,
+      "z": 350.6
+     },
+     {
+      "x": 0.1,
+      "y": -556.5,
+      "z": 350.6
+     },
+     {
+      "x": 0.5,
+      "y": -555.9,
+      "z": 350.6
+     },
+     {
+      "x": 1.2,
+      "y": -555.5,
+      "z": 350.6
+     },
+     {
+      "x": 2.1,
+      "y": -555.3,
+      "z": 350.6
+     },
+     {
+      "x": 37.2,
+      "y": -555.3,
+      "z": 350.6
+     },
+     {
+      "x": 40.9,
+      "y": -552.1,
+      "z": 350.6
+     }
+    ]
+   ],
+   "to": {
+    "part": "FP-01-engine-dv17:plug",
+    "label": "FP-01-engine-dv17 plug · DT06-2S"
+   },
+   "leg": "E",
+   "path": [
+    {
+     "x": 192.5,
+     "y": -629.6,
+     "z": 660.0
+    },
+    {
+     "x": 190.0,
+     "y": -632.8,
+     "z": 670.0
+    },
+    {
+     "x": 235.0,
+     "y": -632.8,
+     "z": 670.0
+    },
+    {
+     "x": 241.6,
+     "y": -631.9,
+     "z": 670.0
+    },
+    {
+     "x": 246.2,
+     "y": -629.1,
+     "z": 670.0
+    },
+    {
+     "x": 249.1,
+     "y": -624.4,
+     "z": 670.0
+    },
+    {
+     "x": 250.0,
+     "y": -617.8,
+     "z": 670.0
+    },
+    {
+     "x": 250.0,
+     "y": -597.4,
+     "z": 670.0
+    },
+    {
+     "x": 250.0,
+     "y": -573.5,
+     "z": 670.0
+    },
+    {
+     "x": 250.0,
+     "y": -567.6,
+     "z": 670.8
+    },
+    {
+     "x": 250.0,
+     "y": -563.4,
+     "z": 673.4
+    },
+    {
+     "x": 250.0,
+     "y": -560.8,
+     "z": 677.6
+    },
+    {
+     "x": 250.0,
+     "y": -560.0,
+     "z": 683.5
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 700
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 800
+    },
+    {
+     "x": 0,
+     "y": -560,
+     "z": 800
+    },
+    {
+     "x": 0.0,
+     "y": -560.0,
+     "z": 650.6
+    },
+    {
+     "x": 0.0,
+     "y": -560.0,
+     "z": 359.6
+    },
+    {
+     "x": 0.0,
+     "y": -560.0,
+     "z": 350.6
+    },
+    {
+     "x": 0.0,
+     "y": -557.4,
+     "z": 350.6
+    },
+    {
+     "x": 0.1,
+     "y": -556.5,
+     "z": 350.6
+    },
+    {
+     "x": 0.5,
+     "y": -555.9,
+     "z": 350.6
+    },
+    {
+     "x": 1.2,
+     "y": -555.5,
+     "z": 350.6
+    },
+    {
+     "x": 2.1,
+     "y": -555.3,
+     "z": 350.6
+    },
+    {
+     "x": 37.2,
+     "y": -555.3,
+     "z": 350.6
+    },
+    {
+     "x": 40.9,
+     "y": -552.1,
+     "z": 350.6
+    }
+   ],
+   "length_mm": 1008.0
+  },
+  {
+   "id": "DP-BHD-4",
+   "circuit": "Spare 12 AWG into the bay, capped at both ends (D-826 §2)",
+   "housing": "DP-BHD",
+   "cav": 4,
+   "awg": "12",
+   "colour": "RED",
+   "state": "CAPPED",
+   "lands_on": "Capped at the engine leg's first breakout, no device (D-826 §2)",
+   "src": "spare",
+   "hex": "#c62828",
+   "radius_mm": 1.45,
+   "parent": null,
+   "kind": "harness",
+   "resolved": "its lands_on names no part the scene draws",
+   "from": {
+    "part": "DP-BHD:plug",
+    "label": "DP-BHD cavity 4"
+   },
+   "route": "RT02",
+   "tails": [
+    [
+     {
+      "x": 250.0,
+      "y": -597.4,
+      "z": 670.0
+     },
+     {
+      "x": 250.0,
+      "y": -617.8,
+      "z": 670.0
+     },
+     {
+      "x": 249.1,
+      "y": -624.4,
+      "z": 670.0
+     },
+     {
+      "x": 246.2,
+      "y": -629.1,
+      "z": 670.0
+     },
+     {
+      "x": 241.6,
+      "y": -631.9,
+      "z": 670.0
+     },
+     {
+      "x": 235.0,
+      "y": -632.8,
+      "z": 670.0
+     },
+     {
+      "x": 190.0,
+      "y": -632.8,
+      "z": 670.0
+     },
+     {
+      "x": 185.4,
+      "y": -633.6,
+      "z": 660.0
+     }
+    ]
+   ],
+   "to": {
+    "part": null,
+    "label": "where its lands_on says (no part drawn): Capped at the engine leg's first breakout, no device (D-826 §2)"
+   },
+   "leg": "E",
+   "path": [
+    {
+     "x": 185.4,
+     "y": -633.6,
+     "z": 660.0
+    },
+    {
+     "x": 190.0,
+     "y": -632.8,
+     "z": 670.0
+    },
+    {
+     "x": 235.0,
+     "y": -632.8,
+     "z": 670.0
+    },
+    {
+     "x": 241.6,
+     "y": -631.9,
+     "z": 670.0
+    },
+    {
+     "x": 246.2,
+     "y": -629.1,
+     "z": 670.0
+    },
+    {
+     "x": 249.1,
+     "y": -624.4,
+     "z": 670.0
+    },
+    {
+     "x": 250.0,
+     "y": -617.8,
+     "z": 670.0
+    },
+    {
+     "x": 250.0,
+     "y": -597.4,
+     "z": 670.0
+    },
+    {
+     "x": 250.0,
+     "y": -573.5,
+     "z": 670.0
+    },
+    {
+     "x": 250.0,
+     "y": -567.6,
+     "z": 670.8
+    },
+    {
+     "x": 250.0,
+     "y": -563.4,
+     "z": 673.4
+    },
+    {
+     "x": 250.0,
+     "y": -560.8,
+     "z": 677.6
+    },
+    {
+     "x": 250.0,
+     "y": -560.0,
+     "z": 683.5
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 700
+    },
+    {
+     "x": -330,
+     "y": -560,
+     "z": 780
+    }
+   ],
+   "length_mm": 748.3
+  },
+  {
+   "id": "DP-BHD-5",
+   "circuit": "Spare 12 AWG into the bay, capped at both ends (D-826 §2)",
+   "housing": "DP-BHD",
+   "cav": 5,
+   "awg": "12",
+   "colour": "RED",
+   "state": "CAPPED",
+   "lands_on": "Capped at the engine leg's first breakout, no device (D-826 §2)",
+   "src": "spare",
+   "hex": "#c62828",
+   "radius_mm": 1.45,
+   "parent": null,
+   "kind": "harness",
+   "resolved": "its lands_on names no part the scene draws",
+   "from": {
+    "part": "DP-BHD:plug",
+    "label": "DP-BHD cavity 5"
+   },
+   "route": "RT02",
+   "tails": [
+    [
+     {
+      "x": 250.0,
+      "y": -597.4,
+      "z": 670.0
+     },
+     {
+      "x": 250.0,
+      "y": -617.8,
+      "z": 670.0
+     },
+     {
+      "x": 249.1,
+      "y": -624.4,
+      "z": 670.0
+     },
+     {
+      "x": 246.2,
+      "y": -629.1,
+      "z": 670.0
+     },
+     {
+      "x": 241.6,
+      "y": -631.9,
+      "z": 670.0
+     },
+     {
+      "x": 235.0,
+      "y": -632.8,
+      "z": 670.0
+     },
+     {
+      "x": 190.0,
+      "y": -632.8,
+      "z": 670.0
+     },
+     {
+      "x": 194.3,
+      "y": -635.6,
+      "z": 660.0
+     }
+    ]
+   ],
+   "to": {
+    "part": null,
+    "label": "where its lands_on says (no part drawn): Capped at the engine leg's first breakout, no device (D-826 §2)"
+   },
+   "leg": "E",
+   "path": [
+    {
+     "x": 194.3,
+     "y": -635.6,
+     "z": 660.0
+    },
+    {
+     "x": 190.0,
+     "y": -632.8,
+     "z": 670.0
+    },
+    {
+     "x": 235.0,
+     "y": -632.8,
+     "z": 670.0
+    },
+    {
+     "x": 241.6,
+     "y": -631.9,
+     "z": 670.0
+    },
+    {
+     "x": 246.2,
+     "y": -629.1,
+     "z": 670.0
+    },
+    {
+     "x": 249.1,
+     "y": -624.4,
+     "z": 670.0
+    },
+    {
+     "x": 250.0,
+     "y": -617.8,
+     "z": 670.0
+    },
+    {
+     "x": 250.0,
+     "y": -597.4,
+     "z": 670.0
+    },
+    {
+     "x": 250.0,
+     "y": -573.5,
+     "z": 670.0
+    },
+    {
+     "x": 250.0,
+     "y": -567.6,
+     "z": 670.8
+    },
+    {
+     "x": 250.0,
+     "y": -563.4,
+     "z": 673.4
+    },
+    {
+     "x": 250.0,
+     "y": -560.8,
+     "z": 677.6
+    },
+    {
+     "x": 250.0,
+     "y": -560.0,
+     "z": 683.5
+    },
+    {
+     "x": 250,
+     "y": -560,
+     "z": 700
+    },
+    {
+     "x": -330,
+     "y": -560,
+     "z": 780
+    }
+   ],
+   "length_mm": 748.5
+  },
+  {
    "id": "DP-BHD-9",
    "circuit": "The radiator fan relay's coil - O14 FAN_RLY (engine HO02, DS04)",
    "housing": "DP-BHD",
@@ -52541,251 +53554,6 @@
     }
    ],
    "length_mm": 1541.2
-  },
-  {
-   "id": "DP-BHD-48",
-   "circuit": "Starter solenoid S - O15 (C09)",
-   "housing": "DP-BHD",
-   "cav": 48,
-   "awg": "10",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "The BP starter's S terminal (01-engine DV17), 10 AWG (D-731, D-808, D-815); its soft fuse and inrush window from CK38",
-   "src": "O15",
-   "hex": "#c62828",
-   "radius_mm": 1.75,
-   "parent": null,
-   "kind": "harness",
-   "resolved": "read from the cavity's lands_on",
-   "from": {
-    "part": "DP-BHD:plug",
-    "label": "DP-BHD cavity 48"
-   },
-   "route": "",
-   "tails": [
-    [
-     {
-      "x": 250.0,
-      "y": -597.4,
-      "z": 670.0
-     },
-     {
-      "x": 250.0,
-      "y": -617.8,
-      "z": 670.0
-     },
-     {
-      "x": 249.1,
-      "y": -624.4,
-      "z": 670.0
-     },
-     {
-      "x": 246.2,
-      "y": -629.1,
-      "z": 670.0
-     },
-     {
-      "x": 241.6,
-      "y": -631.9,
-      "z": 670.0
-     },
-     {
-      "x": 235.0,
-      "y": -632.8,
-      "z": 670.0
-     },
-     {
-      "x": 190.0,
-      "y": -632.8,
-      "z": 670.0
-     },
-     {
-      "x": 182.3,
-      "y": -619.7,
-      "z": 660.0
-     }
-    ],
-    [
-     {
-      "x": 0.0,
-      "y": -560.0,
-      "z": 350.6
-     },
-     {
-      "x": 0.0,
-      "y": -557.4,
-      "z": 350.6
-     },
-     {
-      "x": 0.1,
-      "y": -556.5,
-      "z": 350.6
-     },
-     {
-      "x": 0.5,
-      "y": -555.9,
-      "z": 350.6
-     },
-     {
-      "x": 1.2,
-      "y": -555.5,
-      "z": 350.6
-     },
-     {
-      "x": 2.1,
-      "y": -555.3,
-      "z": 350.6
-     },
-     {
-      "x": 37.2,
-      "y": -555.3,
-      "z": 350.6
-     },
-     {
-      "x": 40.9,
-      "y": -552.1,
-      "z": 350.6
-     }
-    ]
-   ],
-   "to": {
-    "part": "FP-01-engine-dv17:plug",
-    "label": "FP-01-engine-dv17 plug · DT06-2S"
-   },
-   "leg": "E",
-   "path": [
-    {
-     "x": 182.3,
-     "y": -619.7,
-     "z": 660.0
-    },
-    {
-     "x": 190.0,
-     "y": -632.8,
-     "z": 670.0
-    },
-    {
-     "x": 235.0,
-     "y": -632.8,
-     "z": 670.0
-    },
-    {
-     "x": 241.6,
-     "y": -631.9,
-     "z": 670.0
-    },
-    {
-     "x": 246.2,
-     "y": -629.1,
-     "z": 670.0
-    },
-    {
-     "x": 249.1,
-     "y": -624.4,
-     "z": 670.0
-    },
-    {
-     "x": 250.0,
-     "y": -617.8,
-     "z": 670.0
-    },
-    {
-     "x": 250.0,
-     "y": -597.4,
-     "z": 670.0
-    },
-    {
-     "x": 250.0,
-     "y": -573.5,
-     "z": 670.0
-    },
-    {
-     "x": 250.0,
-     "y": -567.6,
-     "z": 670.8
-    },
-    {
-     "x": 250.0,
-     "y": -563.4,
-     "z": 673.4
-    },
-    {
-     "x": 250.0,
-     "y": -560.8,
-     "z": 677.6
-    },
-    {
-     "x": 250.0,
-     "y": -560.0,
-     "z": 683.5
-    },
-    {
-     "x": 250,
-     "y": -560,
-     "z": 700
-    },
-    {
-     "x": 250,
-     "y": -560,
-     "z": 800
-    },
-    {
-     "x": 0,
-     "y": -560,
-     "z": 800
-    },
-    {
-     "x": 0.0,
-     "y": -560.0,
-     "z": 650.6
-    },
-    {
-     "x": 0.0,
-     "y": -560.0,
-     "z": 359.6
-    },
-    {
-     "x": 0.0,
-     "y": -560.0,
-     "z": 350.6
-    },
-    {
-     "x": 0.0,
-     "y": -557.4,
-     "z": 350.6
-    },
-    {
-     "x": 0.1,
-     "y": -556.5,
-     "z": 350.6
-    },
-    {
-     "x": 0.5,
-     "y": -555.9,
-     "z": 350.6
-    },
-    {
-     "x": 1.2,
-     "y": -555.5,
-     "z": 350.6
-    },
-    {
-     "x": 2.1,
-     "y": -555.3,
-     "z": 350.6
-    },
-    {
-     "x": 37.2,
-     "y": -555.3,
-     "z": 350.6
-    },
-    {
-     "x": 40.9,
-     "y": -552.1,
-     "z": 350.6
-    }
-   ],
-   "length_mm": 1015.4
   },
   {
    "id": "DP-BHD-80",
@@ -54608,7 +55376,7 @@
    "awg": "16",
    "colour": "GRY",
    "state": "LIVE",
-   "lands_on": "The wiper motor's park contact: 47 kΩ baseline to the front star ground at the motor's plug (D-368; A4 / A5's baselines are at the inhibitor switch since D-487) - covers the run to the park contact; a break in the brake branch reads as brake never pressed. Wiper motor D-02 park terminal L through 12 kΩ. Terminal LB is left unconnected (capped). D-610: the series resistor sits on the FRB's board at this wire's end, not in the harness; D-610: the 47 kΩ baseline stays at the far end, potted into the switch's sealed pigtail, so a broken wire still reads as a fault (was L2-F1 15); and a branch run on and capped at the wiper for a future motor's park return - Run to the wiper branch and left unpinned there: a DIN 72552 motor's park return is pinned into this cavity at the branch, no leg re-run (D-317) (was L2-F1 16) · - through the jump box's DRB, DP-BHD 83 (D-812)",
+   "lands_on": "The wiper motor's park contact: 47 kΩ baseline to the front star ground at the motor's plug (D-368; A4 / A5's baselines are at the inhibitor switch since D-487) - covers the run to the park contact; a break in the brake branch reads as brake never pressed. Wiper motor D-02 park terminal L through 12 kΩ. Terminal LB is left unconnected (capped). D-610: the series resistor sits on the FRB's board at this wire's end, not in the harness; D-610: the 47 kΩ baseline stays at the far end, potted into the switch's sealed pigtail, so a broken wire still reads as a fault (was L2-F1 15); and a branch run on and capped at the wiper for a future motor's park return - Run to the wiper branch and left unpinned there: a DIN 72552 motor's park return is pinned into this cavity at the branch, no leg re-run (D-317) (was L2-F1 16) · - through the Engine Bulkhead, DP-BHD 83 (D-812)",
    "src": "PMU pin 30 (A3)",
    "hex": "#8a8f96",
    "radius_mm": 1.0,
@@ -65258,13 +66026,13 @@
    "circuit": "PMU pin 27 (O15)",
    "housing": "",
    "cav": 0,
-   "awg": "10",
+   "awg": "12",
    "colour": "RED",
    "state": "LIVE",
-   "lands_on": "DP-BHD 48 → the starter solenoid's S terminal, one 10 AWG run from the PMU's lead through the jump box's DRB (was F17 → K9 → DP-FRB 48, N163)",
+   "lands_on": "DP-BHD 3 → the starter solenoid's S terminal, one 12 AWG run from the PMU's lead through the Engine Bulkhead (D-826 §5; was F17 → K9 → the FRB's size-8 cavity 48 at 10 AWG, N163)",
    "src": "PMU pin 27 (O15)",
    "hex": "#c62828",
-   "radius_mm": 1.75,
+   "radius_mm": 1.45,
    "parent": null,
    "kind": "harness",
    "resolved": "to the engine leg's DRB, the Engine Bulkhead (D-824)",
@@ -67166,17 +67934,17 @@
      {
       "x": 424.7,
       "y": -758.0,
-      "z": 673.2
+      "z": 669.5
      },
      {
       "x": 424.7,
       "y": -668.3,
-      "z": 673.2
+      "z": 669.5
      },
      {
       "x": 422.7,
       "y": -666.5,
-      "z": 663.2
+      "z": 659.5
      }
     ]
    ],
@@ -67254,45 +68022,45 @@
     {
      "x": 424.7,
      "y": -880.0,
-     "z": 685.3
+     "z": 683.2
     },
     {
      "x": 424.7,
-     "y": -879.2,
-     "z": 680.0
+     "y": -879.1,
+     "z": 677.2
     },
     {
      "x": 424.7,
-     "y": -877.0,
-     "z": 676.2
+     "y": -876.6,
+     "z": 672.9
     },
     {
      "x": 424.7,
-     "y": -873.2,
-     "z": 674.0
+     "y": -872.3,
+     "z": 670.4
     },
     {
      "x": 424.7,
-     "y": -867.9,
-     "z": 673.2
+     "y": -866.3,
+     "z": 669.5
     },
     {
      "x": 424.7,
      "y": -758.0,
-     "z": 673.2
+     "z": 669.5
     },
     {
      "x": 424.7,
      "y": -668.3,
-     "z": 673.2
+     "z": 669.5
     },
     {
      "x": 422.7,
      "y": -666.5,
-     "z": 663.2
+     "z": 659.5
     }
    ],
-   "length_mm": 540.9
+   "length_mm": 544.0
   },
   {
    "id": "N140",
@@ -67857,57 +68625,57 @@
     {
      "x": 330.3,
      "y": -656.5,
-     "z": 646.0
+     "z": 668.7
     },
     {
      "x": 330.3,
      "y": -778.5,
-     "z": 646.0
+     "z": 668.7
     },
     {
      "x": 332.2,
      "y": -791.6,
-     "z": 646.0
+     "z": 668.7
     },
     {
      "x": 337.8,
      "y": -801.0,
-     "z": 646.0
+     "z": 668.7
     },
     {
      "x": 347.2,
      "y": -806.6,
-     "z": 646.0
+     "z": 668.7
     },
     {
      "x": 360.3,
      "y": -808.5,
-     "z": 646.0
+     "z": 668.7
     },
     {
      "x": 484.6,
      "y": -808.5,
-     "z": 646.0
+     "z": 668.7
     },
     {
      "x": 497.7,
      "y": -808.5,
-     "z": 647.9
+     "z": 670.6
     },
     {
      "x": 507.1,
      "y": -808.5,
-     "z": 653.5
+     "z": 676.2
     },
     {
      "x": 512.7,
      "y": -808.5,
-     "z": 662.9
+     "z": 685.6
     },
     {
      "x": 514.6,
      "y": -808.5,
-     "z": 676.0
+     "z": 698.7
     },
     {
      "x": 514.6,
@@ -67915,7 +68683,7 @@
      "z": 749.5
     }
    ],
-   "length_mm": 416.5
+   "length_mm": 393.8
   },
   {
    "id": "C04",
@@ -68180,10 +68948,10 @@
     {
      "x": 330.3,
      "y": -656.5,
-     "z": 646.0
+     "z": 668.7
     }
    ],
-   "length_mm": 3083.7
+   "length_mm": 3106.4
   },
   {
    "id": "C06",
@@ -68274,94 +69042,6 @@
    "length_mm": 369.7
   },
   {
-   "id": "C07",
-   "kind": "cable",
-   "parent": null,
-   "circuit": "Alternator B+ -> F18's 5191 on the jump box's + stud's bay end, a lug on the 5191's M8 stud (D-801, D-824)",
-   "housing": "",
-   "cav": 0,
-   "awg": "6",
-   "colour": "RED",
-   "state": "LIVE",
-   "lands_on": "",
-   "src": "02-electrical cables C07",
-   "hex": "#c62828",
-   "radius_mm": 3.0,
-   "leg": "",
-   "resolved": "the cable's run (cables C07); its length 4 ft is the record's, confirm",
-   "from": {
-    "part": "dev-01-engine-dv16",
-    "label": "Alternator B+"
-   },
-   "to": {
-    "part": "jmp-f18",
-    "label": "F18's 5191 on the jump box's + stud's bay end, a lug on the 5191's M8 stud (D-801, D-824)"
-   },
-   "path": [
-    {
-     "x": -150.0,
-     "y": -103.0,
-     "z": 520.6
-    },
-    {
-     "x": -150.0,
-     "y": -556.6,
-     "z": 520.6
-    },
-    {
-     "x": -148.1,
-     "y": -569.7,
-     "z": 520.6
-    },
-    {
-     "x": -142.5,
-     "y": -579.1,
-     "z": 520.6
-    },
-    {
-     "x": -133.1,
-     "y": -584.7,
-     "z": 520.6
-    },
-    {
-     "x": -120.0,
-     "y": -586.6,
-     "z": 520.6
-    },
-    {
-     "x": 296.0,
-     "y": -586.6,
-     "z": 520.6
-    },
-    {
-     "x": 309.1,
-     "y": -586.6,
-     "z": 522.5
-    },
-    {
-     "x": 318.5,
-     "y": -586.6,
-     "z": 528.1
-    },
-    {
-     "x": 324.1,
-     "y": -586.6,
-     "z": 537.5
-    },
-    {
-     "x": 326.0,
-     "y": -586.6,
-     "z": 550.6
-    },
-    {
-     "x": 326.0,
-     "y": -586.6,
-     "z": 654.6
-    }
-   ],
-   "length_mm": 1070.3
-  },
-  {
    "id": "C10",
    "kind": "cable",
    "parent": null,
@@ -68389,12 +69069,32 @@
     {
      "x": 330.3,
      "y": -656.5,
-     "z": 646.0
+     "z": 668.7
     },
     {
      "x": 330.3,
      "y": -656.5,
-     "z": 645.5
+     "z": 655.9
+    },
+    {
+     "x": 330.3,
+     "y": -657.1,
+     "z": 651.3
+    },
+    {
+     "x": 330.3,
+     "y": -659.1,
+     "z": 648.0
+    },
+    {
+     "x": 330.3,
+     "y": -662.4,
+     "z": 646.1
+    },
+    {
+     "x": 330.3,
+     "y": -667.0,
+     "z": 645.4
     },
     {
      "x": 330.3,
@@ -68427,7 +69127,7 @@
      "z": 645.4
     }
    ],
-   "length_mm": 207.4
+   "length_mm": 226.2
   },
   {
    "id": "C11",
@@ -68692,10 +69392,10 @@
     {
      "x": 424.7,
      "y": -647.3,
-     "z": 643.2
+     "z": 639.5
     }
    ],
-   "length_mm": 3151.8
+   "length_mm": 3148.1
   },
   {
    "id": "C15",
@@ -68723,57 +69423,57 @@
    },
    "path": [
     {
-     "x": 332.5,
-     "y": -606.4,
-     "z": 612.8
+     "x": 343.9,
+     "y": -618.2,
+     "z": 635.5
     },
     {
-     "x": 332.5,
-     "y": -606.4,
-     "z": 378.2
+     "x": 343.9,
+     "y": -618.2,
+     "z": 380.6
     },
     {
-     "x": 332.5,
-     "y": -604.7,
-     "z": 366.2
+     "x": 343.9,
+     "y": -616.3,
+     "z": 367.5
     },
     {
-     "x": 332.5,
-     "y": -599.5,
-     "z": 357.5
+     "x": 343.9,
+     "y": -610.7,
+     "z": 358.1
     },
     {
-     "x": 332.5,
-     "y": -590.9,
-     "z": 352.3
+     "x": 343.9,
+     "y": -601.3,
+     "z": 352.5
     },
     {
-     "x": 332.5,
-     "y": -578.8,
+     "x": 343.9,
+     "y": -588.2,
      "z": 350.6
     },
     {
-     "x": 332.5,
-     "y": -572.6,
+     "x": 343.9,
+     "y": -575.0,
      "z": 350.6
     },
     {
-     "x": 330.8,
-     "y": -560.6,
+     "x": 342.0,
+     "y": -561.9,
      "z": 350.6
     },
     {
-     "x": 325.6,
-     "y": -551.9,
+     "x": 336.4,
+     "y": -552.5,
      "z": 350.6
     },
     {
-     "x": 316.9,
-     "y": -546.7,
+     "x": 327.0,
+     "y": -546.9,
      "z": 350.6
     },
     {
-     "x": 304.9,
+     "x": 313.9,
      "y": -545.0,
      "z": 350.6
     },
@@ -68783,7 +69483,7 @@
      "z": 350.6
     }
    ],
-   "length_mm": 514.7
+   "length_mm": 558.7
   },
   {
    "id": "C16",
@@ -68818,60 +69518,60 @@
     {
      "x": 514.6,
      "y": -771.5,
-     "z": 673.2
+     "z": 669.5
     },
     {
      "x": 514.6,
      "y": -769.6,
-     "z": 660.1
+     "z": 656.4
     },
     {
      "x": 514.6,
      "y": -764.0,
-     "z": 650.7
+     "z": 647.0
     },
     {
      "x": 514.6,
      "y": -754.6,
-     "z": 645.1
+     "z": 641.4
     },
     {
      "x": 514.6,
      "y": -741.5,
-     "z": 643.2
+     "z": 639.5
     },
     {
      "x": 514.6,
      "y": -677.3,
-     "z": 643.2
+     "z": 639.5
     },
     {
      "x": 512.7,
      "y": -664.2,
-     "z": 643.2
+     "z": 639.5
     },
     {
      "x": 507.1,
      "y": -654.8,
-     "z": 643.2
+     "z": 639.5
     },
     {
      "x": 497.7,
      "y": -649.2,
-     "z": 643.2
+     "z": 639.5
     },
     {
      "x": 484.6,
      "y": -647.3,
-     "z": 643.2
+     "z": 639.5
     },
     {
      "x": 424.7,
      "y": -647.3,
-     "z": 643.2
+     "z": 639.5
     }
    ],
-   "length_mm": 297.9
+   "length_mm": 301.6
   },
   {
    "id": "C17",
@@ -68900,32 +69600,32 @@
    "path": [
     {
      "x": 407.5,
-     "y": -615.7,
-     "z": 612.8
+     "y": -619.5,
+     "z": 635.5
     },
     {
      "x": 407.5,
-     "y": -615.7,
+     "y": -619.5,
      "z": 360.0
     },
     {
      "x": 407.5,
-     "y": -613.8,
+     "y": -617.6,
      "z": 346.9
     },
     {
      "x": 407.5,
-     "y": -608.2,
+     "y": -612.0,
      "z": 337.5
     },
     {
      "x": 407.5,
-     "y": -598.8,
+     "y": -602.6,
      "z": 331.9
     },
     {
      "x": 407.5,
-     "y": -585.7,
+     "y": -589.5,
      "z": 330.0
     },
     {
@@ -68959,7 +69659,7 @@
      "z": 330.0
     }
    ],
-   "length_mm": 702.7
+   "length_mm": 729.2
   }
  ],
  "boxes": [
@@ -68967,9 +69667,9 @@
    "id": "FRB",
    "part": "frb",
    "name": "Fuse & Relay Box (FRB)",
-   "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, two rows of seven; at the inboard end a minis' block of 7 x 4 - the 21 minis in a boxed grid of three rows, under them F30's MAXI lying across five slots and the laptop's USB-C (D-777) lying across two (D-779); under the relays the four blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776) · · · · 2026-10-23 (D-803, Y166): the face under a gasketed printed flip cover (P321), hinged at its windscreen edge, latched at its rear, inside the dash's own cover - the water from the cowl seam stops at the gasket · · · · · 2026-10-25 (D-815): 9 relays (K1, K2, K5-K8, K11, K12, K17) and 22 fuses - K3, K4, K9, K13, K16 and F17, F41, F48, F49 left for PMU outputs; the face re-packed at Y131",
+   "holds": "One board under a printed face plate (D-727, D-767): the 22 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 9 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, a row of five and a row of four, the second a slot outboard so each window pair stands over its blade fuse (D-825); at the inboard end a minis' block of 7 x 4 - the 19 minis in a boxed grid of three rows, two slots spare, under them F30's MAXI lying across five slots and the laptop's USB-C (D-777) lying across two (D-779); under the relays the two blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776) · · · · 2026-10-23 (D-803, Y166): the face under a gasketed printed flip cover (P321), hinged at its windscreen edge, latched at its rear, inside the dash's own cover - the water from the cowl seam stops at the gasket · · · · · 2026-10-25 (D-815): 9 relays (K1, K2, K5-K8, K11, K12, K17) and 22 fuses - K3, K4, K9, K13, K16 and F17, F41, F48, F49 left for PMU outputs; the face re-packed at Y131 · 2026-10-28 (D-826 §2): the second relay row's empty first slot and the minis' two empty slots are kept free as the spares for a future circuit",
    "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair mated in a DRBF-1A flange inboard of the box at the end of a short sealed pigtail out of the box's inboard end face, low (D-768, D-797). The power on two booted 3/8 posts low in its outboard end face: C03's red feed from the jump box and C16's black ground back to it (D-797, D-798, D-801), each on a short lead under the board to J4 / J5 (D-799). The FRB comes out by unplugging its DRB and undoing the two posts' nuts. The harness runs unbroken from the DRB to every device's own plug (D-803, Y161): the old panel's leg plugs and dash bundles are struck; the engine leg crosses the firewall on the jump box's DP-BHD (D-808). The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731) · · · · · 2026-10-25 (D-815): the PMU outputs on the DRB are O1, O8, O10, O12 and the coil commands O2, O3, O22; twelve cavities freed (3, 4, 13, 14, 18, 23, 24, 48, 63, 64, 96, 97)",
-   "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 184 x 79 x 38 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778, D-799). Its power's two booted 3/8 posts leave its outboard (passenger) end low (D-801), room for a wrench beside it (confirm with the dash); its wires leave through one flat sealed grommet low in its inboard end, on a pigtail to the DRB pair about 200 mm inboard of it (D-768, D-797)",
+   "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 149 x 79 x 38 mm (D-825; its drawing stays the 184 mm box until Y188 routes the board) (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778, D-799). Its power's two booted 3/8 posts leave its outboard (passenger) end low (D-801), room for a wrench beside it (confirm with the dash); its wires leave through one flat sealed grommet low in its inboard end, on a pigtail to the DRB pair about 200 mm inboard of it (D-768, D-797)",
    "items": [
     "frb-face-labels",
     "frb-f19-holder",
@@ -69162,9 +69862,9 @@
    "id": "JMP",
    "part": "jmp",
    "name": "Jump Box (JMP)",
-   "holds": "Two Littelfuse JBPT pass-thru studs, red + and black - about 75 mm apart, each its own junction - no bars (D-824). The + stud: on its cabin end C04's lug and the Blue Sea 2151 dual MRBF (MRBF-FRB 80 A to C03, MRBF-PMU 150 A to C10, D-803); on its bay end C15's lug and F18 (100 A MRBF) on a Blue Sea 5191 pointing up the firewall, C07's lug on its stud. The - stud: on its cabin end C11's and C16's lugs and the EMU Black's three power grounds (D-681); on its bay end C17's lug. The jump points are the two studs' bay ends under the cap's flip lids. The APD12 load-dump clamp on the cabin side's backing plate, outboard below the - stud, its leads to both studs (D-676). The ground star JMP (D-805)",
+   "holds": "Two Littelfuse JBPT pass-thru studs, red + and black - about 75 mm apart, each its own junction - no bars (D-824). The + stud: on its cabin end C04's lug and the Blue Sea 2151 dual MRBF (MRBF-FRB 80 A to C03, MRBF-PMU 150 A to C10, D-803); on its bay end C15's lug and C07's lug, F18 a 10 AWG fusible-link section crimped into C07 under the cap (D-826 §6). The - stud: on its cabin end C11's and C16's lugs and the EMU Black's three power grounds (D-681); on its bay end C17's lug. The jump points are the two studs' bay ends under the cap's flip lids. The APD12 load-dump clamp on the cabin side's backing plate behind the kick-panel trim, centred under the studs, its + lead through a sealed inline 10 A fuse (P327) and its - lead to the studs' cabin ends (D-676, D-826 §6). The ground star JMP (D-805)",
    "joins": "Cabin side, under a red and a black boot: C04 (1/0, from the Power Box) and through the 2151 C03 (2 AWG, to the FRB) and C10 (2 AWG, to the PMU-24) on the +; C11 (1/0, from the battery's clamp stud), C16 (4 AWG, from the FRB) and the EMU Black's grounds on the -. Bay side, under the cap: C15 (1/0, to the starter) and C07 (6 AWG, from the alternator, through F18) on the +; C17 (1/0, to the engine block) on the -, the three out through grommets in the cap's underside. Every end a ring lug on a stud (D-801, D-824). The engine leg crosses the firewall on its own beside it, through the Engine Bulkhead (DP-BHD)",
-   "where": "The passenger side of the firewall, beside the Engine Bulkhead: two pass-thru studs 75 mm apart through a 3 mm aluminium doubler (160 x 140) on the firewall's bay face and a backing plate (160 x 210) on its cabin face, the firewall sandwiched on four M5 screws with a closed-cell gasket on the bay side; a printed cap over the bay ends (D-824); the spot a look at the car (Y156)",
+   "where": "The passenger side of the firewall, beside the Engine Bulkhead: two pass-thru studs 75 mm apart through a 3 mm aluminium doubler (131 x 81, the cap's own outline) on the firewall's bay face and a backing plate (131 x 200, the APD12 on it) on its cabin face, the firewall sandwiched on two pressed-in M5 studs on the studs' line - one row of four holes - with a closed-cell gasket on the bay side (D-826 §6); a printed cap over the bay ends (D-824); the spot a look at the car (Y156)",
    "items": [
     "jmp-gasket",
     "jmp-backing",
@@ -69175,11 +69875,11 @@
     "jmp-cabin-neg",
     "jmp-boot-neg",
     "jmp-bay-pos",
-    "jmp-f18",
     "jmp-bay-neg",
     "jmp-cap-seals",
     "jmp-lids",
     "jmp-apd12",
+    "jmp-apd-fuse",
     "jmp-leads",
     "jmp-fixings",
     "jmp-lid-print"
@@ -69333,5 +70033,5 @@
   "devices": "devices/manifest.json",
   "boxes": "boxes/manifest.json"
  },
- "record_stamp": "a5971aa8b6f8279a"
+ "record_stamp": "2997edc456957c84"
 }

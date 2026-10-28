@@ -33,9 +33,9 @@
    "inside": []
   },
   "name": "Fuse & Relay Box (FRB)",
-  "holds": "One board under a printed face plate (D-727, D-767): the 26 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 14 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, two rows of seven; at the inboard end a minis' block of 7 x 4 - the 21 minis in a boxed grid of three rows, under them F30's MAXI lying across five slots and the laptop's USB-C (D-777) lying across two (D-779); under the relays the four blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776) · · · · 2026-10-23 (D-803, Y166): the face under a gasketed printed flip cover (P321), hinged at its windscreen edge, latched at its rear, inside the dash's own cover - the water from the cowl seam stops at the gasket · · · · · 2026-10-25 (D-815): 9 relays (K1, K2, K5-K8, K11, K12, K17) and 22 fuses - K3, K4, K9, K13, K16 and F17, F41, F48, F49 left for PMU outputs; the face re-packed at Y131",
+  "holds": "One board under a printed face plate (D-727, D-767): the 22 fuses in Keystone holders, their tops 5 mm proud of the plate, and the 9 relays in Durakool sockets standing up out of it - all plug-in, pulled by hand from above (D-771) (fuses and relays with box FRB, K9 and F17 among them since D-731); each position's code and rating moulded on the face, the full legend on the back of the dash's cover, generated from fuses and relays. The face packed (D-778): the relays turned, a row of five and a row of four, the second a slot outboard so each window pair stands over its blade fuse (D-825); at the inboard end a minis' block of 7 x 4 - the 19 minis in a boxed grid of three rows, two slots spare, under them F30's MAXI lying across five slots and the laptop's USB-C (D-777) lying across two (D-779); under the relays the two blade fuses lying, and a plain patch over the feed and ground terminals; one 1.4 gap between every two openings. Under the face, on the board: the pop-up coils' switches (D-758), the wake strip and the A8 wake stage, the ladders' biases and the clutch's 8.2 k, the feed's load-dump backstop (D-764). Under the board only its leads and the pigtail's wires, soldered to pads on its underside, the feed and ground lugged to Würth REDCUBE terminals J4 / J5 pressed into its underside (D-775), all gathered to the flat grommet in the forward wall (D-768, D-776) · · · · 2026-10-23 (D-803, Y166): the face under a gasketed printed flip cover (P321), hinged at its windscreen edge, latched at its rear, inside the dash's own cover - the water from the cowl seam stops at the gasket · · · · · 2026-10-25 (D-815): 9 relays (K1, K2, K5-K8, K11, K12, K17) and 22 fuses - K3, K4, K9, K13, K16 and F17, F41, F48, F49 left for PMU outputs; the face re-packed at Y131 · 2026-10-28 (D-826 §2): the second relay row's empty first slot and the minis' two empty slots are kept free as the spares for a future circuit",
   "joins": "One connector (D-727): DP-FRB, a Deutsch DRB 102-way pair mated in a DRBF-1A flange inboard of the box at the end of a short sealed pigtail out of the box's inboard end face, low (D-768, D-797). The power on two booted 3/8 posts low in its outboard end face: C03's red feed from the jump box and C16's black ground back to it (D-797, D-798, D-801), each on a short lead under the board to J4 / J5 (D-799). The FRB comes out by unplugging its DRB and undoing the two posts' nuts. The harness runs unbroken from the DRB to every device's own plug (D-803, Y161): the old panel's leg plugs and dash bundles are struck; the engine leg crosses the firewall on the jump box's DP-BHD (D-808). The PMU-24 and the EMU Black are not in or beside it: behind the glovebox, on their own mounts (D-727, D-731) · · · · · 2026-10-25 (D-815): the PMU outputs on the DRB are O1, O8, O10, O12 and the coil commands O2, O3, O22; twelve cavities freed (3, 4, 13, 14, 18, 23, 24, 48, 63, 64, 96, 97)",
-  "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 184 x 79 x 38 mm (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778, D-799). Its power's two booted 3/8 posts leave its outboard (passenger) end low (D-801), room for a wrench beside it (confirm with the dash); its wires leave through one flat sealed grommet low in its inboard end, on a pigtail to the DRB pair about 200 mm inboard of it (D-768, D-797)",
+  "where": "At the top of the passenger dash, mounted first with the rebuilt dash built over it (D-767): its face plate points up, seen through an opening in the dash under the dash's own cover, its long side across the car (D-768). The box is 149 x 79 x 38 mm (D-825; its drawing stays the 184 mm box until Y188 routes the board) (length across the car x width fore and aft x depth under the face plate), the fuse tops 5 mm and the relays 29 mm proud of the face (fuse-relay-box/data/frb_box_params.py, Y129, D-771, D-775, D-778, D-799). Its power's two booted 3/8 posts leave its outboard (passenger) end low (D-801), room for a wrench beside it (confirm with the dash); its wires leave through one flat sealed grommet low in its inboard end, on a pigtail to the DRB pair about 200 mm inboard of it (D-768, D-797)",
   "items": [
    {
     "id": "FACE-LABELS",
@@ -3997,27 +3997,27 @@
  },
  "JMP": {
   "glb": "boxes/JMP.glb",
-  "bytes": 145836,
+  "bytes": 136416,
   "bbox_mm": [
    [
     -222.469,
-    -225.674,
+    -248.374,
     -77.8
    ],
    [
     222.469,
-    213.435,
-    85.2
+    191.935,
+    49.698
    ]
   ],
   "size_mm": {
    "x": 444.9,
-   "y": 439.1,
-   "z": 163.0
+   "y": 440.3,
+   "z": 127.5
   },
   "plate_mm": {
-   "x": 160.0,
-   "y": 140.0,
+   "x": 131.0,
+   "y": 81.0,
    "t": 3.0
   },
   "nodes": {
@@ -4028,9 +4028,9 @@
    "inside": []
   },
   "name": "Jump Box (JMP)",
-  "holds": "Two Littelfuse JBPT pass-thru studs, red + and black - about 75 mm apart, each its own junction - no bars (D-824). The + stud: on its cabin end C04's lug and the Blue Sea 2151 dual MRBF (MRBF-FRB 80 A to C03, MRBF-PMU 150 A to C10, D-803); on its bay end C15's lug and F18 (100 A MRBF) on a Blue Sea 5191 pointing up the firewall, C07's lug on its stud. The - stud: on its cabin end C11's and C16's lugs and the EMU Black's three power grounds (D-681); on its bay end C17's lug. The jump points are the two studs' bay ends under the cap's flip lids. The APD12 load-dump clamp on the cabin side's backing plate, outboard below the - stud, its leads to both studs (D-676). The ground star JMP (D-805)",
+  "holds": "Two Littelfuse JBPT pass-thru studs, red + and black - about 75 mm apart, each its own junction - no bars (D-824). The + stud: on its cabin end C04's lug and the Blue Sea 2151 dual MRBF (MRBF-FRB 80 A to C03, MRBF-PMU 150 A to C10, D-803); on its bay end C15's lug and C07's lug, F18 a 10 AWG fusible-link section crimped into C07 under the cap (D-826 §6). The - stud: on its cabin end C11's and C16's lugs and the EMU Black's three power grounds (D-681); on its bay end C17's lug. The jump points are the two studs' bay ends under the cap's flip lids. The APD12 load-dump clamp on the cabin side's backing plate behind the kick-panel trim, centred under the studs, its + lead through a sealed inline 10 A fuse (P327) and its - lead to the studs' cabin ends (D-676, D-826 §6). The ground star JMP (D-805)",
   "joins": "Cabin side, under a red and a black boot: C04 (1/0, from the Power Box) and through the 2151 C03 (2 AWG, to the FRB) and C10 (2 AWG, to the PMU-24) on the +; C11 (1/0, from the battery's clamp stud), C16 (4 AWG, from the FRB) and the EMU Black's grounds on the -. Bay side, under the cap: C15 (1/0, to the starter) and C07 (6 AWG, from the alternator, through F18) on the +; C17 (1/0, to the engine block) on the -, the three out through grommets in the cap's underside. Every end a ring lug on a stud (D-801, D-824). The engine leg crosses the firewall on its own beside it, through the Engine Bulkhead (DP-BHD)",
-  "where": "The passenger side of the firewall, beside the Engine Bulkhead: two pass-thru studs 75 mm apart through a 3 mm aluminium doubler (160 x 140) on the firewall's bay face and a backing plate (160 x 210) on its cabin face, the firewall sandwiched on four M5 screws with a closed-cell gasket on the bay side; a printed cap over the bay ends (D-824); the spot a look at the car (Y156)",
+  "where": "The passenger side of the firewall, beside the Engine Bulkhead: two pass-thru studs 75 mm apart through a 3 mm aluminium doubler (131 x 81, the cap's own outline) on the firewall's bay face and a backing plate (131 x 200, the APD12 on it) on its cabin face, the firewall sandwiched on two pressed-in M5 studs on the studs' line - one row of four holes - with a closed-cell gasket on the bay side (D-826 §6); a printed cap over the bay ends (D-824); the spot a look at the car (Y156)",
   "items": [
    {
     "id": "GASKET",
@@ -4043,8 +4043,8 @@
      -2.0
     ],
     "size_mm": [
-     158.0,
-     138.0,
+     129.0,
+     79.0,
      2.0
     ],
     "top": 0.0,
@@ -4052,7 +4052,7 @@
     "source": "a choice (GASKET_T)",
     "why": "",
     "on": "beside",
-    "bytes": 22016
+    "bytes": 17804
    },
    {
     "id": "BACKING",
@@ -4061,12 +4061,12 @@
     "glb": "boxes/parts/JMP-BACKING.glb",
     "place": [
      0.0,
-     35.0,
+     59.5,
      -5.9
     ],
     "size_mm": [
-     160.0,
-     210.0,
+     131.0,
+     200.0,
      3.0
     ],
     "top": -2.9,
@@ -4074,7 +4074,7 @@
     "source": "a choice (BACK_*)",
     "why": "",
     "on": "beside",
-    "bytes": 69340
+    "bytes": 60644
    },
    {
     "id": "STUD-POS",
@@ -4083,15 +4083,15 @@
     "glb": "boxes/parts/JMP-STUD-POS.glb",
     "place": [
      -37.5,
-     10.0,
+     -12.7,
      -45.9
     ],
     "size_mm": [
      30.0,
      30.0,
-     102.9
+     82.9
     ],
-    "top": 57.0,
+    "top": 37.0,
     "what": "the junction itself: a lug on each end, the current through the stud",
     "source": "Littelfuse JBPT class (SP-8361: 500 A, 54.2 N-m) - its shape estimate (cad_shapes.POST); BAY_OUT / CABIN_OUT confirm",
     "why": "",
@@ -4105,15 +4105,15 @@
     "glb": "boxes/parts/JMP-STUD-NEG.glb",
     "place": [
      37.5,
-     10.0,
+     -12.7,
      -45.9
     ],
     "size_mm": [
      30.0,
      30.0,
-     102.9
+     82.9
     ],
-    "top": 57.0,
+    "top": 37.0,
     "what": "the junction itself: a lug on each end, the current through the stud",
     "source": "Littelfuse JBPT class (SP-8361: 500 A, 54.2 N-m) - its shape estimate (cad_shapes.POST); BAY_OUT / CABIN_OUT confirm",
     "why": "",
@@ -4127,7 +4127,7 @@
     "glb": "boxes/parts/JMP-CABIN-POS.glb",
     "place": [
      -39.7,
-     -6.0,
+     -28.7,
      -76.3
     ],
     "size_mm": [
@@ -4149,7 +4149,7 @@
     "glb": "boxes/parts/JMP-BOOT-POS.glb",
     "place": [
      -37.5,
-     -3.0,
+     -25.7,
      -77.8
     ],
     "size_mm": [
@@ -4171,7 +4171,7 @@
     "glb": "boxes/parts/JMP-CABIN-NEG.glb",
     "place": [
      54.7,
-     -3.2,
+     0.5,
      -30.3
     ],
     "size_mm": [
@@ -4184,7 +4184,7 @@
     "source": "SP-8351 (the 2151); the lugs class figures (cad_shapes.LUG)",
     "why": "",
     "on": "STUD-NEG",
-    "bytes": 48384
+    "bytes": 48328
    },
    {
     "id": "BOOT-NEG",
@@ -4193,7 +4193,7 @@
     "glb": "boxes/parts/JMP-BOOT-NEG.glb",
     "place": [
      37.5,
-     10.0,
+     -12.7,
      -46.9
     ],
     "size_mm": [
@@ -4211,68 +4211,46 @@
    {
     "id": "BAY-POS",
     "ref": "boxes JMP",
-    "name": "the + stud's bay end: C15's 1/0 lug to the starter, under the 5191 and its nut (D-824)",
+    "name": "the + stud's bay end: C15's 1/0 lug to the starter, C07's 6 AWG lug from the alternator over it (F18 the fusible-link section in C07, P328), a washer and a nut; the + jump point on the stud's end (D-824, D-826 §6)",
     "glb": "boxes/parts/JMP-BAY-POS.glb",
     "place": [
-     -37.5,
-     27.2,
-     10.22
+     -26.1,
+     4.5,
+     -0.88
     ],
     "size_mm": [
-     20.0,
+     42.8,
      54.4,
-     26.68
+     25.88
     ],
-    "top": 36.9,
-    "what": "the cranking current's path: C04 through the stud to C15; a jump clamp on the stud's top nut",
+    "top": 25.0,
+    "what": "the cranking current's path: C04 through the stud to C15; the alternator's charge in through C07; a clamp on the stud's end",
     "source": "the lugs class figures (cad_shapes.LUG)",
     "why": "",
     "on": "STUD-POS",
-    "bytes": 30940
-   },
-   {
-    "id": "F18",
-    "ref": "boxes JMP",
-    "name": "F18 - the alternator's 100A MRBF on a Blue Sea 5191 on the + stud's bay end, C07's 6 AWG lug on its stud (D-824, P317, P055)",
-    "glb": "boxes/parts/JMP-F18.glb",
-    "place": [
-     -43.98,
-     -14.62,
-     13.4
-    ],
-    "size_mm": [
-     32.96,
-     77.25,
-     47.5
-    ],
-    "top": 60.9,
-    "what": "the charge wire's fuse at the junction's end of C07; changed with the cap off - 8.5 N-m on its studs; the swap's 200-250 A fits it",
-    "source": "Blue Sea 5191 - drawn from the 2151's figures (SP-8351) until its own drawing is read (Y184)",
-    "why": "",
-    "on": "BAY-POS",
-    "bytes": 87428
+    "bytes": 49776
    },
    {
     "id": "BAY-NEG",
     "ref": "boxes JMP",
-    "name": "the - stud's bay end: C17's 1/0 lug to the engine block, a washer and a nut (D-824)",
+    "name": "the - stud's bay end: C17's 1/0 lug to the engine block, a washer and a nut; the - jump point on the stud's end (D-824)",
     "glb": "boxes/parts/JMP-BAY-NEG.glb",
     "place": [
      37.5,
-     27.2,
-     10.22
+     4.5,
+     -0.88
     ],
     "size_mm": [
      20.0,
      54.4,
-     15.07
+     24.28
     ],
-    "top": 25.28,
-    "what": "the cranking return through the stud: C11 to C17; a jump clamp on the stud's top nut",
+    "top": 23.4,
+    "what": "the cranking return through the stud: C11 to C17; a clamp on the stud's end",
     "source": "the lugs class figures (cad_shapes.LUG)",
     "why": "",
     "on": "STUD-NEG",
-    "bytes": 30924
+    "bytes": 30916
    },
    {
     "id": "CAP-SEALS",
@@ -4282,14 +4260,14 @@
     "place": [
      0.0,
      0.75,
-     3.0
+     1.5
     ],
     "size_mm": [
-     144.0,
-     125.5,
-     44.5
+     131.0,
+     82.5,
+     23.0
     ],
-    "top": 47.5,
+    "top": 24.5,
     "what": "the bay side's seal; the cables drain downward",
     "source": "a choice (GROMMET_R)",
     "why": "",
@@ -4303,29 +4281,29 @@
     "glb": "boxes/parts/JMP-LIDS.glb",
     "place": [
      0.0,
-     9.1,
-     79.6
+     -13.6,
+     41.6
     ],
     "size_mm": [
      119.0,
      53.8,
      5.6
     ],
-    "top": 85.2,
+    "top": 47.2,
     "what": "flipped up to bare a stud's end for a jump clamp",
     "source": "a choice (LID_R)",
     "why": "",
     "on": "beside",
-    "bytes": 17220
+    "bytes": 17200
    },
    {
     "id": "APD12",
     "ref": "boxes JMP",
-    "name": "the Sterling APD12 load-dump clamp (P260, D-676) on the backing plate in the cabin, outboard below the - stud (D-824)",
+    "name": "the Sterling APD12 load-dump clamp (P260, D-676) on the backing plate in the cabin, centred under the studs behind the kick-panel trim (D-826 §6)",
     "glb": "boxes/parts/JMP-APD12.glb",
     "place": [
-     52.0,
-     85.0,
+     0.0,
+     106.0,
      -65.95
     ],
     "size_mm": [
@@ -4341,31 +4319,53 @@
     "bytes": 137548
    },
    {
+    "id": "APD-FUSE",
+    "ref": "boxes JMP",
+    "name": "the APD12's inline 10 A fuse on its + lead, within 100 mm of the + stud (P327, D-826 §6)",
+    "glb": "boxes/parts/JMP-APD-FUSE.glb",
+    "place": [
+     -54.5,
+     45.3,
+     -29.9
+    ],
+    "size_mm": [
+     8.0,
+     18.0,
+     10.0
+    ],
+    "top": -19.9,
+    "what": "the one fuse for the lead itself: it carries no current until a load dump",
+    "source": "estimate - a sealed ATO inline holder",
+    "why": "",
+    "on": "beside",
+    "bytes": 5068
+   },
+   {
     "id": "LEADS",
     "ref": "boxes JMP",
     "name": "the APD12's two leads - + to the + stud's cabin end, - to the - stud's - and the EMU Black's three power grounds onto the - stud's cabin end (D-676, D-681, N133)",
     "glb": "boxes/parts/JMP-LEADS.glb",
     "place": [
-     29.07,
-     70.83,
-     -71.55
+     13.5,
+     48.0,
+     -66.84
     ],
     "size_mm": [
-     111.18,
-     118.96,
-     41.44
+     142.32,
+     119.22,
+     44.2
     ],
-    "top": -30.12,
+    "top": -22.64,
     "what": "the only light wires: no current until a load dump; the ECU's coil and injector returns",
     "source": "D-676, D-681 (G43)",
     "why": "",
     "on": "beside",
-    "bytes": 56916
+    "bytes": 63660
    },
    {
     "id": "FIXINGS",
     "ref": "boxes JMP",
-    "name": "the four M5 sandwich screws through the doubler, the firewall and the backing plate, nuts in the cabin; the cap's four M5 screws into the doubler's PEM nuts (D-824)",
+    "name": "the two pressed-in M5 studs on the studs' line through the doubler, the firewall and the backing plate, nuts in the cabin; the cap's four M5 screws into the doubler's PEM nuts (D-824, D-826 §6)",
     "glb": "boxes/parts/JMP-FIXINGS.glb",
     "place": [
      0.0,
@@ -4373,16 +4373,16 @@
      -11.9
     ],
     "size_mm": [
-     160.0,
-     140.0,
-     95.9
+     127.0,
+     75.6,
+     57.9
     ],
-    "top": 84.0,
+    "top": 46.0,
     "what": "the studs' panel nuts clamp the sandwich; these hold it square and press the gasket",
     "source": "a choice (SANDWICH_IN, CAP_SCREW_IN)",
     "why": "",
     "on": "beside",
-    "bytes": 92548
+    "bytes": 53264
    },
    {
     "id": "LID-PRINT",
@@ -4391,36 +4391,36 @@
     "glb": "boxes/parts/JMP-LID-PRINT.glb",
     "place": [
      2.34,
-     16.97,
-     80.95
+     -6.73,
+     42.95
     ],
     "size_mm": [
      102.93,
-     84.77,
+     82.77,
      0.1
     ],
-    "top": 81.05,
+    "top": 43.05,
     "what": "printed in the cap's top layers",
     "source": "the record: fuses F18",
     "why": "",
     "on": "beside",
-    "bytes": 343308
+    "bytes": 296844
    }
   ],
   "ports": [],
   "beside": [
    {
     "id": "RUNS-OUT",
-    "name": "the heavy runs off their lugs, drawn on 150 mm: C04, C11, C16, C03 and C10 behind the dash; C15, C07 and C17 out of the cap's underside into the bay, in black braided sleeve under their colour's heat-shrink (D-794)",
+    "name": "the heavy runs off their lugs, drawn on 150 mm: C04, C11, C16, C03 and C10 behind the dash; C15, C07 and C17 out of the cap's underside into the bay, in black braided sleeve under their colour's heat-shrink (D-794); F18's link section on C07",
     "place": [
      0.0,
-     -6.12,
+     -28.22,
      -61.63
     ],
     "size_mm": [
      444.94,
-     439.11,
-     134.15
+     440.31,
+     111.33
     ],
     "what": "each run's first 150 mm; the rest is the harness's",
     "source": "the Power Box's (D-794)",
@@ -4432,10 +4432,10 @@
   "drawn": {
    "script": "jmp_box",
    "step": "02-PROJECTS/02-electrical/00-design/jump-box/cad/jmp_box.step",
-   "built": "2026-10-27T17:42:38-06:00"
+   "built": "2026-10-28T07:40:46-06:00"
   },
   "notes": [
-   "the doubler 160 x 140 on the firewall's bay face, the two studs 75 apart; the cap 144 x 124 x 78 off it; the backing plate 160 x 210 in the cabin with the APD12 (D-824)"
+   "the doubler 131 x 81 on the firewall's bay face = the cap's outline, the two studs 75 apart; the cap 131 x 81 x 40 off it; the backing plate 131 x 200 in the cabin with the APD12; one row of four holes in the firewall (D-824, D-826)"
   ],
   "source": "jmp_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
  },
@@ -4683,7 +4683,7 @@
   "source": "bhd_box (box_cad.py): the CAD pass's drawing from its parameter table - every size a vendor's, a datasheet's or an estimate as the table says; nothing measured (R11)"
  },
  "_meta": {
-  "built": "2026-10-27T17:43:52-06:00",
+  "built": "2026-10-28T08:32:12-06:00",
   "work": "Y131, Y139, Y187 - each box from its CAD pass (box_cad.py); Y159 removed the mock-up (D-802)",
   "drawn": [
    "FRB",
