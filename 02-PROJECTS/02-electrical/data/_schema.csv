@@ -6,7 +6,7 @@ backbone,protection,str,no,,
 backbone,why,text,no,,
 cables,id,key,yes,,
 cables,run,str,no,,
-cables,awg,enum(1/0|10|2|4|6),no,,4 added 2026-10-09 (A17): the amplifier's feed and return
+cables,awg,enum(1/0|10|12|2|4|6),no,,4 added 2026-10-09 (A17): the amplifier's feed and return; 12 added 2026-10-28 (D-826 §5): the starter's S run C09 at 12 AWG
 cables,ft,num,no,,
 cables,colour,enum(BLK|RED),no,,
 cables,note,text,no,,R11 - a length nobody has measured carries confirm (2026-09-21)
