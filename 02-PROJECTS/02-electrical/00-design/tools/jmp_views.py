@@ -69,14 +69,10 @@ def layout():
     # the centre line and C07 down the centre line between the studs - three grommets in a row, one on the centre line
     pr, _t, _od, bl = LUG["1/0"]
     L["c15_end"] = pr * 1.6 + bl                        # a 1/0 lug's barrel end below its stud
-    fy = -B5191["pitch"]                                # the 5191's fuse stud, above the + stud
-    L["f18_stud"] = fy
-    L["f18_own"] = fy - MRBF["reach"]
-    L["f18_top"] = fy - (MRBF["l"] - 8.0)
-    L["b5191"] = (xp - B5191["base"][0] / 2, -(B5191["base"][1] - B5191["back"]), xp + B5191["base"][0] / 2, B5191["back"])
     p6, _t6, _od6, bl6 = LUG["6"]
-    L["c07_end"] = xp + p6 * 1.6 + bl6                  # C07's barrel toward the centre line
-    top = min(L["f18_top"], L["f18_own"] - p6) - MARGIN
+    L["c07_end"] = xp + p6 * 1.6 + bl6                  # C07's lug on the + stud over C15's, its barrel toward the centre line
+    L["link"] = (10.0, 150.0)                           # F18: the 10 AWG fusible-link section, 150 mm out from the lug (P328)
+    top = -(LID_R + MARGIN)                             # nothing above the studs but the lids' openings
     bottom = L["c15_end"] + 10.0 + MARGIN               # the lug's shrink, then the grommet
     half = max(abs(xp) + LID_R + MARGIN, abs(xp) + OD["1/0"] / 2 + MARGIN)
     L["cap_in"] = (-half, top, half, bottom)
@@ -101,13 +97,10 @@ def layout():
     z = {"back0": -FIREWALL_T - PLATE_T, "fw0": -FIREWALL_T, "fw1": 0.0, "gk1": GASKET_T, "dbl1": GASKET_T + PLATE_T}
     z["nut1"] = z["dbl1"] + LOCKNUT_H
     z["c15_1"] = z["nut1"] + LUG["1/0"][1]
-    z["ins1"] = z["c15_1"] + B2151["insul"]             # the 5191's insulator, as the 2151's
-    z["bus1"] = z["ins1"] + B2151["bus"]
-    z["bay_nut1"] = z["bus1"] + WASHER_T + NUT_H
-    z["bay_end"] = z["bay_nut1"] + 3.0                  # two threads past the nut
-    z["fuse1"] = z["bus1"] + MRBF["t"]
-    z["c07_1"] = z["fuse1"] + LUG["6"][1] + WASHER_T + NUT_H * 0.81     # an M8 nut
-    z["cap_in"] = max(z["bay_end"], z["c07_1"]) + MARGIN
+    z["c07_1"] = z["c15_1"] + LUG["6"][1]               # C07's lug over C15's
+    z["bay_nut1"] = z["c07_1"] + WASHER_T + NUT_H
+    z["bay_end"] = z["bay_nut1"] + 3.0                  # two threads past the nut: the jump clamp's purchase
+    z["cap_in"] = z["bay_end"] + MARGIN
     z["cap1"] = z["cap_in"] + CAP_WALL
     z["collar0"] = z["back0"] - COLLAR_H
     z["c04_0"] = z["collar0"] - LUG["1/0"][1]
@@ -261,16 +254,14 @@ def main():
     drop = y1 + 16
     v.line([(xp, L["c15_end"]), (xp, drop)], w_mm=OD["1/0"], stroke=RED, cap="butt")
     v.line([(xn, L["c15_end"]), (xn, drop)], w_mm=OD["1/0"], stroke=BLACK, cap="butt")
-    v.line([(L["c07_end"], L["f18_own"]), (0.0, L["f18_own"]), (0.0, drop)], w_mm=OD["6"], stroke=RED)
+    v.line([(L["c07_end"], 0.0), (0.0, 0.0), (0.0, drop)], w_mm=OD["6"], stroke=RED)
     for x in (xp, 0.0, xn):
         v.rect(x - 9, cy1, x + 9, y1, fill="#555", stroke="#555")
     lug(v, xp, 0.0, "1/0", (0, 1), RED)
     lug(v, xn, 0.0, "1/0", (0, 1), BLACK)
-    bx0, by0, bx1, by1 = L["b5191"]
-    v.rect(bx0, by0, bx1, by1, fill="#2b2b2b", stroke=BLACK, rx=2 * s)
-    v.rect(xp - MRBF["w"] / 2, L["f18_top"], xp + MRBF["w"] / 2, L["f18_stud"] + 8, fill="#f0a020", stroke="#a86a00", rx=2 * s)
-    v.circle(xp, L["f18_stud"], 4.2, fill="#c8a24a", stroke=BLACK, sw=0.8)
-    lug(v, xp, L["f18_own"], "6", (1, 0), RED)
+    lug(v, xp, 0.0, "6", (1, 0), RED)
+    lw, ll = L["link"]
+    v.line([(0.0, y1 + 20), (0.0, y1 + 20 + ll * 0.3)], w_mm=OD["6"] + 2.0, stroke="#f0a020", cap="butt")   # F18's link, drawn short
     for x, col in ((xp, RED), (xn, BLACK)):
         v.circle(x, 0.0, LOCKNUT_R, fill=col, stroke=BLACK, sw=1.0)
         v.circle(x, 0.0, 6.5, fill="#c8a24a", stroke=BLACK, sw=0.8)
@@ -278,11 +269,9 @@ def main():
     for x, t_, col in ((xp, "+ JUMP", RED), (xn, "- GROUND", BLACK)):
         p = v.P(x, y0)
         g.text(p[0], p[1] - 10, t_, size=12, weight=700, fill=col, anchor="middle")
-    p = v.P(xp, L["f18_stud"])
-    lx_ = v.P(x0, 0.0)[0] + 12                         # outside the doubler, on the inboard side of the sheet
-    g.line([(p[0] + MRBF["w"] / 2 * s, p[1]), (lx_ - 2, p[1])], stroke=MUTED, sw=0.6)
-    g.text(lx_, p[1] + 4, "F18 %s MRBF" % rating("F18"), size=11, weight=700)
-    g.text(lx_, p[1] + 19, "on a Blue Sea 5191", size=10, fill=MUTED)
+    p = v.P(0.0, y1 + 20 + ll * 0.15)
+    g.text(p[0] + 14, p[1] + 4, "F18: a %s fusible-link section" % rating("F18").replace("AWGlink", " AWG link"), size=10, weight=700)
+    g.text(p[0] + 14, p[1] + 18, "in C07, %.0f mm out from its lug (P328)" % ll, size=9, fill=MUTED)
     for x, c, to, col in ((xp, "C15", "to the starter", RED), (0.0, "C07", "from the alternator", RED), (xn, "C17", "to the block", BLACK)):
         p = v.P(x, drop)
         g.text(p[0], p[1] + 18, "%s %s" % (c, gauge(c)), size=11, weight=700, fill=col, anchor="middle")
@@ -336,6 +325,9 @@ def main():
     v.circle(xn, 0.0, 6.5, fill="#c8a24a", stroke=BLACK, sw=0.8)
     v.line([(xn - 10, a1), (xn - 10, 12.0), (xn - 4, 5.0)], w_mm=1.6, stroke=BLACK)              # the APD12's - lead
     v.line([(a0 + 4, a1), (a0 + 4, a1 - 4), (xp - 15, a1 - 4), (xp - 15, 20.0), (xp - 6, 12.0)], w_mm=1.6, stroke=RED)   # its + lead
+    v.rect(xp - 19, 40.0, xp - 11, 58.0, fill="#f0a020", stroke="#a86a00", rx=1.5 * s)                              # its inline 10 A fuse (P327)
+    p = v.P(xp - 20, 49.0)
+    g.text(p[0] - 4, p[1] + 4, "10 A inline fuse on the APD12's + lead (P327)", size=9, fill=MUTED, anchor="end")
     lx_ = v.P(e04[0] - OD["1/0"] / 2 - 4, 0.0)[0]
     for yy, t_ in ((-B2151["pitch"] / 2, "MRBF-FRB %s" % rating("MRBF-FRB")), (B2151["pitch"] / 2, "MRBF-PMU %s" % rating("MRBF-PMU"))):
         p = v.P(xp, yy)
@@ -384,14 +376,13 @@ def main():
     a, b = P(-W + CAP_WALL, z["cap_in"]), P(W - CAP_WALL, z["dbl1"])
     g.rect(a[0], a[1], b[0], b[1], fill="#fff", stroke=TEXT, sw=0.6, dash="4 2")
     for x, col, end_bay, end_cab in ((xp, RED, z["bay_end"], z["cab_end"]),
-                                     (xn, BLACK, z["c15_1"] + WASHER_T + NUT_H + 3.0, z["neg_end"])):
+                                     (xn, BLACK, z["bay_end"], z["neg_end"])):
         band(end_cab, end_bay, x - 4.76, x + 4.76, "#c8a24a", "#8a6d20")
         band(z["collar0"], z["back0"], x - COLLAR_R, x + COLLAR_R, col, BLACK)
         band(z["dbl1"], z["nut1"], x - LOCKNUT_R, x + LOCKNUT_R, col, BLACK)
     band(z["nut1"], z["c15_1"], xp - 9, xp + 9, "#d9dce0")
-    band(z["c15_1"], z["ins1"], xp - 10, xp + 10, "#2b2b2b", BLACK)
-    band(z["ins1"], z["bus1"], xp - 10, xp + 10, "#b87333", "#7a4b20")
-    band(z["bus1"], z["bay_nut1"], xp - 8, xp + 8, "#9aa0a6", "#555")
+    band(z["c15_1"], z["c07_1"], xp - 6, xp + 6, "#d9dce0")
+    band(z["c07_1"], z["bay_nut1"], xp - 8, xp + 8, "#9aa0a6", "#555")
     band(z["nut1"], z["c15_1"], xn - 9, xn + 9, "#d9dce0")
     band(z["c15_1"], z["c15_1"] + WASHER_T + NUT_H, xn - 8, xn + 8, "#9aa0a6", "#555")
     band(z["c04_0"], z["collar0"], xp - 9, xp + 9, "#d9dce0")
@@ -414,8 +405,8 @@ def main():
     for xs_, lab in ((xp, "+ stud"), (xn, "- stud")):
         t = P(xs_, z["cap1"] + 4)
         g.text(t[0], t[1], lab, size=11, weight=700, anchor="middle", fill=RED if xs_ < 0 else BLACK)
-    t = P(xp, z["ins1"] - 4)
-    g.text(t[0] + 30, t[1], "C15, the 5191 (F18 above the cut)", size=9, fill=MUTED)
+    t = P(xp, z["c07_1"] - 2)
+    g.text(t[0] + 30, t[1], "C15, then C07 (F18 is the link in C07)", size=9, fill=MUTED)
     t = P(xp, z["ins0"] + 4)
     g.text(t[0] + 30, t[1], "C04, the 2151", size=9, fill=MUTED)
     t = P(xn, z["collar0"] - 6)
@@ -464,7 +455,7 @@ def main():
                                     "            MRBF-PMU %s -> C10 %s to the PMU-24" % (rating("MRBF-PMU"), gauge("C10")),
                                     "the APD12's + lead under the post's nut"]),
         ("+ stud, bay end", RED, ["C15 %s to the starter's B+" % gauge("C15"),
-                                  "the 5191: F18 %s -> C07 %s from the alternator" % (rating("F18"), gauge("C07")),
+                                  "C07 %s from the alternator - F18 a 10 AWG fusible link in it (P328)" % gauge("C07"),
                                   "the + jump point, under the red lid"]),
         ("- stud, cabin end", BLACK, ["C11 %s from the battery's - clamp stud" % gauge("C11"),
                                       "C16 %s from the FRB's ground post" % gauge("C16"),
@@ -492,8 +483,8 @@ def main():
                "  C10 on the centre line;",
                "  C04 and C11 sideways, mirrored, down outside the plate;",
                "  the APD12 centred under the studs.",
-               "Only the + stud's fuse blocks break it: F18's 5191 up the",
-               "firewall in the bay, the 2151 upright in the cabin (D-803).",
+               "Only the 2151 on the + stud's cabin end breaks it (D-803);",
+               "F18 is a fusible link in the cable, not a block (D-826).",
                "The cap the smallest rectangle %.0f mm clear of every" % MARGIN,
                "part; the doubler its own outline.",
                "Two pressed-in M5 studs on the studs' line hold the sandwich:",
@@ -507,16 +498,13 @@ def main():
     for ln in ["doubler = cap outline: %.0f x %.0f; the cap %.0f deep" % (x1 - x0, y1 - y0, z["cap1"] - z["dbl1"]),
                "backing plate: %.0f x %.0f (the APD12 on it)" % (L["back"][2] - L["back"][0], L["back"][3] - L["back"][1]),
                "a stud %.0f past its panel nut in the bay, %.0f past its" % (z["bay_end"] - z["nut1"], z["collar0"] - z["cab_end"]),
-               "collar in the cabin (est. - confirm the JBPT's lengths)",
-               "the CAD (jmp_box.py) still draws 160 x 140, 78 deep, a",
-               "160 x 210 backing plate and four corner screws: it",
-               "follows this sheet on your word"]:
+               "collar in the cabin (est. - confirm the JBPT's lengths)"]:
         g.text(tx + 14, y, ln, size=11)
         y += 16
     y += 14
     g.text(tx, y, "PARTS (the parts table)", size=12, weight=700, fill=MUTED)
     y += 20
-    for pid in ("P314", "P313", "P317", "P055", "P260", "P246", "P318"):
+    for pid in ("P314", "P313", "P328", "P327", "P260", "P246", "P318"):
         it = (parts.get(pid, {}).get("item") or "").split(" - ")[0]
         g.text(tx + 14, y, "%s  %s" % (pid, it[:64]), size=11)
         y += 16
