@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1560" viewBox="0 0 2000 1560" font-family="Noto Sans, sans-serif">
+<title>Jump Box (JMP) - views</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#57606a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="30.0" y="40.0" font-size="22" text-anchor="start" font-weight="700" fill="#1f2328">JUMP BOX (JMP) · VIEWS</text>
+<text x="30.0" y="64.0" font-size="12" text-anchor="start" font-weight="400" fill="#57606a">Drawn from the record and the makers&#x27; figures, never from the CAD: the ideal layout by rule (tools/jmp_views.py). Every size in mm; est. = a class figure or a judgement - confirm it on the part in hand (R11).</text>
+<text x="30.0" y="104.0" font-size="15" text-anchor="start" font-weight="700" fill="#1f2328">A · BAY FACE</text>
+<text x="30.0" y="124.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">standing in the engine bay, looking rearward at the firewall - the cap&#x27;s front cut away</text>
+<text x="30.0" y="150.0" font-size="11" text-anchor="start" font-weight="700" fill="#57606a">← OUTBOARD (passenger fender)</text>
+<text x="630.0" y="150.0" font-size="11" text-anchor="end" font-weight="700" fill="#57606a">INBOARD (car centre) →</text>
+<rect x="172.8" y="229.0" width="314.4" height="299.2" rx="14.4" fill="#e9ebee" stroke="#8a8f96" stroke-width="1.20"/>
+<rect x="180.0" y="236.2" width="300.0" height="284.8" rx="7.2" fill="none" stroke="#1f2328" stroke-width="1.40" stroke-dasharray="6 3"/>
+<circle cx="470.4" cy="245.8" r="6.5" fill="none" stroke="#8a8f96" stroke-width="1.20"/>
+<circle cx="470.4" cy="511.4" r="6.5" fill="none" stroke="#8a8f96" stroke-width="1.20"/>
+<circle cx="189.6" cy="245.8" r="6.5" fill="none" stroke="#8a8f96" stroke-width="1.20"/>
+<circle cx="189.6" cy="511.4" r="6.5" fill="none" stroke="#8a8f96" stroke-width="1.20"/>
+<circle cx="470.4" cy="400.0" r="7.2" fill="#8a8f96" stroke="#8a8f96" stroke-width="1.20"/>
+<circle cx="189.6" cy="400.0" r="7.2" fill="#8a8f96" stroke="#8a8f96" stroke-width="1.20"/>
+<polyline points="420.0,482.6 420.0,566.6" fill="none" stroke="#c62828" stroke-width="30.00" stroke-linecap="butt" stroke-linejoin="round"/>
+<polyline points="240.0,482.6 240.0,566.6" fill="none" stroke="#1c1c1c" stroke-width="30.00" stroke-linecap="butt" stroke-linejoin="round"/>
+<polyline points="365.3,267.4 330.0,267.4 330.0,566.6" fill="none" stroke="#c62828" stroke-width="14.40" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="398.4" y="521.0" width="43.2" height="7.2" rx="0.0" fill="#555" stroke="#555" stroke-width="1.20"/>
+<rect x="308.4" y="521.0" width="43.2" height="7.2" rx="0.0" fill="#555" stroke="#555" stroke-width="1.20"/>
+<rect x="218.4" y="521.0" width="43.2" height="7.2" rx="0.0" fill="#555" stroke="#555" stroke-width="1.20"/>
+<circle cx="420.0" cy="400.0" r="21.6" fill="#d9dce0" stroke="#8a8f96" stroke-width="1.00"/>
+<polyline points="420.0,400.0 420.0,434.6" fill="none" stroke="#d9dce0" stroke-width="25.92" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="420.0,434.6 420.0,482.6" fill="none" stroke="#c62828" stroke-width="32.40" stroke-linecap="butt" stroke-linejoin="round"/>
+<circle cx="240.0" cy="400.0" r="21.6" fill="#d9dce0" stroke="#8a8f96" stroke-width="1.00"/>
+<polyline points="240.0,400.0 240.0,434.6" fill="none" stroke="#d9dce0" stroke-width="25.92" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="240.0,434.6 240.0,482.6" fill="none" stroke="#1c1c1c" stroke-width="32.40" stroke-linecap="butt" stroke-linejoin="round"/>
+<rect x="396.0" y="289.6" width="48.0" height="144.0" rx="4.8" fill="#2b2b2b" stroke="#1c1c1c" stroke-width="1.20"/>
+<rect x="397.2" y="250.6" width="45.6" height="100.8" rx="4.8" fill="#f0a020" stroke="#a86a00" stroke-width="1.20"/>
+<circle cx="420.0" cy="332.2" r="10.1" fill="#c8a24a" stroke="#1c1c1c" stroke-width="0.80"/>
+<circle cx="420.0" cy="267.4" r="13.2" fill="#d9dce0" stroke="#8a8f96" stroke-width="1.00"/>
+<polyline points="420.0,267.4 398.9,267.4" fill="none" stroke="#d9dce0" stroke-width="15.84" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="398.9,267.4 365.3,267.4" fill="none" stroke="#c62828" stroke-width="16.80" stroke-linecap="butt" stroke-linejoin="round"/>
+<circle cx="420.0" cy="400.0" r="36.0" fill="#c62828" stroke="#1c1c1c" stroke-width="1.00"/>
+<circle cx="420.0" cy="400.0" r="15.6" fill="#c8a24a" stroke="#1c1c1c" stroke-width="0.80"/>
+<circle cx="420.0" cy="400.0" r="45.6" fill="none" stroke="#c62828" stroke-width="1.40" stroke-dasharray="4 3"/>
+<circle cx="240.0" cy="400.0" r="36.0" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="1.00"/>
+<circle cx="240.0" cy="400.0" r="15.6" fill="#c8a24a" stroke="#1c1c1c" stroke-width="0.80"/>
+<circle cx="240.0" cy="400.0" r="45.6" fill="none" stroke="#1c1c1c" stroke-width="1.40" stroke-dasharray="4 3"/>
+<text x="420.0" y="219.0" font-size="12" text-anchor="middle" font-weight="700" fill="#c62828">+ JUMP</text>
+<text x="240.0" y="219.0" font-size="12" text-anchor="middle" font-weight="700" fill="#1c1c1c">- GROUND</text>
+<polyline points="442.8,332.2 497.2,332.2" fill="none" stroke="#57606a" stroke-width="0.60" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="499.2" y="336.2" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">F18 100A MRBF</text>
+<text x="499.2" y="351.2" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">on a Blue Sea 5191</text>
+<text x="420.0" y="584.6" font-size="11" text-anchor="middle" font-weight="700" fill="#c62828">C15 1/0</text>
+<text x="420.0" y="599.6" font-size="10" text-anchor="middle" font-weight="400" fill="#57606a">to the starter</text>
+<text x="330.0" y="584.6" font-size="11" text-anchor="middle" font-weight="700" fill="#c62828">C07 6</text>
+<text x="330.0" y="599.6" font-size="10" text-anchor="middle" font-weight="400" fill="#57606a">from the alternator</text>
+<text x="240.0" y="584.6" font-size="11" text-anchor="middle" font-weight="700" fill="#1c1c1c">C17 1/0</text>
+<text x="240.0" y="599.6" font-size="10" text-anchor="middle" font-weight="400" fill="#57606a">to the block</text>
+<line x1="487.2" y1="193.0" x2="172.8" y2="193.0" stroke="#57606a" stroke-width="1.00" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<polyline points="487.2,188.0 487.2,198.0" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="172.8,188.0 172.8,198.0" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330.0" y="188.0" font-size="10" text-anchor="middle" font-weight="400" fill="#57606a">131</text>
+<line x1="154.8" y1="229.0" x2="154.8" y2="528.2" stroke="#57606a" stroke-width="1.00" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<polyline points="149.8,229.0 159.8,229.0" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="149.8,528.2 159.8,528.2" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146.8" y="382.6" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">125</text>
+<line x1="114.8" y1="229.0" x2="114.8" y2="400.0" stroke="#57606a" stroke-width="1.00" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<polyline points="109.8,229.0 119.8,229.0" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="109.8,400.0 119.8,400.0" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="106.8" y="318.5" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">71</text>
+<line x1="420.0" y1="624.6" x2="240.0" y2="624.6" stroke="#57606a" stroke-width="1.00" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<polyline points="420.0,619.6 420.0,629.6" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="240.0,619.6 240.0,629.6" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330.0" y="619.6" font-size="10" text-anchor="middle" font-weight="400" fill="#57606a">75 between the studs</text>
+<text x="30.0" y="760.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">○ cap screw, M5 into the doubler    ● pressed-in M5 stud through the firewall    - - - the cap&#x27;s inside</text>
+<text x="30.0" y="776.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">dashed circles: the flip lids&#x27; openings, Ø38, a clamp&#x27;s jaw on each stud&#x27;s end    grey bars: the cap&#x27;s three grommets</text>
+<text x="730.0" y="104.0" font-size="15" text-anchor="start" font-weight="700" fill="#1f2328">B · CABIN FACE</text>
+<text x="730.0" y="124.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">in the passenger footwell, looking forward at the firewall - the boots off</text>
+<text x="730.0" y="150.0" font-size="11" text-anchor="start" font-weight="700" fill="#57606a">← INBOARD (car centre)</text>
+<text x="1330.0" y="150.0" font-size="11" text-anchor="end" font-weight="700" fill="#57606a">OUTBOARD (passenger door) →</text>
+<rect x="872.8" y="229.0" width="314.4" height="571.2" rx="14.4" fill="#e9ebee" stroke="#8a8f96" stroke-width="1.20"/>
+<circle cx="889.6" cy="400.0" r="9.6" fill="none" stroke="#8a8f96" stroke-width="1.20"/>
+<circle cx="1170.4" cy="400.0" r="9.6" fill="none" stroke="#8a8f96" stroke-width="1.20"/>
+<rect x="922.0" y="569.8" width="216.0" height="216.0" rx="14.4" fill="#222" stroke="#1c1c1c" stroke-width="1.20"/>
+<text x="1030.0" y="673.8" font-size="13" text-anchor="middle" font-weight="700" fill="#fff">APD12</text>
+<text x="1030.0" y="691.8" font-size="10" text-anchor="middle" font-weight="400" fill="#ddd">load-dump clamp 90 x 90 x 60</text>
+<circle cx="940.0" cy="400.0" r="21.6" fill="#d9dce0" stroke="#8a8f96" stroke-width="1.00"/>
+<polyline points="940.0,400.0 905.4,400.0" fill="none" stroke="#d9dce0" stroke-width="25.92" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="905.4,400.0 857.4,400.0" fill="none" stroke="#c62828" stroke-width="32.40" stroke-linecap="butt" stroke-linejoin="round"/>
+<circle cx="1120.0" cy="400.0" r="21.6" fill="#d9dce0" stroke="#8a8f96" stroke-width="1.00"/>
+<polyline points="1120.0,400.0 1154.6,400.0" fill="none" stroke="#d9dce0" stroke-width="25.92" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1154.6,400.0 1202.6,400.0" fill="none" stroke="#1c1c1c" stroke-width="32.40" stroke-linecap="butt" stroke-linejoin="round"/>
+<polyline points="857.4,400.0 857.4,838.6" fill="none" stroke="#c62828" stroke-width="30.00" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1202.6,400.0 1202.6,838.6" fill="none" stroke="#1c1c1c" stroke-width="30.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="940.0" cy="532.6" r="18.0" fill="#d9dce0" stroke="#8a8f96" stroke-width="1.00"/>
+<polyline points="940.0,532.6 968.8,532.6" fill="none" stroke="#d9dce0" stroke-width="21.60" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="968.8,532.6 1012.0,532.6" fill="none" stroke="#c62828" stroke-width="25.20" stroke-linecap="butt" stroke-linejoin="round"/>
+<polyline points="1012.0,532.6 1030.0,532.6 1030.0,190.6" fill="none" stroke="#c62828" stroke-width="21.60" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="916.0" y="293.8" width="48.0" height="212.4" rx="4.8" fill="#2b2b2b" stroke="#1c1c1c" stroke-width="1.20"/>
+<rect x="917.2" y="248.2" width="45.6" height="103.2" rx="4.8" fill="#f0a020" stroke="#a86a00" stroke-width="1.20"/>
+<circle cx="940.0" cy="332.2" r="10.1" fill="#c8a24a" stroke="#1c1c1c" stroke-width="0.80"/>
+<rect x="917.2" y="448.6" width="45.6" height="103.2" rx="4.8" fill="#f0a020" stroke="#a86a00" stroke-width="1.20"/>
+<circle cx="940.0" cy="467.8" r="10.1" fill="#c8a24a" stroke="#1c1c1c" stroke-width="0.80"/>
+<circle cx="940.0" cy="532.6" r="18.0" fill="#d9dce0" stroke="#8a8f96" stroke-width="1.00"/>
+<polyline points="940.0,532.6 968.8,532.6" fill="none" stroke="#d9dce0" stroke-width="21.60" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="968.8,532.6 1012.0,532.6" fill="none" stroke="#c62828" stroke-width="25.20" stroke-linecap="butt" stroke-linejoin="round"/>
+<circle cx="940.0" cy="267.4" r="18.0" fill="#d9dce0" stroke="#8a8f96" stroke-width="1.00"/>
+<polyline points="940.0,267.4 940.0,238.6" fill="none" stroke="#d9dce0" stroke-width="21.60" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="940.0,238.6 940.0,195.4" fill="none" stroke="#c62828" stroke-width="25.20" stroke-linecap="butt" stroke-linejoin="round"/>
+<polyline points="940.0,195.4 940.0,190.6" fill="none" stroke="#c62828" stroke-width="21.60" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="940.0" cy="400.0" r="33.6" fill="none" stroke="#c62828" stroke-width="1.40"/>
+<circle cx="940.0" cy="400.0" r="15.6" fill="#c8a24a" stroke="#1c1c1c" stroke-width="0.80"/>
+<circle cx="1120.0" cy="400.0" r="15.6" fill="#d9dce0" stroke="#8a8f96" stroke-width="1.00"/>
+<polyline points="1120.0,400.0 1120.0,375.0" fill="none" stroke="#d9dce0" stroke-width="18.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1120.0,375.0 1120.0,336.6" fill="none" stroke="#1c1c1c" stroke-width="20.40" stroke-linecap="butt" stroke-linejoin="round"/>
+<polyline points="1120.0,336.6 1120.0,190.6" fill="none" stroke="#1c1c1c" stroke-width="18.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1120.0" cy="400.0" r="8.4" fill="#d9dce0" stroke="#8a8f96" stroke-width="1.00"/>
+<polyline points="1120.0,400.0 1129.4,390.6" fill="none" stroke="#d9dce0" stroke-width="10.08" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1129.4,390.6 1142.8,377.2" fill="none" stroke="#1c1c1c" stroke-width="7.20" stroke-linecap="butt" stroke-linejoin="round"/>
+<polyline points="1142.8,377.2 1171.6,348.4" fill="none" stroke="#1c1c1c" stroke-width="5.76" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1120.0" cy="400.0" r="33.6" fill="none" stroke="#1c1c1c" stroke-width="1.40"/>
+<circle cx="1120.0" cy="400.0" r="15.6" fill="#c8a24a" stroke="#1c1c1c" stroke-width="0.80"/>
+<polyline points="1096.0,569.8 1096.0,428.8 1110.4,412.0" fill="none" stroke="#1c1c1c" stroke-width="3.84" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="931.6,569.8 931.6,560.2 904.0,560.2 904.0,448.0 925.6,428.8" fill="none" stroke="#c62828" stroke-width="3.84" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="834.8,332.2 917.2,332.2" fill="none" stroke="#57606a" stroke-width="0.60" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="832.8" y="336.2" font-size="11" text-anchor="end" font-weight="700" fill="#1f2328">MRBF-FRB 80A</text>
+<polyline points="834.8,467.8 917.2,467.8" fill="none" stroke="#57606a" stroke-width="0.60" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="832.8" y="471.8" font-size="11" text-anchor="end" font-weight="700" fill="#1f2328">MRBF-PMU 150A</text>
+<text x="832.8" y="312.2" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">Blue Sea 2151</text>
+<polyline points="834.8,308.2 916.0,308.2" fill="none" stroke="#57606a" stroke-width="0.60" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="901.6" y="361.6" font-size="14" text-anchor="end" font-weight="700" fill="#c62828">+</text>
+<text x="1081.6" y="361.6" font-size="14" text-anchor="end" font-weight="700" fill="#1c1c1c">-</text>
+<text x="940.0" y="164.6" font-size="11" text-anchor="middle" font-weight="700" fill="#c62828">C03 2</text>
+<text x="940.0" y="178.6" font-size="10" text-anchor="middle" font-weight="400" fill="#57606a">to the FRB</text>
+<text x="1030.0" y="164.6" font-size="11" text-anchor="middle" font-weight="700" fill="#c62828">C10 2</text>
+<text x="1030.0" y="178.6" font-size="10" text-anchor="middle" font-weight="400" fill="#57606a">to the PMU-24</text>
+<text x="1120.0" y="164.6" font-size="11" text-anchor="middle" font-weight="700" fill="#1c1c1c">C16 4</text>
+<text x="1120.0" y="178.6" font-size="10" text-anchor="middle" font-weight="400" fill="#57606a">from the FRB</text>
+<text x="1175.6" y="344.4" font-size="10" text-anchor="start" font-weight="700" fill="#1f2328">EMU Black&#x27;s grounds, 3 x 16 AWG</text>
+<text x="857.4" y="868.6" font-size="11" text-anchor="middle" font-weight="700" fill="#c62828">C04 1/0</text>
+<text x="857.4" y="883.6" font-size="10" text-anchor="middle" font-weight="400" fill="#57606a">from the Power Box</text>
+<text x="1202.6" y="868.6" font-size="11" text-anchor="middle" font-weight="700" fill="#1c1c1c">C11 1/0</text>
+<text x="1202.6" y="883.6" font-size="10" text-anchor="middle" font-weight="400" fill="#57606a">from the battery&#x27;s -</text>
+<line x1="872.8" y1="912.2" x2="1187.2" y2="912.2" stroke="#57606a" stroke-width="1.00" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<polyline points="872.8,907.2 872.8,917.2" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1187.2,907.2 1187.2,917.2" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1030.0" y="907.2" font-size="10" text-anchor="middle" font-weight="400" fill="#57606a">131</text>
+<line x1="1257.2" y1="229.0" x2="1257.2" y2="800.2" stroke="#57606a" stroke-width="1.00" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<polyline points="1252.2,229.0 1262.2,229.0" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1252.2,800.2 1262.2,800.2" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1265.2" y="518.6" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">238</text>
+<text x="30.0" y="1000.0" font-size="15" text-anchor="start" font-weight="700" fill="#1f2328">C · SECTION THROUGH BOTH STUDS</text>
+<text x="30.0" y="1020.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">seen from above: the engine bay up, the cabin down</text>
+<text x="30.0" y="1046.0" font-size="11" text-anchor="start" font-weight="700" fill="#57606a">← INBOARD (car centre)</text>
+<text x="810.0" y="1046.0" font-size="11" text-anchor="end" font-weight="700" fill="#57606a">OUTBOARD (passenger fender) →</text>
+<rect x="242.5" y="1270.0" width="455.0" height="2.3" rx="0.0" fill="#9aa0a6" stroke="#6b7075" stroke-width="0.80"/>
+<rect x="299.7" y="1272.3" width="340.6" height="7.8" rx="0.0" fill="#c5cad0" stroke="#8a8f96" stroke-width="0.80"/>
+<rect x="299.7" y="1264.8" width="340.6" height="5.2" rx="0.0" fill="#4a4f55" stroke="#8a8f96" stroke-width="0.80"/>
+<rect x="299.7" y="1257.0" width="340.6" height="7.8" rx="0.0" fill="#c5cad0" stroke="#8a8f96" stroke-width="0.80"/>
+<rect x="299.7" y="1108.9" width="340.6" height="148.1" rx="4.0" fill="none" stroke="#1f2328" stroke-width="1.60"/>
+<rect x="307.5" y="1116.7" width="325.0" height="140.3" rx="0.0" fill="#fff" stroke="#1f2328" stroke-width="0.60" stroke-dasharray="4 2"/>
+<rect x="360.1" y="1161.1" width="24.8" height="220.2" rx="0.0" fill="#c8a24a" stroke="#8a6d20" stroke-width="0.80"/>
+<rect x="336.1" y="1280.1" width="72.8" height="26.0" rx="0.0" fill="#c62828" stroke="#1c1c1c" stroke-width="0.80"/>
+<rect x="333.5" y="1236.2" width="78.0" height="20.8" rx="0.0" fill="#c62828" stroke="#1c1c1c" stroke-width="0.80"/>
+<rect x="555.1" y="1196.2" width="24.8" height="159.4" rx="0.0" fill="#c8a24a" stroke="#8a6d20" stroke-width="0.80"/>
+<rect x="531.1" y="1280.1" width="72.8" height="26.0" rx="0.0" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.80"/>
+<rect x="528.5" y="1236.2" width="78.0" height="20.8" rx="0.0" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.80"/>
+<rect x="349.1" y="1230.0" width="46.8" height="6.2" rx="0.0" fill="#d9dce0" stroke="#8a8f96" stroke-width="0.80"/>
+<rect x="346.5" y="1201.4" width="52.0" height="28.6" rx="0.0" fill="#2b2b2b" stroke="#1c1c1c" stroke-width="0.80"/>
+<rect x="346.5" y="1194.9" width="52.0" height="6.5" rx="0.0" fill="#b87333" stroke="#7a4b20" stroke-width="0.80"/>
+<rect x="351.7" y="1168.9" width="41.6" height="26.0" rx="0.0" fill="#9aa0a6" stroke="#555" stroke-width="0.80"/>
+<rect x="544.1" y="1230.0" width="46.8" height="6.2" rx="0.0" fill="#d9dce0" stroke="#8a8f96" stroke-width="0.80"/>
+<rect x="546.7" y="1204.0" width="41.6" height="26.0" rx="0.0" fill="#9aa0a6" stroke="#555" stroke-width="0.80"/>
+<rect x="349.1" y="1306.1" width="46.8" height="6.2" rx="0.0" fill="#d9dce0" stroke="#8a8f96" stroke-width="0.80"/>
+<rect x="346.5" y="1312.4" width="52.0" height="28.6" rx="0.0" fill="#2b2b2b" stroke="#1c1c1c" stroke-width="0.80"/>
+<rect x="346.5" y="1341.0" width="52.0" height="6.5" rx="0.0" fill="#b87333" stroke="#7a4b20" stroke-width="0.80"/>
+<rect x="351.7" y="1347.5" width="41.6" height="26.0" rx="0.0" fill="#9aa0a6" stroke="#555" stroke-width="0.80"/>
+<rect x="544.1" y="1306.1" width="46.8" height="6.2" rx="0.0" fill="#d9dce0" stroke="#8a8f96" stroke-width="0.80"/>
+<rect x="550.6" y="1312.4" width="33.8" height="5.2" rx="0.0" fill="#d9dce0" stroke="#8a8f96" stroke-width="0.80"/>
+<rect x="558.4" y="1317.6" width="18.2" height="2.1" rx="0.0" fill="#d9dce0" stroke="#8a8f96" stroke-width="0.80"/>
+<rect x="558.4" y="1319.7" width="18.2" height="2.1" rx="0.0" fill="#d9dce0" stroke="#8a8f96" stroke-width="0.80"/>
+<rect x="546.7" y="1321.7" width="41.6" height="26.0" rx="0.0" fill="#9aa0a6" stroke="#555" stroke-width="0.80"/>
+<polyline points="236.1,1121.8 297.7,1112.8" fill="none" stroke="#57606a" stroke-width="0.60" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="232.1" y="1125.8" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">cap, printed ASA</text>
+<polyline points="236.1,1247.9 297.7,1260.9" fill="none" stroke="#57606a" stroke-width="0.60" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="232.1" y="1251.9" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">doubler 3 mm on its gasket 2</text>
+<polyline points="236.1,1276.2 297.7,1271.2" fill="none" stroke="#57606a" stroke-width="0.60" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="232.1" y="1280.2" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">firewall 0.9</text>
+<polyline points="236.1,1299.2 297.7,1276.2" fill="none" stroke="#57606a" stroke-width="0.60" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="232.1" y="1303.2" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">backing plate 3 mm</text>
+<text x="372.5" y="1098.5" font-size="11" text-anchor="middle" font-weight="700" fill="#c62828">+ stud</text>
+<text x="567.5" y="1098.5" font-size="11" text-anchor="middle" font-weight="700" fill="#1c1c1c">- stud</text>
+<text x="402.5" y="1211.8" font-size="9" text-anchor="start" font-weight="400" fill="#57606a">C15, the 5191 (F18 above the cut)</text>
+<text x="402.5" y="1330.6" font-size="9" text-anchor="start" font-weight="400" fill="#57606a">C04, the 2151</text>
+<text x="597.5" y="1321.7" font-size="9" text-anchor="start" font-weight="400" fill="#57606a">C11, C16, the ECU&#x27;s, the APD12&#x27;s -</text>
+<text x="597.5" y="1225.8" font-size="9" text-anchor="start" font-weight="400" fill="#57606a">C17</text>
+<line x1="775.5" y1="1257.0" x2="775.5" y2="1108.9" stroke="#57606a" stroke-width="1.00" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="783.5" y="1186.9" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">cap 57 deep</text>
+<line x1="775.5" y1="1280.1" x2="775.5" y2="1257.0" stroke="#57606a" stroke-width="1.00" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="783.5" y="1272.6" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">the sandwich 8.9</text>
+<line x1="775.5" y1="1381.3" x2="775.5" y2="1280.1" stroke="#57606a" stroke-width="1.00" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="783.5" y="1334.7" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">+ stud&#x27;s cabin stack 39</text>
+<text x="470.0" y="1407.3" font-size="9" text-anchor="middle" font-weight="400" fill="#57606a">the boots over the cabin ends - not drawn</text>
+<text x="950.0" y="1000.0" font-size="15" text-anchor="start" font-weight="700" fill="#1f2328">D · THE FIREWALL&#x27;S CUT</text>
+<text x="950.0" y="1020.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">seen from the bay: one row of four holes</text>
+<text x="950.0" y="1046.0" font-size="11" text-anchor="start" font-weight="700" fill="#57606a">← OUTBOARD</text>
+<text x="1410.0" y="1046.0" font-size="11" text-anchor="end" font-weight="700" fill="#57606a">INBOARD →</text>
+<rect x="1049.0" y="1147.5" width="262.0" height="249.3" rx="12.0" fill="none" stroke="#8a8f96" stroke-width="1.00" stroke-dasharray="5 3"/>
+<circle cx="1255.0" cy="1290.0" r="21.0" fill="none" stroke="#1f2328" stroke-width="1.80"/>
+<circle cx="1105.0" cy="1290.0" r="21.0" fill="none" stroke="#1f2328" stroke-width="1.80"/>
+<circle cx="1297.0" cy="1290.0" r="5.5" fill="none" stroke="#1f2328" stroke-width="1.80"/>
+<circle cx="1063.0" cy="1290.0" r="5.5" fill="none" stroke="#1f2328" stroke-width="1.80"/>
+<polyline points="1323.0,1290.0 1037.0,1290.0" fill="none" stroke="#57606a" stroke-width="0.60" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 3 2 3"/>
+<polyline points="1180.0,1135.5 1180.0,1408.8" fill="none" stroke="#57606a" stroke-width="0.60" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 3 2 3"/>
+<line x1="1255.0" y1="1242.0" x2="1105.0" y2="1242.0" stroke="#57606a" stroke-width="1.00" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<polyline points="1255.0,1237.0 1255.0,1247.0" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1105.0,1237.0 1105.0,1247.0" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1180.0" y="1237.0" font-size="10" text-anchor="middle" font-weight="400" fill="#57606a">75</text>
+<line x1="1297.0" y1="1340.0" x2="1063.0" y2="1340.0" stroke="#57606a" stroke-width="1.00" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<polyline points="1297.0,1335.0 1297.0,1345.0" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1063.0,1335.0 1063.0,1345.0" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1180.0" y="1335.0" font-size="10" text-anchor="middle" font-weight="400" fill="#57606a">117</text>
+<line x1="1027.0" y1="1147.5" x2="1027.0" y2="1290.0" stroke="#57606a" stroke-width="1.00" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<polyline points="1022.0,1147.5 1032.0,1147.5" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1022.0,1290.0 1032.0,1290.0" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1019.0" y="1222.8" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">71</text>
+<line x1="1027.0" y1="1290.0" x2="1027.0" y2="1396.8" stroke="#57606a" stroke-width="1.00" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<polyline points="1022.0,1290.0 1032.0,1290.0" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1022.0,1396.8 1032.0,1396.8" fill="none" stroke="#57606a" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1019.0" y="1347.4" font-size="10" text-anchor="end" font-weight="400" fill="#57606a">53</text>
+<text x="950.0" y="1460.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2 x Ø21 for the studs (est. - the JBPT&#x27;s print not read)</text>
+<text x="950.0" y="1477.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2 x Ø5.5 for the doubler&#x27;s pressed-in M5 studs</text>
+<text x="950.0" y="1494.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">dashed: the doubler&#x27;s outline, 131 x 125, its gasket under it;</text>
+<text x="950.0" y="1509.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">the same four holes through the backing plate in the cabin</text>
+<text x="1500.0" y="104.0" font-size="15" text-anchor="start" font-weight="700" fill="#1f2328">E · EACH STUD END</text>
+<text x="1500.0" y="124.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the record: node_conductors JMP, cables, fuses</text>
+<text x="1500.0" y="156.0" font-size="12" text-anchor="start" font-weight="700" fill="#c62828">+ STUD, CABIN END</text>
+<text x="1514.0" y="175.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04 1/0 in from the Power Box</text>
+<text x="1514.0" y="192.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the 2151: MRBF-FRB 80A -&gt; C03 2 to the FRB</text>
+<text x="1514.0" y="209.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">            MRBF-PMU 150A -&gt; C10 2 to the PMU-24</text>
+<text x="1514.0" y="226.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the APD12&#x27;s + lead under the post&#x27;s nut</text>
+<text x="1500.0" y="255.0" font-size="12" text-anchor="start" font-weight="700" fill="#c62828">+ STUD, BAY END</text>
+<text x="1514.0" y="274.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C15 1/0 to the starter&#x27;s B+</text>
+<text x="1514.0" y="291.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the 5191: F18 100A -&gt; C07 6 from the alternator</text>
+<text x="1514.0" y="308.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the + jump point, under the red lid</text>
+<text x="1500.0" y="337.0" font-size="12" text-anchor="start" font-weight="700" fill="#1c1c1c">- STUD, CABIN END</text>
+<text x="1514.0" y="356.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C11 1/0 from the battery&#x27;s - clamp stud</text>
+<text x="1514.0" y="373.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C16 4 from the FRB&#x27;s ground post</text>
+<text x="1514.0" y="390.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the EMU Black&#x27;s three power grounds (N133)</text>
+<text x="1514.0" y="407.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the APD12&#x27;s - lead</text>
+<text x="1500.0" y="436.0" font-size="12" text-anchor="start" font-weight="700" fill="#1c1c1c">- STUD, BAY END</text>
+<text x="1514.0" y="455.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C17 1/0 to the engine block</text>
+<text x="1514.0" y="472.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the - jump point, under the black lid</text>
+<text x="1500.0" y="509.0" font-size="12" text-anchor="start" font-weight="700" fill="#57606a">THE RULES THIS LAYOUT FOLLOWS</text>
+<text x="1514.0" y="529.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">The two studs on one line, 75 apart (D-824: 70 at least).</text>
+<text x="1514.0" y="545.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">Mirror-symmetric about the line between them:</text>
+<text x="1514.0" y="561.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">  the bay&#x27;s three cables straight down - C15, C07, C17,</text>
+<text x="1514.0" y="577.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">  C07 on the centre line;</text>
+<text x="1514.0" y="593.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">  the cabin&#x27;s three straight up - C03, C10, C16,</text>
+<text x="1514.0" y="609.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">  C10 on the centre line;</text>
+<text x="1514.0" y="625.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">  C04 and C11 sideways, mirrored, down outside the plate;</text>
+<text x="1514.0" y="641.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">  the APD12 centred under the studs.</text>
+<text x="1514.0" y="657.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">Only the + stud&#x27;s fuse blocks break it: F18&#x27;s 5191 up the</text>
+<text x="1514.0" y="673.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">firewall in the bay, the 2151 upright in the cabin (D-803).</text>
+<text x="1514.0" y="689.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">The cap the smallest rectangle 6 mm clear of every</text>
+<text x="1514.0" y="705.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">part; the doubler its own outline.</text>
+<text x="1514.0" y="721.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">Two pressed-in M5 studs on the studs&#x27; line hold the sandwich:</text>
+<text x="1514.0" y="737.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">the firewall takes one row of four holes.</text>
+<text x="1514.0" y="753.0" font-size="11" text-anchor="start" font-weight="400" fill="#57606a">Every bay cable leaves downward: water drains out.</text>
+<text x="1500.0" y="783.0" font-size="12" text-anchor="start" font-weight="700" fill="#57606a">THE SIZES</text>
+<text x="1514.0" y="803.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">doubler = cap outline: 131 x 125; the cap 57 deep</text>
+<text x="1514.0" y="819.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">backing plate: 131 x 238 (the APD12 on it)</text>
+<text x="1514.0" y="835.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">a stud 29 past its panel nut in the bay, 29 past its</text>
+<text x="1514.0" y="851.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">collar in the cabin (est. - confirm the JBPT&#x27;s lengths)</text>
+<text x="1514.0" y="867.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the CAD (jmp_box.py) still draws 160 x 140, 78 deep, a</text>
+<text x="1514.0" y="883.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">160 x 210 backing plate and four corner screws: it</text>
+<text x="1514.0" y="899.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">follows this sheet on your word</text>
+<text x="1500.0" y="929.0" font-size="12" text-anchor="start" font-weight="700" fill="#57606a">PARTS (the parts table)</text>
+<text x="1514.0" y="949.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">P314  Booted through-wall posts</text>
+<text x="1514.0" y="965.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">P313  The jump box&#x27;s cabin + post fuses</text>
+<text x="1514.0" y="981.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">P317  F18&#x27;s holder</text>
+<text x="1514.0" y="997.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">P055  MRBF fuse 100 A</text>
+<text x="1514.0" y="1013.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">P260  Sterling Power APD12 alternator protection device (D-676)</text>
+<text x="1514.0" y="1029.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">P246  Jump box cap</text>
+<text x="1514.0" y="1045.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">P318  The firewall boxes&#x27; stock and seals</text>
+</svg>
