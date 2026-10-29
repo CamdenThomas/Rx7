@@ -79,14 +79,33 @@ row("IN08", "Connect the fuel feed and return at the rail and regulator", st=S11
             if_skipped="Not possible."),
     steps=[("Feed on", "Quick-connect onto the rail's inlet; pull to test"), ("Return on", "From the regulator's outlet"), ("Clip both", "")])
 
-row("IN09", "Fit the radiator hoses, the heater hoses and the expansion tank with its level switch", st=S11, track=TR, zone="radiator", gate="IN01 CP49",
+row("IN09", "Fit the radiator hoses, the heater hoses and the recovery bottle with its level switch", st=S11, track=TR, zone="radiator", gate="IN01 CP49",
     brief=B("The cooling circuit is closed.", where="The bay", time="2 h", tools=["Hose clamps", "Knife"], parts=["CO04", "CL01"],
-            know=["Heater hoses go to the FB core [BP07]", "The level switch is LD30 / LW49 on L1-S2 11 into the cluster (D-507) [parts CL01]"],
+            know=["Heater hoses go to the FB core; the hoses are the green silicone set made to the Mishimoto and the reroute (D-858, D-853) [parts CO04]", "The level switch is LD30 / LW49 on L1-S2 11 into the cluster (D-507) [parts CL01]"],
             why="IN17 fills it.", done_when="Every hose on and clamped; the tank mounted.", record="Done.", if_skipped="Not possible."),
-    steps=[("Radiator hoses", "Upper and lower, cut to fit"), ("Heater hoses", "Engine to the FB's core"), ("Expansion tank", "Mounted, its hose to the filler neck; the switch plugged")])
+    steps=[("Radiator hoses", "Upper and lower, cut to fit"), ("Heater hoses", "Engine to the FB's core"), ("Recovery bottle", "In the left bumper corner (D-847), its hose from the radiator neck's overflow; the level switch plugged; the pressure cap stays on the radiator (D-859)")])
+
+row("IN27", "Plumb the power steering: the pump's hoses to the power box, the remote reservoir, the fluid bled, the belt on", st=S11, track=TR, zone="bp", gate="IN01 05-chassis:A05",
+    brief=B("The hydraulic steering works: the pump feeds the power box, the reservoir is full and the air is out.", where="The bay and under the front", time="2 h",
+            tools=["Wrenches and AN wrenches", "Drain pan", "A helper to turn the wheel"], parts=["PS01"],
+            before=["The power box fitted at the chassis overhaul (05-chassis D-856)", "The front wheels off the ground"],
+            know=["The BP pump drives the power box chosen for the feel (luxury D-835, chassis D-856) [parts PS01]",
+                  "The remote reservoir sits under the cowl with the brake and clutch reservoirs (luxury D-837, D-847) [parts PS01]",
+                  "Belt deflection 8-9 mm new; tension 110-132 lb new, 95-110 used [00-CAR SP-7329, SP-7332, SP-7333]",
+                  "The steering pump's pressure switch is DV32 on B07 through DP-BHD 89, for idle-up when parking (D-861) [ecu_pins B07]"],
+            why="The car steers with assist from the first drive; the idle-up switch tells the ECU when the pump is loaded.",
+            done_when="Lock to lock with no groan or foam, the reservoir level steady, no weep at any fitting after a 10-minute idle.",
+            if_not="If it groans, air is left: turn lock to lock slowly with the engine off a dozen times, then again at idle.",
+            record="Done.", if_skipped="The steering runs heavy on the power box with no assist, and the pump must not spin dry: its belt stays off."),
+    steps=[("Hoses on", "Pressure from the pump to the box, return from the box to the reservoir, the reservoir to the pump's inlet", "", "Low along the rail, away from the exhaust (DR02)"),
+           ("Plug in the switch", "DV32's lead on the pump's pressure line"),
+           ("Fill", "The fluid the parts row names, to the reservoir's mark"),
+           ("Bleed engine off", "Wheels up, lock to lock slowly a dozen times, topping up"),
+           ("Belt on", "Deflection 8-9 mm on a new belt [SP-7329]"),
+           ("Bleed at idle", "Lock to lock again, the reservoir watched", "No foam, no groan")])
 
 row("IN10", "Bolt on the W1 exhaust stub with its O2 and wideband sensors", st=S11, track=TR, zone="exhaust", gate="IN01 BR24",
-    brief=B("The stub is on the manifold, the upstream O2 and the AEM wideband in their bungs.", where="Under the car", time="1 h", parts=["EX02"],
+    brief=B("The stub is on the manifold, the LSU 4.9 wideband in the upstream bung (D-723, D-861) and the downstream bung plugged or holding a 1996-97 engine's O2.", where="Under the car", time="1 h", parts=["EX02"],
             know=["W1 runs off the road with the exhaust ending after the O2 bungs (D-648) [parts EX02]"],
             why="TU01's tune reads the wideband.", done_when="Stub on with a new gasket; both sensors in, their wires clear of the pipe.", record="Done.",
             if_skipped="No wideband reading: the base tune cannot be done."),
@@ -176,7 +195,7 @@ row("IN21", "Key on: the pump runs, the fuel pressure reads right, no leaks anyw
            ("Clamp the pump wire", "Read the amps")])
 
 row("TU08", "Build the EMU Black base map for the BP from Mazda's figures and the parts' data", st=S11, owner="agent", track=TR, zone="wiring", gate="K8 BD21 CP09",
-    note="D-659: computer work. The injector size and resistance (SP-1898), the coil (passive, SP-1895), the trigger for the year read at BD21, the IAT and coolant curves (SP-1899, SP-1900), the linear TPS, MAP, idle valve, base timing 10 BTDC at 850 rpm (SP-1896) and the firing order 1-3-4-2 (SP-1880); a conservative fuel table to start on the wideband")
+    note="D-659: computer work. The injector size and resistance (SP-1898), the coil (passive, SP-1895), the trigger for the year read at BD21, the IAT and coolant curves (SP-1899, SP-1900), the linear TPS, MAP, idle valve, base timing 10 BTDC at 850 rpm (SP-1896) and the firing order 1-3-4-2 (SP-1880); a conservative fuel table to start on the wideband; the LSU 4.9 selected in the lambda setup and its free-air calibration done before the first start (CP59)")
 
 row("IN05", "Before the first start: load TU08's base map and see the crank and cam signals in the ECU while cranking", st=S11, track=TR, zone="wiring",
     gate="IN20 IN21 TU08 IN17 IN18 IN11 IN12 IN13 IN10",
@@ -256,11 +275,27 @@ row("TU03", "Road test with logging, after electrical W2's road circuits: a hot-
             why="TU04's dyno and TU06's test follow.", done_when="A log of 30 minutes of driving including a long idle with the fan running and the lights, blower and wipers on.",
             record="Done; the log's name.", if_skipped="The dyno and the test go ahead unproven."),
     steps=[("Log a drive", "Town and highway"), ("Long hot idle", "Every load on, watch temperature and voltage"), ("Copy the log", "")])
-row("TU04", "Have the engine tuned on a dyno", st=S13, track=TR, wave="W2", gate="TU03",
-    brief=B("A professional has refined the map on a dyno.", where="A dyno shop", time="Half a day", know=["A professional or dyno tune is planned at W2 [waves W2]"],
-            why="Safe, smooth running under load; the base for the turbo stage later.", done_when="The shop's map is loaded and copied to the computer.",
-            record="Done; the shop and price.", if_skipped="The car runs on Claude's map from the logs (TU09): workable but less refined; worth reconsidering before the turbo stage."),
-    steps=[("Book the dyno", ""), ("Bring the laptop and the current map", ""), ("Copy the final map", "")])
+keep("TU13", st=S13)
+row("TU04", "Tune the engine yourself on the road: the EMU Black's logs and the wideband refine the base map (D-854)", st=S13, track=TR, wave="W2", gate="TU03",
+    brief=B("The map runs the stock BP cleanly everywhere you drive it, refined from your own logs; the dyno waits for the turbo (D-854).",
+            where="Quiet roads you know, the laptop on the passenger seat", time="Three or four evenings",
+            tools=["Laptop with the EMU client and its log", "A helper to watch the screen, or the logs read afterwards"],
+            before=["The car passes TU03's checks: no leaks, steady temperature, the charging good", "A road where 4,000-6,000 rpm in third is legal and safe"],
+            know=["The base map was built from Mazda's figures at TU08 [TU08]",
+                  "Closed loop runs on the LSU 4.9 through the EMU Black's own controller (D-723, D-861) [CP59]",
+                  "Base timing 10 BTDC at 850 rpm; firing order 1-3-4-2 [00-CAR SP-1896, SP-1880]",
+                  "The rev limit stays at 7,000 rpm from the first start (dream DRM02) [dream DRM02]",
+                  "At about 5,000 ft the BP makes roughly 15% less than its rating [D-630]"],
+            why="TU06's emissions test is taken on this map; the turbo's dyno tune at W3 starts from it.",
+            done_when="Logged lambda within about 2% of target at idle, cruise and part throttle, and full-throttle pulls in third holding the target with no knock count.",
+            if_not="If the corrections stay above about 5% in a cell, or anything knocks, stop pulling and send the log - Claude reads it and the cell is changed before the next drive.",
+            record="Done; the log files' names in the words.",
+            if_skipped="The emissions test is taken on the base map: it may pass, but idle and cruise are rougher than they need be."),
+    steps=[("Log idle and cruise", "Ten minutes warm idle, then steady 40 and 60 mph in fourth and fifth, the log running", "Lambda near 1.00 at idle and cruise"),
+           ("Let the corrections learn", "The EMU client's lambda correction table filled from the log, applied a little at a time", "", "Never apply more than half a correction in one pass"),
+           ("Part-throttle sweeps", "Third gear, gentle throttle from 2,000 to 5,000 rpm, several passes"),
+           ("Full-throttle pulls", "Third gear, 3,000 to 6,500 rpm, one pull, then look at the log before the next", "Lambda about 0.86-0.88 at full throttle (a safe naturally aspirated target, confirm with the base map's notes)", "Lift at once on any knock count or a lean reading"),
+           ("Save the map", "Copy the final map and the logs to the computer and name them in your answer")])
 row("TU05", "Have the car aligned and corner-balanced", st=S13, track=TR, wave="W2", gate="TU03",
     brief=B("The wheels are aligned and the corner weights known.", where="An alignment shop with corner scales", time="Half a day",
             know=["The springs were ruled from the weights (DS09); the corner scales check them [DS09]"],
@@ -293,3 +328,4 @@ row("TU12", "Register the car with the passed emissions report", st=S13, track=T
             why="W2's end: road legal.", done_when="Registration and plates in hand.", record="Done.", if_skipped="The car stays off public roads."),
     steps=[("Bring the papers", "Title, insurance, the passed report"), ("Register", "")])
 keep("TU07", st=S13, gate="TU12 TU05")
+keep("DR08", st=S13)

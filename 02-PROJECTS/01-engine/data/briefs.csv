@@ -1,4 +1,5 @@
 id,goal,where,time,tools,parts,before,know,done_when,if_not,record,why,if_skipped
+CP48,The radiator is clean inside and holds pressure.,Garage or a radiator shop,"1 h, or a shop's day",,CO01,,"Cap valve 75-105 kPa (11-15 psi); test the cap, then the radiator; any leak is soldered or the radiator replaced [00-CAR SP-052, PR-041]",It holds its test pressure for a minute with no drop.,,Done; the shop's price if used.,The FB's radiator is kept for W1 (D-641).,An untested radiator: a leak shows at the first runs.
 M10,The distance from the front hub's centre back to the firewall's face is known to the millimetre.,"Beside the car, hood open, on level ground",10 min,"Steel tape measure, 5 m / 16 ft, reading in millimetres
 A straightedge or level about 1 m long
 Masking tape and a marker",,"Car on level ground, wheels straight, parking brake on","The bay is 660 mm from the firewall to the radiator's front and 914 mm to the bay's front end [00-CAR SP-1914, SP-1915]
@@ -9,8 +10,8 @@ Engine length plus radiator plus fan against the 660 mm firewall-to-radiator is 
 M12,The depth the radiator and shroud take up along the car is known.,"In front of the engine, hood open",5 min,"Steel tape measure, 5 m / 16 ft, reading in millimetres
 A thin ruler that slides between fins and shroud",,,"The 1979-82 FB core is about 533 x 273 x 57 mm with 1.5 in necks (a parts listing, confirm on the car) [00-CAR SP-1918]
 The final aluminium radiator replaces it at W1 (D-852); this measurement places the support it goes in [parts CO01]",One number in mm: the front face of the core to the back edge of the shroud.,,The depth in mm.,"The engine's length is settled by the radiator, not the engine (D-654): this depth is in the stack firewall-engine-fan-radiator. CD01 puts it in the FB's model; the clearance proof (CD06) and the verification limit (VL1) wait on the bay readings","The CAD keeps 03-cad's factory-body figure with a 15 mm margin (D-652). The proof still runs, but every clearance near this one needs 15 mm more room, which can push the engine back or down"
-M13,"The radiator's outside size is known, so a fan can be chosen to fit it.","In front of the engine, hood open",5 min,"Steel tape measure, 5 m / 16 ft, reading in millimetres",,,"The core is about 533 wide x 273 high (confirm) [00-CAR SP-1918]
-The fans are the Mishimoto shroud's two 12 in slim fans on the new radiator (D-859) [parts CO02]","Two numbers: overall width including the side tanks, and overall height, in mm.",,"Width x height, e.g. 610 x 330.","Places the radiator support in the model for the new radiator and its shroud (BP07, CD05).",BP07 chooses the fan from the parts-listing core size; a fan that turns out too big is returned or swapped (about $60-80).
+M13,"The radiator's outside size is known, so the new radiator and its shroud can be placed in the support.","In front of the engine, hood open",5 min,"Steel tape measure, 5 m / 16 ft, reading in millimetres",,,"The core is about 533 wide x 273 high (confirm) [00-CAR SP-1918]
+The fans are the Mishimoto shroud's two 12 in slim fans on the new radiator (D-859) [parts CO02]","Two numbers: overall width including the side tanks, and overall height, in mm.",,"Width x height, e.g. 610 x 330.","Places the radiator support in the model for the new radiator and its shroud (BP07, CD05).",BP07 places the new radiator from the parts-listing core size; the Mishimoto's fit in the support is then checked only in the CAD (CX47).
 M14,Where the upper and lower hoses join the radiator is known (left and right as you sit in the car).,In front of the engine,2 min,,,,"The BP's water outlet and pump inlet sit on its own sides; adapters or reducers join them to the FB's necks [parts CO01, CO04]",One choice picked.,,Pick the choice.,The hose plan (BP07) and the hose kit (CO04) depend on which side each neck is.,"BP07 plans the hoses from photos of FB radiators; a hose cut wrong is a few dollars, so the cost is small."
 M15,How far the joint between the 12A and its automatic sits ahead of (or behind) the firewall is known.,"Above the engine, hood open; a flashlight",15 min,"Steel tape measure, 5 m / 16 ft, reading in millimetres
 Flashlight
@@ -326,13 +327,14 @@ DS11,You rule the swap's design complete: every part to buy and every cut is now
 The W1 budget is DS10's query, about $3,600-6,100 for the engine (waves W1) [DS10]","You have read CD08's re-run proof and DS10's budget, and agree.",Say what is not settled: Claude makes it a row and the freeze waits on it.,"Done, or not done with why.",Opens stage 07 (buying the car-prep parts) and everything that changes the car.,"Not worth it means buying and cutting without the frozen design: each part is bought from its design row as it stands, and a later design change can cost a part bought twice."
 BR20,Ordered and paid: the fuel pump: a Walbro 450 E85 (F90000267) in a universal in-tank hanger.,Online or by phone,30 min,,FP01,,"Claude's cart: SR04's result lists each part's primary and runner-up with links and prices [SR04]
 The hanger goes through the tank's top opening measured at DS12 [DS12]
-About 14 A at 40 psi, toward 17-20 A at boost pressure (confirm on the bench) [parts FP01]","Every part in the list ordered, with an order number or receipt.","If a part is out of stock, order the runner-up from the cart and say so in the words.",Done; what you paid in the words.,CP43 fits it in the tank.,"The FB keeps no working pump for the BP's fuel pressure: the engine cannot run (W1 needs 38-46 psi, SP-1897)."
+About 14 A at 40 psi, toward 17-20 A at boost pressure (confirm on the bench); its run is 10 AWG (electrical D-862) [parts FP01]","Every part in the list ordered, with an order number or receipt.","If a part is out of stock, order the runner-up from the cart and say so in the words.",Done; what you paid in the words.,CP43 fits it in the tank.,"The FB keeps no working pump for the BP's fuel pressure: the engine cannot run (W1 needs 38-46 psi, SP-1897)."
 BR21,"Ordered and paid: the fuel lines: 3/8 in feed and 5/16 in return in nylon EFI line, the fittings and the clips.",Online or by phone,30 min,,FP03 FP04 FP05 FP06,,"Claude's cart: SR04's result lists each part's primary and runner-up with links and prices [SR04]
 New lines end to end; the FB's steel pipes come out (D-646) [parts FP03, FP04]
 Line length is 1.5 x the route, which is not measured [parts FP03]","Every part in the list ordered, with an order number or receipt.","If a part is out of stock, order the runner-up from the cart and say so in the words.",Done; what you paid in the words.,CP44 runs the lines; IN08 connects them at the rail.,Not possible: the engine needs fuel from the tank.
-BR22,"Ordered and paid: the cooling parts: the Mishimoto radiator and its black fan shroud, the green silicone hoses, the recovery bottle and its level switch, and the reroute kit.",Online or by phone,30 min,,CO01 CO02 CO04 CL01 CO05,,"Claude's cart: SR04's result lists each part's primary and runner-up with links and prices [SR04]
+BR22,"Ordered and paid: the cooling parts: the Mishimoto radiator and its black fan shroud (D-859), the green silicone hoses (D-858), the recovery bottle and its level switch, the reroute kit (D-853).",Online or by phone,30 min,,CO01 CO02 CO04 CL01 CO05,,"Claude's cart: SR04's result lists each part's primary and runner-up with links and prices [SR04]
 The final aluminium radiator replaces the FB's at W1 (D-852): Mishimoto MMRAD-MIA-90 with its shroud MMFS-MIA-90 (D-859) [parts CO01, CO02]
 The hoses are a special order matched to the paint; a sample is checked against the spray-out card first (D-858) [parts CO04]
+The reroute kit is chosen at BP07 once CD06 shows which neck clears the firewall [parts CO05]
 The level switch closes to ground with the float up (D-501, D-507) [parts CL01]","Every part in the list ordered, with an order number or receipt.","If a part is out of stock, order the runner-up from the cart and say so in the words.",Done; what you paid in the words.,CP49 and IN09 fit them.,Not possible: the engine needs cooling.
 BR23,"Ordered and paid: the intake parts: the cone filter and tube, the intake air temperature sensor, the linear throttle sensor and the throttle cable.",Online or by phone,30 min,,AI01 AI02 AI03 AI05,,"Claude's cart: SR04's result lists each part's primary and runner-up with links and prices [SR04]
 The vane airflow meter is deleted; a separate IAT goes in the tube (bp_items BI19) [parts AI03]
@@ -356,22 +358,62 @@ Oil 4.0 US qt with the filter; plugs NGK BKR5E-11 or BKR6E-11 gapped 1.0 mm [00-
 Gear oil 2.0 L, 75W-90 GL-4 [00-CAR SP-1908]
 The tee's thread is BD37's reading [BD37]","Every part in the list ordered, with an order number or receipt.","If a part is out of stock, order the runner-up from the cart and say so in the words.",Done; what you paid in the words.,Stage 08's service uses every one.,"The engine is run on the delivered oil, plugs and thermostat: cheap parts, the one part that cooks an engine is the thermostat (RB12)."
 BR29,Ordered and paid: the engine computer and its plug: the EMU Black and the seventh plug pair.,Online or by phone,30 min,,EC01 EL01,,"Claude's cart: SR04's result lists each part's primary and runner-up with links and prices [SR04]
-The EMU Black with its MAP sensor; the AEM 30-0300 already in the car stays the wideband (D-650) [parts EC01]
+The EMU Black with its MAP sensor and its own wideband controller for the LSU 4.9; the AEM gauge retires (D-723, CP59) [parts EC01]
 The seventh plug L1-S7 at the FRB carries the optional engine wires (D-500, D-506) [parts EL01]
 The rusEFI uaEFI 121 is option OP97, weighed at buying (D-650) [options OP97]","Every part in the list ordered, with an order number or receipt.","If a part is out of stock, order the runner-up from the cart and say so in the words.",Done; what you paid in the words.,CP09 fits the ECU; TU08 builds its base map.,Without an engine computer the BP cannot run.
-BR05,Whatever the home checks found missing or worn is ordered - and nothing else.,Online,20 min,,EN03 CL07,,"The belt kit with water pump is about $46-117 [parts EN03]
-The Dorman slave CS37904 is about $45, only if missing or leaking [parts CL07]
-A missing starter is RK11: a remanufactured Miata starter (direct drive, 0.95 kW) [risks RK11, 00-CAR SP-1904]","Each part BD08 named is ordered; if BD08 named none, this row is done with nothing bought.",,Done; what you bought and paid.,RB02 (belt) and RB07 (slave) use them.,"The fix BD08 chose is not done: the risk it answered stays (RK02 belt, RK11 starter or slave)."
+BR05,"Every part of the stand job (D-851) is ordered, plus whatever BD08 found missing - and nothing else.",Online,30 min,,EN03 EN04 EN06 EN07 EN08 CL07,,"The belt kit with water pump, tensioner, idler and the cam and crank seals [parts EN03]
+ATI Super Damper 918522: the BG version with the trigger wheel's guide or BG1 without - the year read at BD21 decides [parts EN06]
+Boundary's assembled pump with billet gears; it comes without a crank seal, so the belt kit's front seal is the one fitted [parts EN07]
+The pan's gasket and sealant, the cam cover gasket [parts EN04]; the -10 AN weld bung and its plug [parts EN08]
+A missing starter is RK11: a remanufactured Miata starter [risks RK11]",Each part ordered with a receipt.,,Done; what you bought and paid.,"RB02, RB17-RB21 fit them; the engine never comes out for an engine-side job again (D-851).","The stand job waits, and with it the turbo's support: the engine comes out again later for it (D-851)."
 PO01,The outside is clean enough that a new leak would show.,"Garage, outside if you can",1 h,"Degreaser (water-based)
 Brushes
 Rags
 Plastic bags and tape",,,Cleaning is only to see leaks; the show finish is the luxury stage's (D-640) [D-629],"The block, pan and gearbox joint wiped clean of old oil.",,Done.,"After the first start (IN06, IN23) a fresh leak is visible against clean metal.","A leak after the first start is harder to trace, but nothing breaks."
-RB02,"A new belt is on, timed and tensioned - only if BD08 ruled it.","Garage, the engine on the stand",3-4 h,"Socket set, breaker bar
+RB17,"The pan, its baffle and the pickup are off, the sealing faces clean.","Garage, the engine on the stand",1-2 h,"Sockets
+Plastic scraper
+Drain pan
+Bags and labels",,"The oil drained at BD02
+The stand locked; turn the engine slowly, it is top-heavy","On the stand the crossmember steps of Mazda's pan removal do not apply; the order is baffle, pickup, pan, end seals [00-CAR PR-235.06 to PR-235.09]
+The pan bolts go back at 7.9-10.7 N·m [00-CAR SP-1888]","Pan, baffle and pickup off and bagged; no sealant left on the block's face.","If the pan will not break free, cut the sealant with a thin plastic blade all round - never pry on the faces.",Done.,RB18 reaches the oil pump from below; RB20 welds the bung into the pan.,The oil pump and the bung wait: the engine comes out again for them (D-851).
+RB02,The belt and its tensioner and idler are off with the engine at TDC and every pulley marked.,"Garage, the engine on the stand",2-3 h,"Socket set, breaker bar
+A crank pulley holder
+Paint marker
+Bags and labels",,The belt kit (EN03) and the damper (EN06) in hand,"Mazda's removal order: belts, water pump pulley, plate, crank pulley, the pulley lock bolt and its boss, cam cover, the upper, middle and lower covers, the belt, the tensioner and spring, the idler [00-CAR PR-358.04 to PR-358.20]
+The cam and crank marks align with the head's and block's index marks at TDC [00-CAR SP-5317]
+Never turn the crankshaft counterclockwise [00-CAR SP-3721]
+The BP is commonly called non-interference (confirm), so a slipped mark costs a re-time, not valves","The belt, tensioner and idler off; the crank and both cams still on their marks, marked in paint.",,Done.,RB18 fits the oil pump behind it; RB19 fits the new belt and the damper.,Not possible: the oil pump and the damper are behind it (D-851).
+RB18,"The billet-gear pump is on with new gaskets and its O-ring, and a new front seal is in.","Garage, the engine on the stand",2-3 h,"Sockets
+Torque wrench (BR14)
+A seal installer or a socket the seal's size
+Clean rags
+Assembly lube",EN07 EN03,,"The timing pulley comes off before the front seal [00-CAR PR-234.02, PR-234.03]
+A new pump body gasket and O-ring go on; Mazda prints no part number for them [00-CAR PR-237.03, PR-237.04]
+Boundary's pump comes without a crank seal: the belt kit's front seal is fitted [parts EN07]
+The pump's bolt torque is not in the record: read it from Mazda's manual or Boundary's sheet before tightening (confirm)","The new pump on with its gaskets, the seal flush, the timing pulley back on its key.","If the pump binds when turned by hand on the crank, take it off and check the gasket's seating before going further.","Done; the torque used, in the words.",The sintered gears break as the crank flexes under boost (RK17); RB19 closes the front.,The stock pump stays: the turbo stage then needs the engine out for it (D-851).
+RB19,"A new belt is on, timed and tensioned, the new water pump in, the ATI damper on.","Garage, the engine on the stand",3-4 h,"Socket set
 Torque wrench (BR14)
 A crank pulley holder
-Paint marker",EN03,,"Belt deflection 9.0-11.5 mm at 98 N between pulleys; tensioner lock bolt 38-51 N·m [00-CAR SP-1889]
-Crank pulley bolts 13-17 N·m; water pump pulley bolts 7.9-10.7 N·m [00-CAR SP-1890]
-Valve timing for checking: IN opens 5 BTDC, EX closes 14 ATDC [00-CAR SP-1884]","The marks line up after turning the crank two full turns by hand, and the deflection is in range.","If the marks do not line up after two turns, the belt is a tooth off: loosen the tensioner and set it again. Never crank with the starter until they line up.",Done; or 'not needed' if BD08 did not call for it.,Settles RK02 when the belt is old.,"The old belt stays (RK02): the BP is commonly called non-interference (confirm), so a snapped belt strands the car rather than wrecking the engine."
+A spring scale or belt gauge",EN03 EN06,,"Water pump bolts 19-26 N·m; water pump pulley bolts 7.9-10.7 N·m [00-CAR SP-7324, SP-1890]
+Belt deflection 9.0-11.5 mm at 98 N between pulleys; tensioner lock bolt 38-51 N·m [00-CAR SP-1889]
+Crank pulley bolts 13-17 N·m [00-CAR SP-1890]; the ATI damper fits with ATI's own instructions and figures [parts EN06]
+The crank lock bolt's torque is Mazda's page B-15 figure, not in the record: read it before tightening (confirm) [00-CAR PR-358.09]","The marks line up after two full turns by hand, the deflection is in range, and the damper's bolts are at their figure.","If the marks do not line up after two turns, the belt is a tooth off: loosen the tensioner and set it again. Never crank with the starter until they line up.","Done; the lock bolt torque used, in the words.",Settles RK02 and RK17's damper; RB21 and the pre-lube follow.,Not possible once RB02 is done.
+RB20,"The pan has a plugged -10 AN return port above the oil, where the low turbo's drain will fall (RK18).","A welding shop, or at home if you weld aluminium",A shop's day,,EN08,,"The bung sits above the oil level, its centre where the turbo's drain falls straight down (RK18, CX49) [D-851]
+The pan is BPY0-10-400D [00-CAR SP-3242]","The bung welded, the pan leak-tested with solvent overnight, the plug in.","If the weld weeps, the shop re-welds it before the pan goes back.",Done; the shop and price.,The turbo's oil return at W3 bolts on without the pan coming off (D-851).,The turbo stage needs the pan off again for it.
+RB21,"The pan is back on, sealed, its bolts at their figure.","Garage, the engine on the stand",1 h,"Torque wrench (BR14)
+Sealant gun
+Clean rags",EN04 EN08,,"Silicone sealant on the shaded areas, a bead along the bolt holes, the ends overlapped; Mazda does not print the sealant's type (confirm a FIPG for oil pans) [00-CAR PR-237.01]
+Install the pan within 5 minutes of the sealant [00-CAR SP-7277]
+Pan bolts 7.9-10.7 N·m; drain plug 30-41 N·m [00-CAR SP-1888, SP-1887]","The pan on, the bolts at 7.9-10.7 N·m, the drain plug in.",,Done.,The pre-lube (RB08) and the oil fill follow.,Not possible once RB17 is done.
+RB22,"The brackets and the cam cover are at the coater, its questions answered.",The coater the picks name,"An hour's trip, then the coater's days","Bags and labels
+Masking tape",EN09,,"The coater is pick PK009 or its runner-up PK010; ask: aluminium at its lower bake temperature, machined faces and threads masked, the price [picks PK009]
+The heritage finish: brackets satin black, the cover in black with its letters picked out in the body green later (luxury D-836, D-840) [parts EN09]",The parts dropped off with a written list of what is masked.,,"Done; the coater, the price and the date promised.",RB23 refits them coated; nothing is painted twice (D-851).,The engine goes in uncoated; the brackets are coated at the next engine-out (W5).
+RB23,"The engine wears its heritage finish: black enamel, the coated parts back on, the letters picked out in green.","Garage, the engine on the stand",A weekend,"Degreaser
+Masking tape and paper
+High-temperature engine enamel, black
+A fine artist's brush
+Torque wrench",EN09 EN04,,"Mazda black enamel on the block and head, the brackets satin black, the cover's letters in the body's green (luxury D-836, D-840) [parts EN09]
+Mask every machined face, bore, thread, sensor port and the timing covers' joints","The enamel cured to the can's time, the coated cover on with a new gasket, the brackets on, the letters painted.","If a run or a fingerprint shows, let it cure, scuff it and re-coat that panel only.",Done; photos of the finished engine in the words.,"The engine goes into the car once, finished (D-851).","The engine goes in as delivered, cleaned (PO01)."
 RB04,"The oil-pressure sensor sits on a tee in place of the switch, with the spare port plugged.",Garage,30 min,"Wrenches
 Thread sealant for tapered pipe threads",OL01,,"The switch is replaced by a sensor on a tee with a plugged turbo-feed port (D-630) [bp_items BI13, parts OL01]
 The port's thread was read at BD37 [BD37]
@@ -402,7 +444,7 @@ A mechanical oil pressure gauge on the tee's spare port (optional)",,,"Hot oil p
 DB01,"The engine is dressed for the FB: every part bp_items deletes is off, its port plugged.",Garage,2 h,"Sockets, wrenches, screwdrivers
 Port plugs and caps to fit (from the cart)
 Bags and labels",,,"Deleted: the vane airflow meter (BI19), the radiator fan thermo-switch with its port plugged (BI18), the cruise cable bracket (BI27), the PRC solenoid with the regulator's vacuum line straight to the manifold (BI29) [bp_items]
-Kept: the power-steering pump (BI07) and the A/C compressor (BI08), unloaded until luxury [bp_items]","Each deleted part off and bagged, its port plugged, and the power-steering belt off.",,"Done; anything that would not come off, in the words.",DB01 is the engine as it goes in (IN07); DR02 and DR03 set where the lines and wires go first.,"The deleted parts stay on and in the way: the airflow meter cannot stay (the intake tube replaces it), so at least that step is needed."
+Kept: the power-steering pump (BI07), plumbed to the power box when the engine goes in (chassis D-856), and the A/C compressor (BI08) on its bracket, its belt off until the A/C is charged (D-850) [bp_items]","Each deleted part off and bagged, its port plugged, and the power-steering belt off.",,"Done; anything that would not come off, in the words.",DB01 is the engine as it goes in (IN07); DR02 and DR03 set where the lines and wires go first.,"The deleted parts stay on and in the way: the airflow meter cannot stay (the intake tube replaces it), so at least that step is needed."
 CP34,"The opening's outline is marked on the tunnel, checked twice.","Inside the car, carpet back",1 h,"CD09's printed template (Claude's)
 Marker
 Steel tape measure, 5 m / 16 ft, reading in millimetres",,The carpet folded back from the tunnel,"Where the lever lands is RK06; CD09 settled it against J4's tunnel [risks RK06, CD09]",The outline is on the metal and its distance from the firewall matches the template's.,,Done.,CP03 cuts to this line.,The opening is cut by trial fit after the gearbox is in.
@@ -441,9 +483,9 @@ Sockets",,,"Refit in reverse: hoses onto the fittings, then the filler hose [00-
 CP44,"The new 3/8 in feed and 5/16 in return run from the tank to the bay, clipped.",Under the car,3 h,"Line cutter
 Clips",FP03 FP04 FP06,,"New lines end to end; the FB's steel pipes come out (D-646) [parts FP03, FP04]
 DR02 routed them away from the exhaust, 25 mm minimum from it [DR02, CD06]","Both lines in, clipped every 300 mm, capped at the bay end.",,Done.,IN08 joins them at the rail.,Not possible.
-CP48,The radiator is clean inside and holds pressure.,Garage or a radiator shop,"1 h, or a shop's day",,CO01,,"Cap valve 75-105 kPa (11-15 psi); test the cap, then the radiator; any leak is soldered or the radiator replaced [00-CAR SP-052, PR-041]",It holds its test pressure for a minute with no drop.,,Done; the shop's price if used.,The FB's radiator is kept for W1 (D-641).,An untested radiator: a leak shows at the first runs.
-CP49,The radiator and fan are mounted in the bay.,The bay,2 h,Sockets,CO02,,"The radiator may move forward into the 254 mm ahead of it (D-654) [BP07]
-One electric puller on its own relay and fuse (D-468, HO02) [BP07]","Radiator and fan mounted, the fan's plug ready for the leg.",,Done.,IN09 connects the hoses.,Not possible.
+CP49,The radiator and its shroud with the fans are mounted in the bay.,The bay,2 h,Sockets,CO01 CO02,,"The radiator may move forward into the 254 mm ahead of it (D-654) [BP07]
+The shroud's two 12 in fans on their own relay and fuse (D-468, HO02, D-859); their current is measured on the bench for the fuse [parts CO02]
+The pressure cap stays on the radiator; the recovery bottle goes in the left bumper corner (D-847, provisional) [BP07]","Radiator and fan mounted, the fan's plug ready for the leg.",,Done.,IN09 connects the hoses.,Not possible.
 CP51,The leg's wires are cut and laid out on a board as the drawing shows.,Bench,A day,"A board with nails or a harness jig
 Wire cutters
 Labels",,,"The leg's lengths come from DR03; the cavities from K5 and electrical [DR03, K5]
@@ -473,9 +515,16 @@ No Fort Collins shop was found online; ask a local performance shop or use a nat
 CP40,The driveshaft is in.,Under the car,30 min,Torque wrench,,,"Yoke to companion flange 3.5-3.8 m-kg (25-27 ft-lb, 34-37 N·m) [00-CAR SP-173]",Bolted and torqued.,,Done.,The car can drive (TU11).,Not possible.
 IN08,The fuel lines are joined to the engine.,The bay,45 min,,FP05,,Fittings sized against the rail in hand and the pump's top plate [parts FP05],"Feed to the rail, return from the regulator, each clicked and pulled.",,Done.,IN21 pressurises them.,Not possible.
 IN09,The cooling circuit is closed.,The bay,2 h,"Hose clamps
-Knife",CO04 CL01,,"Heater hoses go to the FB core [BP07]
+Knife",CO04 CL01,,"Heater hoses go to the FB core; the hoses are the green silicone set made to the Mishimoto and the reroute (D-858, D-853) [parts CO04]
 The level switch is LD30 / LW49 on L1-S2 11 into the cluster (D-507) [parts CL01]",Every hose on and clamped; the tank mounted.,,Done.,IN17 fills it.,Not possible.
-IN10,"The stub is on the manifold, the upstream O2 and the AEM wideband in their bungs.",Under the car,1 h,,EX02,,W1 runs off the road with the exhaust ending after the O2 bungs (D-648) [parts EX02],"Stub on with a new gasket; both sensors in, their wires clear of the pipe.",,Done.,TU01's tune reads the wideband.,No wideband reading: the base tune cannot be done.
+IN27,"The hydraulic steering works: the pump feeds the power box, the reservoir is full and the air is out.",The bay and under the front,2 h,"Wrenches and AN wrenches
+Drain pan
+A helper to turn the wheel",PS01,"The power box fitted at the chassis overhaul (05-chassis D-856)
+The front wheels off the ground","The BP pump drives the power box chosen for the feel (luxury D-835, chassis D-856) [parts PS01]
+The remote reservoir sits under the cowl with the brake and clutch reservoirs (luxury D-837, D-847) [parts PS01]
+Belt deflection 8-9 mm new; tension 110-132 lb new, 95-110 used [00-CAR SP-7329, SP-7332, SP-7333]
+The steering pump's pressure switch is DV32 on B07 through DP-BHD 89, for idle-up when parking (D-861) [ecu_pins B07]","Lock to lock with no groan or foam, the reservoir level steady, no weep at any fitting after a 10-minute idle.","If it groans, air is left: turn lock to lock slowly with the engine off a dozen times, then again at idle.",Done.,The car steers with assist from the first drive; the idle-up switch tells the ECU when the pump is loaded.,"The steering runs heavy on the power box with no assist, and the pump must not spin dry: its belt stays off."
+IN10,"The stub is on the manifold, the LSU 4.9 wideband in the upstream bung (D-723, D-861) and the downstream bung plugged or holding a 1996-97 engine's O2.",Under the car,1 h,,EX02,,W1 runs off the road with the exhaust ending after the O2 bungs (D-648) [parts EX02],"Stub on with a new gasket; both sensors in, their wires clear of the pipe.",,Done.,TU01's tune reads the wideband.,No wideband reading: the base tune cannot be done.
 IN11,"The clutch pedal moves the slave its full stroke, with no air in the line.",Under the car and the footwell,"1 h, two people","DOT 3 brake fluid
 A clear hose and a bottle
 Wrench for the bleed nipple",,,"DOT 3 fluid [BP10]
@@ -523,7 +572,13 @@ IN25,The emissions parts the test looks for are fitted.,The car,1-2 h,,EM02,,"A 
 The canister is the FB's or a yard Miata's [bp_items BI33]",Each part fitted and plugged.,,Done.,TU06's test.,The test may fail (RK15).
 TU03,The car is proven on the road: it stays cool on a hot day and charges with every load on.,"Public roads, once registered for testing or with a trip permit",2 h,Laptop logging,,"Electrical's W2 road circuits and full check done (E29)
 The full exhaust on (IN24)",The W2 alternator is the BP's 65 A until the final 160 A (D-655) [parts AC02],"A log of 30 minutes of driving including a long idle with the fan running and the lights, blower and wipers on.",,Done; the log's name.,TU04's dyno and TU06's test follow.,The dyno and the test go ahead unproven.
-TU04,A professional has refined the map on a dyno.,A dyno shop,Half a day,,,,A professional or dyno tune is planned at W2 [waves W2],The shop's map is loaded and copied to the computer.,,Done; the shop and price.,"Safe, smooth running under load; the base for the turbo stage later.",The car runs on Claude's map from the logs (TU09): workable but less refined; worth reconsidering before the turbo stage.
+TU04,"The map runs the stock BP cleanly everywhere you drive it, refined from your own logs; the dyno waits for the turbo (D-854).","Quiet roads you know, the laptop on the passenger seat",Three or four evenings,"Laptop with the EMU client and its log
+A helper to watch the screen, or the logs read afterwards",,"The car passes TU03's checks: no leaks, steady temperature, the charging good
+A road where 4,000-6,000 rpm in third is legal and safe","The base map was built from Mazda's figures at TU08 [TU08]
+Closed loop runs on the LSU 4.9 through the EMU Black's own controller (D-723, D-861) [CP59]
+Base timing 10 BTDC at 850 rpm; firing order 1-3-4-2 [00-CAR SP-1896, SP-1880]
+The rev limit stays at 7,000 rpm from the first start (dream DRM02) [dream DRM02]
+At about 5,000 ft the BP makes roughly 15% less than its rating [D-630]","Logged lambda within about 2% of target at idle, cruise and part throttle, and full-throttle pulls in third holding the target with no knock count.","If the corrections stay above about 5% in a cell, or anything knocks, stop pulling and send the log - Claude reads it and the cell is changed before the next drive.",Done; the log files' names in the words.,TU06's emissions test is taken on this map; the turbo's dyno tune at W3 starts from it.,"The emissions test is taken on the base map: it may pass, but idle and cruise are rougher than they need be."
 TU05,The wheels are aligned and the corner weights known.,An alignment shop with corner scales,Half a day,,,,The springs were ruled from the weights (DS09); the corner scales check them [DS09],The shop's printout of the alignment and the four corner weights.,,Done; the four corner weights in the words.,DS13 reads the front axle weight there; CP10 changes springs only if needed.,The car drives unaligned after the swap; the springs are not checked.
 DS13,The front corners' weights with the BP in are known.,The shop's printout,5 min,,,,TU05's printout [TU05],Two numbers.,,"Left x right, in lb.",CP10 decides from it whether the springs change.,The springs stay as DS09 ruled.
 CP10,The front springs suit the BP's weight - changed only if needed.,The car or a shop,Half a day if needed,,,,"The car loses about 60-110 lb, mostly behind the front axle; a spring change is unlikely [DS09]","Springs changed if called for, or this row done with nothing changed.",,Done; what was changed.,Ride height and handling.,The springs stay as they are.

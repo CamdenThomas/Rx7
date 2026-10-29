@@ -78,7 +78,7 @@ row("CP05", "Run the clutch line from the master to where the Miata's slave will
     steps=[("Fit at the master", "Snug"), ("Route it", "DR02's path, clips every 300 mm"), ("Cap the end", "")])
 
 row("CP43", "Fit the pump hanger through the tank's top, cut to the tank's depth", st=S10, track=TR, zone="fuel/pump", gate="CP46",
-    brief=B("The Walbro 255 hangs in the tank in its hanger, sealed.", where="Bench, outside", time="2-3 h",
+    brief=B("The Walbro 450 E85 (F90000267) hangs in the tank in its hanger, sealed.", where="Bench, outside", time="2-3 h",
             tools=["Hole saw or the opening as it is", "Drill", "Files", "Fuel-resistant gasket"], parts=["FP01"],
             before=["The tank empty and aired out for a day", "No flame or spark"],
             know=["The tank's top is cut for the hanger (fb_items Fuel tank: modify) [fb_items]", "The opening is DS12's [DS12]",
@@ -103,19 +103,14 @@ row("CP44", "Run the new feed and return lines along the floor, clipped", st=S10
             if_skipped="Not possible."),
     steps=[("Check the old steel pipes are out", "Taken out at CP57"), ("Lay the new lines", "DR02's path"), ("Clip them", "Every 300 mm, cushioned clamps"), ("Join at the tank", "Quick-connects onto the hanger's outlets")])
 
-row("CP48", "Flush the FB radiator and have it pressure-tested", st=S10, track=TR, zone="radiator", gate="CP19",
-    brief=B("The radiator is clean inside and holds pressure.", where="Garage or a radiator shop", time="1 h, or a shop's day", parts=["CO01"],
-            know=["Cap valve 75-105 kPa (11-15 psi); test the cap, then the radiator; any leak is soldered or the radiator replaced [00-CAR SP-052, PR-041]"],
-            why="The FB's radiator is kept for W1 (D-641).", done_when="It holds its test pressure for a minute with no drop.",
-            record="Done; the shop's price if used.", if_skipped="An untested radiator: a leak shows at the first runs."),
-    steps=[("Flush it", "A hose in the top neck until it runs clear"), ("Pressure test", "A shop's tester, or a rented one"), ("Look at the cap", "Replace it if its gasket is cracked")])
+close("CP48", "dropped", "D-852 (2026-10-28): the final aluminium radiator replaces the FB's at W1, so the FB's is not flushed; it leaves the car at CP19")
 
-row("CP49", "Fit the radiator and the puller fan, where CD06 places them", st=S10, track=TR, zone="radiator", gate="CP48 BR22 CP02",
-    brief=B("The radiator and fan are mounted in the bay.", where="The bay", time="2 h", tools=["Sockets"], parts=["CO02"],
-            know=["The radiator may move forward into the 254 mm ahead of it (D-654) [BP07]", "One electric puller on its own relay and fuse (D-468, HO02) [BP07]"],
+row("CP49", "Fit the Mishimoto radiator and its black shroud with the two fans, where CD06 places them (D-859)", st=S10, track=TR, zone="radiator", gate="CP19 BR22 CP02",
+    brief=B("The radiator and its shroud with the fans are mounted in the bay.", where="The bay", time="2 h", tools=["Sockets"], parts=["CO01", "CO02"],
+            know=["The radiator may move forward into the 254 mm ahead of it (D-654) [BP07]", "The shroud's two 12 in fans on their own relay and fuse (D-468, HO02, D-859); their current is measured on the bench for the fuse [parts CO02]", "The pressure cap stays on the radiator; the recovery bottle goes in the left bumper corner (D-847, provisional) [BP07]"],
             why="IN09 connects the hoses.", done_when="Radiator and fan mounted, the fan's plug ready for the leg.", record="Done.",
             if_skipped="Not possible."),
-    steps=[("Radiator in", "At CD06's position"), ("Fan on", "On the engine side, pulling")])
+    steps=[("Radiator in", "At CD06's position"), ("Shroud on", "The Mishimoto shroud with its two fans on the radiator's engine side")])
 
 row("CP51", "Lay out the BP leg on the bench to its drawing, each wire cut to DR03's length", st=S10, track=TR, zone="wiring", gate="DR03 K8 BR29",
     brief=B("The leg's wires are cut and laid out on a board as the drawing shows.", where="Bench", time="A day", tools=["A board with nails or a harness jig", "Wire cutters", "Labels"],
@@ -131,13 +126,14 @@ row("CP52", "Crimp and pin the bay-end connectors onto the leg", st=S10, track=T
             if_skipped="Not possible."),
     steps=[("Crimp each terminal", "Pull-test every one"), ("Pin it", "Into the cavity K8 names"), ("Seal and sleeve", "")])
 
-row("CP53", "Pass the leg through the firewall grommet", st=S10, track=TR, zone="wiring", gate="CP52",
-    note="The grommet is chosen for a 25 mm bundle and the firewall hole follows its datasheet (confirm the bundle before drilling)",
-    brief=B("The leg passes the firewall, sealed.", where="Firewall", time="1 h", tools=["Drill and hole saw for the grommet (if a new hole)"],
-            know=["The grommet is chosen for a 25 mm bundle (confirm the bundle before drilling) [CP09's old note]"],
-            why="CP09 pins the dash ends inside.", done_when="The leg through, the grommet seated.", record="Done; the bundle's measured diameter.",
-            if_skipped="Not possible."),
-    steps=[("Measure the bundle", "Its diameter at the grommet"), ("Drill if needed", "To the grommet's datasheet"), ("Pass and seat it", "")])
+row('CP53', "Bring the leg's bay side to the Engine Bulkhead on the passenger firewall and mate it with its receptacle (DP-BHD; electrical D-803, D-824)", st=S10, track=TR, zone="wiring", gate='CP52',
+    note="The grommet is chosen for a 25 mm bundle and the firewall hole follows its datasheet (confirm the bundle before drilling) · · · 2026-10-23 (electrical D-803): the engine project builds the bay side from the BP's devices to the jump box's bay connector (the firewall bulkhead, electrical D-795); its pinout is written once on electrical's housings (Y162) - CP53's grommet is the jump box · · · · 2026-10-23 (electrical Y159): the grommet is gone - the leg crosses the firewall through the jump box, whose hole and fitting are electrical's (Y156); the connector follows the leg's count (electrical Y162). · · · · 2026-10-23 (electrical Y162, D-808): the engine leg's connector is DP-BHD, one DRB 102-way pair through the jump box's inboard wall - its pinout is electrical's housings / cavities DP-BHD; this side is the plug (DRB16-102SAE). · 2026-10-27 (electrical D-824): the leg's bay side mates the Engine Bulkhead (DP-BHD) on the passenger firewall - its own hole, not the jump box's wall",
+    brief=B("The leg's bay side is mated with the Engine Bulkhead's receptacle (DP-BHD), latched.", where='Engine bay, the passenger firewall at the Engine Bulkhead', time='0.5 h', tools=["None: the Engine Bulkhead, its firewall hole and its cabin side are electrical's (Y156)"], parts=[],
+            before=[], know=["The leg crosses the firewall through the Engine Bulkhead, not a grommet: its bay side ends in the DRB 102-way plug that mates the bulkhead's receptacle, its count set by electrical Y162 [electrical D-803, D-824]"], why="CP09 pins the leg's ends to the Engine Bulkhead's pinout (DP-BHD).", done_when="The leg's bay connector mated with the Engine Bulkhead's receptacle, its latch home and its lock in.",
+            if_not='', record="Done; the leg's length from the Engine Bulkhead to its first breakout.", if_skipped='Not possible.'),
+    steps=[('Lay the bay side to the Engine Bulkhead', "Along the firewall to the Engine Bulkhead's flange, clipped, no strain at the connector", 'It reaches with a drip loop below the connector', ''),
+           ('Mate the connector', "Its key to the receptacle's, pushed home until the latch clicks", 'It does not pull off by hand', ''),
+           ('Lock it', "The connector's secondary lock in; tug-test", 'The lock seated', '')])
 
 row("CP09", "Pin the leg's dash ends to their cavities and fit the EMU Black at the dash", st=S10, track=TR, zone="wiring", gate="CP53 K5",
     note="Pin the dash ends to ls_cavities (D-444) after the bundle has passed the grommet",

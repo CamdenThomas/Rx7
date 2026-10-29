@@ -176,10 +176,10 @@ row("CP18", "Unplug every engine connector and the engine earth - the harness st
            ("Tuck the harness aside", "Tie it back to the firewall")])
 
 row("CP19", "Take out the radiator with its shroud, the fan and fan drive, and the automatic's cooler pipes at the radiator", st=S, track=TR, gate="CP14",
-    brief=B("The radiator is out and safe for its flush and test.", where="The bay", time="1 h", tools=["Sockets", "Pliers", "Drain pan"],
+    brief=B("The FB's radiator is out and boxed: the final aluminium radiator replaces it (D-852).", where="The bay", time="1 h", tools=["Sockets", "Pliers", "Drain pan"],
             know=["Remove the fan and drive, then the radiator and shroud; the automatic's pipes come off the radiator first [00-CAR PR-025.18 to PR-025.20]",
-                  "The FB's radiator is kept, flushed and pressure-tested (D-641) [parts CO01]"],
-            why="CP48 flushes and tests it; the lift needs the room.", done_when="Radiator, shroud and fan out, the radiator standing upright.",
+                  "The FB's radiator is not reused: the Mishimoto replaces it at W1 (D-852, D-859) [parts CO01]"],
+            why="CP49 fits the new radiator; the lift needs the room.", done_when="Radiator, shroud and fan out, the radiator standing upright.",
             record="Done.", if_skipped="Not possible: the 12A cannot clear the radiator."),
     steps=[("Cooler pipes off at the radiator", "Catch the fluid; cap the openings"), ("Fan and drive off", "Four nuts at the pump pulley"),
            ("Shroud and radiator out", "Lift straight up", "", "Fins bend easily: hold it by the tanks")])

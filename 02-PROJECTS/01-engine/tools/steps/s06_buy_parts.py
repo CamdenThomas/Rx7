@@ -25,15 +25,15 @@ def order(id, item, parts, know, why, skip, zone="", gate=G, extra_steps=()):
                ("Keep the receipt", "Note the price in your answer")])
 
 
-order("BR20", "The fuel pump: a Walbro 255 in a universal in-tank hanger", ["FP01"],
-      ["The hanger goes through the tank's top opening measured at DS12 [DS12]", "About 10-13 A at the BP's pressure (confirm on the bench) [parts FP01]"],
+order("BR20", "The fuel pump: a Walbro 450 E85 (F90000267) in a universal in-tank hanger", ["FP01"],
+      ["The hanger goes through the tank's top opening measured at DS12 [DS12]", "About 14 A at 40 psi, toward 17-20 A at boost pressure (confirm on the bench); its run is 10 AWG (electrical D-862) [parts FP01]"],
       "CP43 fits it in the tank.", "The FB keeps no working pump for the BP's fuel pressure: the engine cannot run (W1 needs 38-46 psi, SP-1897).", zone="fuel/pump")
 order("BR21", "The fuel lines: 3/8 in feed and 5/16 in return in nylon EFI line, the fittings and the clips", ["FP03", "FP04", "FP05", "FP06"],
       ["New lines end to end; the FB's steel pipes come out (D-646) [parts FP03, FP04]", "Line length is 1.5 x the route, which is not measured [parts FP03]"],
       "CP44 runs the lines; IN08 connects them at the rail.", "Not possible: the engine needs fuel from the tank.", zone="fuel/lines")
-order("BR22", "The cooling parts: the puller fan, the hoses, the expansion tank and its level switch, and the radiator's flush and pressure test", ["CO01", "CO02", "CO04", "CL01"],
-      ["The FB's own radiator is kept, flushed and tested (D-641) [parts CO01]", "The level switch closes to ground with the float up (D-501, D-507) [parts CL01]"],
-      "CP48-CP49 and IN09 fit them.", "Not possible: the engine needs cooling.", zone="radiator")
+order("BR22", "The cooling parts: the Mishimoto radiator and its black fan shroud (D-859), the green silicone hoses (D-858), the recovery bottle and its level switch, the reroute kit (D-853)", ["CO01", "CO02", "CO04", "CL01", "CO05"],
+      ["The final aluminium radiator replaces the FB's at W1 (D-852): Mishimoto MMRAD-MIA-90 with its shroud MMFS-MIA-90 (D-859) [parts CO01, CO02]", "The hoses are a special order matched to the paint; a sample is checked against the spray-out card first (D-858) [parts CO04]", "The reroute kit is chosen at BP07 once CD06 shows which neck clears the firewall [parts CO05]", "The level switch closes to ground with the float up (D-501, D-507) [parts CL01]"],
+      "CP49 and IN09 fit them.", "Not possible: the engine needs cooling.", zone="radiator")
 order("BR23", "The intake parts: the cone filter and tube, the intake air temperature sensor, the linear throttle sensor and the throttle cable", ["AI01", "AI02", "AI03", "AI05"],
       ["The vane airflow meter is deleted; a separate IAT goes in the tube (bp_items BI19) [parts AI03]", "The M/T throttle sensor is an idle switch only and is replaced by a linear one (D-637) [parts AI02]"],
       "RB06 fits the TPS; IN12 and IN13 fit the cable, the tube and the IAT.", "Without the linear TPS and the IAT the EMU Black cannot fuel the engine properly: not skippable.", zone="intake")
@@ -70,8 +70,8 @@ order("BR28", "The service parts: oil and filter, plugs, thermostat and gasket, 
        "Gear oil 2.0 L, 75W-90 GL-4 [00-CAR SP-1908]", "The tee's thread is BD37's reading [BD37]"],
       "Stage 08's service uses every one.", "The engine is run on the delivered oil, plugs and thermostat: cheap parts, the one part that cooks an engine is the thermostat (RB12).", zone="bp")
 order("BR29", "The engine computer and its plug: the EMU Black and the seventh plug pair", ["EC01", "EL01"],
-      ["The EMU Black with its MAP sensor; the AEM 30-0300 already in the car stays the wideband (D-650) [parts EC01]",
-       "The seventh plug L1-S7 at the PMU box carries the optional engine wires (D-500, D-506) [parts EL01]",
+      ["The EMU Black with its MAP sensor and its own wideband controller for the LSU 4.9; the AEM gauge retires (D-723, CP59) [parts EC01]",
+       "The seventh plug L1-S7 at the FRB carries the optional engine wires (D-500, D-506) [parts EL01]",
        "The rusEFI uaEFI 121 is option OP97, weighed at buying (D-650) [options OP97]"],
       "CP09 fits the ECU; TU08 builds its base map.", "Without an engine computer the BP cannot run.", zone="wiring",
       extra_steps=[("Weigh the option", "Claude's note on OP97 against the EMU Black, in the cart")])
