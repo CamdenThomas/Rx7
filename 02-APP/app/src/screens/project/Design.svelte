@@ -39,9 +39,11 @@
     type Part,
     type Scene,
     type Selection,
+    type Place,
     type Toggles,
     type Wire,
   } from '../../lib/design';
+  import { app } from '../../lib/app.svelte';
   import type { LoadState, Mode } from '../../lib/designView';
   import { href } from '../../lib/router.svelte';
 
@@ -154,6 +156,48 @@
   const wireCount = $derived(scene ? scene.wires.filter((w) => w.kind !== 'inside').length : 0);
   const wireOf = (code: string, cav: string) => scene?.wires.find((w) => w.housing === code && String(w.cav) === cav && w.kind !== 'splice');
   const legName = (lid: string) => scene?.legs.find((l) => l.id === lid)?.name ?? lid;
+
+  // Move by steps and Save place (02-APP M3D3, 02-electrical D-520): a top-level part of a
+  // project whose parts table keeps a place; nudged by buttons or keys, never dragged; the
+  // saved place is an inbox answer (kind place) the apply playbook writes into its row.
+  const canPlace = $derived(!!app.area(area)?.tables.find((t) => t.name === 'parts')?.columns.some((c) => c.column === 'place'));
+  const movable = $derived(!id && canPlace && !!selPart && !selPart.parent && !isConnector(selPart));
+  const STEPS = [1, 10, 100] as const;
+  let step = $state<number>(10);
+  let trial = $state<{ id: string; place: Place } | null>(null);
+  let saving = $state(false);
+  $effect(() => {
+    // a new selection lets the tried place go
+    void selection;
+    trial = null;
+  });
+  const placeNow = $derived(selPart ? (trial && trial.id === selPart.id ? trial.place : selPart.place) : null);
+  const round = (v: number) => Math.round(v * 10) / 10;
+  function nudge(axis: keyof Place, by: number) {
+    if (!selPart || !placeNow) return;
+    const next = { ...placeNow, [axis]: round(placeNow[axis] + by) } as Place;
+    for (const k of ['rx', 'ry', 'rz'] as const) next[k] = ((((next[k] + 180) % 360) + 360) % 360) - 180;
+    trial = { id: selPart.id, place: next };
+  }
+  function moveKey(e: KeyboardEvent) {
+    if (!movable) return;
+    const k = e.key;
+    const map: Record<string, [keyof Place, number]> = {
+      ArrowLeft: ['x', -step], ArrowRight: ['x', step], ArrowDown: ['y', -step], ArrowUp: ['y', step], PageDown: ['z', -step], PageUp: ['z', step],
+    };
+    if (map[k]) {
+      e.preventDefault();
+      nudge(map[k][0], map[k][1]);
+    }
+  }
+  const placeText = (p: Place) => `${p.x} ${p.y} ${p.z} ${p.rx} ${p.ry} ${p.rz}`;
+  async function savePlace() {
+    if (!selPart || !trial || trial.id !== selPart.id) return;
+    saving = true;
+    const out = await app.save({ area, target: selPart.id, kind: 'place', choice: placeText(trial.place), text: '', context: `moved from ${placeText(selPart.place)} on the Design page` });
+    saving = false;
+    if (out) trial = null;
+  }
 
   let viewEl = $state<HTMLElement>();
   function choose(next: Selection) {
@@ -497,6 +541,7 @@
             {selection}
             {toggles}
             {hiddenParts}
+            {trial}
             onpick={choose}
             onstatus={(pid, s) => (status = { ...status, [pid]: s })}
           />
@@ -541,6 +586,35 @@
             {@render partFacts(selPart)}
             <a class="btn cool" href={href({ name: 'design', area, id: selPart.id })}>{selPart.kind === 'pcb' ? 'The board alone' : 'This part alone'} <ChevronRight size={16} /></a>
           </section>
+          {#if movable && placeNow}
+            <div class="panel move" role="toolbar" aria-label="Move this part" tabindex="0" onkeydown={moveKey}>
+              <div class="row-main"><strong>Move it</strong>{#if trial}<span class="chip accent">not saved</span>{/if}</div>
+              <div class="steps" role="group" aria-label="Step">
+                {#each STEPS as s (s)}
+                  <button class="btn" class:cool={step === s} aria-pressed={step === s} onclick={() => (step = s)}>{s} mm</button>
+                {/each}
+              </div>
+              <div class="axes">
+                {#each [['x', 'Along the car (x)'], ['y', 'Across (y)'], ['z', 'Up (z)']] as [ax, label] (ax)}
+                  <span class="lbl">{label}</span>
+                  <button class="btn icon" aria-label="{label} minus {step} mm" onclick={() => nudge(ax as keyof Place, -step)}>−</button>
+                  <span class="mono val">{placeNow[ax as keyof Place]}</span>
+                  <button class="btn icon" aria-label="{label} plus {step} mm" onclick={() => nudge(ax as keyof Place, step)}>+</button>
+                {/each}
+                {#each [['rx', 'Turn about x'], ['ry', 'Turn about y'], ['rz', 'Turn about z']] as [ax, label] (ax)}
+                  <span class="lbl">{label}</span>
+                  <button class="btn icon" aria-label="{label} minus 5 degrees" onclick={() => nudge(ax as keyof Place, -5)}>−</button>
+                  <span class="mono val">{placeNow[ax as keyof Place]}°</span>
+                  <button class="btn icon" aria-label="{label} plus 5 degrees" onclick={() => nudge(ax as keyof Place, 5)}>+</button>
+                {/each}
+              </div>
+              <p class="faint small">Arrow keys move along x and y, Page Up and Down along z, by the step. The place stays to confirm until it is measured.</p>
+              <div class="row-actions">
+                <button class="btn" disabled={!trial} onclick={() => (trial = null)}>Put it back</button>
+                <button class="btn primary" disabled={!trial || saving} onclick={savePlace}>{saving ? 'Saving…' : 'Save place'}</button>
+              </div>
+            </div>
+          {/if}
         {:else if selLink}
           <section class="panel picked" aria-label="Isolated link">
             {@render linkRow(selLink)}
@@ -1065,5 +1139,38 @@
     .facts dd {
       margin-bottom: 6px;
     }
+  }
+  .move {
+    padding: 14px 16px;
+    margin-top: 12px;
+    outline: none;
+  }
+  .move:focus-visible {
+    border-color: var(--sky);
+  }
+  .move .steps {
+    display: flex;
+    gap: 6px;
+    margin: 8px 0;
+  }
+  .move .axes {
+    display: grid;
+    grid-template-columns: 1fr auto 72px auto;
+    gap: 6px 8px;
+    align-items: center;
+  }
+  .move .val {
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+  .move .lbl {
+    font-size: 13px;
+    color: var(--text-3);
+  }
+  .move .row-actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    margin-top: 8px;
   }
 </style>

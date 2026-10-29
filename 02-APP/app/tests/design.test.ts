@@ -153,6 +153,15 @@ describe('the frames', () => {
     near(new Vector3(60, 0, 2).applyMatrix4(worldMatrix(s, 'cu-carrier')), -200, 460, 612);
     near(new Vector3(60, 0, 2).applyMatrix4(matrixUnder(s, 'cu-carrier', 'control-unit')), 0, 60, 12);
   });
+  it('a place tried on a top-level part carries its children with it (02-APP M3D3)', () => {
+    const top = s.parts.find((p) => p.id === 'control-unit')!;
+    const moved = { ...top.place, x: top.place.x + 100, rz: top.place.rz + 5 };
+    const delta = placeMatrix(moved).multiply(placeMatrix(top.place).invert());
+    const s2 = { ...s, parts: s.parts.map((p) => (p.id === top.id ? { ...p, place: moved } : p)) };
+    const a = new Vector3(60, 0, 2).applyMatrix4(worldMatrix(s, 'cu-carrier').premultiply(delta));
+    const b = new Vector3(60, 0, 2).applyMatrix4(worldMatrix(s2, 'cu-carrier'));
+    near(a, b.x, b.y, b.z);
+  });
 });
 
 describe('the links', () => {

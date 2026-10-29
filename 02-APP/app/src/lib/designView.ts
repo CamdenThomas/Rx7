@@ -47,6 +47,7 @@ import {
   partById,
   type Focus,
   type Part,
+  type Place,
   type Scene,
   type Selection,
   type Toggles,
@@ -656,6 +657,32 @@ export class DesignView {
   setDimmed(ids: Set<string>) {
     this.dimmed = new Set(ids);
     this.applyFocus();
+  }
+
+  private trialIds = new Set<string>();
+  /** A place being tried on the Design page (02-APP M3D3): a top-level part and everything inside
+   *  it drawn at `place` instead of its own, until it is saved or let go. A view only. */
+  setTrial(id: string | null, place: Place | null) {
+    for (const t of this.trialIds) {
+      const e = this.parts.get(t);
+      if (e) {
+        e.group.matrix.copy(e.base);
+        e.group.matrixWorldNeedsUpdate = true;
+      }
+    }
+    this.trialIds.clear();
+    const p = id ? partById(this.s, id) : undefined;
+    if (p && place && !p.parent) {
+      const delta = placeMatrix(place).multiply(placeMatrix(p.place).invert());
+      for (const fid of family(this.s, p.id)) {
+        const e = this.parts.get(fid);
+        if (!e) continue;
+        e.group.matrix.copy(e.base).premultiply(delta);
+        e.group.matrixWorldNeedsUpdate = true;
+        this.trialIds.add(fid);
+      }
+    }
+    this.request();
   }
 
   /** Taken apart (0 assembled, 1 every part moved by its `apart`, riding on what carries it;

@@ -8,7 +8,7 @@
 -->
 <script lang="ts">
   import { onMount } from 'svelte';
-  import type { Scene, Selection, Toggles } from '../lib/design';
+  import type { Place, Scene, Selection, Toggles } from '../lib/design';
   import type { DesignView, LoadState, Mode } from '../lib/designView';
 
   let {
@@ -23,6 +23,7 @@
     dimmed,
     hiddenParts,
     explode = 0,
+    trial = null,
     onpick,
     onstatus,
     onnodes,
@@ -42,6 +43,8 @@
     hiddenParts?: Set<string>;
     /** a box's page pulled apart, 0 to 1 */
     explode?: number;
+    /** a place being tried for one top-level part (02-APP M3D3), drawn until saved or let go */
+    trial?: { id: string; place: Place } | null;
     onpick?: (sel: Selection) => void;
     onstatus?: (id: string, s: LoadState) => void;
     onnodes?: (found: { case: boolean; inside: boolean }) => void;
@@ -106,6 +109,11 @@
   $effect(() => {
     const x = explode;
     if (mode.kind !== 'assembly') view?.setExplode(x);
+  });
+
+  $effect(() => {
+    const t = trial;
+    view?.setTrial(t?.id ?? null, t?.place ?? null);
   });
 
   /** Frame the view again; `all` takes in every far end of the harness too. */
