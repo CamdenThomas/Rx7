@@ -1279,3 +1279,8 @@ His words, 2026-10-28, in chat: ""please factor that plan in full to through the
 - **02.49:** whether the PMU-24 is already in hand. No row prices it or says it is owned.
 
 **In the data:** the rows named above, and the harness diagrams rebuilt for the cavity change."
+D-861,,"Drop the upstream narrowband O2: the LSU 4.9 closes the loop, the freed inputs go to the second IAT, the after-run pump and the steering switch",2026-10-28,standing,,,01.87,,"**Block 01.87 is ruled (a): drop the upstream narrowband O2 (DV11); the LSU 4.9 on the EMU Black's own controller (D-723) closes the loop from the upstream bung.**
+
+His answer (desktop, 2026-10-28), choice a, no words added. Option (a) in full: ""Drop the upstream narrowband O2 (DV11). The LSU 4.9 on the EMU Black's own controller (D-723) sits in the upstream bung and closes the loop on its own. This frees Analog #1 (B31) for the second intake-air sensor and AUX1 (G21, its heater) for the after-run pump. The steering pump's pressure switch goes on Camsync #2 (B07) used as a switch, or on the PMU's spare A7 sent to the ECU on CAN, whichever the EMU Black accepts (confirm in its manual). Saves the sensor, about 40-60. Whether the referee wants a factory upstream sensor on a 1994-95 engine is confirm; a tailpipe test does not read it.""
+
+Consequences in the data: B31 becomes the second intake-air sensor (DV23) and B37 is the A/C pressure alone; G21 drives the after-run pump (DV29); the steering switch (DV32) goes on B07 (Camsync #2 as a switch) or the PMU's A7 on CAN, confirm in the EMU Black manual; DV11 leaves the leg. The referee question stays confirm: if a factory upstream sensor is required, this is reopened by a new block."
