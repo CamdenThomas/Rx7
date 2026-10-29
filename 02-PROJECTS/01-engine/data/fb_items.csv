@@ -5,7 +5,7 @@ FI003,bp,PT003,Oil filter,out,"Leaves with the 12A: kept as a spare set, sold or
 FI004,bp,PT004,Oil pressure sender,out,"Leaves with the 12A: kept as a spare set, sold or scrapped"
 FI005,bp,PT005,Alternator belt,out,"Leaves with the 12A: kept as a spare set, sold or scrapped"
 FI006,intake,PT006,Weber 45 DCOE carburettor kit,out,"Carburettor equipment, gone with fuel injection"
-FI007,fuel/pump,PT007,Fuel pump,out,The Walbro 255 in the tank replaces the external Carter (D-641)
+FI007,fuel/pump,PT007,Fuel pump,out,The Walbro 450 E85 (F90000267) in the tank replaces the external Carter (D-829)
 FI008,fuel/lines,PT008,Fuel pressure regulator,out,The BP's own regulator on its rail (D-630)
 FI009,fuel/lines,PT009,Fuel filter,out,A new EFI-rated filter (BP08)
 FI010,fuel/tank,PT010,Fuel cut-off,keep,
@@ -134,7 +134,7 @@ FI132,exhaust,PT163,Canister purge valve,out,The BP's purge solenoid run by the 
 FI133,intake,PT164,Accelerator pedal and arm,keep,
 FI134,intake,PT165,Accelerator pedal pad,keep,
 FI135,intake,PT166,Accelerator cable,check,Reused or replaced to reach the BP's throttle body (DR04)
-FI136,fuel/tank,PT167,Fuel tank,modify,"Its top is cut for the Walbro 255's hanger (DS12, CP06)"
+FI136,fuel/tank,PT167,Fuel tank,modify,"Its top is cut for the Walbro 450 E85 (F90000267)'s hanger (DS12, CP06)"
 FI137,fuel/tank,PT168,"Fuel tank bands, left and right",keep,
 FI138,fuel/tank,PT169,Fuel gauge sender unit,keep,
 FI139,fuel/tank,PT170,Fuel filler pipe,keep,
@@ -161,9 +161,9 @@ FI159,radiator,PT191,Cooling fan and fan drive,out,"The 12A's pump, fan and ther
 FI160,radiator,PT192,Cooling fan,out,"The 12A's pump, fan and thermostat; the BP has its own"
 FI161,radiator,PT193,Fan drive (viscous coupling),out,"The 12A's pump, fan and thermostat; the BP has its own"
 FI162,radiator,PT194,Thermostat cover,out,"The 12A's pump, fan and thermostat; the BP has its own"
-FI163,radiator,PT195,Coolant sub tank,check,"The expansion tank with its level switch (D-501, D-507); the FB's tank and sensor are kept if they serve (BP07)"
-FI164,radiator,PT196,Coolant sub tank cap,check,"The expansion tank with its level switch (D-501, D-507); the FB's tank and sensor are kept if they serve (BP07)"
-FI165,radiator,PT197,Coolant sub tank hose,check,"The expansion tank with its level switch (D-501, D-507); the FB's tank and sensor are kept if they serve (BP07)"
+FI163,radiator,PT195,Coolant sub tank,check,"The recovery bottle with its level switch in the left bumper corner (D-501, D-507, D-847); the FB's tank and sensor are kept only if they serve (BP07)"
+FI164,radiator,PT196,Coolant sub tank cap,check,"The recovery bottle with its level switch in the left bumper corner (D-501, D-507, D-847); the FB's tank and sensor are kept only if they serve (BP07)"
+FI165,radiator,PT197,Coolant sub tank hose,check,"The recovery bottle with its level switch in the left bumper corner (D-501, D-507, D-847); the FB's tank and sensor are kept only if they serve (BP07)"
 FI166,bp/oil,PT198,Engine oil cooler,out,The 12A's cooler and lines; the BP has its own coolant-to-oil cooler (bp_items BI14)
 FI167,bp/oil,PT199,Oil cooler thermo pellet (bypass valve),out,The 12A's cooler and lines; the BP has its own coolant-to-oil cooler (bp_items BI14)
 FI168,bp/oil,PT200,Oil cooler hose (1011-14-720),out,The 12A's cooler and lines; the BP has its own coolant-to-oil cooler (bp_items BI14)
@@ -177,8 +177,8 @@ FI175,bp,PT261,Distributor condenser,out,The 12A's ignition; the BP's coil pack 
 FI176,bp,PT262,Distributor drive coupling set,out,The 12A's ignition; the BP's coil pack and the ECU replace it
 FI177,bp,PT263,Distributor contact,out,The 12A's ignition; the BP's coil pack and the ECU replace it
 FI178,bp/oil,PT291,Oil level sensor,out,A 12A sensor
-FI179,radiator,PT292,Coolant level sensor,check,"The expansion tank with its level switch (D-501, D-507); the FB's tank and sensor are kept if they serve (BP07)"
-FI180,radiator,PT293,Coolant level warning unit,check,"The expansion tank with its level switch (D-501, D-507); the FB's tank and sensor are kept if they serve (BP07)"
+FI179,radiator,PT292,Coolant level sensor,check,"The recovery bottle with its level switch in the left bumper corner (D-501, D-507, D-847); the FB's tank and sensor are kept only if they serve (BP07)"
+FI180,radiator,PT293,Coolant level warning unit,check,"The recovery bottle with its level switch in the left bumper corner (D-501, D-507, D-847); the FB's tank and sensor are kept only if they serve (BP07)"
 FI181,bp,PT294,Temperature switch,out,"Leaves with the 12A: kept as a spare set, sold or scrapped"
 FI182,bp,PT295,Thermo switch (18 890),out,"Leaves with the 12A: kept as a spare set, sold or scrapped"
 FI183,bp,PT296,Emission control unit,out,"Leaves with the 12A: kept as a spare set, sold or scrapped"

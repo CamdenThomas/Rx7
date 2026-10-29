@@ -1251,3 +1251,31 @@ His words, 2026-10-28, in chat: ""Mishimoto radiator + Mishimoto black shroud (R
 - the AEM tank's fit in the corner, and its failsafe wiring to B36.
 
 Runners-up PK002, PK004, PK006 and PK008 are unused. The powder coaters (PK009, PK010) wait on his call."
+D-860,,"The dream factored through every project: 62 stale cells rewritten (the E85 pump, the cooling, the alternator, the wideband, the FRB board's wave), four missing engine devices, five CAN fields for the display, CAD and app rows; three questions raised (02.48, 01.87, 02.49)",2026-10-28,standing,,,,,"**The dream plan factored through every project, a scan for stale facts, and the holes it found.** The reads were one pass by the one session, not independent reviewers (the review playbook's rule since 2026-10-13).
+
+His words, 2026-10-28, in chat: ""please factor that plan in full to through the repository everydetail, then do a full scan to find and remove any stale unformation then find any ne holes (i suspect some exist in the electrical with the new part choises) find any holes in can and any detail needed for the any of the projects"".
+
+**Stale facts rewritten (62 cells, small, §3):**
+- **The fuel pump** is the E85 Walbro 450 (F90000267) of D-829 everywhere: FP01, HO12, BP08, BR20 with its brief, CP43, M26, DS12, the fuel/pump zone, FI007 and FI136. In electrical: LD11, pin O5, DV34, E22 with its step E22.05, and E32. Its current is about 14 A at 40 psi, toward 17-20 A at boost, where the 255's was 10-13 A. Pin O5's text no longer names the K13 relay that D-815 removed.
+- **Cooling** follows D-852, D-853 and D-859: BP07, BR22 with its brief, CP19, CP49, M12, M13, IN09 with its step, CL01, CO04, the radiator zone, five fb_items, DRM18, DRM65 and electrical's DP-BHD 16. The tank is a recovery bottle (D-847). CP48, the FB radiator's flush, is dropped because the FB's radiator is no longer used.
+- **Smaller fixes:**
+  - DS02 notes that the pan comes off on the stand (D-851).
+  - EC01 has the wideband on the EMU Black's own pins (D-723).
+  - DV16 and BI06 name the BP's alternator, then the 160 A unit, not the FD 100 A of superseded D-633.
+  - HO13's story ends at D-850.
+  - The black-silicone notes now say green (D-858).
+  - The engine's goal line describes the five waves.
+- **The FRB board** (electrical P305) moves from W3 to W1, because electrical's W1 builds the FRB with its board.
+- **00-CAR's steering plan** (P-004) says a power box replaces the manual box.
+
+**Holes found and filled (small, §3):**
+- **Engine devices.** Four were missing: the after-run pump (DV29), the knock sensor (DV30), the EGT probe (DV31), and the steering pump's pressure switch (DV32). DV32 is needed from W1, because hydraulic steering is plumbed then. Ten new crossing conductors are on K5's note.
+- **CAN.** The display's engine page (DRM71) wants five ECU stream fields that electrical never declared: fuel pressure, EGT 1, flags 1, ethanol content and the boost target. They are now can_fields, read from 00-CAR's EMU Black specs. The fuel pressure's byte is placed by elimination and marked confirm, and whether the water-methanol failsafe shows in flags 1 is confirm.
+- **Electrical's sweep** of every dream load is Y202. The CAD has five new jobs (CX47-CX51): the nose stack, the reroute against the firewall, the low turbo's drain, the power box, and the cowl and corner tanks. The app has a Dream page row (P56). Luxury C09 and chassis A05 carry their links.
+
+**Holes that are his (blocks):**
+- **02.48:** the 450 pump's 12 AWG rear run against its boost-pressure draw.
+- **01.87:** the EMU Black's inputs are over-subscribed. The steering switch has no input, and the second intake-air sensor and the A/C pressure share one.
+- **02.49:** whether the PMU-24 is already in hand. No row prices it or says it is owned.
+
+**In the data:** the rows named above, and the harness diagrams rebuilt for the cavity change."

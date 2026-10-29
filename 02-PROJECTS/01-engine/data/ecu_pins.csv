@@ -1,7 +1,7 @@
 id,connector,pin,function,use,device,wave,note
 B01,black39,1,Ignition coil #5,,,W3,Spare
-B02,black39,2,EGT in #1,Turbo stage exhaust temperature,,W3,Spare until the turbo
-B03,black39,3,Knock Sensor in #1,"Knock sensor, turbo stage",,W3,The NA BP has none; a knock sensor comes with boost
+B02,black39,2,EGT in #1,Turbo stage exhaust temperature,DV31,W3,Spare until the turbo
+B03,black39,3,Knock Sensor in #1,"Knock sensor, turbo stage",DV30,W3,The NA BP has none; a knock sensor comes with boost
 B04,black39,4,Analog In #2,Oil pressure sensor - read by the ECU alone since electrical D-683 (the PMU's A7 tap is gone),DV14,W1,0-5 V transducer on the ECU's +5 V (B26) and sensor ground (B29); the display shows the stream's value (0x602 byte 4)
 B05,black39,5,CLT In,Coolant temperature sensor,DV08,W1,"Mazda's curve: 2.21-2.69 kOhm at 20 C, 0.287-0.349 at 80 C (SP-1899)"
 B06,black39,6,WBO Vs,,,W1,Spare: the AEM 30-0300 is the wideband (D-650)
@@ -35,7 +35,7 @@ B33,black39,33,WBO VGND,,,W1,Spare
 B34,black39,34,+5V supply,"Sensor supply, spare",,W1,
 B35,black39,35,Analog In #5,"Oil temperature, turbo stage",DV15,W3,Wired and plugged now
 B36,black39,36,Switch #3 In,"A/C request, luxury stage",,W3,"Or the DCU's request on CAN (D-489) · the A/C request travels on CAN (D-489), so this input is the water-methanol failsafe at the turbo stage (DV25, dream DRM32, D-830) unless K5 keeps it for the request"
-B37,black39,37,Analog In #6,"A/C pressure, or the second IAT at the turbo stage",DV23,W3,One of the two; the other moves to the PMU or CAN - decided when the turbo and the A/C are planned
+B37,black39,37,Analog In #6,"A/C pressure, or the second IAT at the turbo stage",DV23,W3,"One of the two; the other moves to the PMU or CAN - decided when the turbo and the A/C are planned · block 01.87: the A/C came back (D-850), so the A/C pressure and the second IAT both want this input"
 B38,black39,38,Sensor Ground,"Sensor ground: CLT, IAT, O2",,W1,
 B39,black39,39,Sensor Ground,"Sensor ground, spare",,W1,
 G01,grey24,1,Ignition coil #6,,,W3,Spare
