@@ -343,7 +343,7 @@ DP-BHD 74,DP-BHD,74,"EGR solenoids and function sensor, conductor 4 of 7 - if th
 DP-BHD 75,DP-BHD,75,"EGR solenoids and function sensor, conductor 5 of 7 - if the engine has EGR (01-engine DV13)",,the EMU Black's pins if fitted (01-engine bp_items BI32),,,RESERVED,,,16,,
 DP-BHD 76,DP-BHD,76,"EGR solenoids and function sensor, conductor 6 of 7 - if the engine has EGR (01-engine DV13)",,the EMU Black's pins if fitted (01-engine bp_items BI32),,,RESERVED,,,16,,
 DP-BHD 77,DP-BHD,77,"EGR solenoids and function sensor, conductor 7 of 7 - if the engine has EGR (01-engine DV13)",,the EMU Black's pins if fitted (01-engine bp_items BI32),,,RESERVED,,,16,,
-DP-BHD 78,DP-BHD,78,"Exhaust temperature (turbo stage), conductor 1 of 2",,the EMU Black's EGT input B02 (01-engine),,,RESERVED,,,16,,
+DP-BHD 78,DP-BHD,78,"Exhaust temperature (turbo stage), conductor 1 of 2",,"the EMU Black's EGT input B02 (01-engine) · a K-type thermocouple through the DRB's copper contacts adds a junction at each contact; both sit at the bulkhead's one temperature, so their errors cancel (the law of intermediate metals) - acceptable, confirm against a reference probe at the dyno",,,RESERVED,,,16,,
 DP-BHD 79,DP-BHD,79,"Exhaust temperature (turbo stage), conductor 2 of 2",,the EMU Black's EGT input B02 (01-engine),,,RESERVED,,,16,,
 DP-BHD 80,DP-BHD,80,Washer pump - K12 87,K12 87,DP-FRB 65's run carried on through the engine leg (D-812),14,ORN,LIVE,"Washer motor D-01, terminal LB - the engine leg from the Engine Bulkhead, along the cowl (D-812)",RT09,16,,
 DP-BHD 81,DP-BHD,81,Wiper low - O8,O8,the PMU-24's pin 9 (WIPE_LOW) through the Engine Bulkhead (D-812),14,ORN,LIVE,"Wiper motor D-02, terminal LW (D-812)",RT09,16,,
