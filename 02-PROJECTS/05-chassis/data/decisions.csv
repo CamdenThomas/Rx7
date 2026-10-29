@@ -12,3 +12,14 @@ The boundary:
 - Luxury (04-luxury): power steering (D-636) - not this project's; the steering box ruling here must not foreclose it (a block option that does is marked so).
 
 Nothing is bought by this project until a block rules it; nothing on the car moves before the engine's CP21. 00-CAR planned P-003 and P-004 name this project as their home; K-004, K-005 and K-006 say so in their status."
+D-833,,"Brake assist is an electric Bosch iBooster on a made bracket, proven on the bench first; the compact vacuum booster is the fallback (block 05.04 d)",2026-10-28,standing,,,05.04,,"**Brake assist on the finished car is an electric Bosch iBooster on a made bracket (block 05.04, option d): no vacuum, no hydraulic lines, a mechanical push-through if its power fails, the bias by the FB's proportioning valve. The car's brakes stay as they are through W1 and W2; the booster comes with the luxury stage's firewall work.**
+
+His words, 2026-10-28, in chat: he chose ""Electric iBooster"", and on the same screen: ""i am leaning for electric brakes but barely"". Reading: the click is the ruling; the hesitation is why A06 proves the unit on the bench and at walking pace before any money goes into the car around it, and why the compact vacuum booster (option b) stays the named fallback if the proof fails.
+
+**What follows.**
+- A06 (agent, this project): the donor generation - the Gen 1 runs standalone in fail-safe mode on four wires per a builder's account (gt40s.com, read 2026-10-28), the Gen 2 (Tesla Model 3, 1044671-00-E) is confirm; its master bore against the FB's front calipers and rear drums, and the rear discs at the turbo stage (P-005); the bracket and the pushrod to the FB brake pedal (the pedal box is W1's CL02 in the engine project - the brake pedal is kept so the pushrod meets it); the proportioning valve; the fused 30-40 A feed with constant, ignition and ground; the bench proof; then the parts round.
+- Electrical: the feed is new W3 scope for 02-electrical (its row is added with this ruling).
+- The engine's dream row DRM49 is rewritten; W1 re-makes the booster hose to the BP's manifold with a check valve as before.
+- The FB's own booster (00-CAR PT052) stays on the car until the iBooster is proven, then is sold or kept as the fallback's core.
+
+Closes 05.04."
