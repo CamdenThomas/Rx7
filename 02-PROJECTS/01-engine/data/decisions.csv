@@ -1064,7 +1064,7 @@ His words, 2026-10-28, in chat: ""help me day dream in chat for a while as a pla
 **Not ruled:** everything the six blocks ask; the steering (C12, A03); the hood (D-425); where the water-methanol tank and the expansion tank go (the CAD).
 
 **In the data:** zones bay; dream DRM49-DRM62, DRM21 `ruled`; work BP07 note (the reroute clearance); 04-luxury work C11 note; 05-chassis work A03 note; blocks 04.15, 04.16, 04.17, 01.76, 01.77, 05.04."
-D-832,,"The A/C compressor is a 12 V electric unit off the engine; the Miata compressor, bracket and belt come off at W1 and are boxed (block 01.75 b)",2026-10-28,standing,,,01.75,,"**The air-conditioning compressor is a 12 V electric scroll unit off the engine (block 01.75, option b). The Miata compressor, its bracket and its belt come off the BP at W1 and are kept boxed until the electric system runs, then sold. The engine's nose keeps the alternator's belt and, until C12 rules the steering, the power-steering pump's.**
+D-832,,"The A/C compressor is a 12 V electric unit off the engine; the Miata compressor, bracket and belt come off at W1 and are boxed (block 01.75 b)",2026-10-28,superseded,,D-850,01.75,,"**The air-conditioning compressor is a 12 V electric scroll unit off the engine (block 01.75, option b). The Miata compressor, its bracket and its belt come off the BP at W1 and are kept boxed until the electric system runs, then sold. The engine's nose keeps the alternator's belt and, until C12 rules the steering, the power-steering pump's.**
 
 His words, 2026-10-28, in chat: he chose ""12 V electric compressor"", and on the same screen: ""how much will i actually be sacraficing driving feel with electric steering to make the engine only one belt"" - the one-belt engine is the motive.
 
@@ -1122,3 +1122,27 @@ His words, 2026-10-28, in chat: ""okay those will stay temporary for now, for th
 5. Luxury systems: the hydraulic steering box, the brake booster, the A/C, the hidden lighting.
 
 **In the data:** dream DRM65-DRM69; notes on DRM14, DRM20, DRM32, DRM49, DRM50, DRM54; risks RK18; work DR08's note; blocks 01.79, 01.80."
+D-849,,"The crankcase stays closed with an air-oil separator draining to the pan, one-way valves, clean gas only to the manifold, the breather to the turbo inlet, -10 AN (block 01.79 a)",2026-10-28,standing,,,01.79,,"**The crankcase stays closed, with an air-oil separator (block 01.79, option a).**
+- Both crankcase lines run through a baffled separator can that drains its oil back to the pan.
+- Each line has a one-way check valve, so boost never pushes into the crankcase.
+- The PCV valve's line carries only oil-free gas to the manifold, and the breather goes to the turbo inlet after the filter (at W1, to the intake tube before the throttle body).
+- The lines are -10 AN in black braid with gold-anodised fittings (D-840).
+
+The factory system stays intact for the referee (D-635), and no oil reaches the intake or the intercooler.
+
+His words, 2026-10-28, in chat: ""for the PCV catch i want to ensure this is only one way and does not feed into the intake manifold, with a filter and a top vent, all AN lines cleanly routed of course"". Then, with the conflict laid out, he chose ""Closed, with a separator (Recommended)"". Not taken: (b) closed to the inlet only; (c) vented to the air.
+
+In the data: dream DRM15.
+
+Closes 01.79."
+D-850,,"The A/C compressor goes back to the Miata's belt-driven unit: twice the cooling, about 1,000 less, no 96 A load (block 01.80 b, supersedes D-832)",2026-10-28,standing,D-832,,01.80,,"**The A/C compressor goes back to the Miata's belt-driven unit (block 01.80, option b), on its bracket with its belt. The belt is shared with the steering pump's or is its own, confirm on the engine in hand. It brings about twice the cooling of an electric unit, about 1,000 less in cost, no 96 A load, and the alternator's margin restored. Supersedes D-832. D-489's plan returns: the ECU switches the clutch through its relay, and the DCU asks on CAN.**
+
+His words, 2026-10-28, in chat: he chose ""Back to the Miata belt compressor (Recommended)"", once it was laid out that the one-belt nose D-832 was chosen for went with hydraulic steering (luxury D-835).
+
+**What follows:**
+- BI08 returns to provision: kept mounted at W1, with its hoses, condenser and charge at W3.
+- HO13, DV21 and G13 return to the clutch.
+- Electrical Y199 drops the compressor's 100 A feed; only the conditional booster feed remains.
+- Dream rows DRM06 (two or three belts), DRM07 and DRM08 are rewritten.
+
+Closes 01.80. Supersedes D-832."
