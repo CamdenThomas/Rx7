@@ -1146,3 +1146,64 @@ His words, 2026-10-28, in chat: he chose ""Back to the Miata belt compressor (Re
 - Dream rows DRM06 (two or three belts), DRM07 and DRM08 are rewritten.
 
 Closes 01.80. Supersedes D-832."
+D-851,,"The engine bundle on the stand at W1: belt, water pump and seals, crank damper, billet oil-pump gears, the pan's return bung, the heritage enamel and powder - no engine-side job ever needs the engine out again (block 01.81 b)",2026-10-28,standing,,,01.81,,"**The engine-side dream jobs are done at W1 on the stand, so no engine-side job ever needs the engine out again (block 01.81, option b).** The bundle:
+- the timing belt, tensioner, idler, water pump and seals (EN03), renewed whatever BD08 finds;
+- the aftermarket crank damper (DRM01), fitted while the belt is off;
+- the billet oil-pump gears, with the pan off (confirm in Mazda's manual that the pump comes out that way);
+- the -10 AN turbo-return bung, welded into the pan above the oil level and plugged while the pan is off;
+- the heritage finish on the engine and its brackets: Mazda black enamel on the block and head, the cover's letters in green, the brackets powder-coated satin black (luxury D-836, D-840).
+
+It adds about 900-1,600 to W1. The firewall's shave and paint still need the engine out, and they are W5's (D-855).
+
+His words, 2026-10-28, in chat: ""now how do we do this best in waves to make the first engine install as chee as possible will clear upgade stages to get it to perfect to reduce all redone work or wastes costes"". On this block he chose ""Engine bundle on the stand (Recommended)"". Not taken: (a) lean W1; (c) the bay shaved and painted now as well.
+
+**Amends D-640.** The engine is still trusted as delivered and the clutch and flywheel are still kept. Only the belt is now renewed unconditionally, because the damper and the gears go in behind it.
+
+In the data: parts EN03 firmed, EN06-EN09 added; the dream rows' waves (DRM01, DRM03, DRM05, DRM11, DRM12 to W1); work DR09 writes his rows with briefs and steps; RB02's note.
+
+Closes 01.81."
+D-852,,"W1 fits the final aluminium radiator, so the silicone hoses are made once (block 01.82 a; amends D-641)",2026-10-28,standing,,,01.82,,"**W1 fits the final aluminium radiator (block 01.82, option a).** It is two-row, sized for the turbo at altitude, with the BP's necks and the reroute's outlet. The black silicone hoses (D-841) are made to it once. CO01 changes from the FB radiator's flush to the new radiator: about 250-450, against the 20-60 the flush would have cost.
+
+His words, 2026-10-28, in chat: he chose ""Final aluminium radiator at W1 (Recommended)"". Not taken: (b) the FB's radiator with the final one chosen now; (c) the FB's radiator, decided later.
+
+**Amends D-641.** The new radiator moves back from the turbo stage to W1. D-641's other savings stand.
+
+In the data: parts CO01; dream DRM17 to W1; BP07's note.
+
+Closes 01.82."
+D-853,,The coolant reroute is fitted at W1 with the hoses bought once (block 01.83 a),2026-10-28,standing,,,01.83,,"**The coolant reroute is fitted at W1 with the hoses that are bought once (block 01.83, option a).** The outlet moves to the back of the head, which evens out the BP's hot No. 4 cylinder and cleans up the front. A kit costs about 150-250: BEGI, Hawley, M Tuned or 949, chosen at BP07. Its neck needs about 66-72 mm behind the head against 37 mm stock, which CD06 holds against the firewall. If CD06 finds the firewall too close, the fallback is no reroute, the stock outlet, at no cost.
+
+His words, 2026-10-28, in chat: he chose ""Reroute at W1 with the hoses (Recommended)"". Not taken: (b) no reroute; (c) the reroute later.
+
+In the data: parts CO05; dream DRM19; BP07's note.
+
+Closes 01.83."
+D-854,,"The W2 tune is his own, with logging and the wideband; the dyno is paid once, at the turbo (block 01.84 a)",2026-10-28,standing,,,01.84,,"**The W2 tune is his own (block 01.84, option a).** The EMU Black's base map for the stock BP is refined on the road with its logging and the wideband. The emissions test is taken on that map, and the dyno is paid once, for the turbo's tune at W3. That saves about 400-700.
+
+His words, 2026-10-28, in chat: he chose ""Self-tune at W2, dyno at the turbo (Recommended)"". Not taken: (b) a dyno at both.
+
+In the data: TU04's note; work TU13 rewrites TU04 as the self-tune, with its brief and steps; waves W2 and W3.
+
+Closes 01.84."
+D-855,,"Five waves: W1 run and drive, W2 road legal, W3 support and the turbo, W4 margin and power, W5 the luxury bay and systems; and the buy-once rules (block 01.85 a)",2026-10-28,standing,,,01.85,,"**The engine project runs in five waves (block 01.85, option a).** Each ends with the car driven, and each wave's parts are bought only when it starts:
+- **W1, run and drive.** The engine bundle on the stand (D-851), the final radiator (D-852), the reroute (D-853), the power steering box plumbed (chassis D-856), and the black silicone hoses.
+- **W2, road legal.** The exhaust, the converter, EVAP, his own tune (D-854), emissions and registration.
+- **W3, support and the turbo, engine in.** The oil cooler, the separator, the 160 A alternator, the turbo and its log manifold, the intercooler and the nose stack, the downpipe, the injectors, the boost control, the blow-off valve, the heat management, the undertray, a turbo-rated clutch, and the dyno.
+- **W4, margin and power.** Flex fuel, water-methanol, knock, coil-on-plug and the CAS delete, and a second dyno session.
+- **W5, the luxury bay and systems.** The engine comes out once for the firewall's shave and paint. Then the cowl and the tanks, hydro-boost (chassis D-839), the A/C's hoses and charge, the show routing and the hidden lighting.
+
+His words, 2026-10-28, in chat: he chose ""Five waves (Recommended)"". Not taken: (b) three waves with W3 in chunks.
+
+**Amends D-644 and D-648.** W1 and W2 stand as they ruled. Their W3 ""later stages"" becomes W3-W5, and D-848's chunks become these waves.
+
+**Buy-once rules, ruled small here (§3):**
+- If the kept clutch proves worn at W1 (BD06), its replacement is the turbo-rated clutch (DRM44), not the stock kit.
+- The W2 downpipe is the cheapest that passes, because W3 replaces it.
+- W1's oil tee and fuel fittings are bought in the dream's AN sizes (DRM56).
+- If the stock manifold fouls the steering box at CD06, the fix is W3's log manifold brought forward, not a header that W3 throws away (RK08).
+
+The waves are this project's. Electrical keeps its own W1-W4.
+
+In the data: waves W3 rewritten, W4 and W5 added; every dream row's wave; CL05, EX01 and RK08 notes; DR08's note.
+
+Closes 01.85."
