@@ -609,3 +609,42 @@ The runner-up PK046 (Audison Forza AF M8.14 bit) is no longer needed and stays `
 Still to confirm (R11): the input harness pinout for the six upmix channels, which end panel carries power, harness and USB (Y138), the current at real system power against the 80 A F34 ceiling (Y137), and the price when bought.
 
 Consequences in the data: PK045 accepted; LP57 `status` chosen, its spec naming the product."
+D-835,,"Power steering is hydraulic: the BP's pump on its belt drives a power box in place of the FB's manual box, for the feel; C12 finds the box, hoses and a hidden reservoir (his chat, 2026-10-28)",2026-10-28,standing,,,,,"**Power steering is hydraulic: the BP's own pump on its belt drives a power steering box in place of the FB's manual box. Chosen for the feel - the mechanical linkage and a torsion-bar valve's live feedback over an electric column's filtered one. C12 now finds the box, its hoses and a hidden reservoir; the chassis's A03 weighs the manual box's rebuild against the power box, since one replaces the other.**
+
+His words, 2026-10-28, in chat: ""i am definetly lening towards bp pump steering for the mechanical lickage driving feel, drive feel is criticle to me, i also have zero interest in the dreiving/parking assist ... same reason i like a manual i want to feel connected to teh car and i want to drive"" - and, with the feel cost of an electric column laid out (the motor's reduction gear in the column damps the small on-centre signals even at zero assist; manual gives the most feel, hydraulic next, electric column least), he chose ""Hydraulic, the BP pump"".
+
+**What it means.**
+- The engine keeps the pump, its bracket and belt (01-engine BI07: the provision becomes the W3 fit; the nose is two belts, the alternator's and the pump's, since the A/C belt went with D-832).
+- The box: the 1984-85 GSL-SE's power box is the usual swap for the earlier FB and its fit to this car's rail is confirm; a rebuilt power box is the other route; the sector-shaft question (00-CAR P-004, chassis A03) becomes the power box's.
+- The hoses run low along the rail in the look's finish; the reservoir is remote and hidden with the shaved firewall (D-837).
+- No hydro-boost: the brakes are the iBooster (chassis D-833), so the pump serves the steering alone.
+- W1 runs the manual box as the car is (01-engine BP04 keeps the pump's path).
+
+In the data: C12's item and note; 01-engine bp_items BI07 and dream DRM06, DRM09, DRM51; chassis A03's note."
+D-836,,"The bay's look is heritage: green bay, the engine in period enamel with the cover's letters picked out, brass or gold fittings, black hoses (block 04.15 c)",2026-10-28,standing,,,04.15,,"**The bay's look is heritage (block 04.15, option c): the bay in the body's Dark Metallic Emerald Green (D-475), the engine in a period engine enamel, the cam cover's raised letters picked out in the body green or in gold, brass or gold-anodised fittings, black hoses, black braided lines, everything else quiet - a factory car built with more care than factories give. The exact enamel (silver-grey or Mazda's black) and the accent (green or gold) are the finish schedule's next two choices (C11), asked next.**
+
+His words, 2026-10-28, in chat: he chose ""Heritage"". Not taken: (a) stealth, the recommendation; (b) jewelry; (d) race.
+
+**What it sets, row by row in the engine's dream table:** DRM62 (the look); DRM11 (block and head in enamel, every bracket powder-coated to match, hardware stainless 12-point); DRM05 (the cam cover in enamel with its letters picked out); DRM21 (hoses black); DRM25 and DRM56 (lines in black braid, fittings brass or gold-anodised, one standard throughout); DRM40 (the turbo's heat shield and manifold in a quiet dark ceramic, not polished); DRM48 (the leg in black sleeve). C11's finish schedule is written from these.
+
+Closes 04.15."
+D-837,,"The firewall and inner fenders are shaved and hidden: every reservoir remote or in the trunk, the wiring in the fenders, only the engine, the radiator and the two electrical features in sight (block 04.16 a)",2026-10-28,standing,,,04.16,,"**The firewall and inner fenders are shaved and hidden (block 04.16, option a): every unused hole welded, the battery tray cut out, the firewall and inner fenders smoothed and painted with the body; the brake and clutch reservoirs remote under the cowl with one line each; the coolant expansion tank hidden in the fender well or built into the radiator's support; the washer bottle to the trunk; the water-methanol tank in the trunk; the wiring inside the fenders. In sight: the engine, the radiator and the intercooler pipes, and the electrical project's two fixed features on the passenger side of the firewall (the Engine Bulkhead flange and the Jump Box's studs).**
+
+His words, 2026-10-28, in chat: he chose ""Shaved and hidden (Recommended)"". Not taken: (b) smoothed with the tanks showing as one billet set on one bracket; (c) tidy stock.
+
+**What it changes.**
+- The paint job's scope (C03) takes the firewall and inner-fender body work.
+- The brake master is the iBooster's (chassis A06) with a remote reservoir; the clutch master (01-engine CL03, the Wilwood compact) is bought with its remote-reservoir port.
+- The expansion tank with its level switch (01-engine CL01, CO04, D-501) goes in the fender well or the radiator support; BP07 draws it there and the level switch's wire runs with the leg.
+- The washer bottle moves to the trunk with a long feed (DRM54); the water-methanol tank is the trunk's (DRM32).
+- The engine's W1 routing (DR02, DR03) aims at the hidden runs from the start, so nothing is re-routed for the shave; the leg runs inside the inner fender from the bulkhead flange (DRM48).
+- The heater-core grommets at the firewall are renewed (DRM53).
+
+Closes 04.16."
+D-838,,"No custom parts for the look alone: the stock manifold, throttle body and cam cover stay, finished to the heritage look (block 04.17 a)",2026-10-28,standing,,,04.17,,"**No custom parts for the look alone (block 04.17, option a): the stock intake manifold, throttle body and cam cover stay, finished as the heritage look says (D-836); the money goes to the turbo, the oil cooler and the clutch. The Skunk2 manifold and throttle body, bright hardware and a machined cover are not bought; any of them bolts on later if he changes his mind.**
+
+His words, 2026-10-28, in chat: he chose ""None for the look (Recommended)"".
+
+In the data: dream DRM58 and DRM11; C11's schedule carries the stock cover with its letters picked out (D-836).
+
+Closes 04.17."
