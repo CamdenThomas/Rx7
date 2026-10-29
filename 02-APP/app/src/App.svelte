@@ -7,6 +7,7 @@
   import Home from './screens/Home.svelte';
   import Manual from './screens/Manual.svelte';
   import Projects from './screens/Projects.svelte';
+  import Process from './screens/Process.svelte';
   import NewProject from './screens/NewProject.svelte';
   import Project from './screens/Project.svelte';
   import DecisionPage from './screens/DecisionPage.svelte';
@@ -57,6 +58,8 @@
         <Manual page={r.page} id={r.id} />
       {:else if r.name === 'projects'}
         <Projects />
+      {:else if r.name === 'process'}
+        <Process id={r.id} />
       {:else if r.name === 'new-project'}
         <NewProject />
       {:else if r.name === 'decision'}

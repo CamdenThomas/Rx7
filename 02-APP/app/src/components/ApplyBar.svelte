@@ -6,7 +6,7 @@
 -->
 <script lang="ts">
   import { Play, LoaderCircle, Square } from '@lucide/svelte';
-  import { app } from '../lib/app.svelte';
+  import { app, PROCESS } from '../lib/app.svelte';
   import { autoApply } from '../lib/autoapply.svelte';
   import { runs } from '../lib/claude.svelte';
   import { toast } from '../lib/toast.svelte';
@@ -15,7 +15,10 @@
 
   let { area, kinds, noun }: { area: string; kinds: string[]; noun: string } = $props();
 
-  const waiting = $derived((app.snapshot?.inbox ?? []).filter((a) => a.area === area && kinds.includes(a.kind)));
+  // A work answer sits in the Process's inbox whichever project's TODO took it (D-878).
+  const mine = $derived(new Set(app.work(area).map((w) => w.id)));
+  const waiting = $derived((app.snapshot?.inbox ?? []).filter((a) => kinds.includes(a.kind) && (a.area === area || (a.area === PROCESS && a.kind === 'work' && mine.has(a.target)))));
+  const homes = $derived([...new Set(waiting.map((a) => a.area))]);
   const requested = $derived((app.snapshot?.inbox ?? []).some((a) => a.area === area && a.kind === 'run' && a.target === 'apply'));
   const running = $derived(runs.busy && runs.current?.record.area === area);
   const queuedHere = $derived(runs.queuedFor(area));
@@ -29,7 +32,7 @@
       }
       confirming = false;
       // First by rule (rx7.py apply: ticks, values, choices, drives); Claude only for the rest.
-      const left = await autoApply.mechanical([area]);
+      const left = await autoApply.mechanical(homes.length ? homes : [area]);
       if (!left.length) {
         toast('Applied. Nothing here needed Claude.', 'ok');
         return;

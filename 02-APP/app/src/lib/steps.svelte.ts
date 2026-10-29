@@ -41,6 +41,9 @@ function clean(v: unknown): Record<string, string[]> {
   return out;
 }
 
+/** A Process row (EN.CP21, D-878) is ticked in one place whichever page shows it. */
+const tickKey = (area: string, work: string) => (/^[A-Z]{2}\./.test(work) ? `01-PROCESS/${work}` : `${area}/${work}`);
+
 class Ticks {
   /** `<area>/<work id>` -> the ids ticked in that row (a step's id, or `before:<n>`). */
   all = $state<Record<string, string[]>>({});
@@ -66,7 +69,7 @@ class Ticks {
   }
 
   of(area: string, work: string): string[] {
-    return this.all[`${area}/${work}`] ?? NONE;
+    return this.all[tickKey(area, work)] ?? NONE;
   }
 
   has(area: string, work: string, id: string): boolean {
@@ -75,7 +78,7 @@ class Ticks {
 
   set(area: string, work: string, id: string, on: boolean) {
     untrack(() => {
-      const key = `${area}/${work}`;
+      const key = tickKey(area, work);
       const cur = this.all[key] ?? NONE;
       if (cur.includes(id) === on) return;
       const next = on ? [...cur, id] : cur.filter((x) => x !== id);
@@ -87,7 +90,7 @@ class Ticks {
 
   clear(area: string, work: string) {
     untrack(() => {
-      const { [`${area}/${work}`]: _gone, ...rest } = this.all;
+      const { [tickKey(area, work)]: _gone, ...rest } = this.all;
       this.all = rest;
       this.#persist();
     });

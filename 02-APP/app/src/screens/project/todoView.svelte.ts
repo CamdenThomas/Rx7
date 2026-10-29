@@ -14,6 +14,8 @@ export interface TodoFilter {
   track: string;
   who: Who;
   readyOnly: boolean;
+  /** on the Process page: one project's rows, or '' for every project (D-878) */
+  project?: string;
 }
 
 class TodoView {
@@ -36,7 +38,7 @@ export const todoView = new TodoView();
 
 /** The rows in working order for this filter, open rows only. */
 export function visible(area: string, f: TodoFilter): WorkRow[] {
-  const rows = app.work(area).filter((w) => (!f.track || w.track === f.track) && (f.who === 'all' || w.owner === f.who));
+  const rows = app.work(area).filter((w) => (!f.track || w.track === f.track) && (f.who === 'all' || w.owner === f.who) && (!f.project || w.project === f.project));
   const live = rows.filter((w) => w.status === 'ready' || w.status === 'waiting');
   const shown = f.readyOnly ? live.filter((w) => w.status === 'ready') : live;
   // a row he put off (Later) reads at the end, in its own group

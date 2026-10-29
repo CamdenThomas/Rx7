@@ -12,6 +12,7 @@ export type Route =
   | { name: 'home' }
   | { name: 'manual'; page?: ManualPage; id?: string }
   | { name: 'projects' }
+  | { name: 'process'; id?: string }
   | { name: 'new-project' }
   | { name: 'project'; area: string }
   | { name: 'blocks'; area: string; id?: string }
@@ -44,6 +45,8 @@ export function parse(hash: string): Route {
     }
     case 'projects':
       return seg[1] === 'new' ? { name: 'new-project' } : { name: 'projects' };
+    case 'process':
+      return seg[1] ? { name: 'process', id: seg[1] } : { name: 'process' };
     case 'p': {
       const area = seg[1];
       const page = seg[2] as (typeof PAGES)[number] | undefined;
@@ -84,9 +87,14 @@ export function href(r: Route): string {
     case 'dream':
     case 'run':
       return `#/p/${e(r.area)}/${r.name}`;
+    case 'process':
+      return `#/process${r.id ? `/${e(r.id)}` : ''}`;
+    case 'todo':
+      // The Process's own list is its page (01-PROCESS, D-878), not a project's tab.
+      if (r.area === '01-PROCESS') return `#/process${r.id ? `/${e(r.id)}` : ''}`;
+      return `#/p/${e(r.area)}/${r.name}${r.id ? `/${e(r.id)}` : ''}`;
     case 'blocks':
     case 'picks':
-    case 'todo':
     case 'decisions':
     case 'design':
       return `#/p/${e(r.area)}/${r.name}${r.id ? `/${e(r.id)}` : ''}`;

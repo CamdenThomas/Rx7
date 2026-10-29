@@ -138,7 +138,8 @@ export function wanted(path: string): 'text' | 'name' | null {
     if (/\/D-\d+\.md$/.test(path)) return 'name';
     return null;
   }
-  if (/^(00-CAR|02-APP|02-PROJECTS\/[^/]+)\/data\/(inbox\/)?[^/]+\.csv$/.test(path)) return 'text';
+  // Every area: a root one (00-CAR, 01-PROCESS, 02-APP - the Process holds every task, D-878) or a project.
+  if (/^(\d{2}-[A-Z][A-Z-]*|02-PROJECTS\/[^/]+)\/data\/(inbox\/)?[^/]+\.csv$/.test(path)) return 'text';
   if (/^00-CAR\/photos\/.+\.(jpe?g|png|webp)$/i.test(path)) return 'name';
   return null;
 }

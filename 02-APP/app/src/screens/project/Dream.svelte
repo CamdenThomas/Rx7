@@ -1,7 +1,8 @@
 <!--
   The project's dream (01-engine D-829, 02-APP P56): the finished form, system by system, grouped by
   the wave that delivers it, each row's fate, what the earlier waves leave ready for it, the ruling
-  that settled it and its cost - with each wave's cost summed. Reads (R6): <area> dream, waves, zones.
+  that settled it and its cost - with each wave's cost summed. Reads (R6): <area> dream and zones,
+  and the Process's waves (01-PROCESS, D-878).
 -->
 <script lang="ts">
   import { Search } from '@lucide/svelte';
@@ -19,7 +20,7 @@
 
   const table = (name: string) => app.snapshot?.tables.find((t) => t.area === area && t.table === name);
   const dream = $derived(table('dream'));
-  const waves = $derived(table('waves'));
+  const waves = $derived(app.snapshot?.tables.find((t) => t.area === '01-PROCESS' && t.table === 'waves'));
   const zones = $derived(table('zones'));
 
   type Row = Record<string, string>;

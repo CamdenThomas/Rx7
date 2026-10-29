@@ -17,7 +17,8 @@
   const hasPicks = $derived(!!a?.tables.some((t) => t.name === 'picks'));
   const agentReady = $derived(app.work(area).filter((w) => w.owner === 'agent' && w.status === 'ready').length);
   const current = $derived(runs.current && runs.current.record.area === area ? runs.current : null);
-  const answers = $derived((app.snapshot?.inbox ?? []).filter((x) => x.area === area && ['block', 'pick', 'work'].includes(x.kind)).length);
+  const mine = $derived(new Set(app.work(area).map((w) => w.id)));
+  const answers = $derived((app.snapshot?.inbox ?? []).filter((x) => ['block', 'pick', 'work'].includes(x.kind) && (x.area === area || (x.area === '01-PROCESS' && mine.has(x.target)))).length);
   const history = $derived(runs.history.filter((r) => r.area === area));
   let feedOpen = $state(true);
   let commits = $state<Commit[]>([]);

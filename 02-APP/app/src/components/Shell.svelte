@@ -4,7 +4,7 @@
 -->
 <script lang="ts">
   import type { Snippet } from 'svelte';
-  import { ChevronLeft, ChevronRight, FolderKanban, House, BookOpen, MessageSquare, Search, Settings } from '@lucide/svelte';
+  import { ChevronLeft, ChevronRight, FolderKanban, House, BookOpen, MessageSquare, Route as RouteIcon, Search, Settings } from '@lucide/svelte';
   import Mark from './Mark.svelte';
   import SyncBadge from './SyncBadge.svelte';
   import { app } from '../lib/app.svelte';
@@ -20,6 +20,7 @@
     if (n === 'manual') return 'manual';
     if (n === 'search') return 'search';
     if (n === 'settings') return 'settings';
+    if (n === 'process') return 'process';
     return 'projects';
   });
   const up = $derived(trail.length > 1 ? [...trail].reverse().find((c) => c.route)?.route : undefined);
@@ -28,6 +29,7 @@
   const nav: { id: string; label: string; route: Route; icon: typeof House }[] = [
     { id: 'home', label: 'Home', route: { name: 'home' }, icon: House },
     { id: 'manual', label: 'Manual', route: { name: 'manual' }, icon: BookOpen },
+    { id: 'process', label: 'Process', route: { name: 'process' }, icon: RouteIcon },
     { id: 'projects', label: 'Projects', route: { name: 'projects' }, icon: FolderKanban },
   ];
 

@@ -245,3 +245,48 @@ describe('his rows as one sequence', () => {
     expect(myList(flat).map((w) => w.id)).toEqual(['A', 'B']);
   });
 });
+
+describe('the Process - every brief in one area, read under its project (01-PROCESS, D-878)', () => {
+  const PRO = '01-PROCESS';
+  const rec = (): RecordView => ({
+    tables: [
+      table('01-engine', 'parts', ['id', 'item', 'qty'], [['BR20', 'Fuel pump', '1']]),
+      table('00-CAR', 'parts', ['id', 'name'], [['PT025', 'Fuel pump (factory)']]),
+      table(PRO, 'briefs', BRIEFS, [
+        ['EN.BR20', 'The pump is bought.', 'desk', '20 min', '', 'BR20 PT025', '', 'The cart is ready [work SR04]', 'Paid.', '', ''],
+      ]),
+      table(PRO, 'steps', STEPS, [['EN.BR20.01', 'EN.BR20', '1', 'Order it', '', '', '']]),
+    ],
+    work: [
+      { area: PRO, project: '01-engine', id: 'EN.BR20' },
+      { area: PRO, project: '01-engine', id: 'EN.SR04' },
+    ],
+    blocks: [],
+  });
+
+  it("files a Process row's brief and steps under its project, and keeps them all for the Process page", () => {
+    const m = indexManuals(rec());
+    expect(m.get('01-engine')!.rows.get('EN.BR20')!.brief!.goal).toBe('The pump is bought.');
+    expect(m.get('01-engine')!.rows.get('EN.BR20')!.steps.map((s) => s.id)).toEqual(['EN.BR20.01']);
+    expect(m.get(PRO)!.rows.get('EN.BR20')!.steps.length).toBe(1);
+  });
+
+  it("resolves a brief's parts in its project's table first, then the car's", () => {
+    const parts = indexManuals(rec()).get('01-engine')!.rows.get('EN.BR20')!.brief!.parts;
+    expect(parts.map((p) => [p.id, p.found, p.href])).toEqual([
+      ['BR20', true, '#/row/01-engine/parts/BR20'],
+      ['PT025', true, '#/row/00-CAR/parts/PT025'],
+    ]);
+  });
+
+  it("reads a project's own id in prose (SR04) as its Process row (EN.SR04)", () => {
+    const know = indexManuals(rec()).get('01-engine')!.rows.get('EN.BR20')!.brief!.know[0];
+    expect(know.sources[0]).toMatchObject({ kind: 'work', href: '#/p/01-engine/todo/EN.SR04' });
+  });
+
+  it("gives the Process's own list its page's address", () => {
+    expect(href({ name: 'todo', area: PRO, id: 'EN.CP21' })).toBe('#/process/EN.CP21');
+    expect(parse('#/process/EN.CP21')).toEqual({ name: 'process', id: 'EN.CP21' });
+    expect(parse('#/process')).toEqual({ name: 'process' });
+  });
+});

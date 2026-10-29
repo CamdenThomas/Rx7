@@ -57,7 +57,10 @@ describe('what the phone fetches', () => {
   it('fetches rx7.py, every table and inbox file, and only the archive ids it needs', () => {
     expect(wanted('tools/rx7.py')).toBe('text');
     expect(wanted('02-PROJECTS/02-electrical/data/work.csv')).toBe('text');
-    expect(wanted('02-APP/data/work.csv')).toBe('text');
+    expect(wanted('02-APP/data/screens.csv')).toBe('text');
+    // The Process (D-878): every task, and the inbox his answers to them land in.
+    expect(wanted('01-PROCESS/data/work.csv')).toBe('text');
+    expect(wanted('01-PROCESS/data/inbox/EN.CP21~phone.csv')).toBe('text');
     expect(wanted('02-APP/app/src/main.ts')).toBeNull();
     expect(wanted('02-PROJECTS/02-electrical/data/inbox/01.29~phone.csv')).toBe('text');
     expect(wanted('00-CAR/data/vehicle.csv')).toBe('text');

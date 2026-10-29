@@ -1,7 +1,9 @@
 <!--
   The project's work, in working order (D-406 8.2): what can start today, then every row
-  after what it waits on. Tracks and parts follow the record (D-386, D-387 → D-405). His
-  rows are answered right here, each the way its kind needs.
+  after what it waits on, wave by wave. Every row lives in the Process (01-PROCESS, D-878): a
+  project's TODO is the Process filtered to its rows, under the waves' headings and its own
+  stages; the Process page is the same list for every project, with each row's project named.
+  His rows are answered right here, each the way its kind needs.
 
   A project whose rows carry briefs (02-electrical D-533) reads as the manual's contents: his
   rows numbered as one sequence from the first to the last, each with its goal, where, how
@@ -13,7 +15,7 @@
   import ApplyBar from '../../components/ApplyBar.svelte';
   import WorkAnswer from '../../components/WorkAnswer.svelte';
   import TodoFocus from './TodoFocus.svelte';
-  import { app } from '../../lib/app.svelte';
+  import { app, PROCESS } from '../../lib/app.svelte';
   import { progress, startHere } from '../../lib/briefs';
   import type { Blocker, WorkRow } from '../../lib/model';
   import { href, router } from '../../lib/router.svelte';
@@ -22,13 +24,16 @@
   import { mine as myRows, todoView, visible, type Who } from './todoView.svelte';
 
   let { area, id }: { area: string; id?: string } = $props();
+  const isProcess = $derived(area === PROCESS);
 
   const all = $derived(app.work(area));
   const f = $derived(todoView.get(area));
   const tracks = $derived([...new Set(all.map((w) => w.track).filter(Boolean))].sort((a, b) => (a === 'design' ? -1 : b === 'design' ? 1 : a.localeCompare(b))));
   const rows = $derived(visible(area, f));
   const current = $derived(id ? all.find((w) => w.id === id) : undefined);
-  const project = $derived(app.area(area)?.project ?? {});
+  const projectName = (name: string) => app.area(name)?.project.title || name;
+  /** The projects whose rows the Process holds, in the order the Process first meets them. */
+  const projects = $derived(isProcess ? [...new Set(all.map((w) => w.project))] : []);
 
   // The manual (D-533): indexed once per snapshot, looked up per row.
   const manual = $derived(manuals.of(area));
@@ -41,21 +46,17 @@
   function start() {
     if (!first) return;
     // The one-at-a-time view steps through the list he is looking at: make sure the row is in it.
-    if (!rows.some((r) => r.id === first.id)) todoView.set(area, { track: '', who: 'camden', readyOnly: false });
+    if (!rows.some((r) => r.id === first.id)) todoView.set(area, { track: '', who: 'camden', readyOnly: false, project: '' });
     router.go({ name: 'todo', area, id: first.id });
   }
 
-  const PART: Record<number, string> = {
-    1: 'Part 1 · The car whole — desk, bench and the car as it stands',
-    2: 'Part 2 · The interior out — and everything that needs it out',
-    3: 'Part 3 · The car apart',
-    4: 'Part 4 · The interior back in — and the first drives',
+  // A row's `part` is its wave's place (01-PROCESS waves): each wave heads its rows.
+  const waveOf = (p: number) => app.waves[p - 1];
+  const partTitle = (p: number) => {
+    const w = waveOf(p);
+    return w ? `${w.id} · ${w.name}` : '';
   };
-  const partNote = (p: number) => {
-    const row = p === 2 ? project.car_apart : p === 4 ? project.car_back : '';
-    const w = row ? all.find((x) => x.id === row) : undefined;
-    return w ? `Starts at ${w.id}: ${w.item}` : '';
-  };
+  const partNote = (p: number) => waveOf(p)?.what ?? '';
 
   interface Group {
     key: string;
@@ -68,13 +69,10 @@
 
   const groups = $derived.by(() => {
     const out: Group[] = [];
-    const closedAll = all.filter((w) => (!f.track || w.track === f.track) && (f.who === 'all' || w.owner === f.who) && (w.status === 'done' || w.status === 'dropped'));
-    // The design track reads as one checklist per part; everything else stage by stage. A project
-    // that types its working order (work.seq, 01-engine D-659) reads stage by stage across both
-    // tracks, and what he put off (Later) is one group at the end.
-    const planned = rows.some((w) => w.planned);
-    const byStage = (w: WorkRow) => planned || w.track !== 'design';
-    const keyOf = (w: WorkRow) => (w.later ? 'later' : `${planned ? 0 : w.part}/${byStage(w) ? w.stage : ''}`);
+    const closedAll = all.filter((w) => (!f.track || w.track === f.track) && (f.who === 'all' || w.owner === f.who) && (!f.project || w.project === f.project) && (w.status === 'done' || w.status === 'dropped'));
+    // Wave by wave in the one working order (seq); inside a wave a project reads stage by stage,
+    // the Process as one list. What he put off (Later) is one group at the end.
+    const keyOf = (w: WorkRow) => (w.later ? 'later' : `${w.part}/${isProcess ? '' : w.stage}`);
     const at = new Map<string, Group>();
     for (const w of rows) {
       const key = keyOf(w);
@@ -82,7 +80,7 @@
       if (!g) {
         g = w.later
           ? { key, part: 0, stage: '', title: 'Put off - Later in the app; Bring back on the row returns it', rows: [], closed: [] }
-          : { key, part: planned ? 0 : w.part, stage: byStage(w) ? w.stage : '', title: byStage(w) ? w.stage_title : '', rows: [], closed: [] };
+          : { key, part: w.part, stage: isProcess ? '' : w.stage, title: isProcess ? '' : w.stage_title, rows: [], closed: [] };
         at.set(key, g);
         out.push(g);
       }
@@ -110,7 +108,7 @@
   }
 
   function target(b: Blocker) {
-    if (b.kind === 'work') return href({ name: 'todo', area, id: b.ref });
+    if (b.kind === 'work') return href({ name: 'todo', area: isProcess ? area : b.project || area, id: b.ref });
     if (b.kind === 'block') return href({ name: 'blocks', area: app.blocks().find((x) => x.id === b.ref)?.area ?? area, id: b.ref });
     if (b.kind === 'area-work') return href({ name: 'todo', area: b.area ?? area, id: b.ref.split(':')[1] });
     if (b.kind === 'decision') return href({ name: 'decision', id: b.ref });
@@ -164,6 +162,14 @@
         {/each}
       </div>
     {/if}
+    {#if isProcess && projects.length > 1}
+      <div class="seg" role="tablist" aria-label="Project">
+        <button role="tab" aria-selected={!f.project} class:on={!f.project} onclick={() => todoView.set(area, { project: '' })}>Every project</button>
+        {#each projects as p (p)}
+          <button role="tab" aria-selected={f.project === p} class:on={f.project === p} onclick={() => todoView.set(area, { project: p })}>{projectName(p)}</button>
+        {/each}
+      </div>
+    {/if}
     <label class="toggle"><input type="checkbox" checked={f.readyOnly} onchange={(e) => todoView.set(area, { readyOnly: (e.target as HTMLInputElement).checked })} /> Only what can start now</label>
     <span class="count faint">{plural(rows.length, 'row')} open{readyMine ? ` · ${readyMine} yours to start` : ''}</span>
   </div>
@@ -178,7 +184,7 @@
 
   {#each groups as g, gi (g.key)}
     {#if g.part && (gi === 0 || groups[gi - 1].part !== g.part)}
-      <h2 class="part">{PART[g.part]}</h2>
+      <h2 class="part" id="wave-{waveOf(g.part)?.id ?? g.part}">{partTitle(g.part)}</h2>
       {#if partNote(g.part)}<p class="partnote faint">{partNote(g.part)}</p>{/if}
     {/if}
     {#if g.stage}
@@ -198,6 +204,7 @@
           {#if guided}<span class="no num">{numbers.get(w.id) ?? ''}</span>{/if}
           <span class="id">{w.id}</span>
           <div class="body">
+            {#if isProcess}<p class="proj"><span class="chip quiet">{projectName(w.project)}</span>{#if w.stage_title}<span class="faint"> · {w.stage_title}</span>{/if}</p>{/if}
             <!-- eslint-disable-next-line svelte/no-at-html-tags — inlineMd() escapes every character first -->
             <p class="item">{@html inlineMd(w.item)}</p>
             {#if m?.brief?.goal}<p class="goal">{plain(m.brief.goal)}</p>{/if}
@@ -275,6 +282,10 @@
   .note {
     font-size: 13px;
     margin: -6px 0 16px;
+  }
+  .proj {
+    margin: 0 0 2px;
+    font-size: 12px;
   }
   .part {
     font-size: 16px;

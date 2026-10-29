@@ -24,7 +24,7 @@ export interface Area {
   path: string;
   name: string;
   prefix: string;
-  kind: 'car' | 'project' | 'app';
+  kind: 'car' | 'project' | 'app' | 'process';
   project: Record<string, string>;
   tables: TableMeta[];
 }
@@ -94,12 +94,20 @@ export interface Blocker {
   owner?: string;
   state?: string;
   area?: string;
+  /** for a work blocker: the project whose row it is (01-PROCESS D-878) */
+  project?: string;
   answered?: boolean;
   freeze?: boolean;
 }
 
 export interface WorkRow {
+  /** where the row lives: 01-PROCESS, every task's one home (D-878) */
   area: string;
+  /** the project whose data it serves - its TODO tab is this filter */
+  project: string;
+  /** its wave (01-PROCESS waves): W1 to W9, or TL for the tools lane */
+  wave: string;
+  zone?: string;
   id: string;
   order: number;
   seq: number;
@@ -113,6 +121,7 @@ export interface WorkRow {
   blockers: Blocker[];
   note: string;
   track: '' | 'design' | 'build' | string;
+  /** its wave's place, 1 the first wave (the tools lane last) */
   part: number;
   depth: number;
   reply: 'check' | 'value' | 'choice' | string;

@@ -12,7 +12,7 @@
   import FocusNav from '../../components/FocusNav.svelte';
   import Prose from '../../components/Prose.svelte';
   import WorkAnswer from '../../components/WorkAnswer.svelte';
-  import { app } from '../../lib/app.svelte';
+  import { app, PROCESS } from '../../lib/app.svelte';
   import { nextUnticked, progress, rich } from '../../lib/briefs';
   import { drafts } from '../../lib/drafts.svelte';
   import type { WorkRow } from '../../lib/model';
@@ -115,8 +115,9 @@
     return () => (ui.context = '');
   });
 
-  function link(ref: string, kind: string, refArea?: string) {
-    if (kind === 'work') return href({ name: 'todo', area, id: ref });
+  function link(ref: string, kind: string, refArea?: string, project?: string) {
+    // A row of another project opens in that project's TODO; on the Process page it stays there (D-878).
+    if (kind === 'work') return href({ name: 'todo', area: area === PROCESS ? area : project || area, id: ref });
     if (kind === 'block') return href({ name: 'blocks', area: app.blocks().find((b) => b.id === ref)?.area ?? area, id: ref });
     if (kind === 'area-work') return href({ name: 'todo', area: refArea ?? area, id: ref.split(':')[1] });
     if (kind === 'decision') return href({ name: 'decision', id: ref });
@@ -148,7 +149,7 @@
       <h3 class="label">Waits on</h3>
       <ul class="blockers">
         {#each row.blockers as b, i (b.ref + i)}
-          {@const to = link(b.ref, b.kind, b.area)}
+          {@const to = link(b.ref, b.kind, b.area, b.project)}
           <li>
             {#if to}<a href={to} class="id">{b.ref}</a>{:else}<span class="id">{b.ref || '—'}</span>{/if}
             <span>{b.kind === 'phase' && b.freeze ? 'The design freeze — the review and your ruling' : b.label}</span>
@@ -169,7 +170,9 @@
     </span>
     <span class="id big">{row.id}</span>
     <span class="chip {row.owner === 'camden' ? 'accent' : 'quiet'}">{row.owner === 'camden' ? 'yours' : "Claude's"}</span>
-    {#if row.track}<span class="chip quiet">{row.track}{row.part ? ` · part ${row.part}` : ''}</span>{/if}
+    {#if row.wave}<a class="chip quiet" href={href({ name: 'process' })} title={app.waves.find((w) => w.id === row.wave)?.what ?? ''}>{row.wave} · {app.waves.find((w) => w.id === row.wave)?.name ?? ''}</a>{/if}
+    {#if area === PROCESS && row.project}<a class="chip quiet" href={href({ name: 'todo', area: row.project, id: row.id })}>{app.area(row.project)?.project.title || row.project}</a>{/if}
+    {#if row.track}<span class="chip quiet">{row.track}</span>{/if}
   </header>
   <!-- eslint-disable-next-line svelte/no-at-html-tags — inlineMd() escapes every character first -->
   <h2>{@html inlineMd(row.item)}</h2>

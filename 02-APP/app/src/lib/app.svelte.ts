@@ -22,6 +22,11 @@ export interface ProjectSummary {
   last?: { date: string; summary: string };
 }
 
+/** Every task's one home (01-PROCESS, D-878): a project's TODO is this area filtered by project. */
+export const PROCESS = '01-PROCESS';
+/** A Process row's id: its project's prefix and the project's own id (EN.CP21). */
+const WORK_ID = /^[A-Z]{2}\.[A-Za-z]/;
+
 const titleOf = (area: Area) =>
   area.project.title ||
   area.name.replace(/^\d{2}-/, '').replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
@@ -108,7 +113,8 @@ class App {
   }
 
   answer(area: string, target: string): Answer | undefined {
-    return this.answers.get(`${area}/${target}`);
+    // A work row's answer sits in the Process's inbox whichever project's TODO shows it (D-878).
+    return this.answers.get(`${area}/${target}`) ?? (WORK_ID.test(target) ? this.answers.get(`${PROCESS}/${target}`) : undefined);
   }
 
   blocks(area?: string): Block[] {
@@ -126,9 +132,17 @@ class App {
     return this.snapshot?.picks.find((p) => p.area === area && p.id === id);
   }
 
+  /** A project's work: the Process's rows that serve it (D-878); the Process itself, all of them. */
   work(area: string): WorkRow[] {
-    return (this.snapshot?.work ?? []).filter((w) => w.area === area);
+    const all = this.snapshot?.work ?? [];
+    return area === PROCESS ? all : all.filter((w) => (w.project || w.area) === area);
   }
+
+  /** The Process's waves in order (01-PROCESS waves): id, name, what, done_when. */
+  waves = $derived.by(() => {
+    const t = this.snapshot?.tables.find((x) => x.area === PROCESS && x.table === 'waves');
+    return t ? t.rows.map((r) => Object.fromEntries(t.columns.map((c, i) => [c, r[i] ?? '']))) as { id: string; name: string; what: string; done_when: string }[] : [];
+  });
 
   decisions(area?: string): Decision[] {
     const all = this.snapshot?.decisions ?? [];
@@ -163,7 +177,7 @@ class App {
       done: live.filter((w) => w.status === 'done').length,
       total: live.length,
       waiting: { blocks, picks, work: mine, total: blocks + picks + mine },
-      answered: (this.snapshot?.inbox ?? []).filter((x) => x.area === a.name && ['block', 'pick', 'work'].includes(x.kind)).length,
+      answered: (this.snapshot?.inbox ?? []).filter((x) => ['block', 'pick', 'work'].includes(x.kind) && (x.area === a.name || (x.area === PROCESS && work.some((w) => w.id === x.target)))).length,
       last: last ? { date: last.date, summary: last.summary } : undefined,
     };
   }
@@ -183,7 +197,7 @@ class App {
       const out = await this.platform.save(d, at);
       if (this.snapshot) {
         const device = this.platform.kind === 'phone' ? 'phone' : 'desktop';
-        const kind: Answer['kind'] = d.kind ?? (/^(\d{2}|CAR|REF|APP|VER)\.\d{2,3}$/.test(d.target) ? 'block' : /^PK\d+$/.test(d.target) ? 'pick' : 'work');
+        const kind: Answer['kind'] = d.kind ?? (/^(\d{2}|CAR|REF|APP|VER|PRO)\.\d{2,3}$/.test(d.target) ? 'block' : /^PK\d+$/.test(d.target) ? 'pick' : 'work');
         const ans: Answer = { area: d.area, id: `${d.target}~${device}`, target: d.target, kind, choice: d.choice, text: d.text, context: d.context, device, at, pending: out.state === 'queued' };
         const inbox = this.snapshot.inbox.filter((a) => !(a.area === d.area && a.target === d.target && a.device === device));
         this.snapshot = { ...this.snapshot, inbox: [...inbox, ans] };

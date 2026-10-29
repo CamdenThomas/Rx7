@@ -66,6 +66,8 @@ export function crumbs(r: Route): Crumb[] {
         r.id;
       return [home, manual, list, { label: name }];
     }
+    case 'process':
+      return r.id ? [home, { label: 'Process', route: { name: 'process' } }, { label: r.id }] : [home, { label: 'Process' }];
     case 'projects':
       return [home, { label: 'Projects' }];
     case 'new-project':

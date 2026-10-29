@@ -11,7 +11,9 @@ const body = JSON.stringify(withManual(real));
 // A real project with open rows and no brief on any of them: its page must read as it always has.
 const plain: { name: string } | undefined = real.areas.find((a: { name: string; kind: string; tables: { name: string; rows: number }[] }) =>
   a.kind === 'project' && !a.tables.some((t) => t.name === 'briefs' && t.rows > 0) &&
-  real.work.some((w: { area: string; status: string }) => w.area === a.name && (w.status === 'ready' || w.status === 'waiting')));
+  real.work.some((w: { area: string; project?: string; status: string }) => (w.project || w.area) === a.name && (w.status === 'ready' || w.status === 'waiting')) &&
+  !real.work.some((w: { id: string; project?: string; area: string }) => (w.project || w.area) === a.name &&
+    real.tables.some((t: { area: string; table: string; rows: string[][] }) => t.table === 'briefs' && t.rows.some((r) => r[0] === w.id))));
 
 const open = async (page: Page, hash: string) => {
   await page.goto(`/?claude=fake${hash}`);
@@ -45,8 +47,8 @@ test('the list is his rows as one numbered sequence, each with its goal, where, 
   await expect(row(page, 'M3').locator('.meta')).toHaveCount(0);
   await expect(row(page, 'M3')).toContainText('waits on');
 
-  // The grouping by part and stage is still there.
-  await expect(page.getByRole('heading', { name: /^Part 1/ })).toBeVisible();
+  // The grouping by wave (the Process's, 01-PROCESS D-878) and stage is still there.
+  await expect(page.getByRole('heading', { name: /^W1 · / })).toBeVisible();
   await expect(page.getByRole('heading', { name: /Stage E/ })).toBeVisible();
 
   await page.getByLabel('Mine only').uncheck();
@@ -236,4 +238,15 @@ test('the row page fits a 390 px phone: nothing runs off the side, and what he t
     const h = await page.locator(sel).first().evaluate((el) => el.getBoundingClientRect().height);
     expect(h, sel).toBeGreaterThanOrEqual(44);
   }
+});
+
+test('the Process page: the waves in order, then every project\'s rows in one list, each with its project', async ({ page }) => {
+  await open(page, '#/process');
+  await expect(page.getByRole('heading', { name: 'From the car as it stands to the finished car' })).toBeVisible();
+  await expect(page.locator('.waves li')).toHaveCount(real.tables.find((t: { area: string; table: string }) => t.area === '01-PROCESS' && t.table === 'waves').rows.length);
+  await expect(page.getByRole('heading', { name: /^W1 · Teardown/ })).toBeVisible();
+  await expect(page.locator('.wrow .proj').first()).toBeVisible();
+  // One project at a time is a tap away.
+  await page.getByRole('tablist', { name: 'Project' }).getByRole('tab', { name: 'Engine' }).click();
+  await expect(page.locator('.wrow .id').first()).toHaveText(/^EN\./);
 });

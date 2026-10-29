@@ -92,7 +92,8 @@ export interface AreaManual {
 /** What of the snapshot this needs: every raw table, and the ids of work rows and open blocks. */
 export interface RecordView {
   tables: RawTable[];
-  work: { area: string; id: string }[];
+  /** `project` is the area a Process row serves (01-PROCESS, D-878); a row without one serves its own area */
+  work: { area: string; id: string; project?: string }[];
   blocks: { area: string; id: string }[];
 }
 
@@ -102,7 +103,7 @@ const rowHref = (area: string, table: string, key: string) => `#/row/${e(area)}/
 const todoHref = (area: string, id: string) => `#/p/${e(area)}/todo/${e(id)}`;
 const blockHref = (area: string, id: string) => `#/p/${e(area)}/blocks/${e(id)}`;
 
-const BLOCK_ID = /^(?:block\s+)?((?:\d{2}|CAR|REF|APP|VER)\.\d{2,3})$/;
+const BLOCK_ID = /^(?:block\s+)?((?:\d{2}|CAR|REF|APP|VER|PRO)\.\d{2,3})$/;
 
 /** The cell's lines, trimmed, a leading bullet dropped, empty ones gone. */
 export function lines(cell: string): string[] {
@@ -117,7 +118,7 @@ export function lines(cell: string): string[] {
 class Lookup {
   #tables = new Map<string, RawTable>();
   #rows = new Map<string, Map<string, string[]>>();
-  #work = new Map<string, Set<string>>();
+  #work = new Map<string, Map<string, string>>();
   #blocks = new Map<string, string>();
   #areas = new Set<string>();
 
@@ -126,11 +127,16 @@ class Lookup {
       this.#tables.set(`${t.area}/${t.table}`, t);
       this.#areas.add(t.area);
     }
+    // A Process row is the work of the project it serves, under its full id (EN.CP21) and under
+    // the project's own id (CP21), which is how the project's prose cites it (D-878).
     for (const w of rec.work) {
-      let s = this.#work.get(w.area);
-      if (!s) this.#work.set(w.area, (s = new Set()));
-      s.add(w.id);
-      this.#areas.add(w.area);
+      const owner = w.project || w.area;
+      let s = this.#work.get(owner);
+      if (!s) this.#work.set(owner, (s = new Map()));
+      s.set(w.id, w.id);
+      const bare = w.id.match(/^[A-Z]{2}\.(.+)$/);
+      if (bare && !s.has(bare[1])) s.set(bare[1], w.id);
+      this.#areas.add(owner);
     }
     for (const b of rec.blocks) this.#blocks.set(b.id, b.area);
   }
@@ -138,6 +144,8 @@ class Lookup {
   isArea = (name: string) => this.#areas.has(name);
   table = (area: string, name: string) => this.#tables.get(`${area}/${name}`);
   isWork = (area: string, id: string) => !!this.#work.get(area)?.has(id);
+  /** the full id of a project's work row cited by either id, or '' */
+  workId = (area: string, id: string) => this.#work.get(area)?.get(id) ?? '';
   /** the area of an open block, or '' */
   blockArea = (id: string) => this.#blocks.get(id) ?? '';
 
@@ -168,7 +176,7 @@ function parseSource(ref: string, area: string, look: Lookup): Source {
   }
   // A work row of another area, qualified the way a gate writes it: "04-luxury:F-012".
   const q = body.match(/^([\w-]+):(\S+)$/);
-  if (q && look.isWork(q[1], q[2])) return as('work', todoHref(q[1], q[2]));
+  if (q && look.isWork(q[1], q[2])) return as('work', todoHref(q[1], look.workId(q[1], q[2])));
   // A row of a table: "<table> <key>" - the whole rest as the key, else its first word.
   const sp = body.search(/\s/);
   if (sp > 0) {
@@ -176,7 +184,7 @@ function parseSource(ref: string, area: string, look: Lookup): Source {
     const rest = body.slice(sp + 1).trim();
     const word = rest.split(/\s+/)[0].replace(/[,.;:]+$/, '');
     if (table === 'work') {
-      if (look.isWork(scope, word)) return as('work', todoHref(scope, word));
+      if (look.isWork(scope, word)) return as('work', todoHref(scope, look.workId(scope, word)));
     } else if (!['decisions', 'blocks'].includes(table) && look.table(scope, table)) {
       const key = look.row(scope, table, rest) ? rest : look.row(scope, table, word) ? word : '';
       if (key) return as(table === 'parts' && scope === '00-CAR' ? 'part' : table === 'sources' ? 'source' : 'row', rowHref(scope, table, key));
@@ -191,7 +199,7 @@ function parseSource(ref: string, area: string, look: Lookup): Source {
   if (pt) return as('part', citeHref(pt[0]));
   const b = body.match(BLOCK_ID);
   if (b) return as('block', look.blockArea(b[1]) ? blockHref(look.blockArea(b[1]), b[1]) : citeHref(b[1]));
-  if (look.isWork(scope, body)) return as('work', todoHref(scope, body));
+  if (look.isWork(scope, body)) return as('work', todoHref(scope, look.workId(scope, body)));
   return as('text', '');
 }
 
@@ -279,7 +287,9 @@ export function rich(text: string, partHref: (id: string) => string = () => ''):
   return inlineMd(marked).replace(/\u0001(\d+)\u0001/g, (_, i: string) => found[Number(i)]);
 }
 
-function resolvePart(id: string, area: string, look: Lookup): PartRef {
+function resolvePart(id: string, own: string, look: Lookup): PartRef {
+  // The project's own parts first, then the car's (a brief of the CAD or the chassis names 00-CAR's).
+  const area = look.row(own, 'parts', id) || !look.row('00-CAR', 'parts', id) ? own : '00-CAR';
   const t = look.table(area, 'parts');
   const r = t ? look.row(area, 'parts', id) : undefined;
   if (!t || !r) return { id, found: false, name: '', spec: '', qty: '', unit: '', supplier: '', partNo: '', href: '' };
@@ -313,19 +323,30 @@ function objects(t: RawTable | undefined): Record<string, string>[] {
 export function indexManuals(rec: RecordView): Map<string, AreaManual> {
   const look = new Lookup(rec);
   const out = new Map<string, AreaManual>();
-  const areas = new Set(rec.tables.filter((t) => t.table === 'briefs' || t.table === 'steps').map((t) => t.area));
-  for (const area of areas) {
-    const rows = new Map<string, RowManual>();
-    const at = (id: string) => {
-      let m = rows.get(id);
-      if (!m) rows.set(id, (m = { brief: null, steps: [] }));
-      return m;
-    };
-    let briefs = 0;
-    for (const b of objects(look.table(area, 'briefs'))) {
+  // Every brief and step lives in the Process (D-878): each is filed under the project its row
+  // serves, and the Process keeps them all for its own page.
+  const projectOf = new Map(rec.work.map((w) => [w.id, w.project || w.area]));
+  const homes = new Set(rec.tables.filter((t) => t.table === 'briefs' || t.table === 'steps').map((t) => t.area));
+  const manualOf = (area: string): AreaManual => {
+    let m = out.get(area);
+    if (!m) {
+      const partHref = (id: string) =>
+        look.row(area, 'parts', id) ? rowHref(area, 'parts', id) : look.row('00-CAR', 'parts', id) ? rowHref('00-CAR', 'parts', id) : '';
+      out.set(area, (m = { area, briefs: 0, rows: new Map(), partHref }));
+    }
+    return m;
+  };
+  const at = (m: AreaManual, id: string) => {
+    let r = m.rows.get(id);
+    if (!r) m.rows.set(id, (r = { brief: null, steps: [] }));
+    return r;
+  };
+  for (const home of homes) {
+    manualOf(home); // declared, even empty: an entry, so the page reads as a manual's contents
+    for (const b of objects(look.table(home, 'briefs'))) {
       if (!b.id) continue;
-      briefs += 1;
-      at(b.id).brief = {
+      const area = projectOf.get(b.id) ?? home;
+      const brief: Brief = {
         id: b.id, goal: b.goal ?? '', where: b.where ?? '', time: b.time ?? '',
         tools: lines(b.tools),
         parts: [...new Set((b.parts ?? '').split(/[\s,;|]+/).filter(Boolean))].map((id) => resolvePart(id, area, look)),
@@ -334,19 +355,24 @@ export function indexManuals(rec: RecordView): Map<string, AreaManual> {
         done_when: b.done_when ?? '', if_not: b.if_not ?? '', record: b.record ?? '',
         why: b.why ?? '', if_skipped: b.if_skipped ?? '',
       };
+      for (const m of new Set([manualOf(area), manualOf(home)])) {
+        m.briefs += 1;
+        at(m, b.id).brief = brief;
+      }
     }
-    objects(look.table(area, 'steps')).forEach((s, i) => {
+    objects(look.table(home, 'steps')).forEach((s, i) => {
       if (!s.id || !s.work) return;
       const n = Number(s.n);
-      at(s.work).steps.push({
+      const step: Step = {
         id: s.id, work: s.work, n: Number.isFinite(n) && s.n !== '' ? n : Number.MAX_SAFE_INTEGER - 10_000 + i,
         do: s.do ?? '', how: parseHow(s.how ?? ''), expect: s.expect ?? '', caution: s.caution ?? '',
-      });
+      };
+      const area = projectOf.get(s.work) ?? home;
+      for (const m of new Set([manualOf(area), manualOf(home)])) at(m, s.work).steps.push(step);
     });
-    // In n order whatever the file's order; a gap in n is just a gap, a tie falls back to the id.
-    for (const m of rows.values()) m.steps.sort((a, b) => a.n - b.n || a.id.localeCompare(b.id, undefined, { numeric: true }));
-    out.set(area, { area, briefs, rows, partHref: (id) => (look.row(area, 'parts', id) ? rowHref(area, 'parts', id) : '') });
   }
+  // In n order whatever the file's order; a gap in n is just a gap, a tie falls back to the id.
+  for (const m of out.values()) for (const r of m.rows.values()) r.steps.sort((a, b) => a.n - b.n || a.id.localeCompare(b.id, undefined, { numeric: true }));
   return out;
 }
 
