@@ -7,22 +7,35 @@ Process keeps the work - how it gets there - so a task has one home and is done 
 
 - **A row's id** is its project's prefix and the project's own id: `EN.CP21`. The prefix is
   the project's `_project.work_prefix` (EN engine, EL electrical, CD cad, LX luxury, CH chassis,
-  AP app); a new project takes a new one. `work.project` names the area whose data the row
+  AP app, and PR the Process's own rows); a new project takes a new one. `work.project` names the area whose data the row
   serves, and `check` holds the id's prefix to it. A step is `<work id>.<nn>`: `EN.CP21.03`.
 - **Prose keeps the project's own ids.** A note, brief or step written before 2026-10-29 says
   `CP21`; inside its project that is `EN.CP21`, and the app reads it so.
 - **A project's TODO is the Process filtered to its rows**; the app's Process page is the whole
   list with each row's project named.
 
-**The waves** (`01-PROCESS waves`) are nine outcomes in order and a tools lane: W1 Teardown,
-W2 Scan and prove, W3 Shell, W4 Rolling chassis, W5 Runs and drives, W6 Road legal, W7 Turbo,
-W8 Margin and power, W9 Finished, and TL Tools (the app and the tool, beside every wave). Each
-row names one (`work.wave`, required). **A row never waits on an open row of a later wave**
-(`check` refuses it; TL is outside the order): an outcome cannot depend on one that comes after
-it. A row that needs something of a later wave belongs to that wave, or its gate is wrong. The
-engine's and electrical's data (`parts.wave`, `bp_items`, `ecu_pins`, `dream`) name the same
-waves. The old project waves map as: engine W1 to W4 (W5 for its wiring and ECU), W2 to W6, W3
-to W7, W4 to W8, W5 to W9; electrical W1 to W5, W2 to W6, W3 and W4 to W9 (D-878 has the table).
+**The waves** (`01-PROCESS waves`, D-879) are eleven outcomes in order and a tools lane: W1
+Measure (the car whole), W2 Teardown (to the bare shell), W3 Design (the pro scan, every design
+proven and frozen for the metal, the engine and the donor running gear bought), W4 Mock-up and
+metal (the subframes and engine hung in the shell, every mount, hole and weld, the rust and the
+reshape), W5 Paint and the bench (the shop paints while the engine, running gear, seats, tail
+lights and Control Unit are done at the bench), W6 Rolling chassis, W7 Runs and drives, W8 Road
+legal (the glass, seals, lighting, Control Unit and interior, once), W9 Turbo, W10 Margin and
+power, W11 Finished (the bolt-on custom interior, audio, tint), and TL Tools. Each row names one
+(`work.wave`, required). **A row never waits on an open row of a later wave** (`check` refuses
+it; TL is outside the order): an outcome cannot depend on one that comes after it. A row that
+needs something of a later wave belongs to that wave, or its gate is wrong. Each wave has a
+preparation row, `PR.Pnn`: every part, tool, rental and booking its briefs name in hand, its
+confirms settled, its rows rewritten from what came before; it gates the wave's first rows of
+his and waits on the last rows of the wave before. The engine's and electrical's data
+(`parts.wave`, `bp_items`, `ecu_pins`, `dream`) name the same waves. Decisions before D-879 use
+older numbers: D-878's table maps the projects' own waves to its nine, D-879's maps those nine to
+these eleven.
+
+**Done once.** The car is apart once (D-877), so a task sits where it is done once at its final
+spec: every hole and weld before the paint (CD.H01); the interior, door internals, lighting and
+Control Unit at the assembly; the brakes, wheels, tyres and driveshaft bought at their final
+spec. Where doing it once costs money sooner, it is his block (PRO.01-PRO.06 were the first).
 
 **The working order is `work.seq`**, one sequence across every project, wave by wave: the
 Process page and every TODO tab read in it, and READY lists in it, so the planner's first row

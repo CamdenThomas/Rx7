@@ -1,6 +1,6 @@
 # CLAUDE.md — the Rx7 tree
 
-_Rev 2026-10-29 (v4, core + playbooks — plan P24; D-519 three homes; D-661 no document kept once read; D-662 confirm and check; D-878 one Process). This file is every rule that binds every
+_Rev 2026-10-29 (v4, core + playbooks — plan P24; D-519 three homes; D-661 no document kept once read; D-662 confirm and check; D-878 one Process; D-879 eleven waves). This file is every rule that binds every
 run. How each kind of run is done is a playbook, printed by `python3 tools/rx7.py playbook
 <name>`; the longer descriptions of the record are `rx7.py doc <topic>`. Nothing else
 instructs you: no skills, no slash commands, no account document. If a rule is not here or in
@@ -105,12 +105,15 @@ numbers — the odometer, a part's fitted date — are never typed.
 
 **The work list is the Process (D-878): `01-PROCESS` `work`, one table for every task of every
 project.** A row's id is its project's `work_prefix` and the project's own id (`EN.CP21`: EN
-engine, EL electrical, CD cad, LX luxury, CH chassis, AP app), `work.project` names the area it
-serves, and a project's TODO is the Process filtered to it. **Every row names one of nine waves**
-(`01-PROCESS waves`: W1 Teardown, W2 Scan and prove, W3 Shell, W4 Rolling chassis, W5 Runs and
-drives, W6 Road legal, W7 Turbo, W8 Margin and power, W9 Finished) or the tools lane TL; a row
-never waits on an open row of a later wave, and `work.seq` is the one working order across every
-project, never a gate. `work.reply` says how he answers his row in the app:
+engine, EL electrical, CD cad, LX luxury, CH chassis, AP app; PR the Process's own rows - the
+deep research, each wave's preparation, the freeze, the road-legal checks), `work.project` names
+the area it serves, and a project's TODO is the Process filtered to it. **Every row names one of
+eleven waves** (`01-PROCESS waves`, D-879: W1 Measure, W2 Teardown, W3 Design, W4 Mock-up and
+metal, W5 Paint and the bench, W6 Rolling chassis, W7 Runs and drives, W8 Road legal, W9 Turbo,
+W10 Margin and power, W11 Finished) or the tools lane TL; a row never waits on an open row of a
+later wave; each wave's `PR.Pnn` row prepares it and gates its first rows of his; and `work.seq`
+is the one working order across every project, never a gate. A new task goes in the wave whose
+outcome it serves, done once at its final spec, and nothing cuts or welds the shell after W4. `work.reply` says how he answers his row in the app:
 `check` (done), `value` (a number in `work.unit`) or `choice` (one of `work.choices`, split on
 `|`). His answer arrives in the Process's `inbox`; the ones with one right answer are set by `rx7.py apply`,
 the rest by the apply playbook. **The TODO page is the step-by-step manual (D-533):** every open
