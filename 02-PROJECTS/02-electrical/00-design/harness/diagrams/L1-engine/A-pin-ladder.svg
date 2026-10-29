@@ -28,7 +28,7 @@
 <text x="406.0" y="214.5" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-BHD-2  ·  12 AWG RED  ·  RT02</text>
 <rect x="720.0" y="195.0" width="560.0" height="59.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="220.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">A splice in the engine leg to the four injectors, the idle valve and the purge solenoid; their low sides</text>
-<text x="730.0" y="236.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">are the ECU's drivers on DP-BHD 33-43 (D-653). LIVE at W5 (D-666) (was L1-E1 2)</text>
+<text x="730.0" y="236.5" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">are the ECU's drivers on DP-BHD 33-43 (D-653). LIVE at W7 (D-666) (was L1-E1 2)</text>
 <line x1="30" y1="257.0" x2="390" y2="257.0" stroke="#d0d7de"/>
 <circle cx="50" cy="279.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="283.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">3</text>
@@ -89,7 +89,7 @@
 <text x="406.0" y="530.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">DP-BHD-9  ·  16 AWG RED  ·  RT01</text>
 <rect x="720.0" y="519.0" width="560.0" height="42.0" rx="5" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
 <text x="730.0" y="536.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The fan relay's coil in the bay; the fan itself on its own relay and fuse off the battery side (D-468). 12</text>
-<text x="730.0" y="552.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">AWG only because the cavity is a #12; LIVE at W5 (was L1-E1 3)</text>
+<text x="730.0" y="552.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">AWG only because the cavity is a #12; LIVE at W7 (was L1-E1 3)</text>
 <line x1="30" y1="564.0" x2="390" y2="564.0" stroke="#d0d7de"/>
 <circle cx="50" cy="588.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="592.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">10</text>
@@ -624,21 +624,21 @@
 <line x1="30" y1="3701.0" x2="390" y2="3701.0" stroke="#d0d7de"/>
 <circle cx="50" cy="3725.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="3729.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">87</text>
-<text x="70.0" y="3720.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Coil-on-plug trigger, coil 3, W8 (01-engine</text>
+<text x="70.0" y="3720.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Coil-on-plug trigger, coil 3, W10 (01-engine</text>
 <text x="70.0" y="3737.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">DV28)</text>
 <text x="406.0" y="3729.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
 <text x="730.0" y="3729.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The third smart coil on the cam cover (01-engine DV28)</text>
 <line x1="30" y1="3749.0" x2="390" y2="3749.0" stroke="#d0d7de"/>
 <circle cx="50" cy="3773.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="3777.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">88</text>
-<text x="70.0" y="3768.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Coil-on-plug trigger, coil 4, W8 (01-engine</text>
+<text x="70.0" y="3768.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Coil-on-plug trigger, coil 4, W10 (01-engine</text>
 <text x="70.0" y="3785.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">DV28)</text>
 <text x="406.0" y="3777.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
 <text x="730.0" y="3777.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The fourth smart coil on the cam cover (01-engine DV28)</text>
 <line x1="30" y1="3797.0" x2="390" y2="3797.0" stroke="#d0d7de"/>
 <circle cx="50" cy="3821.0" r="11" fill="#fff" stroke="#1f2328"/>
 <text x="50.0" y="3825.0" font-size="11" text-anchor="middle" font-weight="700" fill="#1f2328">89</text>
-<text x="70.0" y="3816.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Power-steering pump pressure switch, W5</text>
+<text x="70.0" y="3816.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">#16 Power-steering pump pressure switch, W7</text>
 <text x="70.0" y="3833.5" font-size="12" text-anchor="start" font-weight="400" fill="#8c959f">(01-engine DV32)</text>
 <text x="406.0" y="3825.0" font-size="10" text-anchor="start" font-weight="400" fill="#8c959f">reserved - no wire in the leg</text>
 <text x="730.0" y="3817.0" font-size="11" text-anchor="start" font-weight="400" fill="#8c959f">The switch on the BP pump's high-pressure line, its other side grounded in the bay (01-engine</text>
