@@ -18,7 +18,7 @@ G20,L3,Wink switch commons → the FRB's ground bar J5,16,2,3,"confirm — hand 
 G22,L3,"The column ground → the FRB's ground bar J5: the stalks' commons, the horn pad's return and the clutch switch joined at a splice in the column, one conductor (D-816)",16,1,2,"confirm — hand estimate, not measured. The A1 / A2 / A8 ladders' 47 kΩ baselines and their stalk contacts all return here, at the column (D-368; R8) D-603: every dash return comes back to the FRB's ground bar J5. · · D-816: one 16 AWG from the column splice on DP-FRB 14; the three returns it counted join at the column",FRB,return,
 G23,L4,Rear star stud → chassis,8,1,2,"confirm — hand estimate, not measured · · · 2026-10-22 (D-801): the rear loads' star only - the battery's bond is now inside the Power Box, through its floor · · 2026-10-23 (D-810): 8 AWG, was 10",REAR,stud,
 G25,L4,Defog grid B → rear star,12,1,6,"confirm — hand estimate, not measured",REAR,return,
-G26,L4,Fuel pump − → rear star (dedicated),12,1,4,"confirm — hand estimate, not measured",REAR,return,
+G26,L4,Fuel pump − → rear star (dedicated),10,1,4,"confirm — hand estimate, not measured · · D-862: 10 AWG",REAR,return,
 G28,L4,Fuel sender B → rear star,16,1,5,"confirm — hand estimate, not measured",REAR,return,
 G29,L4,"Rear combo lamp B → rear star, each",16,2,5,"confirm — hand estimate, not measured",REAR,return,
 G30,L4,Licence + rear marker B → rear star,16,4,4,"confirm — hand estimate, not measured",REAR,return,

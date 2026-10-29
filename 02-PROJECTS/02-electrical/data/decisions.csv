@@ -4545,3 +4545,12 @@ D-828,,"The FRB board rev B (sheet 1.02) on the re-packed face, routed clean wit
 **The sheet** is rev 1.02 (2026-10-28): the face re-packed for D-815 - nine relays, 22 fuses, the four spare conductors' pads, the hand links; `diagrams/frb-board.svg` is kicad-cli's plot of it. Nothing here is measured (R11): the board is bought assembled (D-783) and nothing is in hand.
 
 **What follows.** Y188 done. Y196 (the scene rebuilt whole, the app rebuilt and installed) and Y195 (the board quoted at two houses against P305's $200) are READY."
+D-862,,Fuel pump run to 10 AWG; the PMU-24 is in hand,2026-10-28,standing,,,"02.48,02.49",,"**The fuel pump's run goes up to 10 AWG, feed and ground (02.48 option a), and the PMU-24 is in hand (02.49 option a).**
+
+02.48, his answer: (a) ""Upsize the pump's run to 10 AWG, feed and ground: the PMU's lead to L4-R1 2 and on to the hanger, and the ground to the rear star. It uses the same size-12 contacts, which take 10-14 AWG (series HD12). About 20-40 more copper. The voltage lost at 18 A falls from about 0.5 V to about 0.3 V over roughly 5 m (unmeasured, RT15 and RT17 confirm). Built once in W1 with L4 (D-648). Forecloses nothing."" He typed no words.
+
+02.49, his answer: (a) ""It is in hand: it is recorded as owned with what you paid, and nothing is added to W1's total."" He typed no words and gave no price.
+
+Reasoning: both are the recommended options. The 10 AWG run cuts the drop at boost draw (17-20 A, the Walbro 450 E85 of 01-engine D-829) and is built once with L4 (D-648). The PMU-24 is the module the whole plan is built round (D-727, D-787); owning it means W1's total is complete as it stands.
+
+Consequences in the data: pins 12 (O5), node_conductors N194 and grounds G26 go to 10 AWG; two 10 AWG wire rows (red, black) are added to W1's parts as to-add, 1.5 x about 5 m = 25 ft each, confirm at RT15 and RT17, and the 12 AWG footage carted for this run is then spare, to be trimmed at the next cart review; the PMU-24 gets a parts row, status in hand, price blank because he gave none (the amount paid is not in the record, the row's note says so). LD11 and O5's soft fuse stay as D-815 and HO12 have them (25 A pin, re-set from the measured draw)."
