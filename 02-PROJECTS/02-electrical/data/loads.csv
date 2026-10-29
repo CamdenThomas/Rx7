@@ -9,7 +9,7 @@ LD07,Wiper LOW / HIGH,O8 / O9,15 A,4 / 5.5 running · 12–20 stall,,factory 10 
 LD08,"Pop-up motors, both",O1,25 A,8–12 running · 26 stall,12.8 / 13.1 stall,measured stall per side,
 LD09,Blower (new motor),O16,25 A,12–18 on HI,,factory 20 A fuse,
 LD10,Rear defog grid,O4,25 A,10–13 cold,,factory 15 A fuse,
-LD11,"Fuel pump - the Walbro 255 in its in-tank hanger (engine FP01, D-641) · · D-815: O5 feeds the pump directly, K13 gone",O5,25 A,10-13,2.38,"about 10-13 A at the BP's pressure (engine FP01, confirm on the bench); the soft fuse is re-set from the measured draw (HO12); the pump is run by the ECU through K13 (D-683)",
+LD11,"Fuel pump - the Walbro 450 E85 (F90000267) in its in-tank hanger (engine FP01, D-829); O5 feeds it directly (D-815)",O5,25 A,14-20,2.38,"about 14.1 A at 40 psi and 13.5 V on gasoline (Walbro's rating), toward 17-20 A at boost pressure (engine FP01, confirm on the bench); the soft fuse is re-set from the measured draw (HO12); the ECU commands it on A5 (D-815)",
 LD12,"Ignition - the BP coil pack (bp_devices DV02) on O12; the injectors, idle valve and purge on O13 (BP_ECU)",O12 / O13,25 A each,"7 (coils, 15 A peaks) · 5 (injectors and valves)",1.8 idle · 2.4 at 3000 (one branch),"SP-1895 coil primary 0.78-0.94 ohm, passive, driven by the EMU Black; SP-1898 injectors 12-16 ohm; measured at the first start (CK01)",
 LD13,"Horns, pair - on the horn relay K17 from F45 (D-690)",K17 / F45 (10 A),10 A,4-8,,factory 15 A shared fuse; the contact at DP-FRB 95 is a size-16,
 LD14,Washer pump,K12 ← O8,—,3–5,,class figure,

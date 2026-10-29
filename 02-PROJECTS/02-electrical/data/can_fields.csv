@@ -90,3 +90,8 @@ id,msg,bytes,field,encoding,note
 0x606/4-7,0x606,4-7,Output flags 1-4,four 8-bit bitfields (SP-5910 to SP-5913); the fuel pump and coolant fan states among them - the bits per DOC-198.013-014,"FAN_RLY follows the coolant-fan bit, fail-on when the frame is lost (logic FAN_RLY, D-251)"
 0x604/4-5,0x604,4-5,Error flags,"16-bit bitfield (SP-6068): bit 0 ERR_CLT, 1 ERR_IAT, 2 ERR_MAP, 3 ERR_WBO the wideband sensor failed, 4 / 5 ERR_EGT1 / 2, 6 ERR_ALARM, 7 KNOCKING, 9 ERR_DBW (SP-6071)",The DU blanks lambda while bit 3 is set. The frame's place (ID+4) is inferred by the manual's page (SP-6068): confirm on the bus at TU08
 0x604/0,0x604,0,Gear,"uint8, the gear the ECU calculates (0 neutral; SP-5771)",The DU's gear figure under the speed (D-750); confirm on the bus at TU08
+0x602/5,0x602,5,Fuel pressure,"uint8, 0-12 bar (SP-6110); the byte placed by elimination between oil pressure (4) and coolant (6-7) - confirm in the manual's table","The DU's fuel pressure at the turbo stage (01-engine DV26, dream DRM71)"
+0x603/4-5,0x603,4-5,EGT 1,"uint16, °C, 0-1100 (SP-6012)","The DU's exhaust temperature at the turbo stage (01-engine DV31, dream DRM71)"
+0x604/6,0x604,6,Flags 1,8-bit bitfield (SP-6069); its bits per the manual - whether a switch input's state is among them confirm,"The water-methanol failsafe (Switch #3, B36) on the DU if it is a flag here, else a user-defined frame (01-engine D-830, dream DRM71)"
+0x604/7,0x604,7,Ethanol content,"uint8, %, 0-100 (SP-6070)","The DU's ethanol content with flex fuel (01-engine DV27, dream DRM71)"
+0x607/0-1,0x607,0-1,Boost target,"uint16, kPa, 0-600 (SP-6014)",Beside MAP on the DU's boost gauge at the turbo stage (dream DRM71)
