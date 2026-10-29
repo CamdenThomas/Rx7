@@ -687,3 +687,24 @@ His words, 2026-10-28, in chat: ""cowl will hold waser fluid reservoir wiper mot
 - **Luxury's nose scoop (C09)** is drawn with both corners taken by tanks and their fillers reachable.
 
 In the data: engine dream DRM20, DRM32, DRM50, DRM54; bp_devices DV25; work BP07; parts CO04; 04-luxury work C09, C03; electrical work Y201."
+D-863,,"Hatch defog: conductive-kit repair, then tint",2026-10-29,standing,,,04.21,,"**The hatch's defog is repaired with a conductive kit (option a), then the hatch is tinted with the rest of the car.**
+
+His answer to block 04.21: ""a"" (no words). Option (a) in full: ""Strip the old film, repair the grid with a conductive kit (Permatex 09117: grid paint and tab glue, about 15-40), test each line warm, then tint the hatch with the rest of the car. The cheapest path. Owners report it works on clean breaks but the template's lines come out wider than the factory's, and lifted lines may not hold. If it fails, (b) still follows, and the film is applied once either way.""
+
+Reasoning: cheapest path, nothing foreclosed; the glass is worked once with the tint (C04, block 04.12's route). If the kit fails, the hatch glass is replaced with a working-grid one (option b) before the film goes on; that fallback is a new question only if it happens.
+
+Consequences: B04 and C04 stay gated on the hatch fix, which is now the kit repair; the hatch is tinted after the lines are tested warm."
+D-864,,Headliner and pillars in black suede-look microfibre,2026-10-29,standing,,,04.22,,"**The headliner, roof garnishes and every pillar are black suede-look microfibre (option a).**
+
+His answer to block 04.22: ""a"" (no words). Option (a) in full: ""Black suede-look microfibre (Alcantara class) on the headliner, the roof garnishes and every pillar: the sports-luxury cabin's ceiling, soft and non-reflective, a deliberate contrast with the leather below. Costs about 150-400 in material plus the trimmer's time. Forecloses nothing.""
+
+Reasoning: D-571 rules plastics in black leather with green stitching; the headliner is fabric, so this settles it as a contrast to the leather below. Interior IT13-IT15.
+
+Consequences: X-016's leather area excludes the headliner, garnishes and pillars; the trimmer's job (B05) includes the microfibre. Material sourcing is a parts round."
+D-865,,"Carpet: black moulded loop, bound edges, green stitch line",2026-10-29,standing,,,04.23,,"**The carpet is black moulded loop with its edges bound in black and a green stitch line on the bound edges (option a).**
+
+His answer to block 04.23: ""a"" (no words). Option (a) in full: ""Black moulded loop carpet with its edges bound in black and a green stitch line on the bound edges, matching the leather's thread: one quiet accent where the floor meets the trim. About 200-450 for a moulded FB kit plus binding.""
+
+Reasoning: matches the leather's green thread (D-571) with one quiet accent. Interior IT17 and IT23.
+
+Consequences: S4's carpet order is a moulded loop FB kit plus binding and green thread; the thread colour follows the stitching block 04.25."
