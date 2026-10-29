@@ -98,7 +98,7 @@ His words, 2026-10-29, in chat, after the geometry options were laid out (inboar
 - **Not changed.** The stance (D-873) and the purpose (D-872) stand.
 
 **In the data:** A08 becomes the running-gear integration study; A12 sources a donor Miata's running gear; notes on A03, A09, A11, 01-engine J6, DS07, BP09 and 00-CAR P-010; blocks on the steering and the timing."
-D-875,,"The car steers on the Miata's own power rack with the Miata front subframe, assisted from the BP's pump (block 05.11 a; supersedes luxury D-866 and chassis D-856)",2026-10-29,standing,D-866 D-856,,05.11,,"**The car steers on the Miata's own power rack-and-pinion, with the Miata front subframe (block 05.11, option a).** Its hydraulic assist comes from the BP's own pump, the pairing Mazda built, which keeps the feel D-835 chose. The GSL-SE power box is not bought.
+D-875,,"The car steers on the Miata's own power rack with the Miata front subframe, assisted from the BP's pump (block 05.11 a; supersedes luxury D-866 and chassis D-856)",2026-10-29,superseded,D-866 D-856,D-881,05.11,,"**The car steers on the Miata's own power rack-and-pinion, with the Miata front subframe (block 05.11, option a).** Its hydraulic assist comes from the BP's own pump, the pairing Mazda built, which keeps the feel D-835 chose. The GSL-SE power box is not bought.
 
 His words, 2026-10-29, in chat: he chose ""The Miata power rack (Recommended)"", after D-874 put Miata subframes at all four corners. Not taken: (b) keep the GSL-SE box and the FB's front struts.
 
@@ -155,3 +155,27 @@ The recommendation is (b), unless he wants the least welding and money, then (a)
 - The parts in hand from 00-CAR P-003 (the bushings, ball joints and wear points) and the Racing Beat springs are used under (a) and (b).
 
 Closes 05.13."
+D-881,suspension,"The chassis is 5x114.3 all round: the FB front on FC hubs and brakes, a narrowed Ford 8.8 rear, the GSL-SE power box (block 05.14 b)",2026-10-29,standing,D-875,,05.14,04-luxury D-866 D-835; 05-chassis D-880,"**The chassis is route (b) of block 05.14: 5x114.3 at all four corners.**
+- The front: the FB's own front suspension, refreshed with his bushing, ball-joint and wear-point kit and the Racing Beat 1 in springs, on FC front hubs and brakes through Drifting Dad's 5-lug kit.
+- The rear: a narrowed 1995-2001 Explorer Ford 8.8 (discs, 31 splines, a limited-slip where found) on weld-on brackets, located by the FB's own links and a Watts link or panhard bar.
+- The steering: hydraulic, through the 1984-85 GSL-SE power steering box on the FB rail, assisted by the BP's pump, as he chose in luxury D-866.
+
+This supersedes D-875 (the Miata power rack). The engine returns to the FB crossmember on adapter plates.
+
+His words, 2026-10-29, in chat: ""I like option B assuming it maintains power steering some how"".
+
+**How the power steering is kept.** The GSL-SE's factory power box bolts to the FB's rail where the manual box sits. The FB column and linkage (idler arm, centre link, tie rods) stay, and his wear-point kit renews them. No online price was found when C12 searched (2026-10-29), so the box comes from an FB seller or a yard, or is rebuilt by a steering shop.
+
+**What follows:**
+- **The chassis rows are rewritten for route (b):**
+  - the design: geometry with the Racing Beat springs, the 8.8's width to the FB's track, brakes, wheels on 5x114.3, the parts round;
+  - the purchase: the axle, the FC hubs and brakes, the GSL-SE box, the two Drifting Dad kits;
+  - the mock-up: the 8.8 hung at ride height on the FB links, the Watts link's body brackets, the narrowing measured;
+  - the bench: his kit pressed into the FB arms, the box resealed, the 8.8 narrowed, bracketed and rebuilt;
+  - the install.
+  - The Miata-only rows (the column shaft, CH.A13; the subframe mounts' drawings, CH.A15) are dropped or rewritten.
+- **The engine's FB-crossmember rows return:** the mount plates and gearbox crossmember (CP35-CP37, CP04, IN26, MT02), and the driveshaft from the Miata 5-speed to the 8.8's pinion flange, made once and rated for the turbo (BP09, CP08, CP39, CP40, DSF01).
+- **The dream:** the steering rows DRM09 and DRM51 and the driveshaft row DRM45 follow this.
+- **His parts in hand:** the bushings, ball joints, wear points and Racing Beat springs (00-CAR P-003) go on, after all.
+
+Closes 05.14."
