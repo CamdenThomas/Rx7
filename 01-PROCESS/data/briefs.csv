@@ -671,7 +671,11 @@ EN.DS13,The front corners' weights with the BP in are known.,The shop's printout
 EN.CP10,The front springs suit the BP's weight - changed only if needed.,The car or a shop,Half a day if needed,,,,"The car loses about 60-110 lb, mostly behind the front axle; a spring change is unlikely [DS09]","Springs changed if called for, or this row done with nothing changed.",,Done; what was changed.,Ride height and handling.,The springs stay as they are.
 EN.TU06,The car has passed Colorado's emissions test as its engine's year.,The referee station TU10 names,Half a day,,,,"After an engine change the newer of car and engine is tested (5 CCR 1001-13 Regulation 11, rule 407.0) [BP02]
 A 1994-97 engine gets a tailpipe test, not OBD [BP02]",A passing test report.,Bring the failure sheet home; Claude reads it.,Done; the report's result.,TU12 registers the car with the pass.,The car cannot be registered: it stays off the road.
-EN.TU12,The car is registered and plated.,Larimer County motor vehicle office,1-2 h,,,,Larimer County is in the testing program [K2],Registration and plates in hand.,,Done.,W8's end: road legal.,The car stays off public roads.
+EN.TU12,The car is registered and plated in San Miguel or La Plata County.,the county clerk's office,half a day,"the title
+proof of the address in that county
+proof of insurance (PR.L01)",,The road-ready check passed (PR.L03); the insurance in force (PR.L01),"San Miguel and La Plata are outside the emissions program area (Boulder, Broomfield, Denver, Douglas, Jefferson and parts of Adams, Arapahoe, Larimer, Weld) [00-CAR S-765]
+Colorado requires a car kept and driven in Colorado to be registered in Colorado; a Montana LLC plate is not planned [00-CAR S-766]
+The converter, O2 sensors and EVAP stay on: federal law applies wherever it is registered [D-882]",Plates on the car and the registration in the glovebox.,"The clerk wants more proof of address: ask what, and come back.",Tick it; the county in the note.,W8 ends road legal.,The car is not road legal.
 EL.V-117,"The record knows, from the part itself, whether the Deutsch DT13 receptacles are numbered as the boards draw them or in mirror image.",desk,10 min,"Good light and a magnifier
 A fine marker",,"The Mouser order with the DT13 receptacles has arrived (Y18)
 The bare circuit boards have arrived (Y18)
@@ -2146,7 +2150,7 @@ cardboard to cover the floor
 the scanner's own kit",,"The teardown done (EN.CP58)
 The scanner booked from D07's choice
 The shell dry and clean, nothing loose in it","A professional scan of the bare shell makes the model exact once the car is stripped [00-CAR D-877]
-Every mount, subframe and harness route is designed against it [D-877]
+Every mount, bracket and harness route is designed against it [D-877]
 The photo scan of the car whole stays as the record of how it was [work CD.SC01]",The scanner's files are in 03-cad's model library and the scanner said what accuracy they hold.,The scan misses the underside or the bay: have that part re-scanned before the scanner leaves.,"Tick it, and note where the files are and the accuracy the scanner quoted.",CD.D08 rebuilds the model on it; every W3 design and CD.H01 read from it.,"The model stays on the photo scan: about 3 mm at best and worse under the car, so the mounts and holes are drawn on estimates and the mock-up finds the errors in metal."
 CH.T01,"The four wheels and tyres are off and stored, each marked FL, FR, RL or RR.",the car on four stands,30 min,"lug wrench or impact
 chalk or tape for the corners",,"The car on four stands, chocked, its weight on the stands (EN.CP21)
@@ -2157,20 +2161,20 @@ sockets and breaker bar
 penetrating oil
 a floor jack under each part as it comes free",,"The car on four stands, chocked, its weight on the stands (EN.CP21)
 The parts bins set out (EN.CP54)","The FB's front is MacPherson struts on a crossmember that also carried the 12A [00-CAR SP-132]
-The Miata front subframe replaces it (D-874) [D-876]
+The crossmember, arms and struts are kept and rebuilt for route (b) (CH.T06, CH.R04) [D-881]
 A compressed coil spring stores enough energy to kill: compress it evenly, never stand in line with it [general practice]","The parts are off, bagged and labelled, and the stands still carry the shell safely.",A fastener that will not come: penetrating oil and an hour; never heat near a fuel or brake line.,Tick it; note anything broken or worth keeping.,"The Miata running gear replaces all of it (D-876), and the shell must be bare for the scan and the paint (D-877).","The shell is not bare: no scan, no mock-up and no paint."
 CH.T03,The steering box and linkage are out; the column is still in the car with its lower joint marked.,the car on four stands,3 h,"sockets
 pitman arm puller (rent)
 tie-rod end puller
 paint marker",,"The car on four stands, chocked, its weight on the stands (EN.CP21)
-The parts bins set out (EN.CP54)","The Miata power rack replaces the box (D-875) [D-875]
-The FB column meets the rack through an intermediate shaft (CH.A13) [D-875]
+The parts bins set out (EN.CP54)","The GSL-SE power box replaces the manual box on the same rail; the FB linkage is kept (CH.T06) [D-881]
+The FB column joins the power box directly [D-881]
 The idler arm's recall check is moot once it leaves the car [00-CAR K-027]","The parts are off, bagged and labelled, and the stands still carry the shell safely.",A fastener that will not come: penetrating oil and an hour; never heat near a fuel or brake line.,Tick it; note anything broken or worth keeping.,"The Miata running gear replaces all of it (D-876), and the shell must be bare for the scan and the paint (D-877).","The shell is not bare: no scan, no mock-up and no paint."
 CH.T04,The rear axle and everything that located it are out of the car.,the car on four stands,a day,"sockets and breaker bar
 two floor jacks
 brake line wrench
 zip bags and labels",,"The car on four stands, chocked, its weight on the stands (EN.CP21)
-The parts bins set out (EN.CP54)","The Miata rear subframe and diff replace the live axle (D-874) [D-876]
+The parts bins set out (EN.CP54)","The Explorer 8.8 replaces the axle; the links, Watts link and springs are kept (CH.T06) [D-881]
 The propeller shaft is already out (EN.CP23) [work EN.CP23]
 The rear springs are coil springs on the axle: lower the axle slowly to unload them [00-CAR SP-132 - confirm]","The parts are off, bagged and labelled, and the stands still carry the shell safely.",A fastener that will not come: penetrating oil and an hour; never heat near a fuel or brake line.,Tick it; note anything broken or worth keeping.,"The Miata running gear replaces all of it (D-876), and the shell must be bare for the scan and the paint (D-877).","The shell is not bare: no scan, no mock-up and no paint."
 CH.T05,No brake part is left on the shell; the pedal box is out if CL02 replaces it.,the car on four stands,3 h,"brake line wrenches
@@ -2179,49 +2183,49 @@ brake cleaner",,"The car on four stands, chocked, its weight on the stands (EN.C
 The parts bins set out (EN.CP54)","Brake fluid strips paint: rag every joint as it opens [general practice]
 New hard lines are bent for the Miata corners (CH.A14, CH.R10) [D-879]
 The manual pedal box (engine CL02) may replace the automatic's brake pedal [work EN.BP10]","The parts are off, bagged and labelled, and the stands still carry the shell safely.",A fastener that will not come: penetrating oil and an hour; never heat near a fuel or brake line.,Tick it; note anything broken or worth keeping.,"The Miata running gear replaces all of it (D-876), and the shell must be bare for the scan and the paint (D-877).","The shell is not bare: no scan, no mock-up and no paint."
-CH.T06,"The FB's running gear is in the sell, scrap or keep bins.",the car on four stands,1 h,"the bins (EN.CP54)
+CH.T06,The FB parts route (b) reuses are bagged and kept; the rear axle and manual box are sold or scrapped.,the car on four stands,1 h,"the bins (EN.CP54)
 camera",,"The car on four stands, chocked, its weight on the stands (EN.CP21)
-The parts bins set out (EN.CP54)","Nothing of the FB's running gear goes back on the car (D-876) [D-876]
-The parts in hand from P-003 (bushings and suspension parts) are not refitted either [D-876]","The parts are off, bagged and labelled, and the stands still carry the shell safely.",A fastener that will not come: penetrating oil and an hour; never heat near a fuel or brake line.,Tick it; note anything broken or worth keeping.,"The Miata running gear replaces all of it (D-876), and the shell must be bare for the scan and the paint (D-877).","The shell is not bare: no scan, no mock-up and no paint."
-CH.B01,The donor running gear is bought and on its way home.,"desk, then the seller's place",a day,"a trailer or truck big enough for two subframes (A12 says the size)
-ratchet straps",,"A12's choice and its price
-A08's study shows both subframes fit the FB at its wheelbase","The Miata subframes at all four corners are his ruling (D-874) [D-874]
-Both go in with the engine, from the start (D-876) [D-876]
-The rack comes with the front subframe (D-875) [D-875]",The parts are paid for and loaded.,The seller's parts differ from the listing: photograph them and ask in the app before paying.,Tick it and enter what you paid in the note.,Every chassis row from the mock-up on waits on these parts.,No mock-up and no chassis: the car cannot be built on the Miata running gear.
-CH.B02,"The donor parts are home, photographed, and A08's measurements are in the app.",the garage floor,2 h,"tape measure and steel rule
-camera
-chalk",,The parts home (CH.B01),"A08 lists what it needs measured on the parts in hand [work CH.A08]
-Every measurement says which two points it is between [rules measuring]",Every figure A08 asked for is entered.,A point you cannot find: photograph it with a rule beside it and say so.,"Each figure in the note, with the two points it spans.",CH.A15 draws the mounts from these figures and the scan.,The mounts are drawn on internet figures and the mock-up corrects them in metal.
-CH.M01,"Both bare subframes hang at the model's places under the shell, wheelbase and track within 3 mm of the model.","the garage, the shell on stands","a day, two people","two floor jacks and wood blocks
-threaded rod or temporary brackets from CH.A15
+The parts bins set out (EN.CP54)","Route (b) keeps the FB front, the rear links and Watts link and the springs; the 8.8 replaces the axle and the GSL-SE power box the manual box [D-881]
+His bushing, ball-joint and wear-point kit goes on these parts at W5 (CH.R04) [00-CAR P-003]","The parts are off, bagged and labelled, and the stands still carry the shell safely.",A fastener that will not come: penetrating oil and an hour; never heat near a fuel or brake line.,Tick it; note anything broken or worth keeping.,The kept parts are refurbished and coated at W5 and go back at W6.,The reused parts get mixed with the sold ones.
+CH.B01,Route (b)'s parts are bought and on their way.,"desk, and a yard or seller for the axle and box",a day,"a truck or trailer for the axle
+ratchet straps",,A12's picks accepted,"The chassis is route (b): the FB front with his bushing, ball-joint and wear-point kit and the Racing Beat 1 in springs (14080), FC front hubs and brakes on Drifting Dad's 5-lug kit, a narrowed 1995-2001 Explorer 8.8 rear on weld-on brackets, the GSL-SE power box - 5x114.3 all round [D-881]
+The Explorer 8.8 is about 59.5 in wide, 31-spline, discs from 1995, 5x4.5 in [00-CAR S-761]
+Drifting Dad's 5-lug kit (300) needs FC hubs, inner bearings and brakes; the 8.8 brackets (300) need a panhard or Watts link [00-CAR S-759, S-760]
+No online price for a GSL-SE power box: an FB seller, a yard or a steering shop [04-luxury C12]",Every part is paid for and on its way.,"An 8.8 with drums, or no limited-slip: ask in the app before paying.",Tick it; what you paid in the note.,The mock-up (W4) hangs these parts in the shell.,No mock-up and no running gear.
+CH.B02,The parts are home and the widths A15 narrows the 8.8 to are measured.,the garage floor,2 h,"tape measure and steel rule
+camera",,The parts home (CH.B01),"The 8.8 is narrowed to the FB's track; the width is taken off both axles [00-CAR S-761]
+Every measurement says which two points it spans [rules measuring]",Both axles' wheel-mount widths and the tube diameter are entered.,A point you cannot find: photograph it with a rule beside it and say so.,"Each figure in the note, with the two points it spans.",CH.A15 draws the mounts from these figures and the scan.,The mounts are drawn on internet figures and the mock-up corrects them in metal.
+CH.M01,"The 8.8 hangs on the FB links at ride height and the front suspension sits in place, the measurements matching the model.","the garage, the shell on stands","a day, two people","two floor jacks and blocks
+the FB rear links and the Watts link
 plumb bob, tape and a laser level",,"The freeze (PR.F01)
-The shell on stands at a level datum","The FB's wheelbase is 2420 mm and stays (D-874) [00-CAR SP-132]
-The mounts are drawn in CH.A15 on the pro scan [work CH.A15]",Both subframes are held at their places and the measurements match the model.,"A clash or a gap over 5 mm: stop, photograph it, and it goes back to CH.A15.",Tick it; note any figure that differs from the model.,"The welded mounts are made to these places, once.",The mounts are welded blind to the drawing and any error is found after paint.
-CH.M02,Every subframe mount is welded to the shell and the subframes bolt to them at the model's places.,"the fabrication shop, or the shop at the garage",the shop's days,"the drawings from CH.A15
-the subframes as the jig",,CH.M01's places proven,"Structural welds carry the car's whole load [safety]
-The shop or he welds is block PRO.05's question on structural welding [D-879]","The mounts are welded, the subframes bolt on without force, and the shop's welds are photographed.",A mount that pulls the subframe off its place: the shop corrects it before the paint.,Tick it; note any figure that differs from the model.,Every load of the suspension goes through these welds.,The car cannot carry its running gear.
-CH.M03,The steering turns lock to lock in the mock-up with no clash.,the bay,3 h,"the rack, the shaft's joints and support bearing from A13
-sockets",,The engine in the mock-up (EN.M40),The rack's input meets the FB column through a shaft with universal joints (D-875) [D-875],"Lock to lock clear, every clearance noted.",A clash: photograph it and the shaft or its bearing moves in CH.A13.,Tick it; note any figure that differs from the model.,"The shaft's last bracket is welded now, not after paint.",The shaft's support is drilled after paint.
-CH.M04,"The rear subframe carries the diff and half-shafts at ride height, clear of the tank and the exhaust's path.",under the rear,3 h,"sockets
+The shell on stands at a level datum","The chassis is route (b): the FB front with his bushing, ball-joint and wear-point kit and the Racing Beat 1 in springs (14080), FC front hubs and brakes on Drifting Dad's 5-lug kit, a narrowed 1995-2001 Explorer 8.8 rear on weld-on brackets, the GSL-SE power box - 5x114.3 all round [D-881]
+The FB's wheelbase 2420 mm and track 1420 / 1400 mm [00-CAR SP-132]",The axle and front sit at the model's places; the 8.8's narrowing figure is confirmed.,"A clash or a gap over 5 mm: stop, photograph it, and it goes back to CH.A15.",Tick it; note any figure that differs from the model.,"The brackets, the Watts link's mounts and the narrowing are made to these places, once.",The mounts are welded blind to the drawing and any error is found after paint.
+CH.M02,The Watts link's body mounts are welded and the 8.8 clears the floor at full bump.,"the fabrication shop, or the shop at the garage",the shop's days,"the drawings from CH.A15
+the 8.8 hung on its links as the jig",,CH.M01's places proven,"The 8.8's link and shock brackets weld to the axle tubes, not the body (CH.R06); the body takes only the Watts link's or panhard's mount [00-CAR S-760]
+Who welds is block PRO.07's [D-881]",The mounts are welded and photographed; the axle moves through its travel clear.,A mount that pulls the axle off its place: the shop corrects it before the paint.,Tick it; note any figure that differs from the model.,"The body is welded before paint, once.",The car cannot carry its running gear.
+CH.M03,The power box steers lock to lock in the mock-up with no clash.,the bay,3 h,"the box and the linkage
+sockets",,The engine in the mock-up (EN.M40),"The GSL-SE box bolts to the FB rail where the manual box sat; the FB column joins it directly [D-881, 04-luxury D-866]","Lock to lock clear, the clearances noted.",A clash: photograph it and the shaft or its bearing moves in CH.A13.,Tick it; note any figure that differs from the model.,Any bracket or hole for the box or its hoses is made before paint.,The shaft's support is drilled after paint.
+CH.M04,"The driveshaft line, the tank and the exhaust's path clear the 8.8 through its travel.",under the rear,3 h,"sockets
 the fuel tank (out since EN.CP46)
-blocks to set ride height",,The rear mounts welded (CH.M02),"The PPF is lengthened or replaced by diff mounts on the rear subframe; the model decides (D-874) [D-874]
-The FB tank sits under the cargo floor [00-CAR - confirm in the scan]","Diff, half-shafts and tank in place together without a clash, clearances noted.",A clash with the tank or the floor: photograph it; it goes to CH.A15 and the fill list before the paint.,Tick it; note any figure that differs from the model.,The rear's last cut or bracket is made before the paint.,A clash is found after paint.
+blocks to set ride height",,The rear mounts welded (CH.M02),The FB tank sits under the cargo floor behind the axle [00-CAR - confirm in the scan],Each clearance noted at bump and droop.,A clash with the tank or the floor: photograph it; it goes to CH.A15 and the fill list before the paint.,Tick it; note any figure that differs from the model.,A clash is fixed before paint.,A clash is found after paint.
 CH.M05,"The shell is bare again, the mounts' bolts and shims bagged by place.",the garage,2 h,"sockets
 bags and labels",,"The engine out of the mock-up (EN.M42), the driveshaft measured (EN.CP08)",Every mount is welded and every hole of CD.H01 that the mock-up placed is made [work LX.F08],"Bare shell, bagged bolts.",,Tick it; note any figure that differs from the model.,The paint covers the whole shell once.,Paint goes on round the subframes.
-CH.R01,Both subframes are bare and every part is bagged and labelled.,the bench,a day,"sockets and breaker bar
+CH.R01,"The FB arms, crossmember, links and Watts link are bare and labelled, ready to coat.",the bench,a day,"press or bushing tools
 ball-joint separator
-bags, labels and a camera",,The subframes off the shell (CH.M05),The parts are renewed or kept as CH.A16's plan says [work CH.A16],Two bare subframes and every part bagged.,A seized bolt: penetrating oil overnight; never cut a mounting point.,Tick it; note what was renewed.,The subframes go to the coater bare.,No coating; the old finish rusts under the new car.
-CH.R02,"The subframes, arms and brackets are back blasted and powder-coated satin black.",the bench,the coater's days,"a trailer
+wire wheel
+bags and labels",,The subframes off the shell (CH.M05),"The chassis is route (b): the FB front with his bushing, ball-joint and wear-point kit and the Racing Beat 1 in springs (14080), FC front hubs and brakes on Drifting Dad's 5-lug kit, a narrowed 1995-2001 Explorer 8.8 rear on weld-on brackets, the GSL-SE power box - 5x114.3 all round [D-881]",Every part bare and labelled.,A seized bolt: penetrating oil overnight; never cut a mounting point.,Tick it; note what was renewed.,They are coated and rebuilt once.,No coating; the old finish rusts under the new car.
+CH.R02,"The FB arms, crossmember, links, Watts link and the bracketed 8.8 are back blasted and powder-coated satin black.",the bench,the coater's days,"a trailer
 masking for every bearing bore and threaded hole (or the coater's)",,Every bearing and bushing out,The look under the car is black (luxury D-836's heritage) [D-836],"Coated parts home, threads clean.",Coating in a bore or thread: chase it before assembly.,Tick it; note what was renewed.,"Coated once, before the bushings go in.",Bare steel rusts.
 CH.R03,Every renewal part on CH.A16's list is bought.,desk,1 h at the desk,the app's Picks,,CH.A16's picks accepted,The plan's list is the cart [work CH.A16],"Paid, arriving.",,Tick it; note what was renewed.,The rebuild waits on them.,No rebuild.
-CH.R04,"Every arm and upright is rebuilt with new bushings, ball joints and bearings.",the bench,a weekend,"a press or a shop
-bearing drivers
-grease",,"The coated parts home, the parts bought",Bushing type (rubber or polyurethane) is A16's [work CH.A16],Rebuilt corners ready to bolt on.,A bushing that will not press straight: stop and use a shop.,Tick it; note what was renewed.,The suspension is done once.,The old bushings ride on the new car.
+CH.R04,"The FB front arms, struts and rear links are rebuilt with his kit and the Racing Beat springs.",the bench,a weekend,"a press or a shop
+spring compressor
+grease",,"The coated parts home, the parts bought","The chassis is route (b): the FB front with his bushing, ball-joint and wear-point kit and the Racing Beat 1 in springs (14080), FC front hubs and brakes on Drifting Dad's 5-lug kit, a narrowed 1995-2001 Explorer 8.8 rear on weld-on brackets, the GSL-SE power box - 5x114.3 all round [D-881]
+Racing Beat 14080 is a stiffer set, 1 in lower [00-CAR PT505, S-460]",Every arm and link rebuilt; both struts assembled on the Racing Beat springs.,A bushing that will not press straight: stop and use a shop.,Tick it; note what was renewed.,The suspension is done once.,The old bushings ride on the new car.
 CH.R05,"The rack is ready to fit: boots, ends and seals new.",the bench,3 h,"tie-rod tool
 boot clamps pliers",,The parts bought,The Miata power rack is D-875's [D-875],Rack ready.,A rack that weeps after seals: a rebuilt rack instead (A16's runner-up).,Tick it; note what was renewed.,Steering is done once.,A leak after paint and assembly.
-CH.R06,"The diff and half-shafts are resealed, filled and booted.",the bench,half a day,"seal drivers
-CV boot clamps
-the diff's fluid",,The parts bought,The diff's strength for the turbo is A08's to confirm [D-876],Ready to fit.,,Tick it; note what was renewed.,Done once.,A leak after assembly.
+CH.R06,"The 8.8 is narrowed, bracketed and rebuilt, ready to coat.",the bench,half a day,"the driveline shop
+A15's drawing",,The parts bought,"Narrowed by cutting the long tube or with two short-side axles [00-CAR S-761]
+The brackets weld to the tubes at the drawn places [00-CAR S-760]","Narrowed, bracketed, bearings and seals new, fluid in.",,Tick it; note what was renewed.,"The rear is built once, rated for the turbo.",A leak after assembly.
 CH.R07,Four corners of brakes are ready to bolt on.,the bench,half a day,"caliper rebuild kit or the new calipers
 brake grease",,The parts bought,"A09 chose the brakes for the turbo car, bought once [work CH.A09]",Ready.,,Tick it; note what was renewed.,Bought once at the final spec (D-879).,"Stock brakes, then a second set for the turbo."
 CH.R08,"The final wheels and tyres are mounted, balanced and stored.",desk and a tyre shop,a day,the app's Picks,,A10 and A11 ruled,"Wheels and tyres are chosen after the geometry (D-871) [D-871]
@@ -2233,12 +2237,12 @@ tube cutter
 caps",,The model's routes (CD.M01),Every hard line's route is in the model [work CH.A14],"Each line bent, flared and capped.",A flare that looks off-centre: cut and redo it; never use it.,Tick it; note what was renewed.,The lines go on the painted floor once.,Lines bent under the car.
 CH.I01,Every hard brake line is clipped in its place.,"the car, on stands or its dolly",half a day,"line clips (A14)
 sockets",,The paint cured (LX.P05),The fuel lines run beside them (EN.CP44) [work EN.CP44],Every hard brake line is clipped in its place.,A part that will not line up: never force it; check the bag's place label and the model.,Tick it; note any figure that differs from the model.,The car rolls and stops on its own running gear.,No rolling chassis.
-CH.I02,The front subframe is on its mounts with the whole front running gear.,"the car, on stands or its dolly","a day, two people","two floor jacks
-sockets and torque wrenches (EN.BR14)",,The paint cured (LX.P05),The mounts' bolts and shims are bagged by place (CH.M05) [work CH.M05],The front subframe is on its mounts with the whole front running gear.,A part that will not line up: never force it; check the bag's place label and the model.,Tick it; note any figure that differs from the model.,The car rolls and stops on its own running gear.,No rolling chassis.
-CH.I03,The rear subframe is on its mounts with the diff and the whole rear running gear.,"the car, on stands or its dolly","a day, two people","two floor jacks
-sockets and torque wrenches",,The paint cured (LX.P05),The diff's mount is A08's choice [work CH.A08],The rear subframe is on its mounts with the diff and the whole rear running gear.,A part that will not line up: never force it; check the bag's place label and the model.,Tick it; note any figure that differs from the model.,The car rolls and stops on its own running gear.,No rolling chassis.
-CH.I04,The column turns the rack through the shaft.,"the car, on stands or its dolly",1 h,"sockets
-thread locker",,The paint cured (LX.P05),The shaft's parts are CH.A13's [work CH.A13],The column turns the rack through the shaft.,A part that will not line up: never force it; check the bag's place label and the model.,Tick it; note any figure that differs from the model.,The car rolls and stops on its own running gear.,No rolling chassis.
+CH.I02,The front suspension is on with the FC hubs and brakes.,"the car, on stands or its dolly","a day, two people","floor jack
+sockets and torque wrenches (EN.BR14)",,The paint cured (LX.P05),"The chassis is route (b): the FB front with his bushing, ball-joint and wear-point kit and the Racing Beat 1 in springs (14080), FC front hubs and brakes on Drifting Dad's 5-lug kit, a narrowed 1995-2001 Explorer 8.8 rear on weld-on brackets, the GSL-SE power box - 5x114.3 all round [D-881]",The front subframe is on its mounts with the whole front running gear.,A part that will not line up: never force it; check the bag's place label and the model.,Tick it; note any figure that differs from the model.,The car rolls and stops on its own running gear.,No rolling chassis.
+CH.I03,"The 8.8 is located on its links and Watts link, sprung and braked.","the car, on stands or its dolly","a day, two people","two floor jacks
+sockets and torque wrenches",,The paint cured (LX.P05),"The chassis is route (b): the FB front with his bushing, ball-joint and wear-point kit and the Racing Beat 1 in springs (14080), FC front hubs and brakes on Drifting Dad's 5-lug kit, a narrowed 1995-2001 Explorer 8.8 rear on weld-on brackets, the GSL-SE power box - 5x114.3 all round [D-881]",The rear subframe is on its mounts with the diff and the whole rear running gear.,A part that will not line up: never force it; check the bag's place label and the model.,Tick it; note any figure that differs from the model.,The car rolls and stops on its own running gear.,No rolling chassis.
+CH.I04,The power box and linkage are on and joined to the column.,"the car, on stands or its dolly",1 h,"sockets
+pitman arm tool",,The paint cured (LX.P05),"The GSL-SE box bolts to the FB rail; the FB column joins it [D-881, 04-luxury D-866]",The column turns the rack through the shaft.,A part that will not line up: never force it; check the bag's place label and the model.,Tick it; note any figure that differs from the model.,The car rolls and stops on its own running gear.,No rolling chassis.
 CH.I05,The brakes are bled and the pedal is firm.,"the car, on stands or its dolly","half a day, two people","brake fluid (A14's type)
 bleeder hose and jar
 line wrenches",,The paint cured (LX.P05),"The brake reservoir sits in the cowl (D-847) [D-847]
@@ -2251,7 +2255,7 @@ CH.I08,"The toe is near zero at both ends, enough to move the car safely.","the 
 EN.M40,The engine and gearbox sit at their final place in the shell and every clearance is measured.,the bay,"a day, two people","the engine crane and leveler (the hoist question is block PRO.01)
 clay
 tape and steel rule",,"The subframe mounts welded (CH.M02)
-The engine checked and ruled (EN.BD08)","The BP sits on the Miata front subframe's own mounts (D-876) [D-876]
+The engine checked and ruled (EN.BD08)","The BP sits on adapter plates on the FB crossmember's mount positions (DS07, D-881) [D-881]
 The clearance proof CD06 predicted every gap [work EN.CD06]",Every gap CD06 named is measured on the real parts.,A gap under CD06's margin: stop; it goes back to the design before any cut.,"Each clearance against CD06, in the note.","The shifter opening, the pedal holes and the shaft's brackets are cut to the real engine.",The holes are cut to the model's estimate.
 EN.M42,The engine is back on its stand and the gearbox on the floor.,the bay,"2 h, two people",the engine crane,,"The steering mock, the driveshaft measure and the shifter mark done",The engine's service and finish happen on the stand while the shell is painted (W5) [D-879],On the stand.,,Tick it.,The shell goes to paint bare.,Paint goes on round the engine.
 EN.BR34,The 160 A alternator and its bracket are in hand.,"desk, then a machine shop","1 h, then the shop's days","the app's Picks
