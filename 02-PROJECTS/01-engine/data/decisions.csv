@@ -1064,3 +1064,17 @@ His words, 2026-10-28, in chat: ""help me day dream in chat for a while as a pla
 **Not ruled:** everything the six blocks ask; the steering (C12, A03); the hood (D-425); where the water-methanol tank and the expansion tank go (the CAD).
 
 **In the data:** zones bay; dream DRM49-DRM62, DRM21 `ruled`; work BP07 note (the reroute clearance); 04-luxury work C11 note; 05-chassis work A03 note; blocks 04.15, 04.16, 04.17, 01.76, 01.77, 05.04."
+D-832,,"The A/C compressor is a 12 V electric unit off the engine; the Miata compressor, bracket and belt come off at W1 and are boxed (block 01.75 b)",2026-10-28,standing,,,01.75,,"**The air-conditioning compressor is a 12 V electric scroll unit off the engine (block 01.75, option b). The Miata compressor, its bracket and its belt come off the BP at W1 and are kept boxed until the electric system runs, then sold. The engine's nose keeps the alternator's belt and, until C12 rules the steering, the power-steering pump's.**
+
+His words, 2026-10-28, in chat: he chose ""12 V electric compressor"", and on the same screen: ""how much will i actually be sacraficing driving feel with electric steering to make the engine only one belt"" - the one-belt engine is the motive.
+
+**What he accepted, as the block put it:** about 0.9-2.2 kW of cooling for up to about 96 A at 12 V (an 18 cc unit, T7Design's sheet, read 2026-10-28), about half a belt compressor's; about $900-1,500 plus its feed; the 160 A alternator (AC03) mandatory and its margin thin with the fans and the water-methanol pump on. A unit sold in the US and its sheet are the W3 parts round's (DR08).
+
+**What it changes.**
+- bp_items BI08: delete (was provision). Off at W1 with the other deletes (CP01's sorting, D-671), boxed, not sold until W3 runs.
+- The compressor's place is the CAD's: beside the Power Box in the passenger cargo bin is the shortest heavy feed (electrical D-729), the inner fender the shortest refrigerant lines. The condenser and drier stay luxury's.
+- Electrical: a fused 100 A-class feed and an enable are new W3 scope for 02-electrical (its row is added with this ruling); the ECU's AUX 2 output and its relay (ecu_pins G13, D-489) become the enable, the DCU's CAN request stands (0x300 byte 4). If the compressor sits in the cargo bin, nothing for it crosses the engine leg: DV21's conductor and DP-BHD 10 (LW32) are not needed for a clutch - electrical's cavities say what becomes of them (D-808).
+- The pressure transducer still reads to the ECU (HO13); where it sits follows the compressor.
+- Dream DRM08 and DRM06 are rewritten; DRM07 notes the margin; the W3 load sum is DR08's.
+
+Closes 01.75."
