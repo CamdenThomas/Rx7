@@ -9,3 +9,10 @@ H02.02,H02,2,Bleed it,"Engine on, lock to lock a few times",No air in the tester
 H02.03,H02,3,Read the flow,"Hold about 1,500 rpm, valve open",The flow in gpm,
 H02.04,H02,4,Read the relief,Close the valve slowly; read the peak,The pressure in psi,Five seconds at most: longer overheats the pump
 H02.05,H02,5,Remove the tester,"Re-join the line, top up and bleed again",,
+H03.01,H03,1,"Ride height, four corners","Ground to the wheel-arch lip straight above each hub centre, and hub centre to the lip",Four pairs of numbers in mm,
+H03.02,H03,2,Front lower arms,"The angle of each lower arm from its inner pivot to its ball joint, and the height of each end from the ground",An angle and two heights per side,
+H03.03,H03,3,Rear links,Height from the ground of each link's front and rear pivot - the upper pair and the lower pair,Eight heights,
+H03.04,H03,4,Watt's link,"The height of its centre pivot on the axle, and of each end at the body",Three heights,
+H03.05,H03,5,Axle,The height of the hub centre at the rear,,
+H03.06,H03,6,Tyres and wheels,"The size printed on each tyre's sidewall, and the wheel size if marked",,
+H03.07,H03,7,Photographs,The rear links from the side with the tape in frame; each front lower arm,,
