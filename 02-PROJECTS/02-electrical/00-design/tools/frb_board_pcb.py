@@ -357,7 +357,8 @@ def route(board, c, passes, timeout):
     lid = {"F": (pcbnew.F_Cu, pcbnew.In1_Cu), "B": (pcbnew.B_Cu, pcbnew.In2_Cu)}   # a track and its pour under it
     keep = [r + (tuple(li for ch in ls for li in lid[ch]),) for r, ls in plan_rects()]
     edit = c["dsn_edit"]
-    cc = dict(c, route_keepouts=c["route_keepouts"] + keep, route_keepout_polys=under_power(board, nets),
+    cc = dict(c, route_keepouts=c["route_keepouts"] + keep,
+              route_keepout_polys=under_power(board, nets) + c.get("extra_keepouts", []),
               dsn_edit=lambda t: edit(R.drop_nets(t, [n.lstrip("/") for n in nets])))
     left = BG.freeroute(board, cc, passes, timeout)
     for t in list(board.GetTracks()):                # whatever the session laid on them, then the plan back
@@ -403,18 +404,55 @@ def draw_plan(board):
     return n
 
 
+def hand_link_paths(board):
+    """[(net, [(x, y) mm], width)] - each of frb_board_layout.HAND_LINKS under the board: a U below both its pads, or
+    an L up the lane between two other pads' facing edges (the layout file says which form)."""
+    import pcbnew
+
+    def pad(ref, num):
+        return next(p for p in board.FindFootprintByReference(ref).Pads() if p.GetNumber() == num)
+
+    out = []
+    for net, (ra, pa), (rb, pb), path, w in layout().HAND_LINKS:
+        A, B = pad(ra, pa).GetPosition(), pad(rb, pb).GetPosition()
+        ax, ay, bx, by = (pcbnew.ToMM(v) for v in (A.x, A.y, B.x, B.y))
+        if isinstance(path, tuple) and path[0] == "lane":
+            L, Rt = (pad(*path[1]).GetBoundingBox(), pad(*path[2]).GetBoundingBox())
+            xl = (pcbnew.ToMM(L.GetRight()) + pcbnew.ToMM(Rt.GetLeft())) / 2
+            out.append((net, [(ax, ay), (xl, ay), (xl, by), (bx, by)], w))
+        else:
+            yb = max(ay, by) + path
+            out.append((net, [(ax, ay), (ax, yb), (bx, yb), (bx, by)], w))
+    return out
+
+
+def hand_link_keepouts(board, clear=R.TRACK_CLEAR + 0.3):
+    """[(outline, layers)] - each hand link's corridor on its layer, kept clear of the power pass: the power is routed on
+    a copy with every track taken up, so without this it runs where the link is laid after (route 9 to 11: O1 across
+    WAKE_SUP's U, Y188)."""
+    import pcbnew
+    out = []
+    for _net, pts, w in hand_link_paths(board):
+        ps = pcbnew.SHAPE_POLY_SET()
+        for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+            t = pcbnew.PCB_TRACK(board)                  # a shape only - never added to the board
+            t.SetStart(pcbnew.VECTOR2I(pcbnew.FromMM(x0), pcbnew.FromMM(y0)))
+            t.SetEnd(pcbnew.VECTOR2I(pcbnew.FromMM(x1), pcbnew.FromMM(y1)))
+            t.SetWidth(pcbnew.FromMM(w))
+            t.SetLayer(pcbnew.B_Cu)
+            t.TransformShapeToPolygon(ps, pcbnew.B_Cu, pcbnew.FromMM(clear), pcbnew.FromMM(0.02), pcbnew.ERROR_OUTSIDE)
+        ps.Simplify()
+        out.append((ps, (pcbnew.B_Cu,)))
+    return out
+
+
 def hand_links(board):
     """The links the router never closes (frb_board_layout.HAND_LINKS), each a locked U under the board below both
-    pads - laid after the power pass, which re-routes the power on a copy that drops locked tracks. Returns how many."""
+    pads - laid after the power pass, which kept their corridors clear (hand_link_keepouts). Returns how many."""
     import pcbnew
     n = 0
-    for net, (ra, pa), (rb, pb), below, w in layout().HAND_LINKS:
+    for net, pts, w in hand_link_paths(board):
         code = board.FindNet("/" + net)
-        A = next(p for p in board.FindFootprintByReference(ra).Pads() if p.GetNumber() == pa).GetPosition()
-        B = next(p for p in board.FindFootprintByReference(rb).Pads() if p.GetNumber() == pb).GetPosition()
-        ax, ay, bx, by = (pcbnew.ToMM(v) for v in (A.x, A.y, B.x, B.y))
-        yb = max(ay, by) + below
-        pts = [(ax, ay), (ax, yb), (bx, yb), (bx, by)]
         for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
             t = pcbnew.PCB_TRACK(board)
             t.SetStart(pcbnew.VECTOR2I(pcbnew.FromMM(x0), pcbnew.FromMM(y0)))
@@ -448,7 +486,7 @@ def power_first(board, c, of, table):
         for p in fp.Pads():
             if p.GetNetname() not in power or p.GetNetname() in planned:
                 p.SetNetCode(0)
-    left = route(tmp, dict(c, name=name), c["passes"], c["timeout"])
+    left = route(tmp, dict(c, name=name, extra_keepouts=hand_link_keepouts(tmp)), c["passes"], c["timeout"])
     BG.prune_stubs(tmp)
     laid = 0
     for t in tmp.GetTracks():

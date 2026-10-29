@@ -92,6 +92,29 @@ def ipc_amps(width, oz=2.0, rise=20.0, outer=True):
 NECK = 1.5                 # how far from a through-hole pin's edge a track may neck into it (mm)
 
 
+def copper_run(ps, x, y, nx, ny):
+    """The run of copper (mm) in the polygon set along the normal (nx, ny) through (x, y): each side walked out in
+    0.05 mm steps, the last step bisected to 0.001, so a 0.5 mm track measures 0.5 - stepping alone read it 0.45
+    (2.99 A), and a routed 3 A net came out "short" at a 0.5 track it carried (route 13, Y188)."""
+    def at(d, sg):
+        return pcbnew.VECTOR2I(MM(x + sg * nx * d), MM(y + sg * ny * d))
+    if not ps.Contains(at(0.0, 1)):
+        return 0.0
+    w = 0.0
+    for sg in (1, -1):
+        lo, hi = 0.0, 0.05
+        while hi < 30 and ps.Contains(at(hi, sg)):
+            lo, hi = hi, hi + 0.05
+        while hi - lo > 0.001:
+            mid = (lo + hi) / 2
+            if ps.Contains(at(mid, sg)):
+                lo = mid
+            else:
+                hi = mid
+        w += lo
+    return w
+
+
 def capacity(board, cur, least=3.0, step=1.0):
     """{net: (amps, the weakest section's amps, layer widths there, (x, y))} for every net of `least` A or more whose
     copper somewhere carries less than its current. A section is taken across each of the net's tracks every `step` mm:
@@ -118,17 +141,7 @@ def capacity(board, cur, least=3.0, step=1.0):
             copper[(code, layer)] = ps
         return copper[(code, layer)]
 
-    def run(ps, x, y, nx, ny):
-        if not ps.Contains(pcbnew.VECTOR2I(MM(x), MM(y))):
-            return 0.0
-        w = 0.0
-        for sg in (1, -1):
-            d = 0.0
-            while d < 30 and ps.Contains(pcbnew.VECTOR2I(MM(x + sg * nx * (d + 0.05)), MM(y + sg * ny * (d + 0.05)))):
-                d += 0.05
-            w += d
-        return w
-
+    run = copper_run
     pins = {}
     for fp in board.GetFootprints():
         for p in fp.Pads():
@@ -206,7 +219,7 @@ def pair_width(amps):
 def classes(cur):
     """[(class, amps, route width, full width)] and {net: class} - SIG for the electronics' lines. A power class to
     10 A is routed at the width one 2 oz outer layer carries it at (ipc_width()), a heavier one at its pair_width();
-    at least 0.5."""
+    at least 0.5 (3.23 A on 2 oz; a 0.6 floor cost two links in the minis' row, route 14, Y188)."""
     out, of = [], {}
     for amps, name in CLASSES:                       # to 10 A on one outer layer alone; above, with its pour under it
         full = 0.25 if name == "SIG" else max(0.5, ipc_width(amps) if amps <= 10.0 else pair_width(amps))

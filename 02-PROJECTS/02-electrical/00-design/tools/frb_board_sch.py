@@ -26,8 +26,8 @@ HERE = layout.cad_dir(NAME)
 KICAD_SYMS = "/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/"
 CARRIER_SYM = layout.board_file("cu-carrier", "kicad_sym")
 ROOT_UUID = "2f6b9c1e-8a47-4d3b-b5e2-7c0d9a14e6f3"     # fixed so re-runs keep the footprint links
-REV = "1.01"
-DATE = "2026-10-20"
+REV = "1.02"
+DATE = "2026-10-28"
 
 
 def uid(seed):
@@ -267,7 +267,8 @@ def gen_sch():
                      "Drawn by tools/frb_board_sch.py from fuse-relay-box/data/frb_board_parts.py - edit the list, never this sheet.",
                      "The record wins: DP-FRB 1-102 (J1-J3), fuses and relays with box FRB, wake_stages; check.py --board frb-board.",
                      "The makers' parts: P286, P290-P292 (00-CAR SP-8307 to SP-8330), the FE1.1 (S-686, D-766), D-758's coil switches.",
-                     "Rev %s: the first sheet (D-727, D-764, D-765)." % REV],
+                     "Rev 1.01 (2026-10-20): the first sheet (D-727, D-764, D-765). Rev %s: the face re-packed for D-815 - nine relays, "
+                     "22 fuses, the four spare conductors' pads, the wake stage's and O1's hand links (D-825, Y188)." % REV],
                  syms, ("GND",), NAME)
     sh.layout(parts, GROUPS, FLAGS)
     write(NAME + ".kicad_sch", sh.text_out())

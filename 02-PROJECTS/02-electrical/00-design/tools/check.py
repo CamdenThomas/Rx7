@@ -1409,8 +1409,8 @@ def check_frb(rep, nl, cfg, cavities):
     Every DP-FRB cavity: a plugged spare has no hole, or an unconnected one (D-783); a live or reserved one's pad (on J1 / J2 / J3 by its
     contact size, pad n = cavity n) is on the net its src names - a fuse's output (pin 2), a relay's terminal (K1 / K2's
     85 through D-758's switch: the pad drives a P-channel MOSFET's gate whose drain is the relay's 86), GND for a
-    return, and a PMU output or a control line on a net that goes somewhere. Every fuse and relay with box FRB is on
-    the sheet, a fuse's value naming its rating."""
+    return, a PMU output or a control line on a net that goes somewhere, and a capped spare's pad alone on a net of its
+    own (D-826 §2). Every fuse and relay with box FRB is on the sheet, a fuse's value naming its rating."""
     by_size = {"16": "J1", "12": "J2", "8": "J3"}
     fuses = {r["id"]: r for r in read_csv("fuses.csv") if r.get("box") == "FRB"}
     relays = {r["id"]: r for r in read_csv("relays.csv") if r.get("box") == "FRB"}
@@ -1470,6 +1470,8 @@ def check_frb(rep, nl, cfg, cavities):
             want = "%s's coil switch (D-758)" % k
         elif m_k:
             ok, want = (m_k.group(1), m_k.group(2)) in on, "%s terminal %s" % m_k.groups()
+        elif src == "spare":                             # a capped spare's pad stands alone, for a future circuit (D-826 §2)
+            ok, want = len(on) == 1, "a pad alone (spare, capped)"
         else:
             ok, want = len(on) >= 2, "a net that goes somewhere (%s)" % src
         if ok:

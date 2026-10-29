@@ -188,10 +188,16 @@ def ipc_amps(width, oz, outer, rise=20.0):
     return (0.048 if outer else 0.024) * rise ** 0.44 * area ** 0.725
 
 
-# the links freerouting never closes on this board however it is run (Y188): each drawn as a locked U under the board
-# below both pads before routing - (net, (ref, pad), (ref, pad), how far below the lower pad the U's bottom runs, width).
-# The wake stage's Q4 sits on the minis' row-3 input line with F37's pin between it and the rest of its net.
-HAND_LINKS = [("WAKE_SUP", ("Q4", "3"), ("R8", "1"), 1.7, 0.5)]
+# the links freerouting never closes on this board however it is run (Y188): each drawn locked under the board before
+# the signals route, its corridor kept clear of the power pass - (net, (ref, pad), (ref, pad), path, width). The path
+# is a number: a U below both pads, its bottom that far below the lower one; or ("lane", (ref, pad), (ref, pad)): an
+# L up the lane between those two pads' facing edges, from the first pad's row to the second's. Each width carries its
+# net's current alone on 2 oz (ipc_amps; frb_board_route.capacity checks it).
+# The wake stage's Q4 sits on the minis' row-3 input line with F37's pin between it and the rest of its net; O1's own
+# last link, F37's pin to its lap pad a millimetre away, runs up the 1.07 mm lane between J1's lap pad 41 and Q4 -
+# too narrow for O1's 1.6 mm class width, so the router leaves it every time (route 12).
+HAND_LINKS = [("WAKE_SUP", ("Q4", "3"), ("R8", "1"), 1.7, 0.6),
+              ("O1", ("F37", "1"), ("J2", "101"), ("lane", ("J1", "41"), ("Q4", "2")), 1.0)]
 
 
 def single_width(amps):
