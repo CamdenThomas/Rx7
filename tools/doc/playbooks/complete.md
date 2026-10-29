@@ -17,6 +17,9 @@ The library's completion (D-661, 2026-10-17) is the worked example; do the same,
 4. Every doc and playbook that assumed the project gets a dated banner at its top saying so
    and where the folder is now; CLAUDE.md's project list names it as archived.
 5. Every live row that pointed at the project (gates, notes, `planned.project`) is re-pointed
-   or closed; `rx7.py check` clean, `rx7.py cites` read.
+   or closed; its rows in the Process (`01-PROCESS` work with `project` = the area, D-878), with
+   their briefs and steps, are all done or dropped and move to the archive folder as a
+   `work.csv` of their own, taken out of the Process in the same commit; `rx7.py check` clean,
+   `rx7.py cites` read.
 6. The memory file that described the project's exception (if any) is closed.
 7. One commit: `<Project> complete: ... (D-xxx)`; push; the §8 report.

@@ -1,51 +1,63 @@
-# The two tracks, and the car coming apart once (was CLAUDE.md §1)
+# The Process: every task in one place (was CLAUDE.md §1)
 
-**A project whose `work` has a `track` column has two lists** (D-386 → D-405; today
-`02-electrical` and, since D-625, `01-engine`, whose build waits on the clearance proof CD06
-rather than on a phase). Each row's `track` says which:
+**Every task of every project lives in one area, `01-PROCESS`** (D-878, from 00-CAR D-877). Its
+`work`, `briefs` and `steps` are the only ones in the tree; `check` refuses a work, briefs or
+steps table anywhere else. The projects keep their data - what the car will be - and the
+Process keeps the work - how it gets there - so a task has one home and is done once.
 
-- **design**: his checklist in working order and every agent row, ready or blocked and by
-  what, then the open blocks. Its last two rows are the design review (the review playbook)
-  and his freeze ruling.
-- **build**: everything physical and everything bought. **Every build row gates on
-  `phase:SOURCING`**, which only the freeze moves, so nothing in build starts before the
-  design is verified. The freeze does not close design (D-398): a design row opened after
-  it gates the build rows it changes, by id.
+- **A row's id** is its project's prefix and the project's own id: `EN.CP21`. The prefix is
+  the project's `_project.work_prefix` (EN engine, EL electrical, CD cad, LX luxury, CH chassis,
+  AP app); a new project takes a new one. `work.project` names the area whose data the row
+  serves, and `check` holds the id's prefix to it. A step is `<work id>.<nn>`: `EN.CP21.03`.
+- **Prose keeps the project's own ids.** A note, brief or step written before 2026-10-29 says
+  `CP21`; inside its project that is `EN.CP21`, and the app reads it so.
+- **A project's TODO is the Process filtered to its rows**; the app's Process page is the whole
+  list with each row's project named.
 
-A new row goes on the track where its work happens: desk, measurement, bench proof or the
-agent's work is design; the cart, the car, and the modules' fabrication are build.
+**The waves** (`01-PROCESS waves`) are nine outcomes in order and a tools lane: W1 Teardown,
+W2 Scan and prove, W3 Shell, W4 Rolling chassis, W5 Runs and drives, W6 Road legal, W7 Turbo,
+W8 Margin and power, W9 Finished, and TL Tools (the app and the tool, beside every wave). Each
+row names one (`work.wave`, required). **A row never waits on an open row of a later wave**
+(`check` refuses it; TL is outside the order): an outcome cannot depend on one that comes after
+it. A row that needs something of a later wave belongs to that wave, or its gate is wrong. The
+engine's and electrical's data (`parts.wave`, `bp_items`, `ecu_pins`, `dream`) name the same
+waves. The old project waves map as: engine W1 to W4 (W5 for its wiring and ECU), W2 to W6, W3
+to W7, W4 to W8, W5 to W9; electrical W1 to W5, W2 to W6, W3 and W4 to W9 (D-878 has the table).
 
-**The car comes apart once** (D-387). `_project` names the row that strips the interior
-(`car_apart`, S1) and the one that puts it back (`car_back`, E35). Each list is split at those
-rows: design Part 1 is everything with the car whole, and S1 waits on all of it; Part 2 is S1,
-the measurements that need the car apart, the review and the freeze. Build Part 3 is the car
-apart, and Part 4 starts at E35. A row's part is derived from its gate, never typed: a row
-that needs the car apart gates on S1. What S1 itself waits on is block `01.12` (2026-09-26).
+**The working order is `work.seq`**, one sequence across every project, wave by wave: the
+Process page and every TODO tab read in it, and READY lists in it, so the planner's first row
+is the first in the order. It is a reading order, never a gate. A new row takes the seq of the
+place it belongs and the rows after it move up by one, in the same pass.
 
-**His rows are a manual, not a list** (D-533, D-659). A project that declares `briefs` and `steps`
-(every project with rows of his, since 2026-10-18: `02-electrical`, `01-engine`, `04-luxury`, `02-APP`, `03-cad`) holds, for
-every open row of his:
+**Gates** in the Process name its rows by their full id (`EN.CP12`), decisions, blocks, and
+phases as `phase:<area>:<PHASE>` - `phase:02-electrical:SOURCING` is electrical's freeze.
+
+**Tracks.** Electrical's and the engine's rows keep `track` - design or build (D-386 → D-405,
+D-625) - as a filter in their TODO. Electrical's build rows still gate on its freeze. The car
+coming apart is now W1's teardown, not a split of one project's list: the interior, the 12A and
+the whole factory harness come out in W1, after every measurement that needs them (D-878).
+
+**His rows are a manual, not a list** (D-533, D-659). For every open row of his the Process
+holds:
 
 - one `briefs` row keyed by the work id: `goal` (what is true when it is done), `where`,
-  `time`, `tools` (one per line), `parts` (ids of the project's `parts`), `before` (one per
-  line, safety included), `know` (one fact per line, each ending with its source in square
-  brackets - `[cavities L3-S1 9]`, `[00-CAR PT025]`, `[S-002 p.15-12]`, `[D-280]` - and an
-  unmeasured one says confirm), `done_when`, `if_not`, `record`;
-- its `steps` rows, `<work id>.<nn>`: `do` (one imperative line), `how` (the actual housing,
-  cavity, colour, gauge, torque, order - never "see the table"; a compact list uses ` · `
-  between items or one numbered item per line), `expect`, `caution`.
+  `time`, `tools` (one per line), `parts` (ids of the row's project's `parts`, or 00-CAR's -
+  `check` resolves them), `before` (one per line, safety included), `know` (one fact per line,
+  each ending with its source in square brackets - `[cavities L3-S1 9]`, `[00-CAR PT025]`,
+  `[S-002 p.15-12]`, `[D-280]` - and an unmeasured one says confirm), `done_when`, `if_not`,
+  `record`, `why` (what the row feeds and what waits on it, by id) and `if_skipped` (what the
+  plan does without it);
+- its `steps` rows: `do` (one imperative line), `how` (the actual housing, cavity, colour,
+  gauge, torque, order - never "see the table"; a compact list uses ` · ` between items or one
+  numbered item per line), `expect`, `caution`.
 
-`check` refuses an open row of his without both. The engine's briefs carry two more columns
-(D-659): `why`, what the row feeds and what waits on it, and `if_skipped`, what the plan does
-without it. The app's TODO page shows the brief and the steps, ticks each step on the device
-only, and takes his answer as before - done, a value or a choice, or **Later** (`work.later`
-stamps the day; the row moves to a Put off group until **Bring back** clears it) or **Not worth
-it** (the row is dropped, his words kept in the note, and the rows that waited on it carry on as
-`if_skipped` said); `rx7.py apply` sets all of these by rule. `work.seq` is the reading order
-across both tracks, never a gate. The writers that produced the first set are in the project's
-`tools/steps/`: electrical's one folder per phase, each with a `build.py` that regenerates its
-drafts from the tables, and `load.py` that replaces the rows for those work ids and runs `check`;
-the engine's one script per stage (`s01_measure.py` ... `s11_install.py`) and its `load.py`.
-Rerun the builder when `cavities`, `pins`, `fuses`, `relays`, `migration`, `checks` or `parts`
-change under a step that quotes them.
+`check` refuses an open row of his without both. Add a row of his and you write both in the
+same pass; change a table a step quotes and you rewrite that step. The app shows the brief and
+the steps, ticks each step on the device only, and takes his answer - done, a value or a
+choice, or **Later** (`work.later` stamps the day; Bring back clears it) or **Not worth it**
+(the row is dropped, his words kept in the note). His answers to work rows land in the
+Process's inbox, and `rx7.py apply` sets all of these by rule.
 
+Rows are edited with `rx7.py get` / `set` / `add` like any other. The per-stage Python writers
+the engine and electrical used before the Process are archived
+(`99-ARCHIVE/2026-10-29_step-generators`) and write nothing now.

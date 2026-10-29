@@ -23,7 +23,7 @@ loads from about 10,800 tokens to about 3,600 (about 5,500 since, as the rules g
 | `rx7.py playbook overhaul` | `playbooks/overhaul.md` | the library: every staged fact folded into the car by topic (D-576, D-660) |
 | `rx7.py playbook cad` | `playbooks/cad.md` | a CAD session over 03-cad's `cad_plan` (D-657) |
 | `rx7.py doc record` | `record.md` | §1 in full: pages, the Manual, drawings, tracks, the tool |
-| `rx7.py doc work` | `work.md` | the two tracks and the car coming apart once |
+| `rx7.py doc work` | `work.md` | the Process: every task in one table, its ids, waves and working order (D-878) |
 | `rx7.py doc blocks` | `blocks.md` | §4 in full |
 | `rx7.py doc ids` | `ids.md` | how block ids were renumbered |
 | `rx7.py doc machine` | `machine.md` | §9: the machine, the toolchains, what is left of v2 |

@@ -68,8 +68,9 @@ before drawing anything. A `blocked` job is skipped; say what blocks it in the r
 - Every gap: its `clearances` row - `value_mm`, `uncertainty_mm`, and the verdict against the
   margin (15 mm on forum or scan inputs, 5 mm on measured or Mazda's; D-651). A clash is a
   negative value and `fail`, with the risk's fallback named in the note.
-- The job: `cad_plan` state `done`; the owning work row's note says what was built, and its
-  `state` goes done only if its gate is met.
+- The job: `cad_plan` state `done`; the owning work row (`owner_row`, a Process row like
+  `EN.CD03`, D-878) has its note say what was built, and its `state` goes done only if its gate
+  is met. A job's wave is its owning row's.
 - A new measurement need goes into 01-engine M03's note, never into chat alone.
 - Anything §3 calls big (a cut, a purchase, a change to what the car becomes) is a block.
 

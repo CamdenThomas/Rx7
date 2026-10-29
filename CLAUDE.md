@@ -1,6 +1,6 @@
 # CLAUDE.md — the Rx7 tree
 
-_Rev 2026-10-18 (v4, core + playbooks — plan P24; D-519 three homes; D-661 no document kept once read; D-662 confirm and check). This file is every rule that binds every
+_Rev 2026-10-29 (v4, core + playbooks — plan P24; D-519 three homes; D-661 no document kept once read; D-662 confirm and check; D-878 one Process). This file is every rule that binds every
 run. How each kind of run is done is a playbook, printed by `python3 tools/rx7.py playbook
 <name>`; the longer descriptions of the record are `rx7.py doc <topic>`. Nothing else
 instructs you: no skills, no slash commands, no account document. If a rule is not here or in
@@ -61,12 +61,13 @@ The record is CSV, and it describes itself (`rx7.py doc record` has the long for
 
 An **area** is any directory holding `data/_tables.csv`, at `ROOT/<area>` or
 `ROOT/02-PROJECTS/<project>`: `00-CAR` (the car: its state and every truth about it - parts,
-specs, sources, the catalogue, the found models, the circuits - PERMANENT), `02-APP` (the Rx7 app
-and its own work, D-428), and each project under `02-PROJECTS` (`01-engine` - the BP swap, first since the
+specs, sources, the catalogue, the found models, the circuits - PERMANENT), `01-PROCESS` (every
+task of every project, in one working order, D-878), `02-APP` (the Rx7 app, D-428), and each project under `02-PROJECTS` (`01-engine` - the BP swap, first since the
 12A died, `02-electrical`, `03-cad`, `04-luxury` - the fancy parts, the body and paint, the
 interior; it took in `04-beauty` on 2026-10-14, D-570; numbered in this order since D-618; `00-library`, which read every document into the car, is complete and archived, D-661). **Three homes** (D-519): CAR holds state and
-truth, APP the app and the view of everything, PROJECTS the work in progress until it merges into
-the car. There is no intake folder any more (D-573), and no document is kept once read (D-661): a new
+truth, APP the app and the view of everything, PROJECTS the data of what the car will be until it
+merges into the car - and the **Process** holds the work that gets it there (D-878): a project
+keeps no work table. There is no intake folder any more (D-573), and no document is kept once read (D-661): a new
 manual, catalogue or datasheet is downloaded into `00-CAR/library` (out of git), read into the
 car's tables, then deleted, its `sources` row keeping the link and `docs` the record of what was
 read; the found 3D models and the bought SA model are `03-cad`'s, in
@@ -102,21 +103,25 @@ only backed facts; a cell saying `confirm`, an `unverified` spec or an `other-ca
 back and listed with its reason (a part Camden has checked, `parts.checked`, is shown). Derived
 numbers — the odometer, a part's fitted date — are never typed.
 
-**The work list is the `work` table.** `work.reply` says how he answers his row in the app:
+**The work list is the Process (D-878): `01-PROCESS` `work`, one table for every task of every
+project.** A row's id is its project's `work_prefix` and the project's own id (`EN.CP21`: EN
+engine, EL electrical, CD cad, LX luxury, CH chassis, AP app), `work.project` names the area it
+serves, and a project's TODO is the Process filtered to it. **Every row names one of nine waves**
+(`01-PROCESS waves`: W1 Teardown, W2 Scan and prove, W3 Shell, W4 Rolling chassis, W5 Runs and
+drives, W6 Road legal, W7 Turbo, W8 Margin and power, W9 Finished) or the tools lane TL; a row
+never waits on an open row of a later wave, and `work.seq` is the one working order across every
+project, never a gate. `work.reply` says how he answers his row in the app:
 `check` (done), `value` (a number in `work.unit`) or `choice` (one of `work.choices`, split on
-`|`). His answer arrives in `inbox`; the ones with one right answer are set by `rx7.py apply`,
-the rest by the apply playbook. **The TODO page is the step-by-step manual (D-533):** in a project that
-declares `briefs` and `steps`, every open row of his has a `briefs` row (goal, where, time, tools,
-parts, before, know, done_when, if_not, record) and numbered `steps` rows (do, how, expect,
-caution) - `check` refuses one without. Add a row for him and you write both in the same pass;
+`|`). His answer arrives in the Process's `inbox`; the ones with one right answer are set by `rx7.py apply`,
+the rest by the apply playbook. **The TODO page is the step-by-step manual (D-533):** every open
+row of his has a `briefs` row (goal, where, time, tools, parts, before, know, done_when, if_not,
+record, why, if_skipped) and numbered `steps` rows (do, how, expect, caution), both in the
+Process - `check` refuses one without. Add a row for him and you write both in the same pass;
 change a table a step quotes and you rewrite that step. A step is where a fact is used, never
-its home: every figure comes from a row and says which (`rx7.py doc work`). A project with a
-`track` column (`02-electrical`, `01-engine`) has two lists, design and build; in electrical they
-split at the strip (`S1`) and the refit (`E35`) and every build row gates on `phase:SOURCING`,
-which only the freeze moves; in the engine the build waits on the clearance proof (`CD06`). The
-freeze does not close design (`rx7.py doc work`). A row of his also takes Later (`work.later`)
-and Not worth it (dropped, his words in the note) from the app (D-659); `work.seq` is the
-reading order, never a gate.
+its home: every figure comes from a row and says which (`rx7.py doc work`). Electrical's and the
+engine's rows keep `track` (design, build); electrical's build rows gate on its freeze,
+`phase:02-electrical:SOURCING`. A row of his also takes Later (`work.later`) and Not worth it
+(dropped, his words in the note) from the app (D-659).
 
 **Exit codes are the only signal anything may branch on**: `0` valid or done; `1` the record
 contradicts itself — the only code that blocks a commit; `2` nothing to do, or something
@@ -132,15 +137,14 @@ met before the row can start; an empty gate is met; they resolve across the whol
 | ----------------- | --------------------------------------------------------------------- |
 | `D-274`           | that decision is standing or inherited                                |
 | `01.07`           | that block is gone from `blocks` and a decision names it in `closes` |
-| `A5` · `F-012`    | that work row is done or dropped, in this area                        |
-| `04-luxury:F-012` | the same, in another area — **always qualify across areas**           |
-| `phase:SOURCING`  | this area is at that phase or past it                                 |
+| `EN.CP21`         | that Process row is done or dropped                                   |
+| `phase:02-electrical:SOURCING` | that area is at that phase or past it                    |
 
 **READY** is every open row whose gate is met; `status` prints it. Work is taken from READY
-and nowhere else (R12). `check` refuses a reference that resolves to nothing, an ambiguous
-work id, a dependency ring, a gate on a superseded decision (gate on its closer), and an area
-that has gated every row on its own rows or phase. An area whose work all waits on a block or
-another area is exit code 2, not a contradiction.
+and nowhere else (R12), first in the working order. `check` refuses a reference that resolves to
+nothing, a dependency ring, a gate on a superseded decision (gate on its closer), a row waiting
+on a later wave, and a Process whose every row is gated on its own rows. Work that all waits on a
+block or on him is exit code 2, not a contradiction.
 
 ---
 
@@ -218,7 +222,7 @@ names the option first: `(a), unless <what would flip it>` (the app's "follow th
 recommendation" reads that letter); **stops** — what cannot proceed until it is answered.
 
 **Ids are `<prefix>.<number>`** (D-356): the project directory's two digits (`02.12` would be
-electrical's twelfth; ids raised before 2026-10-16 carry the number the project had then), or `CAR`, `REF`, `APP`, `VER` for the areas that are not numbered
+electrical's twelfth; ids raised before 2026-10-16 carry the number the project had then), or `CAR`, `REF`, `APP`, `VER`, `PRO` (the Process) for the areas that are not numbered
 projects. Never `BLK-`. In prose write `block 01.12`; a bare `13.80` is a voltage. Ids in
 decisions dated before 2026-09-25 use the old numbering (`rx7.py doc ids`).
 

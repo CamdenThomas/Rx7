@@ -25,8 +25,9 @@
    touches three projects is applied to all three in the same pass.
    c. Every retired term into `retired.csv` so it can never come back.
    d. New questions the ruling raises → new blocks.
-   e. Work rows gated on it: gate met → leave open for the plan playbook; the ruling did
-   the work → `state=done`.
+   e. Work rows gated on it (every task is a row of `01-PROCESS` work, D-878): gate met →
+   leave open for the plan playbook; the ruling did the work → `state=done`. A ruling that
+   adds work adds Process rows in the wave that delivers them, with briefs and steps for his.
 5. Delete each solved block's row and its inbox rows, but only after its decision exists,
    is `standing`, names it in `closes`, and carries his answer in his own words (§4). The
    tool refuses otherwise.

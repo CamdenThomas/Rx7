@@ -51,14 +51,14 @@ where a label touches a label or sits on a wire (rc 2). Fix that in the layout c
 by loosening the check. `00-design/harness/diagrams/README.md` holds the method and the options
 kept in reserve.
 
-**The work list is the `work` table, and the app's TODO page shows it:** what can start
-today, then every row in working order (stages in the order their work can start, each row
-after what it waits on), each with its note. It has **no boxes to tick** for anyone but
+**The work list is the Process's `work` table (`01-PROCESS`, D-878), and the app shows it** -
+whole on the Process page, filtered to one project in that project's TODO: what can start
+today, then every row in the one working order (`seq`), wave by wave, each with its note. It has **no boxes to tick** for anyone but
 him, and his ticks are answers (§4): `work.reply` says how he answers his row — `check`
 (done), `value` (a measurement in `work.unit`) or `choice` (one of `work.choices`, split on
-`|`). His answer arrives in `inbox`; `rx7.py apply` sets the wordless ones (`work.result`
+`|`). His answer arrives in the Process's `inbox`; `rx7.py apply` sets the wordless ones (`work.result`
 holds what he said; `work.settles` names the rows a choice flips, or the PT ids in the item
-do), and the build playbook files the rest. The two tracks and the car coming apart once are
+do), and the build playbook files the rest. The ids, the waves and the order are
 `rx7.py doc work`.
 
 **Exit codes are the only signal anything may branch on.**
@@ -118,9 +118,9 @@ tree, so one area can wait on another:
 | ----------------- | -------------------------------------------------------------------------------------------------------- |
 | `D-274`           | that decision is standing or inherited                                                                   |
 | `01.07`           | that block is gone from `blocks` and a decision names it in `closes` (its own area's, for ids after 2026-09-25) |
-| `A5` · `F-012`    | that work row is done or dropped, in this area                                                           |
-| `04-luxury:F-012` | the same, in another area — **always qualify across areas**, because work ids are only unique within one |
-| `phase:SOURCING`  | this area is at that phase or past it                                                                    |
+| `EN.CP21`         | that Process row is done or dropped - its project's prefix and the project's own id (D-878)              |
+| `04-luxury:F-012` | the same, in an area that still keeps its own work table (a fixture; no live area does since D-878)      |
+| `phase:02-electrical:SOURCING` | that area is at that phase or past it; `phase:SOURCING` alone is the row's own area's          |
 
 **READY** is every open row whose gate is met. `status` prints every READY agent row and,
 with `--all`, **BLOCKED** with what holds each row, so answering one block visibly moves
@@ -128,7 +128,8 @@ several rows across on the next run. The plan playbook takes its work from READY
 else.
 
 `check` refuses a reference that resolves to nothing, an unqualified work id two areas
-could answer, a dependency ring, a gate on a superseded decision, and an area that has gated
+could answer, a dependency ring, a gate on a superseded decision, a row that waits on an open
+row of a later wave (D-878), and an area that has gated
 every one of its own rows on its own rows or its own phase — that last one cannot be true,
 and it is the failure that hides: a walled-off queue and a finished project look identical,
 because the planner says "nothing to do" in both cases. An area whose work all waits on a
