@@ -23,6 +23,7 @@ const pages = [
   ['decisions', '#/p/02-electrical/decisions'],
   ['decision', '#/p/02-APP/decisions/D-405'],
   ['parts', '#/p/04-luxury/parts'],
+  ['dream', '#/p/01-engine/dream'],
   ['run', '#/p/02-electrical/run'],
   ['row', '#/row/00-CAR/vehicle/mileage'],
   ['new', '#/projects/new'],

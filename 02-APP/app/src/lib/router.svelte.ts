@@ -19,6 +19,7 @@ export type Route =
   | { name: 'todo'; area: string; id?: string }
   | { name: 'decisions'; area: string; id?: string }
   | { name: 'parts'; area: string }
+  | { name: 'dream'; area: string }
   | { name: 'run'; area: string }
   | { name: 'design'; area: string; id?: string }
   | { name: 'decision'; id: string }
@@ -27,7 +28,7 @@ export type Route =
   | { name: 'waiting' }
   | { name: 'settings' };
 
-const PAGES = ['blocks', 'picks', 'todo', 'decisions', 'parts', 'run', 'design'] as const;
+const PAGES = ['blocks', 'picks', 'todo', 'decisions', 'parts', 'dream', 'run', 'design'] as const;
 
 export function parse(hash: string): Route {
   const [path, query = ''] = hash.replace(/^#/, '').split('?');
@@ -48,7 +49,7 @@ export function parse(hash: string): Route {
       const page = seg[2] as (typeof PAGES)[number] | undefined;
       if (!area) return { name: 'projects' };
       if (!page || !PAGES.includes(page)) return { name: 'project', area };
-      if (page === 'parts' || page === 'run') return { name: page, area };
+      if (page === 'parts' || page === 'dream' || page === 'run') return { name: page, area };
       return { name: page, area, id: seg[3] };
     }
     case 'd':
@@ -80,6 +81,7 @@ export function href(r: Route): string {
     case 'project':
       return `#/p/${e(r.area)}`;
     case 'parts':
+    case 'dream':
     case 'run':
       return `#/p/${e(r.area)}/${r.name}`;
     case 'blocks':

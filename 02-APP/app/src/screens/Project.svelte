@@ -11,6 +11,7 @@
   import Todo from './project/Todo.svelte';
   import Decisions from './project/Decisions.svelte';
   import Parts from './project/Parts.svelte';
+  import Dream from './project/Dream.svelte';
   import Run from './project/Run.svelte';
   import Design from './project/Design.svelte';
   import { app } from '../lib/app.svelte';
@@ -51,6 +52,7 @@
       { name: 'todo', label: 'TODO', count: s?.waiting.work ?? 0 },
       { name: 'decisions', label: 'Decisions', count: 0, total: app.decisions(area).filter((d) => d.status === 'standing').length },
       ...(has('parts') ? [{ name: 'parts', label: 'Parts', count: 0 }] : []),
+      ...(has('dream') ? [{ name: 'dream', label: 'Dream', count: 0 }] : []),
       { name: 'design', label: 'Design', count: 0 },
       { name: 'run', label: 'Run', count: 0 },
     ] as { name: Route['name']; label: string; count: number; total?: number }[];
@@ -109,6 +111,8 @@
         <Decisions {area} id={route.id} />
       {:else if route.name === 'parts'}
         <Parts {area} />
+      {:else if route.name === 'dream'}
+        <Dream {area} />
       {:else if route.name === 'run'}
         <Run {area} />
       {:else if route.name === 'design'}

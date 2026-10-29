@@ -36,7 +36,7 @@ export const MANUAL_TITLE = {
   connect: 'Connect and log', scan: 'Bluetooth scan',
 } as const;
 
-const PAGE_TITLE = { blocks: 'Blocks', picks: 'Picks', todo: 'TODO', decisions: 'Decisions', parts: 'Parts', run: 'Run', design: 'Design' } as const;
+const PAGE_TITLE = { blocks: 'Blocks', picks: 'Picks', todo: 'TODO', decisions: 'Decisions', parts: 'Parts', dream: 'Dream', run: 'Run', design: 'Design' } as const;
 
 export function crumbs(r: Route): Crumb[] {
   const home: Crumb = { label: 'Home', route: { name: 'home' } };
@@ -73,6 +73,7 @@ export function crumbs(r: Route): Crumb[] {
     case 'project':
       return [home, projects, { label: projectLabel(r.area) }];
     case 'parts':
+    case 'dream':
     case 'run':
       return [home, projects, project(r.area), { label: PAGE_TITLE[r.name] }];
     case 'blocks':
