@@ -3,18 +3,18 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "10.0.6"
+      "Version": "10.0.7"
     },
-    "CreationDate": "2026-10-21T15:57:28-06:00"
+    "CreationDate": "2026-10-28T19:19:51-06:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "frb-board",
       "GUID": "6672622d-626f-4617-9264-2e6b69636164",
-      "Revision": "1.01"
+      "Revision": "1.02"
     },
     "Size": {
-      "X": 177.715,
+      "X": 142.715,
       "Y": 73.05
     },
     "LayerNumber": 4,

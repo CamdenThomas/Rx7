@@ -1,6 +1,6 @@
 # FRB board — the KiCad project
 
-*Rev 2026-10-21 (sheet rev 1.01, laid out and routed, rev A — Y127, Y130: D-727, D-758, D-764 to D-784) · owns: what this KiCad
+*Rev 2026-10-28 (sheet rev 1.02, laid out and routed, rev B — Y127, Y130, Y188: D-727, D-758, D-764 to D-784, D-815, D-825, D-826) · owns: what this KiCad
 project is for and what it may claim. The FRB's design is the record: box `FRB`, the housing `DP-FRB` and its 102 cavities,
 the fuses and relays with box FRB, `wake_stages`, and the board's inside connections in `node_conductors` (box FRB).
 Read `00-design/README.md` first: it is the fence.*
@@ -9,18 +9,19 @@ Read `00-design/README.md` first: it is the fence.*
 
 The Fuse & Relay Box's one board, right under its face plate at the top of the passenger dash (D-727, D-767). It carries:
 
-- **The plug's leads.** The Deutsch DRB 102-way receptacle and its DRBM-3A flange sit on a bracket inboard of the box
-  (D-768). Its wires come in on the box's pigtail, through the flat grommet in the forward wall (D-776), and are
+- **The plug's leads.** The Deutsch DRB 102-way receptacle in its DRBF-1A flange sits on a bracket inboard of the box
+  (D-768, stud-less since D-801). Its wires come in on the box's pigtail, through the flat grommet in the forward wall (D-776), and are
   lap-soldered to pads on the board's underside: `J1`–`J3`, pad n = DP-FRB n (J1 the size-16 cavities, J2 size 12, J3
-  size 8), each by the pin it serves (`../../data/frb_board_layout.py`). A plugged spare has no pad (D-783). The 2 AWG
-  feed and the 4 AWG ground come on the same pigtail from the flange's M8 and M10 studs, their M6 lugs bolted from below
-  to two Würth REDCUBE press-fit terminals `J4` / `J5` (D-765, D-775).
+  size 8), each by the pin it serves (`../../data/frb_board_layout.py`). A plugged spare has no pad (D-783); a capped
+  spare's pad stands alone on a net of its own, for a future circuit (DP-FRB 4, 9, 18, 96 - D-826 §2). The 2 AWG
+  feed and the 4 AWG ground come on short leads from the box's own booted posts in the outboard end wall (D-797, D-801),
+  their M6 lugs bolted from below to two Würth REDCUBE press-fit terminals `J4` / `J5` (D-765, D-775).
 - **The soldered links** `J8` (D-782): 10 AWG wires under the board, lap-soldered, carrying what the copper cannot - the
   always-hot bus from F30's output to a pad inside each of the minis' first two rows, and the feed from J4's stud (a lug
   under the pigtail's) to F30's input and to the blade fuses' strip. Its pads are numbered by net and declared joined
   (KiCad's duplicate pad numbers as jumpers).
-- **Every fuse that may need changing.** Keystone holders: 3555-2 MAXI for F30, 3557-2 for F17 and F39–F41, 3568 for
-  the minis.
+- **Every fuse that may need changing.** Keystone holders: 3555-2 MAXI for F30, 3557-2 for F39 / F40, 3568 for
+  the 21 minis (F17, F41, F48 and F49 left with the PMU's outputs, D-815).
 - **Every relay.** Song Chuan 871s in Durakool DZ82 sockets.
 - **The pop-up coils' switches** `Q1` / `Q2` (D-758): each is on while the CUR's wink line holds its gate low.
 - **The old small board's jobs:** the wake strip with its bleed, the A8 wake stage from `wake_stages`, the A15 / A16
@@ -41,7 +42,8 @@ those, never the files here.
 ## What it may claim
 
 That the sheet carries what the record says: every DP-FRB cavity on the net its source names, every fuse and relay
-present with its rating (`check.py --board frb-board`), and ERC 0. The footprints come from the makers' drawings read
+present with its rating (`check.py --board frb-board`), and ERC 0 errors (its four warnings are the capped spares'
+one-pin labels). The footprints come from the makers' drawings read
 into 00-CAR:
 
 - the DZ82's holes (SP-8319) with the 871's own terminal map (SP-8337);
@@ -54,13 +56,17 @@ power track sampled every millimetre with its layers summed, the feed's and the 
 (`frb_board_route.capacity`, `frb_board_pcb.cuts`). How the copper is laid out (D-783):
 
 - **the plan** (`frb_board_layout.power_plan()`): the heavy paths between the second relay row, the blade fuses and
-  the minis drawn from the pins, on the top with In1 under it; K9's starter output on the underside;
+  the minis drawn from the pins, on the top with In1 under it, and the two mini-fed first-row relays' feeds at full
+  width in the top lane (Y188);
+- **the hand links** (`frb_board_layout.HAND_LINKS`): the two links the router never closes - the wake stage's Q4 to
+  R8, and O1's last millimetre from F37's pin up the lane to its lap pad - drawn locked under the board, their corridors
+  kept clear of the power pass (Y188);
 - **the power router**: the rest of the power routed first and alone, on the outer layers, each class at the width
   it needs;
 - **the signals**: routed last, on F, In2 and B, kept off In1 and off the layer under every power track;
 - **the pours**: each power net on every layer along its path, the ground everywhere else, stitched by vias.
 
-`fab/` holds the Gerbers and drills (revision A), the BOM and the placement file; `frb-board.step` is the board's model
+`fab/` holds the Gerbers and drills (revision B; revision A's zip stays beside them), the BOM and the placement file; `frb-board.step` is the board's model
 (out of git, `kicad-cli pcb export step --subst-models`).
 
 **Not yet:** the hub's heat at the dash top; the USBLC6 and the R-78E checked against their own sheets; the REDCUBE's
@@ -70,7 +76,7 @@ fitting confirmed with the assembler (pressed, or the solder-in version). Nothin
 
     <kicad python> 00-design/tools/frb_board_sch.py pro      the project file
     <kicad python> 00-design/tools/frb_board_sch.py sch      the sheet, the symbols, the footprints
-    kicad-cli sch erc frb-board.kicad_sch                     0 violations
+    kicad-cli sch erc frb-board.kicad_sch                     0 errors (4 warnings: the capped spares' one-pin labels)
     python3 00-design/tools/check.py --board frb-board       the sheet against the record (0 mismatches)
     <kicad python> 00-design/tools/frb_board_pcb.py --place  the placement only (frb_board_layout.py)
     <kicad python> 00-design/tools/frb_board_pcb.py          placed, the plan drawn, the power then the signals routed,
@@ -78,7 +84,7 @@ fitting confirmed with the assembler (pressed, or the solder-in version). Nothin
                                                               only when all are clean (about 15 minutes; freerouting's
                                                               log in 00-design/tools/logs)
     <kicad python> 00-design/tools/frb_board_pcb.py --pour   the last route's board poured afresh and checked again
-    python3 00-design/tools/fabpack.py frb-board.kicad_pcb   the Gerbers (FAB_REV=A); kicad-cli's pcb export pos and
+    python3 00-design/tools/fabpack.py frb-board.kicad_pcb   the Gerbers (FAB_REV=B); kicad-cli's pcb export pos and
                                                               sch export bom write the placement file and the BOM
 
 `<kicad python>` is `/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3`.
