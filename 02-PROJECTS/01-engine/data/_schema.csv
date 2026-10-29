@@ -196,3 +196,14 @@ steps,expect,text,no,,what he should see or measure when the step went right
 steps,caution,text,no,,"the one thing that hurts him or the car at this step, if any"
 work,later,date,no,,the day he put it off with Later in the app; blank when it is not put off - Bring back clears it (D-659)
 work,seq,int,no,,"the working order Claude planned, both tracks together - the TODO reads in it; a reading order, never a gate (D-659)"
+dream,id,key,yes,,DRM + number
+dream,zone,str,yes,zones,
+dream,item,str,yes,,the system or part
+dream,fate,enum(keep|remove|replace|add|option|avoid),yes,,"keep = the part of the BP or the FB stays in the finished car; remove = gone for good; replace = a different part does its job; add = new to the car; option = his call - a block or the wave planning; avoid = considered and rejected, with why"
+dream,dream,text,yes,,the finished form - what the car has when every wave is done
+dream,wave,str,yes,waves,the wave that delivers the finished form
+dream,leaves_ready,text,no,,what the earlier waves do so the finished form bolts on later without undoing a finished job (the rule of D-630)
+dream,usd_low,int,no,,"the cost of the finished form, low, as estimated when written"
+dream,usd_high,int,no,,"the cost of the finished form, high"
+dream,ruled,str,no,,the decision or block or row that settles it; the reading of the agent until then
+dream,note,text,no,,"sources, what is confirm, the alternatives weighed"

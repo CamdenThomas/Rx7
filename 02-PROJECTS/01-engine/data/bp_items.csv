@@ -30,7 +30,7 @@ BI28,fuel/lines,"Fuel rail, injectors, pressure regulator",keep,Return-style wit
 BI29,fuel/lines,Pressure regulator control (PRC) solenoid,delete,A hot-restart aid the EMU Black does not need,The regulator's vacuum line goes straight to the manifold,,W1
 BI30,exhaust,Exhaust manifold and heat shield,keep,"Kept if it clears the FB's steering box (DS03, CD06)",,,W1
 BI31,exhaust,Upstream O2 sensor (heated),keep,"Emissions (D-622's rule, kept by D-630); the wideband is separate",A 1996-97 engine also has a downstream one,,W1
-BI32,exhaust,"EGR valve, EGR vacuum and vent solenoids, EGR function sensor",check,"The 1994 tests list EGR codes (16, 28, 29, S-623) but the 1994 vacuum diagram shows no EGR, so it is likely a California or automatic fit","If fitted, kept and run by the ECU so the car passes as its year (BP02 asks)",,W1
+BI32,exhaust,"EGR valve, EGR vacuum and vent solenoids, EGR function sensor",check,"The 1994 tests list EGR codes (16, 28, 29, S-623) but the 1994 vacuum diagram shows no EGR, so it is likely a California or automatic fit","If fitted, it comes off, its ports blanked and the parts boxed until the referee's test (TU06, RK15) says the engine's year's equipment includes it (dream DRM41, D-829)",,W1
 BI33,exhaust,Purge solenoid and its hoses (EVAP),keep,Emissions (D-630),The canister is the FB's or a yard Miata's (J6),,W1
 BI34,exhaust,PCV valve and breather hoses,keep,Required crankcase ventilation,Re-routed to the new intake tube (DR04),,W1
 BI35,bp,"Coil pack, plug wires, spark plugs",keep,The plugs are renewed (DR06),Whether an igniter is needed with the EMU Black is BP05's,,W1
