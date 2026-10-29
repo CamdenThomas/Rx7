@@ -228,3 +228,4 @@ picks,said,text,no,,"his words on this pick, verbatim - a veto's reason steers t
 picks,decided,date,no,,
 picks,decision,id,no,,the decision that ruled it
 parts,status,str,no,,"chosen once his pick is accepted (the parts playbook, D-388)"
+ecu_pins,cavity,str,no,,"where its conductor goes: the engine leg's bulkhead cavity (DP-BHD n), cabin when it never leaves the dash, blank for a spare - written at K5 (2026-10-29)"

@@ -1,64 +1,64 @@
-id,connector,pin,function,use,device,wave,note
-B01,black39,1,Ignition coil #5,,,W3,Spare
-B02,black39,2,EGT in #1,Turbo stage exhaust temperature,DV31,W3,Spare until the turbo
-B03,black39,3,Knock Sensor in #1,"Knock sensor, turbo stage",DV30,W3,The NA BP has none; a knock sensor comes with boost
-B04,black39,4,Analog In #2,Oil pressure sensor - read by the ECU alone since electrical D-683 (the PMU's A7 tap is gone),DV14,W1,0-5 V transducer on the ECU's +5 V (B26) and sensor ground (B29); the display shows the stream's value (0x602 byte 4)
-B05,black39,5,CLT In,Coolant temperature sensor,DV08,W1,"Mazda's curve: 2.21-2.69 kOhm at 20 C, 0.287-0.349 at 80 C (SP-1899)"
-B06,black39,6,WBO Vs,"LSU 4.9 Nernst cell UN - the sensor's pin 6, DP-BHD 69",DV24,W1,Spare: the AEM 30-0300 is the wideband (D-650) · 00-CAR SP-8002; the manual's 150 ohm between WBO Vs and +5 V (SP-3544) - confirm whether it is inside the ECU or fitted; CP59
-B07,black39,7,Camsync In #2,Power-steering pump pressure switch used as a switch (D-861),DV32,W3,Spare (a VVT engine's second cam) · · or the PMU A7 on CAN - confirm in the EMU Black manual that Camsync #2 serves as a switch
-B08,black39,8,Primary trigger,"Cam angle sensor SGT signal (1994-95), or the crank position sensor (1996-97)",DV03,W1,"Which signal is primary is set by the engine's year (BP01, RK03); ECUMaster's trigger how-to (S-626)"
-B09,black39,9,Flex Fuel In,"Flex fuel sensor, turbo stage (dream DRM27, D-829)",DV27,W3,Spare
-B10,black39,10,Switch #1 In,Clutch pedal switch (launch and flat-shift later),,W2,Its crank interlock is the PMU's (HO10); this is a second contact or a CAN copy
-B11,black39,11,RS232 TXD,,,W1,Unused
-B12,black39,12,CAN H,"CAN2, the car's bus at 500 kbps, at the FRB's splice (electrical N140)",,W1,"Its stream from base ID 0x600 (S-626); its selectable terminator OFF - the bus ends at the PMU and the CU (electrical D-682, CK29)"
-B13,black39,13,Battery +12V,"Constant +12 V from the FRB's always-hot bus through F44, 5 A (electrical D-681, N130)",,W1,"Required for proper operation (ECUMaster, 00-CAR SP-4151); its own current only"
-B14,black39,14,Ignition coil #4,"Coil-on-plug coil 4, turbo stage (dream DRM04, D-829)",DV28,W3,Spare
-B15,black39,15,EGT in #2,,,W3,Spare
-B16,black39,16,Knock Sensor in #2,,,W3,Spare
-B17,black39,17,Analog In #3,"Fuel pressure sensor, turbo stage (DV26) - the AEM gauge's input retired (D-723, CP59)",DV26,W3,"Electrical Y88 confirms analog or CAN · once CP59 retires the AEM (D-723): the fuel pressure sensor, turbo stage (DV26, dream DRM26, D-829)"
-B18,black39,18,TPS In,Linear throttle position sensor,DV05,W1,AI02
-B19,black39,19,WBO Ip,"LSU 4.9 pump current IP - the sensor's pin 1 (Bosch's pin order, confirm on its plug), bulkhead DP-BHD 67",DV24,W1,Spare · 00-CAR SP-8001; CP59 (D-723)
-B20,black39,20,VSS In,Road speed from the 5-speed's drive,DV20,W2,The ICU takes speed on CAN at W2 (Y82)
-B21,black39,21,Camsync In #1,Cam angle sensor SGC (cam) signal,DV03,W1,With B08
-B22,black39,22,WBO Rcal,"LSU 4.9 trim IA - the sensor's pin 5, DP-BHD 70",DV24,W1,Spare · 00-CAR SP-8003; CP59
-B23,black39,23,Switch #2 In,Neutral switch,DV18,W1,The idle strategy; reverse is the PMU's (HO10)
-B24,black39,24,RS232 RXD,,,W1,Unused
-B25,black39,25,CAN L,CAN2,,,With B12
-B26,black39,26,+5V supply,"Sensor supply: TPS, oil pressure",,W1,
-B27,black39,27,Power Ground,"Power ground to the engine block on electrical's jump box - stud, then C17 (D-681, N133)",,W1,"16 AWG; the coil and injector current returns through B27, G17 and G24 together"
-B28,black39,28,Ecu Ground,"ECU ground to the FRB's ground bar J5 (D-681, N132)",,W1,
-B29,black39,29,Sensor Ground,"Sensor ground: TPS, oil pressure",,W1,
-B30,black39,30,Analog In #4,Downstream O2 sensor signal (a 1996-97 engine),DV12,W2,Free on a 1994-95 engine
-B31,black39,31,Analog In #1,"Second intake air temperature sensor, after the intercooler (D-861)",DV23,W1,
-B32,black39,32,IAT In,Intake air temperature sensor,DV06,W1,"AI03, its own curve entered"
-B33,black39,33,WBO VGND,"LSU 4.9 virtual ground VM - the sensor's pin 2, DP-BHD 68",DV24,W1,Spare · 00-CAR SP-8004; CP59
-B34,black39,34,+5V supply,"Sensor supply, spare",,W1,
-B35,black39,35,Analog In #5,"Oil temperature, turbo stage",DV15,W3,Wired and plugged now
-B36,black39,36,Switch #3 In,"A/C request, luxury stage",,W3,"Or the DCU's request on CAN (D-489) · the A/C request travels on CAN (D-489), so this input is the water-methanol failsafe at the turbo stage (DV25, dream DRM32, D-830) unless K5 keeps it for the request"
-B37,black39,37,Analog In #6,A/C pressure (D-861: the second IAT moved to B31),DV33,W3,"One of the two; the other moves to the PMU or CAN - decided when the turbo and the A/C are planned · block 01.87: the A/C came back (D-850), so the A/C pressure and the second IAT both want this input"
-B38,black39,38,Sensor Ground,"Sensor ground: CLT, IAT, O2",,W1,
-B39,black39,39,Sensor Ground,"Sensor ground, spare",,W1,
-G01,grey24,1,Ignition coil #6,,,W3,Spare
-G02,grey24,2,H-Bridge #1 Winding A,,,W3,Spare
-G03,grey24,3,H-Bridge #2 Winding A,,,W3,Spare
-G04,grey24,4,AUX 6,Idle speed control valve,DV09,W1,Built-in flyback diode
-G05,grey24,5,AUX 3,Purge solenoid,DV10,W2,Built-in flyback diode; EVAP is W2's (EM02)
-G06,grey24,6,Injector #4,Injector cylinder 4,DV01,W1,Mazda 12-16 ohm high impedance (SP-1898)
-G07,grey24,7,Injector #1,Injector cylinder 1,DV01,W1,
-G08,grey24,8,Ignition coil #1,"Coil pack, cylinders 1 and 4",DV02,W1,"Passive coil, driven directly (SP-1895, RK04); 7 A, 15 A peak"
-G09,grey24,9,Ignition coil #3,"Coil-on-plug coil 3, turbo stage (dream DRM04, D-829)",DV28,W3,Spare
-G10,grey24,10,H-Bridge #1 winding B,,,W3,Spare
-G11,grey24,11,H-Bridge #2 winding B,,,W3,Spare
-G12,grey24,12,AUX 5,"Boost control solenoid, turbo stage",DV22,W3,Built-in flyback diode
-G13,grey24,13,AUX 2 / Injector #8,"A/C clutch relay coil, luxury stage",DV21,W3,"D-489: the ECU owns the A/C clutch · D-832: the relay this drives is the electric compressor's enable, not a clutch · D-850: a clutch again"
-G14,grey24,14,Injector #5,"Downstream O2 heater driver, a 1996-97 engine",DV12,W2,"A spare injector output drives the heater (5 A low side, Y84)"
-G15,grey24,15,Injector #2,Injector cylinder 2,DV01,W1,
-G16,grey24,16,Ignition coil #2,"Coil pack, cylinders 2 and 3",DV02,W1,
-G17,grey24,17,Power Ground,"Power ground to the engine block on electrical's jump box - stud, then C17 (D-681, N133)",,W1,
-G18,grey24,18,Ignition +12V,"The key's IG wire (electrical DP-FRB 16 branch, N131) - never a PMU output (D-681)",,W1,"A signal input under 1 mA (SP-8022): the ECU boots whenever the key is on, whatever the PMU does"
-G19,grey24,19,WBO Heater,"LSU 4.9 heater drive, low side - the sensor's pin 3 (H-), DP-BHD 66; the heater's + (pin 4) on DP-BHD 65 from O13",DV24,W1,Spare · 00-CAR SP-8005; CP59
-G20,grey24,20,AUX 4 / Tacho,"Fuel pump command: the AUX 4 output pulls the PMU's A5 low (electrical D-815, N198; was K13's coil, D-683) - prime at key-on, run with the engine, cut on low oil pressure (engine protection OILP, 00-CAR SP-8256)",,W1,Was the tacho spare; rpm reaches the Display Unit on CAN (electrical D-604)
-G21,grey24,21,AUX 1 / Injector #7,"After-run coolant pump drive, low-side (D-861)",DV29,W1,
-G22,grey24,22,Injector #6,,,W3,"Spare · the water-methanol pump's PWM if the ECU drives it (DV25, D-830), as an AUX - confirm in the EMU Black manual that an unused injector output serves as AUX"
-G23,grey24,23,Injector #3,Injector cylinder 3,DV01,W1,
-G24,grey24,24,Power Ground,"Power ground to the engine block on electrical's jump box - stud, then C17 (D-681, N133)",,W1,
+id,connector,pin,function,use,device,wave,note,cavity
+B01,black39,1,Ignition coil #5,,,W3,Spare,
+B02,black39,2,EGT in #1,Turbo stage exhaust temperature,DV31,W3,Spare until the turbo,"DP-BHD 78, 79"
+B03,black39,3,Knock Sensor in #1,"Knock sensor, turbo stage",DV30,W3,The NA BP has none; a knock sensor comes with boost,DP-BHD 53 (drain 56)
+B04,black39,4,Analog In #2,Oil pressure sensor - read by the ECU alone since electrical D-683 (the PMU's A7 tap is gone),DV14,W1,0-5 V transducer on the ECU's +5 V (B26) and sensor ground (B29); the display shows the stream's value (0x602 byte 4),DP-BHD 13
+B05,black39,5,CLT In,Coolant temperature sensor,DV08,W1,"Mazda's curve: 2.21-2.69 kOhm at 20 C, 0.287-0.349 at 80 C (SP-1899)",DP-BHD 22
+B06,black39,6,WBO Vs,"LSU 4.9 Nernst cell UN - the sensor's pin 6, DP-BHD 69",DV24,W1,Spare: the AEM 30-0300 is the wideband (D-650) · 00-CAR SP-8002; the manual's 150 ohm between WBO Vs and +5 V (SP-3544) - confirm whether it is inside the ECU or fitted; CP59,DP-BHD 69
+B07,black39,7,Camsync In #2,Power-steering pump pressure switch used as a switch (D-861),DV32,W3,Spare (a VVT engine's second cam) · · or the PMU A7 on CAN - confirm in the EMU Black manual that Camsync #2 serves as a switch,DP-BHD 89
+B08,black39,8,Primary trigger,"Cam angle sensor SGT signal (1994-95), or the crank position sensor (1996-97)",DV03,W1,"Which signal is primary is set by the engine's year (BP01, RK03); ECUMaster's trigger how-to (S-626)",DP-BHD 40
+B09,black39,9,Flex Fuel In,"Flex fuel sensor, turbo stage (dream DRM27, D-829)",DV27,W3,Spare,DP-BHD 86
+B10,black39,10,Switch #1 In,Clutch pedal switch (launch and flat-shift later),,W2,Its crank interlock is the PMU's (HO10); this is a second contact or a CAN copy,cabin
+B11,black39,11,RS232 TXD,,,W1,Unused,
+B12,black39,12,CAN H,"CAN2, the car's bus at 500 kbps, at the FRB's splice (electrical N140)",,W1,"Its stream from base ID 0x600 (S-626); its selectable terminator OFF - the bus ends at the PMU and the CU (electrical D-682, CK29)",cabin
+B13,black39,13,Battery +12V,"Constant +12 V from the FRB's always-hot bus through F44, 5 A (electrical D-681, N130)",,W1,"Required for proper operation (ECUMaster, 00-CAR SP-4151); its own current only",cabin
+B14,black39,14,Ignition coil #4,"Coil-on-plug coil 4, turbo stage (dream DRM04, D-829)",DV28,W3,Spare,DP-BHD 88
+B15,black39,15,EGT in #2,,,W3,Spare,
+B16,black39,16,Knock Sensor in #2,,,W3,Spare,
+B17,black39,17,Analog In #3,"Fuel pressure sensor, turbo stage (DV26) - the AEM gauge's input retired (D-723, CP59)",DV26,W3,"Electrical Y88 confirms analog or CAN · once CP59 retires the AEM (D-723): the fuel pressure sensor, turbo stage (DV26, dream DRM26, D-829)",DP-BHD 85
+B18,black39,18,TPS In,Linear throttle position sensor,DV05,W1,AI02,DP-BHD 18
+B19,black39,19,WBO Ip,"LSU 4.9 pump current IP - the sensor's pin 1 (Bosch's pin order, confirm on its plug), bulkhead DP-BHD 67",DV24,W1,Spare · 00-CAR SP-8001; CP59 (D-723),DP-BHD 67
+B20,black39,20,VSS In,Road speed from the 5-speed's drive,DV20,W2,The ICU takes speed on CAN at W2 (Y82),"DP-BHD 50 (return 51, drain 52)"
+B21,black39,21,Camsync In #1,Cam angle sensor SGC (cam) signal,DV03,W1,With B08,DP-BHD 45
+B22,black39,22,WBO Rcal,"LSU 4.9 trim IA - the sensor's pin 5, DP-BHD 70",DV24,W1,Spare · 00-CAR SP-8003; CP59,DP-BHD 70
+B23,black39,23,Switch #2 In,Neutral switch,DV18,W1,The idle strategy; reverse is the PMU's (HO10),DP-BHD 26 (return 27)
+B24,black39,24,RS232 RXD,,,W1,Unused,
+B25,black39,25,CAN L,CAN2,,,With B12,cabin
+B26,black39,26,+5V supply,"Sensor supply: TPS, oil pressure",,W1,,DP-BHD 19
+B27,black39,27,Power Ground,"Power ground to the engine block on electrical's jump box - stud, then C17 (D-681, N133)",,W1,"16 AWG; the coil and injector current returns through B27, G17 and G24 together",cabin
+B28,black39,28,Ecu Ground,"ECU ground to the FRB's ground bar J5 (D-681, N132)",,W1,,cabin
+B29,black39,29,Sensor Ground,"Sensor ground: TPS, oil pressure",,W1,,DP-BHD 20
+B30,black39,30,Analog In #4,Downstream O2 sensor signal (a 1996-97 engine),DV12,W2,Free on a 1994-95 engine,DP-BHD 58 (ground 61)
+B31,black39,31,Analog In #1,"Second intake air temperature sensor, after the intercooler (D-861)",DV23,W1,,DP-BHD 28
+B32,black39,32,IAT In,Intake air temperature sensor,DV06,W1,"AI03, its own curve entered",DP-BHD 21
+B33,black39,33,WBO VGND,"LSU 4.9 virtual ground VM - the sensor's pin 2, DP-BHD 68",DV24,W1,Spare · 00-CAR SP-8004; CP59,DP-BHD 68
+B34,black39,34,+5V supply,"Sensor supply, spare",,W1,,DP-BHD 62
+B35,black39,35,Analog In #5,"Oil temperature, turbo stage",DV15,W3,Wired and plugged now,DP-BHD 23 (return 24)
+B36,black39,36,Switch #3 In,"A/C request, luxury stage",,W3,"Or the DCU's request on CAN (D-489) · the A/C request travels on CAN (D-489), so this input is the water-methanol failsafe at the turbo stage (DV25, dream DRM32, D-830) unless K5 keeps it for the request",DP-BHD 84
+B37,black39,37,Analog In #6,A/C pressure (D-861: the second IAT moved to B31),DV33,W3,"One of the two; the other moves to the PMU or CAN - decided when the turbo and the A/C are planned · block 01.87: the A/C came back (D-850), so the A/C pressure and the second IAT both want this input",DP-BHD 90
+B38,black39,38,Sensor Ground,"Sensor ground: CLT, IAT, O2",,W1,,DP-BHD 63
+B39,black39,39,Sensor Ground,"Sensor ground, spare",,W1,,DP-BHD 64
+G01,grey24,1,Ignition coil #6,,,W3,Spare,
+G02,grey24,2,H-Bridge #1 Winding A,,,W3,Spare,
+G03,grey24,3,H-Bridge #2 Winding A,,,W3,Spare,
+G04,grey24,4,AUX 6,Idle speed control valve,DV09,W1,Built-in flyback diode,DP-BHD 38
+G05,grey24,5,AUX 3,Purge solenoid,DV10,W2,Built-in flyback diode; EVAP is W2's (EM02),DP-BHD 35
+G06,grey24,6,Injector #4,Injector cylinder 4,DV01,W1,Mazda 12-16 ohm high impedance (SP-1898),DP-BHD 32
+G07,grey24,7,Injector #1,Injector cylinder 1,DV01,W1,,DP-BHD 29
+G08,grey24,8,Ignition coil #1,"Coil pack, cylinders 1 and 4",DV02,W1,"Passive coil, driven directly (SP-1895, RK04); 7 A, 15 A peak",DP-BHD 33
+G09,grey24,9,Ignition coil #3,"Coil-on-plug coil 3, turbo stage (dream DRM04, D-829)",DV28,W3,Spare,DP-BHD 87
+G10,grey24,10,H-Bridge #1 winding B,,,W3,Spare,
+G11,grey24,11,H-Bridge #2 winding B,,,W3,Spare,
+G12,grey24,12,AUX 5,"Boost control solenoid, turbo stage",DV22,W3,Built-in flyback diode,DP-BHD 39
+G13,grey24,13,AUX 2 / Injector #8,"A/C clutch relay coil, luxury stage",DV21,W3,"D-489: the ECU owns the A/C clutch · D-832: the relay this drives is the electric compressor's enable, not a clutch · D-850: a clutch again",DP-BHD 91
+G14,grey24,14,Injector #5,"Downstream O2 heater driver, a 1996-97 engine",DV12,W2,"A spare injector output drives the heater (5 A low side, Y84)",DP-BHD 37
+G15,grey24,15,Injector #2,Injector cylinder 2,DV01,W1,,DP-BHD 30
+G16,grey24,16,Ignition coil #2,"Coil pack, cylinders 2 and 3",DV02,W1,,DP-BHD 34
+G17,grey24,17,Power Ground,"Power ground to the engine block on electrical's jump box - stud, then C17 (D-681, N133)",,W1,,cabin
+G18,grey24,18,Ignition +12V,"The key's IG wire (electrical DP-FRB 16 branch, N131) - never a PMU output (D-681)",,W1,"A signal input under 1 mA (SP-8022): the ECU boots whenever the key is on, whatever the PMU does",cabin
+G19,grey24,19,WBO Heater,"LSU 4.9 heater drive, low side - the sensor's pin 3 (H-), DP-BHD 66; the heater's + (pin 4) on DP-BHD 65 from O13",DV24,W1,Spare · 00-CAR SP-8005; CP59,DP-BHD 66
+G20,grey24,20,AUX 4 / Tacho,"Fuel pump command: the AUX 4 output pulls the PMU's A5 low (electrical D-815, N198; was K13's coil, D-683) - prime at key-on, run with the engine, cut on low oil pressure (engine protection OILP, 00-CAR SP-8256)",,W1,Was the tacho spare; rpm reaches the Display Unit on CAN (electrical D-604),cabin
+G21,grey24,21,AUX 1 / Injector #7,"After-run coolant pump drive, low-side (D-861)",DV29,W1,,DP-BHD 36
+G22,grey24,22,Injector #6,,,W3,"Spare · the water-methanol pump's PWM if the ECU drives it (DV25, D-830), as an AUX - confirm in the EMU Black manual that an unused injector output serves as AUX",
+G23,grey24,23,Injector #3,Injector cylinder 3,DV01,W1,,DP-BHD 31
+G24,grey24,24,Power Ground,"Power ground to the engine block on electrical's jump box - stud, then C17 (D-681, N133)",,W1,,cabin
