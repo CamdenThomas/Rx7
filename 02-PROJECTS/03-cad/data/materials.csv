@@ -1,0 +1,22 @@
+id,kind,colour_today,colour_after,roughness,metallic,texture,density,source
+paint-body,paint,scan,#0E3B2C,0.25,0.6,scan-today,1600,"Today the scan's texture per panel (E05); the car's paint is K3 Sunbeam Silver (00-CAR vehicle colour, B01). After: Dark Metallic Emerald Green, a custom colour (04-luxury D-475) - the hex is a stand-in until the spray-out card is photographed (confirm)"
+paint-k3,paint,#AEB3B6,,0.3,0.6,,1600,"Sunbeam Silver K3, the car's colour today (B01) - a stand-in hex for panels the scan does not cover (confirm against a paint-code chip)"
+engine-enamel,finish,#3A3A38,#121212,0.45,0.0,,1600,"After: Mazda black high-temperature engine enamel on the block and head (01-engine D-851, 04-luxury D-840); today the BP's as-delivered bare iron and aluminium"
+powder-satin-black,finish,,#151515,0.55,0.0,,1600,"The brackets and the cam cover powder-coated satin black (04-luxury D-836, D-840; 01-engine RB22)"
+letters-green,finish,,#0E3B2C,0.35,0.3,,1600,The cam cover's raised letters in the body's green (04-luxury D-840)
+brass-accent,metal,,#B8963E,0.3,1.0,,8500,"Brass where brass exists - barbs, filler tags, lugs - and gold-anodised aluminium for the AN fittings (01-engine D-857); the hex a stand-in (confirm against a sample)"
+gold-anodised,metal,,#C29A3C,0.35,1.0,,2700,The AN fittings' brass look (01-engine D-857); aluminium density
+braid-green,fluid-line,,#0E3B2C,0.6,0.1,braid,1400,The AN lines' braid matched to the paint (01-engine D-858); a stand-in hex (confirm against the paint card)
+silicone-green,fluid-line,,#0E3B2C,0.7,0.0,,1200,The coolant and heater hoses in silicone matched to the paint (01-engine D-858)
+rubber-black,rubber,#1A1A1A,#1A1A1A,0.85,0.0,,1200,"Tyres, weatherstrips, the glass trim (stays black, 04-luxury D-527 04.14)"
+chrome,metal,#C8CCD0,,0.1,1.0,,7850,"Today's bumper and trim brightwork; it leaves with the trim delete and the moulded bumpers (04-luxury D-425, D-527 04.13)"
+trim-black-plastic,plastic,#202020,#202020,0.6,0.0,,1050,"Black exterior plastics; after, only the glass trim stays black (04-luxury D-527 04.14)"
+glass,glass,#9FB4B8,#4A5A5C,0.05,0.0,,2500,"Today clear with the bubbled film on the hatch (00-CAR K-026); after, ceramic tint to 27% light (04-luxury D-527 04.12)"
+aluminium-cast,metal,#9A9C9E,#9A9C9E,0.5,1.0,,2700,"The gearbox case, the head, the Mishimoto radiator's tanks (bare)"
+aluminium-bare,metal,,#B8BABC,0.35,1.0,,2700,"The radiator's core, the intercooler and the charge pipes where left bare"
+steel,metal,#6E6E6E,#6E6E6E,0.5,1.0,,7850,"The unibody, brackets and fasteners"
+iron-cast,metal,#5A5A58,,0.6,1.0,,7200,The BP's block before its enamel
+leather-black,textile,,#0C0C0C,0.55,0.0,leather-grain,900,"The interior's leather (04-luxury D-571, LP90)"
+thread-green,textile,,#0E3B2C,0.6,0.0,,1150,The stitching's green (04-luxury D-571; its shade is block 04.25)
+interior-today,plastic,#3A3A3A,,0.6,0.0,,1050,"The FB's interior plastics today - the trim colour code is not read yet (04-luxury B03), so the hex is a stand-in (confirm)"
+carpet-black,textile,#1C1C1C,#141414,0.95,0.0,carpet,300,"Today's carpet; after, black (the binding's green is block 04.23)"

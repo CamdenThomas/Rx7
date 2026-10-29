@@ -124,3 +124,12 @@ steps,how,text,no,,"exactly how: the place, the housing and cavity, the colour a
 steps,expect,text,no,,what he should see or measure when the step went right
 steps,caution,text,no,,"the one thing that hurts him or the car at this step, if any"
 cad_plan,plan,enum(swap|car),no,,"which plan the job belongs to: swap - the BP swap and the electrical boxes (CX01-CX23, D-657); car - the car's own model from the car itself (CX24 on, 2026-10-25). A cad run named for one plan takes that plan's rows; unnamed, swap first as before"
+materials,id,key,yes,,a short name
+materials,kind,enum(paint|metal|plastic|rubber|glass|trim|fluid-line|textile|finish),yes,,
+materials,colour_today,str,no,,"sRGB hex the model draws today, or the scan texture; blank when the material is not on the car today"
+materials,colour_after,str,no,,"sRGB hex after the dream; blank when it leaves the car"
+materials,roughness,num,no,,"PBR roughness 0-1"
+materials,metallic,num,no,,"PBR metalness 0-1"
+materials,texture,str,no,,"a texture map name, or blank"
+materials,density,num,no,,"kg/m3, for the closed parts masses (E12)"
+materials,source,text,no,,"the ruling or reference behind each figure; a colour nobody has matched to a card says confirm"
