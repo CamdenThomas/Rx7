@@ -1078,7 +1078,7 @@ His words, 2026-10-28, in chat: he chose ""12 V electric compressor"", and on th
 - Dream DRM08 and DRM06 are rewritten; DRM07 notes the margin; the W3 load sum is DR08's.
 
 Closes 01.75."
-D-841,,"Coolant and heater hoses are black silicone, bought once at W1 in the final colour (block 01.76 a)",2026-10-28,standing,,,01.76,,"**Coolant and heater hoses are black silicone on constant-tension clamps (block 01.76, option a), bought once at W1 in the final colour, since heritage (luxury D-836) made the colour black. CO04 is re-specified for it; hard aluminium tubes are not made.**
+D-841,,"Coolant and heater hoses are black silicone, bought once at W1 in the final colour (block 01.76 a)",2026-10-28,superseded,,D-858,01.76,,"**Coolant and heater hoses are black silicone on constant-tension clamps (block 01.76, option a), bought once at W1 in the final colour, since heritage (luxury D-836) made the colour black. CO04 is re-specified for it; hard aluminium tubes are not made.**
 
 His words, 2026-10-28, in chat: he chose ""Black silicone hoses (Recommended)"". Not taken: (b) hard aluminium tubes at the turbo stage; (c) stock-look rubber.
 
@@ -1207,3 +1207,47 @@ The waves are this project's. Electrical keeps its own W1-W4.
 In the data: waves W3 rewritten, W4 and W5 added; every dream row's wave; CL05, EX01 and RK08 notes; DR08's note.
 
 Closes 01.85."
+D-857,,"The dream's first parts round: ten picks for the radiator, fans, oil pump, water-methanol kit and powder coater; fuel lines nylon under the car and AN wherever seen; brass where brass exists; seven more rows; green lines asked (01.86)",2026-10-28,standing,,,,,"**The dream's first parts round, with three readings of his ask and seven more rows.**
+- Ten picks are proposed: the radiator, the fans and shroud, the oil pump, the water-methanol kit, and the powder coater, each with a primary and a runner-up. The engine project gets its picks table for them.
+- Four parts are re-priced from listings read today: the damper, the reroute, the fans, and the water-methanol kit.
+- His new colour wish, green lines, is block 01.86, because a green that matches the paint is not an off-the-shelf product.
+
+His words, 2026-10-28, in chat: ""lets choose any parts like radiator + fans or water + methanol pump/tank and such or source where i will do everything like powdercoating or enamel and such, are fuel lines AN now? can lines be green parts be black and attachments firttings and accents or any detail is brass. what else can we add to the plan to full it out and grab all the details perfect car needs a perfect plan"".
+
+**Ruled small here (§3):**
+- **Fuel lines.** Under the car the lines stay nylon SAE J2044 EFI line (D-646): hidden, E85-safe, the fewest joints and the cheapest. Every length you can see in the bay is PTFE-lined AN, in the line colour 01.86 sets, with brass-look fittings. FP03 and FP04's flex ends are those lengths.
+- **What ""brass"" can be.** No maker sells brass AN fittings. The brass-look AN pieces are gold-anodised aluminium (GReddy, JEGS Elite, ColorFittings, read 2026-10-28), and a sample is bought before a full set, since none is sold as matching brass. Real brass goes where brass exists: the hose barbs, the filler tags (DRM74), the ground strap's lugs (DRM72). Constant-tension clamps are not made in brass, so they stay stainless. This corrects D-840's ""brass clamps"".
+- **Who does the finish.** He paints the block and head himself, on the stand, in a high-temperature engine enamel in black. The brackets and the cam cover go to a powder coater (PK009, PK010), whose fit for aluminium and masking is asked on the call. His own green letters on the cover are hand-painted after the enamel.
+- **Prices from today's listings.** The ATI damper 918522 at about 485-495 (EN06). The reroute kits at about 300-500, with BEGI's real height 85 mm, not 70 (CO05, revlimiter). The fans re-specified to a shroud kit on the final radiator (CO02). The water-methanol kit is a parts row of its own (WM01).
+- **Seven more dream rows (DRM70-DRM76):** an E85 fuel filter hidden under the car; the driver's view on the Display Unit, with no add-on gauges; a braided ground strap with brass-look lugs; hidden hood struts (an option); engraved brass tags at every filler; an after-run coolant pump for the turbo; and the service schedule for every new system.
+
+**In the data:** _tables and _schema declare picks and parts.status; picks PK001-PK010; parts CO02, CO05, EN06 and the new WM01; dream DRM70-DRM76 and DRM56's note."
+D-858,,"The lines are green, matched to the paint: silicone hoses and AN braid in Dark Metallic Emerald Green by special order, the parts black, the fittings brass-look; black if no match (block 01.86 a, supersedes D-841)",2026-10-28,standing,D-841,,01.86,,"**The lines are green, matched to the paint (block 01.86, option a).**
+- **The hoses.** The coolant and heater hoses are silicone in a green colour-matched to Dark Metallic Emerald Green (D-475), on constant-tension clamps. They are bought once at W1, since the colour is now known.
+- **The AN lines.** Every AN line in sight is in a dark green braid: the fuel's bay lengths at W1, and the oil, coolant, separator and water-methanol lines at W3 and W4.
+- **Everything else.** The parts stay black (D-840) and the fittings and accents brass-look (D-857).
+- **Before ordering.** A sample of each is checked against the paint's spray-out card. A custom silicone colour (Samco's, confirm) and a custom braid colour (confirm a maker) are the routes.
+- **The fallback.** If no green within a shade of the paint is found at a sane price, the lines fall back to black, as D-840 and D-841 had them.
+
+His words, 2026-10-28, in chat: ""can lines be green parts be black and attachments firttings and accents or any detail is brass"". On this block he chose ""Green matched to the paint (Recommended)"". Not taken: (b) off-the-shelf bright green; (c) black.
+
+**Supersedes D-841** (black silicone): the silicone and the buy-once rule stand, and the colour changes. **Amends D-840:** the braid is green, not black.
+
+In the data: parts CO04's spec; dream DRM21, DRM25, DRM56, DRM62.
+
+Closes 01.86."
+D-859,,"Picks accepted: the Mishimoto radiator and its black fan shroud, Boundary's assembled oil pump, the AEM V3 water-methanol kit (PK001, PK003, PK005, PK007)",2026-10-28,standing,,,,,"**Four picks accepted in the dream's first parts round (D-857):**
+- **The radiator (CO01):** Mishimoto MMRAD-MIA-90, two rows, for the NA Miata 1.8 manual. About 294 at Redline360.
+- **The fans (CO02):** Mishimoto MMFS-MIA-90, an aluminium shroud with two 12 in slim fans, powder-coated black. About 228-249 at Mishimoto.
+- **The oil pump (EN07):** Boundary Engineering's assembled pump with billet gears. About 369 at Flyin' Miata; the crank seal is bought with the belt kit (EN03).
+- **The water-methanol kit (WM01):** AEM V3 30-3300, its boost-dependent controller with an onboard MAP and knobs for the start and full points. About 482 at Urotuning. AEM's inline filter (30-3003) is added, and its check solenoid (30-3326) is added if the tank sits above the nozzle.
+
+His words, 2026-10-28, in chat: ""Mishimoto radiator + Mishimoto black shroud (Recommended)""; ""Boundary assembled pump (Recommended)""; ""AEM if it has adjustable start and full points if not Snow Performance Stage 2"". AEM's listings say the V3's controller sets ""accurate start and full activation points"" on its knobs (Holley's and JEGS' pages for 30-3300, read 2026-10-28), so his condition is met and the Snow kit is not needed.
+
+**What stays confirm before money is spent:**
+- the radiator's outline against the FB's support and its capacity for the turbo at altitude;
+- the fans' current on the bench;
+- the pump's listing for the 1994-97 non-VVT engine;
+- the AEM tank's fit in the corner, and its failsafe wiring to B36.
+
+Runners-up PK002, PK004, PK006 and PK008 are unused. The powder coaters (PK009, PK010) wait on his call."
