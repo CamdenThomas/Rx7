@@ -1284,3 +1284,10 @@ D-861,,"Drop the upstream narrowband O2: the LSU 4.9 closes the loop, the freed 
 His answer (desktop, 2026-10-28), choice a, no words added. Option (a) in full: ""Drop the upstream narrowband O2 (DV11). The LSU 4.9 on the EMU Black's own controller (D-723) sits in the upstream bung and closes the loop on its own. This frees Analog #1 (B31) for the second intake-air sensor and AUX1 (G21, its heater) for the after-run pump. The steering pump's pressure switch goes on Camsync #2 (B07) used as a switch, or on the PMU's spare A7 sent to the ECU on CAN, whichever the EMU Black accepts (confirm in its manual). Saves the sensor, about 40-60. Whether the referee wants a factory upstream sensor on a 1994-95 engine is confirm; a tailpipe test does not read it.""
 
 Consequences in the data: B31 becomes the second intake-air sensor (DV23) and B37 is the A/C pressure alone; G21 drives the after-run pump (DV29); the steering switch (DV32) goes on B07 (Camsync #2 as a switch) or the PMU's A7 on CAN, confirm in the EMU Black manual; DV11 leaves the leg. The referee question stays confirm: if a factory upstream sensor is required, this is reopened by a new block."
+D-869,,Pick accepted: Northern Colorado Custom Coating powder-coats the brackets and cam cover (PK009),2026-10-29,standing,,,,,"**Pick accepted: Northern Colorado Custom Coating LLC, Berthoud, powder-coats the brackets and the cam cover (PK009, for EN09).**
+
+His word, 2026-10-29, in the app: ""yes"" on the pick ""Northern Colorado Custom Coating LLC, Berthoud, for the brackets and the cam cover's powder"". No further words.
+
+The block and head stay in his own engine enamel at home (D-851); only the brackets and the cam cover's powder go to the shop, in satin black. The shop is the primary; Baseline Coatings, Fort Collins (PK010) is unused.
+
+Still confirm before money is spent (a call, R11): that they coat aluminium at its lower bake temperature, mask machined faces and threads, and their price for a box of brackets and one cam cover in satin black. The price is not known yet; EN09 keeps its 300-600 range."
