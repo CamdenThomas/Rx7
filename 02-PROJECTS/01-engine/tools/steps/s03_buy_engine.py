@@ -25,7 +25,7 @@ row("VL1", "The verification limit: rule the plan proven - when this is ticked, 
            ("Tick it", "Done when every criterion holds")])
 
 row("SR06", "Price the tools online: the engine stand, a hoist and leveler (rent and buy), a crane scale, a compression tester with a remote starter switch, two torque wrenches - each a link, a price and the cheapest good option", st=S, owner="agent",
-    note="D-659: was BR01's estimate note (no Fort Collins price list was found online; Best Rental and Home Depot's rental desk). Writes the links and prices into parts TL01's note and each tool row's brief before VL1 is ticked")
+    note="D-659: was BR01's estimate note (no Fort Collins price list was found online; Best Rental and Home Depot's rental desk). Writes the links and prices into parts TL01's note and each tool row's brief before VL1 is ticked · 2026-10-29 done: the prices are on TL01's note with sources S-708 to S-711; the hoist and leveler's prices were not found online - rented when needed")
 
 row("BR01", "Buy an engine stand that holds at least 750 lb, with a four-arm head", st=S, gate="VL1 SR06",
     brief=B("An engine stand is at home, assembled, ready for the BP.",

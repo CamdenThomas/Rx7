@@ -40,7 +40,7 @@ His words, 2026-10-28, in chat: he chose ""No brace (Recommended)"". Not taken: 
 In the data: the engine's dream DRM64 (avoid); the CAD keeps no space for one.
 
 Closes 05.06."
-D-856,,"The power steering box at the overhaul instead of a rebuilt manual box, plumbed to the BP's pump at W1 (block 05.07 a)",2026-10-28,standing,,,05.07,,"**At the chassis overhaul the car gets the power steering box instead of a rebuilt manual box (block 05.07, option a), plumbed to the BP's pump at W1.**
+D-856,,"The power steering box at the overhaul instead of a rebuilt manual box, plumbed to the BP's pump at W1 (block 05.07 a)",2026-10-28,superseded,,D-875,05.07,,"**At the chassis overhaul the car gets the power steering box instead of a rebuilt manual box (block 05.07, option a), plumbed to the BP's pump at W1.**
 - **The box:** a used 1984-85 GSL-SE power box, about 150-400, with a seal kit. Its fit to this car's rail and its availability are confirm.
 - **The plumbing:** the pump's hoses and a remote reservoir, about 100-200.
 
@@ -82,3 +82,50 @@ The factory ride height is front 364 +/- 20 mm and rear 358 +/- 20 mm to the arc
 In the data: A08's ride height; A10; A11; luxury C10's flare size.
 
 Closes 05.10."
+D-874,,"The finished car runs on Miata running gear at all four corners: the NA/NB front and rear subframes with their double wishbones, mounted to the FB at its own wheelbase - a harder build, done when time and money allow",2026-10-29,standing,,,,,"**The finished car runs on Miata running gear at all four corners: the NA/NB Miata's front and rear subframes with their double wishbones, uprights, hubs and brakes, mounted to the FB's unibody on fabricated mounts at the FB's own wheelbase. It is a harder fabrication job, done when time and money allow.**
+
+His words, 2026-10-29, in chat, after the geometry options were laid out (inboard pushrods not worth it on this car; the rear axle the biggest win; the Miata subframes the most ambitious route): ""the miata subframes on all 4 corners sounds very ideal. seems worth harder manufacturung especcialy as there is no time crunch to finish this prossess just when i have the time and the money"".
+
+**Why it fits this car.** The engine and gearbox are the Miata's own, and the Miata's front subframe is the BP's engine cradle. The tracks are close: about 1410 mm front and 1430 mm rear (Carsopedia; the factory figure confirm) against the FB's 1420 and 1400 (00-CAR SP-132). The subframes mount independently, so the FB's 2420 mm wheelbase stays. Double wishbones give camber control and a tunable roll centre at the OEM-plus stance (D-873), and the independent rear removes the live axle's weight and the FB's bind (00-CAR K-031).
+
+**A correction to the chat.** The power plant frame (PPF) does not simply return. The FB's longer wheelbase puts the Miata diff at a different distance from the gearbox than in the Miata, so the PPF is either lengthened or replaced by diff mounts on the rear subframe. The model decides which (A08).
+
+**What it replaces, and what is open:**
+- **The rear.** The Miata rear subframe and its diff replace the Explorer 8.8 planned for the turbo stage (00-CAR P-010). The diff's strength at 200-250 whp is confirm (A08).
+- **Brakes and wheels.** Brakes (A09) become the Miata's and their upgrades. The bolt pattern (A11) becomes the Miata hub's 4x100, or 5x114.3 if later hubs are used, at A11's choice.
+- **The steering.** It conflicts with D-866, which kept the GSL-SE box. The Miata front subframe carries its own power rack, matched to the BP's pump. That is asked as a block, not assumed.
+- **Timing.** When each subframe goes in is a block: it changes W1's engine mounts, the interim steering and the driveshaft.
+- **Not changed.** The stance (D-873) and the purpose (D-872) stand.
+
+**In the data:** A08 becomes the running-gear integration study; A12 sources a donor Miata's running gear; notes on A03, A09, A11, 01-engine J6, DS07, BP09 and 00-CAR P-010; blocks on the steering and the timing."
+D-875,,"The car steers on the Miata's own power rack with the Miata front subframe, assisted from the BP's pump (block 05.11 a; supersedes luxury D-866 and chassis D-856)",2026-10-29,standing,D-866 D-856,,05.11,,"**The car steers on the Miata's own power rack-and-pinion, with the Miata front subframe (block 05.11, option a).** Its hydraulic assist comes from the BP's own pump, the pairing Mazda built, which keeps the feel D-835 chose. The GSL-SE power box is not bought.
+
+His words, 2026-10-29, in chat: he chose ""The Miata power rack (Recommended)"", after D-874 put Miata subframes at all four corners. Not taken: (b) keep the GSL-SE box and the FB's front struts.
+
+**Supersedes:**
+- luxury D-866, the GSL-SE box, chosen when the rack options were a manual conversion or a powered rack that might not exist;
+- chassis D-856, the power box at the chassis overhaul, plumbed at W1.
+D-835, hydraulic steering from the BP's pump, stands.
+
+**What follows:**
+- The rack and its lines come from the donor Miata (A12).
+- The FB's steering column meets the rack's input through an intermediate shaft with universal joints, laid out in A08.
+- A03, the box's search, is dropped, and luxury C12 is done by this ruling.
+
+Closes 05.11."
+D-876,,"Both Miata subframes go in at W1: the whole running gear from the start, the FB's crossmember, axle, links and steering out (block 05.12 c)",2026-10-29,standing,,,05.12,,"**Both Miata subframes go in at W1 (block 05.12, option c): the whole running gear from the start, nothing thrown away later.** W1 becomes the running-gear build:
+- the FB's front crossmember, steering box and linkage, and its rear axle, links and Watt's link come out;
+- the Miata front subframe goes in, with the BP on its own cradle, its arms, uprights, hubs, brakes and power rack;
+- the Miata rear subframe goes in, with its differential, half-shafts, arms, uprights, hubs and brakes;
+- all on fabricated mounts to the FB's unibody, proven in CAD first.
+
+His words, 2026-10-29, in chat: he chose ""Both at W1"". Not taken: (a) the front at W1 and the rear with the turbo; (b) both after W2.
+
+**What it changes:**
+- **Engine.** The FB crossmember adapter plates and the gearbox crossmember (DS07, MT02, CP35-CP37, CP04, IN26) give way to the Miata's own mounts. The FB driveshaft re-made with a Miata yoke (BP09, DSF01, CP08, CP39, CP40) gives way to a shaft between the Miata gearbox and the Miata diff at the FB's wheelbase, with the PPF lengthened or replaced by diff mounts (D-874's correction). The steering's plumbing (IN27) goes to the rack. The sump's and manifold's clearances to the FB crossmember and steering box (DS02, DS03, RK07, RK08) mostly fall away. Engine row DS14 rewrites all of these, and the build rows that depend on them wait on it.
+- **The donor.** A complete NA/NB running gear is needed for W1 (chassis A12; engine J6's search widens to it).
+- **The FB's own suspension parts in hand** (00-CAR planned P-003) are not refitted: the front bushings (01-engine SU01), the idler arm (M32), the rear links (A02, A04).
+- **The turbo stage's Explorer 8.8 and the 84-85 rear disc conversion** (00-CAR P-010, P-005) are replaced by the Miata rear and its discs. The differential's strength for the turbo is A08's to confirm.
+- **W1's cost and time grow** with the donor, the mounts' fabrication and the alignment, all priced at A12 and A08.
+
+Closes 05.12."

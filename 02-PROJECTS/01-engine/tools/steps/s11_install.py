@@ -44,13 +44,13 @@ row("IN01", "Lower the engine and gearbox into the car onto their mounts", st=S1
     steps=[("Tilt it steeply", "The leveler wound so the gearbox points down"), ("Lower and roll back", "The gearbox into the tunnel, the lever up through the opening", "", "Hands clear; one person watching the firewall"),
            ("Seat on the mounts", "Bolts in finger tight"), ("Torque", "57-78 N·m mount nuts")])
 
-row("IN26", "Bolt the gearbox crossmember to the PPF bosses and to its body brackets", st=S11, track=TR, zone="mounts", gate="IN01",
+row("IN26", "Bolt the gearbox crossmember to the PPF bosses and to its body brackets", st=S11, track=TR, zone="mounts", gate="IN01 DS14",
     brief=B("The gearbox is held by its crossmember.", where="Under the car", time="1 h", tools=["Torque wrench"],
             know=["PPF bolts 104-123 N·m [00-CAR SP-1905]", "Bolted, not welded, so the gearbox drops out below later (D-640) [DS07]"],
             why="The jack under the gearbox can come away.", done_when="All bolts torqued.", record="Done.", if_skipped="Not possible."),
     steps=[("Crossmember up", "Onto the bosses"), ("Bolts in and torqued", "104-123 N·m at the bosses")])
 
-row("CP08", "Measure the driveshaft's length on the car: the gearbox's output to the axle's companion flange", st=S11, track=TR, zone="trans", gate="IN26",
+row("CP08", "Measure the driveshaft's length on the car: the gearbox's output to the axle's companion flange", st=S11, track=TR, zone="trans", gate="IN26 DS14",
     reply="value", unit="mm", note="D-113. D-659: measured on the car with the engine and gearbox in their place (IN26)",
     brief=B("The length the new driveshaft must be is measured with everything in place.", where="Under the car, on stands, wheels hanging", time="30 min", tools=["Tape measure", "The yard Miata yoke (BR27)"],
             know=["The Miata's own shaft is 1,001 mm for reference; the FB's is shortened or lengthened to fit (D-641) [00-CAR SP-1909, parts DSF01]",
@@ -58,7 +58,7 @@ row("CP08", "Measure the driveshaft's length on the car: the gearbox's output to
             why="CP39's shop makes the shaft to it.", done_when="One length in mm, from the yoke's centre (pushed fully home, then pulled out 20 mm) to the companion flange's face.",
             record="The length in mm, and how you measured it in the words.", if_skipped="Not possible: the shaft must be made to length."),
     steps=[("Fit the yoke on the output", "Push fully home, then pull out 20 mm"), ("Measure", "Yoke's ear centre to the companion flange's face, along the shaft's line"), ("Photograph it", "With the tape")])
-row("CP39", "Have a shop shorten or lengthen the FB's driveshaft with the Miata slip yoke, and balance it", st=S11, track=TR, zone="trans", gate="CP08 BR27",
+row("CP39", "Have a shop shorten or lengthen the FB's driveshaft with the Miata slip yoke, and balance it", st=S11, track=TR, zone="trans", gate="CP08 BR27 DS14",
     brief=B("The driveshaft is made to length and balanced.", where="A driveshaft shop (Denver or national)", time="A week", parts=["DSF01"],
             know=["The FB's shaft is kept with a yard Miata's slip yoke welded on (D-641) [parts DSF01]", "Run-out limit 0.4 mm [00-CAR SP-1393]",
                   "No Fort Collins shop was found online; ask a local performance shop or use a national builder [SR04]"],
@@ -66,7 +66,7 @@ row("CP39", "Have a shop shorten or lengthen the FB's driveshaft with the Miata 
             if_skipped="Not possible."),
     steps=[("Take the shaft, the yoke and CP08's length", ""), ("Collect it", "Check the yoke slides on the gearbox's output")])
 
-row("CP40", "Fit the driveshaft: the yoke into the gearbox, the flange to the companion flange", st=S11, track=TR, zone="trans", gate="CP39",
+row("CP40", "Fit the driveshaft: the yoke into the gearbox, the flange to the companion flange", st=S11, track=TR, zone="trans", gate="CP39 DS14",
     brief=B("The driveshaft is in.", where="Under the car", time="30 min", tools=["Torque wrench"],
             know=["Yoke to companion flange 3.5-3.8 m-kg (25-27 ft-lb, 34-37 N·m) [00-CAR SP-173]"],
             why="The car can drive (TU11).", done_when="Bolted and torqued.", record="Done.", if_skipped="Not possible."),
@@ -85,7 +85,7 @@ row("IN09", "Fit the radiator hoses, the heater hoses and the recovery bottle wi
             why="IN17 fills it.", done_when="Every hose on and clamped; the tank mounted.", record="Done.", if_skipped="Not possible."),
     steps=[("Radiator hoses", "Upper and lower, cut to fit"), ("Heater hoses", "Engine to the FB's core"), ("Recovery bottle", "In the left bumper corner (D-847), its hose from the radiator neck's overflow; the level switch plugged; the pressure cap stays on the radiator (D-859)")])
 
-row("IN27", "Plumb the power steering: the pump's hoses to the power box, the remote reservoir, the fluid bled, the belt on", st=S11, track=TR, zone="bp", gate="IN01 05-chassis:A05",
+row("IN27", "Plumb the power steering: the pump's hoses to the power box, the remote reservoir, the fluid bled, the belt on", st=S11, track=TR, zone="bp", gate="IN01 05-chassis:A05 DS14",
     brief=B("The hydraulic steering works: the pump feeds the power box, the reservoir is full and the air is out.", where="The bay and under the front", time="2 h",
             tools=["Wrenches and AN wrenches", "Drain pan", "A helper to turn the wheel"], parts=["PS01"],
             before=["The power box fitted at the chassis overhaul (05-chassis D-856)", "The front wheels off the ground"],

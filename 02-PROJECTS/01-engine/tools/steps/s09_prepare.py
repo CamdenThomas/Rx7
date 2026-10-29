@@ -24,14 +24,14 @@ row("CP03", "Cut the new shifter opening and close the old one with a plate", st
     steps=[("Cut inside the line", "Small first; enlarge after a trial", "", "Sparks: extinguisher at hand, nothing flammable under the tunnel"),
            ("Deburr", "File every edge"), ("Plate the old opening", "Steel plate riveted or screwed, seam sealer round it")])
 
-row("CP35", "Print the mount plates' and the gearbox crossmember's drawings at full size and cut card templates", st=S10, track=TR, zone="mounts", gate="CD09 DS07",
+row("CP35", "Print the mount plates' and the gearbox crossmember's drawings at full size and cut card templates", st=S10, track=TR, zone="mounts", gate="CD09 DS07 DS14",
     brief=B("Card templates of every mount part exist at full size.", where="Desk and garage", time="1 h", tools=["Printer", "Card", "Scissors", "Ruler"],
             know=["DS07 designed the plates and crossmember; CD09 re-checked them [DS07, CD09]"],
             why="CP36 tries them on the car before steel is cut.", done_when="One card template per plate and for the crossmember, scale checked.",
             record="Done.", if_skipped="Steel is cut straight from the drawings; a mistake costs a plate."),
     steps=[("Print at 100 %", "Check the scale bar"), ("Glue to card and cut out", "Holes punched at the bolt centres")])
 
-row("CP36", "Try the card templates on the crossmember and the engine's brackets", st=S10, track=TR, zone="mounts", gate="CP35 M02",
+row("CP36", "Try the card templates on the crossmember and the engine's brackets", st=S10, track=TR, zone="mounts", gate="CP35 M02 DS14",
     reply="choice", choices="every hole lines up|a hole is off - photographed",
     brief=B("The templates' holes are proven to line up before steel is cut.", where="The bay and the engine on the stand", time="1 h", tools=["Bolts to hold the card"],
             know=["The mount pads were measured at M02 [M02]"],
@@ -39,14 +39,14 @@ row("CP36", "Try the card templates on the crossmember and the engine's brackets
             if_skipped="The shop cuts from the drawings unchecked."),
     steps=[("On the crossmember", "Each plate's template on its pad, bolts through the holes"), ("On the engine", "The same on the BP's mount brackets")])
 
-row("CP37", "Have a shop cut and weld the mount plates and the gearbox crossmember", st=S10, track=TR, zone="mounts", gate="CP36 BR25",
+row("CP37", "Have a shop cut and weld the mount plates and the gearbox crossmember", st=S10, track=TR, zone="mounts", gate="CP36 BR25 DS14",
     brief=B("The mount plates and the crossmember are made in steel.", where="A local welding shop", time="A week at the shop",
             parts=["MT02"], know=["The plates are cut and welded by a shop (D-649) [parts MT02]"],
             why="CP04 fits them.", done_when="The parts are home, painted or primed.", record="Done; the shop's price.",
             if_skipped="Not possible: the engine needs mounts."),
     steps=[("Take the templates and the drawings", "And the steel (BR25)"), ("Agree the price and date", ""), ("Collect and check against the templates", "")])
 
-row("CP04", "Fit the mount plates and rubbers, and the gearbox crossmember's body brackets", st=S10, track=TR, zone="mounts", gate="CP37 CP02",
+row("CP04", "Fit the mount plates and rubbers, and the gearbox crossmember's body brackets", st=S10, track=TR, zone="mounts", gate="CP37 CP02 DS14",
     brief=B("The mounts are on the car, ready to take the engine.", where="The bay", time="2 h", tools=["Sockets", "Torque wrench (BR14)"], parts=["MT01"],
             know=["BP mount: bracket to block 37-53 N·m; mount nut 57-78 N·m [00-CAR SP-1893]", "The gearbox crossmember bolts in, so the gearbox can drop out below later (D-640) [DS07]"],
             why="IN01 lowers the engine onto them.", done_when="Plates and rubbers on the crossmember pads; the gearbox crossmember's body brackets on.",

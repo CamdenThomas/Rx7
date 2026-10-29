@@ -42,13 +42,13 @@ order("BR24", "The W1 exhaust stub: a flange, a short 2.5 in pipe and two M18x1.
       "IN10 fits it; the AEM wideband reads through it for the tune (TU01).", "The engine runs without a stub only straight off the manifold, with no wideband: the base tune cannot be done.", zone="exhaust")
 order("BR25", "The mount parts: two rubber engine mounts and the steel for the plates and the gearbox crossmember", ["MT01", "MT02"],
       ["The plates are cut and welded by a shop (D-649) [parts MT02]", "Which rubbers - the BP's or the FB's - is DS07's [parts MT01]"],
-      "CP37 has the shop make the plates; CP04 fits them.", "Not possible: the engine needs mounts.", zone="mounts")
+      "CP37 has the shop make the plates; CP04 fits them.", "Not possible: the engine needs mounts.", zone="mounts", gate=G + " DS14")
 order("BR26", "The clutch pedal box, the master cylinder and the line to the Miata's slave", ["CL02", "CL03", "CL04"],
       ["The FB manual's master is 15.87 mm and its release cylinder 19.05 mm - the Miata's pair, so the factory ratio holds (SP-1911, SP-1912) [BP10]",
        "J7 found the yard or classified pedal box [J7]"],
       "CP41, CP42 and CP05 fit them.", "Not possible: the 5-speed needs a clutch pedal.", zone="trans")
 row("BR27", "Go to the yard for the Miata small parts: the driveshaft's slip yoke, the PPF as a template, the harness pigtails, the EVAP canister", st=S, track=TR, zone="trans",
-    gate="DS11 J6",
+    gate="DS11 J6 DS14",
     brief=B("The small parts the package lacks are pulled from a yard Miata and brought home.",
             where="The self-service yard J6 found", time="A morning",
             tools=["Basic hand tools: sockets 10-19 mm, ratchets, breaker bar, screwdrivers, pliers, side cutters", "Penetrating oil", "Gloves, eye protection"],
