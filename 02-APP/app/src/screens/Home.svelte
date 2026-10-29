@@ -1,13 +1,14 @@
 <!--
-  Home (D-406 3.1, 3.2): two working buttons, Manual and Projects, as large tiles. Everything
-  else is here to look good — the car, and who it is.
+  Home (D-406 3.1, 3.2): three working buttons as large tiles - the Manual (the car as it is),
+  the Process (every task from here to the finished car, 01-PROCESS D-878, D-879) and the
+  Projects (what the car will be). Everything else is here to look good - the car, and who it is.
 -->
 <script lang="ts">
   import { ArrowRight, Rotate3d, Image } from '@lucide/svelte';
   import CarModel from '../components/CarModel.svelte';
   import Mark from '../components/Mark.svelte';
   import ProjectIcon from '../components/ProjectIcon.svelte';
-  import { app } from '../lib/app.svelte';
+  import { app, PROCESS } from '../lib/app.svelte';
   import { href, router } from '../lib/router.svelte';
   import { plural } from '../lib/text';
 
@@ -27,6 +28,19 @@
   const waiting = $derived(app.summaries.reduce((n, s) => n + s.waiting.blocks + s.waiting.picks, 0));
   const blocks = $derived(app.summaries.reduce((n, s) => n + s.waiting.blocks, 0));
   const picks = $derived(app.summaries.reduce((n, s) => n + s.waiting.picks, 0));
+  // The Process tile: the wave the car is in and how far the whole plan has got.
+  const process = $derived.by(() => {
+    const rows = app.work(PROCESS).filter((w) => w.status !== 'dropped');
+    const waves = app.waves.filter((w) => w.id !== 'TL').map((w) => {
+      const r = rows.filter((x) => x.wave === w.id);
+      const done = r.filter((x) => x.status === 'done').length;
+      return { ...w, total: r.length, done };
+    });
+    const now = waves.find((w) => w.done < w.total);
+    const mine = rows.filter((w) => w.owner === 'camden' && w.status === 'ready' && !app.answer(w.area, w.id)).length;
+    const pblocks = app.blocks(PROCESS).filter((b) => !app.answer(PROCESS, b.id)).length;
+    return { waves, now, mine, pblocks, done: rows.filter((w) => w.status === 'done').length, total: rows.length };
+  });
   const photos = $derived(app.snapshot?.photos ?? []);
   const hero = $derived(photos.length ? app.platform?.photo(photos[0]) : '');
 
@@ -77,6 +91,29 @@
         <h2>Manual</h2>
         <p>The car exactly as it is today — its parts, its specs, its service.</p>
         <span class="go">Open the manual <ArrowRight size={16} /></span>
+      </div>
+    </a>
+
+    <a class="tile process" href={href({ name: 'process' })}>
+      <div class="pic">
+        <ol class="track" aria-hidden="true">
+          {#each process.waves as w (w.id)}
+            <li class:now={process.now?.id === w.id} class:closed={w.total > 0 && w.done === w.total}>
+              <span class="fill" style:height="{w.total ? Math.round((w.done / w.total) * 100) : 0}%"></span>
+              <span class="wid">{w.id.slice(1)}</span>
+            </li>
+          {/each}
+        </ol>
+      </div>
+      <div class="body">
+        <h2>Process</h2>
+        <p>Every task from the car as it stands to the finished car, in one order.</p>
+        {#if process.now}<p class="faint">Now: {process.now.id} · {process.now.name} — {process.now.done} of {process.now.total} done</p>{/if}
+        {#if process.pblocks || process.mine}
+          <span class="status"><span class="pip"></span>{process.mine ? plural(process.mine, 'step') + ' you can start' : ''}{process.mine && process.pblocks ? ' · ' : ''}{process.pblocks ? plural(process.pblocks, 'block') : ''}</span>
+        {:else}
+          <span class="go">Open the process <ArrowRight size={16} /></span>
+        {/if}
       </div>
     </a>
 
@@ -169,7 +206,7 @@
 
   .tiles {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
     gap: 22px;
     margin-top: 12px;
   }
@@ -212,6 +249,52 @@
     left: -22%;
     top: -26%;
     filter: drop-shadow(0 18px 24px rgb(0 0 0 / 0.5));
+  }
+  .process .pic {
+    display: grid;
+    place-items: center;
+    background:
+      radial-gradient(ellipse at 50% 80%, color-mix(in oklab, var(--sky) 18%, transparent), transparent 60%),
+      var(--bg-raise);
+  }
+  .track {
+    list-style: none;
+    margin: 0;
+    padding: 0 18px;
+    display: flex;
+    align-items: flex-end;
+    gap: 6px;
+    height: 150px;
+  }
+  .track li {
+    position: relative;
+    width: 18px;
+    height: 100%;
+    border-radius: 6px;
+    background: var(--surface-2);
+    border: 1px solid var(--line-soft);
+    overflow: hidden;
+  }
+  .track li.now {
+    border-color: var(--accent-line);
+    box-shadow: 0 0 0 2px var(--accent-soft);
+  }
+  .track .fill {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(180deg, var(--sky), var(--steel));
+  }
+  .track .wid {
+    position: absolute;
+    bottom: 4px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 10px;
+    color: var(--text-3);
+    font-variant-numeric: tabular-nums;
   }
   .projects .pic {
     display: grid;

@@ -8,6 +8,7 @@
 <script lang="ts">
   import Progress from '../components/Progress.svelte';
   import { app, PROCESS } from '../lib/app.svelte';
+  import { href } from '../lib/router.svelte';
   import Todo from './project/Todo.svelte';
 
   let { id }: { id?: string } = $props();
@@ -26,6 +27,8 @@
   /** The wave the car is in: the first of the nine with anything open (the tools lane runs beside them). */
   const now = $derived(waves.find((w) => w.id !== 'TL' && w.open > 0)?.id ?? '');
   const name = (p: string) => app.area(p)?.project.title || p;
+  /** His questions about the order of the work itself (PRO blocks, D-879). */
+  const blocks = $derived(app.blocks(PROCESS).filter((b) => !app.answer(PROCESS, b.id)));
 
   function jump(wid: string) {
     document.getElementById(`wave-${wid}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -44,6 +47,17 @@
         each task once. A wave ends in an outcome, and nothing in it waits on a later one.
       </p>
     </header>
+
+    {#if blocks.length}
+      <section class="asks">
+        <h2>Waiting for you here</h2>
+        <ul>
+          {#each blocks as b (b.id)}
+            <li><a href={href({ name: 'blocks', area: PROCESS, id: b.id })}><span class="mono">{b.id}</span> {b.title}</a></li>
+          {/each}
+        </ul>
+      </section>
+    {/if}
 
     <ol class="waves">
       {#each waves as w (w.id)}
@@ -84,6 +98,26 @@
   .lede {
     max-width: 72ch;
     margin-top: 8px;
+  }
+  .asks {
+    margin: 0 0 22px;
+    padding: 14px 16px;
+    border-radius: var(--r-2);
+    border: 1px solid var(--accent-line);
+    background: var(--accent-soft);
+  }
+  .asks h2 {
+    margin: 0 0 8px;
+    font-size: 15px;
+  }
+  .asks ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 14px;
   }
   .waves {
     list-style: none;

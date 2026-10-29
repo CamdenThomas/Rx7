@@ -12,13 +12,14 @@
 
   const groups = $derived(
     app.areas
-      .filter((a) => a.kind === 'project' || a.kind === 'app' || a.kind === 'car')
+      .filter((a) => a.kind === 'project' || a.kind === 'app' || a.kind === 'car' || a.kind === 'process')
       .map((a) => ({
         area: a,
         title: app.title(a.name),
         blocks: app.blocks(a.name).filter((b) => !app.answer(a.name, b.id)),
         picks: app.picks(a.name).filter((p) => p.verdict === 'proposed' && !app.answer(a.name, p.id)),
-        work: app.myReady(a.name).filter((w) => !app.answer(a.name, w.id)),
+        // The Process's own rows only: every other row is listed under its project.
+        work: app.myReady(a.name).filter((w) => !app.answer(a.name, w.id) && (a.kind !== 'process' || w.project === a.name)),
       }))
       .filter((g) => g.blocks.length || g.picks.length || g.work.length),
   );

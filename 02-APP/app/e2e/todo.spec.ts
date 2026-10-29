@@ -244,7 +244,8 @@ test('the Process page: the waves in order, then every project\'s rows in one li
   await open(page, '#/process');
   await expect(page.getByRole('heading', { name: 'From the car as it stands to the finished car' })).toBeVisible();
   await expect(page.locator('.waves li')).toHaveCount(real.tables.find((t: { area: string; table: string }) => t.area === '01-PROCESS' && t.table === 'waves').rows.length);
-  await expect(page.getByRole('heading', { name: /^W1 · Teardown/ })).toBeVisible();
+  const firstWave = real.tables.find((t: { area: string; table: string }) => t.area === '01-PROCESS' && t.table === 'waves').rows[0];
+  await expect(page.getByRole('heading', { name: `${firstWave[0]} · ${firstWave[1]}` })).toBeVisible();
   await expect(page.locator('.wrow .proj').first()).toBeVisible();
   // One project at a time is a tap away.
   await page.getByRole('tablist', { name: 'Project' }).getByRole('tab', { name: 'Engine' }).click();

@@ -280,7 +280,8 @@
     height: var(--tabbar);
     padding-bottom: env(safe-area-inset-bottom);
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
     background: color-mix(in oklab, var(--bg) 88%, transparent);
     backdrop-filter: blur(16px);
     border-top: 1px solid var(--line-soft);
