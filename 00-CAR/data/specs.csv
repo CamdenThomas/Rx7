@@ -8332,3 +8332,97 @@ SP-8359,Fuses,"Blue Sea 2151 dual MRBF block - studs, torque, combined current",
 SP-8360,Electrical,"Cole Hersee 46210-02 (+, red) / -03 (-, black) jumper terminal","two 3/8-16 brass studs; the contact post 13/16 in (20.6) across and 1-1/8 in (28.8) long, grooved for jumper clamps; through a 1-5/16 in (33.3) panel hole; the cap 1-1/8 x 2 x 3 in by one listing; 250 A by one listing, 285 A by another; 6-36 V; a spare red cap 97846-A",mixed,S-703,,secondary,electrical,,,no maker's drawing found - confirm against the part in hand
 SP-8361,Electrical,"Littelfuse JBPT0001Z pass-thru stud block (red, 3/8)",500 A; -40 to 125 °C; 54.2 N-m on the stud; to 4/0 AWG; tin-plated copper,mixed,S-704,,primary,electrical,,,its 2D print not read
 SP-8362,Fuses,Littelfuse 04980902ZXT MIDI 498 fuse holder,"150 A continuous, 200 A at most, 58 V; M5 fuse studs with hex nuts; M3 input and M6 output terminals; a base without mounting tabs under a cover open at its ends; UL 94 V-0",mixed,S-705,,primary,electrical,,,its outline is on a 2D drawing not read
+SP-8363,Steering,"1994 Miata power-steering pump pressure, measured at 1,000-1,500 rpm, fluid 50-60 C",1102-1209 (77-85 kg/cm2),psi,S-712,2,primary,steering,,other-car,"The donor's pump; hydro-boost wants about 1,000 psi at the booster plus the rack's own demand (S-720) - the pump's flow is not published (chassis A06, CH.H02)"
+SP-8364,Steering,1994 Miata power-steering fluid capacity,0.80 (0.85 qt),L,S-712,3,primary,steering,,other-car,
+SP-8365,Steering,1994 Miata power-steering fluid type,Dexron-II or Mazda M-III ATF,,S-712,3,primary,steering,,other-car,
+SP-8366,Steering,"1994 Miata power-steering belt deflection, new / used, 10 kg midway",7.8-8.9 / 8.9-10.0,mm,S-712,3,primary,steering,,other-car,
+SP-8367,Steering,1994 Miata pressure-gauge test: valve closed no longer than,15,s,S-712,1,primary,steering,,other-car,Longer damages the pump (CH.H02's test)
+SP-8368,Torque,1994 Miata intermediate shaft to pinion shaft bolt,18-26 (13-19 ft-lb),N-m,S-712,7,primary,steering,,other-car,
+SP-8369,Torque,1994 Miata power-steering pump mounting bolts and nuts,37-54 (27-40 ft-lb),N-m,S-712,7,primary,steering,,other-car,
+SP-8370,Torque,"1994 Miata pressure line fitting to pump, and to gear",31-47 (23-35 ft-lb),N-m,S-712,7,primary,steering,,other-car,
+SP-8371,Torque,1994 Miata steering gear mounting bolts and nuts,46-58 (34-43 ft-lb),N-m,S-712,7,primary,steering,,other-car,
+SP-8372,Torque,1994 Miata steering rack to tie rod,79-98 (58-72 ft-lb),N-m,S-712,7,primary,steering,,other-car,
+SP-8373,Torque,1994 Miata tie-rod castle nuts,28-43 (21-32 ft-lb),N-m,S-712,7,primary,steering,,other-car,
+SP-8374,Torque,1994 Miata tie-rod end to tie rod lock nut,34-39 (25-29 ft-lb),N-m,S-712,7,primary,steering,,other-car,
+SP-8375,Capacities,1994 Miata BP crankcase with filter,3.8 (4.0 qt),L,S-713,1,primary,engine,,other-car,
+SP-8376,Capacities,1994 Miata cooling system with heater,6.0 (6.3 qt),L,S-713,1,primary,cooling,,other-car,The FB's heater and the new radiator change it - measure at the first fill
+SP-8377,Capacities,1994 Miata manual transmission oil,"2.0 (2.1 qt), SAE 75W-90 all-season or 80W-90 above 10 C",L,S-713,1,primary,transmission,,other-car,
+SP-8378,Capacities,1994 Miata rear differential oil,"1.0 (1.06 qt), SAE 90 above -18 C, 80W below",L,S-713,1,primary,driveline,,other-car,
+SP-8379,General,"1994 Miata replacement intervals: air filter, coolant, plugs / timing belt, fuel filter / oil and filter","30,000 / 60,000 / 7,500",mi,S-713,1,primary,engine,,other-car,EN.SV1 sets the car's own
+SP-8380,Engine,"1994 Miata belt deflection, alternator, A/C and power steering, 10 kg midway",8-9,mm,S-713,2,primary,engine,,other-car,
+SP-8381,Engine,1994 Miata BP compression ratio,9.0:1,,S-713,2,primary,engine,,other-car,
+SP-8382,Engine,"1994 Miata compression, minimum / standard, at 300 rpm",128 (9.0) / 182 (12.8); cylinders within 28 psi,psi,S-713,2,primary,engine,,other-car,EN.BD01's test
+SP-8383,Ignition,"1994 Miata ignition coil resistance, primary / secondary","0.78-0.94 / 8,700-12,900",ohm,S-713,2,primary,ignition,,other-car,
+SP-8384,Ignition,"1994 Miata spark plugs, gap and torque",NGK BKR5E-11 or BKR6E-11; 1.0 mm; 18 N-m (13 ft-lb),,S-713,3,primary,ignition,,other-car,
+SP-8385,Ignition,1994 Miata firing order and base timing,1-3-4-2; 10 BTDC at 850 rpm (TEN-GRN jumpered),,S-713,3,primary,ignition,,other-car,
+SP-8386,Fuel,1994 Miata fuel pump performance,43-92 psi (3.0-6.5 kg/cm2); at least 1 L in 30 s,,S-713,4,primary,fuel,,other-car,The stock pump; the Walbro 450 replaces it
+SP-8387,Fuel,"1994 Miata regulated fuel pressure at idle, with / without vacuum",31-38 / 38-46,psi,S-713,4,primary,fuel,,other-car,
+SP-8388,Fuel,1994 Miata injector resistance,12-16,ohm,S-713,4,primary,fuel,,other-car,
+SP-8389,Engine,"1994 Miata idle speed, manual",850,rpm,S-713,4,primary,engine,,other-car,
+SP-8390,Dimensions,NA Miata wheelbase,2265,mm,S-718,,secondary,suspension,,other-car,The FB's own stays
+SP-8391,Dimensions,"NA Miata 1.8 track, front / rear",1410 / 1430,mm,S-717,,unverified,suspension,,other-car,One listing; the factory figure confirm
+SP-8392,Brakes,"NA Miata 1.6 rotor diameter, front / rear",235 / 231,mm,S-716,,secondary,brakes,,other-car,
+SP-8393,Brakes,"NA Miata 1.8 (1994-97) and NB non-Sport rotor diameter, front / rear",255 / 251,mm,S-716,,secondary,brakes,,other-car,
+SP-8394,Brakes,"NB Miata Sport brakes rotor diameter, front / rear",270 / 276,mm,S-716,,secondary,brakes,,other-car,"The Sport front calipers need the Sport brackets; the larger master and booster go with them (forum, chassis A09)"
+SP-8395,Suspension,"1994 Miata front wheel bearing axial play, maximum",0.05,mm,S-714,1,primary,suspension,,other-car,
+SP-8396,Suspension,"1994 Miata ball-joint preload, lower / upper",0.5-1.5 / 0.4-1.8,kg,S-714,2,primary,suspension,,other-car,
+SP-8397,Torque,1994 Miata front drive-axle lock nut,167-216 (123-159 ft-lb),N-m,S-714,5,primary,suspension,,other-car,
+SP-8398,Torque,1994 Miata front lower ball joint to knuckle nut,57-77,N-m,S-714,5,primary,suspension,,other-car,
+SP-8399,Torque,"1994 Miata lower control arm to frame adjusting bolt lock nuts, front / rear",93-113 / 83-103,N-m,S-714,5,primary,suspension,,other-car,"Tighten on the ground, suspension loaded"
+SP-8400,Torque,1994 Miata upper control arm pivot bolt and nut,118-137,N-m,S-714,5,primary,suspension,,other-car,
+SP-8401,Torque,"1994 Miata strut to lower control arm, and lower ball joint to arm",73-93,N-m,S-714,5,primary,suspension,,other-car,
+SP-8402,Torque,"1994 Miata strut upper mount nuts, and strut lock nut",29-36,N-m,S-714,5,primary,suspension,,other-car,
+SP-8403,Torque,1994 Miata upper ball joint to knuckle nut,41-61,N-m,S-714,5,primary,suspension,,other-car,
+SP-8404,Torque,1994 Miata stabilizer: bracket to frame / bar and link,18-26 / 36-54,N-m,S-714,5,primary,suspension,,other-car,
+SP-8405,Torque,1994 Miata front caliper bracket bolts,49-69,N-m,S-714,4,primary,brakes,,other-car,
+SP-8406,Torque,1994 Miata wheel lug nuts,88-118 (65-87 ft-lb),N-m,S-714,5,primary,wheels,,other-car,
+SP-8407,Drivetrain,"Miata 1.8 (1994 on) differential ring gear, open and Torsen",7 in; the 1.6's is 6 in and breaks near stock power,in,S-719,,unverified,driveline,,other-car,Owners report 300-400+ whp on the 7 in unit; the half-shafts' tripods and the housing's ear fail first (chassis A08)
+SP-8408,Suspension,1994 Miata rear: struts on a crossmember with upper and lower arms; alignment set by cams on the lower arm,double wishbone,,S-721,1,primary,suspension,,other-car,
+SP-8409,Suspension,"1994 Miata rear wheel bearing axial play, maximum",0.05,mm,S-721,1,primary,suspension,,other-car,
+SP-8410,Torque,1994 Miata rear drive-axle lock nut (staked),216-294 (159-217 ft-lb),N-m,S-721,6,primary,suspension,,other-car,
+SP-8411,Torque,1994 Miata rear lower arm to crossmember nuts,73-95,N-m,S-721,6,primary,suspension,,other-car,"Tighten on the ground, suspension loaded"
+SP-8412,Torque,1994 Miata rear lower arm to knuckle nut,63-75,N-m,S-721,6,primary,suspension,,other-car,
+SP-8413,Torque,"1994 Miata rear upper arm to crossmember nuts, and to knuckle bolt",46-67,N-m,S-721,6,primary,suspension,,other-car,
+SP-8414,Torque,"1994 Miata rear strut to body nuts, and piston rod lock nut",30-36,N-m,S-721,6,primary,suspension,,other-car,
+SP-8415,Torque,1994 Miata rear strut to lower arm bolt,73-93,N-m,S-721,6,primary,suspension,,other-car,
+SP-8416,Torque,1994 Miata rear stabilizer: bracket bolts / link to arm and to bar,20-28 / 36-54,N-m,S-721,6,primary,suspension,,other-car,
+SP-8417,Torque,1994 Miata rear caliper to knuckle bolt,49-69,N-m,S-721,5,primary,brakes,,other-car,
+SP-8418,Drivetrain,1994 Miata final drive ratio,4.10:1; a limited-slip optional,,S-722,1,primary,driveline,,other-car,
+SP-8419,Capacities,1994 Miata differential oil grade,"GL-5 SAE 90W above -18 C, 80W below; fill to the filler hole's lower edge",,S-722,1,primary,driveline,,other-car,
+SP-8420,Drivetrain,1994 Miata PPF: ties the gearbox's extension housing to the differential; held by a bracket at the gearbox and by long side bolts and a spacer at the diff,M14 x 1.5 long bolts in sleeves,,S-722,3,primary,driveline,,other-car,At the FB's longer wheelbase the PPF is lengthened or replaced by diff mounts (chassis A08)
+SP-8421,Torque,"1994 Miata differential to chassis mount nuts, inner / outer",83-98 / 18-27,N-m,S-722,11,primary,driveline,,other-car,
+SP-8422,Torque,1994 Miata drive-axle inner CV flange nuts,54-64,N-m,S-722,11,primary,driveline,,other-car,
+SP-8423,Torque,1994 Miata drive shaft companion flange nuts,27-30,N-m,S-722,11,primary,driveline,,other-car,
+SP-8424,Torque,1994 Miata drive pinion lock nut,118-176,N-m,S-722,11,primary,driveline,,other-car,
+SP-8425,Torque,"1994 Miata PPF: bracket to PPF bolt, PPF to diff long side bolts, PPF to gearbox long side bolts",104-123,N-m,S-722,11-12,primary,driveline,,other-car,
+SP-8426,Torque,"1994 Miata PPF bracket to gearbox bolts, and PPF to diff spacer bolt",37-54 / 37-52,N-m,S-722,12,primary,driveline,,other-car,
+SP-8427,Torque,1994 Miata differential filler plug,39-54,N-m,S-722,12,primary,driveline,,other-car,
+SP-8428,Torque,1994 Miata ring gear bolts / carrier bearing cap bolts,69-83 / 37-52,N-m,S-722,11-12,primary,driveline,,other-car,
+SP-8429,Drivetrain,1994 Miata pinion preload / ring gear backlash,0.9-1.3 N-m / 0.09-0.11 mm,,S-722,10,primary,driveline,,other-car,
+SP-8430,Transmission,1994 Miata clutch pedal free play,5-13,mm,S-723,1,primary,transmission,,other-car,The FB manual pedal box sets its own (EN.CP41); a reference for the feel
+SP-8431,Transmission,"1994 Miata clutch pedal height, to the carpet on the bulkhead",175-185,mm,S-723,1,primary,transmission,,other-car,
+SP-8432,Transmission,"1994 Miata clutch disengagement height, minimum",68,mm,S-723,2,primary,transmission,,other-car,
+SP-8433,Transmission,1994 Miata clutch fluid and bleed,"DOT 3, bled at the release cylinder",,S-723,1,primary,transmission,,other-car,
+SP-8434,Torque,"1994 Miata clutch cover bolts, crisscross",18-27,N-m,S-723,10,primary,transmission,,other-car,EN.RB24
+SP-8435,Torque,1994 Miata flywheel to crankshaft bolts,96-103,N-m,S-723,10,primary,transmission,,other-car,EN.RB24
+SP-8436,Torque,1994 Miata clutch housing to engine block bolts,64-90,N-m,S-723,10,primary,transmission,,other-car,EN.RB16
+SP-8437,Torque,1994 Miata starter mounting bolts,37-52,N-m,S-723,10,primary,transmission,,other-car,
+SP-8438,Torque,1994 Miata drive shaft bolts,27-30,N-m,S-723,10,primary,driveline,,other-car,
+SP-8439,Torque,"1994 Miata PPF to PPF bracket bolt, and gearbox to PPF bracket bolts (clutch section)",37-54,N-m,S-723,10,primary,driveline,,other-car,The differential section gives 104-123 for the bracket-to-PPF bolt (SP-8426): confirm which bolt each means
+SP-8440,Brakes,1994 Miata brake bleeding order,longest line first,,S-724,1,primary,brakes,,other-car,
+SP-8441,Brakes,1994 Miata parking brake stroke at 20 kg pull,7-9,notches,S-724,1,primary,brakes,,other-car,CH.I06
+SP-8442,Brakes,1994 Miata brake pedal free play,4-7,mm,S-724,2,primary,brakes,,other-car,
+SP-8443,Brakes,1994 Miata brake pedal height released / applied minimum at 60 kg,171-181 / 95,mm,S-724,2,primary,brakes,,other-car,
+SP-8444,Torque,1994 Miata brake push-rod lock nut / stoplight switch lock nut,24-34 / 14-18,N-m,S-724,2,primary,brakes,,other-car,
+SP-8445,Brakes,1994 Miata proportioning valve: inlet 427 psi gives outlet,399-455 (28-32 kg/cm2),psi,S-724,2,primary,brakes,,other-car,The proportioning for the Miata corners on the FB is chassis A14's
+SP-8446,Torque,"1994 Miata caliper guide bolts, front / rear",78-88 / 34-39,N-m,S-724,13,primary,brakes,,other-car,
+SP-8447,Torque,"1994 Miata caliper mounting bracket bolts, front and rear",49-69,N-m,S-724,13,primary,brakes,,other-car,
+SP-8448,Brakes,"1994 Miata rotor thickness, front new / discard",20 / 18,mm,S-724,13,primary,brakes,,other-car,
+SP-8449,Brakes,"1994 Miata rotor thickness, rear new / discard; lateral runout max",9 / 8; 0.10,mm,S-724,13,primary,brakes,,other-car,
+SP-8450,Cooling,1994 Miata cooling fan motor current,7.7,A,S-725,2,primary,cooling,,other-car,The Mishimoto shroud's two fans replace it (CO02)
+SP-8451,Charging,"1994 Miata alternator rated output, manual / automatic",65 / 70,A,S-726,2,primary,electrical,,other-car,The 160 A unit may replace it at the first install (01-engine AC03)
+SP-8452,Charging,"1994 Miata alternator regulated voltage at S and L, 2,500-3,000 rpm",14.1-14.7,V,S-726,2,primary,electrical,,other-car,Above the Ionic's 14.6 V ceiling at its top (01-engine RK10)
+SP-8453,Charging,1994 Miata alternator terminals,"B output, L lamp, S sense; never ground L running, never start with L and S unplugged",,S-726,1,primary,electrical,,other-car,
+SP-8454,Steering,1994 Miata steering shaft assembly length (column),603.7-605.7,mm,S-727,6,primary,steering,,other-car,The FB column stays; CH.A13's shaft joins it to the rack
+SP-8455,Torque,1994 Miata steering shaft U-joint bolts,18-26,N-m,S-727,7,primary,steering,,other-car,CH.I04
+SP-8456,Torque,1994 Miata column: upper bracket bolts / shaft to firewall nuts / wheel lock nut,16-25 / 18-27 / 40-49,N-m,S-727,6-7,primary,steering,,other-car,
