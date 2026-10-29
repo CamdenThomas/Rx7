@@ -82,7 +82,7 @@ The factory ride height is front 364 +/- 20 mm and rear 358 +/- 20 mm to the arc
 In the data: A08's ride height; A10; A11; luxury C10's flare size.
 
 Closes 05.10."
-D-874,,"The finished car runs on Miata running gear at all four corners: the NA/NB front and rear subframes with their double wishbones, mounted to the FB at its own wheelbase - a harder build, done when time and money allow",2026-10-29,standing,,,,,"**The finished car runs on Miata running gear at all four corners: the NA/NB Miata's front and rear subframes with their double wishbones, uprights, hubs and brakes, mounted to the FB's unibody on fabricated mounts at the FB's own wheelbase. It is a harder fabrication job, done when time and money allow.**
+D-874,,"The finished car runs on Miata running gear at all four corners: the NA/NB front and rear subframes with their double wishbones, mounted to the FB at its own wheelbase - a harder build, done when time and money allow",2026-10-29,superseded,,D-880,,,"**The finished car runs on Miata running gear at all four corners: the NA/NB Miata's front and rear subframes with their double wishbones, uprights, hubs and brakes, mounted to the FB's unibody on fabricated mounts at the FB's own wheelbase. It is a harder fabrication job, done when time and money allow.**
 
 His words, 2026-10-29, in chat, after the geometry options were laid out (inboard pushrods not worth it on this car; the rear axle the biggest win; the Miata subframes the most ambitious route): ""the miata subframes on all 4 corners sounds very ideal. seems worth harder manufacturung especcialy as there is no time crunch to finish this prossess just when i have the time and the money"".
 
@@ -113,7 +113,7 @@ D-835, hydraulic steering from the BP's pump, stands.
 - A03, the box's search, is dropped, and luxury C12 is done by this ruling.
 
 Closes 05.11."
-D-876,,"Both Miata subframes go in at W1: the whole running gear from the start, the FB's crossmember, axle, links and steering out (block 05.12 c)",2026-10-29,standing,,,05.12,,"**Both Miata subframes go in at W1 (block 05.12, option c): the whole running gear from the start, nothing thrown away later.** W1 becomes the running-gear build:
+D-876,,"Both Miata subframes go in at W1: the whole running gear from the start, the FB's crossmember, axle, links and steering out (block 05.12 c)",2026-10-29,superseded,,D-880,05.12,,"**Both Miata subframes go in at W1 (block 05.12, option c): the whole running gear from the start, nothing thrown away later.** W1 becomes the running-gear build:
 - the FB's front crossmember, steering box and linkage, and its rear axle, links and Watt's link come out;
 - the Miata front subframe goes in, with the BP on its own cradle, its arms, uprights, hubs, brakes and power rack;
 - the Miata rear subframe goes in, with its differential, half-shafts, arms, uprights, hubs and brakes;
@@ -129,3 +129,29 @@ His words, 2026-10-29, in chat: he chose ""Both at W1"". Not taken: (a) the fron
 - **W1's cost and time grow** with the donor, the mounts' fabrication and the alignment, all priced at A12 and A08.
 
 Closes 05.12."
+D-880,suspension,The Miata rear is out; the chassis route reopens on one rule - the same bolt pattern at all four corners (block 05.14),2026-10-29,standing,D-874 D-876,,05.13,05-chassis D-875 D-871 D-872 D-873,"**The Miata rear subframe is out (block 05.13). Whether the Miata front stays, and with it the whole chassis route, is reopened as block 05.14, on one rule: the same bolt pattern at all four corners and a symmetrical stance.** This supersedes D-874 (Miata running gear at all four corners) and D-876 (both subframes at W1). D-875 (the Miata rack with the Miata front subframe) holds only if 05.14 keeps the Miata front.
+
+His words, 2026-10-29, in chat: ""with the miata rear end not possible, that makes me question the miata front end, i like its pairing ith the engine and such, though i do not want mismatched lug counts, i want my stance to be even/semetrical. lets reanalize all the chassis options remembering that i already bought many of the suspession equipment to keep the current chassis as they are (with racjing beat one inch lowing springs) but i have a full bushing ball joint and wear point kit, i just did all the breaks and wheel bearings and have all the rubber bits + suspession in hand. what are the best ways forwayrs that do not restict me caude of the past work ive done but are also more pratcical with my goals and dreams. possibly the limited slpit gsl rear (if it can handle the turbo) end and maybe the rack and hubs also from that to keep the cordanbations simmilar. or FC parts maybe, we need to rework that area"".
+
+**Why 05.13 closes this way.** Deep research 1 found:
+- the FB's rear rails drop right behind the axle, so a Miata rear means back-halving the car;
+- first-generation independent rears have mostly failed;
+- the one success took over two years (00-CAR S-728 to S-730).
+
+He rules the rear out, and the rule of matched lugs then puts the Miata front in question: a Miata front is 4x100 and every FB rear is 4x110, or 4x114.3 on the GSL-SE.
+
+**The four routes put to him in 05.14** (00-CAR S-758 to S-764):
+- **(a) The GSL-SE package, 4x114.3:** one donor car, all his parts used, the least welding, but scarce parts and a rear that is weakest at the turbo's power.
+- **(b) 5x114.3:** the FB front on FC hubs and brakes, and a narrowed Explorer 8.8. Strongest, best brakes and wheels, common parts, more welding.
+- **(c) The Miata front with an 8.8 on custom 4x100 axles:** keeps the pairing he likes, at the most front fabrication.
+- **(d) The FC front subframe:** a rack, but the rails are cut and the geometry is disputed.
+
+The recommendation is (b), unless he wants the least welding and money, then (a).
+
+**What follows:**
+- Every row built on the Miata running gear waits on 05.14 and is rewritten once it is answered.
+- With an FB front, the engine returns to the FB crossmember on adapter plates, the pre-D-876 design (DS07, CP35-CP37, CP04, IN26, MT02).
+- The rear-axle choice also settles the driveshaft's far end.
+- The parts in hand from 00-CAR P-003 (the bushings, ball joints and wear points) and the Racing Beat springs are used under (a) and (b).
+
+Closes 05.13."
