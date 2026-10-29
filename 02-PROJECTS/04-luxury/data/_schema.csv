@@ -146,3 +146,13 @@ paint_off,colour,enum(body|black|bare|none),no,,"what it is when it goes back: b
 paint_off,why,text,no,,the ruling or fact behind the fate
 paint_off,buy,str,no,parts,"the 04-luxury parts row that buys it, for renew and replace"
 paint_off,note,text,no,,"sources and what is confirm"
+interior,id,key,yes,,IT + number
+interior,car_part,str,no,,"the 00-CAR parts ids it replaces, separated by spaces"
+interior,piece,str,yes,,
+interior,becomes,text,yes,,what the new piece is and what it holds
+interior,method,enum(fibreglass|printed|reskin|new|delete),yes,,"fibreglass = laid over a buck shaped from the CAD; printed = large-format ASA printed to the CAD, then skinned; reskin = the factory piece kept as the substrate and re-covered; new = bought; delete = gone"
+interior,skin,enum(leather|soft|carpet|paint|none),no,,"leather = black leather with green stitching (D-571); soft = the headliner and pillars, block 04.22; carpet = block 04.23"
+interior,mounts,text,no,,the factory mounting points it keeps or what it needs
+interior,cad,text,no,,what 03-cad must model for it
+interior,stage,str,no,stages,the luxury stage that fits it
+interior,note,text,no,,
