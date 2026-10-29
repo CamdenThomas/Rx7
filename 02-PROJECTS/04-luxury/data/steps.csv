@@ -122,3 +122,7 @@ W-332.03,W-332,3,Ohms between every pair,"The meter on ohms across each pair of 
 W-332.04,W-332,4,Motor on 12 V,"12 V across the motor pair through the 10 A range; running current, then stall with the glass held gently at its stop",Two currents,"Stall for a second, not longer; the glass clear of the door edge"
 W-332.05,W-332,5,Clutch state,"The clutch coil energised then not, the motor driven each time; which state moves the glass up and down",One state named,
 W-332.06,W-332,6,"The other side, then type",The same four steps; everything per side in the app,The row done,
+B04.01,B04,1,List the windows,"Both door glasses, both quarter windows, the hatch glass, the windshield's top 4 in strip",,
+B04.02,B04,2,Call or email three shops,"Ask for XPEL Prime XR Plus or 3M Ceramic IR at the darkest legal shade (27% finished), the old film's removal included",A price and the film's name from each,
+B04.03,B04,3,Ask about the hatch,"Whether they remove bubbled film without harming a defog grid, and whether they will tint after a grid repair or a new glass",,
+B04.04,B04,4,Write them down,"Shop, film, shade, price, warranty, removal included",,
