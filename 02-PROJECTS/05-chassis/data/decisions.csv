@@ -12,7 +12,7 @@ The boundary:
 - Luxury (04-luxury): power steering (D-636) - not this project's; the steering box ruling here must not foreclose it (a block option that does is marked so).
 
 Nothing is bought by this project until a block rules it; nothing on the car moves before the engine's CP21. 00-CAR planned P-003 and P-004 name this project as their home; K-004, K-005 and K-006 say so in their status."
-D-833,,"Brake assist is an electric Bosch iBooster on a made bracket, proven on the bench first; the compact vacuum booster is the fallback (block 05.04 d)",2026-10-28,standing,,,05.04,,"**Brake assist on the finished car is an electric Bosch iBooster on a made bracket (block 05.04, option d): no vacuum, no hydraulic lines, a mechanical push-through if its power fails, the bias by the FB's proportioning valve. The car's brakes stay as they are through W1 and W2; the booster comes with the luxury stage's firewall work.**
+D-833,,"Brake assist is an electric Bosch iBooster on a made bracket, proven on the bench first; the compact vacuum booster is the fallback (block 05.04 d)",2026-10-28,superseded,,D-839,05.04,,"**Brake assist on the finished car is an electric Bosch iBooster on a made bracket (block 05.04, option d): no vacuum, no hydraulic lines, a mechanical push-through if its power fails, the bias by the FB's proportioning valve. The car's brakes stay as they are through W1 and W2; the booster comes with the luxury stage's firewall work.**
 
 His words, 2026-10-28, in chat: he chose ""Electric iBooster"", and on the same screen: ""i am leaning for electric brakes but barely"". Reading: the click is the ruling; the hesitation is why A06 proves the unit on the bench and at walking pace before any money goes into the car around it, and why the compact vacuum booster (option b) stays the named fallback if the proof fails.
 
@@ -23,3 +23,13 @@ His words, 2026-10-28, in chat: he chose ""Electric iBooster"", and on the same 
 - The FB's own booster (00-CAR PT052) stays on the car until the iBooster is proven, then is sold or kept as the fallback's core.
 
 Closes 05.04."
+D-839,,"Brake assist: hydro-boost from the steering pump if the Miata pump passes a flow and relief test, else the iBooster; the test is A06's first step (block 05.05 c)",2026-10-28,standing,D-833,,05.05,,"**Brake assist is hydro-boost from the steering pump if the Miata pump passes a flow and relief test, else the electric iBooster of D-833 (block 05.05, option c). The test is A06's first step: hydro-boost wants about 2.2-3 gpm at a 1,400-1,600 psi relief with the steering box in series (Hydratech's and Borgeson's figures, read 2026-10-28); the Miata pump's figures are confirm. Supersedes D-833, whose iBooster path stands as the fallback and whose bench-proof rule holds for either.**
+
+His words, 2026-10-28, in chat: he chose ""Hydro-boost if the pump passes, else iBooster (Recommended)"", after asking ""reopen brakes to compare my choice to adding brakes to the hydrollic steering"" once the steering went hydraulic (luxury D-835).
+
+**What follows.**
+- A06 rewritten: first the Miata pump's flow and relief against hydro-boost's need (a gauge and a flow test on the engine, or Mazda's figure if BP03 finds one); passes: a GM-pattern hydro-boost unit on a made bracket to the FB pedal, the master matched to the FB calipers and the later discs, a two-return remote reservoir under the cowl (luxury D-837), a small fluid cooler in the return, hoses low along the rail in the look's finish; fails: the iBooster as D-833 laid it out - or, if the mechanical path is still wanted, a two-return hydro-boost pump (Borgeson 800323 class) on a made bracket, which is a second block then.
+- Electrical Y199: the booster's 30-40 A feed is planned but conditional; it is dropped if hydro-boost is chosen.
+- The engine's dream DRM49 is rewritten; the firewall carries either unit as the one piece on it, with its hoses or its wires (D-837).
+
+Closes 05.05. Supersedes D-833."
