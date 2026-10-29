@@ -5,7 +5,7 @@ BI03,bp,"Front engine cover, timing covers, crank pulley",keep,,Cleaned; pulley 
 BI04,bp,Cam angle sensor (CAS) on the intake cam's rear,keep,"It is the engine's trigger: the EMU Black reads it (SGT and SGC signals, S-623 tests with codes)",Its pin-out and pattern go to BP05,A 1996-97 BP adds a crank sensor at the crank pulley - which year is BP01,W1
 BI05,bp,Engine harness pieces and their cut pigtails,replace,The ECU and harness stay in the electrical project; the new leg is BP05,The pigtails are saved for their connector bodies,,W1
 BI06,bp,Alternator (Miata),replace,D-633: the FD RX-7 100 A on the BP's bracket,AC02,The Miata unit is kept as a spare or sold,W1
-BI07,bp,"Power-steering pump, its bracket and belt",provision,"Luxury's power steering (04-luxury C12, D-636)","Runs unloaded until luxury plumbs it, or comes off with the bracket kept if luxury picks electric",,W3
+BI07,bp,"Power-steering pump, its bracket and belt",provision,"Luxury's power steering (04-luxury C12, D-636)",Kept: luxury's steering is hydraulic from this pump (04-luxury D-835); its hoses and a hidden reservoir come at W3,,W3
 BI08,bp,"A/C compressor, its bracket and belt",delete,D-832 (block 01.75 b): the A/C compressor is a 12 V electric unit off the engine,"Off at W1 with the other deletes (CP01), boxed until the electric system runs at W3, then sold; the bracket's bolt holes get plugs",,W3
 BI09,bp,Starter,check,If on the engine (BP01) it is kept,Its cable and solenoid wire are the electrical project's,,W1
 BI10,bp,Engine mount brackets (the arms bolted to the block),keep,Their bolt holes and faces are what DS07's adapter plates bolt to,DS07,Measured at BD15,W1
