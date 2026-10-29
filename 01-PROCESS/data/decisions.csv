@@ -1,5 +1,5 @@
 id,system,title,date,status,supersedes,superseded_by,closes,also,body
-D-878,process,"One Process: every task of every project in one table, in nine global waves by outcome and a tools lane; the projects keep data only",2026-10-29,standing,,,,00-CAR D-877; 02-electrical D-387 D-411 D-643 D-647; 01-engine D-855,"**The repository is refactored around one Process (00-CAR D-877, now carried out).** Every task of every project is a row of `01-PROCESS` work, with its briefs and steps beside it. Each row sits in one of nine global waves, named by outcome, or in a tools lane. The projects keep their data and no work table. A project's TODO tab is the Process filtered to that project's rows, and the app's new Process page shows the whole list in one working order.
+D-878,process,"One Process: every task of every project in one table, in nine global waves by outcome and a tools lane; the projects keep data only",2026-10-29,superseded,,D-879,,00-CAR D-877; 02-electrical D-387 D-411 D-643 D-647; 01-engine D-855,"**The repository is refactored around one Process (00-CAR D-877, now carried out).** Every task of every project is a row of `01-PROCESS` work, with its briefs and steps beside it. Each row sits in one of nine global waves, named by outcome, or in a tools lane. The projects keep their data and no work table. A project's TODO tab is the Process filtered to that project's rows, and the app's new Process page shows the whole list in one working order.
 
 His words, 2026-10-29, in chat: ""please begin the ful refactor, ask me any questions you need asnewred first"". His four answers before it began:
 - ""Project prefix + old id (Recommended)"": the ids.
@@ -70,3 +70,85 @@ Engine and electrical data (parts, bp_items, ecu_pins, dream) name the global wa
 - The step generators are archived (`99-ARCHIVE/2026-10-29_step-generators`).
 - The app has a Process page, TODO tabs headed by wave, answers saved to the Process's inbox, and the dream page on the global waves.
 - CLAUDE.md, `rx7.py doc work`, `doc record` and the plan, new, apply, build, cad and complete playbooks say all of this."
+D-879,process,"The Process re-planned start to finish: eleven waves and the tools lane, every task the finished car needs, each prepared before it starts, and work done once",2026-10-29,standing,D-878,,,05-chassis D-874 D-875 D-876; 04-luxury D-527 D-571; 00-CAR D-877,"**The Process re-planned start to finish: eleven waves and the tools lane, every task the finished car needs on it, each in the order its preparation allows, and work done once wherever it was done twice.** This supersedes the nine-wave layout of D-878. The ids, the one table and the rules of D-878 stand.
+
+His words, 2026-10-29, in chat: ""please do a full runthrough the plan to find any holes issues. please fill in the prossess page to ensure the start to finish plan has everything nothing can be overlooked ... no more surprisses like missing radiator fans ... walk thrugh thr full prosess fowrards and backwards several time ... trace it backwards from every individualy part feature or function ... find any repatition in work to consolidate for the most optimal plan in time effort and money by the final stage. you have more freedom and creativeity then before to adjust the rules i have set about waves ... please hold off on any reaserch needed that this uncovers ... please add deep research to 1 or three where every you think it fits best"".
+
+**The waves, by outcome:**
+
+| Wave | Name | Done when |
+| --- | --- | --- |
+| W1 | Measure | Every figure, scan and look that needs the car whole or its factory wiring is in the record |
+| W2 | Teardown | The bare shell is covered on its dolly or stands |
+| W3 | Design | The bare shell is pro-scanned, every design is proven on it, and he has frozen the design for the metal |
+| W4 | Mock-up and metal | Nothing more will ever be cut or welded in the shell |
+| W5 | Paint and the bench | The painted shell is home, and every assembly is ready on the bench |
+| W6 | Rolling chassis | The car rolls on its own wheels with the engine in |
+| W7 | Runs and drives | The first start and a drive on a lot |
+| W8 | Road legal | Registered and shaken down |
+| W9 | Turbo | |
+| W10 | Margin and power | |
+| W11 | Finished | |
+| TL | Tools | The app |
+
+Old to new: D-878's W1 is split into W1 (measure) and W2 (teardown). Its W2 is W3. Its W3 (shell) is split into W4 (metal) and W5 (paint). After that, W4 becomes W6, W5 W7, W6 W8, W7 W9, W8 W10 and W9 W11. The engine's stand work and the Control Unit's bench build are W5. The Control Unit, the climate, the door internals and the lighting are W8.
+
+**What changed in the order, and why:**
+- **A mock-up before paint.** The donor Miata subframes and the engine are hung in the bare shell (CH.M01-CH.M05, EN.M40, EN.M42). Every mount, bracket, hole and weld any later wave needs is made against them, after the rust repair. Then the shell is painted once (CD.H01, LX.F00-LX.F09). D-874's fabricated mounts were planned nowhere before this.
+- **The bench works while the shell is away.** The engine is serviced and enamelled on its stand. The running gear is stripped, powder-coated and rebuilt. The brake lines are bent, the driveshaft made and the tank cleaned. The seats are re-trimmed, the tail lights and the Control Unit built, and the harness's parts bought and practised on - all in W5, during the paint shop's weeks.
+- **The car is apart once, so the interior goes in once.** The sound deadening goes on the bare painted floor before any wire (LX.G07). The carpet, headliner, re-trimmed seats, door internals (power windows and mirror pads), centre stack and lighting go in once, at assembly. Luxury's ""the one time"" events (I1, I9, I11-I15) collapse into W8. The custom plastics swap in at W11 as bolt-ons on the factory's mounts (LX.IT1-LX.IT4). Electrical's E35 and luxury's second lighting pass are gone.
+- **The Control Unit moves to road legal (W8).** It runs the blower and defog, the windows, the mirrors and the fuel-door release, and the car cannot be refuelled without that release. Its boards are built on the bench in W5 (EL.F5, EL.F6). EL.E56 installs it.
+- **Bought once at the final spec.** Every part below is bought once, at its final spec:
+  - the brakes (A09's upgrade);
+  - the wheels and tyres (A10, A11), with a spare for the new bolt pattern;
+  - one driveshaft rated for the turbo, to the Miata diff (CP08, CP39, CP40);
+  - the engine's finish on the stand.
+
+  Four choices of this kind are his: blocks PRO.01 (buy the engine crane, against five rentals), PRO.03 (a turbo-rated clutch now, against pulling the gearbox at W9), PRO.04 (the heater core while the dash is out) and PRO.06 (the 160 A alternator once at W6).
+- **The engine's rows follow the Miata running gear (D-876).** DS14 is done by this pass:
+  - The crossmember adapter plates and the gearbox crossmember (CP35-CP37, CP04, MT02) are dropped.
+  - The engine sits on the Miata subframe's own mounts (IN01), the PPF ties gearbox to diff (IN26), and the power steering is plumbed to the rack (IN27).
+  - The design rows that named the FB crossmember and steering box carry a note sending them to the subframe and rack.
+- **Each wave is prepared before his first row of it.** PR.P01-PR.P11 check that every part, tool, rental and booking named in the wave's briefs is in hand. Each also sees every confirm settled, and rewrites the wave's rows from what came before. Each gates the wave's first rows of his, and waits on the last rows of the wave before.
+- **Three deep-research rows.** PR.DR1 covers the running gear and the swap, and PR.DR2 the shell, its paint, glass and seals, the tools and the dolly. Both sit at W1 and can start now. PR.DR3 covers the turbo, the power and the finish, at the end of W8 before EN.DR08 plans W9-W11.
+
+**Holes found and filled** (rows added, each of his with its brief and steps):
+- **Teardown:** the FB front suspension, steering, rear axle, brakes and wheels (CH.T01-CH.T06). The exterior trim with the cowl's wiper motor, washer and horns (LX.T01). The glass (LX.T02), the doors and hatch (LX.T03) and the seat belts (LX.T04). The FB's A/C, its refrigerant recovered by a shop (EN.CP61). A rust survey of the bare shell (LX.B06).
+- **Design:** the pro scan booked and taken (CD.SC12), and the model rebuilt on it (CD.D08). The donor bought and measured (CH.B01, CH.B02). The column shaft (CH.A13), the brake hydraulics and parking-brake cables (CH.A14), the mounts' drawings (CH.A15) and the refurbishment round (CH.A16). The body's reshape drawn, including the power-steering reservoir's hidden place (LX.C14). The tail lights designed so the panel is cut to real lamps (LX.C15). The body tools (LX.C16) and the paint shop (LX.C17). The 160 A alternator's bracket (EN.BP16). One review across every project (PR.V01) and his freeze for the metal (PR.F01).
+- **Build:**
+  - the running gear's refurbishment and install (CH.R01-CH.R10, CH.I01-CH.I08);
+  - the clutch's fitting (EN.RB24) and the coolant reroute's (EN.RB25), both bought but fitted by no row;
+  - the fuel tank cleaned (EN.CP60) and the E85 filter (FP07, DRM70), which had no part and no row;
+  - the cold-air box built (EN.IN30);
+  - the cowl's contents (LX.G14);
+  - the painted doors and hatch hung back on new struts (LX.G15);
+  - the glass, every seal, the trim and the bumpers (LX.G01-LX.G04);
+  - the headliner, carpet and factory plastics (LX.G08, LX.G09, LX.G11);
+  - the hood with its liner (LX.G13);
+  - cavity wax (LX.P07) and underbody protection (LX.P06).
+- **The road:**
+  - the title checked now (PR.L02);
+  - insurance and a permit before the first public-road drive (PR.L01);
+  - a road-ready check, with the alignment moved before the road test (PR.L03, EN.TU05).
+
+  The road test had come before any of these.
+- **W9 to W11, from the dream table:**
+  - the turbo's parts round, fitting, plumbing, intercooler, support and undertray, and its dyno tune (EN.T01-EN.T08);
+  - coil-on-plug, flex fuel, water-methanol and the final tune (EN.T09-EN.T12);
+  - the A/C restored (EN.AC0, EN.AC1) and the service intervals (EN.SV1);
+  - the custom interior (LX.IT1-LX.IT4), the audio with its upmix (LX.AU1-LX.AU4), the tint (LX.TN1) and the under-hood light (LX.UH1).
+
+  EN.DR08 writes their figures before W9.
+- **Gates fixed:**
+  - The first crank and key-on wait for the boxes and legs in the car (EN.IN20, EN.IN21 on EL.E27).
+  - The steering pump's flow test waits for a running engine (CH.H02 on EN.IN06).
+  - The rust is repaired before the mounts are welded (CH.M01 on LX.F01).
+  - The engine's bay model waits for the pro scan (EN.CD01 on CD.D08).
+  - Brake assist is ruled from published figures before the firewall is drilled (CH.A06's note).
+- **Stale rows rewritten:** the dream's steering (DRM09, DRM51: the Miata rack, D-875) and driveshaft (DRM45: the Miata diff, D-876). The engine's mount, driveshaft and steering rows (above). The odometer and harness rows of D-878.
+
+**His blocks raised:** PRO.01 to PRO.06 - the crane, how the bare shell moves, the clutch, the heater core, who welds the subframe mounts, and the 160 A alternator.
+
+**In the tool:** 01-PROCESS takes the prefix PR for its own rows. Wave prose in the live rows and the engine and electrical data was renumbered. Histories (notes, decisions, done rows) keep their words.
+
+Supersedes D-878's wave layout; D-878 otherwise stands."

@@ -1775,7 +1775,9 @@ def check_process(area: Path) -> list[str]:
     if area.name != PROCESS:
         return []
     p = []
-    prefix = {a.name: project_kv(a).get("work_prefix", "") for a in areas() if a.name != PROCESS}
+    # The Process's own rows (PR: the deep research, each wave's preparation, the one freeze, the
+    # road-legal checks) take its own prefix; every other row serves a project (D-879).
+    prefix = {a.name: project_kv(a).get("work_prefix", "") for a in areas()}
     _, rows = read_table(area, "work")
     proj_of = {}
     for r in rows:
@@ -2736,6 +2738,10 @@ def cmd_status(args):
             if ready:
                 wid, row, _ = ready[0]
                 print(f"   first READY in the working order: {wid} ({row.get('owner')}, {row.get('wave')}) {(row.get('item') or '')[:70]}")
+            # Its own rows (PR: the deep research, each wave's preparation, the freeze, D-879).
+            for wid, row, _ in ready:
+                if (row.get("project") or "").strip() == PROCESS and (row.get("owner") or "") == "agent":
+                    print(f"     agent   {wid:<7} {(row.get('item') or '')[:90]}")
             continue
         dist = distance_to_done(a)
         if dist:

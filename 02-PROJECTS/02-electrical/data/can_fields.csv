@@ -81,7 +81,7 @@ id,msg,bytes,field,encoding,note
 0x600/2,0x600,2,Throttle position,"uint8, 0.5 % per bit (SP-6010)",
 0x600/3,0x600,3,Intake air temperature,"int8, °C (SP-6010)",
 0x600/4-5,0x600,4-5,MAP,"uint16, kPa (SP-6010)",
-0x602/0-1,0x602,0-1,Vehicle speed,"uint16, km/h, 0-400 (SP-5769)",Y82: the display may take road speed from here at W6 instead of the drive-boss sensor
+0x602/0-1,0x602,0-1,Vehicle speed,"uint16, km/h, 0-400 (SP-5769)",Y82: the display may take road speed from here at W8 instead of the drive-boss sensor
 0x602/3,0x602,3,Oil temperature,"uint8, °C, 0-160 (SP-6011)",The display's oil temperature at the turbo stage (IC07 a footprint)
 0x602/4,0x602,4,Oil pressure,"uint8, 0.0625 bar per bit, 0-12 bar (SP-6011)",The display's oil pressure since D-683 (IC02 a footprint); the PMU reads none of it
 0x602/6-7,0x602,6-7,Coolant temperature,"int16, °C, -40 to 250 (SP-5744)",The display's water temperature since D-604 (IC01 a footprint)
