@@ -669,3 +669,21 @@ His words, 2026-10-28, in chat: he chose ""Hidden warm-white strip (Recommended)
 In the data: the engine's dream DRM63; electrical Y200 - the hood switch, the strip's feed and fuse, a DCU or PMU channel or a plain switched feed, electrical's call; the hood underside is painted with the body (C03) with the strip's channel in mind.
 
 Closes 04.20."
+D-847,,"Where the hidden pieces go: the cowl holds the washer reservoir, wiper motor, brake and clutch reservoirs; the front bumper's left corner the coolant tank, its right corner the water-methanol tank - out of sight, levels easy to see, easy to fill (amends D-837)",2026-10-28,standing,,,,,"**Where the hidden pieces go (amends D-837's placements; the shave itself stands):**
+- **The cowl** holds the washer reservoir and its pump, the wiper motor, the brake fluid reservoir and the clutch fluid reservoir.
+- **The front bumper's left corner**, outside the radiator's air path, holds the coolant tank.
+- **The front bumper's right corner**, the same way, holds the water-methanol tank.
+- **The rule for all of them:** out of sight, but each level is easy to see and each tank is easy to fill without taking anything major apart.
+
+His words, 2026-10-28, in chat: ""cowl will hold waser fluid reservoir wiper motor, brake fluid resevior and clutch fluid reservor / the front left corner of front bumper not covering radiator will be coolant overflow, then right side same idea for the water/methnol tank keep them out of sight but they must be easy to monitor level and refil without major difficulty"".
+
+**Superseded placements in D-837:** the washer bottle to the trunk; the water-methanol tank in the trunk; the expansion tank in the fender well or the radiator support. The cowl for the brake and clutch reservoirs is unchanged.
+
+**Reading, and the design rules that follow (small, §3):**
+- **Monitoring and filling.** Every tank is translucent or carries a sight tube where the level shows. Each filler is reached from the hood opening or a small access panel, never by removing the bumper. The coolant tank keeps its level switch (CL01, D-501) and the water-methanol tank its level switch (D-830's failsafe), so the cluster and the EMU Black warn before anyone has to look.
+- **The coolant tank is a recovery bottle.** It sits low and forward, so it is unpressurised, and the pressure cap goes at the system's high point on a filler neck in the upper hose or on the radiator. A pressurised tank must be the highest point of the system and cannot sit in the bumper corner. BP07 draws it this way, and the CAD confirms the cap neck is the high point (confirm).
+- **The water-methanol tank's size** is whatever the right corner holds, with about 1 gallon the target (the AEM kit's is 1 gallon, confirm). Its pump sits at the tank, the line to the nozzle runs with the charge pipe, and the feed and failsafe (DV25) take their route to the corner.
+- **The wiper motor in the cowl** moves its linkage and its plug. The washer pump moves with the reservoir. Electrical re-routes their conductors from the bulkhead receptacle (DP-BHD 80-82) to the cowl as Y201.
+- **Luxury's nose scoop (C09)** is drawn with both corners taken by tanks and their fillers reachable.
+
+In the data: engine dream DRM20, DRM32, DRM50, DRM54; bp_devices DV25; work BP07; parts CO04; 04-luxury work C09, C03; electrical work Y201."
