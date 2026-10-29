@@ -4554,3 +4554,32 @@ D-862,,Fuel pump run to 10 AWG; the PMU-24 is in hand,2026-10-28,standing,,,"02.
 Reasoning: both are the recommended options. The 10 AWG run cuts the drop at boost draw (17-20 A, the Walbro 450 E85 of 01-engine D-829) and is built once with L4 (D-648). The PMU-24 is the module the whole plan is built round (D-727, D-787); owning it means W1's total is complete as it stands.
 
 Consequences in the data: pins 12 (O5), node_conductors N194 and grounds G26 go to 10 AWG; two 10 AWG wire rows (red, black) are added to W1's parts as to-add, 1.5 x about 5 m = 25 ft each, confirm at RT15 and RT17, and the 12 AWG footage carted for this run is then spare, to be trimmed at the next cart review; the PMU-24 gets a parts row, status in hand, price blank because he gave none (the amount paid is not in the record, the row's note says so). LD11 and O5's soft fuse stay as D-815 and HO12 have them (25 A pin, re-set from the measured draw)."
+D-870,,"Every fuse and relay of the dream's bay loads on a heavier FRB board (rev C): the fans', the water-methanol pump's, the A/C clutch's, the after-run's, the hood light's and the booster's reserve - the bay holds only devices and switches (block 02.50 b)",2026-10-29,standing,,,02.50,,"**Every fuse and relay of the dream's bay loads goes on the FRB board (block 02.50, option b). A rev C board takes them all, with heavier copper and a feed re-sized to carry them. The engine bay holds only devices, switches and wire. The FRB is the one place to change a fuse or a relay.**
+
+His words, 2026-10-29, in chat: ""help me loo at electriva block 2.5, we have done such a good job at grouping things i ont want that to change, engine bay shoulld only have things that can not be located elsewhere, ideally every fuse and every relay is all in the one fuse/relay box and thats the one location to change fuses and relays. can all thise be added to the frb?"" The block was re-framed on his words, and he chose ""Everything on a heavier FRB board"". Not taken: (a) the board plus a heavy-current strip in the same box; (c) a sealed module in the bay.
+
+**What goes on the board, as rev C's inputs (the fuses and relays tables):**
+- The radiator fans' relay K18 (a 40 A-class position: the micro 280 sockets are too light) and its fuse F48, sized from the two fans' measured current. The PMU's O14 FAN_RLY drives K18's coil inside the dash, so bulkhead DP-BHD 9 no longer carries a coil wire.
+- The water-methanol pump's relay K19 and fuse F49, at W4. The coil is on with the ignition; the AEM controller meters the pump.
+- The A/C clutch relay K20, moved in from the bay (D-489 had it there). F42 already feeds its contact, and the ECU's AUX 2 (G13) drives its coil inside the dash, so DP-BHD 91 is no longer needed. DP-BHD 10 now carries the switched clutch feed.
+- The after-run pump's constant fused feed, F50, at W3. The ECU still switches the pump low side on G21 through DP-BHD 36.
+- The hidden hood light's fused constant feed, F51, at W5. Its hood pin switch in the bay is a switch, not a fuse.
+- A position reserved for the iBooster's feed, F52 (about 40 A in bursts), filled only if hydro-boost fails its pump test (05-chassis D-839, H02).
+
+**Current, feed and copper.** The board carried about 60 A at its realistic peak behind an 80 A fuse (D-806). The new loads add about 20-30 A for the fans, 5-10 A for the pump and a few amps for the rest, plus up to about 40 A in bursts for the booster if it comes. Rev C's copper, the MRBF-FRB fuse and C03 (2 AWG, rated 210 A) are re-weighed together by the fuse tree; the rev C design row computes the new peak and sets them. The jump box's 2151 already holds MRBF-FRB.
+
+**The bulkhead.** Each feed crosses DP-BHD in a spare cavity, so no new hole:
+- the fans' feed in size-8 cavity 48;
+- the booster's in size-8 cavity 49, reserved;
+- the water-methanol pump's in cavity 4, the capped 12 AWG spare;
+- the after-run pump's in size-16 cavity 92;
+- the hood light's in size-16 cavity 93.
+Cavities 9 and 91 become sealing plugs.
+
+**The one exception, by its nature:** F18, the fusible link in the alternator's charge cable at the jump box (D-826 §6). It must sit at the cable's battery end and is replaced only after a fault, never changed in service.
+
+**Supersedes nothing.** It amends D-468, where the fan relay and fuse sat off the battery side, and D-489, where the A/C clutch relay sat in the bay. Rev C reopens the board drawn and quoted as rev B (D-828, Y188, Y195); the board was not ordered (P305 to add).
+
+**In the data, today only the choice is logged (his words, 2026-10-29: ""do not beging the cad yet just log the choice""):** work Y203 holds the rev C pass, not started - it writes the fuses (F48-F52), the relays (K18-K20) and the cavities (DP-BHD 4, 9, 10, 48, 49, 91, 92, 93) when the board is drawn; pointer notes on Y199, Y200 and on 01-engine DV21, DV25, DV29, DV34, CO06, HO02 and HO13.
+
+Closes 02.50."
