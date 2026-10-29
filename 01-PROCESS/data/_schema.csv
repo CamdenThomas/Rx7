@@ -1,0 +1,78 @@
+table,column,type,required,ref,note
+decisions,id,key,yes,,
+decisions,system,str,no,,
+decisions,title,str,no,,
+decisions,date,date,no,,
+decisions,status,enum(inherited|standing|superseded|withdrawn),no,,vocabulary owned by tools/rx7.py - do not narrow it per project (2026-09-11)
+decisions,supersedes,str,no,,
+decisions,superseded_by,str,no,,
+decisions,closes,str,no,,
+decisions,also,str,no,,
+log,id,key,yes,,
+log,date,date,no,,
+log,workflow,enum(answers|apply|build|cad|clean|closed|complete|decision|issue|merge|new|overhaul|parse|parts|plan|repair|review|service|session|source),no,,
+log,ids,text,no,,
+log,summary,text,no,,
+retired,term,key,yes,,
+retired,retired_by,str,no,,
+retired,note,str,no,,
+blocks,id,key,yes,,"<prefix>.<nn>, issued by rx7.py block (D-356)"
+blocks,title,str,yes,,
+blocks,opened,date,yes,,
+blocks,ask,text,yes,,"one sentence, answerable on its own"
+blocks,why,text,yes,,what changes depending on the answer
+blocks,options,text,yes,,"one per line, each starting (a) , (b) … - the app shows each as a button"
+blocks,recommend,text,yes,,"names the option it recommends first, e.g. (a), unless …"
+blocks,stops,text,yes,,what cannot proceed until it is answered
+inbox,id,key,yes,,<target>~<device>; the row is the file data/inbox/<id>.csv (D-405)
+inbox,target,str,yes,,"what it answers: a block, pick or work id; a workflow for kind=run; a name for kind=project"
+inbox,kind,enum(block|drive|note|pick|place|project|run|work),yes,,vocabulary owned by tools/rx7.py
+inbox,choice,str,no,,the option letter; yes/no/question; done; a value; a choice - empty when he only wrote words
+inbox,text,text,no,,"his words, verbatim"
+inbox,context,text,no,,"the key points of a Discuss chat, carried into the decision with his words (D-406)"
+inbox,device,enum(desktop|phone),yes,,vocabulary owned by tools/rx7.py
+inbox,at,datetime,yes,,when he saved it
+decisions,body,text,no,,"the decision's full text: the ruling in bold, his words, the reasoning, the consequences (D-405)"
+waves,id,key,yes,,"W + number in order, or TL for the tools lane"
+waves,name,str,yes,,
+waves,what,text,yes,,what the wave delivers
+waves,done_when,text,yes,,how he knows the wave is finished
+work,id,key,yes,,"<project prefix>.<the project's own id>: EN engine, EL electrical, CD cad, LX luxury, CH chassis, AP app - the prefix is the project's _project.work_prefix"
+work,project,str,yes,,the area whose data the task serves: a project under 02-PROJECTS or 02-APP; its TODO tab is this filter
+work,wave,str,yes,waves,the wave that delivers it; a row never gates on a row of a later wave (TL excepted)
+work,stage,str,no,,
+work,stage_title,str,no,,the project's stage this row reads under in its TODO tab; one row of a stage carries the title
+work,item,text,no,,
+work,owner,enum(agent|camden),no,,vocabulary owned by tools/rx7.py - do not narrow it per project (2026-09-11)
+work,state,enum(blocked|done|dropped|open),no,,vocabulary owned by tools/rx7.py - do not narrow it per project (2026-09-11)
+work,gate,str,no,,"references only - D-###, a block id like 00.18, a work id of this table (EN.CP21), or phase:<area>:<PHASE>; all must be met before the row can start, an empty gate is met"
+work,note,text,no,,
+work,reply,enum(check|choice|value),no,,"how he answers his row in the app: check (the default), value or choice (D-406)"
+work,choices,str,no,,"for reply=choice: the choices, separated by |"
+work,unit,str,no,,for reply=value: the unit the value is in
+work,result,str,no,,"his answer as rx7.py apply set it: done, the value (in unit), or the choice (2026-09-26, plan P07)"
+work,settles,str,no,,"rows his answer flips, as <area>:<table>:<key> separated by spaces; blank means the PT ids named in item (2026-09-26, plan P07)"
+work,track,enum(build|design),no,,"design or build, for the projects that split their list that way (engine D-625, electrical D-386 → D-405); blank otherwise"
+work,zone,str,no,01-engine:zones,the engine's zone the row works on (D-631); blank for every other project's row
+work,later,date,no,,the day he put it off with Later in the app; blank when it is not put off - Bring back clears it (D-659)
+work,seq,int,no,,"the one working order across every project - the Process page and every TODO tab read in it; a reading order, never a gate (D-659)"
+briefs,id,key,yes,work,the work row's id
+briefs,goal,text,yes,,"what is true when the row is done, one sentence"
+briefs,where,str,no,,"desk, bench, or the place on the car"
+briefs,time,str,no,,"an honest estimate: 20 min, 2 h, a weekend"
+briefs,tools,text,no,,one per line; a tool that is a parts row names its id
+briefs,parts,list,no,,"the parts rows used, by id, in the row's own project's parts table (or 00-CAR's); the app shows their names and quantities"
+briefs,before,text,no,,"what must be true before starting, safety included; one per line"
+briefs,know,text,no,,"what to know about the car and the situation, one fact per line, each ending with where it comes from in square brackets (a row id, a source and page); an unmeasured one says confirm"
+briefs,done_when,text,yes,,the acceptance: what he sees or measures that says it is finished
+briefs,if_not,text,no,,what to do when a result is not what the steps expect
+briefs,record,text,no,,what to enter in the app when it is done
+briefs,why,text,no,,"what it is for: what it feeds and which rows wait on it, each with its id (D-659)"
+briefs,if_skipped,text,no,,"what the plan does without it if he marks it not worth it in the app, and what that costs or forecloses (D-659)"
+steps,id,key,yes,,"<work id>.<two digits>, in order"
+steps,work,str,yes,work,the work row it belongs to
+steps,n,int,yes,,"its place in the row, 1 first"
+steps,do,str,yes,,"the action, one short imperative line"
+steps,how,text,no,,"exactly how: the place, the housing and cavity, the colour and gauge, the torque, the order"
+steps,expect,text,no,,what he should see or measure when the step went right
+steps,caution,text,no,,"the one thing that hurts him or the car at this step, if any"

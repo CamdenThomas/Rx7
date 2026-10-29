@@ -22,14 +22,6 @@ log,summary,str,no,,
 retired,term,key,yes,,
 retired,retired_by,str,no,,
 retired,note,str,no,,
-work,id,key,yes,,
-work,stage,str,no,,
-work,stage_title,str,no,,
-work,item,str,no,,
-work,owner,enum(agent|camden),no,,vocabulary owned by tools/rx7.py - do not narrow it per project (2026-09-11)
-work,state,enum(blocked|done|dropped|open),no,,vocabulary owned by tools/rx7.py - do not narrow it per project (2026-09-11)
-work,gate,str,no,,"references only - D-###, a block id like 00.18, a work id in this area, <area>:<work id>, or phase:<PHASE>; all must be met before the row can start, an empty cell is met, and prose belongs in note (2026-09-12)"
-work,note,str,no,,
 options,id,key,yes,,
 options,system,enum(engine|transmission|adapter|shifter|axle|mounts|ecu|accessory),yes,,ecu added 2026-09-27 for K1's engine-computer candidates; accessory (the front drive
 options,item,str,yes,,
@@ -86,11 +78,6 @@ inbox,context,text,no,,"the key points of a Discuss chat, carried into the decis
 inbox,device,enum(desktop|phone),yes,,vocabulary owned by tools/rx7.py
 inbox,at,datetime,yes,,when he saved it
 decisions,body,text,no,,"the decision's full text: the ruling in bold, his words, the reasoning, the consequences (D-405)"
-work,reply,enum(check|choice|value),no,,"how he answers his row in the app: check (the default), value or choice (D-406)"
-work,choices,str,no,,"for reply=choice: the choices, separated by |"
-work,unit,str,no,,for reply=value: the unit the value is in
-work,result,str,no,,"his answer as rx7.py apply set it: done, the value (in unit), or the choice (2026-09-26, plan P07)"
-work,settles,str,no,,"rows his answer flips, as <area>:<table>:<key> separated by spaces; blank means the PT ids named in item (2026-09-26, plan P07)"
 parts,id,key,yes,,
 parts,system,str,yes,,"what it belongs to: fuel, cooling, clutch, ..."
 parts,item,str,yes,,
@@ -101,13 +88,11 @@ parts,usd_low,int,no,,
 parts,usd_high,int,no,,
 parts,work,str,no,,the design row that chose it and the build row that fits it
 parts,note,text,no,,
-work,track,enum(build|design),no,,"which list the row lives in (D-625): design = plan, sourcing the donors and parts, and the CAD model with its clearance proof - everything before the car is changed; build = the bench work and everything that changes the car, which waits on the clearance proof CD06"
 sightings,part,enum(engine|transmission|axle),no,,"which donor the car is a lead for (2026-10-16): the engine (code and block from the VIN), the CD009, or the Explorer 8.8; blank on rows from before is engine"
 zones,id,key,yes,,"the zone's folder under 02-PROJECTS/01-engine, holding its cad/ and its files; a sub-zone is parent/child (D-631)"
 zones,name,str,yes,,
 zones,parent,str,no,zones,"the zone it sits inside, blank at the top"
 zones,covers,text,no,,"what belongs to the zone: its parts, lines, devices and work"
-work,zone,str,no,zones,which zone the row works on (D-631); blank for a whole-swap row
 parts,zone,str,no,zones,which zone the part belongs to (D-631)
 bp_items,id,key,yes,,BI + number
 bp_items,zone,str,yes,zones,
@@ -139,14 +124,8 @@ bp_devices,conductors,int,no,,"conductors that cross the firewall to the dash fo
 bp_devices,serves,enum(ECU|PMU|DCU|ICU|bay),no,,what at the dash reads or drives it; bay = never leaves the engine bay
 bp_devices,ecu_1994,str,no,,"the 1994 Miata ECU pin that served it (S-620), for reading the factory wiring"
 bp_devices,note,text,no,,
-waves,id,key,yes,,W + number
-waves,name,str,yes,,
-waves,what,text,no,,what the wave builds
-waves,money,text,no,,the estimate when it was ruled
-waves,after,text,no,,what has to be true before it starts
-work,wave,str,no,waves,"which wave it belongs to (D-643, D-644)"
-parts,wave,str,no,waves,"which wave it belongs to (D-643, D-644)"
-bp_items,wave,str,no,waves,"which wave it belongs to (D-643, D-644)"
+parts,wave,str,no,01-PROCESS:waves,the Process's wave it belongs to (00-CAR D-877)
+bp_items,wave,str,no,01-PROCESS:waves,the Process's wave it belongs to (00-CAR D-877)
 risks,id,key,yes,,RK + number
 risks,zone,str,yes,zones,
 risks,risk,text,yes,,what could be wrong
@@ -162,7 +141,7 @@ ecu_pins,pin,int,yes,,
 ecu_pins,function,str,yes,,as ECUMaster names it
 ecu_pins,use,text,no,,what the BP connects to it; blank when spare
 ecu_pins,device,str,no,,01-engine bp_devices id
-ecu_pins,wave,str,no,waves,when it is first connected
+ecu_pins,wave,str,no,01-PROCESS:waves,the Process's wave it belongs to (00-CAR D-877)
 ecu_pins,note,text,no,,
 clearances,id,key,yes,,CI + number
 clearances,interface,text,yes,,what against what
@@ -174,34 +153,12 @@ clearances,verdict,enum(open|pass|fail|watch),yes,,"open until the model gives a
 clearances,settles,str,no,,the risks row it settles
 clearances,source,text,no,,the model file and the inputs it used
 clearances,note,text,no,,
-briefs,id,key,yes,work,the work row's id
-briefs,goal,text,yes,,"what is true when the row is done, one sentence"
-briefs,where,str,no,,"desk, bench, or the place on the car"
-briefs,time,str,no,,"an honest estimate: 20 min, 2 h, a weekend"
-briefs,tools,text,no,,one per line; a tool that is a parts row names its id
-briefs,parts,list,no,parts,"the parts rows used, by id; the app shows their names and quantities"
-briefs,before,text,no,,"what must be true before starting, safety included; one per line"
-briefs,know,text,no,,"what to know about the car and the situation, one fact per line, each ending with where it comes from in square brackets (a row id, a source and page); an unmeasured one says confirm"
-briefs,done_when,text,yes,,the acceptance: what he sees or measures that says it is finished
-briefs,if_not,text,no,,what to do when a result is not what the steps expect
-briefs,record,text,no,,what to enter in the app when it is done
-briefs,why,text,no,,"what it is for: what it feeds and which rows wait on it, each with its id (D-659)"
-briefs,if_skipped,text,no,,"what the plan does without it if he marks it not worth it in the app, and what that costs or forecloses (D-659)"
-steps,id,key,yes,,"<work id>.<two digits>, in order"
-steps,work,str,yes,work,the work row it belongs to
-steps,n,int,yes,,"its place in the row, 1 first"
-steps,do,str,yes,,"the action, one short imperative line"
-steps,how,text,no,,"exactly how: the place, the housing and cavity, the colour and gauge, the torque, the order"
-steps,expect,text,no,,what he should see or measure when the step went right
-steps,caution,text,no,,"the one thing that hurts him or the car at this step, if any"
-work,later,date,no,,the day he put it off with Later in the app; blank when it is not put off - Bring back clears it (D-659)
-work,seq,int,no,,"the working order Claude planned, both tracks together - the TODO reads in it; a reading order, never a gate (D-659)"
 dream,id,key,yes,,DRM + number
 dream,zone,str,yes,zones,
 dream,item,str,yes,,the system or part
 dream,fate,enum(keep|remove|replace|add|option|avoid),yes,,"keep = the part of the BP or the FB stays in the finished car; remove = gone for good; replace = a different part does its job; add = new to the car; option = his call - a block or the wave planning; avoid = considered and rejected, with why"
 dream,dream,text,yes,,the finished form - what the car has when every wave is done
-dream,wave,str,yes,waves,the wave that delivers the finished form
+dream,wave,str,yes,01-PROCESS:waves,the Process's wave it belongs to (00-CAR D-877)
 dream,leaves_ready,text,no,,what the earlier waves do so the finished form bolts on later without undoing a finished job (the rule of D-630)
 dream,usd_low,int,no,,"the cost of the finished form, low, as estimated when written"
 dream,usd_high,int,no,,"the cost of the finished form, high"

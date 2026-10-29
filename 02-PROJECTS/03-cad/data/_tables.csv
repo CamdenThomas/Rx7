@@ -2,7 +2,6 @@ table,purpose
 decisions,"every ruling, permanent, newest last; the body is its full text"
 log,"what happened, one row per action"
 retired,terms that must no longer appear anywhere
-work,the work list; owner says who does it
 blocks,"open questions only Camden can answer, one row each; deleted once a decision closes it (§4, D-405)"
 inbox,"his answers waiting to be applied, one file per answer per device (D-405)"
 datums,"the model's frame and hard points (A02): every factory dimension that fixes a point or a distance in D-418's frame, with its source; a coordinate nobody can fix from the record carries confirm, and nothing here is measured on the car (R11)"
@@ -11,6 +10,4 @@ model_dims,"every governing dimension of a modelled part and how it is known - m
 model_mates,"how each modelled part is located on another: the mate, its kind, its fasteners by 00-CAR parts id, and the offset in the mated part's frame (A03) - what the assembly is built from"
 blend,"each piece of the one combined model (02-PROJECTS/03-cad/model/found/blend.py): which cad row it comes from, how it was scaled and placed, and what factory figure checks it (D-418)"
 cad_plan,"every CAD job the swap and the electrical boxes need, in the order a CAD session takes them: what it builds, the rows that own it, what it needs, what is in hand, what is missing and how it is accepted - the CAD session's plan (playbook cad, D-657)"
-briefs,"one row per work row of his: the goal, where, how long, the tools, the parts, what must be true first, what to know (each fact with its source), what it is for, how he knows it is done, what to do if not, what to record, and what skipping it costs - the TODO page shows it above the row's steps (D-533, D-659)"
-steps,"the numbered steps of a work row, in order: what to do, exactly how, what he should see, and the caution that belongs to that step; an unmeasured figure says confirm (D-533, D-659)"
 materials,"every material the model draws, in its two states - the car today and the car after the dream (E05, D-814): its colour each way, its surface (roughness, metallic, texture), its density for the part masses (E12) and where each figure comes from"

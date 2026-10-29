@@ -4,7 +4,6 @@ handover,"what the electrical build leaves for the swap engine, interface by int
 parts,"the swap's parts to buy beyond the options, one row per part, priced low and high - DS10's budget is a query over options and parts, never a typed total (DS05)"
 log,"what happened, one row per action"
 retired,terms that must no longer appear anywhere
-work,the work list; owner says who does it
 options,"every engine, transmission, adapter, shifter, axle, ECU and accessory option researched for the swap, with donors, prices and where to buy (D-393) - the LS and CD009 rows are reference since the engine became the BP (D-629, D-664); the axle and ECU rows still serve the turbo stage (00-CAR planned P-010)"
 yards,"self-service junkyards near Fort Collins: address, phone, online inventory, posted prices (D-393) - the source of the Miata small parts (J6, BR27) and of a rear axle at the turbo stage"
 sightings,"specific donor vehicles seen in a yard's online inventory, with the VIN's engine code - a sighting is a lead, never a guarantee (D-393); the engine rows are reference since D-629, the axle rows live for the turbo stage (D-664)"
@@ -15,11 +14,8 @@ bp_items,"every part on the BP and its 5-speed as delivered, ruled keep, delete,
 dims,"the BP's and the 5-speed's governing dimensions for the CAD envelopes (CD02, CD03) and the mounts, each with how it is known - a measurement on the parts in hand (BD15) replaces every other value (R11)"
 fb_items,"every FB part the swap touches (00-CAR parts of the engine, transmission, driveline, fuel, ignition and cooling), ruled out, keep, modify or check, so the 12A's removal (CP01) and the bay's preparation (CP02) have a complete list"
 bp_devices,"every electrical device on the BP and its 5-speed that the leg must reach, with the conductors that cross to the dash (BP05; the cavities are planned with 02-electrical at K5) - the successor of ls_devices for the BP"
-waves,"the project's waves: what each builds, its money and what it waits on - every work and parts row names its wave (D-643, D-644)"
 risks,"the unknowns only the parts in hand can settle, each with where it is settled, the fallback agreed now and its cost ceiling - the verification limit (VL) is reached only when every one has a fallback the budget holds (D-651)"
 ecu_pins,"every pin of the EMU Black's two connectors (black 39-way, grey 24-way) and what the BP uses it for, or that it is spare - the ECU side of the engine leg (K5, electrical Y84, Y87), from ECUMaster's pinout (S-626)"
 clearances,"every interface the swap's clearance proof (01-engine CD06) closes with a number: the two parts, the gap, its uncertainty, the margin it needs and the verdict - VL1 criterion 3 (D-651, D-657)"
-briefs,"one row per work row of his: the goal, where, how long, the tools, the parts, what must be true first, what to know (each fact with its source), what it is for, how he knows it is done, what to do if not, what to record, and what skipping it costs - the TODO page shows it above the row's steps (D-533, D-659)"
-steps,"the numbered steps of a work row, in order: what to do, exactly how, what he should see, and the caution that belongs to that step; an unmeasured figure says confirm (D-533, D-659)"
 dream,"the engine's finished form, one row per system or part: its fate in the finished car, the wave that delivers it and what the earlier waves leave ready for it - the target every step aligns to (D-829)"
 picks,"part suggestions for this project's parts rows: one row per product proposed, with why, drawbacks and Camden's verdict in his own words; shown in the app's Picks page (D-388, D-405; declared here 2026-10-28 for the dream's first parts round, D-857)"

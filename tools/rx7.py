@@ -135,14 +135,20 @@ ID_RE = re.compile(r"^[A-Z]{1,4}-\d{1,4}$")
 # ids` has the history): a block id in a decision keeps the project it had when written,
 # `_project.inherits_blocks` names the prefixes an area carried before, and next_block_id never
 # repeats a number any area ever used.
-BLOCK_ID_RE = re.compile(r"^(\d{2}|CAR|REF|APP|VER)\.(\d{2,3})$")
+BLOCK_ID_RE = re.compile(r"^(\d{2}|CAR|REF|APP|VER|PRO)\.(\d{2,3})$")
 # 00-verify was a record-kind area like 00-CAR (D-427): it took a word, not the `00` that
 # electrical's history uses (plan P21). It and 01-REFERENCE are archived now
 # (99-ARCHIVE/2026-10-13_*, D-498, D-519) and no live area owns VER or REF: their ids stay
 # known through BLOCK_ID_RE and the archive's `retired` and `decisions`, which next_block_id
 # reads, so no number of theirs is handed out again. The names stay mapped so a directory
 # revived under either name takes its old prefix back, not 00 or 01.
-BLOCK_PREFIX_FIXED = {"00-CAR": "CAR", "01-REFERENCE": "REF", "02-APP": "APP", "00-verify": "VER"}
+BLOCK_PREFIX_FIXED = {"00-CAR": "CAR", "01-REFERENCE": "REF", "02-APP": "APP", "00-verify": "VER", "01-PROCESS": "PRO"}
+# THE PROCESS (00-CAR D-877, 01-PROCESS D-878). Every task of every project lives in one area,
+# 01-PROCESS: its `work`, `briefs` and `steps`, in nine global waves and a tools lane (`waves`).
+# The projects keep their data and no work table. A row's id is its project's `work_prefix`
+# (_project.csv: EN, EL, CD, LX, CH, AP) and the project's own id - EN.CP21 - and its `project`
+# column names the area whose data it serves; a project's TODO is the Process filtered by it.
+PROCESS = "01-PROCESS"
 # The reference is the intake now, not a home (D-519): its tables (sources, catalogue, cad,
 # suppliers, connector_dims, circuits) are 00-CAR's, and so are his photos (06-intake T2). The
 # factory-circuit write-ups are circuit_paths rows (D-522); CIRCUITS_DIR is read only for a
@@ -337,6 +343,24 @@ def die(msg: str, code: int = RC_USAGE):
 def project_kv(area: Path) -> dict:
     _, rows = read_table(area, "_project")
     return {(r.get("key") or "").strip(): (r.get("value") or "").strip() for r in rows}
+
+
+def process_area():
+    """The Process (D-878) if this tree has one: the one home of every work, briefs and steps row."""
+    p = ROOT / PROCESS
+    return p if (p / "data" / "_tables.csv").exists() else None
+
+
+def project_work(area: Path):
+    """(header, rows) of one area's work: its own table where it keeps one (a tree without the
+    Process, the selftest's fixtures), else the Process's rows whose `project` is this area."""
+    if (area / "data" / "work.csv").exists():
+        return read_table(area, "work")
+    pa = process_area()
+    if pa is None:
+        return [], []
+    hdr, rows = read_table(pa, "work")
+    return hdr, [r for r in rows if (r.get("project") or "").strip() == area.name]
 
 
 # ----------------------------------------------------------------------- schema
@@ -634,7 +658,10 @@ def split_choices(cell: str):
 #                         in `closes` — i.e. it has been answered and applied
 #   A5                    met when that work row is done or dropped, in this area
 #   04-luxury:F-012  the same, in another area (work ids are only unique per area)
+#   EN.CP21               a Process row (D-878): its project's prefix and the project's own id
 #   phase:SOURCING        met when the owning area is at that phase or past it
+#   phase:02-electrical:SOURCING   the same, for a named area - how a Process row waits on a
+#                         project's phase (electrical's build list waits on its freeze)
 #
 # An empty gate is met. READY is every open row whose gate is met; that list is the only
 # answer to "what can be started now", and the plan playbook takes its work from it.
@@ -644,8 +671,8 @@ def split_choices(cell: str):
 # in the tree can tell those two apart, so the check has to (R7).
 
 GATE_SPLIT = re.compile(r"[\s,;]+")
-WORK_REF_RE = re.compile(r"^(?:(?P<area>[A-Za-z0-9_.-]+):)?(?P<id>[A-Za-z]{1,4}-?\d{1,4}[a-z]?)$")
-PHASE_REF_RE = re.compile(r"^phase:(?P<phase>[A-Za-z]+)$")
+WORK_REF_RE = re.compile(r"^(?:(?P<area>[A-Za-z0-9_.-]+):)?(?P<id>(?:[A-Z]{2}\.)?[A-Za-z]{1,4}-?\d{1,4}[a-z]?)$")
+PHASE_REF_RE = re.compile(r"^phase:(?:(?P<area>[A-Za-z0-9_-]+):)?(?P<phase>[A-Za-z]+)$")
 GATE_DONE = ("done", "dropped")
 GATE_LIVE_DEC = ("standing", "inherited")
 
@@ -754,10 +781,14 @@ def gate_ref_state(ref: str, area: str, idx=None):
         want = m.group("phase").upper()
         if want not in PHASES:
             return False, f"? unknown phase {want!r}"
-        have = idx["phase"].get(area, "")
+        whose = m.group("area") or area
+        if whose not in idx["phase"]:
+            return False, f"? {whose} is no area"
+        have = idx["phase"].get(whose, "")
         if have not in PHASES:
-            return False, f"? {area} has no phase to compare"
-        return PHASES.index(have) >= PHASES.index(want), f"phase {want} (now {have or '-'})"
+            return False, f"? {whose} has no phase to compare"
+        label = f"{whose} phase" if m.group("area") else "phase"
+        return PHASES.index(have) >= PHASES.index(want), f"{label} {want} (now {have or '-'})"
     if ref in idx["decisions"]:
         st = idx["decisions"][ref]
         if st in ("superseded", "withdrawn"):
@@ -855,14 +886,21 @@ def ready_report(area: str, idx=None):
     """(ready, blocked) for one area's open work. Each entry is (id, row, [reasons])."""
     idx = idx or tree_index()
     ready, blocked = [], []
+    # A project keeps no work table once the Process exists (D-878): its rows are the Process's
+    # rows that name it.
+    home, proj = (area, None) if any(ar == area for ar, _ in idx["work"]) else (PROCESS, area)
     for (ar, wid), st in idx["work"].items():
-        if ar != area or st != "open":
+        if ar != home or st != "open":
             continue
         row = idx["row"][(ar, wid)]
+        if proj and (row.get("project") or "").strip() != proj:
+            continue
         met, unmet, bad = gate_state(row.get("gate", ""), ar, idx)
         (ready if met else blocked).append((wid, row, unmet + bad))
-    # Natural order, so A2 comes before A10: the planner takes the FIRST agent row (plan P20).
-    order = lambda t: (natural(t[1].get("stage", "")), natural(t[0]))
+    # The working order (seq, D-659), then natural order, so A2 comes before A10: the planner
+    # takes the FIRST agent row (plan P20).
+    order = lambda t: (_int(t[1].get("seq")) is None, _int(t[1].get("seq")) or 0,
+                       natural(t[1].get("stage", "")), natural(t[0]))
     return sorted(ready, key=order), sorted(blocked, key=order)
 
 
@@ -1046,6 +1084,9 @@ def check_area(area: Path, keyidx) -> list[str]:
         for c in TOOL_COLUMNS.get(t, ()):
             if c not in declared:
                 p.append(f"{rel(area)}:_schema: {t} must declare {c!r} - the tool and the app read it")
+        if t in ("work", "briefs", "steps") and area.name != PROCESS and process_area() is not None:
+            p.append(f"{rel(area)}: keeps a {t} table, but every task lives in the Process (01-PROCESS, D-878) - "
+                     "move its rows there with the project's prefix")
         if t == "work":
             for c in WORK_COLUMNS:
                 if c not in declared:
@@ -1118,6 +1159,7 @@ def check_area(area: Path, keyidx) -> list[str]:
     p += check_decisions(area)
     p += check_phase(area)
     p += check_briefs(area)
+    p += check_process(area)
     p += check_gates(area)
     p += check_electrical(area)[0]
     return p
@@ -1545,7 +1587,7 @@ def distance_to_done(area: Path):
     d["routes_unmeasured"] = sum(1 for r in routes if not (r.get("ft") or "").strip())
     d["routes"] = len(routes)
     d["blocks"] = len(read_table(area, "blocks")[1]) if "blocks" in tables else 0
-    _, work = read_table(area, "work")
+    _, work = project_work(area)
     d["review_open"] = sum(1 for r in work if (r.get("stage") or "") == "R" and (r.get("state") or "") == "open")
     return d
 
@@ -1704,6 +1746,70 @@ def check_briefs(area: Path) -> list[str]:
     miss = briefs_missing(read_table(area, "work")[1], read_table(area, "briefs")[1], read_table(area, "steps")[1])
     return [f"{rel(area)}:work:{wid}: his open row has no {lack} - write its briefs row and its steps rows "
             "in the same pass (the TODO page is the step-by-step manual, D-533)" for wid, lack in miss]
+
+
+def wave_order_problems(rows, wave_ids):
+    """Open rows that wait on an open row of a LATER wave (D-878): a wave is an outcome, and an
+    outcome cannot wait on one that comes after it. The tools lane (TL) is outside the order. Pure,
+    for the selftest. Reads work (id, wave, state, gate) and the waves' order."""
+    rank = {w: i for i, w in enumerate(wave_ids)}
+    by_id = {(r.get("id") or "").strip(): r for r in rows}
+    live = ("open", "blocked")
+    out = []
+    for r in rows:
+        w = (r.get("wave") or "").strip()
+        if (r.get("state") or "").strip() not in live or w == "TL" or w not in rank:
+            continue
+        for ref in parse_gate(r.get("gate", "")):
+            g = by_id.get(ref)
+            gw = (g.get("wave") or "").strip() if g else ""
+            if g and gw != "TL" and gw in rank and (g.get("state") or "").strip() in live and rank[gw] > rank[w]:
+                out.append(((r.get("id") or "").strip(), w, ref, gw))
+    return out
+
+
+def check_process(area: Path) -> list[str]:
+    """The Process's own rules (D-878): every row names a live project whose prefix it carries,
+    no row waits on a later wave, and a brief's parts are rows of its project's parts (or
+    00-CAR's). Reads 01-PROCESS work, waves, briefs; each area's _project and parts."""
+    if area.name != PROCESS:
+        return []
+    p = []
+    prefix = {a.name: project_kv(a).get("work_prefix", "") for a in areas() if a.name != PROCESS}
+    _, rows = read_table(area, "work")
+    proj_of = {}
+    for r in rows:
+        wid, proj = (r.get("id") or "").strip(), (r.get("project") or "").strip()
+        proj_of[wid] = proj
+        if proj not in prefix or not prefix[proj]:
+            p.append(f"{rel(area)}:work:{wid}: project {proj!r} is no area with a work_prefix in its _project")
+        elif not wid.startswith(prefix[proj] + "."):
+            p.append(f"{rel(area)}:work:{wid}: a {proj} row's id starts {prefix[proj]}. (its _project work_prefix)")
+    taken = {}
+    for a, px in prefix.items():
+        if px:
+            taken.setdefault(px, []).append(a)
+    for px, who in taken.items():
+        if len(who) > 1:
+            p.append(f"{rel(area)}: work_prefix {px} is claimed by {', '.join(sorted(who))} - one project each")
+    waves = [(r.get("id") or "").strip() for r in read_table(area, "waves")[1]] if "waves" in schema(area)[0] else []
+    for wid, w, ref, gw in wave_order_problems(rows, waves):
+        p.append(f"{rel(area)}:work:{wid}: in {w} but waits on {ref} in {gw} - a row never waits on a later wave; "
+                 "move one of them or rewrite the gate")
+    if (area / "data" / "briefs.csv").exists():
+        keys = {}
+        for a in areas():
+            if (a / "data" / "parts.csv").exists():
+                keys[a.name] = {(r.get("id") or "").strip() for r in read_table(a, "parts")[1]}
+        car = keys.get("00-CAR", set())
+        for b in read_table(area, "briefs")[1]:
+            bid = (b.get("id") or "").strip()
+            own = keys.get(proj_of.get(bid, ""), set())
+            for pid in [x for x in re.split(r"[\s,;|]+", b.get("parts") or "") if x]:
+                if pid not in own and pid not in car:
+                    p.append(f"{rel(area)}:briefs:{bid}: parts names {pid!r}, which is no parts row of "
+                             f"{proj_of.get(bid) or 'its project'} or 00-CAR")
+    return p
 
 
 def run_check(sel=None):
@@ -1918,7 +2024,16 @@ def area_dropped_cites(area: Path, idx=None):
         if f.stem in FOLDER_TABLES:
             continue
         tables[f.stem] = read_csv_rows(f)
-    _, wrows = read_table(area, "work")
+    _, wrows = project_work(area)
+    pa = process_area()
+    if pa is not None and "work" not in tables:
+        # Its briefs and steps are the Process's rows of its own work rows (D-878).
+        mine = {(r.get("id") or "").strip() for r in wrows}
+        for t, kcol in (("briefs", "id"), ("steps", "work")):
+            hdr, body = read_csv_rows(pa / "data" / f"{t}.csv")
+            if kcol in hdr:
+                ci = hdr.index(kcol)
+                tables[t] = (hdr, [r for r in body if len(r) > ci and r[ci].strip() in mine])
     closed = {(r.get("id") or "").strip() for r in wrows if (r.get("state") or "").strip() in ("done", "dropped")}
     ready = {wid for wid, _, _ in ready_report(area.name, idx)[0]}
     return dropped_part_cites(tables, closed, ready)
@@ -1992,19 +2107,20 @@ def unresolved_cites():
 # area's work, blocks, inbox, picks, parts, decisions and log; writes nothing.
 
 def work_view(a: Path, idx) -> list[dict]:
-    """Every work row of one area with its status, what holds it, and its place in the
-    working order. Reads work and _project, plus the tree index for gates.
+    """Every work row of one area - the Process (D-878) - with its status, what holds it, and its
+    place in the one working order. Reads work and waves, plus the tree index for gates.
 
-    Working order: a row comes after everything its gate names. A project whose work has a
-    `track` column has two tracks, design and build (D-386 → D-405); each is split where the
-    car comes apart and goes back together (D-387): design part 1 is the car whole, part 2
-    starts at `car_apart`; build part 3 is the car apart, part 4 starts at `car_back`."""
+    The order is the waves' order, then `seq` (the working order Claude planned, D-659); a row
+    without a seq follows in its wave by how deep its gate chain runs. `part` is its wave's place
+    (1 the first, the tools lane last), so the app heads each wave; `project` is the area whose
+    data the row serves, which a project's TODO filters on."""
     hdr, rows = read_table(a, "work")
     rows = [r for r in rows if (r.get("id") or "").strip()]
     by_id = {r["id"].strip(): r for r in rows}
-    kv = project_kv(a)
+    wave_ids = [(r.get("id") or "").strip() for r in read_table(a, "waves")[1]] if "waves" in schema(a)[0] else []
+    wrank = {w: i + 1 for i, w in enumerate(wave_ids)}
     titles = {(r.get("id") or "").strip(): (r.get("title") or "").strip()
-              for r in read_table(a, "blocks")[1]}
+              for ar in areas() for r in read_table(ar, "blocks")[1]}
     answered = {(r.get("target") or "").strip() for ar in areas() for r in read_table(ar, "inbox")[1]}
 
     def status(r):
@@ -2018,7 +2134,7 @@ def work_view(a: Path, idx) -> list[dict]:
     memo = {}
 
     def depth(wid, seen=()):
-        # Phase gates sit after the whole design; a gate on another area or a block is one step.
+        # A phase gate sits after the whole design; a gate on another area or a block is one step.
         if wid in memo:
             return memo[wid]
         if stat[wid] in ("ready", "done", "dropped"):
@@ -2039,14 +2155,16 @@ def work_view(a: Path, idx) -> list[dict]:
             ok, why = gate_ref_state(ref, a.name, idx)
             if ok:
                 continue
+            m = PHASE_REF_RE.match(ref)
             if why.startswith("?"):
                 out.append({"ref": ref, "kind": "bad", "label": why[2:]})
-            elif ref.startswith("phase:"):
+            elif m:
                 out.append({"ref": ref, "kind": "phase", "label": why,
-                            "freeze": ref[6:].upper() == "SOURCING"})
+                            "freeze": m.group("phase").upper() == "SOURCING"})
             elif ref in by_id:
                 out.append({"ref": ref, "kind": "work", "label": (by_id[ref].get("item") or "").strip(),
-                            "owner": (by_id[ref].get("owner") or "").strip(), "state": stat[ref]})
+                            "owner": (by_id[ref].get("owner") or "").strip(), "state": stat[ref],
+                            "project": (by_id[ref].get("project") or "").strip()})
             elif ref in idx["blocks"]:
                 out.append({"ref": ref, "kind": "block", "label": titles.get(ref, ""),
                             "answered": ref in answered})
@@ -2062,74 +2180,37 @@ def work_view(a: Path, idx) -> list[dict]:
             out.append({"ref": "", "kind": "marked", "label": "marked blocked - see its note"})
         return out
 
-    split = "track" in (hdr or [])
+    def wave_of(w):
+        return (by_id[w].get("wave") or "").strip()
 
-    def after(w, root, seen=()):
-        if not root or w not in by_id:
-            return False
-        if w == root:
-            return True
-        return any(g in by_id and g not in seen and after(g, root, seen + (w,))
-                   for g in parse_gate(by_id[w].get("gate", "")))
+    def key(w):
+        s = _int(by_id[w].get("seq"))
+        return (wrank.get(wave_of(w), len(wrank) + 1), s is None, s or 0, depth(w), natural(w))
 
-    apart_row, back_row = kv.get("car_apart", ""), kv.get("car_back", "")
-    track = lambda w: ((by_id[w].get("track") or "design").strip() or "design") if split else ""
-
-    def part(w):
-        if not split:
-            return 0
-        if track(w) == "design":
-            freeze = (by_id[w].get("stage") or "").strip() == "Z"
-            return 2 if (apart_row and (after(w, apart_row) or freeze)) else 1
-        return 4 if (back_row and after(w, back_row)) else 3
-
-    info = {w: {"depth": depth(w), "track": track(w), "part": part(w)} for w in by_id}
-    # Stages in the order their work can start: the stage's typical open row, not its earliest -
-    # one early row must not pull the whole install stage ahead of the parts arriving.
-    groups = {}
-    for w in by_id:
-        groups.setdefault((info[w]["track"], info[w]["part"], (by_id[w].get("stage") or "-").strip()), []).append(w)
-
-    def stage_key(g):
-        live = sorted(info[w]["depth"] for w in groups[g] if stat[w] in ("ready", "waiting"))
-        return (g[0] != "design", g[1], 0 if live else 1, live[len(live) // 2] if live else 0, natural(g[2]))
-
-    rank = {g: i for i, g in enumerate(sorted(groups, key=stage_key))}
-    order = sorted(by_id, key=lambda w: (rank[(info[w]["track"], info[w]["part"],
-                                                (by_id[w].get("stage") or "-").strip())],
-                                          info[w]["depth"], natural(w)))
-    # The design track reads in pure working order (his checklist, D-386); the build track and
-    # an unsplit project read stage by stage. `order` is the second, `seq` the first.
-    seq = {w: n for n, w in enumerate(sorted(by_id, key=lambda w: (
-        info[w]["track"] != "design", info[w]["part"], info[w]["depth"], natural(w))))}
-    # A project that types its working order (work.seq, D-659) reads in that order, both tracks
-    # together; rows it leaves blank follow in the derived order.
-    typed = {w: _int(by_id[w].get("seq")) for w in by_id if _int(by_id[w].get("seq")) is not None}
-    if typed:
-        seq = {w: n for n, w in enumerate(sorted(by_id, key=lambda w: (w not in typed, typed.get(w, 0), seq[w])))}
-        order = sorted(by_id, key=lambda w: seq[w])
+    order = sorted(by_id, key=key)
     out = []
     for n, w in enumerate(order):
         r = by_id[w]
         out.append({
-            "area": a.name, "id": w, "order": n, "seq": seq[w],
+            "area": a.name, "project": (r.get("project") or "").strip() or a.name, "id": w,
+            "order": n, "seq": n, "wave": wave_of(w), "part": wrank.get(wave_of(w), 0),
             "stage": (r.get("stage") or "").strip(), "stage_title": (r.get("stage_title") or "").strip(),
             "item": (r.get("item") or "").strip(), "owner": (r.get("owner") or "").strip(),
             "state": (r.get("state") or "").strip(), "status": stat[w],
             "gate": parse_gate(r.get("gate", "")), "blockers": blockers(w) if stat[w] == "waiting" else [],
-            "note": (r.get("note") or "").strip(), "track": info[w]["track"], "part": info[w]["part"],
-            "depth": info[w]["depth"],
+            "note": (r.get("note") or "").strip(), "track": (r.get("track") or "").strip(),
+            "zone": (r.get("zone") or "").strip(), "depth": depth(w),
             "reply": (r.get("reply") or "").strip() or "check",
             "choices": split_choices(r.get("choices", "")), "unit": (r.get("unit") or "").strip(),
-            "later": (r.get("later") or "").strip(), "planned": w in typed,
+            "later": (r.get("later") or "").strip(), "planned": _int(r.get("seq")) is not None,
         })
-    # Stage titles belong to the stage, and only one row of a stage may carry it.
+    # A stage's title belongs to the stage of its project, and only one row of it carries it.
     stage_titles = {}
     for x in out:
         if x["stage_title"]:
-            stage_titles.setdefault(x["stage"], x["stage_title"])
+            stage_titles.setdefault((x["project"], x["stage"]), x["stage_title"])
     for x in out:
-        x["stage_title"] = stage_titles.get(x["stage"], "")
+        x["stage_title"] = stage_titles.get((x["project"], x["stage"]), "")
     return out
 
 
@@ -2148,7 +2229,7 @@ def export_data() -> dict:
     for a in areas():
         tables, cols = schema(a)
         kv = project_kv(a)
-        kind = {"00-CAR": "car", "02-APP": "app"}.get(a.name, "project")
+        kind = {"00-CAR": "car", "02-APP": "app", PROCESS: "process"}.get(a.name, "project")
         meta = []
         for t in sorted(tables):
             spec = cols.get(t) or []
@@ -2634,8 +2715,8 @@ def cmd_status(args):
     for a in sel:
         kv = project_kv(a)
         line = f"{rel(a):<34} {kv.get('phase','-'):<10}"
-        if (a / "data" / "work.csv").exists():
-            _, w = read_table(a, "work")
+        _, w = project_work(a)
+        if w:
             ag = sum(1 for r in w if r.get("state") == "open" and r.get("owner") == "agent")
             cm = sum(1 for r in w if r.get("state") == "open" and r.get("owner") == "camden")
             line += f" work: {ag} agent / {cm} camden"
@@ -2643,6 +2724,19 @@ def cmd_status(args):
         if standing:
             line += f"   decisions {len(standing)} ({len(alone)} nobody was asked)"
         print(line)
+        if a.name == PROCESS:
+            # The waves in order, each with its open rows; the projects below list their READY rows.
+            open_by = {}
+            for r in w:
+                if (r.get("state") or "").strip() in ("open", "blocked"):
+                    open_by[(r.get("wave") or "").strip()] = open_by.get((r.get("wave") or "").strip(), 0) + 1
+            wv = [(r.get("id") or "").strip() for r in read_table(a, "waves")[1]]
+            print("   waves open: " + " · ".join(f"{x} {open_by.get(x, 0)}" for x in wv))
+            ready = ready_report(a.name, idx)[0]
+            if ready:
+                wid, row, _ = ready[0]
+                print(f"   first READY in the working order: {wid} ({row.get('owner')}, {row.get('wave')}) {(row.get('item') or '')[:70]}")
+            continue
         dist = distance_to_done(a)
         if dist:
             print(done_line(dist))
@@ -3880,6 +3974,20 @@ def cmd_selftest(args):
     expect("a work id with a letter suffix is a reference, not prose",
            gate_state("W-330b", A, suf)[2], want=False)
     expect("a done work id with a letter suffix opens its gate", gate_state("W-330b", A, suf)[0])
+
+    # The Process (D-878): prefixed ids, a named area's phase, and the waves in order.
+    pro = mk([("EN.CP21", "EN.CP12", "open"), ("EN.CP12", "", "done"), ("EL.E9", "phase:04-luxury:SOURCING", "open")])
+    expect("a Process id (EN.CP21) is a reference, not prose", gate_state("EN.CP12", A, pro)[2], want=False)
+    expect("a done Process row opens its gate", gate_state("EN.CP12", A, pro)[0])
+    expect("a named area's phase is read from that area", gate_state("phase:04-luxury:PLANNING", A, pro)[0])
+    expect("a named area's phase not reached holds the gate", gate_state("phase:04-luxury:SOURCING", A, pro)[0], want=False)
+    expect("a phase of no area is refused", gate_state("phase:09-none:SOURCING", A, pro)[2])
+    _wv = ["W1", "W2", "W3", "TL"]
+    _rows = [{"id": "X.1", "wave": "W1", "state": "open", "gate": "X.2"}, {"id": "X.2", "wave": "W2", "state": "open", "gate": ""},
+             {"id": "X.3", "wave": "W3", "state": "open", "gate": "X.2 X.4"}, {"id": "X.4", "wave": "TL", "state": "open", "gate": ""},
+             {"id": "X.5", "wave": "W1", "state": "open", "gate": "X.6"}, {"id": "X.6", "wave": "W3", "state": "done", "gate": ""}]
+    expect("a row waiting on a later wave is refused, and only that one",
+           [x[0] for x in wave_order_problems(_rows, _wv)] == ["X.1"])
 
     ok = mk([("A1", "A2", "open"), ("A2", "", "done")])
     expect("an empty gate is met", gate_state("", A, ok)[0])

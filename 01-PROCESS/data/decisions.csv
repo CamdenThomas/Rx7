@@ -1,0 +1,72 @@
+id,system,title,date,status,supersedes,superseded_by,closes,also,body
+D-878,process,"One Process: every task of every project in one table, in nine global waves by outcome and a tools lane; the projects keep data only",2026-10-29,standing,,,,00-CAR D-877; 02-electrical D-387 D-411 D-643 D-647; 01-engine D-855,"**The repository is refactored around one Process (00-CAR D-877, now carried out).** Every task of every project is a row of `01-PROCESS` work, with its briefs and steps beside it. Each row sits in one of nine global waves, named by outcome, or in a tools lane. The projects keep their data and no work table. A project's TODO tab is the Process filtered to that project's rows, and the app's new Process page shows the whole list in one working order.
+
+His words, 2026-10-29, in chat: ""please begin the ful refactor, ask me any questions you need asnewred first"". His four answers before it began:
+- ""Project prefix + old id (Recommended)"": the ids.
+- ""Merge Model into Scan and prove"": nine waves.
+- ""In the Process, their own lane (Recommended)"": the app's tasks.
+- ""Yes, pause until it is done (Recommended)"": the app's answer screens. The inbox was empty when the migration ran.
+
+**The ids.** A row's id is its project's prefix and the project's own id: `EN.CP21`. The prefix is the project's `_project.work_prefix`: EN engine, EL electrical, CD cad, LX luxury, CH chassis, AP app. A step is `<work id>.<nn>`. Prose written before today keeps the project's own ids, and inside its project `CP21` means `EN.CP21`.
+
+**The waves** (`01-PROCESS waves`), in order:
+- W1 Teardown: everything that needs the car whole is measured and scanned first, then the car comes down to the bare shell on stands.
+- W2 Scan and prove: the shell's scan and the model, with every design proven in it. The engine is bought, checked and measured on its stand, and the bench boards are built.
+- W3 Shell: rust, reshape, every hole and weld, the shaved bay and the paint, all on the bare shell.
+- W4 Rolling chassis: the Miata subframes, brakes and lines, the tank and its lines, the stand work, then the engine and gearbox in, with cooling, intake and the exhaust stub.
+- W5 Runs and drives: the backbone, the FRB, the PMU, the legs and the ECU, then the first start and an off-road drive.
+- W6 Road legal.
+- W7 Turbo.
+- W8 Margin and power.
+- W9 Finished.
+- TL Tools: the app's tasks, beside every wave.
+
+A row never waits on an open row of a later wave, and `check` now refuses one. `work.seq` is one order across every project. It was built wave by wave, with each project's old order kept inside a wave and the projects interleaved, every row after what its gate names.
+
+**The old waves map** as follows. This table is how a decision written before today reads:
+
+| Was | Now |
+| --- | --- |
+| engine W1 (run and drive) | W4 for the mechanical work and parts; W5 for its leg, the EMU Black and the first start (ecu_pins W1, wiring and ECU parts) |
+| engine W2 road legal · W3 turbo · W4 margin · W5 luxury bay | W6 · W7 · W8 · W9; the dream's body, bay and paint rows of W5 are W3 |
+| electrical W1 run and drive · W2 road legal | W5 · W6 |
+| electrical W3 Control Unit · W4 luxury wiring | W9 |
+
+Engine and electrical data (parts, bp_items, ecu_pins, dream) name the global waves. The live prose of the rows still open was rewritten to them. Done and dropped rows, decisions and logs keep their words, because they are history.
+
+**Placement** (open rows, by wave):
+
+| Wave | Rows | Projects |
+| --- | --- | --- |
+| W1 | 91 | the engine's measurements, the 12A out and the empty bay; electrical's looks at the car, the strip and the factory harness out; luxury's measurements and survey; the CAD's photo scan; the chassis' parts and stance |
+| W2 | 157 | every design and proof row, buying and checking the engine, the bench boards, the freeze |
+| W3 | 4 | the shifter opening and the bay's rust; the rest of the shell is planned by LX.C12 |
+| W4 | 62 | the engine's parts, the stand service, the car prepared, the install |
+| W5 | 53 | the engine's leg and ECU rows, electrical's carts, practice, backbone, legs and install, the first start; chassis H02 |
+| W6 | 21 | road legal |
+| W7 | 1 | the bay's show finish |
+| W9 | 33 | the Control Unit and its loads, the luxury install |
+| TL | 6 | the app |
+
+**What follows from paint on the bare shell** (his D-877 answer, applied):
+- The factory harness comes out whole at W1's teardown (EL.E30). D-647 had already ruled that it comes out before the new legs go in. What changes is the timing: E30 no longer waits on the freeze. It waits on every W1 measurement that needs the factory wiring (EL.C1, A5, V-081, Q-014, V-112, V-114 with its powered tests, V-115, V-116, V-120, Y149, Y185, and luxury V-063, V-066, V-067 and W-332), on the odometer reading (EL.E2, which now waits on nothing), and on the 12A and the battery being out (EN.CP01, CP12). Its brief and steps were rewritten for the teardown; their text before D-647 described a migration. The box is kept as the reference for every factory end.
+- D-387's ""the build list starts from the interior out"" and D-411's ""after E29"" give way to this. D-387's ""the car comes apart once"" stands: W1 is that once.
+- EL.B1, which unplugs the 12A's A/C clutch, is dropped, because the 12A leaves with its compressor (EN.CP20).
+- The interior's photo scan (CD.SC10) now gates the strip (EL.S1).
+- Three agent rows give the new waves their work:
+  - CD.H01: the shell's cut, hole and weld list, so W3 makes every one before paint.
+  - LX.C12: write W3 as rows.
+  - CD.D07: source the professional scan of the bare shell.
+- The rust treatment of the bay (EN.CP33) and the shifter opening (EN.CP34, CP03) are W3. The cover-the-bay row (EN.CP58) no longer waits on CP33.
+- The engine leg (EN.CP51-CP53, CP09) is W5, so the engine install (EN.BR32) no longer waits on CP09.
+- The engine's mount plates and the clutch master's holes are still W4 rows. CD.H01 names their holes and welds so that DS14's rewrite moves any weld to W3.
+
+**In the tool and the app:**
+- `rx7.py` reads work from the Process. It resolves `EN.CP21` and `phase:<area>:<PHASE>` gates and scopes READY and status to each project. It lists READY in the working order and refuses a work table outside the Process, a row on a later wave than its gate, and a brief's parts that are not its project's or 00-CAR's. Its selftest has six new tests.
+- `box_sheets.py` reads the Process.
+- `cad_plan.owner_row` names a Process row. Its `wave` column is gone, because a job's wave is its owner row's.
+- The projects' `car_apart` and `car_back` are gone, because W1 is the car coming apart.
+- The engine's and electrical's waves tables are gone.
+- The step generators are archived (`99-ARCHIVE/2026-10-29_step-generators`).
+- The app has a Process page, TODO tabs headed by wave, answers saved to the Process's inbox, and the dream page on the global waves.
+- CLAUDE.md, `rx7.py doc work`, `doc record` and the plan, new, apply, build, cad and complete playbooks say all of this."

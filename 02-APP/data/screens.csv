@@ -10,7 +10,7 @@ projects.new,projects,New project,Start a project,camden,D-406: a name and one p
 project,projects,A project,One project's own home: where it stands and what waits on whom,camden,one per 02-PROJECTS area
 project.blocks,project,Blocks,"One block at a time, laid out for reading, with an answer box and buttons to explain it or discuss it first",camden,"from chat 2026-09-24, the first example he gave"
 project.picks,project,Picks,"One product suggestion at a time, answered yes, no or with a question",agent,suggested
-project.todo,project,TODO,"What can start today, then the rest in working order",agent,suggested
+project.todo,project,TODO,"What can start today, then the rest in working order",agent,"suggested · since D-878 the Process's rows filtered to this project, headed by wave"
 project.decisions,project,Decisions,"Every ruling, searchable, grouped by system",agent,suggested
 project.run,project,Run,Buttons that start the Claude Code workflows and show their reports,agent,suggested
 project.parts,project,Parts,"The project's parts table: one part per line, filterable, each row openable",agent,D-406 (6.3)
@@ -32,3 +32,4 @@ manual.model,manual,The model,"The part-by-part model of the car: a system or a 
 manual.held,manual,Held back,"Every fact the Manual holds back and why - confirm, unverified, another car's - with the row that would settle it (D-417)",agent,
 project.overview,project,Overview,"One screen per project: his blocks, the steps he can start today with Done right there, the latest log entries (D-406)",agent,
 project.design,project,Design,"The project's design in 3D: every unit, board and connector spinnable, the harness as it will be built, a part moved by steps and its place saved (D-505, D-514, D-520, D-583)",agent,
+process,home,Process,"Every task of every project in one working order, wave by wave from the car as it stands to the finished car: each wave's outcome and how far it has got, then the one list with each row's project named (01-PROCESS)",camden,His ask of 2026-10-29 (01-PROCESS D-878); reads 01-PROCESS work and waves

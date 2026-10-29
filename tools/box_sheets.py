@@ -10,11 +10,13 @@ rebuilt whole, never edited, never looked at by `check`, the same overlap rule.
   00-design/diagrams/boxes-plan.svg    every box in its zone, the wires and cables between them
 
 Owns no facts. Reads (02-electrical): boxes (the sheet per row; `part` is the folder), housings
-(box, series), cavities, devices, fuses (box), relays (box), node_conductors, cables, work (the
-box's CAD-pass row: an open agent row whose item starts 'CAD pass' and names the box).
+(box, series), cavities, devices, fuses (box), relays (box), node_conductors, cables; and the
+Process's work (01-PROCESS, D-878: the box's CAD-pass row - an open electrical row whose item starts
+'CAD pass' and names the box).
 """
 from __future__ import annotations
 
+import csv
 import re
 from pathlib import Path
 
@@ -34,7 +36,9 @@ def slug(box):
 def cad_row(box):
     """The open CAD-pass work row that names this box (Y69 to Y75)."""
     name = box["name"].lower()
-    for w in table("work"):
+    with open(D.ROOT / "01-PROCESS" / "data" / "work.csv", newline="", encoding="utf-8") as f:
+        work = [r for r in csv.DictReader(f) if r.get("project") == "02-electrical"]
+    for w in work:
         item = w.get("item") or ""
         if w.get("state") == "open" and item.startswith("CAD pass") and (
                 re.search(rf"\bthe {re.escape(box['id'])}\b", item) or name in item.lower()):

@@ -14,8 +14,8 @@ own. Three inputs, nothing typed:
 Frame: the STEP export's, mm - x as KiCad, y = -y(KiCad), z up, the board's bottom face at z = 0.
 The parts are written in that frame, so they open on top of the board STEP.
 
-Owns no fact in the record: the measurements that place each box are work rows C4, V-102 and V-113
-(`02-electrical/data/work.csv`), the parts are P111 / P152 / P122 / P150 (`parts.csv`), and the
+Owns no fact in the record: the measurements that place each box are work rows EL.C4, EL.V-102 and EL.V-113
+(`01-PROCESS/data/work.csv`), the parts are P111 / P152 / P122 / P150 (`parts.csv`), and the
 DT13 panel cut-outs are TE application spec 114-151046 Rev A, 3.5 Panel Cutout (pp.7-8), option 2.
 """
 import json
