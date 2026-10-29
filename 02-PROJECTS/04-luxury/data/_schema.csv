@@ -138,3 +138,11 @@ steps,do,str,yes,,"the action, one short imperative line"
 steps,how,text,no,,"exactly how: the place, the housing and cavity, the colour and gauge, the torque, the order"
 steps,expect,text,no,,what he should see or measure when the step went right
 steps,caution,text,no,,"the one thing that hurts him or the car at this step, if any"
+paint_off,id,key,yes,,PO + number
+paint_off,car_part,str,no,,"the 00-CAR parts id (PT...), or several separated by spaces"
+paint_off,item,str,yes,,
+paint_off,fate,enum(refit|renew|replace|delete),yes,,"refit = off for paint and back on as it is; renew = a new one goes back (40-year-old rubber, clips and gaskets); replace = the new body work or a new part does its job; delete = gone for good (D-425 trim delete)"
+paint_off,colour,enum(body|black|bare|none),no,,"what it is when it goes back: body colour, black (the glass trim, D-527 04.14), bare metal or none"
+paint_off,why,text,no,,the ruling or fact behind the fate
+paint_off,buy,str,no,parts,"the 04-luxury parts row that buys it, for renew and replace"
+paint_off,note,text,no,,"sources and what is confirm"
