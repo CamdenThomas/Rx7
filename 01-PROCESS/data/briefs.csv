@@ -2145,13 +2145,15 @@ PR.F01,"Every design that cuts, welds or drills the shell is proven and ruled; W
 Electrical's freeze (EL.Z2) and the engine's (EN.DS11) ticked","The shell is painted once and nothing later may cut or weld it [D-877, D-879]
 CD.H01 lists every hole and weld any project needs [work CD.H01]
 A weld found missing after the paint means stripping paint around it [D-879]",He has read the review's summary and ticked the row.,A finding he does not accept: answer its block in the app; the freeze waits on it.,Tick it in the app.,W4's mock-up and every weld wait on this one ruling.,W4 cannot start: no cut is made on an unproven design.
-CD.SC12,"The bare shell's professional scan is in hand as a mesh, the bay, underside, jambs and cabin included.","the garage, the shell on its dolly or stands",half a day with the scanner,"a broom and a vacuum
-cardboard to cover the floor
-the scanner's own kit",,"The teardown done (EN.CP58)
-The scanner booked from D07's choice
-The shell dry and clean, nothing loose in it","A professional scan of the bare shell makes the model exact once the car is stripped [00-CAR D-877]
-Every mount, bracket and harness route is designed against it [D-877]
-The photo scan of the car whole stays as the record of how it was [work CD.SC01]",The scanner's files are in 03-cad's model library and the scanner said what accuracy they hold.,The scan misses the underside or the bay: have that part re-scanned before the scanner leaves.,"Tick it, and note where the files are and the accuracy the scanner quoted.",CD.D08 rebuilds the model on it; every W3 design and CD.H01 read from it.,"The model stays on the photo scan: about 3 mm at best and worse under the car, so the mounts and holes are drawn on estimates and the mock-up finds the errors in metal."
+CD.SC12,"The bare shell's photo scan is in hand as photos and a scaled mesh, the bay, underside, jambs and cabin included.","at the car, the shell on its stands or dolly","half a day on a dry, overcast day","his phone, charged, with the free photogrammetry app CD.D07 chose
+the printed targets and scale bars (CD.D07)
+a broom and a vacuum
+matte spray for shiny bare metal, if CD.D07 calls for it
+tape measure",,"The teardown done (EN.CP58)
+A dry, overcast day, or work lights for an even light
+The shell dry and clean, nothing loose in it","His own photo scan replaces the professional one, to keep the money for parts [00-CAR D-883]
+A phone scan holds a few millimetres on the outside and less under the floor; every hard point is taped as well and the tape wins [00-CAR D-883]
+The photo scan of the car whole stays as the record of how it was [work CD.SC01]","The photos are in 00-CAR/scan/<date>/shell, the mesh is made, and the taped hard points are in this row's note.","A zone the software will not join (the bay's dark corners, the underside): shoot it again with more overlap and the targets moved into it.","Tick it; note the photo count, where the files are, and the taped hard points.",CD.D08 rebuilds the model on it; every W3 design and CD.H01 read from it.,"The model stays on the car-whole photo scan, which cannot see under the floor or inside the bare bay; the mounts and holes are drawn on the tape alone and the mock-up finds the errors in metal."
 CH.T01,"The four wheels and tyres are off and stored, each marked FL, FR, RL or RR.",the car on four stands,30 min,"lug wrench or impact
 chalk or tape for the corners",,"The car on four stands, chocked, its weight on the stands (EN.CP21)
 The parts bins set out (EN.CP54)","The FB's wheels are not refitted: the Miata hubs take new wheels (D-874, chassis A11) [D-876]

@@ -55,10 +55,13 @@ CD.SC11.01,CD.SC11,1,The car up,"four stands under the factory jacking points, l
 CD.SC11.02,CD.SC11,2,Light,"the work light stood to one side, moved twice during the shoot so every face is lit once",no black corners,
 CD.SC11.03,CD.SC11,3,Lengthwise passes,"on your back, the phone 40 to 60 cm from the floor, a pass along each rail and each sill, a pass down the middle, overlapping",about 90 photos,
 CD.SC11.04,CD.SC11,4,The parts,"each suspension arm, the axle, the tank, the exhaust from two sides, 10 photos each · copy unedited into 00-CAR/scan/<date>/under · tick the row",about 150 files,
-CD.SC12.01,CD.SC12,1,Clear and clean the shell,"Sweep and vacuum the bay, the floors and the cargo area; nothing loose, no plastic sheet over the openings.","A bare, clean shell",
-CD.SC12.02,CD.SC12,2,Give the scanner access all round,"The shell on its dolly or stands, a metre clear on every side, the doors, hood and hatch off.",The scanner can reach the underside and the bay,Never get under a shell on stands that are not locked.
-CD.SC12.03,CD.SC12,3,Watch the scan cover each zone,"Bay, firewall, tunnel, floors from below, the rear floor and arches, the jambs and openings.",Every zone on the scanner's screen,
-CD.SC12.04,CD.SC12,4,Copy the files,Into 02-PROJECTS/03-cad/model/library/scan (out of git); note the format and the stated accuracy.,The mesh opens,
+CD.SC12.01,CD.SC12,1,Clean and dry the shell,"Sweep and vacuum the bay, the floors and the cargo area; nothing loose; shiny bare metal dulled with CD.D07's matte spray.","A dull, empty shell",
+CD.SC12.02,CD.SC12,2,Place the targets and scale bars,CD.D07's printed targets on the floor round the shell and inside the bay and cabin; two scale bars in view in every zone.,Targets in every zone,
+CD.SC12.03,CD.SC12,3,Shoot the outside,"Three orbits at waist, shoulder and overhead height, each photo overlapping the last by about two thirds.",The outside covered,Overcast or even light only: hard sun and shadows break the mesh.
+CD.SC12.04,CD.SC12,4,"Shoot the bay, the cabin and the cargo area","Slow sweeps along each wall, then the corners close up.",Each inside zone covered,
+CD.SC12.05,CD.SC12,5,Shoot the underside,"With the shell on its stands, lying on cardboard, sweeps front to back along each rail and across the floor.",The underside covered,Never under a shell that is not on stands rated for it.
+CD.SC12.06,CD.SC12,6,Tape the hard points,"CD.D07's list: the mount positions, the strut tops, the rail ends - each figure with its two end points.",Figures in the note,
+CD.SC12.07,CD.SC12,7,Copy and build,Every photo unedited into 00-CAR/scan/<date>/shell; build the mesh in the app; re-shoot any zone it will not join.,A joined mesh,
 CH.B01.01,CH.B01,1,Read the tag,On the 8.8: ratio and limited-slip.,The tag read,
 CH.B01.02,CH.B01,2,Buy the axle and the box,,Bought,Strap the axle low: it is heavy.
 CH.B01.03,CH.B01,3,Order the kits and the FC parts,,Ordered,
