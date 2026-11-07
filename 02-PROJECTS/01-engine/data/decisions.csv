@@ -1308,3 +1308,16 @@ His words, 2026-10-29, in chat: ""also worth noting that i can register the car 
 - The whole-donor option of 01.88 is not taken. With route (b) of chassis 05.14 there are no Miata subframes to buy.
 
 Closes 01.88."
+D-884,engine,"The 12A and the automatic come out together, still bolted, out the top; the Weber comes off on its manifold and the A/C condenser with its bracket, each as one piece",2026-11-07,standing,,,,,"**The 12A and the 3N71B automatic come out of the car together, still bolted to each other, lifted out the top of the bay on the hoist and leveler (EN.CP01). The Weber comes off on its intake manifold as one piece (EN.CP17); the A/C condenser comes out with its bracket, the drier and the lines as one piece (EN.CP61). The starter stays on the 12A (EN.CP25 dropped) and the automatic is not lowered on its own (EN.CP26 dropped); no transmission jack is rented (EN.BR31).**
+
+His words (chat, 2026-11-07): ""i have seen many enginge removals/ installs where the creep both the engine and trans still bolted together out of the top of the engine bay. I dont need every part isolated either, I would like to keep things as chucks where it would help reduce work, the carb and manifold can just stay tpgether as one anc come off the car, the AC cndecer and its whole bracket come out as one, the engine and trans come out as one."" And on the plan before it: ""i am just pilling this to sell it and so I dont need to go above and beyond with dilligence, just get it out and sold. the AC has already been safly evaced and is empty."" Asked whether to rewrite the rows: ""only if it makes it easier not harder.""
+
+**Why.** The 12A is not rebuilt (D-616) and goes to be sold (EN.CP28); nothing about it needs the factory's separate-units order (00-CAR PR-194.06 to PR-194.09 lowers the automatic first, PR-025.39 to PR-025.41 then lifts the engine alone). Out together removes the slowest jobs under the car: the converter bolts through the lower cover, the blind bellhousing bolts, the starter and lowering the 3N71B on a jack. The cost is the tilt: the leveler takes the nose steeply up so the gearbox's tail clears the tunnel, and the hoist carries both, about 430-470 lb by DS09's estimates (less the Weber and its manifold), within a 2-ton folding hoist's rating at its long boom, which he reads on the hoist.
+
+**The A/C.** He says the system is already evacuated and empty, so the shop recovery in EN.CP61 is done; its step 1 is now a check that nothing hisses before a line is opened, and the compressor either stays on the 12A to be sold with it or goes out with the condenser, his choice on the day. EN.CP61 now comes before the lift (gated on EN.CP19 and EN.CP20) and the lift waits on it.
+
+**The exhaust** is junk (fb_items): where a joint or hanger fights, it is cut; the exhaust manifold stays on the 12A.
+
+**Ambiguity, read the open way.** ""The AC condenser and its whole bracket"" is read as the condenser with its own mounting bracket, the drier and the lines; the compressor's bracket stays on the 12A with or without the compressor.
+
+**Small (§3):** rows only; it buys nothing (one rental fewer), cuts and rewires nothing on the car that stays, and he ruled it. Rows: EN.BR31, EN.CP17, EN.CP20, EN.CP22, EN.CP25, EN.CP26, EN.CP61, EN.CP01 with their briefs and steps. Refines D-659's split of the removal (CP11-CP26) and D-671."

@@ -166,9 +166,10 @@ The tank holds 63 L (16.4 US gal) [00-CAR SP-027]
 The tank's depth under the opening is measured when the tank is out (CP46); universal hangers are cut to length at fitting","Three numbers: the sender plate's diameter, the bolt circle's diameter (centre of one bolt to the centre of the opposite one), and the size of flat tank top around it.","If the plate is not round, give its length x width instead and say so.","Opening x bolt circle x flat area, in mm; how many bolts.",VL1 waits on it (criterion 8); the pump (BR20) is bought on it; RK13 is settled by it.,"The pump is bought after the tank is out (CP46); a hanger that does not fit costs a sender plate (RK13, about $50-150)."
 EN.M28,The bin's inside size is known.,Cargo area,5 min,"Steel tape measure, 5 m / 16 ft, reading in millimetres",,,The CAD of the car's interior uses it (03-cad) [CD01],"Length, width, depth in mm.",,L x W x D.,"03-cad's model of the cargo area, where electrical's rear parts may sit.",The model keeps an estimate; nothing in the engine plan waits on it.
 EN.M29,The battery's size and post positions are known for the CAD.,"At the bench, battery on the floor",10 min,"Steel tape measure, 5 m / 16 ft, reading in millimetres",,,The battery is a lithium Ionic S9 with a 14.6 V charge ceiling [00-CAR SP-231],"Length x width x height, and each post's distance from the nearest two edges.",,L x W x H; posts in the words.,Electrical's and 03-cad's models place the battery and its cables from it.,The model uses Ionic's catalogue size.
-EN.BR31,"A hoist and leveler are at the garage on the day of the lift (CP01), and a transmission jack for the automatic (CP26).","Phone, or the rental desk",15 min,,,,"The 12A dressed with the Weber is about 290-310 lb and the 3N71B with converter and fluid about 140-160 lb (both estimates) [DS09]
+EN.BR31,A hoist and leveler are at the garage on the day of the lift (CP01); no transmission jack - the automatic comes out on the 12A (D-884).,"Phone, or the rental desk",15 min,,,,"The 12A and the 3N71B come out together (D-884): the 12A dressed with the Weber about 290-310 lb and the 3N71B with converter and fluid about 140-160 lb, so under about 470 lb on the hook with the Weber off (both estimates) [DS09]
+A 2-ton folding hoist is rated far less at its longest boom: read the stamped rating at the setting used [general practice]
 The BP's own hoist day is BR16, bought or rented separately later [BR16]
-What a hoist rents or sells for is priced at SR06 [SR06]","Both are booked, or borrowed, for the second removal day (CP21 to CP01), with the leveler.",,Done; the daily rate.,CP26 lowers the automatic on the jack and CP01 lifts the 12A on the hoist; neither can be done by hand.,Not possible: the 12A cannot be lifted by hand.
+What a hoist rents or sells for is priced at SR06 [SR06]","The hoist and leveler are booked, or borrowed, for the second removal day (CP21 to CP01).",,Done; the daily rate.,CP01 lifts the 12A and the automatic together; they cannot be lifted by hand.,Not possible: the 12A cannot be lifted by hand.
 EN.CP54,"You know, before a bolt is turned, where every part that comes off goes, and four labelled places on the garage floor are ready for it.",The garage,30 min,"Masking tape and a marker
 Four crates, boxes or spots on the floor
 Zip bags and a pen for small parts",,,"SELL, whole and never stripped: the 12A with everything bolted to it (97 fb_items parts), the 3N71B automatic with its torque converter (87), and the Weber 45 DCOE kit with its jets and Pierce manifold (11); the 12A is not rebuilt, so it sells as a core or for parts [fb_items zones bp, bp/oil, trans, intake; D-616 → D-667; SL01]
@@ -203,8 +204,11 @@ Battery disconnected (CP12) for every row after CP12",The 3N71B holds 6.2 L (6.6
 EN.CP16,The hood is off and stored flat.,The car,"30 min, two people","Sockets
 Marker
 Blanket",,"M17, M18 and M20 done: they need the hood closed and the 12A in place (D-671)","Mark the hinge positions, remove the stay, then the bolts with a helper holding one side [00-CAR PR-141]","The hood is off, stored flat on a blanket.",,Done.,The hoist lifts the 12A out (CP01) and the BP in (IN01) through the open bay.,The engine is lifted with the hood propped fully open - the hoist's boom often hits it.
-EN.CP17,Nothing joins the carburettor to the car.,The bay,45 min,"Screwdrivers, pliers
-Two hose plugs or bolts",,,"Air cleaner off; accelerator, choke and hot start assist cables off; fuel main and return hoses off [00-CAR PR-025.14, PR-025.25, PR-025.27]",The air cleaner is off and the cables and fuel hoses are free and plugged.,,Done.,The 12A comes out with the Weber on it.,Not possible to lift the engine out otherwise.
+EN.CP17,"The Weber is off the 12A on its intake manifold, in one piece.",The bay,1 h,"Screwdrivers, pliers
+Sockets
+Two hose plugs or bolts
+Masking tape for the open ports",,,"Air cleaner off; accelerator, choke and hot start assist cables off; fuel main and return hoses off [00-CAR PR-025.14, PR-025.25, PR-025.27]
+The Weber stays on its intake manifold and both come off as one piece, sold as a kit (D-884) [CP28's note]","The Weber and its manifold sit on the bench as one piece, the cables and fuel hoses free and plugged, the 12A's intake ports taped.",,Done.,"Sold as one kit (CP28), and out of the way when the 12A and the automatic tilt out (D-884).",Not possible to lift the engine out otherwise.
 EN.CP18,The 12A has no wire connected to it.,The bay,45 min,,,,"The factory list: coil leads, pick-up coils, oil level, water temperature, oil pressure, oil thermo, coolant level, No.2 water temperature switch, choke heater, throttle sensor and solenoids, alternator, the earth [00-CAR PR-025.05 to PR-025.30]","Every connector on the 12A unplugged and tucked aside, still labelled.",,Done.,The old harness is electrical's to remove or reuse; nothing is cut.,Not possible.
 EN.CP19,The FB's radiator is out and boxed: the final aluminium radiator replaces it (D-852).,The bay,1 h,"Sockets
 Pliers
@@ -212,7 +216,7 @@ Drain pan",,,"Remove the fan and drive, then the radiator and shroud; the automa
 The FB's radiator is not reused: the Mishimoto replaces it at W6 (D-852, D-859) [parts CO01]","Radiator, shroud and fan out, the radiator standing upright.",,Done.,CP49 fits the new radiator; the lift needs the room.,Not possible: the 12A cannot clear the radiator.
 EN.CP20,Nothing else joins the 12A to the car.,The bay,45 min,"Sockets
 Pliers
-Wire ties",,,"Power brake vacuum hose, water hoses, and the A/C compressor unbolted from the engine if fitted [00-CAR PR-025.21, PR-025.31, PR-025.32]","Booster hose and heater hoses off, the compressor (if fitted) hanging on a tie with its lines still connected.",,Done.,Leaves the 12A free to lift (CP01).,Not possible.
+Wire ties",,,"Power brake vacuum hose, water hoses, and the A/C compressor [00-CAR PR-025.21, PR-025.31, PR-025.32]; the A/C is already empty (D-884)","Booster hose and heater hoses off, the A/C lines undone at the compressor.",,Done.,Leaves the 12A free to lift (CP01).,Not possible.
 EN.CP21,"The car stands securely on four jack stands, high enough to work under.",The garage,30 min,"Floor jack
 Four jack stands, 3 ton",,"Level concrete
 M10, M11, M15, M16, M19 and M32 done: they need the wheels on the ground and the 12A and automatic in place (D-671)","The car is raised and supported on stands for the propeller shaft and the gearbox [00-CAR PR-093.01, PR-194.03]","On four stands at the factory lift points, shaken firmly without moving.",,Done.,CP22 to CP26 work from underneath.,Not safe to skip.
@@ -233,11 +237,14 @@ EN.CP26,"The automatic and its converter are out, on the floor.",Under the car,"
 Sockets with long extensions
 Paint marker",,,"Mark the drive plate and converter; unbolt the converter turning the engine to reach each bolt; a jack under each of engine and gearbox; remaining bolts out; the support's nuts off; slide back until the input shaft clears, then lower the gearbox and converter together [00-CAR PR-194.06 to PR-194.09]
 The 3N71B with converter and fluid weighs about 140-160 lb (estimate) [DS09]",The automatic and converter lie on the floor; the engine is held by its mounts and a jack.,"If the converter starts to slide off the input, stop and strap it to the gearbox before lowering further.",Done.,The 12A then lifts out alone (CP01).,Not possible.
-EN.CP01,The 12A is out of the car and on the floor or a stand.,"The bay, the hoist","1 h, two people","Hoist and leveler (BR31)
+EN.CP01,"The 12A and the automatic, still bolted together, are out of the car and on the floor.","The bay, the hoist","2 h, two people","Hoist and leveler (BR31)
 Lifting chain
-Wood blocks",,,"Remove the mount nuts, hook a sling to the engine hanger brackets, take up the slack, pull forward and lift out [00-CAR PR-025.39 to PR-025.41]
-The 12A dressed with the Weber is about 290-310 lb (estimate) [DS09]
-The 12A is not rebuilt (D-616); it is stored or sold [CP28]","The 12A sits on blocks on the floor, the bay empty.",,Done.,Everything in stage 1B and the build after it needs the empty bay.,Not possible: the swap needs the bay empty.
+Floor jack and a wood block
+Sockets for the crossmember and the mount nuts
+A pallet or wood blocks",,,"The 12A and the 3N71B come out together, still bolted, out the top (D-884); the factory lowers the automatic first and lifts the engine alone [00-CAR PR-194.06 to PR-194.09, PR-025.39 to PR-025.41]
+Together about 430-470 lb with the Weber off (estimates) [DS09]
+The leveler tips the nose steeply up, about 40-45 degrees, so the gearbox's tail drops and clears the tunnel [general practice]
+The 12A is not rebuilt (D-616); it is stored or sold [CP28]","The 12A and the automatic sit together on blocks on the floor, the bay and the tunnel empty.",,Done.,Everything in stage 1B and the build after it needs the empty bay.,Not possible: the swap needs the bay empty.
 EN.CP28,"The old drivetrain is on blocks or pallets, photographed, and each part is in the bin the sort gave it.",The garage,"A few hours, then weeks to sell","Camera
 Pallets, blocks or heavy boxes
 Zip bags and a pen",,,"SELL, whole and never stripped: the 12A with everything bolted to it (97 fb_items parts), the 3N71B automatic with its torque converter (87), and the Weber 45 DCOE kit with its jets and Pierce manifold (11); the 12A is not rebuilt, so it sells as a core or for parts [fb_items zones bp, bp/oil, trans, intake; D-616 → D-667; SL01]
@@ -2398,10 +2405,11 @@ EN.T11,Water-methanol sprays at its boost and the failsafe pulls boost when it s
 The tank sits in the right bumper corner [D-847]",Water-methanol sprays at its boost and the failsafe pulls boost when it stops.,Anything that does not fit as DR08 drew it: stop and photograph it; it goes back to DR08.,Tick it; note what differed from the plan.,Knock margin at boost.,No water-methanol.
 EN.T12,The final fuel and power map runs on E85 and water-methanol.,the tuner's dyno,a day,the laptop,,The wave's preparation done (its PR.P row),"The final power map [dream DRM27, DRM32]",The final fuel and power map runs on E85 and water-methanol.,Anything that does not fit as DR08 drew it: stop and photograph it; it goes back to DR08.,Tick it; note what differed from the plan.,The car's final power.,The turbo map only.
 EN.AC1,The A/C blows cold.,"the bay, then an A/C shop",a day,the AC0 parts,,The wave's preparation done (its PR.P row),The Miata's belt compressor kept (D-850) [dream DRM08],The A/C blows cold.,Anything that does not fit as DR08 drew it: stop and photograph it; it goes back to DR08.,Tick it; note what differed from the plan.,Comfort.,No A/C.
-EN.CP61,The FB's A/C is out of the car and its refrigerant was recovered by a shop.,"the bay, and an A/C shop's recovery",2 h plus the shop,"sockets and line wrenches
-caps for the open ports",,The 12A out (EN.CP01),"The finished car's A/C uses the Miata's belt compressor, a new condenser, drier and hoses (D-850) [dream DRM08]
-Refrigerant must be recovered by a certified shop; venting it is against federal law [general practice]
-The system may already be empty after 40 years - the shop's gauges say [D-879]",No FB A/C part is left in the bay.,,Tick it; note whether it held any charge.,The bay is shaved and painted bare (D-837).,Paint round the old A/C.
+EN.CP61,"The condenser, its bracket, the drier and the lines are out of the car as one piece.",The bay,1 h,"Sockets and line wrenches
+A hacksaw for a line that will not undo
+Tape for the evaporator's two pipes",,"The radiator out (EN.CP19), the lines off the compressor (EN.CP20)","He says the system is already evacuated and empty (D-884) - the shop recovery is done
+The finished car's A/C uses the Miata's belt compressor, a new condenser, drier and hoses (D-850) [dream DRM08]
+The condenser comes out with its bracket, the drier and the lines as one piece; the compressor stays on the 12A to be sold with it, or goes with them (D-884)","No FB A/C part is left in the bay but the evaporator in the heater box (and the compressor, if it rides out on the 12A).",,Done.,Clears the front of the bay for the lift (CP01); the bay is shaved and painted bare (D-837).,Paint round the old A/C.
 EN.RB24,The flywheel and the new clutch are on the engine and the release bearing on the gearbox.,the stand,3 h,"clutch alignment tool
 torque wrench (EN.BR14)
 thread locker",CL05 CL06 CL07,The pan back on (EN.RB21),"A Miata 1.8 clutch kit with pilot and release bearing (CL05) [parts CL05]

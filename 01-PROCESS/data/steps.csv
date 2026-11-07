@@ -2193,17 +2193,17 @@ EN.BR29.01,EN.BR29,1,Open the cart,"SR04's result in the app, this order's lines
 EN.BR29.02,EN.BR29,2,Weigh the option,"Claude's note on OP97 against the EMU Black, in the cart",,
 EN.BR29.03,EN.BR29,3,Order it,"Primary, or the runner-up if the primary is gone or costs more than the cart says",,
 EN.BR29.04,EN.BR29,4,Keep the receipt,Note the price in your answer,,
-EN.BR31.01,EN.BR31,1,"Ask for the hoist, leveler and transmission jack together","A 2-ton folding hoist with an engine leveler, and a transmission jack that reaches up under the car; ask whether they fit under a car on stands",,
+EN.BR31.01,EN.BR31,1,Ask for the hoist and leveler,A 2-ton folding hoist with an engine leveler; ask its rating at the long boom - the 12A and the automatic together are under about 470 lb,,
 EN.BR31.02,EN.BR31,2,Book the second day,The day of CP21 to CP01; keep the first day (CP11 to CP20) free of it,,
 EN.BR32.01,EN.BR32,1,Book it,For the weekend the bay is ready,,
 EN.BR33.01,EN.BR33,1,Open the cart,SR04's W8 lines,,
 EN.BR33.02,EN.BR33,2,Order,,,
 EN.BR34.01,EN.BR34,1,Buy the alternator,AC03's pick.,Ordered,
 EN.BR34.02,EN.BR34,2,Bracket made,To BP16's drawing.,Made,
-EN.CP01.01,EN.CP01,1,Hook the hoist,"Chain to both hanger brackets, the leveler between",,"Every cable, hose and earth off first: check twice"
-EN.CP01.02,EN.CP01,2,Mount nuts off,Left and right,,
-EN.CP01.03,EN.CP01,3,Lift and tilt out,"Up a little, forward, then up and out over the radiator support",,Feet clear; a helper guides it
-EN.CP01.04,EN.CP01,4,Set it down,On wood blocks,,
+EN.CP01.01,EN.CP01,1,Hook the hoist,"Chain to both hanger brackets, the leveler between; take up the slack",,"Every cable, hose and earth off first: check twice"
+EN.CP01.02,EN.CP01,2,Support the automatic,"Floor jack under the gearbox's pan, a wood block between",,
+EN.CP01.03,EN.CP01,3,Crossmember out,The automatic's support crossmember bolts out; the jack holds the tail,,
+EN.CP01.04,EN.CP01,4,Mount nuts off,Left and right,,
 EN.CP02.01,EN.CP02,1,Emissions and vacuum plumbing,"Everything in the first list in this brief: the vacuum lines and their manifold, the solenoid valves, the air-injection hoses and pipes, the purge valve, the labels; pull each from its clip",A clear firewall and inner fenders,Leave the brake booster's own vacuum line and the EVAP canister and hoses: they are flagged STAYS
 EN.CP02.02,EN.CP02,2,The old ignition,"Coils, igniters, wires, distributor parts: unplug, unbolt their brackets",,Never cut the harness; label the plug before it comes off
 EN.CP02.03,EN.CP02,3,"Switches, senders and relays","The second and third lists: unplug and unbolt each, bag with its system's name",,
@@ -2251,14 +2251,14 @@ EN.CP19.02,EN.CP19,2,Fan and drive off,Four nuts at the pump pulley,,
 EN.CP19.03,EN.CP19,3,Shroud and radiator out,Lift straight up,,Fins bend easily: hold it by the tanks
 EN.CP20.01,EN.CP20,1,Booster vacuum hose off,At the intake manifold,,
 EN.CP20.02,EN.CP20,2,Heater hoses off,At the engine; cap the open necks,,
-EN.CP20.03,EN.CP20,3,Compressor unbolted,If fitted: unbolt it from its bracket and tie it to the inner fender,,Never open the A/C lines: the refrigerant is under pressure
+EN.CP20.03,EN.CP20,3,A/C lines off the compressor,"Undo them at the compressor and cap or tape the ports; the compressor stays bolted on the 12A to be sold with it, or comes off to go with the condenser (CP61)",,First press a service port's valve with a rag over it: if it hisses it still holds a charge - stop
 EN.CP21.01,EN.CP21,1,Lift at the front jacking point,Stands under the front lift points,,
 EN.CP21.02,EN.CP21,2,Lift at the rear,Stands under the rear points,,
 EN.CP21.03,EN.CP21,3,Shake test,Push the car hard sideways,It does not move,Never work under a car held only by a jack
 EN.CP22.01,EN.CP22,1,Soak the nuts,Penetrating oil an hour before,,
 EN.CP22.02,EN.CP22,2,Support the converter,On a jack,,
 EN.CP22.03,EN.CP22,3,Unbolt at the manifold,,,
-EN.CP22.04,EN.CP22,4,Hangers off,Lower it out,,
+EN.CP22.04,EN.CP22,4,Hangers off,"Lower it out, or cut the pipe where a joint or hanger fights - it is junk (D-884)",,
 EN.CP23.01,EN.CP23,1,Mark the flanges,One mark across both,,
 EN.CP23.02,EN.CP23,2,Rear flange bolts out,Four,,
 EN.CP23.03,EN.CP23,3,Slide the shaft back and out,,,
@@ -2353,9 +2353,9 @@ EN.CP60.01,EN.CP60,1,Drain and flush,"Outdoors, away from any spark.",Clean,"Fue
 EN.CP60.02,EN.CP60,2,Look inside,A torch through the sender opening.,No scale,
 EN.CP60.03,EN.CP60,3,Test,The method DR1 finds.,Holds,
 EN.CP60.04,EN.CP60,4,Hoses,The filler neck's and the vents'.,New,
-EN.CP61.01,EN.CP61,1,Recover the charge,"At an A/C shop, or the shop comes out.",Recovered or found empty,Never open a charged line.
-EN.CP61.02,EN.CP61,2,"Lines, condenser, drier out",Caps on every open port.,Out,
-EN.CP61.03,EN.CP61,3,Compressor out,With the 12A's brackets.,Out,
+EN.CP61.01,EN.CP61,1,Check it is empty,Press a service port's valve briefly with a rag over it,Nothing hisses,"If it hisses, stop: it still holds a charge"
+EN.CP61.02,EN.CP61,2,"Condenser, bracket, drier and lines out as one","Undo or cut the lines at the firewall's evaporator pipes, unbolt the condenser's bracket, lift it all out; tape the evaporator's two pipes",One piece on the floor,
+EN.CP61.03,EN.CP61,3,The compressor,"Leave it on the 12A to sell with it, or unbolt it and put it with the condenser",Decided on the day,
 EN.DB01.01,EN.DB01,1,Airflow meter off,If it came with the package: the intake hose and the meter between the filter box and the throttle body - bag and label it,,
 EN.DB01.02,EN.DB01,2,"Fan thermo-switch out, port plugged",On the coolant outlet; a plug of the same thread with sealant,,
 EN.DB01.03,EN.DB01,3,Cruise bracket off,"On the intake, where the cruise cable mounted",,
@@ -2932,3 +2932,8 @@ PR.L03.01,PR.L03,1,Lamps,"Every one, with a helper.",All work,
 PR.L03.02,PR.L03,2,"Wipers, washer, horn",,Work,
 PR.L03.03,PR.L03,3,Brakes and parking brake,,Hold,
 PR.L03.04,PR.L03,4,Tyres,Pressures.,Set,
+EN.CP17.04,EN.CP17,4,Vacuum lines off,"Each one at the manifold, a strip of tape on each saying where it went",,
+EN.CP17.05,EN.CP17,5,Manifold off with the Weber on it,Unbolt the intake manifold from the 12A and lift both away together; tape over the open ports,One piece on the bench,"Heavy and awkward: two hands, a helper if it sticks"
+EN.CP01.05,EN.CP01,5,Tilt with the leveler,"Crank the nose up steeply, about 40-45 degrees, so the gearbox's tail drops",The tail hangs clear of the tunnel's roof,
+EN.CP01.06,EN.CP01,6,Lift and draw out,"Up and forward a little at a time over the radiator support, the helper guiding the tail along the tunnel",Both come out as one,"Stop at every snag - a missed wire, the dipstick tube, the speedometer cable: more tilt, never more force · Feet clear of the load."
+EN.CP01.07,EN.CP01,7,Set it down,"On a pallet or wood blocks, the gearbox's tail propped",,
