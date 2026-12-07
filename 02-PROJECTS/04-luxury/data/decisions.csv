@@ -477,7 +477,7 @@ Reasoning: the maker documents a key colour settable by RGB and every filter swi
 Still open as confirm on the parts row (R11, nothing measured): chassis depth against the depth behind the FB dash, that [Illumination] lights the face keys, the L3-M receptacle's four feeds against this unit's harness. The runner-up PK038 stays in reserve.
 
 Consequences in the data: PK037 accepted; LP55 status chosen with spec naming the product."
-D-527,,Beauty's ten routes ruled; paint code K3,2026-10-13,standing,,,"04.03,04.04,04.05,04.08,04.09,04.10,04.11,04.12,04.13,04.14",,"**Beauty's ten open routes are ruled as his answers below; the paint code is K3.**
+D-527,,Beauty's ten routes ruled; paint code K3,2026-10-13,superseded,,D-900,"04.03,04.04,04.05,04.08,04.09,04.10,04.11,04.12,04.13,04.14",,"**Beauty's ten open routes are ruled as his answers below; the paint code is K3.**
 
 His answers, desktop, 2026-10-13, each the option he picked, quoted from its block:
 
@@ -733,7 +733,7 @@ D-868,,"Parts round 5: own seats re-trimmed, JL 10TW3-D4 subwoofer, Salerno 240 
 **Conditions that stay open.** PK049 was recommended only once V-107 and V-108 show the bin holds 0.50 cu ft net; he said yes without that, so the driver is chosen but the 8 in thin-line fallback stands if the bin is too small. PK050: a swatch beside the paint and thread is checked before the order. PK047: frames and recliners inspected when the covers come off; the Recaro runner-up PK048 is unused. PK051 stays reserve for LP90.
 
 Supersedes nothing; follows D-699 and D-571."
-D-897,luxury,"Heated-lens 4x6 LED headlamps on the same plates (supersedes D-358's unit), and hidden selective-yellow fogs in the bumper's lower openings",2026-12-07,standing,D-358,,,,"**Two winter lamps: the headlamps are 4x6 LED units with heated lenses, still on adapter plates in the retained pop-up buckets; and a pair of hidden selective-yellow fog lamps sits in the front bumper's lower openings.**
+D-897,luxury,"Heated-lens 4x6 LED headlamps on the same plates (supersedes D-358's unit), and hidden selective-yellow fogs in the bumper's lower openings",2026-12-07,standing,D-358,,01.04,,"**Two winter lamps: the headlamps are 4x6 LED units with heated lenses, still on adapter plates in the retained pop-up buckets; and a pair of hidden selective-yellow fog lamps sits in the front bumper's lower openings.**
 
 His words, 2026-12-06, in chat (the gap review): for winter he chose heated-lens headlamps, and ""hidden yellow fogs"".
 
@@ -744,3 +744,18 @@ His words, 2026-12-06, in chat (the gap review): for winter he chose heated-lens
 **Rows:** LX.C18 (agent, S1): pick both lamps for electrical's freeze; EL.ST13 (agent, S1): their outputs, fuses, switch and interlock; the openings in LX.F04 and LX.C14's notes. `lamps` rows added for the fogs; FT26 and a new feature row.
 
 Supersedes D-358."
+D-900,luxury,A full moulded wide body; the rust repaired at the teardown with the car covered meanwhile; full rust protection; the undertray kept with drains (supersedes D-527's 04.05),2026-12-07,standing,D-527,,04.03 04.04 04.05 04.08 04.09 04.10 04.11 04.12 04.13 04.14,,"**The body: a full moulded wide body; the rust repaired at the teardown, with the car covered meanwhile; full rust protection; the undertray kept, with drains.**
+
+His words, 2026-12-06, in chat (the gap review): ""full wide body, rear extends to match wider rear axle, front ideally matches width of rear for a square stance (sits as wide as possble without compromising stearing/suspention geometry and feel)""; moulded and seamless; rust repair at the teardown; a cover only until then; full rust protection; the undertray kept, with drains.
+
+**The wide body (ruling D-425's ""maybe a wide body"").** Moulded and seamless, painted with the car: the rear arches flared out to cover the full-width 8.8's track and the summer tyre (chassis D-898), the front flared to the same width for a square stance. Its size comes from chassis' geometry and wheels (CH.A08, CH.A11) and is checked in CAD at full lock and full bump (CD.E12); LX.C10 sizes it, LX.C14 draws it into the reshape, CD.H01 lists its welds and joins, LX.F07 builds it unconditionally.
+
+**The rust.** No rust repair before the teardown: the car waits outdoors under a breathable cover (LX.ST01); the survey (LX.B02) and the bare-shell survey (LX.B06) find it; LX.C05 plans it; it is repaired at W4 (LX.F01) before the mounts are welded. If the survey finds active structural rust (sills, floors, rails, rear arches), the wait under a cover is the thing to revisit, by a block. 04.03 stands: he does the rust repair, dents and sanding at home, a shop does the spraying, a shop does structural repair if B02 finds it.
+
+**Full rust protection** at the rolling chassis and after: the underside's coating and the arches (LX.P06), cavity wax in every closed section (LX.P07), seam sealer on every seam the repair or the reshape opens; the method from PR.DR2's research. The car is washed underneath after every winter drive (the storage routine, the engine's decision of today).
+
+**The undertray** stays (engine's turbo row, EN.T07) with drains so snowmelt and wash water do not sit on it; its body fasteners and drain holes are drawn with the front end; it goes on at W8 with the first plated drive, and the turbo stage cuts its openings and adds the heat shields.
+
+**Supersedes D-527's 04.05**, whose other nine answers stand as written (04.03 who does the work, 04.04 how deep the paint goes - the bay painted while the BP is out at the teardown, 04.08 the ducktail, 04.09 the slimmer tail lights, 04.10 the front-bumper intake, 04.11 the chassis project, 04.12 the tint, 04.13 the slim bumper covers on hidden bars, 04.14 body colour except the glass trim) and K3: the rust is repaired at the teardown, not now, and the car does not run in primer.
+
+Supersedes D-527."

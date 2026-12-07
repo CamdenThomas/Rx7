@@ -73,7 +73,7 @@ His words, 2026-10-29, in chat: he chose ""A fast road car (Recommended)"". Not 
 In the data: A08's targets (rates, camber and caster, damping, sway bars); A10's tyre type (summer street).
 
 Closes 05.09."
-D-873,,"The stance is OEM-plus, about 25-35 mm lower, the strut geometry kept in its useful range with no fabricated corrections (block 05.10 a)",2026-10-29,standing,,,05.10,,"**The stance is OEM-plus, about 25-35 mm lower than factory (block 05.10, option a).** The tyres fill the wide body's arches. The front struts' geometry stays in its useful range with no fabricated roll-centre or bump-steer corrections. It is the stance of a well-built restomod.
+D-873,,"The stance is OEM-plus, about 25-35 mm lower, the strut geometry kept in its useful range with no fabricated corrections (block 05.10 a)",2026-10-29,superseded,,D-898,05.10,,"**The stance is OEM-plus, about 25-35 mm lower than factory (block 05.10, option a).** The tyres fill the wide body's arches. The front struts' geometry stays in its useful range with no fabricated roll-centre or bump-steer corrections. It is the stance of a well-built restomod.
 
 His words, 2026-10-29, in chat: he chose ""OEM-plus, 25-35 mm lower (Recommended)"". Not taken: (b) low, 40-60 mm with corrections; (c) slammed.
 
@@ -155,7 +155,7 @@ The recommendation is (b), unless he wants the least welding and money, then (a)
 - The parts in hand from 00-CAR P-003 (the bushings, ball joints and wear points) and the Racing Beat springs are used under (a) and (b).
 
 Closes 05.13."
-D-881,suspension,"The chassis is 5x114.3 all round: the FB front on FC hubs and brakes, a narrowed Ford 8.8 rear, the GSL-SE power box (block 05.14 b)",2026-10-29,standing,D-875,,05.14,04-luxury D-866 D-835; 05-chassis D-880,"**The chassis is route (b) of block 05.14: 5x114.3 at all four corners.**
+D-881,suspension,"The chassis is 5x114.3 all round: the FB front on FC hubs and brakes, a narrowed Ford 8.8 rear, the GSL-SE power box (block 05.14 b)",2026-10-29,superseded,D-875,D-898,05.14,04-luxury D-866 D-835; 05-chassis D-880,"**The chassis is route (b) of block 05.14: 5x114.3 at all four corners.**
 - The front: the FB's own front suspension, refreshed with his bushing, ball-joint and wear-point kit and the Racing Beat 1 in springs, on FC front hubs and brakes through Drifting Dad's 5-lug kit.
 - The rear: a narrowed 1995-2001 Explorer Ford 8.8 (discs, 31 splines, a limited-slip where found) on weld-on brackets, located by the FB's own links and a Watts link or panhard bar.
 - The steering: hydraulic, through the 1984-85 GSL-SE power steering box on the FB rail, assisted by the BP's pump, as he chose in luxury D-866.
@@ -179,3 +179,28 @@ His words, 2026-10-29, in chat: ""I like option B assuming it maintains power st
 - **His parts in hand:** the bushings, ball joints, wear points and Racing Beat springs (00-CAR P-003) go on, after all.
 
 Closes 05.14."
+D-898,chassis,"A square, rotatable stance: one wheel and tyre size all round, as wide as fit; the full-width Explorer 8.8 with 3.73 and a Traction-Lok; longer front arms and tie rods made to match the rear; OEM-plus height kept",2026-12-07,standing,D-873 D-881,,05.10 05.14,,"**The stance is square and rotatable: one wheel and one tyre size at all four corners, as wide as they fit; the rear track set by a full-width Explorer 8.8 (3.73, Traction-Lok required); the front track widened to match by longer front lower arms and tie-rod extensions, made for the car; the ride height stays OEM-plus, 25-35 mm lower.**
+
+His words, 2026-12-06, in chat (the gap review): the 8.8 at full Explorer width; ""tires must be an identical front and rear so i can rotate on my own (swaping wheels) so id expect that forces wider control arms and tie-rod ends, this also maximises drive feel and leaves the scrub balance only accoended for how wide the tires can be""; the wide body ""rear extends to match wider rear axle, front ideally matches width of rear for a square stance (sits as wide as possble without compromising stearing/suspention geometry and feel)""; tyres as wide as fit; the 3.73 ratio; a Traction-Lok required; the 25-35 mm drop kept.
+
+**What follows:**
+- **The 8.8 is not narrowed.** It goes in at its Explorer width; the Drifting Dad link and shock brackets and the spring buckets are placed on its tubes at full width, and the Watts link's (or panhard bar's) mounts drawn to it (CH.A15). The axle is a 1995-2001 disc Explorer 8.8 with the 3.73 ratio and the factory Traction-Lok (31 splines); one without both is not bought (CH.A12). Its clutch packs are renewed with a carbon kit at the rebuild (CH.R06).
+- **The front matches the rear.** The rear track, with the one wheel offset, sets the target; the FB's front lower arms are lengthened (or new longer arms are made) and the tie rods extended by the same amount so the bump steer stays where the geometry wants it; camber, caster, scrub radius and the roll centre are checked at the 25-35 mm drop (CH.A08), and the arms are made by the fabrication shop of D-891 (CH.A18 draws them, CH.R11 has them made). ""As wide as fits"" is then limited by full lock with the longer arms and by the flares (luxury's wide body), solved once in CAD by the clash scan at full lock and full bump (CD.E12).
+- **One wheel at every corner:** one diameter, width and offset front and rear, so the wheels rotate side to side and front to back; the tyre non-directional or rotated within its rule.
+
+**Supersedes D-873**, whose ruling otherwise stands: the stance is OEM-plus, about 25-35 mm lower than factory, set from the factory heights (00-CAR SP-106) and H03's measurement; only its ""no fabricated corrections"" is replaced - the front is now made to match the rear. **Supersedes D-881**, whose route (b) otherwise stands as written: the FB front refreshed with his kit and the Racing Beat springs on FC front hubs and brakes through Drifting Dad's 5-lug kit; the Explorer 8.8 on weld-on brackets on the FB's links with a Watts link or panhard bar; hydraulic steering through the GSL-SE box on the BP's pump; the engine on the FB crossmember on adapter plates; the driveshaft from the Miata 5-speed to the 8.8's flange made once. Only ""narrowed"" and ""a limited-slip where found"" change.
+
+**Rows:** CH.A08, CH.A10, CH.A11, CH.A12, CH.A15, CH.M01, CH.R06 rewritten; CH.A18 (the longer arms drawn) and CH.R11 (made) added; CH.A13 (the Miata rack's column shaft, already gone with D-875) dropped.
+
+Supersedes D-873 and D-881."
+D-899,chassis,Brakes sized for loaded descents first; a winter wheel set one size smaller on the same offset; a compact spare and a roadside kit; the FB lever tested on snow,2026-12-07,standing,,,,,"**Brakes, wheels and the roadside: the brakes are sized for loaded mountain descents first; the winter set is a second set of wheels one size smaller in diameter on the same offset that still clears those brakes; a compact spare on 5x114.3 and a jack, wrench and strap ride in the car; the FB parking lever is tested on snow before the car is plated.**
+
+His words, 2026-12-06, in chat (the gap review): brakes for loaded descents (he crosses passes to 9,000 ft and more and visits Telluride for months); a second set of winter wheels, the brakes sized first; a compact spare and a kit; the FB's lever tested first.
+
+**The order of the sizing (one chain, each row feeding the next):** CH.A09 the brakes - rotor and pad for repeated long descents at the car's loaded weight, a high-temperature DOT 4 fluid, braided hoses, the master's bore (CH.A14) - sets the smallest wheel that clears the calipers; CH.A11 then picks the summer wheel (one size all round, the square stance of D-898) and the winter wheel (one size smaller in diameter, the same offset, clearing the calipers); CH.A10 the summer tyre (as wide as fits) and a narrower winter tyre on the winter wheel; luxury's flares are sized from the summer set (LX.C10).
+
+**The spare:** a compact on 5x114.3 if it fits the factory well over the full-width 8.8, the tank, the subwoofer and the Power Box (CH.A17 checks it in CAD with 03-cad); with a scissor jack, the lug wrench and a tow strap in a fixed place.
+
+**The parking brake:** the FB's lever to the 8.8's parking brakes (CH.I06); tested holding on a snow-covered slope before plating (CH.I09).
+
+**Rows:** CH.A09, CH.A11, CH.A10, CH.A14, CH.R07, CH.R08 rewritten; CH.A17 (the spare in CAD), CH.I09 (the snow test) and CH.I10 (the winter set mounted and stored, the kit stowed) added."
