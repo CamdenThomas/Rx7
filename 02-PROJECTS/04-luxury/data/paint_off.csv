@@ -1,31 +1,31 @@
 id,car_part,item,fate,colour,why,buy,note
-PO01,PT714 PT715 PT716 PT717 PT718,"Front bumper, its reinforcement, rubber protectors, shock absorbers and slides",replace,body,"A slim body-colour cover moulded to the body with a hidden bar behind it (D-527 04.13); the front intake is in it (04.10, C09)",,The new front end is C03's body work
-PO02,PT722 PT723 PT724 PT725 PT726 PT727,"Rear bumper, its reinforcement, protectors, shock absorbers, slides and filler",replace,body,"The same, at the rear (D-527 04.13)",,C03's body work
-PO03,PT720,Radiator grille,replace,none,The new front end's intake feeds the nose stack (D-527 04.10; 01-engine dream DRM65),,C09
-PO04,PT750,Front spoiler (air dam),replace,body,"The new front end (D-527 04.10, 04.13)",,C03's body work
-PO05,PT743,Rear spoiler,replace,body,A ducktail moulded below the hatch glass (D-527 04.08),,C03's body work
+PO01,PT714 PT715 PT716 PT717 PT718,"Front bumper, its reinforcement, rubber protectors, shock absorbers and slides",replace,body,"A slim body-colour cover moulded to the body with a hidden bar behind it (D-527 → D-900 04.13); the front intake is in it (04.10, C09)",,The new front end is C03's body work
+PO02,PT722 PT723 PT724 PT725 PT726 PT727,"Rear bumper, its reinforcement, protectors, shock absorbers, slides and filler",replace,body,"The same, at the rear (D-527 → D-900 04.13)",,C03's body work
+PO03,PT720,Radiator grille,replace,none,The new front end's intake feeds the nose stack (D-527 → D-900 04.10; 01-engine dream DRM65),,C09
+PO04,PT750,Front spoiler (air dam),replace,body,"The new front end (D-527 → D-900 04.10, 04.13)",,C03's body work
+PO05,PT743,Rear spoiler,replace,body,A ducktail moulded below the hatch glass (D-527 → D-900 04.08),,C03's body work
 PO06,PT736 PT737 PT738,MAZDA ornaments and the side name badges,delete,none,The trim delete (D-425); their holes are welded or filled before paint,,Holes counted at the strip
 PO07,PT734,Side protector mouldings,delete,none,The trim delete (D-425); their clip holes filled,,
-PO08,PT742,Extractor grilles,refit,body,Everything but the glass trim goes body colour (D-527 04.14),LP87,Replaced instead if the plastic proves brittle on removal (confirm then)
-PO09,PT739,Cowl grille,refit,body,"Body colour (D-527 04.14); the cowl takes the washer, wiper motor and brake and clutch reservoirs (01-engine D-847, provisional)",LP85,
-PO10,PT587,Headlamp lids,refit,body,Painted with the body (D-527 04.14),LP87,
+PO08,PT742,Extractor grilles,refit,body,Everything but the glass trim goes body colour (D-527 → D-900 04.14),LP87,Replaced instead if the plastic proves brittle on removal (confirm then)
+PO09,PT739,Cowl grille,refit,body,"Body colour (D-527 → D-900 04.14); the cowl takes the washer, wiper motor and brake and clutch reservoirs (01-engine D-847, provisional)",LP85,
+PO10,PT587,Headlamp lids,refit,body,Painted with the body (D-527 → D-900 04.14),LP87,
 PO11,PT595 PT597,Front combination lamps,refit,none,Off for paint; their bulbs follow the lamps table,LP87,New lens gaskets
 PO12,PT598 PT600,Front side turn lamps,refit,none,Off for paint,LP87,
-PO13,PT601 PT604,Rear combination lamps,replace,none,"Slimmer lamps in a reshaped rear panel (D-527 04.09; C08, X-009)",,
+PO13,PT601 PT604,Rear combination lamps,replace,none,"Slimmer lamps in a reshaped rear panel (D-527 → D-900 04.09; C08, X-009)",,
 PO14,PT605 PT607,License lamp,refit,none,Off for paint; the plate's place moves with the new rear bumper cover (04.13) - confirm,LP87,
 PO15,PT608 PT610,Rear side turn lamps,refit,none,Off for paint,LP87,
-PO16,PT963 PT964 PT032,"Outside mirrors, bases and heads",refit,body,Body colour (D-527 04.14),LP89,
-PO17,PT805,Door outer handles,refit,body,Body colour (D-527 04.14),LP87,New gaskets
+PO16,PT963 PT964 PT032,"Outside mirrors, bases and heads",refit,body,Body colour (D-527 → D-900 04.14),LP89,
+PO17,PT805,Door outer handles,refit,body,Body colour (D-527 → D-900 04.14),LP87,New gaskets
 PO18,PT710 PT712 PT713,"Lock cylinders: doors, hatch, fuel lid",refit,bare,"Off for paint, back with new gaskets",LP87,
 PO19,PT729,Windshield glass,refit,none,Out for a proper job round the opening; a glass shop removes and refits it,LP80,Confirm the shop will remove it without cracking; a crack means a new glass (C03)
-PO20,PT730 PT731 PT732,Windshield mouldings,renew,black,Glass trim stays black (D-527 04.14); the old mouldings rarely survive removal,LP80,
+PO20,PT730 PT731 PT732,Windshield mouldings,renew,black,Glass trim stays black (D-527 → D-900 04.14); the old mouldings rarely survive removal,LP80,
 PO21,PT989,Hatch glass with the defog grid,refit,none,"Its fix is block 04.21 (repair the grid, replace the glass, or no defog); tinted after (C04)",LP81,
-PO22,PT817 PT818,Hatch glass weatherstrip and moulding,renew,black,40-year-old rubber; glass trim black (D-527 04.14),LP81,
+PO22,PT817 PT818,Hatch glass weatherstrip and moulding,renew,black,40-year-old rubber; glass trim black (D-527 → D-900 04.14),LP81,
 PO23,PT819,Quarter window glass,refit,none,Out for paint round the opening,LP82,
-PO24,PT820 PT821,Quarter window mouldings and garnishes,renew,black,Glass trim black (D-527 04.14); old rubber and clips,LP82,
-PO25,PT733,Drip mouldings,refit,black,Glass trim black (D-527 04.14); back on new clips,LP88,
+PO24,PT820 PT821,Quarter window mouldings and garnishes,renew,black,Glass trim black (D-527 → D-900 04.14); old rubber and clips,LP82,
+PO25,PT733,Drip mouldings,refit,black,Glass trim black (D-527 → D-900 04.14); back on new clips,LP88,
 PO26,PT799,Door weatherstrips,renew,none,40-year-old rubber,LP83,
-PO27,PT914 PT915,Door glass belt weatherstrips,renew,black,40-year-old rubber; black (D-527 04.14),LP84,
+PO27,PT914 PT915,Door glass belt weatherstrips,renew,black,40-year-old rubber; black (D-527 → D-900 04.14),LP84,
 PO28,PT749 PT760,Hood weatherstrip and the cowl's seal rubbers,renew,none,40-year-old rubber,LP85,
 PO29,,Hatch opening weatherstrip,renew,none,40-year-old rubber; its part number confirm,LP86,
 PO30,,Wiper arms and blades,refit,black,Off for paint; black like the glass trim,LP87,Confirm their finish at C11

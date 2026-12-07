@@ -56,14 +56,14 @@ id,msg,bytes,field,encoding,note
 0x300/1,0x300,1,Blower duty,"uint8, % 0–100 — what the DCU commands its final stage; telemetry, the PMU does not act on it",D-308
 0x300/2,0x300,2,Target temp,"uint8, °C",
 0x300/3,0x300,3,Cabin temp,"int8, °C",SN11
-0x300/4,0x300,4,A/C request,"0 no · 1 yes - the CU's A/C request to the ECU, which owns the clutch at the swap (engine D-489): 1 while the set temperature is below the outside air (SN12), the climate is on and the blower runs; 0 otherwise, and 0 with the outside-air sensor open or shorted","D-728: no other control - the factory A/C switch is gone with the panel (D-012 superseded). The blower condition protects the evaporator from icing, a condition of the part. The EMU Black reads this frame as a CAN input - confirm its setup at the swap; the ECU may still refuse (idle-up, full throttle, its own pressure and thermostat inputs)"
-0x300/5,0x300,5,Outside-air temp,"int8, °C","SN12, electrical D-256"
+0x300/4,0x300,4,A/C request,"0 no · 1 yes - the CU's A/C request to the ECU, which owns the clutch at the swap (engine D-489): 1 while the set temperature is below the outside air (SN12), the climate is on and the blower runs; 0 otherwise, and 0 with the outside-air sensor open or shorted","D-728 → D-894: no other control - the factory A/C switch is gone with the panel (D-012 superseded). The blower condition protects the evaporator from icing, a condition of the part. The EMU Black reads this frame as a CAN input - confirm its setup at the swap; the ECU may still refuse (idle-up, full throttle, its own pressure and thermostat inputs)"
+0x300/5,0x300,5,Outside-air temp,"int8, °C","SN12, electrical D-256 → D-894"
 0x300/6,0x300,6,Dash-light duty,"uint8, % 0-100 - what the DCU's dash-light stage (SN31) runs at; 100 is full","D-577: the Display Unit dims to it while its O20 reference (IC14) reads on, and keeps its last level when 0x300 times out; the panel's own lights follow it on the DCU"
 0x300/7,0x300,7,counter,,
 0x310/0,0x310,0,Seat heat,b0–1 driver level · b2–3 passenger level,
 0x310/1,0x310,1,Seat cool,b0–1 driver · b2–3 passenger,
 0x310/2,0x310,2,Mirror heat,b0 on,"D-492 / F-018: b0 is the mirror-defog key's own state (it followed the rear defogger, O4, under D-442)"
-0x310/3,0x310,3,"reserved (was nozzle heat / de-icer, D-329)",,reserved in can_map.h (_rsv3) since F-012
+0x310/3,0x310,3,"reserved (was nozzle heat / de-icer, D-329 → D-894)",,reserved in can_map.h (_rsv3) since F-012
 0x310/4–5,0x310,4–5,Comfort bus current,"uint16, 0.01 A",
 0x310/6,0x310,6,reserved,,
 0x310/7,0x310,7,counter,,

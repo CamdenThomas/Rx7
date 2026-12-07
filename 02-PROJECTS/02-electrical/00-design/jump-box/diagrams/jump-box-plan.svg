@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="2587" viewBox="0 0 1310 2587" font-family="Noto Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="2638" viewBox="0 0 1310 2638" font-family="Noto Sans, sans-serif">
 <title>Jump Box (JMP) - plan sheet</title>
 <rect width="100%" height="100%" fill="#fff"/>
 <text x="30.0" y="40.0" font-size="20" text-anchor="start" font-weight="700" fill="#1f2328">JUMP BOX (JMP) · PLAN SHEET</text>
@@ -13,11 +13,11 @@
 <text x="670.0" y="118.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Was the bay junction (BAY-JCT); renamed and moved to the passenger side by D-792. Being jumped or</text>
 <text x="670.0" y="136.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">charged through the post: the S9's own emergency-start reserve first, 14.6 V at most, never used to jump</text>
 <text x="670.0" y="154.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">another car until Ionic says so, its charge-current limit asked of Ionic (D-609). Its drawing is Y142's (the</text>
-<text x="670.0" y="172.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">jump post as a part) · · · 2026-10-22 (D-795): the firewall bulkhead - an aluminium plate against the firewall,</text>
-<text x="670.0" y="190.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">a printed ASA cover over it, the jump posts through its top · 2026-10-26 (D-823): redrawn to the makers'</text>
-<text x="670.0" y="208.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">figures - the plate 248 x 232, the cover 102 deep for the DRBF-1A; the spot is Y156's · 2026-10-27 (D-824):</text>
-<text x="670.0" y="226.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">two studs through the firewall under a bay cap - the engine leg's DRB went to its own box (BHD); the bars,</text>
-<text x="670.0" y="244.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the divider, the jump terminals, the MIDI base and the three bay posts went with it</text>
+<text x="670.0" y="172.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">jump post as a part) · · · 2026-10-22 (D-795 → D-824): the firewall bulkhead - an aluminium plate against the</text>
+<text x="670.0" y="190.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">firewall, a printed ASA cover over it, the jump posts through its top · 2026-10-26 (D-823 → D-824): redrawn</text>
+<text x="670.0" y="208.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">to the makers' figures - the plate 248 x 232, the cover 102 deep for the DRBF-1A; the spot is Y156's ·</text>
+<text x="670.0" y="226.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-27 (D-824): two studs through the firewall under a bay cap - the engine leg's DRB went to its own</text>
+<text x="670.0" y="244.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">box (BHD); the bars, the divider, the jump terminals, the MIDI base and the three bay posts went with it</text>
 <text x="30.0" y="272.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">WHAT IT HOLDS</text>
 <text x="30.0" y="290.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Two Littelfuse JBPT pass-thru studs, red + and black - about 75 mm apart, each its own junction - no bars (D-824). The + stud: on its cabin end C04's lug and the Blue Sea 2151 dual MRBF (MRBF-FRB 80 A to C03,</text>
 <text x="30.0" y="308.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">MRBF-PMU 150 A to C10, D-803); on its bay end C15's lug and C07's lug, F18 a 10 AWG fusible-link section crimped into C07 under the cap (D-826 §6). The - stud: on its cabin end C11's and C16's lugs and the EMU</text>
@@ -68,28 +68,28 @@
 <text x="938.0" y="718.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured; 2 ft more than the</text>
 <text x="938.0" y="735.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">old footwell panel's run for the climb to the dash top (D-727).</text>
 <text x="938.0" y="752.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Its lugs 2 AWG 5/16 (M8) at the FRB (P064), 11 N-m at most on</text>
-<text x="938.0" y="769.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the post (00-CAR SP-8329) · · 2026-10-22 (D-793): quick plugs at</text>
-<text x="938.0" y="786.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">both ends: the Power Box's red and the FRB's feed (8 mm) · · ·</text>
-<text x="938.0" y="803.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22 (D-796): no longer from the Power Box's Class-T - a</text>
-<text x="938.0" y="820.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">short 2 AWG from the jump box through the firewall to the</text>
-<text x="938.0" y="837.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB; confirm the length with the boxes' places · · · 2026-10-22:</text>
-<text x="938.0" y="854.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">its FRB end a lug on the FRB's red post (D-801)</text>
+<text x="938.0" y="769.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the post (00-CAR SP-8329) · · 2026-10-22 (D-793 → D-801): quick</text>
+<text x="938.0" y="786.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plugs at both ends: the Power Box's red and the FRB's feed (8</text>
+<text x="938.0" y="803.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">mm) · · · 2026-10-22 (D-796): no longer from the Power Box's</text>
+<text x="938.0" y="820.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Class-T - a short 2 AWG from the jump box through the</text>
+<text x="938.0" y="837.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">firewall to the FRB; confirm the length with the boxes' places ·</text>
+<text x="938.0" y="854.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">· · 2026-10-22: its FRB end a lug on the FRB's red post (D-801)</text>
 <line x1="30" y1="1046.0" x2="1280" y2="1046.0" stroke="#d0d7de"/>
 <text x="38.0" y="881.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04</text>
 <text x="108.0" y="881.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF -&gt; the Power Box's red booted post -&gt; the jump box's + stud's cabin end, a 1/0 lug at its base (D-801, D-824), forward along the</text>
 <text x="108.0" y="898.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">passenger side, not the tunnel (D-729, D-792)</text>
 <text x="868.0" y="881.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="881.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured · · 2026-10-22 (D-793):</text>
-<text x="938.0" y="898.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">quick plugs at both ends: the Power Box's red and the jump</text>
-<text x="938.0" y="915.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's (10.3 mm) · · · 2026-10-22 (D-795): its jump box end is the</text>
-<text x="938.0" y="932.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">cabin-side red quick plug, through the firewall · · · 2026-10-22</text>
-<text x="938.0" y="949.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-796): the car's one feed forward - the starter, the</text>
-<text x="938.0" y="966.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">alternator's charge and the electronics all on it, its 250 A</text>
-<text x="938.0" y="983.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF at the disconnect · · · 2026-10-22 (D-797): its jump box</text>
-<text x="938.0" y="1000.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end a 1/0 lug on the cabin-side + post · · · 2026-10-22 (D-801):</text>
-<text x="938.0" y="1017.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">both ends ring lugs - the Power Box's red + post, the jump</text>
-<text x="938.0" y="1034.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's cabin + post</text>
-<line x1="30" y1="1294.0" x2="1280" y2="1294.0" stroke="#d0d7de"/>
+<text x="938.0" y="881.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured · · 2026-10-22 (D-793</text>
+<text x="938.0" y="898.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">→ D-801): quick plugs at both ends: the Power Box's red and</text>
+<text x="938.0" y="915.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the jump box's (10.3 mm) · · · 2026-10-22 (D-795 → D-824): its</text>
+<text x="938.0" y="932.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">jump box end is the cabin-side red quick plug, through the</text>
+<text x="938.0" y="949.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">firewall · · · 2026-10-22 (D-796): the car's one feed forward -</text>
+<text x="938.0" y="966.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the starter, the alternator's charge and the electronics all on</text>
+<text x="938.0" y="983.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">it, its 250 A MRBF at the disconnect · · · 2026-10-22 (D-797): its</text>
+<text x="938.0" y="1000.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">jump box end a 1/0 lug on the cabin-side + post · · ·</text>
+<text x="938.0" y="1017.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22 (D-801): both ends ring lugs - the Power Box's red</text>
+<text x="938.0" y="1034.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">+ post, the jump box's cabin + post</text>
+<line x1="30" y1="1311.0" x2="1280" y2="1311.0" stroke="#d0d7de"/>
 <text x="38.0" y="1061.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07</text>
 <text x="108.0" y="1061.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Alternator B+ -&gt; F18, a 10 AWG fusible-link section crimped into the cable 150 mm from its jump box end (P328) -&gt; C07's 6 AWG lug on the</text>
 <text x="108.0" y="1078.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">jump box's + stud's bay end, over C15's (D-801, D-826 §6)</text>
@@ -97,163 +97,166 @@
 <text x="938.0" y="1061.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The BP's 65 A</text>
 <text x="938.0" y="1078.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">alternator for W7 (engine AC02); swap-time work at W8</text>
 <text x="938.0" y="1095.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-468, D-701): replaced by a 2 AWG-or-larger cable on a</text>
-<text x="938.0" y="1112.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">200-250 A fuse for the 160 A alternator · · 2026-10-22 (D-793): a</text>
-<text x="938.0" y="1129.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">quick plug at the jump box; the alternator's B+ stud stays a</text>
-<text x="938.0" y="1146.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bolted lug · · · 2026-10-22 (D-795): into the jump box's inboard</text>
-<text x="938.0" y="1163.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wall on the firewall, a 5.7 mm quick plug, F18 inside · · ·</text>
-<text x="938.0" y="1180.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22: its jump box end a lug on the bay side's red post</text>
-<text x="938.0" y="1197.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">to F18 (D-801) · 2026-10-26 (D-823): its post stands in the posts'</text>
-<text x="938.0" y="1214.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">angle on the cover's top, outboard of the - jump terminal, not</text>
-<text x="938.0" y="1231.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">in the inboard wall (the wall holds the DRB flange and the</text>
-<text x="938.0" y="1248.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">two cranking posts); its lug forward, the run down the box's</text>
-<text x="938.0" y="1265.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">front · 2026-10-27 (D-824): its jump box end a 6 AWG M8 lug</text>
-<text x="938.0" y="1282.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">on F18's 5191, under the cap - no post of its own</text>
-<line x1="30" y1="1474.0" x2="1280" y2="1474.0" stroke="#d0d7de"/>
-<text x="38.0" y="1309.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C10</text>
-<text x="108.0" y="1309.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's + stud's cabin end -&gt; the 2151's 150 A fuse stud (MRBF-PMU, D-803) -&gt; the PMU-24's stud behind the glovebox, a lug on its</text>
-<text x="108.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">stud (D-801) (D-731, D-798, D-824)</text>
-<text x="868.0" y="1309.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2</text>
-<text x="938.0" y="1309.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured: the PMU-24 sits</text>
-<text x="938.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">near the FRB behind the glovebox, its place set with the</text>
-<text x="938.0" y="1343.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">harness (D-731). Protected, as C03, by the Class-T in the bin</text>
-<text x="938.0" y="1360.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box - one 2 AWG run on (D-765) · · 2026-10-22 (D-793): quick</text>
-<text x="938.0" y="1377.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plugs at both ends: the FRB's feed out and the PMU-24's (8</text>
-<text x="938.0" y="1394.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">mm) · · · 2026-10-22 (D-796): protected, as C03, by the jump</text>
-<text x="938.0" y="1411.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's 150 A MRBF (MRBF-FRB) now the Class-T is gone · · ·</text>
-<text x="938.0" y="1428.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22 (D-798): from the jump box, not the FRB - its jump</text>
-<text x="938.0" y="1445.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box end a lug, its PMU end a quick plug · · · 2026-10-22: its</text>
-<text x="938.0" y="1462.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PMU end a lug on the PMU-24's own M6 stud (D-801)</text>
-<line x1="30" y1="1654.0" x2="1280" y2="1654.0" stroke="#d0d7de"/>
-<text x="38.0" y="1489.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C11</text>
-<text x="108.0" y="1489.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The Power Box's black booted post (inside, to the battery's - clamp stud, D-803) -&gt; the jump box's - stud's cabin end (D-801, D-824);</text>
-<text x="108.0" y="1506.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">through the stud to C17 and the block - the dedicated cranking return (D-729)</text>
-<text x="868.0" y="1489.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="1489.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The only home for</text>
-<text x="938.0" y="1506.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">this conductor: the heavy battery and bond cables live here</text>
-<text x="938.0" y="1523.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">and are bought from here (P062 / P097); grounds holds the</text>
-<text x="938.0" y="1540.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">zone returns (A9, 2026-09-21) · · 2026-10-22 (D-793): quick</text>
-<text x="938.0" y="1557.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plugs at both ends: the Power Box's black and the jump box's</text>
-<text x="938.0" y="1574.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground post (10.3 mm) · · · 2026-10-22 (D-795): it ends at the</text>
-<text x="938.0" y="1591.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">jump box on the firewall, through its cabin side · · ·</text>
-<text x="938.0" y="1608.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22 (D-797): its jump box end a 1/0 lug on the</text>
-<text x="938.0" y="1625.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">cabin-side - post · · · 2026-10-22 (D-801): both ends ring lugs -</text>
-<text x="938.0" y="1642.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the Power Box's black - post, the jump box's cabin - post</text>
-<line x1="30" y1="1851.0" x2="1280" y2="1851.0" stroke="#d0d7de"/>
-<text x="38.0" y="1669.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C15</text>
-<text x="108.0" y="1669.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's + stud's bay end, a 1/0 lug at its base (D-824) -&gt; starter B+ stud, a short lead (D-609); at the swap only this lead changes</text>
-<text x="868.0" y="1669.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="1669.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm - not measured; the jump post's place is the CAD</text>
-<text x="938.0" y="1686.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pass's (Y74) · D-675: 2.74 ft along the Design page's route to</text>
-<text x="938.0" y="1703.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the BP's starter, x1.5 - confirm · · 2026-10-22 (D-793): a quick</text>
-<text x="938.0" y="1720.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plug at the jump box; the starter's B+ stud stays a bolted lug</text>
-<text x="938.0" y="1737.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(10.3 mm) · · · 2026-10-22 (D-795): from the jump box's inboard</text>
-<text x="938.0" y="1754.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">wall on the firewall, a quick plug, to the starter · · ·</text>
-<text x="938.0" y="1771.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22: its jump box end a lug on the bay side's red post</text>
-<text x="938.0" y="1788.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-801) · 2026-10-26 (D-823): its post low in the inboard wall</text>
-<text x="938.0" y="1805.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">above the DRB flange, C17's stacked over it; its lug up the wall</text>
-<text x="938.0" y="1822.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">· 2026-10-27 (D-824): its jump box end a 1/0 lug on the + stud's</text>
-<text x="938.0" y="1839.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bay end, under the cap; the stud's place is Y156's</text>
-<line x1="30" y1="1980.0" x2="1280" y2="1980.0" stroke="#d0d7de"/>
-<text x="38.0" y="1866.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C16</text>
-<text x="108.0" y="1866.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The FRB's black booted 3/8 post on its passenger end (D-801) -&gt; the jump box's - stud's cabin end, a 4 AWG lug - the ground star at the</text>
-<text x="108.0" y="1883.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">firewall (D-796, D-797, D-824)</text>
-<text x="868.0" y="1866.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4</text>
-<text x="938.0" y="1866.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured: 4 AWG as D-677's</text>
-<text x="938.0" y="1883.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground bar lead; lugs 4 AWG M10 (P298), 20 N-m at most on</text>
-<text x="938.0" y="1900.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the post (00-CAR SP-8329) · · 2026-10-22 (D-793): quick plugs at</text>
-<text x="938.0" y="1917.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">both ends: the FRB's ground and the chassis ground point (8</text>
-<text x="938.0" y="1934.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">mm) · · · 2026-10-22 (D-796): to the jump box's - post, not a</text>
-<text x="938.0" y="1951.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">chassis point · · · 2026-10-22: its FRB end a lug on the FRB's</text>
-<text x="938.0" y="1968.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">black post (D-801)</text>
-<line x1="30" y1="2109.0" x2="1280" y2="2109.0" stroke="#d0d7de"/>
-<text x="38.0" y="1995.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C17</text>
-<text x="108.0" y="1995.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's - stud's bay end, a 1/0 lug (D-824) -&gt; the engine block: the bond and cranking return C11 makes through the stud</text>
-<text x="868.0" y="1995.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="938.0" y="1995.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm - not measured: the block's end a bolted lug on a</text>
-<text x="938.0" y="2012.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">block boss by the starter, the box's a 10.3 mm quick plug</text>
-<text x="938.0" y="2029.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-793, D-795) · · · 2026-10-22: its jump box end a lug on the</text>
-<text x="938.0" y="2046.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bay side's black post (D-801) · 2026-10-26 (D-823): its post in</text>
-<text x="938.0" y="2063.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the inboard wall over C15's; its lug forward · 2026-10-27</text>
-<text x="938.0" y="2080.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-824): both ends bolted lugs - the box's on the - stud's bay</text>
-<text x="938.0" y="2097.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end under the cap; no quick plug anywhere (D-801)</text>
-<text x="30.0" y="2133.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">INSIDE THE BOX: EVERY CONNECTION (9, NODE_CONDUCTORS)</text>
-<rect x="30.0" y="2145.0" width="1250.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-<text x="38.0" y="2162.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Id</text>
-<text x="98.0" y="2162.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From</text>
-<text x="528.0" y="2162.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To</text>
-<text x="998.0" y="2162.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">AWG</text>
-<text x="1068.0" y="2162.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Colour</text>
-<text x="1148.0" y="2162.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
-<line x1="30" y1="2215.0" x2="1280" y2="2215.0" stroke="#d0d7de"/>
-<text x="38.0" y="2186.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N185</text>
-<text x="98.0" y="2186.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's cabin end (a Littelfuse JBPT pass-thru stud through the firewall,</text>
-<text x="98.0" y="2203.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">P314)</text>
-<text x="528.0" y="2186.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04's 1/0 lug at the stud's base, in from the Power Box</text>
-<text x="998.0" y="2186.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="1068.0" y="2186.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<text x="1148.0" y="2186.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The stud is the …</text>
-<line x1="30" y1="2259.0" x2="1280" y2="2259.0" stroke="#d0d7de"/>
-<text x="38.0" y="2230.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N186</text>
-<text x="98.0" y="2230.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's cabin end, over C04's lug: the Blue Sea 2151 dual MRBF block</text>
-<text x="98.0" y="2247.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(P313)</text>
-<text x="528.0" y="2230.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF-FRB 80 A -&gt; C03 to the FRB; MRBF-PMU 150 A -&gt; C10 to the PMU-24 (D-803,</text>
-<text x="528.0" y="2247.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-806)</text>
-<text x="998.0" y="2230.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2</text>
-<text x="1068.0" y="2230.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<text x="1148.0" y="2230.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The 2151 on the …</text>
-<line x1="30" y1="2286.0" x2="1280" y2="2286.0" stroke="#d0d7de"/>
-<text x="38.0" y="2274.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N187</text>
-<text x="98.0" y="2274.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's bay end</text>
-<text x="528.0" y="2274.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C15's 1/0 lug at the stud's base -&gt; the starter's B+</text>
-<text x="998.0" y="2274.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="1068.0" y="2274.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<text x="1148.0" y="2274.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The cranking …</text>
-<line x1="30" y1="2330.0" x2="1280" y2="2330.0" stroke="#d0d7de"/>
-<text x="38.0" y="2301.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N188</text>
-<text x="98.0" y="2301.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's bay end, over C15's lug</text>
-<text x="528.0" y="2301.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07's 6 AWG lug over C15's; F18 is the 10 AWG fusible-link section in C07 itself, 150</text>
-<text x="528.0" y="2318.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">mm out from the lug (P328, D-826 §6)</text>
-<text x="998.0" y="2301.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">stud</text>
-<text x="1068.0" y="2301.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<text x="1148.0" y="2301.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The alternator's …</text>
-<line x1="30" y1="2357.0" x2="1280" y2="2357.0" stroke="#d0d7de"/>
-<text x="38.0" y="2345.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N189</text>
-<text x="98.0" y="2345.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07's lug on the + stud's bay end, past its fusible-link section (F18)</text>
-<text x="528.0" y="2345.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07 on to the alternator's B+</text>
-<text x="998.0" y="2345.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">6</text>
-<text x="1068.0" y="2345.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<text x="1148.0" y="2345.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07 6 AWG (D-795, …</text>
-<line x1="30" y1="2384.0" x2="1280" y2="2384.0" stroke="#d0d7de"/>
-<text x="38.0" y="2372.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N190</text>
-<text x="98.0" y="2372.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's bay end</text>
-<text x="528.0" y="2372.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + jump point: a clamp on the stud's top nut, under the cap's red flip lid</text>
-<text x="998.0" y="2372.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">stud</text>
-<text x="1068.0" y="2372.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<text x="1148.0" y="2372.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">No separate jump …</text>
-<line x1="30" y1="2428.0" x2="1280" y2="2428.0" stroke="#d0d7de"/>
-<text x="38.0" y="2399.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N191</text>
-<text x="98.0" y="2399.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The - stud's cabin end (a JBPT pass-thru stud, under a black boot)</text>
-<text x="528.0" y="2399.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C11's 1/0 lug (from the battery's clamp stud) and C16's 4 AWG lug (from the FRB); the</text>
-<text x="528.0" y="2416.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">EMU Black's three power grounds in one ring lug (N133); the APD12's - lead</text>
-<text x="998.0" y="2399.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="1068.0" y="2399.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
-<text x="1148.0" y="2399.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The firewall's star, …</text>
-<line x1="30" y1="2472.0" x2="1280" y2="2472.0" stroke="#d0d7de"/>
-<text x="38.0" y="2443.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N192</text>
-<text x="98.0" y="2443.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The - stud's bay end</text>
-<text x="528.0" y="2443.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C17's 1/0 lug -&gt; the engine block; the - jump point, a clamp on the stud's top nut</text>
-<text x="528.0" y="2460.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">under the cap's black flip lid</text>
-<text x="998.0" y="2443.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
-<text x="1068.0" y="2443.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
-<text x="1148.0" y="2443.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The cranking return …</text>
-<line x1="30" y1="2533.0" x2="1280" y2="2533.0" stroke="#d0d7de"/>
-<text x="38.0" y="2487.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N193</text>
-<text x="98.0" y="2487.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The APD12's + lead (P260), the APD12 on the cabin side's backing plate</text>
-<text x="528.0" y="2487.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's cabin end, under the post's nut over the 2151, through a sealed inline</text>
-<text x="528.0" y="2504.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">10 A fuse (P327) within 100 mm of the stud - the lead carries no current until a load</text>
-<text x="528.0" y="2521.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">dump, and the fuse is for the lead itself (D-826 §6)</text>
-<text x="998.0" y="2487.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">16</text>
-<text x="1068.0" y="2487.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
-<text x="1148.0" y="2487.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Sterling's: light …</text>
-<text x="30.0" y="2557.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
+<text x="938.0" y="1112.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">200-250 A fuse for the 160 A alternator · · 2026-10-22 (D-793 →</text>
+<text x="938.0" y="1129.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-801): a quick plug at the jump box; the alternator's B+ stud</text>
+<text x="938.0" y="1146.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">stays a bolted lug · · · 2026-10-22 (D-795 → D-824): into the</text>
+<text x="938.0" y="1163.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">jump box's inboard wall on the firewall, a 5.7 mm quick plug,</text>
+<text x="938.0" y="1180.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">F18 inside · · · 2026-10-22: its jump box end a lug on the bay</text>
+<text x="938.0" y="1197.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">side's red post to F18 (D-801) · 2026-10-26 (D-823 → D-824): its</text>
+<text x="938.0" y="1214.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">post stands in the posts' angle on the cover's top, outboard</text>
+<text x="938.0" y="1231.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">of the - jump terminal, not in the inboard wall (the wall holds</text>
+<text x="938.0" y="1248.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the DRB flange and the two cranking posts); its lug forward,</text>
+<text x="938.0" y="1265.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the run down the box's front · 2026-10-27 (D-824): its jump</text>
+<text x="938.0" y="1282.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box end a 6 AWG M8 lug on F18's 5191, under the cap - no</text>
+<text x="938.0" y="1299.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">post of its own</text>
+<line x1="30" y1="1491.0" x2="1280" y2="1491.0" stroke="#d0d7de"/>
+<text x="38.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C10</text>
+<text x="108.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's + stud's cabin end -&gt; the 2151's 150 A fuse stud (MRBF-PMU, D-803) -&gt; the PMU-24's stud behind the glovebox, a lug on its</text>
+<text x="108.0" y="1343.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">stud (D-801) (D-731, D-798, D-824)</text>
+<text x="868.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2</text>
+<text x="938.0" y="1326.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured: the PMU-24 sits</text>
+<text x="938.0" y="1343.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">near the FRB behind the glovebox, its place set with the</text>
+<text x="938.0" y="1360.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">harness (D-731). Protected, as C03, by the Class-T in the bin</text>
+<text x="938.0" y="1377.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box - one 2 AWG run on (D-765) · · 2026-10-22 (D-793 → D-801):</text>
+<text x="938.0" y="1394.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">quick plugs at both ends: the FRB's feed out and the PMU-24's</text>
+<text x="938.0" y="1411.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(8 mm) · · · 2026-10-22 (D-796): protected, as C03, by the jump</text>
+<text x="938.0" y="1428.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's 150 A MRBF (MRBF-FRB) now the Class-T is gone · · ·</text>
+<text x="938.0" y="1445.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2026-10-22 (D-798): from the jump box, not the FRB - its jump</text>
+<text x="938.0" y="1462.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box end a lug, its PMU end a quick plug · · · 2026-10-22: its</text>
+<text x="938.0" y="1479.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">PMU end a lug on the PMU-24's own M6 stud (D-801)</text>
+<line x1="30" y1="1671.0" x2="1280" y2="1671.0" stroke="#d0d7de"/>
+<text x="38.0" y="1506.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C11</text>
+<text x="108.0" y="1506.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The Power Box's black booted post (inside, to the battery's - clamp stud, D-803) -&gt; the jump box's - stud's cabin end (D-801, D-824);</text>
+<text x="108.0" y="1523.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">through the stud to C17 and the block - the dedicated cranking return (D-729)</text>
+<text x="868.0" y="1506.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="1506.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured. The only home for</text>
+<text x="938.0" y="1523.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">this conductor: the heavy battery and bond cables live here</text>
+<text x="938.0" y="1540.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">and are bought from here (P062 / P097); grounds holds the</text>
+<text x="938.0" y="1557.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">zone returns (A9, 2026-09-21) · · 2026-10-22 (D-793 → D-801):</text>
+<text x="938.0" y="1574.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">quick plugs at both ends: the Power Box's black and the jump</text>
+<text x="938.0" y="1591.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's ground post (10.3 mm) · · · 2026-10-22 (D-795 → D-824): it</text>
+<text x="938.0" y="1608.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ends at the jump box on the firewall, through its cabin side · ·</text>
+<text x="938.0" y="1625.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">· 2026-10-22 (D-797): its jump box end a 1/0 lug on the</text>
+<text x="938.0" y="1642.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">cabin-side - post · · · 2026-10-22 (D-801): both ends ring lugs -</text>
+<text x="938.0" y="1659.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the Power Box's black - post, the jump box's cabin - post</text>
+<line x1="30" y1="1885.0" x2="1280" y2="1885.0" stroke="#d0d7de"/>
+<text x="38.0" y="1686.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C15</text>
+<text x="108.0" y="1686.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's + stud's bay end, a 1/0 lug at its base (D-824) -&gt; starter B+ stud, a short lead (D-609); at the swap only this lead changes</text>
+<text x="868.0" y="1686.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="1686.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm - not measured; the jump post's place is the CAD</text>
+<text x="938.0" y="1703.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">pass's (Y74) · D-675: 2.74 ft along the Design page's route to</text>
+<text x="938.0" y="1720.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the BP's starter, x1.5 - confirm · · 2026-10-22 (D-793 → D-801): a</text>
+<text x="938.0" y="1737.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">quick plug at the jump box; the starter's B+ stud stays a</text>
+<text x="938.0" y="1754.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">bolted lug (10.3 mm) · · · 2026-10-22 (D-795 → D-824): from the</text>
+<text x="938.0" y="1771.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">jump box's inboard wall on the firewall, a quick plug, to the</text>
+<text x="938.0" y="1788.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">starter · · · 2026-10-22: its jump box end a lug on the bay</text>
+<text x="938.0" y="1805.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">side's red post (D-801) · 2026-10-26 (D-823 → D-824): its post</text>
+<text x="938.0" y="1822.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">low in the inboard wall above the DRB flange, C17's stacked</text>
+<text x="938.0" y="1839.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">over it; its lug up the wall · 2026-10-27 (D-824): its jump box</text>
+<text x="938.0" y="1856.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end a 1/0 lug on the + stud's bay end, under the cap; the</text>
+<text x="938.0" y="1873.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">stud's place is Y156's</text>
+<line x1="30" y1="2014.0" x2="1280" y2="2014.0" stroke="#d0d7de"/>
+<text x="38.0" y="1900.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C16</text>
+<text x="108.0" y="1900.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The FRB's black booted 3/8 post on its passenger end (D-801) -&gt; the jump box's - stud's cabin end, a 4 AWG lug - the ground star at the</text>
+<text x="108.0" y="1917.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">firewall (D-796, D-797, D-824)</text>
+<text x="868.0" y="1900.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">4</text>
+<text x="938.0" y="1900.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm — hand estimate, not measured: 4 AWG as D-677's</text>
+<text x="938.0" y="1917.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">ground bar lead; lugs 4 AWG M10 (P298), 20 N-m at most on</text>
+<text x="938.0" y="1934.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">the post (00-CAR SP-8329) · · 2026-10-22 (D-793 → D-801): quick</text>
+<text x="938.0" y="1951.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">plugs at both ends: the FRB's ground and the chassis ground</text>
+<text x="938.0" y="1968.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">point (8 mm) · · · 2026-10-22 (D-796): to the jump box's - post,</text>
+<text x="938.0" y="1985.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">not a chassis point · · · 2026-10-22: its FRB end a lug on the</text>
+<text x="938.0" y="2002.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">FRB's black post (D-801)</text>
+<line x1="30" y1="2160.0" x2="1280" y2="2160.0" stroke="#d0d7de"/>
+<text x="38.0" y="2029.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C17</text>
+<text x="108.0" y="2029.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The jump box's - stud's bay end, a 1/0 lug (D-824) -&gt; the engine block: the bond and cranking return C11 makes through the stud</text>
+<text x="868.0" y="2029.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="938.0" y="2029.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">confirm - not measured: the block's end a bolted lug on a</text>
+<text x="938.0" y="2046.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">block boss by the starter, the box's a 10.3 mm quick plug</text>
+<text x="938.0" y="2063.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-793 → D-801, D-795 → D-824) · · · 2026-10-22: its jump box</text>
+<text x="938.0" y="2080.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">end a lug on the bay side's black post (D-801) · 2026-10-26</text>
+<text x="938.0" y="2097.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(D-823 → D-824): its post in the inboard wall over C15's; its lug</text>
+<text x="938.0" y="2114.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">forward · 2026-10-27 (D-824): both ends bolted lugs - the</text>
+<text x="938.0" y="2131.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">box's on the - stud's bay end under the cap; no quick plug</text>
+<text x="938.0" y="2148.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">anywhere (D-801)</text>
+<text x="30.0" y="2184.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">INSIDE THE BOX: EVERY CONNECTION (9, NODE_CONDUCTORS)</text>
+<rect x="30.0" y="2196.0" width="1250.0" height="26.0" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="38.0" y="2213.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Id</text>
+<text x="98.0" y="2213.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">From</text>
+<text x="528.0" y="2213.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">To</text>
+<text x="998.0" y="2213.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">AWG</text>
+<text x="1068.0" y="2213.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Colour</text>
+<text x="1148.0" y="2213.0" font-size="11" text-anchor="start" font-weight="700" fill="#1f2328">Note</text>
+<line x1="30" y1="2266.0" x2="1280" y2="2266.0" stroke="#d0d7de"/>
+<text x="38.0" y="2237.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N185</text>
+<text x="98.0" y="2237.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's cabin end (a Littelfuse JBPT pass-thru stud through the firewall,</text>
+<text x="98.0" y="2254.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">P314)</text>
+<text x="528.0" y="2237.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C04's 1/0 lug at the stud's base, in from the Power Box</text>
+<text x="998.0" y="2237.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="1068.0" y="2237.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<text x="1148.0" y="2237.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The stud is the …</text>
+<line x1="30" y1="2310.0" x2="1280" y2="2310.0" stroke="#d0d7de"/>
+<text x="38.0" y="2281.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N186</text>
+<text x="98.0" y="2281.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's cabin end, over C04's lug: the Blue Sea 2151 dual MRBF block</text>
+<text x="98.0" y="2298.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">(P313)</text>
+<text x="528.0" y="2281.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">MRBF-FRB 80 A -&gt; C03 to the FRB; MRBF-PMU 150 A -&gt; C10 to the PMU-24 (D-803,</text>
+<text x="528.0" y="2298.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">D-806)</text>
+<text x="998.0" y="2281.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">2</text>
+<text x="1068.0" y="2281.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<text x="1148.0" y="2281.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The 2151 on the …</text>
+<line x1="30" y1="2337.0" x2="1280" y2="2337.0" stroke="#d0d7de"/>
+<text x="38.0" y="2325.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N187</text>
+<text x="98.0" y="2325.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's bay end</text>
+<text x="528.0" y="2325.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C15's 1/0 lug at the stud's base -&gt; the starter's B+</text>
+<text x="998.0" y="2325.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="1068.0" y="2325.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<text x="1148.0" y="2325.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The cranking …</text>
+<line x1="30" y1="2381.0" x2="1280" y2="2381.0" stroke="#d0d7de"/>
+<text x="38.0" y="2352.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N188</text>
+<text x="98.0" y="2352.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's bay end, over C15's lug</text>
+<text x="528.0" y="2352.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07's 6 AWG lug over C15's; F18 is the 10 AWG fusible-link section in C07 itself, 150</text>
+<text x="528.0" y="2369.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">mm out from the lug (P328, D-826 §6)</text>
+<text x="998.0" y="2352.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">stud</text>
+<text x="1068.0" y="2352.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<text x="1148.0" y="2352.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The alternator's …</text>
+<line x1="30" y1="2408.0" x2="1280" y2="2408.0" stroke="#d0d7de"/>
+<text x="38.0" y="2396.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N189</text>
+<text x="98.0" y="2396.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07's lug on the + stud's bay end, past its fusible-link section (F18)</text>
+<text x="528.0" y="2396.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07 on to the alternator's B+</text>
+<text x="998.0" y="2396.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">6</text>
+<text x="1068.0" y="2396.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<text x="1148.0" y="2396.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C07 6 AWG (D-795 → …</text>
+<line x1="30" y1="2435.0" x2="1280" y2="2435.0" stroke="#d0d7de"/>
+<text x="38.0" y="2423.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N190</text>
+<text x="98.0" y="2423.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's bay end</text>
+<text x="528.0" y="2423.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + jump point: a clamp on the stud's top nut, under the cap's red flip lid</text>
+<text x="998.0" y="2423.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">stud</text>
+<text x="1068.0" y="2423.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<text x="1148.0" y="2423.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">No separate jump …</text>
+<line x1="30" y1="2479.0" x2="1280" y2="2479.0" stroke="#d0d7de"/>
+<text x="38.0" y="2450.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N191</text>
+<text x="98.0" y="2450.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The - stud's cabin end (a JBPT pass-thru stud, under a black boot)</text>
+<text x="528.0" y="2450.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C11's 1/0 lug (from the battery's clamp stud) and C16's 4 AWG lug (from the FRB); the</text>
+<text x="528.0" y="2467.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">EMU Black's three power grounds in one ring lug (N133); the APD12's - lead</text>
+<text x="998.0" y="2450.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="1068.0" y="2450.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
+<text x="1148.0" y="2450.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The firewall's star, …</text>
+<line x1="30" y1="2523.0" x2="1280" y2="2523.0" stroke="#d0d7de"/>
+<text x="38.0" y="2494.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N192</text>
+<text x="98.0" y="2494.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The - stud's bay end</text>
+<text x="528.0" y="2494.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">C17's 1/0 lug -&gt; the engine block; the - jump point, a clamp on the stud's top nut</text>
+<text x="528.0" y="2511.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">under the cap's black flip lid</text>
+<text x="998.0" y="2494.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">1/0</text>
+<text x="1068.0" y="2494.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">BLK</text>
+<text x="1148.0" y="2494.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The cranking return …</text>
+<line x1="30" y1="2584.0" x2="1280" y2="2584.0" stroke="#d0d7de"/>
+<text x="38.0" y="2538.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">N193</text>
+<text x="98.0" y="2538.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The APD12's + lead (P260), the APD12 on the cabin side's backing plate</text>
+<text x="528.0" y="2538.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">The + stud's cabin end, under the post's nut over the 2151, through a sealed inline</text>
+<text x="528.0" y="2555.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">10 A fuse (P327) within 100 mm of the stud - the lead carries no current until a load</text>
+<text x="528.0" y="2572.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">dump, and the fuse is for the lead itself (D-826 §6)</text>
+<text x="998.0" y="2538.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">16</text>
+<text x="1068.0" y="2538.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">RED</text>
+<text x="1148.0" y="2538.0" font-size="11" text-anchor="start" font-weight="400" fill="#1f2328">Sterling's: light …</text>
+<text x="30.0" y="2608.0" font-size="10" text-anchor="start" font-weight="400" fill="#57606a">Solid wire: live. Dashed: run and capped. #12 / #16 / #20: a circular's contact size. Nothing here is measured (R11). Generated by rx7.py diagrams from the record - do not edit.</text>
 </svg>

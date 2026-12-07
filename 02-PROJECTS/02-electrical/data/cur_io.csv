@@ -1,7 +1,7 @@
 id,chip,pin,net,serves,ref,part,firmware,follows,note
 U1 OUT1,U1,,LED_WINK_L,wink left face,LED1,P274,LQ_WINK_L,"the dash level (soft) with the lights on, dark by day; full while the wink is held (D-721 tag 8)","green 0603, true green (D-752)"
 U1 OUT2,U1,,LED_WINK_R,wink right face,LED2,P274,LQ_WINK_R,"the dash level (soft) with the lights on, dark by day; full while the wink is held (D-721 tag 8)","green 0603, true green (D-752)"
-U1 OUT3,U1,,LED_HATCH,hatch release key's own LED,SW1,P199,LQ_HATCH,"the dash level (soft) with the lights on, dark by day; full while pressed (D-721 tag 8)","the TLL62AW's white LED behind the cap's emerald window (D-722, D-752); was a board LED before D-722"
+U1 OUT3,U1,,LED_HATCH,hatch release key's own LED,SW1,P199,LQ_HATCH,"the dash level (soft) with the lights on, dark by day; full while pressed (D-721 tag 8)","the TLL62AW's white LED behind the cap's emerald window (D-722 → D-759, D-752); was a board LED before D-722 → D-759"
 U1 OUT4,U1,,LED_FUEL,fuel-door release key's own LED,SW2,P199,LQ_FUEL_DOOR,"the dash level (soft) with the lights on, dark by day; full while pressed (D-721 tag 8)",as OUT3
 U1 OUT5,U1,,,-,,,,,spare; lights.h writes 0; OUT5 was the mirror's before Y62
 U1 OUT6,U1,,LED_HAZARD,hazard red triangle,LED6,P274,LQ_HAZARD,"dull red by day, soft red with the lights on; while latched it flashes bright red in step with the PMU's flasher (D-589, D-721 tag 7)",APT1608SURCK red

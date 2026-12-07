@@ -4,8 +4,8 @@ BI02,bp,"Timing belt, tensioner, idler, water pump, cam and crank seals",replace
 BI03,bp,"Front engine cover, timing covers, crank pulley",keep,,Cleaned; pulley checked for wobble,,W6
 BI04,bp,Cam angle sensor (CAS) on the intake cam's rear,keep,"It is the engine's trigger: the EMU Black reads it (SGT and SGC signals, S-623 tests with codes)",Its pin-out and pattern go to BP05,A 1996-97 BP adds a crank sensor at the crank pulley - which year is BP01,W6
 BI05,bp,Engine harness pieces and their cut pigtails,replace,The ECU and harness stay in the electrical project; the new leg is BP05,The pigtails are saved for their connector bodies,,W6
-BI06,bp,Alternator (Miata),replace,"D-641: the BP's own alternator until the luxury loads (the FD 100 A of D-633 is RK10's fallback); the 160 A unit at W9 (AC03, D-855)",AC03,The Miata unit is kept as a spare or sold,W6
-BI07,bp,"Power-steering pump, its bracket and belt",provision,"Luxury's power steering (04-luxury C12, D-636)","Kept and plumbed at W6 to the power steering box fitted at the chassis overhaul (chassis D-856, luxury D-835)",,W9
+BI06,bp,Alternator (Miata),replace,"D-641: the BP's own alternator until the luxury loads (the FD 100 A of D-633 → D-641 is RK10's fallback); the 160 A unit at W9 (AC03, D-855 → D-892)",AC03,The Miata unit is kept as a spare or sold,W6
+BI07,bp,"Power-steering pump, its bracket and belt",provision,"Luxury's power steering (04-luxury C12, D-636)","Kept and plumbed at W6 to the power steering box fitted at the chassis overhaul (chassis D-856 → D-898, luxury D-835)",,W9
 BI08,bp,"A/C compressor, its bracket and belt",provision,"Luxury's A/C on the belt compressor (D-850, supersedes D-832)","Kept mounted at W6; its hoses, condenser, drier and charge at W9; the ECU switches the clutch (D-489)",,W9
 BI09,bp,Starter,check,If on the engine (BP01) it is kept,Its cable and solenoid wire are the electrical project's,,W6
 BI10,bp,Engine mount brackets (the arms bolted to the block),keep,Their bolt holes and faces are what DS07's adapter plates bolt to,DS07,Measured at BD15,W6

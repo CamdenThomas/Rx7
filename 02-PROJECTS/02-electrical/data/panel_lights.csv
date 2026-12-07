@@ -1,5 +1,5 @@
 id,lights,led,part,where,follows,note
-OUT1,rear defog key,"the TLL62AW's white LED behind the cap's emerald window (D-751, D-752)'s stem LED, one",P272,"the key grid, top left",its symbol at the backlight level with the lights on; full while the rear defogger runs (O4 in a fresh 0x120),channel kept from D-380's board
+OUT1,rear defog key,"the TLL62AW's white LED behind the cap's emerald window (D-751, D-752)'s stem LED, one",P272,"the key grid, top left",its symbol at the backlight level with the lights on; full while the rear defogger runs (O4 in a fresh 0x120),channel kept from D-380 → D-492's board
 OUT2,mirror defog key,"the TLL62AW's white LED behind the cap's emerald window (D-751, D-752)'s stem LED, one",P272,"the key grid, top right",backlight with the lights on; full while the mirror heat runs,
 OUT3,-,,,,unused,spare
 OUT4,fan-mode key,"the TLL62AW's white LED behind the cap's emerald window (D-751, D-752)'s stem LED, one",P272,"the key grid, bottom left",backlight with the lights on; full while the centre knob sets the mode,

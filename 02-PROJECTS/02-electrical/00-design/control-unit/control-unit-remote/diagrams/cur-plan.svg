@@ -2,14 +2,14 @@
 <title>Control Unit Remote - plan sheet</title>
 <rect width="100%" height="100%" fill="#fff"/>
 <text x="30.0" y="40.0" font-size="20" text-anchor="start" font-weight="700" fill="#1f2328">CONTROL UNIT REMOTE · PLAN SHEET</text>
-<text x="30.0" y="64.0" font-size="12" text-anchor="start" font-weight="400" fill="#57606a">State: drawn.  Rulings: D-586 D-597 D-598 D-602 D-604 D-615 D-721 D-722 D-727 D-751.  Part folder: 00-design/control-unit/control-unit-remote/</text>
+<text x="30.0" y="64.0" font-size="12" text-anchor="start" font-weight="400" fill="#57606a">State: drawn.  Rulings: D-586 D-597 D-598 D-602 D-604 D-615 D-721 D-722 → D-759 D-727 D-751.  Part folder: 00-design/control-unit/control-unit-remote/</text>
 <text x="30.0" y="100.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">WHERE IT SITS</text>
 <text x="30.0" y="118.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">right of the steering wheel, high beside the DU (D-586), in a cut-out in the rebuilt dash with nothing</text>
 <text x="30.0" y="136.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">showing but its face (D-721)</text>
 <text x="670.0" y="100.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">NOTE</text>
-<text x="670.0" y="118.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Drawn at Y71 (D-615): the CUR board and the CUR's mock-up. Brought to D-721, D-722 and D-751 at Y106:</text>
-<text x="670.0" y="136.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the DT 12, the hidden fixing, the chosen parts, the emerald lights; the board and the model follow at</text>
-<text x="670.0" y="154.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Y107-Y113. Every part a maker's number until bought (R11); the space right of the wheel is unmeasured</text>
+<text x="670.0" y="118.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">Drawn at Y71 (D-615): the CUR board and the CUR's mock-up. Brought to D-721, D-722 → D-759 and D-751</text>
+<text x="670.0" y="136.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">at Y106: the DT 12, the hidden fixing, the chosen parts, the emerald lights; the board and the model follow</text>
+<text x="670.0" y="154.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">at Y107-Y113. Every part a maker's number until bought (R11); the space right of the wheel is unmeasured</text>
 <text x="30.0" y="182.0" font-size="10" text-anchor="start" font-weight="700" fill="#57606a">WHAT IT HOLDS</text>
 <text x="30.0" y="200.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">the CUR board (rev 2.00, fab B: D-615, D-722, D-759): the hazard (E-Switch TL2230EEF140, latching), both winks (TL2230OAF140), the hatch and fuel-door keys (APEM TLL62, white LED behind emerald caps, D-751), the</text>
 <text x="30.0" y="218.0" font-size="12" text-anchor="start" font-weight="400" fill="#1f2328">4-way mirror control (ALPS SKRHABE010), the 9.5 mm screen-knob encoder (ALPS EC09E1524417, D-759); an IS31FL3218 for the lights (five 525 nm green, one red, D-751) and a PCA9555 on its own 3.3 V regulator so</text>
