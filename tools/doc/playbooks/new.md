@@ -12,6 +12,6 @@ each given the `seq` of its place in the one working order. Read the boundary fi
 any sibling table that looks like a hand-over — then raise the opening blocks (every call
 only he can make, easiest first; never one that depends on research you have not done)
 and the first work rows in the Process, his with their briefs and steps, and its opening decision in
-its own `decisions.csv` with his words. From the app, "New project" arrives as a run whose prompt carries
-his name and goal, or from the phone as an inbox row `kind=project` in `00-CAR` (target =
-the name, text = the goal); delete that row once the area exists.
+its own `decisions.csv` with his words. A new project is asked for in chat, with its name and
+goal; one the app still saved as an inbox row `kind=project` in `00-CAR` (target = the name,
+text = the goal) is done the same way, and that row deleted once the area exists.

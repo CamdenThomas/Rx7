@@ -10,9 +10,9 @@ Process keeps the work - how it gets there - so a task has one home and is done 
   AP app, and PR the Process's own rows); a new project takes a new one. `work.project` names the area whose data the row
   serves, and `check` holds the id's prefix to it. A step is `<work id>.<nn>`: `EN.CP21.03`.
 - **Prose keeps the project's own ids.** A note, brief or step written before 2026-10-29 says
-  `CP21`; inside its project that is `EN.CP21`, and the app reads it so.
-- **A project's TODO is the Process filtered to its rows**; the app's Process page is the whole
-  list with each row's project named.
+  `CP21`; inside its project that is `EN.CP21`, and read so.
+- **A project's TODO is the Process filtered to its rows**; `rx7.py status` prints READY across
+  the whole list with each row's project named.
 
 **The waves** (`01-PROCESS waves`, D-879, D-885) are fourteen outcomes in order and a tools
 lane, read in the row order of `waves`: W1 Measure (the car whole); then **stage 1, running
@@ -80,11 +80,12 @@ holds:
   numbered item per line), `expect`, `caution`.
 
 `check` refuses an open row of his without both. Add a row of his and you write both in the
-same pass; change a table a step quotes and you rewrite that step. The app shows the brief and
-the steps, ticks each step on the device only, and takes his answer - done, a value or a
-choice, or **Later** (`work.later` stamps the day; Bring back clears it) or **Not worth it**
-(the row is dropped, his words kept in the note). His answers to work rows land in the
-Process's inbox, and `rx7.py apply` sets all of these by rule.
+same pass; change a table a step quotes and you rewrite that step. The brief and the steps are
+what you walk him through in chat at the job (D-907). He answers in chat - done, a value or a
+choice, or **Later** (`work.later` stamps the day; bringing it back clears it) or **Not worth
+it** (the row is dropped, his words kept in the note) - and the build playbook sets the row,
+his words in its note. Until AP.RT1 retires the app's Process screen, an answer it still saves
+to the Process's inbox is set by `rx7.py apply` by rule.
 
 Rows are edited with `rx7.py get` / `set` / `add` like any other. The per-stage Python writers
 the engine and electrical used before the Process are archived

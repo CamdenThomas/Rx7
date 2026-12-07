@@ -10,10 +10,12 @@ for.
 2. For each part, find one **primary** and one **runner-up**. Each gets real listings with
    prices, the numbers that meet the parts row's spec, why, honest drawbacks, a confidence,
    and what must still be confirmed (R11: a fit nobody has measured is `confirm`). Add them to
-   `picks`, with the primary `proposed` and the runner-up `reserve`. The app shows every
-   `proposed` pick as a question at once; there is nothing else to write.
+   `picks`, with the primary `proposed` and the runner-up `reserve`. At the end of the run every
+   `proposed` pick is put to him in chat as a choice question (CLAUDE.md §4): yes, the
+   runner-up, or no; there is nothing else to write.
 3. He answers any, some or all, whenever he likes: `yes`, `no` with a reason, or a question.
-4. When answers are in the inbox (`kind=pick`), read every one before touching anything.
+4. When he has answered (in chat, or a `kind=pick` row the app still saved to an inbox), read
+   every answer before touching anything.
    Classify each the way the apply playbook does:
    - A **yes** makes the pick `accepted`. The yeses in one pass become one decision naming
      each product, and each parts row is updated (`spec` names the product, the prices,
@@ -23,5 +25,5 @@ for.
    - A **question or an unclear answer** leaves it `proposed`. Answer the question in the
      next suggestion for that part (its `why` or `confirm`), or sharpen the pick.
 
-   His words go in `picks.said`, verbatim, every time. Then delete exactly the inbox rows
-   whose verdict and words are saved.
+   His words go in `picks.said`, verbatim, every time. Then delete exactly the inbox rows, if
+   any, whose verdict and words are saved.

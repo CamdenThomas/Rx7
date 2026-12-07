@@ -1,13 +1,15 @@
 # The record, in full (was CLAUDE.md §1)
 
-**There are no pages (D-405).** Blocks, his answers, parts picks, the TODO lists and every
-decision live in the record, and **the Rx7 app** (`02-APP/app`, a desktop app and an Android
-app) is how he reads and answers them. Do not write a Markdown page for him to read or to type
-in: not a TODO, not an index, not a summary, not a spec sheet. What was `BLOCKS.md`,
-`PICKS.md`, `DECISIONS.md` and each `TODO.md` is now a screen in the app, computed from the
-record every time it is shown. The app keeps no fact of its own, reads the record only through
-`rx7.py export` (JSON), and writes only his answers, only through `rx7.py answer` (or, on the
-phone, the same function). Nothing in it gates a commit.
+**There are no pages (D-405).** Blocks, parts picks, the work list and every decision live in
+the record; he answers them in chat with you (D-907), put to him as choice questions (CLAUDE.md
+§4), and **the Rx7 app** (`02-APP/app`) is the car's own manual (D-908). Do not write a
+Markdown page for him to read or to type in: not a TODO, not an index, not a summary, not a
+spec sheet. What was `BLOCKS.md`, `PICKS.md`, `DECISIONS.md` and each `TODO.md` is the record
+itself, read through `rx7.py status`, `blocks` and `sql`. The app keeps no fact of its own,
+reads the record only through `rx7.py export` (JSON), and writes only the car's drives and his
+notes, only through `rx7.py answer` (or, on the phone, the same function); until AP.RT1
+retires its build screens, an answer it still saves is applied like one given in chat. Nothing
+in it gates a commit.
 
 **The Manual (D-417)** is the app's view of `00-CAR` as the car is now. `rx7.py export`
 computes it (`manual`). It shows only backed facts: a row still saying `confirm` in a shown
@@ -51,14 +53,14 @@ where a label touches a label or sits on a wire (rc 2). Fix that in the layout c
 by loosening the check. `00-design/harness/diagrams/README.md` holds the method and the options
 kept in reserve.
 
-**The work list is the Process's `work` table (`01-PROCESS`, D-878), and the app shows it** -
-whole on the Process page, filtered to one project in that project's TODO: what can start
-today, then every row in the one working order (`seq`), wave by wave, each with its note. It has **no boxes to tick** for anyone but
-him, and his ticks are answers (§4): `work.reply` says how he answers his row — `check`
+**The work list is the Process's `work` table (`01-PROCESS`, D-878)** - whole, or filtered to
+one project as that project's TODO: what can start today (`rx7.py status`), then every row in the
+one working order (`seq`), wave by wave, each with its note. It has **no boxes to tick** for anyone but
+him, and his ticks are answers (§4), given in chat: `work.reply` says what his answer is — `check`
 (done), `value` (a measurement in `work.unit`) or `choice` (one of `work.choices`, split on
-`|`). His answer arrives in the Process's `inbox`; `rx7.py apply` sets the wordless ones (`work.result`
-holds what he said; `work.settles` names the rows a choice flips, or the PT ids in the item
-do), and the build playbook files the rest. The ids, the waves and the order are
+`|`). The build playbook sets the row (`work.result` holds what he said; `work.settles` names
+the rows a choice flips, or the PT ids in the item do); an answer the app still saves to the
+Process's `inbox` is set by `rx7.py apply` by rule. The ids, the waves and the order are
 `rx7.py doc work`.
 
 **Exit codes are the only signal anything may branch on.**
@@ -93,10 +95,10 @@ rx7.py find TEXT [-p AREA] [--word] [--limit N]   search every cell, with snippe
 rx7.py new AREA "title" [col=val ...]    reserve the next D- (body=@file writes its text)
 rx7.py block -p AREA title= ask= why= options= recommend= stops=   raise a block (§4)
 rx7.py blocks [--answered]               open blocks; --answered: those with an answer waiting
-rx7.py inbox [-p AREA]                   his answers waiting to be applied, his words in full
+rx7.py inbox [-p AREA]                   what waits in the inbox (drives, app answers), his words in full
 rx7.py apply [-p AREA]                   set the answers with one right answer; name the rest
-rx7.py answer AREA TARGET --device D ... save one of his answers (the app calls this)
-rx7.py export --out F | --stdout         everything the app shows, as JSON
+rx7.py answer AREA TARGET --device D ... save a drive or a note (the app calls this)
+rx7.py export --out F | --stdout         everything the record holds, as JSON (the Manual reads it)
 rx7.py diagrams                          regenerate each harness leg's pin ladder (A) and route map (B)
 rx7.py picks [-p AREA]                   where every parts pick stands
 rx7.py cites [--table T]                 advisory: prose cites that no longer resolve, grouped

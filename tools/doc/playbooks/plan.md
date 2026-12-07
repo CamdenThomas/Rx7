@@ -11,8 +11,8 @@ so it is a block. Every task is a row of the Process (`01-PROCESS` work, D-878):
 for a project takes that project's READY rows, which `status` lists under it; a run named for
 the Process takes them in the one working order.
 
-1. `status`. If any answer is in the inbox, run the apply playbook first — an answer can
-   change how an earlier work item should be done.
+1. `status`. If he has answered anything in chat, or an answer waits in the inbox, run the
+   apply playbook first — an answer can change how an earlier work item should be done.
 2. Take the first agent row in **READY** — `status` prints it. Never the next row in file
    order, and never a BLOCKED one. **READY empty is a report, not permission to take
    something else**: say what is holding the queue and stop.

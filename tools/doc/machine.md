@@ -3,7 +3,7 @@
 **One tree, two desks and a phone, synced only through GitHub (D-454, 2026-10-08).** The
 tree is a clone of `github.com/CamdenThomas/Rx7` (private since 2026-10-17; the phone's token reads and writes) on each machine; nothing moves
 between them any other way, which is why every run starts with `git pull --rebase` (§0) and
-ends with a push. The remote is the backup and the phone app's way in (D-403). Any
+ends with a push. The remote is the backup and the app's way in for the drives and his notes (D-403, D-907). Any
 instruction, script or path that assumes Windows (`C:\…`, `.bat`, `.ps1`, `.exe`,
 w64devkit) is stale; so is "the one Fedora machine" — that was true from 2026-09-22 to
 2026-10-08.
@@ -38,8 +38,10 @@ job. If you need to know how something used to read, the archive is where it liv
 v2's rendered pages, its Stop hook that grepped its own output, and its picky answer regex
 that once lost a whole answering session are why R3 and R9 read the way they do.
 
-**The visual layer is the Rx7 app, `02-APP`** (D-399 → D-405; not a project since D-428). It is
-a view and an input over the record that keeps no fact of its own. Nothing else grows a view.
+**The visual layer is the Rx7 app, `02-APP`** (D-399 → D-405; not a project since D-428): since
+D-907 the car's own manual and nothing else - the build side (blocks, picks, the work list, runs)
+is answered in chat. It is a view over the record that keeps no fact of its own; its only input
+is the car's drives and his notes. Nothing else grows a view.
 The generated files are only the harness-leg drawings in
 `02-PROJECTS/02-electrical/00-design/harness/diagrams/` and the boxes' plan sheets (D-385, D-613). The one hand-drawn exception is the
 CAD under `02-PROJECTS/02-electrical/00-design/`: the KiCad projects for the DU and CU carriers
