@@ -1,8 +1,8 @@
 key,value
 name,05-chassis
 kind,mechanical
-goal,"The chassis under the car, done once while it is apart for the engine swap: the steering box's sector shaft (00-CAR K-004, planned P-004), the rear compliance links with a confirmed procedure (K-006), the rear suspension's bushings and the rest of the bushing overhaul from the parts he already has (K-005, P-003) - what the engine project does not already open up (the idler arm and the front bushings are its M32 and SU01); the rear discs stay with the turbo stage (P-005, P-010); and, since luxury D-527 (04.11 b), the wheels, tyres, suspension and brakes of the finished car (A07-A09)"
-phase,PROPOSED
+goal,"The chassis of the finished car, done once while the car is apart: route (b), 5x114.3 all round (D-881 → D-898) - the FB front kept on FC hubs and brakes with longer arms and tie rods, the full-width Explorer 8.8 with 3.73 and a Traction-Lok on the FB's links and a Watts link, the GSL-SE power box on the FB's rail from stage 1; the kept front and links rebuilt with the bushing and wear-point parts in hand (00-CAR P-003); brakes for loaded descents, one wheel and tyre size all round for a square stance, a winter set and a spare (D-898, D-899)"
+phase,PLANNING
 opened,2026-10-18
 icon,wrench
 title,Chassis

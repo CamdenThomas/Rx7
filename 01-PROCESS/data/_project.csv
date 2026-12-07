@@ -1,7 +1,7 @@
 key,value
 name,01-PROCESS
 kind,process
-goal,"Every task of every project, in one working order from the car as it stands to the finished car: nine waves by outcome - teardown, scan and prove, the shell, the rolling chassis, runs and drives, road legal, the turbo, margin and power, finished - and a tools lane for the app. The projects keep the data (what the car will be); the Process keeps the work (how it gets there), so a task has one home and is done once (00-CAR D-877)"
+goal,"Every task of every project, in one working order from the car as it stands to the finished car: W1 Measure, then stage 1 - S1 Swap prep and bench, S2 Swap, S3 Prove - then W2 Teardown, W3 Design, W4 Mock-up and metal, W5 Paint and the bench, W6 Rolling chassis, W7 Runs and drives, W8 Road legal, W9 Turbo, W10 Margin and power, W11 Finished, and a tools lane. The projects keep the data (what the car will be); the Process keeps the work (how it gets there), so a task has one home and is done once (D-878, D-879 → D-885)"
 phase,BUILDING
 opened,2026-10-29
 icon,route
