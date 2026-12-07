@@ -105,7 +105,7 @@ export interface WorkRow {
   area: string;
   /** the project whose data it serves - its TODO tab is this filter */
   project: string;
-  /** its wave (01-PROCESS waves): W1 to W9, or TL for the tools lane */
+  /** its wave (01-PROCESS waves): W1, S1-S3, W2-W11, or TL for the tools lane */
   wave: string;
   zone?: string;
   id: string;

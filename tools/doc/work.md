@@ -34,8 +34,9 @@ order): an outcome cannot depend on one that comes after it. A row that needs so
 later wave belongs to that wave, or its gate is wrong. Each wave has a preparation row, `PR.Pnn`
 (`PR.PS1`-`PR.PS3` for stage 1): every part, tool, rental and booking its briefs name in hand, its
 confirms settled, its rows rewritten from what came before; it gates the wave's first rows of
-his and waits on the last rows of the wave before. The engine's and electrical's data
-(`parts.wave`, `bp_items`, `ecu_pins`, `dream`) name the same waves. Decisions before D-879 use
+his and waits on the last rows of the wave before. The engine's, electrical's and luxury's data
+(`parts.wave`, `bp_items`, `ecu_pins`, `dream`, luxury's `interior.wave`) name the same waves; luxury's own
+install stages S0-S11 are retired (D-911). Decisions before D-879 use
 older numbers: D-878's table maps the projects' own waves to its nine, D-879's maps those nine to
 the eleven W-waves; D-885 inserted S1-S3 without renumbering them.
 
