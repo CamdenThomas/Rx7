@@ -576,19 +576,19 @@ The second time: done first at stage 1 as EN.ST12 (S2); the parts carried over f
 EN.ST12,A clutch pedal is in the car beside the brake.,"Driver's footwell, the car on the lot",2-3 h,"Sockets
 Flashlight",CL02,,"From a 1981-85 FB 5-speed: the bracket or the clutch pedal, the longer pivot bolt and spacers, the clutch switch [parts CL02]
 The space left of the brake was measured at M24 [M24]
-Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.CP41 at W6 [D-892]",The pedal pivots freely and returns.,,Done.,CP42 mounts the master to it; the start interlock's clutch switch is electrical Y81.,Not possible with a manual gearbox.
+Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.CP41 at W6 [D-892]",The pedal pivots freely and returns.,,Done.,EN.ST13 mounts the master to it; the start interlock's clutch switch is electrical Y81.,Not possible with a manual gearbox.
 EN.CP42,"The clutch master is bolted to the firewall, its rod on the pedal.",Firewall and footwell,1 h,Sockets,CL03,,"Master bore 15.87 mm for the factory ratio with the Miata slave [00-CAR SP-1911, SP-1912]
 The FB pedal must push the master at least about 19.6 mm (BP10) [BP10]
 The second time: done first at stage 1 as EN.ST13 (S2); the parts carried over from it are boxed at W2 (EN.CP62) [D-892]","Bolted on, rod clipped to the pedal, free play present.",,"Done; the measured push in mm, if you checked it.",CP05 runs the line from it.,Not possible.
 EN.ST13,"The clutch master is bolted to the firewall, its rod on the pedal.","Driver's footwell, the car on the lot",1 h,Sockets,CL03,,"Master bore 15.87 mm for the factory ratio with the Miata slave [00-CAR SP-1911, SP-1912]
 The FB pedal must push the master at least about 19.6 mm (BP10) [BP10]
-Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.CP42 at W6 [D-892]","Bolted on, rod clipped to the pedal, free play present.",,"Done; the measured push in mm, if you checked it.",CP05 runs the line from it.,Not possible.
+Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.CP42 at W6 [D-892]","Bolted on, rod clipped to the pedal, free play present.",,"Done; the measured push in mm, if you checked it.",EN.ST14 runs the line from it.,Not possible.
 EN.CP05,"The clutch line is routed and clipped, ready to connect at IN11.",Bay and under the car,1 h,,CL04,,"DR02 routed every line away from the exhaust [DR02]
 The line's end threads were read off the master and slave [BP10]
 The second time: done first at stage 1 as EN.ST14 (S2); the parts carried over from it are boxed at W2 (EN.CP62) [D-892]","Line routed and clipped, its end capped at the slave's place.",,Done.,IN11 connects and bleeds it.,Not possible.
-EN.ST14,"The clutch line is routed and clipped, ready to connect at IN11.","Bay and under the car, on the lot",1 h,,CL04,,"DR02 routed every line away from the exhaust [DR02]
+EN.ST14,"The clutch line is routed and clipped, ready to connect at EN.ST35.","Bay and under the car, on the lot",1 h,,CL04,,"DR02 routed every line away from the exhaust [DR02]
 The line's end threads were read off the master and slave [BP10]
-Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.CP05 at W6 [D-892]","Line routed and clipped, its end capped at the slave's place.",,Done.,IN11 connects and bleeds it.,Not possible.
+Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.CP05 at W6 [D-892]","Line routed and clipped, its end capped at the slave's place.",,Done.,EN.ST35 connects and bleeds it.,Not possible.
 EN.CP43,"The Walbro 450 E85 (F90000267) hangs in the tank in its hanger, sealed.","Bench, outside",2-3 h,"Hole saw or the opening as it is
 Drill
 Files
@@ -601,7 +601,7 @@ Sockets",,,"Refit in reverse: hoses onto the fittings, then the filler hose [00-
 The second time: done first at stage 1 as EN.ST16 (S2); the parts carried over from it are boxed at W2 (EN.CP62) [D-892]","The tank up, bands tight, filler and vent hoses on.",,Done.,CP44 joins the new lines to it.,Not possible.
 EN.ST16,"The tank is back in, its bands tight, the vent and filler hoses on.","Under the rear, on the lot",1 h,"Jack
 Sockets",,,"Refit in reverse: hoses onto the fittings, then the filler hose [00-CAR PR-071.07, PR-071.08]
-Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.CP47 at W6 [D-892]","The tank up, bands tight, filler and vent hoses on.",,Done.,CP44 joins the new lines to it.,Not possible.
+Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.CP47 at W6 [D-892]","The tank up, bands tight, filler and vent hoses on.",,Done.,EN.ST17 joins the new lines to it.,Not possible.
 EN.CP44,"The new 3/8 in feed and 5/16 in return run from the tank to the bay, clipped.",Under the car,3 h,"Line cutter
 Clips",FP03 FP04 FP06,,"New lines end to end; the FB's steel pipes come out (D-646) [parts FP03, FP04]
 DR02 routed them away from the exhaust, 25 mm minimum from it [DR02, CD06]
@@ -610,7 +610,7 @@ EN.ST17,"The new 3/8 in feed and 5/16 in return run from the tank to the bay, cl
 Clips",FP03 FP04 FP06,,"New lines end to end; the FB's steel pipes come out (D-646) [parts FP03, FP04]
 EN.DR02 routed them away from the exhaust, 25 mm minimum [EN.DR02, EN.CD06]
 They come off at the teardown (EN.CP62) and go back on the painted floor at W6 (EN.CP44): mark each clip's place with paint pen so the second fit is a copy [D-892]
-Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.CP44 at W6 [D-892]","Both lines in, clipped every 300 mm, capped at the bay end.",,Done.,IN08 joins them at the rail.,Not possible.
+Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.CP44 at W6 [D-892]","Both lines in, clipped every 300 mm, capped at the bay end.",,Done.,EN.ST23 joins them at the rail.,Not possible.
 EN.CP49,The radiator and its shroud with the fans are mounted in the bay.,The bay,2 h,Sockets,CO01 CO02,,"The radiator may move forward into the 254 mm ahead of it (D-654) [BP07]
 The shroud's two 12 in fans on their own relay and fuse (D-468, HO02, D-859); their current is measured on the bench for the fuse [parts CO02]
 The pressure cap stays on the radiator; the recovery bottle goes in the left bumper corner (D-847, provisional) [BP07]
@@ -618,7 +618,7 @@ The second time: done first at stage 1 as EN.ST15 (S2); the parts carried over f
 EN.ST15,The radiator and its shroud with the fans are mounted in the bay.,The bay,2 h,Sockets,CO01 CO02,,"The radiator may move forward into the 254 mm ahead of it (D-654); at stage 1 it sits in the FB's own support where EN.CD06 placed it [EN.CD06]
 The shroud's two 12 in fans on their own relay and fuse - at stage 1 the bridge's fan relays (EL.ST01) [parts CO02]
 The pressure cap stays on the radiator; at stage 1 the FB's own recovery bottle is used, the bumper-corner bottle comes with the new front end at W6 (D-847) [EN.ST24]
-Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.CP49 at W6 [D-892]","Radiator and shroud mounted in the FB support, nothing touching, the fans' plugs ready for the leg.",,Done.,IN09 connects the hoses.,Not possible.
+Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.CP49 at W6 [D-892]","Radiator and shroud mounted in the FB support, nothing touching, the fans' plugs ready for the leg.",,Done.,EN.ST24 connects the hoses.,Not possible.
 EN.CP51,The leg's wires are cut and laid out on a board as the drawing shows.,Bench,A day,"A board with nails or a harness jig
 Wire cutters
 Labels",,,"The leg's lengths come from DR03; the cavities from K5 and electrical [DR03, K5]
@@ -629,7 +629,7 @@ EN.CP53,"The leg's bay side is mated with the Engine Bulkhead's receptacle (DP-B
 The second time: done first at stage 1 as EN.ST38 (S2); the parts carried over from it are boxed at W2 (EN.CP62) [D-892]","The leg's bay connector mated with the Engine Bulkhead's receptacle, its latch home and its lock in.",,Done; the leg's length from the Engine Bulkhead to its first breakout.,CP09 pins the leg's ends to the Engine Bulkhead's pinout (DP-BHD).,Not possible.
 EN.ST38,"The leg's bay side is mated with the Engine Bulkhead's receptacle (DP-BHD), latched.","Engine bay, the passenger firewall, on the lot",0.5 h,"None: the Engine Bulkhead, its firewall hole and its cabin side are electrical's (Y156)",,,"The leg crosses the firewall through the Engine Bulkhead (DP-BHD): its bay side ends in the 102-way plug that mates the bulkhead's receptacle [electrical D-803, D-824]
 The bulkhead's receptacle and its firewall hole are fitted at S2 by EL.ST04 with the stage-1 bridge, once and for good [EL.ST04]
-Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.CP53 at W7 [D-892]","The leg's bay connector mated with the Engine Bulkhead's receptacle, its latch home and its lock in.",,Done; the leg's length from the Engine Bulkhead to its first breakout.,CP09 pins the leg's ends to the Engine Bulkhead's pinout (DP-BHD).,Not possible.
+Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.CP53 at W7 [D-892]","The leg's bay connector mated with the Engine Bulkhead's receptacle, its latch home and its lock in.",,Done; the leg's length from the Engine Bulkhead to its first breakout.,EN.ST39 pins the leg's ends to the Engine Bulkhead's pinout (DP-BHD).,Not possible.
 EN.CP09,The leg's dash end is in its receptacles and the ECU is mounted and plugged.,Under the dash,A day,,EC01 EL01,,"Every ECU pin to its cavity is in ecu_pins and electrical's cavities (D-653) [K5]
 The second time: done first at stage 1 as EN.ST39 (S2); the parts carried over from it are boxed at W2 (EN.CP62) [D-892]",Every dash-end conductor pinned; the ECU mounted and plugged.,,Done.,IN03 connects the bay end; TU08's map loads into the ECU.,Not possible.
 EN.ST39,The leg's dash end is in its receptacles and the ECU is mounted and plugged.,"Under the dash, the dash out",A day,,EC01,,"Every ECU pin to its cavity is in ecu_pins and electrical's cavities (D-653) [EN.K5]
@@ -646,7 +646,7 @@ Sockets",,,"The stand's arms bolt to the bellhousing holes [BD27]
 The second time: done first at stage 1 as EN.ST18 (S2); the parts carried over from it are boxed at W2 (EN.CP62) [D-892]","The engine on the hoist, the stand head unbolted.",,Done.,RB16 bolts the gearbox onto the freed face.,Not possible.
 EN.ST18,"The engine hangs from the hoist, the stand head off its bellhousing face.","At the car on the lot, the stand and the hoist on plywood",30 min,"Hoist and leveler
 Sockets",,,"The stand's arms bolt to the bellhousing holes [BD27]
-Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.IN07 at W6 [D-892]","The engine on the hoist, the stand head unbolted.",,Done.,RB16 bolts the gearbox onto the freed face.,Not possible.
+Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.IN07 at W6 [D-892]","The engine on the hoist, the stand head unbolted.",,Done.,EN.ST19 bolts the gearbox onto the freed face.,Not possible.
 EN.RB16,"Engine and gearbox are one unit again, the starter on.",Garage,"1 h, two people","Torque wrench (BR14)
 Jack for the gearbox",,,"Engine-to-gearbox bolts 64-89 N·m [00-CAR SP-1905]
 The turbo-rated clutch went on at S1 (EN.RB24, D-888) and is not disturbed since: the input shaft slides straight into it [EN.RB24]
@@ -654,7 +654,7 @@ The second time: done first at stage 1 as EN.ST19 (S2); the parts carried over f
 EN.ST19,"Engine and gearbox are one unit again, the starter on.",At the car on the lot,"1 h, two people","Torque wrench (BR14)
 Jack for the gearbox",,,"Engine-to-gearbox bolts 64-89 N·m [00-CAR SP-1905]
 The turbo-rated clutch was fitted and aligned on the stand (EN.RB24, D-888): the input shaft slides straight into it [EN.RB24]
-Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.RB16 at W6 [D-892]",Every bellhousing bolt torqued; starter on.,,Done.,IN01 lowers them in together.,Not possible.
+Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.RB16 at W6 [D-892]",Every bellhousing bolt torqued; starter on.,,Done.,EN.ST20 lowers them in together.,Not possible.
 EN.IN01,"The BP and its 5-speed sit on their mounts in the FB, the lever through the floor.","The bay, the hoist","2-3 h, two or three people","Hoist and leveler
 Jack under the gearbox
 Torque wrench",,,"Mount nut 57-78 N·m; bracket to block 37-53 N·m [00-CAR SP-1893]
@@ -762,7 +762,7 @@ The devices are bp_devices DV01-DV24 [BP05]
 The second time: done first at stage 1 as EN.ST40 (S2); the parts carried over from it are boxed at W2 (EN.CP62) [D-892]",Every connector clicked home and its latch locked; the leg tied away from the exhaust and pulleys.,,Done.,"IN20, IN21 and IN05 need every sensor and actuator live.",Not possible.
 EN.ST40,Every engine device is plugged into the leg.,The bay,1 h,,,,"The connectors were pinned to EN.K8's letters at EN.CP52 [EN.CP52]
 The devices are bp_devices DV01-DV24 [EN.BP05]
-Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.IN03 at W6 [D-892]",Every connector clicked home and its latch locked; the leg tied away from the exhaust and pulleys.,,Done.,"EN.IN20, EN.IN21 and EN.IN05 need every sensor and actuator live.",Not possible.
+Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.IN03 at W7 [D-892]",Every connector clicked home and its latch locked; the leg tied away from the exhaust and pulleys.,,Done.,"EN.IN20, EN.IN21 and EN.IN05 need every sensor and actuator live.",Not possible.
 EN.IN16,The oil is at the full mark with the engine in the car.,The bay,5 min,,,,"4.0 US qt with the filter [00-CAR SP-1886]
 The second time: done first at stage 1 as EN.ST32 (S2); the parts carried over from it are boxed at W2 (EN.CP62) [D-892]",At the full mark.,,Done.,IN20 cranks it.,Not safe to skip.
 EN.ST32,The oil is at the full mark with the engine in the car.,The bay,5 min,,,,"4.0 US qt with the filter [00-CAR SP-1886]
@@ -2435,7 +2435,7 @@ EN.IN29,The 160 A alternator is on the engine with its belt.,the bay,1 h,"socket
 straight edge",,The engine in (EN.IN01),"The bracket is BP16's [work EN.BP16]
 The second time: done first at stage 1 as EN.ST31 (S2); the parts carried over from it are boxed at W2 (EN.CP62) [D-892]","On, belt aligned.",A belt that runs off: re-shim the bracket.,Tick it.,The car's charging from the first start.,
 EN.ST31,The 160 A alternator is on the engine with its belt.,the bay,1 h,"sockets
-straight edge",,The engine in (EN.IN01),"The bracket is BP16's [work EN.BP16]
+straight edge",,The engine in (EN.ST20),"The bracket is BP16's [work EN.BP16]
 Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.IN29 at W6 [D-892]
 At stage 1 the B+ runs to the factory battery on its own fused cable, the factory charge wire being far too small (electrical D-893) [EL.ST01]","On, belt aligned.",A belt that runs off: re-shim the bracket.,Tick it.,The car's charging from the first start.,
 EN.CP60,"The tank is clean inside, proven tight, and its filler and vent hoses are new.","the bench, outdoors",half a day,"a hose and degreaser
@@ -2673,7 +2673,9 @@ The seats are re-trimmed later and the belts re-webbed (luxury); this is the old
 PR.L04,"The car is covered against theft, fire and weather while it waits and while stage 1 runs on the lot.",Phone,1 h,,,,"The agreed-value policy for a modified classic replaces it at plating (PR.L01) [PR.L01]
 Receipts and photos are kept from now on; they become the agreed value's schedule [D-885]","A storage policy in force, its number recorded.",,The insurer and the premium.,The car sits on a public lot with a swap under way.,Uninsured while it waits.
 PR.G01,A covered hard floor secured for months.,-,-,,,,The teardown (W2) does not start until both gate rows are ticked [D-885],He ticks it.,,"Where, or how much.",PR.P02 opens the teardown.,The car stays at stage 1.
-PR.G02,The body-and-paint money in hand.,-,-,,,,The teardown (W2) does not start until both gate rows are ticked [D-885],He ticks it.,,"Where, or how much.",PR.P02 opens the teardown.,The car stays at stage 1.
+PR.G02,The body-and-paint money in hand.,-,-,,,,"The teardown (W2) does not start until both gate rows are ticked [D-885]
+The amount: W2-W5's ceilings (waves.ceiling_usd, set at PR.C01 from PR.DR2's prices) [PR.C01; PR.DR2]
+The shops quote at W3 (LX.C03, LX.C17); a quote over its wave's ceiling comes back to you then [D-910]",He ticks it.,,"Where, or how much.",PR.P02 opens the teardown.,The car stays at stage 1.
 CH.R11,"The longer front arms and the tie-rod extensions are made, checked against the drawing, and ready for the coating.",The fabrication shop,The shop's days,,,,"The front track is widened to match the full-width 8.8 (D-898) [D-898]
 The shop of PRO.07 (D-891) makes them [D-891]","Both arms and both extensions back, each length within 1 mm of the drawing, mirror-matched.",,The price; the measured lengths.,CH.M01 hangs them in the mock-up; CH.R02 coats them with the rest; CH.I02 fits them.,The front track stays narrower than the rear: the wheels do not match (D-898 foreclosed).
 CH.I09,"The FB lever holds the car on a snowy slope, both directions.",A quiet snow-covered slope off the road,30 min,,,,The FB lever drives the 8.8's parking brakes (CH.I06) [CH.I06],"Held facing up and facing down the slope, engine off, in neutral.",It creeps: adjust the cables (CH.I06's steps) and test again; a lever that still slips is a block.,Done; the clicks to hold.,Winter parking on hills.,The parking brake is unproven in snow.
