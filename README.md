@@ -1,7 +1,8 @@
 # Rx7
 
 The record of one 1982 Mazda RX-7: every fact about the car and every project on it, as
-self-describing CSV, checked by one tool, read and answered through one app.
+self-describing CSV, checked by one tool; the work is done and answered in chat with Claude, and
+the app is the car's manual (D-907).
 
 ```
 python tools/rx7.py status
@@ -21,16 +22,18 @@ python tools/rx7.py status
   `rx7.py diagrams`; `hook_check.py` is the editor hook. The scripts that build drawings,
   boards, models and step-by-step briefs live beside what they build (`02-electrical/00-design/tools`,
   `03-cad/model`, each project's `tools/steps`) and read the record only through `rx7.py`.
-- **The Rx7 app** (`02-APP/app/`) — a desktop app for each desk the tree is cloned to
-  (the Mac, Fedora) and an Android app for the phone, one design. It shows the car's Manual, the
-  projects, the open blocks, parts picks, the work lists as step-by-step manuals, the design in 3D
-  and every decision, and it is where Camden answers. It keeps no fact of its own. Its README says
-  how to build and install it.
+- **The Rx7 app** (`02-APP/app/`) — the car's manual (D-907, D-908): every spec, procedure,
+  part, wire and circuit of the car as built, with 3D views, read from the record and never a copy
+  of its own. Today a desktop app on the Mac and Fedora; it is to be hosted by the car and mirrored
+  on his phone (02-APP DL1, CC1, CC3). The build screens it still carries (blocks, picks, the work
+  lists) leave it at AP.RT1: Camden's answers are taken in chat. Its README says how to build and
+  install it.
 - **`.github/workflows/rx7.yml`** — CI backstop, `selftest` + `check`, for the clone where the
   hook was never installed; on master it then publishes the export the phone reads (D-511).
   `app.yml` types and tests the app when its code changes.
 
-Areas: `00-CAR` (the car as it stands, and every truth about it), `02-APP` (the app),
+Areas: `00-CAR` (the car as it stands, and every truth about it), `01-PROCESS` (every task of
+every project in one working order, D-878), `02-APP` (the app),
 `02-PROJECTS/*` (work in flight), `99-ARCHIVE` (finished process, and the v2 view layer this
 version replaced). No document is kept once read (D-661): a manual, catalogue or datasheet is
 downloaded into `00-CAR/library` (out of git), read into the car's tables and deleted, its
@@ -38,7 +41,8 @@ downloaded into `00-CAR/library` (out of git), read into the car's tables and de
 in `02-PROJECTS/03-cad/model` (D-573); his photos in `00-CAR/photos`.
 
 There are no Markdown pages to read or to write in (D-405): blocks, answers, picks, the
-TODO lists and every decision's text live in the record, and the app shows them. The only
+work lists and every decision's text live in the record; Claude puts blocks and picks to him in
+chat and records his answers there (D-907). The only
 generated files are the harness-leg drawings and the boxes' plan sheets (`rx7.py diagrams`,
 D-385, D-613).
 
