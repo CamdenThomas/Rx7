@@ -2699,3 +2699,7 @@ The firewall is deadened behind it [LX.G07]","The case bolted on its new seal, t
 LX.I20,A clean-agent extinguisher rides in reach of the driver.,The cabin,30 min,"Sockets
 A torque wrench",LP94,The seats in (LX.I11),"A 2.5 lb class clean agent rated for B and C fires: nothing corrosive in the wiring [D-904]
 On the seat rail's bolt: no hole in the floor [D-904]",Mounted; reached and released from the driver's seat with the belt on.,Out of reach belted in: say where it would reach; a new bracket place is a small change.,Tick it; what was paid.,PR.L03 checks it before the road.,No extinguisher in a car with fuel and new wiring.
+AP.CC2,"The car's own computer is in, and the manual is served from the car.","The cabin, behind the dash; then the driveway in home Wi-Fi's range",2 h,"A screwdriver set
+The phone",,"The board loaded with AP.CC1's software
+The slot wired (electrical, EL.ST12's rows)","Its place, feed, wake line, CAN tap, antenna and the dash USB are electrical's slot (D-896) [D-896]
+The Display Unit keeps the screen while driving; the HDMI switch hands it over only when parked and asked [D-896]","Woken by the button, the phone reads the manual from the car with no internet, a record change pushed from chat reaches the car on home Wi-Fi, and the screen comes back to the gauges when a gear is selected.",Any step that fails: say which and what the phone or the screen showed.,"Done; what failed, if anything.",The manual lives in the car from here; the Bluetooth log pull retires after it (AP.BL6).,The manual stays on the desktop app only.

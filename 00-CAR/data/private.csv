@@ -1,0 +1,7 @@
+id,table,column,rows,why
+PV01,vehicle,value,vin vin_decode,"the car's identity: the VIN and its decode"
+PV02,parts_history,usd,,prices
+PV03,parts_history,receipt,,receipts
+PV04,parts_history,link,,where each part was bought
+PV05,drives,from,,where he drives from: his addresses
+PV06,drives,to,,where he drives to

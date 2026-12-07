@@ -3129,3 +3129,8 @@ CD.B02.03,CD.B02,3,Overall sizes,"Calipers for anything under 150 mm, the rule o
 CD.B02.04,CD.B02,4,Holes,Each hole's centre from one edge and one end; each diameter,A number pair per hole,
 CD.B02.05,CD.B02,5,Weigh it,"The kitchen scale under 5 kg, the bathroom scale above, the crane scale for the heavy units",A mass in kg,
 CD.B02.06,CD.B02,6,Name and type,The photos copied into 00-CAR/photos and named date_zone_subject; the numbers in the app with the part's name,The part's numbers in the record,
+AP.CC2.01,AP.CC2,1,Fit it,"On its mount in the slot, its plugs home",Seated,The battery off first
+AP.CC2.02,AP.CC2,2,Wake it,The hidden button,Its Wi-Fi appears,
+AP.CC2.03,AP.CC2,3,Read the manual,"The phone on the car's Wi-Fi, internet off",The manual opens,
+AP.CC2.04,AP.CC2,4,Sync,In home Wi-Fi's range after a change from chat,The change shows,
+AP.CC2.05,AP.CC2,5,Hand-over,Parked: ask for the manual on the dash; then select a gear,"The manual, then the gauges at once",

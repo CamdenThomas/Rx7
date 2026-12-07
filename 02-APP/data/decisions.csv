@@ -39,7 +39,7 @@ D-402,The project,SPEC.md is answered on a Notion copy while he works remotely; 
 **Keeping his writing safe (R3).** Nothing he typed on Notion is edited, reworded or cleared by the agent. An answer is removed from the Notion page only after it is saved in the record (the same test as `SPEC.md` and `PICKS.md`). A question changed in `SPEC.md` after the copy is changed on the Notion page too, in the same run, without touching any answer there. Unclear answers are handled as §6.2 says: a question typed in a box is answered on the Notion page under it.
 
 **In the data.** `ideas` I-014: he cannot edit the repo's files while working remotely, which the GUI itself should solve. Work A2's note. `CLAUDE.md` §2 names the Notion copy."
-D-403,Platform,"Rx7 is two real apps from one design - a desktop app on the Fedora PC and an Android app on his Galaxy phone - opened like any app; everything readable offline anywhere, answers staged offline and sent on the next connection, edits and Claude only online; no password, no notifications",2026-09-24,standing,,,,,"# D-403 - Rx7 is two real apps from one design - a desktop app on the Fedora PC and an Android app on his Galaxy phone
+D-403,Platform,"Rx7 is two real apps from one design - a desktop app on the Fedora PC and an Android app on his Galaxy phone - opened like any app; everything readable offline anywhere, answers staged offline and sent on the next connection, edits and Claude only online; no password, no notifications",2026-09-24,superseded,,D-907,,,"# D-403 - Rx7 is two real apps from one design - a desktop app on the Fedora PC and an Android app on his Galaxy phone
 
 *2026-09-24 - Camden, from the spec sheet (SPEC.md 1.1, 1.3-1.7, 4.6, 4.7, 9.1, 10.3)*
 
@@ -160,7 +160,7 @@ D-405,The record itself,"The app replaces the Markdown pages: blocks, his answer
   - Moved into the record, then deleted: the open blocks, and every decision body.
   - Deleted: `BLOCKS.md`, `DECISIONS.md`, the five TODO files, `PICKS.md`, `SPEC.md` and the four empty READMEs.
 - **`CLAUDE.md`**: §1, §2, §3, §4, §6 and R3 are rewritten, and the root `README.md` is updated."
-D-406,Screens and answering,"Screens and answering: home of two tiles, the project hub, each project's pages, list-and-focus answering with an Apply button at the top of each, Claude Code behind Explain, Discuss, chat and every run",2026-09-24,standing,,,,,"# D-406 - Screens and answering: home of two tiles, the project hub, each project's pages, list-and-focus answering with an Apply button at the top of each
+D-406,Screens and answering,"Screens and answering: home of two tiles, the project hub, each project's pages, list-and-focus answering with an Apply button at the top of each, Claude Code behind Explain, Discuss, chat and every run",2026-09-24,superseded,,D-907,,,"# D-406 - Screens and answering: home of two tiles, the project hub, each project's pages, list-and-focus answering with an Apply button at the top of each
 
 *2026-09-24 - Camden, from the spec sheet (SPEC.md 3.1-3.4, 6.1-6.4, 7.1-7.9, 8.1-8.4, 10.1, 11.3)*
 
@@ -201,7 +201,7 @@ D-406,Screens and answering,"Screens and answering: home of two tiles, the proje
 - `work` in every area gains `reply`, `choices` and `unit`.
 - `_project` gains `icon` in every project.
 - The `screens` table is brought to this map when the design is written (work C1)."
-D-407,The Manual,"The Manual is a placeholder page until it is planned with him; his spec answers on it are its brief, verbatim, and nothing in them is applied yet",2026-09-24,standing,,,,,"# D-407 - The Manual is a placeholder page until it is planned with him; his spec answers on it are its brief, verbatim, and nothing in them is applied yet
+D-407,The Manual,"The Manual is a placeholder page until it is planned with him; his spec answers on it are its brief, verbatim, and nothing in them is applied yet",2026-09-24,superseded,,D-907,,,"# D-407 - The Manual is a placeholder page until it is planned with him; his spec answers on it are its brief, verbatim, and nothing in them is applied yet
 
 *2026-09-24 - Camden, from the spec sheet (SPEC.md 11.1, 4.1-5.13)*
 
@@ -255,7 +255,7 @@ These are the first things to settle in that conversation. They are kept here so
 **What holds now.** The Manual screen shows a title and a blurb, and the home tile opens it. His brief above is the agenda for planning it (work row M1, his).
 
 **In the data.** `work` M1 (Camden: plan the Manual with the agent) is new."
-D-413,,"Auto-apply: the desktop applies his answers 90 seconds after the last one, pulls the phone's every three minutes, and never pulls or pushes under a running Claude",2026-09-24,standing,,,,D-406,"# Auto-apply: the desktop applies his answers without a press, and the app never pulls under a running Claude
+D-413,,"Auto-apply: the desktop applies his answers 90 seconds after the last one, pulls the phone's every three minutes, and never pulls or pushes under a running Claude",2026-09-24,superseded,,D-907,,D-406,"# Auto-apply: the desktop applies his answers without a press, and the app never pulls under a running Claude
 
 *2026-09-24 - Camden, in chat*
 
@@ -559,3 +559,36 @@ D-786,,"The Design page's assembly draws every box and unit full, its parts insi
 Camden, 2026-10-21: ""why is the pbc board missing from the design page the box is still empty with no wires or board and no fuses/relays or parts plugged in, anything that is filled when the project is don should be filled now"". Until now the assembly drew only each top-level part's own glb - for a box, its shell - and its insides only on the box's own page, so the FRB read as an empty case in the car.
 
 The insides load into the box's own group (designView.fillInside), so a tap still picks the box and isolating it fades or keeps it whole; its connectors stay drawn on their own as before. A view only; nothing in the record changes. Mine, small: undone by editing code."
+D-907,App,"The app is the car's manual only: the build side leaves it, answers move to chat, the inbox stays for the car's data; delivery re-decided (supersedes D-403, D-406, D-407, D-413)",2026-12-07,standing,D-403 D-406 D-407 D-413,,,,"**The app is the car's manual and nothing else. The build side leaves it: the Blocks, Picks, Process (TODO) and Run screens, the Claude buttons and the app's chat, auto-apply, app-started runs and the answer-writing path. He answers blocks, picks and his work rows in chat with Claude; the record and GitHub stay the only home of everything; the inbox stays for what the car and he log - drives, logs, notes.**
+
+His words, 2026-12-07, in chat (the gap review), on what the app is for: ""a way to view car diag data an view the full owners mainual++ every detail and fact of the car always available offline with cad visuals and all the specs right in one place ... could be a car app not a phone app at all ... lets refine the idea of the app before we worry about how it is publised"". Asked ""What becomes of the build side of the app (projects, TODO steps, blocks, picks) once chat does the planning?"", with ""Manual first, build secondary"" recommended (read-only TODO steps with a tick), he chose **""Manual only: the app becomes purely the car's manual; the build lives in chat and the record until it's finished.""**
+
+**What changes.**
+- **Answering moves to chat.** A block, a pick or a work row of his is put to him in chat, and his answer there closes it the way an app answer did: the decision carries his words, the block row is deleted. His work rows keep their briefs and steps (D-533); Claude walks him through them in chat when he is at the job. The blocks-in-chat rule that was a session exception becomes the rule.
+- **The inbox stays,** for what is not an answer: the car's drives and logs (`kind=drive`), his notes on the Manual (D-426). `kind=run`, the app's answers and picks retire with the screens.
+- **The app keeps and grows:** the Manual (D-417), search, the 3D model, the car's trends (AP.BL4), notes (D-426); the look of D-404; no pages (D-405).
+- **Delivery is re-decided (AP.DL1):** the app was two installed apps, desktop and Android (D-403); his everyday phone is an iPhone, and the car will host the manual (D-908). Until AP.DL1 rules, the desktop app stays as built.
+- **CLAUDE.md, the docs and the playbooks** are revised to match - §0, §2, §4, §6 and §8 assume he answers in the app. The revision is shown to him before it is committed, as the plan promised.
+
+**Supersedes D-403** (two installed apps, answers staged offline - delivery now AP.DL1's), **D-406** (screens and answering), **D-407** (the Manual a placeholder - it is planned now, D-908) **and D-413** (auto-apply). D-404, D-405, D-417 and D-426 stand.
+
+**Rows:** AP.RT1 (the build side retired in code), AP.DL1 (delivery), AP.F2 dropped (the Galaxy install, replaced by AP.DL1); the 02-APP goal rewritten."
+D-908,The Manual,"The manual's vision: hosted by the car over its own Wi-Fi and mirrored on the phone, guided fault-finding, part pages with everything, service counted by the car, a guest view, every part in 3D, today beside the plan, search first",2026-12-07,standing,,,,,"**The manual's vision: the complete manual of this car as it is actually built, always current and always available offline - hosted by the car's own computer over its own Wi-Fi and mirrored whole on his phone; updated by chat, then the car syncs; guided fault-finding on the car's live data; part pages that hold everything; service counted by the car; a guest view for showing the car; every part in interactive 3D; today's car with the finished design beside it; the car's data back to the record; search first.**
+
+His words, 2026-12-07, in chat (the gap review). The idea, his: ""could be a car app not a phone app at all, similar to how the carwatch project works, either the ice or dcu projects a webserver that needs no internet over its own wifi radio, is updated just like before with the usb port in the dash, and the webserver holds all the car details possible. only downside with that plan is i need the car in range and cant take my phone into a store and navigate though pages and gather part numbers"". His answers, one per question: all four moments (wrenching, driving, away from the car, showing it); the car hosts, the phone mirrors; guided fault-finding; part pages with all four contents; the car tracks service; chat, then the car syncs; a guest view; interactive 3D, every part; today plus the plan; the car's data back to the record; search first; active tests with safeguards; warnings explained on the dash; wake on demand; reserve a small computer. Then L-Q1: an HDMI switch, the Display Unit in charge; L-Q2: retire the Bluetooth log pull once the car computer works.
+
+1. **Home and mirror.** The car's computer (electrical D-896's slot) serves the manual over its own Wi-Fi with no internet. It updates from GitHub when it sees home Wi-Fi, or from the dash USB. The phone keeps a full offline copy, refreshed whenever it is in range, so a parts store works. Car off, a hidden button or the unlock wakes it for 30 minutes (D-896). (AP.CC1-CC3.)
+2. **Updates.** He tells Claude in chat; the record is pushed; the car pulls it; the phone mirrors the car. The app holds no fact of its own (D-417).
+3. **Guided fault-finding.** Live data and fault history from the EMU Black, the PMU and the car's own units; from a symptom, the test that proves the fault on this car's wiring - the pin, the colour, the expected volts - and the fix. It starts from 00-CAR's factory diagnosis rows, each rewritten for this car as its system is folded in (D-909). (AP.MH1.)
+4. **Part pages hold everything:** the numbers and cross-references; his history with the part - fitted, mileage, where bought, price, receipt, warranty, photos; how to work on it - the procedure, torques, tools, what comes off first, the 3D view; its wiring - pins, colours, fuse, relay, expected readings. (AP.MH4; 00-CAR's columns, D-909.)
+5. **Service, counted by the car:** every interval counts down from the car's own miles, engine hours and time; when one is due it shows on the Display Unit and the phone with its procedure a tap away. (AP.MH2; the DU's warning texts, D-896.)
+6. **Show mode, a guest view:** read-only over the car's Wi-Fi - the story, the specs, the photos, the 3D - hiding the VIN, the immobiliser, the tracker, receipts and prices (00-CAR's `private` table, D-909). (AP.MH3.)
+7. **3D:** tap a part to open its page; exploded views per system; an X-ray of each wire's route; a procedure's steps played on the model (AP.MG3).
+8. **During the build:** the car as it stands today, and a switch to the finished design marked ""planned"" (AP.MG2).
+9. **The car's data back:** logs and faults ride home on the phone and are pushed when it has signal, so Claude reads them in chat. **Finding is search first** - part numbers, symptoms, specs, wire colours, procedures - with browsing by system and location under it (AP.MH5).
+10. **The car side** (electrical D-896): active tests from the phone, parked and engine off, each with a timeout, blocked while moving, logged (AP.MH6); the dash display explains each warning while driving and shows the whole manual parked, through the HDMI switch with the Display Unit in charge.
+11. **The Bluetooth log pull** (AP.BL2-BL4's pull and the ICU's log-pull service) retires once the car computer is fitted and proven (AP.BL6); the Ionic battery's Bluetooth reading stays (D-267).
+
+**Order.** The manual follows the car: nothing here holds up stage 1. The car computer is wired at the freeze and fitted when its software is ready (AP.CC2). Delivery to his phone (an iPhone) waits on AP.DL1 (D-907).
+
+**Supersedes nothing;** D-407's brief is answered by this and D-907."

@@ -167,3 +167,15 @@ His words, 2026-11-01, in chat: ""we will do a budget diy scan as best we can, a
 The briefs that say ""the garage"" are read as ""at the car""; each is rewritten when its wave's preparation row (PR.Pnn) runs. Where the conditions make a wave's work impossible, that is block PRO.08.
 
 Supersedes D-877."
+D-909,manual,"00-CAR follows the car: the as-built folded in at the end of every wave that changes it; engine hours on intervals; the bought day, receipt and warranty on a part's history; a private table for the guest view",2026-12-07,standing,,,,,"**00-CAR follows the car stage by stage, and holds what the manual needs: the as-built is folded in at the end of every wave that changes the car, not once at the end; intervals count engine hours as well as miles and months; a part's history keeps the day it was bought, its receipt and its warranty; and a `private` table names what the guest view hides.**
+
+Why (02-APP D-907, D-908, his answers of 2026-12-07): the manual is the car ""as it is actually built, always current""; the car is built in stages, and from stage 1 it runs, is driven on the lot and waits for months - a manual that learns the car only at W8 would be wrong for two years. His part pages ask for ""fitted, mileage, bought where, price, receipt, warranty, photos""; the service ""counts down from the car's own mileage, engine hours and temperatures""; the guest view ""hides the VIN, the immobiliser, the tracker, receipts and prices"".
+
+**The fold.** One agent row at the end of each wave that changes the car - S3, W2, W6, W7, W8, W9, W10, W11 (PR.AB1-AB8). Each folds what that wave made real into 00-CAR: `parts` and `parts_history` (fitted, removed, stored where), `terminals` and `circuits` of what changed, `specs`, `procedures` and `intervals` for what is new, `photos`; the factory `diagnosis` rows of each system it touches rewritten for this car; and checks the Manual's export shows the car as it stands. A project's own as-built rows (EN.TU07's engine, electrical's harness fold) feed the wave's fold and are gated by it in that order. The swap process still goes to the archive at the end (EN.TU07).
+
+**The columns.**
+- `intervals.every_hours` - engine hours, beside `every_miles` and `every_months`; the car counts all three (the logs give the hours).
+- `parts_history.bought` (the day), `parts_history.receipt` (the file under 00-CAR/receipts, out of git like the photos), `parts_history.warranty_until` (a day). `source` already says where it was bought and `usd` the price.
+- **`private`** (a new table): one row per table and column - optionally per row - the guest view hides, with why: the VIN, prices, receipts, and the parts of the immobiliser and the tracker once they are folded in.
+
+**Rows:** PR.AB1-AB8 added; EN.TU07 narrowed to the engine's part of the W8 fold and the archive."

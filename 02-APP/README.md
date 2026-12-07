@@ -1,5 +1,10 @@
 # Rx7, the app — the pitch as accepted
 
+_**Changed 2026-12-07 (D-907, D-908):** the app is now the car's manual only. Blocks, picks, the
+work list and app-started runs leave it - he answers in chat - and the manual is to be hosted by
+the car's own computer and mirrored on his phone (delivery: AP.DL1). The pitch below is kept as
+history; where it describes answering, picks, the TODO or Apply, D-907 governs._
+
 _This is the pitch of 2026-09-25, kept as he accepted it (work row C3, D-403 to D-407). It reads
 as of that day. What changed since, 2026-10-18: the desktop app runs on the Mac first and the
 Fedora PC (D-454, F3); the phone app is built but not yet installed on his Galaxy (F2 open) and

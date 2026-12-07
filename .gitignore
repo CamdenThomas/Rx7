@@ -117,6 +117,8 @@ keystore.properties
 !00-CAR/library/README.md
 00-CAR/photos/*
 !00-CAR/photos/README.md
+00-CAR/receipts/*
+!00-CAR/receipts/README.md
 
 # The purchased 3D model (S-037) and what is built from it stay on this machine, in 03-cad/model/sa:
 # the model's licence does not allow passing it on. The renders in 02-APP/app/public/car are

@@ -7,6 +7,7 @@ intervals,spec,str,no,,
 intervals,source,str,no,,
 intervals,note,text,no,,
 intervals,applies,enum(not-fitted|other-car|replaced),no,,as specs.applies: blank is this car now; only blank rows reach the Manual (D-417)
+intervals,every_hours,num,no,,"engine hours between renewals, beside every_miles and every_months: the car counts all three from its logs; whichever comes first"
 issues,id,key,yes,,
 issues,section,enum(Electrical|Mechanical),no,,
 issues,issue,text,no,,
@@ -20,6 +21,9 @@ parts_history,source,str,no,,
 parts_history,usd,int,no,,whole US dollars; blank when unknown
 parts_history,link,text,no,,
 parts_history,note,text,no,,
+parts_history,bought,date,no,,the day it was bought
+parts_history,receipt,str,no,,"the receipt's file under 00-CAR/receipts (out of git, like the photos), named date_supplier_part"
+parts_history,warranty_until,date,no,,the last day of its warranty; blank when it has none
 planned,id,key,yes,,
 planned,area,enum(Audio|Body|Brakes|Drivetrain|Electrical|Interior|Steering|Suspension),no,,Interior added 2026-09-21 for the luxury package; Body added 2026-09-25 for 04-beauty (D-424)
 planned,change,text,no,,
@@ -284,3 +288,8 @@ photos,shows,text,no,,"one line: what is in the frame and what state it is in"
 photos,parts,list,no,parts,the 00-CAR parts the frame shows plainly
 photos,answers,text,no,,"the work rows (area:id) or issues (K-) it answers or illustrates, space-separated"
 photos,note,text,no,,
+private,id,key,yes,,PV + number
+private,table,str,yes,,the 00-CAR table whose data the guest view hides
+private,column,str,yes,,"the column it hides; * for the whole row"
+private,rows,text,no,,"the rows it applies to, by key, space-separated; blank for every row"
+private,why,text,no,,

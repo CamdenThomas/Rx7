@@ -227,7 +227,7 @@ His words, 2026-12-06, in chat (the gap review): he chose (a), ""a fabrication s
 His MIG (luxury 04.03 b) stays for the rust patches only.
 
 Closes PRO.07."
-D-906,process,"A spending ceiling per wave, set by him; the planned spend computed from the record and shown against it",2026-12-07,standing,,,,,"**Money per wave: each wave carries a spending ceiling he sets, blank until he does; what a wave is planned to cost is computed from the record, never typed, and the app shows the plan against the ceiling.**
+D-906,process,"A spending ceiling per wave, set by him; the planned spend computed from the record and shown against it",2026-12-07,superseded,,D-910,,,"**Money per wave: each wave carries a spending ceiling he sets, blank until he does; what a wave is planned to cost is computed from the record, never typed, and the app shows the plan against the ceiling.**
 
 His words, 2026-12-06, in chat (the gap review): a ceiling per wave (S9). The plan's recommendation, taken as a small decision on where the data lives.
 
@@ -236,3 +236,14 @@ His words, 2026-12-06, in chat (the gap review): a ceiling per wave (S9). The pl
 **Where it binds.** A ceiling is his, so it is never set by an agent; a wave whose plan exceeds its ceiling is raised to him as a block before its PR.Pnn preparation buys anything, never resolved silently.
 
 **Rows:** PR.C01 (W1, the totals and the block), AP.P57 (TL, the app)."
+D-910,process,"A spending ceiling per wave, set by him; the planned spend computed and shown by rx7.py status (supersedes D-906)",2026-12-07,standing,D-906,,,,"**Money per wave, as D-906 ruled, shown by `rx7.py status` instead of the app: each wave carries a spending ceiling he sets, blank until he does; what a wave is planned to cost is computed from the record, never typed; `rx7.py status` prints each wave's planned spend against its ceiling, and Claude reports it in chat.**
+
+Why: D-906 put the view on the app's Process screen; the same day the app became the car's manual only and the Process screen leaves it (02-APP D-907). Everything else in D-906 stands, restated here so one decision holds it.
+
+His words, 2026-12-06, in chat (the gap review): a ceiling per wave (S9).
+
+**The data.** `waves.ceiling_usd` (an integer, blank until he sets it). The planned spend of a wave is computed from every project's parts rows of that wave (their `usd_low` and `usd_high`), the accepted picks' prices, and the dream table's ranges for the later waves (R2). PR.C01 totals each wave once from the record, says what has no price yet, and then raises one block for his ceilings, with the totals in front of him. AP.P57 adds the plan-against-ceiling lines to `rx7.py status`.
+
+**Where it binds.** A ceiling is his, so it is never set by an agent; a wave whose plan exceeds its ceiling is raised to him as a block before its PR.Pnn preparation buys anything, never resolved silently.
+
+**Supersedes D-906.**"
