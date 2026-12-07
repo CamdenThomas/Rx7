@@ -4583,3 +4583,25 @@ Cavities 9 and 91 become sealing plugs.
 **In the data, today only the choice is logged (his words, 2026-10-29: ""do not beging the cad yet just log the choice""):** work Y203 holds the rev C pass, not started - it writes the fuses (F48-F52), the relays (K18-K20) and the cavities (DP-BHD 4, 9, 10, 48, 49, 91, 92, 93) when the board is drawn; pointer notes on Y199, Y200 and on 01-engine DV21, DV25, DV29, DV34, CO06, HO02 and HO13.
 
 Closes 02.50."
+D-893,electrical,Stage 1's electrical: the engine leg and the EMU Black on a temporary bridge with the FRB's mating connectors; the Chipolo POP tracker and the EMU start lock at stage 1; the whole electrical design frozen before S1,2026-12-07,standing,,,,,"**Electrical at stage 1 (Process D-885): the engine leg and the EMU Black only, on a temporary stage-1 bridge; the tracker and the EMU's start lock fitted at stage 1; and the whole electrical design frozen before S1.**
+
+His words, 2026-12-06/07, in chat (the gap review): stage 1's wiring is ""the engine leg and the EMU only"". The tracker and immobiliser: at stage 1 (his Q3). The freeze (his Q4, against the recommendation): **freeze all electrical before S1**. On the tracker: ""i despise any subscriptions ... i want it to be hardwired for complete reliability ... so i can always view the position of the car from my phone""; his main phone is an iPhone; he chose one Chipolo POP on Apple Find My.
+
+**1 · The stage-1 bridge.** The engine leg's dash end is drawn to pin into the FRB (EN.CP09), and the EMU Black is fed by the PMU-24 (EL.E24); neither is in the car before W7. The bridge stands in for both:
+- a small temporary fuse-and-relay board under the dash on the passenger side, carrying **the FRB's own mating connectors** for the leg and the EMU Black, so the leg is built and pinned once and its housings move to the FRB at W7;
+- the Engine Bulkhead's receptacle (DP-BHD, Y156) fitted in its final firewall hole at S2, once;
+- **from the factory harness:** the ignition switch's run and start, and the starter signal (00-CAR circuit_paths and terminals name the tap points); **from the factory battery:** its feed through a main fuse;
+- **it switches:** the EMU Black's main relay, the fuel pump's relay, the two fans' relays and the coils' feed;
+- **the 160 A alternator's B+** on its own fused cable straight to the factory battery (D-890) - the factory charge wire is far too small; its set-point stays the ECU's (D-457);
+- **the tracker's** fused always-on feed;
+- no cluster feeds: the cluster is out from W1's strip (EL.S1); the gauges at stage 1 are the EMU Black's client on a laptop.
+
+It is scrap after W7, when the leg is pinned into the FRB (EN.CP09) and the factory harness is long gone (EL.E30 at W2 takes the bridge out with it). EL.ST01 designs it, EL.ST03 builds it on the bench, EL.ST04 fits it.
+
+**2 · Security at stage 1.**
+- **The tracker:** one Chipolo POP on Apple Find My, no subscription, hardwired in place of its CR2032 through a micro-power 3 V regulator on an always-on feed with a 1 A fuse, hidden behind a trim piece that unclips so its button stays reachable. It can move to Google Find Hub later, one network at a time (confirm the switch procedure with Chipolo before buying). Accepted limits: a crowd-sourced position, not live GPS; Apple and Android warn a stranger who travels with an unknown tag. Its sleep draw goes into the parked budget (rules `sleep`, EL.E19, EL.R6). At W7 it moves to the final system's always-on feed.
+- **The start lock:** the EMU Black's own immobiliser feature (confirm in its manual, EL.ST05), armed at S3 (EL.ST08). Its method and codes are kept out of any guest view.
+
+**3 · The freeze before S1.** Every electrical design is finished and ruled frozen (EL.Z2: the phase moves to SOURCING) before the first wire of stage 1 is cut; the engine leg's build (EN.CP51, EN.CP52) and the bridge's (EL.ST02, EL.ST03) gate on `phase:02-electrical:SOURCING`. So every open electrical design row moves from W3 into S1, ahead of the freeze. What the freeze cannot yet know - the reshaped front end, the fog lamps' and headlamps' places, the radiator's final place, the turbo's routing - is carried by **stated slack**: each front device's tail ends in a sealed connector with a service loop long enough for the reshaped front, its length from the CAD's first pass (CD.B01) and `confirm` until measured (R11). Nothing is bought twice; a little extra wire is the price. This amends D-879's place for the freeze (now D-885): the electrical freeze comes before S1; the cross-project design review of the bare shell (PR.V01, PR.F01) stays at W3 for everything else.
+
+**Rows:** EL.ST01-EL.ST08 added; every open W3 electrical row moved to S1; EL.D4 and EL.E5 (the crimp and Deutsch practice) to S1, before the leg is crimped."

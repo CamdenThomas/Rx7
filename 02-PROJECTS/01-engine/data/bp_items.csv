@@ -4,7 +4,7 @@ BI02,bp,"Timing belt, tensioner, idler, water pump, cam and crank seals",replace
 BI03,bp,"Front engine cover, timing covers, crank pulley",keep,,Cleaned; pulley checked for wobble,,W6
 BI04,bp,Cam angle sensor (CAS) on the intake cam's rear,keep,"It is the engine's trigger: the EMU Black reads it (SGT and SGC signals, S-623 tests with codes)",Its pin-out and pattern go to BP05,A 1996-97 BP adds a crank sensor at the crank pulley - which year is BP01,W6
 BI05,bp,Engine harness pieces and their cut pigtails,replace,The ECU and harness stay in the electrical project; the new leg is BP05,The pigtails are saved for their connector bodies,,W6
-BI06,bp,Alternator (Miata),replace,"D-641: the BP's own alternator until the luxury loads (the FD 100 A of D-633 is RK10's fallback); the 160 A unit at W9 (AC03, D-855)",AC02,The Miata unit is kept as a spare or sold,W6
+BI06,bp,Alternator (Miata),replace,"D-641: the BP's own alternator until the luxury loads (the FD 100 A of D-633 is RK10's fallback); the 160 A unit at W9 (AC03, D-855)",AC03,The Miata unit is kept as a spare or sold,W6
 BI07,bp,"Power-steering pump, its bracket and belt",provision,"Luxury's power steering (04-luxury C12, D-636)","Kept and plumbed at W6 to the power steering box fitted at the chassis overhaul (chassis D-856, luxury D-835)",,W9
 BI08,bp,"A/C compressor, its bracket and belt",provision,"Luxury's A/C on the belt compressor (D-850, supersedes D-832)","Kept mounted at W6; its hoses, condenser, drier and charge at W9; the ECU switches the clutch (D-489)",,W9
 BI09,bp,Starter,check,If on the engine (BP01) it is kept,Its cable and solenoid wire are the electrical project's,,W6
@@ -35,7 +35,7 @@ BI33,exhaust,Purge solenoid and its hoses (EVAP),keep,Emissions (D-630),The cani
 BI34,exhaust,PCV valve and breather hoses,keep,Required crankcase ventilation,Re-routed to the new intake tube (DR04),,W6
 BI35,bp,"Coil pack, plug wires, spark plugs",keep,The plugs are renewed (DR06),Whether an igniter is needed with the EMU Black is BP05's,,W6
 BI36,trans,5-speed gearbox,keep,Serviced per BD06,TR01,,W6
-BI37,trans,"Flywheel, clutch disc and pressure plate (inside the bellhousing)",replace,A used clutch is renewed while it is apart; the flywheel is resurfaced,"CL05, CL06",Present per the photos (the gearbox is bolted on) - confirm at BD06,W6
+BI37,trans,"Flywheel, clutch disc and pressure plate (inside the bellhousing)",replace,A used clutch is renewed while it is apart; the flywheel is resurfaced,"CL08, CL06",Present per the photos (the gearbox is bolted on) - confirm at BD06,W6
 BI38,trans,Clutch slave cylinder and release fork,check,If on the gearbox (BP01) the slave is kept or renewed with the release bearing,BP10,,W6
 BI39,trans,Gear lever and its boot,keep,In the photos,Its position against the FB tunnel is J4,,W6
 BI40,trans,Neutral and reverse switches and their pigtails,keep,The crank interlock and reverse lamps (electrical Y81),,,W6

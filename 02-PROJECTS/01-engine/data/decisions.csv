@@ -1146,7 +1146,7 @@ His words, 2026-10-28, in chat: he chose ""Back to the Miata belt compressor (Re
 - Dream rows DRM06 (two or three belts), DRM07 and DRM08 are rewritten.
 
 Closes 01.80. Supersedes D-832."
-D-851,,"The engine bundle on the stand at W1: belt, water pump and seals, crank damper, billet oil-pump gears, the pan's return bung, the heritage enamel and powder - no engine-side job ever needs the engine out again (block 01.81 b)",2026-10-28,standing,,,01.81,,"**The engine-side dream jobs are done at W1 on the stand, so no engine-side job ever needs the engine out again (block 01.81, option b).** The bundle:
+D-851,,"The engine bundle on the stand at W1: belt, water pump and seals, crank damper, billet oil-pump gears, the pan's return bung, the heritage enamel and powder - no engine-side job ever needs the engine out again (block 01.81 b)",2026-10-28,superseded,,D-892,01.81,,"**The engine-side dream jobs are done at W1 on the stand, so no engine-side job ever needs the engine out again (block 01.81, option b).** The bundle:
 - the timing belt, tensioner, idler, water pump and seals (EN03), renewed whatever BD08 finds;
 - the aftermarket crank damper (DRM01), fitted while the belt is off;
 - the billet oil-pump gears, with the pan off (confirm in Mazda's manual that the pump comes out that way);
@@ -1162,7 +1162,7 @@ His words, 2026-10-28, in chat: ""now how do we do this best in waves to make th
 In the data: parts EN03 firmed, EN06-EN09 added; the dream rows' waves (DRM01, DRM03, DRM05, DRM11, DRM12 to W1); work DR09 writes his rows with briefs and steps; RB02's note.
 
 Closes 01.81."
-D-852,,"W1 fits the final aluminium radiator, so the silicone hoses are made once (block 01.82 a; amends D-641)",2026-10-28,standing,,,01.82,,"**W1 fits the final aluminium radiator (block 01.82, option a).** It is two-row, sized for the turbo at altitude, with the BP's necks and the reroute's outlet. The black silicone hoses (D-841) are made to it once. CO01 changes from the FB radiator's flush to the new radiator: about 250-450, against the 20-60 the flush would have cost.
+D-852,,"W1 fits the final aluminium radiator, so the silicone hoses are made once (block 01.82 a; amends D-641)",2026-10-28,superseded,,D-892,01.82,,"**W1 fits the final aluminium radiator (block 01.82, option a).** It is two-row, sized for the turbo at altitude, with the BP's necks and the reroute's outlet. The black silicone hoses (D-841) are made to it once. CO01 changes from the FB radiator's flush to the new radiator: about 250-450, against the 20-60 the flush would have cost.
 
 His words, 2026-10-28, in chat: he chose ""Final aluminium radiator at W1 (Recommended)"". Not taken: (b) the FB's radiator with the final one chosen now; (c) the FB's radiator, decided later.
 
@@ -1185,7 +1185,7 @@ His words, 2026-10-28, in chat: he chose ""Self-tune at W2, dyno at the turbo (R
 In the data: TU04's note; work TU13 rewrites TU04 as the self-tune, with its brief and steps; waves W2 and W3.
 
 Closes 01.84."
-D-855,,"Five waves: W1 run and drive, W2 road legal, W3 support and the turbo, W4 margin and power, W5 the luxury bay and systems; and the buy-once rules (block 01.85 a)",2026-10-28,standing,,,01.85,,"**The engine project runs in five waves (block 01.85, option a).** Each ends with the car driven, and each wave's parts are bought only when it starts:
+D-855,,"Five waves: W1 run and drive, W2 road legal, W3 support and the turbo, W4 margin and power, W5 the luxury bay and systems; and the buy-once rules (block 01.85 a)",2026-10-28,superseded,,D-892,01.85,,"**The engine project runs in five waves (block 01.85, option a).** Each ends with the car driven, and each wave's parts are bought only when it starts:
 - **W1, run and drive.** The engine bundle on the stand (D-851), the final radiator (D-852), the reroute (D-853), the power steering box plumbed (chassis D-856), and the black silicone hoses.
 - **W2, road legal.** The exhaust, the converter, EVAP, his own tune (D-854), emissions and registration.
 - **W3, support and the turbo, engine in.** The oil cooler, the separator, the 160 A alternator, the turbo and its log manifold, the intercooler and the nose stack, the downpipe, the injectors, the boost control, the blow-off valve, the heat management, the undertray, a turbo-rated clutch, and the dyno.
@@ -1321,3 +1321,37 @@ His words (chat, 2026-11-07): ""i have seen many enginge removals/ installs wher
 **Ambiguity, read the open way.** ""The AC condenser and its whole bracket"" is read as the condenser with its own mounting bracket, the drier and the lines; the compressor's bracket stays on the 12A with or without the compressor.
 
 **Small (§3):** rows only; it buys nothing (one rental fewer), cuts and rewires nothing on the car that stays, and he ruled it. Rows: EN.BR31, EN.CP17, EN.CP20, EN.CP22, EN.CP25, EN.CP26, EN.CP61, EN.CP01 with their briefs and steps. Refines D-659's split of the removal (CP11-CP26) and D-671."
+D-892,engine,"Stage 1: the BP and 5-speed in the FB as it stands on its own running gear, lot and test only; final parts fitted final and carried over, four temporary (hoses, exhaust tail, driveshaft, intake); the mechanical service at S1, the finish at the teardown",2026-12-07,standing,D-851 D-852 D-855,,,,"**Stage 1 puts the BP and the Miata 5-speed into the FB as it stands, on the FB's own running gear, for the lot and testing only (Process D-885). Everything that is final is fitted final and carries over; four things are temporary and are scrapped at the teardown; the engine's mechanical work is done once on the stand at S1 and its cosmetic finish once at the teardown.**
+
+His words, 2026-12-06/07, in chat (the gap review): the FB's running gear first; ""Stage 1 proves everything and allows me to drive it into a garage for rest of work""; the final cooling now; the GSL-SE power box now; ""the final exhaust's front, a temporary tail""; the 160 A alternator at stage 1 (D-890); a turbo-rated clutch now (D-888). On the hoses (his Q1): ""decide after the CAD"". On the engine's finish (his Q2): ""at the teardown"".
+
+**Final at stage 1, carried over** (each bought once, at S1):
+- the mechanical bundle on the stand (from D-851): the timing belt, tensioner, idler, water pump and seals, the aftermarket crank damper, the billet oil-pump gears with the pan off, the -10 AN turbo-return bung welded into the pan and plugged, the oil-pressure tee, the coolant reroute (D-853), the linear TPS, a new thermostat, plugs and fluids;
+- the turbo-rated clutch on the resurfaced or a lightened flywheel (D-888);
+- the 160 A alternator on its fabricated bracket (D-890);
+- the Mishimoto two-row radiator, its black shroud and its two fans (D-859), in the FB's support;
+- the Walbro 450 E85 pump on its hanger, the nylon feed and return lines, the E85 filter;
+- the mount plates, rubbers and the gearbox crossmember on the FB crossmember (D-881), its body brackets welded on the lot (D-891);
+- the clutch pedal box, master and line; the shifter through its new tunnel opening, cut once;
+- the GSL-SE power box on the FB rail, on the BP's pump (chassis D-881);
+- the exhaust's final front: the downpipe with its flex and the O2 and wideband bungs, the converter, the 2.5 in pipe and the resonator to a joint ahead of the rear axle;
+- the EMU Black and the engine leg, built to its final drawing (the leg's dash end on the stage-1 bridge, 02-electrical's decision).
+
+**Temporary at stage 1, scrapped at the teardown:**
+- **the radiator hoses:** plain silicone or rubber hoses cut to fit (his Q1). The colour-matched green hoses (D-858) are made once, after the CAD has placed the radiator and the whole nose stack - radiator, intercooler, A/C condenser, oil cooler (DRM65) - at W3 (EN.CD10), and are bought at the W5 bench (EN.BR36);
+- **the exhaust's tail:** from the joint ahead of the FB axle to a turndown with a cheap muffler; the over-axle section and the final muffler are bought at W8 to fit past the 8.8 (EN.BR33);
+- **the driveshaft:** the FB's own shaft with a yard Miata slip yoke welded on, to the FB axle's flange, cut to the length measured at S2 (EN.ST01, EN.ST36, DSF01). The one shaft for good, the Miata yoke to the 8.8's flange rated for the turbo, is made at W5 (EN.CP39, DSF02);
+- **the intake:** a cone filter on a short tube with the IAT boss; the cold-air box is built with the new front end at W6 (EN.IN30).
+
+**The finish at the teardown (his Q2):** the brackets powder-coated and the block and head enamelled (EN.RB22, EN.RB23) after the BP comes out at W2, at W5's bench, while the shell is at the paint shop. At stage 1 the engine runs cleaned, as delivered.
+
+**The engine comes out once more, by choice:** at W2, for the bay's shave and paint (DRM53), and goes back in for good at W6 on the same plates and mounts. No mechanical job needs it out again.
+
+**What this replaces:**
+- **D-851** (the bundle on the stand at W1, ""no engine-side job ever needs the engine out again""): the bundle stands, done at S1; the finish moves to the teardown; the engine comes out once at W2 for the paint. Its amendment of D-640 is carried by D-888.
+- **D-852** (the final radiator with the hoses made to it once at the first install): the radiator stands, fitted at S2; the colour-matched hoses are made once after the CAD instead. Its amendment of D-641 stands.
+- **D-855** (the engine's own five waves): the engine follows the Process's waves (D-885). Its buy-once rules stand, re-read for them: the clutch is already turbo-rated (D-888); the downpipe bought at S1 is the cheapest that passes, because W9 replaces it; the oil tee and the fuel fittings are bought in the dream's AN sizes (DRM56); if the stock manifold fouls the power box at the design (EN.CD06), the fix is W9's log manifold brought forward, not a header W9 throws away (RK08).
+
+**In the data:** the parts' waves (S1 for everything stage 1 buys; AC02 and CL05 dropped; CL08, CO07, DSF02 and EX03 added); the dream rows stage 1 delivers moved to S1 (DRM01, DRM03, DRM12, DRM16, DRM19, DRM44, DRM46) and S2 (DRM06, DRM07, DRM09, DRM10, DRM17, DRM18, DRM24, DRM25, DRM33, DRM42, DRM67, DRM68, DRM70, DRM72); the hoses (DRM21), the tank (DRM20), the driveshaft (DRM45) and the steering linkage (DRM51) stay at W6, where they are final; the Process rows moved to S1-S3, the stage-1 install rows EN.ST01-EN.ST42 added beside the final ones they precede, and EN.CP62 added at W2 to take the stage-1 install out.
+
+Supersedes D-851, D-852 and D-855."
