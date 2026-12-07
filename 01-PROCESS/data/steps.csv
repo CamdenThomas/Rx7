@@ -2012,8 +2012,6 @@ EL.Z2.04,EL.Z2,4,Ask what is unclear,Ask Claude in chat about any row or block; 
 EL.Z2.05,EL.Z2,5,Answer the block,"Choose the letter, or follow the recommendation, and add your own words.",Your answer saved.,
 EL.Z2.06,EL.Z2,6,Apply it,"Claude applies it: it writes the ruling as a decision, moves the phase to SOURCING and reports.",A short report naming the decision.,
 EL.Z2.07,EL.Z2,7,Check the build list opened,The build rows that were waiting on the freeze now show as ready.,Electrical at SOURCING.,
-EN.AC1.01,EN.AC1,1,Fit,,On,
-EN.AC1.02,EN.AC1,2,Charge,At the shop.,Cold,Refrigerant is a shop's job.
 EN.BD01.01,EN.BD01,1,Take all four plugs out,Coil pack wires off first (pull by the boot); 5/8 in plug socket,,Plugs out of a cold aluminium head only - never hot
 EN.BD01.02,EN.BD01,2,Wire the starter,Battery negative to the block; battery positive to the starter's big terminal; the remote switch from the positive to the small terminal (the solenoid),,Keep the cables clear of the pulleys
 EN.BD01.03,EN.BD01,3,Screw the gauge into cylinder 1,"Hand tight, the 14 mm adapter",,
@@ -3163,3 +3161,18 @@ EN.ST45.01,EN.ST45,1,Hood on,"Two people: onto its hinges, the bolts loose, the 
 EN.ST45.02,EN.ST45,2,On its marks,Each hinge to its outline from EN.CP16; bolts tight,On its marks,
 EN.ST45.03,EN.ST45,3,Close it slowly,"Lower it slowly, one person watching the intake and the head from the side",It latches with nothing touching,Stop at the first touch
 EN.CP62.06,EN.CP62,6,Fuel tank out,"Drained into approved cans, the feed and return unplugged at the tank, lowered out with its pump hanger in it and stored upright (EN.CP47 refits it at W6)","The tank out and stored, its ports capped","Fuel vapour: outdoors, no sparks, the battery already out"
+PR.L05.01,PR.L05,1,Ask first,"Friends and family with a garage corner or a shed: the engine on its stand for 2-4 months, a few weekends of work","A yes, or no one",
+PR.L05.02,PR.L05,2,Else a unit,Small storage units near the car that allow light work and have a hard floor; their price a month,Two or three prices,Ask whether draining oil is allowed; take pans and a drip mat either way
+PR.L05.03,PR.L05,3,Check the door,The crate and the folding hoist fit through it,They fit,
+PR.L05.04,PR.L05,4,Agree or rent it,From the month the engine ships,Agreed or rented,
+EN.ST46.01,EN.ST46,1,Strap it down,"The engine on its pallet in the bed or on the trailer, four straps crossed over the block, not over the manifolds or the sensors",It does not move when pushed,Never strap over the intake or a sensor
+EN.ST46.02,EN.ST46,2,"Gearbox, stand and hoist","The gearbox on its side on a blanket, strapped; the stand and the folded hoist beside",All strapped,
+EN.ST46.03,EN.ST46,3,At the car,"The hoist on plywood, the engine lifted off the pallet",The engine hangs on the hoist,
+EN.AC1.01,EN.AC1,1,Condenser,"On its brackets in the nose stack, ahead of the radiator","On, its ports capped",
+EN.AC1.02,EN.AC1,2,Drier,"On its bracket, its ports capped",On,
+EN.AC1.03,EN.AC1,3,Hoses,"Each on its route, new oiled O-rings, to EN.AC0's torques; clipped away from the exhaust and the belts",Every joint tight,Cap a port the moment it is opened: moisture ruins a drier
+EN.AC1.04,EN.AC1,4,Belt off,The compressor's belt stays off until the charge (EN.AC2),Off,
+EN.AC2.01,EN.AC2,1,Belt on,The compressor's belt on and tensioned,On,
+EN.AC2.02,EN.AC2,2,At the shop,"Vacuum, hold, charge to EN.AC0's figure","Vacuum held, charged",Refrigerant is a shop's job
+EN.AC2.03,EN.AC2,3,Cold,"Engine running, A/C on, a thermometer in the centre vent",Cold air,
+EN.AC2.04,EN.AC2,4,Defrost,Set the climate to defrost with the temperature high; watch the clutch,The clutch engages and the screen clears,

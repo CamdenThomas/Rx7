@@ -6,7 +6,7 @@ BI04,bp,Cam angle sensor (CAS) on the intake cam's rear,keep,"It is the engine's
 BI05,bp,Engine harness pieces and their cut pigtails,replace,The ECU and harness stay in the electrical project; the new leg is BP05,The pigtails are saved for their connector bodies,,S1
 BI06,bp,Alternator (Miata),replace,D-890: the 160 A unit (AC03) from the first start at stage 1; the BP's own alternator is not used (the FD 100 A of D-633 → D-641 is RK10's fallback),AC03,The Miata unit is kept as a spare or sold,S1
 BI07,bp,"Power-steering pump, its bracket and belt",provision,"Luxury's power steering (04-luxury C12, D-636)","Kept and plumbed at stage 1 to the GSL-SE power box on the FB's rail (CH.ST03), carried over to the final fit (chassis D-881 → D-898, luxury D-835)",,S2
-BI08,bp,"A/C compressor, its bracket and belt",provision,"Luxury's A/C on the belt compressor (D-850, supersedes D-832)","Kept mounted from stage 1; its hoses, condenser, drier and charge at W11 (EN.AC0); the ECU switches the clutch (D-489)",,W11
+BI08,bp,"A/C compressor, its bracket and belt",provision,"Luxury's A/C on the belt compressor (D-850, supersedes D-832)","Kept mounted from stage 1; its hoses, condenser, drier and charge at W11 (EN.AC0); the ECU switches the clutch (D-489)",,W6
 BI09,bp,Starter,check,If on the engine (BP01) it is kept,Its cable and solenoid wire are the electrical project's,,S1
 BI10,bp,Engine mount brackets (the arms bolted to the block),keep,Their bolt holes and faces are what DS07's adapter plates bolt to,DS07,Measured at BD15,S1
 BI11,bp,Engine hanger brackets,keep,To lift the engine,,,S1

@@ -787,3 +787,12 @@ In the data (the 2026-12-07 sweep):
 - The `stages` table is deleted.
 
 This lets `rx7.py status` add up luxury's spend per wave against each wave's ceiling (D-910, AP.P57). The Process's own `work.stage` and `work.stage_title` are the same kind of leftover; they retire with the TODO screens that alone read them (AP.RT1, D-907)."
+D-914,,No front console until W11 - the boot on a trim ring,2026-12-07,standing,,,04.26,,"**No front console from W8 to W11: the Miata lever's leather boot - the one the custom console (IT07) takes - goes on a trim ring screwed to the tunnel at W8, and the custom console replaces the factory one at W11; the car's automatic console is not cut and no used 5-speed console is bought.**
+
+His answer, 2026-12-07, in chat: ""3 c"" - block 04.26's option (c), in full: ""No console at W8: the boot on a trim ring at the tunnel until W11's custom console. Costs least; the cabin reads unfinished for the years between W8 and W11."" (The recommendation was (a), a used FB 5-speed console; he chose (c).)
+
+**Why.** The car was an automatic; its front console (00-CAR PT853) has the selector's opening, and stage 1 moves the lever to the Miata 5-speed's place (EN.CP34, CP03). The custom console (interior IT07) is already designed round the Miata lever's leather boot with green stitching, so that boot is bought once and serves both: on a ring at W8, in IT07 at W11.
+
+**In the data.** LX.G11 puts the rest of the factory interior back at W8 and leaves the front console, its switch panel, coin box and ash tray out, stored; the boot on its trim ring goes on in the same row. 01-engine SH01 (the shifter's service parts) carries the leather boot and the ring. Interior IT07 is unchanged. The automatic console is kept until W11 as the custom console's mount reference.
+
+Closes block 04.26."
