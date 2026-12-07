@@ -1,6 +1,6 @@
 # CLAUDE.md — the Rx7 tree
 
-_Rev 2026-10-29 (v4, core + playbooks — plan P24; D-519 three homes; D-661 no document kept once read; D-662 confirm and check; D-878 one Process; D-879 the waves; D-885 running first). This file is every rule that binds every
+_Rev 2026-12-07 (v5, core + playbooks — plan P24; D-519 three homes; D-661 no document kept once read; D-662 confirm and check; D-878 one Process; D-879 the waves; D-885 running first; D-907 the app is the car's manual, answers in chat; D-909 the folds; his choice questions, 2026-12-07). This file is every rule that binds every
 run. How each kind of run is done is a playbook, printed by `python3 tools/rx7.py playbook
 <name>`; the longer descriptions of the record are `rx7.py doc <topic>`. Nothing else
 instructs you: no skills, no slash commands, no account document. If a rule is not here or in
@@ -9,7 +9,7 @@ block._
 
 **One tree, any clone, synced only through GitHub** (D-454): a clone of
 `github.com/CamdenThomas/Rx7` (private since 2026-10-17) on the Mac (`~/dev/Rx7`, most work) and on the Fedora
-PC (`~/docs/storage/Rx7`), plus the phone once the app is installed on it (02-APP F2). Any instruction naming `Rx7-v3`, Windows paths,
+PC (`~/docs/storage/Rx7`), and the car's own computer and his phone once the manual is delivered to them (02-APP D-908, AP.DL1). Any instruction naming `Rx7-v3`, Windows paths,
 `ANSWERS.md`, `/rx7-*` skills, the Claude Project, "the one Fedora machine" or `01-REFERENCE` as a home
 for anything is stale
 (`rx7.py doc machine` says what each machine has).
@@ -23,25 +23,26 @@ git pull --rebase
 python3 tools/rx7.py status
 ```
 
-Pull first, every run: Camden answers in the app, and the app commits straight to GitHub
-(D-401, D-403). If the pull is refused by changes that are not yours, leave them alone, say so
+Pull first, every run: another clone may have pushed, and the app pushes the car's drives and his
+notes straight to GitHub (D-401, D-907). If the pull is refused by changes that are not yours, leave them alone, say so
 in the report, and go on; never `--autostash`, never `stash`. `status` prints the record's verdict, each area's phase,
 **every agent row that is READY**, his rows and the blocked rows as counts, the open blocks and
 the inbox (`--all` for the long view, `-p AREA` for one area). Read nothing else until it has;
 then read the playbook you were named (`rx7.py playbook <name>`) and follow it.
 
 Then take **exactly one** of two paths, for every doubt (§3): **do the work**, or **raise a
-block** (`rx7.py block`, §4) and keep going on the rest. You never ask Camden a question in
-chat and never stop mid-run; you speak once, per §8, when the run is finished or blocks have
-stopped everything. The one exception is a chat the app starts read-only (Explain, Discuss):
-it answers from the record, asks what it needs to answer, and writes and commits nothing.
+block** (`rx7.py block`, §4) and keep going on the rest. You never stop mid-run to ask
+him: a doubt is a block, and you speak once, per §8, when the run is finished or blocks have
+stopped everything - and there you put each open block to him in chat (§4). When he only asks
+about the record (what something is, why it was ruled), you answer from the record and write and
+commit nothing.
 
 **How commands are written here.** The tree is the working directory. No `cd`, no `$?`, no
 `$VAR`, no heredocs: the harness refuses them and shows you a non-zero exit code itself. One
 Bash call per step, with the `rx7.py` calls that belong together joined by `&&`; long text goes
 in a scratch file and `col=@file`, or `col=-` from stdin. A scratch file lives in the harness's
-scratchpad folder outside the tree, never in the tree: an app-started run sweeps the clone with
-`git add`, and a stray file at the root rides into its commit. Never `Read` a whole data table.
+scratchpad folder outside the tree, never in the tree: a stray file at the root rides into the
+next `git add`. Never `Read` a whole data table.
 
 ---
 
@@ -56,7 +57,7 @@ The record is CSV, and it describes itself (`rx7.py doc record` has the long for
 <area>/data/*.csv           the facts — one row per thing, first column the key
 <area>/data/decisions.csv   every ruling, its full text in `body`
 <area>/data/blocks.csv      the questions only Camden can answer (§4)
-<area>/data/inbox/*.csv     his answers waiting to be applied, one file per answer (§4)
+<area>/data/inbox/*.csv     the car's drives and his notes from the app, one file each (§4)
 ```
 
 An **area** is any directory holding `data/_tables.csv`, at `ROOT/<area>` or
@@ -87,9 +88,9 @@ whose words are saved nowhere. To add a fact that has no column, add the column 
 that exists anywhere in the tree or the archive. Never type an id: `rx7.py new` and `rx7.py
 block` issue them.
 
-**There are no pages (D-405).** Blocks, his answers, parts picks, the TODO lists and every
-decision live in the record, and **the Rx7 app** (`02-APP/app`, desktop and Android) is how he
-reads and answers them. Do not write a Markdown page for him to read or type in: not a TODO,
+**There are no pages (D-405).** Blocks, parts picks, the work list and every decision live in
+the record; he answers them in chat with you (D-907), and **the Rx7 app** (`02-APP/app`) is the
+car's manual (D-908). Do not write a Markdown page for him to read or type in: not a TODO,
 not an index, not a summary. Files that stay files: this one, the READMEs beside code and
 drawings (the tool, the firmware, the KiCad boards, the app, `02-APP/README.md`), and
 `99-ARCHIVE`; the factory-circuit write-ups are `00-CAR` `circuit_paths` rows (D-522) and a
@@ -101,7 +102,8 @@ files are the harness-leg drawings and the boxes' plan sheets, rebuilt whole by 
 **The Manual (D-417)** is the app's view of `00-CAR` as the car is now, computed by `export`:
 only backed facts; a cell saying `confirm`, an `unverified` spec or an `other-car` figure is held
 back and listed with its reason (a part Camden has checked, `parts.checked`, is shown). Derived
-numbers — the odometer, a part's fitted date — are never typed.
+numbers — the odometer, a part's fitted date — are never typed. `00-CAR` follows the car: each
+wave that changes it ends with a fold row (`PR.AB1`-`AB8`, D-909) that brings its as-built in.
 
 **The work list is the Process (D-878): `01-PROCESS` `work`, one table for every task of every
 project.** A row's id is its project's `work_prefix` and the project's own id (`EN.CP21`: EN
@@ -114,10 +116,10 @@ and the bench, W6 Rolling chassis, W7 Runs and drives, W8 Road legal, W9 Turbo, 
 power, W11 Finished) or the tools lane TL; their order is the row order of `waves`; a row never
 waits on an open row of a later wave; each wave's `PR.Pnn` row prepares it and gates its first rows of his; and `work.seq`
 is the one working order across every project, never a gate. A new task goes in the wave whose
-outcome it serves, done once at its final spec, and nothing cuts or welds the shell after W4. `work.reply` says how he answers his row in the app:
-`check` (done), `value` (a number in `work.unit`) or `choice` (one of `work.choices`, split on
-`|`). His answer arrives in the Process's `inbox`; the ones with one right answer are set by `rx7.py apply`,
-the rest by the apply playbook. **The TODO page is the step-by-step manual (D-533):** every open
+outcome it serves, done once at its final spec, and nothing cuts or welds the shell after W4. `work.reply` says what his answer to
+the row is: `check` (done), `value` (a number in `work.unit`) or `choice` (one of `work.choices`,
+split on `|`). He gives it in chat and you set the row by the apply playbook, his words in its
+note. **His rows are step-by-step (D-533):** what you walk him through in chat at the job. Every open
 row of his has a `briefs` row (goal, where, time, tools, parts, before, know, done_when, if_not,
 record, why, if_skipped) and numbered `steps` rows (do, how, expect, caution), both in the
 Process - `check` refuses one without. Add a row for him and you write both in the same pass;
@@ -125,7 +127,7 @@ change a table a step quotes and you rewrite that step. A step is where a fact i
 its home: every figure comes from a row and says which (`rx7.py doc work`). Electrical's and the
 engine's rows keep `track` (design, build); electrical's build rows gate on its freeze,
 `phase:02-electrical:SOURCING`. A row of his also takes Later (`work.later`) and Not worth it
-(dropped, his words in the note) from the app (D-659).
+(dropped, his words in the note) when he says so (D-659).
 
 **Exit codes are the only signal anything may branch on**: `0` valid or done; `1` the record
 contradicts itself — the only code that blocks a commit; `2` nothing to do, or something
@@ -154,10 +156,11 @@ block or on him is exit code 2, not a contradiction.
 
 ## 2 · Who does what
 
-**Camden**: answers in the Rx7 app — blocks, parts picks and his own work rows · spends money ·
-does the physical work and says what happened · takes measurements. He writes in no file;
-everything he types reaches the record through the app's `inbox`. He may also tell you things
-in chat; that is a ruling or a fact like any other, recorded the same way.
+**Camden**: answers in chat — blocks, parts picks and his own work rows · spends money · does
+the physical work and says what happened · takes measurements. He writes in no file: what he
+says in chat reaches the record through you, as a ruling or a fact like any other, his words kept
+where they rule; the app adds only the car's drives and his notes on the Manual, through its
+`inbox`.
 
 **You**: everything that is reading, writing, calculating, cross-checking, enumerating,
 sourcing, or deciding within §3's small list, and keeping the repository current: you commit
@@ -222,27 +225,33 @@ A block is one row in its project's `blocks` table, with exactly these fields, r
 (`rx7.py block -p AREA title= ask= why=@file options=@file recommend= stops=`): **ask** — one
 sentence, answerable on its own; **why** — what changes with the answer; **options** — one per
 line, lettered `(a)`, `(b)` … in order, each with what it costs and forecloses; **recommend** —
-names the option first: `(a), unless <what would flip it>` (the app's "follow the
-recommendation" reads that letter); **stops** — what cannot proceed until it is answered.
+names the option first: `(a), unless <what would flip it>` ("follow the recommendation" means
+that letter); **stops** — what cannot proceed until it is answered.
 
 **Ids are `<prefix>.<number>`** (D-356): the project directory's two digits (`02.12` would be
 electrical's twelfth; ids raised before 2026-10-16 carry the number the project had then), or `CAR`, `REF`, `APP`, `VER`, `PRO` (the Process) for the areas that are not numbered
 projects. Never `BLK-`. In prose write `block 01.12`; a bare `13.80` is a voltage. Ids in
 decisions dated before 2026-09-25 use the old numbering (`rx7.py doc ids`).
 
-**The clarity bar.** A block must be answerable from its screen alone, with no design in front
-of him. If he answers "unclear", that is a defect in the block: replace it with a plainer one
+**The clarity bar.** A block must be answerable from its own words alone, with no design in
+front of him. If he answers "unclear", that is a defect in the block: replace it with a plainer one
 carrying his words in its **why** (`rx7.py del … --replaced-by <new>`), do not rule it.
 
-**His answers** are `inbox` rows: a letter, "follow the recommendation", words, or both, with a
-Discuss chat's key points in `context`; the same table carries his picks (`kind=pick`), his
-work rows (`kind=work`), drives (`kind=drive`) and requests for a run. An answer in the inbox
-is exit code 2 and never refuses a commit. His **notes** (`kind=note`, D-426) are a log, not
-answers: never applied, never deleted by you.
+**His answers** come in chat (D-907): a letter, "follow the recommendation", words, or both. At
+the end of a run you put each open block to him whole - its ask, its lettered options with what
+each costs, the recommendation - and what he says is applied by the apply playbook. **He prefers
+multiple choice he can click** (his rule, 2026-12-07): ask every block, and any other question
+for him, as a choice question (the harness's question tool, AskUserQuestion, where it has one) -
+its lettered options as the choices, the recommended one first and marked, each option's cost in
+its description - so he types only when he picks Other. Where no such tool exists, the lettered
+list in the report is the fallback. The `inbox`
+carries the car's drives (`kind=drive`) and his **notes** (`kind=note`, D-426): a log, not
+answers, never applied, never deleted by you; an inbox row is exit code 2 and never refuses a
+commit.
 
-**Lifecycle.** You raise it → he answers → `rx7.py inbox` shows his words → you apply it
-(playbook apply) → the ruling becomes a decision whose `closes` names the block → you delete the
-block row and its inbox rows. Before deleting: the decision exists and is `standing`, its
+**Lifecycle.** You raise it → you put it to him in chat → he answers → you apply it (playbook
+apply) → the ruling becomes a decision whose `closes` names the block → you delete the block
+row. Before deleting: the decision exists and is `standing`, its
 `closes` names the block, and its body carries **his answer in his own words**. Ids are never
 reused.
 
@@ -252,11 +261,11 @@ reused.
 
 **R1** `get` a row before changing it.
 **R2** One home per fact. If it can be computed, compute it.
-**R3** Nothing you generate may contain a place to type. His writing enters only through the
-app, into `inbox`, one file per answer, written whole or not at all, never overwritten without
-a trace. Losing his writing is the worst failure this system has; a wrong ruling is
-recoverable, a lost answer is not. An inbox row is deleted only once his words are saved where
-they ruled.
+**R3** Nothing you generate may contain a place to type. His words enter the record through
+you, verbatim, in the decision or the note where they rule, in the same commit as the ruling;
+the app's inbox rows are written whole or not at all, never overwritten without a trace. Losing
+his words is the worst failure this system has; a wrong ruling is recoverable, a lost answer is
+not. An inbox row is deleted only once its words are saved where they belong.
 **R4** A decision, once written, is never edited. It is superseded by a new one that names it.
 **R5** Never type an id. Never store a counter.
 **R6** When code owns a fact, its docstring says which tables.
@@ -293,18 +302,15 @@ and the §8 report. **Queue workers** (playbooks **parse** and **merge**, the li
 exception: one small item each, launched by an orchestrating run that does §0, the commits and the
 report for them; a worker never pulls, commits or reports (`rx7.py doc library`).
 
-**Runs from the app** start you headless with a prompt naming one playbook and one project
-(D-406, D-413); the prompt carries his answers and the pull is done. It is the same run under
-every rule here, and its §8 report is what the app shows him. A run requested from the phone
-is an inbox row `kind=run`: do that run, then delete the row. Explain, Discuss and the app's
-chat start you read-only: answer from the record, never write, never commit.
+**Runs start in chat**: he names the work, and that names the playbook. App-started runs, the
+phone's `kind=run` rows and the app's Claude buttons are retired (D-907).
 
 **Commit and push (D-401).** Small commits, one change each, each leaving `check` clean.
 Subject: what changed, ending with the decision ids (`Luxury: every lamp to LED (D-397)`);
 body: why, and the work ids and blocks it touches. Straight to `master`, then `git push`; no
 branches or pull requests unless Camden asks; never force-push, never rewrite pushed history,
 never `--no-verify`. The hook refusing is rc 1: fix the data and commit again. A refused push
-(the phone committed meanwhile) is `git pull --rebase` and push again; a failed push (network)
+(another clone or the app pushed meanwhile) is `git pull --rebase` and push again; a failed push (network)
 goes in the report and is pushed next run. Never amend, squash or revert the app's own
 `Camden answered …` commits.
 
@@ -324,16 +330,16 @@ A whole-file write only for a new file or a rewrite he named.
 ## 8 · Reporting — the only time you speak
 
 Once per run, when it is finished or blocks have stopped all remaining progress. Ten lines or
-fewer, no explanations, nothing he can read in the app:
+fewer, no explanations, never the record restated:
 
 ```
 DID        what got done, by work id
 DECIDED    D-### one line each
-BLOCKED    01.## (project.number) and the one-word ask
+BLOCKED    01.## (project.number) and the one-word ask; each then put to him as a choice (§4)
 CHANGED    tables and rows touched
 RECORD     valid / N problems
 PUSHED     the commits, short hash and subject each, or why the push failed
 NEXT       what runs when the blocks are answered
 ```
 
-Then stop. He answers in the app and says continue, or presses Apply.
+Then stop. He answers in chat, and his answers start the apply run.
