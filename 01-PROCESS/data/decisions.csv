@@ -70,7 +70,7 @@ Engine and electrical data (parts, bp_items, ecu_pins, dream) name the global wa
 - The step generators are archived (`99-ARCHIVE/2026-10-29_step-generators`).
 - The app has a Process page, TODO tabs headed by wave, answers saved to the Process's inbox, and the dream page on the global waves.
 - CLAUDE.md, `rx7.py doc work`, `doc record` and the plan, new, apply, build, cad and complete playbooks say all of this."
-D-879,process,"The Process re-planned start to finish: eleven waves and the tools lane, every task the finished car needs, each prepared before it starts, and work done once",2026-10-29,standing,D-878,,,05-chassis D-874 D-875 D-876; 04-luxury D-527 D-571; 00-CAR D-877,"**The Process re-planned start to finish: eleven waves and the tools lane, every task the finished car needs on it, each in the order its preparation allows, and work done once wherever it was done twice.** This supersedes the nine-wave layout of D-878. The ids, the one table and the rules of D-878 stand.
+D-879,process,"The Process re-planned start to finish: eleven waves and the tools lane, every task the finished car needs, each prepared before it starts, and work done once",2026-10-29,superseded,D-878,D-885,,05-chassis D-874 D-875 D-876; 04-luxury D-527 D-571; 00-CAR D-877,"**The Process re-planned start to finish: eleven waves and the tools lane, every task the finished car needs on it, each in the order its preparation allows, and work done once wherever it was done twice.** This supersedes the nine-wave layout of D-878. The ids, the one table and the rules of D-878 stand.
 
 His words, 2026-10-29, in chat: ""please do a full runthrough the plan to find any holes issues. please fill in the prossess page to ensure the start to finish plan has everything nothing can be overlooked ... no more surprisses like missing radiator fans ... walk thrugh thr full prosess fowrards and backwards several time ... trace it backwards from every individualy part feature or function ... find any repatition in work to consolidate for the most optimal plan in time effort and money by the final stage. you have more freedom and creativeity then before to adjust the rules i have set about waves ... please hold off on any reaserch needed that this uncovers ... please add deep research to 1 or three where every you think it fits best"".
 
@@ -152,3 +152,78 @@ Old to new: D-878's W1 is split into W1 (measure) and W2 (teardown). Its W2 is W
 **In the tool:** 01-PROCESS takes the prefix PR for its own rows. Wave prose in the live rows and the engine and electrical data was renumbered. Histories (notes, decisions, done rows) keep their words.
 
 Supersedes D-878's wave layout; D-878 otherwise stands."
+D-885,process,"Running first: the BP proven in the car as it stands in three stage-1 waves (S1 swap prep and bench, S2 swap, S3 prove) between W1 and W2; the teardown waits for a covered floor and the body money; stage 1 by summer 2027 (block PRO.08 b)",2026-12-07,standing,D-879,,PRO.08,,"**Running first: the BP goes into the car as it stands and is proven on the lot in three stage-1 waves - S1 Swap prep and bench, S2 Swap, S3 Prove - inserted between W1 Measure and W2 Teardown; the teardown waits until a covered hard floor and the body-and-paint money are both in hand (block PRO.08, option b).** Target: stage 1 done by summer 2027.
+
+His words, 2026-12-06 and 2026-12-07, in chat (the gap review): he chose (b) ""Running first, in stages"". On what stage 1 is for: ""Stage 1 proves everything and allows me to drive it into a garage for rest of work"". Its use: lot and test only. The teardown starts on ""space and money"" (both). The lot's owner allows the swap on the lot. The engine is ordered in late winter; stage 1 by summer 2027. On the plan as a whole (2026-12-07): ""the prosses should feel intentional at everystep taking advantage of every step as best we can to remove uneeded work repetition (though as we decided some repeat is worth it and inevetable)"".
+
+**The waves now run:** W1 Measure, **S1 Swap prep and bench, S2 Swap, S3 Prove**, W2 Teardown, W3 Design, W4 Mock-up and metal, W5 Paint and the bench, W6 Rolling chassis, W7 Runs and drives, W8 Road legal, W9 Turbo, W10 Margin and power, W11 Finished, and TL Tools. W1-W11 keep their ids, so every past cite of them still means the same wave; the order is the row order of `waves`, which `check` and READY read.
+
+- **S1 Swap prep and bench** (at the desk, on the bench, the car untouched): every design stage 1 needs, on the car-whole scan's model; **the whole electrical design frozen** (decision of 02-electrical, his answer Q4); the engine bought, unloaded and checked; its mechanical service done on the stand (the belt, the damper, the oil-pump gears, the turbo-return bung, the turbo-rated clutch, the coolant reroute - the cosmetic finish waits for the teardown, Q2); the engine leg and the stage-1 bridge built; the tank cleaned; the 160 A alternator, the final radiator, shroud and fans, the GSL-SE power box and the final exhaust's front bought; the mount plates made; the tracker, a car cover and a storage policy.
+- **S2 Swap** (on the lot, on the FB's own running gear, R2): the 12A and the automatic out together (D-884); the empty bay measured; the shifter hole cut; the pedal box, the clutch master and line; the mount plates and the gearbox crossmember, its body brackets welded on the lot by a mobile welder with the BP in place as the jig (Q6); the BP and the Miata 5-speed in; the final radiator on plain temporary hoses (Q1); the fuel system; the GSL-SE box on the FB rail on the BP's pump; the final exhaust's front and a temporary tail; a temporary driveshaft to the FB axle; the leg pinned to the bridge; the tracker fitted and the EMU's start lock armed (Q3); the driver's seat back in.
+- **S3 Prove:** key-on, first start, the base map to idle and temperature, heat cycles, logged lot drives, the steering pump's flow test (which answers chassis D-839 early), the charging readings; the gearbox's output position recorded for the final driveshaft; and it ends with **the car driven into the covered space** once he has one.
+- **The gate to W2:** two rows of his at S3, ""a covered hard floor secured for months"" and ""the body-and-paint money in hand"". `PR.P02` gates on both, so the teardown cannot start before them.
+
+**What W2-W11 keep, and what changes in them.** The teardown, the bare-shell scan, the design freeze for the metal, the metal, the paint, the rolling chassis on route (b) (chassis D-881), the final wiring and the road all stand as D-879 laid them out. What stage 1 already did is not redone: the engine's service, the shifter hole, the mount plates and the gearbox brackets, the leg, the radiator, the alternator, the power box and the exhaust's front are carried over. What is done twice, and accepted:
+- the BP and gearbox lifted out again at W2 for the bay's paint, and in again at W6 (one more hoist day - PRO.01's rentals);
+- the radiator, hoses, power box, alternator, exhaust and fuel lines taken off at W2 and boxed as carry-over;
+- the temporary driveshaft and the temporary exhaust tail, scrapped when route (b) goes in;
+- the leg unplugged from the bridge and pinned into the FRB at W7 - the leg itself carries over, its plugs are the FRB's;
+- the first start, a heat cycle and a lot drive again at W7 on the final wiring.
+
+**What it saves:** the engine mock-up (EN.M40, EN.M42) is dropped - stage 1 is the mock-up, on the real crossmember; the mount plates and the shifter hole are made against the real car; the hydro-boost answer is known at S3; every engine fault shows before any money goes into paint. The hoist is rented about five times (PRO.01 b): the crate's unload, the 12A out and the BP in (S2, one day or two), the BP out (W2), the BP in for good (W6).
+
+**The registration flag.** The car is registered in San Miguel or La Plata County (engine D-882); that follows where he lives. It is kept able to pass a Front Range emissions test (the cat, EVAP and the O2 sensors stay) as the hedge.
+
+**Rows:** waves S1, S2, S3 added and the `waves.id` note widened; PR.PS1-PR.PS3 prepare them; the rows of 1.4 of the plan moved into S1-S3, the stage-1 install rows added beside the final ones they repeat, and the stage-1 removal row added to W2.
+
+**Supersedes D-879.** D-879's eleven waves, its prepare rows, its deep research, its holes filled, and its order within W2-W11 stand as written, except that the car is no longer apart once before it runs: it runs first, then comes apart once for the metal and the paint. D-883's ""painted on the bare shell at the first teardown"" is ruled here: the first teardown is W2, after stage 1. D-878's rules stand.
+
+Closes PRO.08."
+D-886,process,"The engine hoist and leveler are rented for each lift, about five days in all (block PRO.01 b)",2026-12-07,standing,,,PRO.01,,"**The engine hoist and leveler are rented for each lift, not bought (block PRO.01, option b).**
+
+His words, 2026-12-06, in chat (the gap review): he chose (b), ""Rent each time"".
+
+**The lifts under running first (01-PROCESS decision of PRO.08):** the crate unloaded at home (EN.BR11, EN.BR16), the 12A and automatic out and the BP in at S2 (EN.BR31, EN.ST10 - one weekend's rental if both fall in it), the BP out at W2 for the paint (EN.CP62), and the BP in for good at W6 (EN.BR32): four or five rental days. Each rental's day is booked by the row that needs it; the leveler rides with the hoist every time. Casters on gravel need plywood under them (00-CAR D-883).
+
+Closes PRO.01."
+D-887,process,The bare shell moves on body dolly carts from the teardown on (block PRO.02 a),2026-12-07,standing,,,PRO.02,,"**The bare shell moves on a pair of body dolly carts on casters, bolted at the subframe mounts or the rocker pinch welds, from the teardown on (block PRO.02, option a).**
+
+His words, 2026-12-06, in chat (the gap review): he chose (a), ""dolly carts"".
+
+They are bought or built at W2's preparation (PR.P02), when the covered floor is in hand (the PRO.08 decision), and roll the shell in the space and onto a trailer to the paint shop (LX.P03). The underside is worked from a creeper. Deep research 2 (PR.DR2) prices and sizes them for the FB. Nothing at S1-S3 needs them: stage 1 is done with the car on its wheels and stands.
+
+Closes PRO.02."
+D-888,engine,A turbo-rated clutch fitted once on the stand at S1; the stock kit not bought (block PRO.03 a; supersedes D-640's kept clutch),2026-12-07,standing,D-640,,PRO.03,,"**A turbo-rated clutch goes in once, on the stand at S1, before stage 1: an ACT HD street or Exedy Stage 1 class kit on the resurfaced or a lightened flywheel (dream DRM44), so the gearbox never comes out for the clutch at the turbo (block PRO.03, option a).**
+
+His words, 2026-12-06, in chat (the gap review): he chose (a), ""turbo-rated now"".
+
+The pedal is somewhat heavier from the first drive. The stock-rated Miata kit (CL05) is not bought. EN.RB24 fits it on the stand in S1, after the oil pan is back on (EN.RB21).
+
+**Supersedes D-640's ""the clutch and flywheel are kept"".** The rest of D-640 stands as written: the BP and 5-speed are trusted as delivered, the home checks (BD01-BD03, BD06, RB07) before money goes into the car, a failed check means the smallest fix ruled at BD08, and the swap is designed for the later clutch job (the gearbox out from below, the crossmember bolted, the driveshaft off its slip yoke, the exhaust split behind the downpipe, the shifter out from inside, the slave off with its line on). The correction it records stands: the listing (S-612) says inspected and compression-tested, not overhauled.
+
+Closes PRO.03."
+D-889,luxury,"The heater core, its valve and hoses renewed with the dash out, the evaporator flushed (block PRO.04 a)",2026-12-07,standing,,,PRO.04,,"**The heater core, its valve and its hoses are renewed while the dash is out, and the evaporator is flushed and its seals checked for the A/C (block PRO.04, option a).**
+
+His words, 2026-12-06, in chat (the gap review): he chose (a); his winter answers ask the heat and the defrost to work in a Colorado winter (the A/C runs in defrost too - 02-electrical's decision of the same day).
+
+**When:** the dash is out of the car from W1's interior strip (EL.S1). At stage 1 the old core runs on the BP's heater hoses as it is. The core, valve and hoses are bought at W5's bench (the dash's parts are all on the bench then) and fitted at W8, before the centre stack closes the heater box (LX.I1). Deep research 2 confirms the part for the FB.
+
+Closes PRO.04."
+D-890,engine,"The 160 A alternator from the first start, at stage 1; the 65 A unit not bought (block PRO.06 a)",2026-12-07,standing,,,PRO.06,,"**The 160 A alternator goes on at stage 1, on its fabricated bracket, and is the car's only alternator from the first start; the BP's own 65 A unit and its regulator are not bought (block PRO.06, option a).**
+
+His words, 2026-12-06, in chat (the gap review): he chose (a), ""the 160 A alternator at stage 1"".
+
+It is bought in S1 with its bracket made to EN.BP16's drawing (EN.BR34) and fitted at S2 (EN.ST31). At stage 1 its B+ goes to the factory battery on its own fused cable through the stage-1 bridge (02-electrical's decision), because the factory charge wire is far too small; its set-point stays the ECU's (D-457). At W2 it comes off with the engine, boxed as carry-over, and goes back on at W6 (EN.IN29).
+
+Closes PRO.06."
+D-891,process,"A shop welds the Watts mounts at W4; a mobile welder welds the gearbox crossmember's brackets on the lot at S2 (block PRO.07 a, his Q6)",2026-12-07,standing,,,PRO.07,,"**A fabrication shop welds the Watts link's (or panhard bar's) body mounts at W4, with the 8.8 hung as the jig; the gearbox crossmember's body brackets are welded on the lot at S2 by a mobile welder, with the BP and gearbox in place as the jig; he welds no structure himself (block PRO.07, option a).**
+
+His words, 2026-12-06, in chat (the gap review): he chose (a), ""a fabrication shop"". Asked when the gearbox brackets are welded under running first (Q6, 2026-12-07): ""a mobile welder at S2"".
+
+**The two jobs:**
+- **S2, the gearbox crossmember's body brackets:** a mobile fabricator is booked in S1 (EN.ST02) and comes to the lot once the BP and gearbox sit on their mount plates (EN.ST20) and welds them (EN.ST21). The plates and the crossmember itself are cut and welded by the shop in S1-S2 (EN.CP37) from the templates tried on the car (EN.CP36). The brackets are welded once, into metal that is painted at W5.
+- **W4, the Watts mounts (CH.M02):** the shop welds them on the bare shell to CH.A15's drawing, after the rust repair (LX.F01) and before the paint.
+
+His MIG (luxury 04.03 b) stays for the rust patches only.
+
+Closes PRO.07."

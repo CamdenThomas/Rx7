@@ -33,7 +33,7 @@ inbox,context,text,no,,"the key points of a Discuss chat, carried into the decis
 inbox,device,enum(desktop|phone),yes,,vocabulary owned by tools/rx7.py
 inbox,at,datetime,yes,,when he saved it
 decisions,body,text,no,,"the decision's full text: the ruling in bold, his words, the reasoning, the consequences (D-405)"
-waves,id,key,yes,,"W + number in order, or TL for the tools lane"
+waves,id,key,yes,,"W + number, S + number (the stage-1 waves, between W1 and W2) or TL for the tools lane; the order is the row order of this table"
 waves,name,str,yes,,
 waves,what,text,yes,,what the wave delivers
 waves,done_when,text,yes,,how he knows the wave is finished
