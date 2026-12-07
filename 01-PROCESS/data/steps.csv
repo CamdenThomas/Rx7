@@ -2590,8 +2590,6 @@ EN.RB24.01,EN.RB24,1,Flywheel,"Resurfaced, new bolts to the torque in a star.",O
 EN.RB24.02,EN.RB24,2,Pilot bearing,Pressed in.,In,
 EN.RB24.03,EN.RB24,3,Disc and pressure plate,"Aligned with the tool, bolts in a star.",Centred,
 EN.RB24.04,EN.RB24,4,Release bearing,On the gearbox's fork.,On,
-EN.RB25.01,EN.RB25,1,Rear housing,On the back of the head.,On,
-EN.RB25.02,EN.RB25,2,Front neck,"Blanked or to the heater, as the kit says.",Done,
 EN.SU01.01,EN.SU01,1,Penetrating oil the day before,"Every bolt on the list: lower arm pivots, tension rod ends, stabilizer brackets and links, the strut's top nuts, the idler arm's bracket",Bolts that move,
 EN.SU01.02,EN.SU01,2,Stabilizer bar and tension rod brackets off,The link bolts' stacks noted as they come off; the bracket bolts; the bar and the tension rods down together,The bar and rods on the floor,The bar is heavy and springs when the last link lets go
 EN.SU01.03,EN.SU01,3,Lower arm bushings,"The lower arm off its pivot and the ball joint separated; the old bushing pressed out toward the front, the new one in from the front",A new bushing in each arm,The ball joint is the arm: do not split it
@@ -3143,3 +3141,9 @@ EN.ST43.01,EN.ST43,1,Find the port,"The booster port on the BP's intake manifold
 EN.ST43.02,EN.ST43,2,Fit the check valve,"Cut the hose to reach with a gentle curve, the check valve in it near the booster, its arrow toward the manifold","Valve in, arrow to the manifold",A valve fitted backwards gives no assist
 EN.ST43.03,EN.ST43,3,Clamp and route,Both ends clamped; the hose tied clear of the exhaust and the belt,"Clamped, clear",Nowhere within 25 mm of the exhaust (EN.CD06)
 EN.ST43.04,EN.ST43,4,Prove it at the first start,"Engine off, pump the pedal till it is hard; hold it and start the engine (EN.IN06)",The pedal sinks a little as the engine starts: the booster works,
+EN.RB25.01,EN.RB25,1,Front housing off,The factory thermostat housing at the front of the head: two or three bolts; the old thermostat out,The front port open,
+EN.RB25.02,EN.RB25,2,Clean the faces,Plastic scraper on the front port and the rear outlet's face; no gouges,"Bare, flat faces",A gouge in the aluminium face leaks: no metal scraper
+EN.RB25.03,EN.RB25,3,Thermostat into the rear housing,"The new thermostat (EN05) and gasket (EN04): the jiggle valve at the top, the spring toward the engine",Seated square in the housing,"If the kit names its own thermostat, use that one"
+EN.RB25.04,EN.RB25,4,Rear housing on,"On the back of the head with its new gasket; bolts to the kit's figure, else 19-25 N·m [00-CAR SP-1892]",Torqued,
+EN.RB25.05,EN.RB25,5,Front neck,"Blanked, or the neck that feeds the heater, as the kit says",Closed or plumbed to its hose tail,
+EN.RB25.06,EN.RB25,6,Record,Which kit and whether the front neck is blanked or feeds the heater,Noted on the tick,
