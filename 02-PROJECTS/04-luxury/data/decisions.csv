@@ -776,3 +776,14 @@ His words, 2026-12-06, in chat (the gap review): ""your own seats, re-trimmed"" 
 **Rows:** LX.T04, LX.G07 (moved to W6), LX.G09, LX.G11, LX.I1, LX.I11 (rewritten: the seats only), LX.S01; LX.T05, LX.I17, LX.I18, LX.I19, LX.I20 added; EN.IN09 gated on LX.I18; PR.L03 on LX.I20. Parts LP30, LP31, LP33, LP52 rewritten; LP93 (the belts), LP94 (the extinguisher), LP95 (the heater core set) added. Features FT19, FT20, FT22.
 
 Supersedes D-699 and D-889."
+D-911,luxury,Luxury's install stages S0-S11 retired: its parts and interior pieces carry the Process wave they are bought or made in; the stages table and features.stage removed,2026-12-07,standing,,,,,"**Luxury's own install stages S0-S11 are retired: the Process's waves order its work (D-878, D-879 → D-885), and its parts and interior pieces carry the wave they are bought or made in, as the engine's and electrical's parts already do.**
+
+Why: the stages were luxury's install order before the Process existed. Since running first (D-885) their ids S1-S3 read as the stage-1 waves, the order they gave is the waves' now, and nothing - no tool, no screen, no gate - reads them. Keeping both is two homes for one fact (R2).
+
+In the data (the 2026-12-07 sweep):
+- `parts.stage` becomes `parts.wave` (a reference to 01-PROCESS waves). Each part takes the earliest wave of the Process rows of his that fit it, setting aside the W1 measurement and W3 design rows; the seats (LP52) take W5, where the trimmer re-foams and re-trims them (LX.S01, now listing LP52). Parts moved to electrical or dropped carry none.
+- `interior.stage` becomes `interior.wave`: W11 for every piece, where LX.IT1-IT4 design, make and fit them.
+- `features.stage` is removed: a feature's timing is its parts' and rows' waves.
+- The `stages` table is deleted.
+
+This lets `rx7.py status` add up luxury's spend per wave against each wave's ceiling (D-910, AP.P57). The Process's own `work.stage` and `work.stage_title` are the same kind of leftover; they retire with the TODO screens that alone read them (AP.RT1, D-907)."

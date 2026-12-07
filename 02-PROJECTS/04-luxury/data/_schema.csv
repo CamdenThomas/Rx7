@@ -11,7 +11,6 @@ decisions,also,str,no,,
 features,id,key,yes,,
 features,feature,str,no,,
 features,group,enum(audio|body|climate|cluster|comfort|lighting|radar|security|spare|systems|winter),no,,"security, systems and winter added 2026-12-07 for the gap review's features (D-893-D-897)"
-features,stage,str,no,,
 features,state,str,no,,
 features,decisions,str,no,,
 features,note,text,no,,
@@ -21,7 +20,7 @@ log,workflow,enum(answers|apply|build|cad|clean|closed|complete|decision|issue|m
 log,ids,text,no,,
 log,summary,text,no,,
 parts,id,key,yes,,
-parts,stage,enum(S0|S2|S3|S4|S5|S6|S7|S8|S9|S10|S11),no,stages.id,"S10 (body and paint) and S11 (the interior) added 2026-10-18 so C03, C04 and X-016 can row their parts"
+parts,wave,str,no,01-PROCESS:waves,the Process's wave it is bought or made in - luxury's own install stages S0-S11 retired (D-911)
 parts,group,str,no,,
 parts,item,str,no,,
 parts,spec,text,no,,
@@ -41,13 +40,6 @@ provisions,note,str,no,,
 retired,term,key,yes,,
 retired,retired_by,str,no,,
 retired,note,str,no,,
-stages,id,key,yes,,
-stages,stage,str,no,,
-stages,when,text,no,,
-stages,plastics,str,no,,
-stages,prerequisites,text,no,,
-stages,plugs_into,str,no,,
-stages,outcome,text,no,,
 picks,id,key,yes,,
 picks,part,str,yes,parts.id,the parts row this product would fill
 picks,round,int,yes,,the parts round that proposed it - one block per round
@@ -119,5 +111,5 @@ interior,method,enum(fibreglass|printed|reskin|new|delete),yes,,"fibreglass = la
 interior,skin,enum(leather|soft|carpet|paint|none),no,,"leather = black leather with green stitching (D-571); soft = the headliner and pillars, block 04.22; carpet = block 04.23"
 interior,mounts,text,no,,the factory mounting points it keeps or what it needs
 interior,cad,text,no,,what 03-cad must model for it
-interior,stage,str,no,stages,the luxury stage that fits it
+interior,wave,str,no,01-PROCESS:waves,the Process's wave it is bought or made in - luxury's own install stages S0-S11 retired (D-911)
 interior,note,text,no,,
