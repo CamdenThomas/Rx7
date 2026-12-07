@@ -3136,3 +3136,10 @@ EN.BR05.03,EN.BR05,3,Order the clutch,"The turbo-rated kit (CL08), and a lighten
 CH.R05.01,CH.R05,1,To the shop,"The box to a steering shop for its reseal and adjustment, or a rebuilt box bought instead",Back resealed and adjusted,
 CH.R05.02,CH.R05,2,Fittings,The box's pressure and return ports against the BP pump's lines; adapters noted for CH.ST03,Fittings matched,
 CH.R05.03,CH.R05,3,Cap and store,"Every port capped, the box bagged and labelled",Ready for CH.ST03,Never leave a port open: dirt in a power box ruins its valve
+EN.TG1.01,EN.TG1,1,Order the set,"The six names and fluids from this brief's list to an online engraver, small brass tags with a hole",Ordered,
+EN.TG1.02,EN.TG1,2,Hang the five,"Oil, coolant, brake, clutch, washer - each on its filler neck by brass wire, or under the nearest bolt",Five tags hung,Keep wire clear of the belt and the exhaust
+EN.TG1.03,EN.TG1,3,Box the sixth,The water-methanol tag in the W10 box with DRM32's parts,Boxed,
+EN.ST43.01,EN.ST43,1,Find the port,"The booster port on the BP's intake manifold, and the FB booster's nipple; check the hose fits both",Both ends known,
+EN.ST43.02,EN.ST43,2,Fit the check valve,"Cut the hose to reach with a gentle curve, the check valve in it near the booster, its arrow toward the manifold","Valve in, arrow to the manifold",A valve fitted backwards gives no assist
+EN.ST43.03,EN.ST43,3,Clamp and route,Both ends clamped; the hose tied clear of the exhaust and the belt,"Clamped, clear",Nowhere within 25 mm of the exhaust (EN.CD06)
+EN.ST43.04,EN.ST43,4,Prove it at the first start,"Engine off, pump the pedal till it is hard; hold it and start the engine (EN.IN06)",The pedal sinks a little as the engine starts: the booster works,
