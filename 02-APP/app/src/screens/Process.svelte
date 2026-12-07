@@ -24,7 +24,7 @@
       return { ...w, total: rows.length, done, open: rows.length - done, ready, yours, projects };
     }),
   );
-  /** The wave the car is in: the first of the nine with anything open (the tools lane runs beside them). */
+  /** The wave the car is in: the first wave in the order with anything open (the tools lane runs beside them). */
   const now = $derived(waves.find((w) => w.id !== 'TL' && w.open > 0)?.id ?? '');
   const name = (p: string) => app.area(p)?.project.title || p;
   /** His questions about the order of the work itself (PRO blocks, D-879). */

@@ -14,28 +14,42 @@ Process keeps the work - how it gets there - so a task has one home and is done 
 - **A project's TODO is the Process filtered to its rows**; the app's Process page is the whole
   list with each row's project named.
 
-**The waves** (`01-PROCESS waves`, D-879) are eleven outcomes in order and a tools lane: W1
-Measure (the car whole), W2 Teardown (to the bare shell), W3 Design (the pro scan, every design
-proven and frozen for the metal, the engine and the donor running gear bought), W4 Mock-up and
-metal (the subframes and engine hung in the shell, every mount, hole and weld, the rust and the
-reshape), W5 Paint and the bench (the shop paints while the engine, running gear, seats, tail
-lights and Control Unit are done at the bench), W6 Rolling chassis, W7 Runs and drives, W8 Road
-legal (the glass, seals, lighting, Control Unit and interior, once), W9 Turbo, W10 Margin and
-power, W11 Finished (the bolt-on custom interior, audio, tint), and TL Tools. Each row names one
-(`work.wave`, required). **A row never waits on an open row of a later wave** (`check` refuses
-it; TL is outside the order): an outcome cannot depend on one that comes after it. A row that
-needs something of a later wave belongs to that wave, or its gate is wrong. Each wave has a
-preparation row, `PR.Pnn`: every part, tool, rental and booking its briefs name in hand, its
+**The waves** (`01-PROCESS waves`, D-879, D-885) are fourteen outcomes in order and a tools
+lane, read in the row order of `waves`: W1 Measure (the car whole); then **stage 1, running
+first** (D-885): S1 Swap prep and bench (every design stage 1 needs, the electrical design frozen,
+the engine bought, checked and serviced on its stand, the leg and the stage-1 bridge built), S2
+Swap (the 12A out and the BP in, on the FB's own running gear, on the lot), S3 Prove (first start,
+the base map, logged lot drives, and the drive into the covered space); then W2 Teardown (once a
+covered floor and the body money are in hand: the stage-1 install out and boxed, then down to the
+bare shell), W3 Design (the bare-shell scan, every body, chassis and luxury design proven and
+frozen for the metal, route (b)'s running gear bought), W4 Mock-up and metal (route (b)'s running
+gear hung in the shell, every mount, hole and weld, the rust and the reshape), W5 Paint and the
+bench (the shop paints while the engine's finish, running gear, seats, tail lights and Control
+Unit are done at the bench), W6 Rolling chassis (the engine back in on its stage-1 mounts), W7
+Runs and drives (the final wiring, the engine started again), W8 Road legal (the glass, seals,
+lighting, Control Unit and interior, once), W9 Turbo, W10 Margin and power, W11 Finished (the
+bolt-on custom interior, audio, tint), and TL Tools. Each row names one (`work.wave`, required).
+**A row never waits on an open row of a later wave** (`check` refuses it; TL is outside the
+order): an outcome cannot depend on one that comes after it. A row that needs something of a
+later wave belongs to that wave, or its gate is wrong. Each wave has a preparation row, `PR.Pnn`
+(`PR.PS1`-`PR.PS3` for stage 1): every part, tool, rental and booking its briefs name in hand, its
 confirms settled, its rows rewritten from what came before; it gates the wave's first rows of
 his and waits on the last rows of the wave before. The engine's and electrical's data
 (`parts.wave`, `bp_items`, `ecu_pins`, `dream`) name the same waves. Decisions before D-879 use
 older numbers: D-878's table maps the projects' own waves to its nine, D-879's maps those nine to
-these eleven.
+the eleven W-waves; D-885 inserted S1-S3 without renumbering them.
 
-**Done once.** The car is apart once (D-877), so a task sits where it is done once at its final
-spec: every hole and weld before the paint (CD.H01); the interior, door internals, lighting and
-Control Unit at the assembly; the brakes, wheels, tyres and driveshaft bought at their final
-spec. Where doing it once costs money sooner, it is his block (PRO.01-PRO.06 were the first).
+**Done once, and the repeats chosen.** Running first (D-885) means the engine goes in twice - at
+S2 in the car as it stands, and for good at W6 on the painted shell - so a task sits where it is
+done once at its final spec wherever that is possible: the engine's service, the shifter hole,
+the mount plates and the gearbox brackets, the leg, the radiator, the alternator, the power box
+and the exhaust's front at stage 1, carried over; every other hole and weld before the paint
+(CD.H01); the interior, door internals, lighting and Control Unit at the assembly; the brakes,
+wheels, tyres and the final driveshaft bought at their final spec. The repeats are named: a
+stage-1 install row (`EN.ST..`) sits beside the final row it precedes, the temporary parts
+(hoses, exhaust tail, driveshaft, the bridge) are listed in engine D-892 and electrical D-893,
+and EN.CP62 takes the stage-1 install out at W2. Where doing it once costs money sooner, it is
+his block (PRO.01-PRO.08 were the first).
 
 **The working order is `work.seq`**, one sequence across every project, wave by wave: the
 Process page and every TODO tab read in it, and READY lists in it, so the planner's first row
@@ -47,8 +61,8 @@ phases as `phase:<area>:<PHASE>` - `phase:02-electrical:SOURCING` is electrical'
 
 **Tracks.** Electrical's and the engine's rows keep `track` - design or build (D-386 → D-405,
 D-625) - as a filter in their TODO. Electrical's build rows still gate on its freeze. The car
-coming apart is now W1's teardown, not a split of one project's list: the interior, the 12A and
-the whole factory harness come out in W1, after every measurement that needs them (D-878).
+coming apart is a wave, not a split of one project's list: the interior comes out at W1 after
+every look that needs it, the 12A at S2 (D-885), and the whole factory harness at W2.
 
 **His rows are a manual, not a list** (D-533, D-659). For every open row of his the Process
 holds:
