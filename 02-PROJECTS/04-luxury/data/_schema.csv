@@ -10,7 +10,7 @@ decisions,closes,str,no,,
 decisions,also,str,no,,
 features,id,key,yes,,
 features,feature,str,no,,
-features,group,enum(audio|body|climate|cluster|comfort|lighting|radar|spare),no,,
+features,group,enum(audio|body|climate|cluster|comfort|lighting|radar|security|spare|systems|winter),no,,"security, systems and winter added 2026-12-07 for the gap review's features (D-893-D-897)"
 features,stage,str,no,,
 features,state,str,no,,
 features,decisions,str,no,,
@@ -75,7 +75,7 @@ lamps,watts,str,no,,factory wattage
 lamps,qty,int,no,,
 lamps,trade,str,no,,"bulb trade number / base - confirm until read off the bulb itself (R11, work V-067)"
 lamps,colour,str,no,,the LED colour the position needs
-lamps,fate,enum(led-bulb|led-unit|custom-lamp|removed|until-swap|unknown),yes,,
+lamps,fate,enum(led-bulb|led-unit|custom-lamp|new-lamp|removed|until-swap|unknown),yes,,"new-lamp added 2026-12-07 for a lamp the car never had (the fogs, D-897)"
 lamps,part,str,no,parts.id,the parts row that covers it
 lamps,circuit,str,no,,the PMU channel or feed that lights it
 lamps,note,text,no,,

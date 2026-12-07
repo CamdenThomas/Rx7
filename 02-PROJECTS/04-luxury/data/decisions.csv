@@ -80,7 +80,7 @@ Redline (7000 rpm) and low oil pressure (1.0 bar) carry forward from D-300 uncha
 The flip condition stays live and is cheap to settle: if the tank was ever replaced, or a measured fill disagrees, a `00-CAR` specs row from the fill supersedes this for the range figure. Hot water (105 °C) is unaffected.
 
 **In the data.** luxury `params` `thresholds` → tank 16.6 gal, cited to D-328 and S-004."
-D-329,"Comfort, mirrors, windows, seats",(electrical D-329) The heated washer nozzle and the wiper-park de-icer are cancelled; L2-S 6 and the L2-NZL receptacle come out. The outside-air conductor is untouched,2026-09-11,inherited,,,01.06,,
+D-329,"Comfort, mirrors, windows, seats",(electrical D-329) The heated washer nozzle and the wiper-park de-icer are cancelled; L2-S 6 and the L2-NZL receptacle come out. The outside-air conductor is untouched,2026-09-11,superseded,,D-894,01.06,,
 D-332,"Comfort, mirrors, windows, seats","Mirror heat is a bonded resistive pad on the F14 feed, not an integrated element",2026-09-11,standing,,,,,"**D-332 — Mirror heat is a bonded resistive pad on the F14 feed, not an integrated element.** 2026-09-11, from the sourcing search `01.05` asked for.
 
 D-305 fixed the mirror feature set at adjustment and heat. The search for a mirror that delivers both found that **the product does not exist at this size**. Every compact or universal power mirror on the market is unheated: the universal aftermarket (AutoStyle's is the only powered universal found, and the street-rod ranges are manual-only) offers no heated option at all, and the heated electric units that do exist are tow-mirror sized. The factory FB power mirror, which was an option on 1981–85 cars, was never offered with heat in any year.
@@ -109,7 +109,7 @@ In Camden's words: *""The panel is the DCU's faceplate, not its own board (this 
 **In the data.** `provisions` PV34–PV37 and PV101–PV105 deleted; PV65–PV68 re-terminate at the panel; PV26 becomes the constant feed and PV32 the wake line. `modules` PANEL and DCU. `features` FT14, FT16, FT23, FT24. `retired` gains `DP-KEY` and `L3-WIN` in both areas. S2's prerequisites are unchanged in substance — the panel is still designed before H-002 goes to layout — but it is now one board, not two.
 
 **Open, and named so it is not lost.** The windows share `O1` with the pop-up motor bus, whose retry class is `guarded` because a trip there means an obstruction, and a window reaching its stop is a legitimate spike that reads exactly the same. Camden: *""Needs its own ruling.""* It is electrical **`00.18`**."
-D-358,Lighting — the second pass,The headlamps are 4x6 rectangular LED units on adapter plates in the retained pop-up buckets,2026-09-21,standing,,,01.04,,"**D-358 — The headlamps are 4x6 rectangular DOT LED units on adapter plates in the retained pop-up buckets.** Camden's call, 2026-09-21, answering `01.04`: **""a""**. Closes `01.04` (carried from `Q-048`).
+D-358,Lighting — the second pass,The headlamps are 4x6 rectangular LED units on adapter plates in the retained pop-up buckets,2026-09-21,superseded,,D-897,01.04,,"**D-358 — The headlamps are 4x6 rectangular DOT LED units on adapter plates in the retained pop-up buckets.** Camden's call, 2026-09-21, answering `01.04`: **""a""**. Closes `01.04` (carried from `Q-048`).
 
 **The ruling.** Option (a) of three: a 4x6 rectangular LED on an adapter plate, over (b) 5x7 on a plate and (c) a 7-inch round LED with no plate. The recommendation was (c) as the simplest, with no fabrication; he chose the rectangular look, which is his call on how the car reads (taste). The pop-ups stay (D-110). Nothing electrical changes: the feed and the wink relays are the same for every option.
 
@@ -733,3 +733,14 @@ D-868,,"Parts round 5: own seats re-trimmed, JL 10TW3-D4 subwoofer, Salerno 240 
 **Conditions that stay open.** PK049 was recommended only once V-107 and V-108 show the bin holds 0.50 cu ft net; he said yes without that, so the driver is chosen but the 8 in thin-line fallback stands if the bin is too small. PK050: a swatch beside the paint and thread is checked before the order. PK047: frames and recliners inspected when the covers come off; the Recaro runner-up PK048 is unused. PK051 stays reserve for LP90.
 
 Supersedes nothing; follows D-699 and D-571."
+D-897,luxury,"Heated-lens 4x6 LED headlamps on the same plates (supersedes D-358's unit), and hidden selective-yellow fogs in the bumper's lower openings",2026-12-07,standing,D-358,,,,"**Two winter lamps: the headlamps are 4x6 LED units with heated lenses, still on adapter plates in the retained pop-up buckets; and a pair of hidden selective-yellow fog lamps sits in the front bumper's lower openings.**
+
+His words, 2026-12-06, in chat (the gap review): for winter he chose heated-lens headlamps, and ""hidden yellow fogs"".
+
+**The headlamps.** LED headlamps run cold, so snow packs on the lens; a heated lens keeps it clear. The unit stays 4x6 rectangular DOT on the adapter plate in each bucket, as he chose the look (D-358); only the unit changes, to one with a lens heater (a J.W. Speaker 6052 J2-class heated unit is the first candidate - its part number, the heater's current and its connector confirm). The pop-ups stay (D-110). The lens heater's feed - always with the lamps, or on a cold-weather condition - and its current are electrical's (EL.ST13, the budget EL.ST09). **Supersedes D-358**, whose ruling otherwise stands: the plates are made or bought to the bucket's measured inner diameter and hole pattern (V-066).
+
+**The fogs.** Selective yellow, a pair, hidden in the reshaped front bumper's lower openings so the front end reads clean with them off; switched from a CU key, on only with the low beams (a common legal condition, confirm for Colorado), on their own output and fuse. Their openings are drawn into the front end (LX.F04, LX.C14) at W3; the lamps themselves - part, size, current, connector - are picked at S1 so electrical's freeze knows them, and the front leg reaches them with stated slack (D-893).
+
+**Rows:** LX.C18 (agent, S1): pick both lamps for electrical's freeze; EL.ST13 (agent, S1): their outputs, fuses, switch and interlock; the openings in LX.F04 and LX.C14's notes. `lamps` rows added for the fogs; FT26 and a new feature row.
+
+Supersedes D-358."
