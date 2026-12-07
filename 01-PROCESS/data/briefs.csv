@@ -449,7 +449,7 @@ Penetrating oil
 Gloves, eye protection",YM01,,"J6's result names the yard, the car and its row [J6]
 Only what the package lacks (D-649 → D-650) [parts YM01]
 The output spline counted at BD43 tells whether the yard yoke fits [BD43]","Each listed part is home, or you note which the car no longer had.",,"Done; what you got and paid, in the words.","BP09 uses the yoke, DS07 the PPF as a template, CP52 the pigtails, IN25 the EVAP canister (W8).","Each part is bought new instead: a new slip yoke (about $50-120, RK05), pigtails from a connector supplier (about $5-15 each), the canister new."
-EN.BR28,"Ordered and paid: the service parts: oil and filter, plugs, thermostat and gasket, coolant, gear oil, and the oil-pressure tee, and the brake booster's vacuum hose with its check valve.",Online or by phone,30 min,,EN04 EN05 TR01 OL01 VB01,,"Claude's cart: SR04's result lists each part's primary and runner-up with links and prices [SR04]
+EN.BR28,"Ordered and paid: the service parts: oil and filter, plugs, thermostat and gasket, coolant, gear oil, and the oil-pressure tee, and the brake booster's vacuum hose with its check valve.",Online or by phone,30 min,,EN04 EN05 TR01 OL01 VB01 SH01,,"Claude's cart: SR04's result lists each part's primary and runner-up with links and prices [SR04]
 Oil 4.0 US qt with the filter; plugs NGK BKR5E-11 or BKR6E-11 gapped 1.0 mm [00-CAR SP-1886, SP-1894]
 Gear oil 2.0 L, 75W-90 GL-4 [00-CAR SP-1908]
 The tee's thread is BD37's reading [BD37]
@@ -2327,7 +2327,7 @@ a floor jack under each part as it comes free",,"The car on four stands, chocked
 The parts bins set out (EN.CP54)","The FB's front is MacPherson struts on a crossmember that also carried the 12A [00-CAR SP-132]
 The crossmember, arms and struts are kept and rebuilt for route (b) (CH.T06, CH.R04) [D-881 → D-898]
 A compressed coil spring stores enough energy to kill: compress it evenly, never stand in line with it [general practice]","The parts are off, bagged and labelled, and the stands still carry the shell safely.",A fastener that will not come: penetrating oil and an hour; never heat near a fuel or brake line.,Tick it; note anything broken or worth keeping.,"The FB running gear comes out for route (b): the front, the links and the column kept and rebuilt, the rear axle and the manual box replaced (D-881 → D-898) - and the shell must be bare for the photo scan and the paint (00-CAR D-883).","The shell is not bare: no scan, no mock-up and no paint."
-CH.T03,The steering box and linkage are out; the column is still in the car with its lower joint marked.,the car on four stands,3 h,"sockets
+CH.T03,The power box and the linkage are out; the column is still in the car with its lower joint marked; the box boxed for W6.,the car on four stands,3 h,"sockets
 pitman arm puller (rent)
 tie-rod end puller
 paint marker",,"The car on four stands, chocked, its weight on the stands (EN.CP21)
@@ -2341,7 +2341,7 @@ zip bags and labels",,"The car on four stands, chocked, its weight on the stands
 The parts bins set out (EN.CP54)","The Explorer 8.8 replaces the axle; the links, Watts link and springs are kept (CH.T06) [D-881 → D-898]
 The propeller shaft is already out (EN.CP23) [work EN.CP23]
 The rear springs are coil springs on the axle: lower the axle slowly to unload them [00-CAR SP-132 - confirm]","The parts are off, bagged and labelled, and the stands still carry the shell safely.",A fastener that will not come: penetrating oil and an hour; never heat near a fuel or brake line.,Tick it; note anything broken or worth keeping.,"The FB running gear comes out for route (b): the front, the links and the column kept and rebuilt, the rear axle and the manual box replaced (D-881 → D-898) - and the shell must be bare for the photo scan and the paint (00-CAR D-883).","The shell is not bare: no scan, no mock-up and no paint."
-CH.T05,No brake part is left on the shell; the pedal box is out if CL02 replaces it.,the car on four stands,3 h,"brake line wrenches
+CH.T05,No brake or pedal part is left on the shell; the pedal box is boxed for W6.,the car on four stands,3 h,"brake line wrenches
 a drain pan and rags
 brake cleaner",,"The car on four stands, chocked, its weight on the stands (EN.CP21)
 The parts bins set out (EN.CP54)","Brake fluid strips paint: rag every joint as it opens [general practice]
@@ -2456,7 +2456,7 @@ The lamps' plugs are labelled for the harness's removal (EL.E30) [work EL.E30]",
 LX.T02,"The windshield, hatch glass and quarter windows are out, unbroken, and stored.","the garage, or the glass shop's van",half a day,"the glass shop
 blankets and a flat place to store each glass",,The trim off (LX.T01),"A glass shop removes the windshield for a proper job round the opening [paint_off PO19]
 The hatch glass carries the defog grid repaired at W5 (D-863) [D-863]",Four pieces of glass out and padded.,A crack found: photograph it; a new glass is a block.,Tick it.,The openings are painted properly and the seals renewed.,Paint round the glass and old seals.
-LX.T03,"Both doors and the hatch are off; each door is a bare shell, its parts bagged.",the garage,"a day, two people","sockets
+LX.T03,"Both doors, the hood and the hatch are off; each door is a bare shell, its parts bagged.",the garage,"a day, two people","sockets
 scribe
 door panel tool
 bags and labels
@@ -2730,3 +2730,9 @@ EN.ST43,"The FB's brake booster draws vacuum from the BP's manifold through a ch
 screwdriver or clamp pliers",VB01,The engine in on its mounts (EN.ST20),"At stage 1 the FB's vacuum booster stays; the final brake assist is chassis A06's (hydro-boost or the iBooster) at W6 [D-892; CH.A06]
 The BP's intake manifold carries the Miata's booster port behind the throttle body - confirm on the engine [BD22 - confirm]
 The check valve's arrow points toward the manifold: air may only leave the booster [general practice]","The hose runs from the manifold's port to the booster through the check valve, both ends clamped, nowhere near the exhaust; the assist is proved at the first start (EN.IN06).","No port on the manifold, or the wrong size: an adapter fitting in the manifold's spare vacuum tap - say so in chat before cutting anything.",Tick it; the hose's size in a note.,"Unassisted, the FB's brakes need a hard push; the lot drives (EN.TU11) want the pedal as the car will have it.",The brakes work unassisted: a much harder pedal on the lot - not for the drive into the covered space.
+EN.RB26,"The Miata shifter is tight and fresh: new bushings, fresh tower oil, a new inner boot, every gear selecting cleanly.","The bench, the gearbox off the engine",1 h,"Snap-ring pliers or a small flat screwdriver for the lever's retainer
+A small syringe or squeeze bottle for the tower oil
+Rags",SH01,The gearbox is off the engine and its oil looked at (EN.BD06); it shifts through every gear by hand (EN.BD28),"The Miata's own short shifter stays - no short-shift kit; the stock throw is already short [dream DRM68]
+The tower's oil is separate from the gearbox's: a small fill of the same 75W-90 GL-4, its amount from the service manual (confirm) [parts SH01]","The lever back in its seat on new bushings with no side play, the tower filled, the inner boot on, and every gear selects by hand.","If the lever still has play on new bushings, or a gear will not select, say so in chat before the gearbox goes back on the engine.",Tick it.,Done once on the bench where it is easy; the lever then goes into the car with the gearbox at stage 1 and again at W6 as it is.,"A sloppy, notchy lever for the life of the car, or the console off again later to do it in the car."
+EN.ST45,"The hood is back on its marked hinges and closes clear of the BP, for the lot drives and the wait under the cover.",The car on the lot,"30 min, two people",Sockets,,The engine has started and run to temperature with no leaks (EN.IN06),"The hinge outlines were marked when it came off (EN.CP16)
+The head and the intake clear the hood by the figure EN.CD06 proved [EN.CD06]","On its marks, latched, nothing under it touching.","If it touches anything as it closes, leave it unlatched and say so in chat: EN.CD06's head-to-hood figure is wrong and the design wants it before W3.",Tick it.,"Otherwise the bay is open from the swap (EN.CP16) to W8 (LX.G13): months of the stage-1 car on the lot under a cover, the EMU, the leg and the engine in the weather.",Rain and snow in the bay under the cover through the wait for the covered space.
