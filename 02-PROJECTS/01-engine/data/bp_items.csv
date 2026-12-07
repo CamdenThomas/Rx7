@@ -1,43 +1,43 @@
 id,zone,item,fate,why,then,note,wave
-BI01,bp,"Cylinder block, head, crank, pistons, cams and lash adjusters",keep,The engine itself; opened further only if BD07 calls for it,Serviced per DR06,,W6
-BI02,bp,"Timing belt, tensioner, idler, water pump, cam and crank seals",replace,Wear parts; the seller's terms and good practice both require them at install,EN03 (DR06),,W6
-BI03,bp,"Front engine cover, timing covers, crank pulley",keep,,Cleaned; pulley checked for wobble,,W6
-BI04,bp,Cam angle sensor (CAS) on the intake cam's rear,keep,"It is the engine's trigger: the EMU Black reads it (SGT and SGC signals, S-623 tests with codes)",Its pin-out and pattern go to BP05,A 1996-97 BP adds a crank sensor at the crank pulley - which year is BP01,W6
-BI05,bp,Engine harness pieces and their cut pigtails,replace,The ECU and harness stay in the electrical project; the new leg is BP05,The pigtails are saved for their connector bodies,,W6
-BI06,bp,Alternator (Miata),replace,"D-641: the BP's own alternator until the luxury loads (the FD 100 A of D-633 → D-641 is RK10's fallback); the 160 A unit at W9 (AC03, D-855 → D-892)",AC03,The Miata unit is kept as a spare or sold,W6
-BI07,bp,"Power-steering pump, its bracket and belt",provision,"Luxury's power steering (04-luxury C12, D-636)","Kept and plumbed at W6 to the power steering box fitted at the chassis overhaul (chassis D-856 → D-898, luxury D-835)",,W9
-BI08,bp,"A/C compressor, its bracket and belt",provision,"Luxury's A/C on the belt compressor (D-850, supersedes D-832)","Kept mounted at W6; its hoses, condenser, drier and charge at W9; the ECU switches the clutch (D-489)",,W9
-BI09,bp,Starter,check,If on the engine (BP01) it is kept,Its cable and solenoid wire are the electrical project's,,W6
-BI10,bp,Engine mount brackets (the arms bolted to the block),keep,Their bolt holes and faces are what DS07's adapter plates bolt to,DS07,Measured at BD15,W6
-BI11,bp,Engine hanger brackets,keep,To lift the engine,,,W6
-BI12,bp/oil,"Oil pan, pickup and drain plug",keep,The stock wet sump suits a street FB; a turbo-return bung is welded in while it is off (OL02),DS02 checks it against the FB crossmember,,W6
-BI13,bp/oil,Oil-pressure switch or sender,replace,The PMU's fuel-pump gate and the ICU want a real pressure signal (HO04),A pressure sensor on a tee with a plugged turbo-feed port (OL01),Thread confirm at BD01,W6
-BI14,bp/oil,"Oil cooler (coolant-to-oil, at the oil filter)",keep,"The 1994 BP has one (S-615 lubrication section, page 130); it steadies oil temperature, more so with a turbo",Its coolant hoses go in BP07's hose plan,Confirm it is on the engine in hand,W6
-BI15,bp/oil,Oil filter and dipstick tube,keep,,Filter access checked in DS02,,W6
-BI16,radiator,"Water pump, thermostat and housing, coolant outlets",keep,The pump and thermostat are renewed (DR06),BP07 plans the hoses; the rear-outlet reroute is an option,,W6
-BI17,radiator,Coolant temperature sensor (ECU) and gauge sender,keep,The ECU reads its own sensor; the ICU takes coolant temperature from the ECU on CAN (HO06),The gauge sender is plugged or left unwired,,W6
-BI18,radiator,Radiator fan thermo-switch,delete,The ECU switches the fan (HO02),The port is plugged,If fitted on the engine,W6
-BI19,intake,Vane airflow meter (with the intake air temperature sensor inside it),delete,The EMU Black runs speed-density on MAP; the meter restricts the intake,A separate IAT sensor in the intake tube (DR04) and a MAP signal,,W6
-BI20,intake,"Air cleaner box, resonance chamber and intake hose",replace,The FB's own cold-air path (DR04),AI01,,W6
-BI21,intake,Throttle body,keep,,,,W6
-BI22,intake,Throttle position sensor (manual-gearbox type: an idle switch only),replace,"The M/T TP sensor has only idle contacts (S-623, TP sensor continuity M/T), and the EMU Black needs a linear signal","A linear TP sensor: the Miata automatic's or an NB one, with an adapter (DR04)",Confirm which one the engine has at BD01,W6
-BI23,intake,Idle speed control valve,keep,"The EMU Black drives it (code 34, idle speed control, S-623)",,,W6
-BI24,intake,Fast-idle air valve (coolant-heated),keep,Helps cold idle; the EMU Black's idle control can make it unnecessary,Kept until the tune shows it is not needed,,W6
-BI25,intake,Intake manifold and its supports,keep,,,,W6
-BI26,intake,Throttle cable bracket on the intake,keep,The FB pedal's cable is fitted to it (DR04),,,W6
-BI27,intake,Cruise control cable bracket,delete,No cruise on the FB's engine,,If fitted,W6
-BI28,fuel/lines,"Fuel rail, injectors, pressure regulator",keep,Return-style with the manifold-referenced regulator (D-630),Injectors cleaned and flow-tested (RB05),,W6
-BI29,fuel/lines,Pressure regulator control (PRC) solenoid,delete,A hot-restart aid the EMU Black does not need,The regulator's vacuum line goes straight to the manifold,,W6
-BI30,exhaust,Exhaust manifold and heat shield,keep,"Kept if it clears the FB's steering box (DS03, CD06)",,,W6
-BI31,exhaust,Upstream O2 sensor (heated),keep,"Emissions (D-622's rule, kept by D-630); the wideband is separate",A 1996-97 engine also has a downstream one,,W6
-BI32,exhaust,"EGR valve, EGR vacuum and vent solenoids, EGR function sensor",check,"The 1994 tests list EGR codes (16, 28, 29, S-623) but the 1994 vacuum diagram shows no EGR, so it is likely a California or automatic fit","If fitted, it comes off, its ports blanked and the parts boxed until the referee's test (TU06, RK15) says the engine's year's equipment includes it (dream DRM41, D-829)",,W6
-BI33,exhaust,Purge solenoid and its hoses (EVAP),keep,Emissions (D-630),The canister is the FB's or a yard Miata's (J6),,W6
-BI34,exhaust,PCV valve and breather hoses,keep,Required crankcase ventilation,Re-routed to the new intake tube (DR04),,W6
-BI35,bp,"Coil pack, plug wires, spark plugs",keep,The plugs are renewed (DR06),Whether an igniter is needed with the EMU Black is BP05's,,W6
-BI36,trans,5-speed gearbox,keep,Serviced per BD06,TR01,,W6
-BI37,trans,"Flywheel, clutch disc and pressure plate (inside the bellhousing)",replace,A used clutch is renewed while it is apart; the flywheel is resurfaced,"CL08, CL06",Present per the photos (the gearbox is bolted on) - confirm at BD06,W6
-BI38,trans,Clutch slave cylinder and release fork,check,If on the gearbox (BP01) the slave is kept or renewed with the release bearing,BP10,,W6
-BI39,trans,Gear lever and its boot,keep,In the photos,Its position against the FB tunnel is J4,,W6
-BI40,trans,Neutral and reverse switches and their pigtails,keep,The crank interlock and reverse lamps (electrical Y81),,,W6
-BI41,trans,Speedometer drive,keep,Road speed for the ICU (electrical Y82),,Which drive this year has is confirm,W6
-BI42,trans,Power plant frame (PPF),replace,"Not in the package; the Miata's PPF ties the gearbox to its own diff, which the FB does not have",A fabricated gearbox crossmember on the PPF bosses (DS07); a yard PPF only as a template (J6),,W6
+BI01,bp,"Cylinder block, head, crank, pistons, cams and lash adjusters",keep,The engine itself; opened further only if BD07 calls for it,Serviced per DR06,,S1
+BI02,bp,"Timing belt, tensioner, idler, water pump, cam and crank seals",replace,Wear parts; the seller's terms and good practice both require them at install,EN03 (DR06),,S1
+BI03,bp,"Front engine cover, timing covers, crank pulley",keep,,Cleaned; pulley checked for wobble,,S1
+BI04,bp,Cam angle sensor (CAS) on the intake cam's rear,keep,"It is the engine's trigger: the EMU Black reads it (SGT and SGC signals, S-623 tests with codes)",Its pin-out and pattern go to BP05,A 1996-97 BP adds a crank sensor at the crank pulley - which year is BP01,S1
+BI05,bp,Engine harness pieces and their cut pigtails,replace,The ECU and harness stay in the electrical project; the new leg is BP05,The pigtails are saved for their connector bodies,,S1
+BI06,bp,Alternator (Miata),replace,D-890: the 160 A unit (AC03) from the first start at stage 1; the BP's own alternator is not used (the FD 100 A of D-633 → D-641 is RK10's fallback),AC03,The Miata unit is kept as a spare or sold,S1
+BI07,bp,"Power-steering pump, its bracket and belt",provision,"Luxury's power steering (04-luxury C12, D-636)","Kept and plumbed at stage 1 to the GSL-SE power box on the FB's rail (CH.ST03), carried over to the final fit (chassis D-881 → D-898, luxury D-835)",,S2
+BI08,bp,"A/C compressor, its bracket and belt",provision,"Luxury's A/C on the belt compressor (D-850, supersedes D-832)","Kept mounted from stage 1; its hoses, condenser, drier and charge at W11 (EN.AC0); the ECU switches the clutch (D-489)",,W11
+BI09,bp,Starter,check,If on the engine (BP01) it is kept,Its cable and solenoid wire are the electrical project's,,S1
+BI10,bp,Engine mount brackets (the arms bolted to the block),keep,Their bolt holes and faces are what DS07's adapter plates bolt to,DS07,Measured at BD15,S1
+BI11,bp,Engine hanger brackets,keep,To lift the engine,,,S1
+BI12,bp/oil,"Oil pan, pickup and drain plug",keep,The stock wet sump suits a street FB; a turbo-return bung is welded in while it is off (OL02),DS02 checks it against the FB crossmember,,S1
+BI13,bp/oil,Oil-pressure switch or sender,replace,The PMU's fuel-pump gate and the ICU want a real pressure signal (HO04),A pressure sensor on a tee with a plugged turbo-feed port (OL01),Thread confirm at BD01,S1
+BI14,bp/oil,"Oil cooler (coolant-to-oil, at the oil filter)",keep,"The 1994 BP has one (S-615 lubrication section, page 130); it steadies oil temperature, more so with a turbo",Its coolant hoses go in BP07's hose plan,Confirm it is on the engine in hand,S1
+BI15,bp/oil,Oil filter and dipstick tube,keep,,Filter access checked in DS02,,S1
+BI16,radiator,"Water pump, thermostat and housing, coolant outlets",keep,The pump and thermostat are renewed (DR06),BP07 plans the hoses; the rear-outlet reroute is an option,,S1
+BI17,radiator,Coolant temperature sensor (ECU) and gauge sender,keep,The ECU reads its own sensor; the ICU takes coolant temperature from the ECU on CAN (HO06),The gauge sender is plugged or left unwired,,S1
+BI18,radiator,Radiator fan thermo-switch,delete,The ECU switches the fan (HO02),The port is plugged,If fitted on the engine,S1
+BI19,intake,Vane airflow meter (with the intake air temperature sensor inside it),delete,The EMU Black runs speed-density on MAP; the meter restricts the intake,A separate IAT sensor in the intake tube (DR04) and a MAP signal,,S1
+BI20,intake,"Air cleaner box, resonance chamber and intake hose",replace,The FB's own cold-air path (DR04),AI01,,S1
+BI21,intake,Throttle body,keep,,,,S1
+BI22,intake,Throttle position sensor (manual-gearbox type: an idle switch only),replace,"The M/T TP sensor has only idle contacts (S-623, TP sensor continuity M/T), and the EMU Black needs a linear signal","A linear TP sensor: the Miata automatic's or an NB one, with an adapter (DR04)",Confirm which one the engine has at BD01,S1
+BI23,intake,Idle speed control valve,keep,"The EMU Black drives it (code 34, idle speed control, S-623)",,,S1
+BI24,intake,Fast-idle air valve (coolant-heated),keep,Helps cold idle; the EMU Black's idle control can make it unnecessary,Kept until the tune shows it is not needed,,S1
+BI25,intake,Intake manifold and its supports,keep,,,,S1
+BI26,intake,Throttle cable bracket on the intake,keep,The FB pedal's cable is fitted to it (DR04),,,S1
+BI27,intake,Cruise control cable bracket,delete,No cruise on the FB's engine,,If fitted,S1
+BI28,fuel/lines,"Fuel rail, injectors, pressure regulator",keep,Return-style with the manifold-referenced regulator (D-630),Injectors cleaned and flow-tested (RB05),,S1
+BI29,fuel/lines,Pressure regulator control (PRC) solenoid,delete,A hot-restart aid the EMU Black does not need,The regulator's vacuum line goes straight to the manifold,,S1
+BI30,exhaust,Exhaust manifold and heat shield,keep,"Kept if it clears the FB's steering box (DS03, CD06)",,,S1
+BI31,exhaust,Upstream O2 sensor (heated),keep,"Emissions (D-622's rule, kept by D-630); the wideband is separate",A 1996-97 engine also has a downstream one,,S1
+BI32,exhaust,"EGR valve, EGR vacuum and vent solenoids, EGR function sensor",check,"The 1994 tests list EGR codes (16, 28, 29, S-623) but the 1994 vacuum diagram shows no EGR, so it is likely a California or automatic fit","If fitted, it comes off, its ports blanked and the parts boxed until the referee's test (TU06, RK15) says the engine's year's equipment includes it (dream DRM41, D-829)",,S1
+BI33,exhaust,Purge solenoid and its hoses (EVAP),keep,Emissions (D-630),The canister is the FB's or a yard Miata's (J6),,S1
+BI34,exhaust,PCV valve and breather hoses,keep,Required crankcase ventilation,Re-routed to the new intake tube (DR04),,S1
+BI35,bp,"Coil pack, plug wires, spark plugs",keep,The plugs are renewed (DR06),Whether an igniter is needed with the EMU Black is BP05's,,S1
+BI36,trans,5-speed gearbox,keep,Serviced per BD06,TR01,,S1
+BI37,trans,"Flywheel, clutch disc and pressure plate (inside the bellhousing)",replace,A used clutch is renewed while it is apart; the flywheel is resurfaced,"CL08, CL06",Present per the photos (the gearbox is bolted on) - confirm at BD06,S1
+BI38,trans,Clutch slave cylinder and release fork,check,If on the gearbox (BP01) the slave is kept or renewed with the release bearing,BP10,,S1
+BI39,trans,Gear lever and its boot,keep,In the photos,Its position against the FB tunnel is J4,,S1
+BI40,trans,Neutral and reverse switches and their pigtails,keep,The crank interlock and reverse lamps (electrical Y81),,,S1
+BI41,trans,Speedometer drive,keep,Road speed for the ICU (electrical Y82),,Which drive this year has is confirm,S1
+BI42,trans,Power plant frame (PPF),replace,"Not in the package; the Miata's PPF ties the gearbox to its own diff, which the FB does not have",A fabricated gearbox crossmember on the PPF bosses (DS07); a yard PPF only as a template (J6),,S1

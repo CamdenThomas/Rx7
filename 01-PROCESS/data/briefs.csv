@@ -734,7 +734,7 @@ EN.IN12,The pedal opens the throttle fully and it closes fully when released.,Ba
 The second time: done first at stage 1 as EN.ST27 (S2); the parts carried over from it are boxed at W2 (EN.CP62) [D-892]","Wide open at the floor, fully closed at rest, a little slack.",,Done.,The engine is driven (TU11).,Not possible.
 EN.ST27,The pedal opens the throttle fully and it closes fully when released.,Bay and footwell,45 min,,AI05,,"An adjustable universal cable or the FB cable re-ended, length from DR04 [parts AI05]
 Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.IN12 at W6 [D-892]","Wide open at the floor, fully closed at rest, a little slack.",,Done.,The engine is driven (TU11).,Not possible.
-EN.IN13,"Air reaches the throttle through the filter, past the IAT.",The bay,30 min,,AI01 AI03,,"A filter on a short tube in W6 (D-648) [parts AI01]
+EN.IN13,"Air reaches the throttle through the filter, past the IAT.",The bay,30 min,,AI01 AI03,,"A filter on a short tube (D-648) [parts AI01]
 The IAT reads 2.21-2.69 kOhm at 20 C - for a check with a meter [00-CAR SP-1900]
 The PCV fresh-air port is on the tube (DR04) [DR04]
 The second time: done first at stage 1 as EN.ST28 (S2); the parts carried over from it are boxed at W2 (EN.CP62) [D-892]","Tube and filter on, IAT in its boss, the PCV hose on.",,Done.,The ECU fuels from the IAT (TU08).,Not possible.
