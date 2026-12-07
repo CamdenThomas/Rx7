@@ -26,10 +26,11 @@ CD.B02,"Every part the A05 plan lists is measured and photographed as it comes o
 A steel rule and a tape
 A ruler to lay in every photo
 Your phone camera
-A flat background - a sheet of card",,A05 planned and block 05.03 ruled [D-525],"By hand: calipers, a tape and photos against a ruler; nothing bought; true to about a millimetre on simple parts, weak on curved ones [D-525]
+A flat background - a sheet of card
+A kitchen scale (under 5 kg), a bathroom scale, the crane scale (BR15) for the heavy units",,A05 planned and block 05.03 ruled [D-525],"By hand: calipers, a tape and photos against a ruler; nothing bought; true to about a millimetre on simple parts, weak on curved ones [D-525]
 The parts plan lists every part to model, grouped by system and zone, in build order, with what each needs from you [A05, D-517, D-518]
 An unmeasured size stays confirm until it is measured [R11]
-Your photos have a home: the photos table, named date_zone_subject under 00-CAR/photos [00-CAR photos]","For each part: overall length, width and thickness or diameter, every mounting hole's centre and size, in mm, and two photos with the ruler - in place, then on the card.","A curved part the calipers cannot describe (a panel, a trim piece): photograph it square-on from each side with the ruler and say it needs photo-to-3D later [D-525].","The numbers per part in your words, with the part's 00-CAR id where the plan shows it; the photo names. The agent writes the datums and marks the model's sizes measured.",Every model size that says confirm waits on this; B01's first pass is built on the guesses it replaces.,"The model stays at factory figures and found models; every size marked confirm stays so, and a bracket made from the model may not fit."
+Your photos have a home: the photos table, named date_zone_subject under 00-CAR/photos [00-CAR photos]","For each part: overall length, width and thickness or diameter, every mounting hole's centre and size, in mm, its mass in kg, and two photos with the ruler - in place, then on the card.","A curved part the calipers cannot describe (a panel, a trim piece): photograph it square-on from each side with the ruler and say it needs photo-to-3D later [D-525].","The numbers per part in your words, with the part's 00-CAR id where the plan shows it; the photo names. The agent writes the datums and marks the model's sizes measured.",Every model size that says confirm waits on this; B01's first pass is built on the guesses it replaces.,"The model stays at factory figures and found models; every size marked confirm stays so, and a bracket made from the model may not fit."
 CD.SC01,"Every outside surface of the closed car is in at least six sharp photos from different angles, with tape targets on the plain panels and a tape measure in the scale shots, copied unedited to the Mac","outside, on flat ground with 2 m clear all round the car","1.5 h, plus 20 min to copy the photos","your phone (main camera, no zoom)
 a roll of painter's tape, 25 mm
 a step stool
@@ -241,10 +242,11 @@ EN.CP01,"The 12A and the automatic, still bolted together, are out of the car an
 Lifting chain
 Floor jack and a wood block
 Sockets for the crossmember and the mount nuts
-A pallet or wood blocks",,,"The 12A and the 3N71B come out together, still bolted, out the top (D-884); the factory lowers the automatic first and lifts the engine alone [00-CAR PR-194.06 to PR-194.09, PR-025.39 to PR-025.41]
+A pallet or wood blocks
+Crane scale (BR15)",,,"The 12A and the 3N71B come out together, still bolted, out the top (D-884); the factory lowers the automatic first and lifts the engine alone [00-CAR PR-194.06 to PR-194.09, PR-025.39 to PR-025.41]
 Together about 430-470 lb with the Weber off (estimates) [DS09]
 The leveler tips the nose steeply up, about 40-45 degrees, so the gearbox's tail drops and clears the tunnel [general practice]
-The 12A is not rebuilt (D-616); it is stored or sold [CP28]","The 12A and the automatic sit together on blocks on the floor, the bay and the tunnel empty.",,Done.,Everything in stage 1B and the build after it needs the empty bay.,Not possible: the swap needs the bay empty.
+The 12A is not rebuilt (D-616); it is stored or sold [CP28]","The 12A and the automatic sit together on blocks on the floor, the bay and the tunnel empty.",,Done; the 12A and automatic's weight in lb.,Everything in stage 1B and the build after it needs the empty bay.,Not possible: the swap needs the bay empty.
 EN.CP28,"The old drivetrain is on blocks or pallets, photographed, and each part is in the bin the sort gave it.","At the car, on the lot","A few hours, then weeks to sell","Camera
 Pallets, blocks or heavy boxes
 Zip bags and a pen",,,"SELL, whole and never stripped: the 12A with everything bolted to it (97 fb_items parts), the 3N71B automatic with its torque converter (87), and the Weber 45 DCOE kit with its jets and Pierce manifold (11); the 12A is not rebuilt, so it sells as a core or for parts [fb_items zones bp, bp/oil, trans, intake; D-616 → D-667; SL01]
@@ -688,7 +690,7 @@ The level switch is LD30 / LW49 on L1-S2 11 into the cluster (D-507) [parts CL01
 The second time: done first at stage 1 as EN.ST24 (S2); the parts carried over from it are boxed at W2 (EN.CP62) [D-892]",Every hose on and clamped; the tank mounted.,,Done.,IN17 fills it.,Not possible.
 EN.ST24,The cooling circuit is closed.,The bay,2 h,"Hose clamps
 Knife",CO07,,"Stage 1's hoses are plain ones cut to fit (his Q1): the colour-matched green set (D-858) is made once after the CAD places the nose stack (EN.CD10, EN.BR36) and goes on at W6 (EN.IN09) [D-892]
-The heater hoses go to the FB's old core: it is renewed with the dash out before W8 (D-889) [D-889]
+The heater hoses go to the FB's old core: it is renewed on the bench at W5 and refitted at W6 (D-904) [D-904]
 The FB's own recovery bottle stays on its bracket for stage 1; the bumper-corner bottle and its level switch come with the new front end (D-847) [parts CO04]
 Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.IN09 at W6 [D-892]",Every hose on and clamped; the FB's recovery bottle connected to the radiator's overflow.,,Done.,EN.ST33 fills it.,Not possible.
 EN.IN27,"The hydraulic steering works: the pump feeds the power box, the reservoir is full and the air is out.",The bay and under the front,2 h,"Wrenches and AN wrenches
@@ -762,13 +764,19 @@ The second time: done first at stage 1 as EN.ST32 (S2); the parts carried over f
 EN.ST32,The oil is at the full mark with the engine in the car.,The bay,5 min,,,,"4.0 US qt with the filter [00-CAR SP-1886]
 Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.IN16 at W6 [D-892]",At the full mark.,,Done.,IN20 cranks it.,Not safe to skip.
 EN.IN17,The cooling circuit is full and bled.,The bay,1 h,"Funnel
-Coolant (BR28)",,,"The BP holds about 6.3 US qt plus the FB's longer hoses and heater [00-CAR SP-1877]
+Coolant (BR28)
+A coolant refractometer or hydrometer",,,"The BP holds about 6.3 US qt plus the FB's longer hoses and heater [00-CAR SP-1877]
 Bleed by running it with the cap off and the heater on, topping up [00-CAR PR-009.03]
-The second time: done first at stage 1 as EN.ST33 (S2); the parts carried over from it are boxed at W2 (EN.CP62) [D-892]","Full at the radiator and the tank's line, no bubbles at idle (finished at IN06).",,Done.,IN06's first start needs it.,Not possible.
+The second time: done first at stage 1 as EN.ST33 (S2); the parts carried over from it are boxed at W2 (EN.CP62) [D-892]
+Long-life ethylene-glycol coolant of the Mazda FL22 class, 50/50 with distilled water, all year: protects to about -34 °F [D-901]
+The radiator cap is 1.1 bar for the altitude (D-902) [D-902]","Full at the radiator and the tank's line, no bubbles at idle (finished at IN06).",,Done; the freeze point read.,IN06's first start needs it.,Not possible.
 EN.ST33,The cooling circuit is full and bled.,The bay,1 h,"Funnel
-Coolant (BR28)",,,"The BP holds about 6.3 US qt plus the FB's longer hoses and heater [00-CAR SP-1877]
+Coolant (BR28)
+A coolant refractometer or hydrometer",,,"The BP holds about 6.3 US qt plus the FB's longer hoses and heater [00-CAR SP-1877]
 Bleed by running it with the cap off and the heater on, topping up [00-CAR PR-009.03]
-Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.IN17 at W6 [D-892]","Full at the radiator and the tank's line, no bubbles at idle (finished at IN06).",,Done.,IN06's first start needs it.,Not possible.
+Stage 1 (Process D-885, D-892): the first fit, on the lot, in the car as it stands on its FB running gear; the final fit on the painted shell is EN.IN17 at W6 [D-892]
+Long-life ethylene-glycol coolant of the Mazda FL22 class, 50/50 with distilled water, all year: protects to about -34 °F [D-901]
+The radiator cap is 1.1 bar for the altitude (D-902) [D-902]","Full at the radiator and the tank's line, no bubbles at idle (finished at IN06).",,Done; the freeze point read.,IN06's first start needs it.,Not possible.
 EN.IN18,The gearbox is full in the car.,Under the car,10 min,,,,"2.0 L, to the filler hole's lip [00-CAR SP-1908]
 The second time: done first at stage 1 as EN.ST34 (S2); the parts carried over from it are boxed at W2 (EN.CP62) [D-892]",Oil at the hole's lip.,,Done.,The drives (TU11).,Not safe to skip.
 EN.ST34,The gearbox is full in the car.,Under the car,10 min,,,,"2.0 L, to the filler hole's lip [00-CAR SP-1908]
@@ -791,23 +799,29 @@ At stage 1 the factory battery is in the car, not the Ionic: the reading proves 
 EN.IN23,After its first heat cycle the engine is dry and every bolt still tight.,The car,1 h plus cooling,"Flashlight
 Torque wrench",,,The engine's outside was cleaned so a new leak shows (PO01) [PO01],One choice picked.,,"Pick the choice; where, in the words.",TU01 and the drives start from a sound engine.,A slow leak is found on the drives instead.
 EN.TU01,A log of a cold start to full temperature is on the computer.,"The car, laptop connected",30 min,Laptop with the EMU client,,,The AEM wideband feeds the EMU Black (D-650) [parts EC01],A log file of at least 10 minutes from a cold start.,,Done; the log's file name.,TU09 adjusts the fuel and idle from it.,The engine idles on the base map; the drives (TU11) are rougher and the dyno (TU04) does the work.
-EN.TU11,"The car has driven under its own power, and a log of it is on the computer.","The lot - not a public road (stage 1 is lot and test only, D-885)",1 h,Laptop logging,,"Brakes checked: the pedal is firm
-The clutch bites (IN11)",Stage 1 is the proof: run and drive on the lot (D-885) [waves S3],"First gear and second used, stopped and started several times, log saved.",,Done; the log's file name; anything odd in the words.,Proves stage 1; TU09 refines the map from the log; EN.ST41 then records where the engine sits.,Stage 1's proof is not done; the teardown starts with the engine unproven.
+EN.TU11,"The car has driven under its own power, and a log of it is on the computer.","The lot - not a public road (stage 1 is lot and test only, D-885)",1 h,"Laptop logging
+An infrared thermometer",,"Brakes checked: the pedal is firm
+The clutch bites (IN11)",Stage 1 is the proof: run and drive on the lot (D-885) [waves S3],"First gear and second used, stopped and started several times, log saved.",,Done; the log's file name; the tunnel temperatures; anything odd in the words.,Proves stage 1; TU09 refines the map from the log; EN.ST41 then records where the engine sits.,Stage 1's proof is not done; the teardown starts with the engine unproven.
 EN.BR33,The road-legal exhaust and EVAP parts are ordered.,Online,30 min,,EX01 EM01 EM02,,"One named-brand 2.5 in EPA converter: Flowmaster 223 or 225, or MagnaFlow 54306 [parts EM01]
-The BP must pass as its engine's year (D-635) [D-635]",Ordered.,,Done; what you paid.,IN24 and IN25 fit them; TU06 tests them.,The car cannot pass emissions or be registered.
+The BP must pass as its engine's year (D-635) [D-635]
+Kept Front Range test-ready behind the San Miguel registration (D-903) [D-903]
+The muffler (EX01) is chosen for low drone at 2,500-3,500 rpm: chambered or a resonated straight-through, not a glasspack [D-903]",Ordered.,,Done; what you paid.,"IN24 and IN25 fit them; they keep the car federal-legal and test-ready (D-882, D-903).",The car is not federal-legal and could not pass a test if the registration moved (D-903).
 EN.IN24,The full exhaust is on the car.,"Under the car, or an exhaust shop","A day, or a shop's hour",,EX01 EM01,,"Everything after the downpipe joint is kept for the turbo (D-630) [parts EX01]
 25 mm from the exhaust to fuel, brake lines and wiring (CD06) [CD06]","Exhaust on, hangers in, no leak at idle.",,Done; the shop's price if used.,TU03 and TU06 need it.,Not road legal.
 EN.IN25,The emissions parts the test looks for are fitted.,The car,1-2 h,,EM02,,"A 1996-97 engine has a downstream O2 (BD21) [bp_items BI31]
 The canister is the FB's or a yard Miata's [bp_items BI33]",Each part fitted and plugged.,,Done.,TU06's test.,The test may fail (RK15).
 EN.TU03,The car is proven on the road: it stays cool on a hot day and charges with every load on.,"Public roads, once registered for testing or with a trip permit",2 h,Laptop logging,,"Electrical's W8 road circuits and full check done (E29)
-The full exhaust on (IN24)","The 160 A alternator is on since W6 (EN.IN29, D-879) [parts AC02]","A log of 30 minutes of driving including a long idle with the fan running and the lights, blower and wipers on.",,Done; the log's name.,TU04's dyno and TU06's test follow.,The dyno and the test go ahead unproven.
+The full exhaust on (IN24)","The 160 A alternator is on since stage 1 (D-890) [parts AC03]
+At 70 mph in fifth the engine turns about 2,900 rpm with the 3.73 - the drone band; a resonator is the remedy if it drones (D-903) [D-903]","A log of 30 minutes of driving including a long idle with the fan running and the lights, blower and wipers on.",,Done; the log's name.,TU04's road tune and TU12's plates follow.,The dyno and the test go ahead unproven.
 EN.TU04,"The map runs the stock BP cleanly everywhere you drive it, refined from your own logs; the dyno waits for the turbo (D-854).","Quiet roads you know, the laptop on the passenger seat",Three or four evenings,"Laptop with the EMU client and its log
 A helper to watch the screen, or the logs read afterwards",,"The car passes TU03's checks: no leaks, steady temperature, the charging good
 A road where 4,000-6,000 rpm in third is legal and safe","The base map was built from Mazda's figures at TU08 [TU08]
 Closed loop runs on the LSU 4.9 through the EMU Black's own controller (D-723, D-861) [CP59]
 Base timing 10 BTDC at 850 rpm; firing order 1-3-4-2 [00-CAR SP-1896, SP-1880]
 The rev limit stays at 7,000 rpm from the first start (dream DRM02) [dream DRM02]
-At about 5,000 ft the BP makes roughly 15% less than its rating [D-630]","Logged lambda within about 2% of target at idle, cruise and part throttle, and full-throttle pulls in third holding the target with no knock count.","If the corrections stay above about 5% in a cell, or anything knocks, stop pulling and send the log - Claude reads it and the cell is changed before the next drive.",Done; the log files' names in the words.,TU06's emissions test is taken on this map; the turbo's dyno tune at W9 starts from it.,"The emissions test is taken on the base map: it may pass, but idle and cruise are rougher than they need be."
+At about 5,000 ft the BP makes roughly 15% less than its rating [D-630]
+Tuned at home, about 5,000 ft, for 91 octane; the barometric correction carries it to the passes, proven at TU14 [D-902]
+The map keeps the car test-ready: lambda near 1.00 at idle and 2,500 rpm (D-903) [D-903]","Logged lambda within about 2% of target at idle, cruise and part throttle, and full-throttle pulls in third holding the target with no knock count.","If the corrections stay above about 5% in a cell, or anything knocks, stop pulling and send the log - Claude reads it and the cell is changed before the next drive.",Done; the log files' names in the words.,TU12 plates the car on this map; the pass run (TU14) proves it at altitude; the turbo's dyno tune at W9 starts from it.,"The car is plated on the base map: idle and cruise rougher than they need be, and the pass run tests an untuned map."
 EN.TU05,The wheels are aligned and the corner weights known.,An alignment shop with corner scales,Half a day,,,,The springs were ruled from the weights (DS09); the corner scales check them [DS09],The shop's printout of the alignment and the four corner weights.,,Done; the four corner weights in the words.,DS13 reads the front axle weight there; CP10 changes springs only if needed.,The car drives unaligned after the swap; the springs are not checked.
 EN.DS13,The front corners' weights with the BP in are known.,The shop's printout,5 min,,,,TU05's printout [TU05],Two numbers.,,"Left x right, in lb.",CP10 decides from it whether the springs change.,The springs stay as DS09 ruled.
 EN.CP10,The front springs suit the BP's weight - changed only if needed.,The car or a shop,Half a day if needed,,,,"The car loses about 60-110 lb, mostly behind the front axle; a spring change is unlikely [DS09]","Springs changed if called for, or this row done with nothing changed.",,Done; what was changed.,Ride height and handling.,The springs stay as they are.
@@ -817,7 +831,7 @@ EN.TU12,The car is registered and plated in San Miguel or La Plata County.,the c
 proof of the address in that county
 proof of insurance (PR.L01)",,The road-ready check passed (PR.L03); the insurance in force (PR.L01),"San Miguel and La Plata are outside the emissions program area (Boulder, Broomfield, Denver, Douglas, Jefferson and parts of Adams, Arapahoe, Larimer, Weld) [00-CAR S-765]
 Colorado requires a car kept and driven in Colorado to be registered in Colorado; a Montana LLC plate is not planned [00-CAR S-766]
-The converter, O2 sensors and EVAP stay on: federal law applies wherever it is registered [D-882]",Plates on the car and the registration in the glovebox.,"The clerk wants more proof of address: ask what, and come back.",Tick it; the county in the note.,W8 ends road legal.,The car is not road legal.
+The converter, O2 sensors and EVAP stay on: federal law applies wherever it is registered [D-882]",Plates on the car and the registration in the glovebox.,"The clerk wants more proof of address: ask what, and come back. The clerk will not accept the address: the Larimer fallback - TU10 and TU06 revive and the car is tested as it stands (D-903).",Tick it; the county in the note.,W8 ends road legal.,The car is not road legal.
 EL.V-117,"The record knows, from the part itself, whether the Deutsch DT13 receptacles are numbered as the boards draw them or in mirror image.",desk,10 min,"Good light and a magnifier
 A fine marker",,"The Mouser order with the DT13 receptacles has arrived (Y18)
 The bare circuit boards have arrived (Y18)
@@ -2155,18 +2169,13 @@ Nothing electrical changes: the ribbon and the button stay as they are [D-159]
 The bezel is a foam plug, fibreglass cloth, epoxy, filler, primer and finish over the binnacle plate [LP29]
 The factory meter hood is the shape to match [00-CAR PT619, photos PX-075]","The bezel sits on the plate with no gap at the dash, the display fully in view from the seat, the finish even.","A gap at the dash: filler and another sand, not shims. The display partly hidden: the plug was too tall - cut it back before the skin.",Tick; a photo from the driver's seat.,I10 checks the display through it.,"The display stays on its plain plate: works, looks unfinished."
 LX.I10,"The display is legible through the new bezel in noon sun and at night, and its instant-on time is measured.","The driver's seat, at noon and after dark","30 min, on two occasions",A stopwatch,,I9 done,Instant-on is the target: the display up before the engine [D-192],"Readable in both lights without leaning, and the key-on to first-frame time written down, three tries.",Washed out at noon: say where the sun was; a shade lip on the bezel is a small change. Slow to come up: the time is what it is - say it.,Tick; the three times in seconds; what was hard to read and when.,A display that cannot be read in sun is an electrical finding (02-electrical D-268's build); the bezel's shape may change.,The display is used unchecked; a legibility fault shows up on the road.
-LX.I11,"The floor is deadened under the carpet and the new seats are in on their rails, plugged into electrical's under-seat feeds, each seat's current measured.","The cabin, seats and carpet out",A weekend,"14 mm socket and a breaker bar for the seat bolts
-A roller for the butyl
-A knife and a straight edge
-Degreaser and rags
-A clamp meter",LP33 LP52,"I1 done
-Battery off at the negative post
-The seats' installation sheet in hand: floor width, bolt positions, headroom are confirm [LP52]","The seats are RECARO Ergomed ES with the Climate Package, power-adjusted, own switch pack, power and ground only [LP52, D-530]
-The under-seat feeds are electrical's A14 [D-450]
-The heated nozzles and park de-icer are cancelled; DP-FRB 62 stays a sealing plug [D-329]
-Measure each seat's current before closing up: V-101's figures are confirm [I11 note]
-The deadening is Noico 80 mil butyl, Noico Red 150 mil closed-cell foam and 1 lb MLV [LP33]
-The seats today are red velour on the factory rails [00-CAR photos PX-011]","Carpet down over three layers, both seats bolted and sliding, each seat's current at full heat and full fan written down.","A seat whose bolt pattern misses the floor's: stop - an adapter rail is a parts row, not a drilled floor. A current above the feed's fuse: say the number; electrical re-sizes the feed.",Tick; each seat's current at full heat and full fan; the heated and ventilated feel after ten minutes.,Electrical's A14 feeds are sized from the currents; the seat heating keys on the panel are live after this.,"The red velour seats stay; the under-seat feeds hang capped, and the floor is undeadened under a carpet that comes up once."
+LX.I11,"His re-trimmed seats are in on their rails, plugged into electrical's under-seat plugs, each seat's current measured.",The cabin,Half a day,"14 mm socket and a breaker bar for the seat bolts
+A torque wrench
+A clamp meter",LP52,"The carpet down (LX.G09)
+The seats back from the trimmer (LX.S01)","His own seats, re-trimmed, the pads and fans under the covers (D-868, D-904) [D-904]
+Heat and cool from the control unit's two seat knobs; no power adjustment [D-904]
+The under-seat plugs are electrical's L3-SD and L3-SP [D-450]
+Measure each seat's current before closing up: V-101's figures are confirm [I11 note]","Both seats bolted and sliding, each seat's current at full heat and full fan written down.",A current above the feed's fuse: say the number; electrical re-sizes the feed.,Tick; each seat's current at full heat and full fan; the feel after ten minutes.,Electrical's feeds are sized from the currents; the seat knobs are live after this.,The seats sit out; the under-seat plugs hang capped.
 LX.I12,"Both door cards are off, a heat pad is bonded to each mirror's glass, and both mirrors are plugged into electrical's door harness.","Each door, card off",3 h,"A trim tool
 Phillips
 A heat gun or a hair dryer
@@ -2263,7 +2272,7 @@ The finished glass must pass 27% - the installer meters the car's own glass plus
 The old film on the hatch is bubbling and comes off first (V-111) [00-CAR K-026]
 Ceramic films to ask for by name: XPEL Prime XR Plus or 3M Ceramic IR [work B04]","Three quotes written down, each naming the film, the price, the warranty and whether removal of the old film is in it.","If a shop will not quote by phone, ask for an email quote or note that it wants to see the car.","Done; the three shops, films and prices in the words.",C04 turns the quotes into picks for your yes or no; the hatch is tinted after its defog fix (04.21).,"The tint is picked from shops' websites alone, which publish no prices."
 LX.B05,"Two written quotes from automotive trimmers for the seats and the interior's leather, so the trim can be booked and its cost known (X-016, C03).","Phone or a visit, two automotive trimmers near Fort Collins",2 h,"Photos of the seats and the dash
-The list below",,,"The seats are re-foamed and covered in black leather with green stitching, heating pads and fans under the covers (pick PK047, D-699) [picks PK047]
+The list below",,,"The seats are re-foamed and covered in black leather with green stitching, heating pads and fans under the covers (pick PK047, D-868, D-904) [picks PK047]
 The panels: dash top, binnacle, centre stack, lower panels, glovebox, column covers, consoles, door cards, kick panels, quarter trims, cowl sides, visors (interior IT01-IT22) [interior]
 About 175 sq ft of leather; whether the trimmer supplies it or you do (PK050) [parts LP90]
 The stitching's green and pattern are block 04.25 [04.25]","Two quotes written down: the seats, the panels, whether they supply the leather, their lead time.","If a trimmer will only quote with the car in front of them, book a visit after the strip (S1).",Done; the two trimmers and their prices in the words.,C03 adds the trim to the cost; the seats' and panels' order follows.,The trim cost stays an estimate until a trimmer sees it.
@@ -2375,7 +2384,7 @@ CH.R07,Four corners of brakes are ready to bolt on.,the bench,half a day,"calipe
 brake grease",,The parts bought,"A09 chose the brakes for the turbo car, bought once [work CH.A09]",Ready.,,Tick it; note what was renewed.,Bought once at the final spec (D-879).,"Stock brakes, then a second set for the turbo."
 CH.R08,"The summer and winter sets are mounted and balanced, and the compact spare is in hand.",desk and a tyre shop,a day,the app's Picks,,A10 and A11 ruled,"Wheels and tyres are chosen after the brakes and the geometry (D-871, D-899) [D-899]
 One size at every corner so they rotate (D-898) [D-898]
-The winter set is one size smaller in diameter on the same offset, a narrower winter tyre [D-899]","Eight wheels with tyres, mounted and balanced, and the spare.",,Tick it; note what was renewed.,"The car rolls on the summer set at W6, the wide body is built to it at W4, and the winter set goes on for the snow.",The car has no wheels for the 5x114.3 hubs.
+The winter set is one size smaller in diameter on the same offset, a narrower winter tyre [D-899]","Eight wheels with tyres, mounted and balanced; the spare; the jack, wrench and strap.",,Tick it; note what was renewed.,"The car rolls on the summer set at W6, the wide body is built to it at W4, and the winter set goes on for the snow.",The car has no wheels for the 5x114.3 hubs.
 CH.R09,Every brake hydraulic part on A14's list is bought.,desk,1 h at the desk,the app's Picks,,A14's list,Brake assist is hydro-boost or the iBooster by A06's ruling (D-839) [D-839],Ordered.,,Tick it; note what was renewed.,The brakes go on at W6.,No brakes.
 CH.R10,"Every hard brake line is bent, flared and capped, ready to clip on.",the bench,a weekend,"tubing bender
 flaring tool for the fittings A14 names
@@ -2440,7 +2449,9 @@ door panel tool
 bags and labels
 blankets",,The trim off (LX.T01),"The window regulators become power ones, fitted when the doors go back together (LP36) [D-879]
 The hood came off at EN.CP16 [work EN.CP16]","Doors and hatch off, doors bare, parts bagged.",A hinge pin that will not come: leave the hinge on the door and unbolt it from the body.,Tick it.,The jambs and the doors are painted properly.,Doors painted on the car with their insides masked.
-LX.T04,Every belt is out and judged keep or renew.,the bench,1 h,sockets,,The interior out (EL.S1),Belts are 40 years old [00-CAR vehicle],A note says which to renew.,,Tick it; note any belt to renew.,"Belts go back once, sound.",Old belts go back unchecked.
+LX.T04,"Every belt is out, labelled, its retractor and buckle judged.",the bench,1 h,"Sockets
+Bags and a marker",,The interior out (EL.S1),"Belts are 40 years old [00-CAR vehicle]
+Every belt is re-webbed in black on its own retractor, buckle and anchors; a failed retractor or buckle is replaced, not re-webbed (D-904) [D-904]",Every belt out and labelled; each retractor and buckle passed or failed.,,Tick it; any retractor or buckle that failed.,LX.I19 sends them to be re-webbed; the failed parts are replaced (D-904).,The belts go out for webbing with a retractor that may not lock.
 LX.B06,Every rust spot of the bare shell is photographed and listed by zone.,the bare shell,3 h,"a torch and a pick
 camera
 the zone list from B02",,The shell bare (the teardown rows),"B02 surveyed the car whole; this finds what the trim hid [work LX.B02]
@@ -2489,7 +2500,7 @@ LX.P06,"The underside and arches are protected, the mounting faces clean.",under
 masking",,The paint cured (LX.P05),The underside is painted with the shell; this protects it [D-879],"Coated, mounting faces clean.",,Tick it.,"The underside is protected once, before the lines go on.",Stone chips rust the floor.
 LX.S01,The front seats are back re-trimmed with their heat pads and fans.,the trimmer's,the trimmer's weeks,"the seats
 the pads and fans (LP30, LP31)",LP30 LP31 LP90 LP91 LP92,B05's trimmer chosen,"His own seats are re-trimmed (D-868) [D-868]
-Heating and cooling from the control unit's knobs, no power adjustment (D-699) [D-699]
+Heating and cooling from the control unit's knobs, no power adjustment (D-904) [D-904]
 Stitching matched emerald green, double-needle on bolsters [D-867]","Both seats back, trimmed, the pads' and fans' leads labelled.",,Tick it.,"The seats go in once, final, at W8.",The old covers go back and the seats are trimmed later.
 LX.S02,Two sealed tail lights work on the bench.,the bench,weekends,"C15's files
 a bench supply",LP38 LP39 LP40,,"The car is road legal on them, so they are built before W8 [D-879]","Both work: stop brighter than tail, turn flashing.",A dim module: it fails 50 cm2 of red; C15 is revised.,Tick it.,Lighting is done in one pass.,The car has no tail lights at W8.
@@ -2497,10 +2508,13 @@ LX.S03,The defog grid heats evenly across the glass.,the bench,2 h,"a conductive
 a 12 V bench supply
 a multimeter",,,"Hatch defog: the conductive kit, then tint (D-863) [D-863]",Every line warm.,A line that will not heat: a new glass is a block.,Tick it.,The tint goes on a working grid.,The tint is cut to repair the grid.
 LX.G14,"The cowl holds both reservoirs, the wiper motor and the washer.",the cowl,half a day,sockets,,,"The cowl holds the washer reservoir, wiper motor, brake and clutch reservoirs [D-847]","All four in, the lines to the masters run.",,Tick it.,The brakes and clutch are bled from them at W6.,No reservoirs: no brakes.
-LX.G07,"The cabin's sheet metal carries the deadening, its edges rolled down.",the cabin,a weekend,"a roller
-knife
-gloves",LP33,,"Noico 80 mil butyl and the closed-cell layer (LP33) [parts LP33]
-The legs run over it and the carpet over both [D-879]",Covered and rolled.,,Tick it.,"It goes on once, under the wiring.",The carpet comes up later to add it.
+LX.G07,"The whole cabin shell carries the treatment, every edge rolled.",the cabin,A long weekend,"A roller
+A knife and a straight edge
+Gloves
+Degreaser and rags
+Foil tape",LP33,,"Butyl damper on the panels, closed-cell foam over it, MLV on the floor, tunnel and firewall, a heat barrier over the exhaust (D-904) [LP33]
+The tunnel's temperature over the converter, read at stage 1 (EN.TU11), set the barrier's grade [EN.TU11]
+It goes on first after paint: the heater case (LX.I18), the legs and the carpet go over it [D-904]","Every listed panel damped and rolled; the foam, MLV and barrier down; the drains, bolt holes and clip holes clear.",,Tick it; any panel left out and why.,"It goes on once, before the heater case, the harness and the carpet.",Everything fitted over the bare metal comes out again to add it.
 LX.G08,The new headliner and pillar trims are in.,the cabin,a weekend,"trim tools
 adhesive",,,"Headliner and pillars in black suede-look microfibre [D-864]
 Whether the FB's headliner goes in before the windshield is a confirm for PR.DR2 [interior IT15]","Fitted, taut.",,Tick it.,Done once.,Fitted around glass.
@@ -2508,9 +2522,11 @@ LX.G01,"Every glass is in, sealed and water-tight.",the garage,half a day,the gl
 LX.G02,Every weatherstrip is new and seals.,around the car,half a day,trim adhesive,LP83 LP84 LP85 LP86,,40-year-old rubber is renewed [paint_off PO26-PO29],Doors and hatch close on new seals.,,Tick it.,Done once.,Leaks and wind noise.
 LX.G03,Every refit part of paint_off is back on with new clips and gaskets.,around the car,a day,trim tools,LP87 LP88 LP89,,paint_off's refit rows [paint_off],All back.,,Tick it.,Done once.,
 LX.G04,Both bumpers are on with the plate.,front and rear,half a day,sockets,,,The covers were moulded at LX.F05 [work LX.F05],On.,,Tick it.,Road legal needs the plate lit.,
-LX.G09,The new carpet is in.,the cabin,a day,sharp knife,,,"Black moulded loop, bound edges, green stitch line [D-865]","In, flat.",,Tick it.,Done once.,
+LX.G09,The new carpet is in.,the cabin,a day,sharp knife,,,"Black moulded loop, bound edges, green stitch line [D-865]
+Over the full treatment's MLV (D-904) [D-904]","In, flat.",,Tick it.,Done once.,
 LX.G11,The cabin is whole on the factory plastics and the belts are in.,the cabin,a day,"trim tools
-sockets",,,"Every custom piece mounts on the factory's points, so the swap later is bolt-on [interior IT01-IT23]",Whole.,,Tick it.,The car is road legal now; the custom interior is a bolt-on later.,
+sockets",,,"Every custom piece mounts on the factory's points, so the swap later is bolt-on [interior IT01-IT23]
+The belts come back re-webbed in black (LX.I19, D-904) [D-904]",Whole.,,Tick it.,The car is road legal now; the custom interior is a bolt-on later.,
 LX.G13,"The hood is on, lined, latched and gapped.",the bay,"2 h, two people","sockets
 the liner",,,The hood keeps the stock line with an aluminised liner [D-843],On.,,Tick it.,Done once.,
 LX.P07,Every closed section is waxed.,around the car,2 h,cavity wax with a wand,,,Cavity wax after paint keeps the sills from rusting from inside [general practice],Done.,,Tick it.,Once.,
@@ -2530,8 +2546,9 @@ a 5 A guard fuse lead",,"The CU bench-commissioned (EL.F6)
 The road circuits checked (EL.E29)","The CU's plugs stayed blanked until now [work EL.E26]
 The fuel door opens only from the CU's key through O20 [work EL.A11]","Every key, knob and the screen respond; the fuel door and hatch open from their keys.",A key that reads nothing: check its pins against the cavities table before anything else.,Tick it; note any key that misread.,"The climate, windows, mirrors and both releases work from W8.",No refuelling and no defog.
 PR.L01,The car is insured and may legally drive on public roads for its road test and the emissions test.,desk and the county's office,a day,"the title
-the record's build list (the app's export)",,The car runs and stops (W7 done),"Colorado registers the car after the emissions referee test for the swap (EN.TU06) [work EN.TU06]
-The permit's rules are a confirm for PR.DR3 or a call to the county [D-879]",A policy in force and the right to drive to the test.,No agreed-value insurer: a standard policy until one is found.,Tick it; the insurer and the permit in the note.,Every public-road drive after this.,Driving uninsured and unregistered.
+the record's build list (the app's export)",,The car runs and stops (W7 done),"San Miguel or La Plata registers it with no emissions test (D-882); the permit covers the road test and the tune before the plates [D-882]
+The permit's rules are a confirm for PR.DR3 or a call to the county [D-879]
+It replaces the storage policy of PR.L04; the receipts and photos kept since then are the schedule [D-885]",A policy in force and the right to drive to the test.,No agreed-value insurer: a standard policy until one is found.,Tick it; the insurer and the permit in the note.,Every public-road drive after this.,Driving uninsured and unregistered.
 PR.L02,The title is in hand and the registration's state and cost of keeping or reinstating it are known.,desk,30 min,"the title
 Colorado DMV's site",,,The car will be off the road for years (D-877) [D-877],Known and in the note.,,Tick it; what you found in the note.,EN.TU12 registers it again.,A surprise at the counter at W8.
 EN.T02,Every turbo-stage part is in hand.,desk,1 h,the app's Picks,,The wave's preparation done (its PR.P row),Bought once at the final spec (D-879) [D-879],Every turbo-stage part is in hand.,Anything that does not fit as DR08 drew it: stop and photograph it; it goes back to DR08.,Tick it; note what differed from the plan.,The turbo is fitted from them.,No turbo.
@@ -2550,10 +2567,13 @@ EN.T07,The undertray and the heat shields are on.,under the car,half a day,the f
 EN.T08,The car makes its boost on a dyno map with every temperature and pressure in its window.,the tuner's dyno,a day,the EMU Black's laptop,,The wave's preparation done (its PR.P row),"200-250 whp on the stock bottom end, the lifters limiting revs to 7,000 (RK17) [dream DRM29, DRM02]",The car makes its boost on a dyno map with every temperature and pressure in its window.,Anything that does not fit as DR08 drew it: stop and photograph it; it goes back to DR08.,Tick it; note what differed from the plan.,The turbo's power is safe.,Untuned boost breaks engines.
 EN.T09,Coil-on-plug fires all four cylinders; the old pack is gone.,the bay,half a day,the coils and bracket,,The wave's preparation done (its PR.P row),"Coil-on-plug, Toyota 1ZZ-FE or GM LS coils [dream DRM04]",Coil-on-plug fires all four cylinders; the old pack is gone.,Anything that does not fit as DR08 drew it: stop and photograph it; it goes back to DR08.,Tick it; note what differed from the plan.,Stronger spark at boost.,The pack stays.
 EN.T10,The ECU reads the ethanol content and switches its map.,under the car,half a day,the sensor and fittings,,The wave's preparation done (its PR.P row),"GM flex-fuel sensor 13577429 on the EMU Black's flex input [dream DRM27]
-The pump and lines are E85-rated since W6 [dream DRM24]",The ECU reads the ethanol content and switches its map.,Anything that does not fit as DR08 drew it: stop and photograph it; it goes back to DR08.,Tick it; note what differed from the plan.,E85's margin.,Gasoline only.
+The pump and lines are E85-rated since W6 [dream DRM24]
+E85 starts poorly cold: the cranking pulse, prime, after-start and warm-up enrichment are tables by ethanol content and coolant temperature (the EMU Black's flex tables, confirm their names at DR08) [D-901]
+Below about 15 °F at night the tank holds 91 or under about E40; the sensor tells the ECU the blend [D-901]","The ECU reads the ethanol content and switches its map, and a cold morning start on E85 is logged.",Anything that does not fit as DR08 drew it: stop and photograph it; it goes back to DR08.,Tick it; note what differed from the plan.,E85's margin.,Gasoline only.
 EN.T11,Water-methanol sprays at its boost and the failsafe pulls boost when it stops.,the nose and the bay,a day,the kit,WM01,The wave's preparation done (its PR.P row),"A fine mist of 50/50 after the intercooler, just before the throttle body - AEM V3 30-3300 [dream DRM32]
 The tank sits in the right bumper corner [D-847]",Water-methanol sprays at its boost and the failsafe pulls boost when it stops.,Anything that does not fit as DR08 drew it: stop and photograph it; it goes back to DR08.,Tick it; note what differed from the plan.,Knock margin at boost.,No water-methanol.
-EN.T12,The final fuel and power map runs on E85 and water-methanol.,the tuner's dyno,a day,the laptop,,The wave's preparation done (its PR.P row),"The final power map [dream DRM27, DRM32]",The final fuel and power map runs on E85 and water-methanol.,Anything that does not fit as DR08 drew it: stop and photograph it; it goes back to DR08.,Tick it; note what differed from the plan.,The car's final power.,The turbo map only.
+EN.T12,The final fuel and power map runs on E85 and water-methanol.,the tuner's dyno,a day,the laptop,,The wave's preparation done (its PR.P row),"The final power map [dream DRM27, DRM32]
+The cold-start tables stay as T10 proved them; the dyno tunes the warm map [D-901]",The final fuel and power map runs on E85 and water-methanol.,Anything that does not fit as DR08 drew it: stop and photograph it; it goes back to DR08.,Tick it; note what differed from the plan.,The car's final power.,The turbo map only.
 EN.AC1,The A/C blows cold.,"the bay, then an A/C shop",a day,the AC0 parts,,The wave's preparation done (its PR.P row),The Miata's belt compressor kept (D-850) [dream DRM08],The A/C blows cold.,Anything that does not fit as DR08 drew it: stop and photograph it; it goes back to DR08.,Tick it; note what differed from the plan.,Comfort.,No A/C.
 EN.CP61,"The condenser, its bracket, the drier and the lines are out of the car as one piece.",The bay,1 h,"Sockets and line wrenches
 A hacksaw for a line that will not undo
@@ -2575,7 +2595,7 @@ blankets on the paint
 new hatch struts (part confirm)",,The paint cured (LX.P05),"The hinges' outlines were scribed at teardown (LX.T03) [work LX.T03]
 The gaps were set before paint (LX.F09) [work LX.F09]","Hung, gaps even.","A door that will not line up: shim, never force; check the scribe.",Tick it.,The doors' insides and the hatch's glass go back after this.,
 PR.L03,"The car has everything a safe, legal road drive needs.",the driveway,1 h,"a helper to watch the lamps
-a tyre gauge",,"W8's lighting, glass, bumpers, seats, mirrors and the CU in",Colorado registers the car after the emissions test; the road test and the test drive come first [work EN.TU06],Every item works.,Anything that does not: fix it before the road.,Tick it.,"The road test, the tune and the emissions test drive on public roads.",
+a tyre gauge",,"W8's lighting, glass, bumpers, seats, mirrors and the CU in","The road test and the road tune come before the plates, on the permit (PR.L01); no emissions test in San Miguel or La Plata (D-882) [D-882]",Every item works.,Anything that does not: fix it before the road.,Tick it.,The road test and the road tune drive on public roads before the plates.,
 EN.BP17,"He knows from the Emissions Technical Center whether a JDM BP can be registered in his 1982 RX-7, and what the test will ask.","phone, at the desk",30 min,"phone
 the questions in EN.BP02's note",,,"After an engine change Colorado tests the newer of the car and the engine, and an inspector fails every control without the DR2365 [EN.K2, D-621]
 The swap must pass as the engine's year [D-635]
@@ -2653,3 +2673,29 @@ CH.I09,"The FB lever holds the car on a snowy slope, both directions.",A quiet s
 CH.I10,The spare and the kit ride in the car and the winter set waits stored.,The car and storage,30 min,,,,CH.A17 found where the spare fits [CH.A17],The spare and kit strapped in their places; the winter set bagged and stored flat.,,Done.,A flat on a pass is fixed at the roadside.,No spare.
 EN.T13,"The undertray is on, with drain holes at its low points.",Under the car,2 h,,,,"Kept with drains so snowmelt and wash water do not sit on it [D-900]
 The turbo stage (EN.T07) cuts its openings and adds the heat shields [EN.T07]","On every fastener, no rub at full lock, the drains open at the low points.",,Done.,Winter roads and the underside's protection.,The underside takes the road's spray.
+EN.TU14,"The engine is proven safe at altitude and the brakes on a loaded descent, with a log of both.","Cameron Pass (CO 14, 10,276 ft) from home, or Red Mountain (US 550, 11,018 ft) or Lizard Head (CO 145, 10,222 ft) on the way to Telluride",Half a day,"Laptop with the EMU client logging
+A passenger to watch the screen",,"Plated and insured (TU12, PR.L01)
+The road tune done (TU04)
+A dry day with the pass open","The air at 10,000 ft is about 70 kPa against 83 at home; the map's barometric correction is what is being tested [D-902]
+The brakes are sized for loaded descents (chassis D-899) [D-899]
+The radiator cap is 1.1 bar [D-902]","A log from the base of the pass to the summit and back down, with full-load pulls near the top and a ten-minute hot idle at the summit.","Knock, lambda off target by more than about 3 %, or the coolant above about 105 °C: back off at once, finish the drive gently and send the log - TU15 changes the map before the next climb.","Done; the log files' names; the coolant's peak, the brakes' feel at the bottom, anything odd.",TU15 adjusts the map from it; the as-built (TU07) records the proven map; the turbo is sized for this air (W9).,The car is driven over passes on a map never checked there.
+LX.T05,"The heater case is out and on the bench, the firewall behind it bare.","The cabin, the dash already out",2 h,"Sockets and extensions
+A drain pan and rags
+Caps for the pipes",,"The dash out (EL.S1)
+The stage-1 install out, the coolant drained (EN.CP62)","The A/C lines came off at S2; the evaporator stays in the case (EN.CP61) [EN.CP61]
+The case's fixings and order: 00-CAR's heater procedure (confirm the row before starting) [00-CAR procedures]
+The core, valve and hoses are renewed on the bench at W5 (LX.I17) [D-904]","The case out, its pipes capped, its fixings bagged, the firewall bare behind it.",,Done; photos of the firewall behind it.,LX.B06 surveys the firewall for rust; LX.G07 deadens it; LX.I17 renews the core.,"The firewall behind the case is neither surveyed nor deadened, and the core cannot be renewed."
+LX.I17,The heater case is renewed and ready to go back.,The bench,A day,"Sockets and screwdrivers
+A flush kit for the evaporator (an A/C solvent and an air line)
+Foam seal tape",LP95,"The case out (LX.T05)
+The parts on hand (LP95; DR2 confirmed the FB part)","The A/C returns at W11 (EN.AC0); the evaporator is flushed now so it is not opened again [D-904]
+The winter asks the heat and the defrost to work in a Colorado winter [D-904]","The new core and valve in, the evaporator flushed and dry, every door's seal renewed, the case closed.",A core that does not match the old one's pipes or size: stop - it goes back to the parts round.,Done; what the old core looked like.,LX.I18 fits the case at W6 before the coolant is filled.,The 40-year-old core goes back under a dash that comes out only with the whole interior.
+LX.I19,"Every belt is back re-webbed in black, each retractor locking.","Post, to the service",The service's weeks,A box and padding,LP93,The belts out and judged (LX.T04),"Re-webbed in black on his own hardware (D-904) [D-904]
+The service is picked in a parts round [LP93]","Every belt back, black, each retractor locking on a sharp pull.",,Tick it; what was paid.,LX.G11 fits them at W8.,The 40-year-old webbing goes back.
+LX.I18,"The heater case is in and sealed, ready for the bay's hoses.",The cabin,2 h,"Sockets and extensions
+Foam seal tape",,"The treatment down (LX.G07)
+The case renewed (LX.I17)","Before the bay's heater hoses and the coolant fill (D-904) [D-904]
+The firewall is deadened behind it [LX.G07]","The case bolted on its new seal, the pipes through the firewall, the drain tube out under the car.",,Done.,EN.IN09 connects the heater hoses to it; EN.IN17 fills the coolant through it.,The coolant is filled against an empty heater and drained again later.
+LX.I20,A clean-agent extinguisher rides in reach of the driver.,The cabin,30 min,"Sockets
+A torque wrench",LP94,The seats in (LX.I11),"A 2.5 lb class clean agent rated for B and C fires: nothing corrosive in the wiring [D-904]
+On the seat rail's bolt: no hole in the floor [D-904]",Mounted; reached and released from the driver's seat with the belt on.,Out of reach belted in: say where it would reach; a new bracket place is a small change.,Tick it; what was paid.,PR.L03 checks it before the road.,No extinguisher in a car with fuel and new wiring.

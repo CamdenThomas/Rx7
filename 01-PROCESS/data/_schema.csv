@@ -37,6 +37,7 @@ waves,id,key,yes,,"W + number, S + number (the stage-1 waves, between W1 and W2)
 waves,name,str,yes,,
 waves,what,text,yes,,what the wave delivers
 waves,done_when,text,yes,,how he knows the wave is finished
+waves,ceiling_usd,int,no,,"his spending ceiling for the wave in US dollars (D-906); blank until he sets it, never set by an agent; the planned spend is computed, never typed"
 work,id,key,yes,,"<project prefix>.<the project's own id>: EN engine, EL electrical, CD cad, LX luxury, CH chassis, AP app - the prefix is the project's _project.work_prefix"
 work,project,str,yes,,the area whose data the task serves: a project under 02-PROJECTS or 02-APP; its TODO tab is this filter
 work,wave,str,yes,waves,the wave that delivers it; a row never gates on a row of a later wave (TL excepted)

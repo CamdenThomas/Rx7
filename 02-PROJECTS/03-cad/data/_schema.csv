@@ -54,6 +54,8 @@ model_parts,confirm,text,no,,"which dimensions are not measured yet, in words; b
 model_parts,note,text,no,,
 model_parts,order,int,no,,"the build order (A05, D-518): 1 first; the unibody, then what the strip takes off first, then what is measured in place, then a unit's insides when it is opened"
 model_parts,needs,text,no,,"what the part needs from Camden before it can be dimensioned: measure when off, photo against a ruler, nothing (a factory page), a found model, the catalogue drawing, bench: open the unit"
+model_parts,mass_kg,num,no,,"the part's mass in kg (D-905); blank until known - the centre of mass and the corner weights are computed from it, never typed"
+model_parts,mass_src,enum(weighed|datasheet|estimated),no,,"where mass_kg came from (D-905): weighed on this car, a maker's datasheet, or estimated; required when mass_kg is set"
 model_dims,id,key,yes,,
 model_dims,part,str,yes,model_parts,
 model_dims,dim,str,yes,,"what is measured, in words (overall length; bolt pattern; bore)"

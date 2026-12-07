@@ -202,7 +202,7 @@ The pedal is somewhat heavier from the first drive. The stock-rated Miata kit (C
 **Supersedes D-640's ""the clutch and flywheel are kept"".** The rest of D-640 stands as written: the BP and 5-speed are trusted as delivered, the home checks (BD01-BD03, BD06, RB07) before money goes into the car, a failed check means the smallest fix ruled at BD08, and the swap is designed for the later clutch job (the gearbox out from below, the crossmember bolted, the driveshaft off its slip yoke, the exhaust split behind the downpipe, the shifter out from inside, the slave off with its line on). The correction it records stands: the listing (S-612) says inspected and compression-tested, not overhauled.
 
 Closes PRO.03."
-D-889,luxury,"The heater core, its valve and hoses renewed with the dash out, the evaporator flushed (block PRO.04 a)",2026-12-07,standing,,,PRO.04,,"**The heater core, its valve and its hoses are renewed while the dash is out, and the evaporator is flushed and its seals checked for the A/C (block PRO.04, option a).**
+D-889,luxury,"The heater core, its valve and hoses renewed with the dash out, the evaporator flushed (block PRO.04 a)",2026-12-07,superseded,,D-904,PRO.04,,"**The heater core, its valve and its hoses are renewed while the dash is out, and the evaporator is flushed and its seals checked for the A/C (block PRO.04, option a).**
 
 His words, 2026-12-06, in chat (the gap review): he chose (a); his winter answers ask the heat and the defrost to work in a Colorado winter (the A/C runs in defrost too - 02-electrical's decision of the same day).
 
@@ -227,3 +227,12 @@ His words, 2026-12-06, in chat (the gap review): he chose (a), ""a fabrication s
 His MIG (luxury 04.03 b) stays for the rust patches only.
 
 Closes PRO.07."
+D-906,process,"A spending ceiling per wave, set by him; the planned spend computed from the record and shown against it",2026-12-07,standing,,,,,"**Money per wave: each wave carries a spending ceiling he sets, blank until he does; what a wave is planned to cost is computed from the record, never typed, and the app shows the plan against the ceiling.**
+
+His words, 2026-12-06, in chat (the gap review): a ceiling per wave (S9). The plan's recommendation, taken as a small decision on where the data lives.
+
+**The data.** `waves.ceiling_usd` (an integer, blank until he sets it). The planned spend of a wave is computed from every project's parts rows of that wave (their `usd_low` and `usd_high`), the accepted picks' prices, and the dream table's ranges for the later waves - a typed total would drift (R2). PR.C01 totals each wave once from the record, says what has no price yet, and then raises one block for his ceilings, with the totals in front of him. AP.P57 shows each wave's plan against its ceiling on the Process screen.
+
+**Where it binds.** A ceiling is his, so it is never set by an agent; a wave whose plan exceeds its ceiling is raised to him as a block before its PR.Pnn preparation buys anything, never resolved silently.
+
+**Rows:** PR.C01 (W1, the totals and the block), AP.P57 (TL, the app)."

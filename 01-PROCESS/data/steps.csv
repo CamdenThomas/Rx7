@@ -15,11 +15,6 @@ AP.P55.03,AP.P55,3,Copy the models and the research,Finder: drag 02-PROJECTS/03-
 AP.P55.04,AP.P55,4,Copy the key,02-APP/app/src-tauri/gen/android/rx7-release.jks and keystore.properties into Rx7-backup/android-key,The two files there,The key is a secret: only to your own Drive
 AP.P55.05,AP.P55,5,Wait for the cloud ticks,Drive's icon shows the upload; every folder gets a tick,All ticked,
 AP.P55.06,AP.P55,6,Type the path,The Rx7-backup folder's full path on the Mac,The row done,
-CD.B02.01,CD.B02,1,Before it comes off: photo in place,"The ruler against the part, square-on",One photo,
-CD.B02.02,CD.B02,2,Off: photo on the card,"The part on the card, the ruler beside it, square-on; the back too if it differs",One or two photos,
-CD.B02.03,CD.B02,3,Overall sizes,"Calipers for anything under 150 mm, the rule or tape above; length, width, thickness or diameter",Three numbers,
-CD.B02.04,CD.B02,4,Holes,Each hole's centre from one edge and one end; each diameter,A number pair per hole,
-CD.B02.05,CD.B02,5,Name and type,The photos copied into 00-CAR/photos and named date_zone_subject; the numbers in the app with the part's name,The part's numbers in the record,
 CD.SC01.01,CD.SC01,1,Pick the day and the spot,"overcast or full shade, no direct sun on the paint · flat ground, 2 m clear all round · hood, hatch, doors, sunroof and windows closed · wheels straight, wipers parked · nothing loose on or in the car",the car stands alone with room to walk round it,
 CD.SC01.02,CD.SC01,2,Tape the targets,"painter's tape crosses about 25 mm: 4 per door, 4 per quarter, 4 per fender, 6 on the hood, 6 on the roof, 2 per bumper, 2 on the hatch · spread out, not in a line · press them flat","about 40 crosses, every plain silver panel has some",none on the glass or the lamps: those have their own features
 CD.SC01.03,CD.SC01,3,Set the phone,"the main camera, 1x, no zoom · HDR off if it can be, portrait mode off · landscape, full size · wipe the lens",sharp test photo of a door,
@@ -421,12 +416,12 @@ DP-CUR 8 · #16 socket · BLK 16 AWG · LIVE · Wink and hazard commons - the FR
 DP-CUR 9 · #16 socket · GRY 16 AWG · LIVE · Hazard switch - the A8 ladder → On the CUR's sealed pigtail (D-615): the inline DT 12 (D-721) about 150 mm from the box, a 20 AWG conductor through …
 Each wire: strip, crimp the socket at its size, push in from the wire side until it clicks, tug; sealing plugs in 10-12; the wedgelock or the jackscrew's plug body closed.",Every contact clicked and tugged; the spares plugged; the code DP-CUR on the shell,DT size-16 sockets take 14-20 AWG: a strand outside the barrel will not seal [series DT]
 EL.E20.07,EL.E20,7,Pin the L3-SD receptacle at the tail's end,"L3-SD is a DT04-4P (pin contacts) at Under the driver's seat. By cavity:
-L3-SD 1 · #16 pin · RED 16 AWG · CAPPED · Driver seat heat + → Capped under the seat until the pads go in (luxury D-699); the seat's lead takes the DT06-4S plug
+L3-SD 1 · #16 pin · RED 16 AWG · CAPPED · Driver seat heat + → Capped under the seat until the pads go in (luxury D-904); the seat's lead takes the DT06-4S plug
 L3-SD 2 · #16 pin · RED 16 AWG · CAPPED · Driver seat cool + → as L3-SD 1
 L3-SD 3 · #16 pin · BLK 14 AWG · CAPPED · Driver seat pads' return → The floor stud under the driver seat (G42), 14 AWG; never the dash
 Then the sealing plugs, the wedgelock, the dust cap; a mounting clip (P030) where it fixes to the body.",Every contact clicked and tugged; capped; the code L3-SD on the shell,
 EL.E20.08,EL.E20,8,Pin the L3-SP receptacle at the tail's end,"L3-SP is a DT04-4P (pin contacts) at Under the passenger seat. By cavity:
-L3-SP 1 · #16 pin · RED 16 AWG · CAPPED · Passenger seat heat + → Capped under the seat until the pads go in (luxury D-699)
+L3-SP 1 · #16 pin · RED 16 AWG · CAPPED · Passenger seat heat + → Capped under the seat until the pads go in (luxury D-904)
 L3-SP 2 · #16 pin · RED 16 AWG · CAPPED · Passenger seat cool + → as L3-SP 1
 L3-SP 3 · #16 pin · BLK 14 AWG · CAPPED · Passenger seat pads' return → The floor stud under the passenger seat (G42), 14 AWG
 Then the sealing plugs, the wedgelock, the dust cap; a mounting clip (P030) where it fixes to the body.",Every contact clicked and tugged; capped; the code L3-SP on the shell,
@@ -2188,7 +2183,7 @@ EN.BR33.01,EN.BR33,1,Open the cart,SR04's W8 lines,,
 EN.BR33.02,EN.BR33,2,Order,,,
 EN.BR34.01,EN.BR34,1,Buy the alternator,AC03's pick.,Ordered,
 EN.BR34.02,EN.BR34,2,Bracket made,To BP16's drawing.,Made,
-EN.CP01.01,EN.CP01,1,Hook the hoist,"Chain to both hanger brackets, the leveler between; take up the slack",,"Every cable, hose and earth off first: check twice"
+EN.CP01.01,EN.CP01,1,Hook the hoist,"Chain to both hanger brackets, the leveler between, the crane scale between the hook and the leveler, zeroed with the chain on; take up the slack",,"Every cable, hose and earth off first: check twice"
 EN.CP01.02,EN.CP01,2,Support the automatic,"Floor jack under the gearbox's pan, a wood block between",,
 EN.CP01.03,EN.CP01,3,Crossmember out,The automatic's support crossmember bolts out; the jack holds the tail,,
 EN.CP01.04,EN.CP01,4,Mount nuts off,Left and right,,
@@ -2400,9 +2395,6 @@ EN.IN15.01,EN.IN15,1,Cable on the big terminal,"Nut tight, boot over it",,
 EN.IN15.02,EN.IN15,2,Solenoid wire,On the small terminal,,
 EN.IN16.01,EN.IN16,1,Read the dipstick,Car level,,
 EN.IN16.02,EN.IN16,2,Top up,If below the mark,,
-EN.IN17.01,EN.IN17,1,Fill slowly,"50/50 mix, the heater valve open",,
-EN.IN17.02,EN.IN17,2,Squeeze the hoses,To push air out,,
-EN.IN17.03,EN.IN17,3,Finish at the first start,IN06 tops it up as it warms,,
 EN.IN18.01,EN.IN18,1,Filler plug out,Car level,,
 EN.IN18.02,EN.IN18,2,Feel the level,At the lip,,
 EN.IN18.03,EN.IN18,3,Plug in,,,
@@ -2636,8 +2628,6 @@ EN.T08.03,EN.T08,3,Copy the map and logs,,Saved,
 EN.T09.01,EN.T09,1,Pack off,,Off,
 EN.T09.02,EN.T09,2,Coils on,,On,
 EN.T09.03,EN.T09,3,Run,,Smooth,
-EN.T10.01,EN.T10,1,Sensor in the feed,,In,
-EN.T10.02,EN.T10,2,Read the content,In the client.,Reads,
 EN.T11.01,EN.T11,1,Tank and pump,,In,
 EN.T11.02,EN.T11,2,Nozzle,,In,
 EN.T11.03,EN.T11,3,Failsafe,On the ECU.,Proven,
@@ -2647,9 +2637,6 @@ EN.TU01.01,EN.TU01,1,Connect the laptop,USB to the EMU Black,,
 EN.TU01.02,EN.TU01,2,Start logging,Then start the engine from cold,,
 EN.TU01.03,EN.TU01,3,Let it reach temperature,Hands off,,
 EN.TU01.04,EN.TU01,4,Save and copy the log,To Downloads,,
-EN.TU03.01,EN.TU03,1,Log a drive,Town and highway,,
-EN.TU03.02,EN.TU03,2,Long hot idle,"Every load on, watch temperature and voltage",,
-EN.TU03.03,EN.TU03,3,Copy the log,,,
 EN.TU04.01,EN.TU04,1,Log idle and cruise,"Ten minutes warm idle, then steady 40 and 60 mph in fourth and fifth, the log running",Lambda near 1.00 at idle and cruise,
 EN.TU04.02,EN.TU04,2,Let the corrections learn,"The EMU client's lambda correction table filled from the log, applied a little at a time",,Never apply more than half a correction in one pass
 EN.TU04.03,EN.TU04,3,Part-throttle sweeps,"Third gear, gentle throttle from 2,000 to 5,000 rpm, several passes",,
@@ -2660,10 +2647,6 @@ EN.TU05.02,EN.TU05,2,Keep the printout,,,
 EN.TU06.01,EN.TU06,1,Bring DR2365 and the papers,TU10's list,,
 EN.TU06.02,EN.TU06,2,Take the test,,,
 EN.TU06.03,EN.TU06,3,Keep the report,,,
-EN.TU11.01,EN.TU11,1,Start logging,,,
-EN.TU11.02,EN.TU11,2,Pull away gently,"First, second, stop",,
-EN.TU11.03,EN.TU11,3,Repeat a few times,Listen for noises,,
-EN.TU11.04,EN.TU11,4,Save and copy the log,,,
 EN.TU12.01,EN.TU12,1,Ask the clerk what it needs,"By phone first: the address proof, the title, the swap.",A list,
 EN.TU12.02,EN.TU12,2,Bring the papers,,In hand,
 EN.TU12.03,EN.TU12,3,Register,,Plates,
@@ -2734,9 +2717,6 @@ LX.G02.03,LX.G02,3,Belt felts,,On,
 LX.G03.01,LX.G03,1,Each refit row,From its bag.,On,
 LX.G04.01,LX.G04,1,Front,,On,
 LX.G04.02,LX.G04,2,Rear with plate,,On,
-LX.G07.01,LX.G07,1,Clean,Degrease the floor.,Clean,
-LX.G07.02,LX.G07,2,Lay the butyl,Rolled down hard.,Down,
-LX.G07.03,LX.G07,3,The foam layer,Over it.,Down,
 LX.G08.01,LX.G08,1,Headliner,,In,
 LX.G08.02,LX.G08,2,Pillars,,In,
 LX.G09.01,LX.G09,1,Lay it,,Down,
@@ -2760,13 +2740,6 @@ LX.I1.06,LX.I1,6,Plug the servo leads to the DCU,"The SN15 headers, one per door
 LX.I10.01,LX.I10,1,Noon sun,Sun on the windscreen; read every field from the seat,Readable,
 LX.I10.02,LX.I10,2,Night,Lights off in the car; the display at its night level,"Readable, not dazzling",
 LX.I10.03,LX.I10,3,Instant-on,Key on with the stopwatch; stop at the first frame; three tries,Three times,
-LX.I11.01,LX.I11,1,Seats out,"Four bolts each, the belt buckle's bolt; lift out through the door",Both seats out,"The bolts are 14 mm and tight: a breaker bar, not a short ratchet"
-LX.I11.02,LX.I11,2,Carpet up,"The sills' scuff plates, the console, the carpet rolled back to the firewall",Bare floor,
-LX.I11.03,LX.I11,3,Butyl down,"Degrease; the sheets cut to the floor, rolled hard into every rib",No air under the sheets,The sheets' edges cut
-LX.I11.04,LX.I11,4,Foam then MLV,"The foam over the butyl, the MLV over the foam, seams butted",Three layers,
-LX.I11.05,LX.I11,5,Carpet down,Back over the layers; the scuff plates and the console,The carpet flat,
-LX.I11.06,LX.I11,6,Seats in and plugged,On their rails to the floor's bolts; the plug to the A14 feed under each seat,Both seats bolted and sliding,
-LX.I11.07,LX.I11,7,Measure each seat,"The clamp meter on each seat's feed at full heat, then full fan",Two numbers per seat,
 LX.I12.01,LX.I12,1,Door card off,"The crank's clip, the handle's escutcheon, the armrest's screws, the clips round the edge with the trim tool","The card off, the vapour sheet exposed",The clips break cold: warm the card's edge first
 LX.I12.02,LX.I12,2,Mirror glass out,Warm the glass; press it off its clip ring from the outer edge,The glass free,
 LX.I12.03,LX.I12,3,Bond the pad,Isopropyl on the glass back; the pad centred; the leads through the head to the door,"The pad flat, the leads in the door",
@@ -2858,8 +2831,6 @@ LX.T03.01,LX.T03,1,Scribe the hinges,Round each hinge on the body.,Scribed,
 LX.T03.02,LX.T03,2,Doors off,Two people.,Off,A door is heavy and swings.
 LX.T03.03,LX.T03,3,Strip each door,"Glass, regulator, handles, lock, weatherstrips.",Bare,
 LX.T03.04,LX.T03,4,Hatch off,Its struts first.,Off,
-LX.T04.01,LX.T04,1,Out,Each belt's anchor bolts.,Out,
-LX.T04.02,LX.T04,2,Inspect,"Fray, cuts, stiff retractor, a buckle that slips.",Judged,
 LX.TN1.01,LX.TN1,1,Book and go,,Tinted,
 LX.UH1.01,LX.UH1,1,Fit,,Works,
 LX.V-063.01,LX.V-063,1,Lamp out,"From the cargo side trim: the nuts behind the lamp, the plug",The opening bare,
@@ -2923,7 +2894,7 @@ PR.L03.04,PR.L03,4,Tyres,Pressures.,Set,
 EN.CP17.04,EN.CP17,4,Vacuum lines off,"Each one at the manifold, a strip of tape on each saying where it went",,
 EN.CP17.05,EN.CP17,5,Manifold off with the Weber on it,Unbolt the intake manifold from the 12A and lift both away together; tape over the open ports,One piece on the bench,"Heavy and awkward: two hands, a helper if it sticks"
 EN.CP01.05,EN.CP01,5,Tilt with the leveler,"Crank the nose up steeply, about 40-45 degrees, so the gearbox's tail drops",The tail hangs clear of the tunnel's roof,
-EN.CP01.06,EN.CP01,6,Lift and draw out,"Up and forward a little at a time over the radiator support, the helper guiding the tail along the tunnel",Both come out as one,"Stop at every snag - a missed wire, the dipstick tube, the speedometer cable: more tilt, never more force · Feet clear of the load."
+EN.CP01.06,EN.CP01,6,Lift and draw out,"Up and forward a little at a time over the radiator support, the helper guiding the tail along the tunnel","Both come out as one; once clear, the scale read","Stop at every snag - a missed wire, the dipstick tube, the speedometer cable: more tilt, never more force · Feet clear of the load."
 EN.CP01.07,EN.CP01,7,Set it down,"On a pallet or wood blocks, the gearbox's tail propped",,
 EN.ST12.01,EN.ST12,1,Pedal or box in,"As the parts came: the whole box swapped, or the clutch pedal added on the longer pivot bolt",,
 EN.ST12.02,EN.ST12,2,Clutch switch on,Its bracket at the pedal's top,,
@@ -2970,9 +2941,6 @@ EN.ST31.01,EN.ST31,1,Bracket and alternator on,,On,
 EN.ST31.02,EN.ST31,2,Belt,"Aligned with a straight edge, tensioned.",Tight,
 EN.ST32.01,EN.ST32,1,Read the dipstick,Car level,,
 EN.ST32.02,EN.ST32,2,Top up,If below the mark,,
-EN.ST33.01,EN.ST33,1,Fill slowly,"50/50 mix, the heater valve open",,
-EN.ST33.02,EN.ST33,2,Squeeze the hoses,To push air out,,
-EN.ST33.03,EN.ST33,3,Finish at the first start,IN06 tops it up as it warms,,
 EN.ST34.01,EN.ST34,1,Filler plug out,Car level,,
 EN.ST34.02,EN.ST34,2,Feel the level,At the lip,,
 EN.ST34.03,EN.ST34,3,Plug in,,,
@@ -3098,3 +3066,66 @@ CH.I10.01,CH.I10,1,Spare and kit,"In CH.A17's place, strapped",Nothing rattles,
 CH.I10.02,CH.I10,2,Winter set,"Bagged, stored flat or hung, marked by corner",Stored,
 EN.T13.01,EN.T13,1,Drill the drains,"Two 10 mm holes at each low point, deburred and painted",Water runs out,
 EN.T13.02,EN.T13,2,Fit it,On its quarter-turn fasteners,No rub at full lock,
+EN.IN17.01,EN.IN17,1,Fill slowly,"50/50: premix, or concentrate and distilled water mixed 50/50 in a jug first; the heater valve open",,
+EN.IN17.02,EN.IN17,2,Squeeze the hoses,To push air out,,
+EN.IN17.03,EN.IN17,3,Finish at the first start,IN06 tops it up as it warms,,
+EN.IN17.04,EN.IN17,4,Check the mix,"A sample from the radiator neck, cold, on the refractometer or hydrometer",Protected to -34 °F or colder,Never open the cap hot
+EN.ST33.01,EN.ST33,1,Fill slowly,"50/50: premix, or concentrate and distilled water mixed 50/50 in a jug first; the heater valve open",,
+EN.ST33.02,EN.ST33,2,Squeeze the hoses,To push air out,,
+EN.ST33.03,EN.ST33,3,Finish at the first start,The first start tops it up as it warms,,
+EN.ST33.04,EN.ST33,4,Check the mix,"A sample from the radiator neck, cold, on the refractometer or hydrometer",Protected to -34 °F or colder,Never open the cap hot
+EN.T10.01,EN.T10,1,Sensor in the feed,,In,
+EN.T10.02,EN.T10,2,Read the content,In the client.,Reads,
+EN.T10.03,EN.T10,3,Load the cold-start tables,"DR08's cranking, prime, after-start and warm-up tables by ethanol content and coolant temperature",Loaded,
+EN.T10.04,EN.T10,4,A cold morning on E85,The first night near freezing with E85 in: a logged cold start,Starts and idles without stalling,Below about 15 °F: 91 or a low blend instead
+EN.TU14.01,EN.TU14,1,Log from the bottom,Start the log before the climb,Logging,
+EN.TU14.02,EN.TU14,2,Full-load pulls near the top,"Third gear, 3,000-6,000 rpm, one pull, check the log before another","Lambda on target, no knock count",Lift at once on any knock or lean reading
+EN.TU14.03,EN.TU14,3,Hot idle at the summit,"Ten minutes idling after the climb, the fan cycling",The coolant steady,Watch the coolant and the oil temperature
+EN.TU14.04,EN.TU14,4,Descend in gear,"Third or fourth, the brakes used as a loaded car would","The pedal stays firm, no fade, no smell",Fade or a soft pedal: stop at a pull-off and let them cool
+EN.TU14.05,EN.TU14,5,Save and copy the log,Name it with the pass and the date,,
+EN.TU03.01,EN.TU03,1,Log a drive,Town and highway,,
+EN.TU03.02,EN.TU03,2,Long hot idle,"Every load on, watch temperature and voltage",,
+EN.TU03.03,EN.TU03,3,Listen for drone,"70 mph in fifth on the highway, a minute steady","No drone; if it drones, say at what speed",
+EN.TU03.04,EN.TU03,4,Copy the log,,,
+LX.T04.01,LX.T04,1,Out,Each belt's anchor bolts; the belt and its bolts bagged and labelled by position,"Out, labelled",
+LX.T04.02,LX.T04,2,Retractor,A sharp pull on the webbing locks it; the reel tilted past about 15 degrees locks it,Locks both ways,
+LX.T04.03,LX.T04,3,Buckle,"Latched and released ten times, then a hard pull latched","Holds, releases cleanly",
+LX.T05.01,LX.T05,1,Drain what is left,The core's pipes at the firewall over a pan,Empty,Old coolant is toxic: catch it
+LX.T05.02,LX.T05,2,Unbolt the case,"The bay-side nuts on the firewall, then the cabin-side fixings, the drain tube and the blower's joint",Free,
+LX.T05.03,LX.T05,3,Out and capped,"The case lifted out level, its pipes capped",On the bench,Keep it upright: the evaporator's oil
+LX.T05.04,LX.T05,4,Photograph the firewall,"Square-on, with a ruler",Photos named,
+LX.I17.01,LX.I17,1,Open the case,Its clips and screws; note each door's linkage,Open,Photograph the linkages first
+LX.I17.02,LX.I17,2,Core and valve out,The old ones out,Out,
+LX.I17.03,LX.I17,3,Flush the evaporator,"The solvent through it, then dry air until dry",Clean and dry,Outdoors; gloves and glasses
+LX.I17.04,LX.I17,4,New seals,Every door's foam renewed,Doors seal,
+LX.I17.05,LX.I17,5,New core and valve in,With the new hoses,In,
+LX.I17.06,LX.I17,6,Close the case,Each door moves freely end to end,Closed,
+LX.I19.01,LX.I19,1,Pack and send,"Every belt labelled by position, with the T04 notes",Sent,
+LX.I19.02,LX.I19,2,Check them back,A sharp pull on each; the stitching and the labels,Each locks,
+LX.G07.01,LX.G07,1,Clean,Degrease every panel,Clean,
+LX.G07.02,LX.G07,2,Butyl,"Floor, tunnel, firewall, cargo floor, wheel tubs, quarters, roof and the door skins through their openings; rolled hard into every rib",No air under the sheets,"Keep the drains, seat-bolt holes, harness clip holes and the heater case's flange clear"
+LX.G07.03,LX.G07,3,Heat barrier,Over the converter's and the exhaust's path on the tunnel and floor,Down,
+LX.G07.04,LX.G07,4,Foam,"Over the butyl, seams butted",Down,
+LX.G07.05,LX.G07,5,MLV,"Over the floor, tunnel and firewall, seams taped",Down,"Cut the holes as you go, not later"
+LX.I18.01,LX.I18,1,Seal,New foam on the case's firewall flange,On,
+LX.I18.02,LX.I18,2,In,"The pipes through their grommets, the cabin-side fixings, then the bay-side nuts",Bolted,
+LX.I18.03,LX.I18,3,Drain tube,Out through its hole,Clear,
+LX.I18.04,LX.I18,4,Blower joint,The blower's duct to the case,Joined,
+LX.I11.01,LX.I11,1,Seats in,"On the factory rails to the floor's bolts, torqued to 00-CAR's figure",Both bolted and sliding,"The bolts are 14 mm and tight: a breaker bar out, a torque wrench in"
+LX.I11.02,LX.I11,2,Plug each seat,Its plug to L3-SD or L3-SP under it,Clicked home,
+LX.I11.03,LX.I11,3,Measure each seat,"The clamp meter on each seat's feed at full heat, then full fan",Two numbers per seat,
+LX.I11.04,LX.I11,4,Ten minutes,"Heat, then cool, from the knobs","Warm, then cool",
+LX.I20.01,LX.I20,1,Bracket on,"Under the passenger seat's front rail bolt, the bolt back to its torque",Firm,
+LX.I20.02,LX.I20,2,Extinguisher in,Its gauge in the green,Latched,
+LX.I20.03,LX.I20,3,Reach it,"From the driver's seat, belted",Released and back,
+EN.TU11.01,EN.TU11,1,Start logging,,,
+EN.TU11.02,EN.TU11,2,Pull away gently,"First, second, stop",,
+EN.TU11.03,EN.TU11,3,Repeat a few times,Listen for noises,,
+EN.TU11.04,EN.TU11,4,The tunnel's heat,"After 15 minutes' driving, the IR thermometer on the tunnel's cabin side over the converter and on the floor beside it","Temperatures in °F, each spot named",The exhaust is hot underneath: no hands
+EN.TU11.05,EN.TU11,5,Save and copy the log,,,
+CD.B02.01,CD.B02,1,Before it comes off: photo in place,"The ruler against the part, square-on",One photo,
+CD.B02.02,CD.B02,2,Off: photo on the card,"The part on the card, the ruler beside it, square-on; the back too if it differs",One or two photos,
+CD.B02.03,CD.B02,3,Overall sizes,"Calipers for anything under 150 mm, the rule or tape above; length, width, thickness or diameter",Three numbers,
+CD.B02.04,CD.B02,4,Holes,Each hole's centre from one edge and one end; each diameter,A number pair per hole,
+CD.B02.05,CD.B02,5,Weigh it,"The kitchen scale under 5 kg, the bathroom scale above, the crane scale for the heavy units",A mass in kg,
+CD.B02.06,CD.B02,6,Name and type,The photos copied into 00-CAR/photos and named date_zone_subject; the numbers in the app with the part's name,The part's numbers in the record,
