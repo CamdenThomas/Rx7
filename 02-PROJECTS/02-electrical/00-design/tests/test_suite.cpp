@@ -373,6 +373,16 @@ static void testDigits() {
     check(cl.gauges[1].lastInk == INK_G, "1.2 bar at a 900 rpm idle: green (the BP's own idle)");
     s.rpm = 0; s.oilPressCbar = 0; cl.update(fb, s);
     check(cl.gauges[1].lastInk == INK_G, "engine stopped: no oil-pressure warning");
+    /* a start: no red while the pressure builds, and a real loss still shows after it (OIL_GRACE_MS) */
+    RunClock rc;
+    check(rc.ms(true, 200, 1000) == 0 && rc.ms(true, 900, 5000) == 0 && rc.ms(true, 900, 7999) == 2999 && rc.ms(true, 900, 8000) == 3000,
+          "the run clock counts from the engine catching, not from cranking");
+    check(rc.ms(true, 0, 9000) == 0 && rc.ms(true, 900, 9100) == 0 && rc.ms(false, 900, 9200) == 0, "a stall or a lost rpm starts it again");
+    s.rpm = 900; s.oilPressCbar = 0; s.runMs = OIL_GRACE_MS - 1; cl.update(fb, s);
+    check(cl.gauges[1].lastInk == INK_G, "the engine just caught, no pressure yet: not red");
+    s.runMs = OIL_GRACE_MS; cl.update(fb, s);
+    check(cl.gauges[1].lastInk == INK_W5, "still none 3 s on: red");
+    s.runMs = 60000; s.rpm = 0;
     s.charge = true; s.rpm = 900; cl.update(fb, s);
     check(cl.gauges[4].lastInk == INK_W5, "the charge lamp line turns the volts gauge red");
 
@@ -1239,6 +1249,10 @@ static void testPmuTimers() {
     check(g_v.speedMph == 0 && !g_v.running, "stopped, engine off");
     g_v.fueldoorKey = false; pmuRun(100); g_v.fueldoorKey = true; pmuRun(10);
     check(pmuOn(O20_FUELDOOR), "pressed again at rest: fires");
+    pmuFresh(); g_v.key = K_ACC; pmuRun(500); g_v.key = K_OFF; pmuRun(1000);
+    check(!g_v.speedSeen() && g_v.vehicleStopped(), "key off: no unit reports a speed, and the car counts as standing (D-484)");
+    g_v.hatchKey = true; pmuRun(10);
+    check(pmuOn(O19_HATCH), "the hatch key with the key off: O19 fires (it was refused - 0x602 is silent then)");
 
     /* ---- KEEP_ALIVE (rules sleep, D-248, D-464, D-686) ---- */
     pmuFresh(); g_v.key = K_ACC; pmuRun(1000);

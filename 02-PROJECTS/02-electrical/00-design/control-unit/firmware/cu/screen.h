@@ -46,7 +46,7 @@ typedef struct {
     char    temp[4];       /* the set temperature, "16".."30"; "" when not on the page */
     int8_t  fan_bars;      /* bars lit, 0..fan_of; -1 when not on the page             */
     uint8_t fan_of;        /* bars drawn (FAN_LEVELS)                                  */
-    char    mode[8];       /* "VENT" / "HEAT" / "DEFROST"; "" when not on the page     */
+    char    mode[10];      /* mode_word() whole - "BI-LEVEL" and "HEAT+DEF" are 8; "" when not on the page */
     char    outside[5];    /* outside air, "-40".."85"; "--" when the sensor is blank;
                             * "" when not on the page                                  */
     char    dash[4];       /* the dash-light level, % - "" when not on the page        */

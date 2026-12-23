@@ -112,6 +112,8 @@ typedef struct {
     uint8_t  key_pos;      /* from 0x100                      */
     uint8_t  pmu_alive;    /* counter watchdog                */
     uint8_t  shed;         /* D-734: the die is hot - seats held at level 1, the face dimmed */
+    uint8_t  ac_cool;      /* ac_cooling()'s latch: the hysteresis' memory */
+    uint8_t  ac_dry;       /* ac_request()'s defrost latch                */
     uint16_t bus_current_ca;   /* 0x310: the comfort loads' current from the PROFETs' sense
                                 * (sense.h; SN13's shunt retired at Y99)                    */
 } dcu_state_t;
@@ -148,27 +150,39 @@ static inline uint8_t comfort_permitted(const dcu_state_t *s)
 /* The A/C request (D-728, 0x300 byte 4): the set temperature below the outside
  * air, the climate on, and the blower running - a compressor with no air over
  * the evaporator ices it. Never with the outside sensor blank. The ECU owns the
- * clutch and may still refuse (engine D-489). */
-static inline uint8_t ac_cooling(const dcu_state_t *s)
+ * clutch and may still refuse (engine D-489).
+ * Hysteresis: on once outside is above the set number, off only once it is AC_HYST_C
+ * below it, so a sensor flickering between two degrees never cycles the clutch (it
+ * did, 140 times a minute). The latch is in dcu_state_t; asking twice changes nothing. */
+#define AC_HYST_C 1
+
+static inline uint8_t ac_cooling(dcu_state_t *s)
 {
     const climate_mem_t *m = &s->mem;
-    if (m->climate_off || m->blower == 0 || s->outside_c == TEMP_INVALID) return 0;
-    return (uint8_t)((int)m->target_c < (int)s->outside_c);
+    if (m->climate_off || m->blower == 0 || s->outside_c == TEMP_INVALID) return s->ac_cool = 0;
+    int above = (int)s->outside_c - (int)m->target_c;
+    if (above > 0) s->ac_cool = 1;
+    else if (above <= -AC_HYST_C) s->ac_cool = 0;
+    return s->ac_cool;
 }
 
 /* Block 02.46, D-821: in DEF and heat + defrost the request is also on whenever the outside
  * air is above DEF_AC_MIN_C (SN12's reading; the evaporator's icing floor), whatever the set
  * temperature - the evaporator dries the air the screen is cleared with. Every other mode is
  * D-728's rule alone (ac_cooling). The water valve follows ac_cooling, not this: the dried air
- * is still warmed by the heater core. */
+ * is still warmed by the heater core. The same hysteresis, on the warm side of the floor:
+ * it starts a degree above it and stops at it, so it never runs at or below DEF_AC_MIN_C. */
 #define DEF_AC_MIN_C 2
 
-static inline uint8_t ac_request(const dcu_state_t *s)
+static inline uint8_t ac_request(dcu_state_t *s)
 {
     const climate_mem_t *m = &s->mem;
-    if (ac_cooling(s)) return 1;
-    if (m->climate_off || m->blower == 0 || s->outside_c == TEMP_INVALID) return 0;
-    return (uint8_t)((m->mode == CLIM_DEFROST || m->mode == CLIM_HEATDEF) && (int)s->outside_c > DEF_AC_MIN_C);
+    uint8_t cool = ac_cooling(s);
+    if (m->climate_off || m->blower == 0 || s->outside_c == TEMP_INVALID ||
+        !(m->mode == CLIM_DEFROST || m->mode == CLIM_HEATDEF)) s->ac_dry = 0;
+    else if ((int)s->outside_c > DEF_AC_MIN_C + AC_HYST_C) s->ac_dry = 1;
+    else if ((int)s->outside_c <= DEF_AC_MIN_C) s->ac_dry = 0;
+    return (uint8_t)(cool || s->ac_dry);
 }
 
 /* Map climate mode to servo targets. Real geometry is calibrated; these

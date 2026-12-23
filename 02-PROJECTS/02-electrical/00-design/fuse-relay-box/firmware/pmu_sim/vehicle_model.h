@@ -23,7 +23,8 @@
  *   - STARTER on O15: A16 == START && A4 == CRANK_OK, the clutch pedal (D-653, D-815)
  *   - BP_ECU: ignition_on (D-666); FAN_RLY: ignition_on && (ecu_fan_request || ecu_stream_timeout)
  *   - HATCH_REL / FUELDOOR_REL on O19 / O20: the CU's key on 0x400 && vehicle_stopped, a
- *     1.5 s one-shot, refused while moving (D-465's interlock, in the PMU since D-815)
+ *     1.5 s one-shot, refused while moving (D-465's interlock, in the PMU since D-815); with
+ *     the key OFF and no speed on the bus the car counts as standing (D-484)
  *   - the voltage shed: COMFORT_1, COMFORT_2, ACCESSORY, DEFOG off after 10 s continuously
  *     below 11.5 V, never counted during START, back above 12.0 V; ACCESSORY never shed
  *     while the engine runs (rules voltage, D-463, D-476)
@@ -160,7 +161,12 @@ public:
         if (a5Inject >= 0) return a5Inject;
         return ecuPumpCmd ? 0 : 850;
     }
-    bool vehicleStopped() const { return speedMph == 0; }
+    /* logic's vehicle_stopped (D-484 in the PMU since 2026-12-23): the ECU's speed on 0x602 while the
+     * ignition feeds it, the Display Unit's on 0x200 while the key is ACC or past it; with both silent
+     * the key reading OFF is standing. The model used to read its own speed with the ECU off, which hid
+     * that the PMU refused every key-off release. */
+    bool speedSeen() const { return ignitionOn || key >= K_ACC; }
+    bool vehicleStopped() const { return speedSeen() ? speedMph == 0 : key == K_OFF; }
 
     /* ---- flags ---- */
     bool wOil=false, wTemp=false, wBatt=false, wBrake=false, wFuel=false;

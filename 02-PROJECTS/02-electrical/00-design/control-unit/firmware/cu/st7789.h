@@ -107,6 +107,8 @@ static const glyph_t SCR_FONT[] = {
     {'H', {0x7F, 0x08, 0x08, 0x08, 0x7F}}, {'N', {0x7F, 0x04, 0x08, 0x10, 0x7F}},
     {'O', {0x3E, 0x41, 0x41, 0x41, 0x3E}}, {'R', {0x7F, 0x09, 0x19, 0x29, 0x46}},
     {'S', {0x46, 0x49, 0x49, 0x49, 0x31}}, {'T', {0x01, 0x01, 0x7F, 0x01, 0x01}},
+    {'B', {0x7F, 0x49, 0x49, 0x49, 0x36}}, {'I', {0x00, 0x41, 0x7F, 0x41, 0x00}},
+    {'L', {0x7F, 0x40, 0x40, 0x40, 0x40}}, {'+', {0x08, 0x08, 0x3E, 0x08, 0x08}},
     {'V', {0x1F, 0x20, 0x40, 0x20, 0x1F}}, {'o', {0x00, 0x06, 0x09, 0x09, 0x06}},   /* 'o': the degree mark */
 };
 
@@ -171,7 +173,8 @@ static inline uint8_t scr_render(scr_state_t *st, const screen_t *s)
         int x = scr_text(12, 22, s->temp, 14, G);
         scr_text(x - 2, 22, "o", 5, G);
         if (s->fan_bars >= 0) scr_bars(206, 22, 100, 48, s->fan_bars, s->fan_of, G);
-        scr_text(306 - scr_text_w(s->mode, 3), 90, s->mode, 3, G);
+        int ms = (int)strlen(s->mode) > 7 ? 2 : 3;      /* the 8-letter words, clear of the big figure */
+        scr_text(306 - scr_text_w(s->mode, ms), 90, s->mode, ms, G);
         scr_text(306 - scr_text_w(s->outside, 4), 128, s->outside, 4, G);
         break; }
     case SCR_TEMP: {
@@ -183,7 +186,7 @@ static inline uint8_t scr_render(scr_state_t *st, const screen_t *s)
         scr_bars(40, 26, 240, 120, s->fan_bars < 0 ? 0 : s->fan_bars, s->fan_of, G);
         break;
     case SCR_MODE: {
-        int scale = (int)strlen(s->mode) > 4 ? 7 : 10;
+        int len = (int)strlen(s->mode), scale = len > 7 ? 6 : (len > 4 ? 7 : 10);
         scr_text((SCR_W - scr_text_w(s->mode, scale)) / 2, (SCR_H - 7 * scale) / 2, s->mode, scale, G);
         break; }
     case SCR_DASH: {

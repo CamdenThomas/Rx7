@@ -26,7 +26,7 @@
  * BTS3011TE STATUS lines on the second, U13 (Y11, D-577), through tca9539.h.
  */
 
-#define DCU_FW_VERSION "0.10.0-dev"  /* Y101 (D-714, D-718, D-719, D-728, D-733, D-734): the face's screen
+#define DCU_FW_VERSION "0.10.1-dev"  /* Y101 (D-714, D-718, D-719, D-728, D-733, D-734): the face's screen
                                        * on SPI1, the 28-channel light map and the backlight's switch, the
                                        * climate off and the hold-and-turn, the heater valve's servo, the A/C
                                        * request, the seats' levels as slow duty on the BTS7008s and their
@@ -356,7 +356,9 @@ static void dcu_sleep() {
 
 void setup() {
     Serial.begin(115200);
-    while (!Serial && millis() < 3000) {}
+#ifdef BENCH_WAIT_SERIAL                  /* bench only: hold the boot for a USB monitor. In the car nothing is */
+    while (!Serial && millis() < 3000) {} /* plugged in, and the wait kept the unit dark 3 s at every key-on    */
+#endif
     Serial.print("DCU — Teensy host, firmware "); Serial.println(DCU_FW_VERSION);
 
     /* every output off before anything else runs; the expander held in
@@ -410,6 +412,14 @@ void setup() {
 }
 
 void loop() {
+    /* a USB monitor opened after the boot gets the boot's lines then (the boot does not wait for one) */
+    static bool greeted = false;
+    if (!Serial) greeted = false;
+    else if (!greeted) {
+        greeted = true;
+        Serial.print("DCU — Teensy host, firmware "); Serial.println(DCU_FW_VERSION);
+    }
+
     CANMessage f;
     while (ACAN_T4::can2.receive(f)) dispatch(f);
 

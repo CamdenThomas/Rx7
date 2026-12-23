@@ -1259,6 +1259,11 @@ int main() {
               "driver heat 2, lights off: OUT27-28 (heat 1, 2) at full, cool dark");
         CHECK(o.panel[LP_ARC_PASS0 + 0] == LIGHT_FULL && o.panel[LP_ARC_PASS0 + 1] == LIGHT_FULL && o.panel[LP_ARC_PASS0 + 2] == LIGHT_FULL
               && o.panel[LP_ARC_PASS0 + 3] == 0, "passenger cool 3: OUT30-32 at full, heat dark");
+        in.key_pos = KEY_ACC; lights_step(&in, &o);
+        bool seats_dark = true;
+        for (int i = 0; i < 6; i++) if (o.panel[LP_ARC_DRV0 + i] || o.panel[LP_ARC_PASS0 + i]) seats_dark = false;
+        CHECK(seats_dark, "the key in ACC: the seats cannot run, so their dots are dark");
+        in.key_pos = KEY_RUN; lights_step(&in, &o);
         CHECK(o.panel[LP_SEAT_DRV_SYM] == 0, "the seat symbol still waits for the lights");
         in.key_pos = KEY_OFF; in.headlight = HL_PARK; in.recirc = 1; lights_step(&in, &o);
         CHECK(o.panel[LP_ARC_DRV0 + 3] == 0 && o.panel[LP_RECIRC] == LIGHT_BACK && o.panel[LP_RING0] == LIGHT_BACK,
@@ -1787,6 +1792,18 @@ int main() {
         CHECK(ac_request(&s) == 0, "DEF, the climate off: never the A/C");
         s.mem.climate_off = 0; s.outside_c = TEMP_INVALID;
         CHECK(ac_request(&s) == 0, "DEF, the outside sensor blank: never the A/C");
+        /* the hysteresis: a sensor flickering between two degrees never cycles the clutch */
+        s = fresh(); s.mem.blower = 2; s.mem.target_c = 22; s.mem.mode = CLIM_VENT;
+        int flips = 0; uint8_t was = 0;
+        for (int i = 0; i < 400; i++) { s.outside_c = (int8_t)(22 + (i & 1)); uint8_t r = ac_request(&s); flips += r != was; was = r; }
+        CHECK(flips == 1 && was == 1, "set 22, outside flickering 22 / 23: on once and it stays on");
+        s.outside_c = 21; CHECK(ac_request(&s) == 0, "a full degree below the set number: off");
+        s.outside_c = 22; CHECK(ac_request(&s) == 0, "back at the set number: still off, not above it");
+        s.mem.mode = CLIM_DEFROST; s.mem.target_c = 24; flips = 0; was = 0;
+        for (int i = 0; i < 400; i++) { s.outside_c = (int8_t)(3 + (i & 1)); uint8_t r = ac_request(&s); flips += r != was; was = r; }
+        CHECK(flips == 1 && was == 1, "DEF, outside flickering 3 / 4: on once and it stays on");
+        s.outside_c = 2; CHECK(ac_request(&s) == 0, "at the icing floor: off");
+        s.outside_c = 3; CHECK(ac_request(&s) == 0, "a degree above it: still off");
     }
 
     /* ================= 31. the seats' levels as duty, and the die's shed (D-073, D-734) ================= */
@@ -1886,6 +1903,20 @@ int main() {
         int glyphs = 0;
         for (const char *c = "0123456789-%ADEFHNORSTV"; *c; c++) glyphs += scr_glyph(*c) != 0;
         CHECK(glyphs == 23, "every character the pages print has a glyph");
+        bool whole = true, drawn = true, inside = true;
+        for (int m = CLIM_OFF; m <= CLIM_DEFROST; m++) {
+            s.mem.mode = (uint8_t)m; k.mode = KNOB_MODE; screen_build(&sc, &k, &s.mem, 12);
+            if (strcmp(sc.mode, mode_word((uint8_t)m))) whole = false;
+            for (const char *c = sc.mode; *c; c++) if (!scr_glyph(*c)) drawn = false;
+            scr_render(&st, &sc);
+            if (lit_in(0, 0, 10, SCR_H) || lit_in(310, 0, SCR_W, SCR_H)) inside = false;
+        }
+        CHECK(whole, "every mode's word reaches the screen whole (BI-LEVEL and HEAT+DEF lost their last letter)");
+        CHECK(drawn, "and every letter of it has a glyph (B, I, L and + drew as blanks)");
+        CHECK(inside, "and it fits across with a margin");
+        k.mode = KNOB_TEMP; k.temp_active = 0; s.mem.mode = CLIM_HEATDEF; s.mem.target_c = 28; screen_build(&sc, &k, &s.mem, 12);
+        scr_render(&st, &sc);
+        CHECK(lit_in(166, 88, 206, 118) == 0, "at rest HEAT+DEF stays clear of the big temperature");
     }
 
     printf("\n passed %d   failed %d\n", g_pass, g_fail);

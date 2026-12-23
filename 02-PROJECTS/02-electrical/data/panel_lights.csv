@@ -22,7 +22,7 @@ OUT20,-,,,,unused,spare
 OUT21,-,,,,unused,spare
 OUT22,-,,,,unused,spare
 OUT23,-,,,,unused,spare
-OUT24,"driver seat level, cool 3","APT1608LZGCK (true green, 525 nm - D-751, D-752) 0603 under a 1.4 mm dot, one",P192,"the driver seat knob's arc, cool end","n dots of the cool side for level n, nothing at OFF, at any time with the car awake",one green for heat and cool (D-718: the face is one green); the side read from the dot's place
+OUT24,"driver seat level, cool 3","APT1608LZGCK (true green, 525 nm - D-751, D-752) 0603 under a 1.4 mm dot, one",P192,"the driver seat knob's arc, cool end","n dots of the cool side for level n, nothing at OFF, lights or not, with the key in RUN (in ACC the seats cannot run, so the dots are dark - 2026-12-23)",one green for heat and cool (D-718: the face is one green); the side read from the dot's place
 OUT25,"driver seat level, cool 2",as OUT24,P192,the driver's arc,as OUT24,
 OUT26,"driver seat level, cool 1",as OUT24,P192,"the driver's arc, next to OFF",as OUT24,
 OUT27,"driver seat level, heat 1",as OUT24,P192,"the driver's arc, next to OFF",n dots of the heat side for level n,

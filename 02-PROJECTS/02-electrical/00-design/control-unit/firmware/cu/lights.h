@@ -26,8 +26,9 @@
  *   - a key's symbol is at full whenever its function is on, lights or not:
  *     rear defog (O4 in a fresh 0x120), mirror defog, recirculate, and the
  *     fan-mode key while the centre knob sets the mode;
- *   - the seat level arcs show the level at any time: n LEDs of the heat (red)
- *     or cool (blue) side for level n, nothing at OFF;
+ *   - the seat level arcs show the level, lights or not, while the seats can run
+ *     (the key in RUN, comfort_permitted): n LEDs of the heat (red) or cool (blue)
+ *     side for level n, nothing at OFF - in ACC the seat is cold, so its dots are dark;
  *   - the CUR's symbols (cur_io U1, D-721 tags 7-8, D-753) follow the lights;
  *     the release keys, the mirror control and the screen knob go to full while
  *     in use; the wink faces go to full while pressed once the PMU exports A8's
@@ -208,7 +209,7 @@ static inline void lights_step(const lights_in_t *in, lights_out_t *out)
         p[LP_FAN_MODE] = (awake && in->fan_mode_active) ? LIGHT_FULL : back;
     }
 
-    if (awake) {
+    if (in->pmu_alive && in->key_pos == KEY_RUN) {     /* comfort_permitted()'s rule (climate.h) */
         seat_arc(&p[LP_ARC_DRV0],  in->seat_drv);
         seat_arc(&p[LP_ARC_PASS0], in->seat_pass);
     }

@@ -28,7 +28,7 @@
 /* Bump on every change that alters behaviour; log it in bringup_log and tag the
  * commit. Printed over serial at boot. ICU_FW_NUM is the same version for the link's
  * INFO record (LL03): major*10000 + minor*100 + patch. */
-#define ICU_FW_VERSION "0.10.0-dev"  /* D-750, D-751: the drive page redrawn - anti-aliased on a palette, Inter, every gauge warning in place, the 2 x 2 grid; the BP's oil-pressure rule */
+#define ICU_FW_VERSION "0.10.1-dev"  /* D-750, D-751: the drive page redrawn - anti-aliased on a palette, Inter, every gauge warning in place, the 2 x 2 grid; the BP's oil-pressure rule */
 /* 0.9.0-dev: Y120 (D-744, D-745; engine D-723): the EMU Black's stream read (rpm, water, oil, speed, lambda as AFR), the kit's backlight on BL_PWM / BL_ON with a thermal step, the AEM's 0x180 gone */
 /* 0.8.0-dev: D-580 (F-020): the screen knob over 0x400 - pages by its count, its level in the backlight, pairing on a 3 s hold; pin 25 not read */
 /* 0.7.0-dev: D-577 (F-019): the backlight follows the dash - IC14 on A7, the level from 0x300 byte 6 */
@@ -182,6 +182,7 @@ static void ecu_service(uint32_t now) {
     SensorStatus s0 = ecu_fresh(&g_ecu, 0, now) ? SENSOR_OK : SENSOR_STALE;
     SensorStatus s2 = ecu_fresh(&g_ecu, 2, now) ? SENSOR_OK : SENSOR_STALE;
     state.rpm = g_ecu.rpm;                          state.sRpm = s0;
+    static RunClock run; state.runMs = run.ms(s0 == SENSOR_OK, state.rpm, now);
     state.waterC = g_ecu.water_c;                   state.sWater = s2;
     state.oilTempC = g_ecu.oil_temp_c;              state.sOilT = s2;
     state.oilPressCbar = ecu_oil_cbar(g_ecu.oil_bar16); state.sOilP = s2;
@@ -276,7 +277,9 @@ static void link_rx(uint32_t now) {
 
 void setup() {
     Serial.begin(115200);
-    while (!Serial && millis() < 3000) {}
+#ifdef BENCH_WAIT_SERIAL                  /* bench only: hold the boot for a USB monitor. In the car nothing is */
+    while (!Serial && millis() < 3000) {} /* plugged in, and the wait kept the unit dark 3 s at every key-on    */
+#endif
 
     Serial.print("ICU cluster — Teensy host, firmware ");
     Serial.println(ICU_FW_VERSION);
@@ -346,6 +349,17 @@ void setup() {
 }
 
 void loop() {
+    /* a USB monitor opened after the boot gets the boot's lines then (the boot does not wait for one) */
+    static bool greeted = false;
+    if (!Serial) greeted = false;
+    else if (!greeted) {
+        greeted = true;
+        Serial.print("ICU cluster — Teensy host, firmware "); Serial.println(ICU_FW_VERSION);
+        Serial.print("PSRAM: "); Serial.print(external_psram_size); Serial.println(" MB");
+        if (card.ok) Serial.printf("card: drive %lu, %u%% free\n", (unsigned long)store.seq, store.free_pct);
+        else Serial.println("card: none - nothing is logged, the link answers err 3");
+    }
+
     uint32_t now = millis();
 
     /* --- the link and the card: every pass, never blocking --- */

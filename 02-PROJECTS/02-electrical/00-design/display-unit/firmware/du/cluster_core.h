@@ -76,11 +76,25 @@ inline uint8_t faultColour(SensorStatus s) {
  * diagnostics page - the thing no factory cluster can show you. */
 static const int PMU_CHANNELS = 24;
 
+/* The engine caught: rpm above this. For OIL_GRACE_MS after it the oil pressure is still building, so it neither
+ * warns nor counts as a minimum - every start used to flash the gauge red. The ECU's own protection is not touched. */
+static const int      ENGINE_RUN_RPM = 400;
+static const uint32_t OIL_GRACE_MS   = 3000;
+struct RunClock {
+    uint32_t t0 = 0; bool on = false;
+    uint32_t ms(bool valid, int rpm, uint32_t now) {
+        if (!valid || rpm <= ENGINE_RUN_RPM) { on = false; return 0; }
+        if (!on) { on = true; t0 = now; }
+        return now - t0;
+    }
+};
+
 struct VehicleState {
     int rpm = 0;
     int speed = 0;            /* mph                       */
     int waterC = 0;
     int oilPressCbar = 0;     /* 0.01 bar                  */
+    uint32_t runMs = 60000;   /* since the engine caught (RunClock, the host); the default reads as long running */
     int oilTempC = 0;
     int fuelPct = 0;
     int voltsX10 = 0;
@@ -993,7 +1007,7 @@ public:
         trip.begin(); fmtX10(a, (long)s.tripX10); trip.add(FONT_VAL26, a, INK_G); trip.add(FONT_UNIT15, "TRIP", INK_GD, 7); trip.draw(fb, gfx, force);
 
         /* the six gauges, each warning in place (D-750) */
-        bool running = s.sRpm == SENSOR_OK && s.rpm > 400;
+        bool running = s.sRpm == SENSOR_OK && s.rpm > ENGINE_RUN_RPM && s.runMs >= OIL_GRACE_MS;
         int waterF = (s.waterC * 9) / 5 + 32, oilTF = (s.oilTempC * 9) / 5 + 32, psi = (s.oilPressCbar * 145 + 500) / 1000;
         snprintf(a, sizeof a, "%d", waterF);
         gauges[0].draw(fb, gfx, "WATER", a, "\xC2\xB0" "F", (waterF - 100) / 160.0f,

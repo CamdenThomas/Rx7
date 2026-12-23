@@ -69,6 +69,13 @@ case $cad_rc in
   *) echo "*** tools/check.py FAILED - a schematic disagrees with the record or a datasheet (the record is right) ***"; exit 1 ;;
 esac
 
+# The car's sketches never wait for a USB monitor: nothing is plugged in at a key-on, and the wait
+# kept both units dark for 3 s. It is a bench build's flag only (BENCH_WAIT_SERIAL).
+for f in "$DU/du.ino" "$CU/cu.ino"; do
+  awk '/#ifdef BENCH_WAIT_SERIAL/{b=1} /#endif/{b=0} /while *\(!Serial/{if(!b) bad=1} END{exit bad}' "$f" \
+    || { echo "*** $f waits for a USB monitor at boot - the unit stays dark in the car ***"; exit 1; }
+done
+
 suite() {  # name, source, extra flags
   echo "Building $1 ..."
   g++ "$2" -o "$1" -std=c++17 -O2 $3 || { echo "BUILD FAILED: $2"; exit 1; }

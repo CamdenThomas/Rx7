@@ -112,7 +112,7 @@ public:
 
             if (s.sOilP == SENSOR_OK) {
                 if ((uint16_t)s.oilPressCbar > a.maxOilPress) a.maxOilPress = (uint16_t)s.oilPressCbar;
-                if (running && (uint16_t)s.oilPressCbar < a.minOilPress)
+                if (running && s.runMs >= OIL_GRACE_MS && (uint16_t)s.oilPressCbar < a.minOilPress)
                     a.minOilPress = (uint16_t)s.oilPressCbar;
             }
             if (s.sVolts == SENSOR_OK) {
@@ -135,7 +135,7 @@ public:
                 if (s.speed == 0) a.idleSec += dt;
                 if (s.rpm > REDLINE_RPM)   a.revSeconds += dt;
                 if (s.sWater == SENSOR_OK && s.waterC > HOT_WATER_C) a.hotSeconds += dt;
-                if (s.sOilP == SENSOR_OK && s.oilPressCbar < LOW_OIL_CBAR)
+                if (s.sOilP == SENSOR_OK && s.runMs >= OIL_GRACE_MS && s.oilPressCbar < LOW_OIL_CBAR)
                     a.lowOilSeconds += dt;
             }
             a.distanceX10 += distStep;
