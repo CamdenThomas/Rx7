@@ -1768,6 +1768,64 @@ def wave_order_problems(rows, wave_ids):
     return out
 
 
+def flow_problems(rows, wave_ids):
+    """The Process's flow (D-878, D-885, D-909; sweep 4, 2026-12-07), three rules on the open rows:
+    (1) the working order follows the gates - no row's seq is below the seq of an open row it waits
+    on; (2) each wave's preparation (its PR row whose item begins "Prepare") stands, directly or
+    through other rows, in the gate of every open row of his in that wave; (3) each fold row (a PR
+    row whose item begins "Fold") waits, directly or through other rows, on every open row of his
+    in its own wave, and the next wave's preparation waits on it. Pure, for the selftest. Reads
+    work (id, wave, owner, state, gate, seq, item) and the waves' order."""
+    live = ("open", "blocked")
+    by_id = {(r.get("id") or "").strip(): r for r in rows}
+    seq = lambda r: float((r.get("seq") or "0").strip() or 0)
+    is_live = lambda r: (r.get("state") or "").strip() in live
+    memo = {}
+    def anc(i, path=()):
+        if i in memo:
+            return memo[i]
+        if i in path:
+            return set()
+        out = set()
+        for g in parse_gate(by_id[i].get("gate", "")):
+            if g in by_id:
+                out.add(g)
+                out |= anc(g, path + (i,))
+        memo[i] = out
+        return out
+    out = []
+    for r in rows:
+        if not is_live(r):
+            continue
+        for g in parse_gate(r.get("gate", "")):
+            if g in by_id and is_live(by_id[g]) and seq(by_id[g]) > seq(r):
+                out.append(f"{r['id']}: seq {r.get('seq')} is ahead of {g} (seq {by_id[g].get('seq')}), "
+                           "which it waits on - move it after its gate in the working order")
+    pr = [r for r in rows if (r.get("id") or "").startswith("PR.")]
+    prep = {}
+    for r in pr:
+        if (r.get("item") or "").startswith("Prepare "):
+            prep[(r.get("wave") or "").strip()] = r["id"]
+    his = [r for r in rows if is_live(r) and (r.get("owner") or "") == "camden"]
+    for r in his:
+        w = (r.get("wave") or "").strip()
+        if w in prep and r["id"] != prep[w] and prep[w] not in anc(r["id"]):
+            out.append(f"{r['id']}: his row in {w} is not behind {prep[w]}, the wave's preparation - "
+                       f"add {prep[w]} to the gate of the first row of its chain")
+    order = [w for w in wave_ids if w != "TL"]
+    for f in pr:
+        if not is_live(f) or not (f.get("item") or "").startswith("Fold "):
+            continue
+        w = (f.get("wave") or "").strip()
+        for r in his:
+            if (r.get("wave") or "").strip() == w and r["id"] != f["id"] and r["id"] not in anc(f["id"]):
+                out.append(f"{f['id']}: the fold of {w} does not wait on {r['id']} - add the wave's last rows to its gate")
+        nxt = [x for x in order[order.index(w) + 1:] if x in prep] if w in order else []
+        if nxt and is_live(by_id[prep[nxt[0]]]) and f["id"] not in anc(prep[nxt[0]]):
+            out.append(f"{prep[nxt[0]]}: the preparation of {nxt[0]} does not wait on {f['id']}, the fold before it")
+    return out
+
+
 def check_process(area: Path) -> list[str]:
     """The Process's own rules (D-878): every row names a live project whose prefix it carries,
     no row waits on a later wave, and a brief's parts are rows of its project's parts (or
@@ -1795,6 +1853,8 @@ def check_process(area: Path) -> list[str]:
         if len(who) > 1:
             p.append(f"{rel(area)}: work_prefix {px} is claimed by {', '.join(sorted(who))} - one project each")
     waves = [(r.get("id") or "").strip() for r in read_table(area, "waves")[1]] if "waves" in schema(area)[0] else []
+    for msg in flow_problems(rows, waves):
+        p.append(f"{rel(area)}:work:{msg}")
     for wid, w, ref, gw in wave_order_problems(rows, waves):
         p.append(f"{rel(area)}:work:{wid}: in {w} but waits on {ref} in {gw} - a row never waits on a later wave; "
                  "move one of them or rewrite the gate")
@@ -3994,6 +4054,20 @@ def cmd_selftest(args):
              {"id": "X.5", "wave": "W1", "state": "open", "gate": "X.6"}, {"id": "X.6", "wave": "W3", "state": "done", "gate": ""}]
     expect("a row waiting on a later wave is refused, and only that one",
            [x[0] for x in wave_order_problems(_rows, _wv)] == ["X.1"])
+    _fl = [{"id": "PR.P01", "wave": "W1", "owner": "agent", "state": "open", "gate": "", "seq": "1", "item": "Prepare W1"},
+           {"id": "X.1", "wave": "W1", "owner": "camden", "state": "open", "gate": "PR.P01", "seq": "2", "item": "a"},
+           {"id": "X.2", "wave": "W1", "owner": "camden", "state": "open", "gate": "X.1", "seq": "3", "item": "b"},
+           {"id": "PR.AB1", "wave": "W1", "owner": "agent", "state": "open", "gate": "X.2", "seq": "4", "item": "Fold W1"},
+           {"id": "PR.P02", "wave": "W2", "owner": "agent", "state": "open", "gate": "PR.AB1", "seq": "5", "item": "Prepare W2"},
+           {"id": "X.3", "wave": "W2", "owner": "camden", "state": "open", "gate": "PR.P02", "seq": "6", "item": "c"}]
+    expect("a Process that flows - prepared, folded, in order - has no flow problem", flow_problems(_fl, _wv) == [])
+    _bad = [dict(r) for r in _fl]
+    _bad[2]["seq"] = "0.5"; _bad[5]["gate"] = ""; _bad[3]["gate"] = "X.1"; _bad[4]["gate"] = ""
+    _msgs = flow_problems(_bad, _wv)
+    expect("a row ahead of its gate in the working order is refused", any(m.startswith("X.2: seq") for m in _msgs))
+    expect("his row not behind its wave's preparation is refused", any(m.startswith("X.3: his row") for m in _msgs))
+    expect("a fold not waiting on its wave's rows is refused", any(m.startswith("PR.AB1: the fold") for m in _msgs))
+    expect("a preparation not waiting on the fold before it is refused", any(m.startswith("PR.P02: the preparation") for m in _msgs))
 
     ok = mk([("A1", "A2", "open"), ("A2", "", "done")])
     expect("an empty gate is met", gate_state("", A, ok)[0])

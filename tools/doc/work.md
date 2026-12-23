@@ -34,7 +34,13 @@ order): an outcome cannot depend on one that comes after it. A row that needs so
 later wave belongs to that wave, or its gate is wrong. Each wave has a preparation row, `PR.Pnn`
 (`PR.PS1`-`PR.PS3` for stage 1): every part, tool, rental and booking its briefs name in hand, its
 confirms settled, its rows rewritten from what came before; it gates the wave's first rows of
-his and waits on the last rows of the wave before. The engine's, electrical's and luxury's data
+his and waits on the last rows of the wave before. Each wave that changes the car ends with a
+**fold row** (`PR.AB1` stage 1, `AB2` W2, `AB3` W6 with the shell W3-W5 left, `AB4`-`AB8`
+W7-W11, D-909) that brings its as-built into `00-CAR`: it waits on the wave's last rows of his,
+and the next wave's preparation waits on it, so the car is recorded before the next wave changes
+it. `check` holds all of this (`flow_problems`): his open row not behind its wave's preparation
+(the row whose item begins "Prepare"), a fold (item begins "Fold") not waiting on a row of his in
+its wave, or a preparation not waiting on the fold before it, is refused. The engine's, electrical's and luxury's data
 (`parts.wave`, `bp_items`, `ecu_pins`, `dream`, luxury's `interior.wave`) name the same waves; luxury's own
 install stages S0-S11 are retired (D-911). Decisions before D-879 use
 older numbers: D-878's table maps the projects' own waves to its nine, D-879's maps those nine to
@@ -52,10 +58,12 @@ stage-1 install row (`EN.ST..`) sits beside the final row it precedes, the tempo
 and EN.CP62 takes the stage-1 install out at W2. Where doing it once costs money sooner, it is
 his block (PRO.01-PRO.08 were the first).
 
-**The working order is `work.seq`**, one sequence across every project, wave by wave: the
-Process page and every TODO tab read in it, and READY lists in it, so the planner's first row
-is the first in the order. It is a reading order, never a gate. A new row takes the seq of the
-place it belongs and the rows after it move up by one, in the same pass.
+**The working order is `work.seq`**, one sequence across every project, wave by wave:
+`status` and every project's TODO read in it, and READY lists in it, so the planner's first row
+is the first in the order. It is a reading order, never a gate - but it never contradicts one:
+`check` refuses an open row whose seq is below that of an open row it waits on. A new row takes
+the seq of the place it belongs, after every row it waits on, and the rows after it move up by
+one, in the same pass.
 
 **Gates** in the Process name its rows by their full id (`EN.CP12`), decisions, blocks, and
 phases as `phase:<area>:<PHASE>` - `phase:02-electrical:SOURCING` is electrical's freeze.
