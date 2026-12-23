@@ -34,3 +34,18 @@ du_warn_battery_pct,40 25 15,,D-750,"the DU's battery gauge (state of charge, 0x
 du_warn_rpm,6000 6500 7000,,D-750,the DU's tach: fades from green at the first through orange to red at the redline
 du_warn_oil_press_min,1000 100 3000 295,,"D-751, 00-CAR SP-1885","the BP's factory hot minimum oil pressure: rpm and 0.01 bar pairs, a straight line between, flat beyond (1.0 bar at 1000 rpm, 2.95 bar at 3000)"
 du_warn_oil_press_pct,100 85 70,,D-751,"the DU's oil pressure gauge while running: yellow, orange, red at or below these % of du_warn_oil_press_min at the rpm"
+ux_key_off_headlamp_s,30,,D-918,the headlamps after key-off with the light switch left on; locking ends it
+ux_key_off_windows_s,60,,D-918,"the windows after key-off, or until a door opens"
+ux_key_off_summary_s,10,,D-915,the trip summary held at key-off
+ux_cabin_light_hold_s,15,,D-918,"the cabin light after the door closes, before its fade"
+ux_bar_rest_s,10,,D-915,"a small bar on the drive page hides this long after the last turn, unless pinned"
+ux_low_fuel_bar_pct,15 8,,D-915,the fuel bar slides in once at each of these %
+ux_sweep_ms,1000,,D-915,the tach's sweep at key-on; cranking skips it
+ux_fan_steps,6,,D-917,the cabin fan steps above off
+ux_defog_min,10 25,,D-917,"rear glass and mirror heat: minutes when mild, minutes well below freezing; the temperatures between are EL.ST15's"
+ux_climate_rest_s,10,,D-917,the climate screen falls back to the set temperature alone
+ux_wiper_light_on_s,10,,D-919,this long wiping before the tail lamps come on
+ux_wiper_light_off_s,60,,D-919,the tail lamps after the wiping stops
+ux_hard_brake_mph,45,,D-919,the hazards flash after a very hard stop only when it began above this; the deceleration that counts as very hard is EL.ST15's
+ux_lens_heat_f,40,,D-919,"the headlamp lens heat runs with the headlights below about this, F"
+ux_popup_tries,3,,D-919,short tries at a frozen pop-up before HEADLAMP STUCK

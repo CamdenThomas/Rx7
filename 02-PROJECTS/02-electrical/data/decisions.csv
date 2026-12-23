@@ -1893,7 +1893,7 @@ Decided by the agent under CLAUDE.md §3, as the design D-567 ordered (R-APPLY-0
 - **E26.19 is unchanged**: O20's 7.0 A limit is the bus's, the lamps chopped downstream draw no more than full brightness, and filaments at 200 Hz stay hot, so there is no inrush per cycle. **E32.02** now reads O20 with the dash lights at full.
 
 Rows: dcu_channels SN31 (new) and SN21; cavities DP-DCU-D 10-12, L3-S1 8, DP-ICU-A 2; can_fields 0x300/6; icu_channels IC14; pins 34; devices DV30; parts P149, P194, P195, P196; steps E17.21, E20.05, E25.10, E28.04, E32.02, E39.01, E39.02, E39.08, F-009.11; briefs E39, F-009; work E28 (gate + E38, E39), E39, F-009, Y18 (gate + Y49), Y49 (new: the sheet, both boards and the cart), F-019 (new: the firmware)."
-D-578,,"Dash-light level is set from the centre knob: hold push, turn",2026-10-14,standing,,,01.55,,"**The dash-light level is set from the climate panel's centre knob: hold its push for one second and turning it sets the level, shown on the panel screen; after three seconds' rest it returns to temperature, as the fan setting does.**
+D-578,,"Dash-light level is set from the centre knob: hold push, turn",2026-10-14,superseded,,D-916,01.55,,"**The dash-light level is set from the climate panel's centre knob: hold its push for one second and turning it sets the level, shown on the panel screen; after three seconds' rest it returns to temperature, as the fan setting does.**
 
 His answer, block 01.55 (desktop, 2026-10-14), option (a): ""The centre knob: hold its push for one second and turning it sets the dash-light level, shown on the panel's screen; after three seconds' rest it goes back to temperature, as the fan setting does. Costs nothing - firmware only; nothing new on the faceplate."" No extra words.
 
@@ -4648,3 +4648,295 @@ His words, 2026-12-07, in chat, on what the app is for: ""a way to view car diag
 **5 · Warnings explained.** The Display Unit's warnings carry plain-language text - what it means and whether it is safe to drive on - generated from the record as data, as `rx7.py canmap` generates the CAN map, never typed into the firmware.
 
 **Rows:** EL.ST12 at S1, before the review (EL.Z1): the slot, the switch, the wake, the active-test interlocks and the warning-text data; it writes his fitting rows at W7 (the slot's wiring) with their briefs and steps."
+D-915,User experience,"The Display Unit for the driver: the drive page never leaves on the move, four small bars on it, full pages only when parked, one fault symbol in two colours, a redline that rises with the oil",2026-12-23,standing,,,,D-750 · D-580 · D-047 · D-153 · D-896,"**While the car is being driven the drive page is always the page. The screen knob brings up one small bar at a time on it - trip, fuel and range, performance, engine - and the bar hides itself. Full pages exist only when parked: Trip summary, Car health, Settings. One symbol, yellow or red, stands for every fault, and the words are on the drive page.**
+
+He was shown the whole list back with the readings below and answered: ""yes, record it all, push, then fix the defects, make sure nothing depends on this chats memory"" (chat, 2026-12-23).
+
+**Why.** The electronics were driven as a driver would, in scripted moments on the real CU and DU firmware (cold starts, snow, night, passes, faults), and the findings were put to him as choices until he had nothing left to add.
+
+**The rule set (EL.ST17 builds it; the figures are params `ux_*`):**
+1. **Pages.** Moving, the drive page only. The knob steps the bars: trip (distance, time, average speed), fuel and range (miles left, mpg, ethanol once fitted; dashes until range has learned), performance (peak g, peak rpm, a 0-60 timer), engine (intake air, mixture, timing, boost later, altitude from the air pressure). A bar goes 10 s after the last turn unless a click pins it.
+2. **Parked** means speed 0 and either the key not in RUN or the brake tell-tale's line low (IC06, the parking brake), so a stop at a light never opens a page. That line is also the brake fluid's; with the fluid low the car could read parked at a stop, which only allows a page he asks for. The moment the car moves the drive page is back. The knob then steps on past the bars into the three pages. The raw 24-output page (DIAG) goes as a page of its own; Car health is the plain list.
+3. **The fault symbol.** Yellow: deal with it later. Red: stop soon. A red fault shows its words by itself; a yellow one shows them when the knob is turned. It carries refusals (PRESS CLUTCH, START LOCK ON, STOP TO OPEN HATCH), an output the PMU has tripped, HEADLAMP STUCK, NOT CHARGING, BATTERY LOW - DRIVE OR CHARGE at key-on, and a silent unit by name (ENGINE DATA LOST red, CLIMATE PANEL LOST yellow) with its gauges dashed.
+4. **D-047 stands: no bulb-out detection.** The symbol reports what the PMU itself already knows (a tripped or faulted output); it does not measure a dead bulb, and no load resistor or sensor is added for it.
+5. **Engine.** The tach's red zone starts lower with cold oil and climbs to 7000 as it warms; display only, it never limits the engine. The oil temperatures and rpm of that ramp are not ruled: EL.ST17 proposes them from engine data for him to approve.
+6. **Key-on.** The tach sweeps up and back in about 1 s with the symbols fading in; cranking skips it.
+7. **Key-off.** The trip summary holds 10 s, then fades; a service item that is due is one line of it and of Car health, never on the move.
+8. **Trip.** Every key-on is a new trip.
+9. **The drive page's content.** The compass heading goes (the IMU has no magnetometer, so it was never real); slope and the G circle stay, the circle keeping a faint mark at the drive's hardest corner and stop. The battery gauge is hidden, the five others evenly spread, until its data is real (W-330b).
+10. **Low fuel.** At 15 % the fuel bar slides in once for 10 s, and once more at 8 %.
+
+Not wanted, so not to be offered again: a guest or valet mode, a shift cue on the tach, an ice snowflake, a compass or GPS for heading, a service notice at key-on.
+
+**Amends** D-750 (heading, battery gauge, the pages) and D-580 (the knob steps bars on the move and pages when parked). D-896's hand-over to the car computer uses this same parked rule. D-153's dashes stand.
+
+**What he was asked and what he answered (chat, 2026-12-23, choice questions; an option he picked is quoted whole, typed words are verbatim):**
+
+- **Warnings** - ""If oil pressure drops or the engine overheats while the cluster is on the Trip or Diagnostics page, nothing shows today. Turn signals, high beam and brake warning are missing there too. What should happen?""
+  - his words: ""we will make decisions about hwat pages i want and what pages can be combined, maybe when starting a trip its a little strip on the main drive page then while parked there is trip summery page with more info thst is not needed live i dont ever want to drive off the main drive page but the other pages should be the small bars/pages on the main drive page not the other way around""
+  - not taken: ""Strip plus takeover"" · ""Strip only"" · ""Drive page when moving"" · ""Leave as is""
+- **Messages** - ""When the car refuses something or a part fails, it says nothing today: clutch not pressed, start lock on, hatch refused while rolling, headlamp or radiator fan tripped. Should it explain itself?""
+  - picked: ""One warning symbol"" - CHANGES: a single small symbol lights for any fault, and the Diagnostics page has the detail. HELPS: keeps the drive page cleanest. COST: firmware only, low complexity; you must change page to learn what is wrong.
+  - not taken: ""Short plain messages"" · ""Faults only"" · ""Stay silent""
+- **Cold engine** - ""At -20 F the cluster looks the same as fully warm: same green gauges, same 7,000 rpm redline. Should it show when the engine is ready to be driven hard?""
+  - picked: ""Redline rises as it warms (Recommended)"" - CHANGES: the tach's red zone starts lower when the oil is cold and climbs to 7,000 as it warms. Display only; it never limits the engine. HELPS: winter starts and first miles, and gives a small ritual to every drive. COST: firmware only, medium complexity; I would propose the temperatures from engine data for you to approve.
+  - not taken: ""Cold gauges look different"" · ""Both together"" · ""Leave as is""
+- **Live bars** - ""While driving, the main page always stays. Which small bars should the screen knob be able to bring up on it? Pick every one you want; one shows at a time.""
+  - picked: ""Trip bar"" - SHOWS: distance, time and average speed since you started. HELPS: road trips and passes. COST: firmware only, low complexity; reuses figures the cluster already records.
+  - picked: ""Fuel and range bar"" - SHOWS: miles left, mpg and, once flex fuel is fitted, ethanol percent. HELPS: long empty roads between stations. COST: firmware only, medium complexity; range needs a few tanks of learning, and shows dashes until it is trustworthy.
+  - picked: ""Performance bar"" - SHOWS: peak g, top rpm and a 0-60 timer. HELPS: spirited drives and snow-lot drifting. COST: firmware only, low to medium complexity.
+  - picked: ""Engine health bar"" - SHOWS: intake air temperature, fuel mixture, ignition timing and, later, boost. HELPS: tuning, altitude and the turbo stage. COST: firmware only, low complexity; the engine computer already sends most of it.
+- **Bar at rest** - ""With no bar chosen, what should the drive page do with that space?""
+  - picked: ""Bar hides itself (Recommended)"" - CHANGES: turn the knob and a bar slides in; it goes away about 10 seconds after your last turn, unless you click to pin it. HELPS: night cruising and a calm screen. COST: firmware only, medium complexity; you turn the knob again to see it.
+  - not taken: ""Last bar stays"" · ""Replace the lower boxes""
+- **Parked pages** - ""Full pages will exist only when parked. Which do you want? Any you skip is removed.""
+  - picked: ""Trip summary"" - SHOWS: the whole drive: distance, time, peaks, fuel used, climb and any faults. HELPS: the end of a pass run or a date night. COST: firmware only, low complexity; mostly exists already and needs restyling to match the drive page.
+  - picked: ""Car health"" - SHOWS: a plain list of what is wrong and what is fine: lamps, fan, pump, sensors, battery. HELPS: finding what the warning symbol meant. COST: firmware only, medium complexity; replaces today's raw 24-channel page as the first thing you see.
+  - picked: ""Settings"" - SHOWS: units, day and night brightness, and on or off for the courtesies chosen in this chain. HELPS: changing your mind without a laptop. COST: firmware only, medium to high complexity; the largest item in this round.
+  - not taken: ""Raw electrical detail""
+- **Fault symbol** - ""You chose one warning symbol for faults. A dead radiator fan and a dead marker lamp are not equally urgent, so how should the symbol behave while you are driving?""
+  - picked: ""Colour, then knob for words (Recommended)"" - CHANGES: yellow means deal with it later, red means stop soon. Turning the screen knob shows one line naming the fault, on the drive page. HELPS: any fault on the road, without pulling over to learn what it is. COST: firmware only, medium complexity.
+  - not taken: ""Colour only"" · ""One plain symbol""
+- **Hello** - ""What should happen when you turn the key on?""
+  - picked: ""Quick sweep, about 1 second (Recommended)"" - CHANGES: the tach sweeps up and back and the switch lights fade in together, then live gauges. Starting the engine skips it. HELPS: every start; also shows the screen and lights all work. COST: firmware only, low complexity.
+  - not taken: ""Fuller welcome, about 3 seconds"" · ""Straight to gauges""
+- **Driving feel** - ""Which driving-feel touches do you want on the drive page? These only inform; none of them drives for you. Pick any.""
+  - picked: ""Altitude in the engine bar"" - CHANGES: elevation joins the engine health bar, from the engine's air-pressure reading. HELPS: passes. COST: firmware only, low complexity; approximate, as it drifts with the weather.
+  - picked: ""Best-of-drive marks"" - CHANGES: the G circle keeps a faint mark at your hardest corner and stop, cleared each drive. HELPS: snow-lot play and canyon roads. COST: firmware only, very low complexity.
+  - not taken: ""Shift cue on the tach"" · ""Ice-risk snowflake""
+- **Compass** - ""The drive page shows a compass heading, but the chosen motion sensor cannot sense direction, so it would be meaningless. What should go there?""
+  - picked: ""Remove the heading (Recommended)"" - CHANGES: the heading goes; slope and the G circle stay, with more breathing room. HELPS: a cleaner, honest page. COST: firmware only, very low complexity; no compass on the cluster, though phone maps show direction.
+  - not taken: ""Add a GPS receiver"" · ""Add a compass chip""
+- **Battery gauge** - ""The bottom gauge, battery percent, will show dashes because the car cannot yet read that figure. What should that space do until it can?""
+  - picked: ""Hide until it is real (Recommended)"" - CHANGES: five gauges spread evenly, and battery percent appears once the battery's data can be read. HELPS: nothing on the page looks broken. COST: firmware only, low complexity.
+  - not taken: ""Outside-power status"" · ""Leave the dashes""
+- **Trip reset** - ""The trip counter needs a rule for when a trip starts over. Which one?""
+  - picked: ""Every key-on"" - CHANGES: each start is a new trip. HELPS: simplest to understand. COST: firmware only, very low complexity; a fuel stop erases your totals.
+  - not taken: ""New trip after 2 hours parked"" · ""Only when I reset it""
+- **Service** - ""How should the car remind you about service, such as oil changes?""
+  - picked: ""Only when parked (Recommended)"" - CHANGES: when something is due, one line joins the 10-second summary at key-off and the Car health page. HELPS: upkeep without nagging on a drive. COST: firmware only, medium complexity; uses the service counts already planned for the car's manual.
+  - not taken: ""At key-on, once a day"" · ""Not on the dash""
+- **Low fuel** - ""The fuel gauge changes colour in steps at 25, 15 and 8 percent. What else should happen when fuel gets low?""
+  - picked: ""Range bar appears once (Recommended)"" - CHANGES: at 15 percent, the fuel and range bar slides in for 10 seconds with the miles left, then again at 8 percent. HELPS: empty roads and passes. COST: firmware only, low complexity; shows percent alone until range has learned your car.
+  - not taken: ""Range bar stays below 8 percent"" · ""Gauge colour only""
+- **Parked battery** - ""If the car sits for weeks in winter, its battery slowly drains. How should you find out before it is too flat to start?""
+  - picked: ""Warn at the next key-on (Recommended)"" - CHANGES: if the battery got low while parked, a yellow symbol and 'BATTERY LOW - DRIVE OR CHARGE' appear at key-on. HELPS: weekly winter use. COST: firmware only, low complexity; it cannot reach you while you are away.
+  - not taken: ""Two blinks when you lock"" · ""Alert on my phone""
+- **Lost contact** - ""If one of the car's control boxes stops responding while you drive, its numbers go blank. What should the cluster do?""
+  - picked: ""Name what you lost (Recommended)"" - CHANGES: affected gauges dim to dashes and the symbol's text says it plainly: 'ENGINE DATA LOST' or 'CLIMATE PANEL LOST'. Red if it affects the engine, yellow if not. HELPS: knowing whether to keep driving. COST: firmware only, medium complexity.
+  - not taken: ""Dashes and the symbol"" · ""Dashes only""
+- **Anything left** - ""I have nearly run out of worthwhile ideas. Is any part of living with the car still bothering you or unanswered? Pick any, or type your own under Other.""
+  - picked: ""Nothing, wrap it up"" - NEXT: I check your answers against each other, then list the result and any conflicts. No more idea rounds.
+  - not taken: ""Music and phone"" · ""Looks and lighting mood"" · ""Track and snow play"""
+D-916,User experience,"One knob dims everything: click the screen knob and turn, right is brighter; one level for lights on and one for lights off; no light sensor",2026-12-23,standing,D-578,,,D-579 · D-580 · D-577 · D-714,"**The screen knob's click and turn dims the cluster, the climate screen, the key symbols and the seat dots together, right brighter, left dimmer. The car keeps two levels, one for the lights on and one for the lights off. The climate knob's hold-and-turn is gone.**
+
+He was shown the whole list back with the readings below and answered: ""yes, record it all, push, then fix the defects, make sure nothing depends on this chats memory"" (chat, 2026-12-23).
+
+**Why.** The electronics were driven as a driver would, in scripted moments on the real CU and DU firmware (cold starts, snow, night, passes, faults), and the findings were put to him as choices until he had nothing left to add.
+
+**The rules (EL.ST16 and EL.ST17 build them):**
+1. An item that is on (a key's function, a seat's level) stays slightly brighter than the symbols round it, never at full while the rest is dim. It was 63 times brighter at a 10 % dash.
+2. The lights-on level cannot go below what is readable in daylight snow; the floor is `confirm` until read on the car.
+3. **Only his own light switch changes the level.** Tail lamps the wipers turned on (the lamps-and-wipers ruling of the same day) leave the lights-off level in use, or a rainy day would dim the cluster - the very fault this rules out.
+4. **The click.** With a bar on the drive page a click pins it; with no bar a click starts dimming, 3 s of rest ends it.
+5. The centre knob's hold now only switches the climate off and on (D-714 tag 12), so a detent bumped during the hold can no longer change the dash instead.
+
+Declined: a light sensor, sunrise times from a clock.
+
+**Supersedes D-578** (the centre knob's hold-and-turn). **Amends** D-579 (one level becomes two; 0x300 byte 6 carries the level in use) and D-580 (left-brighter becomes right-brighter, one level for all).
+
+**What he was asked and what he answered (chat, 2026-12-23, choice questions; an option he picked is quoted whole, typed words are verbatim):**
+
+- **Day or night** - ""With headlights on in daytime snow or fog, the cluster drops to your night brightness, as low as 10%, and becomes hard to read. How should it know day from night?""
+  - picked: ""Two saved levels"" - CHANGES: the car remembers one level for headlights on and one for off; the lights-on level cannot go below readable. HELPS: improves daytime snow, but cannot tell noon from midnight. COST: firmware only, low complexity; night may be brighter than you like.
+  - not taken: ""Add a light sensor"" · ""Use the clock"" · ""Leave it""
+- **Brightness** - ""At night with the dash dimmed to 10%, seat-level dots and active keys stay at full, 63 times brighter than the symbols around them. The dash and cluster also have separate brightness knobs that turn opposite ways. How should brightness work?""
+  - picked: ""One knob for everything (Recommended)"" - CHANGES: the screen knob's click-and-turn dims the cluster, climate screen, keys and dots together; active items stay slightly brighter so you can tell. Frees the climate knob's hold-and-turn. HELPS: every night drive. COST: firmware only, medium complexity; no separate cluster level.
+  - not taken: ""Two knobs, same direction"" · ""Only dim the bright dots""
+- **Dim direction** - ""One knob now dims everything. You earlier chose left = brighter for the cluster, while the dash used right = brighter. Which way should the single knob work?""
+  - picked: ""Right is brighter (Recommended)"" - CHANGES: click, then turn right for brighter and left for dimmer. HELPS: matches the fan, temperature and most knobs, so night changes need no thought. COST: firmware only, very low complexity; reverses your earlier cluster choice.
+  - not taken: ""Left is brighter"""
+D-917,User experience,"The climate and the seats for the driver: one-action defrost, the cabin held at the set temperature in Fahrenheit, six fan steps, fresh air at each start, the fan waits for warm air, weather-aware seat memory",2026-12-23,standing,,,,D-442 · D-492 · D-714 · D-821 · D-894 · D-073,"**Holding the fan-mode key is defrost, all of it, and holding it again puts everything back. The dial holds the cabin at the number on it, in Fahrenheit.**
+
+He was shown the whole list back with the readings below and answered: ""yes, record it all, push, then fix the defects, make sure nothing depends on this chats memory"" (chat, 2026-12-23).
+
+**Why.** The electronics were driven as a driver would, in scripted moments on the real CU and DU firmware (cold starts, snow, night, passes, faults), and the findings were put to him as choices until he had nothing left to add.
+
+**The rules (EL.ST16 builds them; the rear glass's timer is the PMU's, EL.ST15; the figures are params `ux_*`):**
+1. **Defrost.** Hold the fan-mode key: full fan, fresh air, the windshield, the A/C drying above its icing floor (D-821), the rear glass and the mirrors heating. Hold again: mode, fan, air and heat return to what they were.
+2. **Temperature.** The CU blends to hold the cabin sensor (SN11) at the set number; he still picks the fan. The A/C has hysteresis, so it never chatters at the switching point. Tuning on the road is a row of his that EL.ST16 writes.
+3. **Fahrenheit everywhere**, about 60-86 F, one degree a click. The bus stays in Celsius (can_fields); only what he sees changes.
+4. **Fan:** six steps, six bars.
+5. **Cold start:** asked for heat, the fan stays low until the coolant is warm, then rises to his setting. Defrost is never held back.
+6. **Air:** every start begins on fresh air; recirculate lasts for that drive, except in defrost.
+7. **Seats:** no step-down. His seat's heat comes back only when it is cold outside, its cooling only when it is warm. The passenger's seat starts off every drive.
+8. **Rear glass and mirrors:** the timer follows the cold, about 10 minutes when mild to about 25 well below freezing; press again for more.
+9. **The climate screen at rest:** after 10 s one large set temperature, with a small mark only for the A/C, recirculate or defrost while on; any climate control brings the rest back.
+
+**Amends** D-442 (the mirrors' 15 minutes), D-492 (three fan steps; its I-004 no-marks rule gives way to the small marks of rule 9; the outside air leaves the resting screen), D-894 §2 (defrost is one action, the A/C rule itself unchanged). D-073's heat-or-cool interlock stands.
+
+**What he was asked and what he answered (chat, 2026-12-23, choice questions; an option he picked is quoted whole, typed words are verbatim):**
+
+- **Defrost** - ""Clearing a fogged or frosted windshield: today defrost takes a key press, a turn, a click and three more clicks, and no air comes out if the fan was at 0. How should it work?""
+  - picked: ""One action does it all (Recommended)"" - CHANGES: holding the fan-mode key gives full fan, fresh air, windshield vents, A/C drying (above about 36 F), rear and mirror heat. Hold again and everything returns to how it was. HELPS: frozen mornings, sudden fog in rain. COST: firmware only, medium complexity; one hidden gesture to learn.
+  - not taken: ""Smart defrost mode"" · ""Only guarantee airflow"" · ""Leave it manual""
+- **Temperature** - ""The temperature dial does not hold a temperature today. On a 95 F day every setting blows about the same cold air, and near the switching point the A/C cuts in and out. What should the dial do?""
+  - picked: ""Hold the cabin at that number (Recommended)"" - CHANGES: the car blends hot and cold air, using the cabin sensor already planned, to reach and hold your setting; you still choose the fan. HELPS: long drives, passes, sun to shade. COST: firmware only, medium to high complexity, plus an hour or two of tuning on real drives.
+  - not taken: ""Steady air temperature"" · ""Full automatic with fan""
+- **Units** - ""The climate screen shows Celsius while the cluster shows Fahrenheit. Which should the car use?""
+  - picked: ""Fahrenheit everywhere (Recommended)"" - CHANGES: the climate dial runs about 60-86 F, one degree a click. HELPS: matches your cluster and US weather reports. COST: firmware only, very low complexity; twice as many clicks end to end.
+  - not taken: ""Celsius everywhere"" · ""Choose in Settings""
+- **Cold-start fan** - ""On a freezing start, the fan blows cold air at you until the engine warms. How should the fan behave?""
+  - picked: ""Wait for warm air (Recommended)"" - CHANGES: when you want heat, the fan stays low until the coolant is warm, then rises to your setting. Defrost is never held back. HELPS: winter mornings, along with your seat heaters. COST: firmware only, low complexity; the fan briefly runs below your setting.
+  - not taken: ""Always obey the dial""
+- **Seat memory** - ""Seat heat stays at full until you turn it down, and last winter's setting comes back on in summer. How should seats behave?""
+  - his words: ""no step down and weather aware memory""
+  - not taken: ""Step down, forget when off"" · ""Step down, weather-aware memory"" · ""Exactly as I set it""
+- **Rear defog** - ""The rear window defogger has no timer, so once on it draws heavy current until you remember it. Mirror heat turns off after 15 minutes. What should they do?""
+  - picked: ""Timer depends on cold"" - CHANGES: about 10 minutes when mild, up to 25 minutes well below freezing. HELPS: deep-winter drives without a second press. COST: settings and firmware, low to medium complexity.
+  - not taken: ""Both off after 15 minutes"" · ""On until I turn it off""
+- **Fan speeds** - ""The fan has only three speeds (33, 67 and 100%), though the hardware can run at any speed. How many do you want?""
+  - picked: ""Six steps (Recommended)"" - CHANGES: a quieter low and finer middle speeds, shown as six bars. HELPS: quiet cruising and conversation on a date. COST: firmware only, low complexity; six clicks from off to full, though one-action defrost still goes straight to full.
+  - not taken: ""Ten steps"" · ""Keep three""
+- **Recirculate** - ""Recirculated air stays on until you press it again, even the next day, which fogs the glass in winter. How long should it last?""
+  - picked: ""Fresh air at each start (Recommended)"" - CHANGES: every start begins with fresh air, and recirculate stays on as long as you like during that drive, except in defrost. HELPS: damp and cold mornings. COST: firmware only, very low complexity; press it again after stops in summer.
+  - not taken: ""Also time out when cold"" · ""Remember my choice""
+- **Passenger seat** - ""Your seat will remember its last heat or cooling when the weather suits. What should the passenger seat do at each start?""
+  - picked: ""Always start off (Recommended)"" - CHANGES: the passenger seat begins off every drive. HELPS: driving alone wastes no power, and nobody gets surprise heat. COST: firmware only, very low complexity; your date turns it on each time.
+  - not taken: ""Remember for short stops"" · ""Same as mine""
+- **Climate screen** - ""What should the small climate screen show when you have not touched it for a while?""
+  - picked: ""Just the set temperature (Recommended)"" - CHANGES: after 10 seconds it fades to one large number, with small marks only for A/C, recirculate or defrost if on. Touching any climate control brings everything back. HELPS: calm night cruising. COST: firmware only, low complexity; fan speed is hidden until you touch something.
+  - not taken: ""Everything, always"" · ""Goes dark"""
+D-918,User experience,"Locks, doors and leaving the car: the key's one and two turns, the lock control in the inside door handles, the hatch always locked, the door-open signal back, 30 seconds of headlights",2026-12-23,standing,,,,D-895 · D-686 · D-462 · D-484 · D-893 · D-896 · D-680,"**One key turn unlocks that door and two unlock both, from either side of the car; one turn locks everything and the turn signals blink once. Inside, the lock control is part of each door handle: the driver's works every door, the passenger's only its own. No fob, no added buttons. The hatch is always locked.**
+
+He was shown the whole list back with the readings below and answered: ""yes, record it all, push, then fix the defects, make sure nothing depends on this chats memory"" (chat, 2026-12-23).
+
+**Why.** The electronics were driven as a driver would, in scripted moments on the real CU and DU firmware (cold starts, snow, night, passes, faults), and the findings were put to him as choices until he had nothing left to add.
+
+**His later answers rule where two differ:** the headlights are 30 s, not until locked (""back to 30s""); the inside control is in the door handles, not on the door card (""window controls stay where they are locks are integrated with door handles""); the window switches stay on the CU's face.
+
+**The rules (EL.ST11 draws the locks, EL.ST14 the door signal and the cabin light, EL.ST15 the PMU's part; the figures are params `ux_*`):**
+1. **Key, outside.** Either cylinder: one turn unlocks that door, a second turn unlocks both - so he can open his date's door and his own from the passenger's side. One turn the other way locks both. That takes a lock / unlock contact at **both** cylinders. The key still works its own lock by hand with no power (D-895).
+2. **Inside.** A contact at each inside handle's lock: the driver's commands both doors, the passenger's its own alone.
+3. **The hatch** is out of the locking: always locked, opened by its key or by the hatch button. D-895's hatch actuator is not fitted and the CU gets no lock or unlock key.
+4. **The hatch and fuel-door buttons** work only with the car standing and unlocked, key on or off (D-484's rule for standing).
+5. **No locking by itself** at speed or at key-off. **Locked** is shown by one turn-signal blink, day and night.
+6. **Door-open signal, both doors:** the existing jamb switches also tell the electronics. The car refuses to lock with a door open and the cluster can say so.
+7. **Key-off.** With the light switch left on the headlights stay 30 s, then go out and the pop-ups close; locking ends the 30 s at once. The windows work for 60 s or until a door opens. The trip summary holds 10 s.
+8. **Cabin light:** on with a door, 15 s after it closes, then a fade; at once at key-on or when locked.
+9. **The start lock** (D-893, method still to be confirmed at EL.ST05) is released by a short private press on controls already in the car, at each start. It asks again only after the key has been off, so a stall in traffic restarts normally. The sequence itself is never written in the record or shown in any view.
+
+Declined: a remote fob, auto-lock, a guest mode, a grace period on the start lock.
+
+**Amends** D-895 (the hatch out, the CU's keys out, the contacts above in), D-686 (the door signal returns, as a signal only: the wake stage and the forced sleep stay deleted unless EL.ST14 finds the cabin light needs one), D-462 (the cabin light gains its fade), D-484 (the car must also be unlocked), D-896 §3 (unlocked is read from these contacts).
+
+**What he was asked and what he answered (chat, 2026-12-23, choice questions; an option he picked is quoted whole, typed words are verbatim):**
+
+- **Goodbye** - ""What should happen when you turn the key off? Today the cluster goes black at once and the windows stop working.""
+  - picked: ""Trip summary for 10 seconds"" - CHANGES: the drive's distance, time, peaks and fuel show, then fade out. HELPS: the end of any good drive. COST: power-module setting plus firmware, medium complexity; the cluster's power must stay on briefly, using a trivial amount of battery.
+  - picked: ""Windows work for 60 seconds"" - CHANGES: you can still close the windows after the key is off. HELPS: parking, sudden rain. COST: firmware only, low complexity; without a door signal it is a plain timer, so it also runs after you get out.
+  - picked: ""Headlights light your way"" - CHANGES: leaving the light switch on keeps the headlights lit 30 seconds, then turns them off and lowers the pop-ups. Today the lights die but the pop-ups stay up. HELPS: dark driveways. COST: power-module setting only, medium complexity.
+  - his words: ""Trip summary for 10 seconds, Windows work for 60 seconds, Headlights light your way, headlights light the way until you lock the car the lights on become a way to visually see you car locked succesfullly""
+  - not taken: ""Pop-ups close at once""
+- **Lock method** - ""The headlights should stay on until the car locks. The plan has a lock key inside and the factory key outside, with no remote. How should you lock it from outside?""
+  - his words: ""i change my mind i want 30 second time out for ligths and both driver and passenger locks can unlock the other of you tun them twice, driver side switch also works on all doors, no fob no extra buttons or switches just the key and the single switch, passenger switch only affecs passenger lock both both key cylanders open both locks of turned twice so i can unlock a dates door and my door from her side before opening her door""
+  - not taken: ""Factory key locks all"" · ""Key plus a remote fob"" · ""Inside key, then shut door""
+- **Light limit** - ""If you walk away and never lock the car, the headlights cannot stay on forever. When should they give up?""
+  - his words: ""back to 30s""
+  - not taken: ""After 2 minutes"" · ""After 5 minutes"" · ""2 minutes, then a warning blink""
+- **Lock signal** - ""What should a successful lock look like, beyond the headlights going out? In daylight, or with the light switch off, there would be no headlights to watch.""
+  - picked: ""One turn-signal blink too (Recommended)"" - CHANGES: every lock gives one amber blink; at night the headlights also go out and the pop-ups close. HELPS: works day and night. COST: a setting only, low complexity.
+  - not taken: ""Pop-ups dip as a nod"" · ""Headlights only""
+- **Door signal** - ""The car no longer has a signal saying a door is open. Should it come back?""
+  - picked: ""Yes, both doors (Recommended)"" - CHANGES: the car refuses to lock with a door open, helping stop the key being locked inside; 'door open' can show on the cluster; window power can end when you get out. HELPS: every time you park. COST: about $5-10 in wire and terminals using the existing door switches, 1-2 hours while the interior is out; must be decided before the wiring freezes.
+  - not taken: ""Driver's door only"" · ""No door signal""
+- **Locking turn** - ""Unlocking is settled: one key turn opens that door, two turns open both. When you LOCK from outside with the key, how many turns should lock everything?""
+  - picked: ""One turn locks all (Recommended)"" - CHANGES: a single turn at either door locks both doors, then the amber blink. HELPS: every time you park; you cannot walk off with the far door open. COST: control-unit setting only, low complexity; uses the same lock-cylinder sensors that unlocking needs.
+  - not taken: ""Same as unlocking""
+- **Hatch lock** - ""Should the hatch lock and unlock along with the doors?""
+  - picked: ""Always locked"" - CHANGES: the hatch opens only with its key or the inside hatch button. HELPS: simplest and most secure. COST: may save one lock motor and its wiring; with your hands full you must use the button or key.
+  - not taken: ""Follows both-door commands"" · ""Unlocks with any door""
+- **Inside switch** - ""You asked for no extra buttons. What should count as the lock 'switch' inside each door?""
+  - his words: ""actuall not stock location for the switch on the door card above window switch so it is not under your arm when you rest you arm out the window""
+  - not taken: ""The factory lock lever"" · ""One key on the center panel""
+- **Auto-lock** - ""Should the doors lock themselves while you drive?""
+  - picked: ""No, you decide (Recommended)"" - CHANGES: nothing locks unless you lock it. HELPS: fits a simple, connected car, and helpers can open a door after a crash. COST: nothing to build.
+  - not taken: ""Lock at 10 mph, open at key-off"" · ""Lock at 10 mph, stay locked""
+- **Window switch** - ""You described the lock switch as sitting above the window switch on the door card, but the current design has both window switches on the center climate panel. Where should the window switches be?""
+  - his words: ""window controls stay where they are locks are integrated with door handles""
+  - not taken: ""On the doors only"" · ""Center panel only"" · ""Both places""
+- **Releases** - ""The hatch and fuel door open from buttons near the wheel. You chose to keep the hatch always locked. When should those buttons work?""
+  - picked: ""Parked and car unlocked (Recommended)"" - CHANGES: both buttons work when stopped, key on or off, but not while the car is locked. HELPS: fuel stops and loading, and someone reaching through a window cannot open the hatch. COST: setting and firmware, low complexity; includes fixing today's key-off fault.
+  - not taken: ""Always when parked"" · ""Hold for one second""
+- **Cabin light** - ""The cabin light is planned as stock: on with a door, off the instant it shuts. What should it do?""
+  - picked: ""Fade out after closing (Recommended)"" - CHANGES: stays on 15 seconds after the door shuts, then fades; it fades at once when you turn the key on or lock. HELPS: finding the belt and ignition at night. COST: about $5-15, a small circuit and a wire or two, medium complexity; shares the new door signal and must be settled before the wiring freezes.
+  - not taken: ""Fade plus unlock glow"" · ""Stock behaviour""
+- **Guest mode** - ""Should the car have a mode for when someone else drives it, such as a friend or a valet?""
+  - picked: ""No guest mode (Recommended)"" - CHANGES: nothing. HELPS: keeps the car simple; it is a manual joyride car that few others will drive. COST: nothing to build.
+  - not taken: ""Watch-only mode"" · ""Lower engine limit""
+- **Start lock** - ""The engine will not start until its anti-theft start lock is released. The release method is not confirmed yet. What should it feel like day to day?""
+  - picked: ""Secret press on existing controls (Recommended)"" - CHANGES: before cranking you make a short private sequence on controls already there. HELPS: security with nothing to carry and no new switch. COST: no parts, medium complexity; about 2 seconds every start, and it depends on the engine computer accepting it, still to be confirmed.
+  - not taken: ""Same, with a grace period"" · ""Only when I arm it""
+- **Window time** - ""Windows will keep working for 60 seconds after key-off. Now that the car will know when a door opens, when should that end?""
+  - picked: ""Ends when a door opens"" - CHANGES: window power stops as soon as either door opens. HELPS: a child or pet left inside cannot move them. COST: firmware only, very low complexity; you must turn the key back on if you notice too late.
+  - not taken: ""60 seconds, door or not"""
+D-919,User experience,"Lamps, wipers and signals for the driver: speed-following wipers on the three stock positions, tail lamps with the wipers, fogs with the low beams, a soft turn-signal tick, pop-ups that flash and retry, loads shed in order",2026-12-23,standing,,,,D-047 · D-225 · D-335 · D-463 · D-894 · D-897,"**The wipers' three stock positions become light, heavier and full; the wipers bring the tail lamps on; the fogs follow the low beams; the turn signals tick softly.**
+
+He was shown the whole list back with the readings below and answered: ""yes, record it all, push, then fix the defects, make sure nothing depends on this chats memory"" (chat, 2026-12-23).
+
+**Why.** The electronics were driven as a driver would, in scripted moments on the real CU and DU firmware (cold starts, snow, night, passes, faults), and the findings were put to him as choices until he had nothing left to add.
+
+**His later answer rules on the wipers:** asked for low, medium and high ""like stock"", and told the stock lever has Off, Intermittent, Low and High and no dial, he picked those three positions. Nothing is added to the stalk.
+
+**The rules (EL.ST15 writes the PMU's logic, EL.ST13 draws the fogs and the lens heat, EL.ST14 the tick; the figures are params `ux_*`):**
+1. **Wipers.** INT: the pause follows speed, for light rain. LOW: the same for heavier rain, quickening until it is steady. HIGH: always full speed. With the speed lost the pause is 3 s (rules wiper-park). One extra wipe a few seconds after a wash.
+2. **Wiper lights.** After 10 s of wiping the tail and parking lamps come on; the pop-ups stay down; off 1 minute after the wiping stops. They do not dim the cluster (the brightness ruling of the same day). Headlamps with wipers, where a state requires them, stay his to switch on.
+3. **Turn signals.** A light tap gives three flashes. A soft mechanical tick follows the arrows - a small relay or clicker behind the dash. This is the one exception to D-047, which declined chimes: it sounds for nothing else.
+4. **Flash-to-pass** with the lights off raises the pop-ups, flashes and lowers them.
+5. **Hard braking:** the hazards flash by themselves after a very hard stop begun above 45 mph, until he pulls away; never from lower, so snow play does not set them off.
+6. **Fogs:** on with the low beams, off with the high beams; no key. Legality for road use stays `confirm` (EL.ST13).
+7. **Lens heat:** by itself with the headlights on below about 40 F (4 C).
+8. **Frozen pop-ups:** three short tries with rests, then off and HEADLAMP STUCK on the cluster. O1 still never pushes past its 4 s stall rule in a try.
+9. **Not charging:** seats go first, then the rear glass and mirrors, then the cabin fan steps down; lights, wipers and the engine last; the symbol goes red with NOT CHARGING.
+
+**Amends** D-897 (the fogs' CU key is gone), D-225 (the fixed 3 s pause), D-335 (one retry becomes three short ones), D-463 (the shed gains an order).
+
+**What he was asked and what he answered (chat, 2026-12-23, choice questions; an option he picked is quoted whole, typed words are verbatim):**
+
+- **Signal tick** - ""The turn signals will be silent, because no relay clicks any more. You declined warning chimes before; this is only the familiar tick while signaling. Do you want it?""
+  - picked: ""Soft mechanical tick (Recommended)"" - CHANGES: a small real relay or clicker behind the dash ticks with the arrows and makes no other sound. HELPS: you notice a signal left on after a gentle bend. COST: about $5-10, two short wires, low complexity; best settled before the wiring freezes.
+  - not taken: ""Silent, but remind me"" · ""Silent""
+- **Stalk extras** - ""Which signal and headlight-flash behaviours do you want? Pick any.""
+  - picked: ""Tap for three flashes"" - CHANGES: a light tap of the stalk gives three flashes; a full push works as normal. HELPS: highway lane changes. COST: power-module setting only, low complexity.
+  - picked: ""Flash-to-pass raises pop-ups"" - CHANGES: with the lights off, a pull raises the pop-ups, flashes, then lowers them. Today it lights the high beams while they are hidden. HELPS: daytime signaling. COST: setting only, medium complexity; the flash arrives after the pop-ups rise, and adds motor wear.
+  - picked: ""Hard-braking flash"" - CHANGES: the hazards flash by themselves after a very hard stop from speed, until you pull away. HELPS: warning cars behind on the highway. COST: setting and firmware, medium complexity; could trigger while playing in the snow, so it needs an off setting.
+  - not taken: ""Flash fogs instead""
+- **Wipers** - ""How should the wipers behave beyond today's fixed 3-second pause? Pick any.""
+  - picked: ""Pause follows speed"" - CHANGES: the pause shortens as you go faster and lengthens in traffic. HELPS: changing rain, highway spray. COST: setting only, low complexity; if speed is lost it returns to 3 seconds.
+  - picked: ""One extra wipe after washing"" - CHANGES: a few seconds after washing, one more wipe clears the drips. HELPS: salty winter roads. COST: setting only, very low complexity.
+  - his words: ""Pause follows speed, One extra wipe after washing, pause follows speed with a few gernal low med ore high so i can aDJUST depending on how sever the weather but its still smart and reduces my effort""
+  - not taken: ""You set the pause"" · ""Winter wiper position""
+- **Wiper level** - ""Your wiper pause will follow speed, with low, medium and high levels for how bad the weather is. There is only one intermittent position on the stalk, so how should you change level?""
+  - his words: ""like stock where the wiper controller has a rotating dial with 3 possitions, and has normal on off""
+  - not taken: ""Flick the stalk"" · ""Screen knob while wiping"" · ""Set in parked Settings""
+- **Wiper dial** - ""You want a three-position dial on the wiper stalk, like stock. The record lists the stock lever as Off, Intermittent, Low and High, with no pause dial. What did you mean?""
+  - picked: ""Use those three positions (Recommended)"" - CHANGES: Intermittent = smart, light rain. Low = smart, heavier rain, quickening to steady wiping. High = always full speed. HELPS: stock feel, no new parts. COST: power-module setting only, low complexity; at low speed the Low position may pause instead of wiping steadily.
+  - not taken: ""Add a dial to the stalk"" · ""My stalk does have a dial""
+- **Lens heat** - ""The planned headlamps have heated lenses to melt snow. When should that heat run?""
+  - picked: ""Automatic when cold (Recommended)"" - CHANGES: runs whenever the headlights are on and it is below about 40 F. HELPS: snow at night with nothing to remember. COST: settings only, low complexity, unless the chosen lamps already do this themselves; adds electrical load in the cold.
+  - not taken: ""With one-action defrost"" · ""Always with headlights""
+- **Frozen lamps** - ""After an icy night the pop-up headlights may be frozen shut. Today the motor strains for 4 seconds, then gives up. What should it do?""
+  - picked: ""Short tries, then tell me (Recommended)"" - CHANGES: three brief attempts with rests, then the warning symbol and 'HEADLAMP STUCK'. HELPS: often breaks thin ice and protects the motors. COST: setting only, medium complexity; about 10 seconds before it gives up.
+  - not taken: ""One try, then tell me"" · ""Keep up in freezing weather""
+- **Low power** - ""If charging fails on the road, the car must shed electrical loads to get you home. How should you experience that?""
+  - picked: ""Shed in order, and tell me (Recommended)"" - CHANGES: seats go first, then rear and mirror heat, then the cabin fan steps down. Lights, wipers and engine stay to the last. The red symbol says 'NOT CHARGING'. HELPS: a failed belt or alternator at night. COST: setting and firmware, medium complexity.
+  - not taken: ""Tell me, I decide"" · ""Shed silently""
+- **Fog lamps** - ""The hidden yellow fog lamps are planned, but how you switch them on is not written down in what I checked. You asked for no extra buttons. How should they work?""
+  - picked: ""On with low beams"" - CHANGES: fogs come on with low beams and go off with high beams. HELPS: nothing to remember in bad weather. COST: setting only, very low complexity; they are on during clear nights too, which can bother others.
+  - not taken: ""Double-click the screen knob"" · ""On with parking lights"" · ""A dedicated key""
+- **Snow play** - ""The hazards will flash by themselves after very hard braking. Sliding in a snowy lot could set them off. How should that be handled?""
+  - picked: ""Only from 45 mph and up (Recommended)"" - CHANGES: it works only when the hard stop began above about 45 mph. HELPS: highway emergencies are covered, and parking-lot play never triggers it. COST: setting only, very low complexity; no flash for a hard stop in town.
+  - not taken: ""Any speed, with an off setting"" · ""45 mph, plus the off setting""
+- **Wiper lights** - ""In rain or snow with the light switch off, your tail lights are off and cars behind may not see you. Should the wipers turn lights on?""
+  - picked: ""Tail and parking lights (Recommended)"" - CHANGES: after about 10 seconds of wiping, tail and parking lights come on; pop-ups stay down until you choose headlights. Lights go off a minute after wiping stops. HELPS: daytime rain, snow, spray. COST: setting only, low complexity; some states require headlights with wipers, so you still switch those on.
+  - not taken: ""Full headlights"" · ""No, I decide"""
